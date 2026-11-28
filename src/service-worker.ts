@@ -6,8 +6,11 @@
 /**
  * Offline support for vocab review only.
  *
- * - The built app (JS/CSS) plus fonts, icons and the manifest are precached.
- *   The rest of /static (hundreds of MB of audio, games, video) is not.
+ * - Fonts, icons and the manifest are precached. The built app (JS/CSS) is cached as
+ *   it's used, not all up front: precaching every chunk meant ~470 downloads on the
+ *   first visit and again after each deploy. Opening /review online loads its JS, so
+ *   it's cached by the time review is needed offline. The rest of /static (hundreds
+ *   of MB of audio, games, video) is not cached.
  * - /review and its data are network-first: every good response is kept, and
  *   the kept copy is served when there's no connection. The review page then
  *   reads the learner's words from IndexedDB (src/lib/srs/offline-store.ts).
@@ -24,8 +27,10 @@ const PAGE_CACHE = 'review-pages';
 const OFFLINE_DB = 'pa-review';
 
 const PRECACHE_STATIC = /^\/(fonts|icons)\/|^\/(manifest\.json|favicon\.(png|ico|svg))$/;
-const ASSETS = [...build, ...files.filter((f) => PRECACHE_STATIC.test(f))];
+const ASSETS = files.filter((f) => PRECACHE_STATIC.test(f));
 const ASSET_SET = new Set(ASSETS);
+// Hashed build files: cached the first time they're fetched, then served from cache.
+const BUILD_SET = new Set(build);
 
 // Pages kept for offline use, by pathname.
 const OFFLINE_PAGES = new Set(['/review', '/review/__data.json']);
@@ -86,6 +91,20 @@ sw.addEventListener('fetch', (event) => {
 
 	if (ASSET_SET.has(url.pathname)) {
 		event.respondWith(caches.match(url.pathname).then((hit) => hit ?? fetch(request)));
+		return;
+	}
+
+	if (BUILD_SET.has(url.pathname)) {
+		event.respondWith(
+			(async () => {
+				const cache = await caches.open(ASSET_CACHE);
+				const hit = await cache.match(url.pathname);
+				if (hit) return hit;
+				const response = await fetch(request);
+				if (response.ok) event.waitUntil(cache.put(url.pathname, response.clone()));
+				return response;
+			})()
+		);
 		return;
 	}
 

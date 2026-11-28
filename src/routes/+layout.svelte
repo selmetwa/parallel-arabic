@@ -11,7 +11,6 @@
 	import { userXp, userLevel } from '$lib/store/xp-store';
 	import { goto, invalidate } from '$app/navigation';
 	import { page } from '$app/stores';
-	import { pwaInfo } from 'virtual:pwa-info';
 	import { dev, browser } from '$app/environment';
 	import { injectAnalytics } from '@vercel/analytics/sveltekit';
 	import {
@@ -180,20 +179,6 @@
 			injectAnalytics({ mode: dev ? 'development' : 'production' });
 		}
 
-		// Register PWA service worker - skip in native app
-		if (pwaInfo && !isNativeApp()) {
-			const { registerSW } = await import('virtual:pwa-register');
-			registerSW({
-				immediate: true,
-				onRegistered(r) {
-					if (dev) console.log(`SW Registered: ${r}`);
-				},
-				onRegisterError(error) {
-					if (dev) console.log('SW registration error', error);
-				}
-			});
-		}
-
 		// Universal Links: a tapped parallel-arabic.com link opens the app, which
 		// then has to go to that page itself. Sign-in callbacks use the custom URL
 		// scheme and are handled on the login and signup pages.
@@ -277,9 +262,6 @@
 		themeValue = value;
 	});
 
-	// PWA manifest link
-	const webManifest = $derived(pwaInfo ? pwaInfo.webManifest.linkTag : '');
-
 	// SEO metadata. All resolution lives in $lib/utils/seo so it can be unit
 	// tested; a route can override everything by returning `seo` from its load.
 	const seoMeta = $derived(resolvePageMeta($page.url?.pathname ?? '/', $page.data));
@@ -323,8 +305,6 @@
 	{#if breadcrumbs}
 		{@html `<script type="application/ld+json">${JSON.stringify(breadcrumbs)}</script>`}
 	{/if}
-
-	{@html webManifest}
 </svelte:head>
 
 <!-- Drawer - lazy loaded -->
