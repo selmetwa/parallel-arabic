@@ -32,7 +32,11 @@
   import StoryAudioButton from '$lib/components/StoryAudioButton.svelte';
   import InlineAudioButton from '$lib/components/InlineAudioButton.svelte';
   import { goto } from '$app/navigation';
+  import { page } from '$app/state';
+  import { resolve } from '$app/paths';
   import { trackEvent } from '$lib/analytics';
+  import StoryReader from '$lib/components/story-reader/StoryReader.svelte';
+  import { filterValidSentences, sentenceHasValidTashkeel } from '$lib/helpers/story-sentences';
 
   interface Props {
     data: PageData;
@@ -51,6 +55,8 @@
     };
   });
   let canReadFull = $derived(!!data.isSubscribed);
+  // Stories open in the full-screen reader; ?view=page (or the reader's link) shows the whole page.
+  let view = $state<'reader' | 'page'>(page.url.searchParams.get('view') === 'page' ? 'page' : 'reader');
   let isHeaderSticky = $state(false);
   let headerRef: HTMLElement;
 
@@ -72,22 +78,6 @@
     return () => window.removeEventListener('scroll', handleScroll);
   });
   
-  // Function to filter out incomplete sentences
-  function filterValidSentences(sentences: any[]): any[] {
-    return sentences.filter(sentence => 
-      sentence && 
-      sentence.arabic?.text && 
-      sentence.english?.text && 
-      sentence.transliteration?.text &&
-      typeof sentence.arabic.text === 'string' &&
-      typeof sentence.english.text === 'string' &&
-      typeof sentence.transliteration.text === 'string' &&
-      sentence.arabic.text.trim() !== '' &&
-      sentence.english.text.trim() !== '' &&
-      sentence.transliteration.text.trim() !== ''
-    );
-  }
-
   // Get dialect display name
   function getDialectDisplayName(dialect: string) {
     const dialectNames = {
@@ -188,20 +178,6 @@
 	const sentences = $derived(story?.sentences || []);
 	const keyVocab = $derived(story?.keyVocab || []);
 	const quiz = $derived(story?.quiz || null);
-
-	function stripTashkeel(text: string): string {
-		return text.replace(/[ً-ٟؐ-ؚۖ-ۜ۟-۪ۤۧۨ-ۭ]/g, '');
-	}
-
-	function sentenceHasValidTashkeel(s: any): boolean {
-		if (!s.arabicTashkeel?.text) return false;
-		const tashkeelText = s.arabicTashkeel.text;
-		// Tashkeel text must actually contain diacritical marks
-		if (stripTashkeel(tashkeelText) === tashkeelText) return false;
-		const arabicCount = s.arabic.text.trim().split(/\s+/).filter((w: string) => w.length > 0).length;
-		const tashkeelCount = stripTashkeel(tashkeelText).trim().split(/\s+/).filter((w: string) => w.length > 0).length;
-		return arabicCount === tashkeelCount;
-	}
 
 	const hasTashkeel = $derived(sentences.some((s: any) => sentenceHasValidTashkeel(s)));
 	let currentPlayingSentenceIndex = $state<number | null>(null);
@@ -406,6 +382,27 @@
 	};
 </script>
 
+{#if view === 'reader' && sentences.length > 0}
+<StoryReader
+  title={story?.title ?? {}}
+  {sentences}
+  {keyVocab}
+  {quiz}
+  dialect={storyDialect}
+  difficulty={storyDifficulty}
+  storyId={(data as any).storyData?.id}
+  {canReadFull}
+  userId={data.userId}
+  {savedWords}
+  initialStep={data.initialStep}
+  completed={storyXpAwarded}
+  onClose={() => goto(resolve('/stories'))}
+  onReadAsPage={() => {
+    view = 'page';
+    window.scrollTo({ top: 0 });
+  }}
+/>
+{:else}
 <DefinitionModal {activeWordObj} {isModalOpen} {closeModal} dialect={storyDialect as any}></DefinitionModal>
 
 <!-- Sticky Controls Bar -->
@@ -450,7 +447,7 @@
 {#if sentences.length > 0}
   <header bind:this={headerRef} class="border-b border-tile-600 px-4 pb-6 sm:px-8">
     <!-- Back Button and Title Row -->
-    <div class="pt-4 pb-2">
+    <div class="flex items-start justify-between gap-3 pt-4 pb-2">
       <button
         onclick={() => goto('/stories')}
         class="flex items-center gap-2 text-text-200 hover:text-text-300 transition-colors mb-4 group"
@@ -459,6 +456,12 @@
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
         </svg>
         <span class="text-sm font-medium">Back to Stories</span>
+      </button>
+      <button
+        onclick={() => (view = 'reader')}
+        class="rounded-full border-2 border-tile-600 bg-tile-400 px-4 py-1.5 text-sm font-semibold text-text-300 transition-colors hover:bg-tile-500"
+      >
+        Read step by step
       </button>
     </div>
 
@@ -1017,3 +1020,4 @@
 {/if}
 
 <PaywallModal source="story" isOpen={isPaywallOpen} handleCloseModal={() => isPaywallOpen = false} />
+{/if}
