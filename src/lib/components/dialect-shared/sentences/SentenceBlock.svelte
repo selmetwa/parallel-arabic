@@ -826,7 +826,7 @@
 	<InfoDisclaimer></InfoDisclaimer>
 
 	<!-- Practice Mode Selector -->
-	<div class="mb-6 grid gap-2.5 sm:grid-cols-3">
+	<div class="mb-6 grid grid-cols-3 gap-2">
 		{#each practiceModes as m (m.value)}
 			<button
 				type="button"
@@ -1076,13 +1076,16 @@
 
 <style>
 	/* Mode picker */
+	/* One row of three on every screen; the subtitle only fits on wider ones. */
 	.pick {
 		position: relative;
 		display: flex;
 		align-items: center;
-		gap: 0.85rem;
-		padding: 0.85rem 1rem;
-		border-radius: 1.1rem;
+		justify-content: center;
+		gap: 0.5rem;
+		min-width: 0;
+		padding: 0.55rem 0.6rem;
+		border-radius: 0.9rem;
 		border: 2px solid var(--tile5);
 		background: var(--tile3);
 		cursor: pointer;
@@ -1110,16 +1113,16 @@
 	.pick-icon {
 		display: grid;
 		place-items: center;
-		width: 2.2rem;
-		height: 2.2rem;
-		border-radius: 0.7rem;
+		width: 1.75rem;
+		height: 1.75rem;
+		border-radius: 0.55rem;
 		flex-shrink: 0;
 		color: var(--accent);
 		background: color-mix(in srgb, var(--accent) 16%, var(--tile4));
 	}
 	.pick-icon svg {
-		width: 1.2rem;
-		height: 1.2rem;
+		width: 1rem;
+		height: 1rem;
 	}
 
 	.pick-name {
@@ -1130,10 +1133,24 @@
 		color: var(--text1);
 	}
 	.pick-sub {
-		display: block;
-		font-size: 0.78rem;
+		display: none;
+		font-size: 0.72rem;
 		font-style: italic;
 		color: var(--text2);
+	}
+	@media (max-width: 420px) {
+		.pick-icon {
+			display: none;
+		}
+	}
+	@media (min-width: 900px) {
+		.pick {
+			justify-content: flex-start;
+			padding: 0.6rem 0.8rem;
+		}
+		.pick-sub {
+			display: block;
+		}
 	}
 
 	/* Toolbar */
