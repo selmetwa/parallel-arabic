@@ -164,7 +164,8 @@
 
 @font-face {
   font-family: 'ReadexPro';
-  src: url('/fonts/ReadexPro-Regular.ttf') format('truetype');
+  src: url('/fonts/ReadexPro-Regular.woff2') format('woff2'),
+    url('/fonts/ReadexPro-Regular.ttf') format('truetype');
   font-weight: 100 500; /* Light to Medium weights use Regular */
   font-style: normal;
   font-display: swap;
@@ -176,7 +177,8 @@
 
 @font-face {
   font-family: 'ReadexPro';
-  src: url('/fonts/ReadexPro-SemiBold.ttf') format('truetype');
+  src: url('/fonts/ReadexPro-SemiBold.woff2') format('woff2'),
+    url('/fonts/ReadexPro-SemiBold.ttf') format('truetype');
   font-weight: 600 900; /* SemiBold to Black weights use SemiBold */
   font-style: normal;
   font-display: swap;
