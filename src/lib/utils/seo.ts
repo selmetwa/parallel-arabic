@@ -51,7 +51,7 @@ export function formatDialectName(dialect: string): string {
  * Short names for a sentence that lists several dialects, and the name people
  * actually search with: "please in arabic", never "in modern standard arabic".
  */
-const DIALECT_SHORT: Record<string, string> = {
+export const DIALECT_SHORT: Record<string, string> = {
 	'egyptian-arabic': 'Egyptian',
 	levantine: 'Levantine',
 	darija: 'Darija',

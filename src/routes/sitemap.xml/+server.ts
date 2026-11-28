@@ -15,6 +15,7 @@ import { GAMES, gameHref } from '$lib/constants/games';
 import { FEATURES } from '$lib/constants/features';
 import { DEMOS } from '$lib/constants/demos';
 import { GRAMMAR_DIALECTS, GRAMMAR_TOPICS } from '$lib/data/grammar/topics';
+import { dialectWordSlugs } from '$lib/server/dialect-words';
 const BASE_URL = 'https://www.parallel-arabic.com';
 
 // Supabase caps a select at 1000 rows. There are more stories than that, so
@@ -235,6 +236,22 @@ export const GET: RequestHandler = async () => {
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>`);
+
+	// The same word in every dialect (static JSON from scripts/build-dialect-words.ts)
+	urls.push(`
+  <url>
+    <loc>${BASE_URL}/how-to-say</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>`);
+	for (const slug of dialectWordSlugs()) {
+		urls.push(`
+  <url>
+    <loc>${BASE_URL}/how-to-say/${escapeXml(slug)}</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>`);
+	}
 
 	// Dialect comparison pages
 	for (const slug of COMPARISON_SLUGS) {

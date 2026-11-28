@@ -10,20 +10,23 @@
 
 	const dialectName = $derived(formatDialectName(data.dialect));
 
-	// Details are generated the first time anyone opens a word, so they load
-	// after the page rather than holding it up.
-	let details = $state<DictionaryDetails | null>(null);
+	// Cached details come with the page. Otherwise they're generated the first
+	// time anyone opens a word, so they load after the page rather than
+	// holding it up.
+	let fetched = $state<DictionaryDetails | null>(null);
 	let failed = $state(false);
+	const details = $derived(data.details ?? fetched);
 
 	$effect(() => {
 		const url = `/api/dictionary/${data.dialect}/${data.word.id}`;
 		let cancelled = false;
-		details = null;
+		fetched = null;
 		failed = false;
+		if (data.details) return;
 		fetch(url)
 			.then((res) => (res.ok ? res.json() : Promise.reject()))
 			.then((d: DictionaryDetails) => {
-				if (!cancelled) details = d;
+				if (!cancelled) fetched = d;
 			})
 			.catch(() => {
 				if (!cancelled) failed = true;
@@ -162,4 +165,32 @@
 			{/if}
 		{/if}
 	</section>
+
+	{#if data.otherDialects?.entries.length}
+		<section class="mt-10">
+			<h2 class="mb-3 text-sm font-bold uppercase tracking-[0.1em] text-text-200">In other dialects</h2>
+			<ul class="grid gap-2 sm:grid-cols-2">
+				{#each data.otherDialects.entries as other (other.dialect + other.id)}
+					<li>
+						<a
+							class="block rounded-xl border border-tile-500 bg-tile-300 p-4 hover:bg-tile-400"
+							href="/dictionary/{other.dialect}/{other.id}"
+						>
+							<span class="block text-xs text-text-200">{formatDialectName(other.dialect)}</span>
+							<span class="block text-2xl font-semibold text-text-300" dir="rtl" lang="ar">{other.arabic}</span>
+							{#if other.transliteration}
+								<span class="block text-sm italic text-text-200">{other.transliteration}</span>
+							{/if}
+						</a>
+					</li>
+				{/each}
+			</ul>
+			<a
+				class="mt-3 inline-block text-sm text-text-200 underline hover:text-text-300"
+				href="/how-to-say/{data.otherDialects.slug}"
+			>
+				Compare "{data.word.english}" across every dialect
+			</a>
+		</section>
+	{/if}
 </div>

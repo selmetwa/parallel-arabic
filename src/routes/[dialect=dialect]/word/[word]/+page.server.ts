@@ -7,6 +7,7 @@ import {
 	relatedWords,
 	wordSlugsFor
 } from '$lib/data/words/manifest';
+import { dialectWordGroupForGloss } from '$lib/server/dialect-words';
 
 export const prerender = true;
 
@@ -21,6 +22,7 @@ export const load: PageServerLoad = async ({ params }) => {
 		word,
 		dialect: params.dialect,
 		related: relatedWords(params.dialect, params.word),
-		practiceWords: practiceWordsFor(params.dialect, params.word)
+		practiceWords: practiceWordsFor(params.dialect, params.word),
+		compareSlug: dialectWordGroupForGloss(word.english)?.slug ?? null
 	};
 };
