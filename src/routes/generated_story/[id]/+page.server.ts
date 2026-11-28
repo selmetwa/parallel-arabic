@@ -4,7 +4,7 @@ import { trackActivitySimple } from '$lib/helpers/track-activity';
 import { supabase } from '$lib/supabaseClient';
 
 export const load = async ({ params, locals, setHeaders, parent }) => {
-  const { isSubscribed } = await parent();
+  const { isSubscribed, user } = await parent();
   const session = await locals.auth.validate();
   const userId = session?.user?.id ?? null;
 
@@ -47,11 +47,21 @@ export const load = async ({ params, locals, setHeaders, parent }) => {
     storyCompleted = !!completion;
   }
 
+  // Reopen the reader on the sentence they left, unless they finished the story.
+  const initialStep =
+    !storyCompleted &&
+    user?.last_content_type === 'stories' &&
+    user?.last_content_id === params.id &&
+    typeof user?.last_content_position === 'number'
+      ? user.last_content_position
+      : 0;
+
   return {
     userId,
     isSubscribed: isSubscribed ?? false,
     story: [story],
     storyData: story,
-    storyCompleted
+    storyCompleted,
+    initialStep
   };
 };
