@@ -94,7 +94,8 @@
 	// Translation lines, toggled from the bottom bar. English is per sentence, so each
 	// new sentence starts without it; transliteration and tashkeel stay as set.
 	let showTransliteration = $state(false);
-	let showTashkeel = $state(false);
+	// On by default when the story has usable tashkeel; the toggle only shows in that case.
+	let showTashkeel = $state(untrack(() => sentences.some((s) => sentenceHasValidTashkeel(s))));
 	const revealed = new SvelteSet<number>();
 	const hasTashkeel = $derived(sentences.some((s) => sentenceHasValidTashkeel(s)));
 
