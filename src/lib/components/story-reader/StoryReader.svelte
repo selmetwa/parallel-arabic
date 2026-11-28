@@ -91,8 +91,8 @@
 	const step = $derived(steps[stepIndex]);
 	const progress = $derived(Math.round((stepIndex / (steps.length - 1)) * 100));
 
-	// Translation lines. English stays hidden until tapped, per sentence or globally.
-	let showEnglish = $state(false);
+	// Translation lines, toggled from the bottom bar. English is per sentence, so each
+	// new sentence starts without it; transliteration and tashkeel stay as set.
 	let showTransliteration = $state(false);
 	let showTashkeel = $state(false);
 	const revealed = new SvelteSet<number>();
@@ -282,13 +282,6 @@
 		<span class="title">{title.english}</span>
 		<div class="spacer"></div>
 		<StoryAudioButton {dialect} {storyId} {sentences} onSentenceChange={followAudio} />
-		<div class="toggle-group" role="group" aria-label="Show translation lines">
-			<button class={['tog', { on: showEnglish }]} onclick={() => (showEnglish = !showEnglish)} aria-pressed={showEnglish} title="English">EN</button>
-			<button class={['tog', { on: showTransliteration }]} onclick={() => (showTransliteration = !showTransliteration)} aria-pressed={showTransliteration} title="Transliteration">Aa</button>
-			{#if hasTashkeel}
-				<button class={['tog', { on: showTashkeel }]} onclick={() => (showTashkeel = !showTashkeel)} aria-pressed={showTashkeel} title="Tashkeel" dir="rtl">حَ</button>
-			{/if}
-		</div>
 	</div>
 
 	<main class="body" bind:this={mainEl} onpointerdown={onPointerDown} onpointerup={onPointerUp}>
@@ -319,7 +312,7 @@
 					</div>
 				{:else if step.kind === 'sentence'}
 					{@const s = sentences[step.i]}
-					{@const englishOn = showEnglish || revealed.has(step.i)}
+					{@const englishOn = revealed.has(step.i)}
 					<div class="reading">
 						{#each sentences.slice(Math.max(0, step.i - 2), step.i) as prev, pi (pi)}
 							<p class="prev" dir="rtl">{prev.arabic.text}</p>
@@ -340,14 +333,6 @@
 							/>
 							<div class="card-foot">
 								<AudioButton text={s.arabic.text} {dialect} />
-								{#if !showEnglish}
-									<button
-										class="ghost"
-										onclick={() => (revealed.has(step.i) ? revealed.delete(step.i) : revealed.add(step.i))}
-									>
-										{revealed.has(step.i) ? 'Hide translation' : 'Show translation'}
-									</button>
-								{/if}
 							</div>
 						</div>
 						{#if step.i === 0}
@@ -434,6 +419,26 @@
 			{#if step.kind === 'cover'}
 				<button class="primary" onclick={goNext}>Start reading</button>
 			{:else if step.kind === 'sentence'}
+				{@const englishOn = revealed.has(step.i)}
+				<div class="line-toggles" role="group" aria-label="Show translation lines">
+					<button
+						class={['line', { on: englishOn }]}
+						aria-pressed={englishOn}
+						onclick={() => (englishOn ? revealed.delete(step.i) : revealed.add(step.i))}
+					>English</button>
+					<button
+						class={['line', { on: showTransliteration }]}
+						aria-pressed={showTransliteration}
+						onclick={() => (showTransliteration = !showTransliteration)}
+					>Transliteration</button>
+					{#if hasTashkeel}
+						<button
+							class={['line', { on: showTashkeel }]}
+							aria-pressed={showTashkeel}
+							onclick={() => (showTashkeel = !showTashkeel)}
+						>Tashkeel <span dir="rtl">حَ</span></button>
+					{/if}
+				</div>
 				<button class="back" onclick={goBack} aria-label="Previous sentence">‹</button>
 				<button class="primary" onclick={goNext}>
 					{stepIndex === lastSentenceStep ? (questions.length ? 'Start the quiz' : 'Finish') : 'Next'}
@@ -540,27 +545,6 @@
 	}
 	.spacer {
 		flex: 1;
-	}
-	.toggle-group {
-		display: inline-flex;
-		flex-shrink: 0;
-		gap: 0.2rem;
-		padding: 0.2rem;
-		border-radius: 100px;
-		border: 2px solid var(--tile5);
-		background: var(--tile3);
-	}
-	.tog {
-		padding: 0.2rem 0.65rem;
-		border-radius: 100px;
-		font-size: 0.72rem;
-		font-weight: 600;
-		color: var(--text2);
-		cursor: pointer;
-	}
-	.tog.on {
-		background: var(--accent);
-		color: #fff;
 	}
 	.ghost {
 		padding: 0.35rem 0.9rem;
@@ -684,7 +668,7 @@
 		padding-top: 0.5rem;
 	}
 	.prev {
-		font-size: 1.2rem;
+		font-size: 1.4rem;
 		line-height: 1.7;
 		color: var(--text2);
 		opacity: 0.55;
@@ -822,6 +806,49 @@
 		gap: 0.6rem;
 	}
 
+	/* Bigger Arabic than the word display's defaults; the reader shows one sentence at a time. */
+	.card :global(button[data-word-index]) {
+		font-size: 2rem;
+		line-height: 1.5;
+	}
+	.card :global(button[data-word-index] > span:last-child) {
+		font-size: 2rem;
+		line-height: 1.5;
+	}
+	@media (min-width: 640px) {
+		.card :global(button[data-word-index]),
+		.card :global(button[data-word-index] > span:last-child) {
+			font-size: 2.5rem;
+		}
+	}
+
+	/* Translation-line toggles in the bottom bar */
+	.line-toggles {
+		display: flex;
+		gap: 0.5rem;
+		width: 100%;
+	}
+	.line {
+		flex: 1;
+		padding: 0.55rem 0.5rem;
+		border-radius: 0.8rem;
+		border: 2px solid var(--tile5);
+		background: var(--tile3);
+		font-size: 0.85rem;
+		font-weight: 600;
+		color: var(--text2);
+		cursor: pointer;
+		transition:
+			background 0.15s ease,
+			color 0.15s ease,
+			border-color 0.15s ease;
+	}
+	.line.on {
+		border-color: var(--accent);
+		background: var(--accent);
+		color: #fff;
+	}
+
 	/* Bottom action bar */
 	.actions {
 		border-top: 2px solid var(--tile4);
@@ -830,6 +857,7 @@
 	}
 	.actions-inner {
 		display: flex;
+		flex-wrap: wrap;
 		gap: 0.6rem;
 		max-width: 640px;
 		margin: 0 auto;
