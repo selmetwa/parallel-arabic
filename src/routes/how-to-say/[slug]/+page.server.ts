@@ -1,15 +1,12 @@
 import { error } from '@sveltejs/kit';
-import type { EntryGenerator, PageServerLoad } from './$types';
-import {
-	dialectWordSlugs,
-	getDialectWordGroup,
-	relatedDialectWords
-} from '$lib/server/dialect-words';
+import type { Config } from '@sveltejs/adapter-vercel';
+import type { PageServerLoad } from './$types';
+import { getDialectWordGroup, relatedDialectWords } from '$lib/server/dialect-words';
 import { DIALECT_SHORT } from '$lib/utils/seo';
 
-export const prerender = true;
-
-export const entries: EntryGenerator = () => dialectWordSlugs().map((slug) => ({ slug }));
+// Rendered on first request and cached until the next deploy, instead of
+// prerendering 1,600+ pages into the build output.
+export const config: Config = { isr: { expiration: false } };
 
 export const load: PageServerLoad = async ({ params }) => {
 	const group = getDialectWordGroup(params.slug);
