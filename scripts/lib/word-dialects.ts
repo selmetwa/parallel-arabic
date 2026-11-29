@@ -14,6 +14,7 @@ import { join } from 'path';
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'fs';
 import { supabase } from '../../src/lib/supabaseClient';
 import { normalise } from './word-corpus';
+import { AMBIGUOUS_GLOSSES, glossKey, headword } from './word-gloss';
 
 const DIALECTS = ['egyptian-arabic', 'levantine', 'darija', 'fusha'];
 
@@ -26,43 +27,6 @@ interface WordRow {
 	english_word: string | null;
 	transliterated_word: string | null;
 }
-
-/** Glosses are matched whole: "to put" must not pick up "to put on". */
-function glossKey(english: string | null | undefined): string {
-	return (english ?? '').trim().toLowerCase();
-}
-
-/**
- * Rows carry their plural in brackets — "مِشْكْلِة (مشاكِل)" — and a few carry
- * slot markers or footnote stars ("كْتير__", "امرأة*"). All noise in a comparison.
- */
-function headword(text: string | null | undefined): string {
-	return (text ?? '')
-		.replace(/\s*[([].*$/, '')
-		.replace(/\s*[،,].*$/, '')
-		.replace(/[_*]/g, '')
-		.trim();
-}
-
-/**
- * English glosses with more than one meaning, where matching on the gloss
- * pairs the wrong words: "well" found the Fusha for a water well, "light"
- * mixed the colour, the weight and the lamp. Reviewed by hand against a dry
- * run; a word glossed this way simply gets no comparison.
- */
-const AMBIGUOUS_GLOSSES = new Set([
-	'light',
-	'right',
-	'well',
-	'dark',
-	'straight',
-	'field',
-	'full',
-	'party',
-	'parties',
-	'hearts',
-	'__ enough'
-]);
 
 /**
  * Write `otherDialects` into every word file under `wordsRoot`, for the

@@ -13,6 +13,7 @@
 			dialect: string;
 			related: WordIndexEntry[];
 			practiceWords: PracticeWord[];
+			compareSlug: string | null;
 		};
 	}
 
@@ -107,6 +108,11 @@
 					</div>
 				{/each}
 			</div>
+			{#if data.compareSlug}
+				<a class="mt-3 inline-block text-sm text-text-200 underline hover:text-text-300" href="/how-to-say/{data.compareSlug}">
+					Compare "{word.english}" across every dialect
+				</a>
+			{/if}
 		</section>
 	{/if}
 

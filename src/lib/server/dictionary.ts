@@ -144,6 +144,52 @@ export async function searchDictionary(
 		.map(toWord);
 }
 
+/**
+ * Every dictionary entry worth submitting for indexing, one per word: rows
+ * that aren't words are dropped, duplicate rows (same Arabic and meaning)
+ * keep the best one, and words that already have a hand-built page under
+ * /{dialect}/word are left to that page.
+ */
+export async function dictionarySitemapEntries(): Promise<{ dialect: string; id: string }[]> {
+	const rows: (WordRow & { dialect: string })[] = [];
+	for (let from = 0; ; from += 1000) {
+		const { data, error } = await supabase
+			.from('word')
+			.select(`dialect, ${COLUMNS}`)
+			.order('id')
+			.range(from, from + 999);
+		if (error) throw error;
+		if (!data?.length) break;
+		rows.push(...(data as unknown as (WordRow & { dialect: string })[]));
+		if (data.length < 1000) break;
+	}
+
+	const curated = new Map<string, Set<string>>();
+	const best = new Map<string, WordRow & { dialect: string }>();
+	for (const row of rows) {
+		if (!isDictionaryWord(row)) continue;
+		if (!curated.has(row.dialect)) {
+			curated.set(
+				row.dialect,
+				new Set(wordSlugsFor(row.dialect).map((slug) => plainArabic(getWord(row.dialect, slug)!.arabic)))
+			);
+		}
+		const arabic = plainArabic(row.arabic_word);
+		if (curated.get(row.dialect)!.has(arabic)) continue;
+
+		const key = `${row.dialect}|${arabic}|${cleanEnglish(row.english_word)}`;
+		const current = best.get(key);
+		if (
+			!current ||
+			(row.frequency ?? 0) > (current.frequency ?? 0) ||
+			((row.frequency ?? 0) === (current.frequency ?? 0) && !!row.audio_url && !current.audio_url)
+		) {
+			best.set(key, row);
+		}
+	}
+	return [...best.values()].map(({ dialect, id }) => ({ dialect, id }));
+}
+
 const categoryCache = new Map<string, { at: number; categories: string[] }>();
 
 /** The word-list categories a dialect has, for browsing without a search. */
@@ -216,7 +262,7 @@ const TRANSLIT_MAP: [RegExp, string][] = [
 	[/x/g, 'kh']
 ];
 
-function asciiTranslit(text: string): string {
+export function asciiTranslit(text: string): string {
 	return TRANSLIT_MAP.reduce((t, [re, to]) => t.replace(re, to), text.replace(/\[[^\]]*\]/g, ''))
 		.replace(/\s+/g, ' ')
 		.trim();
@@ -305,18 +351,33 @@ Transliteration style: 3 for ع, 7 for ح, 2 for ء, gh, kh, sh, double vowels f
 	return parseJsonFromGeminiResponse(response.text, detailsSchema);
 }
 
+async function cachedDetailsRow(wordId: string): Promise<DetailsRow | null> {
+	const { data } = await supabase
+		.from('word_details')
+		.select('pos, gender, plural_arabic, plural_transliteration, root, present_arabic, present_transliteration, examples')
+		.eq('word_id', wordId)
+		.maybeSingle();
+	return data as DetailsRow | null;
+}
+
+/**
+ * A word's details only if they're already cached, never generating. The page
+ * load uses this so crawlers (which can't reach /api/) see the details in the
+ * HTML, without every crawled page costing a model call.
+ */
+export async function getCachedDictionaryDetails(
+	dialect: string,
+	word: DictionaryWord
+): Promise<DictionaryDetails | null> {
+	const row = await cachedDetailsRow(word.id);
+	return row ? toDetails(dialect, word, row) : null;
+}
+
 /** A word's grammar details, generating and caching them on first request. */
 export async function getDictionaryDetails(dialect: string, word: DictionaryWord): Promise<DictionaryDetails> {
 	const story = storyExamples(dialect, word);
-	const links = { conjugationSlug: conjugationSlugFor(dialect, word), wordPageSlug: story.slug };
 
-	const { data: cached } = await supabase
-		.from('word_details')
-		.select('pos, gender, plural_arabic, plural_transliteration, root, present_arabic, present_transliteration, examples')
-		.eq('word_id', word.id)
-		.maybeSingle();
-
-	let row = cached as DetailsRow | null;
+	let row = await cachedDetailsRow(word.id);
 	if (!row) {
 		const generated = await generateDetails(dialect, word, story.examples.length);
 		const orNull = (s: string) => (s.trim() ? s.trim() : null);
@@ -337,6 +398,12 @@ export async function getDictionaryDetails(dialect: string, word: DictionaryWord
 		if (error) console.error('[dictionary] could not cache word_details:', error.message);
 	}
 
+	return toDetails(dialect, word, row);
+}
+
+function toDetails(dialect: string, word: DictionaryWord, row: DetailsRow): DictionaryDetails {
+	const story = storyExamples(dialect, word);
+	const links = { conjugationSlug: conjugationSlugFor(dialect, word), wordPageSlug: story.slug };
 	return {
 		pos: row.pos,
 		gender: row.gender,

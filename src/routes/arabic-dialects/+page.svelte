@@ -292,6 +292,7 @@
 		<p class="text-sm text-text-200">
 			Read more: <a href={resolve('/blog/fusha-egyptian-levantine-darija')} class="link">Fusha, Egyptian, Levantine or Darija?</a>
 			· <a href={resolve('/blog/is-arabic-hard-to-learn')} class="link">Is Arabic hard to learn?</a>
+			· <a href={resolve('/how-to-say')} class="link">1,600+ words in every dialect</a>
 		</p>
 	</div>
 </section>
