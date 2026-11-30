@@ -7,5 +7,6 @@ export const WHITELISTED_EMAILS = [
   'sherifliketheclash@gmail.com',
   'vividkeep@gmail.com',
   'edinbosni@gmail.com',
-  'juan_pablo_test_acc@gmail.com'
+  'juan_pablo_test_acc@gmail.com',
+  'jimmy_the_explorer_demo@gmail.com'
 ];
