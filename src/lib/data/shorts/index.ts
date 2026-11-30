@@ -24,6 +24,19 @@ export function shortForHowToSay(slug: string): Short | null {
 	return byHowToSay.get(slug) ?? null;
 }
 
+const byRoot = new Map(SHORTS.filter((s) => s.root).map((s) => [s.root!, s]));
+const byId = new Map(SHORTS.map((s) => [s.id, s]));
+
+/** The root clip for a roots.json root, e.g. "ك ت ب". */
+export function shortForRoot(root: string): Short | null {
+	return byRoot.get(root) ?? null;
+}
+
+/** The comparison clip for a Dialect Match set (sets.json id); other items have none. */
+export function shortForDialectSet(setId: string): Short | null {
+	return byId.get(`compare-${setId}`) ?? null;
+}
+
 /** A small seeded PRNG, so a day's feed is the same on every load. */
 function seeded(seed: string): () => number {
 	let h = 1779033703 ^ seed.length;

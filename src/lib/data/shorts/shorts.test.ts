@@ -21,13 +21,14 @@ vi.mock('./manifest.json', () => ({
 		short('phrase-egyptian-arabic-hello', 'phrase', 'egyptian-arabic', { phraseSlug: 'hello' }),
 		short('phrase-egyptian-arabic-thanks', 'phrase', 'egyptian-arabic', { phraseSlug: 'thanks' }),
 		short('phrase-levantine-coffee', 'phrase', 'levantine', { phraseSlug: 'coffee' }),
-		short('root-ktb', 'root', 'fusha'),
+		short('root-ktb', 'root', 'fusha', { root: 'ك ت ب' }),
 		short('root-drs', 'root', 'fusha'),
 		short('compare-very', 'compare', null, { howToSaySlug: 'very' })
 	]
 }));
 
-const { shortForPhrase, shortForHowToSay, shortsFeed, withShortVideo } = await import('./index');
+const { shortForPhrase, shortForHowToSay, shortForRoot, shortForDialectSet, shortsFeed, withShortVideo } =
+	await import('./index');
 
 describe('lookups', () => {
 	it('finds a phrase short by dialect and slug', () => {
@@ -38,6 +39,16 @@ describe('lookups', () => {
 	it('finds a comparison short by how-to-say slug', () => {
 		expect(shortForHowToSay('very')?.id).toBe('compare-very');
 		expect(shortForHowToSay('what')).toBeNull();
+	});
+
+	it("finds Daily Root's clip by root letters", () => {
+		expect(shortForRoot('ك ت ب')?.id).toBe('root-ktb');
+		expect(shortForRoot('د ر س')).toBeNull();
+	});
+
+	it("finds a Dialect Match set's clip, and none for other items", () => {
+		expect(shortForDialectSet('very')?.id).toBe('compare-very');
+		expect(shortForDialectSet('room-chair')).toBeNull();
 	});
 });
 

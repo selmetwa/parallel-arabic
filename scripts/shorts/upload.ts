@@ -130,6 +130,7 @@ for (const id of ids) {
 		durationSec: Math.round(durationSec * 10) / 10,
 		uploadDate: previous.get(id)?.uploadDate ?? today,
 		learnHref: spec.learnHref,
+		...(spec.root && { root: spec.root }),
 		...(spec.phraseSlug && { phraseSlug: spec.phraseSlug }),
 		...(spec.howToSaySlug && { howToSaySlug: spec.howToSaySlug })
 	});

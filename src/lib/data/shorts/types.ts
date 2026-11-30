@@ -14,6 +14,8 @@ export interface Short {
 	/** YYYY-MM-DD, kept from the first upload. */
 	uploadDate: string;
 	learnHref: string;
+	/** Root clips: the root letters, e.g. "ك ت ب", as in roots.json. */
+	root?: string;
 	phraseSlug?: string;
 	howToSaySlug?: string;
 }

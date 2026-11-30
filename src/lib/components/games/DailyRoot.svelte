@@ -1,6 +1,8 @@
 <script lang="ts">
 	import { onDestroy, onMount } from 'svelte';
 	import PressButton from './PressButton.svelte';
+	import ShortEmbed from '$lib/components/ShortEmbed.svelte';
+	import type { Short } from '$lib/data/shorts/types';
 	import { awardGameXp } from '$lib/games/game-xp';
 	import { gameAudioUrl } from '$lib/games/game-audio';
 	import { playClip, stopClip } from '$lib/games/room-hunt/audio';
@@ -40,6 +42,8 @@
 	let copied = $state(false);
 	let hinted = $state(false);
 	let announcement = $state('');
+	/** Today's root as a video, shown once the game is done. */
+	let short = $state<Short | null>(null);
 
 	const word = $derived(puzzle?.words[active]);
 	const clue = $derived(clues[active]);
@@ -84,7 +88,9 @@
 		try {
 			const res = await fetch(`/api/games/daily-root?${new URLSearchParams({ dialect })}`);
 			if (!res.ok) throw new Error();
-			const p: RootPuzzle = (await res.json()).puzzle;
+			const body: { puzzle: RootPuzzle; short: Short | null } = await res.json();
+			const p = body.puzzle;
+			short = body.short;
 			clues = restore(p);
 			puzzle = p;
 			const next = clues.findIndex((c) => !clueDone(c));
@@ -197,6 +203,9 @@
 				<PressButton onclick={share} {accent} {deep}>{copied ? 'Copied!' : 'Share result'}</PressButton>
 				<p class="come-back">A new root every day at midnight UTC.</p>
 			</div>
+			{#if short}
+				<ShortEmbed {short} label="More words from this root" />
+			{/if}
 		{:else}
 			<div class="board">
 				<p class="ask">
