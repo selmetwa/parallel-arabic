@@ -16,6 +16,7 @@ import { FEATURES } from '$lib/constants/features';
 import { DEMOS } from '$lib/constants/demos';
 import { GRAMMAR_DIALECTS, GRAMMAR_TOPICS } from '$lib/data/grammar/topics';
 import { dialectWordSlugs } from '$lib/server/dialect-words';
+import { shortForHowToSay, shortForPhrase, shortVideoSitemapTag } from '$lib/data/shorts';
 const BASE_URL = 'https://www.parallel-arabic.com';
 
 // Supabase caps a select at 1000 rows. There are more stories than that, so
@@ -245,11 +246,12 @@ export const GET: RequestHandler = async () => {
     <priority>0.8</priority>
   </url>`);
 	for (const slug of dialectWordSlugs()) {
+		const short = shortForHowToSay(slug);
 		urls.push(`
   <url>
     <loc>${BASE_URL}/how-to-say/${escapeXml(slug)}</loc>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.7</priority>${short ? shortVideoSitemapTag(short) : ''}
   </url>`);
 	}
 
@@ -278,12 +280,13 @@ export const GET: RequestHandler = async () => {
 
 		for (const seed of PHRASE_SEEDS) {
 			if (!existsPhrase(dialect, seed.slug)) continue;
+			const short = shortForPhrase(dialect, seed.slug);
 			urls.push(`
   <url>
     <loc>${BASE_URL}/${dialect}/phrases/${escapeXml(seed.slug)}</loc>
     <lastmod>${today}</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.8</priority>${short ? shortVideoSitemapTag(short) : ''}
   </url>`);
 		}
 	}
@@ -420,7 +423,7 @@ export const GET: RequestHandler = async () => {
 	}
 
 	const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.join('')}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">${urls.join('')}
 </urlset>`;
 
 	return new Response(sitemap, {

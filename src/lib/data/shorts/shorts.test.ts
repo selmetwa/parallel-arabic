@@ -27,7 +27,15 @@ vi.mock('./manifest.json', () => ({
 	]
 }));
 
-const { shortForPhrase, shortForHowToSay, shortForRoot, shortForDialectSet, shortsFeed, withShortVideo } =
+const {
+	shortForPhrase,
+	shortForHowToSay,
+	shortForRoot,
+	shortForDialectSet,
+	shortsFeed,
+	shortVideoSitemapTag,
+	withShortVideo
+} =
 	await import('./index');
 
 describe('lookups', () => {
@@ -88,5 +96,20 @@ describe('withShortVideo', () => {
 	it('extends an existing @graph', () => {
 		const base = { '@context': 'https://schema.org', '@graph': [{ '@type': 'A' }, { '@type': 'B' }] };
 		expect(withShortVideo(base, shortForHowToSay('very')!)['@graph']).toHaveLength(3);
+	});
+});
+
+describe('shortVideoSitemapTag', () => {
+	it('writes the video sitemap fields, escaped', () => {
+		const tag = shortVideoSitemapTag({
+			...shortForHowToSay('very')!,
+			title: '"very" in 7 dialects',
+			description: 'Egyptian & Levantine'
+		});
+		expect(tag).toContain('<video:title>&quot;very&quot; in 7 dialects</video:title>');
+		expect(tag).toContain('<video:description>Egyptian &amp; Levantine</video:description>');
+		expect(tag).toContain('<video:content_loc>https://cdn/web/compare-very.mp4</video:content_loc>');
+		expect(tag).toContain('<video:duration>15</video:duration>');
+		expect(tag).toContain('<video:publication_date>2026-11-29</video:publication_date>');
 	});
 });

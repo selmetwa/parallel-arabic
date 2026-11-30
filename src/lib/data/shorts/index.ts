@@ -104,3 +104,24 @@ export function shortVideoObject(short: Short) {
 		publisher: { '@type': 'Organization', name: 'Parallel Arabic', url: BASE_URL }
 	};
 }
+
+const xml = (s: string) =>
+	s
+		.replace(/&/g, '&amp;')
+		.replace(/</g, '&lt;')
+		.replace(/>/g, '&gt;')
+		.replace(/"/g, '&quot;')
+		.replace(/'/g, '&apos;');
+
+/** A <video:video> entry for the sitemap <url> of the page the short is embedded on. */
+export function shortVideoSitemapTag(short: Short): string {
+	return `
+    <video:video>
+      <video:thumbnail_loc>${xml(short.poster)}</video:thumbnail_loc>
+      <video:title>${xml(short.title)}</video:title>
+      <video:description>${xml(short.description.slice(0, 2048))}</video:description>
+      <video:content_loc>${xml(short.src)}</video:content_loc>
+      <video:duration>${Math.max(1, Math.round(short.durationSec))}</video:duration>
+      <video:publication_date>${short.uploadDate}</video:publication_date>
+    </video:video>`;
+}
