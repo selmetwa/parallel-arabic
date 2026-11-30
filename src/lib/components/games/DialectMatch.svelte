@@ -2,6 +2,7 @@
 	import { onDestroy, onMount, untrack } from 'svelte';
 	import GameResults from './GameResults.svelte';
 	import PressButton from './PressButton.svelte';
+	import ShortEmbed from '$lib/components/ShortEmbed.svelte';
 	import { awardGameXp } from '$lib/games/game-xp';
 	import {
 		buildRound,
@@ -28,6 +29,8 @@
 	/** The dialect picked: the answer to every kind of question is a dialect. */
 	let picked = $state<GameDialect | null>(null);
 	let hinted = $state(false);
+	/** The answer's "all 7 dialects" video is open. */
+	let watching = $state(false);
 	let score = $state(0);
 	let xpEarned = $state(0);
 	let announcement = $state('');
@@ -71,6 +74,7 @@
 		index++;
 		picked = null;
 		hinted = false;
+		watching = false;
 		announcement = '';
 		if (index === questions.length) onFinish?.(score, questions.length);
 		playIfListen();
@@ -189,6 +193,15 @@
 						</li>
 					{/each}
 				</ul>
+				{#if question.item.short}
+					{#if watching}
+						<div class="video">
+							<ShortEmbed short={question.item.short} label="All 7 dialects, out loud" />
+						</div>
+					{:else}
+						<PressButton quiet onclick={() => (watching = true)}>▶ Watch it in all 7</PressButton>
+					{/if}
+				{/if}
 				<PressButton onclick={next} {accent} {deep}>
 					{index + 1 < questions.length ? 'Next' : 'See results'}
 				</PressButton>
@@ -361,6 +374,10 @@
 
 	.table .ar {
 		font-size: 1.2rem;
+	}
+
+	.video {
+		width: 100%;
 	}
 
 	.mini-play {

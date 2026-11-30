@@ -9,6 +9,7 @@ import { GAME_DIALECTS, type GameDialect } from '$lib/games/themes';
 import { VOCAB, wordFor } from '$lib/games/room-hunt/round';
 import type { DialectItem } from '$lib/games/dialect-match';
 import { audioFor } from '$lib/games/game-audio';
+import { shortForDialectSet } from '$lib/data/shorts';
 
 function roomHuntItems(): DialectItem[] {
 	return Object.keys(VOCAB).map((id) => {
@@ -50,7 +51,15 @@ function withAudio(item: DialectItem): DialectItem {
 	return { ...item, forms };
 }
 
+/** Each hand-written set has a "say it in 7 dialects" video. */
+function withShort(item: DialectItem): DialectItem {
+	const short = shortForDialectSet(item.id);
+	return short ? { ...item, short } : item;
+}
+
 export function dialectMatchItems(): DialectItem[] {
-	cached ??= [...(sets as DialectItem[]), ...roomHuntItems(), ...phraseItems()].map(withAudio);
+	cached ??= [...(sets as DialectItem[]).map(withShort), ...roomHuntItems(), ...phraseItems()].map(
+		withAudio
+	);
 	return cached;
 }

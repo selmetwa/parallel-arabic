@@ -2,13 +2,14 @@ import { error } from '@sveltejs/kit';
 import type { Config } from '@sveltejs/adapter-vercel';
 import type { PageServerLoad } from './$types';
 import { getDialectWordGroup, relatedDialectWords } from '$lib/server/dialect-words';
-import { DIALECT_SHORT } from '$lib/utils/seo';
+import { DIALECT_SHORT, resolveStructuredData } from '$lib/utils/seo';
+import { shortForHowToSay, withShortVideo } from '$lib/data/shorts';
 
 // Rendered on first request and cached until the next deploy, instead of
 // prerendering 1,600+ pages into the build output.
 export const config: Config = { isr: { expiration: false } };
 
-export const load: PageServerLoad = async ({ params }) => {
+export const load: PageServerLoad = async ({ params, url }) => {
 	const group = getDialectWordGroup(params.slug);
 	if (!group) throw error(404, 'Word not found');
 
@@ -29,7 +30,7 @@ export const load: PageServerLoad = async ({ params }) => {
 
 	const heading = group.english.charAt(0).toUpperCase() + group.english.slice(1);
 
-	return {
+	const page = {
 		group,
 		related: relatedDialectWords(group),
 		seo: {
@@ -43,4 +44,7 @@ export const load: PageServerLoad = async ({ params }) => {
 			{ name: group.english, path: `/how-to-say/${group.slug}` }
 		]
 	};
+	const short = shortForHowToSay(group.slug);
+	if (!short) return { ...page, short: null };
+	return { ...page, short, structuredData: withShortVideo(resolveStructuredData(url.pathname, page), short) };
 };

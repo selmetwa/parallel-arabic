@@ -1,5 +1,6 @@
 import { GAME_DIALECTS, DIALECT_OPTIONS, type GameDialect } from './themes';
 import { shuffle } from './shuffle';
+import type { Short } from '$lib/data/shorts/types';
 import { normalizeArabicTextLight, stripArabicDiacritics } from '$lib/utils/arabic-normalization';
 
 export const QUESTIONS_PER_ROUND = 10;
@@ -18,6 +19,8 @@ export interface DialectItem {
 	id: string;
 	english: string;
 	forms: Record<GameDialect, DialectForm>;
+	/** The "say it in 7 dialects" video, for the hand-written sets that have one. */
+	short?: Short;
 }
 
 export type DialectQuestion =

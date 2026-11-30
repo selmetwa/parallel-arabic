@@ -39,6 +39,7 @@ export function getNavSections(session: unknown, dialect: string): NavSection[] 
 				{ label: 'Sentences', href: '/sentences', icon: '📝' },
 				{ label: 'Conjugation Drill', href: '/conjugations', icon: '🔄' },
 				{ label: 'Stories', href: '/stories', icon: '📖' },
+				{ label: 'Watch', href: '/watch', icon: '▶️' },
 				{ label: 'Speak', href: '/speak', icon: '🎤' },
 				{ label: 'Tutor', href: '/tutor', icon: '💬' }
 			]

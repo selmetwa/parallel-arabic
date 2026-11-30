@@ -1,6 +1,8 @@
 <script lang="ts">
   import GrammarLinks from '$lib/components/grammar/GrammarLinks.svelte';
   import InlineAudioButton from '$lib/components/InlineAudioButton.svelte';
+  import ShortEmbed from '$lib/components/ShortEmbed.svelte';
+  import type { Short } from '$lib/data/shorts';
   import { formatDialectName } from '$lib/utils/seo';
   import type { PhraseEntry } from '$lib/types/phrases';
   import type { Dialect } from '$lib/types/index';
@@ -10,6 +12,7 @@
       phrase: PhraseEntry;
       dialect: string;
       otherDialects: { dialect: string; arabic: string; transliteration: string }[];
+      short: Short | null;
     };
   }
 
@@ -54,6 +57,10 @@
       </div>
     </dl>
   </section>
+
+  {#if data.short}
+    <ShortEmbed short={data.short} />
+  {/if}
 
   <!-- When to use it -->
   <section class="mb-8">

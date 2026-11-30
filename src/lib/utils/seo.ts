@@ -234,6 +234,7 @@ const NOINDEX_PREFIXES = [
 	'/lessons-new',
 	'/lessons/custom',
 	'/videos-new',
+	'/watch',
 	'/about-old',
 	'/pricing/checkout',
 	'/pricing/canceled',

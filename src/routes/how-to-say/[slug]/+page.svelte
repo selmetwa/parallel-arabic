@@ -2,6 +2,7 @@
 	import type { PageData } from './$types';
 	import type { Dialect } from '$lib/types/index';
 	import InlineAudioButton from '$lib/components/InlineAudioButton.svelte';
+	import ShortEmbed from '$lib/components/ShortEmbed.svelte';
 	import { formatDialectName, DIALECT_SHORT } from '$lib/utils/seo';
 	import { categoryLabel } from '$lib/data/dictionary';
 	import { resolve } from '$app/paths';
@@ -74,6 +75,10 @@
 			</div>
 		{/each}
 	</section>
+
+	{#if data.short}
+		<ShortEmbed short={data.short} label="Hear it in every dialect" />
+	{/if}
 
 	{#if data.related.length}
 		<section class="mb-10">

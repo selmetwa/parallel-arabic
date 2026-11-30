@@ -1,8 +1,8 @@
 import { supabase } from '$lib/supabaseClient';
 import type { ActivityCounts } from '$lib/constants/daily-goal';
 
-/** Activity with no table of its own: a game round started, a sentence spoken or written. */
-export type LoggedActivity = 'game' | 'speak' | 'write';
+/** Activity with no table of its own: a game round started, a sentence spoken or written, a short watched. */
+export type LoggedActivity = 'game' | 'speak' | 'write' | 'watch';
 
 /** Fire-and-forget: a missed row only undercounts a daily goal. */
 export async function logActivity(userId: string, kind: LoggedActivity): Promise<void> {

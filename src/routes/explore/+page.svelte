@@ -8,6 +8,13 @@
 
   <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
     <Card
+      href="/watch"
+      icon="▶️"
+      title="Watch"
+      description="Short clips of phrases, word roots and one word in every dialect. Swipe, listen and learn."
+    />
+
+    <Card
       href="/videos-new"
       icon="🎬"
       title="Arabic Shorts"
