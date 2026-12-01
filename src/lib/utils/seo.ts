@@ -1283,7 +1283,7 @@ export function siteStructuredData() {
 			name: 'Parallel Arabic',
 			url: baseUrl,
 			logo: logoImage,
-			sameAs: ['https://www.instagram.com/parallel_arabic/'],
+			sameAs: ['https://www.instagram.com/parallel_arabic/', 'https://www.youtube.com/@parallel_arabic'],
 			founder: { '@type': 'Person', name: 'Sherif Elmetwally' }
 		},
 		{

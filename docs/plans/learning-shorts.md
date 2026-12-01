@@ -147,6 +147,7 @@ npm run shorts:build [-- --kind phrase --dialect levantine]   # specs + audio in
 # pa-videos/shorts
 npm run render            # out/master, out/web, out/poster (skips existing; --force to redo)
 npm run export            # ~/Desktop/parallel-arabic-shorts/<kind>/<dialect>/ with captions
+                          # + <id>.youtube.txt, and ~/Desktop/youtube-shorts/: 001-<id>.mp4/.txt in posting order + youtube.csv (2/day; 'uploaded' kept)
 # app repo
 npm run shorts:upload     # bucket `shorts` + src/lib/data/shorts/manifest.json + Desktop index.csv
 ```
