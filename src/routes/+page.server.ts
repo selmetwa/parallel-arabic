@@ -239,6 +239,7 @@ export const load: PageServerLoad = async ({ parent }) => {
     user?.id && user.onboarding_completed && !hasStarted
       ? {
           lesson: firstLesson(userDialect, user.proficiency_level, isSubscribed),
+          beginner: !user.proficiency_level || user.proficiency_level === 'A1',
           conversationDone: currentStreak > 0 || (user.total_xp ?? 0) > 0
         }
       : null;

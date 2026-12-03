@@ -4,9 +4,12 @@ import { getCurriculumV2 } from '$lib/data/curriculum-v2';
 import { onboardingLines, onboardingScenario } from '$lib/constants/tutor-scenarios';
 
 describe('firstLesson', () => {
-	it('starts beginners on the alphabet', () => {
-		expect(firstLesson('levantine', 'A1').href).toBe('/alphabet/learn');
-		expect(firstLesson('levantine', null).href).toBe('/alphabet/learn');
+	it('starts beginners on the first tracked lesson, not the alphabet', () => {
+		const first = getCurriculumV2('levantine')![0].topics[0];
+		const href = `/lessons/structured/levantine?lessonId=${first.id}`;
+		expect(firstLesson('levantine', 'A1').href).toBe(href);
+		expect(firstLesson('levantine', null).href).toBe(href);
+		expect(firstLesson('levantine', 'A1', true).href).toBe(href);
 	});
 
 	it('deep-links free accounts to the one free lesson', () => {

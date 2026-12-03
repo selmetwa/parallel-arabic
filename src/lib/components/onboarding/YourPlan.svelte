@@ -113,6 +113,11 @@
 				Talk to the tutor instead
 			</button>
 		{/if}
+		{#if !proficiencyLevel || proficiencyLevel === 'A1'}
+			<button type="button" class="secondary" onclick={() => start('/alphabet/learn')}>
+				Or learn the alphabet first
+			</button>
+		{/if}
 	</div>
 </div>
 

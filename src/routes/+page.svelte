@@ -147,6 +147,9 @@
 			<a href={resolve(data.firstRun.lesson.href)} class="start-cta">
 				Start: {data.firstRun.lesson.title} <span aria-hidden="true">→</span>
 			</a>
+			{#if data.firstRun.beginner}
+				<a href={resolve('/alphabet/learn')} class="start-alt">Or learn the alphabet first</a>
+			{/if}
 		</div>
 	{:else if !data.user}
 		<div class="reveal" style="animation-delay: 120ms;">
@@ -399,6 +402,16 @@
 	.start-cta:active {
 		transform: translateY(4px);
 		box-shadow: 0 0 0 #15803d;
+	}
+
+	.start-alt {
+		display: block;
+		margin-top: 0.75rem;
+		font-size: 0.85rem;
+		font-weight: 600;
+		color: var(--text2);
+		text-decoration: underline;
+		text-underline-offset: 3px;
 	}
 
 	.jump-panel {
