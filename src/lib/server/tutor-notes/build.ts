@@ -18,17 +18,19 @@ import {
 import { saveTutorLesson } from '$lib/helpers/lesson-file-helper';
 import { trackActivitySimple } from '$lib/helpers/track-activity';
 import { generateConceptExamples } from './extract';
-import { selectedConcepts, selectedVocab, tutorSentences, wordsUsedIn } from './prepare';
-import type { TutorLessonRow } from './store';
+import { orderedVocabIndexes, selectedConcepts, selectedVocab, splitSelection, tutorSentences, wordsUsedIn } from './prepare';
+import { insertTutorLesson, updateTutorLesson, type TutorLessonRow } from './store';
 
 export const MIN_WORDS = 4;
 // Keeps the build under the 300 s function limit (~3 s of generation per word) and the lesson under an hour.
 export const MAX_WORDS = 80;
+// More than MAX_WORDS are split into several lessons; this caps how many one note makes (~7).
+export const MAX_TOTAL_WORDS = 500;
 const MIN_RECURRENCE = 4;
 const TARGET_RECURRENCE = 5;
 
 /** Adds the kept words to the learner's review deck as new cards, skipping ones already saved. */
-async function saveWords(userId: string, dialect: string, vocab: VocabItem[]) {
+export async function saveWords(userId: string, dialect: string, vocab: VocabItem[]) {
 	const { data: existing } = await supabase
 		.from('saved_word')
 		.select('arabic_word')
@@ -141,4 +143,45 @@ export async function buildTutorLesson(row: TutorLessonRow, selection: number[],
 	const { lesson } = await generateTutorLesson(row, selection, variety);
 	const storagePath = await saveTutorLesson(row.user_id, row.id, lesson);
 	return { storagePath, wordCount: vocab.length, stepCount: lesson.steps.length };
+}
+
+/**
+ * When the selection has more than MAX_WORDS words, splits it into several
+ * lessons: this row becomes the first, and the others are stored as new rows
+ * that build when the learner opens them. Every kept word goes into the review
+ * deck now, so none wait on a lesson that's never opened. Returns this row as
+ * it should be built.
+ */
+export async function splitTutorLesson(row: TutorLessonRow, selection: number[]): Promise<TutorLessonRow> {
+	const { items } = row.extraction;
+	if (row.extraction.parts) return row;
+	const parts = splitSelection(items, selection, MAX_WORDS);
+	if (parts.length === 1) return row;
+
+	await saveWords(row.user_id, row.dialect, selectedVocab(items, selection));
+	const ids = [row.id, ...parts.slice(1).map(() => uuidv4())];
+	const extraction = { ...row.extraction, parts: ids };
+	const title = (i: number) => `${row.title} (${i + 1} of ${parts.length})`;
+	for (let i = 1; i < parts.length; i++) {
+		await insertTutorLesson({
+			id: ids[i],
+			user_id: row.user_id,
+			title: title(i),
+			dialect: row.dialect,
+			source_text: row.source_text,
+			extraction,
+			status: 'extracted',
+			// The list is newest first: a millisecond older each keeps them in order under part 1.
+			created_at: row.created_at - i
+		});
+		await updateTutorLesson(ids[i], row.user_id, { selection: parts[i] });
+	}
+	const first = { title: title(0), extraction, selection: parts[0] };
+	await updateTutorLesson(row.id, row.user_id, first);
+	return { ...row, ...first };
+}
+
+/** How many distinct words a selection keeps. */
+export function keptWordCount(row: Pick<TutorLessonRow, 'extraction'>, selection: number[]) {
+	return orderedVocabIndexes(row.extraction.items, selection).length;
 }

@@ -61,7 +61,7 @@
 								{/if}
 							</p>
 						</div>
-						<span class="status status-{lesson.status}">{statusLabel[lesson.status] ?? lesson.status}</span>
+						<span class="status status-{lesson.status}">{lesson.status === 'extracted' && lesson.selection ? 'Builds when opened' : (statusLabel[lesson.status] ?? lesson.status)}</span>
 					</a>
 				</li>
 			{/each}

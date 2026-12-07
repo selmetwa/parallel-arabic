@@ -1,6 +1,6 @@
 import { error, redirect } from '@sveltejs/kit';
 import type { PageServerLoad } from './$types';
-import { getTutorLesson } from '$lib/server/tutor-notes/store';
+import { getTutorLesson, listTutorLessonParts } from '$lib/server/tutor-notes/store';
 import { loadTutorLesson } from '$lib/helpers/lesson-file-helper';
 
 export const load: PageServerLoad = async ({ params, parent }) => {
@@ -13,6 +13,8 @@ export const load: PageServerLoad = async ({ params, parent }) => {
 
 	const lesson = row.status === 'ready' && row.storage_path ? await loadTutorLesson(row.storage_path) : null;
 	const resumeStep = lesson ? Math.min(row.last_step ?? 0, lesson.steps.length - 1) : 0;
+	// Notes split into several lessons: every part, in order, for "Lesson 2 of 3" and the next link.
+	const parts = row.extraction.parts ? await listTutorLessonParts(row.extraction.parts, user.id) : [];
 
 	return {
 		note: {
@@ -28,6 +30,7 @@ export const load: PageServerLoad = async ({ params, parent }) => {
 			stepCount: row.step_count,
 			buildStartedAt: row.build_started_at
 		},
+		parts,
 		lesson,
 		resumeStep
 	};
