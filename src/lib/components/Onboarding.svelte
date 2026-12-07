@@ -11,6 +11,7 @@
 	import ReadSentence from '$lib/components/onboarding/ReadSentence.svelte';
 	import TraceWord from '$lib/components/onboarding/TraceWord.svelte';
 	import TryScramble from '$lib/components/onboarding/TryScramble.svelte';
+	import HelpDemo from '$lib/components/onboarding/HelpDemo.svelte';
 	import { onboardingLines, onboardingScenario } from '$lib/constants/tutor-scenarios';
 	import {
 		NOTHING_TRIED,
@@ -34,7 +35,6 @@
 		type ReminderWindow
 	} from '$lib/constants/onboarding-questions';
 	import { enablePush, pushPermission, snoozePushPrompt } from '$lib/helpers/push-notifications';
-	import { FEATURES } from '$lib/constants/features';
 	import { firstLesson } from '$lib/helpers/first-lesson';
 	import TrialOffer from '$lib/components/TrialOffer.svelte';
 	import { CEFR_LEVELS, type CefrLevel } from '$lib/constants/cefr-levels';
@@ -246,9 +246,7 @@
 			...challengeHelp(id, targetDialect, chosenDialectName)
 		}))
 	);
-	let helpCards = $derived(
-		helps.slice(0, 3).map((h) => ({ ...h, shot: FEATURES.find((f) => f.slug === h.feature)?.hero }))
-	);
+	let helpCards = $derived(helps.slice(0, 3));
 	/** The plan's first stop: the place that answers their first challenge, if it has one. */
 	let focusStart = $derived(helps.find((h) => h.start)?.start ?? null);
 	/** On a Try-it step that tackles one of their challenges, which one. */
@@ -726,16 +724,7 @@
 							<div class="mx-auto grid max-w-3xl gap-3 {helpCards.length > 1 ? 'sm:grid-cols-2' : ''} {helpCards.length > 2 ? 'lg:grid-cols-3' : ''}">
 								{#each helpCards as card, i (card.id)}
 									<div class="help-card" in:fly={{ y: 30, duration: 400, delay: getStaggerDelay(i), easing: cubicOut }}>
-										{#if card.shot}
-											<img
-												class="help-shot"
-												src={card.shot.src}
-												width={card.shot.w}
-												height={card.shot.h}
-												alt={card.shot.alt}
-												decoding="async"
-											/>
-										{/if}
+										<HelpDemo id={card.id} dialect={targetDialect as Dialect} />
 										<span class="help-for">{card.label}</span>
 										<span class="help-title">{card.title}</span>
 										<span class="help-body">{card.body}</span>
@@ -1242,16 +1231,6 @@
 		background: var(--tile3);
 		padding: 0.75rem 0.75rem 1rem;
 		text-align: left;
-	}
-
-	.help-shot {
-		width: 100%;
-		height: auto;
-		aspect-ratio: 16 / 10;
-		object-fit: cover;
-		object-position: top;
-		border-radius: 0.8rem;
-		margin-bottom: 0.4rem;
 	}
 
 	.help-for {

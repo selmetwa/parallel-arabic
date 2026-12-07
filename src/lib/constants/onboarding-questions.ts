@@ -33,8 +33,6 @@ export const CHALLENGE_FOCUS: Record<ChallengeId, string> = {
 const STORY_DIALECTS = ['egyptian-arabic', 'levantine', 'fusha', 'darija'];
 
 export interface ChallengeHelp {
-	/** FEATURES slug, for the screenshot. */
-	feature: string;
 	title: string;
 	body: string;
 	/** What it adds to the daily goal. */
@@ -52,7 +50,6 @@ export function challengeHelp(id: ChallengeId, dialect: string, dialectName: str
 		case 'listening':
 			return STORY_DIALECTS.includes(dialect)
 				? {
-						feature: 'arabic-reading-practice',
 						title: 'Stories with audio',
 						body: `Graded stories in ${name}, read aloud. Tap any word to hear it and see what it means.`,
 						goal: { kind: 'story', target: 1 },
@@ -60,7 +57,6 @@ export function challengeHelp(id: ChallengeId, dialect: string, dialectName: str
 						start: { href: '/stories', title: `A story in ${name}` }
 					}
 				: {
-						feature: 'tap-to-translate',
 						title: 'Hear every word',
 						body: 'Every phrase comes with audio, and tapping a word shows what it means in context.',
 						goal: { kind: 'review', target: 10 },
@@ -68,7 +64,6 @@ export function challengeHelp(id: ChallengeId, dialect: string, dialectName: str
 					};
 		case 'speaking':
 			return {
-				feature: 'arabic-conversation-practice',
 				title: 'Speak from day one',
 				body: `Talk out loud with the AI Tutor. It answers in ${name} and corrects you as you go.`,
 				goal: { kind: 'speak', target: 5 },
@@ -77,22 +72,19 @@ export function challengeHelp(id: ChallengeId, dialect: string, dialectName: str
 			};
 		case 'where_to_start':
 			return {
-				feature: 'arabic-course',
 				title: 'A clear path',
 				body: 'Short lessons in order, from your level to your goal. One a day is enough.',
 				goal: { kind: 'lesson', target: 1 }
 			};
 		case 'motivation':
 			return {
-				feature: 'learn-arabic-by-playing',
 				title: 'Small wins every day',
-				body: 'A daily goal, a streak and quick games, so even five minutes counts.',
+				body: 'Daily quests earn XP and climb you up the weekly leaderboard, so even five minutes counts.',
 				goal: { kind: 'game', target: 1 },
 				tryStep: 'play'
 			};
 		case 'grammar':
 			return {
-				feature: 'arabic-verb-conjugation-practice',
 				title: 'Grammar in small pieces',
 				body: `Verb tables for ${name}, and drills until the forms come without thinking.`,
 				goal: { kind: 'lesson', target: 1 },
@@ -100,7 +92,6 @@ export function challengeHelp(id: ChallengeId, dialect: string, dialectName: str
 			};
 		case 'vocabulary':
 			return {
-				feature: 'arabic-spaced-repetition',
 				title: 'Words that stick',
 				body: "Save any word and it comes back right before you'd forget it.",
 				goal: { kind: 'review', target: 10 },

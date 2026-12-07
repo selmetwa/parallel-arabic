@@ -115,7 +115,7 @@ const SHOTS: Shot[] = [
 		path: '/review',
 		viewport: { width: 1024, height: 720 },
 		prepare: async (page) => {
-			await page.getByRole('button', { name: 'Reveal Translation' }).click();
+			await page.getByRole('button', { name: 'Show answer' }).click();
 		}
 	},
 	{ name: 'speak', path: '/speak', viewport: { width: 1024, height: 900 } },
