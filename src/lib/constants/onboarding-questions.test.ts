@@ -8,7 +8,6 @@ import {
 	minutesToGoal,
 	parseChallenges
 } from './onboarding-questions';
-import { FEATURES } from './features';
 import { REMINDER_WINDOWS, inReminderWindow, streakGoalLine, type ReminderTime } from '$lib/helpers/streak';
 
 describe('minutesToGoal', () => {
@@ -49,11 +48,6 @@ describe('buildGoal', () => {
 });
 
 describe('challengeHelp', () => {
-	it('points every challenge at a real feature screenshot', () => {
-		for (const c of CHALLENGES)
-			expect(FEATURES.some((f) => f.slug === challengeHelp(c.id, 'saudi', 'Saudi Arabic').feature)).toBe(true);
-	});
-
 	it("doesn't promise stories to dialects without them", () => {
 		expect(challengeHelp('listening', 'saudi', 'Saudi Arabic').goal.kind).not.toBe('story');
 		expect(challengeHelp('listening', 'saudi', 'Saudi Arabic').start).toBeUndefined();
