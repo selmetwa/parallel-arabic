@@ -1,6 +1,7 @@
 <script lang="ts">
   import Modal from '$lib/components/Modal.svelte';
   import StrengthBar from '$lib/components/review/StrengthBar.svelte';
+  import { arabicFor } from '$lib/stores/tashkeel.svelte';
   import {
     formatDue,
     masteryLevel,
@@ -55,7 +56,7 @@
 <Modal {isOpen} handleCloseModal={closeModal} width="460px">
   <div class="p-6 pt-10">
     <div class="mb-6 text-center">
-      <p class="text-4xl font-bold text-text-300 leading-snug" dir="rtl">{word.arabic}</p>
+      <p class="text-4xl font-bold text-text-300 leading-snug" dir="rtl">{arabicFor(word.arabic, word.transliteration, word.dialect)}</p>
       <p class="text-sm text-text-200 mt-1">{word.english}</p>
     </div>
 

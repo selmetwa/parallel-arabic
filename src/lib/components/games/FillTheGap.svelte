@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { arabicFor, arabicWordsFor } from '$lib/stores/tashkeel.svelte';
 	import AudioButton from '$lib/components/AudioButton.svelte';
 	import { gameAudioUrl } from '$lib/games/game-audio';
 	import GameResults from './GameResults.svelte';
@@ -30,6 +31,8 @@
 	const score = $derived(outcomes.filter(Boolean).length);
 	const missed = $derived(items.filter((_, i) => outcomes[i] === false));
 	const sentence = (it: GapItem) => it.words.join(' ');
+	// The sentence with the answer in place, so every word (the answer too) gets the same treatment.
+	const shownWords = $derived(item ? arabicWordsFor(item.words, item.transliteration, dialect) : []);
 
 	function pick(i: number) {
 		if (picked !== null) return;
@@ -95,10 +98,10 @@
 						class:filled={picked !== null}
 						class:ok={picked === item.answer}
 					>
-						{picked === null ? '' : item.options[item.answer]}
+						{picked === null ? '' : (shownWords[item.gapIndex] ?? item.options[item.answer])}
 					</span>
 				{:else}
-					<span>{word}</span>
+					<span>{shownWords[i] ?? word}</span>
 				{/if}
 			{/each}
 		</div>
@@ -113,7 +116,7 @@
 					class:right={picked !== null && i === item.answer}
 					class:wrong={picked === i && i !== item.answer}
 					disabled={picked !== null}
-					onclick={() => pick(i)}>{option}</button
+					onclick={() => pick(i)}>{arabicFor(option)}</button
 				>
 			{/each}
 		</div>

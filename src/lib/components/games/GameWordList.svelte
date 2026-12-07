@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { arabicFor } from '$lib/stores/tashkeel.svelte';
 	import AudioButton from '$lib/components/AudioButton.svelte';
 	import SaveButton from '$lib/components/SaveButton.svelte';
 	import type { Dialect } from '$lib/types/index';
@@ -27,7 +28,7 @@
 				</span>
 			{/if}
 			<span class="words">
-				<span class="arabic" lang="ar" dir="rtl">{word.arabic}</span>
+				<span class="arabic" lang="ar" dir="rtl">{arabicFor(word.arabic, word.transliteration, dialect)}</span>
 				<span class="gloss">
 					{#if word.transliteration}<span class="translit">{word.transliteration}</span> ·{/if}
 					{word.english}

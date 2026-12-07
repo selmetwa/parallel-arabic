@@ -8,6 +8,8 @@
   import type { DialectComparisonSchema } from '$lib/utils/gemini-schemas';
   import { filterArabicCharacters } from '$lib/utils/arabic-normalization';
   import { trackEvent } from '$lib/analytics';
+  import { arabicFor } from '$lib/stores/tashkeel.svelte';
+  import DiacriticsToggle from '$lib/components/DiacriticsToggle.svelte';
   import { formatInterval, retrievability, State, wordToCard, type Rating, type ReviewWord } from '$lib/srs/fsrs';
 
   interface Props {
@@ -26,6 +28,8 @@
   let { word, previews, isPractice = false, offline = false, revealed, onReveal, onRate }: Props = $props();
 
   let showHint = $state(false);
+  // Same words as word.arabic.split(' '), with or without tashkeel per the learner's setting.
+  let shownWords = $derived(arabicFor(word.arabic, word.transliteration, word.dialect).split(' '));
   let audioWrap = $state<HTMLSpanElement | null>(null);
 
   // Drag-to-highlight state (English words)
@@ -334,7 +338,7 @@
             ? 'bg-[color:color-mix(in_srgb,var(--srs-good)_18%,transparent)]'
             : 'hover:bg-[color:color-mix(in_srgb,var(--tile6)_35%,transparent)]'}"
           dir="rtl"
-        >{arabicWord}</button>
+        >{shownWords[index] ?? arabicWord}</button>
       {/each}
     </div>
 
@@ -368,6 +372,7 @@
         <svg viewBox="0 0 20 20" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2.5 15c3-8 6-10 15-11" stroke-linecap="round"/><path d="M2.5 17.5h15" stroke-linecap="round"/></svg>
         Memory
       </button>
+      <DiacriticsToggle class="ml-1" />
     </div>
   </div>
 

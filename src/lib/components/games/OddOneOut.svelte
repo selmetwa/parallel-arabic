@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { arabicFor } from '$lib/stores/tashkeel.svelte';
 	import AudioButton from '$lib/components/AudioButton.svelte';
 	import { gameAudioUrl } from '$lib/games/game-audio';
 	import GameResults from './GameResults.svelte';
@@ -105,7 +106,7 @@
 						disabled={picked !== null}
 						onclick={() => pick(i)}
 					>
-						<span class="ar" lang="ar">{word.arabic}</span>
+						<span class="ar" lang="ar">{arabicFor(word.arabic, word.transliteration)}</span>
 						{#if showTransliteration && word.transliteration}
 							<span class="tr" dir="ltr">{word.transliteration}</span>
 						{/if}

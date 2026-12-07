@@ -25,6 +25,8 @@
 	import { showXpToast } from '$lib/helpers/toast-helpers';
 	import { LEVEL_TIERS } from '$lib/helpers/xp-levels';
 	import { arabicRunsHtml } from '$lib/helpers/arabic-runs';
+	import { arabicFor } from '$lib/stores/tashkeel.svelte';
+	import DiacriticsToggle from '$lib/components/DiacriticsToggle.svelte';
 	import { normalizeArabicText, normalizeArabicTextLight } from '$lib/utils/arabic-normalization';
 	import AudioButton from '$lib/components/AudioButton.svelte';
 	import AudioLoading from '$lib/components/AudioLoading.svelte';
@@ -513,7 +515,7 @@
 					<button onclick={() => retryExample(ex)} class="underline hover:text-text-300">Retry</button>
 				</p>
 			{:else if state.sentence}
-				<p class="text-xl text-text-300" dir="rtl">{state.sentence.arabic}</p>
+				<p class="text-xl text-text-300" dir="rtl">{arabicFor(state.sentence.arabic, state.sentence.transliteration, dialect)}</p>
 				<p class="text-sm text-text-200">{state.sentence.transliteration}</p>
 				<p class="text-sm text-text-300">{state.sentence.english}</p>
 			{/if}
@@ -526,7 +528,7 @@
 	<div class="text-center mb-6 p-4 bg-tile-300 border border-tile-500 rounded-xl">
 		<p class="text-sm text-text-200 mb-1">Verb</p>
 		<div class="flex items-center justify-center gap-3">
-			<p class="text-5xl font-bold text-text-300" dir="rtl">{data.verb.arabic}</p>
+			<p class="text-5xl font-bold text-text-300" dir="rtl">{arabicFor(data.verb.arabic, data.verb.transliteration, dialect)}</p>
 			<AudioButton text={data.verb.arabic} {dialect} className="!p-2 bg-sky-600 !text-white hover:!bg-sky-700 rounded-lg" />
 		</div>
 		<p class="text-xl text-text-200 mt-2">{data.verb.transliteration}</p>
@@ -554,6 +556,7 @@
 		<button onclick={() => setMode('typing')} class={pill(mode === 'typing')}>✍️ Typing</button>
 		<button onclick={() => setMode('quiz')} class={pill(mode === 'quiz')}>🧩 Quiz</button>
 		<button onclick={() => setMode('speak')} class={pill(mode === 'speak')}>🎤 Speak</button>
+		<DiacriticsToggle />
 	</div>
 
 	<div class="grid gap-6 lg:grid-cols-[300px_minmax(0,1fr)] items-start">
@@ -607,7 +610,7 @@
 			</div>
 
 			<div class="text-center mb-6">
-				<p class="text-4xl font-bold text-text-300 mb-1" dir="rtl">{personDisplay[currentExercise.entry.person].arabic}</p>
+				<p class="text-4xl font-bold text-text-300 mb-1" dir="rtl">{arabicFor(personDisplay[currentExercise.entry.person].arabic)}</p>
 				<p class="text-xl text-text-200">{personDisplay[currentExercise.entry.person].english} — "{currentExercise.entry.english}"</p>
 			</div>
 
@@ -616,7 +619,7 @@
 				<div class="grid grid-cols-2 gap-3 mb-4">
 					{#each options as opt (opt.arabic)}
 						<button onclick={() => selectOption(opt.arabic, opt.isCorrect)} disabled={selectedOption !== null} class={optionClass(opt)}>
-							<span class="text-2xl font-arabic block mb-1" dir="rtl">{opt.arabic}</span>
+							<span class="text-2xl font-arabic block mb-1" dir="rtl">{arabicFor(opt.arabic, opt.transliteration)}</span>
 							<span class="text-xs text-inherit opacity-80">{opt.transliteration}</span>
 						</button>
 					{/each}
@@ -627,7 +630,7 @@
 						<div class="bg-green-700 text-white text-center py-3 rounded-lg text-base font-semibold">Correct! — {currentExercise.entry.english}</div>
 					{:else}
 						<div class="bg-red-700 text-white text-center py-3 rounded-lg text-base font-semibold">
-							Not quite — the answer is <span class="font-arabic" dir="rtl">{currentExercise.entry.arabic}</span> ({currentExercise.entry.transliteration})
+							Not quite — the answer is <span class="font-arabic" dir="rtl">{arabicFor(currentExercise.entry.arabic, currentExercise.entry.transliteration)}</span> ({currentExercise.entry.transliteration})
 						</div>
 					{/if}
 					<div class="flex justify-center mt-3">
@@ -643,7 +646,7 @@
 				<!-- Typing -->
 				{#if isCorrect}
 					<div class="mb-4 bg-green-100 py-3 px-4 text-center border-2 border-green-200 rounded-lg">
-						<p class="text-lg font-bold text-text-300"><span dir="rtl">{currentExercise.entry.arabic}</span> is correct!</p>
+						<p class="text-lg font-bold text-text-300"><span dir="rtl">{arabicFor(currentExercise.entry.arabic, currentExercise.entry.transliteration)}</span> is correct!</p>
 					</div>
 					{@render exampleReward(currentExercise)}
 				{/if}
@@ -676,7 +679,7 @@
 				{/if}
 
 				{#if showAnswer}
-					<p class="text-center text-2xl text-text-300 mb-3" dir="rtl">{currentExercise.entry.arabic}
+					<p class="text-center text-2xl text-text-300 mb-3" dir="rtl">{arabicFor(currentExercise.entry.arabic, currentExercise.entry.transliteration)}
 						<span class="block text-sm text-text-200" dir="ltr">{currentExercise.entry.transliteration}</span>
 					</p>
 				{/if}
@@ -738,7 +741,7 @@
 							<p class="text-xs text-text-200 font-bold mb-1">You said</p>
 							<p class="text-2xl text-text-300 font-arabic" dir="rtl">{transcribedText}</p>
 							<p class="text-xs text-text-200 font-bold mt-3 mb-1">Target</p>
-							<p class="text-2xl text-text-300 font-arabic" dir="rtl">{currentExercise.entry.arabic}</p>
+							<p class="text-2xl text-text-300 font-arabic" dir="rtl">{arabicFor(currentExercise.entry.arabic, currentExercise.entry.transliteration)}</p>
 							<span class="block text-sm text-text-200">{currentExercise.entry.transliteration}</span>
 							<div class="flex justify-center mt-3">
 								<AudioButton text={currentExercise.entry.arabic} {dialect} className="!px-3 !py-1.5 text-sm font-semibold bg-sky-600 !text-white hover:!bg-sky-700 rounded-lg gap-1.5">

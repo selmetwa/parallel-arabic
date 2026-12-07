@@ -7,6 +7,8 @@
   import { type Dialect } from '$lib/types/index';
   import type { DialectComparisonSchema } from '$lib/utils/gemini-schemas';
   import AlphabetCycle from "$lib/components/AlphabetCycle.svelte";
+  import DiacriticsToggle from "$lib/components/DiacriticsToggle.svelte";
+  import { arabicFor } from "$lib/stores/tashkeel.svelte";
 
   type DefinitionRoot = {
     letters: string;
@@ -206,7 +208,7 @@
       <div class="text-center mb-6 pb-6 border-b-2 border-tile-500">
         <!-- Arabic Word (large) -->
         <h2 class="text-5xl sm:text-6xl font-bold text-text-300 mb-3" dir="rtl">
-          {parsedDescription?.arabic || activeWordObj.arabic}
+          {arabicFor(parsedDescription?.arabic || activeWordObj.arabic || '', parsedDescription?.transliteration, dialect)}
         </h2>
 
         <!-- Transliteration -->
@@ -227,6 +229,7 @@
         <span class="inline-block mt-3 px-3 py-1 bg-tile-500 text-text-200 text-sm rounded-full">
           {dialectDisplayNames[dialect] || dialect}
         </span>
+        <DiacriticsToggle class="mx-auto mt-3" />
       </div>
 
       <!-- Main Definition -->
@@ -304,7 +307,7 @@
 
                 <!-- Arabic -->
                 <div class="flex-shrink-0 min-w-[80px]">
-                  <p class="text-2xl font-bold text-text-300" dir="rtl">{item.arabic}</p>
+                  <p class="text-2xl font-bold text-text-300" dir="rtl">{arabicFor(item.arabic, item.transliteration, dialect)}</p>
                 </div>
 
                 <!-- Details -->

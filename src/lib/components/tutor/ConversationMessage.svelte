@@ -1,8 +1,11 @@
 <script lang="ts">
   import type { ConversationMessage, WordAlignment } from '$lib/types';
+  import { arabicFor } from '$lib/stores/tashkeel.svelte';
 
   interface Props {
     message: ConversationMessage;
+    /** The conversation's dialect, for generating tashkeel the transliteration can't supply. */
+    dialect?: string;
     /** Global defaults; each message can locally override these. */
     showEnglish?: boolean;
     showTransliteration?: boolean;
@@ -18,6 +21,7 @@
 
   let {
     message,
+    dialect,
     showEnglish = false,
     showTransliteration = false,
     showHint = false,
@@ -44,6 +48,13 @@
           .filter(Boolean)
           .map((w) => ({ arabic: w, english: '', transliteration: '' }))
   );
+
+  // The whole reply with tashkeel, split back into words for alignments that lack their own transliteration.
+  let vowelledWords = $derived(arabicFor(message.arabic || '', message.transliteration, dialect).split(/\s+/).filter(Boolean));
+  function shown(word: WordAlignment, i: number): string {
+    if (word.transliteration) return arabicFor(word.arabic, word.transliteration, dialect);
+    return vowelledWords.length === words.length ? vowelledWords[i] : arabicFor(word.arabic);
+  }
 
   let hasFeedback = $derived(!!message.feedback && message.feedback.trim() !== '');
 </script>
@@ -87,7 +98,7 @@
           {#if showEng && wordAlign.english}
             <span class="text-[10px] text-text-200 mb-0.5 opacity-90">{wordAlign.english}</span>
           {/if}
-          <span class="text-base sm:text-lg font-semibold text-text-300">{wordAlign.arabic}</span>
+          <span class="text-base sm:text-lg font-semibold text-text-300">{shown(wordAlign, i)}</span>
         </button>
       {/each}
     </div>
@@ -155,7 +166,7 @@
         {#if message.suggestedSentence}
           <div class="mt-3 pt-3 border-t border-amber-500/20">
             <p class="text-xs text-amber-400 font-semibold mb-1">Try saying</p>
-            <p class="text-text-100 font-medium">{message.suggestedSentence.arabic}</p>
+            <p class="text-text-100 font-medium">{arabicFor(message.suggestedSentence.arabic, message.suggestedSentence.transliteration, dialect)}</p>
             <p class="text-text-300 text-sm mt-0.5">{message.suggestedSentence.transliteration}</p>
           </div>
         {/if}

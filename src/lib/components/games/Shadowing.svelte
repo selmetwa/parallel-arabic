@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { arabicFor } from '$lib/stores/tashkeel.svelte';
 	import { onDestroy, onMount, untrack } from 'svelte';
 	import GameResults from './GameResults.svelte';
 	import PressButton from './PressButton.svelte';
@@ -108,7 +109,7 @@
 						🔊
 					</button>
 					<span class="row-text">
-						<span class="ar" lang="ar" dir="rtl">{l.arabic}</span>
+						<span class="ar" lang="ar" dir="rtl">{arabicFor(l.arabic, l.transliteration, dialect)}</span>
 						<span class="en">{l.english}</span>
 					</span>
 					<span class="row-score">{best[l.id] ?? '–'}</span>
@@ -125,7 +126,7 @@
 				🔊 Listen
 			</button>
 			{#if textVisible}
-				<p class="ar" lang="ar" dir="rtl">{line.arabic}</p>
+				<p class="ar" lang="ar" dir="rtl">{arabicFor(line.arabic, line.transliteration, dialect)}</p>
 				<p class="tr">{line.transliteration}</p>
 			{:else}
 				<p class="by-ear">Listen and repeat. The words appear after your first try.</p>

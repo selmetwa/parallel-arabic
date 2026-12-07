@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { arabicFor } from '$lib/stores/tashkeel.svelte';
 	import { onDestroy, untrack } from 'svelte';
 	import GameResults from './GameResults.svelte';
 	import GameWordList from './GameWordList.svelte';
@@ -227,7 +228,7 @@
 		</div>
 
 		<div class="card" class:right={flash === 'right'} class:wrong={flash === 'wrong'}>
-			<span class="ar" lang="ar" dir="rtl">{question.word.arabic}</span>
+			<span class="ar" lang="ar" dir="rtl">{arabicFor(question.word.arabic, question.word.transliteration, dialect)}</span>
 			<span class="eq" aria-hidden="true">=</span>
 			<span class="en">{question.shown}</span>
 		</div>

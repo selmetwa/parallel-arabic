@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { arabicFor, arabicWordsFor } from '$lib/stores/tashkeel.svelte';
 	import { untrack } from 'svelte';
 	import AudioButton from '$lib/components/AudioButton.svelte';
 	import { gameAudioUrl } from '$lib/games/game-audio';
@@ -40,6 +41,8 @@
 	const done = $derived(index >= sentences.length);
 	const answerWords = $derived(answer.map((id) => tokens.find((t) => t.id === id)!.word));
 	const wrong = $derived(status === 'wrong' ? wrongPositions(answerWords, sentence.words) : []);
+	// Tiles show the sentence's words, with or without tashkeel, by their original position.
+	const shownWords = $derived(arabicWordsFor(sentence?.words ?? [], sentence?.transliteration, dialect));
 	const finished = $derived(status === 'solved' || status === 'revealed');
 	const score = $derived(outcomes.filter(Boolean).length);
 
@@ -118,7 +121,7 @@
 				<li class="row">
 					<span class="mark" class:ok={outcomes[i]}>{outcomes[i] ? '✓' : '✗'}</span>
 					<span class="text">
-						<span class="ar" lang="ar" dir="rtl">{s.arabic}</span>
+						<span class="ar" lang="ar" dir="rtl">{arabicFor(s.arabic, s.transliteration, dialect)}</span>
 						<span class="en">{s.english}</span>
 					</span>
 					<AudioButton text={s.arabic} {dialect} audioUrl={gameAudioUrl(s.arabic, dialect)} />
@@ -144,7 +147,7 @@
 			aria-label="Your sentence"
 		>
 			{#if finished}
-				<span class="full">{sentence.arabic}</span>
+				<span class="full">{arabicFor(sentence.arabic, sentence.transliteration, dialect)}</span>
 			{:else if answer.length === 0}
 				<span class="placeholder">Tap the words in order</span>
 			{:else}
@@ -155,7 +158,7 @@
 						class:off={wrong.includes(i)}
 						onclick={() => remove(id)}
 						aria-label="Remove {tokens.find((t) => t.id === id)?.word}"
-						>{tokens.find((t) => t.id === id)?.word}</button
+						>{shownWords[id] ?? tokens.find((t) => t.id === id)?.word}</button
 					>
 				{/each}
 			{/if}
@@ -183,7 +186,7 @@
 						type="button"
 						class="chip"
 						disabled={answer.includes(token.id)}
-						onclick={() => add(token.id)}>{token.word}</button
+						onclick={() => add(token.id)}>{shownWords[token.id] ?? token.word}</button
 					>
 				{/each}
 			</div>
