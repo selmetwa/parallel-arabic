@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { arabicFor } from '$lib/stores/tashkeel.svelte';
 	import { onMount, untrack } from 'svelte';
 	import GameResults from './GameResults.svelte';
 	import GameWordList from './GameWordList.svelte';
@@ -318,7 +319,7 @@
 			{@render play(line.audioUrl, `Hear the ${role.toLowerCase()} again`)}
 		</div>
 		{#if bubbleText}
-			<p class="caption-ar" lang="ar" dir="rtl">{line.arabic}</p>
+			<p class="caption-ar" lang="ar" dir="rtl">{arabicFor(line.arabic, line.transliteration, dialect)}</p>
 			{#if translit}<p class="caption-tr">{line.transliteration}</p>{/if}
 			<p class="caption-en">{line.english}</p>
 		{:else}
@@ -331,7 +332,7 @@
 	{@const line = lineFor(scenario, saying, dialect)}
 	<p class="saying" aria-hidden="true">
 		<span class="you">You:</span>
-		<span lang="ar" dir="rtl">{line.arabic}</span>
+		<span lang="ar" dir="rtl">{arabicFor(line.arabic, line.transliteration, dialect)}</span>
 	</p>
 {/if}
 
@@ -365,7 +366,7 @@
 						class:hinted={hinted === choice.line}
 						onclick={() => answer(choice.line)}
 					>
-						<span class="option-ar" lang="ar" dir="rtl">{line.arabic}</span>
+						<span class="option-ar" lang="ar" dir="rtl">{arabicFor(line.arabic, line.transliteration)}</span>
 						{#if translit || level === 'easy'}
 							<span class="option-sub">
 								{#if translit}<i>{line.transliteration}</i>{/if}
@@ -417,7 +418,7 @@
 						<ul>
 							{#each given as item (item.id)}
 								<li>
-									<span lang="ar" dir="rtl">{item.arabic}</span>
+									<span lang="ar" dir="rtl">{arabicFor(item.arabic, item.transliteration)}</span>
 									<span class="receipt-en">{item.english}</span>
 								</li>
 							{/each}

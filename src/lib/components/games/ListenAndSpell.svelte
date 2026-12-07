@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { arabicFor } from '$lib/stores/tashkeel.svelte';
 	import { onDestroy, untrack } from 'svelte';
 	import GameResults from './GameResults.svelte';
 	import GameWordList from './GameWordList.svelte';
@@ -149,7 +150,7 @@
 					{picked === question.answer ? '✓ Correct!' : '✗ Not this time.'}
 				</p>
 				<p class="word">
-					<span class="ar" lang="ar" dir="rtl">{question.word.arabic}</span>
+					<span class="ar" lang="ar" dir="rtl">{arabicFor(question.word.arabic, question.word.transliteration, dialect)}</span>
 					{#if question.word.transliteration}
 						<span class="tr">{question.word.transliteration}</span>
 					{/if}

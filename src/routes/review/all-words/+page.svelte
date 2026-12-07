@@ -10,6 +10,8 @@
   import type { Dialect } from '$lib/types';
   import type { PageData } from './$types';
   import { trackEvent } from '$lib/analytics';
+  import { arabicFor } from '$lib/stores/tashkeel.svelte';
+  import DiacriticsToggle from '$lib/components/DiacriticsToggle.svelte';
   import { formatDue, masteryLevel, type ReviewWord } from '$lib/srs/fsrs';
 
   interface Props {
@@ -202,6 +204,7 @@
     </div>
 
     <div class="mb-3 flex items-center gap-3 text-xs">
+      <DiacriticsToggle class="order-last ml-auto" />
       <span class="srs-label">Sort</span>
       {#each sorts as s (s.value)}
         <button
@@ -236,7 +239,7 @@
       <ul class="rounded-2xl border border-tile-500 bg-tile-200 divide-y divide-tile-500 overflow-hidden">
         {#each filteredWords as word (word.id)}
           <li class="group grid grid-cols-[1fr_auto_auto] sm:grid-cols-[minmax(0,11rem)_1fr_auto_auto] items-center gap-x-4 gap-y-1 px-4 sm:px-5 py-3.5 hover:bg-tile-300 transition-colors">
-            <p class="text-2xl font-semibold text-text-300 leading-snug truncate sm:text-right" dir="rtl">{word.arabic}</p>
+            <p class="text-2xl font-semibold text-text-300 leading-snug truncate sm:text-right" dir="rtl">{arabicFor(word.arabic, word.transliteration, word.dialect)}</p>
             <div class="row-start-2 sm:row-start-auto min-w-0">
               <p class="text-text-300 truncate">{word.english}</p>
               <p class="text-xs text-text-200 truncate">

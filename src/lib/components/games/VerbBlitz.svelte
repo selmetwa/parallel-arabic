@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { arabicFor } from '$lib/stores/tashkeel.svelte';
 	import { onDestroy, onMount } from 'svelte';
 	import GameResults from './GameResults.svelte';
 	import PressButton from './PressButton.svelte';
@@ -98,7 +99,7 @@
 			<ul class="list">
 				{#each missed as q, i (i)}
 					<li class="row">
-						<span class="ar" lang="ar" dir="rtl">{q.options[q.answer].arabic}</span>
+						<span class="ar" lang="ar" dir="rtl">{arabicFor(q.options[q.answer].arabic, q.options[q.answer].transliteration)}</span>
 						<span class="en">{q.english} · {q.options[q.answer].transliteration}</span>
 						<button
 							type="button"
@@ -118,7 +119,7 @@
 
 		<div class="prompt">
 			<p class="verb">
-				<span class="ar" lang="ar" dir="rtl">{question.verb.arabic}</span>
+				<span class="ar" lang="ar" dir="rtl">{arabicFor(question.verb.arabic, question.verb.transliteration)}</span>
 				<span class="en">{question.verb.english}</span>
 				{#if hinted}<span class="tr">{question.verb.transliteration}</span>{/if}
 			</p>
@@ -149,7 +150,7 @@
 					disabled={picked !== null}
 					onclick={() => pick(i)}
 				>
-					<span class="ar" lang="ar">{option.arabic}</span>
+					<span class="ar" lang="ar">{arabicFor(option.arabic, option.transliteration)}</span>
 					{#if picked !== null || hinted}<span class="tr" dir="ltr">{option.transliteration}</span>{/if}
 				</button>
 			{/each}
@@ -159,7 +160,7 @@
 			<div class="reveal" class:ok={picked === question.answer}>
 				<p class="verdict">
 					{picked === question.answer ? '✓ Correct!' : '✗ Not this time.'}
-					<span lang="ar" dir="rtl">{question.options[question.answer].arabic}</span>
+					<span lang="ar" dir="rtl">{arabicFor(question.options[question.answer].arabic, question.options[question.answer].transliteration)}</span>
 					means “{question.english}”.
 					<button
 						type="button"

@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { arabicFor } from '$lib/stores/tashkeel.svelte';
 	import { onMount, type Snippet } from 'svelte';
 	import { resolve } from '$app/paths';
 	import { page } from '$app/state';
@@ -107,7 +108,7 @@
 				</p>
 				<ul class="missed">
 					{#each missedWords.slice(0, SHOWN_WORDS) as word (word.id)}
-						<li><span class="ar" lang="ar">{word.arabic}</span> {word.english}</li>
+						<li><span class="ar" lang="ar">{arabicFor(word.arabic, word.transliteration, dialect)}</span> {word.english}</li>
 					{/each}
 					{#if missedCount > SHOWN_WORDS}
 						<li>+{missedCount - SHOWN_WORDS} more</li>

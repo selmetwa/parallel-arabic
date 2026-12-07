@@ -16,6 +16,7 @@
 	import AuthModal from '$lib/components/AuthModal.svelte';
 	import PaywallModal from '$lib/components/PaywallModal.svelte';
 	import GameCard from './GameCard.svelte';
+	import DiacriticsToggle from '$lib/components/DiacriticsToggle.svelte';
 	import { GAMES, QUIZ_CARD, gameHref, type GameInfo } from '$lib/constants/games';
 	import { DIALECT_OPTIONS, saveDialect, type GameDialect } from '$lib/games/themes';
 	import { awardGameXp } from '$lib/games/game-xp';
@@ -55,6 +56,9 @@
 		onExitFullscreen,
 		children
 	}: Props = $props();
+
+	// Room Hunt is 3D and Letter Hunt is single letters: nothing for the toggle to change.
+	const hasDiacriticsToggle = $derived(game.slug !== 'room-hunt' && game.slug !== 'letter-hunt');
 
 	const otherGames = $derived(GAMES.filter((g) => g.slug !== game.slug));
 
@@ -156,6 +160,9 @@
 		{#each pickers as picker (picker.id)}
 			{@render chipRow(picker.id, picker.label, picker.value, picker.options, picker.onChange)}
 		{/each}
+		{#if hasDiacriticsToggle}
+			<DiacriticsToggle class="justify-self-start" />
+		{/if}
 	</div>
 
 	<!-- The children stay in place and only the wrapper changes, so a round
@@ -177,6 +184,9 @@
 					</span>
 					{#if status}
 						<span class="fs-status">{status}</span>
+					{/if}
+					{#if hasDiacriticsToggle}
+						<DiacriticsToggle class="ml-auto" />
 					{/if}
 				</div>
 			</div>

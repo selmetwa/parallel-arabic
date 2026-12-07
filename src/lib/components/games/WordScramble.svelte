@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { arabicFor } from '$lib/stores/tashkeel.svelte';
 	import { untrack } from 'svelte';
 	import AudioButton from '$lib/components/AudioButton.svelte';
 	import GameResults from './GameResults.svelte';
@@ -210,7 +211,7 @@
 			class:skipped={status === 'skipped'}
 		>
 			<span class="built" lang="ar" dir="rtl">
-				{#if finished}{status === 'solved' ? word.arabic : word.plain}{:else}{built}{/if}
+				{#if finished}{status === 'solved' ? arabicFor(word.arabic, word.transliteration, dialect) : word.plain}{:else}{built}{/if}
 			</span>
 			<span class="slots" aria-hidden="true">
 				{#each tiles as tile, i (tile.id)}

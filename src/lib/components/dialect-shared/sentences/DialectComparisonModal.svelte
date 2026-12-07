@@ -1,6 +1,8 @@
 <script lang="ts">
   import Modal from "$lib/components/Modal.svelte";
   import AudioButton from "$lib/components/AudioButton.svelte";
+  import DiacriticsToggle from "$lib/components/DiacriticsToggle.svelte";
+  import { arabicFor } from "$lib/stores/tashkeel.svelte";
   import type { Dialect } from '$lib/types/index';
   import type { DialectComparisonSchema } from '$lib/utils/gemini-schemas';
 
@@ -62,6 +64,7 @@
 <Modal {isOpen} handleCloseModal={closeModal} width="max(70%, 600px)" height="fit-content" zIndex={200}>
   <div class="p-6 w-full max-h-[80vh] overflow-y-auto">
     <h2 class="text-2xl font-bold text-text-300 mb-4 text-center">Dialect Comparison</h2>
+    <DiacriticsToggle class="mx-auto mb-4" />
     
     <div class="mb-6 text-center">
       <p class="text-text-200 text-sm mb-1">Original Text</p>
@@ -107,7 +110,7 @@
             </div>
             
             <div class="flex-grow flex flex-col justify-center mb-3">
-              <p class="text-2xl text-right font-arabic mb-2 text-text-300 leading-relaxed" dir="rtl">{entry.arabic}</p>
+              <p class="text-2xl text-right font-arabic mb-2 text-text-300 leading-relaxed" dir="rtl">{arabicFor(entry.arabic, entry.transliteration, dialectKey)}</p>
               <p class="text-text-200 text-sm">{entry.transliteration}</p>
             </div>
             

@@ -12,6 +12,7 @@
 	import AudioButton from '$lib/components/AudioButton.svelte';
 	import Similarity from '$lib/components/Similarity.svelte';
 	import MessageBubble from '$lib/components/tutor/ConversationMessage.svelte';
+	import DiacriticsToggle from '$lib/components/DiacriticsToggle.svelte';
 	import TutorAbout from '$lib/components/tutor/TutorAbout.svelte';
 	import PaywallModal from '$lib/components/PaywallModal.svelte';
 	import Modal from '$lib/components/Modal.svelte';
@@ -1961,6 +1962,7 @@
 								</button>
 							{/if}
 							{#if conversation.length > 0}
+								<DiacriticsToggle class="!py-1" />
 								<div
 									class="flex overflow-hidden rounded-md border border-tile-600 text-[10px] font-semibold"
 									role="group"
@@ -2311,6 +2313,7 @@
 							{#each conversation as message (message.id)}
 								<MessageBubble
 									{message}
+									dialect={selectedDialect}
 									showEnglish={displayEnglish}
 									showTransliteration={displayTransliteration}
 									showHint={displayHint}

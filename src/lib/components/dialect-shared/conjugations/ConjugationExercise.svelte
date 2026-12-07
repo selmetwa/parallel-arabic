@@ -4,6 +4,8 @@
 	import { showXpToast } from '$lib/helpers/toast-helpers';
 	import { LEVEL_TIERS } from '$lib/helpers/xp-levels';
 	import VerbTermBadges from './VerbTermBadges.svelte';
+	import { arabicFor } from '$lib/stores/tashkeel.svelte';
+	import DiacriticsToggle from '$lib/components/DiacriticsToggle.svelte';
 
 	interface Props {
 		verb: VerbConjugationData;
@@ -194,10 +196,11 @@
 	<!-- Root verb header -->
 	<div class="text-center mb-6 p-4 bg-tile-300 border border-tile-500 rounded-xl">
 		<p class="text-sm text-text-200 mb-1">Root Verb</p>
-		<p class="text-5xl font-bold text-text-300 mb-2" dir="rtl">{verb.arabic}</p>
+		<p class="text-5xl font-bold text-text-300 mb-2" dir="rtl">{arabicFor(verb.arabic, verb.transliteration)}</p>
 		<p class="text-xl text-text-200">{verb.transliteration}</p>
 		<p class="text-lg text-text-300 font-semibold">{verb.english}</p>
 		<p class="text-sm text-text-200 mt-2">{verb.rootLetters}</p>
+		<DiacriticsToggle class="mx-auto mt-3" />
 		<VerbTermBadges form={verb.form} verbClass={verb.verbClass} />
 		{#if verb.notes}
 			<p class="text-sm text-text-200 mt-2 italic">{verb.notes}</p>
@@ -261,7 +264,7 @@
 				<!-- Pronoun display -->
 				<div class="text-center mb-6">
 					<p class="text-4xl font-bold text-text-300 mb-1" dir="rtl">
-						{personDisplay[currentExercise.entry.person].arabic}
+						{arabicFor(personDisplay[currentExercise.entry.person].arabic)}
 					</p>
 					<p class="text-xl text-text-200">
 						{personDisplay[currentExercise.entry.person].english} — "{currentExercise.entry.english}"
@@ -276,7 +279,7 @@
 							disabled={selectedOption !== null}
 							class={optionClass(opt)}
 						>
-							<span class="text-2xl font-arabic block mb-1" dir="rtl">{opt.arabic}</span>
+							<span class="text-2xl font-arabic block mb-1" dir="rtl">{arabicFor(opt.arabic, opt.transliteration)}</span>
 							<span class="text-xs text-inherit opacity-80">{opt.transliteration}</span>
 						</button>
 					{/each}
@@ -291,7 +294,7 @@
 					{:else}
 						<div class="bg-red-700 text-white text-center py-3 rounded-lg text-base font-semibold">
 							Not quite — the answer is
-							<span class="font-arabic" dir="rtl">{currentExercise.entry.arabic}</span>
+							<span class="font-arabic" dir="rtl">{arabicFor(currentExercise.entry.arabic, currentExercise.entry.transliteration)}</span>
 							({currentExercise.entry.transliteration})
 						</div>
 					{/if}
@@ -338,12 +341,12 @@
 						{@const futNeg  = findEntry(person, 'future', 'negative')}
 						<tr class="border-b border-tile-500 even:bg-tile-300 odd:bg-tile-200">
 							<td class="p-2 text-text-300 font-semibold">
-								<span dir="rtl" class="text-base font-arabic block">{personDisplay[person].arabic}</span>
+								<span dir="rtl" class="text-base font-arabic block">{arabicFor(personDisplay[person].arabic)}</span>
 								<span class="text-xs text-text-200">{person}</span>
 							</td>
 							<td class="p-2 text-center">
 								{#if pastAff}
-									<span class="text-base font-arabic text-text-300 block" dir="rtl">{pastAff.arabic}</span>
+									<span class="text-base font-arabic text-text-300 block" dir="rtl">{arabicFor(pastAff.arabic, pastAff.transliteration)}</span>
 									<span class="text-xs text-text-200">{pastAff.transliteration}</span>
 								{:else}
 									<span class="text-text-100">—</span>
@@ -351,7 +354,7 @@
 							</td>
 							<td class="p-2 text-center">
 								{#if pastNeg}
-									<span class="text-base font-arabic text-text-300 block" dir="rtl">{pastNeg.arabic}</span>
+									<span class="text-base font-arabic text-text-300 block" dir="rtl">{arabicFor(pastNeg.arabic, pastNeg.transliteration)}</span>
 									<span class="text-xs text-text-200">{pastNeg.transliteration}</span>
 								{:else}
 									<span class="text-text-100">—</span>
@@ -359,7 +362,7 @@
 							</td>
 							<td class="p-2 text-center">
 								{#if presAff}
-									<span class="text-base font-arabic text-text-300 block" dir="rtl">{presAff.arabic}</span>
+									<span class="text-base font-arabic text-text-300 block" dir="rtl">{arabicFor(presAff.arabic, presAff.transliteration)}</span>
 									<span class="text-xs text-text-200">{presAff.transliteration}</span>
 								{:else}
 									<span class="text-text-100">—</span>
@@ -367,7 +370,7 @@
 							</td>
 							<td class="p-2 text-center">
 								{#if presNeg}
-									<span class="text-base font-arabic text-text-300 block" dir="rtl">{presNeg.arabic}</span>
+									<span class="text-base font-arabic text-text-300 block" dir="rtl">{arabicFor(presNeg.arabic, presNeg.transliteration)}</span>
 									<span class="text-xs text-text-200">{presNeg.transliteration}</span>
 								{:else}
 									<span class="text-text-100">—</span>
@@ -375,7 +378,7 @@
 							</td>
 							<td class="p-2 text-center">
 								{#if futAff}
-									<span class="text-base font-arabic text-text-300 block" dir="rtl">{futAff.arabic}</span>
+									<span class="text-base font-arabic text-text-300 block" dir="rtl">{arabicFor(futAff.arabic, futAff.transliteration)}</span>
 									<span class="text-xs text-text-200">{futAff.transliteration}</span>
 								{:else}
 									<span class="text-text-100">—</span>
@@ -383,7 +386,7 @@
 							</td>
 							<td class="p-2 text-center">
 								{#if futNeg}
-									<span class="text-base font-arabic text-text-300 block" dir="rtl">{futNeg.arabic}</span>
+									<span class="text-base font-arabic text-text-300 block" dir="rtl">{arabicFor(futNeg.arabic, futNeg.transliteration)}</span>
 									<span class="text-xs text-text-200">{futNeg.transliteration}</span>
 								{:else}
 									<span class="text-text-100">—</span>

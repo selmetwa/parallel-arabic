@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { arabicFor, arabicWordsFor } from '$lib/stores/tashkeel.svelte';
 	import AudioButton from '$lib/components/AudioButton.svelte';
 	import { gameAudioUrl } from '$lib/games/game-audio';
 	import GameResults from './GameResults.svelte';
@@ -26,11 +27,13 @@
 
 	const item = $derived(items[index]);
 	const done = $derived(index >= items.length);
+	const shownWords = $derived(item ? arabicWordsFor(item.words, item.transliteration) : []);
 	const score = $derived(outcomes.filter(Boolean).length);
 	/** The corrected sentence as words, so the fixed one can be highlighted. */
 	const fixedWords = $derived(
 		item ? item.words.map((w, i) => (i === item.wrongIndex ? item.correction : w)) : []
 	);
+	const shownFixed = $derived(item ? arabicWordsFor(fixedWords, item.transliteration, dialect) : []);
 
 	function pick(i: number) {
 		if (picked !== null) return;
@@ -100,9 +103,9 @@
 					onclick={() => pick(i)}
 				>
 					{#if picked !== null && i === item.wrongIndex}
-						<span class="fix" aria-hidden="true">{item.correction}</span>
+						<span class="fix" aria-hidden="true">{shownFixed[i] ?? item.correction}</span>
 					{/if}
-					<span class="w">{word}</span>
+					<span class="w">{shownWords[i] ?? word}</span>
 				</button>
 			{/each}
 		</div>
@@ -116,7 +119,7 @@
 				</p>
 				<p class="corrected" dir="rtl" lang="ar">
 					{#each fixedWords as word, i (i)}
-						{#if i === item.wrongIndex}<mark>{word}</mark>{:else}<span>{word}</span>{/if}
+						{#if i === item.wrongIndex}<mark>{shownFixed[i] ?? word}</mark>{:else}<span>{shownFixed[i] ?? word}</span>{/if}
 					{/each}
 				</p>
 				{#if item.transliteration}<p class="translit">{item.transliteration}</p>{/if}

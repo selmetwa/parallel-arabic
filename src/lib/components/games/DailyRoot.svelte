@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { arabicFor } from '$lib/stores/tashkeel.svelte';
 	import { onDestroy, onMount } from 'svelte';
 	import PressButton from './PressButton.svelte';
 	import ShortEmbed from '$lib/components/ShortEmbed.svelte';
@@ -183,7 +184,7 @@
 					>
 						<span class="clue-en">{w.english}</span>
 						{#if clueDone(c)}
-							<span class="clue-ar" lang="ar" dir="rtl">{w.arabic}</span>
+							<span class="clue-ar" lang="ar" dir="rtl">{arabicFor(w.arabic, w.transliteration, dialect)}</span>
 						{:else}
 							<span class="clue-len">{[...w.plain].length} letters</span>
 						{/if}
@@ -231,7 +232,7 @@
 					<div class="reveal" class:ok={clue.solved}>
 						<p>
 							{clue.solved ? '✓ Correct!' : 'The word was:'}
-							<span class="ar" lang="ar" dir="rtl">{word.arabic}</span>
+							<span class="ar" lang="ar" dir="rtl">{arabicFor(word.arabic, word.transliteration, dialect)}</span>
 							<span class="tr">{word.transliteration}</span>
 							<button
 								type="button"

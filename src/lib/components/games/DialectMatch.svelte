@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { arabicFor } from '$lib/stores/tashkeel.svelte';
 	import { onDestroy, onMount, untrack } from 'svelte';
 	import GameResults from './GameResults.svelte';
 	import PressButton from './PressButton.svelte';
@@ -115,7 +116,7 @@
 						disabled={picked !== null}
 						onclick={() => pick(d)}
 					>
-						<span class="ar" lang="ar">{form.arabic}</span>
+						<span class="ar" lang="ar">{arabicFor(form.arabic, form.transliteration)}</span>
 						<span class="tr" dir="ltr">{form.transliteration}</span>
 					</button>
 				{/each}
@@ -134,7 +135,7 @@
 						🔊 <span class="sr-only">Play again</span>
 					</button>
 					{#if picked !== null}
-						<span class="ar" lang="ar" dir="rtl">{question.item.forms[question.dialect].arabic}</span>
+						<span class="ar" lang="ar" dir="rtl">{arabicFor(question.item.forms[question.dialect].arabic, question.item.forms[question.dialect].transliteration)}</span>
 					{/if}
 					{#if picked !== null || hinted}
 						<span class="tr">{question.item.forms[question.dialect].transliteration}</span>
@@ -142,7 +143,7 @@
 						<PressButton quiet onclick={() => (hinted = true)}>Hint</PressButton>
 					{/if}
 				{:else}
-					<span class="ar big" lang="ar" dir="rtl">{question.item.forms[question.dialect].arabic}</span>
+					<span class="ar big" lang="ar" dir="rtl">{arabicFor(question.item.forms[question.dialect].arabic, question.item.forms[question.dialect].transliteration)}</span>
 					<span class="tr">{question.item.forms[question.dialect].transliteration}</span>
 					{#if question.item.forms[question.dialect].audioUrl}
 						<PressButton quiet onclick={() => play(question.item.forms[question.dialect].audioUrl)}
@@ -180,7 +181,7 @@
 						{@const form = question.item.forms[d]}
 						<li class:this={d === question.dialect}>
 							<span class="who">{emoji(d)} {dialectLabel(d)}</span>
-							<span class="ar" lang="ar" dir="rtl">{form.arabic}</span>
+							<span class="ar" lang="ar" dir="rtl">{arabicFor(form.arabic, form.transliteration)}</span>
 							<span class="tr">{form.transliteration}</span>
 							{#if form.audioUrl}
 								<button

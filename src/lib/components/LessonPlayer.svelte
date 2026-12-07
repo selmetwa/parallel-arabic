@@ -14,6 +14,9 @@
     import DialectComparisonModal from '$lib/components/dialect-shared/sentences/DialectComparisonModal.svelte';
     import DiacriticExplanationModal from '$lib/components/DiacriticExplanationModal.svelte';
     import { filterArabicCharacters } from '$lib/utils/arabic-normalization';
+    import { displayArabic, type TashkeelMap } from '$lib/utils/lesson-tashkeel';
+    import { tashkeel } from '$lib/stores/tashkeel.svelte';
+    import DiacriticsToggle from '$lib/components/DiacriticsToggle.svelte';
     import { speakArabic } from '$lib/helpers/speak-arabic';
     import { curriculum } from '$lib/data/curriculum';
     import cn from 'classnames';
@@ -83,6 +86,16 @@
     
     // Diacritic Explanation Modal State
     let isDiacriticModalOpen = $state(false);
+
+    // Tashkeel toggle: on adds diacritics from the dialect's map, off strips them.
+    const tashkeelMaps = import.meta.glob<TashkeelMap>('/src/lib/data/lessons/tashkeel/*.json', { import: 'default' });
+    let tashkeelMap = $state<TashkeelMap>({});
+    $effect(() => {
+        const load = tashkeelMaps[`/src/lib/data/lessons/tashkeel/${lesson.dialect}.json`];
+        if (!load) return;
+        load().then((map) => (tashkeelMap = map)).catch(() => { /* lesson still shows as written */ });
+    });
+    const ar = (text: string) => displayArabic(text, tashkeel.show, tashkeelMap);
     
     // Lesson Completion State
     let showCongratulations = $state(false);
@@ -734,13 +747,12 @@
                 📖 Grammar
             </button>
         {/if}
+        <DiacriticsToggle />
         <button
             onclick={() => isDiacriticModalOpen = true}
- class="text-xs font-semibold text-text-200 hover:text-text-300 px-3 py-1.5 rounded-lg hover:bg-tile-400 transition-colors"
-            title="View diacritical marks guide"
-            aria-label="View diacritical marks guide"
+ class="hidden sm:block whitespace-nowrap text-xs font-semibold text-text-200 hover:text-text-300 px-3 py-1.5 rounded-lg hover:bg-tile-400 transition-colors"
         >
-            Diacritics
+            What are diacritics?
         </button>
     </header>
 
@@ -760,7 +772,7 @@
  <p class="text-xs text-text-200 font-semibold">Learn</p>
                                 <h2 class="text-xl sm:text-2xl lg:text-3xl font-bold text-text-300">{currentStep.content.title.english}</h2>
                                 {#if currentStep.content.title.arabic}
-                                    <h3 class="text-5xl sm:text-6xl text-text-300 font-arabic leading-relaxed" dir="rtl">{currentStep.content.title.arabic}</h3>
+                                    <h3 class="text-5xl sm:text-6xl text-text-300 font-arabic leading-relaxed" dir="rtl">{ar(currentStep.content.title.arabic)}</h3>
                                 {/if}
                             </div>
 
@@ -769,7 +781,7 @@
                                 <!-- Left: Content + Tables -->
                                 <div class="bg-tile-400 border border-tile-500/60 rounded-2xl p-4 lg:p-6 shadow-sm space-y-4">
                                     {#if parsedContent.remainingText}
-                                        <div class="text-base lg:text-lg text-text-200 leading-relaxed whitespace-pre-line">{parsedContent.remainingText}</div>
+                                        <div class="text-base lg:text-lg text-text-200 leading-relaxed whitespace-pre-line">{ar(parsedContent.remainingText)}</div>
                                     {/if}
 
                                     {#if parsedContent.tables.length > 0}
@@ -777,7 +789,7 @@
                                             {#each parsedContent.tables as table (table.baseVerb)}
                                                 <div class="bg-tile-300 rounded-xl overflow-hidden">
                                                     <div class="px-4 py-3 border-b border-tile-500">
-                                                        <h4 class="text-base font-bold text-text-300 mb-0.5">Base verb: <span dir="rtl" class="font-arabic">{table.baseVerb}</span></h4>
+                                                        <h4 class="text-base font-bold text-text-300 mb-0.5">Base verb: <span dir="rtl" class="font-arabic">{ar(table.baseVerb)}</span></h4>
                                                         <p class="text-sm text-text-200">
                                                             <span class="font-semibold">{table.baseEnglish}</span> - <span class="italic">{table.baseTransliteration}</span>
                                                         </p>
@@ -799,7 +811,7 @@
                                                                         <td class="px-3 py-2 text-text-200 font-semibold text-xs whitespace-nowrap">{conj.person}</td>
                                                                         <td class="px-3 py-2 text-center">
                                                                             <div class="flex items-center justify-center gap-1.5 flex-wrap">
-                                                                                <span class="text-lg lg:text-xl font-bold text-text-300 font-arabic" dir="rtl">{conj.arabic}</span>
+                                                                                <span class="text-lg lg:text-xl font-bold text-text-300 font-arabic" dir="rtl">{ar(conj.arabic)}</span>
                                                                                 <AudioButton
                                                                                     text={conj.arabic}
                                                                                     dialect={ttsDialect}
@@ -853,7 +865,7 @@
                                                             />
                                                         </div>
                                                     </div>
-                                                    <p class="text-2xl lg:text-3xl font-bold text-text-300 text-center" dir="rtl">{example.arabic}</p>
+                                                    <p class="text-2xl lg:text-3xl font-bold text-text-300 text-center" dir="rtl">{ar(example.arabic)}</p>
                                                 </div>
                                             {/each}
                                         </div>
@@ -873,7 +885,7 @@
                             <div class="text-center space-y-1">
  <p class="text-xs text-text-200 font-semibold">Practice Sentence</p>
                                 {#if step.context}
-                                    <p class="text-sm text-text-200 italic">{step.context}</p>
+                                    <p class="text-sm text-text-200 italic">{ar(step.context)}</p>
                                 {/if}
                             </div>
 
@@ -931,7 +943,7 @@
                                 <!-- Right: Arabic sentence -->
                                 <div class="bg-tile-400 border border-tile-500/60 rounded-2xl p-4 lg:p-6 shadow-sm flex flex-col justify-center">
  <h4 class="text-xs font-semibold text-text-200 mb-3">Arabic</h4>
-                                    <p class="text-4xl sm:text-5xl lg:text-6xl font-bold text-text-300 leading-relaxed" dir="rtl">{step.sentence.arabic}</p>
+                                    <p class="text-4xl sm:text-5xl lg:text-6xl font-bold text-text-300 leading-relaxed" dir="rtl">{ar(step.sentence.arabic)}</p>
                                     <p class="text-sm text-text-200 italic mt-3">{step.sentence.transliteration}</p>
                                 </div>
                             </div>
@@ -985,12 +997,12 @@
                                 <div class="bg-tile-400 border border-tile-500/60 rounded-2xl p-4 lg:p-6 shadow-sm">
                                     <h2 class="text-lg sm:text-xl lg:text-2xl font-bold text-text-300 leading-relaxed">
                                         {#if isEntirelyArabic(currentStep.question)}
-                                            <span dir="rtl" class="font-arabic block text-right text-xl sm:text-2xl lg:text-3xl">{currentStep.question}</span>
+                                            <span dir="rtl" class="font-arabic block text-right text-xl sm:text-2xl lg:text-3xl">{ar(currentStep.question)}</span>
                                         {:else if containsArabic(currentStep.question)}
                                             <div class="space-y-2">
                                                 {#each parseQuestionWithRTL(currentStep.question) as part, i (i)}
                                                     {#if part.isArabic}
-                                                        <div dir="rtl" class="font-arabic text-right text-text-300 text-xl sm:text-2xl lg:text-3xl">{part.text}</div>
+                                                        <div dir="rtl" class="font-arabic text-right text-text-300 text-xl sm:text-2xl lg:text-3xl">{ar(part.text)}</div>
                                                     {:else}
                                                         <div>{part.text}</div>
                                                     {/if}
@@ -1021,7 +1033,7 @@
                                                     </div>
                                                     <p class="text-base lg:text-lg text-text-200 italic">{currentStep.hint.transliteration}</p>
                                                     {#if currentStep.hint.arabic}
-                                                        <p class="text-xl lg:text-2xl text-text-300 mt-2 font-arabic" dir="rtl">{currentStep.hint.arabic}</p>
+                                                        <p class="text-xl lg:text-2xl text-text-300 mt-2 font-arabic" dir="rtl">{ar(currentStep.hint.arabic)}</p>
                                                     {/if}
                                                 </div>
                                             {:else}
@@ -1055,12 +1067,12 @@
                                             disabled={isAnswerChecked && isCorrect}
                                         >
                                             {#if isEntirelyArabic(option.text)}
-                                                <span class="text-2xl sm:text-3xl font-medium text-text-300 font-arabic leading-relaxed" dir="rtl">{option.text}</span>
+                                                <span class="text-2xl sm:text-3xl font-medium text-text-300 font-arabic leading-relaxed" dir="rtl">{ar(option.text)}</span>
                                             {:else if containsArabic(option.text)}
                                                 <span class="text-base lg:text-lg font-medium text-text-300 leading-relaxed">
                                                     {#each parseQuestionWithRTL(option.text) as part, i (i)}
                                                         {#if part.isArabic}
-                                                            <span dir="rtl" class="font-arabic inline-block text-text-300 text-2xl sm:text-3xl leading-relaxed">{part.text}</span>
+                                                            <span dir="rtl" class="font-arabic inline-block text-text-300 text-2xl sm:text-3xl leading-relaxed">{ar(part.text)}</span>
                                                         {:else}
                                                             {part.text}
                                                         {/if}

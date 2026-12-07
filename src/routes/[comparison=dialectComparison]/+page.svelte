@@ -2,6 +2,8 @@
 	import { page } from '$app/state';
 	import VocabPractice from '$lib/components/dialect-shared/vocab/VocabPractice.svelte';
 	import { formatDialectName } from '$lib/utils/seo';
+	import { arabicFor } from '$lib/stores/tashkeel.svelte';
+	import DiacriticsToggle from '$lib/components/DiacriticsToggle.svelte';
 	import type { ComparisonPair } from '$lib/constants/dialect-comparisons';
 	import type { PracticeWord } from '$lib/types/words';
 	import type { Dialect } from '$lib/types/index';
@@ -79,7 +81,10 @@
 
 	{#if data.phrases.length}
 		<section class="mb-10">
-			<h2 class="mb-4 text-2xl font-bold text-text-300">The same phrases in both</h2>
+			<div class="mb-4 flex flex-wrap items-center justify-between gap-3">
+				<h2 class="text-2xl font-bold text-text-300">The same phrases in both</h2>
+				<DiacriticsToggle />
+			</div>
 			<div class="overflow-x-auto rounded-xl border border-tile-500">
 				<table class="w-full min-w-[36rem] border-collapse text-left">
 					<thead>
@@ -107,11 +112,11 @@
 									</a>
 								</td>
 								<td class="border-b border-tile-500 px-4 py-3 align-top">
-									<span class="block text-xl text-text-300" dir="rtl">{row.a.arabic}</span>
+									<span class="block text-xl text-text-300" dir="rtl">{arabicFor(row.a.arabic, row.a.transliteration, data.pair.a)}</span>
 									<span class="text-sm italic text-text-200">{row.a.transliteration}</span>
 								</td>
 								<td class="border-b border-tile-500 px-4 py-3 align-top">
-									<span class="block text-xl text-text-300" dir="rtl">{row.b.arabic}</span>
+									<span class="block text-xl text-text-300" dir="rtl">{arabicFor(row.b.arabic, row.b.transliteration, data.pair.b)}</span>
 									<span class="text-sm italic text-text-200">{row.b.transliteration}</span>
 								</td>
 							</tr>
