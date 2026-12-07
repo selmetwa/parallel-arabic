@@ -15,7 +15,8 @@
     import DiacriticExplanationModal from '$lib/components/DiacriticExplanationModal.svelte';
     import { filterArabicCharacters } from '$lib/utils/arabic-normalization';
     import { displayArabic, type TashkeelMap } from '$lib/utils/lesson-tashkeel';
-    import { tashkeel } from '$lib/stores/tashkeel.svelte';
+    import { tashkeel, arabicFor } from '$lib/stores/tashkeel.svelte';
+    import { isDialect } from '$lib/constants/dialects';
     import DiacriticsToggle from '$lib/components/DiacriticsToggle.svelte';
     import { speakArabic } from '$lib/helpers/speak-arabic';
     import { curriculum } from '$lib/data/curriculum';
@@ -90,12 +91,39 @@
     // Tashkeel toggle: on adds diacritics from the dialect's map, off strips them.
     const tashkeelMaps = import.meta.glob<TashkeelMap>('/src/lib/data/lessons/tashkeel/*.json', { import: 'default' });
     let tashkeelMap = $state<TashkeelMap>({});
+    // Phrases the map lacks (lessons edited since it was written) get generated
+    // tashkeel, but only once the map is in, so mapped phrases never hit the API.
+    let tashkeelMapReady = $state(false);
     $effect(() => {
         const load = tashkeelMaps[`/src/lib/data/lessons/tashkeel/${lesson.dialect}.json`];
-        if (!load) return;
-        load().then((map) => (tashkeelMap = map)).catch(() => { /* lesson still shows as written */ });
+        if (!load) {
+            tashkeelMapReady = true;
+            return;
+        }
+        load()
+            .then((map) => (tashkeelMap = map))
+            .catch(() => { /* lesson still shows as written */ })
+            .finally(() => (tashkeelMapReady = true));
     });
-    const ar = (text: string) => displayArabic(text, tashkeel.show, tashkeelMap);
+    const generate = (phrase: string) => arabicFor(phrase, undefined, lesson.dialect);
+    const ar = (text: string) =>
+        displayArabic(text, tashkeel.show, tashkeelMap, tashkeelMapReady && isDialect(lesson.dialect) ? generate : undefined);
+
+    // On open, run every string in the lesson through ar() so all phrases the map
+    // lacks are generated in one batch, not step by step as the learner reaches them.
+    $effect(() => {
+        if (!tashkeelMapReady || !tashkeel.show || !isDialect(lesson.dialect)) return;
+        untrack(() => {
+            const visit = (value: unknown, key?: string): void => {
+                if (typeof value === 'string') ar(value);
+                else if (Array.isArray(value)) value.forEach((v) => visit(v));
+                else if (value && typeof value === 'object' && key !== 'audioText') {
+                    for (const [k, v] of Object.entries(value)) if (k !== 'audioText') visit(v, k);
+                }
+            };
+            visit(lesson.steps);
+        });
+    });
     
     // Lesson Completion State
     let showCongratulations = $state(false);

@@ -64,3 +64,14 @@ describe('darija tashkeel map', () => {
 		expect([...new Set(missing)]).toEqual([]);
 	});
 });
+
+describe('fallback for phrases the map lacks', () => {
+	it('uses the fallback when it vowels the phrase, keeping edge punctuation', () => {
+		const out = addTashkeel('السلام، صباح الخير.', {}, () => 'السَّلَامْ، صْبَاحْ الْخِيرْ');
+		expect(out).toBe('السَّلَامْ، صْبَاحْ الْخِيرْ.');
+	});
+
+	it('falls back to the map word by word while the fallback has nothing yet', () => {
+		expect(addTashkeel('لباس، شنو خبارك', { لباس: 'لَبَاسْ' }, (p) => p)).toBe('لَبَاسْ، شنو خبارك');
+	});
+});

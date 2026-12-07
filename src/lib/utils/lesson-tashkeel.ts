@@ -16,15 +16,22 @@ function lookup(core: string, map: TashkeelMap): string | undefined {
 	return map[tashkeelKey(core)];
 }
 
+const HAS_MARKS = /[\u064B-\u0652]/;
+
 /**
  * Swap every Arabic run for its tashkeel form: the whole phrase if the map has
- * it, otherwise word by word. Anything the map lacks is left as written.
+ * it, then `fallback` (e.g. generated tashkeel) if that vowels it, otherwise
+ * word by word. Anything still missing is left as written.
  */
-export function addTashkeel(text: string, map: TashkeelMap): string {
+export function addTashkeel(text: string, map: TashkeelMap, fallback?: (phrase: string) => string): string {
 	return text.replace(ARABIC_RUN, (run) => {
 		const [, lead, core, trail] = run.match(EDGES)!;
 		const whole = lookup(core, map);
 		if (whole) return lead + whole + trail;
+		if (fallback && core.length > 1) {
+			const made = fallback(core);
+			if (HAS_MARKS.test(made)) return lead + made + trail;
+		}
 		return run.replace(/[^\s]+/g, (word) => {
 			const [, l, c, t] = word.match(EDGES)!;
 			const hit = c ? lookup(c, map) : undefined;
@@ -34,7 +41,12 @@ export function addTashkeel(text: string, map: TashkeelMap): string {
 }
 
 /** What the lesson player shows for a string with the tashkeel toggle on or off. */
-export function displayArabic(text: string, show: boolean, map: TashkeelMap): string {
+export function displayArabic(
+	text: string,
+	show: boolean,
+	map: TashkeelMap,
+	fallback?: (phrase: string) => string
+): string {
 	if (!text) return text;
-	return show ? addTashkeel(text, map) : stripArabicDiacritics(text);
+	return show ? addTashkeel(text, map, fallback) : stripArabicDiacritics(text);
 }
