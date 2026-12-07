@@ -2,10 +2,19 @@ import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { requireSubscriber } from '$lib/server/tutor-notes/auth';
 import { BUILD_TIMEOUT_MS, getTutorLesson, updateTutorLesson } from '$lib/server/tutor-notes/store';
-import { buildTutorLesson } from '$lib/server/tutor-notes/build';
+import {
+	buildTutorLesson,
+	keptWordCount,
+	MAX_TOTAL_WORDS,
+	splitTutorLesson
+} from '$lib/server/tutor-notes/build';
 import { learnerVariety } from '$lib/server/learner-variety';
 
-/** Builds the lesson from the kept items: `{ selection: number[] }` (indexes into extraction.items). */
+/**
+ * Builds the lesson from the kept items: `{ selection: number[] }` (indexes into
+ * extraction.items). Without a selection it uses the stored one, which is how a
+ * lesson split off from a bigger selection builds when it's opened.
+ */
 export const POST: RequestHandler = async ({ params, request, locals }) => {
 	const auth = await requireSubscriber(locals);
 	if ('error' in auth) return auth.error;
@@ -20,12 +29,17 @@ export const POST: RequestHandler = async ({ params, request, locals }) => {
 	const count = row.extraction.items.length;
 	const selection: number[] = Array.isArray(body.selection)
 		? [...new Set<number>(body.selection.filter((i: unknown) => Number.isInteger(i) && (i as number) >= 0 && (i as number) < count))]
-		: [];
+		: (row.selection ?? []);
+	if (keptWordCount(row, selection) > MAX_TOTAL_WORDS) {
+		return json({ error: `Pick at most ${MAX_TOTAL_WORDS} words.` }, { status: 400 });
+	}
 
 	await updateTutorLesson(row.id, auth.userId, { status: 'building', selection, error: null, build_started_at: Date.now() });
 
 	try {
-		const { storagePath, wordCount, stepCount } = await buildTutorLesson(row, selection, learnerVariety(locals, row.dialect));
+		// Over 80 words: this row becomes lesson 1 and the rest wait as their own rows.
+		const part = await splitTutorLesson({ ...row, selection }, selection);
+		const { storagePath, wordCount, stepCount } = await buildTutorLesson(part, part.selection ?? selection, learnerVariety(locals, row.dialect));
 		await updateTutorLesson(row.id, auth.userId, {
 			status: 'ready',
 			storage_path: storagePath,

@@ -24,7 +24,7 @@ export interface TutorLessonRow {
 /** What the list page needs; leaves out the notes and extraction. */
 export type TutorLessonSummary = Pick<
 	TutorLessonRow,
-	'id' | 'title' | 'dialect' | 'status' | 'word_count' | 'step_count' | 'created_at'
+	'id' | 'title' | 'dialect' | 'status' | 'selection' | 'word_count' | 'step_count' | 'created_at'
 >;
 
 export async function insertTutorLesson(
@@ -42,11 +42,18 @@ export async function getTutorLesson(id: string, userId: string): Promise<TutorL
 export async function listTutorLessons(userId: string): Promise<TutorLessonSummary[]> {
 	const { data, error } = await supabase
 		.from('tutor_lesson')
-		.select('id, title, dialect, status, word_count, step_count, created_at')
+		.select('id, title, dialect, status, selection, word_count, step_count, created_at')
 		.eq('user_id', userId)
 		.order('created_at', { ascending: false });
 	if (error) console.error('[tutor-notes] list failed:', error);
 	return (data as TutorLessonSummary[] | null) ?? [];
+}
+
+/** The lessons a note was split into, in order. */
+export async function listTutorLessonParts(ids: string[], userId: string) {
+	const { data } = await supabase.from('tutor_lesson').select('id, title, status').in('id', ids).eq('user_id', userId);
+	const rows = (data as Pick<TutorLessonRow, 'id' | 'title' | 'status'>[] | null) ?? [];
+	return ids.flatMap((id) => rows.filter((r) => r.id === id));
 }
 
 export async function updateTutorLesson(id: string, userId: string, patch: Partial<TutorLessonRow>) {

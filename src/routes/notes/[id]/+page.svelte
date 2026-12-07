@@ -12,7 +12,9 @@
 
 	const BUILD_TIMEOUT_MS = 6 * 60 * 1000;
 	const MIN_WORDS = 4;
-	const MAX_WORDS = 80; // same limits as src/lib/server/tutor-notes/build.ts
+	// Same limits as src/lib/server/tutor-notes/build.ts: more than MAX_WORDS become several lessons.
+	const MAX_WORDS = 80;
+	const MAX_TOTAL_WORDS = 500;
 
 	const note = $derived(data.note);
 	const dialectInfo = $derived(getDialectInfo(note.dialect));
@@ -48,12 +50,19 @@
 	const wordIdx = $derived(groups.flatMap(([, idx]) => idx));
 	const selectedWords = $derived(wordIdx.filter((i) => !deselected.has(i)).length);
 	const selectedConcepts = $derived(conceptIdx.filter((i) => !deselected.has(i)).length);
-	const canBuild = $derived(selectedWords >= MIN_WORDS && selectedWords <= MAX_WORDS);
+	const canBuild = $derived(selectedWords >= MIN_WORDS && selectedWords <= MAX_TOTAL_WORDS);
+	const lessonCount = $derived(Math.max(1, Math.ceil(selectedWords / MAX_WORDS)));
+
+	// Notes split into several lessons: where this one sits, and the one after it.
+	const partIndex = $derived(data.parts.findIndex((p) => p.id === note.id));
+	const nextPart = $derived(partIndex >= 0 ? data.parts[partIndex + 1] : undefined);
+	// A lesson split off from a bigger selection: its words are already chosen, so it builds on open.
+	const queued = $derived(note.status === 'extracted' && !!note.selection && data.parts.length > 0);
 
 	const stale = $derived(
 		note.status === 'building' && !!note.buildStartedAt && now - note.buildStartedAt > BUILD_TIMEOUT_MS
 	);
-	const isBuilding = $derived(requesting || (note.status === 'building' && !stale));
+	const isBuilding = $derived(requesting || queued || (note.status === 'building' && !stale));
 	const showChecklist = $derived(!isBuilding && (note.status === 'extracted' || note.status === 'failed' || stale));
 	const buildError = $derived(requestError ?? (stale ? 'Building stopped before it finished. Try again.' : note.error));
 
@@ -108,8 +117,9 @@
 		requestError = null;
 		startedAt = Date.now();
 		now = startedAt;
-		const selection = note.items.map((_, i) => i).filter((i) => !deselected.has(i));
-		trackEvent('tutor_notes_build_started', { words: selectedWords, concepts: selectedConcepts });
+		// A queued lesson builds from the words stored when the notes were split.
+		const selection = queued ? undefined : note.items.map((_, i) => i).filter((i) => !deselected.has(i));
+		trackEvent('tutor_notes_build_started', { words: selectedWords, concepts: selectedConcepts, lessons: lessonCount });
 		try {
 			const res = await fetch(`/api/tutor-notes/${note.id}/build`, {
 				method: 'POST',
@@ -124,6 +134,20 @@
 		}
 		await invalidateAll();
 		requesting = false;
+	}
+
+	$effect(() => {
+		if (queued && !requesting) untrack(build);
+	});
+
+	/** Starts building the next lesson in the background, so it's ready by the time this one is done. */
+	function prebuildNext() {
+		if (nextPart?.status !== 'extracted') return;
+		fetch(`/api/tutor-notes/${nextPart.id}/build`, {
+			method: 'POST',
+			headers: { 'Content-Type': 'application/json' },
+			body: '{}'
+		}).catch(() => {});
 	}
 
 	// The step to reopen at is saved on this lesson after every step. Closing waits for the
@@ -186,11 +210,15 @@
 		</section>
 	{:else if note.status === 'ready' && data.lesson && !stale}
 		<section class="card ready">
+			{#if partIndex >= 0}<p class="part">Lesson {partIndex + 1} of {data.parts.length}</p>{/if}
 			<p class="ready-meta">{note.wordCount} words · {note.stepCount} steps · about {minutes} min</p>
-			<button type="button" class="primary" onclick={() => { playing = true; trackEvent('tutor_notes_lesson_opened', { resumed: data.resumeStep > 0 }); }}>
+			<button type="button" class="primary" onclick={() => { playing = true; prebuildNext(); trackEvent('tutor_notes_lesson_opened', { resumed: data.resumeStep > 0 }); }}>
 				{data.resumeStep > 0 ? `Resume at step ${data.resumeStep + 1}` : 'Start lesson'}
 			</button>
 			<p class="hint">Every word is also in your <a href={resolve('/review')}>review deck</a>.</p>
+			{#if nextPart}
+				<a class="next" href={resolve(`/notes/${nextPart.id}`)}>Next: lesson {partIndex + 2} of {data.parts.length} →</a>
+			{/if}
 		</section>
 
 		<div class="list-head">
@@ -211,7 +239,8 @@
 
 		<p class="lede">
 			We found <strong>{wordIdx.length} words</strong>{#if conceptIdx.length} and <strong>{conceptIdx.length} grammar points</strong>{/if}.
-			Untick anything you don't want to practise. The words you keep go into one lesson and your review deck.
+			Untick anything you don't want to practise. The words you keep go into your review deck and a lesson, or a few
+			lessons of up to {MAX_WORDS} words if you keep more.
 		</p>
 
 		<div class="list-head">
@@ -272,9 +301,9 @@
 		<div class="footer">
 			<p class="footer-count">
 				{selectedWords} words{#if selectedConcepts} · {selectedConcepts} grammar{/if}
-				{#if selectedWords < MIN_WORDS}<span class="footer-hint">Pick at least {MIN_WORDS} words</span>{:else if selectedWords > MAX_WORDS}<span class="footer-hint">Pick at most {MAX_WORDS} for one lesson</span>{/if}
+				{#if selectedWords < MIN_WORDS}<span class="footer-hint">Pick at least {MIN_WORDS} words</span>{:else if selectedWords > MAX_TOTAL_WORDS}<span class="footer-hint">Pick at most {MAX_TOTAL_WORDS} words</span>{:else if lessonCount > 1}<span class="footer-hint">{lessonCount} lessons of about {Math.ceil(selectedWords / lessonCount)} words; each builds when you open it</span>{/if}
 			</p>
-			<button type="button" class="primary" disabled={!canBuild} onclick={build}>Build lesson</button>
+			<button type="button" class="primary" disabled={!canBuild} onclick={build}>{lessonCount > 1 ? `Build ${lessonCount} lessons` : 'Build lesson'}</button>
 		</div>
 	{/if}
 </div>
@@ -295,7 +324,8 @@
 			playing = false;
 			// Finished: the next visit starts from the top.
 			await saveStep(0);
-			await invalidateAll();
+			if (nextPart) await goto(resolve(`/notes/${nextPart.id}`));
+			else await invalidateAll();
 		}}
 	/>
 {/if}
@@ -388,6 +418,19 @@
 		}
 	}
 
+	.part {
+		font-size: 0.75rem;
+		font-weight: 700;
+		color: var(--text2);
+		margin-bottom: 0.35rem;
+	}
+	.next {
+		display: inline-block;
+		margin-top: 1rem;
+		font-weight: 600;
+		text-decoration: underline;
+		text-underline-offset: 3px;
+	}
 	.ready-meta {
 		color: var(--text2);
 		margin-bottom: 1rem;

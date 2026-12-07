@@ -40,6 +40,8 @@ export interface TutorExtraction {
 	items: ExtractedItem[];
 	/** Arabic words in the notes that no extracted item covers. */
 	uncovered: string[];
+	/** When the kept words didn't fit one lesson: the ids of every lesson they were split into, in order. Same on each part. */
+	parts?: string[];
 }
 
 export type TutorLessonStatus = 'extracted' | 'building' | 'ready' | 'failed';
