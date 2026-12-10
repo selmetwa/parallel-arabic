@@ -10,6 +10,8 @@ import { CEFR_LEVELS, isCefrLevel } from '$lib/constants/cefr-levels';
 import { env } from '$env/dynamic/private';
 import { isDialect } from '$lib/constants/dialects';
 import { pausedPaidThrough } from '$lib/subscription/cancel-flow';
+import { getStudentRow, listClassesOfStudent, updateStudentRow } from '$lib/server/classroom/store';
+import { localsUser } from '$lib/server/classroom/access';
 
 export const load = async ({ locals, parent }) => {
 	const { session, user } = await parent();
@@ -255,11 +257,23 @@ export const load = async ({ locals, parent }) => {
     canAddEmailLogin:
       (session.user.app_metadata?.providers ?? []).includes('apple') &&
       !(session.user.app_metadata?.providers ?? []).includes('email'),
-    pendingEmail: session.user.new_email ?? null
+    pendingEmail: session.user.new_email ?? null,
+    // Classroom: tutors this learner practises with.
+    myClasses: localsUser(locals)?.id ? await listClassesOfStudent(localsUser(locals)!.id) : []
 	};
 };
 
 export const actions: Actions = {
+	leaveClass: async ({ request, locals }) => {
+		const userId = localsUser(locals)?.id;
+		if (!userId) return { success: false, error: 'You must be logged in.' };
+		const row = await getStudentRow(String((await request.formData()).get('id') ?? ''));
+		if (!row || row.student_id !== userId || row.status !== 'active') {
+			return { success: false, error: 'Class not found.' };
+		}
+		await updateStudentRow(row.id, { status: 'removed', removed_at: Date.now() });
+		return { success: true, leftClass: true };
+	},
 	updateTargetDialect: async ({ request, locals: { safeGetSession } }) => {
 		const { session, user } = await safeGetSession();
 		

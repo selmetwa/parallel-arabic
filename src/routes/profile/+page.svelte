@@ -399,6 +399,32 @@
       <ReviewWordsStats wordStats={data.wordStats} />
     </section>
 
+    {#if data.myClasses.length}
+      <!-- Classroom: tutors -->
+      <section class="reveal" style="--d: 2;">
+        <div class="flex items-center gap-3 mb-5">
+          <h2 class="text-lg font-bold text-text-300">Your tutors</h2>
+          <div class="flex-1 h-px bg-tile-600"></div>
+        </div>
+        <ul class="space-y-3">
+          {#each data.myClasses as c (c.id)}
+            <li class="flex flex-wrap items-center justify-between gap-3 bg-tile-400 border-2 border-tile-600 rounded-2xl p-4">
+              <div>
+                <p class="font-bold text-text-300">{c.tutorName}</p>
+                <p class="text-sm text-text-200">
+                  Sees your class notes, your work on what they assign, and your chats about those classes.
+                </p>
+              </div>
+              <form method="POST" action="?/leaveClass" use:enhance>
+                <input type="hidden" name="id" value={c.id} />
+                <button type="submit" class="text-sm font-semibold underline text-text-300">Leave class</button>
+              </form>
+            </li>
+          {/each}
+        </ul>
+      </section>
+    {/if}
+
     <!-- Settings Section -->
     <section class="reveal" style="--d: 2;">
       <button

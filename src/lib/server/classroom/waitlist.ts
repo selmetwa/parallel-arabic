@@ -93,3 +93,16 @@ export function sendTutorApprovedEmail(email: string) {
 		cta: { label: 'Create your tutor account', path: `/classroom/signup?email=${encodeURIComponent(email)}` }
 	});
 }
+
+/** Email a student their invite link. */
+export function sendClassInviteEmail(to: string, tutorName: string, token: string) {
+	return sendBrandedEmail(to, {
+		subject: `${tutorName} added you to their class on Parallel Arabic`,
+		heading: 'You have a class to join',
+		paragraphs: [
+			`${tutorName} uses Parallel Arabic Classroom to turn your lesson notes into practice: a clean sheet of every word and grammar point, homework built from that class, and a chat that sticks to what you learned.`,
+			"It's free for you. Join with a new or existing Parallel Arabic account."
+		],
+		cta: { label: 'Join the class', path: `/classroom/join/${token}` }
+	});
+}

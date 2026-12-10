@@ -4,7 +4,8 @@ import type { TutorExtraction, TutorLessonStatus } from '$lib/schemas/tutor-note
 
 export interface TutorLessonRow {
 	id: string;
-	user_id: string;
+	/** Null for a class session uploaded before the student joined. */
+	user_id: string | null;
 	title: string;
 	dialect: string;
 	source_text: string;

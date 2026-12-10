@@ -26,6 +26,7 @@
 		onImportError
 	} from '$lib/stores/import-job';
 	import { recordGameAccount } from '$lib/games/signup-source';
+	import { isClassroomPath } from '$lib/classroom/paths';
 	import {
 		showWordImportSuccessToast,
 		showWordImportErrorToast,
@@ -264,6 +265,8 @@
 
 	// SEO metadata. All resolution lives in $lib/utils/seo so it can be unit
 	// tested; a route can override everything by returning `seo` from its load.
+	// Classroom has its own layout: no learner nav, footer, onboarding or popups.
+	const classroom = $derived(isClassroomPath($page.url?.pathname ?? '/'));
 	const seoMeta = $derived(resolvePageMeta($page.url?.pathname ?? '/', $page.data));
 	const structuredData = $derived(resolveStructuredData($page.url?.pathname ?? '/', $page.data));
 	const siteGraph = siteStructuredData();
@@ -307,6 +310,19 @@
 	{/if}
 </svelte:head>
 
+{#if classroom}
+	{@render children()}
+	{#if Toaster}
+		<svelte:component
+			this={Toaster}
+			position="bottom-right"
+			richColors={true}
+			closeButton={true}
+			visibleToasts={5}
+			expand={false}
+		/>
+	{/if}
+{:else}
 <!-- Drawer - lazy loaded -->
 {#if Drawer && Button && RadioButton}
 	<svelte:component this={Drawer} {isOpen} {handleCloseDrawer}>
@@ -463,4 +479,5 @@
 <!-- Today's quests, on every page but home (which shows the full card) -->
 {#if data.user && !showOnboarding}
 	<QuestTracker sidebarCollapsed={$sidebarCollapsed} />
+{/if}
 {/if}

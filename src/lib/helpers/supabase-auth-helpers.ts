@@ -1,5 +1,6 @@
 import type { Session, User as SupabaseUser, SupabaseClient } from '@supabase/supabase-js'
 import { supabase as supabaseAdmin } from '$lib/supabaseClient'
+import { isApprovedTutorEmail } from '$lib/server/classroom/waitlist'
 
 /**
  * Sync Supabase user with Supabase database
@@ -75,6 +76,8 @@ export async function syncSupabaseUserWithDB(supabaseUser: SupabaseUser) {
       // Create new user in our database (new signup)
       // Generate a custom ID for new users to maintain consistency
       const customUserId = Math.random().toString(36).substring(2, 15)
+      // An email approved from the Classroom beta waitlist becomes a tutor account.
+      const accountType = (await isApprovedTutorEmail(supabaseUser.email)) ? 'tutor' : 'learner'
 
       const { data: newUser, error: insertError } = await supabase
         .from('user')
@@ -89,6 +92,7 @@ export async function syncSupabaseUserWithDB(supabaseUser: SupabaseUser) {
           supabase_auth_id: supabaseUser.id,  // Link to Supabase auth
           sentences_viewed: 0,
           verb_conjugation_tenses_viewed: 0,
+          account_type: accountType,
         })
         .select()
         .single()
