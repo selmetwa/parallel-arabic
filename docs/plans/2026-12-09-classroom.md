@@ -243,3 +243,15 @@ After each step: `npm run check` and `npm run test`, then a commit.
   - approve the email in the admin panel → tutor sign-up → add a student → join with a learner account;
   - upload the example doc → sheet → assign each exercise type → complete it as the student → check the report and the bell;
   - the session chat stays on topic.
+
+## Implementation notes (where the build differs from the plan above)
+- **No new `sentence` extraction kind.** The vocab pass already keeps each full sentence from the notes as an item with `partOfSpeech: "sentence"`. The sheet (`src/lib/classroom/sheet.ts`) uses those. The grammar pass now quotes every notes line that shows its pattern (joined by ` || `), and the sheet links sentences to grammar points through those quotes.
+- **Tutor sign-up uses the shared `/signup` and `/login`.** No cookie is needed: an email approved on the waitlist becomes a tutor account when its row is created (`syncSupabaseUserWithDB`). `/classroom/signup` only checks the approval.
+- **Student class pages live at `/notes/class/[id]`.** `/notes/[id]` redirects there, which leaves the solo Tutor Notes page untouched. Solo lessons no longer list class sessions.
+- **Games: Memory Pairs only.** It got an optional `onFinish` with wrong flips per word. The other games don't report results.
+- **Story and sentence practice use one Classroom generator** (`src/lib/server/classroom/generate.ts`) instead of `create-story`, which saves stories into the learner's library and records audio.
+- **Speaking pass mark is 70%** of the speaking screen's own similarity score (`SPEAKING_PASS`).
+- **Free extras for class members.** Text-to-speech treats a student in an active class (or a tutor) as a subscriber. Speech-to-text was already open to signed-in users.
+- **A lesson assignment builds on the session row itself.** It holds the first 80 kept words, and later lesson assignments reuse it.
+- **Session chat:** `/tutor?session=<id>` (plus `&assignment=<id>` from a chat assignment). `/api/tutor-hint` is unchanged and still gives general hints.
+- **Daily tutor digest:** `/api/cron/classroom-digest` at 16:00 UTC, registered with the health checks.

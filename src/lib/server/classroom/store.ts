@@ -3,6 +3,7 @@ import { randomBytes } from 'crypto';
 import { v4 as uuidv4 } from 'uuid';
 import { supabase } from '$lib/supabaseClient';
 import type { TutorLessonRow } from '$lib/server/tutor-notes/store';
+import type { AssignmentResult } from '$lib/classroom/metrics';
 
 export type ClassroomStudentStatus = 'pending' | 'active' | 'removed';
 
@@ -173,4 +174,102 @@ export async function attachSessionsToStudent(classroomStudentId: string, studen
 		.update({ user_id: studentId })
 		.eq('classroom_student_id', classroomStudentId);
 	if (error) throw new Error(`Failed to attach sessions: ${error.message}`);
+}
+
+export async function insertSession(row: {
+	id: string;
+	user_id: string | null;
+	title: string;
+	dialect: string;
+	source_text: string;
+	extraction: TutorLessonRow['extraction'];
+	classroom_student_id: string;
+	uploaded_by: string;
+	session_date: number;
+}) {
+	const { error } = await supabase
+		.from('tutor_lesson')
+		.insert({ ...row, status: 'extracted', created_at: Date.now() });
+	if (error) throw new Error(`Failed to save the session: ${error.message}`);
+}
+
+export async function deleteSession(id: string) {
+	const { error } = await supabase.from('tutor_lesson').delete().eq('id', id);
+	if (error) throw new Error(`Failed to delete the session: ${error.message}`);
+}
+
+// ── Assignments ─────────────────────────────────────────────────────────────
+
+export type AssignmentKind = 'lesson' | 'sentences' | 'game' | 'speaking' | 'story' | 'chat';
+export type AssignmentStatus = 'assigned' | 'in_progress' | 'done';
+
+export interface AssignmentRow {
+	id: string;
+	classroom_student_id: string;
+	session_id: string;
+	kind: AssignmentKind;
+	title: string;
+	payload: Record<string, unknown>;
+	status: AssignmentStatus;
+	result: AssignmentResult | null;
+	created_at: number;
+	started_at: number | null;
+	done_at: number | null;
+}
+
+export async function insertAssignment(row: Omit<AssignmentRow, 'status' | 'result' | 'started_at' | 'done_at'>) {
+	const { error } = await supabase.from('classroom_assignment').insert(row);
+	if (error) throw new Error(`Failed to save the assignment: ${error.message}`);
+}
+
+export async function getAssignment(id: string): Promise<AssignmentRow | null> {
+	const { data } = await supabase.from('classroom_assignment').select('*').eq('id', id).maybeSingle();
+	return (data as AssignmentRow | null) ?? null;
+}
+
+export async function updateAssignment(id: string, patch: Partial<AssignmentRow>) {
+	const { error } = await supabase.from('classroom_assignment').update(patch).eq('id', id);
+	if (error) throw new Error(`Failed to update the assignment: ${error.message}`);
+}
+
+/** A class's assignments, newest first. Leaves out the generated payload unless asked. */
+export async function listAssignments(classroomStudentId: string, opts: { sessionId?: string } = {}) {
+	let q = supabase
+		.from('classroom_assignment')
+		.select('id, classroom_student_id, session_id, kind, title, status, result, created_at, started_at, done_at')
+		.eq('classroom_student_id', classroomStudentId)
+		.order('created_at', { ascending: false });
+	if (opts.sessionId) q = q.eq('session_id', opts.sessionId);
+	const { data } = await q;
+	return (data as Omit<AssignmentRow, 'payload'>[] | null) ?? [];
+}
+
+/** A learner's work from every class they're in, open work first. */
+export async function listStudentAssignments(studentId: string) {
+	const { data: classes } = await supabase
+		.from('classroom_student')
+		.select('id, tutor_id')
+		.eq('student_id', studentId)
+		.eq('status', 'active');
+	const ids = (classes ?? []).map((c) => c.id as string);
+	if (!ids.length) return [];
+	const { data } = await supabase
+		.from('classroom_assignment')
+		.select('id, classroom_student_id, session_id, kind, title, status, created_at, done_at, result')
+		.in('classroom_student_id', ids)
+		.order('created_at', { ascending: false });
+	const rows = (data as Omit<AssignmentRow, 'payload' | 'started_at'>[] | null) ?? [];
+	return rows.sort((a, b) => Number(a.status === 'done') - Number(b.status === 'done'));
+}
+
+/**
+ * Class work is free: a student in an active class, or a tutor, gets the
+ * paid extras it needs (audio, speech-to-text) without a subscription.
+ */
+export async function hasClassroomAccess(userId: string): Promise<boolean> {
+	const { count } = await supabase
+		.from('classroom_student')
+		.select('id', { head: true, count: 'exact' })
+		.or(`and(student_id.eq.${userId},status.eq.active),tutor_id.eq.${userId}`);
+	return (count ?? 0) > 0;
 }

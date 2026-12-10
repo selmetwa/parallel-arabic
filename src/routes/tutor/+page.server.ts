@@ -4,6 +4,8 @@ import { downloadStoryFromStorage } from '$lib/helpers/storage-helpers';
 import { getConversationMessages } from '$lib/utils/tutor-memory';
 import type { ConversationMessage } from '$lib/types/index';
 import { TUTOR_FAQS } from '$lib/constants/tutor-faqs';
+import { sessionForChat } from '$lib/server/classroom/chat';
+import { localsUser } from '$lib/server/classroom/access';
 
 interface PracticeSentence {
   id: string;
@@ -29,9 +31,22 @@ interface RecentConversation {
   topics_discussed: string[] | null;
 }
 
-export const load: PageServerLoad = async ({ parent, url }) => {
+export const load: PageServerLoad = async ({ parent, url, locals }) => {
   // Get session and subscription info from parent layout
   const { session, isSubscribed, user } = await parent();
+
+  // Classroom: ?session=<id> practises one class's material, free for the class's student.
+  const sessionParam = url.searchParams.get('session');
+  const dbUserId = localsUser(locals)?.id;
+  const classRow = sessionParam && dbUserId ? await sessionForChat(dbUserId, sessionParam) : null;
+  const classSession = classRow
+    ? {
+        id: classRow.id,
+        title: classRow.title,
+        dialect: classRow.dialect,
+        assignmentId: url.searchParams.get('assignment')
+      }
+    : null;
 
   // Resume a past conversation when deep-linked via ?conversationId=...
   let resumeConversation: ConversationMessage[] | null = null;
@@ -166,7 +181,8 @@ export const load: PageServerLoad = async ({ parent, url }) => {
   return {
     session,
     isSubscribed,
-    hasActiveSubscription: isSubscribed,
+    hasActiveSubscription: isSubscribed || !!classSession,
+    classSession,
     user,
     practiceSentences,
     learningInsights,

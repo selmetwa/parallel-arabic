@@ -12,6 +12,8 @@ import { isPlanId } from "$lib/constants/pricing";
 import { firstLesson } from "$lib/helpers/first-lesson";
 import { loadToday, resolveInProgressLesson } from "$lib/server/today-path";
 import { loadQuests } from "$lib/server/quests";
+import { listStudentAssignments } from "$lib/server/classroom/store";
+import { kindInfo } from "$lib/classroom/kinds";
 
 function proficiencyToDifficulty(level: string | null | undefined): string | null {
   if (!level) return 'a1';
@@ -284,7 +286,16 @@ export const load: PageServerLoad = async ({ parent }) => {
     });
   }
 
+  // Classroom: open work from the learner's tutor.
+  const fromTutor = user?.id
+    ? (await listStudentAssignments(user.id).catch(() => []))
+        .filter((a) => a.status !== 'done')
+        .slice(0, 4)
+        .map((a) => ({ id: a.id, icon: kindInfo(a.kind).icon, title: a.title, subtitle: kindInfo(a.kind).label }))
+    : [];
+
   return {
+    fromTutor,
     session,
     isSubscribed,
     subscriptionId: user?.subscriber_id,

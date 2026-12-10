@@ -25,9 +25,14 @@
 		accent: string;
 		deep: string;
 		onStart?: () => void;
+		/** Classroom grading: called when a board is cleared, with how many wrong flips each word had. */
+		onFinish?: (r: { moves: number; words: { word: GameWord; misses: number }[] }) => void;
 	}
 
-	let { pool, dialect, gate, signedIn, isSubscribed, accent, deep, onStart }: Props = $props();
+	let { pool, dialect, gate, signedIn, isSubscribed, accent, deep, onStart, onFinish }: Props = $props();
+
+	// Wrong flips per word id on this board, for onFinish.
+	let misses: Record<string, number> = {};
 
 	/** How long a wrong pair stays face up. */
 	const MISMATCH_MS = 900;
@@ -81,11 +86,16 @@
 		const [a, b] = open.map((id) => cards.find((c) => c.id === id)!);
 		if (isPair(a, b)) {
 			matched = [...matched, a.id, b.id];
+			if (matched.length === cards.length) {
+				onFinish?.({ moves, words: words.map((word) => ({ word, misses: misses[word.id] ?? 0 })) });
+			}
 			open = [];
 			announcement = `Pair: ${a.word.arabic}, ${a.word.english}`;
 			if (signedIn) awardGameXp();
 			xpEarned++;
 		} else {
+			misses[a.word.id] = (misses[a.word.id] ?? 0) + 1;
+			misses[b.word.id] = (misses[b.word.id] ?? 0) + 1;
 			busy = true;
 			announcement = 'Not a pair.';
 			timer = setTimeout(() => {
@@ -101,6 +111,7 @@
 		mode = nextMode;
 		open = [];
 		matched = [];
+		misses = {};
 		moves = 0;
 		busy = false;
 		started = false;
