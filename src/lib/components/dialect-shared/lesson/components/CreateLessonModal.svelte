@@ -347,10 +347,10 @@
 	];
 
 	const subLessonCountOptions = [
-		{ value: 2, label: 'Quick (~16 steps)' },
-		{ value: 3, label: 'Standard (~24 steps)' },
-		{ value: 4, label: 'Comprehensive (~32 steps)' },
-		{ value: 5, label: 'In-depth (~40 steps)' }
+		{ value: 2, label: 'Quick (8 words)' },
+		{ value: 3, label: 'Standard (12 words)' },
+		{ value: 4, label: 'Comprehensive (15 words)' },
+		{ value: 5, label: 'In-depth (20 words)' }
 	];
 </script>
 
@@ -372,11 +372,7 @@
 					<p class="text-text-200 text-lg">
 						Crafting a custom lesson just for you.
 						<span class="block mt-2 text-sm opacity-75">
-							{#if dialect === 'darija' || dialect === 'egyptian-arabic'}
-								This usually takes about 1-2 minutes.
-							{:else}
-								This usually takes a few seconds.
-							{/if}
+							This usually takes 2 to 3 minutes.
 						</span>
 					</p>
 				</div>

@@ -4,16 +4,24 @@
 	import { resolve } from '$app/paths';
 	import type { PageData } from './$types';
 	import LessonPlayer from '$lib/components/LessonPlayer.svelte';
+	import LessonPlayerV2 from '$lib/components/LessonPlayerV2.svelte';
 	import type { GeneratedLesson } from '$lib/schemas/curriculum-schema';
+	import type { GeneratedLessonV2 } from '$lib/schemas/lesson-v2-schema';
 
 	let { data } = $props<{ data: PageData }>();
 
-	// Custom lessons are step-based and play in LessonPlayer. The older
-	// sub-lesson format is no longer generated and no stored lesson uses it.
+	// New custom lessons are V2 (vocab + steps, as on /lessons) and play in LessonPlayerV2.
+	const v2Lesson = $derived.by((): GeneratedLessonV2 | null => {
+		const body = data.lesson?.lesson_body;
+		return Array.isArray(body?.vocab) && Array.isArray(body?.steps) && body.steps.length ? body : null;
+	});
+
+	// Older custom lessons are step-based and play in LessonPlayer. The sub-lesson
+	// format before that is no longer generated and no stored lesson uses it.
 	const stepLesson = $derived.by((): GeneratedLesson | null => {
 		const lesson = data.lesson;
 		const body = lesson?.lesson_body || lesson;
-		if (!Array.isArray(body?.steps) || body.steps.length === 0) return null;
+		if (v2Lesson || !Array.isArray(body?.steps) || body.steps.length === 0) return null;
 		return {
 			topicId: body.topicId || lesson?.id || '',
 			title: body.title || lesson?.title || 'Lesson',
@@ -35,7 +43,16 @@
 
 <!-- SEO meta tags are handled by +layout.svelte -->
 
-{#if stepLesson && mounted}
+{#if v2Lesson && mounted}
+	<!-- No resume point: "last content" links point at /lessons/structured, which can't open a custom lesson. -->
+	<LessonPlayerV2
+		lesson={v2Lesson}
+		user={data.user}
+		onProgress={() => {}}
+		onClose={backToLessons}
+		onLessonComplete={backToLessons}
+	/>
+{:else if stepLesson && mounted}
 	<LessonPlayer
 		lesson={stepLesson}
 		user={data.user}
@@ -44,7 +61,7 @@
 	/>
 {:else}
 	<section class="page">
-		{#if stepLesson}
+		{#if v2Lesson || stepLesson}
 			<p class="loading" role="status">Loading lesson…</p>
 		{:else}
 			<div class="msg">
