@@ -5,3 +5,16 @@
  * (docs/sql/2026-11-16-target-variety.sql). See docs/nur-voices-and-varieties-plan.md.
  */
 export const NUR_ENABLED = true;
+
+/**
+ * Classroom (tutor workspace, docs/plans/2026-12-09-classroom.md). While false,
+ * only CLASSROOM_EMAILS can use it, as tutor or student; everyone else gets the
+ * /for-tutors page and its waitlist, which stay public. Set true to open it.
+ */
+export const CLASSROOM_OPEN = false;
+export const CLASSROOM_EMAILS = ['selmetwa@gmail.com', 'sherifliketheclash@gmail.com'];
+
+export function classroomEnabledFor(email: string | null | undefined): boolean {
+	if (CLASSROOM_OPEN) return true;
+	return !!email && CLASSROOM_EMAILS.includes(email.trim().toLowerCase());
+}

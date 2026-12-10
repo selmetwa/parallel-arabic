@@ -2,7 +2,7 @@ import { fail } from '@sveltejs/kit';
 import type { Actions, PageServerLoad } from './$types';
 import { isSelectableDialect } from '$lib/constants/dialects';
 import { isValidEmail } from '$lib/server/email';
-import { isTutor, localsUser } from '$lib/server/classroom/access';
+import { isTutor, classroomUser } from '$lib/server/classroom/access';
 import { createStudent, getStudentRow, listClass, setUserName, updateStudentRow } from '$lib/server/classroom/store';
 import { sendClassInviteEmail } from '$lib/server/classroom/waitlist';
 
@@ -13,7 +13,7 @@ export const load: PageServerLoad = async ({ locals, parent }) => {
 };
 
 function tutorOf(locals: unknown) {
-	const user = localsUser(locals);
+	const user = classroomUser(locals);
 	return user && isTutor(user) ? user : null;
 }
 

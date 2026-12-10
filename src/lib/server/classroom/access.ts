@@ -1,6 +1,7 @@
 /** Who may see what in Classroom. */
 import { json } from '@sveltejs/kit';
 import { getStudentRow, type ClassroomStudentRow } from './store';
+import { classroomEnabledFor } from '$lib/constants/feature-flags';
 
 /** The DB user row hooks.server.ts puts on locals. */
 export interface LocalsUser {
@@ -14,13 +15,19 @@ export function localsUser(locals: unknown): LocalsUser | null {
 	return ((locals as { user?: LocalsUser | null }).user ?? null) as LocalsUser | null;
 }
 
+/** The signed-in user, only while Classroom is on for them (feature flag). */
+export function classroomUser(locals: unknown): LocalsUser | null {
+	const user = localsUser(locals);
+	return user && classroomEnabledFor(user.email) ? user : null;
+}
+
 export function isTutor(user: LocalsUser | null | undefined): boolean {
 	return user?.account_type === 'tutor';
 }
 
 /** For API routes: the signed-in tutor, or the 401/403 to send. */
 export function requireTutor(locals: unknown): { user: LocalsUser } | { error: Response } {
-	const user = localsUser(locals);
+	const user = classroomUser(locals);
 	if (!user) return { error: json({ error: 'Unauthorized' }, { status: 401 }) };
 	if (!isTutor(user)) return { error: json({ error: 'Tutor accounts only.' }, { status: 403 }) };
 	return { user };

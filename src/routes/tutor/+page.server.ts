@@ -5,7 +5,7 @@ import { getConversationMessages } from '$lib/utils/tutor-memory';
 import type { ConversationMessage } from '$lib/types/index';
 import { TUTOR_FAQS } from '$lib/constants/tutor-faqs';
 import { sessionForChat } from '$lib/server/classroom/chat';
-import { localsUser } from '$lib/server/classroom/access';
+import { classroomUser } from '$lib/server/classroom/access';
 
 interface PracticeSentence {
   id: string;
@@ -37,7 +37,7 @@ export const load: PageServerLoad = async ({ parent, url, locals }) => {
 
   // Classroom: ?session=<id> practises one class's material, free for the class's student.
   const sessionParam = url.searchParams.get('session');
-  const dbUserId = localsUser(locals)?.id;
+  const dbUserId = classroomUser(locals)?.id;
   const classRow = sessionParam && dbUserId ? await sessionForChat(dbUserId, sessionParam) : null;
   const classSession = classRow
     ? {

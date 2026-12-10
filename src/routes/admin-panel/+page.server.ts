@@ -4,6 +4,7 @@ import { supabase } from '$lib/supabaseClient';
 import { ADMIN_ID } from '$env/static/private';
 import { getRedisClient } from '$lib/server/redis';
 import { sendTutorApprovedEmail } from '$lib/server/classroom/waitlist';
+import { classroomEnabledFor } from '$lib/constants/feature-flags';
 
 export const load: PageServerLoad = async ({ locals }) => {
 	const session = await locals.auth.validate();
@@ -98,7 +99,7 @@ export const load: PageServerLoad = async ({ locals }) => {
 	return {
 		user,
     users,
-    tutorWaitlist: tutorWaitlist ?? [],
+    tutorWaitlist: (tutorWaitlist ?? []).map((t) => ({ ...t, canApprove: classroomEnabledFor(t.email) })),
     savedWordsCount: (savedWords || []).length,
     userCount: users.length,
     subscriberCount: users.filter(u => !!u.is_subscriber).length
@@ -112,6 +113,10 @@ export const actions: Actions = {
 			return fail(403, { error: 'Unauthorized' });
 		}
 		const id = String((await request.formData()).get('id') ?? '');
+		const { data: entry } = await supabase.from('tutor_waitlist').select('email').eq('id', id).maybeSingle();
+		if (!entry || !classroomEnabledFor(entry.email)) {
+			return fail(400, { error: 'Classroom is still limited to the beta list (CLASSROOM_EMAILS).' });
+		}
 		const { data, error } = await supabase
 			.from('tutor_waitlist')
 			.update({ approved_at: Date.now() })

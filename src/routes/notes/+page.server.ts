@@ -1,7 +1,7 @@
 import { redirect } from '@sveltejs/kit';
 import type { PageServerLoad } from './$types';
 import { listTutorLessons } from '$lib/server/tutor-notes/store';
-import { localsUser } from '$lib/server/classroom/access';
+import { classroomUser } from '$lib/server/classroom/access';
 import { listClassesOfStudent, listSessions, listStudentAssignments } from '$lib/server/classroom/store';
 
 export const load: PageServerLoad = async ({ parent, locals }) => {
@@ -9,7 +9,7 @@ export const load: PageServerLoad = async ({ parent, locals }) => {
 	if (!session || !user) throw redirect(302, '/login');
 
 	// Classroom: classes this learner joined, their sessions and the work their tutor assigned.
-	const dbUserId = localsUser(locals)?.id;
+	const dbUserId = classroomUser(locals)?.id;
 	const classes = dbUserId ? await listClassesOfStudent(dbUserId) : [];
 	const [classSessions, assignments] = await Promise.all([
 		Promise.all(classes.map((c) => listSessions(c.id))),

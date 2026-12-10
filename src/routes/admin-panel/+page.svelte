@@ -112,7 +112,8 @@
 	<div class="bg-tile-300 border-2 border-tile-600 p-6 rounded-lg">
 		<h2 class="text-lg font-bold text-text-300">Tutor waitlist ({data.tutorWaitlist.length})</h2>
 		<p class="text-text-200 text-sm mt-1">
-			Approving emails the tutor a link to create their Classroom account.
+			Approving emails the tutor a link to create their Classroom account. While Classroom is behind
+			its feature flag, only emails in CLASSROOM_EMAILS can be approved.
 		</p>
 		{#if data.tutorWaitlist.length === 0}
 			<p class="text-text-200 text-sm mt-4">Nobody yet.</p>
@@ -144,6 +145,8 @@
 								<td class="py-2">
 									{#if t.approved_at}
 										<span class="text-green-700 font-semibold">Approved</span>
+									{:else if !t.canApprove}
+										<span class="text-text-200" title="Add the email to CLASSROOM_EMAILS or set CLASSROOM_OPEN">Flag off</span>
 									{:else}
 										<form method="POST" action="?/approveTutor" use:enhance>
 											<input type="hidden" name="id" value={t.id} />

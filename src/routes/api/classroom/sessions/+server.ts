@@ -5,7 +5,7 @@ import { buildAi } from '$lib/server/lesson-v2-generation';
 import { readSource, SourceError } from '$lib/server/tutor-notes/read-source';
 import { extractNotes } from '$lib/server/tutor-notes/extract';
 import { lessonTitle } from '$lib/server/tutor-notes/prepare';
-import { getClassroomAccess, localsUser } from '$lib/server/classroom/access';
+import { getClassroomAccess, classroomUser } from '$lib/server/classroom/access';
 import { capMessage, tutorHasCapacity } from '$lib/server/classroom/cap';
 import { insertSession, notify } from '$lib/server/classroom/store';
 
@@ -14,7 +14,7 @@ import { insertSession, notify } from '$lib/server/classroom/store';
  * or a file (multipart `file`, `classroomStudentId`, `sessionDate`). Either the tutor or the student can.
  */
 export const POST: RequestHandler = async ({ request, locals }) => {
-	const user = localsUser(locals);
+	const user = classroomUser(locals);
 	if (!user) return json({ error: 'Unauthorized' }, { status: 401 });
 
 	let classroomStudentId: string;

@@ -14,6 +14,7 @@ import { loadToday, resolveInProgressLesson } from "$lib/server/today-path";
 import { loadQuests } from "$lib/server/quests";
 import { listStudentAssignments } from "$lib/server/classroom/store";
 import { kindInfo } from "$lib/classroom/kinds";
+import { classroomEnabledFor } from "$lib/constants/feature-flags";
 
 function proficiencyToDifficulty(level: string | null | undefined): string | null {
   if (!level) return 'a1';
@@ -287,7 +288,7 @@ export const load: PageServerLoad = async ({ parent }) => {
   }
 
   // Classroom: open work from the learner's tutor.
-  const fromTutor = user?.id
+  const fromTutor = user?.id && classroomEnabledFor(user.email)
     ? (await listStudentAssignments(user.id).catch(() => []))
         .filter((a) => a.status !== 'done')
         .slice(0, 4)

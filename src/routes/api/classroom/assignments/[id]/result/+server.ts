@@ -1,11 +1,11 @@
 import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
-import { getClassroomAccess, localsUser } from '$lib/server/classroom/access';
+import { getClassroomAccess, classroomUser } from '$lib/server/classroom/access';
 import { getAssignment, notify, updateAssignment } from '$lib/server/classroom/store';
 import { cleanResult } from '$lib/classroom/result';
 
 async function own(locals: unknown, id: string) {
-	const user = localsUser(locals);
+	const user = classroomUser(locals);
 	if (!user) return { ok: false as const, denied: json({ error: 'Unauthorized' }, { status: 401 }) };
 	const assignment = await getAssignment(id);
 	const access = assignment ? await getClassroomAccess(user.id, assignment.classroom_student_id) : null;

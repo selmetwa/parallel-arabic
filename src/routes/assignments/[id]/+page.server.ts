@@ -1,12 +1,12 @@
 import { error, fail, redirect } from '@sveltejs/kit';
 import type { Actions, PageServerLoad } from './$types';
-import { getClassroomAccess, localsUser } from '$lib/server/classroom/access';
+import { getClassroomAccess, classroomUser } from '$lib/server/classroom/access';
 import { getAssignment, getSession, getUserName, notify, updateAssignment } from '$lib/server/classroom/store';
 import { getSessionChat } from '$lib/server/classroom/chat';
 import { loadTutorLesson } from '$lib/helpers/lesson-file-helper';
 
 async function studentAssignment(locals: unknown, id: string) {
-	const user = localsUser(locals);
+	const user = classroomUser(locals);
 	if (!user) redirect(303, `/login?next=${encodeURIComponent(`/assignments/${id}`)}`);
 	const assignment = await getAssignment(id);
 	const access = assignment ? await getClassroomAccess(user.id, assignment.classroom_student_id) : null;

@@ -2,6 +2,7 @@ import { fail, redirect } from '@sveltejs/kit';
 import type { Actions, PageServerLoad } from './$types';
 import { isValidEmail } from '$lib/server/email';
 import { getWaitlistEntry } from '$lib/server/classroom/waitlist';
+import { classroomEnabledFor } from '$lib/constants/feature-flags';
 
 /**
  * Tutor sign-up during the beta. Accounts are created by the shared /signup
@@ -19,7 +20,7 @@ export const actions: Actions = {
 		if (!isValidEmail(email)) return fail(400, { email, error: 'Enter a valid email address.' });
 
 		const entry = await getWaitlistEntry(email);
-		if (entry?.approved_at) redirect(303, `/signup?next=${encodeURIComponent('/classroom')}`);
+		if (entry?.approved_at && classroomEnabledFor(email)) redirect(303, `/signup?next=${encodeURIComponent('/classroom')}`);
 		return { email, status: entry ? ('waiting' as const) : ('unknown' as const) };
 	}
 };

@@ -1,11 +1,11 @@
 import { error } from '@sveltejs/kit';
 import type { PageServerLoad } from './$types';
-import { getClassroomAccess, localsUser } from '$lib/server/classroom/access';
+import { getClassroomAccess, classroomUser } from '$lib/server/classroom/access';
 import { getAssignment, getSession } from '$lib/server/classroom/store';
 import { getSessionChat } from '$lib/server/classroom/chat';
 
 export const load: PageServerLoad = async ({ locals, params }) => {
-	const user = localsUser(locals);
+	const user = classroomUser(locals);
 	const assignment = await getAssignment(params.id);
 	const access = assignment ? await getClassroomAccess(user?.id, assignment.classroom_student_id) : null;
 	if (!assignment || !access || access.role !== 'tutor') error(404, 'Assignment not found');

@@ -15,6 +15,7 @@ import {
 import { getDialectSystemInstruction } from "$lib/data/dialect-rules-v2";
 import { getOrCreateSessionConversation, sessionAllowedForms, sessionForChat, sessionPromptBlock } from "$lib/server/classroom/chat";
 import { OFF_VOCAB_LIMIT, offVocabRatio } from "$lib/classroom/chat-check";
+import { classroomEnabledFor } from "$lib/constants/feature-flags";
 import { learnerVariety } from '$lib/server/learner-variety';
 
 type ChatMessage = {
@@ -91,7 +92,10 @@ export const POST: RequestHandler = async ({ request, locals }) => {
     let level: CefrLevel = normalizeCefrLevel(clientProficiencyLevel);
 
     // Classroom: a chat about one class session uses only that session's material.
-    const session = typeof sessionId === 'string' && sessionId ? (userId ? await sessionForChat(userId, sessionId) : null) : null;
+    const session =
+      typeof sessionId === 'string' && sessionId && userId && classroomEnabledFor(user?.email)
+        ? await sessionForChat(userId, sessionId)
+        : null;
     if (sessionId && !session) {
       return error(403, { message: 'This chat is only for students of the class.' });
     }

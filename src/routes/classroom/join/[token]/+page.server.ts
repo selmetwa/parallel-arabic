@@ -1,6 +1,6 @@
 import { fail, redirect } from '@sveltejs/kit';
 import type { Actions, PageServerLoad } from './$types';
-import { isTutor, localsUser } from '$lib/server/classroom/access';
+import { isTutor, classroomUser } from '$lib/server/classroom/access';
 import {
 	attachSessionsToStudent,
 	getStudentByToken,
@@ -16,7 +16,7 @@ type JoinState = 'invalid' | 'tutorAccount' | 'loggedOut' | 'consent' | 'member'
 
 export const load: PageServerLoad = async ({ locals, params, url }) => {
 	const row = await getStudentByToken(params.token);
-	const user = localsUser(locals);
+	const user = classroomUser(locals);
 	const valid = row && (row.status === 'pending' || (row.status === 'active' && row.student_id === user?.id));
 	if (!row || !valid) return { state: 'invalid' as JoinState, tutorName: null, dialect: null, next: url.pathname };
 
@@ -30,7 +30,7 @@ export const load: PageServerLoad = async ({ locals, params, url }) => {
 
 export const actions: Actions = {
 	join: async ({ locals, params }) => {
-		const user = localsUser(locals);
+		const user = classroomUser(locals);
 		if (!user) return fail(401, { error: 'Log in to join.' });
 		if (isTutor(user)) return fail(403, { error: 'Tutor accounts can’t join a class.' });
 		const row = await getStudentByToken(params.token);

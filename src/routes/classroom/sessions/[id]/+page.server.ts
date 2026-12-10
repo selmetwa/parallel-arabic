@@ -1,10 +1,10 @@
 import { error } from '@sveltejs/kit';
 import type { PageServerLoad } from './$types';
-import { getClassroomAccess, localsUser } from '$lib/server/classroom/access';
+import { getClassroomAccess, classroomUser } from '$lib/server/classroom/access';
 import { getSession, listAssignments } from '$lib/server/classroom/store';
 
 export const load: PageServerLoad = async ({ locals, params }) => {
-	const user = localsUser(locals);
+	const user = classroomUser(locals);
 	const session = await getSession(params.id);
 	const access = session ? await getClassroomAccess(user?.id, session.classroom_student_id) : null;
 	if (!session || !access || access.role !== 'tutor') error(404, 'Session not found');

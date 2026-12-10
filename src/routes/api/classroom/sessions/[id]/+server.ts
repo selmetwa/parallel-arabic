@@ -1,12 +1,12 @@
 import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
-import { getClassroomAccess, localsUser } from '$lib/server/classroom/access';
+import { getClassroomAccess, classroomUser } from '$lib/server/classroom/access';
 import { deleteSession, getSession, updateSession } from '$lib/server/classroom/store';
 import { saveWords } from '$lib/server/tutor-notes/build';
 import { selectedVocab } from '$lib/server/tutor-notes/prepare';
 
 async function load(locals: unknown, id: string) {
-	const user = localsUser(locals);
+	const user = classroomUser(locals);
 	if (!user) return { ok: false as const, denied: json({ error: 'Unauthorized' }, { status: 401 }) };
 	const session = await getSession(id);
 	const access = session ? await getClassroomAccess(user.id, session.classroom_student_id) : null;

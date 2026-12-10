@@ -1,10 +1,10 @@
 import type { PageServerLoad } from './$types';
 import { supabase } from '$lib/supabaseClient';
-import { localsUser } from '$lib/server/classroom/access';
+import { classroomUser } from '$lib/server/classroom/access';
 
 /** The tutor's notifications, newest first. Opening the page marks them read. */
 export const load: PageServerLoad = async ({ locals }) => {
-	const user = localsUser(locals);
+	const user = classroomUser(locals);
 	if (!user) return { items: [] };
 	const { data } = await supabase
 		.from('classroom_notification')

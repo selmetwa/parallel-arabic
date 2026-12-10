@@ -4,6 +4,7 @@ import { getUserContext } from '$lib/server/user-context'
 import { checkUserSubscription } from '$lib/helpers/subscription'
 import { isPaywalled, isPaywallExempt } from '$lib/server/paywall-experiment'
 import { isClassroomStudentPath, isTutorAllowedPath } from '$lib/classroom/paths'
+import { classroomEnabledFor } from '$lib/constants/feature-flags'
 
 export const load: LayoutServerLoad = async ({ locals, cookies, url }) => {
   // Paywall A/B test. Outside the try so the catch can't swallow the redirect.
@@ -23,7 +24,8 @@ export const load: LayoutServerLoad = async ({ locals, cookies, url }) => {
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     isPaywalled((locals as any).user, checkUserSubscription((locals as any).user)) &&
     !isPaywallExempt(url.pathname) &&
-    !isClassroomStudentPath(url.pathname, url.searchParams)
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    !(classroomEnabledFor((locals as any).user?.email) && isClassroomStudentPath(url.pathname, url.searchParams))
   ) {
     redirect(303, '/paywall')
   }
@@ -54,7 +56,7 @@ export const load: LayoutServerLoad = async ({ locals, cookies, url }) => {
       !user.onboarding_completed &&
       !checkUserSubscription(user) &&
       !isPaywallExempt(url.pathname) &&
-      !isClassroomStudentPath(url.pathname, url.searchParams)
+      !(classroomEnabledFor(user.email) && isClassroomStudentPath(url.pathname, url.searchParams))
 
     console.log({ user })
     return {

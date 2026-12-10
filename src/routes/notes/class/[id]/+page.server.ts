@@ -1,11 +1,11 @@
 import { error, redirect } from '@sveltejs/kit';
 import type { PageServerLoad } from './$types';
-import { getClassroomAccess, localsUser } from '$lib/server/classroom/access';
+import { getClassroomAccess, classroomUser } from '$lib/server/classroom/access';
 import { getSession, getUserName, listAssignments } from '$lib/server/classroom/store';
 
 /** A class session for its student: the lesson sheet, the work assigned from it and the chat. */
 export const load: PageServerLoad = async ({ locals, params }) => {
-	const user = localsUser(locals);
+	const user = classroomUser(locals);
 	if (!user) redirect(302, `/login?next=${encodeURIComponent(`/notes/class/${params.id}`)}`);
 	const session = await getSession(params.id);
 	const access = session ? await getClassroomAccess(user.id, session.classroom_student_id) : null;

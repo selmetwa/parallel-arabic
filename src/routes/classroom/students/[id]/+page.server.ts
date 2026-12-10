@@ -1,12 +1,12 @@
 import { error } from '@sveltejs/kit';
 import type { PageServerLoad } from './$types';
-import { getClassroomAccess, localsUser } from '$lib/server/classroom/access';
+import { getClassroomAccess, classroomUser } from '$lib/server/classroom/access';
 import { listAssignments, listSessions } from '$lib/server/classroom/store';
 import { wordStats, type AssignmentResult } from '$lib/classroom/metrics';
 import { buildSheet } from '$lib/classroom/sheet';
 
 export const load: PageServerLoad = async ({ locals, params }) => {
-	const user = localsUser(locals);
+	const user = classroomUser(locals);
 	const access = await getClassroomAccess(user?.id, params.id);
 	if (!access || access.role !== 'tutor' || access.row.status === 'removed') error(404, 'Student not found');
 
