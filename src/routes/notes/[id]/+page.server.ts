@@ -2,10 +2,16 @@ import { error, redirect } from '@sveltejs/kit';
 import type { PageServerLoad } from './$types';
 import { getTutorLesson, listTutorLessonParts } from '$lib/server/tutor-notes/store';
 import { loadTutorLesson } from '$lib/helpers/lesson-file-helper';
+import { getSession } from '$lib/server/classroom/store';
 
 export const load: PageServerLoad = async ({ params, parent }) => {
 	const { session, user, isSubscribed } = await parent();
 	if (!session || !user) throw redirect(302, '/login');
+
+	// Class sessions (from Classroom) have their own page, free for the class's student.
+	const classSession = await getSession(params.id);
+	if (classSession?.classroom_student_id) throw redirect(303, `/notes/class/${params.id}`);
+
 	if (!isSubscribed) throw redirect(302, '/notes');
 
 	const row = await getTutorLesson(params.id, user.id);

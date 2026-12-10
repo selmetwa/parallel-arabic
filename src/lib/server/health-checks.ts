@@ -33,7 +33,8 @@ const CRON_MAX_AGE_MS: Record<string, number> = {
 	'send-streak-reminders': 7 * HOUR_MS,
 	'reset-weekly-stats': 26 * HOUR_MS,
 	'onboarding-nudge': 26 * HOUR_MS,
-	'weekly-recap': 8 * 24 * HOUR_MS
+	'weekly-recap': 8 * 24 * HOUR_MS,
+	'classroom-digest': 26 * HOUR_MS
 };
 
 const cronKey = (name: string) => `cron:last_run:${name}`;

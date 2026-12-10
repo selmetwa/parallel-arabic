@@ -2,9 +2,15 @@
 	import { resolve } from '$app/paths';
 	import SubscribeButton from '$lib/components/SubscribeButton.svelte';
 	import { getDialectInfo } from '$lib/constants/dialects';
+	import { kindInfo } from '$lib/classroom/kinds';
+	import { goto } from '$app/navigation';
+	import SessionUpload from '$lib/components/classroom/SessionUpload.svelte';
 	import type { PageData } from './$types';
 
 	let { data }: { data: PageData } = $props();
+
+	// Which class has its "Add class notes" form open.
+	let uploadingFor = $state<string | null>(null);
 
 	const statusLabel: Record<string, string> = {
 		extracted: 'Pick your words',
@@ -34,7 +40,74 @@
 		{/if}
 	</header>
 
-	{#if !data.isSubscribed}
+	{#each data.classes as c (c.id)}
+		{@const open = c.assignments.filter((x) => x.status !== 'done')}
+		<section class="class">
+			<div class="class-head">
+				<h2>Class with {c.tutorName}</h2>
+				<span class="class-dialect">{getDialectInfo(c.dialect)?.shortName ?? c.dialect}</span>
+				<button type="button" class="class-add" onclick={() => (uploadingFor = uploadingFor === c.id ? null : c.id)}>
+					{uploadingFor === c.id ? 'Close' : '+ Add class notes'}
+				</button>
+			</div>
+			{#if uploadingFor === c.id}
+				<div class="card class-upload">
+					<SessionUpload classroomStudentId={c.id} onUploaded={(id) => goto(resolve('/notes/class/[id]', { id }))} />
+				</div>
+			{/if}
+			{#if open.length}
+				<h3 class="class-sub">To do ({open.length})</h3>
+				<ul class="list">
+					{#each open as x (x.id)}
+						<li>
+							<a class="row" href={resolve('/assignments/[id]', { id: x.id })}>
+								<div class="row-main">
+									<p class="row-title"><span aria-hidden="true">{kindInfo(x.kind).icon}</span> {x.title}</p>
+								</div>
+								<span class="status status-extracted">{x.status === 'in_progress' ? 'Started' : 'New'}</span>
+							</a>
+						</li>
+					{/each}
+				</ul>
+			{/if}
+			<h3 class="class-sub">Lesson sheets</h3>
+			{#if c.sessions.length === 0}
+				<p class="class-empty">{c.tutorName} hasn't uploaded any class notes yet.</p>
+			{:else}
+				<ul class="list">
+					{#each c.sessions as s (s.id)}
+						<li>
+							<a class="row" href={resolve('/notes/class/[id]', { id: s.id })}>
+								<div class="row-main">
+									<p class="row-title">{s.title}</p>
+									<p class="row-meta">Class of {formatDate(s.date)}</p>
+								</div>
+							</a>
+						</li>
+					{/each}
+				</ul>
+			{/if}
+			{#if c.assignments.some((x) => x.status === 'done')}
+				<details class="done">
+					<summary>Finished work ({c.assignments.filter((x) => x.status === 'done').length})</summary>
+					<ul class="list">
+						{#each c.assignments.filter((x) => x.status === 'done') as x (x.id)}
+							<li>
+								<a class="row" href={resolve('/assignments/[id]', { id: x.id })}>
+									<div class="row-main"><p class="row-title">{x.title}</p></div>
+									<span class="status status-ready">{x.score ?? 'Done'}</span>
+								</a>
+							</li>
+						{/each}
+					</ul>
+				</details>
+			{/if}
+		</section>
+	{/each}
+
+	{#if data.classes.length && !data.isSubscribed}
+		<!-- Class work is free; solo Tutor Notes needs a subscription. -->
+	{:else if !data.isSubscribed}
 		<section class="card paywall">
 			<p class="paywall-ar" dir="rtl">مِن دَرسَك</p>
 			<h2>Tutor notes come with a subscription</h2>
@@ -75,6 +148,56 @@
 		margin: 0 auto;
 		padding: 2.5rem 1rem 4rem;
 		color: var(--text1);
+	}
+
+	.class {
+		margin-bottom: 2rem;
+	}
+	.class-head {
+		display: flex;
+		align-items: center;
+		gap: 0.6rem;
+		margin-bottom: 0.5rem;
+	}
+	.class-head h2 {
+		font-size: 1.2rem;
+		font-weight: 700;
+	}
+	.class-dialect {
+		border-radius: 999px;
+		background: var(--tile3);
+		padding: 0.1rem 0.55rem;
+		font-size: 0.75rem;
+		font-weight: 600;
+	}
+	.class-add {
+		margin-left: auto;
+		font-size: 0.85rem;
+		font-weight: 600;
+		text-decoration: underline;
+		color: var(--text2);
+	}
+	.class-upload {
+		margin: 0.75rem 0;
+		text-align: left;
+	}
+	.class-sub {
+		margin: 1rem 0 0.5rem;
+		font-size: 0.85rem;
+		font-weight: 700;
+		color: var(--text2);
+	}
+	.class-empty {
+		color: var(--text2);
+	}
+	.done {
+		margin-top: 1rem;
+	}
+	.done summary {
+		cursor: pointer;
+		margin-bottom: 0.5rem;
+		font-weight: 600;
+		color: var(--text2);
 	}
 
 	.head {

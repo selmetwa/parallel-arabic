@@ -18,9 +18,11 @@
     };
     resetSentences: () => void;
     dialect: Dialect;
+    /** Classroom grading: each attempt's transcript and similarity (0–100). */
+    onScored?: (r: { transcript: string; similarity: number }) => void;
   }
 
-  let { sentence, resetSentences, dialect }: Props = $props();
+  let { sentence, resetSentences, dialect, onScored }: Props = $props();
 
   let recording = $state(false);
   let mediaRecorder: MediaRecorder | null = $state(null);
@@ -127,6 +129,11 @@
 
         const data = await response.json();
         transcribedText = data.text || "";
+        if (onScored) {
+          const heard = transcribedText.replace(/\./g, '');
+          const maxLength = Math.max(sentence.arabic.length, heard.length) || 1;
+          onScored({ transcript: transcribedText, similarity: (1 - levenshtein.get(sentence.arabic, heard) / maxLength) * 100 });
+        }
       } catch (error) {
         console.error('Speech-to-text error:', error);
         transcribedText = "";

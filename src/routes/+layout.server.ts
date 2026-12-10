@@ -3,15 +3,29 @@ import { redirect } from '@sveltejs/kit'
 import { getUserContext } from '$lib/server/user-context'
 import { checkUserSubscription } from '$lib/helpers/subscription'
 import { isPaywalled, isPaywallExempt } from '$lib/server/paywall-experiment'
+import { isClassroomStudentPath, isTutorAllowedPath } from '$lib/classroom/paths'
+import { classroomEnabledFor } from '$lib/constants/feature-flags'
 
 export const load: LayoutServerLoad = async ({ locals, cookies, url }) => {
   // Paywall A/B test. Outside the try so the catch can't swallow the redirect.
   // url.pathname is only read for paywalled users: reading it makes SvelteKit
   // rerun this load on every client-side navigation.
+  // Tutor accounts only use Classroom. url.pathname is read only for tutors.
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  const isTutor = (locals as any).user?.account_type === 'tutor'
+  if (isTutor && !isTutorAllowedPath(url.pathname)) {
+    redirect(303, '/classroom')
+  }
+
   if (
-    locals.user &&
-    isPaywalled(locals.user, checkUserSubscription(locals.user)) &&
-    !isPaywallExempt(url.pathname)
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    (locals as any).user &&
+    !isTutor &&
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    isPaywalled((locals as any).user, checkUserSubscription((locals as any).user)) &&
+    !isPaywallExempt(url.pathname) &&
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    !(classroomEnabledFor((locals as any).user?.email) && isClassroomStudentPath(url.pathname, url.searchParams))
   ) {
     redirect(303, '/paywall')
   }
@@ -38,9 +52,11 @@ export const load: LayoutServerLoad = async ({ locals, cookies, url }) => {
     // Subscribers skip it, and so do the paywall's exempt pages (/profile has
     // account deletion). url.pathname is only read for users who still need it.
     const showOnboarding =
+      !isTutor &&
       !user.onboarding_completed &&
       !checkUserSubscription(user) &&
-      !isPaywallExempt(url.pathname)
+      !isPaywallExempt(url.pathname) &&
+      !(classroomEnabledFor(user.email) && isClassroomStudentPath(url.pathname, url.searchParams))
 
     console.log({ user })
     return {

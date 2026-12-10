@@ -13,6 +13,9 @@ import {
   saveMessage
 } from '$lib/utils/tutor-memory';
 import { getDialectSystemInstruction } from "$lib/data/dialect-rules-v2";
+import { getOrCreateSessionConversation, sessionAllowedForms, sessionForChat, sessionPromptBlock } from "$lib/server/classroom/chat";
+import { OFF_VOCAB_LIMIT, offVocabRatio } from "$lib/classroom/chat-check";
+import { classroomEnabledFor } from "$lib/constants/feature-flags";
 import { learnerVariety } from '$lib/server/learner-variety';
 
 type ChatMessage = {
@@ -67,7 +70,7 @@ export const POST: RequestHandler = async ({ request, locals }) => {
     }
     
     const ai = new GoogleGenAI({ apiKey });
-    const { message, dialect, conversation, conversationId: clientConversationId, proficiencyLevel: clientProficiencyLevel, variety: requestedVariety } = await request.json();
+    const { message, dialect, conversation, conversationId: clientConversationId, proficiencyLevel: clientProficiencyLevel, variety: requestedVariety, sessionId } = await request.json();
 
     if (!message || typeof message !== 'string') {
       return error(400, { message: 'Invalid message format' });
@@ -88,7 +91,25 @@ export const POST: RequestHandler = async ({ request, locals }) => {
     // Effective level: client-provided wins, then the stored profile, then A1.
     let level: CefrLevel = normalizeCefrLevel(clientProficiencyLevel);
 
-    if (userId) {
+    // Classroom: a chat about one class session uses only that session's material.
+    const session =
+      typeof sessionId === 'string' && sessionId && userId && classroomEnabledFor(user?.email)
+        ? await sessionForChat(userId, sessionId)
+        : null;
+    if (sessionId && !session) {
+      return error(403, { message: 'This chat is only for students of the class.' });
+    }
+
+    if (userId && session) {
+      try {
+        conversationId = conversationId || (await getOrCreateSessionConversation(userId, session.dialect, session.id));
+        saveMessage(conversationId, 'user', null, message, null, null).catch(e =>
+          console.error('Error saving user message:', e)
+        );
+      } catch (contextError) {
+        console.error('Error starting session conversation:', contextError);
+      }
+    } else if (userId) {
       try {
         // Build learner context and get/create conversation in parallel
         const [learnerContext, resolvedId] = await Promise.all([
@@ -130,6 +151,11 @@ ${LEVEL_GUIDANCE[level]}
 This overrides any other guidance about length. A reply that is too long, or uses vocabulary/grammar above ${level}, is a failure even if otherwise correct. Stay at or just slightly above the student's level so they can follow and learn.
 === END RESPONSE LEVEL ===
 
+${session ? `
+=== CLASS MATERIAL ===
+${sessionPromptBlock(session)}
+=== END CLASS MATERIAL ===
+` : ''}
 ${learnerContextString ? `
 === PERSONALIZED CONTEXT ===
 ${learnerContextString}
@@ -194,9 +220,11 @@ IMPORTANT: wordAlignments must have one entry per Arabic word in your response, 
     const fullPrompt = `${systemPrompt}\n\n${conversationContext ? `Previous conversation:\n${conversationContext}\n\n` : ''}User: ${message}\n\nAssistant:`;
 
     const translationSchema = createTranslationWithAlignmentsSchema();
+    type TutorReply = { arabic: string; english: string; transliteration: string; wordAlignments?: unknown[] };
+    const ask = async (contents: string): Promise<TutorReply> => {
     const response = await generateContentWithRetry(ai, {
       model: "gemini-2.5-flash",
-      contents: fullPrompt,
+      contents,
       config: {
         systemInstruction: getDialectSystemInstruction(dialect, variety),
         temperature: 0.8, // Slightly higher for more natural conversation
@@ -220,7 +248,7 @@ IMPORTANT: wordAlignments must have one entry per Arabic word in your response, 
     }
 
     // Parse the JSON response
-    let parsedResponse;
+    let parsedResponse: TutorReply;
     try {
       parsedResponse = parseJsonFromGeminiResponse(responseContent, translationSchema.zodSchema);
     } catch (parseError) {
@@ -228,7 +256,7 @@ IMPORTANT: wordAlignments must have one entry per Arabic word in your response, 
       try {
         const rawParsed = JSON.parse(responseContent) as Record<string, unknown>;
         if (rawParsed && typeof rawParsed === 'object' && typeof rawParsed.arabic === 'string') {
-          parsedResponse = rawParsed;
+          parsedResponse = rawParsed as TutorReply;
         } else {
           throw new Error('Missing arabic field in parsed response');
         }
@@ -249,6 +277,20 @@ IMPORTANT: wordAlignments must have one entry per Arabic word in your response, 
     if (!parsedResponse.arabic || !parsedResponse.english || !parsedResponse.transliteration) {
       console.error('Tutor: incomplete response structure:', JSON.stringify(parsedResponse).substring(0, 200));
       throw new Error('Incomplete AI response structure');
+    }
+    return parsedResponse as TutorReply;
+    };
+
+    let parsedResponse = await ask(fullPrompt);
+    // Session chats should stay on the class's words: log a reply that strays, and retry once.
+    if (session) {
+      const allowed = sessionAllowedForms(session);
+      const ratio = offVocabRatio(parsedResponse.arabic, allowed);
+      if (ratio > OFF_VOCAB_LIMIT) {
+        console.warn('[classroom] session chat reply off the class vocabulary', { sessionId: session.id, ratio: Math.round(ratio * 100) });
+        const retry = await ask(`${fullPrompt}\n\n(Your first draft used words that aren't from the class. Reply again using ONLY the class's words and very common function words.)`).catch(() => null);
+        if (retry && offVocabRatio(retry.arabic, allowed) < ratio) parsedResponse = retry;
+      }
     }
 
     // Save the tutor's response without blocking the API response

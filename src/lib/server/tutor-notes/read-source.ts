@@ -15,13 +15,23 @@ export class SourceError extends Error {}
 
 const DOCX_TYPE = 'application/vnd.openxmlformats-officedocument.wordprocessingml.document';
 
+const IMAGE_TYPES: Record<string, string> = { jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png', webp: 'image/webp' };
+
 /** Which kind of upload this is, by extension or MIME type. */
-export function sourceKind(name: string, type: string): 'docx' | 'pdf' {
+export function sourceKind(name: string, type: string): 'docx' | 'pdf' | 'image' {
 	const lower = name.toLowerCase();
 	if (lower.endsWith('.docx') || type === DOCX_TYPE) return 'docx';
 	if (lower.endsWith('.pdf') || type === 'application/pdf') return 'pdf';
+	if (Object.values(IMAGE_TYPES).includes(type) || Object.keys(IMAGE_TYPES).some((ext) => lower.endsWith(`.${ext}`))) return 'image';
 	if (lower.endsWith('.doc')) throw new SourceError('Old .doc files are not supported. Save it as .docx or PDF and upload again.');
-	throw new SourceError('Upload a .docx or .pdf file, or paste the text.');
+	throw new SourceError('Upload a .docx, .pdf or photo, or paste the text.');
+}
+
+/** The MIME type Gemini gets for a photo, from its type or extension. */
+function imageMime(name: string, type: string): string {
+	if (Object.values(IMAGE_TYPES).includes(type)) return type;
+	const ext = name.toLowerCase().split('.').pop() ?? '';
+	return IMAGE_TYPES[ext] ?? 'image/jpeg';
 }
 
 const ENTITIES: Record<string, string> = { '&amp;': '&', '&lt;': '<', '&gt;': '>', '&quot;': '"', '&#39;': "'", '&nbsp;': ' ' };
@@ -46,8 +56,11 @@ export function htmlToText(html: string): string {
 
 const transcriptSchema = z.object({ text: z.string() });
 
-/** PDFs go to Gemini to transcribe; it reads right-to-left text more reliably than PDF text extraction. */
-async function transcribePdf(ai: GoogleGenAI, bytes: Uint8Array): Promise<string> {
+/**
+ * PDFs and photos go to Gemini to transcribe; it reads right-to-left text more
+ * reliably than PDF text extraction, and handwriting or a whiteboard too.
+ */
+async function transcribe(ai: GoogleGenAI, bytes: Uint8Array, mimeType: string): Promise<string> {
 	const result = await callGemini(
 		ai,
 		'You transcribe language-lesson notes exactly.',
@@ -55,9 +68,9 @@ async function transcribePdf(ai: GoogleGenAI, bytes: Uint8Array): Promise<string
 			{
 				role: 'user',
 				parts: [
-					{ inlineData: { mimeType: 'application/pdf', data: Buffer.from(bytes).toString('base64') } },
+					{ inlineData: { mimeType, data: Buffer.from(bytes).toString('base64') } },
 					{
-						text: `Transcribe every word of this document as plain text, in reading order.
+						text: `Transcribe every word of this document (or photo of notes, a whiteboard or a page) as plain text, in reading order.
 - Copy Arabic EXACTLY as written: same letters, same diacritics, same slashes and "=" signs, even where the spelling looks wrong or colloquial (e.g. keep التانية, keep معتمد/ة).
 - Put each table row and each line of the document on its own line (use \\n between lines). Separate table cells with " | ".
 - Do not translate, correct, summarise or add anything.
@@ -87,7 +100,7 @@ export async function readSource(
 		text =
 			kind === 'docx'
 				? htmlToText((await mammoth.convertToHtml({ buffer: Buffer.from(input.bytes) })).value)
-				: await transcribePdf(ai, input.bytes);
+				: await transcribe(ai, input.bytes, kind === 'pdf' ? 'application/pdf' : imageMime(input.name, input.type));
 	}
 
 	text = text.trim();

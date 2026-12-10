@@ -14,10 +14,13 @@
 		dialect: Dialect;
 		showTransliteration: boolean;
 		onContinue: () => void;
+		/** Classroom grading: called once, with the first answer. */
+		onResult?: (r: { correct: boolean; given: string }) => void;
 	}
 
-	let { mode, prompt, sentence, options, correctIndex, dialect, showTransliteration, onContinue }: Props =
+	let { mode, prompt, sentence, options, correctIndex, dialect, showTransliteration, onContinue, onResult }: Props =
 		$props();
+	let reported = false;
 
 	let selectedIndex = $state<number | null>(null);
 	let isChecked = $state(false);
@@ -32,6 +35,11 @@
 	function checkAnswer() {
 		if (selectedIndex === null) return;
 		isChecked = true;
+		if (!reported) {
+			reported = true;
+			const picked = options[selectedIndex];
+			onResult?.({ correct: selectedIndex === correctIndex, given: mode === 'translate' ? picked.english : picked.arabic });
+		}
 	}
 </script>
 
