@@ -14,7 +14,7 @@ import {
 	type TutorExtraction
 } from '$lib/schemas/tutor-notes-schema';
 import type { VocabItem } from '$lib/schemas/lesson-v2-schema';
-import { arabicTokens, findUncovered, linesContaining } from './coverage';
+import { arabicTokens, chunkLines, findUncovered, linesContaining } from './coverage';
 import { normalizeArabicText } from '$lib/utils/arabic-normalization';
 
 const TRANSLITERATION_RULE =
@@ -90,7 +90,32 @@ const keyOf = (item: ExtractedItem) => `${item.kind}:${normalizeArabicText(item.
 const MAX_COVERING_TOKENS = 3;
 
 /**
- * Vocab pass, then (in parallel) a grammar-points pass and a follow-up vocab pass
+ * Notes per vocab call. Dense notes yield ~3 items per line and each item (tashkeel,
+ * transliteration, word alignments, source line) is ~200 tokens, so 2,000 characters of notes
+ * already filled a 32k-token response and the JSON was cut off. 800 characters is ~13k tokens.
+ */
+const VOCAB_CHUNK_CHARS = 800;
+/** gemini-2.5-flash's output limit. */
+const VOCAB_MAX_TOKENS = 65536;
+/** Chunk calls in flight at once, so long notes don't trip the rate limit. */
+const CONCURRENCY = 6;
+
+/** Like Promise.all over `items.map(fn)`, with at most `limit` calls running at once. */
+async function mapLimited<T, R>(items: T[], limit: number, fn: (item: T) => Promise<R>): Promise<R[]> {
+	const results: R[] = new Array(items.length);
+	let next = 0;
+	const worker = async () => {
+		while (next < items.length) {
+			const i = next++;
+			results[i] = await fn(items[i]);
+		}
+	};
+	await Promise.all(Array.from({ length: Math.min(limit, items.length) }, worker));
+	return results;
+}
+
+/**
+ * Vocab pass (one call per chunk of notes, in parallel), then (in parallel) a grammar-points pass and a follow-up vocab pass
  * for any Arabic words the first pass missed.
  */
 export async function extractNotes(
@@ -119,7 +144,10 @@ export async function extractNotes(
 			.filter((i) => i.kind === 'vocab' && arabicTokens(i.arabic).length <= MAX_COVERING_TOKENS)
 			.map((i) => i.arabic);
 
-	add(await ask(vocabPrompt(dialect, notes), 32768), 'vocab');
+	const chunks = await mapLimited(chunkLines(notes, VOCAB_CHUNK_CHARS), CONCURRENCY, (chunk) =>
+		ask(vocabPrompt(dialect, chunk), VOCAB_MAX_TOKENS)
+	);
+	for (const list of chunks) add(list, 'vocab');
 	const firstVocab = [...items];
 	const missing = findUncovered(notes, coveredText());
 
@@ -129,16 +157,20 @@ export async function extractNotes(
 			return [];
 		}),
 		missing.length
-			? ask(
-					vocabPrompt(dialect, linesContaining(notes, missing).join('\n'), {
-						missing,
-						known: firstVocab.map((i) => i.arabic)
-					}),
-					16384
-				).catch((e) => {
-					console.warn('[tutor-notes] follow-up extraction failed, keeping first pass:', e);
-					return [];
-				})
+			? mapLimited(chunkLines(linesContaining(notes, missing).join('\n'), VOCAB_CHUNK_CHARS), CONCURRENCY, (chunk) =>
+					ask(
+						vocabPrompt(dialect, chunk, {
+							missing: missing.filter((w) => chunk.includes(w)),
+							known: firstVocab.map((i) => i.arabic)
+						}),
+						VOCAB_MAX_TOKENS
+					)
+				)
+					.then((lists) => lists.flat())
+					.catch((e) => {
+						console.warn('[tutor-notes] follow-up extraction failed, keeping first pass:', e);
+						return [];
+					})
 			: Promise.resolve([])
 	]);
 	add(extra, 'vocab');

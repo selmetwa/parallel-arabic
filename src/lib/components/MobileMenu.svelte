@@ -2,6 +2,7 @@
   import { page } from '$app/stores';
   import { fly, fade } from 'svelte/transition';
   import { getNavSections } from '$lib/constants/nav';
+  import QuestTracker from './QuestTracker.svelte';
 
   interface Props {
     isOpen: boolean;
@@ -68,6 +69,11 @@
 
     <!-- Scrollable navigation -->
     <nav class="flex-1 overflow-y-auto px-3 py-4">
+      {#if session}
+        <div class="mb-4 px-1 empty:hidden">
+          <QuestTracker onNavigate={onClose} />
+        </div>
+      {/if}
       {#each navSections as section (section.title)}
         <div class="mb-3">
  <p class="px-3 py-1.5 text-xs font-bold text-text-200">

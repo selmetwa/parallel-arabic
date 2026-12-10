@@ -31,6 +31,7 @@
 	let showEnglish = $state(true);
 
 	let requesting = $state(false);
+	let retrying = $state(false);
 	let requestError = $state<string | null>(null);
 	let now = $state(Date.now());
 	let startedAt = $state<number | null>(null);
@@ -59,11 +60,19 @@
 	// A lesson split off from a bigger selection: its words are already chosen, so it builds on open.
 	const queued = $derived(note.status === 'extracted' && !!note.selection && data.parts.length > 0);
 
+	// build_started_at also marks when reading the notes started.
 	const stale = $derived(
-		note.status === 'building' && !!note.buildStartedAt && now - note.buildStartedAt > BUILD_TIMEOUT_MS
+		(note.status === 'building' || note.status === 'extracting') &&
+			!!note.buildStartedAt &&
+			now - note.buildStartedAt > BUILD_TIMEOUT_MS
 	);
 	const isBuilding = $derived(requesting || queued || (note.status === 'building' && !stale));
-	const showChecklist = $derived(!isBuilding && (note.status === 'extracted' || note.status === 'failed' || stale));
+	const isExtracting = $derived(retrying || (note.status === 'extracting' && !stale));
+	// Reading the notes failed or stalled, so there is nothing to pick from yet.
+	const readFailed = $derived(!isExtracting && !note.items.length && (note.status === 'failed' || stale));
+	const showChecklist = $derived(
+		!isBuilding && !readFailed && (note.status === 'extracted' || note.status === 'failed' || stale)
+	);
 	const buildError = $derived(requestError ?? (stale ? 'Building stopped before it finished. Try again.' : note.error));
 
 	const elapsed = $derived(Math.round((now - (startedAt ?? note.buildStartedAt ?? now)) / 1000));
@@ -78,17 +87,19 @@
 	);
 	const minutes = $derived(note.stepCount ? Math.max(5, Math.round((note.stepCount * 13) / 60)) : null);
 
-	// Tick while building; poll when the build was started from another tab or before a reload.
+	// Tick while building or reading; poll for the job's result (the build is polled when it was
+	// started from another tab or before a reload).
 	$effect(() => {
-		if (!isBuilding) return;
+		if (!isBuilding && !isExtracting) return;
 		const tick = setInterval(() => (now = Date.now()), 1000);
 		const poll = requesting
 			? null
 			: setInterval(async () => {
 					const res = await fetch(`/api/tutor-notes/${note.id}`).catch(() => null);
 					const status = res?.ok ? (await res.json()).status : null;
-					if (status && status !== 'building') invalidateAll();
-				}, 4000);
+					if (status === 'extracted') trackEvent('tutor_notes_extracted', { dialect: note.dialect });
+					if (status && status !== 'building' && status !== 'extracting') invalidateAll();
+				}, 3000);
 		return () => {
 			clearInterval(tick);
 			if (poll) clearInterval(poll);
@@ -150,6 +161,14 @@
 		}).catch(() => {});
 	}
 
+	async function retryRead() {
+		retrying = true;
+		const res = await fetch(`/api/tutor-notes/${note.id}/extract`, { method: 'POST' }).catch(() => null);
+		await invalidateAll();
+		retrying = false;
+		if (!res?.ok) requestError = "Couldn't start reading your notes again. Try again in a minute.";
+	}
+
 	// The step to reopen at is saved on this lesson after every step. Closing waits for the
 	// latest save so the page reloads with the right resume point.
 	let lastSave: Promise<unknown> = Promise.resolve();
@@ -201,7 +220,22 @@
 		<h1>{note.title}</h1>
 	</header>
 
-	{#if isBuilding}
+	{#if isExtracting}
+		<section class="card building" aria-live="polite">
+			<div class="spinner" aria-hidden="true"></div>
+			<h2>Reading your notes</h2>
+			<p class="stage">Finding every word and grammar point…</p>
+			<p class="hint">This usually takes under a minute. You can leave this page; it keeps going.</p>
+		</section>
+	{:else if readFailed}
+		<section class="card">
+			<p class="error" role="alert">
+				{requestError ?? (stale ? 'Reading your notes stopped before it finished.' : note.error) ?? 'Reading your notes failed.'}
+			</p>
+			<button type="button" class="primary" onclick={retryRead}>Try again</button>
+		</section>
+		<button type="button" class="link danger" onclick={remove}>Delete these notes</button>
+	{:else if isBuilding}
 		<section class="card building" aria-live="polite">
 			<div class="spinner" aria-hidden="true"></div>
 			<h2>Building your lesson</h2>

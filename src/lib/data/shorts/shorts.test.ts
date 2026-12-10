@@ -10,7 +10,7 @@ const short = (id: string, kind: Short['kind'], dialect: string | null, extra: P
 	src: `https://cdn/web/${id}.mp4`,
 	poster: `https://cdn/poster/${id}.jpg`,
 	durationSec: 14.6,
-	uploadDate: '2026-11-29',
+	uploadDate: '2026-11-29T00:00:00Z',
 	learnHref: '/',
 	...extra
 });
@@ -110,6 +110,6 @@ describe('shortVideoSitemapTag', () => {
 		expect(tag).toContain('<video:description>Egyptian &amp; Levantine</video:description>');
 		expect(tag).toContain('<video:content_loc>https://cdn/web/compare-very.mp4</video:content_loc>');
 		expect(tag).toContain('<video:duration>15</video:duration>');
-		expect(tag).toContain('<video:publication_date>2026-11-29</video:publication_date>');
+		expect(tag).toContain('<video:publication_date>2026-11-29T00:00:00Z</video:publication_date>');
 	});
 });

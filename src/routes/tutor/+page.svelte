@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { fitVisualViewport } from '$lib/actions/fit-visual-viewport';
 	import { resolve } from '$app/paths';
 	import { onMount, untrack } from 'svelte';
 	import { get } from 'svelte/store';
@@ -1944,6 +1945,7 @@
              inline card. No overflow-hidden on the card: it would break the sticky
              header/composer in the inline layout. -->
 			<div
+				use:fitVisualViewport={chatFullscreen}
 				class="bg-tile-400 {chatFullscreen
 					? 'fixed inset-0 z-[60] flex h-dvh flex-col'
 					: 'rounded-lg border-2 border-tile-600 shadow-lg'}"

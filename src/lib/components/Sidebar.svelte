@@ -5,6 +5,7 @@
 	import { getNavSections } from '$lib/constants/nav';
 	import DialectSwitcher from './DialectSwitcher.svelte';
 	import StreakBadge from './StreakBadge.svelte';
+	import QuestTracker from './QuestTracker.svelte';
 	import type { LiveStreak } from '$lib/helpers/streak';
 
 	interface Props {
@@ -106,6 +107,9 @@
 		{#if session}
 			<div class="px-4 pb-4">
 				<DialectSwitcher dialect={learningDialect} showLabel align="left" />
+			</div>
+			<div class="px-4 pb-4 empty:hidden">
+				<QuestTracker />
 			</div>
 		{/if}
 

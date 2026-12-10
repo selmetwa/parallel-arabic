@@ -4,7 +4,6 @@
 	import Navigation from '$lib/components/Navigation.svelte';
 	import Sidebar from '$lib/components/Sidebar.svelte';
 	import Footer from '$lib/components/Footer.svelte';
-	import QuestTracker from '$lib/components/QuestTracker.svelte';
 
 	import { onMount } from 'svelte';
 	import { theme, sidebarCollapsed } from '$lib/store/store';
@@ -476,8 +475,4 @@
 	<PushPrompt />
 {/if}
 
-<!-- Today's quests, on every page but home (which shows the full card) -->
-{#if data.user && !showOnboarding}
-	<QuestTracker sidebarCollapsed={$sidebarCollapsed} />
-{/if}
 {/if}

@@ -1,6 +1,7 @@
 <script lang="ts">
     import { fade, fly } from 'svelte/transition';
     import { wordDragSelect } from '$lib/actions/word-drag-select';
+    import { fitVisualViewport } from '$lib/actions/fit-visual-viewport';
     import { onMount } from 'svelte';
     import levenshtein from 'fast-levenshtein';
     import type { SelfStudySession, SelfStudyStep } from '$lib/schemas/self-study-schema';
@@ -436,7 +437,7 @@ English: "${context.english}"`;
     dialect={session.dialect as Dialect}
 />
 
-<div class="fixed inset-0 z-[100] bg-tile-300 flex flex-col" transition:fade={{ duration: 200 }}>
+<div class="fixed inset-0 z-[100] bg-tile-300 flex flex-col" transition:fade={{ duration: 200 }} use:fitVisualViewport>
 
     <!-- Header -->
     <header class="bg-tile-400 border-b-2 border-tile-600 px-4 py-3 flex items-center gap-4 shadow-lg z-10">

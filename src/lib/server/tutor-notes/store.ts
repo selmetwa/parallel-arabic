@@ -29,7 +29,8 @@ export type TutorLessonSummary = Pick<
 >;
 
 export async function insertTutorLesson(
-	row: Omit<TutorLessonRow, 'selection' | 'error' | 'storage_path' | 'word_count' | 'step_count' | 'build_started_at' | 'last_step'>
+	row: Omit<TutorLessonRow, 'selection' | 'error' | 'storage_path' | 'word_count' | 'step_count' | 'build_started_at' | 'last_step'> &
+		Partial<Pick<TutorLessonRow, 'build_started_at'>>
 ) {
 	const { error } = await supabase.from('tutor_lesson').insert(row);
 	if (error) throw new Error(`Failed to save tutor notes: ${error.message}`);
@@ -68,5 +69,5 @@ export async function deleteTutorLessonRow(id: string, userId: string) {
 	await supabase.from('tutor_lesson').delete().eq('id', id).eq('user_id', userId);
 }
 
-/** A build that hasn't finished in this long has died (functions stop at 300 s). */
+/** A build or extraction that hasn't finished in this long has died (functions stop at 300 s). */
 export const BUILD_TIMEOUT_MS = 6 * 60 * 1000;

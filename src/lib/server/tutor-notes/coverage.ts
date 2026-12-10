@@ -59,3 +59,22 @@ export function linesContaining(sourceText: string, words: string[]): string[] {
 		.split('\n')
 		.filter((line) => arabicTokens(line).some((t) => keys.has(key(t))));
 }
+
+/**
+ * Splits notes into runs of whole lines, each at most `maxChars` long (a single longer
+ * line stays on its own), so each extraction call's output fits Gemini's token limit.
+ */
+export function chunkLines(text: string, maxChars: number): string[] {
+	const chunks: string[] = [];
+	let current = '';
+	for (const line of text.split('\n')) {
+		if (current && current.length + 1 + line.length > maxChars) {
+			chunks.push(current);
+			current = line;
+		} else {
+			current = current ? `${current}\n${line}` : line;
+		}
+	}
+	if (current.trim()) chunks.push(current);
+	return chunks;
+}

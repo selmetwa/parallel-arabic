@@ -44,6 +44,6 @@ export interface TutorExtraction {
 	parts?: string[];
 }
 
-export type TutorLessonStatus = 'extracted' | 'building' | 'ready' | 'failed';
+export type TutorLessonStatus = 'extracting' | 'extracted' | 'building' | 'ready' | 'failed';
 
 export type { SentenceItem };

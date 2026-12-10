@@ -49,7 +49,6 @@
 			}
 			const result = await res.json().catch(() => ({}));
 			if (!res.ok) throw new Error(result.error || 'Something went wrong reading your notes.');
-			trackEvent('tutor_notes_extracted', { mode, dialect });
 			await goto(resolve('/notes/[id]', { id: result.id }));
 		} catch (e) {
 			error = e instanceof Error ? e.message : 'Something went wrong reading your notes.';

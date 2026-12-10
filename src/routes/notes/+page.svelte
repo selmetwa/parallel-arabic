@@ -1,4 +1,6 @@
 <script lang="ts">
+	import { onMount } from 'svelte';
+	import { preloadCode } from '$app/navigation';
 	import { resolve } from '$app/paths';
 	import SubscribeButton from '$lib/components/SubscribeButton.svelte';
 	import { getDialectInfo } from '$lib/constants/dialects';
@@ -13,6 +15,7 @@
 	let uploadingFor = $state<string | null>(null);
 
 	const statusLabel: Record<string, string> = {
+		extracting: 'Reading…',
 		extracted: 'Pick your words',
 		building: 'Building…',
 		ready: 'Ready',
@@ -22,6 +25,23 @@
 	function formatDate(ms: number) {
 		return new Date(ms).toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' });
 	}
+
+	// Offline: the service worker keeps each lesson page it serves. Fetch every ready lesson
+	// not kept yet (or kept from before it was ready), plus the lesson page's code, so all of
+	// them open offline after one visit here online.
+	onMount(() => {
+		const ready = data.lessons.filter((l) => l.status === 'ready');
+		if (!ready.length || !navigator.onLine || !('caches' in window) || !navigator.serviceWorker?.controller) return;
+		preloadCode(resolve('/notes/[id]', { id: ready[0].id })).catch(() => {});
+		(async () => {
+			for (const lesson of ready) {
+				const path = `${resolve('/notes/[id]', { id: lesson.id })}/__data.json`;
+				const kept = await caches.match(path);
+				if (kept && (await kept.text()).includes('"ready"')) continue;
+				await fetch(path).catch(() => {});
+			}
+		})();
+	});
 
 	// ~13 s per step, from the lesson player's typical pace.
 	const minutes = (steps: number | null) => (steps ? Math.max(5, Math.round((steps * 13) / 60)) : null);

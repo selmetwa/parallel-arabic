@@ -1,7 +1,7 @@
 import { readFileSync } from 'fs';
 import { join } from 'path';
 import { describe, expect, it } from 'vitest';
-import { arabicTokens, findUncovered, linesContaining } from './coverage';
+import { arabicTokens, chunkLines, findUncovered, linesContaining } from './coverage';
 
 const notes = readFileSync(join(__dirname, 'fixtures', 'example-notes.txt'), 'utf-8');
 
@@ -46,5 +46,18 @@ describe('linesContaining', () => {
 describe('arabicTokens', () => {
 	it('keeps diacritics attached to their word', () => {
 		expect(arabicTokens('Team | فَريق and مُفْرَد')).toEqual(['فَريق', 'مُفْرَد']);
+	});
+});
+
+describe('chunkLines', () => {
+	it('splits on line boundaries without exceeding the limit', () => {
+		const chunks = chunkLines(notes, 500);
+		expect(chunks.length).toBeGreaterThan(1);
+		expect(chunks.join('\n').trim()).toBe(notes.trim());
+		for (const c of chunks) expect(c.length <= 500 || !c.includes('\n')).toBe(true);
+	});
+
+	it('keeps short notes in one chunk', () => {
+		expect(chunkLines('a\nb', 500)).toEqual(['a\nb']);
 	});
 });

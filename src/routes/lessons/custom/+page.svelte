@@ -425,7 +425,7 @@
 						</span>
 						<span class="card-title">{lesson.title}</span>
 						<span class="card-meta">
-							<span>📄 {lesson.subLessonCount} {lesson.subLessonCount === 1 ? 'part' : 'parts'}</span>
+							<span>📄 {lesson.subLessonCount} {lesson.subLessonCount === 1 ? 'step' : 'steps'}</span>
 							{#if lesson.estimatedDuration}
 								<span>⏱ ~{lesson.estimatedDuration} min</span>
 							{/if}

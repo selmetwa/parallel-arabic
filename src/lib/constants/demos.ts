@@ -55,7 +55,7 @@ const media = (slug: string, duration: number) => ({
 	src: `/videos/demo/${slug}-demo.mp4`,
 	poster: `/images/demo/${slug}-demo.jpg`,
 	duration,
-	uploadDate: '2026-11-04'
+	uploadDate: '2026-11-04T00:00:00Z'
 });
 
 const chapters = (...rows: [number, number, string][]): DemoChapter[] =>
