@@ -1,5 +1,6 @@
 <script>
 	import { resolve } from '$app/paths';
+	import TutorsCta from '$lib/components/classroom/TutorsCta.svelte';
 	import AppStoreBadge from '$lib/components/AppStoreBadge.svelte';
 	import { PLANS } from '$lib/constants/pricing';
 	import { EGYPTIAN_TESTIMONIAL, TESTIMONIALS } from '$lib/constants/testimonials';
@@ -803,6 +804,13 @@
 			<p class="fine-print">
 				More answers on the <a href={resolve('/faq')} class="link">FAQ page</a>.
 			</p>
+		</div>
+	</section>
+
+	<!-- ── For tutors ──────────────────────────────────────────────────────── -->
+	<section class="px-4 pb-16 sm:px-6 lg:px-8">
+		<div class="mx-auto max-w-6xl rise">
+			<TutorsCta source="about" />
 		</div>
 	</section>
 

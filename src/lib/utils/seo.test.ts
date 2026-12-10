@@ -17,6 +17,7 @@ describe('resolvePageMeta', () => {
 		const paths = [
 			'/keyboard',
 			'/mobile-app',
+			'/for-tutors',
 			'/learn/game',
 			'/learn/game/quiz',
 			'/learn/game/word-scramble',
@@ -55,6 +56,7 @@ describe('resolvePageMeta', () => {
 		const titles = [
 			'/keyboard',
 			'/mobile-app',
+			'/for-tutors',
 			'/learn/game',
 			'/learn/game/quiz',
 			'/learn/game/word-scramble',
