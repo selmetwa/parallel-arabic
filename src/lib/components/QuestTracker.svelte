@@ -13,11 +13,11 @@
 	} from '$lib/stores/today-quests.svelte';
 
 	interface Props {
-		/** The desktop sidebar is collapsed, so the tracker can sit closer to the edge. */
-		sidebarCollapsed: boolean;
+		/** Called when a quest link is followed, so the mobile menu can close. */
+		onNavigate?: () => void;
 	}
 
-	let { sidebarCollapsed }: Props = $props();
+	let { onNavigate }: Props = $props();
 
 	const COLLAPSED_KEY = 'questTrackerCollapsed';
 	/** The home page shows the full card; these pages have no use for it. */
@@ -64,12 +64,7 @@
 </script>
 
 {#if data && !hidden && data.path.steps.length}
-	<aside
-		class="tracker"
-		class:is-wide={!sidebarCollapsed}
-		class:is-open={!collapsed}
-		aria-label="Today’s quests"
-	>
+	<section class="tracker" aria-label="Today’s quests">
 		<button type="button" class="bar" aria-expanded={!collapsed} onclick={toggle}>
 			<span class="emblem" aria-hidden="true">⚔</span>
 			{#if allDone}
@@ -90,7 +85,10 @@
 					<a
 						href={resolve(data.path.next.href as Pathname)}
 						class="line is-next"
-						onclick={startTodayFlow}
+						onclick={() => {
+						startTodayFlow();
+						onNavigate?.();
+					}}
 					>
 						<span class="mark" aria-hidden="true">▶</span>
 						<span class="text">{data.path.next.label}</span>
@@ -111,7 +109,7 @@
 							<li class="line" class:is-complete={q.complete}>
 								<span class="mark" aria-hidden="true">{q.complete ? '✓' : '•'}</span>
 								{#if q.href && !q.complete}
-									<a href={resolve(q.href as Pathname)} class="text">{q.label}</a>
+									<a href={resolve(q.href as Pathname)} class="text" onclick={onNavigate}>{q.label}</a>
 								{:else}
 									<span class="text">{q.label}</span>
 								{/if}
@@ -124,39 +122,16 @@
 				{/if}
 			</div>
 		{/if}
-	</aside>
+	</section>
 {/if}
 
 <style>
-	/* Bottom-left: toasts and the chat widget live bottom-right. Below the
-	   lesson player and full-screen games (z-index 60), which cover it. */
+	/* Sits inline in the sidebar (desktop) and the menu drawer (mobile). */
 	.tracker {
-		position: fixed;
-		left: 0.75rem;
-		bottom: max(0.75rem, env(safe-area-inset-bottom));
-		z-index: 40;
-		width: min(18rem, calc(100vw - 1.5rem));
-		border-radius: 1rem;
-		border: 2px solid var(--tile6);
-		background: color-mix(in srgb, var(--tile3) 94%, transparent);
-		backdrop-filter: blur(6px);
-		box-shadow: 0 6px 18px rgb(0 0 0 / 0.18);
+		border-radius: 0.9rem;
+		border: 2px solid var(--tile5);
+		background: var(--tile2);
 		color: var(--text1);
-	}
-
-	.tracker:not(.is-open) {
-		width: auto;
-		max-width: calc(100vw - 1.5rem);
-	}
-
-	@media (min-width: 1024px) {
-		.tracker {
-			left: 1rem;
-			bottom: 1rem;
-		}
-		.tracker.is-wide {
-			left: calc(16rem + 1rem);
-		}
 	}
 
 	.bar {

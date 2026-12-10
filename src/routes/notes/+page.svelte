@@ -7,6 +7,7 @@
 	let { data }: { data: PageData } = $props();
 
 	const statusLabel: Record<string, string> = {
+		extracting: 'Reading…',
 		extracted: 'Pick your words',
 		building: 'Building…',
 		ready: 'Ready',

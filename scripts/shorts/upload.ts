@@ -75,7 +75,7 @@ const out = join(root, 'src/lib/data/shorts/manifest.json');
 const previous = new Map<string, Short>(
 	existsSync(out) ? (JSON.parse(readFileSync(out, 'utf8')) as Short[]).map((s) => [s.id, s]) : []
 );
-const today = new Date().toISOString().slice(0, 10);
+const today = new Date().toISOString().replace(/\.\d{3}Z$/, 'Z');
 
 /** What the clip teaches, for VideoObject markup. */
 function describe(spec: { kind: string; root?: string; title: string; lines: { arabic: string; translit: string; english: string; note?: string }[] }) {

@@ -11,6 +11,7 @@
 	import LessonTutorStep from '$lib/components/lesson-v2/LessonTutorStep.svelte';
 	import LessonMcqStep from '$lib/components/lesson-v2/LessonMcqStep.svelte';
 	import LessonReorderStep from '$lib/components/lesson-v2/LessonReorderStep.svelte';
+	import { fitVisualViewport } from '$lib/actions/fit-visual-viewport';
 	import LessonWriteStep from '$lib/components/lesson-v2/LessonWriteStep.svelte';
 	import { userXp, userLevel } from '$lib/store/xp-store';
 	import { showXpToast } from '$lib/helpers/toast-helpers';
@@ -202,6 +203,7 @@
 	role="dialog"
 	aria-modal="true"
 	style="--accent:{accent.accent}; --deep:{accent.deep};"
+	use:fitVisualViewport
 >
 	<header class="bar">
 		<button class="icon-btn" onclick={() => { saveProgress(); onClose(); }} aria-label="Close lesson">

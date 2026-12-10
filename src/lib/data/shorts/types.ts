@@ -11,7 +11,7 @@ export interface Short {
 	src: string;
 	poster: string;
 	durationSec: number;
-	/** YYYY-MM-DD, kept from the first upload. */
+	/** ISO 8601 with timezone (Google rejects a bare date), kept from the first upload. */
 	uploadDate: string;
 	learnHref: string;
 	/** Root clips: the root letters, e.g. "ك ت ب", as in roots.json. */
