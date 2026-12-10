@@ -97,6 +97,7 @@ export const GET: RequestHandler = async ({ request }) => {
 			'id, email, is_subscriber, current_streak, longest_streak, total_lessons_viewed, daily_goal, last_content_type, last_content_id, last_content_dialect, last_content_position, weekly_email_sent_at, paywall_variant, onboarding_completed, subscription_end_date'
 		)
 		.eq('email_notifications_enabled', true)
+		.eq('account_type', 'learner')
 		.not('email', 'is', null)
 		.or(`is_subscriber.eq.true,last_activity_date.gte.${now - ACTIVE_WITHIN_MS}`);
 

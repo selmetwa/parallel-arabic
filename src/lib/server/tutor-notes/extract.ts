@@ -71,7 +71,7 @@ For each point:
 - "english": a short label, e.g. "إت- makes a verb passive".
 - "explanation": how it works, in 1–2 plain English sentences.
 - The sentence fields (arabic, arabicTashkeel, transliteration, wordAlignments): one short example of the pattern, using a word from the notes.
-- "partOfSpeech": "". "sourceLine": the line it came from (or the lines it was inferred from). "group": "Grammar".
+- "partOfSpeech": "". "sourceLine": EVERY line of the notes that shows this pattern, copied exactly as written, separated by " || ". "group": "Grammar".
 
 Words extracted from the notes:
 ${vocab.map((v) => `${v.arabic} — ${v.english}`).join('\n')}

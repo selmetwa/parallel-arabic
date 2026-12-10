@@ -229,6 +229,8 @@ const NOINDEX_PREFIXES = [
 	'/auth',
 	'/password-reset',
 	'/admin-panel',
+	'/classroom',
+	'/assignments',
 	'/email-sender',
 	'/generate-lesson',
 	'/lessons-new',
@@ -320,6 +322,13 @@ export function getPageMeta(page: string, data?: any): PageMeta {
 			description:
 				'A free online Arabic keyboard. Type Arabic from an English keyboard, add harakat (fatha, kasra, damma, shadda, sukun, tanween) and copy the text. No download.',
 			url: `${baseUrl}/keyboard`,
+			type: 'website'
+		},
+		'for-tutors': {
+			title: 'Classroom for Arabic Tutors (Beta): Turn Class Notes into Homework',
+			description:
+				'A free workspace for Arabic tutors. Upload the doc from your class and get a clean lesson sheet, graded practice for each student and a report on how they did. Egyptian, Levantine, Darija, Gulf, Iraqi, Saudi and Fusha.',
+			url: `${baseUrl}/for-tutors`,
 			type: 'website'
 		},
 		'mobile-app': {
@@ -861,6 +870,7 @@ export function resolvePageKey(
 		'/tutor': 'tutor',
 		'/keyboard': 'keyboard',
 		'/mobile-app': 'mobile-app',
+		'/for-tutors': 'for-tutors',
 		'/vocabulary': 'vocabulary',
 		'/sentences': 'sentences',
 		'/speak': 'speak',

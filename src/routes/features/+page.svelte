@@ -1,6 +1,7 @@
 <script lang="ts">
 	import FeatureGrid from '$lib/components/features/FeatureGrid.svelte';
 	import { FEATURE_LINKS } from '$lib/constants/features';
+	import TutorsCta from '$lib/components/classroom/TutorsCta.svelte';
 
 	const tools = FEATURE_LINKS.filter((l) => !l.group);
 	const games = FEATURE_LINKS.filter((l) => l.group === 'games');
@@ -18,6 +19,9 @@
 	<h2 class="group-title">Games</h2>
 	<div class="grid-wrap grid-wrap--tight">
 		<FeatureGrid links={games} />
+	</div>
+	<div class="tutors">
+		<TutorsCta source="features" />
 	</div>
 </section>
 
@@ -43,6 +47,10 @@
 
 	.grid-wrap--tight {
 		margin-top: 1rem;
+	}
+
+	.tutors {
+		margin-top: 4rem;
 	}
 
 	.group-title {

@@ -16,9 +16,12 @@
 		};
 		dialect: Dialect;
 		onContinue: () => void;
+		/** Classroom grading: called once, with the first answer. */
+		onResult?: (r: { correct: boolean; given: string }) => void;
 	}
 
-	let { sentence, dialect, onContinue }: Props = $props();
+	let { sentence, dialect, onContinue, onResult }: Props = $props();
+	let reported = false;
 
 	// Tiles carry an id so a word that appears twice stays two separate tiles.
 	type Tile = { id: number; word: string };
@@ -63,6 +66,10 @@
 			normalizeArabicText(placed.map((t) => t.word).join(' ')) ===
 			normalizeArabicText(sentence.arabic);
 		checked = true;
+		if (!reported) {
+			reported = true;
+			onResult?.({ correct, given: placed.map((t) => t.word).join(' ') });
+		}
 		trackEvent('sentences_reorder_submitted', { correct, dialect });
 		if (correct) awardXp();
 	}

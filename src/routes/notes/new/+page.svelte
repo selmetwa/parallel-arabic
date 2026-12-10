@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { NOTES_ACCEPT, notesFileError } from '$lib/classroom/upload';
 	import { untrack } from 'svelte';
 	import { goto } from '$app/navigation';
 	import { resolve } from '$app/paths';
@@ -18,22 +19,13 @@
 	let submitting = $state(false);
 	let error = $state<string | null>(null);
 
-	const MAX_BYTES = 4 * 1024 * 1024;
 	const ready = $derived(mode === 'paste' ? text.trim().length > 0 : file !== null);
 
 	function pick(f: File | undefined | null) {
 		error = null;
 		if (!f) return;
-		const name = f.name.toLowerCase();
-		if (name.endsWith('.doc')) {
-			error = 'Old .doc files are not supported. Save it as .docx or PDF and upload again.';
-		} else if (!name.endsWith('.docx') && !name.endsWith('.pdf')) {
-			error = 'Upload a .docx or .pdf file.';
-		} else if (f.size > MAX_BYTES) {
-			error = 'That file is over 4 MB.';
-		} else {
-			file = f;
-		}
+		error = notesFileError(f);
+		if (!error) file = f;
 	}
 
 	async function submit() {
@@ -101,12 +93,12 @@
 				pick(e.dataTransfer?.files[0]);
 			}}
 		>
-			<input type="file" accept=".docx,.pdf" class="sr-only" onchange={(e) => pick(e.currentTarget.files?.[0])} />
+			<input type="file" accept={NOTES_ACCEPT} class="sr-only" onchange={(e) => pick(e.currentTarget.files?.[0])} />
 			{#if file}
 				<span class="drop-file">{file.name}</span>
 				<span class="drop-hint">Tap to choose a different file</span>
 			{:else}
-				<span class="drop-title">Drop your .docx or .pdf here</span>
+				<span class="drop-title">Drop your .docx, .pdf or a photo here</span>
 				<span class="drop-hint">or tap to choose · up to 4 MB · Google Docs: File → Download → .docx</span>
 			{/if}
 		</label>

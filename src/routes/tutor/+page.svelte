@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { fitVisualViewport } from '$lib/actions/fit-visual-viewport';
+	import { resolve } from '$app/paths';
 	import { onMount, untrack } from 'svelte';
 	import { get } from 'svelte/store';
 	import {
@@ -224,7 +225,8 @@
 	let mode = $state<TutorMode>('conversation');
 
 	let selectedDialect = $state<Dialect>(
-		(data.resumeDialect as Dialect) ||
+		(data.classSession?.dialect as Dialect) ||
+			(data.resumeDialect as Dialect) ||
 			(get(tutorSelectedDialect) as Dialect) ||
 			(getDefaultDialect(data.user) as Dialect)
 	);
@@ -597,12 +599,17 @@
 	let audioChunks: Blob[] = $state([]);
 	// Initialized from a deep-linked past conversation (History) when present,
 	// otherwise from the in-memory stores so the chat survives navigation.
+	// A class-session chat starts fresh rather than continuing the general chat.
 	let conversation: ConversationMessage[] = $state(
-		(data.resumeConversation as ConversationMessage[] | null)?.length
+		data.classSession
+			? []
+			: (data.resumeConversation as ConversationMessage[] | null)?.length
 			? (data.resumeConversation as ConversationMessage[])
 			: (get(tutorConversation) as ConversationMessage[])
 	);
-	let conversationId: string | null = $state(data.resumeConversationId ?? get(tutorConversationId)); // Track conversation ID for memory
+	let conversationId: string | null = $state(
+		data.classSession ? null : (data.resumeConversationId ?? get(tutorConversationId))
+	); // Track conversation ID for memory
 
 	// Keep the stores in sync with local state (browser only; reassignments above trigger this)
 	$effect(() => {
@@ -1076,7 +1083,8 @@
 					dialect: selectedDialect,
 					conversation: conversationHistory,
 					conversationId: conversationId,
-					proficiencyLevel: data.user?.proficiency_level || 'A1'
+					proficiencyLevel: data.user?.proficiency_level || 'A1',
+					sessionId: data.classSession?.id
 				})
 			});
 			if (!r.ok) throw new Error('Failed to get tutor response');
@@ -1604,14 +1612,28 @@
 				<span class="text-3xl">🎓</span>
 				<div class="min-w-0">
 					<h1 class="text-xl font-bold leading-tight text-text-300 sm:text-2xl">AI Arabic Tutor</h1>
-					<p class="text-xs text-text-200 sm:text-sm">
-						Real conversations in your dialect, with instant feedback.
-					</p>
+					{#if data.classSession}
+						<p class="text-xs text-text-200 sm:text-sm">
+							Practising your class: <strong class="text-text-300">{data.classSession.title}</strong> ·
+							<a
+								class="underline"
+								href={data.classSession.assignmentId
+									? resolve('/assignments/[id]', { id: data.classSession.assignmentId })
+									: resolve('/notes/class/[id]', { id: data.classSession.id })}
+							>
+								{data.classSession.assignmentId ? 'Back to the assignment' : 'Back to the lesson sheet'}
+							</a>
+						</p>
+					{:else}
+						<p class="text-xs text-text-200 sm:text-sm">
+							Real conversations in your dialect, with instant feedback.
+						</p>
+					{/if}
 				</div>
 			</div>
 
 			<div class="flex shrink-0 flex-wrap items-center gap-2">
-				<div class="dial-group" role="group" aria-label="Select dialect">
+				<div class="dial-group" role="group" aria-label="Select dialect" hidden={!!data.classSession}>
 					{#each dialectOptions as dialectOption (dialectOption.value)}
 						<button
 							type="button"
@@ -2624,6 +2646,9 @@
 
 <style>
 	/* Dialect switcher */
+	.dial-group[hidden] {
+		display: none;
+	}
 	.dial-group {
 		display: inline-flex;
 		gap: 0.25rem;

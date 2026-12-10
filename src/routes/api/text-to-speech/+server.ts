@@ -3,6 +3,7 @@ import { synthesizeSpeech } from '$lib/server/tts';
 import { learnerVariety } from '$lib/server/learner-variety';
 import { spellForSpeech } from '$lib/utils/speech-spelling';
 import { getUserHasActiveSubscription } from '$lib/helpers/get-user-has-active-subscription';
+import { hasClassroomAccess } from '$lib/server/classroom/store';
 import { getUserTtsCount } from '$lib/helpers/get-user-tts-count';
 import { supabase } from '$lib/supabaseClient';
 
@@ -74,10 +75,14 @@ export const POST: RequestHandler = async ({ request, locals, cookies }) => {
 	if (!isOnboardingBypass) {
 		if (userId) {
 			// Paywall check — parallelize for speed
-			[hasActiveSubscription, ttsCount] = await Promise.all([
+			let inClass = false;
+			[hasActiveSubscription, ttsCount, inClass] = await Promise.all([
 				getUserHasActiveSubscription(userId),
-				getUserTtsCount(userId)
+				getUserTtsCount(userId),
+				hasClassroomAccess(userId)
 			]);
+			// Class work is free, audio included.
+			hasActiveSubscription ||= inClass;
 
 			if (!hasActiveSubscription && ttsCount >= FREE_TTS_LIMIT) {
 				return new Response(JSON.stringify({

@@ -19,9 +19,12 @@
 		};
 		dialect: Dialect;
 		onContinue: () => void;
+		/** Classroom grading: called once, with the first answer. */
+		onResult?: (r: { correct: boolean; given: string }) => void;
 	}
 
-	let { sentence, dialect, onContinue }: Props = $props();
+	let { sentence, dialect, onContinue, onResult }: Props = $props();
+	let reported = false;
 
 	// Same default as SentenceBlock: the on-screen Arabic keyboard on desktop, the device keyboard on phones.
 	let keyboard = $state<'virtual' | 'physical'>('virtual');
@@ -91,6 +94,10 @@
 		}
 		correct = matches(typed);
 		checked = true;
+		if (!reported) {
+			reported = true;
+			onResult?.({ correct, given: typed });
+		}
 		trackEvent('lesson_write_submitted', { correct, dialect, keyboard, trace });
 		if (correct) awardXp();
 	}

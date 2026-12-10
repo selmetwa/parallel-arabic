@@ -56,6 +56,7 @@ export const GET: RequestHandler = async ({ request }) => {
 			.from('user')
 			.select('id, email, current_streak, longest_streak, streak_freezes, last_activity_date, timezone, streak_reminder_sent_at, daily_goal, reminder_window, streak_goal')
 			.eq('email_notifications_enabled', true)
+			.eq('account_type', 'learner')
 			.gt('current_streak', 0)
 			.gte('last_activity_date', now - LOOKBACK_MS)
 			.not('email', 'is', null);
@@ -124,6 +125,7 @@ async function sendComebackEmails(now: number): Promise<number> {
 			'id, email, last_activity_date, timezone, push_sent_at, comeback_email_sent_at, total_lessons_viewed, daily_goal, last_content_type, last_content_id, last_content_dialect, last_content_position, paywall_variant, onboarding_completed, is_subscriber, subscription_end_date'
 		)
 		.eq('email_notifications_enabled', true)
+		.eq('account_type', 'learner')
 		.not('email', 'is', null)
 		.gte('last_activity_date', now - COMEBACK_LOOKBACK_MS);
 	if (error) throw error;

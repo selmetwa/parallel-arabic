@@ -21,6 +21,7 @@ interface ContextUser {
   timezone?: string | null;
   total_lessons_viewed?: number | null;
   total_saved_words?: number | null;
+  account_type?: string | null;
 }
 
 /**
@@ -39,6 +40,8 @@ export function getUserContext(user: ContextUser) {
     // Stripe "sub_…", an Apple transaction id, or a product id/date from older saves.
     subscriberId: user.subscriber_id ?? null,
     isSubscribed,
+    // 'tutor' accounts only use Classroom.
+    accountType: user.account_type === 'tutor' ? 'tutor' : 'learner',
     // Card-up-front trial is offered once per account, and only to users who
     // aren't already subscribed. Consumers must also check they're not running
     // inside the native app before showing any trial copy.

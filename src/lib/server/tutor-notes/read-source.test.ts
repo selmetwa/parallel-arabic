@@ -19,6 +19,8 @@ describe('sourceKind', () => {
 	it('accepts .docx and .pdf by extension or MIME type', () => {
 		expect(sourceKind('Lesson 3.DOCX', '')).toBe('docx');
 		expect(sourceKind('notes', 'application/pdf')).toBe('pdf');
+		expect(sourceKind('whiteboard.JPG', '')).toBe('image');
+		expect(sourceKind('photo', 'image/png')).toBe('image');
 	});
 
 	it('explains how to fix old .doc files and other types', () => {

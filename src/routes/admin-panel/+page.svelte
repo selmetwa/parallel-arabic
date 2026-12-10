@@ -108,6 +108,65 @@
 		<p class="text-text-200 text-lg">User analytics and engagement metrics</p>
 	</div>
 
+	<!-- Tutor waitlist (Classroom beta) -->
+	<div class="bg-tile-300 border-2 border-tile-600 p-6 rounded-lg">
+		<h2 class="text-lg font-bold text-text-300">Tutor waitlist ({data.tutorWaitlist.length})</h2>
+		<p class="text-text-200 text-sm mt-1">
+			Approving emails the tutor a link to create their Classroom account. While Classroom is behind
+			its feature flag, only emails in CLASSROOM_EMAILS can be approved.
+		</p>
+		{#if data.tutorWaitlist.length === 0}
+			<p class="text-text-200 text-sm mt-4">Nobody yet.</p>
+		{:else}
+			<div class="mt-4 overflow-x-auto">
+				<table class="w-full text-sm text-left text-text-300">
+					<thead>
+						<tr class="border-b border-tile-600">
+							<th class="py-2 pr-4">Email</th>
+							<th class="py-2 pr-4">Name</th>
+							<th class="py-2 pr-4">Teaches</th>
+							<th class="py-2 pr-4">Students</th>
+							<th class="py-2 pr-4">Where</th>
+							<th class="py-2 pr-4">From</th>
+							<th class="py-2 pr-4">Joined</th>
+							<th class="py-2"></th>
+						</tr>
+					</thead>
+					<tbody>
+						{#each data.tutorWaitlist as t (t.id)}
+							<tr class="border-b border-tile-500">
+								<td class="py-2 pr-4">{t.email}</td>
+								<td class="py-2 pr-4">{t.name ?? ''}</td>
+								<td class="py-2 pr-4">{(t.dialects ?? []).join(', ')}</td>
+								<td class="py-2 pr-4">{t.students_count ?? ''}</td>
+								<td class="py-2 pr-4">{t.platform ?? ''}</td>
+								<td class="py-2 pr-4">{t.source ?? ''}</td>
+								<td class="py-2 pr-4">{new Date(t.created_at).toLocaleDateString()}</td>
+								<td class="py-2">
+									{#if t.approved_at}
+										<span class="text-green-700 font-semibold">Approved</span>
+									{:else if !t.canApprove}
+										<span class="text-text-200" title="Add the email to CLASSROOM_EMAILS or set CLASSROOM_OPEN">Flag off</span>
+									{:else}
+										<form method="POST" action="?/approveTutor" use:enhance>
+											<input type="hidden" name="id" value={t.id} />
+											<button
+												type="submit"
+												class="px-3 py-1 rounded-lg font-semibold bg-tile-500 border-2 border-tile-600 hover:bg-tile-600"
+											>
+												Approve
+											</button>
+										</form>
+									{/if}
+								</td>
+							</tr>
+						{/each}
+					</tbody>
+				</table>
+			</div>
+		{/if}
+	</div>
+
 	<!-- Cache Management -->
 	<div class="bg-tile-300 border-2 border-tile-600 p-6 rounded-lg">
 		<div class="flex items-center justify-between">

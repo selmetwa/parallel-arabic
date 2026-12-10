@@ -4,7 +4,8 @@ import type { TutorExtraction, TutorLessonStatus } from '$lib/schemas/tutor-note
 
 export interface TutorLessonRow {
 	id: string;
-	user_id: string;
+	/** Null for a class session uploaded before the student joined. */
+	user_id: string | null;
 	title: string;
 	dialect: string;
 	source_text: string;
@@ -45,6 +46,8 @@ export async function listTutorLessons(userId: string): Promise<TutorLessonSumma
 		.from('tutor_lesson')
 		.select('id, title, dialect, status, selection, word_count, step_count, created_at')
 		.eq('user_id', userId)
+		// Class sessions are listed under "My classes" instead.
+		.is('classroom_student_id', null)
 		.order('created_at', { ascending: false });
 	if (error) console.error('[tutor-notes] list failed:', error);
 	return (data as TutorLessonSummary[] | null) ?? [];

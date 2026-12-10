@@ -99,6 +99,25 @@
 		</div>
 	{/if}
 
+	<!-- ── Classroom: work from the learner's tutor ───────────────────────── -->
+	{#if data.fromTutor?.length}
+		<div class="reveal" style="animation-delay: 30ms;">
+			{@render sectionHead('🧑‍🏫', 'From your tutor', '')}
+			<div class="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+				{#each data.fromTutor as item (item.id)}
+					<ContinueCard
+						href={`/assignments/${item.id}`}
+						icon={item.icon}
+						title={item.title}
+						subtitle={item.subtitle}
+						variant="purple"
+						compact
+					/>
+				{/each}
+			</div>
+		</div>
+	{/if}
+
 	<!-- ── Pick up where you left off: a lesson or game left part-way ──────── -->
 	{#if data.resume?.length}
 		<div class="reveal" style="animation-delay: 40ms;">

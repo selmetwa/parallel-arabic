@@ -29,9 +29,15 @@
 		onProgress?: (step: number) => void;
 		user?: { id: string } | null;
 		initialStep?: number;
+		/** Classroom grading: each graded step's first answer. `arabic` is the Arabic the step tests. */
+		onResult?: (r: { prompt: string; expected: string; arabic: string; given: string; correct: boolean }) => void;
 	}
 
-	let { lesson, onClose, onLessonComplete, onProgress, user, initialStep }: Props = $props();
+	let { lesson, onClose, onLessonComplete, onProgress, user, initialStep, onResult }: Props = $props();
+
+	/** Wraps a step's own result with what it asked, for onResult. */
+	const report = (prompt: string, expected: string, arabic: string) =>
+		onResult ? (r: { correct: boolean; given: string }) => onResult({ prompt, expected, arabic, ...r }) : undefined;
 
 	let dialect = $derived(lesson.dialect as Dialect);
 	// The dialect's accent, as on its learning path. Step components inherit it.
@@ -312,6 +318,11 @@
 								{dialect}
 								{showTransliteration}
 								onContinue={goNext}
+								onResult={report(
+									currentStep.prompt,
+									currentStep.options[currentStep.correctIndex]?.arabic ?? '',
+									currentStep.options[currentStep.correctIndex]?.arabic ?? ''
+								)}
 							/>
 						</section>
 					{:else if currentStep.type === 'translate'}
@@ -324,6 +335,11 @@
 								{dialect}
 								{showTransliteration}
 								onContinue={goNext}
+								onResult={report(
+									currentStep.sentence.arabic,
+									currentStep.options[currentStep.correctIndex]?.english ?? '',
+									currentStep.sentence.arabic
+								)}
 							/>
 						</section>
 					{:else if currentStep.type === 'typing' && lesson.writing}
@@ -332,13 +348,23 @@
 							<h2 class="head">
 								{vocabGlosses.has(currentStep.sentence.english) ? 'Write it in Arabic' : 'Write the sentence in Arabic'}
 							</h2>
-							<LessonWriteStep sentence={tk(currentStep.sentence)} {dialect} onContinue={goNext} />
+							<LessonWriteStep
+								sentence={tk(currentStep.sentence)}
+								{dialect}
+								onContinue={goNext}
+								onResult={report(currentStep.sentence.english, currentStep.sentence.arabic, currentStep.sentence.arabic)}
+							/>
 						</section>
 					{:else if currentStep.type === 'typing' || currentStep.type === 'reorder'}
 						<section class="card pad">
 							<div class="eyebrow">Build</div>
 							<h2 class="head">Build the sentence in Arabic</h2>
-							<LessonReorderStep sentence={tk(currentStep.sentence)} {dialect} onContinue={goNext} />
+							<LessonReorderStep
+								sentence={tk(currentStep.sentence)}
+								{dialect}
+								onContinue={goNext}
+								onResult={report(currentStep.sentence.english, currentStep.sentence.arabic, currentStep.sentence.arabic)}
+							/>
 						</section>
 					{:else if currentStep.type === 'speaking'}
 						<section class="card pad">

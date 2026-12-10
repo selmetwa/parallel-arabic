@@ -138,10 +138,11 @@ export async function buildTutorLesson(row: TutorLessonRow, selection: number[],
 	const vocab = selectedVocab(row.extraction.items, selection);
 	if (vocab.length < MIN_WORDS) throw new Error(`Pick at least ${MIN_WORDS} words to build a lesson.`);
 	if (vocab.length > MAX_WORDS) throw new Error(`Pick at most ${MAX_WORDS} words for one lesson.`);
-	await saveWords(row.user_id, row.dialect, vocab);
+	// A class session uploaded before the student joined has no owner yet; its words are saved when they join.
+	if (row.user_id) await saveWords(row.user_id, row.dialect, vocab);
 
 	const { lesson } = await generateTutorLesson(row, selection, variety);
-	const storagePath = await saveTutorLesson(row.user_id, row.id, lesson);
+	const storagePath = await saveTutorLesson(row.user_id ?? 'classroom', row.id, lesson);
 	return { storagePath, wordCount: vocab.length, stepCount: lesson.steps.length };
 }
 
@@ -154,18 +155,20 @@ export async function buildTutorLesson(row: TutorLessonRow, selection: number[],
  */
 export async function splitTutorLesson(row: TutorLessonRow, selection: number[]): Promise<TutorLessonRow> {
 	const { items } = row.extraction;
-	if (row.extraction.parts) return row;
+	const userId = row.user_id;
+	// Class sessions aren't split: their lesson assignment keeps at most MAX_WORDS words.
+	if (row.extraction.parts || !userId) return row;
 	const parts = splitSelection(items, selection, MAX_WORDS);
 	if (parts.length === 1) return row;
 
-	await saveWords(row.user_id, row.dialect, selectedVocab(items, selection));
+	await saveWords(userId, row.dialect, selectedVocab(items, selection));
 	const ids = [row.id, ...parts.slice(1).map(() => uuidv4())];
 	const extraction = { ...row.extraction, parts: ids };
 	const title = (i: number) => `${row.title} (${i + 1} of ${parts.length})`;
 	for (let i = 1; i < parts.length; i++) {
 		await insertTutorLesson({
 			id: ids[i],
-			user_id: row.user_id,
+			user_id: userId,
 			title: title(i),
 			dialect: row.dialect,
 			source_text: row.source_text,
@@ -174,10 +177,10 @@ export async function splitTutorLesson(row: TutorLessonRow, selection: number[])
 			// The list is newest first: a millisecond older each keeps them in order under part 1.
 			created_at: row.created_at - i
 		});
-		await updateTutorLesson(ids[i], row.user_id, { selection: parts[i] });
+		await updateTutorLesson(ids[i], userId, { selection: parts[i] });
 	}
 	const first = { title: title(0), extraction, selection: parts[0] };
-	await updateTutorLesson(row.id, row.user_id, first);
+	await updateTutorLesson(row.id, userId, first);
 	return { ...row, ...first };
 }
 
