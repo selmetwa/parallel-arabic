@@ -4,7 +4,7 @@
 /// <reference lib="webworker" />
 
 /**
- * Offline support for vocab review only.
+ * Offline support for vocab review and tutor-notes lessons.
  *
  * - Fonts, icons and the manifest are precached. The built app (JS/CSS) is cached as
  *   it's used, not all up front: precaching every chunk meant ~470 downloads on the
@@ -14,6 +14,9 @@
  * - /review and its data are network-first: every good response is kept, and
  *   the kept copy is served when there's no connection. The review page then
  *   reads the learner's words from IndexedDB (src/lib/srs/offline-store.ts).
+ * - /notes and each /notes/<id> lesson are kept the same way. A lesson arrives whole
+ *   in its page data, so a kept copy plays offline; /notes downloads every ready
+ *   lesson the learner hasn't opened yet (src/routes/notes/+page.svelte).
  * - Other pages are left to the network, with a small offline page if it fails.
  * - Logging out clears the kept pages and the on-device review data.
  */
@@ -32,8 +35,9 @@ const ASSET_SET = new Set(ASSETS);
 // Hashed build files: cached the first time they're fetched, then served from cache.
 const BUILD_SET = new Set(build);
 
-// Pages kept for offline use, by pathname.
-const OFFLINE_PAGES = new Set(['/review', '/review/__data.json']);
+// Pages kept for offline use, by pathname: review, the notes list, and each notes lesson
+// (not /notes/new, which needs a connection).
+const OFFLINE_PAGE = /^\/(review|notes(\/[0-9a-f-]{36})?)(\/__data\.json)?$/;
 
 sw.addEventListener('install', (event) => {
 	event.waitUntil(
@@ -72,7 +76,7 @@ function offlinePage() {
 <style>body{margin:0;min-height:100vh;display:grid;place-items:center;font-family:system-ui,sans-serif;background:#d3dde3;color:#0d2733;text-align:center;padding:1.5rem}
 a{display:inline-block;margin-top:1.25rem;padding:.8rem 1.3rem;border-radius:.9rem;background:#22c55e;color:#fff;font-weight:600;text-decoration:none}
 @media (prefers-color-scheme:dark){body{background:#17191a;color:#c9d0d4}}</style></head>
-<body><main><h1>You're offline</h1><p>This page needs a connection. Your vocab review works offline.</p><a href="/review">Go to Review</a></main></body></html>`,
+<body><main><h1>You're offline</h1><p>This page needs a connection. Your vocab review and tutor-notes lessons work offline.</p><a href="/review">Go to Review</a></main></body></html>`,
 		{ status: 503, headers: { 'Content-Type': 'text/html; charset=utf-8' } }
 	);
 }
@@ -108,7 +112,7 @@ sw.addEventListener('fetch', (event) => {
 		return;
 	}
 
-	if (OFFLINE_PAGES.has(url.pathname)) {
+	if (OFFLINE_PAGE.test(url.pathname)) {
 		event.respondWith(
 			(async () => {
 				try {

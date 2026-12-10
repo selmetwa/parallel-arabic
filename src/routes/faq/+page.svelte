@@ -70,7 +70,7 @@
     {
       id: 'offline',
       question: 'Can I Use Parallel Arabic Offline?',
-      answer: 'With a subscription, vocab review works offline: open Review once with a connection and your words are kept on that device, and any reviews you do offline sync when you reconnect. Everything else (lessons, stories, games, the AI Tutor) needs an internet connection.'
+      answer: 'With a subscription, vocab review and your tutor-notes lessons work offline. Open Review and Tutor notes once with a connection and your words and lessons are kept on that device; reviews you do offline sync when you reconnect. Audio, speaking practice and everything else (other lessons, stories, games, the AI Tutor) need an internet connection.'
     }
   ];
 
