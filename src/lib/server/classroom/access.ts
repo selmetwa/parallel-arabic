@@ -27,9 +27,11 @@ export function isTutor(user: LocalsUser | null | undefined): boolean {
 
 /** For API routes: the signed-in tutor, or the 401/403 to send. */
 export function requireTutor(locals: unknown): { user: LocalsUser } | { error: Response } {
-	const user = classroomUser(locals);
+	const user = localsUser(locals);
 	if (!user) return { error: json({ error: 'Unauthorized' }, { status: 401 }) };
-	if (!isTutor(user)) return { error: json({ error: 'Tutor accounts only.' }, { status: 403 }) };
+	if (!classroomEnabledFor(user.email) || !isTutor(user)) {
+		return { error: json({ error: 'Tutor accounts only.' }, { status: 403 }) };
+	}
 	return { user };
 }
 

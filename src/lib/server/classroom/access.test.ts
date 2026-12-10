@@ -28,9 +28,13 @@ describe('requireTutor', () => {
 	it('401s when signed out and 403s for learners', () => {
 		const out = requireTutor({ user: null });
 		expect('error' in out && out.error.status).toBe(401);
-		const learner = requireTutor({ user: { id: 'u', account_type: 'learner' } });
+		const learner = requireTutor({ user: { id: 'u', email: 'selmetwa@gmail.com', account_type: 'learner' } });
 		expect('error' in learner && learner.error.status).toBe(403);
-		const tutor = requireTutor({ user: { id: 'u', account_type: 'tutor' } });
+		const tutor = requireTutor({ user: { id: 'u', email: 'selmetwa@gmail.com', account_type: 'tutor' } });
 		expect('user' in tutor && tutor.user.id).toBe('u');
+	});
+	it('403s a tutor outside the feature flag list', () => {
+		const tutor = requireTutor({ user: { id: 'u', email: 'someone@example.com', account_type: 'tutor' } });
+		expect('error' in tutor && tutor.error.status).toBe(403);
 	});
 });
