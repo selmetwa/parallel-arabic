@@ -1,0 +1,966 @@
+{
+	"roles": {
+		"a": "Yasmin (a friend who works at the mall)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Where to?",
+			"targetWords": [
+				"supermarket",
+				"mall",
+				"I want (masc.)",
+				"I want (fem.)"
+			],
+			"lines": [
+				{
+					"arabic": "أنا رايحة السوبر ماركت جاي؟",
+					"arabicTashkeel": "أَنَا رَايْحَة السُّوبَر مَارْكِت جَايّ؟",
+					"english": "I'm going to the supermarket. Coming?",
+					"transliteration": "ana rayha is-super market gayy?",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "رايحة",
+							"english": "going (f)",
+							"transliteration": "rayha"
+						},
+						{
+							"arabic": "السوبر",
+							"english": "the super",
+							"transliteration": "is-super"
+						},
+						{
+							"arabic": "ماركت",
+							"english": "market",
+							"transliteration": "market"
+						},
+						{
+							"arabic": "جاي؟",
+							"english": "coming",
+							"transliteration": "gayy?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"supermarket"
+					]
+				},
+				{
+					"arabic": "لأ أنا عايز أروح المول",
+					"arabicTashkeel": "لَأ أَنَا عَايِز أَرُوح الْمُول",
+					"english": "No, I want to go to the mall.",
+					"transliteration": "la' ana 'aayiz arooh il-mool",
+					"wordAlignments": [
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "عايز",
+							"english": "want",
+							"transliteration": "'aayiz"
+						},
+						{
+							"arabic": "أروح",
+							"english": "to go",
+							"transliteration": "arooh"
+						},
+						{
+							"arabic": "المول",
+							"english": "the mall",
+							"transliteration": "il-mool"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"mall",
+						"I want (masc.)"
+					]
+				},
+				{
+					"arabic": "وأنا عايزة موبايل جديد من المول",
+					"arabicTashkeel": "وَأَنَا عَايْزَة مُوبَايِل جِدِيد مِن الْمُول",
+					"english": "I want a new phone from the mall too!",
+					"transliteration": "w-ana 'ayza mobayl gideed min il-mool",
+					"wordAlignments": [
+						{
+							"arabic": "وأنا",
+							"english": "and I",
+							"transliteration": "w-ana"
+						},
+						{
+							"arabic": "عايزة",
+							"english": "want (f)",
+							"transliteration": "'ayza"
+						},
+						{
+							"arabic": "موبايل",
+							"english": "a phone",
+							"transliteration": "mobayl"
+						},
+						{
+							"arabic": "جديد",
+							"english": "new",
+							"transliteration": "gideed"
+						},
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "المول",
+							"english": "the mall",
+							"transliteration": "il-mool"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I want (fem.)",
+						"mall"
+					]
+				},
+				{
+					"arabic": "ماشي المول الأول وبعدين السوبر ماركت",
+					"arabicTashkeel": "مَاشِي الْمُول الْأَوِّل وِبَعْدِين السُّوبَر مَارْكِت",
+					"english": "OK, the mall first, then the supermarket.",
+					"transliteration": "maashi il-mool il-awwil w-ba'deen is-super market",
+					"wordAlignments": [
+						{
+							"arabic": "ماشي",
+							"english": "OK",
+							"transliteration": "maashi"
+						},
+						{
+							"arabic": "المول",
+							"english": "the mall",
+							"transliteration": "il-mool"
+						},
+						{
+							"arabic": "الأول",
+							"english": "first",
+							"transliteration": "il-awwil"
+						},
+						{
+							"arabic": "وبعدين",
+							"english": "and then",
+							"transliteration": "w-ba'deen"
+						},
+						{
+							"arabic": "السوبر",
+							"english": "the super",
+							"transliteration": "is-super"
+						},
+						{
+							"arabic": "ماركت",
+							"english": "market",
+							"transliteration": "market"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"mall",
+						"supermarket"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does Yasmin want from the mall?",
+				"options": [
+					"Clothes",
+					"A new phone",
+					"Shoes",
+					"Food"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "In the phone shop",
+			"targetWords": [
+				"How much is this?",
+				"Do you have? (fem.)",
+				"Do you have? (masc.)",
+				"Where?"
+			],
+			"lines": [
+				{
+					"arabic": "بكام ده؟",
+					"arabicTashkeel": "بِكَام دَه؟",
+					"english": "How much is this?",
+					"transliteration": "bikaam da?",
+					"wordAlignments": [
+						{
+							"arabic": "بكام",
+							"english": "how much",
+							"transliteration": "bikaam"
+						},
+						{
+							"arabic": "ده؟",
+							"english": "this",
+							"transliteration": "da?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"How much is this?"
+					]
+				},
+				{
+					"arabic": "بتلتمية",
+					"arabicTashkeel": "بِتَلَتْمِيَّة",
+					"english": "Three hundred.",
+					"transliteration": "bitalatmiyya",
+					"wordAlignments": [
+						{
+							"arabic": "بتلتمية",
+							"english": "for three hundred",
+							"transliteration": "bitalatmiyya"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "عندك أرخص؟",
+					"arabicTashkeel": "عَنْدِك أَرْخَص؟",
+					"english": "Do you have a cheaper one?",
+					"transliteration": "'andik arkhas?",
+					"wordAlignments": [
+						{
+							"arabic": "عندك",
+							"english": "you have (f)",
+							"transliteration": "'andik"
+						},
+						{
+							"arabic": "أرخص؟",
+							"english": "cheaper",
+							"transliteration": "arkhas?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Do you have? (fem.)"
+					]
+				},
+				{
+					"arabic": "أيوه أهو اسأله عندك شاحن؟",
+					"arabicTashkeel": "أَيْوَه أَهُو اِسْأَلُه عَنْدَك شَاحِن؟",
+					"english": "Yes, here. Ask him if he has chargers too: \"Do you have a charger?\"",
+					"transliteration": "aywa ahu is'alu 'andak shaahin?",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "أهو",
+							"english": "here",
+							"transliteration": "ahu"
+						},
+						{
+							"arabic": "اسأله",
+							"english": "ask him",
+							"transliteration": "is'alu"
+						},
+						{
+							"arabic": "عندك",
+							"english": "you have",
+							"transliteration": "'andak"
+						},
+						{
+							"arabic": "شاحن؟",
+							"english": "a charger",
+							"transliteration": "shaahin?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Do you have? (masc.)"
+					]
+				},
+				{
+					"arabic": "وفين محل الشواحن؟",
+					"arabicTashkeel": "وِفِين مَحَلّ الشَّوَاحِن؟",
+					"english": "And where's the charger shop?",
+					"transliteration": "w-feen mahall ish-shawaahin?",
+					"wordAlignments": [
+						{
+							"arabic": "وفين",
+							"english": "and where",
+							"transliteration": "w-feen"
+						},
+						{
+							"arabic": "محل",
+							"english": "shop",
+							"transliteration": "mahall"
+						},
+						{
+							"arabic": "الشواحن؟",
+							"english": "chargers",
+							"transliteration": "ish-shawaahin?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Where?"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "How much is the first phone?",
+				"options": [
+					"100",
+					"200",
+					"300",
+					"400"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "What did you get?",
+			"targetWords": [
+				"I bought",
+				"discount",
+				"money",
+				"shopping cart"
+			],
+			"lines": [
+				{
+					"arabic": "اشتريت إيه؟",
+					"arabicTashkeel": "اِشْتَرِيت إِيه؟",
+					"english": "What did you buy?",
+					"transliteration": "ishtareet eh?",
+					"wordAlignments": [
+						{
+							"arabic": "اشتريت",
+							"english": "you bought",
+							"transliteration": "ishtareet"
+						},
+						{
+							"arabic": "إيه؟",
+							"english": "what",
+							"transliteration": "eh?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "اشتريت موبايل بخصم",
+					"arabicTashkeel": "اِشْتَرِيت مُوبَايِل بِخَصْم",
+					"english": "I bought a phone, with a discount!",
+					"transliteration": "ishtareet mobayl bi-khasm",
+					"wordAlignments": [
+						{
+							"arabic": "اشتريت",
+							"english": "I bought",
+							"transliteration": "ishtareet"
+						},
+						{
+							"arabic": "موبايل",
+							"english": "a phone",
+							"transliteration": "mobayl"
+						},
+						{
+							"arabic": "بخصم",
+							"english": "with a discount",
+							"transliteration": "bi-khasm"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I bought",
+						"discount"
+					]
+				},
+				{
+					"arabic": "لسه معاك فلوس؟",
+					"arabicTashkeel": "لِسَّه مَعَاك فُلُوس؟",
+					"english": "Do you still have money?",
+					"transliteration": "lissa ma'aak filoos?",
+					"wordAlignments": [
+						{
+							"arabic": "لسه",
+							"english": "still",
+							"transliteration": "lissa"
+						},
+						{
+							"arabic": "معاك",
+							"english": "with you",
+							"transliteration": "ma'aak"
+						},
+						{
+							"arabic": "فلوس؟",
+							"english": "money",
+							"transliteration": "filoos?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"money"
+					]
+				},
+				{
+					"arabic": "شوية هاتي عربية التسوق",
+					"arabicTashkeel": "شُوَيَّة هَاتِي عَرَبِيِّة التَّسَوُّق",
+					"english": "A little. Get a shopping cart.",
+					"transliteration": "shwayya haati 'arabiyyit it-tasawwu'",
+					"wordAlignments": [
+						{
+							"arabic": "شوية",
+							"english": "a little",
+							"transliteration": "shwayya"
+						},
+						{
+							"arabic": "هاتي",
+							"english": "bring (f)",
+							"transliteration": "haati"
+						},
+						{
+							"arabic": "عربية",
+							"english": "cart of",
+							"transliteration": "'arabiyyit"
+						},
+						{
+							"arabic": "التسوق",
+							"english": "shopping",
+							"transliteration": "it-tasawwu'"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"shopping cart"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "How did the learner get a good price?",
+				"options": [
+					"He bargained",
+					"There was a discount",
+					"Yasmin paid",
+					"It was free"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "One more shop",
+			"targetWords": [
+				"bag",
+				"store/shop"
+			],
+			"lines": [
+				{
+					"arabic": "محتاج شنطة؟",
+					"arabicTashkeel": "مِحْتَاج شَنْطَة؟",
+					"english": "Do you need a bag?",
+					"transliteration": "mihtaag shanta?",
+					"wordAlignments": [
+						{
+							"arabic": "محتاج",
+							"english": "you need",
+							"transliteration": "mihtaag"
+						},
+						{
+							"arabic": "شنطة؟",
+							"english": "a bag",
+							"transliteration": "shanta?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"bag"
+					]
+				},
+				{
+					"arabic": "أيوه شنطة واحدة المحل الجاي أنهي؟",
+					"arabicTashkeel": "أَيْوَه شَنْطَة وَاحْدَة الْمَحَلّ الْجَايّ أَنْهِي؟",
+					"english": "Yes, one bag. Which shop is next?",
+					"transliteration": "aywa shanta wahda il-mahall il-gayy anhi?",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "شنطة",
+							"english": "a bag",
+							"transliteration": "shanta"
+						},
+						{
+							"arabic": "واحدة",
+							"english": "one",
+							"transliteration": "wahda"
+						},
+						{
+							"arabic": "المحل",
+							"english": "the shop",
+							"transliteration": "il-mahall"
+						},
+						{
+							"arabic": "الجاي",
+							"english": "next",
+							"transliteration": "il-gayy"
+						},
+						{
+							"arabic": "أنهي؟",
+							"english": "which",
+							"transliteration": "anhi?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"bag",
+						"store/shop"
+					]
+				},
+				{
+					"arabic": "محل الشوز",
+					"arabicTashkeel": "مَحَلّ الشُّوز",
+					"english": "The shoe shop.",
+					"transliteration": "mahall ish-shooz",
+					"wordAlignments": [
+						{
+							"arabic": "محل",
+							"english": "shop",
+							"transliteration": "mahall"
+						},
+						{
+							"arabic": "الشوز",
+							"english": "the shoes",
+							"transliteration": "ish-shooz"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"store/shop"
+					]
+				}
+			]
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"supermarket"
+			],
+			"targetWords": [
+				"supermarket"
+			],
+			"prompt": {
+				"arabic": "رايح فين؟",
+				"arabicTashkeel": "رَايِح فِين؟",
+				"english": "Where are you going?",
+				"transliteration": "raayih feen?",
+				"wordAlignments": [
+					{
+						"arabic": "رايح",
+						"english": "going",
+						"transliteration": "raayih"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "السوبر ماركت",
+				"arabicTashkeel": "السُّوبَر مَارْكِت",
+				"english": "To the supermarket.",
+				"transliteration": "is-super market",
+				"wordAlignments": [
+					{
+						"arabic": "السوبر",
+						"english": "the super",
+						"transliteration": "is-super"
+					},
+					{
+						"arabic": "ماركت",
+						"english": "market",
+						"transliteration": "market"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I want (masc.)"
+			],
+			"targetWords": [
+				"I want (masc.)"
+			],
+			"prompt": {
+				"arabic": "عايز إيه؟",
+				"arabicTashkeel": "عَايِز إِيه؟",
+				"english": "What do you want?",
+				"transliteration": "'aayiz eh?",
+				"wordAlignments": [
+					{
+						"arabic": "عايز",
+						"english": "you want",
+						"transliteration": "'aayiz"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "عايز عيش ولبن",
+				"arabicTashkeel": "عَايِز عِيش وِلَبَن",
+				"english": "I want bread and milk.",
+				"transliteration": "'aayiz 'eesh w-laban",
+				"wordAlignments": [
+					{
+						"arabic": "عايز",
+						"english": "I want",
+						"transliteration": "'aayiz"
+					},
+					{
+						"arabic": "عيش",
+						"english": "bread",
+						"transliteration": "'eesh"
+					},
+					{
+						"arabic": "ولبن",
+						"english": "and milk",
+						"transliteration": "w-laban"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"How much is this?"
+			],
+			"targetWords": [
+				"How much is this?"
+			],
+			"prompt": {
+				"arabic": "القميص ده حلو",
+				"arabicTashkeel": "الْقَمِيص دَه حِلْو",
+				"english": "This shirt is nice.",
+				"transliteration": "il-'amees da hilw",
+				"wordAlignments": [
+					{
+						"arabic": "القميص",
+						"english": "the shirt",
+						"transliteration": "il-'amees"
+					},
+					{
+						"arabic": "ده",
+						"english": "this",
+						"transliteration": "da"
+					},
+					{
+						"arabic": "حلو",
+						"english": "nice",
+						"transliteration": "hilw"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بكام ده؟",
+				"arabicTashkeel": "بِكَام دَه؟",
+				"english": "How much is this?",
+				"transliteration": "bikaam da?",
+				"wordAlignments": [
+					{
+						"arabic": "بكام",
+						"english": "how much",
+						"transliteration": "bikaam"
+					},
+					{
+						"arabic": "ده؟",
+						"english": "this",
+						"transliteration": "da?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Do you have? (masc.)"
+			],
+			"targetWords": [
+				"Do you have? (masc.)"
+			],
+			"prompt": {
+				"arabic": "أهلا يا فندم",
+				"arabicTashkeel": "أَهْلًا يَا فَنْدِم",
+				"english": "Welcome, sir.",
+				"transliteration": "ahlan ya fandim",
+				"wordAlignments": [
+					{
+						"arabic": "أهلا",
+						"english": "welcome",
+						"transliteration": "ahlan"
+					},
+					{
+						"arabic": "يا",
+						"english": "(calling)",
+						"transliteration": "ya"
+					},
+					{
+						"arabic": "فندم",
+						"english": "sir",
+						"transliteration": "fandim"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "عندك ماية؟",
+				"arabicTashkeel": "عَنْدَك مَايَة؟",
+				"english": "Do you have water?",
+				"transliteration": "'andak mayya?",
+				"wordAlignments": [
+					{
+						"arabic": "عندك",
+						"english": "you have",
+						"transliteration": "'andak"
+					},
+					{
+						"arabic": "ماية؟",
+						"english": "water",
+						"transliteration": "mayya?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I bought",
+				"bag"
+			],
+			"targetWords": [
+				"I bought",
+				"bag"
+			],
+			"prompt": {
+				"arabic": "اشتريت إيه؟",
+				"arabicTashkeel": "اِشْتَرِيت إِيه؟",
+				"english": "What did you buy?",
+				"transliteration": "ishtareet eh?",
+				"wordAlignments": [
+					{
+						"arabic": "اشتريت",
+						"english": "you bought",
+						"transliteration": "ishtareet"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "اشتريت شنطة",
+				"arabicTashkeel": "اِشْتَرِيت شَنْطَة",
+				"english": "I bought a bag.",
+				"transliteration": "ishtareet shanta",
+				"wordAlignments": [
+					{
+						"arabic": "اشتريت",
+						"english": "I bought",
+						"transliteration": "ishtareet"
+					},
+					{
+						"arabic": "شنطة",
+						"english": "a bag",
+						"transliteration": "shanta"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"discount"
+			],
+			"targetWords": [
+				"discount"
+			],
+			"prompt": {
+				"arabic": "فيه خصم؟",
+				"arabicTashkeel": "فِيه خَصْم؟",
+				"english": "Is there a discount?",
+				"transliteration": "fih khasm?",
+				"wordAlignments": [
+					{
+						"arabic": "فيه",
+						"english": "is there",
+						"transliteration": "fih"
+					},
+					{
+						"arabic": "خصم؟",
+						"english": "a discount",
+						"transliteration": "khasm?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه خصم كبير",
+				"arabicTashkeel": "أَيْوَه خَصْم كْبِير",
+				"english": "Yes, a big discount.",
+				"transliteration": "aywa khasm kbeer",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "خصم",
+						"english": "a discount",
+						"transliteration": "khasm"
+					},
+					{
+						"arabic": "كبير",
+						"english": "big",
+						"transliteration": "kbeer"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"money"
+			],
+			"targetWords": [
+				"money"
+			],
+			"prompt": {
+				"arabic": "معاك فلوس؟",
+				"arabicTashkeel": "مَعَاك فُلُوس؟",
+				"english": "Have you got money?",
+				"transliteration": "ma'aak filoos?",
+				"wordAlignments": [
+					{
+						"arabic": "معاك",
+						"english": "with you",
+						"transliteration": "ma'aak"
+					},
+					{
+						"arabic": "فلوس؟",
+						"english": "money",
+						"transliteration": "filoos?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ معيش فلوس",
+				"arabicTashkeel": "لَأ مَعَيِش فُلُوس",
+				"english": "No, I haven't got any money.",
+				"transliteration": "la' ma'eesh filoos",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "معيش",
+						"english": "I don't have",
+						"transliteration": "ma'eesh"
+					},
+					{
+						"arabic": "فلوس",
+						"english": "money",
+						"transliteration": "filoos"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"mall"
+			],
+			"targetWords": [
+				"Where?",
+				"store/shop",
+				"mall"
+			],
+			"prompt": {
+				"arabic": "المحل فين؟",
+				"arabicTashkeel": "الْمَحَلّ فِين؟",
+				"english": "Where's the shop?",
+				"transliteration": "il-mahall feen?",
+				"wordAlignments": [
+					{
+						"arabic": "المحل",
+						"english": "the shop",
+						"transliteration": "il-mahall"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "في المول",
+				"arabicTashkeel": "فِي الْمُول",
+				"english": "In the mall.",
+				"transliteration": "fi il-mool",
+				"wordAlignments": [
+					{
+						"arabic": "في",
+						"english": "in",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "المول",
+						"english": "the mall",
+						"transliteration": "il-mool"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're in a phone-accessories shop in Mall of Arabia, looking for a new phone case.",
+		"studentRole": "a shopper",
+		"otherRole": "a shop assistant",
+		"goalEnglish": "Find a case you like at a good price.",
+		"missions": [
+			"Ask the price of something",
+			"Ask if there's a discount or something cheaper"
+		],
+		"targetWords": [
+			"How much is this?",
+			"Do you have? (masc.)",
+			"discount",
+			"I want (masc.)"
+		]
+	}
+}

@@ -1,0 +1,96 @@
+# eg-a2-u08 Means of Transportation (A2)
+@roles a=Ahmed (a coworker) ; b=You ; learner=b
+
+@conversation Getting to work
+a: How do you get to work? By car? = car
+بِتِيجِي / biteegi / you come | الشُّغْل / ish-shughl / to work | إِزَّاي؟ / izzaay? / how | بِالْعَرَبِيَّة؟ / bil-'arabiyya? / by car
+b: No, by bus or metro. = bus; metro/subway
+لَأ / la' / no | بِالْأُتُوبِيس / bil-utubees / by bus | أَوْ / aw / or | الْمِتْرُو / il-metro / the metro
+a: I take a taxi; the metro is crowded. = taxi; metro/subway
+أَنَا / ana / I | بَاخُد / baakhud / take | تَاكْسِي / taksi / a taxi | الْمِتْرُو / il-metro / the metro | زَحْمَة / zahma / crowded
+b: A taxi every day? That's expensive! = taxi
+تَاكْسِي / taksi / a taxi | كُلّ / kull / every | يُوم؟ / yoom? / day | غَالِي / ghaali / expensive
+?: How does Ahmed get to work? | By car | By bus | *By taxi | By metro
+
+@conversation Longer trips
+a: My brother has a motorcycle. = motorcycle
+أَخُويَا / akhooya / my brother | عَنْدُه / 'andu / has | مُوتُوسِيكْل / motoseekl / a motorcycle
+b: And to Alexandria: the train or a flight? = train; flight/aviation
+وِلِإِسْكِنْدِرِيَّة / w-li-iskindiriyya / and to Alexandria | الْقَطْر / il-'atr / the train | وَلَّا / walla / or | الطَّيَرَان؟ / it-tayaraan? / flying
+a: The train is better. = train
+الْقَطْر / il-'atr / the train | أَحْسَن / ahsan / better
+b: And in Zamalek I walk. = I walk
+وِفِي / w-fi / and in | الزَّمَالِك / iz-zamaalik / Zamalek | بَمْشِي / bamshi / I walk
+?: How does Ahmed recommend going to Alexandria? | By plane | *By train | By motorcycle | By car
+
+@conversation To Tahrir
+a: How do I get to Tahrir from here? = How do I go to...?
+إِزَّاي / izzaay / how | أَرُوح / arooh / do I go | التَّحْرِير / it-tahreer / Tahrir | مِن / min / from | هِنَا؟ / hina? / here
+b: I take the metro and get off at Sadat. = I ride/take (a vehicle); I get off/down
+بَرْكَب / barkab / I take | الْمِتْرُو / il-metro / the metro | وِبَنْزِل / w-banzil / and I get off | فِي / fi / at | السَّادَات / is-sadaat / Sadat
+a: Do you change lines? =
+بِتْغَيَّر؟ / bitghayyar? / you change
+b: Yes, I change at Shohada. = I change (vehicle)
+أَيْوَه / aywa / yes | بَغَيَّر / baghayyar / I change | فِي / fi / at | الشُّهَدَا / ish-shuhada / Shohada
+?: Where does the learner get off? | Shohada | *Sadat | Dokki | Giza
+
+@conversation To the airport
+b: I want to go to the airport. Is it far? = I want to go
+عَايِز / 'aayiz / I want | أَرُوح / arooh / to go | الْمَطَار / il-mataar / the airport | هُوَّ / huwwa / is it | بِعِيد؟ / bi'eed? / far
+a: It's a long distance. Take a taxi from the station. = distance; station; taxi
+الْمَسَافَة / il-masaafa / the distance | كْبِيرَة / kbeera / big | خُد / khud / take | تَاكْسِي / taksi / a taxi | مِن / min / from | الْمَحَطَّة / il-mahatta / the station
+b: Which station? = station
+أَنْهِي / anhi / which | مَحَطَّة؟ / mahatta? / station
+a: The last metro station. = station
+آخِر / aakhir / the last | مَحَطَّة / mahatta / station | مِتْرُو / metro / metro
+?: Why should the learner take a taxi? | The metro is closed | *The airport is far | It's cheaper | It's raining
+
+@exchange
+>: How do you get to work? =
+بِتْرُوح / bitrooh / you go | الشُّغْل / ish-shughl / work | إِزَّاي؟ / izzaay? / how
+<: By car. = car
+بِالْعَرَبِيَّة / bil-'arabiyya / by car
+
+@exchange
+>: Bus or metro? = bus; metro/subway
+أُتُوبِيس / utubees / bus | وَلَّا / walla / or | مِتْرُو؟ / metro? / metro
+<: The metro. = metro/subway
+الْمِتْرُو / il-metro / the metro
+
+@exchange
+>: Is it far? =
+بِعِيد؟ / bi'eed? / far
+<: Yes, take a taxi. = taxi
+أَيْوَه / aywa / yes | خُد / khud / take | تَاكْسِي / taksi / a taxi
+
+@exchange
+>: Do you have a car? = car
+عَنْدَك / 'andak / you have | عَرَبِيَّة؟ / 'arabiyya? / a car
+<: No, I walk. = I walk
+لَأ / la' / no | بَمْشِي / bamshi / I walk
+
+@exchange
+>: Where do you get off? =
+بِتِنْزِل / bitinzil / you get off | فِين؟ / feen? / where
+<: I get off at the station. = I get off/down; station
+بَنْزِل / banzil / I get off | فِي / fi / at | الْمَحَطَّة / il-mahatta / the station
+
+@exchange
+>: Where do you want to go? =
+عَايِز / 'aayiz / you want | تِرُوح / tirooh / to go | فِين؟ / feen? / where
+<: I want to go to Giza. = I want to go
+عَايِز / 'aayiz / I want | أَرُوح / arooh / to go | الْجِيزَة / ig-geeza / Giza
+
+@exchange
+>: Excuse me. =
+لَوْ / law / if | سَمَحْت / samaht / you allow
+<: How do I get to the station? = How do I go to...?; station
+إِزَّاي / izzaay / how | أَرُوح / arooh / do I go | الْمَحَطَّة؟ / il-mahatta? / the station
+
+@roleplay
+situation: You need to get to a meeting in Heliopolis and ask your coworker Ahmed for the best way to get there.
+studentRole: a coworker who doesn't know the way
+otherRole: Ahmed, a coworker who knows Cairo well
+goalEnglish: Work out how you'll get to Heliopolis.
+missions: Ask how to get there ; Say which transport you'll take and where you'll get off
+targetWords: How do I go to...? ; I ride/take (a vehicle) ; I get off/down ; metro/subway ; station
