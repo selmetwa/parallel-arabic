@@ -1,0 +1,111 @@
+# eg-b1-u09 At the Hotel (B1)
+@roles a=Mr. Tamer (the receptionist) ; b=You ; learner=b
+
+@conversation Checking in
+b: Good evening. Do you have a room? = room
+مَسَاء / masaa' / evening | الْخِير / il-kheer / good | عَنْدُكُو / 'anduku / you have | أُوضَة؟ / ooda? / a room
+a: A single room or a double room? = single room; double room
+أُوضَة / ooda / a room | سِنْجِل / single / single | وَلَّا / walla / or | أُوضَة / ooda / a room | دَبِل؟ / dabil? / double
+b: A double room, please. Is there a swimming pool? = double room; swimming pool
+أُوضَة / ooda / a room | دَبِل / dabil / double | لَوْ / law / if | سَمَحْت / samaht / you allow | فِيه / fih / is there | حَمَّام / hammaam / a pool | سِبَاحَة؟ / sibaaha? / swimming
+a: Yes, the pool is on the roof. = swimming pool
+أَيْوَه / aywa / yes | حَمَّام / hammaam / the pool | السِّبَاحَة / is-sibaaha / swimming | فُوق / foo' / on | السَّطْح / is-sath / the roof
+?: Where is the pool? | In the garden | *On the roof | There isn't one | Next to the room
+
+@conversation Booking
+b: I'd like to book for my wife and me. Is breakfast included? = I want to book; breakfast
+عَايِز / 'aayiz / I want | أَحْجِز / ahgiz / to book | لِيَّا / liyya / for me | وِلِمِرَاتِي / w-li-miraati / and my wife | الْفِطَار / il-fitaar / breakfast | مَعَاهَا؟ / ma'aaha? / with it
+a: Yes, breakfast is from seven to ten. = breakfast
+أَيْوَه / aywa / yes | الْفِطَار / il-fitaar / breakfast | مِن / min / from | سَبْعَة / sab'a / seven | لِعَشَرَة / li-'ashara / to ten
+b: Is there Wi-Fi? = Is there Wi-Fi?
+فِيه / fih / is there | وَاي / wai / Wi | فَاي؟ / fai? / Fi
+a: Yes, free Wi-Fi, and room service until midnight. = room service
+أَيْوَه / aywa / yes | وَاي / wai / Wi | فَاي / fai / Fi | بِبَلَاش / bibalaash / free | وِخِدْمِة / w-khidmit / and service of | الْغُرَف / il-ghuraf / the rooms | لِحَدّ / lihadd / until | نُصّ / nuss / half | اللِّيل / il-leel / the night
+?: Until when is there room service? | Ten | *Midnight | Seven | All night
+
+@conversation A problem
+b: Excuse me, the room isn't clean. Can I see another room? = The room is not clean.; Can I see the room?
+لَوْ / law / if | سَمَحْت / samaht / you allow | الْأُوضَة / il-ooda / the room | مِش / mish / not | نِضِيفَة / nideefa / clean | مُمْكِن / mumkin / can I | أَشُوف / ashoof / see | أُوضَة / ooda / a room | تَانْيَة؟ / tanya? / another
+a: I'm so sorry, of course. How many nights? = How many nights?
+آسْفِين / asfeen / we're sorry | جِدًّا / giddan / very | طَبْعًا / tab'an / of course | كَام / kaam / how many | لِيلَة؟ / leela? / nights
+b: Three nights. Can I have the bill at the end? = the bill
+تَلَات / talat / three | لَيَالِي / layaali / nights | مُمْكِن / mumkin / can I have | الْفَاتُورَة / il-fatoora / the bill | فِي / fi / at | الْآخِر؟ / il-aakhir? / the end
+a: Of course, the bill will be at reception. = the bill
+طَبْعًا / tab'an / of course | الْفَاتُورَة / il-fatoora / the bill | هَتِبْقَى / hatib'a / will be | فِي / fi / at | الِاسْتِقْبَال / il-istiqbaal / reception
+?: How many nights will the learner stay? | One | Two | *Three | A week
+
+@conversation No hot water
+b: Sorry to bother you again: the water isn't hot. = The water is not hot.
+آسِف / aasif / sorry | تَانِي / taani / again | الْمَايَة / il-mayya / the water | مِش / mish / not | سُخْنَة / sukhna / hot
+a: We'll fix it right away. = 
+هَنْصَلَّحْهَا / hansallahha / we'll fix it | حَالًا / haalan / right away
+b: Thank you. = 
+شُكْرًا / shukran / thank you
+
+@exchange
+>: Welcome to the hotel. =
+أَهْلًا / ahlan / welcome | بِيك / beek / to you | فِي / fi / in | الْفُنْدُق / il-funduq / the hotel
+<: I'd like to book a room. = I want to book; room
+عَايِز / 'aayiz / I want | أَحْجِز / ahgiz / to book | أُوضَة / ooda / a room
+
+@exchange
+>: Single or double? = single room; double room
+سِنْجِل / single / single | وَلَّا / walla / or | دَبِل؟ / dabil? / double
+<: A single room. = single room
+أُوضَة / ooda / a room | سِنْجِل / single / single
+
+@exchange
+>: Would you like breakfast? = breakfast
+عَايِز / 'aayiz / you want | فِطَار؟ / fitaar? / breakfast
+<: Yes, breakfast please. = breakfast
+أَيْوَه / aywa / yes | فِطَار / fitaar / breakfast | لَوْ / law / if | سَمَحْت / samaht / you allow
+
+@exchange
+>: Anything else? =
+حَاجَة / haaga / something | تَانْيَة؟ / tanya? / else
+<: Is there Wi-Fi? = Is there Wi-Fi?
+فِيه / fih / is there | وَاي / wai / Wi | فَاي؟ / fai? / Fi
+
+@exchange
+>: How's the room? =
+الْأُوضَة / il-ooda / the room | عَامْلَة / 'amla / like | إِيه؟ / eh? / what
+<: The room isn't clean. = The room is not clean.
+الْأُوضَة / il-ooda / the room | مِش / mish / not | نِضِيفَة / nideefa / clean
+
+@exchange
+>: Here's your key. =
+دَه / da / this is | الْمُفْتَاح / il-muftaah / the key
+<: Can I see the room first? = Can I see the room?
+مُمْكِن / mumkin / can I | أَشُوف / ashoof / see | الْأُوضَة / il-ooda / the room | الْأَوِّل؟ / il-awwil? / first
+
+@exchange
+>: Your stay is over. =
+إِقَامْتَك / iqamtak / your stay | خِلْصِت / khilsit / is over
+<: Can I have the bill? = the bill
+مُمْكِن / mumkin / can I have | الْفَاتُورَة؟ / il-fatoora? / the bill
+
+@exchange
+>: Is everything OK? =
+كُلُّه / kullu / everything | تَمَام؟ / tamaam? / OK
+<: No, the water isn't hot. = The water is not hot.
+لَأ / la' / no | الْمَايَة / il-mayya / the water | مِش / mish / not | سُخْنَة / sukhna / hot
+
+@exchange
+>: Do you want to swim? = 
+عَايِز / 'aayiz / you want | تِعُوم؟ / ti'oom? / to swim
+<: Yes, where's the swimming pool? = swimming pool
+أَيْوَه / aywa / yes | فِين / feen / where | حَمَّام / hammaam / the pool | السِّبَاحَة؟ / is-sibaaha? / swimming
+
+@exchange
+>: Do you need anything? =
+مِحْتَاج / mihtaag / you need | حَاجَة؟ / haaga? / anything
+<: Room service, please. = room service
+خِدْمِة / khidmit / service of | الْغُرَف / il-ghuraf / the rooms | لَوْ / law / if | سَمَحْت / samaht / you allow
+
+@roleplay
+situation: You've just arrived at a hotel in Luxor late in the evening. You go to reception to check in, and later there's a problem with your room.
+studentRole: a hotel guest
+otherRole: Mr. Tamer, a polite receptionist
+goalEnglish: Get a room and sort out any problems.
+missions: Book a room and ask about breakfast or Wi-Fi ; Complain about a problem with the room
+targetWords: I want to book ; double room ; breakfast ; The room is not clean. ; The water is not hot.

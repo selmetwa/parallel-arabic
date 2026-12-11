@@ -1,0 +1,100 @@
+# eg-b1-u11 Professions and Jobs (B1)
+@roles a=Dina (a new acquaintance) ; b=You ; learner=b
+
+@conversation What do you do?
+a: What do you do? Are you an engineer? = engineer
+بِتِشْتَغَل / bitishtaghal / you work | إِيه؟ / eh? / what | إِنْتَ / inta / you | مُهَنْدِس؟ / muhandis? / an engineer
+b: No, I'm a doctor. And you? = doctor
+لَأ / la' / no | أَنَا / ana / I'm | دُكْتُور / doktoor / a doctor | وِانْتِي؟ / w-inti? / and you
+a: I'm an engineer, and my sister is a doctor. = engineer (female); doctor (female)
+أَنَا / ana / I'm | مُهَنْدِسَة / muhandisa / an engineer (f) | وِأُخْتِي / w-okhti / and my sister | دُكْتُورَة / doktoora / a doctor (f)
+b: An engineer and a doctor, wow! = engineer (female); doctor (female)
+مُهَنْدِسَة / muhandisa / an engineer (f) | وِدُكْتُورَة / w-doktoora / and a doctor (f) | يَا / ya / oh | سَلَام / salaam / wow
+?: What does Dina do? | She's a doctor | *She's an engineer | She's a teacher | She's a lawyer
+
+@conversation Families
+a: And your family? =
+وِعِيلْتَك؟ / w-'eeltak? / and your family
+b: My father is a teacher and my mother is a teacher too. = teacher; teacher (female)
+أَبُويَا / abooya / my father | مُدَرِّس / mudarris / a teacher | وِأُمِّي / w-ommi / and my mother | مُدَرِّسَة / mudarrisa / a teacher (f) | كَمَان / kamaan / too
+a: My father's a lawyer, and my aunt is a lawyer too. = lawyer; lawyer (female)
+أَبُويَا / abooya / my father | مُحَامِي / muhaami / a lawyer | وِخَالْتِي / w-khalti / and my aunt | مُحَامِيَة / muhamiya / a lawyer (f) | كَمَان / kamaan / too
+b: Lots of lawyers in your family! = lawyer
+مُحَامِيِّين / muhamiyyeen / lawyers | كْتِير / kteer / many | فِي / fi / in | عِيلْتِك / 'eeltik / your family
+?: What do the learner's parents do? | They're doctors | *They're teachers | They're lawyers | They're engineers
+
+@conversation Where they work
+a: How's work? = work/job
+الشُّغْل / ish-shughl / work | عَامِل / 'aamil / doing | إِيه؟ / eh? / what
+b: Busy. My brother works at a big company. = he works; company
+زَحْمَة / zahma / busy | أَخُويَا / akhooya / my brother | بِيِشْتَغَل / biyishtaghal / works | فِي / fi / at | شِرْكَة / shirka / a company | كْبِيرَة / kbeera / big
+a: And your sister? =
+وِأُخْتَك؟ / w-okhtak? / and your sister
+b: She works from home. = she works
+بِتِشْتَغَل / bitishtaghal / she works | مِن / min / from | الْبِيت / il-beet / home
+?: Where does the learner's sister work? | At a company | At a school | *From home | At a hospital
+
+@conversation Workplaces
+a: Where's your office? = office
+مَكْتَبَك / maktabak / your office | فِين؟ / feen? / where
+b: I don't have an office; I work at a hospital. = office; hospital
+مَعَنْدِيش / ma'andeesh / I don't have | مَكْتَب / maktab / an office | بَشْتَغَل / bashtaghal / I work | فِي / fi / at | مُسْتَشْفَى / mustashfa / a hospital
+a: My mother works at a school near the hospital. = she works; school; hospital
+أُمِّي / ommi / my mother | بِتِشْتَغَل / bitishtaghal / works | فِي / fi / at | مَدْرَسَة / madrasa / a school | جَنْب / gamb / next to | الْمُسْتَشْفَى / il-mustashfa / the hospital
+?: Where does Dina's mother work? | At a hospital | *At a school | At an office | At home
+
+@exchange
+>: What do you do? =
+بِتِشْتَغَل / bitishtaghal / you work | إِيه؟ / eh? / what
+<: I'm an engineer. = engineer
+أَنَا / ana / I'm | مُهَنْدِس / muhandis / an engineer
+
+@exchange
+>: Is your sister a doctor? = doctor (female)
+أُخْتَك / okhtak / your sister | دُكْتُورَة؟ / doktoora? / a doctor (f)
+<: No, she's an engineer. = engineer (female)
+لَأ / la' / no | مُهَنْدِسَة / muhandisa / an engineer (f)
+
+@exchange
+>: What does your father do? =
+أَبُوك / aboog / your father | بِيِشْتَغَل / biyishtaghal / works | إِيه؟ / eh? / what
+<: He's a teacher. = teacher
+مُدَرِّس / mudarris / a teacher
+
+@exchange
+>: I need a lawyer. = lawyer
+أَنَا / ana / I | مِحْتَاج / mihtaag / need | مُحَامِي / muhaami / a lawyer
+<: My aunt is a lawyer. = lawyer (female)
+خَالْتِي / khalti / my aunt | مُحَامِيَة / muhamiya / a lawyer (f)
+
+@exchange
+>: Where does he work? = he works
+بِيِشْتَغَل / biyishtaghal / he works | فِين؟ / feen? / where
+<: He works at a company. = he works; company
+بِيِشْتَغَل / biyishtaghal / he works | فِي / fi / at | شِرْكَة / shirka / a company
+
+@exchange
+>: Where does your mother work? =
+أُمَّك / ommak / your mother | بِتِشْتَغَل / bitishtaghal / works | فِين؟ / feen? / where
+<: She works at a school. = she works; school
+بِتِشْتَغَل / bitishtaghal / she works | فِي / fi / at | مَدْرَسَة / madrasa / a school
+
+@exchange
+>: Is the doctor in his office? = doctor; office
+الدُّكْتُور / id-doktoor / the doctor | فِي / fi / in | مَكْتَبُه؟ / maktabu? / his office
+<: No, he's at the hospital. = hospital
+لَأ / la' / no | فِي / fi / at | الْمُسْتَشْفَى / il-mustashfa / the hospital
+
+@exchange
+>: Do you like your job? = work/job
+بِتْحِبّ / bithibb / you like | شُغْلَك؟ / shughlak? / your work
+<: Yes, I love my work. = work/job
+أَيْوَه / aywa / yes | بَحِبّ / bahibb / I love | شُغْلِي / shughli / my work
+
+@roleplay
+situation: You're at a friend's wedding in Nasr City, sitting at a table with people you've just met. Everyone is asking what everyone else does.
+studentRole: a wedding guest
+otherRole: Dina, a chatty guest at your table
+goalEnglish: Make small talk about work and families.
+missions: Say what you do for work ; Ask what someone in her family does
+targetWords: work/job ; he works ; she works ; company ; engineer
