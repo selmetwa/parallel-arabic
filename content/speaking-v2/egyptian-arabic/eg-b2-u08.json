@@ -1,0 +1,1267 @@
+{
+	"roles": {
+		"a": "Mr. Khaled (the hiring manager)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Your background",
+			"targetWords": [
+				"experience",
+				"qualifications",
+				"skills",
+				"salary"
+			],
+			"lines": [
+				{
+					"arabic": "احكيلي عن خبرتك",
+					"arabicTashkeel": "اِحْكِيلِي عَن خِبْرِتَك",
+					"english": "Tell me about your experience.",
+					"transliteration": "ihkeeli 'an khibritak",
+					"wordAlignments": [
+						{
+							"arabic": "احكيلي",
+							"english": "tell me",
+							"transliteration": "ihkeeli"
+						},
+						{
+							"arabic": "عن",
+							"english": "about",
+							"transliteration": "'an"
+						},
+						{
+							"arabic": "خبرتك",
+							"english": "your experience",
+							"transliteration": "khibritak"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"experience"
+					]
+				},
+				{
+					"arabic": "عندي خمس سنين خبرة في التسويق ومن مؤهلاتي ماجستير",
+					"arabicTashkeel": "عَنْدِي خَمَس سِنِين خِبْرَة فِي التَّسْوِيق وِمِن مُؤَهِّلَاتِي مَاجِسْتِير",
+					"english": "I have five years' experience in marketing, and my qualifications include a master's.",
+					"transliteration": "'andi khamas sineen khibra fi it-taswee' w-min mu'ahhilaati majisteer",
+					"wordAlignments": [
+						{
+							"arabic": "عندي",
+							"english": "I have",
+							"transliteration": "'andi"
+						},
+						{
+							"arabic": "خمس",
+							"english": "five",
+							"transliteration": "khamas"
+						},
+						{
+							"arabic": "سنين",
+							"english": "years",
+							"transliteration": "sineen"
+						},
+						{
+							"arabic": "خبرة",
+							"english": "experience",
+							"transliteration": "khibra"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "التسويق",
+							"english": "marketing",
+							"transliteration": "it-taswee'"
+						},
+						{
+							"arabic": "ومن",
+							"english": "and among",
+							"transliteration": "w-min"
+						},
+						{
+							"arabic": "مؤهلاتي",
+							"english": "my qualifications",
+							"transliteration": "mu'ahhilaati"
+						},
+						{
+							"arabic": "ماجستير",
+							"english": "a master's",
+							"transliteration": "majisteer"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"experience",
+						"qualifications"
+					]
+				},
+				{
+					"arabic": "إيه أقوى مهاراتك؟",
+					"arabicTashkeel": "إِيه أَقْوَى مَهَارَاتَك؟",
+					"english": "What are your strongest skills?",
+					"transliteration": "eh a'wa maharaatak?",
+					"wordAlignments": [
+						{
+							"arabic": "إيه",
+							"english": "what",
+							"transliteration": "eh"
+						},
+						{
+							"arabic": "أقوى",
+							"english": "the strongest",
+							"transliteration": "a'wa"
+						},
+						{
+							"arabic": "مهاراتك؟",
+							"english": "your skills",
+							"transliteration": "maharaatak?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"skills"
+					]
+				},
+				{
+					"arabic": "التواصل والتخطيط وبالنسبة للمرتب؟",
+					"arabicTashkeel": "التَّوَاصُل وِالتَّخْطِيط وِبِالنِّسْبَة لِلْمُرَتَّب؟",
+					"english": "Communication and planning. And what about the salary?",
+					"transliteration": "it-tawaasul wit-takhteet w-bin-nisba lil-murattab?",
+					"wordAlignments": [
+						{
+							"arabic": "التواصل",
+							"english": "communication",
+							"transliteration": "it-tawaasul"
+						},
+						{
+							"arabic": "والتخطيط",
+							"english": "and planning",
+							"transliteration": "wit-takhteet"
+						},
+						{
+							"arabic": "وبالنسبة",
+							"english": "and regarding",
+							"transliteration": "w-bin-nisba"
+						},
+						{
+							"arabic": "للمرتب؟",
+							"english": "the salary",
+							"transliteration": "lil-murattab?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"salary"
+					]
+				},
+				{
+					"arabic": "هنتكلم في المرتب بعدين",
+					"arabicTashkeel": "هَنِتْكَلِّم فِي الْمُرَتَّب بَعْدِين",
+					"english": "We'll talk about the salary later.",
+					"transliteration": "hanitkallim fi il-murattab ba'deen",
+					"wordAlignments": [
+						{
+							"arabic": "هنتكلم",
+							"english": "we'll talk",
+							"transliteration": "hanitkallim"
+						},
+						{
+							"arabic": "في",
+							"english": "about",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "المرتب",
+							"english": "the salary",
+							"transliteration": "il-murattab"
+						},
+						{
+							"arabic": "بعدين",
+							"english": "later",
+							"transliteration": "ba'deen"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"salary"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "How many years of experience does the learner have?",
+				"options": [
+					"Three",
+					"Five",
+					"Seven",
+					"Ten"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Why this job?",
+			"targetWords": [
+				"opportunity",
+				"challenge",
+				"bonus/reward",
+				"work environment"
+			],
+			"lines": [
+				{
+					"arabic": "عايز الوظيفة دي ليه؟",
+					"arabicTashkeel": "عَايِز الْوَظِيفَة دِي لِيه؟",
+					"english": "Why do you want this job?",
+					"transliteration": "'aayiz il-wazeefa di leh?",
+					"wordAlignments": [
+						{
+							"arabic": "عايز",
+							"english": "you want",
+							"transliteration": "'aayiz"
+						},
+						{
+							"arabic": "الوظيفة",
+							"english": "the job",
+							"transliteration": "il-wazeefa"
+						},
+						{
+							"arabic": "دي",
+							"english": "this",
+							"transliteration": "di"
+						},
+						{
+							"arabic": "ليه؟",
+							"english": "why",
+							"transliteration": "leh?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "دي فرصة كبيرة وتحدي جديد بالنسبالي",
+					"arabicTashkeel": "دِي فُرْصَة كْبِيرَة وِتَحَدِّي جِدِيد بِالنِّسْبَالِي",
+					"english": "It's a big opportunity and a new challenge for me.",
+					"transliteration": "di fursa kbeera w-tahaddi gideed bin-nisbaali",
+					"wordAlignments": [
+						{
+							"arabic": "دي",
+							"english": "it's",
+							"transliteration": "di"
+						},
+						{
+							"arabic": "فرصة",
+							"english": "an opportunity",
+							"transliteration": "fursa"
+						},
+						{
+							"arabic": "كبيرة",
+							"english": "big",
+							"transliteration": "kbeera"
+						},
+						{
+							"arabic": "وتحدي",
+							"english": "and a challenge",
+							"transliteration": "w-tahaddi"
+						},
+						{
+							"arabic": "جديد",
+							"english": "new",
+							"transliteration": "gideed"
+						},
+						{
+							"arabic": "بالنسبالي",
+							"english": "for me",
+							"transliteration": "bin-nisbaali"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"opportunity",
+						"challenge"
+					]
+				},
+				{
+					"arabic": "فيه كمان مكافأة سنوية",
+					"arabicTashkeel": "فِيه كَمَان مُكَافْأَة سَنَوِيَّة",
+					"english": "There's also a yearly bonus.",
+					"transliteration": "fih kamaan mukaf'a sanawiyya",
+					"wordAlignments": [
+						{
+							"arabic": "فيه",
+							"english": "there's",
+							"transliteration": "fih"
+						},
+						{
+							"arabic": "كمان",
+							"english": "also",
+							"transliteration": "kamaan"
+						},
+						{
+							"arabic": "مكافأة",
+							"english": "a bonus",
+							"transliteration": "mukaf'a"
+						},
+						{
+							"arabic": "سنوية",
+							"english": "yearly",
+							"transliteration": "sanawiyya"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"bonus/reward"
+					]
+				},
+				{
+					"arabic": "حلو بيئة العمل عاملة إزاي؟",
+					"arabicTashkeel": "حِلْو بِيئِة الْعَمَل عَامْلَة إِزَّاي؟",
+					"english": "Great. What's the work environment like?",
+					"transliteration": "hilw bee'it il-'amal 'amla izzaay?",
+					"wordAlignments": [
+						{
+							"arabic": "حلو",
+							"english": "great",
+							"transliteration": "hilw"
+						},
+						{
+							"arabic": "بيئة",
+							"english": "the environment of",
+							"transliteration": "bee'it"
+						},
+						{
+							"arabic": "العمل",
+							"english": "work",
+							"transliteration": "il-'amal"
+						},
+						{
+							"arabic": "عاملة",
+							"english": "like",
+							"transliteration": "'amla"
+						},
+						{
+							"arabic": "إزاي؟",
+							"english": "how",
+							"transliteration": "izzaay?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"work environment"
+					]
+				},
+				{
+					"arabic": "ودية وشبابية",
+					"arabicTashkeel": "وِدِّيَّة وِشَبَابِيَّة",
+					"english": "Friendly and young.",
+					"transliteration": "widdiyya w-shababiyya",
+					"wordAlignments": [
+						{
+							"arabic": "ودية",
+							"english": "friendly",
+							"transliteration": "widdiyya"
+						},
+						{
+							"arabic": "وشبابية",
+							"english": "and young",
+							"transliteration": "w-shababiyya"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				}
+			],
+			"comprehension": {
+				"question": "What extra does the company offer?",
+				"options": [
+					"A car",
+					"A yearly bonus",
+					"Free lunch",
+					"Longer holidays"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The role",
+			"targetWords": [
+				"responsibilities",
+				"working hours",
+				"career development",
+				"personal interview"
+			],
+			"lines": [
+				{
+					"arabic": "إيه المسؤوليات الأساسية؟",
+					"arabicTashkeel": "إِيه الْمَسْؤُولِيَّات الْأَسَاسِيَّة؟",
+					"english": "What are the main responsibilities?",
+					"transliteration": "eh il-mas'uliyyaat il-asasiyya?",
+					"wordAlignments": [
+						{
+							"arabic": "إيه",
+							"english": "what",
+							"transliteration": "eh"
+						},
+						{
+							"arabic": "المسؤوليات",
+							"english": "the responsibilities",
+							"transliteration": "il-mas'uliyyaat"
+						},
+						{
+							"arabic": "الأساسية؟",
+							"english": "main",
+							"transliteration": "il-asasiyya?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"responsibilities"
+					]
+				},
+				{
+					"arabic": "إدارة فريق من خمس أفراد ومواعيد العمل من تسعة لخمسة",
+					"arabicTashkeel": "إِدَارِة فَرِيق مِن خَمَس أَفْرَاد وِمَوَاعِيد الْعَمَل مِن تِسْعَة لِخَمْسَة",
+					"english": "Managing a team of five. The working hours are nine to five.",
+					"transliteration": "idaarit faree' min khamas afraad w-mawa'eed il-'amal min tis'a li-khamsa",
+					"wordAlignments": [
+						{
+							"arabic": "إدارة",
+							"english": "managing",
+							"transliteration": "idaarit"
+						},
+						{
+							"arabic": "فريق",
+							"english": "a team",
+							"transliteration": "faree'"
+						},
+						{
+							"arabic": "من",
+							"english": "of",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "خمس",
+							"english": "five",
+							"transliteration": "khamas"
+						},
+						{
+							"arabic": "أفراد",
+							"english": "people",
+							"transliteration": "afraad"
+						},
+						{
+							"arabic": "ومواعيد",
+							"english": "and the hours of",
+							"transliteration": "w-mawa'eed"
+						},
+						{
+							"arabic": "العمل",
+							"english": "work",
+							"transliteration": "il-'amal"
+						},
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "تسعة",
+							"english": "nine",
+							"transliteration": "tis'a"
+						},
+						{
+							"arabic": "لخمسة",
+							"english": "to five",
+							"transliteration": "li-khamsa"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"working hours"
+					]
+				},
+				{
+					"arabic": "فيه تطور مهني؟",
+					"arabicTashkeel": "فِيه تَطَوُّر مِهَنِي؟",
+					"english": "Is there room for career development?",
+					"transliteration": "fih tatawwur mihani?",
+					"wordAlignments": [
+						{
+							"arabic": "فيه",
+							"english": "is there",
+							"transliteration": "fih"
+						},
+						{
+							"arabic": "تطور",
+							"english": "development",
+							"transliteration": "tatawwur"
+						},
+						{
+							"arabic": "مهني؟",
+							"english": "career",
+							"transliteration": "mihani?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"career development"
+					]
+				},
+				{
+					"arabic": "أيوه بعد المقابلة الشخصية مع المدير",
+					"arabicTashkeel": "أَيْوَه بَعْد الْمُقَابْلَة الشَّخْصِيَّة مَعَ الْمُدِير",
+					"english": "Yes, after the personal interview with the director.",
+					"transliteration": "aywa ba'd il-mu'abla ish-shakhsiyya ma'a il-mudeer",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "بعد",
+							"english": "after",
+							"transliteration": "ba'd"
+						},
+						{
+							"arabic": "المقابلة",
+							"english": "the interview",
+							"transliteration": "il-mu'abla"
+						},
+						{
+							"arabic": "الشخصية",
+							"english": "personal",
+							"transliteration": "ish-shakhsiyya"
+						},
+						{
+							"arabic": "مع",
+							"english": "with",
+							"transliteration": "ma'a"
+						},
+						{
+							"arabic": "المدير",
+							"english": "the director",
+							"transliteration": "il-mudeer"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"personal interview"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "How big is the team?",
+				"options": [
+					"Three people",
+					"Five people",
+					"Ten people",
+					"No team"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The future",
+			"targetWords": [
+				"career future",
+				"I applied for a job"
+			],
+			"lines": [
+				{
+					"arabic": "شايف مستقبلك الوظيفي فين؟",
+					"arabicTashkeel": "شَايِف مُسْتَقْبَلَك الْوَظِيفِي فِين؟",
+					"english": "Where do you see your career going?",
+					"transliteration": "shaayif mustaqbalak il-wazeefi feen?",
+					"wordAlignments": [
+						{
+							"arabic": "شايف",
+							"english": "you see",
+							"transliteration": "shaayif"
+						},
+						{
+							"arabic": "مستقبلك",
+							"english": "your future",
+							"transliteration": "mustaqbalak"
+						},
+						{
+							"arabic": "الوظيفي",
+							"english": "career",
+							"transliteration": "il-wazeefi"
+						},
+						{
+							"arabic": "فين؟",
+							"english": "where",
+							"transliteration": "feen?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"career future"
+					]
+				},
+				{
+					"arabic": "في شركة كبيرة زي شركتكو عشان كده قدمت على الوظيفة",
+					"arabicTashkeel": "فِي شِرْكَة كْبِيرَة زَيّ شِرْكِتْكُو عَشَان كِدَه قَدِّمْت عَلَى الْوَظِيفَة",
+					"english": "In a big company like yours. That's why I applied for the job.",
+					"transliteration": "fi shirka kbeera zayy shirkitku 'ashaan kida 'addimt 'ala il-wazeefa",
+					"wordAlignments": [
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "شركة",
+							"english": "a company",
+							"transliteration": "shirka"
+						},
+						{
+							"arabic": "كبيرة",
+							"english": "big",
+							"transliteration": "kbeera"
+						},
+						{
+							"arabic": "زي",
+							"english": "like",
+							"transliteration": "zayy"
+						},
+						{
+							"arabic": "شركتكو",
+							"english": "yours",
+							"transliteration": "shirkitku"
+						},
+						{
+							"arabic": "عشان",
+							"english": "for",
+							"transliteration": "'ashaan"
+						},
+						{
+							"arabic": "كده",
+							"english": "that",
+							"transliteration": "kida"
+						},
+						{
+							"arabic": "قدمت",
+							"english": "I applied",
+							"transliteration": "'addimt"
+						},
+						{
+							"arabic": "على",
+							"english": "for",
+							"transliteration": "'ala"
+						},
+						{
+							"arabic": "الوظيفة",
+							"english": "the job",
+							"transliteration": "il-wazeefa"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I applied for a job"
+					]
+				},
+				{
+					"arabic": "إجابة كويسة",
+					"arabicTashkeel": "إِجَابَة كُوَيِّسَة",
+					"english": "Good answer.",
+					"transliteration": "igaaba kuwayyisa",
+					"wordAlignments": [
+						{
+							"arabic": "إجابة",
+							"english": "an answer",
+							"transliteration": "igaaba"
+						},
+						{
+							"arabic": "كويسة",
+							"english": "good",
+							"transliteration": "kuwayyisa"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				}
+			]
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"experience"
+			],
+			"targetWords": [
+				"experience"
+			],
+			"prompt": {
+				"arabic": "كام سنة خبرة؟",
+				"arabicTashkeel": "كَام سَنَة خِبْرَة؟",
+				"english": "How many years of experience?",
+				"transliteration": "kaam sana khibra?",
+				"wordAlignments": [
+					{
+						"arabic": "كام",
+						"english": "how many",
+						"transliteration": "kaam"
+					},
+					{
+						"arabic": "سنة",
+						"english": "years",
+						"transliteration": "sana"
+					},
+					{
+						"arabic": "خبرة؟",
+						"english": "experience",
+						"transliteration": "khibra?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ست سنين خبرة",
+				"arabicTashkeel": "سِتّ سِنِين خِبْرَة",
+				"english": "Six years of experience.",
+				"transliteration": "sitt sineen khibra",
+				"wordAlignments": [
+					{
+						"arabic": "ست",
+						"english": "six",
+						"transliteration": "sitt"
+					},
+					{
+						"arabic": "سنين",
+						"english": "years",
+						"transliteration": "sineen"
+					},
+					{
+						"arabic": "خبرة",
+						"english": "experience",
+						"transliteration": "khibra"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"qualifications"
+			],
+			"targetWords": [
+				"qualifications"
+			],
+			"prompt": {
+				"arabic": "إيه مؤهلاتك؟",
+				"arabicTashkeel": "إِيه مُؤَهِّلَاتَك؟",
+				"english": "What are your qualifications?",
+				"transliteration": "eh mu'ahhilaatak?",
+				"wordAlignments": [
+					{
+						"arabic": "إيه",
+						"english": "what",
+						"transliteration": "eh"
+					},
+					{
+						"arabic": "مؤهلاتك؟",
+						"english": "your qualifications",
+						"transliteration": "mu'ahhilaatak?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "مؤهلاتي شهادة ودبلومة",
+				"arabicTashkeel": "مُؤَهِّلَاتِي شَهَادَة وِدِبْلُومَة",
+				"english": "My qualifications are a degree and a diploma.",
+				"transliteration": "mu'ahhilaati shahaada w-diblooma",
+				"wordAlignments": [
+					{
+						"arabic": "مؤهلاتي",
+						"english": "my qualifications",
+						"transliteration": "mu'ahhilaati"
+					},
+					{
+						"arabic": "شهادة",
+						"english": "a degree",
+						"transliteration": "shahaada"
+					},
+					{
+						"arabic": "ودبلومة",
+						"english": "and a diploma",
+						"transliteration": "w-diblooma"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"skills"
+			],
+			"targetWords": [
+				"skills"
+			],
+			"prompt": {
+				"arabic": "عندك مهارات إيه؟",
+				"arabicTashkeel": "عَنْدَك مَهَارَات إِيه؟",
+				"english": "What skills do you have?",
+				"transliteration": "'andak maharaat eh?",
+				"wordAlignments": [
+					{
+						"arabic": "عندك",
+						"english": "you have",
+						"transliteration": "'andak"
+					},
+					{
+						"arabic": "مهارات",
+						"english": "skills",
+						"transliteration": "maharaat"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "مهارات قيادة",
+				"arabicTashkeel": "مَهَارَات قِيَادَة",
+				"english": "Leadership skills.",
+				"transliteration": "maharaat qiyaada",
+				"wordAlignments": [
+					{
+						"arabic": "مهارات",
+						"english": "skills",
+						"transliteration": "maharaat"
+					},
+					{
+						"arabic": "قيادة",
+						"english": "leadership",
+						"transliteration": "qiyaada"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"salary",
+				"experience"
+			],
+			"targetWords": [
+				"salary",
+				"experience"
+			],
+			"prompt": {
+				"arabic": "عايز مرتب كام؟",
+				"arabicTashkeel": "عَايِز مُرَتَّب كَام؟",
+				"english": "What salary do you want?",
+				"transliteration": "'aayiz murattab kaam?",
+				"wordAlignments": [
+					{
+						"arabic": "عايز",
+						"english": "you want",
+						"transliteration": "'aayiz"
+					},
+					{
+						"arabic": "مرتب",
+						"english": "a salary",
+						"transliteration": "murattab"
+					},
+					{
+						"arabic": "كام؟",
+						"english": "how much",
+						"transliteration": "kaam?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "مرتب مناسب لخبرتي",
+				"arabicTashkeel": "مُرَتَّب مُنَاسِب لِخِبْرِتِي",
+				"english": "A fair salary for my experience.",
+				"transliteration": "murattab munaasib li-khibriti",
+				"wordAlignments": [
+					{
+						"arabic": "مرتب",
+						"english": "a salary",
+						"transliteration": "murattab"
+					},
+					{
+						"arabic": "مناسب",
+						"english": "fair",
+						"transliteration": "munaasib"
+					},
+					{
+						"arabic": "لخبرتي",
+						"english": "for my experience",
+						"transliteration": "li-khibriti"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"opportunity"
+			],
+			"targetWords": [
+				"opportunity"
+			],
+			"prompt": {
+				"arabic": "ليه الوظيفة دي؟",
+				"arabicTashkeel": "لِيه الْوَظِيفَة دِي؟",
+				"english": "Why this job?",
+				"transliteration": "leh il-wazeefa di?",
+				"wordAlignments": [
+					{
+						"arabic": "ليه",
+						"english": "why",
+						"transliteration": "leh"
+					},
+					{
+						"arabic": "الوظيفة",
+						"english": "the job",
+						"transliteration": "il-wazeefa"
+					},
+					{
+						"arabic": "دي؟",
+						"english": "this",
+						"transliteration": "di?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "دي فرصة كبيرة",
+				"arabicTashkeel": "دِي فُرْصَة كْبِيرَة",
+				"english": "It's a big opportunity.",
+				"transliteration": "di fursa kbeera",
+				"wordAlignments": [
+					{
+						"arabic": "دي",
+						"english": "it's",
+						"transliteration": "di"
+					},
+					{
+						"arabic": "فرصة",
+						"english": "an opportunity",
+						"transliteration": "fursa"
+					},
+					{
+						"arabic": "كبيرة",
+						"english": "big",
+						"transliteration": "kbeera"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"challenge"
+			],
+			"targetWords": [
+				"challenge"
+			],
+			"prompt": {
+				"arabic": "صعبة؟",
+				"arabicTashkeel": "صَعْبَة؟",
+				"english": "Is it hard?",
+				"transliteration": "sa'ba?",
+				"wordAlignments": [
+					{
+						"arabic": "صعبة؟",
+						"english": "hard",
+						"transliteration": "sa'ba?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ده تحدي وأنا بحب التحدي",
+				"arabicTashkeel": "دَه تَحَدِّي وِأَنَا بَحِبّ التَّحَدِّي",
+				"english": "It's a challenge, and I like a challenge.",
+				"transliteration": "da tahaddi w-ana bahibb it-tahaddi",
+				"wordAlignments": [
+					{
+						"arabic": "ده",
+						"english": "it's",
+						"transliteration": "da"
+					},
+					{
+						"arabic": "تحدي",
+						"english": "a challenge",
+						"transliteration": "tahaddi"
+					},
+					{
+						"arabic": "وأنا",
+						"english": "and I",
+						"transliteration": "w-ana"
+					},
+					{
+						"arabic": "بحب",
+						"english": "like",
+						"transliteration": "bahibb"
+					},
+					{
+						"arabic": "التحدي",
+						"english": "challenge",
+						"transliteration": "it-tahaddi"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"work environment"
+			],
+			"targetWords": [
+				"work environment"
+			],
+			"prompt": {
+				"arabic": "محتاج إيه في الشركة؟",
+				"arabicTashkeel": "مِحْتَاج إِيه فِي الشِّرْكَة؟",
+				"english": "What do you need from a company?",
+				"transliteration": "mihtaag eh fi ish-shirka?",
+				"wordAlignments": [
+					{
+						"arabic": "محتاج",
+						"english": "you need",
+						"transliteration": "mihtaag"
+					},
+					{
+						"arabic": "إيه",
+						"english": "what",
+						"transliteration": "eh"
+					},
+					{
+						"arabic": "في",
+						"english": "in",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "الشركة؟",
+						"english": "the company",
+						"transliteration": "ish-shirka?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بيئة عمل كويسة",
+				"arabicTashkeel": "بِيئِة عَمَل كُوَيِّسَة",
+				"english": "A good work environment.",
+				"transliteration": "bee'it 'amal kuwayyisa",
+				"wordAlignments": [
+					{
+						"arabic": "بيئة",
+						"english": "an environment of",
+						"transliteration": "bee'it"
+					},
+					{
+						"arabic": "عمل",
+						"english": "work",
+						"transliteration": "'amal"
+					},
+					{
+						"arabic": "كويسة",
+						"english": "good",
+						"transliteration": "kuwayyisa"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"working hours"
+			],
+			"targetWords": [
+				"working hours"
+			],
+			"prompt": {
+				"arabic": "مواعيد العمل إيه؟",
+				"arabicTashkeel": "مَوَاعِيد الْعَمَل إِيه؟",
+				"english": "What are the working hours?",
+				"transliteration": "mawa'eed il-'amal eh?",
+				"wordAlignments": [
+					{
+						"arabic": "مواعيد",
+						"english": "the hours of",
+						"transliteration": "mawa'eed"
+					},
+					{
+						"arabic": "العمل",
+						"english": "work",
+						"transliteration": "il-'amal"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "مواعيد العمل مرنة",
+				"arabicTashkeel": "مَوَاعِيد الْعَمَل مَرْنَة",
+				"english": "The working hours are flexible.",
+				"transliteration": "mawa'eed il-'amal marna",
+				"wordAlignments": [
+					{
+						"arabic": "مواعيد",
+						"english": "the hours of",
+						"transliteration": "mawa'eed"
+					},
+					{
+						"arabic": "العمل",
+						"english": "work",
+						"transliteration": "il-'amal"
+					},
+					{
+						"arabic": "مرنة",
+						"english": "flexible",
+						"transliteration": "marna"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"career development"
+			],
+			"targetWords": [
+				"career development"
+			],
+			"prompt": {
+				"arabic": "سبت شغلك ليه؟",
+				"arabicTashkeel": "سِبْت شُغْلَك لِيه؟",
+				"english": "Why did you leave your job?",
+				"transliteration": "sibt shughlak leh?",
+				"wordAlignments": [
+					{
+						"arabic": "سبت",
+						"english": "you left",
+						"transliteration": "sibt"
+					},
+					{
+						"arabic": "شغلك",
+						"english": "your job",
+						"transliteration": "shughlak"
+					},
+					{
+						"arabic": "ليه؟",
+						"english": "why",
+						"transliteration": "leh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "عايز تطور مهني",
+				"arabicTashkeel": "عَايِز تَطَوُّر مِهَنِي",
+				"english": "I want career development.",
+				"transliteration": "'aayiz tatawwur mihani",
+				"wordAlignments": [
+					{
+						"arabic": "عايز",
+						"english": "I want",
+						"transliteration": "'aayiz"
+					},
+					{
+						"arabic": "تطور",
+						"english": "development",
+						"transliteration": "tatawwur"
+					},
+					{
+						"arabic": "مهني",
+						"english": "career",
+						"transliteration": "mihani"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I applied for a job"
+			],
+			"targetWords": [
+				"I applied for a job"
+			],
+			"prompt": {
+				"arabic": "عملت إيه الأسبوع اللي فات؟",
+				"arabicTashkeel": "عَمَلْت إِيه الْأُسْبُوع اللِّي فَات؟",
+				"english": "What did you do last week?",
+				"transliteration": "'amalt eh il-usboo' illi faat?",
+				"wordAlignments": [
+					{
+						"arabic": "عملت",
+						"english": "you did",
+						"transliteration": "'amalt"
+					},
+					{
+						"arabic": "إيه",
+						"english": "what",
+						"transliteration": "eh"
+					},
+					{
+						"arabic": "الأسبوع",
+						"english": "the week",
+						"transliteration": "il-usboo'"
+					},
+					{
+						"arabic": "اللي",
+						"english": "that",
+						"transliteration": "illi"
+					},
+					{
+						"arabic": "فات؟",
+						"english": "passed",
+						"transliteration": "faat?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "قدمت على وظيفة",
+				"arabicTashkeel": "قَدِّمْت عَلَى وَظِيفَة",
+				"english": "I applied for a job.",
+				"transliteration": "'addimt 'ala wazeefa",
+				"wordAlignments": [
+					{
+						"arabic": "قدمت",
+						"english": "I applied",
+						"transliteration": "'addimt"
+					},
+					{
+						"arabic": "على",
+						"english": "for",
+						"transliteration": "'ala"
+					},
+					{
+						"arabic": "وظيفة",
+						"english": "a job",
+						"transliteration": "wazeefa"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You've reached the second round of interviews for a senior role at a company in Smart Village. Mr. Khaled, the hiring manager, is interviewing you.",
+		"studentRole": "a senior job candidate",
+		"otherRole": "Mr. Khaled, a demanding but fair hiring manager",
+		"goalEnglish": "Show you're right for the job and learn what it involves.",
+		"missions": [
+			"Talk about your experience and skills",
+			"Ask about the responsibilities, the salary or the work environment"
+		],
+		"targetWords": [
+			"experience",
+			"skills",
+			"responsibilities",
+			"work environment",
+			"career development"
+		]
+	}
+}

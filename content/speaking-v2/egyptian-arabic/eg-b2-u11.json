@@ -1,0 +1,1244 @@
+{
+	"roles": {
+		"a": "Mrs. Amal (a parent at the school)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Systems",
+			"targetWords": [
+				"education system",
+				"stages of education",
+				"public education",
+				"private education"
+			],
+			"lines": [
+				{
+					"arabic": "نظام التعليم عامل إزاي في بلدك؟",
+					"arabicTashkeel": "نِظَام التَّعْلِيم عَامِل إِزَّاي فِي بَلَدَك؟",
+					"english": "What's the education system like in your country?",
+					"transliteration": "nizaam it-ta'leem 'aamil izzaay fi baladak?",
+					"wordAlignments": [
+						{
+							"arabic": "نظام",
+							"english": "the system of",
+							"transliteration": "nizaam"
+						},
+						{
+							"arabic": "التعليم",
+							"english": "education",
+							"transliteration": "it-ta'leem"
+						},
+						{
+							"arabic": "عامل",
+							"english": "like",
+							"transliteration": "'aamil"
+						},
+						{
+							"arabic": "إزاي",
+							"english": "how",
+							"transliteration": "izzaay"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "بلدك؟",
+							"english": "your country",
+							"transliteration": "baladak?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"education system"
+					]
+				},
+				{
+					"arabic": "فيه تلات مراحل تعليم زي هنا",
+					"arabicTashkeel": "فِيه تَلَات مَرَاحِل تَعْلِيم زَيّ هِنَا",
+					"english": "There are three stages of education, like here.",
+					"transliteration": "fih talat maraahil ta'leem zayy hina",
+					"wordAlignments": [
+						{
+							"arabic": "فيه",
+							"english": "there are",
+							"transliteration": "fih"
+						},
+						{
+							"arabic": "تلات",
+							"english": "three",
+							"transliteration": "talat"
+						},
+						{
+							"arabic": "مراحل",
+							"english": "stages of",
+							"transliteration": "maraahil"
+						},
+						{
+							"arabic": "تعليم",
+							"english": "education",
+							"transliteration": "ta'leem"
+						},
+						{
+							"arabic": "زي",
+							"english": "like",
+							"transliteration": "zayy"
+						},
+						{
+							"arabic": "هنا",
+							"english": "here",
+							"transliteration": "hina"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"stages of education"
+					]
+				},
+				{
+					"arabic": "التعليم الحكومي كويس هناك؟",
+					"arabicTashkeel": "التَّعْلِيم الْحُكُومِي كُوَيِّس هِنَاك؟",
+					"english": "Is public education good there?",
+					"transliteration": "it-ta'leem il-hukoomi kuwayyis hinaak?",
+					"wordAlignments": [
+						{
+							"arabic": "التعليم",
+							"english": "education",
+							"transliteration": "it-ta'leem"
+						},
+						{
+							"arabic": "الحكومي",
+							"english": "public",
+							"transliteration": "il-hukoomi"
+						},
+						{
+							"arabic": "كويس",
+							"english": "good",
+							"transliteration": "kuwayyis"
+						},
+						{
+							"arabic": "هناك؟",
+							"english": "there",
+							"transliteration": "hinaak?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"public education"
+					]
+				},
+				{
+					"arabic": "أيوه معظم الناس بتختار التعليم الحكومي مش التعليم الخاص",
+					"arabicTashkeel": "أَيْوَه مُعْظَم النَّاس بِتِخْتَار التَّعْلِيم الْحُكُومِي مِش التَّعْلِيم الْخَاصّ",
+					"english": "Yes, most people choose public education, not private.",
+					"transliteration": "aywa mu'zam in-naas bitikhtaar it-ta'leem il-hukoomi mish it-ta'leem il-khaass",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "معظم",
+							"english": "most",
+							"transliteration": "mu'zam"
+						},
+						{
+							"arabic": "الناس",
+							"english": "people",
+							"transliteration": "in-naas"
+						},
+						{
+							"arabic": "بتختار",
+							"english": "choose",
+							"transliteration": "bitikhtaar"
+						},
+						{
+							"arabic": "التعليم",
+							"english": "education",
+							"transliteration": "it-ta'leem"
+						},
+						{
+							"arabic": "الحكومي",
+							"english": "public",
+							"transliteration": "il-hukoomi"
+						},
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "التعليم",
+							"english": "education",
+							"transliteration": "it-ta'leem"
+						},
+						{
+							"arabic": "الخاص",
+							"english": "private",
+							"transliteration": "il-khaass"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"public education",
+						"private education"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What do most people choose in the learner's country?",
+				"options": [
+					"Private education",
+					"Public education",
+					"Homeschooling",
+					"Distance learning"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "University and teaching",
+			"targetWords": [
+				"higher education",
+				"curriculum",
+				"teaching methods",
+				"distance learning"
+			],
+			"lines": [
+				{
+					"arabic": "والتعليم العالي؟ ببلاش؟",
+					"arabicTashkeel": "وِالتَّعْلِيم الْعَالِي؟ بِبَلَاش؟",
+					"english": "And higher education? Is it free?",
+					"transliteration": "wit-ta'leem il-'aali? bibalaash?",
+					"wordAlignments": [
+						{
+							"arabic": "والتعليم",
+							"english": "and education",
+							"transliteration": "wit-ta'leem"
+						},
+						{
+							"arabic": "العالي؟",
+							"english": "higher",
+							"transliteration": "il-'aali?"
+						},
+						{
+							"arabic": "ببلاش؟",
+							"english": "free",
+							"transliteration": "bibalaash?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"higher education"
+					]
+				},
+				{
+					"arabic": "جزئيا بس المنهج الدراسي مختلف خالص",
+					"arabicTashkeel": "جُزْئِيًّا بَسّ الْمَنْهَج الدِّرَاسِي مُخْتَلِف خَالِص",
+					"english": "Partly. But the curriculum is very different.",
+					"transliteration": "guz'iyyan bass il-manhag id-diraasi mukhtalif khaalis",
+					"wordAlignments": [
+						{
+							"arabic": "جزئيا",
+							"english": "partly",
+							"transliteration": "guz'iyyan"
+						},
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "المنهج",
+							"english": "the curriculum",
+							"transliteration": "il-manhag"
+						},
+						{
+							"arabic": "الدراسي",
+							"english": "of study",
+							"transliteration": "id-diraasi"
+						},
+						{
+							"arabic": "مختلف",
+							"english": "different",
+							"transliteration": "mukhtalif"
+						},
+						{
+							"arabic": "خالص",
+							"english": "very",
+							"transliteration": "khaalis"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"curriculum"
+					]
+				},
+				{
+					"arabic": "وطرق التدريس؟",
+					"arabicTashkeel": "وِطُرُق التَّدْرِيس؟",
+					"english": "And the teaching methods?",
+					"transliteration": "w-turu' it-tadrees?",
+					"wordAlignments": [
+						{
+							"arabic": "وطرق",
+							"english": "and the methods of",
+							"transliteration": "w-turu'"
+						},
+						{
+							"arabic": "التدريس؟",
+							"english": "teaching",
+							"transliteration": "it-tadrees?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"teaching methods"
+					]
+				},
+				{
+					"arabic": "مناقشة أكتر وحفظ أقل وتعليم عن بعد كتير دلوقتي",
+					"arabicTashkeel": "مُنَاقْشَة أَكْتَر وِحِفْظ أَقَلّ وِتَعْلِيم عَن بُعْد كْتِير دِلْوَقْتِي",
+					"english": "More discussion, less memorising. And lots of distance learning now.",
+					"transliteration": "muna'sha aktar w-hifz a'all w-ta'leem 'an bu'd kteer dilwa'ti",
+					"wordAlignments": [
+						{
+							"arabic": "مناقشة",
+							"english": "discussion",
+							"transliteration": "muna'sha"
+						},
+						{
+							"arabic": "أكتر",
+							"english": "more",
+							"transliteration": "aktar"
+						},
+						{
+							"arabic": "وحفظ",
+							"english": "and memorising",
+							"transliteration": "w-hifz"
+						},
+						{
+							"arabic": "أقل",
+							"english": "less",
+							"transliteration": "a'all"
+						},
+						{
+							"arabic": "وتعليم",
+							"english": "and learning",
+							"transliteration": "w-ta'leem"
+						},
+						{
+							"arabic": "عن",
+							"english": "from",
+							"transliteration": "'an"
+						},
+						{
+							"arabic": "بعد",
+							"english": "a distance",
+							"transliteration": "bu'd"
+						},
+						{
+							"arabic": "كتير",
+							"english": "a lot",
+							"transliteration": "kteer"
+						},
+						{
+							"arabic": "دلوقتي",
+							"english": "now",
+							"transliteration": "dilwa'ti"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"distance learning"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "How are teaching methods different there?",
+				"options": [
+					"More memorising",
+					"More discussion, less memorising",
+					"Only exams",
+					"No homework"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Exams",
+			"targetWords": [
+				"total score (in exams)",
+				"university degree",
+				"students' abilities",
+				"education development"
+			],
+			"lines": [
+				{
+					"arabic": "هنا كل حاجة على المجموع في الثانوية العامة",
+					"arabicTashkeel": "هِنَا كُلّ حَاجَة عَلَى الْمَجْمُوع فِي الثَّانَوِيَّة الْعَامَّة",
+					"english": "Here, everything depends on your total score in Thanaweya Amma.",
+					"transliteration": "hina kull haaga 'ala il-magmoo' fi is-sanawiyya il-'aamma",
+					"wordAlignments": [
+						{
+							"arabic": "هنا",
+							"english": "here",
+							"transliteration": "hina"
+						},
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kull"
+						},
+						{
+							"arabic": "حاجة",
+							"english": "thing",
+							"transliteration": "haaga"
+						},
+						{
+							"arabic": "على",
+							"english": "on",
+							"transliteration": "'ala"
+						},
+						{
+							"arabic": "المجموع",
+							"english": "the total score",
+							"transliteration": "il-magmoo'"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "الثانوية",
+							"english": "secondary",
+							"transliteration": "is-sanawiyya"
+						},
+						{
+							"arabic": "العامة",
+							"english": "general",
+							"transliteration": "il-'aamma"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"total score (in exams)"
+					]
+				},
+				{
+					"arabic": "حتى للشهادة الجامعية؟",
+					"arabicTashkeel": "حَتَّى لِلشَّهَادَة الْجَامْعِيَّة؟",
+					"english": "Even for a university degree?",
+					"transliteration": "hatta lish-shahaada ig-gam'iyya?",
+					"wordAlignments": [
+						{
+							"arabic": "حتى",
+							"english": "even",
+							"transliteration": "hatta"
+						},
+						{
+							"arabic": "للشهادة",
+							"english": "for the degree",
+							"transliteration": "lish-shahaada"
+						},
+						{
+							"arabic": "الجامعية؟",
+							"english": "university",
+							"transliteration": "ig-gam'iyya?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"university degree"
+					]
+				},
+				{
+					"arabic": "أيوه ومش بيقيس قدرات الطلاب",
+					"arabicTashkeel": "أَيْوَه وِمِش بِيْقِيس قُدْرَات الطُّلَّاب",
+					"english": "Yes, and it doesn't measure students' abilities.",
+					"transliteration": "aywa w-mish biy'ees qudraat it-tullaab",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "ومش",
+							"english": "and not",
+							"transliteration": "w-mish"
+						},
+						{
+							"arabic": "بيقيس",
+							"english": "it measures",
+							"transliteration": "biy'ees"
+						},
+						{
+							"arabic": "قدرات",
+							"english": "the abilities of",
+							"transliteration": "qudraat"
+						},
+						{
+							"arabic": "الطلاب",
+							"english": "students",
+							"transliteration": "it-tullaab"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"students' abilities"
+					]
+				},
+				{
+					"arabic": "عشان كده تطوير التعليم مهم",
+					"arabicTashkeel": "عَشَان كِدَه تَطْوِير التَّعْلِيم مُهِمّ",
+					"english": "That's why developing education is important.",
+					"transliteration": "'ashaan kida tatweer it-ta'leem muhimm",
+					"wordAlignments": [
+						{
+							"arabic": "عشان",
+							"english": "for",
+							"transliteration": "'ashaan"
+						},
+						{
+							"arabic": "كده",
+							"english": "that",
+							"transliteration": "kida"
+						},
+						{
+							"arabic": "تطوير",
+							"english": "developing",
+							"transliteration": "tatweer"
+						},
+						{
+							"arabic": "التعليم",
+							"english": "education",
+							"transliteration": "it-ta'leem"
+						},
+						{
+							"arabic": "مهم",
+							"english": "is important",
+							"transliteration": "muhimm"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"education development"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What's Mrs. Amal's problem with the exam system?",
+				"options": [
+					"It's too easy",
+					"It doesn't measure students' abilities",
+					"It's too short",
+					"It's in English"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The future",
+			"targetWords": [
+				"feasibility study",
+				"career future"
+			],
+			"lines": [
+				{
+					"arabic": "ابني عايز يدرس بيزنس وبيعمل دراسة جدوى لمشروع",
+					"arabicTashkeel": "اِبْنِي عَايِز يِدْرِس بِيزْنِس وِبِيِعْمِل دِرَاسِة جَدْوَى لِمَشْرُوع",
+					"english": "My son wants to study business. He's doing a feasibility study for a project!",
+					"transliteration": "ibni 'aayiz yidris biznis w-biyi'mil diraasit gadwa li-mashroo'",
+					"wordAlignments": [
+						{
+							"arabic": "ابني",
+							"english": "my son",
+							"transliteration": "ibni"
+						},
+						{
+							"arabic": "عايز",
+							"english": "wants",
+							"transliteration": "'aayiz"
+						},
+						{
+							"arabic": "يدرس",
+							"english": "to study",
+							"transliteration": "yidris"
+						},
+						{
+							"arabic": "بيزنس",
+							"english": "business",
+							"transliteration": "biznis"
+						},
+						{
+							"arabic": "وبيعمل",
+							"english": "and he's doing",
+							"transliteration": "w-biyi'mil"
+						},
+						{
+							"arabic": "دراسة",
+							"english": "a study of",
+							"transliteration": "diraasit"
+						},
+						{
+							"arabic": "جدوى",
+							"english": "feasibility",
+							"transliteration": "gadwa"
+						},
+						{
+							"arabic": "لمشروع",
+							"english": "for a project",
+							"transliteration": "li-mashroo'"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"feasibility study"
+					]
+				},
+				{
+					"arabic": "حلو ده كويس لمستقبله المهني",
+					"arabicTashkeel": "حِلْو دَه كُوَيِّس لِمُسْتَقْبَلُه الْمِهَنِي",
+					"english": "Great, that's good for his career.",
+					"transliteration": "hilw da kuwayyis li-mustaqbalu il-mihani",
+					"wordAlignments": [
+						{
+							"arabic": "حلو",
+							"english": "great",
+							"transliteration": "hilw"
+						},
+						{
+							"arabic": "ده",
+							"english": "that's",
+							"transliteration": "da"
+						},
+						{
+							"arabic": "كويس",
+							"english": "good",
+							"transliteration": "kuwayyis"
+						},
+						{
+							"arabic": "لمستقبله",
+							"english": "for his future",
+							"transliteration": "li-mustaqbalu"
+						},
+						{
+							"arabic": "المهني",
+							"english": "career",
+							"transliteration": "il-mihani"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"career future"
+					]
+				},
+				{
+					"arabic": "إن شاء الله",
+					"arabicTashkeel": "إِن شَاء الله",
+					"english": "God willing.",
+					"transliteration": "in shaa' allah",
+					"wordAlignments": [
+						{
+							"arabic": "إن",
+							"english": "if",
+							"transliteration": "in"
+						},
+						{
+							"arabic": "شاء",
+							"english": "willed",
+							"transliteration": "shaa'"
+						},
+						{
+							"arabic": "الله",
+							"english": "God",
+							"transliteration": "allah"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				}
+			]
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"education system"
+			],
+			"targetWords": [
+				"education system"
+			],
+			"prompt": {
+				"arabic": "نظام التعليم عامل إزاي؟",
+				"arabicTashkeel": "نِظَام التَّعْلِيم عَامِل إِزَّاي؟",
+				"english": "How's the education system?",
+				"transliteration": "nizaam it-ta'leem 'aamil izzaay?",
+				"wordAlignments": [
+					{
+						"arabic": "نظام",
+						"english": "the system of",
+						"transliteration": "nizaam"
+					},
+					{
+						"arabic": "التعليم",
+						"english": "education",
+						"transliteration": "it-ta'leem"
+					},
+					{
+						"arabic": "عامل",
+						"english": "like",
+						"transliteration": "'aamil"
+					},
+					{
+						"arabic": "إزاي؟",
+						"english": "how",
+						"transliteration": "izzaay?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "نظام التعليم بيتغير",
+				"arabicTashkeel": "نِظَام التَّعْلِيم بِيِتْغَيَّر",
+				"english": "The education system is changing.",
+				"transliteration": "nizaam it-ta'leem biyitghayyar",
+				"wordAlignments": [
+					{
+						"arabic": "نظام",
+						"english": "the system of",
+						"transliteration": "nizaam"
+					},
+					{
+						"arabic": "التعليم",
+						"english": "education",
+						"transliteration": "it-ta'leem"
+					},
+					{
+						"arabic": "بيتغير",
+						"english": "is changing",
+						"transliteration": "biyitghayyar"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"private education"
+			],
+			"targetWords": [
+				"private education"
+			],
+			"prompt": {
+				"arabic": "حكومي ولا خاص؟",
+				"arabicTashkeel": "حُكُومِي وَلَّا خَاصّ؟",
+				"english": "Public or private?",
+				"transliteration": "hukoomi walla khaass?",
+				"wordAlignments": [
+					{
+						"arabic": "حكومي",
+						"english": "public",
+						"transliteration": "hukoomi"
+					},
+					{
+						"arabic": "ولا",
+						"english": "or",
+						"transliteration": "walla"
+					},
+					{
+						"arabic": "خاص؟",
+						"english": "private",
+						"transliteration": "khaass?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "تعليم خاص",
+				"arabicTashkeel": "تَعْلِيم خَاصّ",
+				"english": "Private education.",
+				"transliteration": "ta'leem khaass",
+				"wordAlignments": [
+					{
+						"arabic": "تعليم",
+						"english": "education",
+						"transliteration": "ta'leem"
+					},
+					{
+						"arabic": "خاص",
+						"english": "private",
+						"transliteration": "khaass"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"university degree"
+			],
+			"targetWords": [
+				"university degree"
+			],
+			"prompt": {
+				"arabic": "إنت في الجامعة؟",
+				"arabicTashkeel": "إِنْتَ فِي الْجَامْعَة؟",
+				"english": "Are you at university?",
+				"transliteration": "inta fi ig-gam'a?",
+				"wordAlignments": [
+					{
+						"arabic": "إنت",
+						"english": "are you",
+						"transliteration": "inta"
+					},
+					{
+						"arabic": "في",
+						"english": "at",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "الجامعة؟",
+						"english": "university",
+						"transliteration": "ig-gam'a?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه باخد شهادة جامعية",
+				"arabicTashkeel": "أَيْوَه بَاخُد شَهَادَة جَامْعِيَّة",
+				"english": "Yes, I'm getting a university degree.",
+				"transliteration": "aywa baakhud shahaada gam'iyya",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "باخد",
+						"english": "I'm getting",
+						"transliteration": "baakhud"
+					},
+					{
+						"arabic": "شهادة",
+						"english": "a degree",
+						"transliteration": "shahaada"
+					},
+					{
+						"arabic": "جامعية",
+						"english": "university",
+						"transliteration": "gam'iyya"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"curriculum"
+			],
+			"targetWords": [
+				"curriculum"
+			],
+			"prompt": {
+				"arabic": "الطلاب بيدرسوا إيه؟",
+				"arabicTashkeel": "الطُّلَّاب بِيِدْرِسُوا إِيه؟",
+				"english": "What do the students study?",
+				"transliteration": "it-tullaab biyidrisu eh?",
+				"wordAlignments": [
+					{
+						"arabic": "الطلاب",
+						"english": "the students",
+						"transliteration": "it-tullaab"
+					},
+					{
+						"arabic": "بيدرسوا",
+						"english": "study",
+						"transliteration": "biyidrisu"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "المنهج الدراسي الجديد",
+				"arabicTashkeel": "الْمَنْهَج الدِّرَاسِي الْجِدِيد",
+				"english": "The new curriculum.",
+				"transliteration": "il-manhag id-diraasi ig-gideed",
+				"wordAlignments": [
+					{
+						"arabic": "المنهج",
+						"english": "the curriculum",
+						"transliteration": "il-manhag"
+					},
+					{
+						"arabic": "الدراسي",
+						"english": "of study",
+						"transliteration": "id-diraasi"
+					},
+					{
+						"arabic": "الجديد",
+						"english": "new",
+						"transliteration": "ig-gideed"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"teaching methods"
+			],
+			"targetWords": [
+				"teaching methods"
+			],
+			"prompt": {
+				"arabic": "المدرس بيدرس إزاي؟",
+				"arabicTashkeel": "الْمُدَرِّس بِيْدَرِّس إِزَّاي؟",
+				"english": "How does the teacher teach?",
+				"transliteration": "il-mudarris biydarris izzaay?",
+				"wordAlignments": [
+					{
+						"arabic": "المدرس",
+						"english": "the teacher",
+						"transliteration": "il-mudarris"
+					},
+					{
+						"arabic": "بيدرس",
+						"english": "teaches",
+						"transliteration": "biydarris"
+					},
+					{
+						"arabic": "إزاي؟",
+						"english": "how",
+						"transliteration": "izzaay?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بطرق تدريس حديثة",
+				"arabicTashkeel": "بِطُرُق تَدْرِيس حَدِيثَة",
+				"english": "With modern teaching methods.",
+				"transliteration": "bi-turu' tadrees hadeesa",
+				"wordAlignments": [
+					{
+						"arabic": "بطرق",
+						"english": "with methods of",
+						"transliteration": "bi-turu'"
+					},
+					{
+						"arabic": "تدريس",
+						"english": "teaching",
+						"transliteration": "tadrees"
+					},
+					{
+						"arabic": "حديثة",
+						"english": "modern",
+						"transliteration": "hadeesa"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"total score (in exams)"
+			],
+			"targetWords": [
+				"total score (in exams)"
+			],
+			"prompt": {
+				"arabic": "جبت كام؟",
+				"arabicTashkeel": "جِبْت كَام؟",
+				"english": "What did you get?",
+				"transliteration": "gibt kaam?",
+				"wordAlignments": [
+					{
+						"arabic": "جبت",
+						"english": "you got",
+						"transliteration": "gibt"
+					},
+					{
+						"arabic": "كام؟",
+						"english": "how much",
+						"transliteration": "kaam?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "مجموع عالي",
+				"arabicTashkeel": "مَجْمُوع عَالِي",
+				"english": "A high total score.",
+				"transliteration": "magmoo' 'aali",
+				"wordAlignments": [
+					{
+						"arabic": "مجموع",
+						"english": "a total score",
+						"transliteration": "magmoo'"
+					},
+					{
+						"arabic": "عالي",
+						"english": "high",
+						"transliteration": "'aali"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"students' abilities"
+			],
+			"targetWords": [
+				"students' abilities"
+			],
+			"prompt": {
+				"arabic": "الامتحانات عادلة؟",
+				"arabicTashkeel": "الِامْتِحَانَات عَادْلَة؟",
+				"english": "Are the exams fair?",
+				"transliteration": "il-imtihanaat 'adla?",
+				"wordAlignments": [
+					{
+						"arabic": "الامتحانات",
+						"english": "the exams",
+						"transliteration": "il-imtihanaat"
+					},
+					{
+						"arabic": "عادلة؟",
+						"english": "fair",
+						"transliteration": "'adla?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "مش دايما مش بتقيس قدرات الطلاب",
+				"arabicTashkeel": "مِش دَايْمًا مِش بِتْقِيس قُدْرَات الطُّلَّاب",
+				"english": "Not always; they don't measure students' abilities.",
+				"transliteration": "mish daayman mish bit'ees qudraat it-tullaab",
+				"wordAlignments": [
+					{
+						"arabic": "مش",
+						"english": "not",
+						"transliteration": "mish"
+					},
+					{
+						"arabic": "دايما",
+						"english": "always",
+						"transliteration": "daayman"
+					},
+					{
+						"arabic": "مش",
+						"english": "not",
+						"transliteration": "mish"
+					},
+					{
+						"arabic": "بتقيس",
+						"english": "they measure",
+						"transliteration": "bit'ees"
+					},
+					{
+						"arabic": "قدرات",
+						"english": "the abilities of",
+						"transliteration": "qudraat"
+					},
+					{
+						"arabic": "الطلاب",
+						"english": "students",
+						"transliteration": "it-tullaab"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"education development"
+			],
+			"targetWords": [
+				"education development"
+			],
+			"prompt": {
+				"arabic": "البلد محتاجة إيه؟",
+				"arabicTashkeel": "الْبَلَد مِحْتَاجَة إِيه؟",
+				"english": "What does the country need?",
+				"transliteration": "il-balad mihtaaga eh?",
+				"wordAlignments": [
+					{
+						"arabic": "البلد",
+						"english": "the country",
+						"transliteration": "il-balad"
+					},
+					{
+						"arabic": "محتاجة",
+						"english": "needs",
+						"transliteration": "mihtaaga"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "تطوير التعليم",
+				"arabicTashkeel": "تَطْوِير التَّعْلِيم",
+				"english": "To develop education.",
+				"transliteration": "tatweer it-ta'leem",
+				"wordAlignments": [
+					{
+						"arabic": "تطوير",
+						"english": "developing",
+						"transliteration": "tatweer"
+					},
+					{
+						"arabic": "التعليم",
+						"english": "education",
+						"transliteration": "it-ta'leem"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"feasibility study"
+			],
+			"targetWords": [
+				"feasibility study"
+			],
+			"prompt": {
+				"arabic": "قبل ما تفتح محل؟",
+				"arabicTashkeel": "قَبْل مَا تِفْتَح مَحَلّ؟",
+				"english": "Before opening a shop?",
+				"transliteration": "'abl ma tiftah mahall?",
+				"wordAlignments": [
+					{
+						"arabic": "قبل",
+						"english": "before",
+						"transliteration": "'abl"
+					},
+					{
+						"arabic": "ما",
+						"english": "that",
+						"transliteration": "ma"
+					},
+					{
+						"arabic": "تفتح",
+						"english": "you open",
+						"transliteration": "tiftah"
+					},
+					{
+						"arabic": "محل؟",
+						"english": "a shop",
+						"transliteration": "mahall?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "دراسة جدوى الأول",
+				"arabicTashkeel": "دِرَاسِة جَدْوَى الْأَوِّل",
+				"english": "A feasibility study first.",
+				"transliteration": "diraasit gadwa il-awwil",
+				"wordAlignments": [
+					{
+						"arabic": "دراسة",
+						"english": "a study of",
+						"transliteration": "diraasit"
+					},
+					{
+						"arabic": "جدوى",
+						"english": "feasibility",
+						"transliteration": "gadwa"
+					},
+					{
+						"arabic": "الأول",
+						"english": "first",
+						"transliteration": "il-awwil"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"career future"
+			],
+			"targetWords": [
+				"career future"
+			],
+			"prompt": {
+				"arabic": "ليه تدرس هندسة؟",
+				"arabicTashkeel": "لِيه تِدْرِس هَنْدَسَة؟",
+				"english": "Why study engineering?",
+				"transliteration": "leh tidris handasa?",
+				"wordAlignments": [
+					{
+						"arabic": "ليه",
+						"english": "why",
+						"transliteration": "leh"
+					},
+					{
+						"arabic": "تدرس",
+						"english": "study",
+						"transliteration": "tidris"
+					},
+					{
+						"arabic": "هندسة؟",
+						"english": "engineering",
+						"transliteration": "handasa?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "عشان مستقبلي المهني",
+				"arabicTashkeel": "عَشَان مُسْتَقْبَلِي الْمِهَنِي",
+				"english": "For my career.",
+				"transliteration": "'ashaan mustaqbali il-mihani",
+				"wordAlignments": [
+					{
+						"arabic": "عشان",
+						"english": "for",
+						"transliteration": "'ashaan"
+					},
+					{
+						"arabic": "مستقبلي",
+						"english": "my future",
+						"transliteration": "mustaqbali"
+					},
+					{
+						"arabic": "المهني",
+						"english": "career",
+						"transliteration": "il-mihani"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "At a parents' evening at an international school in New Cairo, Mrs. Amal asks you how schools work in your country.",
+		"studentRole": "a parent from abroad",
+		"otherRole": "Mrs. Amal, an Egyptian parent with strong opinions about schools",
+		"goalEnglish": "Compare your country's education system with Egypt's.",
+		"missions": [
+			"Describe the education system in your country",
+			"Give your opinion on exams or how to improve education"
+		],
+		"targetWords": [
+			"education system",
+			"public education",
+			"curriculum",
+			"total score (in exams)",
+			"education development"
+		]
+	}
+}
