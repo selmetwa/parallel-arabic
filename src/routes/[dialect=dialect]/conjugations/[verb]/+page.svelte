@@ -18,6 +18,11 @@
   <a href="/{data.dialect}" class="ms-4 text-sm text-text-200 underline hover:text-text-300">
     Learn {formatDialectName(data.dialect)}
   </a>
+  {#if data.dictionaryHref}
+    <a href={data.dictionaryHref} class="ms-4 text-sm text-text-200 underline hover:text-text-300">
+      "{data.verb.english}" in the dictionary
+    </a>
+  {/if}
 
   <ConjugationExercise verb={data.verb} />
 

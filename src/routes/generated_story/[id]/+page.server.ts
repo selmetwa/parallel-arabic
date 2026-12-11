@@ -2,6 +2,7 @@ import { error } from '@sveltejs/kit';
 import { getStoryById } from '$lib/helpers/story-helpers';
 import { trackActivitySimple } from '$lib/helpers/track-activity';
 import { supabase } from '$lib/supabaseClient';
+import { dictionaryLinksFor } from '$lib/server/dictionary';
 
 export const load = async ({ params, locals, setHeaders, parent }) => {
   const { isSubscribed, user } = await parent();
@@ -56,8 +57,16 @@ export const load = async ({ params, locals, setHeaders, parent }) => {
       ? user.last_content_position
       : 0;
 
+  // Dictionary links for the story's key words, shown on the reader's cover.
+  const storyAny = story as { dialect?: string; story_body?: { keyVocab?: { arabic: string; english: string }[] } };
+  const vocabHrefs = await dictionaryLinksFor(
+    storyAny.dialect || 'egyptian-arabic',
+    (storyAny.story_body?.keyVocab ?? []).filter((word) => word.arabic && word.english)
+  );
+
   return {
     userId,
+    vocabHrefs,
     isSubscribed: isSubscribed ?? false,
     story: [story],
     storyData: story,

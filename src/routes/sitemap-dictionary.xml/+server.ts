@@ -1,28 +1,24 @@
 import type { RequestHandler } from './$types';
-import { dictionarySitemapEntries } from '$lib/server/dictionary';
+import { VERB_DIALECTS } from '$lib/data/verb-conjugations/manifest';
 
 const BASE_URL = 'https://www.parallel-arabic.com';
 
 /**
- * Dictionary entries live in their own sitemap: there are ~20k of them, read
- * from the word table, and keeping them out of /sitemap.xml keeps that one
- * small and fast. Listed in robots.txt.
+ * Dictionary sitemaps, one per dialect (/sitemap-dictionary/{dialect}.xml), so
+ * Search Console reports indexing per dialect. Listed in robots.txt.
  */
 export const GET: RequestHandler = async () => {
-	const entries = await dictionarySitemapEntries();
-	const urls = entries.map(
-		({ dialect, id }) => `
-  <url>
-    <loc>${BASE_URL}/dictionary/${dialect}/${encodeURIComponent(id)}</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>`
+	const sitemaps = VERB_DIALECTS.map(
+		(dialect) => `
+  <sitemap>
+    <loc>${BASE_URL}/sitemap-dictionary/${dialect}.xml</loc>
+  </sitemap>`
 	);
 
 	return new Response(
 		`<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.join('')}
-</urlset>`,
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${sitemaps.join('')}
+</sitemapindex>`,
 		{
 			headers: {
 				'Content-Type': 'application/xml',

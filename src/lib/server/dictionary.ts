@@ -19,13 +19,18 @@ import { formatDialectName } from '$lib/utils/seo';
 import { verbIndexFor } from '$lib/data/verb-conjugations/manifest';
 import { getWord, wordSlugsFor } from '$lib/data/words/manifest';
 import {
+	asciiTranslit,
 	categoryLabel,
+	dictionaryHref,
+	isDictionaryRow,
+	isUuid,
+	topicSlug,
 	type DictionaryDetails,
 	type DictionaryExample,
 	type DictionaryWord
 } from '$lib/data/dictionary';
 
-export { categoryLabel };
+export { asciiTranslit, categoryLabel };
 export type { DictionaryDetails, DictionaryExample, DictionaryWord };
 
 // Writes to word_details need the service role: the table is read-only to anon.
@@ -36,10 +41,11 @@ export function plainArabic(text: string): string {
 	return stripArabicDiacritics(text).replace(/[أإآ]/g, 'ا').trim();
 }
 
-const COLUMNS = 'id, arabic_word, english_word, transliterated_word, category, audio_url, frequency';
+const COLUMNS = 'id, slug, arabic_word, english_word, transliterated_word, category, audio_url, frequency';
 
 interface WordRow {
 	id: string;
+	slug: string | null;
 	arabic_word: string;
 	english_word: string;
 	transliterated_word: string | null;
@@ -51,6 +57,7 @@ interface WordRow {
 function toWord(row: WordRow): DictionaryWord {
 	return {
 		id: row.id,
+		slug: row.slug,
 		arabic: row.arabic_word,
 		english: row.english_word,
 		transliteration: asciiTranslit(row.transliterated_word ?? ''),
@@ -59,15 +66,7 @@ function toWord(row: WordRow): DictionaryWord {
 	};
 }
 
-// The word table also holds notes and whole example sentences; the dictionary
-// lists words and short phrases only.
-function isDictionaryWord(row: WordRow): boolean {
-	const arabic = row.arabic_word?.trim();
-	const english = row.english_word?.trim();
-	if (!arabic || !english || english.length > 80) return false;
-	if (/[?؟.!]$/.test(arabic) || arabic.split(/\s+/).length > 3) return false;
-	return /[؀-ۿ]/.test(arabic);
-}
+const isDictionaryWord = (row: WordRow) => isDictionaryRow(row);
 
 function cleanEnglish(english: string): string {
 	return english
@@ -144,40 +143,52 @@ export async function searchDictionary(
 		.map(toWord);
 }
 
+/** A dictionary word as the browse pages, neighbour links and sitemaps need it. */
+export interface ListedWord extends DictionaryWord {
+	frequency: number;
+	/** Grammar details are cached, so the page renders them for crawlers. */
+	hasDetails: boolean;
+}
+
+const LIST_TTL = 60 * 60 * 1000;
+const listCache = new Map<string, { at: number; words: Promise<ListedWord[]> }>();
+
 /**
- * Every dictionary entry worth submitting for indexing, one per word: rows
- * that aren't words are dropped, duplicate rows (same Arabic and meaning)
- * keep the best one, and words that already have a hand-built page under
- * /{dialect}/word are left to that page.
+ * Every dictionary word in a dialect, one per word: rows that aren't words are
+ * dropped and duplicate rows (same Arabic and meaning) keep the best one. Kept
+ * for an hour per server instance; the browse pages, the entry page's
+ * neighbour links and the sitemaps all read it.
  */
-export async function dictionarySitemapEntries(): Promise<{ dialect: string; id: string }[]> {
-	const rows: (WordRow & { dialect: string })[] = [];
+export function dialectWordList(dialect: string): Promise<ListedWord[]> {
+	const cached = listCache.get(dialect);
+	if (cached && Date.now() - cached.at < LIST_TTL) return cached.words;
+	const words = loadWordList(dialect);
+	listCache.set(dialect, { at: Date.now(), words });
+	words.catch(() => listCache.delete(dialect));
+	return words;
+}
+
+type ListedRow = WordRow & { word_details: unknown };
+
+async function loadWordList(dialect: string): Promise<ListedWord[]> {
+	const rows: ListedRow[] = [];
 	for (let from = 0; ; from += 1000) {
 		const { data, error } = await supabase
 			.from('word')
-			.select(`dialect, ${COLUMNS}`)
+			.select(`${COLUMNS}, word_details(word_id)`)
+			.eq('dialect', dialect)
 			.order('id')
 			.range(from, from + 999);
 		if (error) throw error;
 		if (!data?.length) break;
-		rows.push(...(data as unknown as (WordRow & { dialect: string })[]));
+		rows.push(...(data as unknown as ListedRow[]));
 		if (data.length < 1000) break;
 	}
 
-	const curated = new Map<string, Set<string>>();
-	const best = new Map<string, WordRow & { dialect: string }>();
+	const best = new Map<string, ListedRow>();
 	for (const row of rows) {
 		if (!isDictionaryWord(row)) continue;
-		if (!curated.has(row.dialect)) {
-			curated.set(
-				row.dialect,
-				new Set(wordSlugsFor(row.dialect).map((slug) => plainArabic(getWord(row.dialect, slug)!.arabic)))
-			);
-		}
-		const arabic = plainArabic(row.arabic_word);
-		if (curated.get(row.dialect)!.has(arabic)) continue;
-
-		const key = `${row.dialect}|${arabic}|${cleanEnglish(row.english_word)}`;
+		const key = `${plainArabic(row.arabic_word)}|${cleanEnglish(row.english_word)}`;
 		const current = best.get(key);
 		if (
 			!current ||
@@ -187,41 +198,176 @@ export async function dictionarySitemapEntries(): Promise<{ dialect: string; id:
 			best.set(key, row);
 		}
 	}
-	return [...best.values()].map(({ dialect, id }) => ({ dialect, id }));
+	const hasDetails = (d: unknown) => (Array.isArray(d) ? d.length > 0 : !!d);
+	return [...best.values()].map((row) => ({
+		...toWord(row),
+		frequency: row.frequency ?? 0,
+		hasDetails: hasDetails(row.word_details)
+	}));
 }
 
-const categoryCache = new Map<string, { at: number; categories: string[] }>();
+export interface DictionaryTopic {
+	slug: string;
+	label: string;
+	count: number;
+}
 
-/** The word-list categories a dialect has, for browsing without a search. */
-export async function dictionaryCategories(dialect: string): Promise<string[]> {
-	const cached = categoryCache.get(dialect);
-	if (cached && Date.now() - cached.at < 60 * 60 * 1000) return cached.categories;
-
-	const { data, error } = await supabase.from('word').select('category').eq('dialect', dialect).limit(10000);
-	if (error) throw error;
-	const counts = new Map<string, number>();
-	for (const row of data ?? []) {
-		if (row.category) counts.set(row.category, (counts.get(row.category) ?? 0) + 1);
+/** The topics a dialect's words are filed under, each with its own page. */
+export async function dictionaryTopics(dialect: string): Promise<DictionaryTopic[]> {
+	const topics = new Map<string, DictionaryTopic>();
+	for (const word of await dialectWordList(dialect)) {
+		if (!word.category) continue;
+		const slug = topicSlug(word.category);
+		const topic = topics.get(slug) ?? { slug, label: categoryLabel(word.category), count: 0 };
+		topic.count++;
+		topics.set(slug, topic);
 	}
-	const categories = [...counts.entries()]
-		.filter(([, n]) => n >= 8)
-		.map(([c]) => c)
-		.sort((a, b) => categoryLabel(a).localeCompare(categoryLabel(b)));
-	categoryCache.set(dialect, { at: Date.now(), categories });
-	return categories;
+	return [...topics.values()].sort((a, b) => a.label.localeCompare(b.label));
 }
 
-export async function wordsInCategory(dialect: string, category: string): Promise<DictionaryWord[]> {
+const englishKey = (word: DictionaryWord) => cleanEnglish(word.english).replace(/^[^a-z0-9]+/, '');
+
+/** A topic's words, alphabetical by English, or null for an unknown topic. */
+export async function topicWords(
+	dialect: string,
+	topic: string
+): Promise<{ label: string; words: ListedWord[] } | null> {
+	const words = (await dialectWordList(dialect))
+		.filter((word) => word.category && topicSlug(word.category) === topic)
+		.sort((a, b) => englishKey(a).localeCompare(englishKey(b), 'en'));
+	if (!words.length) return null;
+	return { label: categoryLabel(words[0].category!), words };
+}
+
+/**
+ * The words either side of this one in its topic's alphabetical list. Every
+ * entry links to its neighbours, so each one is reachable from another entry,
+ * not just from the sitemap.
+ */
+export async function topicNeighbours(dialect: string, word: DictionaryWord, take = 12): Promise<ListedWord[]> {
+	if (!word.category) return [];
+	const listed = await topicWords(dialect, topicSlug(word.category));
+	if (!listed) return [];
+	const others = listed.words.filter((w) => w.id !== word.id);
+	const at = Math.max(0, listed.words.findIndex((w) => w.id === word.id));
+	const start = Math.max(0, Math.min(at - take / 2, others.length - take));
+	return others.slice(start, start + take);
+}
+
+/** Other words in the dialect built on the same root letters. */
+export async function sameRootWords(dialect: string, word: DictionaryWord, root: string, take = 12): Promise<DictionaryWord[]> {
+	const { data, error } = await supabase
+		.from('word')
+		.select(`${COLUMNS}, word_details!inner(root)`)
+		.eq('dialect', dialect)
+		.eq('word_details.root', root)
+		.neq('id', word.id)
+		.order('frequency', { ascending: false, nullsFirst: false })
+		.limit(40);
+	if (error) throw error;
+	const seen = new Set([plainArabic(word.arabic)]);
+	return ((data ?? []) as unknown as WordRow[])
+		.filter(isDictionaryWord)
+		.filter((row) => {
+			const arabic = plainArabic(row.arabic_word);
+			if (seen.has(arabic)) return false;
+			seen.add(arabic);
+			return true;
+		})
+		.slice(0, take)
+		.map(toWord);
+}
+
+/** How many entries per dialect go in its sitemap. Raise as they get indexed. */
+export const DICTIONARY_SITEMAP_PER_DIALECT = 500;
+
+/**
+ * A dialect's dictionary URLs worth submitting: its topic pages, and its
+ * strongest entries (details cached, then audio, then frequency). Words with a
+ * hand-built page under /{dialect}/word are left to that page.
+ */
+export async function dictionarySitemapPaths(dialect: string): Promise<string[]> {
+	const curated = new Set(wordSlugsFor(dialect).map((slug) => plainArabic(getWord(dialect, slug)!.arabic)));
+	const entries = (await dialectWordList(dialect))
+		.filter((word) => word.slug && word.hasDetails && !curated.has(plainArabic(word.arabic)))
+		.sort((a, b) => Number(!!b.audioUrl) - Number(!!a.audioUrl) || b.frequency - a.frequency)
+		.slice(0, DICTIONARY_SITEMAP_PER_DIALECT);
+	const topics = await dictionaryTopics(dialect);
+	return [
+		...topics.map((topic) => `/dictionary/${dialect}/topic/${topic.slug}`),
+		...entries.map((word) => dictionaryHref(dialect, word))
+	];
+}
+
+/** Slugs for a handful of word ids, for links built from stored ids. */
+export async function slugsForIds(ids: string[]): Promise<Map<string, string>> {
+	if (!ids.length) return new Map();
+	const { data, error } = await supabase.from('word').select('id, slug').in('id', ids).not('slug', 'is', null);
+	// Links are extras on the pages that ask; a failed lookup shouldn't fail the page.
+	if (error) {
+		console.error('[dictionary] slug lookup failed:', error.message);
+		return new Map();
+	}
+	return new Map((data ?? []).map((row) => [row.id as string, row.slug as string]));
+}
+
+const senses = (english: string) =>
+	cleanEnglish(english)
+		.split(/[,;/]/)
+		.map((sense) => sense.trim().replace(/^to\s+/, ''))
+		.filter(Boolean);
+
+/** Whether two glosses share a meaning: "to teach" and "teach, instruct" do; "to teach" and "science" don't. */
+function sameMeaning(a: string, b: string): boolean {
+	const bSenses = senses(b);
+	return senses(a).some((sense) => bSenses.includes(sense));
+}
+
+/**
+ * Dictionary links for words met elsewhere (story vocab, verbs), keyed by the
+ * Arabic as given. Unvowelled Arabic is ambiguous (علم is both "teach" and
+ * "science"), so the English has to share a meaning too. Only words with a
+ * slug; the most frequent match wins.
+ */
+export async function dictionaryLinksFor(
+	dialect: string,
+	words: { arabic: string; english: string }[]
+): Promise<Record<string, string>> {
+	const plainOf = (arabic: string) => plainArabic(arabic.split(/[،,(]/)[0]);
+	const plains = [...new Set(words.map((w) => plainOf(w.arabic)).filter(Boolean))];
+	if (!plains.length) return {};
+	const { data, error } = await supabase
+		.from('word')
+		.select(`${COLUMNS}, arabic_plain`)
+		.eq('dialect', dialect)
+		.in('arabic_plain', plains)
+		.not('slug', 'is', null)
+		.order('frequency', { ascending: false, nullsFirst: false });
+	if (error) {
+		console.error('[dictionary] link lookup failed:', error.message);
+		return {};
+	}
+	const rows = ((data ?? []) as unknown as (WordRow & { arabic_plain: string })[]).filter(isDictionaryWord);
+	const links: Record<string, string> = {};
+	for (const word of words) {
+		const plain = plainOf(word.arabic);
+		const row = rows.find((r) => r.arabic_plain === plain && sameMeaning(word.english, r.english_word));
+		if (row) links[word.arabic] = dictionaryHref(dialect, row);
+	}
+	return links;
+}
+
+/** An entry by its URL segment: the slug, or the word id for old links. */
+export async function getDictionaryEntry(dialect: string, slugOrId: string): Promise<DictionaryWord | null> {
+	if (isUuid(slugOrId)) return getDictionaryWord(dialect, slugOrId);
 	const { data, error } = await supabase
 		.from('word')
 		.select(COLUMNS)
 		.eq('dialect', dialect)
-		.eq('category', category)
-		.order('frequency', { ascending: false, nullsFirst: false })
-		.order('english_word')
-		.limit(500);
+		.eq('slug', slugOrId)
+		.maybeSingle();
 	if (error) throw error;
-	return ((data ?? []) as WordRow[]).filter(isDictionaryWord).map(toWord);
+	return data ? toWord(data as WordRow) : null;
 }
 
 export async function getDictionaryWord(dialect: string, id: string): Promise<DictionaryWord | null> {
@@ -236,37 +382,6 @@ export async function getDictionaryWord(dialect: string, id: string): Promise<Di
 }
 
 // --- details -----------------------------------------------------------------
-
-// The word table's transliterations use IPA-style letters (ɧ, ʔ, ā), and the
-// model sometimes copies them. Map them to the app's 3/7/2 style.
-const TRANSLIT_MAP: [RegExp, string][] = [
-	[/ɧ|ḥ/g, '7'],
-	[/ʔ|ʕ/g, '2'],
-	[/ɣ/g, 'gh'],
-	[/š/g, 'sh'],
-	[/[ȿṣ]/g, 's'],
-	[/[ʈṭ]/g, 't'],
-	[/[ɖḍ]/g, 'd'],
-	[/[ʐẓ]/g, 'z'],
-	[/ā/g, 'aa'],
-	[/ī/g, 'ii'],
-	[/ū/g, 'uu'],
-	[/ē/g, 'ee'],
-	[/ō/g, 'oo'],
-	[/[áàâ]/g, 'a'],
-	[/[íì]/g, 'i'],
-	[/[úù]/g, 'u'],
-	[/[éè]/g, 'e'],
-	[/[óò]/g, 'o'],
-	[/ə/g, 'e'],
-	[/x/g, 'kh']
-];
-
-export function asciiTranslit(text: string): string {
-	return TRANSLIT_MAP.reduce((t, [re, to]) => t.replace(re, to), text.replace(/\[[^\]]*\]/g, ''))
-		.replace(/\s+/g, ' ')
-		.trim();
-}
 
 const detailsSchema = z.object({
 	pos: z.enum(['noun', 'verb', 'adjective', 'adverb', 'pronoun', 'preposition', 'phrase', 'other']),

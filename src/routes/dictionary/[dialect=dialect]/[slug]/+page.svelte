@@ -4,7 +4,7 @@
 	import AudioButton from '$lib/components/AudioButton.svelte';
 	import SaveButton from '$lib/components/SaveButton.svelte';
 	import { formatDialectName } from '$lib/utils/seo';
-	import { categoryLabel, type DictionaryDetails } from '$lib/data/dictionary';
+	import { dictionaryHref, type DictionaryDetails } from '$lib/data/dictionary';
 
 	let { data }: { data: PageData } = $props();
 
@@ -49,8 +49,10 @@
 		<p class="text-5xl font-bold text-text-300" dir="rtl" lang="ar">{data.word.arabic}</p>
 		<p class="mt-2 text-lg italic text-text-200">{data.word.transliteration}</p>
 		<p class="mt-1 text-xl font-semibold text-text-300">{data.word.english}</p>
-		{#if data.word.category}
-			<p class="mt-2 text-xs text-text-200">{categoryLabel(data.word.category)}</p>
+		{#if data.topic}
+			<a class="mt-2 inline-block text-xs text-text-200 underline hover:text-text-300" href="/dictionary/{data.dialect}/topic/{data.topic.slug}">
+				{data.topic.label}
+			</a>
 		{/if}
 
 		<div class="mx-auto mt-5 flex max-w-sm flex-col gap-2 sm:flex-row">
@@ -174,7 +176,7 @@
 					<li>
 						<a
 							class="block rounded-xl border border-tile-500 bg-tile-300 p-4 hover:bg-tile-400"
-							href="/dictionary/{other.dialect}/{other.id}"
+							href={other.href}
 						>
 							<span class="block text-xs text-text-200">{formatDialectName(other.dialect)}</span>
 							<span class="block text-2xl font-semibold text-text-300" dir="rtl" lang="ar">{other.arabic}</span>
@@ -190,6 +192,43 @@
 				href="/how-to-say/{data.otherDialects.slug}"
 			>
 				Compare "{data.word.english}" across every dialect
+			</a>
+		</section>
+	{/if}
+
+	{#if data.sameRoot.length}
+		<section class="mt-10">
+			<h2 class="mb-3 text-sm font-bold uppercase tracking-[0.1em] text-text-200">
+				Same root{data.details?.root ? `: ${data.details.root}` : ''}
+			</h2>
+			<ul class="grid gap-2 sm:grid-cols-2">
+				{#each data.sameRoot as word (word.id)}
+					<li>
+						<a class="flex items-center gap-3 rounded-xl border border-tile-500 bg-tile-300 px-4 py-3 hover:bg-tile-400" href={dictionaryHref(data.dialect, word)}>
+							<span class="min-w-0 flex-1 truncate text-text-300">{word.english}</span>
+							<span class="text-xl font-semibold text-text-300" dir="rtl" lang="ar">{word.arabic}</span>
+						</a>
+					</li>
+				{/each}
+			</ul>
+		</section>
+	{/if}
+
+	{#if data.topic && data.neighbours.length}
+		<section class="mt-10">
+			<h2 class="mb-3 text-sm font-bold uppercase tracking-[0.1em] text-text-200">More in {data.topic.label}</h2>
+			<ul class="grid gap-2 sm:grid-cols-2">
+				{#each data.neighbours as word (word.id)}
+					<li>
+						<a class="flex items-center gap-3 rounded-xl border border-tile-500 bg-tile-300 px-4 py-3 hover:bg-tile-400" href={dictionaryHref(data.dialect, word)}>
+							<span class="min-w-0 flex-1 truncate text-text-300">{word.english}</span>
+							<span class="text-xl font-semibold text-text-300" dir="rtl" lang="ar">{word.arabic}</span>
+						</a>
+					</li>
+				{/each}
+			</ul>
+			<a class="mt-3 inline-block text-sm text-text-200 underline hover:text-text-300" href="/dictionary/{data.dialect}/topic/{data.topic.slug}">
+				All {data.topic.label.toLowerCase()} words in {dialectName}
 			</a>
 		</section>
 	{/if}

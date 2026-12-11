@@ -39,6 +39,8 @@
 		title: { arabic?: string; english?: string };
 		sentences: StorySentence[];
 		keyVocab: VocabWord[];
+		/** Dictionary entry links for key words, keyed by their Arabic. */
+		vocabHrefs?: Record<string, string>;
 		quiz: { questions?: QuizQuestion[] } | null;
 		dialect: Dialect;
 		difficulty: string;
@@ -56,6 +58,7 @@
 		title,
 		sentences,
 		keyVocab,
+		vocabHrefs = {},
 		quiz,
 		dialect,
 		difficulty,
@@ -303,7 +306,11 @@
 								{#each coverVocab as word (word.arabic)}
 									<li class="vocab-item">
 										<span class="vocab-ar" dir="rtl">{word.arabic}</span>
-										<span class="vocab-en">{word.english}</span>
+										{#if vocabHrefs[word.arabic]}
+											<a class="vocab-en vocab-link" href={vocabHrefs[word.arabic]}>{word.english}</a>
+										{:else}
+											<span class="vocab-en">{word.english}</span>
+										{/if}
 										<InlineAudioButton text={word.arabic} {dialect} />
 									</li>
 								{/each}
@@ -652,6 +659,13 @@
 		min-width: 0;
 		font-size: 0.85rem;
 		color: var(--text2);
+	}
+	.vocab-link {
+		text-decoration: underline;
+		text-decoration-color: var(--tile5);
+	}
+	.vocab-link:hover {
+		color: var(--text1);
 	}
 	.link {
 		margin-top: 0.75rem;
