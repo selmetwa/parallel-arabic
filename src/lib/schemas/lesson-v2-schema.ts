@@ -96,6 +96,20 @@ export function createScenarioBriefSchema() {
 
 const mcqOptionSchema = sentenceItemSchema.extend({ isCorrect: z.boolean() });
 
+// Alphabet lessons: one letter, its shapes, how the learner's dialect says it, and a word with it.
+export const letterSchema = z.object({
+	key: z.string(), // matches /letters/audios/{key}.mp3
+	name: z.string(),
+	glyph: z.string(),
+	forms: z.array(z.object({ label: z.string(), glyph: z.string() })),
+	sound: z.string(),
+	/** How the lesson's dialect says it, when that differs from `sound`. */
+	dialectSound: z.string().optional(),
+	note: z.string(),
+	example: sentenceItemSchema
+});
+const letterOptionSchema = z.object({ key: z.string(), glyph: z.string() });
+
 export const lessonStepV2Schema = z.discriminatedUnion('type', [
 	// Teaching card
 	z.object({
@@ -157,6 +171,20 @@ export const lessonStepV2Schema = z.discriminatedUnion('type', [
 		otherRole: z.string(),
 		goalEnglish: z.string(),
 		targetWords: z.array(z.string())
+	}),
+	// Alphabet: meet a letter
+	z.object({
+		type: z.literal('letter-intro'),
+		letter: letterSchema
+	}),
+	// Alphabet: hear a letter (listen) or see one of its shapes (shape), pick the letter
+	z.object({
+		type: z.literal('letter-quiz'),
+		mode: z.enum(['listen', 'shape']),
+		key: z.string(),
+		shown: z.string(),
+		options: z.array(letterOptionSchema),
+		correctIndex: z.number()
 	})
 ]);
 
@@ -182,6 +210,7 @@ export type SentenceItem = z.infer<typeof sentenceItemSchema>;
 export type VocabItem = z.infer<typeof vocabItemSchema>;
 export type PracticeItem = z.infer<typeof practiceItemSchema>;
 export type LessonStepV2 = z.infer<typeof lessonStepV2Schema>;
+export type LessonLetter = z.infer<typeof letterSchema>;
 export type GeneratedLessonV2 = z.infer<typeof generatedLessonV2Schema>;
 
 export type LessonVocabResponse = z.infer<ReturnType<typeof createLessonVocabSchema>['zodSchema']>;
