@@ -1,0 +1,1006 @@
+{
+	"roles": {
+		"a": "Amm Fathy (a kiosk owner)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Which way?",
+			"targetWords": [
+				"How do I go to...?",
+				"Right",
+				"Left",
+				"Where?"
+			],
+			"lines": [
+				{
+					"arabic": "لو سمحت إزاي أروح المتحف؟",
+					"arabicTashkeel": "لَوْ سَمَحْت إِزَّاي أَرُوح الْمَتْحَف؟",
+					"english": "Excuse me, how do I get to the museum?",
+					"transliteration": "law samaht izzaay arooh il-mathaf?",
+					"wordAlignments": [
+						{
+							"arabic": "لو",
+							"english": "if",
+							"transliteration": "law"
+						},
+						{
+							"arabic": "سمحت",
+							"english": "you allow",
+							"transliteration": "samaht"
+						},
+						{
+							"arabic": "إزاي",
+							"english": "how",
+							"transliteration": "izzaay"
+						},
+						{
+							"arabic": "أروح",
+							"english": "do I go",
+							"transliteration": "arooh"
+						},
+						{
+							"arabic": "المتحف؟",
+							"english": "the museum",
+							"transliteration": "il-mathaf?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"How do I go to...?"
+					]
+				},
+				{
+					"arabic": "المتحف المصري؟ إنت جاي منين؟",
+					"arabicTashkeel": "الْمَتْحَف الْمَصْرِي؟ إِنْتَ جَايّ مِنِين؟",
+					"english": "The Egyptian Museum? Where are you coming from?",
+					"transliteration": "il-mathaf il-masri? inta gayy mineen?",
+					"wordAlignments": [
+						{
+							"arabic": "المتحف",
+							"english": "the museum",
+							"transliteration": "il-mathaf"
+						},
+						{
+							"arabic": "المصري؟",
+							"english": "Egyptian",
+							"transliteration": "il-masri?"
+						},
+						{
+							"arabic": "إنت",
+							"english": "you",
+							"transliteration": "inta"
+						},
+						{
+							"arabic": "جاي",
+							"english": "coming",
+							"transliteration": "gayy"
+						},
+						{
+							"arabic": "منين؟",
+							"english": "from where",
+							"transliteration": "mineen?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "من هنا يمين ولا شمال؟",
+					"arabicTashkeel": "مِن هِنَا يِمِين وَلَّا شِمَال؟",
+					"english": "From here. Right or left?",
+					"transliteration": "min hina yimeen walla shimaal?",
+					"wordAlignments": [
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "هنا",
+							"english": "here",
+							"transliteration": "hina"
+						},
+						{
+							"arabic": "يمين",
+							"english": "right",
+							"transliteration": "yimeen"
+						},
+						{
+							"arabic": "ولا",
+							"english": "or",
+							"transliteration": "walla"
+						},
+						{
+							"arabic": "شمال؟",
+							"english": "left",
+							"transliteration": "shimaal?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Right",
+						"Left"
+					]
+				},
+				{
+					"arabic": "شمال وبعدين اسأل فين المتحف",
+					"arabicTashkeel": "شِمَال وِبَعْدِين اِسْأَل فِين الْمَتْحَف",
+					"english": "Left, then ask where the museum is.",
+					"transliteration": "shimaal w-ba'deen is'al feen il-mathaf",
+					"wordAlignments": [
+						{
+							"arabic": "شمال",
+							"english": "left",
+							"transliteration": "shimaal"
+						},
+						{
+							"arabic": "وبعدين",
+							"english": "and then",
+							"transliteration": "w-ba'deen"
+						},
+						{
+							"arabic": "اسأل",
+							"english": "ask",
+							"transliteration": "is'al"
+						},
+						{
+							"arabic": "فين",
+							"english": "where",
+							"transliteration": "feen"
+						},
+						{
+							"arabic": "المتحف",
+							"english": "the museum",
+							"transliteration": "il-mathaf"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Left",
+						"Where?"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Which way does the learner go first?",
+				"options": [
+					"Right",
+					"Left",
+					"Straight",
+					"Back"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Landmarks",
+			"targetWords": [
+				"Straight ahead",
+				"At/Near",
+				"After",
+				"Right",
+				"Before"
+			],
+			"lines": [
+				{
+					"arabic": "امشي طوالي لحد البنك",
+					"arabicTashkeel": "اِمْشِي طَوَّالِي لِحَدّ الْبَنْك",
+					"english": "Go straight on until the bank.",
+					"transliteration": "imshi tawwaali lihadd il-bank",
+					"wordAlignments": [
+						{
+							"arabic": "امشي",
+							"english": "walk",
+							"transliteration": "imshi"
+						},
+						{
+							"arabic": "طوالي",
+							"english": "straight",
+							"transliteration": "tawwaali"
+						},
+						{
+							"arabic": "لحد",
+							"english": "until",
+							"transliteration": "lihadd"
+						},
+						{
+							"arabic": "البنك",
+							"english": "the bank",
+							"transliteration": "il-bank"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Straight ahead"
+					]
+				},
+				{
+					"arabic": "طوالي وعند البنك؟",
+					"arabicTashkeel": "طَوَّالِي وِعِنْد الْبَنْك؟",
+					"english": "Straight on, then at the bank?",
+					"transliteration": "tawwaali w-'and il-bank?",
+					"wordAlignments": [
+						{
+							"arabic": "طوالي",
+							"english": "straight",
+							"transliteration": "tawwaali"
+						},
+						{
+							"arabic": "وعند",
+							"english": "and at",
+							"transliteration": "w-'and"
+						},
+						{
+							"arabic": "البنك؟",
+							"english": "the bank",
+							"transliteration": "il-bank?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Straight ahead",
+						"At/Near"
+					]
+				},
+				{
+					"arabic": "بعد البنك لف يمين",
+					"arabicTashkeel": "بَعْد الْبَنْك لِفّ يِمِين",
+					"english": "After the bank, turn right.",
+					"transliteration": "ba'd il-bank liff yimeen",
+					"wordAlignments": [
+						{
+							"arabic": "بعد",
+							"english": "after",
+							"transliteration": "ba'd"
+						},
+						{
+							"arabic": "البنك",
+							"english": "the bank",
+							"transliteration": "il-bank"
+						},
+						{
+							"arabic": "لف",
+							"english": "turn",
+							"transliteration": "liff"
+						},
+						{
+							"arabic": "يمين",
+							"english": "right",
+							"transliteration": "yimeen"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"After",
+						"Right"
+					]
+				},
+				{
+					"arabic": "قبل الجامع ولا بعده؟",
+					"arabicTashkeel": "قَبْل الْجَامِع وَلَّا بَعْدُه؟",
+					"english": "Before the mosque or after it?",
+					"transliteration": "'abl ig-gaami' walla ba'du?",
+					"wordAlignments": [
+						{
+							"arabic": "قبل",
+							"english": "before",
+							"transliteration": "'abl"
+						},
+						{
+							"arabic": "الجامع",
+							"english": "the mosque",
+							"transliteration": "ig-gaami'"
+						},
+						{
+							"arabic": "ولا",
+							"english": "or",
+							"transliteration": "walla"
+						},
+						{
+							"arabic": "بعده؟",
+							"english": "after it",
+							"transliteration": "ba'du?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Before",
+						"After"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where do you turn right?",
+				"options": [
+					"Before the bank",
+					"After the bank",
+					"At the mosque",
+					"At the square"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "It's far",
+			"targetWords": [
+				"Metro/Subway",
+				"Bus",
+				"Taxi",
+				"Station"
+			],
+			"lines": [
+				{
+					"arabic": "بعيد خد المترو",
+					"arabicTashkeel": "بِعِيد خُد الْمِتْرُو",
+					"english": "It's far. Take the metro.",
+					"transliteration": "bi'eed khud il-metro",
+					"wordAlignments": [
+						{
+							"arabic": "بعيد",
+							"english": "far",
+							"transliteration": "bi'eed"
+						},
+						{
+							"arabic": "خد",
+							"english": "take",
+							"transliteration": "khud"
+						},
+						{
+							"arabic": "المترو",
+							"english": "the metro",
+							"transliteration": "il-metro"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Metro/Subway"
+					]
+				},
+				{
+					"arabic": "ولا الأتوبيس؟",
+					"arabicTashkeel": "وَلَّا الْأُتُوبِيس؟",
+					"english": "Or the bus?",
+					"transliteration": "walla il-utubees?",
+					"wordAlignments": [
+						{
+							"arabic": "ولا",
+							"english": "or",
+							"transliteration": "walla"
+						},
+						{
+							"arabic": "الأتوبيس؟",
+							"english": "the bus",
+							"transliteration": "il-utubees?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Bus"
+					]
+				},
+				{
+					"arabic": "التاكسي أسرع",
+					"arabicTashkeel": "التَّاكْسِي أَسْرَع",
+					"english": "A taxi is faster.",
+					"transliteration": "it-taksi asra'",
+					"wordAlignments": [
+						{
+							"arabic": "التاكسي",
+							"english": "the taxi",
+							"transliteration": "it-taksi"
+						},
+						{
+							"arabic": "أسرع",
+							"english": "faster",
+							"transliteration": "asra'"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Taxi"
+					]
+				},
+				{
+					"arabic": "فين أقرب محطة؟",
+					"arabicTashkeel": "فِين أَقْرَب مَحَطَّة؟",
+					"english": "Where's the nearest station?",
+					"transliteration": "feen a'rab mahatta?",
+					"wordAlignments": [
+						{
+							"arabic": "فين",
+							"english": "where",
+							"transliteration": "feen"
+						},
+						{
+							"arabic": "أقرب",
+							"english": "the nearest",
+							"transliteration": "a'rab"
+						},
+						{
+							"arabic": "محطة؟",
+							"english": "station",
+							"transliteration": "mahatta?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Station"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does Amm Fathy say is fastest?",
+				"options": [
+					"The metro",
+					"The bus",
+					"A taxi",
+					"Walking"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Almost there",
+			"targetWords": [
+				"First",
+				"Street",
+				"Square"
+			],
+			"lines": [
+				{
+					"arabic": "خد أول شارع يمين",
+					"arabicTashkeel": "خُد أَوِّل شَارِع يِمِين",
+					"english": "Take the first street on the right.",
+					"transliteration": "khud awwil shaari' yimeen",
+					"wordAlignments": [
+						{
+							"arabic": "خد",
+							"english": "take",
+							"transliteration": "khud"
+						},
+						{
+							"arabic": "أول",
+							"english": "the first",
+							"transliteration": "awwil"
+						},
+						{
+							"arabic": "شارع",
+							"english": "street",
+							"transliteration": "shaari'"
+						},
+						{
+							"arabic": "يمين",
+							"english": "right",
+							"transliteration": "yimeen"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"First",
+						"Street"
+					]
+				},
+				{
+					"arabic": "أول شارع وبعدين الميدان؟",
+					"arabicTashkeel": "أَوِّل شَارِع وِبَعْدِين الْمِيدَان؟",
+					"english": "The first street, then the square?",
+					"transliteration": "awwil shaari' w-ba'deen il-midaan?",
+					"wordAlignments": [
+						{
+							"arabic": "أول",
+							"english": "the first",
+							"transliteration": "awwil"
+						},
+						{
+							"arabic": "شارع",
+							"english": "street",
+							"transliteration": "shaari'"
+						},
+						{
+							"arabic": "وبعدين",
+							"english": "and then",
+							"transliteration": "w-ba'deen"
+						},
+						{
+							"arabic": "الميدان؟",
+							"english": "the square",
+							"transliteration": "il-midaan?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"First",
+						"Street",
+						"Square"
+					]
+				},
+				{
+					"arabic": "أيوه المتحف في ميدان التحرير",
+					"arabicTashkeel": "أَيْوَه الْمَتْحَف فِي مِيدَان التَّحْرِير",
+					"english": "Yes, the museum is in Tahrir Square.",
+					"transliteration": "aywa il-mathaf fi midaan it-tahreer",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "المتحف",
+							"english": "the museum",
+							"transliteration": "il-mathaf"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "ميدان",
+							"english": "square",
+							"transliteration": "midaan"
+						},
+						{
+							"arabic": "التحرير",
+							"english": "Tahrir",
+							"transliteration": "it-tahreer"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Square"
+					]
+				},
+				{
+					"arabic": "شكرا جزيلا",
+					"arabicTashkeel": "شُكْرًا جَزِيلًا",
+					"english": "Thanks a lot!",
+					"transliteration": "shukran gazeelan",
+					"wordAlignments": [
+						{
+							"arabic": "شكرا",
+							"english": "thanks",
+							"transliteration": "shukran"
+						},
+						{
+							"arabic": "جزيلا",
+							"english": "a lot",
+							"transliteration": "gazeelan"
+						}
+					],
+					"speaker": "b",
+					"keyWords": []
+				}
+			],
+			"comprehension": {
+				"question": "Where is the museum?",
+				"options": [
+					"Next to the bank",
+					"In Tahrir Square",
+					"Near the mosque",
+					"By the station"
+				],
+				"correctIndex": 1
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"How do I go to...?"
+			],
+			"targetWords": [
+				"How do I go to...?"
+			],
+			"prompt": {
+				"arabic": "أي خدمة؟",
+				"arabicTashkeel": "أَيّ خِدْمَة؟",
+				"english": "Can I help you?",
+				"transliteration": "ayy khidma?",
+				"wordAlignments": [
+					{
+						"arabic": "أي",
+						"english": "any",
+						"transliteration": "ayy"
+					},
+					{
+						"arabic": "خدمة؟",
+						"english": "service",
+						"transliteration": "khidma?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "إزاي أروح التحرير؟",
+				"arabicTashkeel": "إِزَّاي أَرُوح التَّحْرِير؟",
+				"english": "How do I get to Tahrir?",
+				"transliteration": "izzaay arooh it-tahreer?",
+				"wordAlignments": [
+					{
+						"arabic": "إزاي",
+						"english": "how",
+						"transliteration": "izzaay"
+					},
+					{
+						"arabic": "أروح",
+						"english": "do I go",
+						"transliteration": "arooh"
+					},
+					{
+						"arabic": "التحرير؟",
+						"english": "Tahrir",
+						"transliteration": "it-tahreer?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Right"
+			],
+			"targetWords": [
+				"Right",
+				"Left"
+			],
+			"prompt": {
+				"arabic": "يمين ولا شمال؟",
+				"arabicTashkeel": "يِمِين وَلَّا شِمَال؟",
+				"english": "Right or left?",
+				"transliteration": "yimeen walla shimaal?",
+				"wordAlignments": [
+					{
+						"arabic": "يمين",
+						"english": "right",
+						"transliteration": "yimeen"
+					},
+					{
+						"arabic": "ولا",
+						"english": "or",
+						"transliteration": "walla"
+					},
+					{
+						"arabic": "شمال؟",
+						"english": "left",
+						"transliteration": "shimaal?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "يمين",
+				"arabicTashkeel": "يِمِين",
+				"english": "Right.",
+				"transliteration": "yimeen",
+				"wordAlignments": [
+					{
+						"arabic": "يمين",
+						"english": "right",
+						"transliteration": "yimeen"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"After"
+			],
+			"targetWords": [
+				"Where?",
+				"After"
+			],
+			"prompt": {
+				"arabic": "الصيدلية فين؟",
+				"arabicTashkeel": "الصَّيْدَلِيَّة فِين؟",
+				"english": "Where's the pharmacy?",
+				"transliteration": "is-saydaliyya feen?",
+				"wordAlignments": [
+					{
+						"arabic": "الصيدلية",
+						"english": "the pharmacy",
+						"transliteration": "is-saydaliyya"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بعد البنك",
+				"arabicTashkeel": "بَعْد الْبَنْك",
+				"english": "After the bank.",
+				"transliteration": "ba'd il-bank",
+				"wordAlignments": [
+					{
+						"arabic": "بعد",
+						"english": "after",
+						"transliteration": "ba'd"
+					},
+					{
+						"arabic": "البنك",
+						"english": "the bank",
+						"transliteration": "il-bank"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Before",
+				"Square"
+			],
+			"targetWords": [
+				"Before",
+				"After",
+				"Square"
+			],
+			"prompt": {
+				"arabic": "قبل الميدان ولا بعده؟",
+				"arabicTashkeel": "قَبْل الْمِيدَان وَلَّا بَعْدُه؟",
+				"english": "Before or after the square?",
+				"transliteration": "'abl il-midaan walla ba'du?",
+				"wordAlignments": [
+					{
+						"arabic": "قبل",
+						"english": "before",
+						"transliteration": "'abl"
+					},
+					{
+						"arabic": "الميدان",
+						"english": "the square",
+						"transliteration": "il-midaan"
+					},
+					{
+						"arabic": "ولا",
+						"english": "or",
+						"transliteration": "walla"
+					},
+					{
+						"arabic": "بعده؟",
+						"english": "after it",
+						"transliteration": "ba'du?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "قبل الميدان",
+				"arabicTashkeel": "قَبْل الْمِيدَان",
+				"english": "Before the square.",
+				"transliteration": "'abl il-midaan",
+				"wordAlignments": [
+					{
+						"arabic": "قبل",
+						"english": "before",
+						"transliteration": "'abl"
+					},
+					{
+						"arabic": "الميدان",
+						"english": "the square",
+						"transliteration": "il-midaan"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"At/Near",
+				"Station"
+			],
+			"targetWords": [
+				"At/Near",
+				"Station"
+			],
+			"prompt": {
+				"arabic": "نتقابل فين؟",
+				"arabicTashkeel": "نِتْقَابِل فِين؟",
+				"english": "Where shall we meet?",
+				"transliteration": "nit'aabil feen?",
+				"wordAlignments": [
+					{
+						"arabic": "نتقابل",
+						"english": "we meet",
+						"transliteration": "nit'aabil"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "عند المحطة",
+				"arabicTashkeel": "عِنْد الْمَحَطَّة",
+				"english": "At the station.",
+				"transliteration": "'and il-mahatta",
+				"wordAlignments": [
+					{
+						"arabic": "عند",
+						"english": "at",
+						"transliteration": "'and"
+					},
+					{
+						"arabic": "المحطة",
+						"english": "the station",
+						"transliteration": "il-mahatta"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Taxi"
+			],
+			"targetWords": [
+				"Metro/Subway",
+				"Bus",
+				"Taxi"
+			],
+			"prompt": {
+				"arabic": "مترو ولا أتوبيس؟",
+				"arabicTashkeel": "مِتْرُو وَلَّا أُتُوبِيس؟",
+				"english": "Metro or bus?",
+				"transliteration": "metro walla utubees?",
+				"wordAlignments": [
+					{
+						"arabic": "مترو",
+						"english": "metro",
+						"transliteration": "metro"
+					},
+					{
+						"arabic": "ولا",
+						"english": "or",
+						"transliteration": "walla"
+					},
+					{
+						"arabic": "أتوبيس؟",
+						"english": "bus",
+						"transliteration": "utubees?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "التاكسي أحسن",
+				"arabicTashkeel": "التَّاكْسِي أَحْسَن",
+				"english": "A taxi is better.",
+				"transliteration": "it-taksi ahsan",
+				"wordAlignments": [
+					{
+						"arabic": "التاكسي",
+						"english": "the taxi",
+						"transliteration": "it-taksi"
+					},
+					{
+						"arabic": "أحسن",
+						"english": "better",
+						"transliteration": "ahsan"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"First",
+				"Street"
+			],
+			"targetWords": [
+				"Street",
+				"First"
+			],
+			"prompt": {
+				"arabic": "أنهي شارع؟",
+				"arabicTashkeel": "أَنْهِي شَارِع؟",
+				"english": "Which street?",
+				"transliteration": "anhi shaari'?",
+				"wordAlignments": [
+					{
+						"arabic": "أنهي",
+						"english": "which",
+						"transliteration": "anhi"
+					},
+					{
+						"arabic": "شارع؟",
+						"english": "street",
+						"transliteration": "shaari'?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أول شارع",
+				"arabicTashkeel": "أَوِّل شَارِع",
+				"english": "The first street.",
+				"transliteration": "awwil shaari'",
+				"wordAlignments": [
+					{
+						"arabic": "أول",
+						"english": "the first",
+						"transliteration": "awwil"
+					},
+					{
+						"arabic": "شارع",
+						"english": "street",
+						"transliteration": "shaari'"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Straight ahead",
+				"Left"
+			],
+			"targetWords": [
+				"Straight ahead",
+				"Left"
+			],
+			"prompt": {
+				"arabic": "امشي طوالي",
+				"arabicTashkeel": "اِمْشِي طَوَّالِي",
+				"english": "Go straight on.",
+				"transliteration": "imshi tawwaali",
+				"wordAlignments": [
+					{
+						"arabic": "امشي",
+						"english": "walk",
+						"transliteration": "imshi"
+					},
+					{
+						"arabic": "طوالي",
+						"english": "straight",
+						"transliteration": "tawwaali"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "طوالي وبعدين شمال؟",
+				"arabicTashkeel": "طَوَّالِي وِبَعْدِين شِمَال؟",
+				"english": "Straight on, then left?",
+				"transliteration": "tawwaali w-ba'deen shimaal?",
+				"wordAlignments": [
+					{
+						"arabic": "طوالي",
+						"english": "straight",
+						"transliteration": "tawwaali"
+					},
+					{
+						"arabic": "وبعدين",
+						"english": "and then",
+						"transliteration": "w-ba'deen"
+					},
+					{
+						"arabic": "شمال؟",
+						"english": "left",
+						"transliteration": "shimaal?"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're downtown and want to visit the Egyptian Museum. You ask Amm Fathy at his kiosk for directions.",
+		"studentRole": "a tourist",
+		"otherRole": "Amm Fathy, a chatty kiosk owner",
+		"goalEnglish": "Find out how to get to the museum.",
+		"missions": [
+			"Ask how to get to the museum",
+			"Check the directions, or ask which transport to take"
+		],
+		"targetWords": [
+			"How do I go to...?",
+			"Straight ahead",
+			"After",
+			"Street",
+			"Square"
+		]
+	}
+}

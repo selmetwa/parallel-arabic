@@ -1,0 +1,102 @@
+# eg-a2-u20 Directions and Transportation in the City (A2)
+@roles a=Amm Fathy (a kiosk owner) ; b=You ; learner=b
+
+@conversation Which way?
+b: Excuse me, how do I get to the museum? = How do I go to...?
+لَوْ / law / if | سَمَحْت / samaht / you allow | إِزَّاي / izzaay / how | أَرُوح / arooh / do I go | الْمَتْحَف؟ / il-mathaf? / the museum
+a: The Egyptian Museum? Where are you coming from? =
+الْمَتْحَف / il-mathaf / the museum | الْمَصْرِي؟ / il-masri? / Egyptian | إِنْتَ / inta / you | جَايّ / gayy / coming | مِنِين؟ / mineen? / from where
+b: From here. Right or left? = Right; Left
+مِن / min / from | هِنَا / hina / here | يِمِين / yimeen / right | وَلَّا / walla / or | شِمَال؟ / shimaal? / left
+a: Left, then ask where the museum is. = Left; Where?
+شِمَال / shimaal / left | وِبَعْدِين / w-ba'deen / and then | اِسْأَل / is'al / ask | فِين / feen / where | الْمَتْحَف / il-mathaf / the museum
+?: Which way does the learner go first? | Right | *Left | Straight | Back
+
+@conversation Landmarks
+a: Go straight on until the bank. = Straight ahead
+اِمْشِي / imshi / walk | طَوَّالِي / tawwaali / straight | لِحَدّ / lihadd / until | الْبَنْك / il-bank / the bank
+b: Straight on, then at the bank? = Straight ahead; At/Near
+طَوَّالِي / tawwaali / straight | وِعِنْد / w-'and / and at | الْبَنْك؟ / il-bank? / the bank
+a: After the bank, turn right. = After; Right
+بَعْد / ba'd / after | الْبَنْك / il-bank / the bank | لِفّ / liff / turn | يِمِين / yimeen / right
+b: Before the mosque or after it? = Before; After
+قَبْل / 'abl / before | الْجَامِع / ig-gaami' / the mosque | وَلَّا / walla / or | بَعْدُه؟ / ba'du? / after it
+?: Where do you turn right? | Before the bank | *After the bank | At the mosque | At the square
+
+@conversation It's far
+a: It's far. Take the metro. = Metro/Subway
+بِعِيد / bi'eed / far | خُد / khud / take | الْمِتْرُو / il-metro / the metro
+b: Or the bus? = Bus
+وَلَّا / walla / or | الْأُتُوبِيس؟ / il-utubees? / the bus
+a: A taxi is faster. = Taxi
+التَّاكْسِي / it-taksi / the taxi | أَسْرَع / asra' / faster
+b: Where's the nearest station? = Station
+فِين / feen / where | أَقْرَب / a'rab / the nearest | مَحَطَّة؟ / mahatta? / station
+?: What does Amm Fathy say is fastest? | The metro | The bus | *A taxi | Walking
+
+@conversation Almost there
+a: Take the first street on the right. = First; Street
+خُد / khud / take | أَوِّل / awwil / the first | شَارِع / shaari' / street | يِمِين / yimeen / right
+b: The first street, then the square? = First; Street; Square
+أَوِّل / awwil / the first | شَارِع / shaari' / street | وِبَعْدِين / w-ba'deen / and then | الْمِيدَان؟ / il-midaan? / the square
+a: Yes, the museum is in Tahrir Square. = Square
+أَيْوَه / aywa / yes | الْمَتْحَف / il-mathaf / the museum | فِي / fi / in | مِيدَان / midaan / square | التَّحْرِير / it-tahreer / Tahrir
+b: Thanks a lot! =
+شُكْرًا / shukran / thanks | جَزِيلًا / gazeelan / a lot
+?: Where is the museum? | Next to the bank | *In Tahrir Square | Near the mosque | By the station
+
+@exchange
+>: Can I help you? =
+أَيّ / ayy / any | خِدْمَة؟ / khidma? / service
+<: How do I get to Tahrir? = How do I go to...?
+إِزَّاي / izzaay / how | أَرُوح / arooh / do I go | التَّحْرِير؟ / it-tahreer? / Tahrir
+
+@exchange
+>: Right or left? = Right; Left
+يِمِين / yimeen / right | وَلَّا / walla / or | شِمَال؟ / shimaal? / left
+<: Right. = Right
+يِمِين / yimeen / right
+
+@exchange
+>: Where's the pharmacy? = Where?
+الصَّيْدَلِيَّة / is-saydaliyya / the pharmacy | فِين؟ / feen? / where
+<: After the bank. = After
+بَعْد / ba'd / after | الْبَنْك / il-bank / the bank
+
+@exchange
+>: Before or after the square? = Before; After; Square
+قَبْل / 'abl / before | الْمِيدَان / il-midaan / the square | وَلَّا / walla / or | بَعْدُه؟ / ba'du? / after it
+<: Before the square. = Before; Square
+قَبْل / 'abl / before | الْمِيدَان / il-midaan / the square
+
+@exchange
+>: Where shall we meet? =
+نِتْقَابِل / nit'aabil / we meet | فِين؟ / feen? / where
+<: At the station. = At/Near; Station
+عِنْد / 'and / at | الْمَحَطَّة / il-mahatta / the station
+
+@exchange
+>: Metro or bus? = Metro/Subway; Bus
+مِتْرُو / metro / metro | وَلَّا / walla / or | أُتُوبِيس؟ / utubees? / bus
+<: A taxi is better. = Taxi
+التَّاكْسِي / it-taksi / the taxi | أَحْسَن / ahsan / better
+
+@exchange
+>: Which street? = Street
+أَنْهِي / anhi / which | شَارِع؟ / shaari'? / street
+<: The first street. = First; Street
+أَوِّل / awwil / the first | شَارِع / shaari' / street
+
+@exchange
+>: Go straight on. = Straight ahead
+اِمْشِي / imshi / walk | طَوَّالِي / tawwaali / straight
+<: Straight on, then left? = Straight ahead; Left
+طَوَّالِي / tawwaali / straight | وِبَعْدِين / w-ba'deen / and then | شِمَال؟ / shimaal? / left
+
+@roleplay
+situation: You're downtown and want to visit the Egyptian Museum. You ask Amm Fathy at his kiosk for directions.
+studentRole: a tourist
+otherRole: Amm Fathy, a chatty kiosk owner
+goalEnglish: Find out how to get to the museum.
+missions: Ask how to get to the museum ; Check the directions, or ask which transport to take
+targetWords: How do I go to...? ; Straight ahead ; After ; Street ; Square

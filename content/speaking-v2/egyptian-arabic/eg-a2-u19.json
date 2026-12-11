@@ -1,0 +1,978 @@
+{
+	"roles": {
+		"a": "Karim (a friend)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "When are you free?",
+			"targetWords": [
+				"today",
+				"yesterday",
+				"tomorrow",
+				"the day after tomorrow"
+			],
+			"lines": [
+				{
+					"arabic": "إنت فاضي النهارده؟",
+					"arabicTashkeel": "إِنْتَ فَاضِي النَّهَارْدَه؟",
+					"english": "Are you free today?",
+					"transliteration": "inta faadi innaharda?",
+					"wordAlignments": [
+						{
+							"arabic": "إنت",
+							"english": "you",
+							"transliteration": "inta"
+						},
+						{
+							"arabic": "فاضي",
+							"english": "free",
+							"transliteration": "faadi"
+						},
+						{
+							"arabic": "النهارده؟",
+							"english": "today",
+							"transliteration": "innaharda?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"today"
+					]
+				},
+				{
+					"arabic": "لأ كنت مشغول إمبارح والنهارده",
+					"arabicTashkeel": "لَأ كُنْت مَشْغُول إِمْبَارِح وِالنَّهَارْدَه",
+					"english": "No, I was busy yesterday and today.",
+					"transliteration": "la' kunt mashghool imbaarih w-innaharda",
+					"wordAlignments": [
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "كنت",
+							"english": "I was",
+							"transliteration": "kunt"
+						},
+						{
+							"arabic": "مشغول",
+							"english": "busy",
+							"transliteration": "mashghool"
+						},
+						{
+							"arabic": "إمبارح",
+							"english": "yesterday",
+							"transliteration": "imbaarih"
+						},
+						{
+							"arabic": "والنهارده",
+							"english": "and today",
+							"transliteration": "w-innaharda"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"yesterday",
+						"today"
+					]
+				},
+				{
+					"arabic": "وبكره؟",
+					"arabicTashkeel": "وِبُكْرَه؟",
+					"english": "And tomorrow?",
+					"transliteration": "w-bukra?",
+					"wordAlignments": [
+						{
+							"arabic": "وبكره؟",
+							"english": "and tomorrow",
+							"transliteration": "w-bukra?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"tomorrow"
+					]
+				},
+				{
+					"arabic": "بكره لأ بعد بكره آه",
+					"arabicTashkeel": "بُكْرَه لَأ بَعْد بُكْرَه آه",
+					"english": "Not tomorrow, but the day after tomorrow, yes.",
+					"transliteration": "bukra la' ba'd bukra aah",
+					"wordAlignments": [
+						{
+							"arabic": "بكره",
+							"english": "tomorrow",
+							"transliteration": "bukra"
+						},
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "بعد",
+							"english": "after",
+							"transliteration": "ba'd"
+						},
+						{
+							"arabic": "بكره",
+							"english": "tomorrow",
+							"transliteration": "bukra"
+						},
+						{
+							"arabic": "آه",
+							"english": "yes",
+							"transliteration": "aah"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"tomorrow",
+						"the day after tomorrow"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "When is the learner free?",
+				"options": [
+					"Today",
+					"Tomorrow",
+					"The day after tomorrow",
+					"Yesterday"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Where are you?",
+			"targetWords": [
+				"where?",
+				"now",
+				"here",
+				"there"
+			],
+			"lines": [
+				{
+					"arabic": "إنت فين دلوقتي؟",
+					"arabicTashkeel": "إِنْتَ فِين دِلْوَقْتِي؟",
+					"english": "Where are you now?",
+					"transliteration": "inta feen dilwa'ti?",
+					"wordAlignments": [
+						{
+							"arabic": "إنت",
+							"english": "you",
+							"transliteration": "inta"
+						},
+						{
+							"arabic": "فين",
+							"english": "where",
+							"transliteration": "feen"
+						},
+						{
+							"arabic": "دلوقتي؟",
+							"english": "now",
+							"transliteration": "dilwa'ti?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"where?",
+						"now"
+					]
+				},
+				{
+					"arabic": "أنا هنا في القهوة",
+					"arabicTashkeel": "أَنَا هِنَا فِي الْقَهْوَة",
+					"english": "I'm here at the café.",
+					"transliteration": "ana hina fi il-'ahwa",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "هنا",
+							"english": "here",
+							"transliteration": "hina"
+						},
+						{
+							"arabic": "في",
+							"english": "at",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "القهوة",
+							"english": "the café",
+							"transliteration": "il-'ahwa"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"here"
+					]
+				},
+				{
+					"arabic": "القهوة اللي هناك؟",
+					"arabicTashkeel": "الْقَهْوَة اللِّي هِنَاك؟",
+					"english": "The café over there?",
+					"transliteration": "il-'ahwa illi hinaak?",
+					"wordAlignments": [
+						{
+							"arabic": "القهوة",
+							"english": "the café",
+							"transliteration": "il-'ahwa"
+						},
+						{
+							"arabic": "اللي",
+							"english": "that's",
+							"transliteration": "illi"
+						},
+						{
+							"arabic": "هناك؟",
+							"english": "over there",
+							"transliteration": "hinaak?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"there"
+					]
+				},
+				{
+					"arabic": "أيوه هناك جنب البنك",
+					"arabicTashkeel": "أَيْوَه هِنَاك جَنْب الْبَنْك",
+					"english": "Yes, there, next to the bank.",
+					"transliteration": "aywa hinaak gamb il-bank",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "هناك",
+							"english": "there",
+							"transliteration": "hinaak"
+						},
+						{
+							"arabic": "جنب",
+							"english": "next to",
+							"transliteration": "gamb"
+						},
+						{
+							"arabic": "البنك",
+							"english": "the bank",
+							"transliteration": "il-bank"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"there"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where is the café?",
+				"options": [
+					"Next to the school",
+					"Next to the bank",
+					"Behind the mosque",
+					"At home"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "How often?",
+			"targetWords": [
+				"when?",
+				"every day",
+				"every week",
+				"every year"
+			],
+			"lines": [
+				{
+					"arabic": "بتروح الجيم إمتى؟",
+					"arabicTashkeel": "بِتْرُوح الْجِيم إِمْتَى؟",
+					"english": "When do you go to the gym?",
+					"transliteration": "bitrooh il-gym imta?",
+					"wordAlignments": [
+						{
+							"arabic": "بتروح",
+							"english": "you go",
+							"transliteration": "bitrooh"
+						},
+						{
+							"arabic": "الجيم",
+							"english": "the gym",
+							"transliteration": "il-gym"
+						},
+						{
+							"arabic": "إمتى؟",
+							"english": "when",
+							"transliteration": "imta?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"when?"
+					]
+				},
+				{
+					"arabic": "كل يوم الصبح",
+					"arabicTashkeel": "كُلّ يُوم الصُّبْح",
+					"english": "Every day, in the morning.",
+					"transliteration": "kull yoom is-subh",
+					"wordAlignments": [
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kull"
+						},
+						{
+							"arabic": "يوم",
+							"english": "day",
+							"transliteration": "yoom"
+						},
+						{
+							"arabic": "الصبح",
+							"english": "in the morning",
+							"transliteration": "is-subh"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"every day"
+					]
+				},
+				{
+					"arabic": "وأهلك؟ بتزورهم؟",
+					"arabicTashkeel": "وِأَهْلَك؟ بِتْزُورْهُم؟",
+					"english": "And your parents? Do you visit them?",
+					"transliteration": "w-ahlak? bitzurhum?",
+					"wordAlignments": [
+						{
+							"arabic": "وأهلك؟",
+							"english": "and your family",
+							"transliteration": "w-ahlak?"
+						},
+						{
+							"arabic": "بتزورهم؟",
+							"english": "you visit them",
+							"transliteration": "bitzurhum?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "كل أسبوع وبنسافر سوا كل سنة",
+					"arabicTashkeel": "كُلّ أُسْبُوع وِبِنْسَافِر سَوَا كُلّ سَنَة",
+					"english": "Every week, and we travel together every year.",
+					"transliteration": "kull usboo' w-binsaafir sawa kull sana",
+					"wordAlignments": [
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kull"
+						},
+						{
+							"arabic": "أسبوع",
+							"english": "week",
+							"transliteration": "usboo'"
+						},
+						{
+							"arabic": "وبنسافر",
+							"english": "and we travel",
+							"transliteration": "w-binsaafir"
+						},
+						{
+							"arabic": "سوا",
+							"english": "together",
+							"transliteration": "sawa"
+						},
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kull"
+						},
+						{
+							"arabic": "سنة",
+							"english": "year",
+							"transliteration": "sana"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"every week",
+						"every year"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "How often does the learner visit his parents?",
+				"options": [
+					"Every day",
+					"Every week",
+					"Every year",
+					"Never"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Habits",
+			"targetWords": [
+				"always",
+				"often",
+				"never"
+			],
+			"lines": [
+				{
+					"arabic": "إنت دايما بتشرب قهوة؟",
+					"arabicTashkeel": "إِنْتَ دَايْمًا بِتِشْرَب قَهْوَة؟",
+					"english": "Do you always drink coffee?",
+					"transliteration": "inta daayman bitishrab 'ahwa?",
+					"wordAlignments": [
+						{
+							"arabic": "إنت",
+							"english": "you",
+							"transliteration": "inta"
+						},
+						{
+							"arabic": "دايما",
+							"english": "always",
+							"transliteration": "daayman"
+						},
+						{
+							"arabic": "بتشرب",
+							"english": "drink",
+							"transliteration": "bitishrab"
+						},
+						{
+							"arabic": "قهوة؟",
+							"english": "coffee",
+							"transliteration": "'ahwa?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"always"
+					]
+				},
+				{
+					"arabic": "غالبا آه بس أبدا مبشربش شاي",
+					"arabicTashkeel": "غَالِبًا آه بَسّ أَبَدًا مَبَشْرَبْش شَاي",
+					"english": "Usually, yes. But I never drink tea.",
+					"transliteration": "ghaaliban aah bass abadan mabashrabsh shaay",
+					"wordAlignments": [
+						{
+							"arabic": "غالبا",
+							"english": "usually",
+							"transliteration": "ghaaliban"
+						},
+						{
+							"arabic": "آه",
+							"english": "yes",
+							"transliteration": "aah"
+						},
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "أبدا",
+							"english": "never",
+							"transliteration": "abadan"
+						},
+						{
+							"arabic": "مبشربش",
+							"english": "I don't drink",
+							"transliteration": "mabashrabsh"
+						},
+						{
+							"arabic": "شاي",
+							"english": "tea",
+							"transliteration": "shaay"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"often",
+						"never"
+					]
+				},
+				{
+					"arabic": "أبدا؟ غريبة",
+					"arabicTashkeel": "أَبَدًا؟ غَرِيبَة",
+					"english": "Never? That's strange!",
+					"transliteration": "abadan? ghareeba",
+					"wordAlignments": [
+						{
+							"arabic": "أبدا؟",
+							"english": "never",
+							"transliteration": "abadan?"
+						},
+						{
+							"arabic": "غريبة",
+							"english": "strange",
+							"transliteration": "ghareeba"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"never"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does the learner never drink?",
+				"options": [
+					"Coffee",
+					"Tea",
+					"Juice",
+					"Water"
+				],
+				"correctIndex": 1
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"tomorrow"
+			],
+			"targetWords": [
+				"when?",
+				"tomorrow"
+			],
+			"prompt": {
+				"arabic": "الامتحان إمتى؟",
+				"arabicTashkeel": "الِامْتِحَان إِمْتَى؟",
+				"english": "When is the exam?",
+				"transliteration": "il-imtihaan imta?",
+				"wordAlignments": [
+					{
+						"arabic": "الامتحان",
+						"english": "the exam",
+						"transliteration": "il-imtihaan"
+					},
+					{
+						"arabic": "إمتى؟",
+						"english": "when",
+						"transliteration": "imta?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بكره",
+				"arabicTashkeel": "بُكْرَه",
+				"english": "Tomorrow.",
+				"transliteration": "bukra",
+				"wordAlignments": [
+					{
+						"arabic": "بكره",
+						"english": "tomorrow",
+						"transliteration": "bukra"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"yesterday"
+			],
+			"targetWords": [
+				"when?",
+				"yesterday"
+			],
+			"prompt": {
+				"arabic": "وصلت إمتى؟",
+				"arabicTashkeel": "وِصِلْت إِمْتَى؟",
+				"english": "When did you arrive?",
+				"transliteration": "wisilt imta?",
+				"wordAlignments": [
+					{
+						"arabic": "وصلت",
+						"english": "you arrived",
+						"transliteration": "wisilt"
+					},
+					{
+						"arabic": "إمتى؟",
+						"english": "when",
+						"transliteration": "imta?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "إمبارح",
+				"arabicTashkeel": "إِمْبَارِح",
+				"english": "Yesterday.",
+				"transliteration": "imbaarih",
+				"wordAlignments": [
+					{
+						"arabic": "إمبارح",
+						"english": "yesterday",
+						"transliteration": "imbaarih"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"the day after tomorrow"
+			],
+			"targetWords": [
+				"today",
+				"the day after tomorrow"
+			],
+			"prompt": {
+				"arabic": "الحفلة النهارده؟",
+				"arabicTashkeel": "الْحَفْلَة النَّهَارْدَه؟",
+				"english": "Is the party today?",
+				"transliteration": "il-hafla innaharda?",
+				"wordAlignments": [
+					{
+						"arabic": "الحفلة",
+						"english": "the party",
+						"transliteration": "il-hafla"
+					},
+					{
+						"arabic": "النهارده؟",
+						"english": "today",
+						"transliteration": "innaharda?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ بعد بكره",
+				"arabicTashkeel": "لَأ بَعْد بُكْرَه",
+				"english": "No, the day after tomorrow.",
+				"transliteration": "la' ba'd bukra",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "بعد",
+						"english": "after",
+						"transliteration": "ba'd"
+					},
+					{
+						"arabic": "بكره",
+						"english": "tomorrow",
+						"transliteration": "bukra"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"there"
+			],
+			"targetWords": [
+				"where?",
+				"there"
+			],
+			"prompt": {
+				"arabic": "العربية فين؟",
+				"arabicTashkeel": "الْعَرَبِيَّة فِين؟",
+				"english": "Where's the car?",
+				"transliteration": "il-'arabiyya feen?",
+				"wordAlignments": [
+					{
+						"arabic": "العربية",
+						"english": "the car",
+						"transliteration": "il-'arabiyya"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "هناك",
+				"arabicTashkeel": "هِنَاك",
+				"english": "Over there.",
+				"transliteration": "hinaak",
+				"wordAlignments": [
+					{
+						"arabic": "هناك",
+						"english": "there",
+						"transliteration": "hinaak"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"now"
+			],
+			"targetWords": [
+				"now"
+			],
+			"prompt": {
+				"arabic": "جاي؟",
+				"arabicTashkeel": "جَايّ؟",
+				"english": "Are you coming?",
+				"transliteration": "gayy?",
+				"wordAlignments": [
+					{
+						"arabic": "جاي؟",
+						"english": "coming",
+						"transliteration": "gayy?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه دلوقتي",
+				"arabicTashkeel": "أَيْوَه دِلْوَقْتِي",
+				"english": "Yes, now.",
+				"transliteration": "aywa dilwa'ti",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "دلوقتي",
+						"english": "now",
+						"transliteration": "dilwa'ti"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"every day"
+			],
+			"targetWords": [
+				"every day"
+			],
+			"prompt": {
+				"arabic": "بتشتغل كل يوم؟",
+				"arabicTashkeel": "بِتِشْتَغَل كُلّ يُوم؟",
+				"english": "Do you work every day?",
+				"transliteration": "bitishtaghal kull yoom?",
+				"wordAlignments": [
+					{
+						"arabic": "بتشتغل",
+						"english": "you work",
+						"transliteration": "bitishtaghal"
+					},
+					{
+						"arabic": "كل",
+						"english": "every",
+						"transliteration": "kull"
+					},
+					{
+						"arabic": "يوم؟",
+						"english": "day",
+						"transliteration": "yoom?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه كل يوم إلا الجمعة",
+				"arabicTashkeel": "أَيْوَه كُلّ يُوم إِلَّا الْجُمْعَة",
+				"english": "Yes, every day except Friday.",
+				"transliteration": "aywa kull yoom illa il-gum'a",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "كل",
+						"english": "every",
+						"transliteration": "kull"
+					},
+					{
+						"arabic": "يوم",
+						"english": "day",
+						"transliteration": "yoom"
+					},
+					{
+						"arabic": "إلا",
+						"english": "except",
+						"transliteration": "illa"
+					},
+					{
+						"arabic": "الجمعة",
+						"english": "Friday",
+						"transliteration": "il-gum'a"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"every year"
+			],
+			"targetWords": [
+				"every year"
+			],
+			"prompt": {
+				"arabic": "بتروح البحر؟",
+				"arabicTashkeel": "بِتْرُوح الْبَحْر؟",
+				"english": "Do you go to the seaside?",
+				"transliteration": "bitrooh il-bahr?",
+				"wordAlignments": [
+					{
+						"arabic": "بتروح",
+						"english": "you go",
+						"transliteration": "bitrooh"
+					},
+					{
+						"arabic": "البحر؟",
+						"english": "the sea",
+						"transliteration": "il-bahr?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه كل سنة",
+				"arabicTashkeel": "أَيْوَه كُلّ سَنَة",
+				"english": "Yes, every year.",
+				"transliteration": "aywa kull sana",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "كل",
+						"english": "every",
+						"transliteration": "kull"
+					},
+					{
+						"arabic": "سنة",
+						"english": "year",
+						"transliteration": "sana"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"never"
+			],
+			"targetWords": [
+				"never"
+			],
+			"prompt": {
+				"arabic": "بتاكل لحمة؟",
+				"arabicTashkeel": "بِتَاكُل لَحْمَة؟",
+				"english": "Do you eat meat?",
+				"transliteration": "bitaakul lahma?",
+				"wordAlignments": [
+					{
+						"arabic": "بتاكل",
+						"english": "you eat",
+						"transliteration": "bitaakul"
+					},
+					{
+						"arabic": "لحمة؟",
+						"english": "meat",
+						"transliteration": "lahma?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أبدا",
+				"arabicTashkeel": "أَبَدًا",
+				"english": "Never.",
+				"transliteration": "abadan",
+				"wordAlignments": [
+					{
+						"arabic": "أبدا",
+						"english": "never",
+						"transliteration": "abadan"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"always"
+			],
+			"targetWords": [
+				"always"
+			],
+			"prompt": {
+				"arabic": "بتتفرج على الكورة؟",
+				"arabicTashkeel": "بِتِتْفَرَّج عَلَى الْكُورَة؟",
+				"english": "Do you watch football?",
+				"transliteration": "bititfarrag 'ala il-kora?",
+				"wordAlignments": [
+					{
+						"arabic": "بتتفرج",
+						"english": "you watch",
+						"transliteration": "bititfarrag"
+					},
+					{
+						"arabic": "على",
+						"english": "on",
+						"transliteration": "'ala"
+					},
+					{
+						"arabic": "الكورة؟",
+						"english": "football",
+						"transliteration": "il-kora?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "دايما",
+				"arabicTashkeel": "دَايْمًا",
+				"english": "Always!",
+				"transliteration": "daayman",
+				"wordAlignments": [
+					{
+						"arabic": "دايما",
+						"english": "always",
+						"transliteration": "daayman"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "Your friend Karim wants to meet up this week, but you're both busy. You talk on the phone to find a time and place.",
+		"studentRole": "a busy friend",
+		"otherRole": "Karim, your friend",
+		"goalEnglish": "Find a day and a place to meet.",
+		"missions": [
+			"Say when you're free (today, tomorrow...)",
+			"Say how often you do something"
+		],
+		"targetWords": [
+			"today",
+			"tomorrow",
+			"the day after tomorrow",
+			"every week",
+			"always"
+		]
+	}
+}
