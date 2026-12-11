@@ -1,0 +1,1100 @@
+{
+	"roles": {
+		"a": "Joumana (your team manager)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Preparing",
+			"targetWords": [
+				"work environment",
+				"presentation",
+				"meeting",
+				"feedback/notes"
+			],
+			"lines": [
+				{
+					"arabic": "كيف شايف بيئة العمل لهلق؟",
+					"arabicTashkeel": "كيف شايِف بيئِة الْعَمَل لَهَلَّق؟",
+					"english": "How do you find the work environment so far?",
+					"transliteration": "kif shayif bi'et il-'amal la-halla'?",
+					"wordAlignments": [
+						{
+							"arabic": "كيف",
+							"english": "how",
+							"transliteration": "kif"
+						},
+						{
+							"arabic": "شايف",
+							"english": "do you find",
+							"transliteration": "shayif"
+						},
+						{
+							"arabic": "بيئة",
+							"english": "the environment of",
+							"transliteration": "bi'et"
+						},
+						{
+							"arabic": "العمل",
+							"english": "work",
+							"transliteration": "il-'amal"
+						},
+						{
+							"arabic": "لهلق؟",
+							"english": "so far",
+							"transliteration": "la-halla'?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"work environment"
+					]
+				},
+				{
+					"arabic": "بيئة العمل ممتازة وبكرا عندي أول عرض تقديمي",
+					"arabicTashkeel": "بيئِة الْعَمَل مُمْتازِة وْبُكْرا عِنْدي أَوَّل عَرْض تَقْديمي",
+					"english": "The work environment is great. And tomorrow I have my first presentation!",
+					"transliteration": "bi'et il-'amal mumtaze w-bukra 'indi awwal 'ard ta'dimi",
+					"wordAlignments": [
+						{
+							"arabic": "بيئة",
+							"english": "the environment of",
+							"transliteration": "bi'et"
+						},
+						{
+							"arabic": "العمل",
+							"english": "work",
+							"transliteration": "il-'amal"
+						},
+						{
+							"arabic": "ممتازة",
+							"english": "is great",
+							"transliteration": "mumtaze"
+						},
+						{
+							"arabic": "وبكرا",
+							"english": "and tomorrow",
+							"transliteration": "w-bukra"
+						},
+						{
+							"arabic": "عندي",
+							"english": "I have",
+							"transliteration": "'indi"
+						},
+						{
+							"arabic": "أول",
+							"english": "my first",
+							"transliteration": "awwal"
+						},
+						{
+							"arabic": "عرض",
+							"english": "presentation",
+							"transliteration": "'ard"
+						},
+						{
+							"arabic": "تقديمي",
+							"english": "presentation",
+							"transliteration": "ta'dimi"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"work environment",
+						"presentation"
+					]
+				},
+				{
+					"arabic": "بالاجتماع عالعشرة ابعتلي السلايدز للملاحظات",
+					"arabicTashkeel": "بِالاِجْتِماع عالْعَشْرَة اِبْعَتْلي السْلايْدْز لَلْمُلاحَظات",
+					"english": "In the meeting at ten. Send me the slides for feedback.",
+					"transliteration": "bil-ijtima' 'al-'ashra ib'atli is-slaids lal-mulahazat",
+					"wordAlignments": [
+						{
+							"arabic": "بالاجتماع",
+							"english": "in the meeting",
+							"transliteration": "bil-ijtima'"
+						},
+						{
+							"arabic": "عالعشرة",
+							"english": "at ten",
+							"transliteration": "'al-'ashra"
+						},
+						{
+							"arabic": "ابعتلي",
+							"english": "send me",
+							"transliteration": "ib'atli"
+						},
+						{
+							"arabic": "السلايدز",
+							"english": "the slides",
+							"transliteration": "is-slaids"
+						},
+						{
+							"arabic": "للملاحظات",
+							"english": "for feedback",
+							"transliteration": "lal-mulahazat"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"meeting",
+						"feedback/notes"
+					]
+				},
+				{
+					"arabic": "شكرا بحاجة لملاحظاتك",
+					"arabicTashkeel": "شُكْراً بِحاجِة لَمُلاحَظاتِك",
+					"english": "Thanks, I need your feedback.",
+					"transliteration": "shukran bi-haje la-mulahazatik",
+					"wordAlignments": [
+						{
+							"arabic": "شكرا",
+							"english": "thanks",
+							"transliteration": "shukran"
+						},
+						{
+							"arabic": "بحاجة",
+							"english": "I need",
+							"transliteration": "bi-haje"
+						},
+						{
+							"arabic": "لملاحظاتك",
+							"english": "your feedback",
+							"transliteration": "la-mulahazatik"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"feedback/notes"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What time is the meeting?",
+				"options": [
+					"Nine",
+					"Ten",
+					"Eleven",
+					"Twelve"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The presentation",
+			"targetWords": [
+				"I want to present",
+				"important point",
+				"point of view",
+				"discussion"
+			],
+			"lines": [
+				{
+					"arabic": "صباح الخير للكل بدي إعرض خطة التسويق الجديدة",
+					"arabicTashkeel": "صَباح الْخَيْر لَلْكِلّ بِدّي إِعْرُض خُطِّة التَّسْويق الْجْديدِة",
+					"english": "Good morning, everyone. I want to present our new marketing plan.",
+					"transliteration": "sabah il-kheir lal-kill biddi i'rud khuttet it-taswi' ij-jdide",
+					"wordAlignments": [
+						{
+							"arabic": "صباح الخير",
+							"english": "good morning",
+							"transliteration": "sabah il-kheir"
+						},
+						{
+							"arabic": "للكل",
+							"english": "everyone",
+							"transliteration": "lal-kill"
+						},
+						{
+							"arabic": "بدي",
+							"english": "I want",
+							"transliteration": "biddi"
+						},
+						{
+							"arabic": "إعرض",
+							"english": "to present",
+							"transliteration": "i'rud"
+						},
+						{
+							"arabic": "خطة",
+							"english": "the plan of",
+							"transliteration": "khuttet"
+						},
+						{
+							"arabic": "التسويق",
+							"english": "marketing",
+							"transliteration": "it-taswi'"
+						},
+						{
+							"arabic": "الجديدة",
+							"english": "new",
+							"transliteration": "ij-jdide"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I want to present"
+					]
+				},
+				{
+					"arabic": "النقطة المهمة زباينا شباب أونلاين",
+					"arabicTashkeel": "النُّقْطَة الْمُهِمِّة زْبايِنّا شَباب أونْلايْن",
+					"english": "The important point: our clients are young, online.",
+					"transliteration": "in-nu'ta il-muhimme zbayinna shabab online",
+					"wordAlignments": [
+						{
+							"arabic": "النقطة",
+							"english": "the point",
+							"transliteration": "in-nu'ta"
+						},
+						{
+							"arabic": "المهمة",
+							"english": "important",
+							"transliteration": "il-muhimme"
+						},
+						{
+							"arabic": "زباينا",
+							"english": "our clients",
+							"transliteration": "zbayinna"
+						},
+						{
+							"arabic": "شباب",
+							"english": "young",
+							"transliteration": "shabab"
+						},
+						{
+							"arabic": "أونلاين",
+							"english": "online",
+							"transliteration": "online"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"important point"
+					]
+				},
+				{
+					"arabic": "هيدي وجهة نظر والزباين الكبار؟",
+					"arabicTashkeel": "هَيْدي وِجْهِة نَظَر وِالزْبايِن الْكْبار؟",
+					"english": "That's one point of view. What about the older clients?",
+					"transliteration": "haydi wijhet nazar wiz-zbayin il-kbar?",
+					"wordAlignments": [
+						{
+							"arabic": "هيدي",
+							"english": "that's",
+							"transliteration": "haydi"
+						},
+						{
+							"arabic": "وجهة",
+							"english": "a point of",
+							"transliteration": "wijhet"
+						},
+						{
+							"arabic": "نظر",
+							"english": "view",
+							"transliteration": "nazar"
+						},
+						{
+							"arabic": "والزباين",
+							"english": "and the clients",
+							"transliteration": "wiz-zbayin"
+						},
+						{
+							"arabic": "الكبار؟",
+							"english": "older",
+							"transliteration": "il-kbar?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"point of view"
+					]
+				},
+				{
+					"arabic": "سؤال منيح خلينا نفتح المناقشة",
+					"arabicTashkeel": "سُؤال مْنيح خَلّينا نِفْتَح الْمُناقَشِة",
+					"english": "Good question. Let's open the discussion.",
+					"transliteration": "su'al mnih khallina niftah il-muna'ashe",
+					"wordAlignments": [
+						{
+							"arabic": "سؤال",
+							"english": "a question",
+							"transliteration": "su'al"
+						},
+						{
+							"arabic": "منيح",
+							"english": "good",
+							"transliteration": "mnih"
+						},
+						{
+							"arabic": "خلينا",
+							"english": "let's",
+							"transliteration": "khallina"
+						},
+						{
+							"arabic": "نفتح",
+							"english": "open",
+							"transliteration": "niftah"
+						},
+						{
+							"arabic": "المناقشة",
+							"english": "the discussion",
+							"transliteration": "il-muna'ashe"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"discussion"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Who are the clients, according to the learner?",
+				"options": [
+					"Older people",
+					"Young people online",
+					"Companies",
+					"Tourists"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Discussion",
+			"targetWords": [
+				"solutions",
+				"challenges",
+				"I understand your point",
+				"I will explain"
+			],
+			"lines": [
+				{
+					"arabic": "شو الحلول اللي بتقترحا؟",
+					"arabicTashkeel": "شو الْحُلول اللي بْتِقْتِرْحا؟",
+					"english": "What solutions do you propose?",
+					"transliteration": "shu il-hulul illi btiqtirha?",
+					"wordAlignments": [
+						{
+							"arabic": "شو",
+							"english": "what",
+							"transliteration": "shu"
+						},
+						{
+							"arabic": "الحلول",
+							"english": "solutions",
+							"transliteration": "il-hulul"
+						},
+						{
+							"arabic": "اللي",
+							"english": "that",
+							"transliteration": "illi"
+						},
+						{
+							"arabic": "بتقترحا؟",
+							"english": "you propose",
+							"transliteration": "btiqtirha?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"solutions"
+					]
+				},
+				{
+					"arabic": "حلين السوشيل ميديا للشباب والراديو للكبار",
+					"arabicTashkeel": "حَلَّيْن السّوشْيَل مِيدْيا لَلشَّباب وِالرّادْيو لَلْكْبار",
+					"english": "Two solutions: social media for the young, and radio for the older ones.",
+					"transliteration": "hallein is-sushyal midya lash-shabab wir-radyo lal-kbar",
+					"wordAlignments": [
+						{
+							"arabic": "حلين",
+							"english": "two solutions",
+							"transliteration": "hallein"
+						},
+						{
+							"arabic": "السوشيل ميديا",
+							"english": "social media",
+							"transliteration": "is-sushyal midya"
+						},
+						{
+							"arabic": "للشباب",
+							"english": "for the young",
+							"transliteration": "lash-shabab"
+						},
+						{
+							"arabic": "والراديو",
+							"english": "and radio",
+							"transliteration": "wir-radyo"
+						},
+						{
+							"arabic": "للكبار",
+							"english": "for the older ones",
+							"transliteration": "lal-kbar"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"solutions"
+					]
+				},
+				{
+					"arabic": "والتحديات؟ الميزانية زغيرة",
+					"arabicTashkeel": "وِالتَّحَدِّيات؟ الْميزانِيِّة زْغيرِة",
+					"english": "And the challenges? The budget is small.",
+					"transliteration": "wit-tahaddiyat? il-mizaniyye zghire",
+					"wordAlignments": [
+						{
+							"arabic": "والتحديات؟",
+							"english": "and the challenges",
+							"transliteration": "wit-tahaddiyat?"
+						},
+						{
+							"arabic": "الميزانية",
+							"english": "the budget",
+							"transliteration": "il-mizaniyye"
+						},
+						{
+							"arabic": "زغيرة",
+							"english": "is small",
+							"transliteration": "zghire"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"challenges"
+					]
+				},
+				{
+					"arabic": "بفهم قصدك رح إشرح كيف منوفر مصاري",
+					"arabicTashkeel": "بِفْهَم قَصْدِك رَح إِشْرَح كيف مْنْوَفِّر مَصاري",
+					"english": "I understand your point. I will explain how we save money.",
+					"transliteration": "bifham 'asdik rah ishrah kif mnwaffir masari",
+					"wordAlignments": [
+						{
+							"arabic": "بفهم",
+							"english": "I understand",
+							"transliteration": "bifham"
+						},
+						{
+							"arabic": "قصدك",
+							"english": "your point",
+							"transliteration": "'asdik"
+						},
+						{
+							"arabic": "رح",
+							"english": "I will",
+							"transliteration": "rah"
+						},
+						{
+							"arabic": "إشرح",
+							"english": "explain",
+							"transliteration": "ishrah"
+						},
+						{
+							"arabic": "كيف",
+							"english": "how",
+							"transliteration": "kif"
+						},
+						{
+							"arabic": "منوفر",
+							"english": "we save",
+							"transliteration": "mnwaffir"
+						},
+						{
+							"arabic": "مصاري",
+							"english": "money",
+							"transliteration": "masari"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I understand your point",
+						"I will explain"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does the learner propose for older clients?",
+				"options": [
+					"Social media",
+					"Radio",
+					"Newspapers",
+					"Billboards"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Wrapping up",
+			"targetWords": [
+				"agreed / we agree",
+				"I have a question",
+				"What's your opinion?"
+			],
+			"lines": [
+				{
+					"arabic": "منيح يعني متفقين؟",
+					"arabicTashkeel": "مْنيح يَعْني مِتِّفْقين؟",
+					"english": "Good. So, agreed?",
+					"transliteration": "mnih ya'ni mittif'in?",
+					"wordAlignments": [
+						{
+							"arabic": "منيح",
+							"english": "good",
+							"transliteration": "mnih"
+						},
+						{
+							"arabic": "يعني",
+							"english": "so",
+							"transliteration": "ya'ni"
+						},
+						{
+							"arabic": "متفقين؟",
+							"english": "agreed",
+							"transliteration": "mittif'in?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"agreed / we agree"
+					]
+				},
+				{
+					"arabic": "متفقين عندي سؤال إيمتى منبدا؟",
+					"arabicTashkeel": "مِتِّفْقين عِنْدي سُؤال إيمْتى مْنِبْدا؟",
+					"english": "Agreed! I have a question: when do we start?",
+					"transliteration": "mittif'in 'indi su'al emta mnibda?",
+					"wordAlignments": [
+						{
+							"arabic": "متفقين",
+							"english": "agreed",
+							"transliteration": "mittif'in"
+						},
+						{
+							"arabic": "عندي",
+							"english": "I have",
+							"transliteration": "'indi"
+						},
+						{
+							"arabic": "سؤال",
+							"english": "a question",
+							"transliteration": "su'al"
+						},
+						{
+							"arabic": "إيمتى",
+							"english": "when",
+							"transliteration": "emta"
+						},
+						{
+							"arabic": "منبدا؟",
+							"english": "do we start",
+							"transliteration": "mnibda?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"agreed / we agree",
+						"I have a question"
+					]
+				},
+				{
+					"arabic": "الشهر الجايي وإنت يا سامي شو رأيك؟",
+					"arabicTashkeel": "الشَّهِر الْجايي وْإِنْتَ يا سامي شو رَأْيَك؟",
+					"english": "Next month. And you, Sami, what's your opinion?",
+					"transliteration": "ish-shahr ij-jayi w-inta ya sami shu ra'yak?",
+					"wordAlignments": [
+						{
+							"arabic": "الشهر",
+							"english": "month",
+							"transliteration": "ish-shahr"
+						},
+						{
+							"arabic": "الجايي",
+							"english": "next",
+							"transliteration": "ij-jayi"
+						},
+						{
+							"arabic": "وإنت",
+							"english": "and you",
+							"transliteration": "w-inta"
+						},
+						{
+							"arabic": "يا",
+							"english": "O",
+							"transliteration": "ya"
+						},
+						{
+							"arabic": "سامي",
+							"english": "Sami",
+							"transliteration": "sami"
+						},
+						{
+							"arabic": "شو",
+							"english": "what's",
+							"transliteration": "shu"
+						},
+						{
+							"arabic": "رأيك؟",
+							"english": "your opinion",
+							"transliteration": "ra'yak?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"What's your opinion?"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "When will the plan start?",
+				"options": [
+					"Tomorrow",
+					"Next week",
+					"Next month",
+					"Next year"
+				],
+				"correctIndex": 2
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"work environment"
+			],
+			"targetWords": [
+				"work environment"
+			],
+			"prompt": {
+				"arabic": "كيف المكتب الجديد؟",
+				"arabicTashkeel": "كيف الْمَكْتَب الْجْديد؟",
+				"english": "How's the new office?",
+				"transliteration": "kif il-maktab ij-jdid?",
+				"wordAlignments": [
+					{
+						"arabic": "كيف",
+						"english": "how's",
+						"transliteration": "kif"
+					},
+					{
+						"arabic": "المكتب",
+						"english": "the office",
+						"transliteration": "il-maktab"
+					},
+					{
+						"arabic": "الجديد؟",
+						"english": "new",
+						"transliteration": "ij-jdid?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بيئة العمل ممتازة",
+				"arabicTashkeel": "بيئِة الْعَمَل مُمْتازِة",
+				"english": "The work environment is great.",
+				"transliteration": "bi'et il-'amal mumtaze",
+				"wordAlignments": [
+					{
+						"arabic": "بيئة",
+						"english": "the environment of",
+						"transliteration": "bi'et"
+					},
+					{
+						"arabic": "العمل",
+						"english": "work",
+						"transliteration": "il-'amal"
+					},
+					{
+						"arabic": "ممتازة",
+						"english": "is great",
+						"transliteration": "mumtaze"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"presentation"
+			],
+			"targetWords": [
+				"presentation"
+			],
+			"prompt": {
+				"arabic": "ليش متوتر؟",
+				"arabicTashkeel": "لَيْش مِتْوَتِّر؟",
+				"english": "Why are you nervous?",
+				"transliteration": "lesh mitwattir?",
+				"wordAlignments": [
+					{
+						"arabic": "ليش",
+						"english": "why",
+						"transliteration": "lesh"
+					},
+					{
+						"arabic": "متوتر؟",
+						"english": "are you nervous",
+						"transliteration": "mitwattir?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "عندي عرض تقديمي اليوم",
+				"arabicTashkeel": "عِنْدي عَرْض تَقْديمي الْيوم",
+				"english": "I have a presentation today.",
+				"transliteration": "'indi 'ard ta'dimi il-yom",
+				"wordAlignments": [
+					{
+						"arabic": "عندي",
+						"english": "I have",
+						"transliteration": "'indi"
+					},
+					{
+						"arabic": "عرض",
+						"english": "a presentation",
+						"transliteration": "'ard"
+					},
+					{
+						"arabic": "تقديمي",
+						"english": "presentation",
+						"transliteration": "ta'dimi"
+					},
+					{
+						"arabic": "اليوم",
+						"english": "today",
+						"transliteration": "il-yom"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"meeting"
+			],
+			"targetWords": [
+				"meeting"
+			],
+			"prompt": {
+				"arabic": "وين المدير؟",
+				"arabicTashkeel": "وين الْمُدير؟",
+				"english": "Where's the manager?",
+				"transliteration": "wen il-mudir?",
+				"wordAlignments": [
+					{
+						"arabic": "وين",
+						"english": "where's",
+						"transliteration": "wen"
+					},
+					{
+						"arabic": "المدير؟",
+						"english": "the manager",
+						"transliteration": "il-mudir?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "باجتماع",
+				"arabicTashkeel": "بِاجْتِماع",
+				"english": "In a meeting.",
+				"transliteration": "bi-ijtima'",
+				"wordAlignments": [
+					{
+						"arabic": "باجتماع",
+						"english": "in a meeting",
+						"transliteration": "bi-ijtima'"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"feedback/notes"
+			],
+			"targetWords": [
+				"feedback/notes"
+			],
+			"prompt": {
+				"arabic": "خلصت التقرير",
+				"arabicTashkeel": "خَلَّصْت التَّقْرير",
+				"english": "I finished the report.",
+				"transliteration": "khallast it-ta'rir",
+				"wordAlignments": [
+					{
+						"arabic": "خلصت",
+						"english": "I finished",
+						"transliteration": "khallast"
+					},
+					{
+						"arabic": "التقرير",
+						"english": "the report",
+						"transliteration": "it-ta'rir"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ابعتو بعطيك ملاحظات",
+				"arabicTashkeel": "اِبْعَتو بَعْطيك مُلاحَظات",
+				"english": "Send it, I'll give you feedback.",
+				"transliteration": "ib'ato ba'tik mulahazat",
+				"wordAlignments": [
+					{
+						"arabic": "ابعتو",
+						"english": "send it",
+						"transliteration": "ib'ato"
+					},
+					{
+						"arabic": "بعطيك",
+						"english": "I'll give you",
+						"transliteration": "ba'tik"
+					},
+					{
+						"arabic": "ملاحظات",
+						"english": "feedback",
+						"transliteration": "mulahazat"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I want to present"
+			],
+			"targetWords": [
+				"I want to present"
+			],
+			"prompt": {
+				"arabic": "عندك خمس دقايق",
+				"arabicTashkeel": "عِنْدَك خَمِس دَقايِق",
+				"english": "You have five minutes.",
+				"transliteration": "'indak khamis da'ayi'",
+				"wordAlignments": [
+					{
+						"arabic": "عندك",
+						"english": "you have",
+						"transliteration": "'indak"
+					},
+					{
+						"arabic": "خمس",
+						"english": "five",
+						"transliteration": "khamis"
+					},
+					{
+						"arabic": "دقايق",
+						"english": "minutes",
+						"transliteration": "da'ayi'"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بدي إعرض النتايج",
+				"arabicTashkeel": "بِدّي إِعْرُض النَّتايِج",
+				"english": "I want to present the results.",
+				"transliteration": "biddi i'rud in-natayij",
+				"wordAlignments": [
+					{
+						"arabic": "بدي",
+						"english": "I want",
+						"transliteration": "biddi"
+					},
+					{
+						"arabic": "إعرض",
+						"english": "to present",
+						"transliteration": "i'rud"
+					},
+					{
+						"arabic": "النتايج",
+						"english": "the results",
+						"transliteration": "in-natayij"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"important point"
+			],
+			"targetWords": [
+				"important point"
+			],
+			"prompt": {
+				"arabic": "شو الفكرة الأساسية؟",
+				"arabicTashkeel": "شو الْفِكْرَة الأَساسِيِّة؟",
+				"english": "What's the main idea?",
+				"transliteration": "shu il-fikra il-asasiyye?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what's",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "الفكرة",
+						"english": "the idea",
+						"transliteration": "il-fikra"
+					},
+					{
+						"arabic": "الأساسية؟",
+						"english": "main",
+						"transliteration": "il-asasiyye?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "النقطة المهمة هي السعر",
+				"arabicTashkeel": "النُّقْطَة الْمُهِمِّة هِيِّ السِّعِر",
+				"english": "The important point is the price.",
+				"transliteration": "in-nu'ta il-muhimme hiyye is-si'ir",
+				"wordAlignments": [
+					{
+						"arabic": "النقطة",
+						"english": "the point",
+						"transliteration": "in-nu'ta"
+					},
+					{
+						"arabic": "المهمة",
+						"english": "important",
+						"transliteration": "il-muhimme"
+					},
+					{
+						"arabic": "هي",
+						"english": "is",
+						"transliteration": "hiyye"
+					},
+					{
+						"arabic": "السعر",
+						"english": "the price",
+						"transliteration": "is-si'ir"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I understand your point"
+			],
+			"targetWords": [
+				"I understand your point"
+			],
+			"prompt": {
+				"arabic": "هالخطة ما رح تزبط",
+				"arabicTashkeel": "هالْخُطَّة ما رَح تْزَبِّط",
+				"english": "This plan won't work!",
+				"transliteration": "hal-khutta ma rah tzabbit",
+				"wordAlignments": [
+					{
+						"arabic": "هالخطة",
+						"english": "this plan",
+						"transliteration": "hal-khutta"
+					},
+					{
+						"arabic": "ما",
+						"english": "won't",
+						"transliteration": "ma"
+					},
+					{
+						"arabic": "رح",
+						"english": "will",
+						"transliteration": "rah"
+					},
+					{
+						"arabic": "تزبط",
+						"english": "work",
+						"transliteration": "tzabbit"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بفهم قصدك بس",
+				"arabicTashkeel": "بِفْهَم قَصْدَك بَسّ",
+				"english": "I understand your point, but…",
+				"transliteration": "bifham 'asdak bass",
+				"wordAlignments": [
+					{
+						"arabic": "بفهم",
+						"english": "I understand",
+						"transliteration": "bifham"
+					},
+					{
+						"arabic": "قصدك",
+						"english": "your point",
+						"transliteration": "'asdak"
+					},
+					{
+						"arabic": "بس",
+						"english": "but",
+						"transliteration": "bass"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"agreed / we agree"
+			],
+			"targetWords": [
+				"agreed / we agree"
+			],
+			"prompt": {
+				"arabic": "يعني منتلاقى التنين؟",
+				"arabicTashkeel": "يَعْني مْنِتْلاقى التِّنين؟",
+				"english": "So we meet on Monday?",
+				"transliteration": "ya'ni mnitla'a it-tnein?",
+				"wordAlignments": [
+					{
+						"arabic": "يعني",
+						"english": "so",
+						"transliteration": "ya'ni"
+					},
+					{
+						"arabic": "منتلاقى",
+						"english": "we meet",
+						"transliteration": "mnitla'a"
+					},
+					{
+						"arabic": "التنين؟",
+						"english": "on Monday",
+						"transliteration": "it-tnein?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "متفقين",
+				"arabicTashkeel": "مِتِّفْقين",
+				"english": "Agreed!",
+				"transliteration": "mittif'in",
+				"wordAlignments": [
+					{
+						"arabic": "متفقين",
+						"english": "agreed",
+						"transliteration": "mittif'in"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're presenting a new idea in a team meeting at your company in Beirut. Your manager Joumana and colleagues ask questions.",
+		"studentRole": "an employee giving a presentation",
+		"otherRole": "Joumana, a demanding but fair team manager",
+		"goalEnglish": "Present your idea clearly and handle questions and objections.",
+		"missions": [
+			"Present the main point of your idea",
+			"Respond politely to an objection and propose a solution"
+		],
+		"targetWords": [
+			"presentation",
+			"important point",
+			"solutions",
+			"I understand your point",
+			"agreed / we agree"
+		]
+	}
+}
