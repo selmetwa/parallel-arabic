@@ -2,6 +2,7 @@ import { error } from '@sveltejs/kit';
 import type { Config } from '@sveltejs/adapter-vercel';
 import type { PageServerLoad } from './$types';
 import { getDialectWordGroup, relatedDialectWords } from '$lib/server/dialect-words';
+import { slugsForIds } from '$lib/server/dictionary';
 import { DIALECT_SHORT, resolveStructuredData } from '$lib/utils/seo';
 import { shortForHowToSay, withShortVideo } from '$lib/data/shorts';
 
@@ -10,8 +11,13 @@ import { shortForHowToSay, withShortVideo } from '$lib/data/shorts';
 export const config: Config = { isr: { expiration: false } };
 
 export const load: PageServerLoad = async ({ params, url }) => {
-	const group = getDialectWordGroup(params.slug);
-	if (!group) throw error(404, 'Word not found');
+	const found = getDialectWordGroup(params.slug);
+	if (!found) throw error(404, 'Word not found');
+	const slugs = await slugsForIds(found.entries.map((entry) => entry.id));
+	const group = {
+		...found,
+		entries: found.entries.map((entry) => ({ ...entry, slug: slugs.get(entry.id) ?? null }))
+	};
 
 	// One line per dialect, first word only, for the title and description.
 	const firsts = group.entries.filter(
