@@ -20,6 +20,7 @@ import { readdirSync, readFileSync, existsSync } from 'fs';
 import { join } from 'path';
 import dotenv from 'dotenv';
 import { createClient } from '@supabase/supabase-js';
+import { createClient as createRedis } from 'redis';
 import { assembleSpeakingLesson, SPEAKING_MIN_RECURRENCE } from '../src/lib/server/assemble-speaking-v2';
 import { recurrenceHistogram } from '../src/lib/server/assemble-lesson-v2';
 import {
@@ -137,6 +138,19 @@ async function main() {
 		} catch (e) {
 			console.error(`✗ ${topicId}: ${e instanceof Error ? e.message : e}`);
 			failed++;
+		}
+	}
+	// The app caches lessons and the list of existing ones (lesson-file-helper.ts): clear them so uploads show up.
+	if (UPLOAD && process.env.REDIS_URL) {
+		try {
+			const redis = createRedis({ url: process.env.REDIS_URL });
+			await redis.connect();
+			const tag = `${DIALECT}:speak`;
+			await redis.del([`structured_lessons_v2:existence_map:${tag}`, ...topicIds.map((id) => `structured_lesson_v2:${tag}:${id}`)]);
+			await redis.quit();
+			console.log('  cleared cached speaking lessons');
+		} catch (e) {
+			console.warn(`  ! could not clear the cache (new units may take an hour to show): ${e instanceof Error ? e.message : e}`);
 		}
 	}
 	console.log(`\n${topicIds.length - failed}/${topicIds.length} speaking lessons OK`);
