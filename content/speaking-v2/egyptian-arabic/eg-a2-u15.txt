@@ -1,0 +1,102 @@
+# eg-a2-u15 Health and Illness (A2)
+@roles a=Nour (a friend) ; b=You ; learner=b
+
+@conversation Feeling bad
+a: You don't look good. What's wrong? =
+شَكْلَك / shaklak / you look | مِش / mish / not | كُوَيِّس / kuwayyis / good | مَالَك؟ / maalak? / what's wrong
+b: I'm sick and very tired. = I am sick (male); I am tired/unwell (male)
+أَنَا / ana / I | عَيَّان / 'ayyaan / sick | وِتَعْبَان / w-ta'baan / and tired | أَوِي / awi / very
+a: Me too, I'm sick and tired. = I am sick (female); I am tired/unwell (female)
+وَأَنَا / w-ana / and I | كَمَان / kamaan / too | عَيَّانَة / 'ayyaana / sick (f) | وِتَعْبَانَة / w-ta'baana / and tired (f)
+b: It's the weather! =
+دَه / da / it's | الْجَوّ / il-gaww / the weather
+?: What do they blame? | The food | Work | *The weather | Sleep
+
+@conversation Symptoms
+a: What have you got? =
+عَنْدَك / 'andak / you have | إِيه؟ / eh? / what
+b: I have a headache and a cough. = I have a headache; I have a cough
+عَنْدِي / 'andi / I have | صُدَاع / sudaa' / a headache | وِكُحَّة / w-kohha / and a cough
+a: And a fever? = I have a fever
+وِسُخُونِيَّة؟ / w-sukhuniyya? / and a fever
+b: No fever, but my stomach hurts. = I have a fever; My stomach hurts
+مَفِيش / mafeesh / no | سُخُونِيَّة / sukhuniyya / fever | بَسّ / bass / but | بَطْنِي / batni / my stomach | وَجْعَانِي / wag'aani / hurts me
+?: Which symptom does the learner NOT have? | Headache | Cough | Stomach ache | *Fever
+
+@conversation Getting help
+b: Where's the pharmacy? = Where is the pharmacy?
+فِين / feen / where | الصَّيْدَلِيَّة؟ / is-saydaliyya? / the pharmacy
+a: Next to the bank. Do you want a doctor? = I want a doctor (male)
+جَنْب / gamb / next to | الْبَنْك / il-bank / the bank | عَايِز / 'aayiz / you want | دُكْتُور؟ / doktoor? / a doctor
+b: No, can I just get some medicine? = Can I get medicine?
+لَأ / la' / no | مُمْكِن / mumkin / can I | عِلَاج / 'ilaag / medicine | بَسّ؟ / bass? / only
+a: I want a doctor for myself; I'm going to the clinic. = I want a doctor (female)
+أَنَا / ana / I | عَايْزَة / 'ayza / want (f) | دُكْتُورَة / doktoora / a (female) doctor | هَرُوح / harooh / I'll go | الْعِيَادَة / il-'iyaada / the clinic
+?: Where is the pharmacy? | Next to the clinic | *Next to the bank | Far away | Upstairs
+
+@conversation At the counter
+a: Tell the pharmacist what you want. =
+قُول / 'ool / tell | لِلصَّيْدَلِي / lis-saydali / the pharmacist | عَايِز / 'aayiz / you want | إِيه / eh / what
+b: I'd like a painkiller, please. = I'd like a painkiller
+يَا / ya / oh | رِيت / reet / I wish | مُسَكِّن / musakkin / a painkiller | لَوْ / law / if | سَمَحْت / samaht / you allow
+a: And ask: how many times a day? = How many times a day?
+وِاسْأَلُه / w-is'alu / and ask him | كَام / kaam / how many | مَرَّة / marra / times | فِي / fi / in | الْيُوم؟ / il-yoom? / the day
+b: How many times a day? = How many times a day?
+كَام / kaam / how many | مَرَّة / marra / times | فِي / fi / in | الْيُوم؟ / il-yoom? / the day
+?: What does the learner ask for? | Cough syrup | *A painkiller | A doctor | Vitamins
+
+@exchange
+>: How are you? =
+عَامِل / 'aamil / doing | إِيه؟ / eh? / what
+<: I'm sick. = I am sick (male)
+أَنَا / ana / I | عَيَّان / 'ayyaan / sick
+
+@exchange
+>: What's wrong? =
+مَالَك؟ / maalak? / what's wrong
+<: I'm unwell and I have a headache. = I am tired/unwell (male); I have a headache
+تَعْبَان / ta'baan / unwell | وِعَنْدِي / w-'andi / and I have | صُدَاع / sudaa' / a headache
+
+@exchange
+>: Have you got a fever? = I have a fever
+عَنْدَك / 'andak / you have | سُخُونِيَّة؟ / sukhuniyya? / a fever
+<: Yes, and a cough. = I have a cough
+أَيْوَه / aywa / yes | وِكُحَّة / w-kohha / and a cough
+
+@exchange
+>: Did you eat? =
+أَكَلْت؟ / akalt? / you ate
+<: No, my stomach hurts. = My stomach hurts
+لَأ / la' / no | بَطْنِي / batni / my stomach | وَجْعَانِي / wag'aani / hurts me
+
+@exchange
+>: Can I help you? =
+أَيّ / ayy / any | خِدْمَة؟ / khidma? / service
+<: Where's the pharmacy? = Where is the pharmacy?
+فِين / feen / where | الصَّيْدَلِيَّة؟ / is-saydaliyya? / the pharmacy
+
+@exchange
+>: Do you want medicine? =
+عَايِز / 'aayiz / you want | دَوَا؟ / dawa? / medicine
+<: No, I want a doctor. = I want a doctor (male)
+لَأ / la' / no | عَايِز / 'aayiz / I want | دُكْتُور / doktoor / a doctor
+
+@exchange
+>: What would you like? =
+حَضْرِتَك / hadritak / you (polite) | عَايِز / 'aayiz / want | إِيه؟ / eh? / what
+<: I'd like a painkiller. = I'd like a painkiller
+يَا / ya / oh | رِيت / reet / I wish | مُسَكِّن / musakkin / a painkiller
+
+@exchange
+>: Take this medicine. =
+خُد / khud / take | الدَّوَا / id-dawa / the medicine | دَه / da / this
+<: How many times a day? = How many times a day?
+كَام / kaam / how many | مَرَّة / marra / times | فِي / fi / in | الْيُوم؟ / il-yoom? / the day
+
+@roleplay
+situation: You've caught a cold and go to a pharmacy in Heliopolis. The pharmacist asks how he can help.
+studentRole: a customer with a cold
+otherRole: a friendly pharmacist
+goalEnglish: Get the right medicine for your cold.
+missions: Explain what's wrong (cough, fever, headache...) ; Ask how to take the medicine
+targetWords: I am sick (male) ; I have a cough ; I have a fever ; Can I get medicine? ; How many times a day?

@@ -1,0 +1,981 @@
+{
+	"roles": {
+		"a": "Nour (a friend)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Feeling bad",
+			"targetWords": [
+				"I am sick (male)",
+				"I am tired/unwell (male)",
+				"I am sick (female)",
+				"I am tired/unwell (female)"
+			],
+			"lines": [
+				{
+					"arabic": "شكلك مش كويس مالك؟",
+					"arabicTashkeel": "شَكْلَك مِش كُوَيِّس مَالَك؟",
+					"english": "You don't look good. What's wrong?",
+					"transliteration": "shaklak mish kuwayyis maalak?",
+					"wordAlignments": [
+						{
+							"arabic": "شكلك",
+							"english": "you look",
+							"transliteration": "shaklak"
+						},
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "كويس",
+							"english": "good",
+							"transliteration": "kuwayyis"
+						},
+						{
+							"arabic": "مالك؟",
+							"english": "what's wrong",
+							"transliteration": "maalak?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "أنا عيان وتعبان أوي",
+					"arabicTashkeel": "أَنَا عَيَّان وِتَعْبَان أَوِي",
+					"english": "I'm sick and very tired.",
+					"transliteration": "ana 'ayyaan w-ta'baan awi",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "عيان",
+							"english": "sick",
+							"transliteration": "'ayyaan"
+						},
+						{
+							"arabic": "وتعبان",
+							"english": "and tired",
+							"transliteration": "w-ta'baan"
+						},
+						{
+							"arabic": "أوي",
+							"english": "very",
+							"transliteration": "awi"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I am sick (male)",
+						"I am tired/unwell (male)"
+					]
+				},
+				{
+					"arabic": "وأنا كمان عيانة وتعبانة",
+					"arabicTashkeel": "وَأَنَا كَمَان عَيَّانَة وِتَعْبَانَة",
+					"english": "Me too, I'm sick and tired.",
+					"transliteration": "w-ana kamaan 'ayyaana w-ta'baana",
+					"wordAlignments": [
+						{
+							"arabic": "وأنا",
+							"english": "and I",
+							"transliteration": "w-ana"
+						},
+						{
+							"arabic": "كمان",
+							"english": "too",
+							"transliteration": "kamaan"
+						},
+						{
+							"arabic": "عيانة",
+							"english": "sick (f)",
+							"transliteration": "'ayyaana"
+						},
+						{
+							"arabic": "وتعبانة",
+							"english": "and tired (f)",
+							"transliteration": "w-ta'baana"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I am sick (female)",
+						"I am tired/unwell (female)"
+					]
+				},
+				{
+					"arabic": "ده الجو",
+					"arabicTashkeel": "دَه الْجَوّ",
+					"english": "It's the weather!",
+					"transliteration": "da il-gaww",
+					"wordAlignments": [
+						{
+							"arabic": "ده",
+							"english": "it's",
+							"transliteration": "da"
+						},
+						{
+							"arabic": "الجو",
+							"english": "the weather",
+							"transliteration": "il-gaww"
+						}
+					],
+					"speaker": "b",
+					"keyWords": []
+				}
+			],
+			"comprehension": {
+				"question": "What do they blame?",
+				"options": [
+					"The food",
+					"Work",
+					"The weather",
+					"Sleep"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Symptoms",
+			"targetWords": [
+				"I have a headache",
+				"I have a cough",
+				"I have a fever",
+				"My stomach hurts"
+			],
+			"lines": [
+				{
+					"arabic": "عندك إيه؟",
+					"arabicTashkeel": "عَنْدَك إِيه؟",
+					"english": "What have you got?",
+					"transliteration": "'andak eh?",
+					"wordAlignments": [
+						{
+							"arabic": "عندك",
+							"english": "you have",
+							"transliteration": "'andak"
+						},
+						{
+							"arabic": "إيه؟",
+							"english": "what",
+							"transliteration": "eh?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "عندي صداع وكحة",
+					"arabicTashkeel": "عَنْدِي صُدَاع وِكُحَّة",
+					"english": "I have a headache and a cough.",
+					"transliteration": "'andi sudaa' w-kohha",
+					"wordAlignments": [
+						{
+							"arabic": "عندي",
+							"english": "I have",
+							"transliteration": "'andi"
+						},
+						{
+							"arabic": "صداع",
+							"english": "a headache",
+							"transliteration": "sudaa'"
+						},
+						{
+							"arabic": "وكحة",
+							"english": "and a cough",
+							"transliteration": "w-kohha"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I have a headache",
+						"I have a cough"
+					]
+				},
+				{
+					"arabic": "وسخونية؟",
+					"arabicTashkeel": "وِسُخُونِيَّة؟",
+					"english": "And a fever?",
+					"transliteration": "w-sukhuniyya?",
+					"wordAlignments": [
+						{
+							"arabic": "وسخونية؟",
+							"english": "and a fever",
+							"transliteration": "w-sukhuniyya?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I have a fever"
+					]
+				},
+				{
+					"arabic": "مفيش سخونية بس بطني وجعاني",
+					"arabicTashkeel": "مَفِيش سُخُونِيَّة بَسّ بَطْنِي وَجْعَانِي",
+					"english": "No fever, but my stomach hurts.",
+					"transliteration": "mafeesh sukhuniyya bass batni wag'aani",
+					"wordAlignments": [
+						{
+							"arabic": "مفيش",
+							"english": "no",
+							"transliteration": "mafeesh"
+						},
+						{
+							"arabic": "سخونية",
+							"english": "fever",
+							"transliteration": "sukhuniyya"
+						},
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "بطني",
+							"english": "my stomach",
+							"transliteration": "batni"
+						},
+						{
+							"arabic": "وجعاني",
+							"english": "hurts me",
+							"transliteration": "wag'aani"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I have a fever",
+						"My stomach hurts"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Which symptom does the learner NOT have?",
+				"options": [
+					"Headache",
+					"Cough",
+					"Stomach ache",
+					"Fever"
+				],
+				"correctIndex": 3
+			}
+		},
+		{
+			"title": "Getting help",
+			"targetWords": [
+				"Where is the pharmacy?",
+				"I want a doctor (male)",
+				"Can I get medicine?",
+				"I want a doctor (female)"
+			],
+			"lines": [
+				{
+					"arabic": "فين الصيدلية؟",
+					"arabicTashkeel": "فِين الصَّيْدَلِيَّة؟",
+					"english": "Where's the pharmacy?",
+					"transliteration": "feen is-saydaliyya?",
+					"wordAlignments": [
+						{
+							"arabic": "فين",
+							"english": "where",
+							"transliteration": "feen"
+						},
+						{
+							"arabic": "الصيدلية؟",
+							"english": "the pharmacy",
+							"transliteration": "is-saydaliyya?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Where is the pharmacy?"
+					]
+				},
+				{
+					"arabic": "جنب البنك عايز دكتور؟",
+					"arabicTashkeel": "جَنْب الْبَنْك عَايِز دُكْتُور؟",
+					"english": "Next to the bank. Do you want a doctor?",
+					"transliteration": "gamb il-bank 'aayiz doktoor?",
+					"wordAlignments": [
+						{
+							"arabic": "جنب",
+							"english": "next to",
+							"transliteration": "gamb"
+						},
+						{
+							"arabic": "البنك",
+							"english": "the bank",
+							"transliteration": "il-bank"
+						},
+						{
+							"arabic": "عايز",
+							"english": "you want",
+							"transliteration": "'aayiz"
+						},
+						{
+							"arabic": "دكتور؟",
+							"english": "a doctor",
+							"transliteration": "doktoor?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I want a doctor (male)"
+					]
+				},
+				{
+					"arabic": "لأ ممكن علاج بس؟",
+					"arabicTashkeel": "لَأ مُمْكِن عِلَاج بَسّ؟",
+					"english": "No, can I just get some medicine?",
+					"transliteration": "la' mumkin 'ilaag bass?",
+					"wordAlignments": [
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "ممكن",
+							"english": "can I",
+							"transliteration": "mumkin"
+						},
+						{
+							"arabic": "علاج",
+							"english": "medicine",
+							"transliteration": "'ilaag"
+						},
+						{
+							"arabic": "بس؟",
+							"english": "only",
+							"transliteration": "bass?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Can I get medicine?"
+					]
+				},
+				{
+					"arabic": "أنا عايزة دكتورة هروح العيادة",
+					"arabicTashkeel": "أَنَا عَايْزَة دُكْتُورَة هَرُوح الْعِيَادَة",
+					"english": "I want a doctor for myself; I'm going to the clinic.",
+					"transliteration": "ana 'ayza doktoora harooh il-'iyaada",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "عايزة",
+							"english": "want (f)",
+							"transliteration": "'ayza"
+						},
+						{
+							"arabic": "دكتورة",
+							"english": "a (female) doctor",
+							"transliteration": "doktoora"
+						},
+						{
+							"arabic": "هروح",
+							"english": "I'll go",
+							"transliteration": "harooh"
+						},
+						{
+							"arabic": "العيادة",
+							"english": "the clinic",
+							"transliteration": "il-'iyaada"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I want a doctor (female)"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where is the pharmacy?",
+				"options": [
+					"Next to the clinic",
+					"Next to the bank",
+					"Far away",
+					"Upstairs"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "At the counter",
+			"targetWords": [
+				"I'd like a painkiller",
+				"How many times a day?"
+			],
+			"lines": [
+				{
+					"arabic": "قول للصيدلي عايز إيه",
+					"arabicTashkeel": "قُول لِلصَّيْدَلِي عَايِز إِيه",
+					"english": "Tell the pharmacist what you want.",
+					"transliteration": "'ool lis-saydali 'aayiz eh",
+					"wordAlignments": [
+						{
+							"arabic": "قول",
+							"english": "tell",
+							"transliteration": "'ool"
+						},
+						{
+							"arabic": "للصيدلي",
+							"english": "the pharmacist",
+							"transliteration": "lis-saydali"
+						},
+						{
+							"arabic": "عايز",
+							"english": "you want",
+							"transliteration": "'aayiz"
+						},
+						{
+							"arabic": "إيه",
+							"english": "what",
+							"transliteration": "eh"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "يا ريت مسكن لو سمحت",
+					"arabicTashkeel": "يَا رِيت مُسَكِّن لَوْ سَمَحْت",
+					"english": "I'd like a painkiller, please.",
+					"transliteration": "ya reet musakkin law samaht",
+					"wordAlignments": [
+						{
+							"arabic": "يا",
+							"english": "oh",
+							"transliteration": "ya"
+						},
+						{
+							"arabic": "ريت",
+							"english": "I wish",
+							"transliteration": "reet"
+						},
+						{
+							"arabic": "مسكن",
+							"english": "a painkiller",
+							"transliteration": "musakkin"
+						},
+						{
+							"arabic": "لو",
+							"english": "if",
+							"transliteration": "law"
+						},
+						{
+							"arabic": "سمحت",
+							"english": "you allow",
+							"transliteration": "samaht"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I'd like a painkiller"
+					]
+				},
+				{
+					"arabic": "واسأله كام مرة في اليوم؟",
+					"arabicTashkeel": "وِاسْأَلُه كَام مَرَّة فِي الْيُوم؟",
+					"english": "And ask: how many times a day?",
+					"transliteration": "w-is'alu kaam marra fi il-yoom?",
+					"wordAlignments": [
+						{
+							"arabic": "واسأله",
+							"english": "and ask him",
+							"transliteration": "w-is'alu"
+						},
+						{
+							"arabic": "كام",
+							"english": "how many",
+							"transliteration": "kaam"
+						},
+						{
+							"arabic": "مرة",
+							"english": "times",
+							"transliteration": "marra"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "اليوم؟",
+							"english": "the day",
+							"transliteration": "il-yoom?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"How many times a day?"
+					]
+				},
+				{
+					"arabic": "كام مرة في اليوم؟",
+					"arabicTashkeel": "كَام مَرَّة فِي الْيُوم؟",
+					"english": "How many times a day?",
+					"transliteration": "kaam marra fi il-yoom?",
+					"wordAlignments": [
+						{
+							"arabic": "كام",
+							"english": "how many",
+							"transliteration": "kaam"
+						},
+						{
+							"arabic": "مرة",
+							"english": "times",
+							"transliteration": "marra"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "اليوم؟",
+							"english": "the day",
+							"transliteration": "il-yoom?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"How many times a day?"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does the learner ask for?",
+				"options": [
+					"Cough syrup",
+					"A painkiller",
+					"A doctor",
+					"Vitamins"
+				],
+				"correctIndex": 1
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"I am sick (male)"
+			],
+			"targetWords": [
+				"I am sick (male)"
+			],
+			"prompt": {
+				"arabic": "عامل إيه؟",
+				"arabicTashkeel": "عَامِل إِيه؟",
+				"english": "How are you?",
+				"transliteration": "'aamil eh?",
+				"wordAlignments": [
+					{
+						"arabic": "عامل",
+						"english": "doing",
+						"transliteration": "'aamil"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أنا عيان",
+				"arabicTashkeel": "أَنَا عَيَّان",
+				"english": "I'm sick.",
+				"transliteration": "ana 'ayyaan",
+				"wordAlignments": [
+					{
+						"arabic": "أنا",
+						"english": "I",
+						"transliteration": "ana"
+					},
+					{
+						"arabic": "عيان",
+						"english": "sick",
+						"transliteration": "'ayyaan"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I am tired/unwell (male)",
+				"I have a headache"
+			],
+			"targetWords": [
+				"I am tired/unwell (male)",
+				"I have a headache"
+			],
+			"prompt": {
+				"arabic": "مالك؟",
+				"arabicTashkeel": "مَالَك؟",
+				"english": "What's wrong?",
+				"transliteration": "maalak?",
+				"wordAlignments": [
+					{
+						"arabic": "مالك؟",
+						"english": "what's wrong",
+						"transliteration": "maalak?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "تعبان وعندي صداع",
+				"arabicTashkeel": "تَعْبَان وِعَنْدِي صُدَاع",
+				"english": "I'm unwell and I have a headache.",
+				"transliteration": "ta'baan w-'andi sudaa'",
+				"wordAlignments": [
+					{
+						"arabic": "تعبان",
+						"english": "unwell",
+						"transliteration": "ta'baan"
+					},
+					{
+						"arabic": "وعندي",
+						"english": "and I have",
+						"transliteration": "w-'andi"
+					},
+					{
+						"arabic": "صداع",
+						"english": "a headache",
+						"transliteration": "sudaa'"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I have a cough"
+			],
+			"targetWords": [
+				"I have a fever",
+				"I have a cough"
+			],
+			"prompt": {
+				"arabic": "عندك سخونية؟",
+				"arabicTashkeel": "عَنْدَك سُخُونِيَّة؟",
+				"english": "Have you got a fever?",
+				"transliteration": "'andak sukhuniyya?",
+				"wordAlignments": [
+					{
+						"arabic": "عندك",
+						"english": "you have",
+						"transliteration": "'andak"
+					},
+					{
+						"arabic": "سخونية؟",
+						"english": "a fever",
+						"transliteration": "sukhuniyya?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه وكحة",
+				"arabicTashkeel": "أَيْوَه وِكُحَّة",
+				"english": "Yes, and a cough.",
+				"transliteration": "aywa w-kohha",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "وكحة",
+						"english": "and a cough",
+						"transliteration": "w-kohha"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"My stomach hurts"
+			],
+			"targetWords": [
+				"My stomach hurts"
+			],
+			"prompt": {
+				"arabic": "أكلت؟",
+				"arabicTashkeel": "أَكَلْت؟",
+				"english": "Did you eat?",
+				"transliteration": "akalt?",
+				"wordAlignments": [
+					{
+						"arabic": "أكلت؟",
+						"english": "you ate",
+						"transliteration": "akalt?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ بطني وجعاني",
+				"arabicTashkeel": "لَأ بَطْنِي وَجْعَانِي",
+				"english": "No, my stomach hurts.",
+				"transliteration": "la' batni wag'aani",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "بطني",
+						"english": "my stomach",
+						"transliteration": "batni"
+					},
+					{
+						"arabic": "وجعاني",
+						"english": "hurts me",
+						"transliteration": "wag'aani"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Where is the pharmacy?"
+			],
+			"targetWords": [
+				"Where is the pharmacy?"
+			],
+			"prompt": {
+				"arabic": "أي خدمة؟",
+				"arabicTashkeel": "أَيّ خِدْمَة؟",
+				"english": "Can I help you?",
+				"transliteration": "ayy khidma?",
+				"wordAlignments": [
+					{
+						"arabic": "أي",
+						"english": "any",
+						"transliteration": "ayy"
+					},
+					{
+						"arabic": "خدمة؟",
+						"english": "service",
+						"transliteration": "khidma?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "فين الصيدلية؟",
+				"arabicTashkeel": "فِين الصَّيْدَلِيَّة؟",
+				"english": "Where's the pharmacy?",
+				"transliteration": "feen is-saydaliyya?",
+				"wordAlignments": [
+					{
+						"arabic": "فين",
+						"english": "where",
+						"transliteration": "feen"
+					},
+					{
+						"arabic": "الصيدلية؟",
+						"english": "the pharmacy",
+						"transliteration": "is-saydaliyya?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I want a doctor (male)"
+			],
+			"targetWords": [
+				"I want a doctor (male)"
+			],
+			"prompt": {
+				"arabic": "عايز دوا؟",
+				"arabicTashkeel": "عَايِز دَوَا؟",
+				"english": "Do you want medicine?",
+				"transliteration": "'aayiz dawa?",
+				"wordAlignments": [
+					{
+						"arabic": "عايز",
+						"english": "you want",
+						"transliteration": "'aayiz"
+					},
+					{
+						"arabic": "دوا؟",
+						"english": "medicine",
+						"transliteration": "dawa?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ عايز دكتور",
+				"arabicTashkeel": "لَأ عَايِز دُكْتُور",
+				"english": "No, I want a doctor.",
+				"transliteration": "la' 'aayiz doktoor",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "عايز",
+						"english": "I want",
+						"transliteration": "'aayiz"
+					},
+					{
+						"arabic": "دكتور",
+						"english": "a doctor",
+						"transliteration": "doktoor"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I'd like a painkiller"
+			],
+			"targetWords": [
+				"I'd like a painkiller"
+			],
+			"prompt": {
+				"arabic": "حضرتك عايز إيه؟",
+				"arabicTashkeel": "حَضْرِتَك عَايِز إِيه؟",
+				"english": "What would you like?",
+				"transliteration": "hadritak 'aayiz eh?",
+				"wordAlignments": [
+					{
+						"arabic": "حضرتك",
+						"english": "you (polite)",
+						"transliteration": "hadritak"
+					},
+					{
+						"arabic": "عايز",
+						"english": "want",
+						"transliteration": "'aayiz"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "يا ريت مسكن",
+				"arabicTashkeel": "يَا رِيت مُسَكِّن",
+				"english": "I'd like a painkiller.",
+				"transliteration": "ya reet musakkin",
+				"wordAlignments": [
+					{
+						"arabic": "يا",
+						"english": "oh",
+						"transliteration": "ya"
+					},
+					{
+						"arabic": "ريت",
+						"english": "I wish",
+						"transliteration": "reet"
+					},
+					{
+						"arabic": "مسكن",
+						"english": "a painkiller",
+						"transliteration": "musakkin"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"How many times a day?"
+			],
+			"targetWords": [
+				"How many times a day?"
+			],
+			"prompt": {
+				"arabic": "خد الدوا ده",
+				"arabicTashkeel": "خُد الدَّوَا دَه",
+				"english": "Take this medicine.",
+				"transliteration": "khud id-dawa da",
+				"wordAlignments": [
+					{
+						"arabic": "خد",
+						"english": "take",
+						"transliteration": "khud"
+					},
+					{
+						"arabic": "الدوا",
+						"english": "the medicine",
+						"transliteration": "id-dawa"
+					},
+					{
+						"arabic": "ده",
+						"english": "this",
+						"transliteration": "da"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "كام مرة في اليوم؟",
+				"arabicTashkeel": "كَام مَرَّة فِي الْيُوم؟",
+				"english": "How many times a day?",
+				"transliteration": "kaam marra fi il-yoom?",
+				"wordAlignments": [
+					{
+						"arabic": "كام",
+						"english": "how many",
+						"transliteration": "kaam"
+					},
+					{
+						"arabic": "مرة",
+						"english": "times",
+						"transliteration": "marra"
+					},
+					{
+						"arabic": "في",
+						"english": "in",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "اليوم؟",
+						"english": "the day",
+						"transliteration": "il-yoom?"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You've caught a cold and go to a pharmacy in Heliopolis. The pharmacist asks how he can help.",
+		"studentRole": "a customer with a cold",
+		"otherRole": "a friendly pharmacist",
+		"goalEnglish": "Get the right medicine for your cold.",
+		"missions": [
+			"Explain what's wrong (cough, fever, headache...)",
+			"Ask how to take the medicine"
+		],
+		"targetWords": [
+			"I am sick (male)",
+			"I have a cough",
+			"I have a fever",
+			"Can I get medicine?",
+			"How many times a day?"
+		]
+	}
+}
