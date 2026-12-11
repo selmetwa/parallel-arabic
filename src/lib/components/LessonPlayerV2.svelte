@@ -13,6 +13,7 @@
 	import LessonReorderStep from '$lib/components/lesson-v2/LessonReorderStep.svelte';
 	import { fitVisualViewport } from '$lib/actions/fit-visual-viewport';
 	import LessonWriteStep from '$lib/components/lesson-v2/LessonWriteStep.svelte';
+	import LessonLetterStep from '$lib/components/lesson-v2/LessonLetterStep.svelte';
 	import { userXp, userLevel } from '$lib/store/xp-store';
 	import { showXpToast } from '$lib/helpers/toast-helpers';
 	import { LEVEL_TIERS } from '$lib/helpers/xp-levels';
@@ -69,7 +70,9 @@
 		translate: 'Translate',
 		speaking: 'Speak',
 		reading: 'Read',
-		'tutor-conversation': 'Converse'
+		'tutor-conversation': 'Converse',
+		'letter-intro': 'New letter',
+		'letter-quiz': 'Quiz'
 	};
 	let stepLabel = $derived(
 		currentStep ? (currentStep.type === 'typing' && lesson.writing ? 'Write' : (STEP_LABELS[currentStep.type] ?? '')) : ''
@@ -262,7 +265,11 @@
 					<SignatureWord arabic="أحسنت" english="Well done" />
 				{/if}
 				<h2>Lesson complete</h2>
-				<p>You practiced every new word many times over — across reading, speaking, building and translating. That's how it sticks.</p>
+				{#if lesson.topicId.startsWith('alphabet-')}
+					<p>You heard each new letter, spotted its shapes, and read, wrote and said a word with it.</p>
+				{:else}
+					<p>You practiced every new word many times over — across reading, speaking, building and translating. That's how it sticks.</p>
+				{/if}
 				<button class="primary" onclick={handleFinish}>Finish &amp; continue</button>
 				<TodayNext justFinished="lesson" beforeGo={markComplete} />
 			</div>
@@ -403,6 +410,10 @@
 								vocab={lesson.vocab}
 								onDone={goNext}
 							/>
+						</section>
+					{:else if currentStep.type === 'letter-intro' || currentStep.type === 'letter-quiz'}
+						<section class="card pad">
+							<LessonLetterStep step={currentStep} {dialect} {showTashkeel} {showTransliteration} onContinue={goNext} />
 						</section>
 					{/if}
 				</div>
