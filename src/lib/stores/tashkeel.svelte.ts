@@ -1,6 +1,6 @@
 import { browser } from '$app/environment';
 import { SvelteMap } from 'svelte/reactivity';
-import { stripArabicDiacritics } from '$lib/utils/arabic-normalization';
+import { sameArabicLetters, stripArabicDiacritics } from '$lib/utils/arabic-normalization';
 import { tashkeelFromTranslit } from '$lib/utils/tashkeel-from-translit';
 import { tashkeelKey } from '$lib/utils/lesson-tashkeel';
 import { TASHKEEL_MAX_CHARS, TASHKEEL_MAX_TEXTS } from '$lib/constants/tashkeel';
@@ -84,7 +84,8 @@ export function arabicFor(arabic: string, transliteration?: string | null, diale
 	if (!dialect || !browser || fullyVowelled(local)) return local;
 	const key = `${dialect}|${tashkeelKey(arabic)}`;
 	const hit = generated.get(key);
-	if (hit) return hit;
+	// A generated copy that respells the word would show one spelling and check another.
+	if (hit) return sameArabicLetters(arabic, hit) ? hit : local;
 	requestTashkeel(key, dialect, arabic, transliteration);
 	return local;
 }

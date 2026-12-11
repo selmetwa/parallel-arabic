@@ -59,3 +59,18 @@ export function removeArabicComma(text: string): string {
 export function stripArabicDiacritics(text: string): string {
   return text.replace(/[ؐ-ًؚ-ٰٟۖ-ۭ࣓-ࣣ࣡-ࣿـ]/g, '');
 }
+
+/** True when two texts have the same letters, ignoring diacritics, punctuation and letter variants. */
+export function sameArabicLetters(a: string, b: string): boolean {
+  const norm = (s: string) => normalizeArabicText(s).replace(/\s+/g, ' ').trim();
+  return norm(a) === norm(b);
+}
+
+/**
+ * The tashkeel copy to show for `arabic`, or `arabic` itself when that copy isn't the same
+ * word with diacritics. Generated copies are sometimes respelled (بتشتغل → تَشْتَغِل), and
+ * writing is checked against `arabic`, so showing the respelled copy makes a copied answer fail.
+ */
+export function tashkeelOrPlain(arabic: string, tashkeel?: string | null): string {
+  return tashkeel && sameArabicLetters(arabic, tashkeel) ? tashkeel : arabic;
+}

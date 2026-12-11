@@ -29,7 +29,7 @@
 	import DefinitionModal from './DefinitionModal.svelte';
 	import DialectComparisonModal from './DialectComparisonModal.svelte';
 	import AudioButton from '$lib/components/AudioButton.svelte';
-	import { normalizeArabicText, normalizeArabicTextLight, filterArabicCharacters } from '$lib/utils/arabic-normalization';
+	import { normalizeArabicText, normalizeArabicTextLight, filterArabicCharacters, tashkeelOrPlain } from '$lib/utils/arabic-normalization';
 	import type { DialectComparisonSchema } from '$lib/utils/gemini-schemas';
 	import { trackEvent } from '$lib/analytics';
 
@@ -770,7 +770,7 @@
 		{/if}
 		{#if showAnswer || showTashkeel}
 			<p class="reveal reveal--ar font-arabic" dir="rtl">
-				{showTashkeel && sentence.arabicTashkeel ? sentence.arabicTashkeel : sentence.arabic}
+				{showTashkeel ? tashkeelOrPlain(sentence.arabic, sentence.arabicTashkeel) : sentence.arabic}
 			</p>
 		{/if}
 	</div>

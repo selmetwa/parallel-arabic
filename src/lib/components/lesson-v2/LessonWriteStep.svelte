@@ -2,7 +2,7 @@
 	import { onMount } from 'svelte';
 	import { type Dialect, type Keyboard } from '$lib/types/index';
 	import AudioButton from '$lib/components/AudioButton.svelte';
-	import { normalizeArabicText, normalizeArabicTextLight, stripArabicDiacritics } from '$lib/utils/arabic-normalization';
+	import { normalizeArabicText, normalizeArabicTextLight, stripArabicDiacritics, tashkeelOrPlain } from '$lib/utils/arabic-normalization';
 	import { arabicRunsHtml } from '$lib/helpers/arabic-runs';
 	import { updateKeyboardStyle } from '$lib/helpers/update-keyboard-style';
 	import { userXp, userLevel } from '$lib/store/xp-store';
@@ -40,11 +40,8 @@
 	const matches = (value: string) =>
 		normalizeArabicText(value).replace(/\s+/g, ' ').trim() ===
 		normalizeArabicText(sentence.arabic).replace(/\s+/g, ' ').trim();
-	// The answer is checked against `arabic`, so the tashkeel copy is shown only when it's the
-	// same word with diacritics: sometimes it's respelled (بتشتغل vs تَشْتَغِل) and copying it fails.
-	const answer = $derived(
-		sentence.arabicTashkeel && matches(sentence.arabicTashkeel) ? sentence.arabicTashkeel : sentence.arabic
-	);
+	// Checked against `arabic`, so a respelled tashkeel copy isn't shown (see tashkeelOrPlain).
+	const answer = $derived(tashkeelOrPlain(sentence.arabic, sentence.arabicTashkeel));
 
 	const escape = (c: string) => (c === '<' ? '&lt;' : c === '>' ? '&gt;' : c === '&' ? '&amp;' : c);
 
