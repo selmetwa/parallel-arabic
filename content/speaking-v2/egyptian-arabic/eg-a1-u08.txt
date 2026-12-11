@@ -1,0 +1,95 @@
+# eg-a1-u08 Colors and Basic Adjectives (A1)
+@roles a=Nadia (a shop assistant) ; b=You ; learner=b
+
+@conversation Something red
+b: I want a red shirt. = red (masculine)
+عَايِز / 'aayiz / I want | قَمِيص / 'amees / shirt | أَحْمَر / ahmar / red
+a: Red? We have a red bag too. = red (masculine); red (feminine)
+أَحْمَر؟ / ahmar? / red | عَنْدِنَا / 'andina / we have | شَنْطَة / shanta / bag | حَمْرَا / hamra / red (f) | كَمَان / kamaan / too
+b: And a blue shirt? = blue (masculine)
+وِقَمِيص / w-'amees / and a shirt | أَزْرَق؟ / azra'? / blue
+a: No, only a blue bag. = blue (feminine)
+لَأ / la' / no | بَسّ / bass / only | شَنْطَة / shanta / bag | زَرْقَا / zar'a / blue (f)
+?: What does the shop have in blue? | A shirt | *A bag | A dress | Nothing
+
+@conversation Green or yellow?
+a: This green dress? = green (masculine)
+الْفُسْتَان / il-fustaan / the dress | الْأَخْضَر / il-akhdar / the green | دَه؟ / da? / this
+b: No, I want a green bag. = green (feminine)
+لَأ / la' / no | عَايِز / 'aayiz / I want | شَنْطَة / shanta / bag | خَضْرَا / khadra / green (f)
+a: A yellow shirt or a yellow bag? = yellow (masculine); yellow (feminine)
+قَمِيص / 'amees / shirt | أَصْفَر / asfar / yellow | وَلَّا / walla / or | شَنْطَة / shanta / bag | صَفْرَا؟ / safra? / yellow (f)
+b: The yellow bag. = yellow (feminine)
+الشَّنْطَة / ish-shanta / the bag | الصَّفْرَا / is-safra / the yellow (f)
+?: What does the customer choose? | The green dress | A yellow shirt | *The yellow bag | A green shirt
+
+@conversation Black and white
+b: Do you have a white shirt? = white (masculine)
+عَنْدُكُو / 'anduku / you have | قَمِيص / 'amees / shirt | أَبْيَض؟ / abyad? / white
+a: Yes, and a black one. = black (masculine)
+أَيْوَه / aywa / yes | وِأَسْوَد / w-iswid / and black | كَمَان / kamaan / too
+b: And shoes, white or black? = white (feminine); black (feminine)
+وِجَزْمَة / w-gazma / and shoes | بِيضَا / beeda / white (f) | وَلَّا / walla / or | سُودَا؟ / sooda? / black (f)
+a: Only black. = black (feminine)
+سُودَا / sooda / black (f) | بَسّ / bass / only
+?: What colour are the shoes? | White | *Black | Red | Blue
+
+@conversation Nice!
+a: This shirt is nice. = nice/beautiful (masculine)
+الْقَمِيص / il-'amees / the shirt | دَه / da / this | حِلْو / hilw / nice
+b: Yes, and the bag is beautiful. = nice/beautiful (feminine)
+أَيْوَه / aywa / yes | وِالشَّنْطَة / wish-shanta / and the bag | حِلْوَة / hilwa / beautiful (f)
+a: Will you take both? =
+هَتَاخُد / hataakhud / you'll take | الِاتْنِين؟ / il-itneen? / both
+b: Yes, both. =
+أَيْوَه / aywa / yes | الِاتْنِين / il-itneen / both
+
+@exchange
+>: What colour is the shirt? =
+الْقَمِيص / il-'amees / the shirt | لُونُه / loonu / its colour | إِيه؟ / eh? / what
+<: Red. = red (masculine)
+أَحْمَر / ahmar / red
+
+@exchange
+>: Is the bag blue? = blue (feminine)
+الشَّنْطَة / ish-shanta / the bag | زَرْقَا؟ / zar'a? / blue (f)
+<: No, it's red. = red (feminine)
+لَأ / la' / no | حَمْرَا / hamra / red (f)
+
+@exchange
+>: Do you want the green shirt? = green (masculine)
+عَايِز / 'aayiz / you want | الْقَمِيص / il-'amees / the shirt | الْأَخْضَر؟ / il-akhdar? / the green
+<: No, the yellow one. = yellow (masculine)
+لَأ / la' / no | الْأَصْفَر / il-asfar / the yellow
+
+@exchange
+>: What colour is the car? =
+الْعَرَبِيَّة / il-'arabiyya / the car | لُونْهَا / lonha / its colour | إِيه؟ / eh? / what
+<: White. = white (feminine)
+بِيضَا / beeda / white (f)
+
+@exchange
+>: Black or white? = black (masculine); white (masculine)
+أَسْوَد / iswid / black | وَلَّا / walla / or | أَبْيَض؟ / abyad? / white
+<: Black. = black (masculine)
+أَسْوَد / iswid / black
+
+@exchange
+>: How's the dress? =
+الْفُسْتَان / il-fustaan / the dress | عَامِل / 'aamil / doing | إِزَّاي؟ / izzaay? / how
+<: The dress is nice. = nice/beautiful (masculine)
+الْفُسْتَان / il-fustaan / the dress | حِلْو / hilw / nice
+
+@exchange
+>: And the bag? =
+وِالشَّنْطَة؟ / wish-shanta? / and the bag
+<: The bag is beautiful. = nice/beautiful (feminine)
+الشَّنْطَة / ish-shanta / the bag | حِلْوَة / hilwa / beautiful (f)
+
+@roleplay
+situation: You're shopping for clothes in a small shop on Talaat Harb Street in downtown Cairo.
+studentRole: a shopper
+otherRole: Nadia, a helpful shop assistant
+goalEnglish: Find something in a colour you like.
+missions: Ask for something in a colour you like ; Say whether you think it's nice
+targetWords: red (masculine) ; blue (feminine) ; black (masculine) ; nice/beautiful (masculine) ; nice/beautiful (feminine)
