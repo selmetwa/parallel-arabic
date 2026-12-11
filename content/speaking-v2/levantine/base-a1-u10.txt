@@ -1,0 +1,100 @@
+# base-a1-u10 Question Words (A1)
+@roles a=Tareq (a curious taxi driver) ; b=You ; learner=b
+
+@conversation In the taxi
+a: Where to? = Where?
+وين / wen / where | رايِح؟ / rayih? / going
+b: Downtown. How far is it? = How?
+عَالْبَلَد / 'al-balad / downtown | كيف / kif / how | الطَّريق؟ / it-tari'? / the road
+a: Good. What's your work? = What?
+مْنيح / mnih / good | شو / shu / what | شِغْلَك؟ / shighlak? / your work
+b: I'm a student. When do we arrive? = When?
+أَنا / ana / I | طالِب / talib / a student | إيمْتى / emta / when | مْنوصَل؟ / mnusal? / do we arrive
+?: Where is the learner going? | The airport | *Downtown | The university | Home
+
+@conversation Questions, questions
+a: Why are you learning Arabic? = Why?
+لَيْش / lesh / why | عَمْ / 'am / are | تِتْعَلَّم / tit'allam / you learning | عَرَبي؟ / 'arabi? / Arabic
+b: For my friends. Who's your favourite singer? = Who?
+مِشان / mishan / for | رْفْقاتي / rf'ati / my friends | مين / min / who | مُطْرِبَك / mutribak / your singer | الْمُفَضَّل؟ / il-mufaddal? / favourite
+a: Fairuz, of course! How many languages do you speak? = How many/much?
+فَيْروز / fairuz / Fairuz | أَكيد / akid / of course | كَم / kam / how many | لُغَة / lugha / languages | بْتِحْكي؟ / btihki? / do you speak
+b: Three. Which road is this? = Which?
+تْلاتِة / tlate / three | أَيّ / ayy / which | طَريق / tari' / road | هاد؟ / haad? / this
+?: Who is Tareq's favourite singer? | Umm Kulthum | *Fairuz | Wadih | Sabah
+
+@conversation Outside the window
+b: What's this? A mosque? = What is this? (masculine)
+شو / shu / what | هاد؟ / haad? / this | جامِع؟ / jami'? / a mosque
+a: Yes. And what's this? The new tower. = What is this? (feminine)
+إِي / ee / yes | وْشو / w-shu / and what | هادي؟ / hadi? / this (f) | الْبُرْج / il-burj / the tower | الْجْديد / ij-jdid / new
+b: Beautiful! How are you, by the way? = How are you? (singular)
+حِلو / hilu / beautiful | كيفَك / kifak / how are you | عَلى فِكْرَة؟ / 'ala fikra? / by the way
+a: Praise God! Where is your house? = Where is your house? (masculine singular)
+الْحَمْدِلله / il-hamdilla / praise God | وين / wen / where | بَيْتَك؟ / beitak? / your house
+?: What is the new building? | A mosque | A school | *A tower | A hotel
+
+@conversation Goodbye
+b: Near the university. =
+قْريب / 'rib / near | مِن / min / from | الْجامْعَة / ij-jam'a / the university
+a: Great. When are you coming to my family for dinner? = When are you coming? (masculine singular)
+مْنيح / mnih / great | إيمْتى / emta / when | بْتيجي / btiji / are you coming | لَعَنّا / la-'anna / to us | عالْعَشا؟ / 'al-'asha? / for dinner
+b: When am I coming? Friday! = When are you coming? (masculine singular)
+إيمْتى / emta / when | بْتيجي؟ / btiji? / am I coming | الْجِمْعَة / ij-jim'a / Friday
+?: Where does the learner live? | Downtown | *Near the university | Near the tower | Near the mosque
+
+@exchange
+>: I'm going out. =
+أَنا / ana / I | طالِع / tali' / going out
+<: Where? = Where?
+وين / wen / where | رايِح؟ / rayih? / going
+
+@exchange
+>: I have a gift for you. =
+عِنْدي / 'indi / I have | هَدِيِّة / hadiyye / a gift | إِلَك / ilak / for you
+<: What is this? = What is this? (masculine)
+شو / shu / what | هاد؟ / haad? / this
+
+@exchange
+>: I'm sad today. =
+أَنا / ana / I | زَعْلان / za'lan / sad | الْيوم / il-yom / today
+<: Why? = Why?
+لَيْش؟ / lesh? / why
+
+@exchange
+>: Someone's at the door. =
+في / fi / there's | حَدا / hada / someone | عالْباب / 'al-bab / at the door
+<: Who? = Who?
+مين؟ / min? / who
+
+@exchange
+>: I want apples. =
+بَدّي / baddi / I want | تُفّاح / tuffah / apples
+<: How many? = How many/much?
+كَم / kam / how many | وِحْدِة؟ / wihde? / pieces
+
+@exchange
+>: Take the book. =
+خود / khod / take | الْكْتاب / il-ktab / the book
+<: Which book? = Which?
+أَيّ / ayy / which | كْتاب؟ / ktab? / book
+
+@exchange
+>: Hi Tareq! =
+مَرْحَبا / marhaba / hi | طارِق / tare' / Tareq
+<: Hi! How are you? = How are you? (singular)
+مَرْحَبا / marhaba / hi | كيفَك؟ / kifak? / how are you
+
+@exchange
+>: Come and visit me! =
+تَعا / ta'a / come | زورْني / zurni / visit me
+<: Where is your house? = Where is your house? (masculine singular)
+وين / wen / where | بَيْتَك؟ / beitak? / your house
+
+@roleplay
+situation: You're in a taxi in Beirut. The driver, Tareq, is very curious and asks lots of questions, and you have questions too.
+studentRole: a passenger
+otherRole: Tareq, a chatty taxi driver
+goalEnglish: Have a conversation full of questions with the driver.
+missions: Ask him at least two questions (where, when, why, who…) ; Answer one of his questions about you
+targetWords: Where? ; When? ; Why? ; Who? ; How many/much?

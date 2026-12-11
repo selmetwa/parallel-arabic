@@ -1,0 +1,100 @@
+# base-a1-u09 Days of the Week and Months (A1)
+@roles a=Omar (a friend) ; b=You ; learner=b
+
+@conversation Coffee?
+a: Coffee today? = today
+قَهْوِة / ahwe / coffee | الْيوم؟ / il-yom? / today
+b: Not today. Tomorrow? = today; tomorrow
+مِش / mish / not | الْيوم / il-yom / today | بُكْرا؟ / bukra? / tomorrow
+a: Tomorrow I'm busy. I was free yesterday! = tomorrow; yesterday
+بُكْرا / bukra / tomorrow | أَنا / ana / I | مَشْغول / mashghul / busy | مْبارِح / mbarih / yesterday | كِنْت / kint / I was | فاضي / fadi / free
+b: Yesterday? So which day? = yesterday; which day?
+مْبارِح؟ / mbarih? / yesterday | طَيِّب / tayyeb / so | أَيّ / ayy / which | يوم؟ / yom? / day
+?: When was Omar free? | Today | Tomorrow | *Yesterday | Never
+
+@conversation This week
+a: This week is hard. = the week
+هالأُسْبوع / hal-usbu' / this week | صَعْب / sa'b / hard | الأُسْبوع / il-usbu' / the week
+b: Next month, then? = the month
+الشَّهِر / ish-shahr / the month | الْجايِة؟ / ij-jaye? / next
+a: Ha, or next year! = the year
+ها / ha / ha | أَوْ / aw / or | السَّنِة / is-sane / the year | الْجايِة / ij-jaye / next
+b: No! Sunday! = Sunday
+لأ / la' / no | الأَحَد / il-ahad / Sunday
+?: What day does the learner suggest? | Monday | *Sunday | Friday | Saturday
+
+@conversation Weekdays
+a: Sunday I work. Monday or Tuesday? = Sunday; Monday; Tuesday
+الأَحَد / il-ahad / Sunday | بِشْتِغِل / bishtighil / I work | التِّنين / it-tnein / Monday | وَلّا / walla / or | التَّلاتا؟ / it-talata? / Tuesday
+b: Tuesday I have class. Wednesday? = Tuesday; Wednesday
+التَّلاتا / it-talata / Tuesday | عِنْدي / 'indi / I have | دَرْس / dars / class | الأَرْبْعا؟ / il-arb'a? / Wednesday
+a: Wednesday no. Thursday? = Wednesday; Thursday
+الأَرْبْعا / il-arb'a / Wednesday | لأ / la' / no | الْخَميس؟ / il-khamis? / Thursday
+b: Thursday is perfect! = Thursday
+الْخَميس / il-khamis / Thursday | تَمام / tamam / perfect
+?: Which day do they choose? | Monday | Tuesday | Wednesday | *Thursday
+
+@conversation The weekend
+a: Wait, Thursday I'm travelling until Saturday. Friday? = Thursday; Saturday; Friday
+اِسْتَنّى / istanna / wait | الْخَميس / il-khamis / Thursday | مْسافِر / msafir / I'm travelling | لَلسَّبْت / las-sabt / until Saturday | الْجِمْعَة؟ / ij-jim'a? / Friday
+b: Friday, no. Saturday evening, then! = Friday; Saturday
+الْجِمْعَة / ij-jim'a / Friday | لأ / la' / no | السَّبْت / is-sabt / Saturday | الْمَسا / il-masa / evening
+a: Saturday evening, deal. = Saturday
+السَّبْت / is-sabt / Saturday | الْمَسا / il-masa / evening | اِتَّفَقْنا / ittafa'na / deal
+?: When will they finally meet? | Friday | *Saturday evening | Thursday | Sunday
+
+@exchange
+>: When's the exam? =
+إيمْتى / emta / when | الامْتِحان؟ / il-imtihan? / the exam
+<: Today! = today
+الْيوم / il-yom / today
+
+@exchange
+>: When are you travelling? =
+إيمْتى / emta / when | مْسافِر؟ / msafir? / travelling
+<: Tomorrow. = tomorrow
+بُكْرا / bukra / tomorrow
+
+@exchange
+>: When did you arrive? =
+إيمْتى / emta / when | وْصِلِت؟ / wsilit? / you arrived
+<: Yesterday. = yesterday
+مْبارِح / mbarih / yesterday
+
+@exchange
+>: Let's meet. =
+خَلّينا / khallina / let's | نِتْلاقى / nitla'a / meet
+<: Which day? = which day?
+أَيّ / ayy / which | يوم؟ / yom? / day
+
+@exchange
+>: How long are you staying? =
+قَدّيش / addesh / how long | قاعِد؟ / a'id? / staying
+<: A week, or a month. = the week; the month
+الأُسْبوع / il-usbu' / a week | أَوْ / aw / or | الشَّهِر / ish-shahr / a month
+
+@exchange
+>: When do you go back to work? =
+إيمْتى / emta / when | بْتِرْجَع / btirja' / you go back | عَالشِّغِل؟ / 'ash-shighil? / to work
+<: Monday. = Monday
+التِّنين / it-tnein / Monday
+
+@exchange
+>: Is the market open on Friday? = Friday
+السّوق / is-su' / the market | فاتِح / fatih / open | الْجِمْعَة؟ / ij-jim'a? / Friday
+<: No, Saturday. = Saturday
+لأ / la' / no | السَّبْت / is-sabt / Saturday
+
+@exchange
+>: Which day is your class? = which day?
+أَيّ / ayy / which | يوم / yom / day | دَرْسَك؟ / darsak? / your class
+<: Wednesday. = Wednesday
+الأَرْبْعا / il-arb'a / Wednesday
+
+@roleplay
+situation: You and your friend Omar want to meet for coffee in Amman, but you're both very busy this week.
+studentRole: a busy friend
+otherRole: Omar, a friend who keeps changing plans
+goalEnglish: Agree on a day to meet.
+missions: Suggest a day to meet ; Say a day when you're busy
+targetWords: today ; tomorrow ; which day? ; Thursday ; Saturday

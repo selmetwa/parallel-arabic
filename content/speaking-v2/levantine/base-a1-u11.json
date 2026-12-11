@@ -1,0 +1,904 @@
+{
+	"roles": {
+		"a": "Dana (a flatmate)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "The party",
+			"targetWords": [
+				"Yes",
+				"No",
+				"Maybe",
+				"Sure / Certainly"
+			],
+			"lines": [
+				{
+					"arabic": "جايي عالحفلة؟",
+					"arabicTashkeel": "جايي عالْحَفْلِة؟",
+					"english": "Are you coming to the party?",
+					"transliteration": "jaye 'al-hafle?",
+					"wordAlignments": [
+						{
+							"arabic": "جايي",
+							"english": "are you coming",
+							"transliteration": "jaye"
+						},
+						{
+							"arabic": "عالحفلة؟",
+							"english": "to the party",
+							"transliteration": "'al-hafle?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "إي كريم جايي؟",
+					"arabicTashkeel": "إي كَريم جايي؟",
+					"english": "Yes! Is Karim coming?",
+					"transliteration": "ee karim jaye?",
+					"wordAlignments": [
+						{
+							"arabic": "إي",
+							"english": "yes",
+							"transliteration": "ee"
+						},
+						{
+							"arabic": "كريم",
+							"english": "Karim",
+							"transliteration": "karim"
+						},
+						{
+							"arabic": "جايي؟",
+							"english": "coming",
+							"transliteration": "jaye?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Yes"
+					]
+				},
+				{
+					"arabic": "لا يمكن لينا",
+					"arabicTashkeel": "لا يِمْكِن لينا",
+					"english": "No. Maybe Lina.",
+					"transliteration": "la yimkin lina",
+					"wordAlignments": [
+						{
+							"arabic": "لا",
+							"english": "no",
+							"transliteration": "la"
+						},
+						{
+							"arabic": "يمكن",
+							"english": "maybe",
+							"transliteration": "yimkin"
+						},
+						{
+							"arabic": "لينا",
+							"english": "Lina",
+							"transliteration": "lina"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"No",
+						"Maybe"
+					]
+				},
+				{
+					"arabic": "يمكن؟ ولا أكيد؟",
+					"arabicTashkeel": "يِمْكِن؟ وَلّا أَكيد؟",
+					"english": "Maybe? Or sure?",
+					"transliteration": "yimkin? walla akid?",
+					"wordAlignments": [
+						{
+							"arabic": "يمكن؟",
+							"english": "maybe",
+							"transliteration": "yimkin?"
+						},
+						{
+							"arabic": "ولا",
+							"english": "or",
+							"transliteration": "walla"
+						},
+						{
+							"arabic": "أكيد؟",
+							"english": "sure",
+							"transliteration": "akid?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Maybe",
+						"Sure / Certainly"
+					]
+				},
+				{
+					"arabic": "أكيد",
+					"arabicTashkeel": "أَكيد",
+					"english": "Sure!",
+					"transliteration": "akid",
+					"wordAlignments": [
+						{
+							"arabic": "أكيد",
+							"english": "sure",
+							"transliteration": "akid"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Sure / Certainly"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Who is NOT coming to the party?",
+				"options": [
+					"Lina",
+					"Karim",
+					"Dana",
+					"The learner"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The exam",
+			"targetWords": [
+				"Praise be to God",
+				"God willing",
+				"Thank you",
+				"You're welcome / Excuse me"
+			],
+			"lines": [
+				{
+					"arabic": "كيف كان الامتحان؟",
+					"arabicTashkeel": "كيف كان الامْتِحان؟",
+					"english": "How was the exam?",
+					"transliteration": "kif kan il-imtihan?",
+					"wordAlignments": [
+						{
+							"arabic": "كيف",
+							"english": "how",
+							"transliteration": "kif"
+						},
+						{
+							"arabic": "كان",
+							"english": "was",
+							"transliteration": "kan"
+						},
+						{
+							"arabic": "الامتحان؟",
+							"english": "the exam",
+							"transliteration": "il-imtihan?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "الحمدلله منيح وإنت بكرا إن شاء الله",
+					"arabicTashkeel": "الْحَمْدِلله مْنيح وْإِنْتِ بُكْرا إِنْ شاء الله",
+					"english": "Praise be to God, good. And yours is tomorrow, God willing.",
+					"transliteration": "il-hamdilla mnih w-inti bukra inshalla",
+					"wordAlignments": [
+						{
+							"arabic": "الحمدلله",
+							"english": "praise be to God",
+							"transliteration": "il-hamdilla"
+						},
+						{
+							"arabic": "منيح",
+							"english": "good",
+							"transliteration": "mnih"
+						},
+						{
+							"arabic": "وإنت",
+							"english": "and you",
+							"transliteration": "w-inti"
+						},
+						{
+							"arabic": "بكرا",
+							"english": "tomorrow",
+							"transliteration": "bukra"
+						},
+						{
+							"arabic": "إن شاء الله",
+							"english": "God willing",
+							"transliteration": "inshalla"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Praise be to God",
+						"God willing"
+					]
+				},
+				{
+					"arabic": "إن شاء الله تفضل عملتلك قهوة",
+					"arabicTashkeel": "إِنْ شاء الله تْفَضَّل عْمِلْتِلَّك قَهْوِة",
+					"english": "God willing! Here, I made you coffee.",
+					"transliteration": "inshalla tfaddal 'miltillak ahwe",
+					"wordAlignments": [
+						{
+							"arabic": "إن شاء الله",
+							"english": "God willing",
+							"transliteration": "inshalla"
+						},
+						{
+							"arabic": "تفضل",
+							"english": "here",
+							"transliteration": "tfaddal"
+						},
+						{
+							"arabic": "عملتلك",
+							"english": "I made you",
+							"transliteration": "'miltillak"
+						},
+						{
+							"arabic": "قهوة",
+							"english": "coffee",
+							"transliteration": "ahwe"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"God willing"
+					]
+				},
+				{
+					"arabic": "شكرا",
+					"arabicTashkeel": "شُكْراً",
+					"english": "Thank you!",
+					"transliteration": "shukran",
+					"wordAlignments": [
+						{
+							"arabic": "شكرا",
+							"english": "thank you",
+							"transliteration": "shukran"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Thank you"
+					]
+				},
+				{
+					"arabic": "عفوا",
+					"arabicTashkeel": "عَفْواً",
+					"english": "You're welcome!",
+					"transliteration": "'afwan",
+					"wordAlignments": [
+						{
+							"arabic": "عفوا",
+							"english": "you're welcome",
+							"transliteration": "'afwan"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"You're welcome / Excuse me"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "When is Dana's exam?",
+				"options": [
+					"Today",
+					"Yesterday",
+					"Tomorrow",
+					"Next week"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Oops",
+			"targetWords": [
+				"Never mind / It's okay",
+				"No problem",
+				"Okay / Good / Perfect",
+				"I wish / If only"
+			],
+			"lines": [
+				{
+					"arabic": "أوف كسرت فنجانك آسفة",
+					"arabicTashkeel": "أوف كْسَرْت فِنْجانَك آسْفِة",
+					"english": "Oops, I broke your cup! Sorry.",
+					"transliteration": "uff ksart finjanak asfe",
+					"wordAlignments": [
+						{
+							"arabic": "أوف",
+							"english": "oops",
+							"transliteration": "uff"
+						},
+						{
+							"arabic": "كسرت",
+							"english": "I broke",
+							"transliteration": "ksart"
+						},
+						{
+							"arabic": "فنجانك",
+							"english": "your cup",
+							"transliteration": "finjanak"
+						},
+						{
+							"arabic": "آسفة",
+							"english": "sorry",
+							"transliteration": "asfe"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "معليش ما في مشكلة",
+					"arabicTashkeel": "مَعْلَيْش ما في مُشْكْلِة",
+					"english": "Never mind. No problem.",
+					"transliteration": "ma'leish ma fi mushkle",
+					"wordAlignments": [
+						{
+							"arabic": "معليش",
+							"english": "never mind",
+							"transliteration": "ma'leish"
+						},
+						{
+							"arabic": "ما في مشكلة",
+							"english": "no problem",
+							"transliteration": "ma fi mushkle"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Never mind / It's okay",
+						"No problem"
+					]
+				},
+				{
+					"arabic": "تمام بشتريلك واحد جديد",
+					"arabicTashkeel": "تَمام بَشْتِريلَك واحَد جْديد",
+					"english": "Okay, I'll buy you a new one.",
+					"transliteration": "tamam bashtrilak wahad jdid",
+					"wordAlignments": [
+						{
+							"arabic": "تمام",
+							"english": "okay",
+							"transliteration": "tamam"
+						},
+						{
+							"arabic": "بشتريلك",
+							"english": "I'll buy you",
+							"transliteration": "bashtrilak"
+						},
+						{
+							"arabic": "واحد",
+							"english": "one",
+							"transliteration": "wahad"
+						},
+						{
+							"arabic": "جديد",
+							"english": "new",
+							"transliteration": "jdid"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Okay / Good / Perfect"
+					]
+				},
+				{
+					"arabic": "يا ريت كان من تيتا",
+					"arabicTashkeel": "يا ريت كان مِن تيتا",
+					"english": "I wish! It was from my grandmother.",
+					"transliteration": "ya reit kan min teta",
+					"wordAlignments": [
+						{
+							"arabic": "يا ريت",
+							"english": "I wish",
+							"transliteration": "ya reit"
+						},
+						{
+							"arabic": "كان",
+							"english": "it was",
+							"transliteration": "kan"
+						},
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "تيتا",
+							"english": "grandma",
+							"transliteration": "teta"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I wish / If only"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What did Dana break?",
+				"options": [
+					"A plate",
+					"A phone",
+					"A cup",
+					"A window"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Done!",
+			"targetWords": [
+				"Done / Finished / Enough",
+				"Bravo / Well done",
+				"Nice / Beautiful"
+			],
+			"lines": [
+				{
+					"arabic": "نضفت المطبخ خلص",
+					"arabicTashkeel": "نَضَّفْت الْمَطْبَخ خَلَص",
+					"english": "I cleaned the kitchen. Done!",
+					"transliteration": "naddaft il-matbakh khalas",
+					"wordAlignments": [
+						{
+							"arabic": "نضفت",
+							"english": "I cleaned",
+							"transliteration": "naddaft"
+						},
+						{
+							"arabic": "المطبخ",
+							"english": "the kitchen",
+							"transliteration": "il-matbakh"
+						},
+						{
+							"arabic": "خلص",
+							"english": "done",
+							"transliteration": "khalas"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Done / Finished / Enough"
+					]
+				},
+				{
+					"arabic": "برافو كتير حلو",
+					"arabicTashkeel": "بْرافو كْتير حِلو",
+					"english": "Bravo! It's so nice!",
+					"transliteration": "bravo ktir hilu",
+					"wordAlignments": [
+						{
+							"arabic": "برافو",
+							"english": "bravo",
+							"transliteration": "bravo"
+						},
+						{
+							"arabic": "كتير",
+							"english": "so",
+							"transliteration": "ktir"
+						},
+						{
+							"arabic": "حلو",
+							"english": "nice",
+							"transliteration": "hilu"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Bravo / Well done",
+						"Nice / Beautiful"
+					]
+				},
+				{
+					"arabic": "حلو صح؟ خلص ما في تنضيف",
+					"arabicTashkeel": "حِلو صَح؟ خَلَص ما في تَنْضيف",
+					"english": "Nice, right? Done, no more cleaning this week!",
+					"transliteration": "hilu sah? khalas ma fi tandif",
+					"wordAlignments": [
+						{
+							"arabic": "حلو",
+							"english": "nice",
+							"transliteration": "hilu"
+						},
+						{
+							"arabic": "صح؟",
+							"english": "right",
+							"transliteration": "sah?"
+						},
+						{
+							"arabic": "خلص",
+							"english": "enough",
+							"transliteration": "khalas"
+						},
+						{
+							"arabic": "ما",
+							"english": "no",
+							"transliteration": "ma"
+						},
+						{
+							"arabic": "في",
+							"english": "more",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "تنضيف",
+							"english": "cleaning",
+							"transliteration": "tandif"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Nice / Beautiful",
+						"Done / Finished / Enough"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What did Dana clean?",
+				"options": [
+					"The bathroom",
+					"The kitchen",
+					"The bedroom",
+					"The car"
+				],
+				"correctIndex": 1
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"Yes",
+				"Thank you"
+			],
+			"targetWords": [
+				"Yes",
+				"Thank you"
+			],
+			"prompt": {
+				"arabic": "بدك شاي؟",
+				"arabicTashkeel": "بَدَّك شاي؟",
+				"english": "Do you want tea?",
+				"transliteration": "baddak shai?",
+				"wordAlignments": [
+					{
+						"arabic": "بدك",
+						"english": "do you want",
+						"transliteration": "baddak"
+					},
+					{
+						"arabic": "شاي؟",
+						"english": "tea",
+						"transliteration": "shai?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "إي شكرا",
+				"arabicTashkeel": "إي شُكْراً",
+				"english": "Yes, thank you.",
+				"transliteration": "ee shukran",
+				"wordAlignments": [
+					{
+						"arabic": "إي",
+						"english": "yes",
+						"transliteration": "ee"
+					},
+					{
+						"arabic": "شكرا",
+						"english": "thank you",
+						"transliteration": "shukran"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"No"
+			],
+			"targetWords": [
+				"No"
+			],
+			"prompt": {
+				"arabic": "إنت تعبان؟",
+				"arabicTashkeel": "إِنْتَ تَعْبان؟",
+				"english": "Are you tired?",
+				"transliteration": "inta ta'ban?",
+				"wordAlignments": [
+					{
+						"arabic": "إنت",
+						"english": "you",
+						"transliteration": "inta"
+					},
+					{
+						"arabic": "تعبان؟",
+						"english": "tired",
+						"transliteration": "ta'ban?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لا",
+				"arabicTashkeel": "لا",
+				"english": "No.",
+				"transliteration": "la",
+				"wordAlignments": [
+					{
+						"arabic": "لا",
+						"english": "no",
+						"transliteration": "la"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Maybe"
+			],
+			"targetWords": [
+				"Maybe"
+			],
+			"prompt": {
+				"arabic": "رح تشتي بكرا؟",
+				"arabicTashkeel": "رَح تْشَتّي بُكْرا؟",
+				"english": "Will it rain tomorrow?",
+				"transliteration": "rah tshatti bukra?",
+				"wordAlignments": [
+					{
+						"arabic": "رح",
+						"english": "will",
+						"transliteration": "rah"
+					},
+					{
+						"arabic": "تشتي",
+						"english": "it rain",
+						"transliteration": "tshatti"
+					},
+					{
+						"arabic": "بكرا؟",
+						"english": "tomorrow",
+						"transliteration": "bukra?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "يمكن",
+				"arabicTashkeel": "يِمْكِن",
+				"english": "Maybe.",
+				"transliteration": "yimkin",
+				"wordAlignments": [
+					{
+						"arabic": "يمكن",
+						"english": "maybe",
+						"transliteration": "yimkin"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Sure / Certainly"
+			],
+			"targetWords": [
+				"Sure / Certainly"
+			],
+			"prompt": {
+				"arabic": "بتساعدني؟",
+				"arabicTashkeel": "بْتْساعِدْني؟",
+				"english": "Will you help me?",
+				"transliteration": "btsa'idni?",
+				"wordAlignments": [
+					{
+						"arabic": "بتساعدني؟",
+						"english": "will you help me",
+						"transliteration": "btsa'idni?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أكيد",
+				"arabicTashkeel": "أَكيد",
+				"english": "Sure!",
+				"transliteration": "akid",
+				"wordAlignments": [
+					{
+						"arabic": "أكيد",
+						"english": "sure",
+						"transliteration": "akid"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"God willing"
+			],
+			"targetWords": [
+				"God willing"
+			],
+			"prompt": {
+				"arabic": "منشتوف بكرا",
+				"arabicTashkeel": "مْنِشْتوف بُكْرا",
+				"english": "See you tomorrow!",
+				"transliteration": "mnishtuf bukra",
+				"wordAlignments": [
+					{
+						"arabic": "منشتوف",
+						"english": "see you",
+						"transliteration": "mnishtuf"
+					},
+					{
+						"arabic": "بكرا",
+						"english": "tomorrow",
+						"transliteration": "bukra"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "إن شاء الله",
+				"arabicTashkeel": "إِنْ شاء الله",
+				"english": "God willing.",
+				"transliteration": "inshalla",
+				"wordAlignments": [
+					{
+						"arabic": "إن شاء الله",
+						"english": "God willing",
+						"transliteration": "inshalla"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Praise be to God"
+			],
+			"targetWords": [
+				"Praise be to God"
+			],
+			"prompt": {
+				"arabic": "كيفك؟",
+				"arabicTashkeel": "كيفَك؟",
+				"english": "How are you?",
+				"transliteration": "kifak?",
+				"wordAlignments": [
+					{
+						"arabic": "كيفك؟",
+						"english": "how are you",
+						"transliteration": "kifak?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "الحمدلله",
+				"arabicTashkeel": "الْحَمْدِلله",
+				"english": "Praise be to God.",
+				"transliteration": "il-hamdilla",
+				"wordAlignments": [
+					{
+						"arabic": "الحمدلله",
+						"english": "praise be to God",
+						"transliteration": "il-hamdilla"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Never mind / It's okay",
+				"No problem"
+			],
+			"targetWords": [
+				"Never mind / It's okay",
+				"No problem"
+			],
+			"prompt": {
+				"arabic": "آسف تأخرت",
+				"arabicTashkeel": "آسِف تْأَخَّرْت",
+				"english": "Sorry, I'm late.",
+				"transliteration": "asif t'akhkhart",
+				"wordAlignments": [
+					{
+						"arabic": "آسف",
+						"english": "sorry",
+						"transliteration": "asif"
+					},
+					{
+						"arabic": "تأخرت",
+						"english": "I'm late",
+						"transliteration": "t'akhkhart"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "معليش ما في مشكلة",
+				"arabicTashkeel": "مَعْلَيْش ما في مُشْكْلِة",
+				"english": "Never mind, no problem.",
+				"transliteration": "ma'leish ma fi mushkle",
+				"wordAlignments": [
+					{
+						"arabic": "معليش",
+						"english": "never mind",
+						"transliteration": "ma'leish"
+					},
+					{
+						"arabic": "ما في مشكلة",
+						"english": "no problem",
+						"transliteration": "ma fi mushkle"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Bravo / Well done"
+			],
+			"targetWords": [
+				"Bravo / Well done"
+			],
+			"prompt": {
+				"arabic": "نجحت بالامتحان",
+				"arabicTashkeel": "نِجِحْت بِالامْتِحان",
+				"english": "I passed the exam!",
+				"transliteration": "nijiht bil-imtihan",
+				"wordAlignments": [
+					{
+						"arabic": "نجحت",
+						"english": "I passed",
+						"transliteration": "nijiht"
+					},
+					{
+						"arabic": "بالامتحان",
+						"english": "the exam",
+						"transliteration": "bil-imtihan"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "برافو",
+				"arabicTashkeel": "بْرافو",
+				"english": "Bravo!",
+				"transliteration": "bravo",
+				"wordAlignments": [
+					{
+						"arabic": "برافو",
+						"english": "bravo",
+						"transliteration": "bravo"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "It's Saturday morning in your shared flat in Amman. Your flatmate Dana has lots of news and questions.",
+		"studentRole": "a flatmate",
+		"otherRole": "Dana, a lively flatmate",
+		"goalEnglish": "React naturally to what your flatmate says.",
+		"missions": [
+			"Answer with yes, no, maybe or sure",
+			"React to news with bravo, never mind or God willing"
+		],
+		"targetWords": [
+			"Yes",
+			"Maybe",
+			"God willing",
+			"Thank you",
+			"Never mind / It's okay"
+		]
+	}
+}

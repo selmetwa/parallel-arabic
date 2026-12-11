@@ -1,0 +1,100 @@
+# base-a1-u07 Family Members (A1)
+@roles a=Nour (a friend) ; b=You ; learner=b
+
+@conversation The photo
+a: This is my family. = family
+هاي / hay / this is | عيلْتي / 'elti / my family | عيلِة / 'ile / family
+b: Big family! Who's the father? = family; father
+عيلِة / 'ile / a family | كْبيرِة / kbire / big | مين / min / who | الأَب؟ / il-ab? / the father
+a: That's my father, and that's my mother. = my father; mother
+هاد / haad / that's | أَبي / abi / my father | وْهاي / w-hay / and that's | الإِمّ / il-imm / the mother
+b: Your father looks like a good father. = my father; father
+أَبوكي / abuki / your father | شَكْلو / shaklo / looks like | أَب / ab / a father | مْنيح / mnih / good
+?: What is Nour showing? | Her house | *A photo of her family | Her school | Her car
+
+@conversation Brothers and sisters
+b: Is this your mother? = my mother
+هاي / hay / this | إِمّي؟ / immi? / my mother
+a: Yes, my mother. And this is my brother and my sister. = my mother; brother; sister
+إِي / ee / yes | إِمّي / immi / my mother | وْهاد / w-haad / and this | أَخ / akh / brother | وْهاي / w-hay / and this | أُخْت / ukht / sister
+b: I have one brother and one sister too. = brother; sister
+عِنْدي / 'indi / I have | أَخ / akh / a brother | وْأُخْت / w-ukht / and a sister | كَمان / kaman / too
+a: And this is my grandfather. = grandfather
+وْهاد / w-haad / and this | جِدّ / jidd / grandfather | جِدّي / jiddi / my grandfather
+?: What does the learner have? | Two brothers | *One brother and one sister | No siblings | Two sisters
+
+@conversation Uncles and aunts
+a: And my grandmother, and my uncle on my father's side. = grandmother; paternal uncle
+وْجِدّة / w-jidde / and grandmother | وْعَمّ / w-'amm / and uncle (father's side) | عَمّي / 'ammi / my uncle
+b: Is this his aunt? = paternal aunt
+هاي / hay / this | عَمّة؟ / 'amme? / paternal aunt
+a: Yes, my father's sister. And my mother's brother, my maternal uncle. = paternal aunt; maternal uncle
+إِي / ee / yes | عَمّة / 'amme / paternal aunt | وْخال / w-khal / and maternal uncle | أَخو / akhu / brother of | إِمّي / immi / my mother
+b: Your grandmother looks kind. = grandmother
+جِدّة / jidde / grandmother | شَكْلا / shakla / looks | طَيّبِة / tayybe / kind
+?: Who is the "khal"? | Her father's brother | *Her mother's brother | Her cousin | Her grandfather
+
+@conversation Cousins
+a: This is my maternal aunt. And this is my uncle's son, my cousin. = maternal aunt; cousin (male, paternal side)
+هاي / hay / this is | خالْتي / khalti / my maternal aunt | وْهاد / w-haad / and this | اِبْن عَمّ / ibn 'amm / cousin (m) | اِبْن عَمّي / ibn 'ammi / my cousin
+b: And the girl? Your uncle's daughter? = cousin (female, paternal side)
+وِالْبِنْت؟ / wil-bint? / and the girl | بِنْت عَمّ / bint 'amm / cousin (f) | كَمان؟ / kaman? / too
+a: Yes, my cousin. My maternal aunt has no daughters. = cousin (female, paternal side); maternal aunt
+إِي / ee / yes | بِنْت عَمّ / bint 'amm / cousin (f) | خالِة / khale / maternal aunt | ما / ma / not | عِنْدا / 'inda / she has | بَنات / banat / daughters
+?: Whose daughter is the girl? | Her maternal aunt's | *Her paternal uncle's | Her brother's | Her grandmother's
+
+@exchange
+>: Who's in the photo? =
+مين / min / who | بِالصّورة؟ / bis-sura? / in the photo
+<: My family. = family
+عيلِة / 'ile / family | عيلْتي / 'elti / my family
+
+@exchange
+>: Who's this man? =
+مين / min / who | هاد / haad / this | الرَّجّال؟ / ir-rijjal? / man
+<: My father. = my father
+أَبي / abi / my father
+
+@exchange
+>: And this woman? =
+وْهاي / w-hay / and this | السِّتّ؟ / is-sitt? / woman
+<: My mother. = my mother
+إِمّي / immi / my mother
+
+@exchange
+>: Do you have a brother? = brother
+عِنْدَك / 'indak / do you have | أَخ؟ / akh? / a brother
+<: Yes, and a sister. = sister
+إِي / ee / yes | وْأُخْت / w-ukht / and a sister
+
+@exchange
+>: Who's the old man? =
+مين / min / who | الْخِتْيار؟ / il-khityar? / the old man
+<: My grandfather. = grandfather
+جِدّ / jidd / grandfather | جِدّي / jiddi / my grandfather
+
+@exchange
+>: Who's your father's brother? = father
+مين / min / who | أَخو / akhu / brother of | الأَب؟ / il-ab? / the father
+<: My paternal uncle. = paternal uncle
+عَمّ / 'amm / paternal uncle | عَمّي / 'ammi / my uncle
+
+@exchange
+>: Who's your mother's sister? = mother
+مين / min / who | أُخْت / ukht / sister of | الإِمّ؟ / il-imm? / the mother
+<: My maternal aunt. = maternal aunt
+خالِة / khale / maternal aunt | خالْتي / khalti / my maternal aunt
+
+@exchange
+>: Who's Sami? =
+مين / min / who | سامي؟ / sami? / Sami
+<: My cousin. = cousin (male, paternal side)
+اِبْن عَمّ / ibn 'amm / cousin (m) | اِبْن عَمّي / ibn 'ammi / my cousin
+
+@roleplay
+situation: Your friend Nour is showing you photos from a big family wedding in Amman.
+studentRole: a friend looking at photos
+otherRole: Nour, who has a very big family
+goalEnglish: Ask about the people in the photos and talk about your own family.
+missions: Ask who someone in the photo is ; Say who is in your own family
+targetWords: family ; my father ; my mother ; brother ; sister
