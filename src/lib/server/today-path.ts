@@ -1,4 +1,5 @@
-import { SPEAK_PREFIX } from '$lib/constants/lesson-tracks';
+import { SPEAK_PREFIX, prefersSpeaking } from '$lib/constants/lesson-tracks';
+import { checkExistingLessonsV2 } from '$lib/helpers/lesson-file-helper';
 import { supabase } from '$lib/supabaseClient';
 import { dueFilter } from '$lib/server/srs-due';
 import { countActivity } from '$lib/server/activity';
@@ -19,6 +20,7 @@ export interface TodayUser {
 	daily_review_limit?: number | null;
 	target_dialect?: string | null;
 	proficiency_level?: string | null;
+	learning_challenges?: unknown;
 	last_content_type?: string | null;
 	last_content_id?: string | null;
 	last_content_dialect?: string | null;
@@ -98,16 +100,25 @@ async function nextLesson(
 		.eq('status', 'completed');
 	const completed = new Set((data ?? []).map((r) => r.topic_id as string));
 
-	const candidates = isSubscribed
-		? modules
-				.slice(Math.max(0, modules.findIndex((m) => m.level === user.proficiency_level)))
-				.flatMap((m) => m.topics)
-		: modules[0].topics.slice(0, 1);
-	const topic = candidates.find((t) => !completed.has(t.id));
+	// People who picked "Speaking" in onboarding follow the speaking track, which
+	// skips units without a speaking version (the alphabet and the assessments).
+	const speaking = prefersSpeaking(user.learning_challenges, dialect);
+	const prefix = speaking ? SPEAK_PREFIX : '';
+	let topics = modules.flatMap((m) => m.topics);
+	if (speaking) {
+		const existing = await checkExistingLessonsV2(topics.map((t) => t.id), dialect, 'speaking');
+		topics = topics.filter((t) => existing[t.id]?.exists);
+	}
+
+	const fromLevel = modules
+		.slice(Math.max(0, modules.findIndex((m) => m.level === user.proficiency_level)))
+		.flatMap((m) => m.topics.map((t) => t.id));
+	const candidates = isSubscribed ? topics.filter((t) => fromLevel.includes(t.id)) : topics.slice(0, 1);
+	const topic = candidates.find((t) => !completed.has(prefix + t.id));
 	if (!topic) return null;
 
 	return {
-		href: `/lessons/structured/${dialect}?lessonId=${encodeURIComponent(topic.id)}`,
+		href: `/lessons/structured/${dialect}?lessonId=${encodeURIComponent(prefix + topic.id)}`,
 		title: topic.title
 	};
 }

@@ -100,3 +100,15 @@ describe('streakGoalLine', () => {
 		expect(streakGoalLine(6, null)).toBeNull();
 	});
 });
+
+describe('challengeHelp: speaking', () => {
+	it('starts on the speaking lessons when the dialect has them', () => {
+		expect(challengeHelp('speaking', 'levantine', 'Levantine').start?.href).toBe(
+			'/lessons/structured/levantine?track=speaking'
+		);
+	});
+
+	it('falls back to the first lesson, never the tutor, when it does not', () => {
+		expect(challengeHelp('speaking', 'iraqi', 'Iraqi').start).toBeUndefined();
+	});
+});

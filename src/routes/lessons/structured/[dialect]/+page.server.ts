@@ -2,7 +2,7 @@ import { redirect } from '@sveltejs/kit';
 import { curriculum } from '$lib/data/curriculum';
 import { getCurriculumV2 } from '$lib/data/curriculum-v2';
 import { checkExistingLessons, checkExistingLessonsV2, type LessonTrack } from '$lib/helpers/lesson-file-helper';
-import { SPEAK_PREFIX } from '$lib/constants/lesson-tracks';
+import { SPEAK_PREFIX, prefersSpeaking } from '$lib/constants/lesson-tracks';
 import { supabase } from '$lib/supabaseClient';
 import { isEmailWhitelisted } from '$lib/helpers/subscription';
 
@@ -23,8 +23,6 @@ export const load = async ({ params, parent, url }) => {
 
 	// Speaking-track lessons are opened (and resumed) as `speak:<topicId>`.
 	const rawLessonId = url.searchParams.get('lessonId');
-	const track: LessonTrack =
-		url.searchParams.get('track') === 'speaking' || rawLessonId?.startsWith(SPEAK_PREFIX) ? 'speaking' : 'lessons';
 	const autoOpenLessonId = rawLessonId?.replace(SPEAK_PREFIX, '') ?? null;
 	const autoOpenStep = url.searchParams.has('step')
 		? parseInt(url.searchParams.get('step')!, 10)
@@ -50,6 +48,16 @@ export const load = async ({ params, parent, url }) => {
 
 	const dialectName = dialectMap[dialect.toLowerCase()] || dialect.toLowerCase();
 	const normalizedDialect = normalizeDialect(dialectName);
+
+	// With no track in the URL, people who picked "Speaking" in onboarding land on the speaking track.
+	const trackParam = url.searchParams.get('track');
+	const track: LessonTrack = rawLessonId?.startsWith(SPEAK_PREFIX)
+		? 'speaking'
+		: trackParam === 'speaking' || trackParam === 'lessons'
+			? trackParam
+			: !rawLessonId && prefersSpeaking(user?.learning_challenges, dialectName)
+				? 'speaking'
+				: 'lessons';
 
 	// Any dialect with a v2 curriculum uses the new heavy-practice lessons.
 	// Dialects without one fall through to the legacy path below, unchanged.

@@ -315,7 +315,7 @@
 			<p>{track === 'speaking' ? 'Speaking path' : 'Learning path'}</p>
 			{#if hasSpeaking}
 				<nav class="tracks" aria-label="Choose a path">
-					<a href="?" class="track-link" class:on={track === 'lessons'} aria-current={track === 'lessons' ? 'page' : undefined} data-sveltekit-noscroll>Lessons</a>
+					<a href="?track=lessons" class="track-link" class:on={track === 'lessons'} aria-current={track === 'lessons' ? 'page' : undefined} data-sveltekit-noscroll>Lessons</a>
 					<a href="?track=speaking" class="track-link" class:on={track === 'speaking'} aria-current={track === 'speaking' ? 'page' : undefined} data-sveltekit-noscroll>Speaking</a>
 				</nav>
 			{/if}
