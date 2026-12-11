@@ -1,0 +1,102 @@
+# base-a2-u17 At the Restaurant (A2)
+@roles a=Fadi (a waiter) ; b=You ; learner=b
+
+@conversation Ordering
+a: Good evening! What would you like to order? = What would you like to order?
+مَسا الْخَيْر / masa il-kheir / good evening | شو / shu / what | بِتْحِبّ / bithibb / would you like | تُطْلُب؟ / tutlub? / to order
+b: I want hummus, please. = I want; Please (to a male)
+بِدّي / biddi / I want | حُمُّص / hummus / hummus | مِن فَضْلَك / min fadlak / please
+a: Hummus. And your friend? =
+حُمُّص / hummus / hummus | وْرْفيقْتَك؟ / w-rfi'tak? / and your friend
+b: Lina, order, please! = Please (to a female)
+لينا / lina / Lina | اُطْلُبي / utlubi / order | مِن فَضْلِك / min fadlik / please
+?: What does the learner order? | Falafel | *Hummus | Tabbouleh | Kebab
+
+@conversation The table
+b: Can we change table? This table is small. = Table
+فينا / fina / can we | نْغَيِّر / nghayyir / change | الطّاوْلِة؟ / it-tawle? / the table | هالطّاوْلِة / hat-tawle / this table | صْغيرِة / zghire / small
+a: Of course. Here's the menu too. = Menu
+أَكيد / akid / of course | وْهَيْدي / w-haydi / and here's | قائِمِة الطَّعام / qa'imit it-ta'am / the menu | كَمان / kaman / too
+b: What drinks do you have? = Drinks
+شو / shu / what | عِنْدْكُن / 'indkun / do you have | مَشْروبات؟ / mashrubat? / drinks
+a: All drinks: juice, lemonade, mint tea. And the bill at the end. = Drinks; Bill / Check
+كِلّ / kill / all | الْمَشْروبات / il-mashrubat / drinks | عَصير / 'asir / juice | لَيْموناضَة / leimonada / lemonade | شاي / shai / tea | بِالنَّعْنَع / bin-na'na' / with mint | وِالْفاتورَة / wil-fatura / and the bill | بِالآخِر / bil-akhir / at the end
+?: Why does the learner want a new table? | It's dirty | *It's small | It's near the door | It's outside
+
+@conversation The food
+a: How's the food? =
+كيف / kif / how's | الأَكِل؟ / il-akil? / the food
+b: Delicious! Very delicious! = Delicious; Very / A lot
+لَذيذ / laziz / delicious | كْتير / ktir / very | لَذيذ / laziz / delicious
+a: Thank you! Here you go, some bread. = Thank you; Here you go / Please (to a male)
+شُكْراً / shukran / thank you | تْفَضَّل / tfaddal / here you go | شْوَيِّة / shwayyit / some | خِبِز / khibiz / bread
+b: Thank you very much! = Thank you; Very / A lot
+شُكْراً / shukran / thank you | كْتير / ktir / very much
+?: What does the waiter bring? | Water | *Bread | The bill | Dessert
+
+@conversation The end
+a: Here you go, Lina, dessert. = Here you go / Please (to a female)
+تْفَضَّلي / tfaddali / here you go | يا / ya / O | لينا / lina / Lina | الْحِلو / il-hilu / dessert
+b: Can I have the bill, please? = Possible / Can I (have)...?; Bill / Check
+مُمْكِن / mumkin / can I have | الْفاتورَة / il-fatura / the bill | مِن فَضْلَك؟ / min fadlak? / please
+a: Of course, I'm coming! = I am coming
+أَكيد / akid / of course | أَنا / ana / I'm | جايي / jayi / coming
+b: Can I pay by card? = Possible / Can I (have)...?
+مُمْكِن / mumkin / can I | اِدْفَع / idfa' / pay | بِالْبِطاقَة؟ / bil-bita'a? / by card
+?: What does the learner ask for at the end? | More bread | *The bill | The menu | A drink
+
+@exchange
+>: Hello, are you ready? =
+مَرْحَبا / marhaba / hello | جاهِز؟ / jahiz? / are you ready
+<: Yes, I want falafel. = I want
+إي / ee / yes | بِدّي / biddi / I want | فَلافِل / falafil / falafel
+
+@exchange
+>: Good evening, sir! =
+مَسا الْخَيْر / masa il-kheir / good evening | أُسْتاذ / ustaz / sir
+<: The menu, please. = Menu; Please (to a male)
+قائِمِة الطَّعام / qa'imit it-ta'am / the menu | مِن فَضْلَك / min fadlak / please
+
+@exchange
+>: Where would you like to sit? =
+وين / wen / where | بِتْحِبّ / bithibb / would you like | تُقْعُد؟ / tu'ud? / to sit
+<: A table by the window. = Table
+طاوْلِة / tawle / a table | جَنْب / janb / by | الشِّبّاك / ish-shibbak / the window
+
+@exchange
+>: Something to drink? =
+شي / shi / something | تِشْرَب؟ / tishrab? / to drink
+<: What drinks do you have? = Drinks
+شو / shu / what | عِنْدْكُن / 'indkun / do you have | مَشْروبات؟ / mashrubat? / drinks
+
+@exchange
+>: Did you like the kibbeh? =
+عَجْبِتَك / 'ajbitak / did you like | الْكِبِّة؟ / il-kibbe? / the kibbeh
+<: Very delicious! = Delicious; Very / A lot
+كْتير / ktir / very | لَذيذِة / lazize / delicious
+
+@exchange
+>: Here's your coffee. =
+هَيْدي / haydi / here's | قَهْوْتَك / ahwtak / your coffee
+<: Thank you! = Thank you
+شُكْراً / shukran / thank you
+
+@exchange
+>: Lina: The food is here, come! =
+الأَكِل / il-akil / the food | إِجا / ija / is here | تَعا / ta'a / come
+<: I'm coming! = I am coming
+أَنا / ana / I'm | جايي / jayi / coming
+
+@exchange
+>: Anything else? =
+شي / shi / anything | تاني؟ / tani? / else
+<: The bill, please. = Bill / Check; Please (to a male)
+الْفاتورَة / il-fatura / the bill | مِن فَضْلَك / min fadlak / please
+
+@roleplay
+situation: You're having dinner with your friend Lina at a Lebanese restaurant in Gemmayzeh. Fadi is your waiter.
+studentRole: a customer
+otherRole: Fadi, a friendly and fast waiter
+goalEnglish: Order food and drinks, comment on the food, and pay.
+missions: Order a dish and a drink politely ; Ask for the bill
+targetWords: I want ; Menu ; Drinks ; Delicious ; Bill / Check

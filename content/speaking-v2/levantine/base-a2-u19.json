@@ -1,0 +1,1087 @@
+{
+	"roles": {
+		"a": "Ghassan (your brother)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Plans",
+			"targetWords": [
+				"today",
+				"yesterday",
+				"tomorrow",
+				"now"
+			],
+			"lines": [
+				{
+					"arabic": "إنت فاضي اليوم؟",
+					"arabicTashkeel": "إِنْتَ فاضي الْيوم؟",
+					"english": "Are you free today?",
+					"transliteration": "inta fadi il-yom?",
+					"wordAlignments": [
+						{
+							"arabic": "إنت",
+							"english": "are you",
+							"transliteration": "inta"
+						},
+						{
+							"arabic": "فاضي",
+							"english": "free",
+							"transliteration": "fadi"
+						},
+						{
+							"arabic": "اليوم؟",
+							"english": "today",
+							"transliteration": "il-yom?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"today"
+					]
+				},
+				{
+					"arabic": "مش اليوم كنت فاضي مبارح بكرا؟",
+					"arabicTashkeel": "مِش الْيوم كِنْت فاضي مْبارِح بُكْرا؟",
+					"english": "Not today. I was free yesterday. Tomorrow?",
+					"transliteration": "mish il-yom kint fadi mbarih bukra?",
+					"wordAlignments": [
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "اليوم",
+							"english": "today",
+							"transliteration": "il-yom"
+						},
+						{
+							"arabic": "كنت",
+							"english": "I was",
+							"transliteration": "kint"
+						},
+						{
+							"arabic": "فاضي",
+							"english": "free",
+							"transliteration": "fadi"
+						},
+						{
+							"arabic": "مبارح",
+							"english": "yesterday",
+							"transliteration": "mbarih"
+						},
+						{
+							"arabic": "بكرا؟",
+							"english": "tomorrow",
+							"transliteration": "bukra?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"today",
+						"yesterday",
+						"tomorrow"
+					]
+				},
+				{
+					"arabic": "بكرا مشغول وهلق؟",
+					"arabicTashkeel": "بُكْرا مَشْغول وْهَلَّق؟",
+					"english": "Tomorrow I'm busy. And now?",
+					"transliteration": "bukra mashghul w-halla'?",
+					"wordAlignments": [
+						{
+							"arabic": "بكرا",
+							"english": "tomorrow",
+							"transliteration": "bukra"
+						},
+						{
+							"arabic": "مشغول",
+							"english": "I'm busy",
+							"transliteration": "mashghul"
+						},
+						{
+							"arabic": "وهلق؟",
+							"english": "and now",
+							"transliteration": "w-halla'?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"tomorrow",
+						"now"
+					]
+				},
+				{
+					"arabic": "هلق؟ ماشي هلق",
+					"arabicTashkeel": "هَلَّق؟ ماشي هَلَّق",
+					"english": "Now? OK, now!",
+					"transliteration": "halla'? mashi halla'",
+					"wordAlignments": [
+						{
+							"arabic": "هلق؟",
+							"english": "now",
+							"transliteration": "halla'?"
+						},
+						{
+							"arabic": "ماشي",
+							"english": "OK",
+							"transliteration": "mashi"
+						},
+						{
+							"arabic": "هلق",
+							"english": "now",
+							"transliteration": "halla'"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"now"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "When are they both free?",
+				"options": [
+					"Today",
+					"Tomorrow",
+					"Yesterday",
+					"Now"
+				],
+				"correctIndex": 3
+			}
+		},
+		{
+			"title": "Where to meet",
+			"targetWords": [
+				"later",
+				"where?",
+				"here",
+				"there"
+			],
+			"lines": [
+				{
+					"arabic": "مش هلق بعدين أنا بالمكتب",
+					"arabicTashkeel": "مِش هَلَّق بَعْدين أَنا بِالْمَكْتَب",
+					"english": "Not now, later. I'm at the office.",
+					"transliteration": "mish halla' ba'dein ana bil-maktab",
+					"wordAlignments": [
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "هلق",
+							"english": "now",
+							"transliteration": "halla'"
+						},
+						{
+							"arabic": "بعدين",
+							"english": "later",
+							"transliteration": "ba'dein"
+						},
+						{
+							"arabic": "أنا",
+							"english": "I'm",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "بالمكتب",
+							"english": "at the office",
+							"transliteration": "bil-maktab"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"later"
+					]
+				},
+				{
+					"arabic": "بعدين؟ وين إنت؟ هون قريب من البيت؟",
+					"arabicTashkeel": "بَعْدين؟ وين إِنْتَ؟ هون قْريب مِن الْبَيْت؟",
+					"english": "Later? Where are you? Here, near the house?",
+					"transliteration": "ba'dein? wen inta? hon 'rib min il-beit?",
+					"wordAlignments": [
+						{
+							"arabic": "بعدين؟",
+							"english": "later",
+							"transliteration": "ba'dein?"
+						},
+						{
+							"arabic": "وين",
+							"english": "where",
+							"transliteration": "wen"
+						},
+						{
+							"arabic": "إنت؟",
+							"english": "are you",
+							"transliteration": "inta?"
+						},
+						{
+							"arabic": "هون",
+							"english": "here",
+							"transliteration": "hon"
+						},
+						{
+							"arabic": "قريب",
+							"english": "near",
+							"transliteration": "'rib"
+						},
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "البيت؟",
+							"english": "the house",
+							"transliteration": "il-beit?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"later",
+						"where?",
+						"here"
+					]
+				},
+				{
+					"arabic": "لأ أنا هناك بالبلد",
+					"arabicTashkeel": "لأ أَنا هْناك بِالْبَلَد",
+					"english": "No, I'm there, downtown.",
+					"transliteration": "la' ana hnak bil-balad",
+					"wordAlignments": [
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "أنا",
+							"english": "I'm",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "هناك",
+							"english": "there",
+							"transliteration": "hnak"
+						},
+						{
+							"arabic": "بالبلد",
+							"english": "downtown",
+							"transliteration": "bil-balad"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"there"
+					]
+				},
+				{
+					"arabic": "طيب بجي لهناك بعدين",
+					"arabicTashkeel": "طَيِّب بِجي لَهْناك بَعْدين",
+					"english": "Then I'll come there later.",
+					"transliteration": "tayyeb biji la-hnak ba'dein",
+					"wordAlignments": [
+						{
+							"arabic": "طيب",
+							"english": "then",
+							"transliteration": "tayyeb"
+						},
+						{
+							"arabic": "بجي",
+							"english": "I'll come",
+							"transliteration": "biji"
+						},
+						{
+							"arabic": "لهناك",
+							"english": "there",
+							"transliteration": "la-hnak"
+						},
+						{
+							"arabic": "بعدين",
+							"english": "later",
+							"transliteration": "ba'dein"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"there",
+						"later"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where is Ghassan?",
+				"options": [
+					"At home",
+					"Downtown, at the office",
+					"At the market",
+					"At the gym"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Busy days",
+			"targetWords": [
+				"when (conjunction)",
+				"Yesterday I went to the market.",
+				"Today I want to go to work.",
+				"I will be here tomorrow."
+			],
+			"lines": [
+				{
+					"arabic": "دقلي لما تطلع",
+					"arabicTashkeel": "دَقِّلي لَمّا تِطْلَع",
+					"english": "Call me when you leave.",
+					"transliteration": "da''illi lamma titla'",
+					"wordAlignments": [
+						{
+							"arabic": "دقلي",
+							"english": "call me",
+							"transliteration": "da''illi"
+						},
+						{
+							"arabic": "لما",
+							"english": "when",
+							"transliteration": "lamma"
+						},
+						{
+							"arabic": "تطلع",
+							"english": "you leave",
+							"transliteration": "titla'"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"when (conjunction)"
+					]
+				},
+				{
+					"arabic": "ماشي مبارح رحت عالسوق واليوم بدي روح عالشغل",
+					"arabicTashkeel": "ماشي مْبارِح رِحْت عالسّوق وِالْيوم بِدّي روح عالشِّغِل",
+					"english": "OK. Yesterday I went to the market, and today I want to go to work.",
+					"transliteration": "mashi mbarih riht 'as-su' wil-yom biddi ruh 'ash-shighil",
+					"wordAlignments": [
+						{
+							"arabic": "ماشي",
+							"english": "OK",
+							"transliteration": "mashi"
+						},
+						{
+							"arabic": "مبارح",
+							"english": "yesterday",
+							"transliteration": "mbarih"
+						},
+						{
+							"arabic": "رحت",
+							"english": "I went",
+							"transliteration": "riht"
+						},
+						{
+							"arabic": "عالسوق",
+							"english": "to the market",
+							"transliteration": "'as-su'"
+						},
+						{
+							"arabic": "واليوم",
+							"english": "and today",
+							"transliteration": "wil-yom"
+						},
+						{
+							"arabic": "بدي",
+							"english": "I want",
+							"transliteration": "biddi"
+						},
+						{
+							"arabic": "روح",
+							"english": "to go",
+							"transliteration": "ruh"
+						},
+						{
+							"arabic": "عالشغل",
+							"english": "to work",
+							"transliteration": "'ash-shighil"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Yesterday I went to the market.",
+						"Today I want to go to work."
+					]
+				},
+				{
+					"arabic": "شغل اليوم؟ اليوم الأحد",
+					"arabicTashkeel": "شِغِل الْيوم؟ الْيوم الأَحَد",
+					"english": "Work today? It's Sunday!",
+					"transliteration": "shighil il-yom? il-yom il-ahad",
+					"wordAlignments": [
+						{
+							"arabic": "شغل",
+							"english": "work",
+							"transliteration": "shighil"
+						},
+						{
+							"arabic": "اليوم؟",
+							"english": "today",
+							"transliteration": "il-yom?"
+						},
+						{
+							"arabic": "اليوم",
+							"english": "today",
+							"transliteration": "il-yom"
+						},
+						{
+							"arabic": "الأحد",
+							"english": "is Sunday",
+							"transliteration": "il-ahad"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Today I want to go to work."
+					]
+				},
+				{
+					"arabic": "إي بس رح كون هون بكرا لما تخلص",
+					"arabicTashkeel": "إي بَسّ رَح كون هون بُكْرا لَمّا تْخَلِّص",
+					"english": "Yes. But I will be here tomorrow, when you finish.",
+					"transliteration": "ee bass rah kun hon bukra lamma tkhallis",
+					"wordAlignments": [
+						{
+							"arabic": "إي",
+							"english": "yes",
+							"transliteration": "ee"
+						},
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "رح",
+							"english": "I will",
+							"transliteration": "rah"
+						},
+						{
+							"arabic": "كون",
+							"english": "be",
+							"transliteration": "kun"
+						},
+						{
+							"arabic": "هون",
+							"english": "here",
+							"transliteration": "hon"
+						},
+						{
+							"arabic": "بكرا",
+							"english": "tomorrow",
+							"transliteration": "bukra"
+						},
+						{
+							"arabic": "لما",
+							"english": "when",
+							"transliteration": "lamma"
+						},
+						{
+							"arabic": "تخلص",
+							"english": "you finish",
+							"transliteration": "tkhallis"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I will be here tomorrow.",
+						"when (conjunction)"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where did the learner go yesterday?",
+				"options": [
+					"To work",
+					"To the market",
+					"Downtown",
+					"To Ghassan's office"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Where's the key?",
+			"targetWords": [
+				"Where did you put the key?",
+				"The car is there.",
+				"What are you doing now?"
+			],
+			"lines": [
+				{
+					"arabic": "استنى وين حاطط المفتاح؟",
+					"arabicTashkeel": "اِسْتَنّى وين حاطِط الْمِفْتاح؟",
+					"english": "Wait! Where did you put the key?",
+					"transliteration": "istanna wen hatit il-miftah?",
+					"wordAlignments": [
+						{
+							"arabic": "استنى",
+							"english": "wait",
+							"transliteration": "istanna"
+						},
+						{
+							"arabic": "وين",
+							"english": "where",
+							"transliteration": "wen"
+						},
+						{
+							"arabic": "حاطط",
+							"english": "did you put",
+							"transliteration": "hatit"
+						},
+						{
+							"arabic": "المفتاح؟",
+							"english": "the key",
+							"transliteration": "il-miftah?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Where did you put the key?"
+					]
+				},
+				{
+					"arabic": "المفتاح بالسيارة السيارة هناك",
+					"arabicTashkeel": "الْمِفْتاح بِالسَّيّارَة السَّيّارَة هْناك",
+					"english": "The key's in the car. The car is there.",
+					"transliteration": "il-miftah bis-sayyara is-sayyara hnak",
+					"wordAlignments": [
+						{
+							"arabic": "المفتاح",
+							"english": "the key",
+							"transliteration": "il-miftah"
+						},
+						{
+							"arabic": "بالسيارة",
+							"english": "in the car",
+							"transliteration": "bis-sayyara"
+						},
+						{
+							"arabic": "السيارة",
+							"english": "the car",
+							"transliteration": "is-sayyara"
+						},
+						{
+							"arabic": "هناك",
+							"english": "is there",
+							"transliteration": "hnak"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"The car is there."
+					]
+				},
+				{
+					"arabic": "وشو عم تعمل هلق؟",
+					"arabicTashkeel": "وْشو عَمْ تَعْمِل هَلَّق؟",
+					"english": "And what are you doing now?",
+					"transliteration": "w-shu 'am ta'mil halla'?",
+					"wordAlignments": [
+						{
+							"arabic": "وشو",
+							"english": "and what",
+							"transliteration": "w-shu"
+						},
+						{
+							"arabic": "عم",
+							"english": "are",
+							"transliteration": "'am"
+						},
+						{
+							"arabic": "تعمل",
+							"english": "you doing",
+							"transliteration": "ta'mil"
+						},
+						{
+							"arabic": "هلق؟",
+							"english": "now",
+							"transliteration": "halla'?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"What are you doing now?"
+					]
+				},
+				{
+					"arabic": "هلق؟ عم دور عالسيارة",
+					"arabicTashkeel": "هَلَّق؟ عَمْ دَوِّر عالسَّيّارَة",
+					"english": "Now? Looking for the car!",
+					"transliteration": "halla'? 'am dawwir 'as-sayyara",
+					"wordAlignments": [
+						{
+							"arabic": "هلق؟",
+							"english": "now",
+							"transliteration": "halla'?"
+						},
+						{
+							"arabic": "عم",
+							"english": "I'm",
+							"transliteration": "'am"
+						},
+						{
+							"arabic": "دور",
+							"english": "looking",
+							"transliteration": "dawwir"
+						},
+						{
+							"arabic": "عالسيارة",
+							"english": "for the car",
+							"transliteration": "'as-sayyara"
+						}
+					],
+					"speaker": "b",
+					"keyWords": []
+				}
+			],
+			"comprehension": {
+				"question": "Where is the key?",
+				"options": [
+					"In his pocket",
+					"At home",
+					"In the car",
+					"On the table"
+				],
+				"correctIndex": 2
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"today"
+			],
+			"targetWords": [
+				"today"
+			],
+			"prompt": {
+				"arabic": "إيمتى الحفلة؟",
+				"arabicTashkeel": "إيمْتى الْحَفْلِة؟",
+				"english": "When's the party?",
+				"transliteration": "emta il-hafle?",
+				"wordAlignments": [
+					{
+						"arabic": "إيمتى",
+						"english": "when's",
+						"transliteration": "emta"
+					},
+					{
+						"arabic": "الحفلة؟",
+						"english": "the party",
+						"transliteration": "il-hafle?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "اليوم",
+				"arabicTashkeel": "الْيوم",
+				"english": "Today!",
+				"transliteration": "il-yom",
+				"wordAlignments": [
+					{
+						"arabic": "اليوم",
+						"english": "today",
+						"transliteration": "il-yom"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"yesterday"
+			],
+			"targetWords": [
+				"yesterday"
+			],
+			"prompt": {
+				"arabic": "إيمتى وصلت؟",
+				"arabicTashkeel": "إيمْتى وْصِلِت؟",
+				"english": "When did you arrive?",
+				"transliteration": "emta wsilit?",
+				"wordAlignments": [
+					{
+						"arabic": "إيمتى",
+						"english": "when",
+						"transliteration": "emta"
+					},
+					{
+						"arabic": "وصلت؟",
+						"english": "did you arrive",
+						"transliteration": "wsilit?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "مبارح",
+				"arabicTashkeel": "مْبارِح",
+				"english": "Yesterday.",
+				"transliteration": "mbarih",
+				"wordAlignments": [
+					{
+						"arabic": "مبارح",
+						"english": "yesterday",
+						"transliteration": "mbarih"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"now",
+				"later"
+			],
+			"targetWords": [
+				"now",
+				"later"
+			],
+			"prompt": {
+				"arabic": "تعا هلق",
+				"arabicTashkeel": "تَعا هَلَّق",
+				"english": "Come now!",
+				"transliteration": "ta'a halla'",
+				"wordAlignments": [
+					{
+						"arabic": "تعا",
+						"english": "come",
+						"transliteration": "ta'a"
+					},
+					{
+						"arabic": "هلق",
+						"english": "now",
+						"transliteration": "halla'"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "مش هلق بعدين",
+				"arabicTashkeel": "مِش هَلَّق بَعْدين",
+				"english": "Not now, later.",
+				"transliteration": "mish halla' ba'dein",
+				"wordAlignments": [
+					{
+						"arabic": "مش",
+						"english": "not",
+						"transliteration": "mish"
+					},
+					{
+						"arabic": "هلق",
+						"english": "now",
+						"transliteration": "halla'"
+					},
+					{
+						"arabic": "بعدين",
+						"english": "later",
+						"transliteration": "ba'dein"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"here"
+			],
+			"targetWords": [
+				"where?",
+				"here"
+			],
+			"prompt": {
+				"arabic": "وين إنت؟",
+				"arabicTashkeel": "وين إِنْتَ؟",
+				"english": "Where are you?",
+				"transliteration": "wen inta?",
+				"wordAlignments": [
+					{
+						"arabic": "وين",
+						"english": "where",
+						"transliteration": "wen"
+					},
+					{
+						"arabic": "إنت؟",
+						"english": "are you",
+						"transliteration": "inta?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أنا هون",
+				"arabicTashkeel": "أَنا هون",
+				"english": "I'm here!",
+				"transliteration": "ana hon",
+				"wordAlignments": [
+					{
+						"arabic": "أنا",
+						"english": "I'm",
+						"transliteration": "ana"
+					},
+					{
+						"arabic": "هون",
+						"english": "here",
+						"transliteration": "hon"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Yesterday I went to the market."
+			],
+			"targetWords": [
+				"Yesterday I went to the market."
+			],
+			"prompt": {
+				"arabic": "شو عملت مبارح؟",
+				"arabicTashkeel": "شو عْمِلْت مْبارِح؟",
+				"english": "What did you do yesterday?",
+				"transliteration": "shu 'milt mbarih?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "عملت",
+						"english": "did you do",
+						"transliteration": "'milt"
+					},
+					{
+						"arabic": "مبارح؟",
+						"english": "yesterday",
+						"transliteration": "mbarih?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "مبارح رحت عالسوق",
+				"arabicTashkeel": "مْبارِح رِحْت عالسّوق",
+				"english": "Yesterday I went to the market.",
+				"transliteration": "mbarih riht 'as-su'",
+				"wordAlignments": [
+					{
+						"arabic": "مبارح",
+						"english": "yesterday",
+						"transliteration": "mbarih"
+					},
+					{
+						"arabic": "رحت",
+						"english": "I went",
+						"transliteration": "riht"
+					},
+					{
+						"arabic": "عالسوق",
+						"english": "to the market",
+						"transliteration": "'as-su'"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I will be here tomorrow."
+			],
+			"targetWords": [
+				"I will be here tomorrow."
+			],
+			"prompt": {
+				"arabic": "رح تجي عالاجتماع؟",
+				"arabicTashkeel": "رَح تِجي عالاجْتِماع؟",
+				"english": "Will you come to the meeting?",
+				"transliteration": "rah tiji 'al-ijtima'?",
+				"wordAlignments": [
+					{
+						"arabic": "رح",
+						"english": "will",
+						"transliteration": "rah"
+					},
+					{
+						"arabic": "تجي",
+						"english": "you come",
+						"transliteration": "tiji"
+					},
+					{
+						"arabic": "عالاجتماع؟",
+						"english": "to the meeting",
+						"transliteration": "'al-ijtima'?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "إي رح كون هون بكرا",
+				"arabicTashkeel": "إي رَح كون هون بُكْرا",
+				"english": "Yes, I will be here tomorrow.",
+				"transliteration": "ee rah kun hon bukra",
+				"wordAlignments": [
+					{
+						"arabic": "إي",
+						"english": "yes",
+						"transliteration": "ee"
+					},
+					{
+						"arabic": "رح",
+						"english": "I will",
+						"transliteration": "rah"
+					},
+					{
+						"arabic": "كون",
+						"english": "be",
+						"transliteration": "kun"
+					},
+					{
+						"arabic": "هون",
+						"english": "here",
+						"transliteration": "hon"
+					},
+					{
+						"arabic": "بكرا",
+						"english": "tomorrow",
+						"transliteration": "bukra"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"The car is there."
+			],
+			"targetWords": [
+				"The car is there."
+			],
+			"prompt": {
+				"arabic": "مش لاقي السيارة",
+				"arabicTashkeel": "مِش لاقي السَّيّارَة",
+				"english": "I can't find the car.",
+				"transliteration": "mish la'i is-sayyara",
+				"wordAlignments": [
+					{
+						"arabic": "مش",
+						"english": "not",
+						"transliteration": "mish"
+					},
+					{
+						"arabic": "لاقي",
+						"english": "I find",
+						"transliteration": "la'i"
+					},
+					{
+						"arabic": "السيارة",
+						"english": "the car",
+						"transliteration": "is-sayyara"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "السيارة هناك",
+				"arabicTashkeel": "السَّيّارَة هْناك",
+				"english": "The car is there.",
+				"transliteration": "is-sayyara hnak",
+				"wordAlignments": [
+					{
+						"arabic": "السيارة",
+						"english": "the car",
+						"transliteration": "is-sayyara"
+					},
+					{
+						"arabic": "هناك",
+						"english": "is there",
+						"transliteration": "hnak"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"What are you doing now?"
+			],
+			"targetWords": [
+				"What are you doing now?"
+			],
+			"prompt": {
+				"arabic": "مرحبا أنا",
+				"arabicTashkeel": "مَرْحَبا أَنا",
+				"english": "Hi! It's me.",
+				"transliteration": "marhaba ana",
+				"wordAlignments": [
+					{
+						"arabic": "مرحبا",
+						"english": "hi",
+						"transliteration": "marhaba"
+					},
+					{
+						"arabic": "أنا",
+						"english": "it's me",
+						"transliteration": "ana"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "مرحبا شو عم تعمل هلق؟",
+				"arabicTashkeel": "مَرْحَبا شو عَمْ تَعْمِل هَلَّق؟",
+				"english": "Hi! What are you doing now?",
+				"transliteration": "marhaba shu 'am ta'mil halla'?",
+				"wordAlignments": [
+					{
+						"arabic": "مرحبا",
+						"english": "hi",
+						"transliteration": "marhaba"
+					},
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "عم",
+						"english": "are",
+						"transliteration": "'am"
+					},
+					{
+						"arabic": "تعمل",
+						"english": "you doing",
+						"transliteration": "ta'mil"
+					},
+					{
+						"arabic": "هلق؟",
+						"english": "now",
+						"transliteration": "halla'?"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "Your brother Ghassan wants to meet up, but you're both busy. You need to find a time and place, and he also needs the car key.",
+		"studentRole": "a busy sibling",
+		"otherRole": "Ghassan, your brother, always in a rush",
+		"goalEnglish": "Agree on when and where to meet, and help him find the key.",
+		"missions": [
+			"Say what you did yesterday or want to do today",
+			"Suggest when and where to meet"
+		],
+		"targetWords": [
+			"today",
+			"tomorrow",
+			"now",
+			"later",
+			"here"
+		]
+	}
+}
