@@ -1,0 +1,104 @@
+# base-a2-u08 Means of Transportation (A2)
+@roles a=Hassan (a hotel receptionist) ; b=You ; learner=b
+
+@conversation Getting around Amman
+a: Do you have a car? = car
+عِنْدَك / 'indak / do you have | سَيّارَة؟ / sayyara? / a car
+b: No car. Is there a bus? = car; bus
+لأ / la' / no | ما / ma / no | عِنْدي / 'indi / I have | سَيّارَة / sayyara / a car | في / fi / is there | باص؟ / bas? / a bus
+a: There's a bus, but a taxi is faster. = bus; taxi
+في / fi / there's | باص / bas / a bus | بَسّ / bass / but | التّاكْسي / it-taksi / a taxi | أَسْرَع / asra' / faster
+b: And what about a motorcycle? = motorcycle
+وْموتور؟ / w-motor? / and a motorcycle
+a: A motorcycle in Amman? No way! Take a taxi. = motorcycle; taxi
+موتور / motor / a motorcycle | بْعَمّان؟ / b-'amman? / in Amman | مُسْتَحيل / mustahil / no way | خود / khod / take | تاكْسي / taksi / a taxi
+?: What does Hassan recommend? | A bus | A motorcycle | *A taxi | Walking
+
+@conversation To Aqaba
+b: I want to go to Aqaba tomorrow. = I want to go
+بَدّي / baddi / I want | روح / ruh / to go | عَلى / 'ala / to | الْعَقَبَة / il-'aqaba / Aqaba | بُكْرا / bukra / tomorrow
+a: There's no train. Maybe a plane? = train; plane
+ما / ma / no | في / fi / there's | قِطار / 'itar / a train | يِمْكِن / yimkin / maybe | طَيّارَة؟ / tayyara? / a plane
+b: A plane is expensive. How can I get there? = plane; How can I get there?
+الطَّيّارَة / it-tayyara / a plane | غالْيِة / ghalye / expensive | كيف / kif / how | فيني / fini / can I | أَوْصَل؟ / awsal? / get there
+a: By bus, four hours. = bus
+بِالْباص / bil-bas / by bus | أَرْبَع / arba' / four | ساعات / sa'at / hours
+?: Why doesn't the learner want to fly? | It's slow | *It's expensive | He's scared | There are no flights
+
+@conversation The bus station
+b: I go by bus then. Where's the station? = I go by (means of transportation); station
+بْروح / bruh / I go | بِالْباص / bil-bas / by bus | يَعْني / ya'ni / then | وين / wen / where's | الْمَحَطَّة؟ / il-mahatta? / the station
+a: The station is near the airport road. = station; airport
+الْمَحَطَّة / il-mahatta / the station | قْريبِة / 'ribe / near | مِن / min / from | طَريق / tari' / the road of | الْمَطار / il-matar / the airport
+b: Near the airport? Long trip! = airport; trip/ride/errand
+قْريبِة / 'ribe / near | مِن / min / from | الْمَطار؟ / il-matar? / the airport | مِشْوار / mishwar / a trip | طَويل / tawil / long
+a: Not long, a short taxi ride. = trip/ride/errand
+مِش / mish / not | طَويل / tawil / long | مِشْوار / mishwar / a ride | صْغير / zghir / short | بِالتّاكْسي / bit-taksi / by taxi
+?: Where is the bus station? | In the centre | *Near the airport road | In Aqaba | Next to the hotel
+
+@conversation Travelling
+a: Have you travelled a lot? My brother travelled to Canada. = to travel (past tense, he traveled)
+سافَرْت / safart / have you travelled | كْتير؟ / ktir? / a lot | خَيّي / khayyi / my brother | سافَر / safar / travelled | عَلى / 'ala / to | كَنَدا / kanada / Canada
+b: I travel every year. = I travel (present tense)
+أَنا / ana / I | بْسافِر / bsafir / travel | كِلّ / kill / every | سَنِة / sane / year
+a: Every year? Where do you travel? = I travel (present tense)
+كِلّ / kill / every | سَنِة؟ / sane? / year | لَوين / la-wen / where | بِتْسافِر؟ / bitsafir? / do you travel
+b: I travel to the Middle East, to learn Arabic! = I travel (present tense)
+بْسافِر / bsafir / I travel | عَالشَّرْق / 'ash-shar' / to the East | الأَوْسَط / il-awsat / Middle | لَأَتْعَلَّم / la-at'allam / to learn | عَرَبي / 'arabi / Arabic
+?: Where did Hassan's brother travel? | Aqaba | Europe | *Canada | Lebanon
+
+@exchange
+>: How do you go to work? =
+كيف / kif / how | بْتْروح / btruh / do you go | عالشِّغِل؟ / 'ash-shighil? / to work
+<: By car. = car
+بِالسَّيّارَة / bis-sayyara / by car
+
+@exchange
+>: Is the school far? =
+الْمَدْرَسِة / il-madrase / the school | بْعيدِة؟ / b'ide? / far
+<: Yes, the kids take the bus. = bus
+إي / ee / yes | الْوْلاد / il-wlad / the kids | بْياخْدوا / byakhdu / take | الْباص / il-bas / the bus
+
+@exchange
+>: It's late and there are no buses. =
+صار / sar / it's | الْوَقِت / il-wa'it / late | وْما / w-ma / and no | في / fi / there are | باصات / basat / buses
+<: Take a taxi. = taxi
+خود / khod / take | تاكْسي / taksi / a taxi
+
+@exchange
+>: How are you going to Paris? =
+كيف / kif / how | رايِح / rayih / are you going | عَلى / 'ala / to | باريس؟ / paris? / Paris
+<: By plane. = plane
+بِالطَّيّارَة / bit-tayyara / by plane
+
+@exchange
+>: Where do you want to go? =
+لَوين / la-wen / where | بَدَّك / baddak / do you want | تْروح؟ / truh? / to go
+<: I want to go to Petra. = I want to go
+بَدّي / baddi / I want | روح / ruh / to go | عَلى / 'ala / to | الْبَتْرا / il-batra / Petra
+
+@exchange
+>: The museum is in Jabal Amman. =
+الْمَتْحَف / il-mathaf / the museum | بِجَبَل / bi-jabal / in Jabal | عَمّان / 'amman / Amman
+<: How can I get there? = How can I get there?
+كيف / kif / how | فيني / fini / can I | أَوْصَل؟ / awsal? / get there
+
+@exchange
+>: When is your flight? =
+إيمْتى / emta / when | رِحْلْتَك؟ / rihltak? / your flight
+<: Tomorrow, I'm going to the airport now. = airport
+بُكْرا / bukra / tomorrow | رايِح / rayih / I'm going | عالْمَطار / 'al-matar / to the airport | هَلَّق / halla' / now
+
+@exchange
+>: Where do I buy a train ticket? =
+وين / wen / where | بِشْتِري / bishtiri / do I buy | تَذْكَرَة / tazkara / a ticket | قِطار؟ / 'itar? / train
+<: At the station. = station
+بِالْمَحَطَّة / bil-mahatta / at the station
+
+@roleplay
+situation: You're at a hotel in Amman. You want to explore the city and travel to Wadi Rum and Aqaba, and you ask the receptionist for advice.
+studentRole: a tourist without a car
+otherRole: Hassan, a helpful hotel receptionist
+goalEnglish: Find out the best way to get around and travel.
+missions: Say where you want to go ; Ask how to get there and choose a means of transport
+targetWords: bus ; taxi ; I want to go ; How can I get there? ; station

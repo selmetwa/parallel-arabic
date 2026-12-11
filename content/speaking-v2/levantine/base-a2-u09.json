@@ -1,0 +1,1057 @@
+{
+	"roles": {
+		"a": "Abu Tony (a shop owner on the street)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Lost",
+			"targetWords": [
+				"Excuse me (to a male)",
+				"How do I get to...?",
+				"Where?",
+				"Excuse me (to a female)"
+			],
+			"lines": [
+				{
+					"arabic": "لو سمحت كيف بوصل لشارع الحمرا؟",
+					"arabicTashkeel": "لَوْ سَمَحْت كيف بوصَل لَشارِع الْحَمْرا؟",
+					"english": "Excuse me! How do I get to Hamra Street?",
+					"transliteration": "law samaht kif busal la-shari' il-hamra?",
+					"wordAlignments": [
+						{
+							"arabic": "لو سمحت",
+							"english": "excuse me",
+							"transliteration": "law samaht"
+						},
+						{
+							"arabic": "كيف",
+							"english": "how",
+							"transliteration": "kif"
+						},
+						{
+							"arabic": "بوصل",
+							"english": "do I get",
+							"transliteration": "busal"
+						},
+						{
+							"arabic": "لشارع",
+							"english": "to Street",
+							"transliteration": "la-shari'"
+						},
+						{
+							"arabic": "الحمرا؟",
+							"english": "Hamra",
+							"transliteration": "il-hamra?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Excuse me (to a male)",
+						"How do I get to...?"
+					]
+				},
+				{
+					"arabic": "الحمرا؟ وين إنت هلق بالظبط؟",
+					"arabicTashkeel": "الْحَمْرا؟ وين إِنْتَ هَلَّق بِالظَّبْط؟",
+					"english": "Hamra? Where are you now, exactly?",
+					"transliteration": "il-hamra? wen inta halla' biz-zabt?",
+					"wordAlignments": [
+						{
+							"arabic": "الحمرا؟",
+							"english": "Hamra",
+							"transliteration": "il-hamra?"
+						},
+						{
+							"arabic": "وين",
+							"english": "where",
+							"transliteration": "wen"
+						},
+						{
+							"arabic": "إنت",
+							"english": "are you",
+							"transliteration": "inta"
+						},
+						{
+							"arabic": "هلق",
+							"english": "now",
+							"transliteration": "halla'"
+						},
+						{
+							"arabic": "بالظبط؟",
+							"english": "exactly",
+							"transliteration": "biz-zabt?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Where?"
+					]
+				},
+				{
+					"arabic": "ما بعرف لو سمحتي وين نحنا؟",
+					"arabicTashkeel": "ما بَعْرِف لَوْ سَمَحْتي وين نِحْنا؟",
+					"english": "I don't know! Excuse me, madam, where are we?",
+					"transliteration": "ma ba'rif law samahti wen nihna?",
+					"wordAlignments": [
+						{
+							"arabic": "ما",
+							"english": "don't",
+							"transliteration": "ma"
+						},
+						{
+							"arabic": "بعرف",
+							"english": "I know",
+							"transliteration": "ba'rif"
+						},
+						{
+							"arabic": "لو سمحتي",
+							"english": "excuse me (f)",
+							"transliteration": "law samahti"
+						},
+						{
+							"arabic": "وين",
+							"english": "where",
+							"transliteration": "wen"
+						},
+						{
+							"arabic": "نحنا؟",
+							"english": "are we",
+							"transliteration": "nihna?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Excuse me (to a female)",
+						"Where?"
+					]
+				},
+				{
+					"arabic": "ها إنت بالأشرفية",
+					"arabicTashkeel": "ها إِنْتَ بِالأَشْرَفِيِّة",
+					"english": "Ha, you're in Achrafieh!",
+					"transliteration": "ha inta bil-ashrafiyye",
+					"wordAlignments": [
+						{
+							"arabic": "ها",
+							"english": "ha",
+							"transliteration": "ha"
+						},
+						{
+							"arabic": "إنت",
+							"english": "you're",
+							"transliteration": "inta"
+						},
+						{
+							"arabic": "بالأشرفية",
+							"english": "in Achrafieh",
+							"transliteration": "bil-ashrafiyye"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				}
+			],
+			"comprehension": {
+				"question": "Where does the learner want to go?",
+				"options": [
+					"Achrafieh",
+					"Hamra Street",
+					"The airport",
+					"Downtown"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "A favour",
+			"targetWords": [
+				"Can you help me?",
+				"pharmacy",
+				"hospital",
+				"bus stop"
+			],
+			"lines": [
+				{
+					"arabic": "ممكن تساعدني؟ بدي صيدلية أول",
+					"arabicTashkeel": "مُمْكِن تْساعِدْني؟ بَدّي صَيْدَلِيِّة أَوَّل",
+					"english": "Can you help me? I need a pharmacy first.",
+					"transliteration": "mumkin tsa'idni? baddi saydaliyye awwal",
+					"wordAlignments": [
+						{
+							"arabic": "ممكن",
+							"english": "can",
+							"transliteration": "mumkin"
+						},
+						{
+							"arabic": "تساعدني؟",
+							"english": "you help me",
+							"transliteration": "tsa'idni?"
+						},
+						{
+							"arabic": "بدي",
+							"english": "I need",
+							"transliteration": "baddi"
+						},
+						{
+							"arabic": "صيدلية",
+							"english": "a pharmacy",
+							"transliteration": "saydaliyye"
+						},
+						{
+							"arabic": "أول",
+							"english": "first",
+							"transliteration": "awwal"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Can you help me?",
+						"pharmacy"
+					]
+				},
+				{
+					"arabic": "أكيد الصيدلية جنب المستشفى",
+					"arabicTashkeel": "أَكيد الصَّيْدَلِيِّة جَنْب الْمُسْتَشْفى",
+					"english": "Of course. The pharmacy is next to the hospital.",
+					"transliteration": "akid is-saydaliyye janb il-mustashfa",
+					"wordAlignments": [
+						{
+							"arabic": "أكيد",
+							"english": "of course",
+							"transliteration": "akid"
+						},
+						{
+							"arabic": "الصيدلية",
+							"english": "the pharmacy",
+							"transliteration": "is-saydaliyye"
+						},
+						{
+							"arabic": "جنب",
+							"english": "next to",
+							"transliteration": "janb"
+						},
+						{
+							"arabic": "المستشفى",
+							"english": "the hospital",
+							"transliteration": "il-mustashfa"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"pharmacy",
+						"hospital"
+					]
+				},
+				{
+					"arabic": "المستشفى؟ وفي موقف باص قريب منا؟",
+					"arabicTashkeel": "الْمُسْتَشْفى؟ وْفي مَوْقِف باص قْريب مِنّا؟",
+					"english": "The hospital? And is there a bus stop near it?",
+					"transliteration": "il-mustashfa? w-fi maw'af bas 'rib minna?",
+					"wordAlignments": [
+						{
+							"arabic": "المستشفى؟",
+							"english": "the hospital",
+							"transliteration": "il-mustashfa?"
+						},
+						{
+							"arabic": "وفي",
+							"english": "and is there",
+							"transliteration": "w-fi"
+						},
+						{
+							"arabic": "موقف باص",
+							"english": "a bus stop",
+							"transliteration": "maw'af bas"
+						},
+						{
+							"arabic": "قريب",
+							"english": "near",
+							"transliteration": "'rib"
+						},
+						{
+							"arabic": "منا؟",
+							"english": "it",
+							"transliteration": "minna?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"hospital",
+						"bus stop"
+					]
+				},
+				{
+					"arabic": "إي موقف الباص قدام المستشفى",
+					"arabicTashkeel": "إي مَوْقِف الْباص قِدّام الْمُسْتَشْفى",
+					"english": "Yes, the bus stop is in front of the hospital.",
+					"transliteration": "ee maw'af il-bas 'iddam il-mustashfa",
+					"wordAlignments": [
+						{
+							"arabic": "إي",
+							"english": "yes",
+							"transliteration": "ee"
+						},
+						{
+							"arabic": "موقف الباص",
+							"english": "the bus stop",
+							"transliteration": "maw'af il-bas"
+						},
+						{
+							"arabic": "قدام",
+							"english": "in front of",
+							"transliteration": "'iddam"
+						},
+						{
+							"arabic": "المستشفى",
+							"english": "the hospital",
+							"transliteration": "il-mustashfa"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"bus stop",
+						"hospital"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where is the pharmacy?",
+				"options": [
+					"Next to the bus stop",
+					"Next to the hospital",
+					"In Hamra",
+					"Behind the shop"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The way",
+			"targetWords": [
+				"straight",
+				"right",
+				"left",
+				"here"
+			],
+			"lines": [
+				{
+					"arabic": "روح دغري وبعدين يمين",
+					"arabicTashkeel": "روح دُغْري وْبَعْدين يَمين",
+					"english": "Go straight, then right.",
+					"transliteration": "ruh dughri w-ba'dein yamin",
+					"wordAlignments": [
+						{
+							"arabic": "روح",
+							"english": "go",
+							"transliteration": "ruh"
+						},
+						{
+							"arabic": "دغري",
+							"english": "straight",
+							"transliteration": "dughri"
+						},
+						{
+							"arabic": "وبعدين",
+							"english": "and then",
+							"transliteration": "w-ba'dein"
+						},
+						{
+							"arabic": "يمين",
+							"english": "right",
+							"transliteration": "yamin"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"straight",
+						"right"
+					]
+				},
+				{
+					"arabic": "دغري وبعدين يمين مش شمال؟",
+					"arabicTashkeel": "دُغْري وْبَعْدين يَمين مِش شْمال؟",
+					"english": "Straight, then right. Not left?",
+					"transliteration": "dughri w-ba'dein yamin mish shmal?",
+					"wordAlignments": [
+						{
+							"arabic": "دغري",
+							"english": "straight",
+							"transliteration": "dughri"
+						},
+						{
+							"arabic": "وبعدين",
+							"english": "and then",
+							"transliteration": "w-ba'dein"
+						},
+						{
+							"arabic": "يمين",
+							"english": "right",
+							"transliteration": "yamin"
+						},
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "شمال؟",
+							"english": "left",
+							"transliteration": "shmal?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"straight",
+						"right",
+						"left"
+					]
+				},
+				{
+					"arabic": "مش شمال يمين المستشفى هون قريب",
+					"arabicTashkeel": "مِش شْمال يَمين الْمُسْتَشْفى هون قْريب",
+					"english": "Not left, right. The hospital is right here, close by.",
+					"transliteration": "mish shmal yamin il-mustashfa hon 'rib",
+					"wordAlignments": [
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "شمال",
+							"english": "left",
+							"transliteration": "shmal"
+						},
+						{
+							"arabic": "يمين",
+							"english": "right",
+							"transliteration": "yamin"
+						},
+						{
+							"arabic": "المستشفى",
+							"english": "the hospital",
+							"transliteration": "il-mustashfa"
+						},
+						{
+							"arabic": "هون",
+							"english": "here",
+							"transliteration": "hon"
+						},
+						{
+							"arabic": "قريب",
+							"english": "close by",
+							"transliteration": "'rib"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"left",
+						"right",
+						"here"
+					]
+				},
+				{
+					"arabic": "هون قريب؟ منيح",
+					"arabicTashkeel": "هون قْريب؟ مْنيح",
+					"english": "Here, close by? Great!",
+					"transliteration": "hon 'rib? mnih",
+					"wordAlignments": [
+						{
+							"arabic": "هون",
+							"english": "here",
+							"transliteration": "hon"
+						},
+						{
+							"arabic": "قريب؟",
+							"english": "close by",
+							"transliteration": "'rib?"
+						},
+						{
+							"arabic": "منيح",
+							"english": "great",
+							"transliteration": "mnih"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"here"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Which way should the learner turn?",
+				"options": [
+					"Left",
+					"Right",
+					"Back",
+					"No turn"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Then Hamra",
+			"targetWords": [
+				"after that / then",
+				"there",
+				"first turn"
+			],
+			"lines": [
+				{
+					"arabic": "وبعدين عالحمرا؟",
+					"arabicTashkeel": "وْبَعْدين عالْحَمْرا؟",
+					"english": "And after that, to Hamra?",
+					"transliteration": "w-ba'dein 'al-hamra?",
+					"wordAlignments": [
+						{
+							"arabic": "وبعدين",
+							"english": "and after that",
+							"transliteration": "w-ba'dein"
+						},
+						{
+							"arabic": "عالحمرا؟",
+							"english": "to Hamra",
+							"transliteration": "'al-hamra?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"after that / then"
+					]
+				},
+				{
+					"arabic": "خود الباص من هناك انزل عند أول لفة بعد الجامعة",
+					"arabicTashkeel": "خود الْباص مِن هْناك اِنْزَل عِنْد أَوَّل لَفِّة بَعْد الْجامْعَة",
+					"english": "Take the bus from there. Get off at the first turn after the university.",
+					"transliteration": "khod il-bas min hnak inzal 'ind awwal laffe ba'd ij-jam'a",
+					"wordAlignments": [
+						{
+							"arabic": "خود",
+							"english": "take",
+							"transliteration": "khod"
+						},
+						{
+							"arabic": "الباص",
+							"english": "the bus",
+							"transliteration": "il-bas"
+						},
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "هناك",
+							"english": "there",
+							"transliteration": "hnak"
+						},
+						{
+							"arabic": "انزل",
+							"english": "get off",
+							"transliteration": "inzal"
+						},
+						{
+							"arabic": "عند",
+							"english": "at",
+							"transliteration": "'ind"
+						},
+						{
+							"arabic": "أول",
+							"english": "first",
+							"transliteration": "awwal"
+						},
+						{
+							"arabic": "لفة",
+							"english": "turn",
+							"transliteration": "laffe"
+						},
+						{
+							"arabic": "بعد",
+							"english": "after",
+							"transliteration": "ba'd"
+						},
+						{
+							"arabic": "الجامعة",
+							"english": "the university",
+							"transliteration": "ij-jam'a"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"there",
+						"first turn"
+					]
+				},
+				{
+					"arabic": "من هناك وبعدين أول لفة شكرا",
+					"arabicTashkeel": "مِن هْناك وْبَعْدين أَوَّل لَفِّة شُكْراً",
+					"english": "From there, then the first turn. Thank you!",
+					"transliteration": "min hnak w-ba'dein awwal laffe shukran",
+					"wordAlignments": [
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "هناك",
+							"english": "there",
+							"transliteration": "hnak"
+						},
+						{
+							"arabic": "وبعدين",
+							"english": "then",
+							"transliteration": "w-ba'dein"
+						},
+						{
+							"arabic": "أول",
+							"english": "first",
+							"transliteration": "awwal"
+						},
+						{
+							"arabic": "لفة",
+							"english": "turn",
+							"transliteration": "laffe"
+						},
+						{
+							"arabic": "شكرا",
+							"english": "thank you",
+							"transliteration": "shukran"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"there",
+						"first turn",
+						"after that / then"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where should the learner get off the bus?",
+				"options": [
+					"At the hospital",
+					"At the first turn after the university",
+					"At the pharmacy",
+					"At the last stop"
+				],
+				"correctIndex": 1
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"Where?"
+			],
+			"targetWords": [
+				"Where?"
+			],
+			"prompt": {
+				"arabic": "عم دور عالبنك",
+				"arabicTashkeel": "عَمْ دَوِّر عالْبَنْك",
+				"english": "I'm looking for the bank.",
+				"transliteration": "'am dawwir 'al-bank",
+				"wordAlignments": [
+					{
+						"arabic": "عم",
+						"english": "I'm",
+						"transliteration": "'am"
+					},
+					{
+						"arabic": "دور",
+						"english": "looking",
+						"transliteration": "dawwir"
+					},
+					{
+						"arabic": "عالبنك",
+						"english": "for the bank",
+						"transliteration": "'al-bank"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "وين هو؟",
+				"arabicTashkeel": "وين هُوِّ؟",
+				"english": "Where is it?",
+				"transliteration": "wen huwwe?",
+				"wordAlignments": [
+					{
+						"arabic": "وين",
+						"english": "where",
+						"transliteration": "wen"
+					},
+					{
+						"arabic": "هو؟",
+						"english": "is it",
+						"transliteration": "huwwe?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Excuse me (to a male)",
+				"How do I get to...?"
+			],
+			"targetWords": [
+				"Excuse me (to a male)",
+				"How do I get to...?"
+			],
+			"prompt": {
+				"arabic": "نعم؟",
+				"arabicTashkeel": "نَعَم؟",
+				"english": "Yes?",
+				"transliteration": "na'am?",
+				"wordAlignments": [
+					{
+						"arabic": "نعم؟",
+						"english": "yes",
+						"transliteration": "na'am?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لو سمحت كيف بوصل للمتحف؟",
+				"arabicTashkeel": "لَوْ سَمَحْت كيف بوصَل لَلْمَتْحَف؟",
+				"english": "Excuse me, how do I get to the museum?",
+				"transliteration": "law samaht kif busal lal-mathaf?",
+				"wordAlignments": [
+					{
+						"arabic": "لو سمحت",
+						"english": "excuse me",
+						"transliteration": "law samaht"
+					},
+					{
+						"arabic": "كيف",
+						"english": "how",
+						"transliteration": "kif"
+					},
+					{
+						"arabic": "بوصل",
+						"english": "do I get",
+						"transliteration": "busal"
+					},
+					{
+						"arabic": "للمتحف؟",
+						"english": "to the museum",
+						"transliteration": "lal-mathaf?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Excuse me (to a female)",
+				"pharmacy"
+			],
+			"targetWords": [
+				"Excuse me (to a female)",
+				"pharmacy"
+			],
+			"prompt": {
+				"arabic": "فيني ساعدك؟",
+				"arabicTashkeel": "فيني ساعْدَك؟",
+				"english": "(A woman asks) Can I help you?",
+				"transliteration": "fini sa'dak?",
+				"wordAlignments": [
+					{
+						"arabic": "فيني",
+						"english": "can I",
+						"transliteration": "fini"
+					},
+					{
+						"arabic": "ساعدك؟",
+						"english": "help you",
+						"transliteration": "sa'dak?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لو سمحتي وين الصيدلية؟",
+				"arabicTashkeel": "لَوْ سَمَحْتي وين الصَّيْدَلِيِّة؟",
+				"english": "Excuse me, where's the pharmacy?",
+				"transliteration": "law samahti wen is-saydaliyye?",
+				"wordAlignments": [
+					{
+						"arabic": "لو سمحتي",
+						"english": "excuse me (f)",
+						"transliteration": "law samahti"
+					},
+					{
+						"arabic": "وين",
+						"english": "where's",
+						"transliteration": "wen"
+					},
+					{
+						"arabic": "الصيدلية؟",
+						"english": "the pharmacy",
+						"transliteration": "is-saydaliyye?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Can you help me?"
+			],
+			"targetWords": [
+				"Can you help me?"
+			],
+			"prompt": {
+				"arabic": "شكلك ضايع",
+				"arabicTashkeel": "شَكْلَك ضايِع",
+				"english": "You look lost.",
+				"transliteration": "shaklak da'i'",
+				"wordAlignments": [
+					{
+						"arabic": "شكلك",
+						"english": "you look",
+						"transliteration": "shaklak"
+					},
+					{
+						"arabic": "ضايع",
+						"english": "lost",
+						"transliteration": "da'i'"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "إي ممكن تساعدني؟",
+				"arabicTashkeel": "إي مُمْكِن تْساعِدْني؟",
+				"english": "Yes, can you help me?",
+				"transliteration": "ee mumkin tsa'idni?",
+				"wordAlignments": [
+					{
+						"arabic": "إي",
+						"english": "yes",
+						"transliteration": "ee"
+					},
+					{
+						"arabic": "ممكن",
+						"english": "can",
+						"transliteration": "mumkin"
+					},
+					{
+						"arabic": "تساعدني؟",
+						"english": "you help me",
+						"transliteration": "tsa'idni?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"hospital"
+			],
+			"targetWords": [
+				"hospital"
+			],
+			"prompt": {
+				"arabic": "جرحت إيدي كتير",
+				"arabicTashkeel": "جَرَحْت إيدي كْتير",
+				"english": "I cut my hand badly!",
+				"transliteration": "jaraht idi ktir",
+				"wordAlignments": [
+					{
+						"arabic": "جرحت",
+						"english": "I cut",
+						"transliteration": "jaraht"
+					},
+					{
+						"arabic": "إيدي",
+						"english": "my hand",
+						"transliteration": "idi"
+					},
+					{
+						"arabic": "كتير",
+						"english": "badly",
+						"transliteration": "ktir"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "روح عالمستشفى",
+				"arabicTashkeel": "روح عالْمُسْتَشْفى",
+				"english": "Go to the hospital!",
+				"transliteration": "ruh 'al-mustashfa",
+				"wordAlignments": [
+					{
+						"arabic": "روح",
+						"english": "go",
+						"transliteration": "ruh"
+					},
+					{
+						"arabic": "عالمستشفى",
+						"english": "to the hospital",
+						"transliteration": "'al-mustashfa"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"bus stop"
+			],
+			"targetWords": [
+				"bus stop"
+			],
+			"prompt": {
+				"arabic": "وين بستنى الباص؟",
+				"arabicTashkeel": "وين بِسْتَنّى الْباص؟",
+				"english": "Where do I wait for the bus?",
+				"transliteration": "wen bistanna il-bas?",
+				"wordAlignments": [
+					{
+						"arabic": "وين",
+						"english": "where",
+						"transliteration": "wen"
+					},
+					{
+						"arabic": "بستنى",
+						"english": "do I wait",
+						"transliteration": "bistanna"
+					},
+					{
+						"arabic": "الباص؟",
+						"english": "for the bus",
+						"transliteration": "il-bas?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "عموقف الباص",
+				"arabicTashkeel": "عَمَوْقِف الْباص",
+				"english": "At the bus stop.",
+				"transliteration": "'a-maw'af il-bas",
+				"wordAlignments": [
+					{
+						"arabic": "عموقف الباص",
+						"english": "at the bus stop",
+						"transliteration": "'a-maw'af il-bas"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"straight"
+			],
+			"targetWords": [
+				"straight"
+			],
+			"prompt": {
+				"arabic": "شمال ولا يمين؟",
+				"arabicTashkeel": "شْمال وَلّا يَمين؟",
+				"english": "Left or right?",
+				"transliteration": "shmal walla yamin?",
+				"wordAlignments": [
+					{
+						"arabic": "شمال",
+						"english": "left",
+						"transliteration": "shmal"
+					},
+					{
+						"arabic": "ولا",
+						"english": "or",
+						"transliteration": "walla"
+					},
+					{
+						"arabic": "يمين؟",
+						"english": "right",
+						"transliteration": "yamin?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "دغري",
+				"arabicTashkeel": "دُغْري",
+				"english": "Straight.",
+				"transliteration": "dughri",
+				"wordAlignments": [
+					{
+						"arabic": "دغري",
+						"english": "straight",
+						"transliteration": "dughri"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"there"
+			],
+			"targetWords": [
+				"there"
+			],
+			"prompt": {
+				"arabic": "القهوة بعيدة؟",
+				"arabicTashkeel": "الْقَهْوِة بْعيدِة؟",
+				"english": "Is the café far?",
+				"transliteration": "il-ahwe b'ide?",
+				"wordAlignments": [
+					{
+						"arabic": "القهوة",
+						"english": "the café",
+						"transliteration": "il-ahwe"
+					},
+					{
+						"arabic": "بعيدة؟",
+						"english": "far",
+						"transliteration": "b'ide?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ هي هناك",
+				"arabicTashkeel": "لأ هِيِّ هْناك",
+				"english": "No, it's there.",
+				"transliteration": "la' hiyye hnak",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "هي",
+						"english": "it's",
+						"transliteration": "hiyye"
+					},
+					{
+						"arabic": "هناك",
+						"english": "there",
+						"transliteration": "hnak"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're lost in Achrafieh, Beirut. Your phone is dead, so you ask a shop owner how to get to your hotel near Hamra.",
+		"studentRole": "a lost tourist",
+		"otherRole": "Abu Tony, a friendly shop owner who gives very detailed directions",
+		"goalEnglish": "Ask for directions and repeat them to check you understood.",
+		"missions": [
+			"Politely ask for help or for directions",
+			"Repeat the directions (straight, right, left…) to check"
+		],
+		"targetWords": [
+			"Excuse me (to a male)",
+			"How do I get to...?",
+			"Can you help me?",
+			"straight",
+			"right"
+		]
+	}
+}

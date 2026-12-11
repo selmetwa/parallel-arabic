@@ -1,0 +1,102 @@
+# base-a2-u10 Shopping (A2)
+@roles a=Abu Walid (a shopkeeper) ; b=You ; learner=b
+
+@conversation In the shop
+a: Welcome! What do you want? = I want
+أَهْلاً / ahlan / welcome | شو / shu / what | بِدَّك؟ / biddak? / do you want
+b: I want this olive oil. How much is this? = I want; How much is this?
+بِدّي / biddi / I want | هالزَّيْت / haz-zeit / this oil | زَيْتون / zeitun / olive | بِكام / bi-kam / how much | هاد؟ / haad? / is this
+a: Ten dinars. =
+بْعَشْرَة / b-'ashra / ten | دَنانير / dananir / dinars
+b: Ten? And the cheese, how much does it cost? = How much does it cost?
+بْعَشْرَة؟ / b-'ashra? / ten | وِالْجِبْنِة / wij-jibne / and the cheese | قَدّيش / addesh / how much | حَقّا؟ / ha''a? / does it cost
+a: Five. Cheaper than the supermarket! = supermarket
+بْخَمْسِة / b-khamse / five | أَرْخَص / arkhas / cheaper | مِن / min / than | السّوبَرْماركِت / is-supermarket / the supermarket
+?: How much is the olive oil? | Five dinars | *Ten dinars | Fifteen dinars | Twenty dinars
+
+@conversation Where to shop
+a: Do you shop at the mall or the market? = mall; market
+بِتِتْسَوَّق / bititsawwa' / do you shop | بِالْمول / bil-mol / at the mall | وَلّا / walla / or | بِالسّوق؟ / bis-su'? / at the market
+b: The market. The mall takes all my money! = market; mall; money
+بِالسّوق / bis-su' / at the market | الْمول / il-mol / the mall | بْياخُد / byakhud / takes | كِلّ / kill / all | مَصاري / masari / my money
+a: Ha! Do you pay cash? = cash
+ها / ha / ha | بْتِدْفَع / btidfa' / do you pay | كاش؟ / kash? / cash
+b: I don't have enough money in cash. = money; cash
+ما / ma / not | مَعي / ma'i / I have | مَصاري / masari / money | كْفايِة / kfaye / enough | كاش / kash / in cash
+?: Where does the learner prefer to shop? | The mall | *The market | Online | The supermarket
+
+@conversation Paying
+b: Can I pay by credit card? = credit card
+فيني / fini / can I | اِدْفَع / idfa' / pay | بِبِطاقَة ائْتِمان؟ / bi-bita'at i'timan? / by credit card
+a: Yes, and you get a discount! = discount
+إي / ee / yes | وْبْتاخُد / w-btakhud / and you get | خَصِم / khasim / a discount
+b: A discount? Great. And the receipt, please. = discount; bill/receipt
+خَصِم؟ / khasim? / a discount | مْنيح / mnih / great | وِالْفاتورَة / wil-fatura / and the receipt | مِن فَضْلَك / min fadlak / please
+a: The salesperson will give you the receipt. = salesperson; bill/receipt
+الْبائِع / il-ba'i' / the salesperson | بْيَعْطيك / by'tik / will give you | الْفاتورَة / il-fatura / the receipt
+?: What does the learner get for paying by card? | A free bag | *A discount | A gift | Nothing
+
+@conversation At the till
+a: You're a good customer. Do you want a bag? = customer; bag
+إِنْتَ / inta / you're | زْبون / zbun / a customer | مْنيح / mnih / good | بَدَّك / baddak / do you want | شَنْتَة؟ / shanta? / a bag
+b: No bag, thanks. Where's the cashier? = bag; cashier
+ما / ma / no | بِدّي / biddi / I want | شَنْتَة / shanta / a bag | شُكْراً / shukran / thanks | وين / wen / where's | الصَّرّاف؟ / is-sarraf? / the cashier
+a: The cashier is next to the door. Every customer pays there. = cashier; customer
+الصَّرّاف / is-sarraf / the cashier | جَنْب / janb / next to | الْباب / il-bab / the door | كِلّ / kill / every | زْبون / zbun / customer | بْيِدْفَع / byidfa' / pays | هْناك / hnak / there
+?: Where is the cashier? | Behind the counter | *Next to the door | Upstairs | Outside
+
+@exchange
+>: Can I help you? =
+فيني / fini / can I | ساعْدَك؟ / sa'dak? / help you
+<: I want bread. = I want
+بِدّي / biddi / I want | خِبِز / khibiz / bread
+
+@exchange
+>: Look at this nice bag. =
+شوف / shuf / look at | هالشَّنْتَة / hash-shanta / this bag | الْحِلْوِة / il-hilwe / nice
+<: How much is this? = How much is this?
+بِكام / bi-kam / how much | هاد؟ / haad? / is this
+
+@exchange
+>: Do you like the shirt? =
+عَجَبَك / 'ajabak / do you like | الْقَميص؟ / il-'amis? / the shirt
+<: Yes. How much does it cost? = How much does it cost?
+إي / ee / yes | قَدّيش / addesh / how much | حَقّو؟ / ha''o? / does it cost
+
+@exchange
+>: Where do you buy milk? =
+مْنين / mnein / where | بْتِشْتِري / btishtiri / do you buy | حَليب؟ / halib? / milk
+<: From the supermarket. = supermarket
+مِن / min / from | السّوبَرْماركِت / is-supermarket / the supermarket
+
+@exchange
+>: I want to buy vegetables. =
+بِدّي / biddi / I want | اِشْتِري / ishtiri / to buy | خُضْرَة / khudra / vegetables
+<: Go to the market. = market
+روح / ruh / go | عالسّوق / 'as-su' / to the market
+
+@exchange
+>: Card or cash? = cash
+بِطاقَة / bita'a / card | وَلّا / walla / or | كاش؟ / kash? / cash
+<: By credit card. = credit card
+بِبِطاقَة ائْتِمان / bi-bita'at i'timan / by credit card
+
+@exchange
+>: It's too expensive! =
+غالي / ghali / expensive | كْتير / ktir / too
+<: Is there a discount? = discount
+في / fi / is there | خَصِم؟ / khasim? / a discount
+
+@exchange
+>: You paid. Anything else? =
+دَفَعِت / dafa'it / you paid | شي / shi / anything | تاني؟ / tani? / else
+<: The receipt, please. = bill/receipt
+الْفاتورَة / il-fatura / the receipt | مِن فَضْلَك / min fadlak / please
+
+@roleplay
+situation: You're shopping for groceries in a small shop in downtown Amman before a dinner party.
+studentRole: a customer
+otherRole: Abu Walid, a friendly shopkeeper who loves to bargain
+goalEnglish: Buy what you need, ask prices, and pay.
+missions: Ask the price of at least one item ; Ask how you can pay or ask for a discount
+targetWords: I want ; How much is this? ; money ; discount ; bill/receipt
