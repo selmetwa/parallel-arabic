@@ -1,0 +1,1187 @@
+{
+	"roles": {
+		"a": "Tarek (a friend)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "The job offer",
+			"targetWords": [
+				"if",
+				"if (contrary to fact)",
+				"unless",
+				"whatever"
+			],
+			"lines": [
+				{
+					"arabic": "إجاني عرض شغل بدبي إذا رحت رح إشتاق لبيروت",
+					"arabicTashkeel": "إِجاني عَرِض شِغِل بِدُبَي إِذا رِحِت رَح إِشْتاق لِبَيْروت",
+					"english": "I got a job offer in Dubai. If I go, I'll miss Beirut.",
+					"transliteration": "ijani 'arid shighil bi-dubai iza rihit rah ishta' li-beirut",
+					"wordAlignments": [
+						{
+							"arabic": "إجاني",
+							"english": "I got",
+							"transliteration": "ijani"
+						},
+						{
+							"arabic": "عرض",
+							"english": "an offer",
+							"transliteration": "'arid"
+						},
+						{
+							"arabic": "شغل",
+							"english": "of work",
+							"transliteration": "shighil"
+						},
+						{
+							"arabic": "بدبي",
+							"english": "in Dubai",
+							"transliteration": "bi-dubai"
+						},
+						{
+							"arabic": "إذا",
+							"english": "if",
+							"transliteration": "iza"
+						},
+						{
+							"arabic": "رحت",
+							"english": "I go",
+							"transliteration": "rihit"
+						},
+						{
+							"arabic": "رح",
+							"english": "I'll",
+							"transliteration": "rah"
+						},
+						{
+							"arabic": "إشتاق",
+							"english": "miss",
+							"transliteration": "ishta'"
+						},
+						{
+							"arabic": "لبيروت",
+							"english": "Beirut",
+							"transliteration": "li-beirut"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"if"
+					]
+				},
+				{
+					"arabic": "لو كنت مطرحك كنت رحت",
+					"arabicTashkeel": "لَوْ كِنْت مَطْرَحَك كِنْت رِحِت",
+					"english": "If I were you, I'd go!",
+					"transliteration": "law kint matrahak kint rihit",
+					"wordAlignments": [
+						{
+							"arabic": "لو",
+							"english": "if",
+							"transliteration": "law"
+						},
+						{
+							"arabic": "كنت",
+							"english": "I were",
+							"transliteration": "kint"
+						},
+						{
+							"arabic": "مطرحك",
+							"english": "in your place",
+							"transliteration": "matrahak"
+						},
+						{
+							"arabic": "كنت",
+							"english": "I'd",
+							"transliteration": "kint"
+						},
+						{
+							"arabic": "رحت",
+							"english": "go",
+							"transliteration": "rihit"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"if (contrary to fact)"
+					]
+				},
+				{
+					"arabic": "إلا إذا الراتب مش منيح",
+					"arabicTashkeel": "إِلّا إِذا الرّاتِب مِش مْنيح",
+					"english": "Unless the salary is bad.",
+					"transliteration": "illa iza ir-ratib mish mnih",
+					"wordAlignments": [
+						{
+							"arabic": "إلا إذا",
+							"english": "unless",
+							"transliteration": "illa iza"
+						},
+						{
+							"arabic": "الراتب",
+							"english": "the salary",
+							"transliteration": "ir-ratib"
+						},
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "منيح",
+							"english": "good",
+							"transliteration": "mnih"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"unless"
+					]
+				},
+				{
+					"arabic": "شو ما صار هيدي خبرة منيحة",
+					"arabicTashkeel": "شو ما صار هَيْدي خِبْرَة مْنيحَة",
+					"english": "Whatever happens, it's good experience.",
+					"transliteration": "shu ma sar haydi khibra mniha",
+					"wordAlignments": [
+						{
+							"arabic": "شو ما",
+							"english": "whatever",
+							"transliteration": "shu ma"
+						},
+						{
+							"arabic": "صار",
+							"english": "happens",
+							"transliteration": "sar"
+						},
+						{
+							"arabic": "هيدي",
+							"english": "it's",
+							"transliteration": "haydi"
+						},
+						{
+							"arabic": "خبرة",
+							"english": "experience",
+							"transliteration": "khibra"
+						},
+						{
+							"arabic": "منيحة",
+							"english": "good",
+							"transliteration": "mniha"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"whatever"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where is the job offer?",
+				"options": [
+					"Beirut",
+					"Dubai",
+					"London",
+					"Amman"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Life abroad",
+			"targetWords": [
+				"wherever",
+				"whoever",
+				"however",
+				"it will happen"
+			],
+			"lines": [
+				{
+					"arabic": "بس رح كون لحالي هناك",
+					"arabicTashkeel": "بَسّ رَح كون لَحالي هْناك",
+					"english": "But I'll be alone there.",
+					"transliteration": "bass rah kun lahali hnak",
+					"wordAlignments": [
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "رح",
+							"english": "I'll",
+							"transliteration": "rah"
+						},
+						{
+							"arabic": "كون",
+							"english": "be",
+							"transliteration": "kun"
+						},
+						{
+							"arabic": "لحالي",
+							"english": "alone",
+							"transliteration": "lahali"
+						},
+						{
+							"arabic": "هناك",
+							"english": "there",
+							"transliteration": "hnak"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "وين ما رحت بتلاقي رفقات",
+					"arabicTashkeel": "وين ما رِحِت بْتْلاقي رْفْقات",
+					"english": "Wherever you go, you'll find friends.",
+					"transliteration": "wen ma rihit btla'i rf'at",
+					"wordAlignments": [
+						{
+							"arabic": "وين ما",
+							"english": "wherever",
+							"transliteration": "wen ma"
+						},
+						{
+							"arabic": "رحت",
+							"english": "you go",
+							"transliteration": "rihit"
+						},
+						{
+							"arabic": "بتلاقي",
+							"english": "you'll find",
+							"transliteration": "btla'i"
+						},
+						{
+							"arabic": "رفقات",
+							"english": "friends",
+							"transliteration": "rf'at"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"wherever"
+					]
+				},
+				{
+					"arabic": "مين ما شفت مش رح يكون متل البيت",
+					"arabicTashkeel": "مين ما شِفِت مِش رَح يْكون مِتِل الْبَيْت",
+					"english": "Whoever I meet, it won't be like home.",
+					"transliteration": "min ma shifit mish rah ykun mitil il-beit",
+					"wordAlignments": [
+						{
+							"arabic": "مين ما",
+							"english": "whoever",
+							"transliteration": "min ma"
+						},
+						{
+							"arabic": "شفت",
+							"english": "I meet",
+							"transliteration": "shifit"
+						},
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "رح",
+							"english": "will",
+							"transliteration": "rah"
+						},
+						{
+							"arabic": "يكون",
+							"english": "be",
+							"transliteration": "ykun"
+						},
+						{
+							"arabic": "متل",
+							"english": "like",
+							"transliteration": "mitil"
+						},
+						{
+							"arabic": "البيت",
+							"english": "home",
+							"transliteration": "il-beit"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"whoever"
+					]
+				},
+				{
+					"arabic": "كيف ما كان رح يصير شوي شوي",
+					"arabicTashkeel": "كيف ما كان رَح يْصير شْوَيّ شْوَيّ",
+					"english": "However it is, it will happen step by step.",
+					"transliteration": "kif ma kan rah ysir shwayy shwayy",
+					"wordAlignments": [
+						{
+							"arabic": "كيف ما",
+							"english": "however",
+							"transliteration": "kif ma"
+						},
+						{
+							"arabic": "كان",
+							"english": "it is",
+							"transliteration": "kan"
+						},
+						{
+							"arabic": "رح يصير",
+							"english": "it will happen",
+							"transliteration": "rah ysir"
+						},
+						{
+							"arabic": "شوي",
+							"english": "little",
+							"transliteration": "shwayy"
+						},
+						{
+							"arabic": "شوي",
+							"english": "by little",
+							"transliteration": "shwayy"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"however",
+						"it will happen"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What is Tarek worried about?",
+				"options": [
+					"The salary",
+					"Being alone",
+					"The weather",
+					"The language"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Decision",
+			"targetWords": [
+				"it won't happen",
+				"what would you do (m)",
+				"if you go (m)",
+				"if you had gone (m)"
+			],
+			"lines": [
+				{
+					"arabic": "وإذا ضليت؟ ما رح يتغير ما رح يصير هون",
+					"arabicTashkeel": "وْإِذا ضَلّيْت؟ ما رَح يِتْغَيَّر ما رَح يْصير هون",
+					"english": "And if I stay? Nothing will change. It won't happen here.",
+					"transliteration": "w-iza dalleit? ma rah yitghayyar ma rah ysir hon",
+					"wordAlignments": [
+						{
+							"arabic": "وإذا",
+							"english": "and if",
+							"transliteration": "w-iza"
+						},
+						{
+							"arabic": "ضليت؟",
+							"english": "I stay",
+							"transliteration": "dalleit?"
+						},
+						{
+							"arabic": "ما",
+							"english": "nothing",
+							"transliteration": "ma"
+						},
+						{
+							"arabic": "رح",
+							"english": "will",
+							"transliteration": "rah"
+						},
+						{
+							"arabic": "يتغير",
+							"english": "change",
+							"transliteration": "yitghayyar"
+						},
+						{
+							"arabic": "ما رح يصير",
+							"english": "it won't happen",
+							"transliteration": "ma rah ysir"
+						},
+						{
+							"arabic": "هون",
+							"english": "here",
+							"transliteration": "hon"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"it won't happen"
+					]
+				},
+				{
+					"arabic": "شو كنت بتعمل لو كنت أنا؟ اسأل حالك",
+					"arabicTashkeel": "شو كِنْت بْتَعْمِل لَوْ كِنْت أَنا؟ اِسْأَل حالَك",
+					"english": "What would you do if you were me? Ask yourself!",
+					"transliteration": "shu kint bta'mil law kint ana? is'al halak",
+					"wordAlignments": [
+						{
+							"arabic": "شو",
+							"english": "what",
+							"transliteration": "shu"
+						},
+						{
+							"arabic": "كنت",
+							"english": "would",
+							"transliteration": "kint"
+						},
+						{
+							"arabic": "بتعمل",
+							"english": "you do",
+							"transliteration": "bta'mil"
+						},
+						{
+							"arabic": "لو",
+							"english": "if",
+							"transliteration": "law"
+						},
+						{
+							"arabic": "كنت",
+							"english": "you were",
+							"transliteration": "kint"
+						},
+						{
+							"arabic": "أنا؟",
+							"english": "me",
+							"transliteration": "ana?"
+						},
+						{
+							"arabic": "اسأل",
+							"english": "ask",
+							"transliteration": "is'al"
+						},
+						{
+							"arabic": "حالك",
+							"english": "yourself",
+							"transliteration": "halak"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"what would you do (m)"
+					]
+				},
+				{
+					"arabic": "إذا بتروح على دبي بتزورني؟",
+					"arabicTashkeel": "إِذا بْتْروح عَلى دُبَي بْتْزورْني؟",
+					"english": "If you go to Dubai, will you visit me?",
+					"transliteration": "iza btruh 'ala dubai btzurni?",
+					"wordAlignments": [
+						{
+							"arabic": "إذا",
+							"english": "if",
+							"transliteration": "iza"
+						},
+						{
+							"arabic": "بتروح",
+							"english": "you go",
+							"transliteration": "btruh"
+						},
+						{
+							"arabic": "على",
+							"english": "to",
+							"transliteration": "'ala"
+						},
+						{
+							"arabic": "دبي",
+							"english": "Dubai",
+							"transliteration": "dubai"
+						},
+						{
+							"arabic": "بتزورني؟",
+							"english": "will you visit me",
+							"transliteration": "btzurni?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"if you go (m)"
+					]
+				},
+				{
+					"arabic": "أكيد إذا بتروح بزورك ولو رحت السنة الماضية كنت غني هلق",
+					"arabicTashkeel": "أَكيد إِذا بْتْروح بْزورَك وْلَوْ رِحْت السَّنِة الْماضْيِة كِنْت غَني هَلَّق",
+					"english": "Of course! If you go, I'll visit. And if you had gone last year, you'd be rich now!",
+					"transliteration": "akid iza btruh bzurak w-law riht is-sane il-madye kint ghani halla'",
+					"wordAlignments": [
+						{
+							"arabic": "أكيد",
+							"english": "of course",
+							"transliteration": "akid"
+						},
+						{
+							"arabic": "إذا",
+							"english": "if",
+							"transliteration": "iza"
+						},
+						{
+							"arabic": "بتروح",
+							"english": "you go",
+							"transliteration": "btruh"
+						},
+						{
+							"arabic": "بزورك",
+							"english": "I'll visit",
+							"transliteration": "bzurak"
+						},
+						{
+							"arabic": "ولو",
+							"english": "and if",
+							"transliteration": "w-law"
+						},
+						{
+							"arabic": "رحت",
+							"english": "you had gone",
+							"transliteration": "riht"
+						},
+						{
+							"arabic": "السنة",
+							"english": "last",
+							"transliteration": "is-sane"
+						},
+						{
+							"arabic": "الماضية",
+							"english": "year",
+							"transliteration": "il-madye"
+						},
+						{
+							"arabic": "كنت",
+							"english": "you'd be",
+							"transliteration": "kint"
+						},
+						{
+							"arabic": "غني",
+							"english": "rich",
+							"transliteration": "ghani"
+						},
+						{
+							"arabic": "هلق",
+							"english": "now",
+							"transliteration": "halla'"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"if you go (m)",
+						"if you had gone (m)"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does the learner promise?",
+				"options": [
+					"To move to Dubai too",
+					"To visit Tarek",
+					"To find him a job",
+					"To lend him money"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Last year's chance",
+			"targetWords": [
+				"it would have happened"
+			],
+			"lines": [
+				{
+					"arabic": "ها لو رحت السنة الماضية كان صار من زمان",
+					"arabicTashkeel": "ها لَوْ رِحِت السَّنِة الْماضْيِة كان صار مِن زَمان",
+					"english": "Ha! If I had gone last year, it would have happened already.",
+					"transliteration": "ha law rihit is-sane il-madye kan sar min zaman",
+					"wordAlignments": [
+						{
+							"arabic": "ها",
+							"english": "ha",
+							"transliteration": "ha"
+						},
+						{
+							"arabic": "لو",
+							"english": "if",
+							"transliteration": "law"
+						},
+						{
+							"arabic": "رحت",
+							"english": "I had gone",
+							"transliteration": "rihit"
+						},
+						{
+							"arabic": "السنة",
+							"english": "last",
+							"transliteration": "is-sane"
+						},
+						{
+							"arabic": "الماضية",
+							"english": "year",
+							"transliteration": "il-madye"
+						},
+						{
+							"arabic": "كان صار",
+							"english": "it would have happened",
+							"transliteration": "kan sar"
+						},
+						{
+							"arabic": "من زمان",
+							"english": "already",
+							"transliteration": "min zaman"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"it would have happened"
+					]
+				},
+				{
+					"arabic": "إي كان صار بس هلق فرصتك",
+					"arabicTashkeel": "إي كان صار بَسّ هَلَّق فُرْصْتَك",
+					"english": "Yes, it would have happened. But now is your chance.",
+					"transliteration": "ee kan sar bass halla' furstak",
+					"wordAlignments": [
+						{
+							"arabic": "إي",
+							"english": "yes",
+							"transliteration": "ee"
+						},
+						{
+							"arabic": "كان صار",
+							"english": "it would have happened",
+							"transliteration": "kan sar"
+						},
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "هلق",
+							"english": "now",
+							"transliteration": "halla'"
+						},
+						{
+							"arabic": "فرصتك",
+							"english": "your chance",
+							"transliteration": "furstak"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"it would have happened"
+					]
+				},
+				{
+					"arabic": "معك حق أنا رايح",
+					"arabicTashkeel": "مَعَك حَقّ أَنا رايِح",
+					"english": "You're right. I'm going!",
+					"transliteration": "ma'ak ha'' ana rayih",
+					"wordAlignments": [
+						{
+							"arabic": "معك",
+							"english": "you're",
+							"transliteration": "ma'ak"
+						},
+						{
+							"arabic": "حق",
+							"english": "right",
+							"transliteration": "ha''"
+						},
+						{
+							"arabic": "أنا",
+							"english": "I'm",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "رايح",
+							"english": "going",
+							"transliteration": "rayih"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				}
+			],
+			"comprehension": {
+				"question": "What does Tarek decide in the end?",
+				"options": [
+					"To stay",
+					"To go",
+					"To wait a year",
+					"To ask his family"
+				],
+				"correctIndex": 1
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"if"
+			],
+			"targetWords": [
+				"if"
+			],
+			"prompt": {
+				"arabic": "رح تجي عالحفلة؟",
+				"arabicTashkeel": "رَح تِجي عالْحَفْلِة؟",
+				"english": "Will you come to the party?",
+				"transliteration": "rah tiji 'al-hafle?",
+				"wordAlignments": [
+					{
+						"arabic": "رح",
+						"english": "will",
+						"transliteration": "rah"
+					},
+					{
+						"arabic": "تجي",
+						"english": "you come",
+						"transliteration": "tiji"
+					},
+					{
+						"arabic": "عالحفلة؟",
+						"english": "to the party",
+						"transliteration": "'al-hafle?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "إذا كنت فاضي",
+				"arabicTashkeel": "إِذا كِنْت فاضي",
+				"english": "If I'm free.",
+				"transliteration": "iza kint fadi",
+				"wordAlignments": [
+					{
+						"arabic": "إذا",
+						"english": "if",
+						"transliteration": "iza"
+					},
+					{
+						"arabic": "كنت",
+						"english": "I'm",
+						"transliteration": "kint"
+					},
+					{
+						"arabic": "فاضي",
+						"english": "free",
+						"transliteration": "fadi"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"if (contrary to fact)"
+			],
+			"targetWords": [
+				"if (contrary to fact)"
+			],
+			"prompt": {
+				"arabic": "ما أخدت الشغلة",
+				"arabicTashkeel": "ما أَخَدْت الشِّغْلِة",
+				"english": "I didn't get the job.",
+				"transliteration": "ma akhadt ish-shighle",
+				"wordAlignments": [
+					{
+						"arabic": "ما",
+						"english": "didn't",
+						"transliteration": "ma"
+					},
+					{
+						"arabic": "أخدت",
+						"english": "I get",
+						"transliteration": "akhadt"
+					},
+					{
+						"arabic": "الشغلة",
+						"english": "the job",
+						"transliteration": "ish-shighle"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لو بعت سيرتك بكير",
+				"arabicTashkeel": "لَوْ بَعَتِّ سيرْتَك بَكّير",
+				"english": "If only you'd sent your CV earlier!",
+				"transliteration": "law ba'att sirtak bakkir",
+				"wordAlignments": [
+					{
+						"arabic": "لو",
+						"english": "if",
+						"transliteration": "law"
+					},
+					{
+						"arabic": "بعت",
+						"english": "you'd sent",
+						"transliteration": "ba'att"
+					},
+					{
+						"arabic": "سيرتك",
+						"english": "your CV",
+						"transliteration": "sirtak"
+					},
+					{
+						"arabic": "بكير",
+						"english": "earlier",
+						"transliteration": "bakkir"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"unless"
+			],
+			"targetWords": [
+				"unless"
+			],
+			"prompt": {
+				"arabic": "منروح عالبحر بكرا؟",
+				"arabicTashkeel": "مْنْروح عالْبَحِر بُكْرا؟",
+				"english": "Shall we go to the beach tomorrow?",
+				"transliteration": "mnruh 'al-bahir bukra?",
+				"wordAlignments": [
+					{
+						"arabic": "منروح",
+						"english": "shall we go",
+						"transliteration": "mnruh"
+					},
+					{
+						"arabic": "عالبحر",
+						"english": "to the beach",
+						"transliteration": "'al-bahir"
+					},
+					{
+						"arabic": "بكرا؟",
+						"english": "tomorrow",
+						"transliteration": "bukra?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "إي إلا إذا شتت",
+				"arabicTashkeel": "إي إِلّا إِذا شَتَّت",
+				"english": "Yes, unless it rains.",
+				"transliteration": "ee illa iza shattat",
+				"wordAlignments": [
+					{
+						"arabic": "إي",
+						"english": "yes",
+						"transliteration": "ee"
+					},
+					{
+						"arabic": "إلا إذا",
+						"english": "unless",
+						"transliteration": "illa iza"
+					},
+					{
+						"arabic": "شتت",
+						"english": "it rains",
+						"transliteration": "shattat"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"whatever"
+			],
+			"targetWords": [
+				"whatever"
+			],
+			"prompt": {
+				"arabic": "شو بطبخ؟",
+				"arabicTashkeel": "شو بُطْبُخ؟",
+				"english": "What should I cook?",
+				"transliteration": "shu butbukh?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "بطبخ؟",
+						"english": "should I cook",
+						"transliteration": "butbukh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "شو ما طبخت لذيذ",
+				"arabicTashkeel": "شو ما طَبَخْت لَذيذ",
+				"english": "Whatever you cook is delicious.",
+				"transliteration": "shu ma tabakht laziz",
+				"wordAlignments": [
+					{
+						"arabic": "شو ما",
+						"english": "whatever",
+						"transliteration": "shu ma"
+					},
+					{
+						"arabic": "طبخت",
+						"english": "you cook",
+						"transliteration": "tabakht"
+					},
+					{
+						"arabic": "لذيذ",
+						"english": "is delicious",
+						"transliteration": "laziz"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"wherever"
+			],
+			"targetWords": [
+				"wherever"
+			],
+			"prompt": {
+				"arabic": "وين منقعد؟",
+				"arabicTashkeel": "وين مْنُقْعُد؟",
+				"english": "Where should we sit?",
+				"transliteration": "wen mnu'ud?",
+				"wordAlignments": [
+					{
+						"arabic": "وين",
+						"english": "where",
+						"transliteration": "wen"
+					},
+					{
+						"arabic": "منقعد؟",
+						"english": "should we sit",
+						"transliteration": "mnu'ud?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "وين ما بدك",
+				"arabicTashkeel": "وين ما بِدَّك",
+				"english": "Wherever you like.",
+				"transliteration": "wen ma biddak",
+				"wordAlignments": [
+					{
+						"arabic": "وين ما",
+						"english": "wherever",
+						"transliteration": "wen ma"
+					},
+					{
+						"arabic": "بدك",
+						"english": "you like",
+						"transliteration": "biddak"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"it will happen"
+			],
+			"targetWords": [
+				"it will happen"
+			],
+			"prompt": {
+				"arabic": "الاجتماع بعدو قايم؟",
+				"arabicTashkeel": "الاجْتِماع بَعْدو قايِم؟",
+				"english": "Is the meeting still on?",
+				"transliteration": "il-ijtima' ba'do 'ayim?",
+				"wordAlignments": [
+					{
+						"arabic": "الاجتماع",
+						"english": "the meeting",
+						"transliteration": "il-ijtima'"
+					},
+					{
+						"arabic": "بعدو",
+						"english": "still",
+						"transliteration": "ba'do"
+					},
+					{
+						"arabic": "قايم؟",
+						"english": "on",
+						"transliteration": "'ayim?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "إي رح يصير الساعة خمسة",
+				"arabicTashkeel": "إي رَح يْصير السّاعَة خَمْسِة",
+				"english": "Yes, it will happen at five.",
+				"transliteration": "ee rah ysir is-sa'a khamse",
+				"wordAlignments": [
+					{
+						"arabic": "إي",
+						"english": "yes",
+						"transliteration": "ee"
+					},
+					{
+						"arabic": "رح يصير",
+						"english": "it will happen",
+						"transliteration": "rah ysir"
+					},
+					{
+						"arabic": "الساعة",
+						"english": "at",
+						"transliteration": "is-sa'a"
+					},
+					{
+						"arabic": "خمسة",
+						"english": "five",
+						"transliteration": "khamse"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"it won't happen"
+			],
+			"targetWords": [
+				"it won't happen"
+			],
+			"prompt": {
+				"arabic": "بتفكر رح يزبطوا الطريق؟",
+				"arabicTashkeel": "بْتْفَكِّر رَح يْزَبّْطوا الطَّريق؟",
+				"english": "Do you think they'll fix the road?",
+				"transliteration": "btfakkir rah yzabbtu it-tari'?",
+				"wordAlignments": [
+					{
+						"arabic": "بتفكر",
+						"english": "do you think",
+						"transliteration": "btfakkir"
+					},
+					{
+						"arabic": "رح",
+						"english": "they'll",
+						"transliteration": "rah"
+					},
+					{
+						"arabic": "يزبطوا",
+						"english": "fix",
+						"transliteration": "yzabbtu"
+					},
+					{
+						"arabic": "الطريق؟",
+						"english": "the road",
+						"transliteration": "it-tari'?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ ما رح يصير",
+				"arabicTashkeel": "لأ ما رَح يْصير",
+				"english": "No, it won't happen.",
+				"transliteration": "la' ma rah ysir",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "ما رح يصير",
+						"english": "it won't happen",
+						"transliteration": "ma rah ysir"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"if you go (m)"
+			],
+			"targetWords": [
+				"if you go (m)"
+			],
+			"prompt": {
+				"arabic": "عم فكر روح على باريس",
+				"arabicTashkeel": "عَمْ فَكِّر روح عَلى باريس",
+				"english": "I'm thinking of going to Paris.",
+				"transliteration": "'am fakkir ruh 'ala paris",
+				"wordAlignments": [
+					{
+						"arabic": "عم",
+						"english": "I'm",
+						"transliteration": "'am"
+					},
+					{
+						"arabic": "فكر",
+						"english": "thinking",
+						"transliteration": "fakkir"
+					},
+					{
+						"arabic": "روح",
+						"english": "to go",
+						"transliteration": "ruh"
+					},
+					{
+						"arabic": "على",
+						"english": "to",
+						"transliteration": "'ala"
+					},
+					{
+						"arabic": "باريس",
+						"english": "Paris",
+						"transliteration": "paris"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "إذا بتروح دقلي",
+				"arabicTashkeel": "إِذا بْتْروح دِقِّلي",
+				"english": "If you go, call me!",
+				"transliteration": "iza btruh di''illi",
+				"wordAlignments": [
+					{
+						"arabic": "إذا",
+						"english": "if",
+						"transliteration": "iza"
+					},
+					{
+						"arabic": "بتروح",
+						"english": "you go",
+						"transliteration": "btruh"
+					},
+					{
+						"arabic": "دقلي",
+						"english": "call me",
+						"transliteration": "di''illi"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "Your friend Tarek has a job offer abroad and can't decide whether to take it. You talk it through over coffee.",
+		"studentRole": "a supportive friend",
+		"otherRole": "Tarek, an indecisive friend",
+		"goalEnglish": "Help him think through the options using \"if\" sentences.",
+		"missions": [
+			"Say what would happen if he goes or stays",
+			"Give your advice using \"if I were you\""
+		],
+		"targetWords": [
+			"if",
+			"if (contrary to fact)",
+			"whatever",
+			"it will happen",
+			"if you go (m)"
+		]
+	}
+}

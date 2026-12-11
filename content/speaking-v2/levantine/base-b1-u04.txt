@@ -1,0 +1,106 @@
+# base-b1-u04 Travel and Booking Tickets (B1)
+@roles a=Nisrine (a travel agent) ; b=You ; learner=b
+
+@conversation At the agency
+a: Good morning! Are you travelling from the airport or the train station? = airport; train station
+صَباح الْخَيْر / sabah il-kheir / good morning | مْسافِر / msafir / are you travelling | مِن / min / from | الْمَطار / il-matar / the airport | وَلّا / walla / or | مَحَطَّة الْقِطار؟ / mahattit il-'itar? / the train station
+b: The airport. I want to book a ticket to Istanbul. = airport; I want to book a ticket
+الْمَطار / il-matar / the airport | بِدّي / biddi / I want | اِحْجُز / ihjuz / to book | تَذْكَرَة / tazkara / a ticket | عَلى / 'ala / to | إِسْطَنْبول / istanbul / Istanbul
+a: One ticket? = ticket
+تَذْكَرَة / tazkara / ticket | وْحْدِة؟ / whde? / one
+b: Two tickets, for me and my wife. = ticket
+تَذْكَرْتَيْن / tazkartein / two tickets | إِلي / ili / for me | وْلَمَرْتي / w-la-marti / and my wife
+?: Where does the learner want to go? | Dubai | *Istanbul | Paris | Cairo
+
+@conversation Choosing a flight
+a: There's a morning flight and an evening flight. = flight / trip
+في / fi / there's | رِحْلِة / rihle / a flight | الصُّبُح / is-subuh / in the morning | وْرِحْلِة / w-rihle / and a flight | الْمَسا / il-masa / in the evening
+b: Can I see the flight schedules? = flight schedules
+فيني / fini / can I | شوف / shuf / see | مَواعيد الرِّحْلات؟ / mawa'id ir-rihlat? / the flight schedules
+a: Here are the flight schedules. = flight schedules
+تْفَضَّل / tfaddal / here are | مَواعيد الرِّحْلات / mawa'id ir-rihlat / the flight schedules
+b: When does the plane depart in the morning? = When does the plane depart?
+إيمْتى / emta / when | بْتِطْلَع / btitla' / does depart | الطَّيّارَة / it-tayyara / the plane | الصُّبُح؟ / is-subuh? / in the morning
+a: At eight. Economy class? = economy class
+السّاعَة / is-sa'a / at | تْمانْيِة / tmanye / eight | دَرَجِة / darajit / class | سِياحِيِّة؟ / siyahiyye? / economy
+?: What time is the morning flight? | Six | Seven | *Eight | Nine
+
+@conversation The details
+b: Economy class, not first class. First class is too expensive! = economy class; first class
+دَرَجِة / darajit / class | سِياحِيِّة / siyahiyye / economy | مِش / mish / not | دَرَجِة / darajit / class | أولى / ula / first | الدَّرَجِة / id-daraje / class | الأولى / il-ula / first | غالْيِة / ghalye / expensive | كْتير / ktir / too
+a: Round trip or one way? = round trip; one way (trip)
+ذَهاب وْإِياب / zahab w-iyab / round trip | وَلّا / walla / or | ذَهاب / zahab / going | بَلا / bala / without | إِياب؟ / iyab? / return
+b: Round trip, please. We're coming back after a week. = round trip
+ذَهاب وْإِياب / zahab w-iyab / round trip | مِن فَضْلِك / min fadlik / please | راجْعين / raj'in / we're coming back | بَعْد / ba'd / after | جِمْعَة / jim'a / a week
+a: Your passport, please. = passport
+جَواز / jawaz / passport | سَفَرَك / safarak / your | مِن فَضْلَك / min fadlak / please
+b: Here's my passport. = passport
+تْفَضَّلي / tfaddali / here's | جَواز / jawaz / passport | سَفَري / safari / my
+?: How long is the trip? | A weekend | *A week | A month | One way only
+
+@conversation Before the trip
+b: In Istanbul, where can I find a taxi at the airport? = Where can I find a taxi?
+بِإِسْطَنْبول / bi-istanbul / in Istanbul | وين / wen / where | فيني / fini / can I | لاقي / la'i / find | تاكْسي / taksi / a taxi | بِالْمَطار؟ / bil-matar? / at the airport
+a: Outside the arrivals hall. And don't forget, you need a boarding pass. = I need a boarding pass
+بَرّا / barra / outside | صالِة / salit / the hall of | الْوُصول / il-wusul / arrivals | وْما / w-ma / and don't | تِنْسى / tinsa / forget | بِدَّك / biddak / you need | كَرْت / kart / a card | صُعود / su'ud / for boarding | الطَّيّارَة / it-tayyara / the plane
+b: So I need a boarding pass online? = I need a boarding pass
+يَعْني / ya'ni / so | بِدّي / biddi / I need | كَرْت / kart / a card | صُعود / su'ud / for boarding | الطَّيّارَة / it-tayyara / the plane | أونْلايْن؟ / online? / online
+a: Yes, or at the airport. =
+إي / ee / yes | أَوْ / aw / or | بِالْمَطار / bil-matar / at the airport
+?: Where are the taxis in Istanbul airport? | Inside the terminal | *Outside the arrivals hall | At the train station | Nowhere
+
+@exchange
+>: How are you going to the airport? = airport
+كيف / kif / how | رايِح / rayih / are you going | عالْمَطار؟ / 'al-matar? / to the airport
+<: By taxi. To the airport, of course! = airport
+بِتاكْسي / bi-taksi / by taxi | عالْمَطار / 'al-matar / to the airport | أَكيد / akid / of course
+
+@exchange
+>: Where does the train leave from? =
+مْنين / mnein / from where | بْيِطْلَع / byitla' / leaves | الْقِطار؟ / il-'itar? / the train
+<: From the train station. = train station
+مِن / min / from | مَحَطَّة الْقِطار / mahattit il-'itar / the train station
+
+@exchange
+>: Can I help you? =
+فيني / fini / can I | ساعْدَك؟ / sa'dak? / help you
+<: I want to book a ticket. = I want to book a ticket
+بِدّي / biddi / I want | اِحْجُز / ihjuz / to book | تَذْكَرَة / tazkara / a ticket
+
+@exchange
+>: How was the flight? = flight / trip
+كيف / kif / how | كانِت / kanit / was | الرِّحْلِة؟ / ir-rihle? / the flight
+<: The flight was long. = flight / trip
+الرِّحْلِة / ir-rihle / the flight | كانِت / kanit / was | طَويلِة / tawile / long
+
+@exchange
+>: Your flight is at nine. =
+رِحْلْتَك / rihltak / your flight | السّاعَة / is-sa'a / at | تِسْعَة / tis'a / nine
+<: When does the plane depart, exactly? = When does the plane depart?
+إيمْتى / emta / when | بْتِطْلَع / btitla' / does depart | الطَّيّارَة / it-tayyara / the plane | بِالظَّبْط؟ / biz-zabt? / exactly
+
+@exchange
+>: Which class? =
+أَيّ / ayy / which | دَرَجِة؟ / daraje? / class
+<: Economy class. = economy class
+دَرَجِة / darajit / class | سِياحِيِّة / siyahiyye / economy
+
+@exchange
+>: Are you coming back? =
+راجِع؟ / raji'? / are you coming back
+<: No, one way. = one way (trip)
+لأ / la' / no | ذَهاب / zahab / going | بَلا / bala / without | إِياب / iyab / return
+
+@exchange
+>: What do I need at border control? =
+شو / shu / what | بِدّي / biddi / do I need | عالْحُدود؟ / 'al-hudud? / at the border
+<: Your passport. = passport
+جَواز / jawaz / passport | سَفَرَك / safarak / your
+
+@roleplay
+situation: You're at a travel agency in Beirut booking a trip abroad for you and your wife. Nisrine, the agent, helps you.
+studentRole: a traveller booking a trip
+otherRole: Nisrine, an efficient travel agent
+goalEnglish: Book flight tickets that suit your plans and budget.
+missions: Say where you want to go and ask about flight times ; Choose the class and round trip or one way
+targetWords: I want to book a ticket ; flight / trip ; When does the plane depart? ; economy class ; round trip
