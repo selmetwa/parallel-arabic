@@ -1,0 +1,1128 @@
+{
+	"roles": {
+		"a": "Omar (a colleague and friend)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Was it a compliment?",
+			"targetWords": [
+				"mockery/sarcasm",
+				"it seems to me / I imagine",
+				"he's joking",
+				"what do you mean?"
+			],
+			"lines": [
+				{
+					"arabic": "هاني قال إن عرضك كان تحفة",
+					"arabicTashkeel": "هَانِي قَال إِنّ عَرْضَك كَان تُحْفَة",
+					"english": "Hany said your presentation was \"a masterpiece\".",
+					"transliteration": "haani 'aal inn 'ardak kaan tuhfa",
+					"wordAlignments": [
+						{
+							"arabic": "هاني",
+							"english": "Hany",
+							"transliteration": "haani"
+						},
+						{
+							"arabic": "قال",
+							"english": "said",
+							"transliteration": "'aal"
+						},
+						{
+							"arabic": "إن",
+							"english": "that",
+							"transliteration": "inn"
+						},
+						{
+							"arabic": "عرضك",
+							"english": "your presentation",
+							"transliteration": "'ardak"
+						},
+						{
+							"arabic": "كان",
+							"english": "was",
+							"transliteration": "kaan"
+						},
+						{
+							"arabic": "تحفة",
+							"english": "a masterpiece",
+							"transliteration": "tuhfa"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "دي كانت تريقة؟ بيتهيألي كان بيتريق",
+					"arabicTashkeel": "دِي كَانِت تَرِيقَة؟ بِيِتْهَيَّأْلِي كَان بِيِتْرِيَّق",
+					"english": "Was that a dig? I have a feeling he was being sarcastic.",
+					"transliteration": "di kaanit taree'a? biyithayya'li kaan biyitrayya'",
+					"wordAlignments": [
+						{
+							"arabic": "دي",
+							"english": "was it",
+							"transliteration": "di"
+						},
+						{
+							"arabic": "كانت",
+							"english": "was",
+							"transliteration": "kaanit"
+						},
+						{
+							"arabic": "تريقة؟",
+							"english": "mockery",
+							"transliteration": "taree'a?"
+						},
+						{
+							"arabic": "بيتهيألي",
+							"english": "it seems to me",
+							"transliteration": "biyithayya'li"
+						},
+						{
+							"arabic": "كان",
+							"english": "he was",
+							"transliteration": "kaan"
+						},
+						{
+							"arabic": "بيتريق",
+							"english": "mocking",
+							"transliteration": "biyitrayya'"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"mockery/sarcasm",
+						"it seems to me / I imagine"
+					]
+				},
+				{
+					"arabic": "لأ بيهزر معاك هو بيحبك",
+					"arabicTashkeel": "لَأ بِيْهَزَّر مَعَاك هُوَّ بِيْحِبَّك",
+					"english": "No, he's joking with you; he likes you.",
+					"transliteration": "la' biyhazzar ma'aak huwwa biyhibbak",
+					"wordAlignments": [
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "بيهزر",
+							"english": "he's joking",
+							"transliteration": "biyhazzar"
+						},
+						{
+							"arabic": "معاك",
+							"english": "with you",
+							"transliteration": "ma'aak"
+						},
+						{
+							"arabic": "هو",
+							"english": "he",
+							"transliteration": "huwwa"
+						},
+						{
+							"arabic": "بيحبك",
+							"english": "likes you",
+							"transliteration": "biyhibbak"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"he's joking"
+					]
+				},
+				{
+					"arabic": "قصدك إيه؟",
+					"arabicTashkeel": "قَصْدَك إِيه؟",
+					"english": "What do you mean?",
+					"transliteration": "'asdak eh?",
+					"wordAlignments": [
+						{
+							"arabic": "قصدك",
+							"english": "your meaning",
+							"transliteration": "'asdak"
+						},
+						{
+							"arabic": "إيه؟",
+							"english": "what",
+							"transliteration": "eh?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"what do you mean?"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does Omar think Hany was doing?",
+				"options": [
+					"Mocking",
+					"Joking because he likes the learner",
+					"Criticising",
+					"Lying"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Mixed messages",
+			"targetWords": [
+				"that's nonsense / empty talk",
+				"he's trying to be funny/clever (often sarcastically)",
+				"he takes things seriously",
+				"your words are ambiguous / confusing"
+			],
+			"lines": [
+				{
+					"arabic": "وقال كمان إن السلايدات شبه جدول الأتوبيس ده كلام فارغ",
+					"arabicTashkeel": "وِقَال كَمَان إِنّ السْلَايْدَات شَبَه جَدْوَل الْأُتُوبِيس دَه كَلَام فَارِغ",
+					"english": "He also said my slides look like a bus timetable. That's nonsense!",
+					"transliteration": "w-'aal kamaan inn is-slaydaat shabah gadwal il-utubees da kalaam faarigh",
+					"wordAlignments": [
+						{
+							"arabic": "وقال",
+							"english": "and he said",
+							"transliteration": "w-'aal"
+						},
+						{
+							"arabic": "كمان",
+							"english": "also",
+							"transliteration": "kamaan"
+						},
+						{
+							"arabic": "إن",
+							"english": "that",
+							"transliteration": "inn"
+						},
+						{
+							"arabic": "السلايدات",
+							"english": "the slides",
+							"transliteration": "is-slaydaat"
+						},
+						{
+							"arabic": "شبه",
+							"english": "like",
+							"transliteration": "shabah"
+						},
+						{
+							"arabic": "جدول",
+							"english": "the timetable of",
+							"transliteration": "gadwal"
+						},
+						{
+							"arabic": "الأتوبيس",
+							"english": "the bus",
+							"transliteration": "il-utubees"
+						},
+						{
+							"arabic": "ده",
+							"english": "that's",
+							"transliteration": "da"
+						},
+						{
+							"arabic": "كلام",
+							"english": "talk",
+							"transliteration": "kalaam"
+						},
+						{
+							"arabic": "فارغ",
+							"english": "empty",
+							"transliteration": "faarigh"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"that's nonsense / empty talk"
+					]
+				},
+				{
+					"arabic": "بيستظرف زي عادته",
+					"arabicTashkeel": "بِيِسْتَظْرَف زَيّ عَادْتُه",
+					"english": "He's trying to be funny, as usual.",
+					"transliteration": "biyistazraf zayy 'adtu",
+					"wordAlignments": [
+						{
+							"arabic": "بيستظرف",
+							"english": "he's trying to be funny",
+							"transliteration": "biyistazraf"
+						},
+						{
+							"arabic": "زي",
+							"english": "like",
+							"transliteration": "zayy"
+						},
+						{
+							"arabic": "عادته",
+							"english": "his habit",
+							"transliteration": "'adtu"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"he's trying to be funny/clever (often sarcastically)"
+					]
+				},
+				{
+					"arabic": "بس مديري بياخد الكلام بجدية",
+					"arabicTashkeel": "بَسّ مُدِيرِي بْيَاخُد الْكَلَام بِجِدِّيَّة",
+					"english": "But my manager takes everything seriously.",
+					"transliteration": "bass mudeeri byaakhud il-kalaam bigiddiyya",
+					"wordAlignments": [
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "مديري",
+							"english": "my manager",
+							"transliteration": "mudeeri"
+						},
+						{
+							"arabic": "بياخد",
+							"english": "takes",
+							"transliteration": "byaakhud"
+						},
+						{
+							"arabic": "الكلام",
+							"english": "words",
+							"transliteration": "il-kalaam"
+						},
+						{
+							"arabic": "بجدية",
+							"english": "seriously",
+							"transliteration": "bigiddiyya"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"he takes things seriously"
+					]
+				},
+				{
+					"arabic": "كلامك فيه لبس إنت زعلان؟",
+					"arabicTashkeel": "كَلَامَك فِيه لَبْس إِنْتَ زَعْلَان؟",
+					"english": "You're not making yourself clear; are you upset?",
+					"transliteration": "kalaamak feeh labs inta za'laan?",
+					"wordAlignments": [
+						{
+							"arabic": "كلامك",
+							"english": "your words",
+							"transliteration": "kalaamak"
+						},
+						{
+							"arabic": "فيه",
+							"english": "have",
+							"transliteration": "feeh"
+						},
+						{
+							"arabic": "لبس",
+							"english": "ambiguity",
+							"transliteration": "labs"
+						},
+						{
+							"arabic": "إنت",
+							"english": "are you",
+							"transliteration": "inta"
+						},
+						{
+							"arabic": "زعلان؟",
+							"english": "upset",
+							"transliteration": "za'laan?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"your words are ambiguous / confusing"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Why is the learner worried?",
+				"options": [
+					"Hany is angry",
+					"His manager takes things seriously",
+					"Omar was rude",
+					"The slides are lost"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Egyptian humour",
+			"targetWords": [
+				"that's a personal opinion",
+				"it doesn't need clarification",
+				"irony/sarcasm",
+				"humor"
+			],
+			"lines": [
+				{
+					"arabic": "ده رأي شخصي مش محتاج توضيح",
+					"arabicTashkeel": "دَه رَأْي شَخْصِي مِش مِحْتَاج تَوْضِيح",
+					"english": "That's a personal opinion; it doesn't need explaining.",
+					"transliteration": "da ra'y shakhsi mish mihtaag tawdeeh",
+					"wordAlignments": [
+						{
+							"arabic": "ده",
+							"english": "that's",
+							"transliteration": "da"
+						},
+						{
+							"arabic": "رأي",
+							"english": "an opinion",
+							"transliteration": "ra'y"
+						},
+						{
+							"arabic": "شخصي",
+							"english": "personal",
+							"transliteration": "shakhsi"
+						},
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "محتاج",
+							"english": "needing",
+							"transliteration": "mihtaag"
+						},
+						{
+							"arabic": "توضيح",
+							"english": "clarification",
+							"transliteration": "tawdeeh"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"that's a personal opinion",
+						"it doesn't need clarification"
+					]
+				},
+				{
+					"arabic": "المصريين بيستخدموا سخرية كتير",
+					"arabicTashkeel": "الْمَصْرِيِّين بِيِسْتَخْدِمُوا سُخْرِيَّة كْتِير",
+					"english": "Egyptians use a lot of irony.",
+					"transliteration": "il-masriyyeen biyistakhdimu sukhriyya kteer",
+					"wordAlignments": [
+						{
+							"arabic": "المصريين",
+							"english": "Egyptians",
+							"transliteration": "il-masriyyeen"
+						},
+						{
+							"arabic": "بيستخدموا",
+							"english": "use",
+							"transliteration": "biyistakhdimu"
+						},
+						{
+							"arabic": "سخرية",
+							"english": "irony",
+							"transliteration": "sukhriyya"
+						},
+						{
+							"arabic": "كتير",
+							"english": "a lot",
+							"transliteration": "kteer"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"irony/sarcasm"
+					]
+				},
+				{
+					"arabic": "أيوه الفكاهة في كل حتة",
+					"arabicTashkeel": "أَيْوَه الْفُكَاهَة فِي كُلّ حِتَّة",
+					"english": "Yes, there's humour everywhere.",
+					"transliteration": "aywa il-fukaaha fi kull hitta",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "الفكاهة",
+							"english": "humour",
+							"transliteration": "il-fukaaha"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kull"
+						},
+						{
+							"arabic": "حتة",
+							"english": "place",
+							"transliteration": "hitta"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"humor"
+					]
+				},
+				{
+					"arabic": "الفكاهة هي اللي معيشانا",
+					"arabicTashkeel": "الْفُكَاهَة هِيَّ اللِّي مِعَيِّشَانَا",
+					"english": "Humour is how we get by!",
+					"transliteration": "il-fukaaha hiyya illi mi'ayyishaana",
+					"wordAlignments": [
+						{
+							"arabic": "الفكاهة",
+							"english": "humour",
+							"transliteration": "il-fukaaha"
+						},
+						{
+							"arabic": "هي",
+							"english": "is",
+							"transliteration": "hiyya"
+						},
+						{
+							"arabic": "اللي",
+							"english": "what",
+							"transliteration": "illi"
+						},
+						{
+							"arabic": "معيشانا",
+							"english": "keeps us living",
+							"transliteration": "mi'ayyishaana"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"humor"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "According to Omar, what helps Egyptians get by?",
+				"options": [
+					"Work",
+					"Money",
+					"Humour",
+					"Football"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Getting real feedback",
+			"targetWords": [
+				"constructive criticism",
+				"direct style"
+			],
+			"lines": [
+				{
+					"arabic": "لو عايز نقد بناء اسأل هاني على طول",
+					"arabicTashkeel": "لَوْ عَايِز نَقْد بَنَّاء اِسْأَل هَانِي عَلَى طُول",
+					"english": "If you want constructive criticism, ask Hany directly.",
+					"transliteration": "law 'aayiz naqd bannaa' is'al haani 'ala tool",
+					"wordAlignments": [
+						{
+							"arabic": "لو",
+							"english": "if",
+							"transliteration": "law"
+						},
+						{
+							"arabic": "عايز",
+							"english": "you want",
+							"transliteration": "'aayiz"
+						},
+						{
+							"arabic": "نقد",
+							"english": "criticism",
+							"transliteration": "naqd"
+						},
+						{
+							"arabic": "بناء",
+							"english": "constructive",
+							"transliteration": "bannaa'"
+						},
+						{
+							"arabic": "اسأل",
+							"english": "ask",
+							"transliteration": "is'al"
+						},
+						{
+							"arabic": "هاني",
+							"english": "Hany",
+							"transliteration": "haani"
+						},
+						{
+							"arabic": "على",
+							"english": "directly",
+							"transliteration": "'ala"
+						},
+						{
+							"arabic": "طول",
+							"english": "straight",
+							"transliteration": "tool"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"constructive criticism"
+					]
+				},
+				{
+					"arabic": "أنا بفضل الأسلوب المباشر أصلا",
+					"arabicTashkeel": "أَنَا بَفَضَّل الْأُسْلُوب الْمُبَاشِر أَصْلًا",
+					"english": "I prefer a direct style anyway.",
+					"transliteration": "ana bafaddal il-usloob il-mubaashir aslan",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "بفضل",
+							"english": "prefer",
+							"transliteration": "bafaddal"
+						},
+						{
+							"arabic": "الأسلوب",
+							"english": "the style",
+							"transliteration": "il-usloob"
+						},
+						{
+							"arabic": "المباشر",
+							"english": "direct",
+							"transliteration": "il-mubaashir"
+						},
+						{
+							"arabic": "أصلا",
+							"english": "anyway",
+							"transliteration": "aslan"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"direct style"
+					]
+				}
+			]
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"mockery/sarcasm"
+			],
+			"targetWords": [
+				"mockery/sarcasm"
+			],
+			"prompt": {
+				"arabic": "شعرك تحفة النهارده",
+				"arabicTashkeel": "شَعْرَك تُحْفَة النَّهَارْدَه",
+				"english": "Your hair looks amazing today.",
+				"transliteration": "sha'rak tuhfa innaharda",
+				"wordAlignments": [
+					{
+						"arabic": "شعرك",
+						"english": "your hair",
+						"transliteration": "sha'rak"
+					},
+					{
+						"arabic": "تحفة",
+						"english": "amazing",
+						"transliteration": "tuhfa"
+					},
+					{
+						"arabic": "النهارده",
+						"english": "today",
+						"transliteration": "innaharda"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "دي تريقة؟",
+				"arabicTashkeel": "دِي تَرِيقَة؟",
+				"english": "Is that a dig?",
+				"transliteration": "di taree'a?",
+				"wordAlignments": [
+					{
+						"arabic": "دي",
+						"english": "is that",
+						"transliteration": "di"
+					},
+					{
+						"arabic": "تريقة؟",
+						"english": "mockery",
+						"transliteration": "taree'a?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"it seems to me / I imagine"
+			],
+			"targetWords": [
+				"it seems to me / I imagine"
+			],
+			"prompt": {
+				"arabic": "هو غضبان؟",
+				"arabicTashkeel": "هُوَّ غَضْبَان؟",
+				"english": "Is he angry?",
+				"transliteration": "huwwa ghadbaan?",
+				"wordAlignments": [
+					{
+						"arabic": "هو",
+						"english": "is he",
+						"transliteration": "huwwa"
+					},
+					{
+						"arabic": "غضبان؟",
+						"english": "angry",
+						"transliteration": "ghadbaan?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بيتهيألي تعبان بس",
+				"arabicTashkeel": "بِيِتْهَيَّأْلِي تَعْبَان بَسّ",
+				"english": "I think he's just tired.",
+				"transliteration": "biyithayya'li ta'baan bass",
+				"wordAlignments": [
+					{
+						"arabic": "بيتهيألي",
+						"english": "it seems to me",
+						"transliteration": "biyithayya'li"
+					},
+					{
+						"arabic": "تعبان",
+						"english": "tired",
+						"transliteration": "ta'baan"
+					},
+					{
+						"arabic": "بس",
+						"english": "only",
+						"transliteration": "bass"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"he's joking"
+			],
+			"targetWords": [
+				"he's joking"
+			],
+			"prompt": {
+				"arabic": "قال إني مرفود",
+				"arabicTashkeel": "قَال إِنِّي مَرْفُود",
+				"english": "He said I'm fired!",
+				"transliteration": "'aal inni marfood",
+				"wordAlignments": [
+					{
+						"arabic": "قال",
+						"english": "he said",
+						"transliteration": "'aal"
+					},
+					{
+						"arabic": "إني",
+						"english": "that I'm",
+						"transliteration": "inni"
+					},
+					{
+						"arabic": "مرفود",
+						"english": "fired",
+						"transliteration": "marfood"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "متقلقش بيهزر",
+				"arabicTashkeel": "مَتِقْلَقْش بِيْهَزَّر",
+				"english": "Don't worry, he's joking.",
+				"transliteration": "mati'la'sh biyhazzar",
+				"wordAlignments": [
+					{
+						"arabic": "متقلقش",
+						"english": "don't worry",
+						"transliteration": "mati'la'sh"
+					},
+					{
+						"arabic": "بيهزر",
+						"english": "he's joking",
+						"transliteration": "biyhazzar"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"what do you mean?"
+			],
+			"targetWords": [
+				"what do you mean?"
+			],
+			"prompt": {
+				"arabic": "إنت فاهم قصدي",
+				"arabicTashkeel": "إِنْتَ فَاهِم قَصْدِي",
+				"english": "You know what I mean.",
+				"transliteration": "inta faahim 'asdi",
+				"wordAlignments": [
+					{
+						"arabic": "إنت",
+						"english": "you",
+						"transliteration": "inta"
+					},
+					{
+						"arabic": "فاهم",
+						"english": "understand",
+						"transliteration": "faahim"
+					},
+					{
+						"arabic": "قصدي",
+						"english": "my meaning",
+						"transliteration": "'asdi"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ قصدك إيه؟",
+				"arabicTashkeel": "لَأ قَصْدَك إِيه؟",
+				"english": "No, what do you mean?",
+				"transliteration": "la' 'asdak eh?",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "قصدك",
+						"english": "your meaning",
+						"transliteration": "'asdak"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"that's nonsense / empty talk"
+			],
+			"targetWords": [
+				"that's nonsense / empty talk"
+			],
+			"prompt": {
+				"arabic": "الأرض مسطحة",
+				"arabicTashkeel": "الْأَرْض مِسَطَّحَة",
+				"english": "The earth is flat!",
+				"transliteration": "il-ard misattaha",
+				"wordAlignments": [
+					{
+						"arabic": "الأرض",
+						"english": "the earth",
+						"transliteration": "il-ard"
+					},
+					{
+						"arabic": "مسطحة",
+						"english": "flat",
+						"transliteration": "misattaha"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ده كلام فارغ",
+				"arabicTashkeel": "دَه كَلَام فَارِغ",
+				"english": "That's nonsense.",
+				"transliteration": "da kalaam faarigh",
+				"wordAlignments": [
+					{
+						"arabic": "ده",
+						"english": "that's",
+						"transliteration": "da"
+					},
+					{
+						"arabic": "كلام",
+						"english": "talk",
+						"transliteration": "kalaam"
+					},
+					{
+						"arabic": "فارغ",
+						"english": "empty",
+						"transliteration": "faarigh"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"he's trying to be funny/clever (often sarcastically)"
+			],
+			"targetWords": [
+				"he's trying to be funny/clever (often sarcastically)"
+			],
+			"prompt": {
+				"arabic": "أحمد بيقول نكت بايخة طول اليوم",
+				"arabicTashkeel": "أَحْمَد بِيْقُول نُكَت بَايْخَة طُول الْيُوم",
+				"english": "Ahmed tells silly jokes all day.",
+				"transliteration": "ahmad biy'ool nukat baykha tool il-yoom",
+				"wordAlignments": [
+					{
+						"arabic": "أحمد",
+						"english": "Ahmed",
+						"transliteration": "ahmad"
+					},
+					{
+						"arabic": "بيقول",
+						"english": "tells",
+						"transliteration": "biy'ool"
+					},
+					{
+						"arabic": "نكت",
+						"english": "jokes",
+						"transliteration": "nukat"
+					},
+					{
+						"arabic": "بايخة",
+						"english": "silly",
+						"transliteration": "baykha"
+					},
+					{
+						"arabic": "طول",
+						"english": "all",
+						"transliteration": "tool"
+					},
+					{
+						"arabic": "اليوم",
+						"english": "day",
+						"transliteration": "il-yoom"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بيستظرف",
+				"arabicTashkeel": "بِيِسْتَظْرَف",
+				"english": "He's trying to be funny.",
+				"transliteration": "biyistazraf",
+				"wordAlignments": [
+					{
+						"arabic": "بيستظرف",
+						"english": "he's trying to be funny",
+						"transliteration": "biyistazraf"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"that's a personal opinion"
+			],
+			"targetWords": [
+				"that's a personal opinion"
+			],
+			"prompt": {
+				"arabic": "مش عاجبني الفيلم ده",
+				"arabicTashkeel": "مِش عَاجِبْنِي الْفِيلْم دَه",
+				"english": "I don't like this film.",
+				"transliteration": "mish 'agibni il-film da",
+				"wordAlignments": [
+					{
+						"arabic": "مش",
+						"english": "not",
+						"transliteration": "mish"
+					},
+					{
+						"arabic": "عاجبني",
+						"english": "I like",
+						"transliteration": "'agibni"
+					},
+					{
+						"arabic": "الفيلم",
+						"english": "the film",
+						"transliteration": "il-film"
+					},
+					{
+						"arabic": "ده",
+						"english": "this",
+						"transliteration": "da"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ده رأي شخصي",
+				"arabicTashkeel": "دَه رَأْي شَخْصِي",
+				"english": "That's a personal opinion.",
+				"transliteration": "da ra'y shakhsi",
+				"wordAlignments": [
+					{
+						"arabic": "ده",
+						"english": "that's",
+						"transliteration": "da"
+					},
+					{
+						"arabic": "رأي",
+						"english": "an opinion",
+						"transliteration": "ra'y"
+					},
+					{
+						"arabic": "شخصي",
+						"english": "personal",
+						"transliteration": "shakhsi"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"constructive criticism"
+			],
+			"targetWords": [
+				"constructive criticism"
+			],
+			"prompt": {
+				"arabic": "رأيك إيه في التقرير؟",
+				"arabicTashkeel": "رَأْيَك إِيه فِي التَّقْرِير؟",
+				"english": "What do you think of my report?",
+				"transliteration": "ra'yak eh fi it-taqreer?",
+				"wordAlignments": [
+					{
+						"arabic": "رأيك",
+						"english": "your opinion",
+						"transliteration": "ra'yak"
+					},
+					{
+						"arabic": "إيه",
+						"english": "what",
+						"transliteration": "eh"
+					},
+					{
+						"arabic": "في",
+						"english": "about",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "التقرير؟",
+						"english": "the report",
+						"transliteration": "it-taqreer?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "شوية نقد بناء طويل",
+				"arabicTashkeel": "شُوَيِّة نَقْد بَنَّاء طَوِيل",
+				"english": "Some constructive criticism: it's long.",
+				"transliteration": "shwayyit naqd bannaa' taweel",
+				"wordAlignments": [
+					{
+						"arabic": "شوية",
+						"english": "a little",
+						"transliteration": "shwayyit"
+					},
+					{
+						"arabic": "نقد",
+						"english": "criticism",
+						"transliteration": "naqd"
+					},
+					{
+						"arabic": "بناء",
+						"english": "constructive",
+						"transliteration": "bannaa'"
+					},
+					{
+						"arabic": "طويل",
+						"english": "it's long",
+						"transliteration": "taweel"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"direct style"
+			],
+			"targetWords": [
+				"direct style"
+			],
+			"prompt": {
+				"arabic": "أقوله إزاي؟",
+				"arabicTashkeel": "أَقُولُّه إِزَّاي؟",
+				"english": "How should I tell him?",
+				"transliteration": "a'ullu izzaay?",
+				"wordAlignments": [
+					{
+						"arabic": "أقوله",
+						"english": "I tell him",
+						"transliteration": "a'ullu"
+					},
+					{
+						"arabic": "إزاي؟",
+						"english": "how",
+						"transliteration": "izzaay?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "استخدم أسلوب مباشر",
+				"arabicTashkeel": "اِسْتَخْدِم أُسْلُوب مُبَاشِر",
+				"english": "Use a direct style.",
+				"transliteration": "istakhdim usloob mubaashir",
+				"wordAlignments": [
+					{
+						"arabic": "استخدم",
+						"english": "use",
+						"transliteration": "istakhdim"
+					},
+					{
+						"arabic": "أسلوب",
+						"english": "a style",
+						"transliteration": "usloob"
+					},
+					{
+						"arabic": "مباشر",
+						"english": "direct",
+						"transliteration": "mubaashir"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "A colleague made some ambiguous comments about your work in today's meeting. Over coffee, you ask your friend Omar to help you decode them.",
+		"studentRole": "a confused colleague",
+		"otherRole": "Omar, a friend who's an expert in Egyptian humour",
+		"goalEnglish": "Work out what your colleague really meant.",
+		"missions": [
+			"Ask whether a comment was a joke or sarcasm",
+			"Say how you prefer people to give you feedback"
+		],
+		"targetWords": [
+			"mockery/sarcasm",
+			"he's joking",
+			"what do you mean?",
+			"constructive criticism",
+			"direct style"
+		]
+	}
+}

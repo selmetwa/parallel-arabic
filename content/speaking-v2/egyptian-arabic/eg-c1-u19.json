@@ -1,0 +1,977 @@
+{
+	"roles": {
+		"a": "Mahmoud (a friend)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Ordering",
+			"targetWords": [
+				"local/traditional cafe",
+				"a pleasant/relaxing sitting",
+				"foam on coffee",
+				"apple shisha/hookah"
+			],
+			"lines": [
+				{
+					"arabic": "يلا نروح قهوة بلدي النهارده",
+					"arabicTashkeel": "يَلَّا نْرُوح قَهْوَة بَلَدِي النَّهَارْدَه",
+					"english": "Let's go to a baladi café tonight.",
+					"transliteration": "yalla nrooh 'ahwa baladi innaharda",
+					"wordAlignments": [
+						{
+							"arabic": "يلا",
+							"english": "let's",
+							"transliteration": "yalla"
+						},
+						{
+							"arabic": "نروح",
+							"english": "go",
+							"transliteration": "nrooh"
+						},
+						{
+							"arabic": "قهوة",
+							"english": "a café",
+							"transliteration": "'ahwa"
+						},
+						{
+							"arabic": "بلدي",
+							"english": "traditional",
+							"transliteration": "baladi"
+						},
+						{
+							"arabic": "النهارده",
+							"english": "tonight",
+							"transliteration": "innaharda"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"local/traditional cafe"
+					]
+				},
+				{
+					"arabic": "حلو أنا محتاج قعدة مزاج",
+					"arabicTashkeel": "حِلْو أَنَا مِحْتَاج قَعْدِة مِزَاج",
+					"english": "Great, I need a relaxed sit-down.",
+					"transliteration": "hilw ana mihtaag 'a'dit mizaag",
+					"wordAlignments": [
+						{
+							"arabic": "حلو",
+							"english": "great",
+							"transliteration": "hilw"
+						},
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "محتاج",
+							"english": "need",
+							"transliteration": "mihtaag"
+						},
+						{
+							"arabic": "قعدة",
+							"english": "a sitting of",
+							"transliteration": "'a'dit"
+						},
+						{
+							"arabic": "مزاج",
+							"english": "mood",
+							"transliteration": "mizaag"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"a pleasant/relaxing sitting"
+					]
+				},
+				{
+					"arabic": "عايز قهوة بوش؟",
+					"arabicTashkeel": "عَايِز قَهْوَة بِوِشّ؟",
+					"english": "A coffee with a nice foam on top?",
+					"transliteration": "'aayiz 'ahwa bi-wishsh?",
+					"wordAlignments": [
+						{
+							"arabic": "عايز",
+							"english": "you want",
+							"transliteration": "'aayiz"
+						},
+						{
+							"arabic": "قهوة",
+							"english": "coffee",
+							"transliteration": "'ahwa"
+						},
+						{
+							"arabic": "بوش؟",
+							"english": "with foam",
+							"transliteration": "bi-wishsh?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"foam on coffee"
+					]
+				},
+				{
+					"arabic": "أيوه وشيشة تفاح",
+					"arabicTashkeel": "أَيْوَه وِشِيشَة تُفَّاح",
+					"english": "Yes, and an apple shisha.",
+					"transliteration": "aywa w-sheesha tuffaah",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "وشيشة",
+							"english": "and a shisha",
+							"transliteration": "w-sheesha"
+						},
+						{
+							"arabic": "تفاح",
+							"english": "apple",
+							"transliteration": "tuffaah"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"apple shisha/hookah"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What flavour of shisha does the learner order?",
+				"options": [
+					"Mint",
+					"Grape",
+					"Apple",
+					"None"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Switching off",
+			"targetWords": [
+				"a glass of mint tea",
+				"cafe worker/waiter",
+				"to disconnect from the world",
+				"calmness, relaxation"
+			],
+			"lines": [
+				{
+					"arabic": "أنا هاخد كوباية شاي بالنعناع",
+					"arabicTashkeel": "أَنَا هَاخُد كُوبَايِة شَاي بِالنِّعْنَاع",
+					"english": "I'll have a glass of tea with mint.",
+					"transliteration": "ana haakhud kubaayit shaay bin-ni'naa'",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "هاخد",
+							"english": "will take",
+							"transliteration": "haakhud"
+						},
+						{
+							"arabic": "كوباية",
+							"english": "a glass of",
+							"transliteration": "kubaayit"
+						},
+						{
+							"arabic": "شاي",
+							"english": "tea",
+							"transliteration": "shaay"
+						},
+						{
+							"arabic": "بالنعناع",
+							"english": "with mint",
+							"transliteration": "bin-ni'naa'"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"a glass of mint tea"
+					]
+				},
+				{
+					"arabic": "نادي القهوجي",
+					"arabicTashkeel": "نَادِي الْقَهْوَجِي",
+					"english": "Call the ahwagi!",
+					"transliteration": "naadi il-'ahwagi",
+					"wordAlignments": [
+						{
+							"arabic": "نادي",
+							"english": "call",
+							"transliteration": "naadi"
+						},
+						{
+							"arabic": "القهوجي",
+							"english": "the café waiter",
+							"transliteration": "il-'ahwagi"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"cafe worker/waiter"
+					]
+				},
+				{
+					"arabic": "هنا بفصل من الدنيا",
+					"arabicTashkeel": "هِنَا بَفْصِل مِن الدِّنْيَا",
+					"english": "Here I switch off from the world.",
+					"transliteration": "hina bafsil min id-dunya",
+					"wordAlignments": [
+						{
+							"arabic": "هنا",
+							"english": "here",
+							"transliteration": "hina"
+						},
+						{
+							"arabic": "بفصل",
+							"english": "I disconnect",
+							"transliteration": "bafsil"
+						},
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "الدنيا",
+							"english": "the world",
+							"transliteration": "id-dunya"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"to disconnect from the world"
+					]
+				},
+				{
+					"arabic": "أيوه روقان تام",
+					"arabicTashkeel": "أَيْوَه رَوَقَان تَامّ",
+					"english": "Yes, total calm.",
+					"transliteration": "aywa rawa'aan taamm",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "روقان",
+							"english": "calm",
+							"transliteration": "rawa'aan"
+						},
+						{
+							"arabic": "تام",
+							"english": "total",
+							"transliteration": "taamm"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"calmness, relaxation"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does Mahmoud drink?",
+				"options": [
+					"Coffee",
+					"Tea with mint",
+					"Juice",
+					"Water"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Late nights",
+			"targetWords": [
+				"they stay up late",
+				"to play backgammon/dominoes",
+				"to drink something cold",
+				"relaxed/chilled people"
+			],
+			"lines": [
+				{
+					"arabic": "الناس هنا بيسهروا لحد الفجر",
+					"arabicTashkeel": "النَّاس هِنَا بِيِسْهَرُوا لِحَدّ الْفَجْر",
+					"english": "People here stay up until dawn.",
+					"transliteration": "in-naas hina biyisharu lihadd il-fagr",
+					"wordAlignments": [
+						{
+							"arabic": "الناس",
+							"english": "people",
+							"transliteration": "in-naas"
+						},
+						{
+							"arabic": "هنا",
+							"english": "here",
+							"transliteration": "hina"
+						},
+						{
+							"arabic": "بيسهروا",
+							"english": "stay up",
+							"transliteration": "biyisharu"
+						},
+						{
+							"arabic": "لحد",
+							"english": "until",
+							"transliteration": "lihadd"
+						},
+						{
+							"arabic": "الفجر",
+							"english": "dawn",
+							"transliteration": "il-fagr"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"they stay up late"
+					]
+				},
+				{
+					"arabic": "نلعب طاولة؟",
+					"arabicTashkeel": "نِلْعَب طَاوْلَة؟",
+					"english": "Shall we play backgammon?",
+					"transliteration": "nil'ab tawla?",
+					"wordAlignments": [
+						{
+							"arabic": "نلعب",
+							"english": "shall we play",
+							"transliteration": "nil'ab"
+						},
+						{
+							"arabic": "طاولة؟",
+							"english": "backgammon",
+							"transliteration": "tawla?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"to play backgammon/dominoes"
+					]
+				},
+				{
+					"arabic": "ماشي وعايز أشرب حاجة ساقعة",
+					"arabicTashkeel": "مَاشِي وِعَايِز أَشْرَب حَاجَة سَاقْعَة",
+					"english": "Sure, and I want something cold to drink.",
+					"transliteration": "maashi w-'aayiz ashrab haaga sa'a",
+					"wordAlignments": [
+						{
+							"arabic": "ماشي",
+							"english": "sure",
+							"transliteration": "maashi"
+						},
+						{
+							"arabic": "وعايز",
+							"english": "and I want",
+							"transliteration": "w-'aayiz"
+						},
+						{
+							"arabic": "أشرب",
+							"english": "to drink",
+							"transliteration": "ashrab"
+						},
+						{
+							"arabic": "حاجة",
+							"english": "something",
+							"transliteration": "haaga"
+						},
+						{
+							"arabic": "ساقعة",
+							"english": "cold",
+							"transliteration": "sa'a"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"to drink something cold"
+					]
+				},
+				{
+					"arabic": "الناس هنا رايقة أوي",
+					"arabicTashkeel": "النَّاس هِنَا رَايْقَة أَوِي",
+					"english": "Everyone here is so laid-back.",
+					"transliteration": "in-naas hina ray'a awi",
+					"wordAlignments": [
+						{
+							"arabic": "الناس",
+							"english": "people",
+							"transliteration": "in-naas"
+						},
+						{
+							"arabic": "هنا",
+							"english": "here",
+							"transliteration": "hina"
+						},
+						{
+							"arabic": "رايقة",
+							"english": "relaxed",
+							"transliteration": "ray'a"
+						},
+						{
+							"arabic": "أوي",
+							"english": "very",
+							"transliteration": "awi"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"relaxed/chilled people"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Which game do they play?",
+				"options": [
+					"Cards",
+					"Dominoes",
+					"Backgammon",
+					"Chess"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "The gathering",
+			"targetWords": [
+				"a nice gathering",
+				"they chat/converse (especially in the evening)"
+			],
+			"lines": [
+				{
+					"arabic": "إيه اللمة الحلوة دي",
+					"arabicTashkeel": "إِيه اللَّمَّة الْحِلْوَة دِي",
+					"english": "What a lovely gathering!",
+					"transliteration": "eh il-lamma il-hilwa di",
+					"wordAlignments": [
+						{
+							"arabic": "إيه",
+							"english": "what",
+							"transliteration": "eh"
+						},
+						{
+							"arabic": "اللمة",
+							"english": "the gathering",
+							"transliteration": "il-lamma"
+						},
+						{
+							"arabic": "الحلوة",
+							"english": "lovely",
+							"transliteration": "il-hilwa"
+						},
+						{
+							"arabic": "دي",
+							"english": "this",
+							"transliteration": "di"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"a nice gathering"
+					]
+				},
+				{
+					"arabic": "بيتسامروا لحد متأخر كل ليلة",
+					"arabicTashkeel": "بِيِتْسَامْرُوا لِحَدّ مِتْأَخَّر كُلّ لِيلَة",
+					"english": "They chat until late every night.",
+					"transliteration": "biyitsamru lihadd mit'akhkhar kull leela",
+					"wordAlignments": [
+						{
+							"arabic": "بيتسامروا",
+							"english": "they chat",
+							"transliteration": "biyitsamru"
+						},
+						{
+							"arabic": "لحد",
+							"english": "until",
+							"transliteration": "lihadd"
+						},
+						{
+							"arabic": "متأخر",
+							"english": "late",
+							"transliteration": "mit'akhkhar"
+						},
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kull"
+						},
+						{
+							"arabic": "ليلة",
+							"english": "night",
+							"transliteration": "leela"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"they chat/converse (especially in the evening)"
+					]
+				},
+				{
+					"arabic": "دي ليالي القاهرة",
+					"arabicTashkeel": "دِي لَيَالِي الْقَاهِرَة",
+					"english": "That's Cairo nights for you.",
+					"transliteration": "di layaali il-qaahira",
+					"wordAlignments": [
+						{
+							"arabic": "دي",
+							"english": "that's",
+							"transliteration": "di"
+						},
+						{
+							"arabic": "ليالي",
+							"english": "the nights of",
+							"transliteration": "layaali"
+						},
+						{
+							"arabic": "القاهرة",
+							"english": "Cairo",
+							"transliteration": "il-qaahira"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				}
+			]
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"local/traditional cafe"
+			],
+			"targetWords": [
+				"local/traditional cafe"
+			],
+			"prompt": {
+				"arabic": "نروح فين؟",
+				"arabicTashkeel": "نْرُوح فِين؟",
+				"english": "Where shall we go?",
+				"transliteration": "nrooh feen?",
+				"wordAlignments": [
+					{
+						"arabic": "نروح",
+						"english": "we go",
+						"transliteration": "nrooh"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "قهوة بلدي",
+				"arabicTashkeel": "قَهْوَة بَلَدِي",
+				"english": "To a baladi café.",
+				"transliteration": "'ahwa baladi",
+				"wordAlignments": [
+					{
+						"arabic": "قهوة",
+						"english": "a café",
+						"transliteration": "'ahwa"
+					},
+					{
+						"arabic": "بلدي",
+						"english": "traditional",
+						"transliteration": "baladi"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"a glass of mint tea"
+			],
+			"targetWords": [
+				"a glass of mint tea"
+			],
+			"prompt": {
+				"arabic": "هتشرب إيه؟",
+				"arabicTashkeel": "هَتِشْرَب إِيه؟",
+				"english": "What will you drink?",
+				"transliteration": "hatishrab eh?",
+				"wordAlignments": [
+					{
+						"arabic": "هتشرب",
+						"english": "you'll drink",
+						"transliteration": "hatishrab"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "كوباية شاي بالنعناع",
+				"arabicTashkeel": "كُوبَايِة شَاي بِالنِّعْنَاع",
+				"english": "A glass of tea with mint.",
+				"transliteration": "kubaayit shaay bin-ni'naa'",
+				"wordAlignments": [
+					{
+						"arabic": "كوباية",
+						"english": "a glass of",
+						"transliteration": "kubaayit"
+					},
+					{
+						"arabic": "شاي",
+						"english": "tea",
+						"transliteration": "shaay"
+					},
+					{
+						"arabic": "بالنعناع",
+						"english": "with mint",
+						"transliteration": "bin-ni'naa'"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"cafe worker/waiter"
+			],
+			"targetWords": [
+				"cafe worker/waiter"
+			],
+			"prompt": {
+				"arabic": "مين بيجيب الطلب؟",
+				"arabicTashkeel": "مِين بِيْجِيب الطَّلَب؟",
+				"english": "Who brings the order?",
+				"transliteration": "meen biygeeb it-talab?",
+				"wordAlignments": [
+					{
+						"arabic": "مين",
+						"english": "who",
+						"transliteration": "meen"
+					},
+					{
+						"arabic": "بيجيب",
+						"english": "brings",
+						"transliteration": "biygeeb"
+					},
+					{
+						"arabic": "الطلب؟",
+						"english": "the order",
+						"transliteration": "it-talab?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "القهوجي",
+				"arabicTashkeel": "الْقَهْوَجِي",
+				"english": "The ahwagi.",
+				"transliteration": "il-'ahwagi",
+				"wordAlignments": [
+					{
+						"arabic": "القهوجي",
+						"english": "the café waiter",
+						"transliteration": "il-'ahwagi"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"to disconnect from the world"
+			],
+			"targetWords": [
+				"to disconnect from the world"
+			],
+			"prompt": {
+				"arabic": "بتحب القهوة ليه؟",
+				"arabicTashkeel": "بِتْحِبّ الْقَهْوَة لِيه؟",
+				"english": "Why do you love the café?",
+				"transliteration": "bithibb il-'ahwa leh?",
+				"wordAlignments": [
+					{
+						"arabic": "بتحب",
+						"english": "you love",
+						"transliteration": "bithibb"
+					},
+					{
+						"arabic": "القهوة",
+						"english": "the café",
+						"transliteration": "il-'ahwa"
+					},
+					{
+						"arabic": "ليه؟",
+						"english": "why",
+						"transliteration": "leh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بفصل من الدنيا",
+				"arabicTashkeel": "بَفْصِل مِن الدِّنْيَا",
+				"english": "I switch off from the world.",
+				"transliteration": "bafsil min id-dunya",
+				"wordAlignments": [
+					{
+						"arabic": "بفصل",
+						"english": "I disconnect",
+						"transliteration": "bafsil"
+					},
+					{
+						"arabic": "من",
+						"english": "from",
+						"transliteration": "min"
+					},
+					{
+						"arabic": "الدنيا",
+						"english": "the world",
+						"transliteration": "id-dunya"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"to play backgammon/dominoes"
+			],
+			"targetWords": [
+				"to play backgammon/dominoes"
+			],
+			"prompt": {
+				"arabic": "نلعب؟",
+				"arabicTashkeel": "نِلْعَب؟",
+				"english": "Shall we play?",
+				"transliteration": "nil'ab?",
+				"wordAlignments": [
+					{
+						"arabic": "نلعب؟",
+						"english": "shall we play",
+						"transliteration": "nil'ab?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه طاولة",
+				"arabicTashkeel": "أَيْوَه طَاوْلَة",
+				"english": "Yes, backgammon!",
+				"transliteration": "aywa tawla",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "طاولة",
+						"english": "backgammon",
+						"transliteration": "tawla"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"to drink something cold"
+			],
+			"targetWords": [
+				"to drink something cold"
+			],
+			"prompt": {
+				"arabic": "الجو حر أوي",
+				"arabicTashkeel": "الْجَوّ حَرّ أَوِي",
+				"english": "It's so hot.",
+				"transliteration": "il-gaww harr awi",
+				"wordAlignments": [
+					{
+						"arabic": "الجو",
+						"english": "the weather",
+						"transliteration": "il-gaww"
+					},
+					{
+						"arabic": "حر",
+						"english": "hot",
+						"transliteration": "harr"
+					},
+					{
+						"arabic": "أوي",
+						"english": "very",
+						"transliteration": "awi"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "يلا نشرب حاجة ساقعة",
+				"arabicTashkeel": "يَلَّا نِشْرَب حَاجَة سَاقْعَة",
+				"english": "Let's drink something cold.",
+				"transliteration": "yalla nishrab haaga sa'a",
+				"wordAlignments": [
+					{
+						"arabic": "يلا",
+						"english": "let's",
+						"transliteration": "yalla"
+					},
+					{
+						"arabic": "نشرب",
+						"english": "drink",
+						"transliteration": "nishrab"
+					},
+					{
+						"arabic": "حاجة",
+						"english": "something",
+						"transliteration": "haaga"
+					},
+					{
+						"arabic": "ساقعة",
+						"english": "cold",
+						"transliteration": "sa'a"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"relaxed/chilled people"
+			],
+			"targetWords": [
+				"relaxed/chilled people"
+			],
+			"prompt": {
+				"arabic": "الناس هنا عاملين إزاي؟",
+				"arabicTashkeel": "النَّاس هِنَا عَامْلِين إِزَّاي؟",
+				"english": "What are the people like here?",
+				"transliteration": "in-naas hina 'amleen izzaay?",
+				"wordAlignments": [
+					{
+						"arabic": "الناس",
+						"english": "the people",
+						"transliteration": "in-naas"
+					},
+					{
+						"arabic": "هنا",
+						"english": "here",
+						"transliteration": "hina"
+					},
+					{
+						"arabic": "عاملين",
+						"english": "like",
+						"transliteration": "'amleen"
+					},
+					{
+						"arabic": "إزاي؟",
+						"english": "how",
+						"transliteration": "izzaay?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ناس رايقة",
+				"arabicTashkeel": "نَاس رَايْقَة",
+				"english": "Laid-back people.",
+				"transliteration": "naas ray'a",
+				"wordAlignments": [
+					{
+						"arabic": "ناس",
+						"english": "people",
+						"transliteration": "naas"
+					},
+					{
+						"arabic": "رايقة",
+						"english": "relaxed",
+						"transliteration": "ray'a"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"a nice gathering"
+			],
+			"targetWords": [
+				"a nice gathering"
+			],
+			"prompt": {
+				"arabic": "بتيجي كل ليلة ليه؟",
+				"arabicTashkeel": "بِتِيجِي كُلّ لِيلَة لِيه؟",
+				"english": "Why do you come every night?",
+				"transliteration": "biteegi kull leela leh?",
+				"wordAlignments": [
+					{
+						"arabic": "بتيجي",
+						"english": "you come",
+						"transliteration": "biteegi"
+					},
+					{
+						"arabic": "كل",
+						"english": "every",
+						"transliteration": "kull"
+					},
+					{
+						"arabic": "ليلة",
+						"english": "night",
+						"transliteration": "leela"
+					},
+					{
+						"arabic": "ليه؟",
+						"english": "why",
+						"transliteration": "leh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "عشان اللمة الحلوة",
+				"arabicTashkeel": "عَشَان اللَّمَّة الْحِلْوَة",
+				"english": "For the lovely gathering.",
+				"transliteration": "'ashaan il-lamma il-hilwa",
+				"wordAlignments": [
+					{
+						"arabic": "عشان",
+						"english": "for",
+						"transliteration": "'ashaan"
+					},
+					{
+						"arabic": "اللمة",
+						"english": "the gathering",
+						"transliteration": "il-lamma"
+					},
+					{
+						"arabic": "الحلوة",
+						"english": "lovely",
+						"transliteration": "il-hilwa"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "It's a summer evening and you're at a traditional ahwa in Sayeda Zeinab with your friend Mahmoud, a regular there.",
+		"studentRole": "a friend enjoying the ahwa",
+		"otherRole": "Mahmoud, a café regular who knows everyone",
+		"goalEnglish": "Enjoy the evening and talk about café culture.",
+		"missions": [
+			"Order something (ask Mahmoud to call the ahwagi)",
+			"Say why you like, or don't like, café culture"
+		],
+		"targetWords": [
+			"local/traditional cafe",
+			"a pleasant/relaxing sitting",
+			"to play backgammon/dominoes",
+			"a nice gathering"
+		]
+	}
+}
