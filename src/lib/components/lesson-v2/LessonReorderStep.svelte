@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { type Dialect } from '$lib/types/index';
 	import AudioButton from '$lib/components/AudioButton.svelte';
-	import { normalizeArabicText } from '$lib/utils/arabic-normalization';
+	import { normalizeArabicText, tashkeelOrPlain } from '$lib/utils/arabic-normalization';
 	import { userXp, userLevel } from '$lib/store/xp-store';
 	import { showXpToast } from '$lib/helpers/toast-helpers';
 	import { LEVEL_TIERS } from '$lib/helpers/xp-levels';
@@ -124,7 +124,7 @@
 
 	{#if checked && !correct}
 		<p class="feedback bad">Not quite. The right order is:</p>
-		<p class="solution" dir="rtl">{sentence.arabicTashkeel || sentence.arabic}</p>
+		<p class="solution" dir="rtl">{tashkeelOrPlain(sentence.arabic, sentence.arabicTashkeel)}</p>
 	{:else if checked}
 		<p class="feedback good">✓ Correct!</p>
 	{/if}
@@ -132,7 +132,7 @@
 	{#if showHint || showAnswer}
 		<div class="reveal">
 			{#if showAnswer}
-				<p class="reveal-ar" dir="rtl">{sentence.arabicTashkeel || sentence.arabic}</p>
+				<p class="reveal-ar" dir="rtl">{tashkeelOrPlain(sentence.arabic, sentence.arabicTashkeel)}</p>
 			{/if}
 			{#if showHint}
 				<p class="reveal-tr">{sentence.transliteration}</p>

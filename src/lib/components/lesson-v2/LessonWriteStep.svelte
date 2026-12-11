@@ -2,7 +2,7 @@
 	import { onMount } from 'svelte';
 	import { type Dialect, type Keyboard } from '$lib/types/index';
 	import AudioButton from '$lib/components/AudioButton.svelte';
-	import { normalizeArabicText, normalizeArabicTextLight, stripArabicDiacritics } from '$lib/utils/arabic-normalization';
+	import { normalizeArabicText, normalizeArabicTextLight, stripArabicDiacritics, tashkeelOrPlain } from '$lib/utils/arabic-normalization';
 	import { arabicRunsHtml } from '$lib/helpers/arabic-runs';
 	import { updateKeyboardStyle } from '$lib/helpers/update-keyboard-style';
 	import { userXp, userLevel } from '$lib/store/xp-store';
@@ -37,10 +37,11 @@
 	// Trace: the answer sits dimmed on the board and fills in as you type.
 	let trace = $state(false);
 
-	const answer = $derived(sentence.arabicTashkeel || sentence.arabic);
 	const matches = (value: string) =>
 		normalizeArabicText(value).replace(/\s+/g, ' ').trim() ===
 		normalizeArabicText(sentence.arabic).replace(/\s+/g, ' ').trim();
+	// Checked against `arabic`, so a respelled tashkeel copy isn't shown (see tashkeelOrPlain).
+	const answer = $derived(tashkeelOrPlain(sentence.arabic, sentence.arabicTashkeel));
 
 	const escape = (c: string) => (c === '<' ? '&lt;' : c === '>' ? '&gt;' : c === '&' ? '&amp;' : c);
 

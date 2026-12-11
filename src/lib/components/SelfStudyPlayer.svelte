@@ -9,7 +9,7 @@
     import AudioButton from '$lib/components/AudioButton.svelte';
     import DefinitionModal from '$lib/components/dialect-shared/sentences/DefinitionModal.svelte';
     import { speakArabic } from '$lib/helpers/speak-arabic';
-    import { normalizeArabicText } from '$lib/utils/arabic-normalization';
+    import { normalizeArabicText, tashkeelOrPlain } from '$lib/utils/arabic-normalization';
     import { filterArabicCharacters } from '$lib/utils/arabic-normalization';
     import { updateKeyboardStyle } from '$lib/helpers/update-keyboard-style';
     import cn from 'classnames';
@@ -607,7 +607,7 @@ English: "${context.english}"`;
                     {@const step = currentStep}
                     {@const englishWords = (step.promptEnglish ?? '').split(' ')}
                     {@const writingSelectedPhrase = writingWordSelectedIndices.map(i => englishWords[i]).filter(Boolean).join(' ')}
-                    {@const displayArabic = showWritingTashkeel && step.targetArabicTashkeel ? step.targetArabicTashkeel : step.targetArabic ?? ''}
+                    {@const displayArabic = showWritingTashkeel ? tashkeelOrPlain(step.targetArabic ?? '', step.targetArabicTashkeel) : step.targetArabic ?? ''}
                     <div class="space-y-4">
                         <div class="text-center">
  <span class="inline-flex items-center gap-1.5 text-xs font-bold text-text-300 bg-tile-500 border border-tile-600 px-4 py-1.5 rounded-full">✍️ Writing</span>
