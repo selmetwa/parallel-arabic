@@ -20,6 +20,7 @@
 		dialect: Dialect;
 		showTransliteration: boolean;
 		showTashkeel: boolean;
+		showEnglish: boolean;
 		onContinue: () => void;
 	}
 
@@ -33,6 +34,7 @@
 		dialect,
 		showTransliteration,
 		showTashkeel,
+		showEnglish,
 		onContinue
 	}: Props = $props();
 
@@ -117,7 +119,7 @@
 	</p>
 
 	{#if phase === 'listen'}
-		<p class="ask">Listen first. Tap a line to see what it means.</p>
+		<p class="ask">Listen first.{showEnglish ? '' : ' Tap a line to see what it means.'}</p>
 		<button class="play" onclick={playAll}>
 			{playingIndex === null ? '▶ Play the conversation' : '↻ Play again'}
 		</button>
@@ -128,7 +130,7 @@
 					<button class="bubble-body" onclick={() => toggleReveal(i)} aria-expanded={revealed.includes(i)}>
 						<span class="ar" dir="rtl">{display(l)}</span>
 						{#if showTransliteration}<span class="tr">{l.transliteration}</span>{/if}
-						{#if revealed.includes(i)}<span class="en">{l.english}</span>{/if}
+						{#if showEnglish || revealed.includes(i)}<span class="en">{l.english}</span>{/if}
 					</button>
 					<AudioButton text={l.arabic} {dialect} />
 				</li>

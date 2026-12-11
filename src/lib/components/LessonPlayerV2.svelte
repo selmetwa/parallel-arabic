@@ -451,6 +451,7 @@
 								{dialect}
 								{showTransliteration}
 								{showTashkeel}
+								{showEnglish}
 								onContinue={goNext}
 							/>
 						</section>
