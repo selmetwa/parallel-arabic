@@ -220,6 +220,22 @@ export function createTranslationWithAlignmentsSchema() {
 export type TranslationWithAlignmentsSchema = z.infer<ReturnType<typeof createTranslationWithAlignmentsSchema>['zodSchema']>;
 
 /**
+ * Tutor reply in a speaking-track role-play: the usual reply plus the goals the
+ * student has completed so far (indexes into the goals list). One flat array.
+ */
+export function createRoleplayReplySchema() {
+	const schema = textWithTranslationSchema.extend({
+		wordAlignments: z.array(wordAlignmentSchema),
+		missionsDone: z.array(z.number())
+	});
+
+	return {
+		zodSchema: schema,
+		jsonSchema: zodToJsonSchema(schema)
+	};
+}
+
+/**
  * Schema for updating translations (used in generate-words)
  */
 export function createTranslationUpdateSchema() {

@@ -4,7 +4,7 @@ import { env } from '$env/dynamic/private';
 import { GoogleGenAI } from "@google/genai";
 import { type Dialect } from '$lib/types/index';
 import { parseJsonFromGeminiResponse } from '$lib/utils/gemini-json-parser';
-import { createTranslationWithAlignmentsSchema } from '$lib/utils/gemini-schemas';
+import { createTranslationWithAlignmentsSchema, createRoleplayReplySchema } from '$lib/utils/gemini-schemas';
 import { generateContentWithRetry, GeminiApiError } from '$lib/utils/gemini-api-retry';
 import {
   buildLearnerContext,
@@ -70,7 +70,11 @@ export const POST: RequestHandler = async ({ request, locals }) => {
     }
     
     const ai = new GoogleGenAI({ apiKey });
-    const { message, dialect, conversation, conversationId: clientConversationId, proficiencyLevel: clientProficiencyLevel, variety: requestedVariety, sessionId } = await request.json();
+    const { message, dialect, conversation, conversationId: clientConversationId, proficiencyLevel: clientProficiencyLevel, variety: requestedVariety, sessionId, missions: rawMissions } = await request.json();
+    // Speaking-track role-plays: goals the student should complete, tracked per reply.
+    const missions: string[] = Array.isArray(rawMissions)
+      ? rawMissions.filter((m: unknown): m is string => typeof m === 'string' && m.trim() !== '').slice(0, 5)
+      : [];
 
     if (!message || typeof message !== 'string') {
       return error(400, { message: 'Invalid message format' });
@@ -210,7 +214,13 @@ Format your response as JSON with this exact structure:
   ]
 }
 
-IMPORTANT: wordAlignments must have one entry per Arabic word in your response, in the same order they appear. Provide the literal/gloss English meaning for each word (not the full sentence translation).`;
+IMPORTANT: wordAlignments must have one entry per Arabic word in your response, in the same order they appear. Provide the literal/gloss English meaning for each word (not the full sentence translation).${missions.length ? `
+
+=== ROLE-PLAY GOALS ===
+This is a role-play. Stay in character, and steer the scene so the student gets a chance at each goal. The student's goals:
+${missions.map((m, i) => `${i}. ${m}`).join('\n')}
+Also return "missionsDone": the numbers of EVERY goal the student has completed so far in this conversation, counting the student's message above. A goal counts when the student has said it in Arabic, even with small mistakes. Do not count a goal that only you said.
+=== END ROLE-PLAY GOALS ===` : ''}`;
 
     // Build conversation context
     const conversationContext = conversationHistory.map((msg: ChatMessage) => 
@@ -219,8 +229,8 @@ IMPORTANT: wordAlignments must have one entry per Arabic word in your response, 
     
     const fullPrompt = `${systemPrompt}\n\n${conversationContext ? `Previous conversation:\n${conversationContext}\n\n` : ''}User: ${message}\n\nAssistant:`;
 
-    const translationSchema = createTranslationWithAlignmentsSchema();
-    type TutorReply = { arabic: string; english: string; transliteration: string; wordAlignments?: unknown[] };
+    const translationSchema = missions.length ? createRoleplayReplySchema() : createTranslationWithAlignmentsSchema();
+    type TutorReply = { arabic: string; english: string; transliteration: string; wordAlignments?: unknown[]; missionsDone?: number[] };
     const ask = async (contents: string): Promise<TutorReply> => {
     const response = await generateContentWithRetry(ai, {
       model: "gemini-2.5-flash",
@@ -305,6 +315,9 @@ IMPORTANT: wordAlignments must have one entry per Arabic word in your response, 
       transliteration: parsedResponse.transliteration,
       wordAlignments: parsedResponse.wordAlignments || [],
       conversationId: conversationId || null, // Return for client to track
+      ...(missions.length
+        ? { missionsDone: [...new Set((parsedResponse.missionsDone ?? []).filter((i) => Number.isInteger(i) && i >= 0 && i < missions.length))] }
+        : {}),
       timestamp: new Date().toISOString()
     });
 

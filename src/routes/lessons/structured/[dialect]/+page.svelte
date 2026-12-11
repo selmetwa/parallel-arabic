@@ -11,6 +11,7 @@
 	import { onMount } from 'svelte';
 	import { trackEvent } from '$lib/analytics';
 	import { grammarForLesson } from '$lib/data/grammar/lesson-notes';
+	import { SPEAK_PREFIX } from '$lib/constants/lesson-tracks';
 
 	let { data } = $props();
 	let isModalOpen = $state(false);
@@ -21,6 +22,13 @@
 
 	// Egyptian Arabic uses the new heavy-practice v2 lessons + player.
 	const useV2 = (data as { useV2?: boolean }).useV2 ?? false;
+
+	// Lessons | Speaking switch. Speaking units share topic IDs with the lessons;
+	// their progress and resume pointer use the `speak:` prefix.
+	let track = $derived((data as { track?: string }).track === 'speaking' ? 'speaking' : 'lessons');
+	let hasSpeaking = $derived((data as { hasSpeaking?: boolean }).hasSpeaking ?? false);
+	const progressId = (topicId: string) => (track === 'speaking' ? `${SPEAK_PREFIX}${topicId}` : topicId);
+	const trackQuery = () => (track === 'speaking' ? '&track=speaking' : '');
 
 	// Dialect display names
 	const dialectNames: Record<string, string> = {
@@ -59,6 +67,11 @@
 		let previousCompleted = true; // First lesson is always available if it exists
 		const isSubscribed = data.isSubscribed || data.hasActiveSubscription;
 		const isWhitelisted = data.isWhitelisted || false;
+		// The speaking track starts at its first written unit (it has no alphabet unit).
+		const firstIndex =
+			track === 'speaking'
+				? Math.max(0, data.curriculum.flatMap((m) => m.topics).findIndex((t) => data.existingLessons[t.id]?.exists))
+				: 0;
 
 		for (const module of data.curriculum) {
 			for (const topic of module.topics) {
@@ -66,7 +79,7 @@
 				const exists = lessonInfo?.exists ?? false;
 				const progress = data.userProgress?.[topic.id];
 				const isCompleted = progress?.status === 'completed';
-				const isFirstLesson = index === 0;
+				const isFirstLesson = index === firstIndex;
 
 				// Determine status logic
 				let status: 'completed' | 'active' | 'locked' = 'locked';
@@ -167,7 +180,7 @@
 		isModalOpen = true;
 		if (!useV2) return;
 		try {
-			const res = await fetch(`/api/lessons-v2/${lessonNode.id}?dialect=${encodeURIComponent(lessonNode.dialect)}`);
+			const res = await fetch(`/api/lessons-v2/${lessonNode.id}?dialect=${encodeURIComponent(lessonNode.dialect)}${trackQuery()}`);
 			if (!res.ok) return;
 			const lesson = await res.json();
 			const intro = lesson.steps?.find((step: { type: string }) => step.type === 'vocab-intro');
@@ -224,7 +237,7 @@
                         method: 'POST',
                         headers: { 'Content-Type': 'application/json' },
                         body: JSON.stringify({
-                            topicId: lessonNode.id,
+                            topicId: progressId(lessonNode.id),
                             dialect: lessonNode.dialect
                         })
                     });
@@ -236,7 +249,7 @@
 
             // Load lesson — v2 (Egyptian) uses the dedicated heavy-practice endpoint.
             const lessonUrl = useV2
-                ? `/api/lessons-v2/${lessonNode.id}?dialect=${encodeURIComponent(lessonNode.dialect)}`
+                ? `/api/lessons-v2/${lessonNode.id}?dialect=${encodeURIComponent(lessonNode.dialect)}${trackQuery()}`
                 : `/api/lessons/${lessonNode.id}?dialect=${encodeURIComponent(lessonNode.dialect)}`;
             const response = await fetch(lessonUrl);
             if (!response.ok) throw new Error('Failed to load lesson');
@@ -268,7 +281,7 @@
 
 {#if activeLesson}
     {@const initialStepValue =
-        data.user?.last_content_id === activeLesson?.topicId
+        data.user?.last_content_id === progressId(activeLesson?.topicId)
             ? (data.user?.last_content_position ?? 0)
             : (activeLesson?.topicId === data.autoOpenLessonId && data.autoOpenStep !== null
                 ? (data.autoOpenStep ?? 0)
@@ -336,7 +349,13 @@
 		<header class="hero rise">
 			<span class="glyph" dir="rtl" aria-hidden="true">{dialectGlyph}</span>
 			<h1>{dialectName}</h1>
-			<p>Learning path</p>
+			<p>{track === 'speaking' ? 'Speaking path' : 'Learning path'}</p>
+			{#if hasSpeaking}
+				<nav class="tracks" aria-label="Choose a path">
+					<a href="?" class="track-link" class:on={track === 'lessons'} aria-current={track === 'lessons' ? 'page' : undefined} data-sveltekit-noscroll>Lessons</a>
+					<a href="?track=speaking" class="track-link" class:on={track === 'speaking'} aria-current={track === 'speaking' ? 'page' : undefined} data-sveltekit-noscroll>Speaking</a>
+				</nav>
+			{/if}
 			{#if totalCount > 0}
 				<div class="meter">
 					<div class="meter-row">
@@ -502,6 +521,28 @@
 		color: var(--text2);
 	}
 
+	.tracks {
+		display: inline-flex;
+		gap: 0.25rem;
+		margin-top: 0.9rem;
+		padding: 0.25rem;
+		border-radius: 100px;
+		border: 2px solid var(--tile5);
+		background: var(--tile3);
+	}
+	.track-link {
+		padding: 0.35rem 1.1rem;
+		border-radius: 100px;
+		font-size: 0.9rem;
+		font-weight: 600;
+		color: var(--text2);
+		text-decoration: none;
+		transition: background 0.15s ease, color 0.15s ease;
+	}
+	.track-link.on {
+		background: var(--accent);
+		color: #fff;
+	}
 	.meter {
 		width: 100%;
 		max-width: 20rem;

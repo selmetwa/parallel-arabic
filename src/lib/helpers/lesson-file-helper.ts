@@ -194,9 +194,21 @@ export async function checkExistingLessons(topicIds: string[]): Promise<Record<s
 // File structure: {normalizedDialect}-v2/{topicId}.json
 // ---------------------------------------------------------------------------
 
-/** Storage folder prefix for a dialect's v2 lessons, e.g. "egyptian-arabic-v2". */
-function v2Prefix(dialect: string): string {
-    return `${normalizeDialect(dialect)}-v2`;
+/** Which set of v2 lessons: the regular lessons or the speaking track. */
+export type LessonTrack = 'lessons' | 'speaking';
+
+/**
+ * Storage folder prefix for a dialect's v2 lessons, e.g. "egyptian-arabic-v2",
+ * or "egyptian-arabic-speak" for the speaking track.
+ */
+export function v2Prefix(dialect: string, track: LessonTrack = 'lessons'): string {
+    return `${normalizeDialect(dialect)}-${track === 'speaking' ? 'speak' : 'v2'}`;
+}
+
+/** Cache-key namespace; the regular track keeps its original keys. */
+function v2CacheTag(dialect: string, track: LessonTrack): string {
+    const nd = normalizeDialect(dialect);
+    return track === 'speaking' ? `${nd}:speak` : nd;
 }
 
 /** Saves a v2 lesson to storage and invalidates its caches. Dialect comes from the lesson. */
@@ -205,8 +217,9 @@ export async function saveLessonV2(lesson: GeneratedLessonV2): Promise<void> {
         throw new Error('Lesson topicId and dialect are required');
     }
 
-    const nd = normalizeDialect(lesson.dialect);
-    const storagePath = `${nd}-v2/${lesson.topicId}.json`;
+    const track: LessonTrack = lesson.track === 'speaking' ? 'speaking' : 'lessons';
+    const tag = v2CacheTag(lesson.dialect, track);
+    const storagePath = `${v2Prefix(lesson.dialect, track)}/${lesson.topicId}.json`;
     const fileContent = JSON.stringify(lesson, null, 2);
 
     const { error } = await supabase.storage
@@ -220,24 +233,24 @@ export async function saveLessonV2(lesson: GeneratedLessonV2): Promise<void> {
         throw new Error(`Failed to save v2 lesson to storage: ${error.message}`);
     }
 
-    await deleteCached(`structured_lesson_v2:${nd}:${lesson.topicId}`);
-    await deleteCached(`structured_lessons_v2:existence_map:${nd}`);
+    await deleteCached(`structured_lesson_v2:${tag}:${lesson.topicId}`);
+    await deleteCached(`structured_lessons_v2:existence_map:${tag}`);
 }
 
 /** Loads a v2 lesson by topic ID for a dialect. Returns null if it does not exist. */
 export async function loadLessonV2(
     topicId: string,
-    dialect: string
+    dialect: string,
+    track: LessonTrack = 'lessons'
 ): Promise<GeneratedLessonV2 | null> {
-    const nd = normalizeDialect(dialect);
-    const cacheKey = `structured_lesson_v2:${nd}:${topicId}`;
+    const cacheKey = `structured_lesson_v2:${v2CacheTag(dialect, track)}:${topicId}`;
 
     const cached = await getCached<GeneratedLessonV2>(cacheKey);
     if (cached) {
         return cached;
     }
 
-    const storagePath = `${nd}-v2/${topicId}.json`;
+    const storagePath = `${v2Prefix(dialect, track)}/${topicId}.json`;
     const { data, error } = await supabase.storage
         .from(STRUCTURED_LESSONS_BUCKET)
         .download(storagePath);
@@ -259,10 +272,10 @@ export async function loadLessonV2(
  */
 export async function checkExistingLessonsV2(
     topicIds: string[],
-    dialect: string
+    dialect: string,
+    track: LessonTrack = 'lessons'
 ): Promise<Record<string, { exists: boolean }>> {
-    const nd = normalizeDialect(dialect);
-    const cacheKey = `structured_lessons_v2:existence_map:${nd}`;
+    const cacheKey = `structured_lessons_v2:existence_map:${v2CacheTag(dialect, track)}`;
 
     const cachedMap = await getCached<Record<string, { exists: boolean }>>(cacheKey);
     if (cachedMap) {
@@ -277,7 +290,7 @@ export async function checkExistingLessonsV2(
     try {
         const { data: files, error } = await supabase.storage
             .from(STRUCTURED_LESSONS_BUCKET)
-            .list(v2Prefix(dialect), {
+            .list(v2Prefix(dialect, track), {
                 limit: 1000,
                 sortBy: { column: 'name', order: 'asc' }
             });

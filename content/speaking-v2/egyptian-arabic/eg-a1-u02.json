@@ -1,0 +1,804 @@
+{
+	"roles": {
+		"a": "Mona (your neighbor)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Good morning, neighbor",
+			"targetWords": [
+				"Good morning",
+				"Hello / Welcome",
+				"How are you? (m)",
+				"How are you? (f)"
+			],
+			"lines": [
+				{
+					"arabic": "صباح الخير",
+					"arabicTashkeel": "صَبَاح الْخَيْر",
+					"english": "Good morning!",
+					"transliteration": "sabah il-kheer",
+					"wordAlignments": [
+						{
+							"arabic": "صباح",
+							"english": "morning",
+							"transliteration": "sabah"
+						},
+						{
+							"arabic": "الخير",
+							"english": "the good",
+							"transliteration": "il-kheer"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Good morning"
+					]
+				},
+				{
+					"arabic": "صباح النور أهلا",
+					"arabicTashkeel": "صَبَاح النُّور أَهْلًا",
+					"english": "Good morning! Hello!",
+					"transliteration": "sabah in-noor ahlan",
+					"wordAlignments": [
+						{
+							"arabic": "صباح",
+							"english": "morning",
+							"transliteration": "sabah"
+						},
+						{
+							"arabic": "النور",
+							"english": "the light",
+							"transliteration": "in-noor"
+						},
+						{
+							"arabic": "أهلا",
+							"english": "hello",
+							"transliteration": "ahlan"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Hello / Welcome"
+					]
+				},
+				{
+					"arabic": "إزيك؟",
+					"arabicTashkeel": "إِزَيَّك؟",
+					"english": "How are you?",
+					"transliteration": "izzayak?",
+					"wordAlignments": [
+						{
+							"arabic": "إزيك؟",
+							"english": "how are you (m)",
+							"transliteration": "izzayak?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"How are you? (m)"
+					]
+				},
+				{
+					"arabic": "كويس الحمد لله وانتي إزيك؟",
+					"arabicTashkeel": "كْوَيِّس الْحَمْدُ لِلَّه وِانْتِي إِزَيِّك؟",
+					"english": "Fine, thank God. And how are you?",
+					"transliteration": "kwayyis il-hamdu lillah w-inti izzayik?",
+					"wordAlignments": [
+						{
+							"arabic": "كويس",
+							"english": "fine",
+							"transliteration": "kwayyis"
+						},
+						{
+							"arabic": "الحمد",
+							"english": "praise",
+							"transliteration": "il-hamdu"
+						},
+						{
+							"arabic": "لله",
+							"english": "to God",
+							"transliteration": "lillah"
+						},
+						{
+							"arabic": "وانتي",
+							"english": "and you (f)",
+							"transliteration": "w-inti"
+						},
+						{
+							"arabic": "إزيك؟",
+							"english": "how are you (f)",
+							"transliteration": "izzayik?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"How are you? (f)"
+					]
+				},
+				{
+					"arabic": "كويسة الحمد لله",
+					"arabicTashkeel": "كْوَيِّسَة الْحَمْدُ لِلَّه",
+					"english": "Fine, thank God.",
+					"transliteration": "kwayyisa il-hamdu lillah",
+					"wordAlignments": [
+						{
+							"arabic": "كويسة",
+							"english": "fine (f)",
+							"transliteration": "kwayyisa"
+						},
+						{
+							"arabic": "الحمد",
+							"english": "praise",
+							"transliteration": "il-hamdu"
+						},
+						{
+							"arabic": "لله",
+							"english": "to God",
+							"transliteration": "lillah"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				}
+			],
+			"comprehension": {
+				"question": "How is Mona?",
+				"options": [
+					"She is fine",
+					"She is tired",
+					"She is late",
+					"She is busy"
+				],
+				"correctIndex": 0
+			}
+		},
+		{
+			"title": "What's your name?",
+			"targetWords": [
+				"Good evening",
+				"What is your name? (f)",
+				"My name is",
+				"What is your name? (m)"
+			],
+			"lines": [
+				{
+					"arabic": "مساء الخير",
+					"arabicTashkeel": "مَسَاء الْخَيْر",
+					"english": "Good evening!",
+					"transliteration": "masaa' il-kheer",
+					"wordAlignments": [
+						{
+							"arabic": "مساء",
+							"english": "evening",
+							"transliteration": "masaa'"
+						},
+						{
+							"arabic": "الخير",
+							"english": "the good",
+							"transliteration": "il-kheer"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Good evening"
+					]
+				},
+				{
+					"arabic": "مساء النور انت اسمك إيه؟",
+					"arabicTashkeel": "مَسَاء النُّور اِنْتِ اِسْمِك إِيه؟",
+					"english": "Good evening! What's your name?",
+					"transliteration": "masaa' in-noor inti ismik ee?",
+					"wordAlignments": [
+						{
+							"arabic": "مساء",
+							"english": "evening",
+							"transliteration": "masaa'"
+						},
+						{
+							"arabic": "النور",
+							"english": "the light",
+							"transliteration": "in-noor"
+						},
+						{
+							"arabic": "انت",
+							"english": "you (f)",
+							"transliteration": "inti"
+						},
+						{
+							"arabic": "اسمك",
+							"english": "your name",
+							"transliteration": "ismik"
+						},
+						{
+							"arabic": "إيه؟",
+							"english": "what",
+							"transliteration": "ee?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"What is your name? (f)"
+					]
+				},
+				{
+					"arabic": "أنا اسمي منى وانت اسمك إيه؟",
+					"arabicTashkeel": "أَنَا اِسْمِي مُنَى وِانْتَ اِسْمَك إِيه؟",
+					"english": "My name is Mona. And you, what's your name?",
+					"transliteration": "ana ismi mona w-inta ismak ee?",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "اسمي",
+							"english": "my name",
+							"transliteration": "ismi"
+						},
+						{
+							"arabic": "منى",
+							"english": "Mona",
+							"transliteration": "mona"
+						},
+						{
+							"arabic": "وانت",
+							"english": "and you (m)",
+							"transliteration": "w-inta"
+						},
+						{
+							"arabic": "اسمك",
+							"english": "your name",
+							"transliteration": "ismak"
+						},
+						{
+							"arabic": "إيه؟",
+							"english": "what",
+							"transliteration": "ee?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"My name is",
+						"What is your name? (m)"
+					]
+				},
+				{
+					"arabic": "أنا اسمي كريم",
+					"arabicTashkeel": "أَنَا اِسْمِي كَرِيم",
+					"english": "My name is Karim.",
+					"transliteration": "ana ismi kareem",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "اسمي",
+							"english": "my name",
+							"transliteration": "ismi"
+						},
+						{
+							"arabic": "كريم",
+							"english": "Karim",
+							"transliteration": "kareem"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"My name is"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What is the neighbor's name?",
+				"options": [
+					"Karim",
+					"Mona",
+					"Sara",
+					"Nour"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Where are you from?",
+			"targetWords": [
+				"From where?",
+				"I am from",
+				"Nice to meet you",
+				"Goodbye"
+			],
+			"lines": [
+				{
+					"arabic": "انت منين يا كريم؟",
+					"arabicTashkeel": "اِنْتَ مِنِين يَا كَرِيم؟",
+					"english": "Where are you from, Karim?",
+					"transliteration": "inta mineen ya kareem?",
+					"wordAlignments": [
+						{
+							"arabic": "انت",
+							"english": "you (m)",
+							"transliteration": "inta"
+						},
+						{
+							"arabic": "منين",
+							"english": "from where",
+							"transliteration": "mineen"
+						},
+						{
+							"arabic": "يا",
+							"english": "(calling)",
+							"transliteration": "ya"
+						},
+						{
+							"arabic": "كريم؟",
+							"english": "Karim",
+							"transliteration": "kareem?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"From where?"
+					]
+				},
+				{
+					"arabic": "أنا من إسكندرية وانتي؟",
+					"arabicTashkeel": "أَنَا مِنْ إِسْكِنْدِرِيَّة وِانْتِي؟",
+					"english": "I'm from Alexandria. And you?",
+					"transliteration": "ana min iskindiriyya w-inti?",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "إسكندرية",
+							"english": "Alexandria",
+							"transliteration": "iskindiriyya"
+						},
+						{
+							"arabic": "وانتي؟",
+							"english": "and you (f)",
+							"transliteration": "w-inti?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I am from"
+					]
+				},
+				{
+					"arabic": "أنا من الجيزة تشرفنا",
+					"arabicTashkeel": "أَنَا مِنْ الْجِيزَة تَشَرَّفْنَا",
+					"english": "I'm from Giza. Nice to meet you!",
+					"transliteration": "ana min il-geeza tasharrafna",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "الجيزة",
+							"english": "Giza",
+							"transliteration": "il-geeza"
+						},
+						{
+							"arabic": "تشرفنا",
+							"english": "nice to meet you",
+							"transliteration": "tasharrafna"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I am from",
+						"Nice to meet you"
+					]
+				},
+				{
+					"arabic": "تشرفنا مع السلامة",
+					"arabicTashkeel": "تَشَرَّفْنَا مَعَ السَّلَامَة",
+					"english": "Nice to meet you. Goodbye!",
+					"transliteration": "tasharrafna ma'a is-salaama",
+					"wordAlignments": [
+						{
+							"arabic": "تشرفنا",
+							"english": "nice to meet you",
+							"transliteration": "tasharrafna"
+						},
+						{
+							"arabic": "مع",
+							"english": "with",
+							"transliteration": "ma'a"
+						},
+						{
+							"arabic": "السلامة",
+							"english": "safety",
+							"transliteration": "is-salaama"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Nice to meet you",
+						"Goodbye"
+					]
+				},
+				{
+					"arabic": "مع السلامة",
+					"arabicTashkeel": "مَعَ السَّلَامَة",
+					"english": "Goodbye!",
+					"transliteration": "ma'a is-salaama",
+					"wordAlignments": [
+						{
+							"arabic": "مع",
+							"english": "with",
+							"transliteration": "ma'a"
+						},
+						{
+							"arabic": "السلامة",
+							"english": "safety",
+							"transliteration": "is-salaama"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Goodbye"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where is Karim from?",
+				"options": [
+					"Giza",
+					"Cairo",
+					"Alexandria",
+					"Aswan"
+				],
+				"correctIndex": 2
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"Hello / Welcome",
+				"How are you? (m)"
+			],
+			"targetWords": [
+				"Hello / Welcome",
+				"How are you? (m)"
+			],
+			"prompt": {
+				"arabic": "أهلا",
+				"arabicTashkeel": "أَهْلًا",
+				"english": "Hello!",
+				"transliteration": "ahlan",
+				"wordAlignments": [
+					{
+						"arabic": "أهلا",
+						"english": "hello",
+						"transliteration": "ahlan"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أهلا إزيك؟",
+				"arabicTashkeel": "أَهْلًا إِزَيَّك؟",
+				"english": "Hello! How are you?",
+				"transliteration": "ahlan izzayak?",
+				"wordAlignments": [
+					{
+						"arabic": "أهلا",
+						"english": "hello",
+						"transliteration": "ahlan"
+					},
+					{
+						"arabic": "إزيك؟",
+						"english": "how are you (m)",
+						"transliteration": "izzayak?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"How are you? (f)"
+			],
+			"targetWords": [
+				"Good morning",
+				"How are you? (f)"
+			],
+			"prompt": {
+				"arabic": "صباح الخير",
+				"arabicTashkeel": "صَبَاح الْخَيْر",
+				"english": "Good morning!",
+				"transliteration": "sabah il-kheer",
+				"wordAlignments": [
+					{
+						"arabic": "صباح",
+						"english": "morning",
+						"transliteration": "sabah"
+					},
+					{
+						"arabic": "الخير",
+						"english": "the good",
+						"transliteration": "il-kheer"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "صباح النور إزيك؟",
+				"arabicTashkeel": "صَبَاح النُّور إِزَيِّك؟",
+				"english": "Good morning! How are you?",
+				"transliteration": "sabah in-noor izzayik?",
+				"wordAlignments": [
+					{
+						"arabic": "صباح",
+						"english": "morning",
+						"transliteration": "sabah"
+					},
+					{
+						"arabic": "النور",
+						"english": "the light",
+						"transliteration": "in-noor"
+					},
+					{
+						"arabic": "إزيك؟",
+						"english": "how are you (f)",
+						"transliteration": "izzayik?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"My name is"
+			],
+			"targetWords": [
+				"What is your name? (m)",
+				"My name is"
+			],
+			"prompt": {
+				"arabic": "انت اسمك إيه؟",
+				"arabicTashkeel": "اِنْتَ اِسْمَك إِيه؟",
+				"english": "What's your name?",
+				"transliteration": "inta ismak ee?",
+				"wordAlignments": [
+					{
+						"arabic": "انت",
+						"english": "you (m)",
+						"transliteration": "inta"
+					},
+					{
+						"arabic": "اسمك",
+						"english": "your name",
+						"transliteration": "ismak"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "ee?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أنا اسمي كريم",
+				"arabicTashkeel": "أَنَا اِسْمِي كَرِيم",
+				"english": "My name is Karim.",
+				"transliteration": "ana ismi kareem",
+				"wordAlignments": [
+					{
+						"arabic": "أنا",
+						"english": "I",
+						"transliteration": "ana"
+					},
+					{
+						"arabic": "اسمي",
+						"english": "my name",
+						"transliteration": "ismi"
+					},
+					{
+						"arabic": "كريم",
+						"english": "Karim",
+						"transliteration": "kareem"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"What is your name? (f)"
+			],
+			"targetWords": [
+				"Good evening",
+				"What is your name? (f)"
+			],
+			"prompt": {
+				"arabic": "مساء الخير",
+				"arabicTashkeel": "مَسَاء الْخَيْر",
+				"english": "Good evening!",
+				"transliteration": "masaa' il-kheer",
+				"wordAlignments": [
+					{
+						"arabic": "مساء",
+						"english": "evening",
+						"transliteration": "masaa'"
+					},
+					{
+						"arabic": "الخير",
+						"english": "the good",
+						"transliteration": "il-kheer"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "مساء النور انت اسمك إيه؟",
+				"arabicTashkeel": "مَسَاء النُّور اِنْتِ اِسْمِك إِيه؟",
+				"english": "Good evening! What's your name?",
+				"transliteration": "masaa' in-noor inti ismik ee?",
+				"wordAlignments": [
+					{
+						"arabic": "مساء",
+						"english": "evening",
+						"transliteration": "masaa'"
+					},
+					{
+						"arabic": "النور",
+						"english": "the light",
+						"transliteration": "in-noor"
+					},
+					{
+						"arabic": "انت",
+						"english": "you (f)",
+						"transliteration": "inti"
+					},
+					{
+						"arabic": "اسمك",
+						"english": "your name",
+						"transliteration": "ismik"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "ee?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I am from"
+			],
+			"targetWords": [
+				"From where?",
+				"I am from"
+			],
+			"prompt": {
+				"arabic": "انت منين؟",
+				"arabicTashkeel": "اِنْتَ مِنِين؟",
+				"english": "Where are you from?",
+				"transliteration": "inta mineen?",
+				"wordAlignments": [
+					{
+						"arabic": "انت",
+						"english": "you (m)",
+						"transliteration": "inta"
+					},
+					{
+						"arabic": "منين؟",
+						"english": "from where",
+						"transliteration": "mineen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أنا من أمريكا",
+				"arabicTashkeel": "أَنَا مِنْ أَمْرِيكَا",
+				"english": "I'm from America.",
+				"transliteration": "ana min amreeka",
+				"wordAlignments": [
+					{
+						"arabic": "أنا",
+						"english": "I",
+						"transliteration": "ana"
+					},
+					{
+						"arabic": "من",
+						"english": "from",
+						"transliteration": "min"
+					},
+					{
+						"arabic": "أمريكا",
+						"english": "America",
+						"transliteration": "amreeka"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Nice to meet you",
+				"Goodbye"
+			],
+			"targetWords": [
+				"Nice to meet you",
+				"Goodbye"
+			],
+			"prompt": {
+				"arabic": "تشرفنا",
+				"arabicTashkeel": "تَشَرَّفْنَا",
+				"english": "Nice to meet you!",
+				"transliteration": "tasharrafna",
+				"wordAlignments": [
+					{
+						"arabic": "تشرفنا",
+						"english": "nice to meet you",
+						"transliteration": "tasharrafna"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "تشرفنا مع السلامة",
+				"arabicTashkeel": "تَشَرَّفْنَا مَعَ السَّلَامَة",
+				"english": "Nice to meet you. Goodbye!",
+				"transliteration": "tasharrafna ma'a is-salaama",
+				"wordAlignments": [
+					{
+						"arabic": "تشرفنا",
+						"english": "nice to meet you",
+						"transliteration": "tasharrafna"
+					},
+					{
+						"arabic": "مع",
+						"english": "with",
+						"transliteration": "ma'a"
+					},
+					{
+						"arabic": "السلامة",
+						"english": "safety",
+						"transliteration": "is-salaama"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You meet your new neighbor Mona on the stairs of your building in Cairo.",
+		"studentRole": "a new resident of the building",
+		"otherRole": "Mona, a friendly neighbor",
+		"goalEnglish": "Greet Mona, introduce yourself and find out where she is from.",
+		"missions": [
+			"Greet Mona and tell her your name",
+			"Ask where she is from, then say goodbye"
+		],
+		"targetWords": [
+			"Hello / Welcome",
+			"How are you? (f)",
+			"My name is",
+			"From where?",
+			"Nice to meet you",
+			"Goodbye"
+		]
+	}
+}

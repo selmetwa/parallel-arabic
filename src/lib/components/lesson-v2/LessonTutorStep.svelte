@@ -15,6 +15,8 @@
 		targetWords: string[];
 		vocab: VocabItem[];
 		onDone: () => void;
+		/** Speaking track: goals that tick off as the student completes them. Speech only, no typing. */
+		missions?: string[];
 	}
 
 	let {
@@ -26,8 +28,12 @@
 		goalEnglish,
 		targetWords,
 		vocab,
-		onDone
+		onDone,
+		missions = []
 	}: Props = $props();
+
+	let missionsDone = $state<number[]>([]);
+	let allDone = $derived(missions.length > 0 && missions.every((_, i) => missionsDone.includes(i)));
 
 	type Turn = { role: 'user' | 'assistant'; content: string };
 
@@ -92,7 +98,8 @@
 					message,
 					dialect,
 					conversation: history,
-					proficiencyLevel: level
+					proficiencyLevel: level,
+					...(missions.length ? { missions } : {})
 				})
 			});
 			if (!res.ok) {
@@ -100,6 +107,9 @@
 				throw new Error(data.message || 'The tutor is unavailable right now.');
 			}
 			const data = await res.json();
+			if (Array.isArray(data.missionsDone)) {
+				missionsDone = [...new Set([...missionsDone, ...data.missionsDone])];
+			}
 			history.push({ role: 'assistant', content: data.arabic ?? '' });
 			messages.push({
 				id: nextId(),
@@ -213,7 +223,19 @@
 		<p class="roles">
 			You are <strong>{studentRole}</strong>. The tutor is <strong>{otherRole}</strong>.
 		</p>
-		<p class="goal">🎯 {goalEnglish}</p>
+		{#if missions.length}
+			<ul class="missions" aria-label="Your goals">
+				{#each missions as m, i (i)}
+					<li class:done={missionsDone.includes(i)}>
+						<span class="check" aria-hidden="true">{missionsDone.includes(i) ? '✓' : i + 1}</span>
+						<span>{m}</span>
+						{#if missionsDone.includes(i)}<span class="sr-only">(done)</span>{/if}
+					</li>
+				{/each}
+			</ul>
+		{:else}
+			<p class="goal">🎯 {goalEnglish}</p>
+		{/if}
 	</div>
 
 	{#if !started}
@@ -274,6 +296,7 @@
 						</span>
 					</div>
 
+					{#if !missions.length}
 					<div class="type-row">
 						<textarea
 							class="type-field"
@@ -285,22 +308,36 @@
 						></textarea>
 						<button class="send" onclick={send} disabled={loading || !input.trim()}>Send</button>
 					</div>
+					{/if}
 				</div>
 
-				<button class="finish" onclick={onDone}>Finish conversation →</button>
+				{#if allDone}
+					<p class="all-done" role="status">You did every goal. Nice work!</p>
+					<button class="primary" onclick={onDone}>Continue</button>
+				{:else}
+					<button class="finish" onclick={onDone}>Finish conversation →</button>
+				{/if}
 			</div>
 
 			<aside class="word-panel">
 				<div class="panel-title">Words to use</div>
-				<p class="panel-hint">Tap a word to add it to your reply.</p>
+				<p class="panel-hint">{missions.length ? 'Stuck? Tap a word to hear it, then say it.' : 'Tap a word to add it to your reply.'}</p>
 				<ul>
 					{#each panelWords as w (w.arabic)}
 						<li class:focus={focusSet.has(w.english.trim().toLowerCase())}>
-							<button class="word" onclick={() => insertWord(w)}>
-								<span class="w-ar" dir="rtl">{w.arabicTashkeel || w.arabic}</span>
-								<span class="w-tr">{w.transliteration}</span>
-								<span class="w-en">{w.english}</span>
-							</button>
+							{#if missions.length}
+								<button class="word" onclick={() => speakArabic(w.arabic, dialect).catch(() => {})}>
+									<span class="w-ar" dir="rtl">{w.arabicTashkeel || w.arabic}</span>
+									<span class="w-tr">{w.transliteration}</span>
+									<span class="w-en">{w.english}</span>
+								</button>
+							{:else}
+								<button class="word" onclick={() => insertWord(w)}>
+									<span class="w-ar" dir="rtl">{w.arabicTashkeel || w.arabic}</span>
+									<span class="w-tr">{w.transliteration}</span>
+									<span class="w-en">{w.english}</span>
+								</button>
+							{/if}
 							<AudioButton text={w.arabic} {dialect} />
 						</li>
 					{/each}
@@ -337,6 +374,55 @@
 		color: var(--text1);
 		font-weight: 600;
 		margin-bottom: 0.4rem;
+	}
+	.missions {
+		display: grid;
+		gap: 0.4rem;
+		margin-top: 0.4rem;
+		list-style: none;
+		padding: 0;
+	}
+	.missions li {
+		display: flex;
+		align-items: center;
+		gap: 0.6rem;
+		font-size: 0.92rem;
+		color: var(--text1);
+	}
+	.missions .check {
+		display: grid;
+		place-items: center;
+		flex-shrink: 0;
+		width: 1.6rem;
+		height: 1.6rem;
+		border-radius: 50%;
+		font-size: 0.8rem;
+		font-weight: 700;
+		border: 2px solid var(--tile5);
+		background: var(--tile3);
+		color: var(--text2);
+		transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+	}
+	.missions li.done .check {
+		background: var(--go, #22c55e);
+		border-color: var(--go-deep, #15803d);
+		color: #fff;
+	}
+	.missions li.done > span:nth-child(2) {
+		color: var(--text2);
+	}
+	.all-done {
+		text-align: center;
+		font-weight: 600;
+		color: var(--text1);
+	}
+	.sr-only {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip: rect(0 0 0 0);
+		white-space: nowrap;
 	}
 	.roles,
 	.goal {

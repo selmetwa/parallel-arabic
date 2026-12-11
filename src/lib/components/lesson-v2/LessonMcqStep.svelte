@@ -2,6 +2,8 @@
 	import { type Dialect } from '$lib/types/index';
 	import type { SentenceItem } from '$lib/schemas/lesson-v2-schema';
 	import AudioButton from '$lib/components/AudioButton.svelte';
+	import { onMount } from 'svelte';
+	import { playArabic, stopArabic } from '$lib/helpers/play-arabic';
 
 	type McqOption = SentenceItem & { isCorrect: boolean };
 
@@ -16,10 +18,21 @@
 		onContinue: () => void;
 		/** Classroom grading: called once, with the first answer. */
 		onResult?: (r: { correct: boolean; given: string }) => void;
+		/** Listening: the Arabic plays and stays hidden until the answer is checked. */
+		audioOnly?: boolean;
 	}
 
-	let { mode, prompt, sentence, options, correctIndex, dialect, showTransliteration, onContinue, onResult }: Props =
+	let { mode, prompt, sentence, options, correctIndex, dialect, showTransliteration, onContinue, onResult, audioOnly = false }: Props =
 		$props();
+
+	function listen() {
+		if (sentence) playArabic(sentence.arabic, dialect).catch(() => {});
+	}
+
+	onMount(() => {
+		if (audioOnly && mode === 'translate') listen();
+		return audioOnly ? stopArabic : undefined;
+	});
 	let reported = false;
 
 	let selectedIndex = $state<number | null>(null);
@@ -44,8 +57,14 @@
 </script>
 
 <div class="mcq">
-	{#if mode === 'translate' && sentence}
-		<div class="eyebrow">Translate</div>
+	{#if mode === 'translate' && sentence && audioOnly && !isChecked}
+		<div class="eyebrow">Listen</div>
+		<button class="listen" onclick={listen} aria-label="Play it again">
+			<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z" /></svg>
+		</button>
+		<p class="ask">What does this mean?</p>
+	{:else if mode === 'translate' && sentence}
+		<div class="eyebrow">{audioOnly ? 'Listen' : 'Translate'}</div>
 		<div class="prompt-ar" dir="rtl">{sentence.arabicTashkeel || sentence.arabic}</div>
 		{#if showTransliteration}<div class="prompt-tr">{sentence.transliteration}</div>{/if}
 		<div class="prompt-audio"><AudioButton text={sentence.arabic} {dialect} /></div>
@@ -132,6 +151,26 @@
 		font-weight: 600;
 		text-align: center;
 		color: var(--text2);
+	}
+	.listen {
+		align-self: center;
+		display: grid;
+		place-items: center;
+		width: 5rem;
+		height: 5rem;
+		border-radius: 50%;
+		color: #fff;
+		background: var(--accent, var(--brand));
+		box-shadow: 0 5px 0 var(--deep, var(--tile6));
+		cursor: pointer;
+	}
+	.listen:active {
+		transform: translateY(4px);
+		box-shadow: 0 1px 0 var(--deep, var(--tile6));
+	}
+	.listen svg {
+		width: 2rem;
+		height: 2rem;
 	}
 	.prompt-audio {
 		display: flex;

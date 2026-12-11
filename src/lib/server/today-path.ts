@@ -1,3 +1,4 @@
+import { SPEAK_PREFIX } from '$lib/constants/lesson-tracks';
 import { supabase } from '$lib/supabaseClient';
 import { dueFilter } from '$lib/server/srs-due';
 import { countActivity } from '$lib/server/activity';
@@ -55,7 +56,7 @@ export async function resolveInProgressLesson(user: TodayUser): Promise<InProgre
 	if (lp && lp.status !== 'in_progress') return null;
 
 	const title =
-		findV2Topic(user.last_content_dialect, user.last_content_id)?.topic.title ??
+		findV2Topic(user.last_content_dialect, user.last_content_id.replace(SPEAK_PREFIX, ''))?.topic.title ??
 		curriculum.flatMap((m) => m.topics).find((t) => t.id === user.last_content_id)?.title ??
 		'Continue Lesson';
 	return {

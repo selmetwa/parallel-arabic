@@ -1,0 +1,83 @@
+# eg-a1-u02 Greetings and Introductions (A1)
+@roles a=Mona (your neighbor) ; b=You ; learner=b
+
+@conversation Good morning, neighbor
+a: Good morning! = Good morning
+صَبَاح / sabah / morning | الْخَيْر / il-kheer / the good
+b: Good morning! Hello! = Hello / Welcome
+صَبَاح / sabah / morning | النُّور / in-noor / the light | أَهْلًا / ahlan / hello
+a: How are you? = How are you? (m)
+إِزَيَّك؟ / izzayak? / how are you (m)
+b: Fine, thank God. And how are you? = How are you? (f)
+كْوَيِّس / kwayyis / fine | الْحَمْدُ / il-hamdu / praise | لِلَّه / lillah / to God | وِانْتِي / w-inti / and you (f) | إِزَيِّك؟ / izzayik? / how are you (f)
+a: Fine, thank God. =
+كْوَيِّسَة / kwayyisa / fine (f) | الْحَمْدُ / il-hamdu / praise | لِلَّه / lillah / to God
+?: How is Mona? | *She is fine | She is tired | She is late | She is busy
+
+@conversation What's your name?
+a: Good evening! = Good evening
+مَسَاء / masaa' / evening | الْخَيْر / il-kheer / the good
+b: Good evening! What's your name? = What is your name? (f)
+مَسَاء / masaa' / evening | النُّور / in-noor / the light | اِنْتِ / inti / you (f) | اِسْمِك / ismik / your name | إِيه؟ / ee? / what
+a: My name is Mona. And you, what's your name? = My name is; What is your name? (m)
+أَنَا / ana / I | اِسْمِي / ismi / my name | مُنَى / mona / Mona | وِانْتَ / w-inta / and you (m) | اِسْمَك / ismak / your name | إِيه؟ / ee? / what
+b: My name is Karim. = My name is
+أَنَا / ana / I | اِسْمِي / ismi / my name | كَرِيم / kareem / Karim
+?: What is the neighbor's name? | Karim | *Mona | Sara | Nour
+
+@conversation Where are you from?
+a: Where are you from, Karim? = From where?
+اِنْتَ / inta / you (m) | مِنِين / mineen / from where | يَا / ya / (calling) | كَرِيم؟ / kareem? / Karim
+b: I'm from Alexandria. And you? = I am from
+أَنَا / ana / I | مِنْ / min / from | إِسْكِنْدِرِيَّة / iskindiriyya / Alexandria | وِانْتِي؟ / w-inti? / and you (f)
+a: I'm from Giza. Nice to meet you! = I am from; Nice to meet you
+أَنَا / ana / I | مِنْ / min / from | الْجِيزَة / il-geeza / Giza | تَشَرَّفْنَا / tasharrafna / nice to meet you
+b: Nice to meet you. Goodbye! = Nice to meet you; Goodbye
+تَشَرَّفْنَا / tasharrafna / nice to meet you | مَعَ / ma'a / with | السَّلَامَة / is-salaama / safety
+a: Goodbye! = Goodbye
+مَعَ / ma'a / with | السَّلَامَة / is-salaama / safety
+?: Where is Karim from? | Giza | Cairo | *Alexandria | Aswan
+
+@exchange
+>: Hello! = Hello / Welcome
+أَهْلًا / ahlan / hello
+<: Hello! How are you? = Hello / Welcome; How are you? (m)
+أَهْلًا / ahlan / hello | إِزَيَّك؟ / izzayak? / how are you (m)
+
+@exchange
+>: Good morning! = Good morning
+صَبَاح / sabah / morning | الْخَيْر / il-kheer / the good
+<: Good morning! How are you? = How are you? (f)
+صَبَاح / sabah / morning | النُّور / in-noor / the light | إِزَيِّك؟ / izzayik? / how are you (f)
+
+@exchange
+>: What's your name? = What is your name? (m)
+اِنْتَ / inta / you (m) | اِسْمَك / ismak / your name | إِيه؟ / ee? / what
+<: My name is Karim. = My name is
+أَنَا / ana / I | اِسْمِي / ismi / my name | كَرِيم / kareem / Karim
+
+@exchange
+>: Good evening! = Good evening
+مَسَاء / masaa' / evening | الْخَيْر / il-kheer / the good
+<: Good evening! What's your name? = What is your name? (f)
+مَسَاء / masaa' / evening | النُّور / in-noor / the light | اِنْتِ / inti / you (f) | اِسْمِك / ismik / your name | إِيه؟ / ee? / what
+
+@exchange
+>: Where are you from? = From where?
+اِنْتَ / inta / you (m) | مِنِين؟ / mineen? / from where
+<: I'm from America. = I am from
+أَنَا / ana / I | مِنْ / min / from | أَمْرِيكَا / amreeka / America
+
+@exchange
+>: Nice to meet you! = Nice to meet you
+تَشَرَّفْنَا / tasharrafna / nice to meet you
+<: Nice to meet you. Goodbye! = Nice to meet you; Goodbye
+تَشَرَّفْنَا / tasharrafna / nice to meet you | مَعَ / ma'a / with | السَّلَامَة / is-salaama / safety
+
+@roleplay
+situation: You meet your new neighbor Mona on the stairs of your building in Cairo.
+studentRole: a new resident of the building
+otherRole: Mona, a friendly neighbor
+goalEnglish: Greet Mona, introduce yourself and find out where she is from.
+missions: Greet Mona and tell her your name ; Ask where she is from, then say goodbye
+targetWords: Hello / Welcome ; How are you? (f) ; My name is ; From where? ; Nice to meet you ; Goodbye
