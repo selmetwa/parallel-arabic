@@ -1,0 +1,106 @@
+# base-a2-u02 Clothing (A2)
+@roles a=Rasha (a shop assistant) ; b=You ; learner=b
+
+@conversation Welcome
+a: Welcome! Are you looking for clothes for yourself? = clothes
+أَهْلاً / ahlan / welcome | عَمْ / 'am / are | تْدَوِّر / tdawwir / you looking | عَلى / 'ala / for | تْياب / tyab / clothes | إِلَك؟ / ilak? / for yourself
+b: Yes, a shirt for work. = shirt
+إي / ee / yes | قَميص / 'amis / a shirt | لَلشِّغِل / lash-shighil / for work
+a: This white shirt is new. And pants? = shirt; pants
+هالْقَميص / hal-'amis / this shirt | الأَبْيَض / il-abyad / white | جْديد / jdid / new | وْبَنْطَلون؟ / w-bantalon? / and pants
+b: Black pants, please. And a blouse for my sister. = pants; blouse/top
+بَنْطَلون / bantalon / pants | أَسْوَد / aswad / black | مِن فَضْلِك / min fadlik / please | وْبْلوزِة / w-bluze / and a blouse | لَأُخْتي / la-ukhti / for my sister
+?: What colour pants does the learner want? | White | Blue | *Black | Grey
+
+@conversation For the wedding
+a: Is your sister going to a wedding? A dress? = dress
+أُخْتَك / ukhtak / your sister | رايْحَة / rayha / going | عَلى / 'ala / to | عِرِس؟ / 'iris? / a wedding | فُسْتان؟ / fustan? / a dress
+b: No, a skirt is better for her. = skirt
+لأ / la' / no | تَنّورَة / tannura / a skirt | أَحْسَن / ahsan / better | إِلا / ila / for her
+a: And for you? A jacket for the wedding? = jacket
+وْإِلَك؟ / w-ilak? / and for you | جاكيت / jakeit / a jacket | لَلْعِرِس؟ / lal-'iris? / for the wedding
+b: Yes, a jacket and shoes. = jacket; shoe
+إي / ee / yes | جاكيت / jakeit / a jacket | وْكَنْدَرَة / w-kandara / and shoes
+a: The shoes are over there. = shoe
+الْكَنادِر / il-kanadir / the shoes | هْناك / hnak / over there
+?: What does the learner choose for his sister? | A dress | *A skirt | A jacket | Shoes
+
+@conversation Summer things
+b: I also need sneakers for the gym. = sneaker/sport shoe
+بَدّي / baddi / I need | كَمان / kaman / also | حِذاء رِياضي / hiza' riyadi / sneakers | لَلْجيم / lal-jim / for the gym
+a: Sneakers, sandals for the beach... = sneaker/sport shoe; sandal
+حِذاء رِياضي / hiza' riyadi / sneakers | صَنْدَل / sandal / sandals | لَلْبَحِر / lal-bahir / for the beach
+b: No sandals, thanks. But socks, yes. = sandal; socks
+لأ / la' / no | صَنْدَل / sandal / sandals | شُكْراً / shukran / thanks | بَسّ / bass / but | جْرابات / jrabat / socks | إي / ee / yes
+a: And a cap for the sun? = hat/cap
+وْطاقِيِّة / w-ta'iyye / and a cap | لَلشَّمِس؟ / lash-shamis? / for the sun
+b: Good idea, a cap. = hat/cap
+فِكْرَة / fikra / an idea | حِلْوِة / hilwe / good | طاقِيِّة / ta'iyye / a cap
+?: What does the learner refuse? | Socks | A cap | *Sandals | Sneakers
+
+@conversation Last thing
+a: And a belt for the pants? = belt
+وْحْزام / w-hzam / and a belt | لَلْبَنْطَلون؟ / lal-bantalon? / for the pants
+b: Yes, a black belt. My brother wore a brown one at his wedding. = belt; he wore
+إي / ee / yes | حْزام / hzam / a belt | أَسْوَد / aswad / black | خَيّي / khayyi / my brother | لِبِس / libis / wore | واحَد / wahad / one | بِنّي / binni / brown | بِعِرْسو / bi-'irso / at his wedding
+a: He wore brown? Black is more elegant. = he wore
+لِبِس / libis / he wore | بِنّي؟ / binni? / brown | الأَسْوَد / il-aswad / black | أَشْيَك / ashyak / more elegant
+b: I want to buy new clothes every month! = I want to buy new clothes
+بَدّي / baddi / I want | اِشْتِري / ishtiri / to buy | تْياب / tyab / clothes | جْديدِة / jdide / new | كِلّ / kill / every | شَهِر / shahir / month
+?: What colour belt does the learner choose? | Brown | *Black | White | Blue
+
+@exchange
+>: Why are you going to the mall? =
+لَيْش / lesh / why | رايِح / rayih / going | عالْمول؟ / 'al-mol? / to the mall
+<: I want to buy new clothes. = I want to buy new clothes
+بَدّي / baddi / I want | اِشْتِري / ishtiri / to buy | تْياب / tyab / clothes | جْديدِة / jdide / new
+
+@exchange
+>: What do you wear to work? =
+شو / shu / what | بْتِلْبِس / btilbis / do you wear | لَلشِّغِل؟ / lash-shighil? / to work
+<: A shirt and pants. = shirt; pants
+قَميص / 'amis / a shirt | وْبَنْطَلون / w-bantalon / and pants
+
+@exchange
+>: What's Lina wearing? =
+شو / shu / what | لابْسِة / labse / is wearing | لينا؟ / lina? / Lina
+<: A blue dress. = dress
+فُسْتان / fustan / a dress | أَزْرَق / azra' / blue
+
+@exchange
+>: It's cold outside. =
+بَرْد / bard / it's cold | بَرّا / barra / outside
+<: Wear a jacket. = jacket
+اِلْبِس / ilbis / wear | جاكيت / jakeit / a jacket
+
+@exchange
+>: These shoes are too small. = shoe
+هالْكَنْدَرَة / hal-kandara / these shoes | زْغيرِة / zghire / small | كْتير / ktir / too
+<: Try sneakers. = sneaker/sport shoe
+جَرِّب / jarrib / try | حِذاء رِياضي / hiza' riyadi / sneakers
+
+@exchange
+>: What do you wear to the beach? =
+شو / shu / what | بْتِلْبِس / btilbis / do you wear | عالْبَحِر؟ / 'al-bahir? / to the beach
+<: Sandals and a cap. = sandal; hat/cap
+صَنْدَل / sandal / sandals | وْطاقِيِّة / w-ta'iyye / and a cap
+
+@exchange
+>: My feet are cold. =
+إِجْرَيّ / ijrayy / my feet | بارْدين / bardin / cold
+<: Wear socks. = socks
+اِلْبِس / ilbis / wear | جْرابات / jrabat / socks
+
+@exchange
+>: What did Sami wear to the party? =
+شو / shu / what | لِبِس / libis / did he wear | سامي / sami / Sami | لَلْحَفْلِة؟ / lal-hafle? / to the party
+<: He wore a black jacket. = he wore; jacket
+لِبِس / libis / he wore | جاكيت / jakeit / a jacket | سَوْدا / sawda / black
+
+@roleplay
+situation: You're shopping in a clothes shop in ABC Mall in Beirut before a wedding. The shop assistant wants to sell you everything.
+studentRole: a shopper with a wedding next week
+otherRole: Rasha, an enthusiastic shop assistant
+goalEnglish: Buy the clothes you need for the wedding.
+missions: Say which clothes you need ; Say what you don't want
+targetWords: clothes ; shirt ; jacket ; shoe ; I want to buy new clothes

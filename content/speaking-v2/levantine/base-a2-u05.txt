@@ -1,0 +1,102 @@
+# base-a2-u05 Sports (A2)
+@roles a=Jad (a sporty colleague) ; b=You ; learner=b
+
+@conversation Do you do sport?
+a: Do you like sport? = sport / exercise
+بِتْحِبّ / bithibb / do you like | الرِّياضَة؟ / ir-riyada? / sport
+b: Of course! My favourite sport is football. = my favorite sport; football / soccer
+أَكيد / akid / of course | رِياضْتي / riyadti / my sport | الْمُفَضَّلِة / il-mufaddale / favourite | كُرَة قَدَم / kurat qadam / football
+a: Football? What sport do you play, exactly? = football / soccer; What sport do you play? (m)
+كُرَة قَدَم؟ / kurat qadam? / football | شو / shu / what | بْتِلْعَب / btil'ab / do you play | رِياضَة / riyada / sport | بِالظَّبْط؟ / biz-zabt? / exactly
+b: I watch football, but I don't do any sport! = football / soccer; sport / exercise
+بَحْضَر / bahdar / I watch | كُرَة قَدَم / kurat qadam / football | بَسّ / bass / but | ما / ma / don't | بَعْمِل / ba'mil / I do | رِياضَة / riyada / sport
+?: What does the learner do with football? | Plays it | *Watches it | Coaches it | Hates it
+
+@conversation Jad's sports
+b: And you? What sport do you play? = What sport do you play? (m)
+وْإِنْتَ؟ / w-inta? / and you | شو / shu / what | بْتِلْعَب / btil'ab / do you play | رِياضَة؟ / riyada? / sport
+a: Basketball on Monday, and swimming on Thursday. = basketball; swimming
+كُرَة سَلَّة / kurat salle / basketball | يوم / yom / on | التِّنين / it-tnein / Monday | وْسِباحَة / w-sibaha / and swimming | يوم / yom / on | الْخَميس / il-khamis / Thursday
+b: Wow! And running? = running
+واو / wow / wow | وِالرَّكِض؟ / wir-rakid? / and running
+a: Running every morning, and tennis on the weekend. = running; tennis
+رَكِض / rakid / running | كِلّ / kill / every | يوم / yom / day | الصُّبُح / is-subuh / in the morning | وْتِنِس / w-tinis / and tennis | بِالْوِيكِنْد / bil-weekend / on the weekend
+?: When does Jad go swimming? | Monday | *Thursday | Every morning | The weekend
+
+@conversation The match
+a: I play with a team on Saturdays. = I play; team
+بَلْعَب / bal'ab / I play | مَعَ / ma' / with | فَريق / fari' / a team | كِلّ / kill / every | سَبْت / sabt / Saturday
+b: I exercise at home, but alone. = I exercise / I train
+بَتْمَرَّن / batmarran / I exercise | بِالْبَيْت / bil-beit / at home | بَسّ / bass / but | لَحالي / lahali / alone
+a: Come to the match on Saturday! Our team needs fans. = match / game; team
+تَعا / ta'a / come | عالْمُباراة / 'al-mubara / to the match | السَّبْت / is-sabt / on Saturday | فَريقْنا / fari'na / our team | بَدّو / baddo / needs | مْشَجّْعين / mshajj'in / fans
+b: OK! I'll come to the match. = match / game
+ماشي / mashi / OK | بِجي / biji / I'll come | عالْمُباراة / 'al-mubara / to the match
+?: Where does the learner exercise? | At the gym | *At home | In the park | With a team
+
+@conversation The gym
+a: You should go to the gym with me. = gym
+لازِم / lazim / you should | تْروح / truh / go | عالْجيم / 'al-jim / to the gym | مَعي / ma'i / with me
+b: Yes! I want to go to the gym. = I want to go to the gym
+إي / ee / yes | بِدّي / biddi / I want | روح / ruh / to go | عالْجيم / 'al-jim / to the gym
+a: The gym opens at six in the morning! = gym
+الْجيم / il-jim / the gym | بْيِفْتَح / byiftah / opens | السّاعَة / is-sa'a / at | سِتِّة / sitte / six | الصُّبُح / is-subuh / in the morning
+b: Six?! Maybe I want to go to the gym in the evening. = I want to go to the gym
+سِتِّة؟ / sitte? / six | يِمْكِن / yimkin / maybe | بِدّي / biddi / I want | روح / ruh / to go | عالْجيم / 'al-jim / to the gym | الْمَسا / il-masa / in the evening
+?: Why does the learner prefer the evening? | He works mornings | *Six in the morning is too early | The gym is closed | Jad goes in the evening
+
+@exchange
+>: Do you like sport? = sport / exercise
+بِتْحِبّ / bithibb / do you like | الرِّياضَة؟ / ir-riyada? / sport
+<: Yes, I love sport. = sport / exercise
+إي / ee / yes | بْحِبّ / bhibb / I love | الرِّياضَة / ir-riyada / sport
+
+@exchange
+>: What's your favourite sport? =
+شو / shu / what | رِياضْتَك / riyadtak / your sport | الْمُفَضَّلِة؟ / il-mufaddale? / favourite
+<: My favourite sport is tennis. = my favorite sport; tennis
+رِياضْتي / riyadti / my sport | الْمُفَضَّلِة / il-mufaddale / favourite | التِّنِس / it-tinis / tennis
+
+@exchange
+>: I'm a sporty person. =
+أَنا / ana / I | رِياضي / riyadi / sporty
+<: What sport do you play? = What sport do you play? (m)
+شو / shu / what | بْتِلْعَب / btil'ab / do you play | رِياضَة؟ / riyada? / sport
+
+@exchange
+>: Who won the match yesterday? = match / game
+مين / min / who | رِبِح / ribih / won | الْمُباراة / il-mubara / the match | مْبارِح؟ / mbarih? / yesterday
+<: Our team! = team
+فَريقْنا / fari'na / our team
+
+@exchange
+>: Do you go to the sea? =
+بْتْروح / btruh / do you go | عالْبَحِر؟ / 'al-bahir? / to the sea
+<: Yes, I love swimming. = swimming
+إي / ee / yes | بْحِبّ / bhibb / I love | السِّباحَة / is-sibaha / swimming
+
+@exchange
+>: How do you stay fit? =
+كيف / kif / how | بْتْضَلَّك / btdallak / do you stay | رَشيق؟ / rashi'? / fit
+<: Running every morning. = running
+رَكِض / rakid / running | كِلّ / kill / every | يوم / yom / day | الصُّبُح / is-subuh / in the morning
+
+@exchange
+>: Do you play basketball? = basketball
+بْتِلْعَب / btil'ab / do you play | كُرَة سَلَّة؟ / kurat salle? / basketball
+<: Yes, I play every week. = I play
+إي / ee / yes | بَلْعَب / bal'ab / I play | كِلّ / kill / every | جِمْعَة / jim'a / week
+
+@exchange
+>: You look tired! =
+شَكْلَك / shaklak / you look | تَعْبان / ta'ban / tired
+<: I exercise every day. = I exercise / I train
+بَتْمَرَّن / batmarran / I exercise | كِلّ / kill / every | يوم / yom / day
+
+@roleplay
+situation: Your colleague Jad, who does every sport possible, is trying to convince you to join his gym in Beirut.
+studentRole: a colleague who doesn't do much sport
+otherRole: Jad, an energetic and very sporty colleague
+goalEnglish: Talk about the sports you like and agree on a plan to exercise.
+missions: Say your favourite sport or what sport you play ; Agree (or not) to go to the gym or a match
+targetWords: my favorite sport ; football / soccer ; I exercise / I train ; match / game ; I want to go to the gym
