@@ -1,0 +1,870 @@
+{
+	"roles": {
+		"a": "Salma (a new friend)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "My parents",
+			"targetWords": [
+				"father",
+				"mother",
+				"brother",
+				"sister"
+			],
+			"lines": [
+				{
+					"arabic": "ده أبوك؟",
+					"arabicTashkeel": "دَه أَبُوك؟",
+					"english": "Is this your father?",
+					"transliteration": "da aboog?",
+					"wordAlignments": [
+						{
+							"arabic": "ده",
+							"english": "this",
+							"transliteration": "da"
+						},
+						{
+							"arabic": "أبوك؟",
+							"english": "your father",
+							"transliteration": "aboog?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"father"
+					]
+				},
+				{
+					"arabic": "أيوه أبويا ودي أمي",
+					"arabicTashkeel": "أَيْوَه أَبُويَا وِدِي أُمِّي",
+					"english": "Yes, my father, and this is my mother.",
+					"transliteration": "aywa abooya w-di ommi",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "أبويا",
+							"english": "my father",
+							"transliteration": "abooya"
+						},
+						{
+							"arabic": "ودي",
+							"english": "and this",
+							"transliteration": "w-di"
+						},
+						{
+							"arabic": "أمي",
+							"english": "my mother",
+							"transliteration": "ommi"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"father",
+						"mother"
+					]
+				},
+				{
+					"arabic": "عندك أخ؟",
+					"arabicTashkeel": "عَنْدَك أَخ؟",
+					"english": "Do you have a brother?",
+					"transliteration": "'andak akh?",
+					"wordAlignments": [
+						{
+							"arabic": "عندك",
+							"english": "you have",
+							"transliteration": "'andak"
+						},
+						{
+							"arabic": "أخ؟",
+							"english": "brother",
+							"transliteration": "akh?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"brother"
+					]
+				},
+				{
+					"arabic": "أيوه أخ واحد وأخت واحدة",
+					"arabicTashkeel": "أَيْوَه أَخ وَاحِد وِأُخْت وَاحْدَة",
+					"english": "Yes, one brother and one sister.",
+					"transliteration": "aywa akh waahid w-okht wahda",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "أخ",
+							"english": "brother",
+							"transliteration": "akh"
+						},
+						{
+							"arabic": "واحد",
+							"english": "one",
+							"transliteration": "waahid"
+						},
+						{
+							"arabic": "وأخت",
+							"english": "and a sister",
+							"transliteration": "w-okht"
+						},
+						{
+							"arabic": "واحدة",
+							"english": "one",
+							"transliteration": "wahda"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"brother",
+						"sister"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "How many sisters do you have?",
+				"options": [
+					"None",
+					"One",
+					"Two",
+					"Three"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Grandparents",
+			"targetWords": [
+				"grandfather",
+				"grandmother",
+				"paternal uncle",
+				"paternal aunt"
+			],
+			"lines": [
+				{
+					"arabic": "مين الراجل ده؟",
+					"arabicTashkeel": "مِين الرَّاجِل دَه؟",
+					"english": "Who is this man?",
+					"transliteration": "meen ir-raagil da?",
+					"wordAlignments": [
+						{
+							"arabic": "مين",
+							"english": "who",
+							"transliteration": "meen"
+						},
+						{
+							"arabic": "الراجل",
+							"english": "the man",
+							"transliteration": "ir-raagil"
+						},
+						{
+							"arabic": "ده؟",
+							"english": "this",
+							"transliteration": "da?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "ده جدي وجنبه جدتي",
+					"arabicTashkeel": "دَه جِدِّي وِجَنْبُه جِدِّتِي",
+					"english": "That's my grandfather, and my grandmother is next to him.",
+					"transliteration": "da giddi w-ganbu gidditi",
+					"wordAlignments": [
+						{
+							"arabic": "ده",
+							"english": "this",
+							"transliteration": "da"
+						},
+						{
+							"arabic": "جدي",
+							"english": "my grandfather",
+							"transliteration": "giddi"
+						},
+						{
+							"arabic": "وجنبه",
+							"english": "and next to him",
+							"transliteration": "w-ganbu"
+						},
+						{
+							"arabic": "جدتي",
+							"english": "my grandmother",
+							"transliteration": "gidditi"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"grandfather",
+						"grandmother"
+					]
+				},
+				{
+					"arabic": "وده؟",
+					"arabicTashkeel": "وِدَه؟",
+					"english": "And this?",
+					"transliteration": "w-da?",
+					"wordAlignments": [
+						{
+							"arabic": "وده؟",
+							"english": "and this",
+							"transliteration": "w-da?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "عمي وعمتي",
+					"arabicTashkeel": "عَمِّي وِعَمِّتِي",
+					"english": "My uncle and my aunt, on my father's side.",
+					"transliteration": "'ammi w-'ammiti",
+					"wordAlignments": [
+						{
+							"arabic": "عمي",
+							"english": "my uncle",
+							"transliteration": "'ammi"
+						},
+						{
+							"arabic": "وعمتي",
+							"english": "and my aunt",
+							"transliteration": "w-'ammiti"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"paternal uncle",
+						"paternal aunt"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Who is next to the grandfather?",
+				"options": [
+					"The uncle",
+					"The grandmother",
+					"The mother",
+					"The sister"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "My mother's side",
+			"targetWords": [
+				"maternal uncle",
+				"maternal aunt",
+				"son",
+				"daughter"
+			],
+			"lines": [
+				{
+					"arabic": "ده خالك؟",
+					"arabicTashkeel": "دَه خَالَك؟",
+					"english": "Is this your uncle on your mother's side?",
+					"transliteration": "da khaalak?",
+					"wordAlignments": [
+						{
+							"arabic": "ده",
+							"english": "this",
+							"transliteration": "da"
+						},
+						{
+							"arabic": "خالك؟",
+							"english": "your uncle (mother's side)",
+							"transliteration": "khaalak?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"maternal uncle"
+					]
+				},
+				{
+					"arabic": "أيوه خالي ودي خالتي",
+					"arabicTashkeel": "أَيْوَه خَالِي وِدِي خَالْتِي",
+					"english": "Yes, my uncle, and this is my aunt.",
+					"transliteration": "aywa khaali w-di khalti",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "خالي",
+							"english": "my uncle",
+							"transliteration": "khaali"
+						},
+						{
+							"arabic": "ودي",
+							"english": "and this",
+							"transliteration": "w-di"
+						},
+						{
+							"arabic": "خالتي",
+							"english": "my aunt",
+							"transliteration": "khalti"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"maternal uncle",
+						"maternal aunt"
+					]
+				},
+				{
+					"arabic": "عندها عيال؟",
+					"arabicTashkeel": "عَنْدَهَا عِيَال؟",
+					"english": "Does she have kids?",
+					"transliteration": "'andaha 'iyaal?",
+					"wordAlignments": [
+						{
+							"arabic": "عندها",
+							"english": "she has",
+							"transliteration": "'andaha"
+						},
+						{
+							"arabic": "عيال؟",
+							"english": "kids",
+							"transliteration": "'iyaal?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "عندها ابن وبنت",
+					"arabicTashkeel": "عَنْدَهَا اِبْن وِبِنْت",
+					"english": "A son and a daughter.",
+					"transliteration": "'andaha ibn w-bint",
+					"wordAlignments": [
+						{
+							"arabic": "عندها",
+							"english": "she has",
+							"transliteration": "'andaha"
+						},
+						{
+							"arabic": "ابن",
+							"english": "son",
+							"transliteration": "ibn"
+						},
+						{
+							"arabic": "وبنت",
+							"english": "and a daughter",
+							"transliteration": "w-bint"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"son",
+						"daughter"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What kids does the aunt have?",
+				"options": [
+					"Two sons",
+					"Two daughters",
+					"A son and a daughter",
+					"No kids"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Big family",
+			"targetWords": [
+				"family",
+				"father",
+				"mother"
+			],
+			"lines": [
+				{
+					"arabic": "عيلتك كبيرة",
+					"arabicTashkeel": "عِيلْتَك كْبِيرَة",
+					"english": "Your family is big!",
+					"transliteration": "'eeltak kbeera",
+					"wordAlignments": [
+						{
+							"arabic": "عيلتك",
+							"english": "your family",
+							"transliteration": "'eeltak"
+						},
+						{
+							"arabic": "كبيرة",
+							"english": "big",
+							"transliteration": "kbeera"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"family"
+					]
+				},
+				{
+					"arabic": "أيوه عيلتي كبيرة وانتي؟",
+					"arabicTashkeel": "أَيْوَه عِيلْتِي كْبِيرَة وِانْتِي؟",
+					"english": "Yes, my family is big. And yours?",
+					"transliteration": "aywa 'eelti kbeera w-inti?",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "عيلتي",
+							"english": "my family",
+							"transliteration": "'eelti"
+						},
+						{
+							"arabic": "كبيرة",
+							"english": "big",
+							"transliteration": "kbeera"
+						},
+						{
+							"arabic": "وانتي؟",
+							"english": "and you",
+							"transliteration": "w-inti?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"family"
+					]
+				},
+				{
+					"arabic": "عيلتي صغيرة أبويا وأمي وأنا",
+					"arabicTashkeel": "عِيلْتِي صُغَيَّرَة أَبُويَا وِأُمِّي وِأَنَا",
+					"english": "My family is small: my father, my mother and me.",
+					"transliteration": "'eelti sughayyara abooya w-ommi w-ana",
+					"wordAlignments": [
+						{
+							"arabic": "عيلتي",
+							"english": "my family",
+							"transliteration": "'eelti"
+						},
+						{
+							"arabic": "صغيرة",
+							"english": "small",
+							"transliteration": "sughayyara"
+						},
+						{
+							"arabic": "أبويا",
+							"english": "my father",
+							"transliteration": "abooya"
+						},
+						{
+							"arabic": "وأمي",
+							"english": "and my mother",
+							"transliteration": "w-ommi"
+						},
+						{
+							"arabic": "وأنا",
+							"english": "and me",
+							"transliteration": "w-ana"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"family",
+						"father",
+						"mother"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Who is in Salma's family?",
+				"options": [
+					"Her father, her mother and her",
+					"Six people",
+					"Her grandparents",
+					"Her uncle"
+				],
+				"correctIndex": 0
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"father"
+			],
+			"targetWords": [
+				"father"
+			],
+			"prompt": {
+				"arabic": "أبوك اسمه إيه؟",
+				"arabicTashkeel": "أَبُوك اِسْمُه إِيه؟",
+				"english": "What's your father's name?",
+				"transliteration": "aboog ismu eh?",
+				"wordAlignments": [
+					{
+						"arabic": "أبوك",
+						"english": "your father",
+						"transliteration": "aboog"
+					},
+					{
+						"arabic": "اسمه",
+						"english": "his name",
+						"transliteration": "ismu"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أبويا اسمه حسن",
+				"arabicTashkeel": "أَبُويَا اِسْمُه حَسَن",
+				"english": "My father's name is Hassan.",
+				"transliteration": "abooya ismu hasan",
+				"wordAlignments": [
+					{
+						"arabic": "أبويا",
+						"english": "my father",
+						"transliteration": "abooya"
+					},
+					{
+						"arabic": "اسمه",
+						"english": "his name",
+						"transliteration": "ismu"
+					},
+					{
+						"arabic": "حسن",
+						"english": "Hassan",
+						"transliteration": "hasan"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"sister"
+			],
+			"targetWords": [
+				"sister"
+			],
+			"prompt": {
+				"arabic": "عندك أخت؟",
+				"arabicTashkeel": "عَنْدَك أُخْت؟",
+				"english": "Do you have a sister?",
+				"transliteration": "'andak okht?",
+				"wordAlignments": [
+					{
+						"arabic": "عندك",
+						"english": "you have",
+						"transliteration": "'andak"
+					},
+					{
+						"arabic": "أخت؟",
+						"english": "sister",
+						"transliteration": "okht?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه عندي أخت واحدة",
+				"arabicTashkeel": "أَيْوَه عَنْدِي أُخْت وَاحْدَة",
+				"english": "Yes, I have one sister.",
+				"transliteration": "aywa 'andi okht wahda",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "عندي",
+						"english": "I have",
+						"transliteration": "'andi"
+					},
+					{
+						"arabic": "أخت",
+						"english": "sister",
+						"transliteration": "okht"
+					},
+					{
+						"arabic": "واحدة",
+						"english": "one",
+						"transliteration": "wahda"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"grandmother"
+			],
+			"targetWords": [
+				"grandmother"
+			],
+			"prompt": {
+				"arabic": "جدتك فين؟",
+				"arabicTashkeel": "جِدِّتَك فِين؟",
+				"english": "Where's your grandmother?",
+				"transliteration": "giddetak feen?",
+				"wordAlignments": [
+					{
+						"arabic": "جدتك",
+						"english": "your grandmother",
+						"transliteration": "giddetak"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "جدتي في البيت",
+				"arabicTashkeel": "جِدِّتِي فِي الْبِيت",
+				"english": "My grandmother is at home.",
+				"transliteration": "gidditi fi il-beet",
+				"wordAlignments": [
+					{
+						"arabic": "جدتي",
+						"english": "my grandmother",
+						"transliteration": "gidditi"
+					},
+					{
+						"arabic": "في",
+						"english": "in",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "البيت",
+						"english": "the house",
+						"transliteration": "il-beet"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"paternal aunt"
+			],
+			"targetWords": [
+				"paternal aunt"
+			],
+			"prompt": {
+				"arabic": "مين دي؟",
+				"arabicTashkeel": "مِين دِي؟",
+				"english": "Who is she?",
+				"transliteration": "meen di?",
+				"wordAlignments": [
+					{
+						"arabic": "مين",
+						"english": "who",
+						"transliteration": "meen"
+					},
+					{
+						"arabic": "دي؟",
+						"english": "this (f)",
+						"transliteration": "di?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "دي عمتي",
+				"arabicTashkeel": "دِي عَمِّتِي",
+				"english": "She's my aunt, my father's sister.",
+				"transliteration": "di 'ammiti",
+				"wordAlignments": [
+					{
+						"arabic": "دي",
+						"english": "this (f)",
+						"transliteration": "di"
+					},
+					{
+						"arabic": "عمتي",
+						"english": "my aunt (father's side)",
+						"transliteration": "'ammiti"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"maternal uncle"
+			],
+			"targetWords": [
+				"maternal uncle"
+			],
+			"prompt": {
+				"arabic": "مين ده؟",
+				"arabicTashkeel": "مِين دَه؟",
+				"english": "Who is this?",
+				"transliteration": "meen da?",
+				"wordAlignments": [
+					{
+						"arabic": "مين",
+						"english": "who",
+						"transliteration": "meen"
+					},
+					{
+						"arabic": "ده؟",
+						"english": "this (m)",
+						"transliteration": "da?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ده خالي",
+				"arabicTashkeel": "دَه خَالِي",
+				"english": "This is my uncle, my mother's brother.",
+				"transliteration": "da khaali",
+				"wordAlignments": [
+					{
+						"arabic": "ده",
+						"english": "this (m)",
+						"transliteration": "da"
+					},
+					{
+						"arabic": "خالي",
+						"english": "my uncle (mother's side)",
+						"transliteration": "khaali"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"son",
+				"daughter"
+			],
+			"targetWords": [
+				"son",
+				"daughter"
+			],
+			"prompt": {
+				"arabic": "عندك عيال؟",
+				"arabicTashkeel": "عَنْدَك عِيَال؟",
+				"english": "Do you have children?",
+				"transliteration": "'andak 'iyaal?",
+				"wordAlignments": [
+					{
+						"arabic": "عندك",
+						"english": "you have",
+						"transliteration": "'andak"
+					},
+					{
+						"arabic": "عيال؟",
+						"english": "kids",
+						"transliteration": "'iyaal?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "عندي ابن وبنت",
+				"arabicTashkeel": "عَنْدِي اِبْن وِبِنْت",
+				"english": "I have a son and a daughter.",
+				"transliteration": "'andi ibn w-bint",
+				"wordAlignments": [
+					{
+						"arabic": "عندي",
+						"english": "I have",
+						"transliteration": "'andi"
+					},
+					{
+						"arabic": "ابن",
+						"english": "son",
+						"transliteration": "ibn"
+					},
+					{
+						"arabic": "وبنت",
+						"english": "and a daughter",
+						"transliteration": "w-bint"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"family"
+			],
+			"targetWords": [
+				"family"
+			],
+			"prompt": {
+				"arabic": "عيلتك كبيرة؟",
+				"arabicTashkeel": "عِيلْتَك كْبِيرَة؟",
+				"english": "Is your family big?",
+				"transliteration": "'eeltak kbeera?",
+				"wordAlignments": [
+					{
+						"arabic": "عيلتك",
+						"english": "your family",
+						"transliteration": "'eeltak"
+					},
+					{
+						"arabic": "كبيرة؟",
+						"english": "big",
+						"transliteration": "kbeera?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه عيلتي كبيرة",
+				"arabicTashkeel": "أَيْوَه عِيلْتِي كْبِيرَة",
+				"english": "Yes, my family is big.",
+				"transliteration": "aywa 'eelti kbeera",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "عيلتي",
+						"english": "my family",
+						"transliteration": "'eelti"
+					},
+					{
+						"arabic": "كبيرة",
+						"english": "big",
+						"transliteration": "kbeera"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're visiting your friend Salma at home. She's showing you family photos and wants to hear about your family too.",
+		"studentRole": "a guest",
+		"otherRole": "Salma, your friend",
+		"goalEnglish": "Talk about your family and ask about hers.",
+		"missions": [
+			"Tell Salma who is in your family",
+			"Ask about someone in her photos"
+		],
+		"targetWords": [
+			"father",
+			"mother",
+			"brother",
+			"sister",
+			"family"
+		]
+	}
+}

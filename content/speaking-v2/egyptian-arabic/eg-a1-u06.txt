@@ -1,0 +1,99 @@
+# eg-a1-u06 Numbers from 11 to 100 (A1)
+@roles a=Amm Sayed (a taxi driver) ; b=You ; learner=b
+
+@conversation How old?
+a: My son is eleven and my daughter is twelve. = eleven; twelve
+اِبْنِي / ibni / my son | عَنْدُه / 'andu / he has | حَدَشَر / hadashar / eleven | سَنَة / sana / year | وِبِنْتِي / w-binti / and my daughter | اِتْنَاشَر / itnaashar / twelve
+b: My brother is fifteen. = fifteen
+أَخُويَا / akhooya / my brother | عَنْدُه / 'andu / he has | خَمَسْتَاشَر / khamastaashar / fifteen | سَنَة / sana / year
+a: And you? Twenty? = twenty
+وِانْتَ؟ / w-inta? / and you | عِشْرِين؟ / 'ishreen? / twenty
+b: Yes, twenty. = twenty
+أَيْوَه / aywa / yes | عِشْرِين / 'ishreen / twenty
+?: How old is the driver's daughter? | Eleven | *Twelve | Fifteen | Twenty
+
+@conversation The fare
+a: Sixty pounds. = sixty
+سِتِّين / sitteen / sixty | جِنِيه / gineeh / pounds
+b: Sixty? No, thirty. = sixty; thirty
+سِتِّين؟ / sitteen? / sixty | لَأ / la' / no | تَلَاتِين / talaateen / thirty
+a: Fifty. = fifty
+خَمْسِين / khamseen / fifty
+b: Forty. = forty
+أَرْبِعِين / arbi'een / forty
+a: OK, forty. = forty
+مَاشِي / maashi / OK | أَرْبِعِين / arbi'een / forty
+?: What fare do they agree on? | Sixty | Fifty | *Forty | Thirty
+
+@conversation The jacket
+b: This jacket is ninety? = ninety
+الْجَاكِت / il-jakit / the jacket | دَه / da / this | بِتِسْعِين؟ / bi-tis'een? / for ninety
+a: No, a hundred. = one hundred
+لَأ / la' / no | بِمِيَّة / bi-meyya / for a hundred
+b: Seventy. = seventy
+بِسَبْعِين / bi-sab'een / for seventy
+a: Eighty, final price. = eighty
+بِتَمَانِين / bi-tamaneen / for eighty | وِخَلَاص / w-khalaas / and that's it
+b: OK, eighty. = eighty
+مَاشِي / maashi / OK | تَمَانِين / tamaneen / eighty
+?: How much does the jacket cost in the end? | Ninety | A hundred | Seventy | *Eighty
+
+@conversation What's your number?
+a: What's your number? = number; how many?
+رَقَمَك / ra'amak / your number | كَام؟ / kaam? / how much
+b: Eleven, twelve, twenty. = eleven; twelve; twenty
+حَدَشَر / hadashar / eleven | اِتْنَاشَر / itnaashar / twelve | عِشْرِين / 'ishreen / twenty
+a: Twelve or twenty? = twelve; twenty
+اِتْنَاشَر / itnaashar / twelve | وَلَّا / walla / or | عِشْرِين؟ / 'ishreen? / twenty
+b: Twelve, then twenty. = twelve; twenty
+اِتْنَاشَر / itnaashar / twelve | وِبَعْدِين / w-ba'deen / and then | عِشْرِين / 'ishreen / twenty
+
+@exchange
+>: How old are you? = how many?
+عَنْدَك / 'andak / you have | كَام / kaam / how many | سَنَة؟ / sana? / years
+<: I'm twenty. = twenty
+عَنْدِي / 'andi / I have | عِشْرِين / 'ishreen / twenty | سَنَة / sana / years
+
+@exchange
+>: How many students are there? = how many?
+كَام / kaam / how many | طَالِب؟ / taalib? / student
+<: Thirty students. = thirty
+تَلَاتِين / talaateen / thirty | طَالِب / taalib / student
+
+@exchange
+>: How much is the shirt? =
+الْقَمِيص / il-'amees / the shirt | بِكَام؟ / bikaam? / how much
+<: Fifty pounds. = fifty
+بِخَمْسِين / bi-khamseen / for fifty | جِنِيه / gineeh / pounds
+
+@exchange
+>: What's your room number? = number
+رَقَم / ra'am / number | أُوضْتَك / odtak / your room | كَام؟ / kaam? / what
+<: My room number is twelve. = number; twelve
+رَقَم / ra'am / number | أُوضْتِي / odti / my room | اِتْنَاشَر / itnaashar / twelve
+
+@exchange
+>: Sixty? = sixty
+سِتِّين؟ / sitteen? / sixty
+<: No, seventy. = seventy
+لَأ / la' / no | سَبْعِين / sab'een / seventy
+
+@exchange
+>: A hundred? = one hundred
+بِمِيَّة؟ / bi-meyya? / for a hundred
+<: No, ninety. = ninety
+لَأ / la' / no | بِتِسْعِين / bi-tis'een / for ninety
+
+@exchange
+>: Is your brother fifteen? = fifteen
+أَخُوك / akhook / your brother | عَنْدُه / 'andu / he has | خَمَسْتَاشَر؟ / khamastaashar? / fifteen
+<: No, he's eleven. = eleven
+لَأ / la' / no | عَنْدُه / 'andu / he has | حَدَشَر / hadashar / eleven
+
+@roleplay
+situation: You get into a taxi in downtown Cairo and need to agree on the fare before you go.
+studentRole: a passenger
+otherRole: Amm Sayed, a chatty taxi driver
+goalEnglish: Agree on a fair price for the ride.
+missions: Ask the driver how much the ride is ; Offer a lower price and agree on one
+targetWords: fifty ; forty ; thirty ; one hundred

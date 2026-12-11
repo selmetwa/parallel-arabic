@@ -1,0 +1,98 @@
+# eg-a1-u05 Numbers from 1 to 10 (A1)
+@roles a=Hamada (the juice seller) ; b=You ; learner=b
+
+@conversation At the juice stand
+b: One mango juice, please. = one
+وَاحِد / waahid / one | مَانْجَا / manga / mango | لَوْ / law / if | سَمَحْت / samaht / you allow
+a: One or two? = one; two
+وَاحِد / waahid / one | وَلَّا / walla / or | اِتْنِين؟ / itneen? / two
+b: Two, and one cup of tea. = two; one (feminine)
+اِتْنِين / itneen / two | وِكُبَّايَة / w-kubbaaya / and a cup | شَاي / shaay / tea | وَاحْدَة / wahda / one (f)
+a: So that's three. = three
+يِبْقَى / yib'a / so it's | تَلَاتَة / talaata / three
+?: How many mango juices does the customer order? | One | *Two | Three | Four
+
+@conversation My phone number
+a: What's your number? =
+رَقَمَك / ra'amak / your number | إِيه؟ / eh? / what
+b: Four, five, six, seven. = four; five; six; seven
+أَرْبَعَة / arba'a / four | خَمْسَة / khamsa / five | سِتَّة / sitta / six | سَبْعَة / sab'a / seven
+a: Four, five, six, seven? = four; five; six; seven
+أَرْبَعَة / arba'a / four | خَمْسَة / khamsa / five | سِتَّة / sitta / six | سَبْعَة / sab'a / seven
+b: Yes, then three, two, one. = three; two; one
+أَيْوَه / aywa / yes | وِبَعْدِين / w-ba'deen / and then | تَلَاتَة / talaata / three | اِتْنِين / itneen / two | وَاحِد / waahid / one
+?: What comes after "seven" in the number? | *Three, two, one | One, two, three | Five, six | Nothing
+
+@conversation How many oranges?
+a: How many oranges do you want? = how many/much?
+عَايِز / 'aayiz / you want | كَام / kaam / how many | بُرْتُقَانَة؟ / burtu'aana? / orange
+b: Eight. = eight
+تَمَنْيَة / tamanya / eight
+a: Eight? Take nine, or ten. = eight; nine; ten
+تَمَنْيَة؟ / tamanya? / eight | خُد / khud / take | تِسْعَة / tis'a / nine | وَلَّا / walla / or | عَشَرَة / 'ashara / ten
+b: OK, ten. = ten
+مَاشِي / maashi / OK | عَشَرَة / 'ashara / ten
+?: How many oranges does the customer take in the end? | Eight | Nine | *Ten | Seven
+
+@conversation How much is it?
+b: How much is this? = how much (price)?
+دَه / da / this | بِكَام؟ / bikaam? / how much
+a: Ten pounds. = ten; pound (Egyptian currency)
+بِعَشَرَة / bi-'ashara / for ten | جِنِيه / gineeh / pounds
+b: Ten? Seven pounds. = ten; seven; pound (Egyptian currency)
+عَشَرَة؟ / 'ashara? / ten | سَبْعَة / sab'a / seven | جِنِيه / gineeh / pounds
+a: Fine, eight pounds. = eight; pound (Egyptian currency)
+خَلَاص / khalaas / fine | تَمَنْيَة / tamanya / eight | جِنِيه / gineeh / pounds
+b: Deal. =
+مَاشِي / maashi / OK
+?: What price do they agree on? | Ten pounds | Seven pounds | *Eight pounds | Nine pounds
+
+@exchange
+>: How many? = how many/much?
+كَام؟ / kaam? / how many
+<: Three. = three
+تَلَاتَة / talaata / three
+
+@exchange
+>: One or two? = one; two
+وَاحِد / waahid / one | وَلَّا / walla / or | اِتْنِين؟ / itneen? / two
+<: Two, please. = two
+اِتْنِين / itneen / two | لَوْ / law / if | سَمَحْت / samaht / you allow
+
+@exchange
+>: How many cups? = how many/much?
+كَام / kaam / how many | كُبَّايَة؟ / kubbaaya? / cup
+<: One cup. = one (feminine)
+كُبَّايَة / kubbaaya / cup | وَاحْدَة / wahda / one (f)
+
+@exchange
+>: How many brothers do you have? = how many/much?
+عَنْدَك / 'andak / you have | كَام / kaam / how many | أَخ؟ / akh? / brother
+<: I have four. = four
+عَنْدِي / 'andi / I have | أَرْبَعَة / arba'a / four
+
+@exchange
+>: Six or seven? = six; seven
+سِتَّة / sitta / six | وَلَّا / walla / or | سَبْعَة؟ / sab'a? / seven
+<: Seven. = seven
+سَبْعَة / sab'a / seven
+
+@exchange
+>: How much is the bread? = how much (price)?
+الْعِيش / il-'eesh / the bread | بِكَام؟ / bikaam? / how much
+<: Five pounds. = five; pound (Egyptian currency)
+خَمْسَة / khamsa / five | جِنِيه / gineeh / pounds
+
+@exchange
+>: How much is this? = how much (price)?
+دَه / da / this | بِكَام؟ / bikaam? / how much
+<: Nine pounds. = nine; pound (Egyptian currency)
+تِسْعَة / tis'a / nine | جِنِيه / gineeh / pounds
+
+@roleplay
+situation: You're at a fruit stall in a Cairo street market, buying fruit for the week.
+studentRole: a shopper
+otherRole: a friendly fruit seller
+goalEnglish: Buy some fruit and agree on a price.
+missions: Ask how much something costs ; Say how many you want and agree on a price
+targetWords: how much (price)? ; pound (Egyptian currency) ; how many/much? ; five ; ten

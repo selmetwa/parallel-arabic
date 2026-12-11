@@ -1,0 +1,927 @@
+{
+	"roles": {
+		"a": "Hoda (your host mother)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "In the living room",
+			"targetWords": [
+				"This is a book.",
+				"this (masculine)",
+				"this (feminine)",
+				"these (plural)"
+			],
+			"lines": [
+				{
+					"arabic": "ده كتاب",
+					"arabicTashkeel": "دَه كِتَاب",
+					"english": "This is a book.",
+					"transliteration": "da kitaab",
+					"wordAlignments": [
+						{
+							"arabic": "ده",
+							"english": "this (m)",
+							"transliteration": "da"
+						},
+						{
+							"arabic": "كتاب",
+							"english": "book",
+							"transliteration": "kitaab"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"This is a book.",
+						"this (masculine)"
+					]
+				},
+				{
+					"arabic": "الكتاب ده حلو",
+					"arabicTashkeel": "الْكِتَاب دَه حِلْو",
+					"english": "This book is nice.",
+					"transliteration": "il-kitaab da hilw",
+					"wordAlignments": [
+						{
+							"arabic": "الكتاب",
+							"english": "the book",
+							"transliteration": "il-kitaab"
+						},
+						{
+							"arabic": "ده",
+							"english": "this (m)",
+							"transliteration": "da"
+						},
+						{
+							"arabic": "حلو",
+							"english": "nice",
+							"transliteration": "hilw"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"this (masculine)"
+					]
+				},
+				{
+					"arabic": "ودي شنطتي",
+					"arabicTashkeel": "وِدِي شَنْطِتِي",
+					"english": "And this is my bag.",
+					"transliteration": "w-di shantiti",
+					"wordAlignments": [
+						{
+							"arabic": "ودي",
+							"english": "and this (f)",
+							"transliteration": "w-di"
+						},
+						{
+							"arabic": "شنطتي",
+							"english": "my bag",
+							"transliteration": "shantiti"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"this (feminine)"
+					]
+				},
+				{
+					"arabic": "ودول؟",
+					"arabicTashkeel": "وِدُول؟",
+					"english": "And these?",
+					"transliteration": "w-dool?",
+					"wordAlignments": [
+						{
+							"arabic": "ودول؟",
+							"english": "and these",
+							"transliteration": "w-dool?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"these (plural)"
+					]
+				},
+				{
+					"arabic": "دول كتبي",
+					"arabicTashkeel": "دُول كُتُبِي",
+					"english": "These are my books.",
+					"transliteration": "dool kutubi",
+					"wordAlignments": [
+						{
+							"arabic": "دول",
+							"english": "these",
+							"transliteration": "dool"
+						},
+						{
+							"arabic": "كتبي",
+							"english": "my books",
+							"transliteration": "kutubi"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"these (plural)"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does Hoda show first?",
+				"options": [
+					"A bag",
+					"A book",
+					"A pen",
+					"A table"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Family photos",
+			"targetWords": [
+				"Who is this (masculine)?",
+				"this (masculine)",
+				"Who is this (feminine)?",
+				"this (feminine)",
+				"these (plural)",
+				"These are boys.",
+				"This is a bag."
+			],
+			"lines": [
+				{
+					"arabic": "مين ده؟",
+					"arabicTashkeel": "مِين دَه؟",
+					"english": "Who is this?",
+					"transliteration": "meen da?",
+					"wordAlignments": [
+						{
+							"arabic": "مين",
+							"english": "who",
+							"transliteration": "meen"
+						},
+						{
+							"arabic": "ده؟",
+							"english": "this (m)",
+							"transliteration": "da?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Who is this (masculine)?"
+					]
+				},
+				{
+					"arabic": "ده علي ابني",
+					"arabicTashkeel": "دَه عَلِي اِبْنِي",
+					"english": "This is Ali, my son.",
+					"transliteration": "da ali ibni",
+					"wordAlignments": [
+						{
+							"arabic": "ده",
+							"english": "this (m)",
+							"transliteration": "da"
+						},
+						{
+							"arabic": "علي",
+							"english": "Ali",
+							"transliteration": "ali"
+						},
+						{
+							"arabic": "ابني",
+							"english": "my son",
+							"transliteration": "ibni"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"this (masculine)"
+					]
+				},
+				{
+					"arabic": "ومين دي؟",
+					"arabicTashkeel": "وِمِين دِي؟",
+					"english": "And who is this?",
+					"transliteration": "w-meen di?",
+					"wordAlignments": [
+						{
+							"arabic": "ومين",
+							"english": "and who",
+							"transliteration": "w-meen"
+						},
+						{
+							"arabic": "دي؟",
+							"english": "this (f)",
+							"transliteration": "di?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Who is this (feminine)?"
+					]
+				},
+				{
+					"arabic": "دي سلمى بنتي",
+					"arabicTashkeel": "دِي سَلْمَى بِنْتِي",
+					"english": "This is Salma, my daughter.",
+					"transliteration": "di salma binti",
+					"wordAlignments": [
+						{
+							"arabic": "دي",
+							"english": "this (f)",
+							"transliteration": "di"
+						},
+						{
+							"arabic": "سلمى",
+							"english": "Salma",
+							"transliteration": "salma"
+						},
+						{
+							"arabic": "بنتي",
+							"english": "my daughter",
+							"transliteration": "binti"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"this (feminine)"
+					]
+				},
+				{
+					"arabic": "ودول؟",
+					"arabicTashkeel": "وِدُول؟",
+					"english": "And these?",
+					"transliteration": "w-dool?",
+					"wordAlignments": [
+						{
+							"arabic": "ودول؟",
+							"english": "and these",
+							"transliteration": "w-dool?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"these (plural)"
+					]
+				},
+				{
+					"arabic": "دول ولاد الشارع",
+					"arabicTashkeel": "دُول وِلَاد الشَّارِع",
+					"english": "These are boys from our street.",
+					"transliteration": "dool wilaad ish-shaari'",
+					"wordAlignments": [
+						{
+							"arabic": "دول",
+							"english": "these",
+							"transliteration": "dool"
+						},
+						{
+							"arabic": "ولاد",
+							"english": "boys",
+							"transliteration": "wilaad"
+						},
+						{
+							"arabic": "الشارع",
+							"english": "the street",
+							"transliteration": "ish-shaari'"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"These are boys."
+					]
+				},
+				{
+					"arabic": "ودي شنطة بتاعتك؟",
+					"arabicTashkeel": "وِدِي شَنْطَة بِتَاعْتِك؟",
+					"english": "And this is a bag... is it yours?",
+					"transliteration": "w-di shanta bitaa'tik?",
+					"wordAlignments": [
+						{
+							"arabic": "ودي",
+							"english": "and this (f)",
+							"transliteration": "w-di"
+						},
+						{
+							"arabic": "شنطة",
+							"english": "bag",
+							"transliteration": "shanta"
+						},
+						{
+							"arabic": "بتاعتك؟",
+							"english": "yours (f)",
+							"transliteration": "bitaa'tik?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"This is a bag."
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Who is Salma?",
+				"options": [
+					"Hoda's sister",
+					"Hoda's daughter",
+					"A neighbor",
+					"A student"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "At the market",
+			"targetWords": [
+				"What is this (masculine)?",
+				"this (masculine)",
+				"What is this (feminine)?",
+				"this (feminine)",
+				"What are these (plural)?",
+				"these (plural)",
+				"Who are these (plural)?"
+			],
+			"lines": [
+				{
+					"arabic": "إيه ده؟",
+					"arabicTashkeel": "إِيه دَه؟",
+					"english": "What is this?",
+					"transliteration": "eh da?",
+					"wordAlignments": [
+						{
+							"arabic": "إيه",
+							"english": "what",
+							"transliteration": "eh"
+						},
+						{
+							"arabic": "ده؟",
+							"english": "this (m)",
+							"transliteration": "da?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"What is this (masculine)?"
+					]
+				},
+				{
+					"arabic": "ده فانوس",
+					"arabicTashkeel": "دَه فَانُوس",
+					"english": "This is a lantern.",
+					"transliteration": "da fanoos",
+					"wordAlignments": [
+						{
+							"arabic": "ده",
+							"english": "this (m)",
+							"transliteration": "da"
+						},
+						{
+							"arabic": "فانوس",
+							"english": "lantern",
+							"transliteration": "fanoos"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"this (masculine)"
+					]
+				},
+				{
+					"arabic": "وإيه دي؟",
+					"arabicTashkeel": "وِإِيه دِي؟",
+					"english": "And what is this?",
+					"transliteration": "w-eh di?",
+					"wordAlignments": [
+						{
+							"arabic": "وإيه",
+							"english": "and what",
+							"transliteration": "w-eh"
+						},
+						{
+							"arabic": "دي؟",
+							"english": "this (f)",
+							"transliteration": "di?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"What is this (feminine)?"
+					]
+				},
+				{
+					"arabic": "دي صينية",
+					"arabicTashkeel": "دِي صِينِيَّة",
+					"english": "This is a tray.",
+					"transliteration": "di siniyya",
+					"wordAlignments": [
+						{
+							"arabic": "دي",
+							"english": "this (f)",
+							"transliteration": "di"
+						},
+						{
+							"arabic": "صينية",
+							"english": "tray",
+							"transliteration": "siniyya"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"this (feminine)"
+					]
+				},
+				{
+					"arabic": "إيه دول؟",
+					"arabicTashkeel": "إِيه دُول؟",
+					"english": "What are these?",
+					"transliteration": "eh dool?",
+					"wordAlignments": [
+						{
+							"arabic": "إيه",
+							"english": "what",
+							"transliteration": "eh"
+						},
+						{
+							"arabic": "دول؟",
+							"english": "these",
+							"transliteration": "dool?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"What are these (plural)?"
+					]
+				},
+				{
+					"arabic": "دول فناجين",
+					"arabicTashkeel": "دُول فَنَاجِين",
+					"english": "These are cups.",
+					"transliteration": "dool fanageen",
+					"wordAlignments": [
+						{
+							"arabic": "دول",
+							"english": "these",
+							"transliteration": "dool"
+						},
+						{
+							"arabic": "فناجين",
+							"english": "cups",
+							"transliteration": "fanageen"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"these (plural)"
+					]
+				},
+				{
+					"arabic": "ومين دول؟",
+					"arabicTashkeel": "وِمِين دُول؟",
+					"english": "And who are these?",
+					"transliteration": "w-meen dool?",
+					"wordAlignments": [
+						{
+							"arabic": "ومين",
+							"english": "and who",
+							"transliteration": "w-meen"
+						},
+						{
+							"arabic": "دول؟",
+							"english": "these",
+							"transliteration": "dool?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Who are these (plural)?"
+					]
+				},
+				{
+					"arabic": "دول أصحاب المحل",
+					"arabicTashkeel": "دُول أَصْحَاب الْمَحَلّ",
+					"english": "These are the shop owners.",
+					"transliteration": "dool ashaab il-mahall",
+					"wordAlignments": [
+						{
+							"arabic": "دول",
+							"english": "these",
+							"transliteration": "dool"
+						},
+						{
+							"arabic": "أصحاب",
+							"english": "owners",
+							"transliteration": "ashaab"
+						},
+						{
+							"arabic": "المحل",
+							"english": "the shop",
+							"transliteration": "il-mahall"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"these (plural)"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What are the cups called here?",
+				"options": [
+					"fanoos",
+					"siniyya",
+					"fanageen",
+					"kitaab"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "At the desk",
+			"targetWords": [
+				"What is this (masculine)?",
+				"This is a pen.",
+				"this (feminine)",
+				"This is a table."
+			],
+			"lines": [
+				{
+					"arabic": "إيه ده؟",
+					"arabicTashkeel": "إِيه دَه؟",
+					"english": "What is this?",
+					"transliteration": "eh da?",
+					"wordAlignments": [
+						{
+							"arabic": "إيه",
+							"english": "what",
+							"transliteration": "eh"
+						},
+						{
+							"arabic": "ده؟",
+							"english": "this (m)",
+							"transliteration": "da?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"What is this (masculine)?"
+					]
+				},
+				{
+					"arabic": "ده قلم",
+					"arabicTashkeel": "دَه قَلَم",
+					"english": "This is a pen.",
+					"transliteration": "da 'alam",
+					"wordAlignments": [
+						{
+							"arabic": "ده",
+							"english": "this (m)",
+							"transliteration": "da"
+						},
+						{
+							"arabic": "قلم",
+							"english": "pen",
+							"transliteration": "'alam"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"This is a pen."
+					]
+				},
+				{
+					"arabic": "ودي؟",
+					"arabicTashkeel": "وِدِي؟",
+					"english": "And this?",
+					"transliteration": "w-di?",
+					"wordAlignments": [
+						{
+							"arabic": "ودي؟",
+							"english": "and this (f)",
+							"transliteration": "w-di?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"this (feminine)"
+					]
+				},
+				{
+					"arabic": "دي ترابيزة",
+					"arabicTashkeel": "دِي تَرَابِيزَة",
+					"english": "This is a table.",
+					"transliteration": "di tarabeeza",
+					"wordAlignments": [
+						{
+							"arabic": "دي",
+							"english": "this (f)",
+							"transliteration": "di"
+						},
+						{
+							"arabic": "ترابيزة",
+							"english": "table",
+							"transliteration": "tarabeeza"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"This is a table."
+					]
+				}
+			]
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"This is a book."
+			],
+			"targetWords": [
+				"What is this (masculine)?",
+				"This is a book."
+			],
+			"prompt": {
+				"arabic": "إيه ده؟",
+				"arabicTashkeel": "إِيه دَه؟",
+				"english": "What is this?",
+				"transliteration": "eh da?",
+				"wordAlignments": [
+					{
+						"arabic": "إيه",
+						"english": "what",
+						"transliteration": "eh"
+					},
+					{
+						"arabic": "ده؟",
+						"english": "this (m)",
+						"transliteration": "da?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ده كتاب",
+				"arabicTashkeel": "دَه كِتَاب",
+				"english": "This is a book.",
+				"transliteration": "da kitaab",
+				"wordAlignments": [
+					{
+						"arabic": "ده",
+						"english": "this (m)",
+						"transliteration": "da"
+					},
+					{
+						"arabic": "كتاب",
+						"english": "book",
+						"transliteration": "kitaab"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"This is a bag."
+			],
+			"targetWords": [
+				"What is this (feminine)?",
+				"This is a bag."
+			],
+			"prompt": {
+				"arabic": "إيه دي؟",
+				"arabicTashkeel": "إِيه دِي؟",
+				"english": "What is this?",
+				"transliteration": "eh di?",
+				"wordAlignments": [
+					{
+						"arabic": "إيه",
+						"english": "what",
+						"transliteration": "eh"
+					},
+					{
+						"arabic": "دي؟",
+						"english": "this (f)",
+						"transliteration": "di?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "دي شنطة",
+				"arabicTashkeel": "دِي شَنْطَة",
+				"english": "This is a bag.",
+				"transliteration": "di shanta",
+				"wordAlignments": [
+					{
+						"arabic": "دي",
+						"english": "this (f)",
+						"transliteration": "di"
+					},
+					{
+						"arabic": "شنطة",
+						"english": "bag",
+						"transliteration": "shanta"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"this (masculine)"
+			],
+			"targetWords": [
+				"Who is this (masculine)?",
+				"this (masculine)"
+			],
+			"prompt": {
+				"arabic": "مين ده؟",
+				"arabicTashkeel": "مِين دَه؟",
+				"english": "Who is this?",
+				"transliteration": "meen da?",
+				"wordAlignments": [
+					{
+						"arabic": "مين",
+						"english": "who",
+						"transliteration": "meen"
+					},
+					{
+						"arabic": "ده؟",
+						"english": "this (m)",
+						"transliteration": "da?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ده أخويا",
+				"arabicTashkeel": "دَه أَخُويَا",
+				"english": "This is my brother.",
+				"transliteration": "da akhooya",
+				"wordAlignments": [
+					{
+						"arabic": "ده",
+						"english": "this (m)",
+						"transliteration": "da"
+					},
+					{
+						"arabic": "أخويا",
+						"english": "my brother",
+						"transliteration": "akhooya"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"These are boys."
+			],
+			"targetWords": [
+				"Who are these (plural)?",
+				"These are boys."
+			],
+			"prompt": {
+				"arabic": "مين دول؟",
+				"arabicTashkeel": "مِين دُول؟",
+				"english": "Who are these?",
+				"transliteration": "meen dool?",
+				"wordAlignments": [
+					{
+						"arabic": "مين",
+						"english": "who",
+						"transliteration": "meen"
+					},
+					{
+						"arabic": "دول؟",
+						"english": "these",
+						"transliteration": "dool?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "دول ولاد",
+				"arabicTashkeel": "دُول وِلَاد",
+				"english": "These are boys.",
+				"transliteration": "dool wilaad",
+				"wordAlignments": [
+					{
+						"arabic": "دول",
+						"english": "these",
+						"transliteration": "dool"
+					},
+					{
+						"arabic": "ولاد",
+						"english": "boys",
+						"transliteration": "wilaad"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"This is a pen."
+			],
+			"targetWords": [
+				"What is this (masculine)?",
+				"This is a pen."
+			],
+			"prompt": {
+				"arabic": "إيه ده؟",
+				"arabicTashkeel": "إِيه دَه؟",
+				"english": "What is this?",
+				"transliteration": "eh da?",
+				"wordAlignments": [
+					{
+						"arabic": "إيه",
+						"english": "what",
+						"transliteration": "eh"
+					},
+					{
+						"arabic": "ده؟",
+						"english": "this (m)",
+						"transliteration": "da?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ده قلم",
+				"arabicTashkeel": "دَه قَلَم",
+				"english": "This is a pen.",
+				"transliteration": "da 'alam",
+				"wordAlignments": [
+					{
+						"arabic": "ده",
+						"english": "this (m)",
+						"transliteration": "da"
+					},
+					{
+						"arabic": "قلم",
+						"english": "pen",
+						"transliteration": "'alam"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"This is a table."
+			],
+			"targetWords": [
+				"What is this (feminine)?",
+				"This is a table."
+			],
+			"prompt": {
+				"arabic": "إيه دي؟",
+				"arabicTashkeel": "إِيه دِي؟",
+				"english": "What is this?",
+				"transliteration": "eh di?",
+				"wordAlignments": [
+					{
+						"arabic": "إيه",
+						"english": "what",
+						"transliteration": "eh"
+					},
+					{
+						"arabic": "دي؟",
+						"english": "this (f)",
+						"transliteration": "di?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "دي ترابيزة",
+				"arabicTashkeel": "دِي تَرَابِيزَة",
+				"english": "This is a table.",
+				"transliteration": "di tarabeeza",
+				"wordAlignments": [
+					{
+						"arabic": "دي",
+						"english": "this (f)",
+						"transliteration": "di"
+					},
+					{
+						"arabic": "ترابيزة",
+						"english": "table",
+						"transliteration": "tarabeeza"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're browsing a small shop in Khan el-Khalili. The shop owner is happy to tell you about everything on the shelves.",
+		"studentRole": "a curious visitor",
+		"otherRole": "a friendly shop owner",
+		"goalEnglish": "Find out what the things in the shop are.",
+		"missions": [
+			"Ask what one thing is (da or di)",
+			"Ask what several things are (dool)"
+		],
+		"targetWords": [
+			"What is this (masculine)?",
+			"What is this (feminine)?",
+			"What are these (plural)?",
+			"this (masculine)"
+		]
+	}
+}

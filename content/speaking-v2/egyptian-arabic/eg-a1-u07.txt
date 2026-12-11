@@ -1,0 +1,94 @@
+# eg-a1-u07 Family Members (A1)
+@roles a=Salma (a new friend) ; b=You ; learner=b
+
+@conversation My parents
+a: Is this your father? = father
+دَه / da / this | أَبُوك؟ / aboog? / your father
+b: Yes, my father, and this is my mother. = father; mother
+أَيْوَه / aywa / yes | أَبُويَا / abooya / my father | وِدِي / w-di / and this | أُمِّي / ommi / my mother
+a: Do you have a brother? = brother
+عَنْدَك / 'andak / you have | أَخ؟ / akh? / brother
+b: Yes, one brother and one sister. = brother; sister
+أَيْوَه / aywa / yes | أَخ / akh / brother | وَاحِد / waahid / one | وِأُخْت / w-okht / and a sister | وَاحْدَة / wahda / one
+?: How many sisters do you have? | None | *One | Two | Three
+
+@conversation Grandparents
+a: Who is this man? =
+مِين / meen / who | الرَّاجِل / ir-raagil / the man | دَه؟ / da? / this
+b: That's my grandfather, and my grandmother is next to him. = grandfather; grandmother
+دَه / da / this | جِدِّي / giddi / my grandfather | وِجَنْبُه / w-ganbu / and next to him | جِدِّتِي / gidditi / my grandmother
+a: And this? =
+وِدَه؟ / w-da? / and this
+b: My uncle and my aunt, on my father's side. = paternal uncle; paternal aunt
+عَمِّي / 'ammi / my uncle | وِعَمِّتِي / w-'ammiti / and my aunt
+?: Who is next to the grandfather? | The uncle | *The grandmother | The mother | The sister
+
+@conversation My mother's side
+a: Is this your uncle on your mother's side? = maternal uncle
+دَه / da / this | خَالَك؟ / khaalak? / your uncle (mother's side)
+b: Yes, my uncle, and this is my aunt. = maternal uncle; maternal aunt
+أَيْوَه / aywa / yes | خَالِي / khaali / my uncle | وِدِي / w-di / and this | خَالْتِي / khalti / my aunt
+a: Does she have kids? =
+عَنْدَهَا / 'andaha / she has | عِيَال؟ / 'iyaal? / kids
+b: A son and a daughter. = son; daughter
+عَنْدَهَا / 'andaha / she has | اِبْن / ibn / son | وِبِنْت / w-bint / and a daughter
+?: What kids does the aunt have? | Two sons | Two daughters | *A son and a daughter | No kids
+
+@conversation Big family
+a: Your family is big! = family
+عِيلْتَك / 'eeltak / your family | كْبِيرَة / kbeera / big
+b: Yes, my family is big. And yours? = family
+أَيْوَه / aywa / yes | عِيلْتِي / 'eelti / my family | كْبِيرَة / kbeera / big | وِانْتِي؟ / w-inti? / and you
+a: My family is small: my father, my mother and me. = family; father; mother
+عِيلْتِي / 'eelti / my family | صُغَيَّرَة / sughayyara / small | أَبُويَا / abooya / my father | وِأُمِّي / w-ommi / and my mother | وِأَنَا / w-ana / and me
+?: Who is in Salma's family? | *Her father, her mother and her | Six people | Her grandparents | Her uncle
+
+@exchange
+>: What's your father's name? = father
+أَبُوك / aboog / your father | اِسْمُه / ismu / his name | إِيه؟ / eh? / what
+<: My father's name is Hassan. = father
+أَبُويَا / abooya / my father | اِسْمُه / ismu / his name | حَسَن / hasan / Hassan
+
+@exchange
+>: Do you have a sister? = sister
+عَنْدَك / 'andak / you have | أُخْت؟ / okht? / sister
+<: Yes, I have one sister. = sister
+أَيْوَه / aywa / yes | عَنْدِي / 'andi / I have | أُخْت / okht / sister | وَاحْدَة / wahda / one
+
+@exchange
+>: Where's your grandmother? = grandmother
+جِدِّتَك / giddetak / your grandmother | فِين؟ / feen? / where
+<: My grandmother is at home. = grandmother
+جِدِّتِي / gidditi / my grandmother | فِي / fi / in | الْبِيت / il-beet / the house
+
+@exchange
+>: Who is she? =
+مِين / meen / who | دِي؟ / di? / this (f)
+<: She's my aunt, my father's sister. = paternal aunt
+دِي / di / this (f) | عَمِّتِي / 'ammiti / my aunt (father's side)
+
+@exchange
+>: Who is this? =
+مِين / meen / who | دَه؟ / da? / this (m)
+<: This is my uncle, my mother's brother. = maternal uncle
+دَه / da / this (m) | خَالِي / khaali / my uncle (mother's side)
+
+@exchange
+>: Do you have children? =
+عَنْدَك / 'andak / you have | عِيَال؟ / 'iyaal? / kids
+<: I have a son and a daughter. = son; daughter
+عَنْدِي / 'andi / I have | اِبْن / ibn / son | وِبِنْت / w-bint / and a daughter
+
+@exchange
+>: Is your family big? = family
+عِيلْتَك / 'eeltak / your family | كْبِيرَة؟ / kbeera? / big
+<: Yes, my family is big. = family
+أَيْوَه / aywa / yes | عِيلْتِي / 'eelti / my family | كْبِيرَة / kbeera / big
+
+@roleplay
+situation: You're visiting your friend Salma at home. She's showing you family photos and wants to hear about your family too.
+studentRole: a guest
+otherRole: Salma, your friend
+goalEnglish: Talk about your family and ask about hers.
+missions: Tell Salma who is in your family ; Ask about someone in her photos
+targetWords: father ; mother ; brother ; sister ; family

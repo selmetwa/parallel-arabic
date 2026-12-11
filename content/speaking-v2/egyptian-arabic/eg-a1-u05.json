@@ -1,0 +1,913 @@
+{
+	"roles": {
+		"a": "Hamada (the juice seller)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "At the juice stand",
+			"targetWords": [
+				"one",
+				"two",
+				"one (feminine)",
+				"three"
+			],
+			"lines": [
+				{
+					"arabic": "واحد مانجا لو سمحت",
+					"arabicTashkeel": "وَاحِد مَانْجَا لَوْ سَمَحْت",
+					"english": "One mango juice, please.",
+					"transliteration": "waahid manga law samaht",
+					"wordAlignments": [
+						{
+							"arabic": "واحد",
+							"english": "one",
+							"transliteration": "waahid"
+						},
+						{
+							"arabic": "مانجا",
+							"english": "mango",
+							"transliteration": "manga"
+						},
+						{
+							"arabic": "لو",
+							"english": "if",
+							"transliteration": "law"
+						},
+						{
+							"arabic": "سمحت",
+							"english": "you allow",
+							"transliteration": "samaht"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"one"
+					]
+				},
+				{
+					"arabic": "واحد ولا اتنين؟",
+					"arabicTashkeel": "وَاحِد وَلَّا اِتْنِين؟",
+					"english": "One or two?",
+					"transliteration": "waahid walla itneen?",
+					"wordAlignments": [
+						{
+							"arabic": "واحد",
+							"english": "one",
+							"transliteration": "waahid"
+						},
+						{
+							"arabic": "ولا",
+							"english": "or",
+							"transliteration": "walla"
+						},
+						{
+							"arabic": "اتنين؟",
+							"english": "two",
+							"transliteration": "itneen?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"one",
+						"two"
+					]
+				},
+				{
+					"arabic": "اتنين وكباية شاي واحدة",
+					"arabicTashkeel": "اِتْنِين وِكُبَّايَة شَاي وَاحْدَة",
+					"english": "Two, and one cup of tea.",
+					"transliteration": "itneen w-kubbaaya shaay wahda",
+					"wordAlignments": [
+						{
+							"arabic": "اتنين",
+							"english": "two",
+							"transliteration": "itneen"
+						},
+						{
+							"arabic": "وكباية",
+							"english": "and a cup",
+							"transliteration": "w-kubbaaya"
+						},
+						{
+							"arabic": "شاي",
+							"english": "tea",
+							"transliteration": "shaay"
+						},
+						{
+							"arabic": "واحدة",
+							"english": "one (f)",
+							"transliteration": "wahda"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"two",
+						"one (feminine)"
+					]
+				},
+				{
+					"arabic": "يبقى تلاتة",
+					"arabicTashkeel": "يِبْقَى تَلَاتَة",
+					"english": "So that's three.",
+					"transliteration": "yib'a talaata",
+					"wordAlignments": [
+						{
+							"arabic": "يبقى",
+							"english": "so it's",
+							"transliteration": "yib'a"
+						},
+						{
+							"arabic": "تلاتة",
+							"english": "three",
+							"transliteration": "talaata"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"three"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "How many mango juices does the customer order?",
+				"options": [
+					"One",
+					"Two",
+					"Three",
+					"Four"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "My phone number",
+			"targetWords": [
+				"four",
+				"five",
+				"six",
+				"seven",
+				"three",
+				"two",
+				"one"
+			],
+			"lines": [
+				{
+					"arabic": "رقمك إيه؟",
+					"arabicTashkeel": "رَقَمَك إِيه؟",
+					"english": "What's your number?",
+					"transliteration": "ra'amak eh?",
+					"wordAlignments": [
+						{
+							"arabic": "رقمك",
+							"english": "your number",
+							"transliteration": "ra'amak"
+						},
+						{
+							"arabic": "إيه؟",
+							"english": "what",
+							"transliteration": "eh?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "أربعة خمسة ستة سبعة",
+					"arabicTashkeel": "أَرْبَعَة خَمْسَة سِتَّة سَبْعَة",
+					"english": "Four, five, six, seven.",
+					"transliteration": "arba'a khamsa sitta sab'a",
+					"wordAlignments": [
+						{
+							"arabic": "أربعة",
+							"english": "four",
+							"transliteration": "arba'a"
+						},
+						{
+							"arabic": "خمسة",
+							"english": "five",
+							"transliteration": "khamsa"
+						},
+						{
+							"arabic": "ستة",
+							"english": "six",
+							"transliteration": "sitta"
+						},
+						{
+							"arabic": "سبعة",
+							"english": "seven",
+							"transliteration": "sab'a"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"four",
+						"five",
+						"six",
+						"seven"
+					]
+				},
+				{
+					"arabic": "أربعة خمسة ستة سبعة",
+					"arabicTashkeel": "أَرْبَعَة خَمْسَة سِتَّة سَبْعَة",
+					"english": "Four, five, six, seven?",
+					"transliteration": "arba'a khamsa sitta sab'a",
+					"wordAlignments": [
+						{
+							"arabic": "أربعة",
+							"english": "four",
+							"transliteration": "arba'a"
+						},
+						{
+							"arabic": "خمسة",
+							"english": "five",
+							"transliteration": "khamsa"
+						},
+						{
+							"arabic": "ستة",
+							"english": "six",
+							"transliteration": "sitta"
+						},
+						{
+							"arabic": "سبعة",
+							"english": "seven",
+							"transliteration": "sab'a"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"four",
+						"five",
+						"six",
+						"seven"
+					]
+				},
+				{
+					"arabic": "أيوه وبعدين تلاتة اتنين واحد",
+					"arabicTashkeel": "أَيْوَه وِبَعْدِين تَلَاتَة اِتْنِين وَاحِد",
+					"english": "Yes, then three, two, one.",
+					"transliteration": "aywa w-ba'deen talaata itneen waahid",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "وبعدين",
+							"english": "and then",
+							"transliteration": "w-ba'deen"
+						},
+						{
+							"arabic": "تلاتة",
+							"english": "three",
+							"transliteration": "talaata"
+						},
+						{
+							"arabic": "اتنين",
+							"english": "two",
+							"transliteration": "itneen"
+						},
+						{
+							"arabic": "واحد",
+							"english": "one",
+							"transliteration": "waahid"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"three",
+						"two",
+						"one"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What comes after \"seven\" in the number?",
+				"options": [
+					"Three, two, one",
+					"One, two, three",
+					"Five, six",
+					"Nothing"
+				],
+				"correctIndex": 0
+			}
+		},
+		{
+			"title": "How many oranges?",
+			"targetWords": [
+				"how many/much?",
+				"eight",
+				"nine",
+				"ten"
+			],
+			"lines": [
+				{
+					"arabic": "عايز كام برتقانة؟",
+					"arabicTashkeel": "عَايِز كَام بُرْتُقَانَة؟",
+					"english": "How many oranges do you want?",
+					"transliteration": "'aayiz kaam burtu'aana?",
+					"wordAlignments": [
+						{
+							"arabic": "عايز",
+							"english": "you want",
+							"transliteration": "'aayiz"
+						},
+						{
+							"arabic": "كام",
+							"english": "how many",
+							"transliteration": "kaam"
+						},
+						{
+							"arabic": "برتقانة؟",
+							"english": "orange",
+							"transliteration": "burtu'aana?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"how many/much?"
+					]
+				},
+				{
+					"arabic": "تمنية",
+					"arabicTashkeel": "تَمَنْيَة",
+					"english": "Eight.",
+					"transliteration": "tamanya",
+					"wordAlignments": [
+						{
+							"arabic": "تمنية",
+							"english": "eight",
+							"transliteration": "tamanya"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"eight"
+					]
+				},
+				{
+					"arabic": "تمنية؟ خد تسعة ولا عشرة",
+					"arabicTashkeel": "تَمَنْيَة؟ خُد تِسْعَة وَلَّا عَشَرَة",
+					"english": "Eight? Take nine, or ten.",
+					"transliteration": "tamanya? khud tis'a walla 'ashara",
+					"wordAlignments": [
+						{
+							"arabic": "تمنية؟",
+							"english": "eight",
+							"transliteration": "tamanya?"
+						},
+						{
+							"arabic": "خد",
+							"english": "take",
+							"transliteration": "khud"
+						},
+						{
+							"arabic": "تسعة",
+							"english": "nine",
+							"transliteration": "tis'a"
+						},
+						{
+							"arabic": "ولا",
+							"english": "or",
+							"transliteration": "walla"
+						},
+						{
+							"arabic": "عشرة",
+							"english": "ten",
+							"transliteration": "'ashara"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"eight",
+						"nine",
+						"ten"
+					]
+				},
+				{
+					"arabic": "ماشي عشرة",
+					"arabicTashkeel": "مَاشِي عَشَرَة",
+					"english": "OK, ten.",
+					"transliteration": "maashi 'ashara",
+					"wordAlignments": [
+						{
+							"arabic": "ماشي",
+							"english": "OK",
+							"transliteration": "maashi"
+						},
+						{
+							"arabic": "عشرة",
+							"english": "ten",
+							"transliteration": "'ashara"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"ten"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "How many oranges does the customer take in the end?",
+				"options": [
+					"Eight",
+					"Nine",
+					"Ten",
+					"Seven"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "How much is it?",
+			"targetWords": [
+				"how much (price)?",
+				"ten",
+				"pound (Egyptian currency)",
+				"seven",
+				"eight"
+			],
+			"lines": [
+				{
+					"arabic": "ده بكام؟",
+					"arabicTashkeel": "دَه بِكَام؟",
+					"english": "How much is this?",
+					"transliteration": "da bikaam?",
+					"wordAlignments": [
+						{
+							"arabic": "ده",
+							"english": "this",
+							"transliteration": "da"
+						},
+						{
+							"arabic": "بكام؟",
+							"english": "how much",
+							"transliteration": "bikaam?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"how much (price)?"
+					]
+				},
+				{
+					"arabic": "بعشرة جنيه",
+					"arabicTashkeel": "بِعَشَرَة جِنِيه",
+					"english": "Ten pounds.",
+					"transliteration": "bi-'ashara gineeh",
+					"wordAlignments": [
+						{
+							"arabic": "بعشرة",
+							"english": "for ten",
+							"transliteration": "bi-'ashara"
+						},
+						{
+							"arabic": "جنيه",
+							"english": "pounds",
+							"transliteration": "gineeh"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"ten",
+						"pound (Egyptian currency)"
+					]
+				},
+				{
+					"arabic": "عشرة؟ سبعة جنيه",
+					"arabicTashkeel": "عَشَرَة؟ سَبْعَة جِنِيه",
+					"english": "Ten? Seven pounds.",
+					"transliteration": "'ashara? sab'a gineeh",
+					"wordAlignments": [
+						{
+							"arabic": "عشرة؟",
+							"english": "ten",
+							"transliteration": "'ashara?"
+						},
+						{
+							"arabic": "سبعة",
+							"english": "seven",
+							"transliteration": "sab'a"
+						},
+						{
+							"arabic": "جنيه",
+							"english": "pounds",
+							"transliteration": "gineeh"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"ten",
+						"seven",
+						"pound (Egyptian currency)"
+					]
+				},
+				{
+					"arabic": "خلاص تمنية جنيه",
+					"arabicTashkeel": "خَلَاص تَمَنْيَة جِنِيه",
+					"english": "Fine, eight pounds.",
+					"transliteration": "khalaas tamanya gineeh",
+					"wordAlignments": [
+						{
+							"arabic": "خلاص",
+							"english": "fine",
+							"transliteration": "khalaas"
+						},
+						{
+							"arabic": "تمنية",
+							"english": "eight",
+							"transliteration": "tamanya"
+						},
+						{
+							"arabic": "جنيه",
+							"english": "pounds",
+							"transliteration": "gineeh"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"eight",
+						"pound (Egyptian currency)"
+					]
+				},
+				{
+					"arabic": "ماشي",
+					"arabicTashkeel": "مَاشِي",
+					"english": "Deal.",
+					"transliteration": "maashi",
+					"wordAlignments": [
+						{
+							"arabic": "ماشي",
+							"english": "OK",
+							"transliteration": "maashi"
+						}
+					],
+					"speaker": "b",
+					"keyWords": []
+				}
+			],
+			"comprehension": {
+				"question": "What price do they agree on?",
+				"options": [
+					"Ten pounds",
+					"Seven pounds",
+					"Eight pounds",
+					"Nine pounds"
+				],
+				"correctIndex": 2
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"three"
+			],
+			"targetWords": [
+				"how many/much?",
+				"three"
+			],
+			"prompt": {
+				"arabic": "كام؟",
+				"arabicTashkeel": "كَام؟",
+				"english": "How many?",
+				"transliteration": "kaam?",
+				"wordAlignments": [
+					{
+						"arabic": "كام؟",
+						"english": "how many",
+						"transliteration": "kaam?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "تلاتة",
+				"arabicTashkeel": "تَلَاتَة",
+				"english": "Three.",
+				"transliteration": "talaata",
+				"wordAlignments": [
+					{
+						"arabic": "تلاتة",
+						"english": "three",
+						"transliteration": "talaata"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"two"
+			],
+			"targetWords": [
+				"one",
+				"two"
+			],
+			"prompt": {
+				"arabic": "واحد ولا اتنين؟",
+				"arabicTashkeel": "وَاحِد وَلَّا اِتْنِين؟",
+				"english": "One or two?",
+				"transliteration": "waahid walla itneen?",
+				"wordAlignments": [
+					{
+						"arabic": "واحد",
+						"english": "one",
+						"transliteration": "waahid"
+					},
+					{
+						"arabic": "ولا",
+						"english": "or",
+						"transliteration": "walla"
+					},
+					{
+						"arabic": "اتنين؟",
+						"english": "two",
+						"transliteration": "itneen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "اتنين لو سمحت",
+				"arabicTashkeel": "اِتْنِين لَوْ سَمَحْت",
+				"english": "Two, please.",
+				"transliteration": "itneen law samaht",
+				"wordAlignments": [
+					{
+						"arabic": "اتنين",
+						"english": "two",
+						"transliteration": "itneen"
+					},
+					{
+						"arabic": "لو",
+						"english": "if",
+						"transliteration": "law"
+					},
+					{
+						"arabic": "سمحت",
+						"english": "you allow",
+						"transliteration": "samaht"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"one (feminine)"
+			],
+			"targetWords": [
+				"how many/much?",
+				"one (feminine)"
+			],
+			"prompt": {
+				"arabic": "كام كباية؟",
+				"arabicTashkeel": "كَام كُبَّايَة؟",
+				"english": "How many cups?",
+				"transliteration": "kaam kubbaaya?",
+				"wordAlignments": [
+					{
+						"arabic": "كام",
+						"english": "how many",
+						"transliteration": "kaam"
+					},
+					{
+						"arabic": "كباية؟",
+						"english": "cup",
+						"transliteration": "kubbaaya?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "كباية واحدة",
+				"arabicTashkeel": "كُبَّايَة وَاحْدَة",
+				"english": "One cup.",
+				"transliteration": "kubbaaya wahda",
+				"wordAlignments": [
+					{
+						"arabic": "كباية",
+						"english": "cup",
+						"transliteration": "kubbaaya"
+					},
+					{
+						"arabic": "واحدة",
+						"english": "one (f)",
+						"transliteration": "wahda"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"four"
+			],
+			"targetWords": [
+				"how many/much?",
+				"four"
+			],
+			"prompt": {
+				"arabic": "عندك كام أخ؟",
+				"arabicTashkeel": "عَنْدَك كَام أَخ؟",
+				"english": "How many brothers do you have?",
+				"transliteration": "'andak kaam akh?",
+				"wordAlignments": [
+					{
+						"arabic": "عندك",
+						"english": "you have",
+						"transliteration": "'andak"
+					},
+					{
+						"arabic": "كام",
+						"english": "how many",
+						"transliteration": "kaam"
+					},
+					{
+						"arabic": "أخ؟",
+						"english": "brother",
+						"transliteration": "akh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "عندي أربعة",
+				"arabicTashkeel": "عَنْدِي أَرْبَعَة",
+				"english": "I have four.",
+				"transliteration": "'andi arba'a",
+				"wordAlignments": [
+					{
+						"arabic": "عندي",
+						"english": "I have",
+						"transliteration": "'andi"
+					},
+					{
+						"arabic": "أربعة",
+						"english": "four",
+						"transliteration": "arba'a"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"seven"
+			],
+			"targetWords": [
+				"six",
+				"seven"
+			],
+			"prompt": {
+				"arabic": "ستة ولا سبعة؟",
+				"arabicTashkeel": "سِتَّة وَلَّا سَبْعَة؟",
+				"english": "Six or seven?",
+				"transliteration": "sitta walla sab'a?",
+				"wordAlignments": [
+					{
+						"arabic": "ستة",
+						"english": "six",
+						"transliteration": "sitta"
+					},
+					{
+						"arabic": "ولا",
+						"english": "or",
+						"transliteration": "walla"
+					},
+					{
+						"arabic": "سبعة؟",
+						"english": "seven",
+						"transliteration": "sab'a?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "سبعة",
+				"arabicTashkeel": "سَبْعَة",
+				"english": "Seven.",
+				"transliteration": "sab'a",
+				"wordAlignments": [
+					{
+						"arabic": "سبعة",
+						"english": "seven",
+						"transliteration": "sab'a"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"five",
+				"pound (Egyptian currency)"
+			],
+			"targetWords": [
+				"how much (price)?",
+				"five",
+				"pound (Egyptian currency)"
+			],
+			"prompt": {
+				"arabic": "العيش بكام؟",
+				"arabicTashkeel": "الْعِيش بِكَام؟",
+				"english": "How much is the bread?",
+				"transliteration": "il-'eesh bikaam?",
+				"wordAlignments": [
+					{
+						"arabic": "العيش",
+						"english": "the bread",
+						"transliteration": "il-'eesh"
+					},
+					{
+						"arabic": "بكام؟",
+						"english": "how much",
+						"transliteration": "bikaam?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "خمسة جنيه",
+				"arabicTashkeel": "خَمْسَة جِنِيه",
+				"english": "Five pounds.",
+				"transliteration": "khamsa gineeh",
+				"wordAlignments": [
+					{
+						"arabic": "خمسة",
+						"english": "five",
+						"transliteration": "khamsa"
+					},
+					{
+						"arabic": "جنيه",
+						"english": "pounds",
+						"transliteration": "gineeh"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"nine",
+				"pound (Egyptian currency)"
+			],
+			"targetWords": [
+				"how much (price)?",
+				"nine",
+				"pound (Egyptian currency)"
+			],
+			"prompt": {
+				"arabic": "ده بكام؟",
+				"arabicTashkeel": "دَه بِكَام؟",
+				"english": "How much is this?",
+				"transliteration": "da bikaam?",
+				"wordAlignments": [
+					{
+						"arabic": "ده",
+						"english": "this",
+						"transliteration": "da"
+					},
+					{
+						"arabic": "بكام؟",
+						"english": "how much",
+						"transliteration": "bikaam?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "تسعة جنيه",
+				"arabicTashkeel": "تِسْعَة جِنِيه",
+				"english": "Nine pounds.",
+				"transliteration": "tis'a gineeh",
+				"wordAlignments": [
+					{
+						"arabic": "تسعة",
+						"english": "nine",
+						"transliteration": "tis'a"
+					},
+					{
+						"arabic": "جنيه",
+						"english": "pounds",
+						"transliteration": "gineeh"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're at a fruit stall in a Cairo street market, buying fruit for the week.",
+		"studentRole": "a shopper",
+		"otherRole": "a friendly fruit seller",
+		"goalEnglish": "Buy some fruit and agree on a price.",
+		"missions": [
+			"Ask how much something costs",
+			"Say how many you want and agree on a price"
+		],
+		"targetWords": [
+			"how much (price)?",
+			"pound (Egyptian currency)",
+			"how many/much?",
+			"five",
+			"ten"
+		]
+	}
+}
