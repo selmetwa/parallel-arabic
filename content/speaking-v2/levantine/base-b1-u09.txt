@@ -1,0 +1,108 @@
+# base-b1-u09 At the Hotel (B1)
+@roles a=Elie (a hotel receptionist) ; b=You ; learner=b
+
+@conversation Checking in
+a: Good evening, welcome to the hotel! =
+مَسا الْخَيْر / masa il-kheir / good evening | أَهْلاً / ahlan / welcome | بِالْفُنْدُق / bil-fundu' / to the hotel
+b: Good evening. I want to book a room. = I want to book a room.
+مَسا النّور / masa in-nur / good evening | بِدّي / biddi / I want | اِحْجُز / ihjuz / to book | غُرْفِة / ghurfe / a room
+a: For how many people? = For how many people?
+لَكَم / la-kam / for how many | شَخْص؟ / shakhs? / people
+b: Two. A double room, please. = Double room
+تْنَيْن / tnein / two | غُرْفِة / ghurfe / a room | مُزْدَوَجَة / muzdawaje / double | مِن فَضْلَك / min fadlak / please
+a: Only a single room is left, sorry. = Single room
+بَسّ / bass / only | في / fi / there is | غُرْفِة / ghurfe / a room | مُفْرَدَة / mufrade / single | آسِف / asif / sorry
+?: What kind of room is left? | A double room | *A single room | A suite | Nothing
+
+@conversation Details
+b: Two in a single room? Fine. With breakfast? = Single room; With breakfast?
+تْنَيْن / tnein / two | بِغُرْفِة / bi-ghurfe / in a room | مُفْرَدَة؟ / mufrade? / single | ماشي / mashi / fine | مَعَ / ma' / with | فْطور؟ / ftur? / breakfast
+a: Yes, with breakfast, from seven to ten. = With breakfast?
+إي / ee / yes | مَعَ / ma' / with | فْطور / ftur / breakfast | مِن / min / from | سَبْعَة / sab'a / seven | لَعَشْرَة / la-'ashra / to ten
+b: I want to see the room first. Is there Wi-Fi? = I want to see the room.; Is there Wi-Fi?
+بِدّي / biddi / I want | شوف / shuf / to see | الْغُرْفِة / il-ghurfe / the room | أَوَّل / awwal / first | في / fi / is there | واي فاي؟ / wai fai? / Wi-Fi
+a: There's Wi-Fi, but it's not working in the rooms tonight. = Is there Wi-Fi?; It's not working.
+في / fi / there's | واي فاي / wai fai / Wi-Fi | بَسّ / bass / but | ما / ma / not | عَمْ / 'am / is | يِشْتِغِل / yishtighil / working | بِالْغُرَف / bil-ghuraf / in the rooms | اللَّيْلِة / il-leile / tonight
+b: It's not working? That's a problem! = It's not working.
+ما / ma / not | عَمْ / 'am / is | يِشْتِغِل؟ / yishtighil? / working | هَيْدي / haydi / that's | مُشْكْلِة / mushkle / a problem
+?: What time is breakfast? | Six to nine | *Seven to ten | Eight to eleven | All day
+
+@conversation Problems
+b: And the price? = The price
+وِالسِّعِر؟ / wis-si'ir? / and the price
+a: The price is 150 dollars a night. = The price
+السِّعِر / is-si'ir / the price | مِيِّة / miyye / a hundred | وْخَمْسين / w-khamsin / and fifty | دولار / dolar / dollars | بِاللَّيْلِة / bil-leile / a night
+b: Very expensive for a single room! = Very expensive
+كْتير / ktir / very | غالي / ghali / expensive | لَغُرْفِة / la-ghurfe / for a room | مُفْرَدَة / mufrade / single
+a: I'll give you a discount. =
+بَعْطيك / ba'tik / I'll give you | خَصِم / khasim / a discount
+b: (Later) Hello, can I get some help? The bathroom isn't clean. = Can I get some help?; The bathroom isn't clean.
+أَلو / alo / hello | مُمْكِن / mumkin / can I get | مُساعَدِة؟ / musa'ade? / some help | الْحَمّام / il-hammam / the bathroom | مِش / mish / isn't | نْضيف / ndif / clean
+a: Sorry! Someone's coming now. =
+آسِف / asif / sorry | حَدا / hada / someone | جايي / jayi / is coming | هَلَّق / halla' / now
+?: How much is the room per night? | 100 dollars | *150 dollars | 200 dollars | 50 dollars
+
+@conversation Leaving
+b: Good morning. I want to check out. = I want to check out.
+صَباح الْخَيْر / sabah il-kheir / good morning | بِدّي / biddi / I want | اِعْمِل / i'mil / to do | تْشيك أوت / check out / check out
+a: Of course. The room key, please. = Room key
+أَكيد / akid / of course | مِفْتاح / miftah / the key of | الْغُرْفِة / il-ghurfe / the room | مِن فَضْلَك / min fadlak / please
+b: Here's the room key. Thank you for everything. = Room key
+تْفَضَّل / tfaddal / here's | مِفْتاح / miftah / the key of | الْغُرْفِة / il-ghurfe / the room | شُكْراً / shukran / thank you | عَلى / 'ala / for | كِلّ / kill / every | شي / shi / thing
+?: What does the receptionist ask for at check-out? | The passport | *The room key | The payment | A review
+
+@exchange
+>: Hello, how can I help you? =
+مَرْحَبا / marhaba / hello | كيف / kif / how | فيني / fini / can I | ساعْدَك؟ / sa'dak? / help you
+<: I want to book a room. = I want to book a room.
+بِدّي / biddi / I want | اِحْجُز / ihjuz / to book | غُرْفِة / ghurfe / a room
+
+@exchange
+>: I'd like a table, please. =
+بِدّي / biddi / I'd like | طاوْلِة / tawle / a table | مِن فَضْلَك / min fadlak / please
+<: For how many people? = For how many people?
+لَكَم / la-kam / for how many | شَخْص؟ / shakhs? / people
+
+@exchange
+>: Are you travelling alone? =
+مْسافِر / msafir / are you travelling | لَحالَك؟ / lahalak? / alone
+<: Yes, a single room. = Single room
+إي / ee / yes | غُرْفِة / ghurfe / a room | مُفْرَدَة / mufrade / single
+
+@exchange
+>: The room is 100 dollars. =
+الْغُرْفِة / il-ghurfe / the room | بِمِيِّة / bi-miyye / a hundred | دولار / dolar / dollars
+<: With breakfast? = With breakfast?
+مَعَ / ma' / with | فْطور؟ / ftur? / breakfast
+
+@exchange
+>: The TV in my room... =
+التِّلِفِزْيون / it-tilifizyon / the TV | بِغُرْفْتي / bi-ghurfti / in my room
+<: It's not working? = It's not working.
+ما / ma / not | عَمْ / 'am / is | يِشْتِغِل؟ / yishtighil? / working
+
+@exchange
+>: This hotel is 300 dollars a night. =
+هالْفُنْدُق / hal-fundu' / this hotel | بِتْلات / bi-tlat / three | مِيِّة / miyye / hundred | دولار / dolar / dollars | بِاللَّيْلِة / bil-leile / a night
+<: Very expensive! = Very expensive
+كْتير / ktir / very | غالي / ghali / expensive
+
+@exchange
+>: Is everything OK with the room? =
+كِلّ / kill / every | شي / shi / thing | مْنيح / mnih / OK | بِالْغُرْفِة؟ / bil-ghurfe? / with the room
+<: No, the bathroom isn't clean. = The bathroom isn't clean.
+لأ / la' / no | الْحَمّام / il-hammam / the bathroom | مِش / mish / isn't | نْضيف / ndif / clean
+
+@exchange
+>: Are you leaving today? =
+فالِل / falil / are you leaving | الْيوم؟ / il-yom? / today
+<: Yes, I want to check out. = I want to check out.
+إي / ee / yes | بِدّي / biddi / I want | اِعْمِل / i'mil / to do | تْشيك أوت / check out / check out
+
+@roleplay
+situation: You arrive late at night at a hotel in Byblos. You need a room, and then there are a few problems.
+studentRole: a hotel guest
+otherRole: Elie, a polite night receptionist
+goalEnglish: Book a room, ask about services, and solve a problem.
+missions: Book a room and ask about the price or breakfast ; Complain about a problem politely and ask for help
+targetWords: I want to book a room. ; With breakfast? ; Is there Wi-Fi? ; The price ; Can I get some help?
