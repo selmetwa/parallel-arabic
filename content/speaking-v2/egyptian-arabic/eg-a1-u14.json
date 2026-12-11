@@ -1,0 +1,892 @@
+{
+	"roles": {
+		"a": "Mariam (a classmate)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "First day",
+			"targetWords": [
+				"school",
+				"classroom",
+				"book",
+				"pen/pencil"
+			],
+			"lines": [
+				{
+					"arabic": "ده أول يوم ليك في المدرسة؟",
+					"arabicTashkeel": "دَه أَوِّل يُوم لِيك فِي الْمَدْرَسَة؟",
+					"english": "Is this your first day at school?",
+					"transliteration": "da awwil yoom leek fi il-madrasa?",
+					"wordAlignments": [
+						{
+							"arabic": "ده",
+							"english": "this",
+							"transliteration": "da"
+						},
+						{
+							"arabic": "أول",
+							"english": "first",
+							"transliteration": "awwil"
+						},
+						{
+							"arabic": "يوم",
+							"english": "day",
+							"transliteration": "yoom"
+						},
+						{
+							"arabic": "ليك",
+							"english": "for you",
+							"transliteration": "leek"
+						},
+						{
+							"arabic": "في",
+							"english": "at",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "المدرسة؟",
+							"english": "the school",
+							"transliteration": "il-madrasa?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"school"
+					]
+				},
+				{
+					"arabic": "أيوه الفصل فين؟",
+					"arabicTashkeel": "أَيْوَه الْفَصْل فِين؟",
+					"english": "Yes. Where's the classroom?",
+					"transliteration": "aywa il-fasl feen?",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "الفصل",
+							"english": "the classroom",
+							"transliteration": "il-fasl"
+						},
+						{
+							"arabic": "فين؟",
+							"english": "where",
+							"transliteration": "feen?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"classroom"
+					]
+				},
+				{
+					"arabic": "هنا معاك الكتاب؟",
+					"arabicTashkeel": "هِنَا مَعَاك الْكِتَاب؟",
+					"english": "Here. Do you have the book?",
+					"transliteration": "hina ma'aak il-kitaab?",
+					"wordAlignments": [
+						{
+							"arabic": "هنا",
+							"english": "here",
+							"transliteration": "hina"
+						},
+						{
+							"arabic": "معاك",
+							"english": "with you",
+							"transliteration": "ma'aak"
+						},
+						{
+							"arabic": "الكتاب؟",
+							"english": "the book",
+							"transliteration": "il-kitaab?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"book"
+					]
+				},
+				{
+					"arabic": "أيوه الكتاب وقلم",
+					"arabicTashkeel": "أَيْوَه الْكِتَاب وِقَلَم",
+					"english": "Yes, the book and a pen.",
+					"transliteration": "aywa il-kitaab w-'alam",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "الكتاب",
+							"english": "the book",
+							"transliteration": "il-kitaab"
+						},
+						{
+							"arabic": "وقلم",
+							"english": "and a pen",
+							"transliteration": "w-'alam"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"book",
+						"pen/pencil"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does the learner have?",
+				"options": [
+					"Only a pen",
+					"The book and a pen",
+					"A notebook",
+					"Nothing"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Teachers",
+			"targetWords": [
+				"notebook",
+				"bag",
+				"teacher (male)",
+				"teacher (female)"
+			],
+			"lines": [
+				{
+					"arabic": "فين الكراسة بتاعتك؟",
+					"arabicTashkeel": "فِين الْكُرَّاسَة بِتَاعْتَك؟",
+					"english": "Where's your notebook?",
+					"transliteration": "feen il-kurraasa bitaa'tak?",
+					"wordAlignments": [
+						{
+							"arabic": "فين",
+							"english": "where",
+							"transliteration": "feen"
+						},
+						{
+							"arabic": "الكراسة",
+							"english": "the notebook",
+							"transliteration": "il-kurraasa"
+						},
+						{
+							"arabic": "بتاعتك؟",
+							"english": "yours",
+							"transliteration": "bitaa'tak?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"notebook"
+					]
+				},
+				{
+					"arabic": "في الشنطة",
+					"arabicTashkeel": "فِي الشَّنْطَة",
+					"english": "In my bag.",
+					"transliteration": "fi ish-shanta",
+					"wordAlignments": [
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "الشنطة",
+							"english": "the bag",
+							"transliteration": "ish-shanta"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"bag"
+					]
+				},
+				{
+					"arabic": "المدرس وصل",
+					"arabicTashkeel": "الْمُدَرِّس وِصِل",
+					"english": "The teacher is here!",
+					"transliteration": "il-mudarris wisil",
+					"wordAlignments": [
+						{
+							"arabic": "المدرس",
+							"english": "the teacher",
+							"transliteration": "il-mudarris"
+						},
+						{
+							"arabic": "وصل",
+							"english": "arrived",
+							"transliteration": "wisil"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"teacher (male)"
+					]
+				},
+				{
+					"arabic": "وفين المدرسة مس هالة؟",
+					"arabicTashkeel": "وِفِين الْمُدَرِّسَة مِس هَالَة؟",
+					"english": "And where's the teacher, Miss Hala?",
+					"transliteration": "w-feen il-mudarrisa miss haala?",
+					"wordAlignments": [
+						{
+							"arabic": "وفين",
+							"english": "and where",
+							"transliteration": "w-feen"
+						},
+						{
+							"arabic": "المدرسة",
+							"english": "the teacher (f)",
+							"transliteration": "il-mudarrisa"
+						},
+						{
+							"arabic": "مس",
+							"english": "Miss",
+							"transliteration": "miss"
+						},
+						{
+							"arabic": "هالة؟",
+							"english": "Hala",
+							"transliteration": "haala?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"teacher (female)"
+					]
+				},
+				{
+					"arabic": "جاية بكره",
+					"arabicTashkeel": "جَايَّة بُكْرَه",
+					"english": "She's coming tomorrow.",
+					"transliteration": "gayya bukra",
+					"wordAlignments": [
+						{
+							"arabic": "جاية",
+							"english": "coming (f)",
+							"transliteration": "gayya"
+						},
+						{
+							"arabic": "بكره",
+							"english": "tomorrow",
+							"transliteration": "bukra"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				}
+			],
+			"comprehension": {
+				"question": "When is Miss Hala coming?",
+				"options": [
+					"Today",
+					"Tomorrow",
+					"Next week",
+					"She's here"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Classmates",
+			"targetWords": [
+				"student (male)",
+				"he reads",
+				"student (female)",
+				"she writes"
+			],
+			"lines": [
+				{
+					"arabic": "مين الطالب ده؟",
+					"arabicTashkeel": "مِين الطَّالِب دَه؟",
+					"english": "Who is that student?",
+					"transliteration": "meen it-taalib da?",
+					"wordAlignments": [
+						{
+							"arabic": "مين",
+							"english": "who",
+							"transliteration": "meen"
+						},
+						{
+							"arabic": "الطالب",
+							"english": "the student",
+							"transliteration": "it-taalib"
+						},
+						{
+							"arabic": "ده؟",
+							"english": "this",
+							"transliteration": "da?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"student (male)"
+					]
+				},
+				{
+					"arabic": "ده علي بيقرا كتير",
+					"arabicTashkeel": "دَه عَلِي بِيِقْرَا كْتِير",
+					"english": "That's Ali. He reads a lot.",
+					"transliteration": "da ali biyi'ra kteer",
+					"wordAlignments": [
+						{
+							"arabic": "ده",
+							"english": "this",
+							"transliteration": "da"
+						},
+						{
+							"arabic": "علي",
+							"english": "Ali",
+							"transliteration": "ali"
+						},
+						{
+							"arabic": "بيقرا",
+							"english": "he reads",
+							"transliteration": "biyi'ra"
+						},
+						{
+							"arabic": "كتير",
+							"english": "a lot",
+							"transliteration": "kteer"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"he reads"
+					]
+				},
+				{
+					"arabic": "والطالبة دي؟",
+					"arabicTashkeel": "وِالطَّالْبَة دِي؟",
+					"english": "And that student?",
+					"transliteration": "wit-taalba di?",
+					"wordAlignments": [
+						{
+							"arabic": "والطالبة",
+							"english": "and the student (f)",
+							"transliteration": "wit-taalba"
+						},
+						{
+							"arabic": "دي؟",
+							"english": "this (f)",
+							"transliteration": "di?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"student (female)"
+					]
+				},
+				{
+					"arabic": "دي ليلى بتكتب قصص",
+					"arabicTashkeel": "دِي لَيْلَى بِتِكْتِب قِصَص",
+					"english": "That's Laila. She writes stories.",
+					"transliteration": "di layla bitiktib qisas",
+					"wordAlignments": [
+						{
+							"arabic": "دي",
+							"english": "this (f)",
+							"transliteration": "di"
+						},
+						{
+							"arabic": "ليلى",
+							"english": "Laila",
+							"transliteration": "layla"
+						},
+						{
+							"arabic": "بتكتب",
+							"english": "she writes",
+							"transliteration": "bitiktib"
+						},
+						{
+							"arabic": "قصص",
+							"english": "stories",
+							"transliteration": "qisas"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"she writes"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does Laila do?",
+				"options": [
+					"She reads a lot",
+					"She writes stories",
+					"She teaches",
+					"She sings"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Ali's bag",
+			"targetWords": [
+				"What is this?",
+				"This is a bag.",
+				"he goes"
+			],
+			"lines": [
+				{
+					"arabic": "ده إيه؟",
+					"arabicTashkeel": "دَه إِيه؟",
+					"english": "What is this?",
+					"transliteration": "da eh?",
+					"wordAlignments": [
+						{
+							"arabic": "ده",
+							"english": "this",
+							"transliteration": "da"
+						},
+						{
+							"arabic": "إيه؟",
+							"english": "what",
+							"transliteration": "eh?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"What is this?"
+					]
+				},
+				{
+					"arabic": "دي شنطة بتاعة علي",
+					"arabicTashkeel": "دِي شَنْطَة بِتَاعِة عَلِي",
+					"english": "This is a bag, Ali's bag.",
+					"transliteration": "di shanta bitaa'it ali",
+					"wordAlignments": [
+						{
+							"arabic": "دي",
+							"english": "this (f)",
+							"transliteration": "di"
+						},
+						{
+							"arabic": "شنطة",
+							"english": "bag",
+							"transliteration": "shanta"
+						},
+						{
+							"arabic": "بتاعة",
+							"english": "belonging to",
+							"transliteration": "bitaa'it"
+						},
+						{
+							"arabic": "علي",
+							"english": "Ali",
+							"transliteration": "ali"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"This is a bag."
+					]
+				},
+				{
+					"arabic": "فين علي؟",
+					"arabicTashkeel": "فِين عَلِي؟",
+					"english": "Where's Ali?",
+					"transliteration": "feen ali?",
+					"wordAlignments": [
+						{
+							"arabic": "فين",
+							"english": "where",
+							"transliteration": "feen"
+						},
+						{
+							"arabic": "علي؟",
+							"english": "Ali",
+							"transliteration": "ali?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": []
+				},
+				{
+					"arabic": "بيروح البيت الساعة اتنين",
+					"arabicTashkeel": "بِيِرُوح الْبِيت السَّاعَة اِتْنِين",
+					"english": "He goes home at two.",
+					"transliteration": "biyrooh il-beet is-saa'a itneen",
+					"wordAlignments": [
+						{
+							"arabic": "بيروح",
+							"english": "he goes",
+							"transliteration": "biyrooh"
+						},
+						{
+							"arabic": "البيت",
+							"english": "home",
+							"transliteration": "il-beet"
+						},
+						{
+							"arabic": "الساعة",
+							"english": "at",
+							"transliteration": "is-saa'a"
+						},
+						{
+							"arabic": "اتنين",
+							"english": "two",
+							"transliteration": "itneen"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"he goes"
+					]
+				}
+			]
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"school"
+			],
+			"targetWords": [
+				"school"
+			],
+			"prompt": {
+				"arabic": "رايح فين؟",
+				"arabicTashkeel": "رَايِح فِين؟",
+				"english": "Where are you going?",
+				"transliteration": "raayih feen?",
+				"wordAlignments": [
+					{
+						"arabic": "رايح",
+						"english": "going",
+						"transliteration": "raayih"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "المدرسة",
+				"arabicTashkeel": "الْمَدْرَسَة",
+				"english": "To school.",
+				"transliteration": "il-madrasa",
+				"wordAlignments": [
+					{
+						"arabic": "المدرسة",
+						"english": "the school",
+						"transliteration": "il-madrasa"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"classroom"
+			],
+			"targetWords": [
+				"classroom"
+			],
+			"prompt": {
+				"arabic": "الفصل فين؟",
+				"arabicTashkeel": "الْفَصْل فِين؟",
+				"english": "Where's the classroom?",
+				"transliteration": "il-fasl feen?",
+				"wordAlignments": [
+					{
+						"arabic": "الفصل",
+						"english": "the classroom",
+						"transliteration": "il-fasl"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "الفصل هنا",
+				"arabicTashkeel": "الْفَصْل هِنَا",
+				"english": "The classroom is here.",
+				"transliteration": "il-fasl hina",
+				"wordAlignments": [
+					{
+						"arabic": "الفصل",
+						"english": "the classroom",
+						"transliteration": "il-fasl"
+					},
+					{
+						"arabic": "هنا",
+						"english": "here",
+						"transliteration": "hina"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"notebook"
+			],
+			"targetWords": [
+				"pen/pencil",
+				"notebook"
+			],
+			"prompt": {
+				"arabic": "معاك قلم؟",
+				"arabicTashkeel": "مَعَاك قَلَم؟",
+				"english": "Do you have a pen?",
+				"transliteration": "ma'aak 'alam?",
+				"wordAlignments": [
+					{
+						"arabic": "معاك",
+						"english": "with you",
+						"transliteration": "ma'aak"
+					},
+					{
+						"arabic": "قلم؟",
+						"english": "pen",
+						"transliteration": "'alam?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه وكراسة",
+				"arabicTashkeel": "أَيْوَه وِكُرَّاسَة",
+				"english": "Yes, and a notebook.",
+				"transliteration": "aywa w-kurraasa",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "وكراسة",
+						"english": "and a notebook",
+						"transliteration": "w-kurraasa"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"teacher (male)"
+			],
+			"targetWords": [
+				"teacher (male)"
+			],
+			"prompt": {
+				"arabic": "مين ده؟",
+				"arabicTashkeel": "مِين دَه؟",
+				"english": "Who's that?",
+				"transliteration": "meen da?",
+				"wordAlignments": [
+					{
+						"arabic": "مين",
+						"english": "who",
+						"transliteration": "meen"
+					},
+					{
+						"arabic": "ده؟",
+						"english": "this",
+						"transliteration": "da?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ده المدرس",
+				"arabicTashkeel": "دَه الْمُدَرِّس",
+				"english": "That's the teacher.",
+				"transliteration": "da il-mudarris",
+				"wordAlignments": [
+					{
+						"arabic": "ده",
+						"english": "this",
+						"transliteration": "da"
+					},
+					{
+						"arabic": "المدرس",
+						"english": "the teacher",
+						"transliteration": "il-mudarris"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"student (female)"
+			],
+			"targetWords": [
+				"teacher (female)",
+				"student (female)"
+			],
+			"prompt": {
+				"arabic": "هي مدرسة؟",
+				"arabicTashkeel": "هِيَّ مُدَرِّسَة؟",
+				"english": "Is she a teacher?",
+				"transliteration": "hiyya mudarrisa?",
+				"wordAlignments": [
+					{
+						"arabic": "هي",
+						"english": "she",
+						"transliteration": "hiyya"
+					},
+					{
+						"arabic": "مدرسة؟",
+						"english": "teacher (f)",
+						"transliteration": "mudarrisa?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ هي طالبة",
+				"arabicTashkeel": "لَأ هِيَّ طَالْبَة",
+				"english": "No, she's a student.",
+				"transliteration": "la' hiyya taalba",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "هي",
+						"english": "she",
+						"transliteration": "hiyya"
+					},
+					{
+						"arabic": "طالبة",
+						"english": "student (f)",
+						"transliteration": "taalba"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"This is a bag."
+			],
+			"targetWords": [
+				"What is this?",
+				"This is a bag."
+			],
+			"prompt": {
+				"arabic": "ده إيه؟",
+				"arabicTashkeel": "دَه إِيه؟",
+				"english": "What is this?",
+				"transliteration": "da eh?",
+				"wordAlignments": [
+					{
+						"arabic": "ده",
+						"english": "this",
+						"transliteration": "da"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "دي شنطة",
+				"arabicTashkeel": "دِي شَنْطَة",
+				"english": "This is a bag.",
+				"transliteration": "di shanta",
+				"wordAlignments": [
+					{
+						"arabic": "دي",
+						"english": "this (f)",
+						"transliteration": "di"
+					},
+					{
+						"arabic": "شنطة",
+						"english": "bag",
+						"transliteration": "shanta"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"he reads",
+				"book"
+			],
+			"targetWords": [
+				"he reads",
+				"book"
+			],
+			"prompt": {
+				"arabic": "علي بيعمل إيه؟",
+				"arabicTashkeel": "عَلِي بِيِعْمِل إِيه؟",
+				"english": "What does Ali do?",
+				"transliteration": "ali biyi'mil eh?",
+				"wordAlignments": [
+					{
+						"arabic": "علي",
+						"english": "Ali",
+						"transliteration": "ali"
+					},
+					{
+						"arabic": "بيعمل",
+						"english": "does",
+						"transliteration": "biyi'mil"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بيقرا كتاب",
+				"arabicTashkeel": "بِيِقْرَا كِتَاب",
+				"english": "He reads a book.",
+				"transliteration": "biyi'ra kitaab",
+				"wordAlignments": [
+					{
+						"arabic": "بيقرا",
+						"english": "he reads",
+						"transliteration": "biyi'ra"
+					},
+					{
+						"arabic": "كتاب",
+						"english": "book",
+						"transliteration": "kitaab"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "It's your first day in an Arabic class in Cairo. Mariam, a classmate, helps you find your way.",
+		"studentRole": "a new student",
+		"otherRole": "Mariam, a helpful classmate",
+		"goalEnglish": "Find your classroom and get ready for the lesson.",
+		"missions": [
+			"Ask where something is (the classroom, the teacher...)",
+			"Say what you have in your bag"
+		],
+		"targetWords": [
+			"classroom",
+			"book",
+			"pen/pencil",
+			"notebook",
+			"teacher (female)"
+		]
+	}
+}

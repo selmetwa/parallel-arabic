@@ -1,0 +1,95 @@
+# eg-a1-u16 Singular and Plural (A1)
+@roles a=Hoda (a neighbor) ; b=You ; learner=b
+
+@conversation Kids
+a: Is that boy yours? = boy
+الْوَلَد / il-walad / the boy | دَه / da / this | بِتَاعَك؟ / bitaa'ak? / yours
+b: Yes, I have one boy and one girl. = boy; girl
+أَيْوَه / aywa / yes | عَنْدِي / 'andi / I have | وَلَد / walad / boy | وَاحِد / waahid / one | وِبِنْت / w-bint / and a girl | وَاحْدَة / wahda / one
+a: I have lots of boys and girls! = boys; girls
+أَنَا / ana / I | عَنْدِي / 'andi / have | وِلَاد / wilaad / boys | وِبَنَات / w-banaat / and girls | كْتِير / kteer / many
+b: Boys and girls? Wow! = boys; girls
+وِلَاد / wilaad / boys | وِبَنَات؟ / w-banaat? / and girls | مَا / ma / what | شَاء / shaa' / willed | الله / allah / God
+?: How many kids does the learner have? | One | *Two | Three | Lots
+
+@conversation People on the street
+b: Who is that man? = man
+مِين / meen / who | الرَّاجِل / ir-raagil / the man | دَه؟ / da? / this
+a: That's the doorman, and these men are his friends. = man; men
+دَه / da / this | الْبَوَّاب / il-bawwaab / the doorman | وِالرِّجَّالَة / wir-riggaala / and the men | دُول / dool / these | صُحَابُه / suhaabu / his friends
+b: And the woman? = woman
+وِالسِّتّ؟ / wis-sitt? / and the woman
+a: That's his wife. The women are at the market. = women
+دِي / di / this | مِرَاتُه / miraatu / his wife | وِالسِّتَّات / wis-sittaat / and the women | فِي / fi / at | السُّوق / is-soo' / the market
+?: Where are the women? | At home | *At the market | At the café | At work
+
+@conversation Houses and apartments
+b: Is this house yours? = house
+الْبِيت / il-beet / the house | دَه / da / this | بِتَاعِك؟ / bitaa'ik? / yours (f)
+a: No, our house is small. These houses are new. = house; houses
+لَأ / la' / no | بِيتْنَا / beetna / our house | صُغَيَّر / sughayyar / small | الْبِيُوت / il-biyoot / the houses | دِي / di / these | جِدِيدَة / gideeda / new
+b: I'm looking for an apartment. = apartment
+أَنَا / ana / I | بَدَوَّر / badawwar / I'm looking | عَلَى / 'ala / for | شَقَّة / sha''a / apartment
+a: There are apartments in that building. = apartments
+فِيه / fih / there are | شُقَق / shu'a' / apartments | فِي / fi / in | الْعِمَارَة / il-'imaara / the building | دِي / di / this
+?: What is the learner looking for? | A house | *An apartment | A school | A shop
+
+@conversation Books
+a: Do you like books? = books
+بِتْحِبّ / bithibb / you like | الْكُتُب؟ / il-kutub? / books
+b: Yes! I have lots of books. = books
+أَيْوَه / aywa / yes | عَنْدِي / 'andi / I have | كُتُب / kutub / books | كْتِير / kteer / many
+a: Take this book. = book
+خُد / khud / take | الْكِتَاب / il-kitaab / the book | دَه / da / this
+b: Thanks! =
+شُكْرًا / shukran / thanks
+
+@exchange
+>: Do you have a son? = boy
+عَنْدَك / 'andak / you have | وَلَد؟ / walad? / boy
+<: Yes, I have boys. = boys
+أَيْوَه / aywa / yes | عَنْدِي / 'andi / I have | وِلَاد / wilaad / boys
+
+@exchange
+>: Is she a girl or a woman? = girl; woman
+دِي / di / this | بِنْت / bint / girl | وَلَّا / walla / or | سِتّ؟ / sitt? / woman
+<: A girl. = girl
+بِنْت / bint / girl
+
+@exchange
+>: Who are they? =
+مِين / meen / who | دُول؟ / dool? / these
+<: They're girls from school. = girls
+دُول / dool / these | بَنَات / banaat / girls | مِن / min / from | الْمَدْرَسَة / il-madrasa / the school
+
+@exchange
+>: One man? = man
+رَاجِل / raagil / man | وَاحِد؟ / waahid? / one
+<: No, three men. = men
+لَأ / la' / no | تَلَات / talat / three | رِجَّالَة / riggaala / men
+
+@exchange
+>: Where are the women? = women
+السِّتَّات / is-sittaat / the women | فِين؟ / feen? / where
+<: The women are inside. = women
+السِّتَّات / is-sittaat / the women | جُوَّه / guwwa / inside
+
+@exchange
+>: Is it a house or an apartment? = house; apartment
+دَه / da / this | بِيت / beet / house | وَلَّا / walla / or | شَقَّة؟ / sha''a? / apartment
+<: An apartment. = apartment
+شَقَّة / sha''a / apartment
+
+@exchange
+>: How many books? = book
+كَام / kaam / how many | كِتَاب؟ / kitaab? / book
+<: Ten books. = books
+عَشَر / 'ashar / ten | كُتُب / kutub / books
+
+@roleplay
+situation: You're chatting with your neighbor Hoda on the balcony about the people and buildings on your street.
+studentRole: a new neighbor
+otherRole: Hoda, a friendly neighbor who knows everyone
+goalEnglish: Talk about the people and places on your street.
+missions: Ask about one person you can see ; Talk about more than one of something (boys, men, apartments...)
+targetWords: man ; men ; woman ; women ; apartments

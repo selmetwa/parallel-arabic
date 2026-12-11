@@ -1,0 +1,901 @@
+{
+	"roles": {
+		"a": "Amm Hassan (a waiter)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Food and water",
+			"targetWords": [
+				"food",
+				"water",
+				"bread",
+				"tea"
+			],
+			"lines": [
+				{
+					"arabic": "أهلا أكل ولا مشروب بس؟",
+					"arabicTashkeel": "أَهْلًا أَكْل وَلَّا مَشْرُوب بَسّ؟",
+					"english": "Welcome! Food, or just drinks?",
+					"transliteration": "ahlan akl walla mashroob bass?",
+					"wordAlignments": [
+						{
+							"arabic": "أهلا",
+							"english": "welcome",
+							"transliteration": "ahlan"
+						},
+						{
+							"arabic": "أكل",
+							"english": "food",
+							"transliteration": "akl"
+						},
+						{
+							"arabic": "ولا",
+							"english": "or",
+							"transliteration": "walla"
+						},
+						{
+							"arabic": "مشروب",
+							"english": "a drink",
+							"transliteration": "mashroob"
+						},
+						{
+							"arabic": "بس؟",
+							"english": "only",
+							"transliteration": "bass?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"food"
+					]
+				},
+				{
+					"arabic": "أكل وماية لو سمحت",
+					"arabicTashkeel": "أَكْل وِمَايَة لَوْ سَمَحْت",
+					"english": "Food. And water, please.",
+					"transliteration": "akl w-mayya law samaht",
+					"wordAlignments": [
+						{
+							"arabic": "أكل",
+							"english": "food",
+							"transliteration": "akl"
+						},
+						{
+							"arabic": "وماية",
+							"english": "and water",
+							"transliteration": "w-mayya"
+						},
+						{
+							"arabic": "لو",
+							"english": "if",
+							"transliteration": "law"
+						},
+						{
+							"arabic": "سمحت",
+							"english": "you allow",
+							"transliteration": "samaht"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"food",
+						"water"
+					]
+				},
+				{
+					"arabic": "عيش مع الأكل؟",
+					"arabicTashkeel": "عِيش مَعَ الْأَكْل؟",
+					"english": "Bread with the food?",
+					"transliteration": "'eesh ma'a il-akl?",
+					"wordAlignments": [
+						{
+							"arabic": "عيش",
+							"english": "bread",
+							"transliteration": "'eesh"
+						},
+						{
+							"arabic": "مع",
+							"english": "with",
+							"transliteration": "ma'a"
+						},
+						{
+							"arabic": "الأكل؟",
+							"english": "the food",
+							"transliteration": "il-akl?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"bread",
+						"food"
+					]
+				},
+				{
+					"arabic": "أيوه وشاي بعدين",
+					"arabicTashkeel": "أَيْوَه وِشَاي بَعْدِين",
+					"english": "Yes, and tea afterwards.",
+					"transliteration": "aywa w-shaay ba'deen",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "وشاي",
+							"english": "and tea",
+							"transliteration": "w-shaay"
+						},
+						{
+							"arabic": "بعدين",
+							"english": "afterwards",
+							"transliteration": "ba'deen"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"tea"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does the customer want after the meal?",
+				"options": [
+					"Coffee",
+					"Juice",
+					"Tea",
+					"Water"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Drinks and mains",
+			"targetWords": [
+				"coffee",
+				"juice",
+				"meat",
+				"chicken"
+			],
+			"lines": [
+				{
+					"arabic": "قهوة ولا عصير؟",
+					"arabicTashkeel": "قَهْوَة وَلَّا عَصِير؟",
+					"english": "Coffee or juice?",
+					"transliteration": "'ahwa walla 'aseer?",
+					"wordAlignments": [
+						{
+							"arabic": "قهوة",
+							"english": "coffee",
+							"transliteration": "'ahwa"
+						},
+						{
+							"arabic": "ولا",
+							"english": "or",
+							"transliteration": "walla"
+						},
+						{
+							"arabic": "عصير؟",
+							"english": "juice",
+							"transliteration": "'aseer?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"coffee",
+						"juice"
+					]
+				},
+				{
+					"arabic": "عصير مانجا",
+					"arabicTashkeel": "عَصِير مَانْجَا",
+					"english": "Mango juice.",
+					"transliteration": "'aseer manga",
+					"wordAlignments": [
+						{
+							"arabic": "عصير",
+							"english": "juice",
+							"transliteration": "'aseer"
+						},
+						{
+							"arabic": "مانجا",
+							"english": "mango",
+							"transliteration": "manga"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"juice"
+					]
+				},
+				{
+					"arabic": "لحمة ولا فراخ؟",
+					"arabicTashkeel": "لَحْمَة وَلَّا فِرَاخ؟",
+					"english": "Meat or chicken?",
+					"transliteration": "lahma walla firaakh?",
+					"wordAlignments": [
+						{
+							"arabic": "لحمة",
+							"english": "meat",
+							"transliteration": "lahma"
+						},
+						{
+							"arabic": "ولا",
+							"english": "or",
+							"transliteration": "walla"
+						},
+						{
+							"arabic": "فراخ؟",
+							"english": "chicken",
+							"transliteration": "firaakh?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"meat",
+						"chicken"
+					]
+				},
+				{
+					"arabic": "فراخ لو سمحت",
+					"arabicTashkeel": "فِرَاخ لَوْ سَمَحْت",
+					"english": "Chicken, please.",
+					"transliteration": "firaakh law samaht",
+					"wordAlignments": [
+						{
+							"arabic": "فراخ",
+							"english": "chicken",
+							"transliteration": "firaakh"
+						},
+						{
+							"arabic": "لو",
+							"english": "if",
+							"transliteration": "law"
+						},
+						{
+							"arabic": "سمحت",
+							"english": "you allow",
+							"transliteration": "samaht"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"chicken"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does the customer order?",
+				"options": [
+					"Meat and coffee",
+					"Chicken and mango juice",
+					"Fish and tea",
+					"Only water"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Today's fish",
+			"targetWords": [
+				"fish",
+				"rice",
+				"vegetables",
+				"fruit",
+				"food"
+			],
+			"lines": [
+				{
+					"arabic": "عندنا سمك طازة النهارده",
+					"arabicTashkeel": "عَنْدِنَا سَمَك طَازَة النَّهَارْدَه",
+					"english": "We have fresh fish today.",
+					"transliteration": "'andina samak taaza innaharda",
+					"wordAlignments": [
+						{
+							"arabic": "عندنا",
+							"english": "we have",
+							"transliteration": "'andina"
+						},
+						{
+							"arabic": "سمك",
+							"english": "fish",
+							"transliteration": "samak"
+						},
+						{
+							"arabic": "طازة",
+							"english": "fresh",
+							"transliteration": "taaza"
+						},
+						{
+							"arabic": "النهارده",
+							"english": "today",
+							"transliteration": "innaharda"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"fish"
+					]
+				},
+				{
+					"arabic": "سمك بالرز؟",
+					"arabicTashkeel": "سَمَك بِالرُّزّ؟",
+					"english": "Fish with rice?",
+					"transliteration": "samak bir-ruzz?",
+					"wordAlignments": [
+						{
+							"arabic": "سمك",
+							"english": "fish",
+							"transliteration": "samak"
+						},
+						{
+							"arabic": "بالرز؟",
+							"english": "with rice",
+							"transliteration": "bir-ruzz?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"fish",
+						"rice"
+					]
+				},
+				{
+					"arabic": "أيوه وخضار",
+					"arabicTashkeel": "أَيْوَه وِخُضَار",
+					"english": "Yes, and vegetables.",
+					"transliteration": "aywa w-khudaar",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "وخضار",
+							"english": "and vegetables",
+							"transliteration": "w-khudaar"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"vegetables"
+					]
+				},
+				{
+					"arabic": "وفاكهة بعد الأكل",
+					"arabicTashkeel": "وِفَاكْهَة بَعْد الْأَكْل",
+					"english": "And fruit after the food.",
+					"transliteration": "w-fakha ba'd il-akl",
+					"wordAlignments": [
+						{
+							"arabic": "وفاكهة",
+							"english": "and fruit",
+							"transliteration": "w-fakha"
+						},
+						{
+							"arabic": "بعد",
+							"english": "after",
+							"transliteration": "ba'd"
+						},
+						{
+							"arabic": "الأكل",
+							"english": "the food",
+							"transliteration": "il-akl"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"fruit",
+						"food"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What comes with the fish?",
+				"options": [
+					"Bread",
+					"Rice and vegetables",
+					"Chicken",
+					"Juice"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "What do you want?",
+			"targetWords": [
+				"I want (m)",
+				"I eat",
+				"fish",
+				"I drink",
+				"tea"
+			],
+			"lines": [
+				{
+					"arabic": "عايز إيه؟",
+					"arabicTashkeel": "عَايِز إِيه؟",
+					"english": "What do you want?",
+					"transliteration": "'aayiz eh?",
+					"wordAlignments": [
+						{
+							"arabic": "عايز",
+							"english": "you want",
+							"transliteration": "'aayiz"
+						},
+						{
+							"arabic": "إيه؟",
+							"english": "what",
+							"transliteration": "eh?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I want (m)"
+					]
+				},
+				{
+					"arabic": "عايز سمك أنا باكل سمك كل أسبوع",
+					"arabicTashkeel": "عَايِز سَمَك أَنَا بَاكُل سَمَك كُلّ أُسْبُوع",
+					"english": "I want fish. I eat fish every week.",
+					"transliteration": "'aayiz samak ana baakul samak kull usboo'",
+					"wordAlignments": [
+						{
+							"arabic": "عايز",
+							"english": "I want",
+							"transliteration": "'aayiz"
+						},
+						{
+							"arabic": "سمك",
+							"english": "fish",
+							"transliteration": "samak"
+						},
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "باكل",
+							"english": "I eat",
+							"transliteration": "baakul"
+						},
+						{
+							"arabic": "سمك",
+							"english": "fish",
+							"transliteration": "samak"
+						},
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kull"
+						},
+						{
+							"arabic": "أسبوع",
+							"english": "week",
+							"transliteration": "usboo'"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I want (m)",
+						"I eat",
+						"fish"
+					]
+				},
+				{
+					"arabic": "وهتشرب إيه؟",
+					"arabicTashkeel": "وِهَتِشْرَب إِيه؟",
+					"english": "And what will you drink?",
+					"transliteration": "w-hatishrab eh?",
+					"wordAlignments": [
+						{
+							"arabic": "وهتشرب",
+							"english": "and you'll drink",
+							"transliteration": "w-hatishrab"
+						},
+						{
+							"arabic": "إيه؟",
+							"english": "what",
+							"transliteration": "eh?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "بشرب شاي",
+					"arabicTashkeel": "بَشْرَب شَاي",
+					"english": "I drink tea.",
+					"transliteration": "bashrab shaay",
+					"wordAlignments": [
+						{
+							"arabic": "بشرب",
+							"english": "I drink",
+							"transliteration": "bashrab"
+						},
+						{
+							"arabic": "شاي",
+							"english": "tea",
+							"transliteration": "shaay"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I drink",
+						"tea"
+					]
+				}
+			]
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"I want (m)",
+				"water"
+			],
+			"targetWords": [
+				"I want (m)",
+				"water"
+			],
+			"prompt": {
+				"arabic": "عايز إيه؟",
+				"arabicTashkeel": "عَايِز إِيه؟",
+				"english": "What do you want?",
+				"transliteration": "'aayiz eh?",
+				"wordAlignments": [
+					{
+						"arabic": "عايز",
+						"english": "you want",
+						"transliteration": "'aayiz"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "عايز ماية",
+				"arabicTashkeel": "عَايِز مَايَة",
+				"english": "I want water.",
+				"transliteration": "'aayiz mayya",
+				"wordAlignments": [
+					{
+						"arabic": "عايز",
+						"english": "I want",
+						"transliteration": "'aayiz"
+					},
+					{
+						"arabic": "ماية",
+						"english": "water",
+						"transliteration": "mayya"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"tea"
+			],
+			"targetWords": [
+				"bread",
+				"tea"
+			],
+			"prompt": {
+				"arabic": "عايز عيش؟",
+				"arabicTashkeel": "عَايِز عِيش؟",
+				"english": "Do you want bread?",
+				"transliteration": "'aayiz 'eesh?",
+				"wordAlignments": [
+					{
+						"arabic": "عايز",
+						"english": "you want",
+						"transliteration": "'aayiz"
+					},
+					{
+						"arabic": "عيش؟",
+						"english": "bread",
+						"transliteration": "'eesh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه وشاي",
+				"arabicTashkeel": "أَيْوَه وِشَاي",
+				"english": "Yes, and tea.",
+				"transliteration": "aywa w-shaay",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "وشاي",
+						"english": "and tea",
+						"transliteration": "w-shaay"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"juice"
+			],
+			"targetWords": [
+				"coffee",
+				"juice"
+			],
+			"prompt": {
+				"arabic": "قهوة؟",
+				"arabicTashkeel": "قَهْوَة؟",
+				"english": "Coffee?",
+				"transliteration": "'ahwa?",
+				"wordAlignments": [
+					{
+						"arabic": "قهوة؟",
+						"english": "coffee",
+						"transliteration": "'ahwa?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ عصير لو سمحت",
+				"arabicTashkeel": "لَأ عَصِير لَوْ سَمَحْت",
+				"english": "No, juice please.",
+				"transliteration": "la' 'aseer law samaht",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "عصير",
+						"english": "juice",
+						"transliteration": "'aseer"
+					},
+					{
+						"arabic": "لو",
+						"english": "if",
+						"transliteration": "law"
+					},
+					{
+						"arabic": "سمحت",
+						"english": "you allow",
+						"transliteration": "samaht"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"meat"
+			],
+			"targetWords": [
+				"meat",
+				"chicken"
+			],
+			"prompt": {
+				"arabic": "لحمة ولا فراخ؟",
+				"arabicTashkeel": "لَحْمَة وَلَّا فِرَاخ؟",
+				"english": "Meat or chicken?",
+				"transliteration": "lahma walla firaakh?",
+				"wordAlignments": [
+					{
+						"arabic": "لحمة",
+						"english": "meat",
+						"transliteration": "lahma"
+					},
+					{
+						"arabic": "ولا",
+						"english": "or",
+						"transliteration": "walla"
+					},
+					{
+						"arabic": "فراخ؟",
+						"english": "chicken",
+						"transliteration": "firaakh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لحمة",
+				"arabicTashkeel": "لَحْمَة",
+				"english": "Meat.",
+				"transliteration": "lahma",
+				"wordAlignments": [
+					{
+						"arabic": "لحمة",
+						"english": "meat",
+						"transliteration": "lahma"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I eat",
+				"fish"
+			],
+			"targetWords": [
+				"fish",
+				"I eat"
+			],
+			"prompt": {
+				"arabic": "بتاكل سمك؟",
+				"arabicTashkeel": "بِتَاكُل سَمَك؟",
+				"english": "Do you eat fish?",
+				"transliteration": "bitaakul samak?",
+				"wordAlignments": [
+					{
+						"arabic": "بتاكل",
+						"english": "you eat",
+						"transliteration": "bitaakul"
+					},
+					{
+						"arabic": "سمك؟",
+						"english": "fish",
+						"transliteration": "samak?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه باكل سمك",
+				"arabicTashkeel": "أَيْوَه بَاكُل سَمَك",
+				"english": "Yes, I eat fish.",
+				"transliteration": "aywa baakul samak",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "باكل",
+						"english": "I eat",
+						"transliteration": "baakul"
+					},
+					{
+						"arabic": "سمك",
+						"english": "fish",
+						"transliteration": "samak"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I drink",
+				"coffee"
+			],
+			"targetWords": [
+				"I drink",
+				"coffee"
+			],
+			"prompt": {
+				"arabic": "بتشرب إيه الصبح؟",
+				"arabicTashkeel": "بِتِشْرَب إِيه الصُّبْح؟",
+				"english": "What do you drink in the morning?",
+				"transliteration": "bitishrab eh is-subh?",
+				"wordAlignments": [
+					{
+						"arabic": "بتشرب",
+						"english": "you drink",
+						"transliteration": "bitishrab"
+					},
+					{
+						"arabic": "إيه",
+						"english": "what",
+						"transliteration": "eh"
+					},
+					{
+						"arabic": "الصبح؟",
+						"english": "in the morning",
+						"transliteration": "is-subh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بشرب قهوة",
+				"arabicTashkeel": "بَشْرَب قَهْوَة",
+				"english": "I drink coffee.",
+				"transliteration": "bashrab 'ahwa",
+				"wordAlignments": [
+					{
+						"arabic": "بشرب",
+						"english": "I drink",
+						"transliteration": "bashrab"
+					},
+					{
+						"arabic": "قهوة",
+						"english": "coffee",
+						"transliteration": "'ahwa"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"vegetables",
+				"fruit"
+			],
+			"targetWords": [
+				"rice",
+				"vegetables",
+				"fruit"
+			],
+			"prompt": {
+				"arabic": "رز ولا خضار؟",
+				"arabicTashkeel": "رُزّ وَلَّا خُضَار؟",
+				"english": "Rice or vegetables?",
+				"transliteration": "ruzz walla khudaar?",
+				"wordAlignments": [
+					{
+						"arabic": "رز",
+						"english": "rice",
+						"transliteration": "ruzz"
+					},
+					{
+						"arabic": "ولا",
+						"english": "or",
+						"transliteration": "walla"
+					},
+					{
+						"arabic": "خضار؟",
+						"english": "vegetables",
+						"transliteration": "khudaar?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "خضار وفاكهة",
+				"arabicTashkeel": "خُضَار وِفَاكْهَة",
+				"english": "Vegetables and fruit.",
+				"transliteration": "khudaar w-fakha",
+				"wordAlignments": [
+					{
+						"arabic": "خضار",
+						"english": "vegetables",
+						"transliteration": "khudaar"
+					},
+					{
+						"arabic": "وفاكهة",
+						"english": "and fruit",
+						"transliteration": "w-fakha"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're having lunch at a small local restaurant in Cairo. The waiter comes to take your order.",
+		"studentRole": "a hungry customer",
+		"otherRole": "Amm Hassan, a friendly waiter",
+		"goalEnglish": "Order lunch and a drink.",
+		"missions": [
+			"Order a main dish",
+			"Order something to drink"
+		],
+		"targetWords": [
+			"I want (m)",
+			"chicken",
+			"fish",
+			"rice",
+			"water",
+			"juice"
+		]
+	}
+}

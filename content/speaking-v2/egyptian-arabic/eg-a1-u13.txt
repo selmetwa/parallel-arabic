@@ -1,0 +1,93 @@
+# eg-a1-u13 Adverbs of Place and Directions (A1)
+@roles a=Hoda (your host mother) ; b=You ; learner=b
+
+@conversation Lost keys
+a: Your keys are on the table. = above, on
+مَفَاتِيحَك / mafateehak / your keys | فُوق / foo' / on | التَّرَابِيزَة / it-tarabeeza / the table
+b: On the table? No, they're under the table! = above, on; under, below
+فُوق / foo' / on | التَّرَابِيزَة؟ / it-tarabeeza? / the table | لَأ / la' / no | دِي / di / they | تَحْت / taht / under | التَّرَابِيزَة / it-tarabeeza / the table
+a: And your bag is next to the door. = beside, next to
+وِشَنْطِتَك / w-shantitak / and your bag | جَنْب / gamb / next to | الْبَاب / il-baab / the door
+b: And my phone is in front of the TV. = in front of
+وِالْمُوبَايِل / wil-mobayl / and the phone | قُدَّام / 'uddaam / in front of | التِّلِفِزْيُون / it-tilifizyoon / the TV
+?: Where are the keys really? | On the table | *Under the table | Next to the door | In the bag
+
+@conversation Right or left?
+b: The pharmacy: right or left? = right; left
+الصَّيْدَلِيَّة / is-saydaliyya / the pharmacy | يِمِين / yimeen / right | وَلَّا / walla / or | شِمَال؟ / shimaal? / left
+a: Left, behind the mosque. = left; behind
+شِمَال / shimaal / left | وَرَا / wara / behind | الْجَامِع / il-gaami' / the mosque
+b: Here? = here
+هِنَا؟ / hina? / here
+a: Yes, here, on the right. = here; right
+أَيْوَه / aywa / yes | هِنَا / hina / here | عَلَى / 'ala / on | الْيِمِين / il-yimeen / the right
+?: Where is the pharmacy? | In front of the mosque | *Behind the mosque | Next to the house | Far away
+
+@conversation The cat
+a: Where's the cat? = where?
+الْقُطَّة / il-'utta / the cat | فِين؟ / feen? / where
+b: Over there, outside. = there; outside
+هِنَاك / hinaak / there | بَرَّه / barra / outside
+a: Outside? Bring her inside. = outside; inside
+بَرَّه؟ / barra? / outside | دَخَّلْهَا / dakhkhalha / bring her in | جُوَّه / guwwa / inside
+b: OK, she's inside now. = inside
+حَاضِر / haadir / OK | هِيَّ / hiyya / she | جُوَّه / guwwa / inside | دِلْوَقْتِي / dilwa'ti / now
+?: Where is the cat at the end? | Outside | *Inside | On the table | Behind the house
+
+@conversation Where are you?
+a: Where are you? At home? = where?; in, at
+إِنْتَ / inta / you | فِين؟ / feen? / where | فِي / fi / at | الْبِيت؟ / il-beet? / home
+b: No, I'm at the café, next to the bank. = in, at; beside, next to
+لَأ / la' / no | أَنَا / ana / I | فِي / fi / at | الْقَهْوَة / il-'ahwa / the café | جَنْب / gamb / next to | الْبَنْك / il-bank / the bank
+a: OK, I'm coming. =
+مَاشِي / maashi / OK | أَنَا / ana / I | جَايَّة / gayya / coming (f)
+
+@exchange
+>: Where's the book? = where?
+الْكِتَاب / il-kitaab / the book | فِين؟ / feen? / where
+<: On the table. = above, on
+فُوق / foo' / on | التَّرَابِيزَة / it-tarabeeza / the table
+
+@exchange
+>: Is the cat on the bed? = above, on
+الْقُطَّة / il-'utta / the cat | فُوق / foo' / on | السِّرِير؟ / is-sireer? / the bed
+<: No, under the bed. = under, below
+لَأ / la' / no | تَحْت / taht / under | السِّرِير / is-sireer / the bed
+
+@exchange
+>: Where's the bank? = where?
+الْبَنْك / il-bank / the bank | فِين؟ / feen? / where
+<: Next to the school. = beside, next to
+جَنْب / gamb / next to | الْمَدْرَسَة / il-madrasa / the school
+
+@exchange
+>: Right or left? = right; left
+يِمِين / yimeen / right | وَلَّا / walla / or | شِمَال؟ / shimaal? / left
+<: Left. = left
+شِمَال / shimaal / left
+
+@exchange
+>: Where's the car? = where?
+الْعَرَبِيَّة / il-'arabiyya / the car | فِين؟ / feen? / where
+<: Behind the house. = behind
+وَرَا / wara / behind | الْبِيت / il-beet / the house
+
+@exchange
+>: Are the kids inside? = inside
+الْعِيَال / il-'iyaal / the kids | جُوَّه؟ / guwwa? / inside
+<: No, they're outside. = outside
+لَأ / la' / no | هُمَّ / humma / they | بَرَّه / barra / outside
+
+@exchange
+>: Where are you? = where?
+إِنْتَ / inta / you | فِين؟ / feen? / where
+<: I'm here, in front of the door. = here; in front of
+أَنَا / ana / I | هِنَا / hina / here | قُدَّام / 'uddaam / in front of | الْبَاب / il-baab / the door
+
+@roleplay
+situation: You're walking around Zamalek looking for a pharmacy and stop a friendly passer-by to ask the way.
+studentRole: a visitor looking for a pharmacy
+otherRole: a helpful passer-by
+goalEnglish: Find out how to get to the pharmacy.
+missions: Ask where the pharmacy is ; Check whether to go right or left
+targetWords: where? ; right ; left ; beside, next to ; behind
