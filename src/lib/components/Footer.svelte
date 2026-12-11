@@ -28,6 +28,9 @@
           YouTube
         </a>
         </div>
+        <a href="https://startupfa.me/s/parallel-arabic?utm_source=www.parallel-arabic.com" target="_blank" rel="noopener" class="inline-block">
+          <img src="https://startupfa.me/badges/featured-badge-small.webp" alt="Parallel Arabic - Featured on Startup Fame" width="224" height="36" loading="lazy" />
+        </a>
       </div>
 
       <div class="space-y-4">

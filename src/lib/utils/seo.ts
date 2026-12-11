@@ -363,7 +363,7 @@ export function getPageMeta(page: string, data?: any): PageMeta {
 		alphabet: {
 			title: 'Interactive Arabic Alphabet - Learn All 28 Letters | Parallel Arabic',
 			description:
-				'An interactive Arabic alphabet. Hear every one of the 28 letters, see its isolated, initial, medial and final forms, learn the articulation groups, and practise recognising each letter.',
+				'Learn the 28 Arabic letters in six short lessons. Hear each letter, see its shapes at the start, middle and end of a word, and read, write and say a word with it in your dialect.',
 			url: `${baseUrl}/alphabet`,
 			type: 'website'
 		},

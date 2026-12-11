@@ -2,6 +2,7 @@ import type { PageServerLoad } from './$types';
 import { redirect } from '@sveltejs/kit';
 import { supabase } from '$lib/supabaseClient';
 import { curriculum } from '$lib/data/curriculum';
+import { ALPHABET_LESSONS, alphabetLessonTitle } from '$lib/data/alphabet/lessons';
 
 // A single, normalized entry in the activity history.
 export interface HistoryItem {
@@ -42,6 +43,7 @@ const topicTitles: Record<string, string> = (() => {
 			map[topic.id] = topic.title;
 		}
 	}
+	for (const l of ALPHABET_LESSONS) map[l.id] = `Alphabet: ${alphabetLessonTitle(l.keys)}`;
 	return map;
 })();
 
@@ -233,7 +235,9 @@ export const load: PageServerLoad = async ({ parent }) => {
 			title: topicTitles[row.topic_id] || 'Lesson',
 			subtitle: `Lesson · ${dialectLabel(row.dialect)}${row.status === 'completed' ? ' · completed' : row.status === 'in_progress' ? ' · in progress' : ''}`,
 			timestamp: tsSec * 1000,
-			href: `/lessons/structured/${row.dialect}?lessonId=${row.topic_id}`,
+			href: row.topic_id.startsWith('alphabet-')
+				? '/alphabet'
+				: `/lessons/structured/${row.dialect}?lessonId=${row.topic_id}`,
 			status: row.status
 		});
 	}
