@@ -37,10 +37,14 @@
 	// Trace: the answer sits dimmed on the board and fills in as you type.
 	let trace = $state(false);
 
-	const answer = $derived(sentence.arabicTashkeel || sentence.arabic);
 	const matches = (value: string) =>
 		normalizeArabicText(value).replace(/\s+/g, ' ').trim() ===
 		normalizeArabicText(sentence.arabic).replace(/\s+/g, ' ').trim();
+	// The answer is checked against `arabic`, so the tashkeel copy is shown only when it's the
+	// same word with diacritics: sometimes it's respelled (بتشتغل vs تَشْتَغِل) and copying it fails.
+	const answer = $derived(
+		sentence.arabicTashkeel && matches(sentence.arabicTashkeel) ? sentence.arabicTashkeel : sentence.arabic
+	);
 
 	const escape = (c: string) => (c === '<' ? '&lt;' : c === '>' ? '&gt;' : c === '&' ? '&amp;' : c);
 
