@@ -1,0 +1,971 @@
+{
+	"roles": {
+		"a": "Nour (a friend)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Going out",
+			"targetWords": [
+				"What?",
+				"Where?",
+				"When?",
+				"How?"
+			],
+			"lines": [
+				{
+					"arabic": "بتعمل إيه؟",
+					"arabicTashkeel": "بِتِعْمِل إِيه؟",
+					"english": "What are you doing?",
+					"transliteration": "bit'imil eh?",
+					"wordAlignments": [
+						{
+							"arabic": "بتعمل",
+							"english": "you're doing",
+							"transliteration": "bit'imil"
+						},
+						{
+							"arabic": "إيه؟",
+							"english": "what",
+							"transliteration": "eh?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"What?"
+					]
+				},
+				{
+					"arabic": "رايح القهوة وانتي رايحة فين؟",
+					"arabicTashkeel": "رَايِح الْقَهْوَة وِانْتِي رَايْحَة فِين؟",
+					"english": "I'm going to the café. Where are you going?",
+					"transliteration": "raayih il-'ahwa w-inti rayha feen?",
+					"wordAlignments": [
+						{
+							"arabic": "رايح",
+							"english": "going",
+							"transliteration": "raayih"
+						},
+						{
+							"arabic": "القهوة",
+							"english": "the café",
+							"transliteration": "il-'ahwa"
+						},
+						{
+							"arabic": "وانتي",
+							"english": "and you",
+							"transliteration": "w-inti"
+						},
+						{
+							"arabic": "رايحة",
+							"english": "going",
+							"transliteration": "rayha"
+						},
+						{
+							"arabic": "فين؟",
+							"english": "where",
+							"transliteration": "feen?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Where?"
+					]
+				},
+				{
+					"arabic": "أنا كمان رايح إمتى؟",
+					"arabicTashkeel": "أَنَا كَمَان رَايِح إِمْتَى؟",
+					"english": "Me too! When are you going?",
+					"transliteration": "ana kamaan raayih imta?",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "كمان",
+							"english": "too",
+							"transliteration": "kamaan"
+						},
+						{
+							"arabic": "رايح",
+							"english": "going",
+							"transliteration": "raayih"
+						},
+						{
+							"arabic": "إمتى؟",
+							"english": "when",
+							"transliteration": "imta?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"When?"
+					]
+				},
+				{
+					"arabic": "دلوقتي بس أروح إزاي؟",
+					"arabicTashkeel": "دِلْوَقْتِي بَسّ أَرُوح إِزَّاي؟",
+					"english": "Now. But how do I get there?",
+					"transliteration": "dilwa'ti bass aruuh izzaay?",
+					"wordAlignments": [
+						{
+							"arabic": "دلوقتي",
+							"english": "now",
+							"transliteration": "dilwa'ti"
+						},
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "أروح",
+							"english": "I go",
+							"transliteration": "aruuh"
+						},
+						{
+							"arabic": "إزاي؟",
+							"english": "how",
+							"transliteration": "izzaay?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"How?"
+					]
+				},
+				{
+					"arabic": "خد المترو",
+					"arabicTashkeel": "خُد الْمِتْرُو",
+					"english": "Take the metro.",
+					"transliteration": "khud il-metro",
+					"wordAlignments": [
+						{
+							"arabic": "خد",
+							"english": "take",
+							"transliteration": "khud"
+						},
+						{
+							"arabic": "المترو",
+							"english": "the metro",
+							"transliteration": "il-metro"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				}
+			],
+			"comprehension": {
+				"question": "How should the learner get to the café?",
+				"options": [
+					"By taxi",
+					"On foot",
+					"By metro",
+					"By bus"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Who's coming?",
+			"targetWords": [
+				"Who?",
+				"Why?",
+				"How many/much?",
+				"What is this?"
+			],
+			"lines": [
+				{
+					"arabic": "مين جاي؟",
+					"arabicTashkeel": "مِين جَايّ؟",
+					"english": "Who's coming?",
+					"transliteration": "meen gayy?",
+					"wordAlignments": [
+						{
+							"arabic": "مين",
+							"english": "who",
+							"transliteration": "meen"
+						},
+						{
+							"arabic": "جاي؟",
+							"english": "coming",
+							"transliteration": "gayy?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Who?"
+					]
+				},
+				{
+					"arabic": "كريم وسلمى",
+					"arabicTashkeel": "كَرِيم وِسَلْمَى",
+					"english": "Karim and Salma.",
+					"transliteration": "kareem w-salma",
+					"wordAlignments": [
+						{
+							"arabic": "كريم",
+							"english": "Karim",
+							"transliteration": "kareem"
+						},
+						{
+							"arabic": "وسلمى",
+							"english": "and Salma",
+							"transliteration": "w-salma"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "ليه مش أحمد؟",
+					"arabicTashkeel": "لِيه مِش أَحْمَد؟",
+					"english": "Why not Ahmed?",
+					"transliteration": "leh mish ahmad?",
+					"wordAlignments": [
+						{
+							"arabic": "ليه",
+							"english": "why",
+							"transliteration": "leh"
+						},
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "أحمد؟",
+							"english": "Ahmed",
+							"transliteration": "ahmad?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Why?"
+					]
+				},
+				{
+					"arabic": "هو مشغول إحنا كام واحد؟",
+					"arabicTashkeel": "هُوَّ مَشْغُول إِحْنَا كَام وَاحِد؟",
+					"english": "He's busy. How many are we?",
+					"transliteration": "huwwa mashghool ihna kaam waahid?",
+					"wordAlignments": [
+						{
+							"arabic": "هو",
+							"english": "he",
+							"transliteration": "huwwa"
+						},
+						{
+							"arabic": "مشغول",
+							"english": "busy",
+							"transliteration": "mashghool"
+						},
+						{
+							"arabic": "إحنا",
+							"english": "we",
+							"transliteration": "ihna"
+						},
+						{
+							"arabic": "كام",
+							"english": "how many",
+							"transliteration": "kaam"
+						},
+						{
+							"arabic": "واحد؟",
+							"english": "people",
+							"transliteration": "waahid?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"How many/much?"
+					]
+				},
+				{
+					"arabic": "أربعة",
+					"arabicTashkeel": "أَرْبَعَة",
+					"english": "Four.",
+					"transliteration": "arba'a",
+					"wordAlignments": [
+						{
+							"arabic": "أربعة",
+							"english": "four",
+							"transliteration": "arba'a"
+						}
+					],
+					"speaker": "b",
+					"keyWords": []
+				},
+				{
+					"arabic": "بص ده إيه؟",
+					"arabicTashkeel": "بُصّ دَه إِيه؟",
+					"english": "Look, what is this?",
+					"transliteration": "bus da eh?",
+					"wordAlignments": [
+						{
+							"arabic": "بص",
+							"english": "look",
+							"transliteration": "bus"
+						},
+						{
+							"arabic": "ده",
+							"english": "this",
+							"transliteration": "da"
+						},
+						{
+							"arabic": "إيه؟",
+							"english": "what",
+							"transliteration": "eh?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"What is this?"
+					]
+				},
+				{
+					"arabic": "ده المنيو",
+					"arabicTashkeel": "دَه الْمِنْيُو",
+					"english": "That's the menu.",
+					"transliteration": "da il-menu",
+					"wordAlignments": [
+						{
+							"arabic": "ده",
+							"english": "this",
+							"transliteration": "da"
+						},
+						{
+							"arabic": "المنيو",
+							"english": "the menu",
+							"transliteration": "il-menu"
+						}
+					],
+					"speaker": "b",
+					"keyWords": []
+				}
+			],
+			"comprehension": {
+				"question": "Why isn't Ahmed coming?",
+				"options": [
+					"He's sick",
+					"He's busy",
+					"He's travelling",
+					"He forgot"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "On the phone",
+			"targetWords": [
+				"Where are you? (m)",
+				"Where are you? (f)",
+				"How are you?"
+			],
+			"lines": [
+				{
+					"arabic": "إنت فين؟",
+					"arabicTashkeel": "إِنْتَ فِين؟",
+					"english": "Where are you?",
+					"transliteration": "inta feen?",
+					"wordAlignments": [
+						{
+							"arabic": "إنت",
+							"english": "you (m)",
+							"transliteration": "inta"
+						},
+						{
+							"arabic": "فين؟",
+							"english": "where",
+							"transliteration": "feen?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Where are you? (m)"
+					]
+				},
+				{
+					"arabic": "في القهوة وانتي فين؟",
+					"arabicTashkeel": "فِي الْقَهْوَة وِانْتِي فِين؟",
+					"english": "At the café. And you, where are you?",
+					"transliteration": "fi il-'ahwa w-inti feen?",
+					"wordAlignments": [
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "القهوة",
+							"english": "the café",
+							"transliteration": "il-'ahwa"
+						},
+						{
+							"arabic": "وانتي",
+							"english": "and you (f)",
+							"transliteration": "w-inti"
+						},
+						{
+							"arabic": "فين؟",
+							"english": "where",
+							"transliteration": "feen?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Where are you? (f)"
+					]
+				},
+				{
+					"arabic": "في الطريق إزيك؟",
+					"arabicTashkeel": "فِي الطَّرِيق إِزَّيَّك؟",
+					"english": "On my way. How are you?",
+					"transliteration": "fi it-taree' izzayyak?",
+					"wordAlignments": [
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "الطريق",
+							"english": "the way",
+							"transliteration": "it-taree'"
+						},
+						{
+							"arabic": "إزيك؟",
+							"english": "how are you",
+							"transliteration": "izzayyak?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"How are you?"
+					]
+				},
+				{
+					"arabic": "كويس الحمد لله",
+					"arabicTashkeel": "كُوَيِّس الْحَمْدُ لِلَّه",
+					"english": "Good, thank God.",
+					"transliteration": "kuwayyis il-hamdu lillah",
+					"wordAlignments": [
+						{
+							"arabic": "كويس",
+							"english": "good",
+							"transliteration": "kuwayyis"
+						},
+						{
+							"arabic": "الحمد",
+							"english": "praise",
+							"transliteration": "il-hamdu"
+						},
+						{
+							"arabic": "لله",
+							"english": "to God",
+							"transliteration": "lillah"
+						}
+					],
+					"speaker": "b",
+					"keyWords": []
+				}
+			],
+			"comprehension": {
+				"question": "Where is Nour?",
+				"options": [
+					"At the café",
+					"On her way",
+					"At home",
+					"At work"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Someone new",
+			"targetWords": [
+				"What's your name?",
+				"From where?"
+			],
+			"lines": [
+				{
+					"arabic": "أهلا اسمك إيه؟",
+					"arabicTashkeel": "أَهْلًا اِسْمَك إِيه؟",
+					"english": "Hi! What's your name?",
+					"transliteration": "ahlan ismak eh?",
+					"wordAlignments": [
+						{
+							"arabic": "أهلا",
+							"english": "hi",
+							"transliteration": "ahlan"
+						},
+						{
+							"arabic": "اسمك",
+							"english": "your name",
+							"transliteration": "ismak"
+						},
+						{
+							"arabic": "إيه؟",
+							"english": "what",
+							"transliteration": "eh?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"What's your name?"
+					]
+				},
+				{
+					"arabic": "سام وانتي منين؟",
+					"arabicTashkeel": "سَام وِانْتِي مِنِين؟",
+					"english": "Sam. And where are you from?",
+					"transliteration": "saam w-inti mineen?",
+					"wordAlignments": [
+						{
+							"arabic": "سام",
+							"english": "Sam",
+							"transliteration": "saam"
+						},
+						{
+							"arabic": "وانتي",
+							"english": "and you (f)",
+							"transliteration": "w-inti"
+						},
+						{
+							"arabic": "منين؟",
+							"english": "from where",
+							"transliteration": "mineen?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"From where?"
+					]
+				},
+				{
+					"arabic": "من المنصورة وانت منين؟",
+					"arabicTashkeel": "مِن الْمَنْصُورَة وِانْتَ مِنِين؟",
+					"english": "From Mansoura. And you, where are you from?",
+					"transliteration": "min il-mansoora w-inta mineen?",
+					"wordAlignments": [
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "المنصورة",
+							"english": "Mansoura",
+							"transliteration": "il-mansoora"
+						},
+						{
+							"arabic": "وانت",
+							"english": "and you (m)",
+							"transliteration": "w-inta"
+						},
+						{
+							"arabic": "منين؟",
+							"english": "from where",
+							"transliteration": "mineen?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"From where?"
+					]
+				},
+				{
+					"arabic": "من لندن",
+					"arabicTashkeel": "مِن لَنْدَن",
+					"english": "From London.",
+					"transliteration": "min landan",
+					"wordAlignments": [
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "لندن",
+							"english": "London",
+							"transliteration": "landan"
+						}
+					],
+					"speaker": "b",
+					"keyWords": []
+				}
+			],
+			"comprehension": {
+				"question": "Where is Nour from?",
+				"options": [
+					"London",
+					"Cairo",
+					"Mansoura",
+					"Alexandria"
+				],
+				"correctIndex": 2
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"When?"
+			],
+			"targetWords": [
+				"When?"
+			],
+			"prompt": {
+				"arabic": "أنا مسافر",
+				"arabicTashkeel": "أَنَا مِسَافِر",
+				"english": "I'm travelling.",
+				"transliteration": "ana misaafir",
+				"wordAlignments": [
+					{
+						"arabic": "أنا",
+						"english": "I",
+						"transliteration": "ana"
+					},
+					{
+						"arabic": "مسافر",
+						"english": "travelling",
+						"transliteration": "misaafir"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "إمتى؟",
+				"arabicTashkeel": "إِمْتَى؟",
+				"english": "When?",
+				"transliteration": "imta?",
+				"wordAlignments": [
+					{
+						"arabic": "إمتى؟",
+						"english": "when",
+						"transliteration": "imta?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Why?"
+			],
+			"targetWords": [
+				"Why?"
+			],
+			"prompt": {
+				"arabic": "أنا مش جاي بكره",
+				"arabicTashkeel": "أَنَا مِش جَايّ بُكْرَه",
+				"english": "I'm not coming tomorrow.",
+				"transliteration": "ana mish gayy bukra",
+				"wordAlignments": [
+					{
+						"arabic": "أنا",
+						"english": "I",
+						"transliteration": "ana"
+					},
+					{
+						"arabic": "مش",
+						"english": "not",
+						"transliteration": "mish"
+					},
+					{
+						"arabic": "جاي",
+						"english": "coming",
+						"transliteration": "gayy"
+					},
+					{
+						"arabic": "بكره",
+						"english": "tomorrow",
+						"transliteration": "bukra"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ليه؟",
+				"arabicTashkeel": "لِيه؟",
+				"english": "Why?",
+				"transliteration": "leh?",
+				"wordAlignments": [
+					{
+						"arabic": "ليه؟",
+						"english": "why",
+						"transliteration": "leh?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Who?"
+			],
+			"targetWords": [
+				"Who?"
+			],
+			"prompt": {
+				"arabic": "فيه حد كلمك",
+				"arabicTashkeel": "فِيه حَدّ كَلِّمَك",
+				"english": "Someone called you.",
+				"transliteration": "fi hadd kallimak",
+				"wordAlignments": [
+					{
+						"arabic": "فيه",
+						"english": "there's",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "حد",
+						"english": "someone",
+						"transliteration": "hadd"
+					},
+					{
+						"arabic": "كلمك",
+						"english": "called you",
+						"transliteration": "kallimak"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "مين؟",
+				"arabicTashkeel": "مِين؟",
+				"english": "Who?",
+				"transliteration": "meen?",
+				"wordAlignments": [
+					{
+						"arabic": "مين؟",
+						"english": "who",
+						"transliteration": "meen?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"How many/much?"
+			],
+			"targetWords": [
+				"How many/much?"
+			],
+			"prompt": {
+				"arabic": "اشتريت موبايل جديد",
+				"arabicTashkeel": "اِشْتَرِيت مُوبَايِل جِدِيد",
+				"english": "I bought a new phone.",
+				"transliteration": "ishtareet mobayl gideed",
+				"wordAlignments": [
+					{
+						"arabic": "اشتريت",
+						"english": "I bought",
+						"transliteration": "ishtareet"
+					},
+					{
+						"arabic": "موبايل",
+						"english": "phone",
+						"transliteration": "mobayl"
+					},
+					{
+						"arabic": "جديد",
+						"english": "new",
+						"transliteration": "gideed"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بكام؟",
+				"arabicTashkeel": "بِكَام؟",
+				"english": "How much?",
+				"transliteration": "bikaam?",
+				"wordAlignments": [
+					{
+						"arabic": "بكام؟",
+						"english": "for how much",
+						"transliteration": "bikaam?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"How are you?"
+			],
+			"targetWords": [
+				"How are you?"
+			],
+			"prompt": {
+				"arabic": "أهلا يا سام",
+				"arabicTashkeel": "أَهْلًا يَا سَام",
+				"english": "Hi, Sam!",
+				"transliteration": "ahlan ya saam",
+				"wordAlignments": [
+					{
+						"arabic": "أهلا",
+						"english": "hi",
+						"transliteration": "ahlan"
+					},
+					{
+						"arabic": "يا",
+						"english": "(calling)",
+						"transliteration": "ya"
+					},
+					{
+						"arabic": "سام",
+						"english": "Sam",
+						"transliteration": "saam"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أهلا إزيك؟",
+				"arabicTashkeel": "أَهْلًا إِزَّيَّك؟",
+				"english": "Hi! How are you?",
+				"transliteration": "ahlan izzayyak?",
+				"wordAlignments": [
+					{
+						"arabic": "أهلا",
+						"english": "hi",
+						"transliteration": "ahlan"
+					},
+					{
+						"arabic": "إزيك؟",
+						"english": "how are you",
+						"transliteration": "izzayyak?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Where are you? (m)"
+			],
+			"targetWords": [
+				"Where are you? (m)"
+			],
+			"prompt": {
+				"arabic": "أنا هنا في المحطة",
+				"arabicTashkeel": "أَنَا هِنَا فِي الْمَحَطَّة",
+				"english": "I'm here at the station.",
+				"transliteration": "ana hina fi il-mahatta",
+				"wordAlignments": [
+					{
+						"arabic": "أنا",
+						"english": "I",
+						"transliteration": "ana"
+					},
+					{
+						"arabic": "هنا",
+						"english": "here",
+						"transliteration": "hina"
+					},
+					{
+						"arabic": "في",
+						"english": "in",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "المحطة",
+						"english": "the station",
+						"transliteration": "il-mahatta"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "إنت فين؟ مش شايفك",
+				"arabicTashkeel": "إِنْتَ فِين؟ مِش شَايْفَك",
+				"english": "Where are you? I can't see you.",
+				"transliteration": "inta feen? mish shaayfak",
+				"wordAlignments": [
+					{
+						"arabic": "إنت",
+						"english": "you (m)",
+						"transliteration": "inta"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					},
+					{
+						"arabic": "مش",
+						"english": "not",
+						"transliteration": "mish"
+					},
+					{
+						"arabic": "شايفك",
+						"english": "seeing you",
+						"transliteration": "shaayfak"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"What's your name?"
+			],
+			"targetWords": [
+				"What's your name?"
+			],
+			"prompt": {
+				"arabic": "تشرفنا",
+				"arabicTashkeel": "تَشَرَّفْنَا",
+				"english": "Nice to meet you.",
+				"transliteration": "tasharrafna",
+				"wordAlignments": [
+					{
+						"arabic": "تشرفنا",
+						"english": "nice to meet you",
+						"transliteration": "tasharrafna"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "تشرفنا اسمك إيه؟",
+				"arabicTashkeel": "تَشَرَّفْنَا اِسْمَك إِيه؟",
+				"english": "Nice to meet you. What's your name?",
+				"transliteration": "tasharrafna ismak eh?",
+				"wordAlignments": [
+					{
+						"arabic": "تشرفنا",
+						"english": "nice to meet you",
+						"transliteration": "tasharrafna"
+					},
+					{
+						"arabic": "اسمك",
+						"english": "your name",
+						"transliteration": "ismak"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're meeting your friend Nour downtown, but you can't find each other, so you call her.",
+		"studentRole": "a friend waiting downtown",
+		"otherRole": "Nour, your friend who is running late",
+		"goalEnglish": "Find out where Nour is and how to meet up.",
+		"missions": [
+			"Ask Nour where she is",
+			"Ask when she'll arrive or how to get to her"
+		],
+		"targetWords": [
+			"Where are you? (f)",
+			"Where?",
+			"When?",
+			"How?"
+		]
+	}
+}

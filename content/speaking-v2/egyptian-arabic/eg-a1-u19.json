@@ -1,0 +1,811 @@
+{
+	"roles": {
+		"a": "Dina (a friend)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Where did you go?",
+			"targetWords": [
+				"You (masc.) went",
+				"I went",
+				"You (fem.) went",
+				"He went"
+			],
+			"lines": [
+				{
+					"arabic": "إنت رحت فين؟",
+					"arabicTashkeel": "إِنْتَ رُحْت فِين؟",
+					"english": "Where did you go?",
+					"transliteration": "inta ruht feen?",
+					"wordAlignments": [
+						{
+							"arabic": "إنت",
+							"english": "you",
+							"transliteration": "inta"
+						},
+						{
+							"arabic": "رحت",
+							"english": "went",
+							"transliteration": "ruht"
+						},
+						{
+							"arabic": "فين؟",
+							"english": "where",
+							"transliteration": "feen?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"You (masc.) went"
+					]
+				},
+				{
+					"arabic": "أنا رحت الأهرامات وانتي رحتي؟",
+					"arabicTashkeel": "أَنَا رُحْت الْأَهْرَامَات وِانْتِي رُحْتِي؟",
+					"english": "I went to the pyramids. And you, did you go?",
+					"transliteration": "ana ruht il-ahramaat w-inti ruhti?",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "رحت",
+							"english": "went",
+							"transliteration": "ruht"
+						},
+						{
+							"arabic": "الأهرامات",
+							"english": "the pyramids",
+							"transliteration": "il-ahramaat"
+						},
+						{
+							"arabic": "وانتي",
+							"english": "and you (f)",
+							"transliteration": "w-inti"
+						},
+						{
+							"arabic": "رحتي؟",
+							"english": "went (f)",
+							"transliteration": "ruhti?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I went",
+						"You (fem.) went"
+					]
+				},
+				{
+					"arabic": "لأ بس أخويا راح",
+					"arabicTashkeel": "لَأ بَسّ أَخُويَا رَاح",
+					"english": "No, but my brother went.",
+					"transliteration": "la' bass akhooya raah",
+					"wordAlignments": [
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "أخويا",
+							"english": "my brother",
+							"transliteration": "akhooya"
+						},
+						{
+							"arabic": "راح",
+							"english": "went",
+							"transliteration": "raah"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"He went"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Who in Dina's family went?",
+				"options": [
+					"Dina",
+					"Her brother",
+					"Her sister",
+					"Her father"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Alexandria",
+			"targetWords": [
+				"She went",
+				"I ate",
+				"You (masc.) drank",
+				"You (fem.) slept"
+			],
+			"lines": [
+				{
+					"arabic": "وأختك؟",
+					"arabicTashkeel": "وِأُخْتِك؟",
+					"english": "And your sister?",
+					"transliteration": "w-okhtik?",
+					"wordAlignments": [
+						{
+							"arabic": "وأختك؟",
+							"english": "and your sister",
+							"transliteration": "w-okhtik?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": []
+				},
+				{
+					"arabic": "راحت إسكندرية أكلت إيه هناك؟",
+					"arabicTashkeel": "رَاحِت إِسْكِنْدِرِيَّة أَكَلْت إِيه هِنَاك؟",
+					"english": "She went to Alexandria. What did you eat there?",
+					"transliteration": "raahit iskindiriyya akalt eh hinaak?",
+					"wordAlignments": [
+						{
+							"arabic": "راحت",
+							"english": "she went",
+							"transliteration": "raahit"
+						},
+						{
+							"arabic": "إسكندرية",
+							"english": "Alexandria",
+							"transliteration": "iskindiriyya"
+						},
+						{
+							"arabic": "أكلت",
+							"english": "you ate",
+							"transliteration": "akalt"
+						},
+						{
+							"arabic": "إيه",
+							"english": "what",
+							"transliteration": "eh"
+						},
+						{
+							"arabic": "هناك؟",
+							"english": "there",
+							"transliteration": "hinaak?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"She went"
+					]
+				},
+				{
+					"arabic": "أكلت كشري",
+					"arabicTashkeel": "أَكَلْت كُشَرِي",
+					"english": "I ate koshary.",
+					"transliteration": "akalt koshari",
+					"wordAlignments": [
+						{
+							"arabic": "أكلت",
+							"english": "I ate",
+							"transliteration": "akalt"
+						},
+						{
+							"arabic": "كشري",
+							"english": "koshary",
+							"transliteration": "koshari"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I ate"
+					]
+				},
+				{
+					"arabic": "وشربت قصب؟",
+					"arabicTashkeel": "وِشِرِبْت قَصَب؟",
+					"english": "And you drank sugarcane juice?",
+					"transliteration": "w-shiribt 'asab?",
+					"wordAlignments": [
+						{
+							"arabic": "وشربت",
+							"english": "and you drank",
+							"transliteration": "w-shiribt"
+						},
+						{
+							"arabic": "قصب؟",
+							"english": "sugarcane juice",
+							"transliteration": "'asab?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"You (masc.) drank"
+					]
+				},
+				{
+					"arabic": "أيوه وانتي نمتي كويس؟",
+					"arabicTashkeel": "أَيْوَه وِانْتِي نِمْتِي كُوَيِّس؟",
+					"english": "Yes! And you, did you sleep well?",
+					"transliteration": "aywa w-inti nimti kuwayyis?",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "وانتي",
+							"english": "and you (f)",
+							"transliteration": "w-inti"
+						},
+						{
+							"arabic": "نمتي",
+							"english": "slept (f)",
+							"transliteration": "nimti"
+						},
+						{
+							"arabic": "كويس؟",
+							"english": "well",
+							"transliteration": "kuwayyis?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"You (fem.) slept"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What did the learner eat?",
+				"options": [
+					"Fish",
+					"Koshary",
+					"Sugarcane",
+					"Bread"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Late nights",
+			"targetWords": [
+				"He slept",
+				"Yesterday",
+				"She slept",
+				"The day before yesterday"
+			],
+			"lines": [
+				{
+					"arabic": "أبويا نام بدري إمبارح",
+					"arabicTashkeel": "أَبُويَا نَام بَدْرِي إِمْبَارِح",
+					"english": "My father slept early yesterday.",
+					"transliteration": "abooya naam badri imbaarih",
+					"wordAlignments": [
+						{
+							"arabic": "أبويا",
+							"english": "my father",
+							"transliteration": "abooya"
+						},
+						{
+							"arabic": "نام",
+							"english": "slept",
+							"transliteration": "naam"
+						},
+						{
+							"arabic": "بدري",
+							"english": "early",
+							"transliteration": "badri"
+						},
+						{
+							"arabic": "إمبارح",
+							"english": "yesterday",
+							"transliteration": "imbaarih"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"He slept",
+						"Yesterday"
+					]
+				},
+				{
+					"arabic": "ومامتك؟",
+					"arabicTashkeel": "وِمَامْتِك؟",
+					"english": "And your mother?",
+					"transliteration": "w-mamtik?",
+					"wordAlignments": [
+						{
+							"arabic": "ومامتك؟",
+							"english": "and your mother",
+							"transliteration": "w-mamtik?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": []
+				},
+				{
+					"arabic": "نامت متأخر وأول إمبارح كمان",
+					"arabicTashkeel": "نَامِت مِتْأَخَّر وِأَوِّل إِمْبَارِح كَمَان",
+					"english": "She slept late, and the day before yesterday too.",
+					"transliteration": "naamit mit'akhkhar w-awwil imbaarih kamaan",
+					"wordAlignments": [
+						{
+							"arabic": "نامت",
+							"english": "she slept",
+							"transliteration": "naamit"
+						},
+						{
+							"arabic": "متأخر",
+							"english": "late",
+							"transliteration": "mit'akhkhar"
+						},
+						{
+							"arabic": "وأول",
+							"english": "and the day before",
+							"transliteration": "w-awwil"
+						},
+						{
+							"arabic": "إمبارح",
+							"english": "yesterday",
+							"transliteration": "imbaarih"
+						},
+						{
+							"arabic": "كمان",
+							"english": "too",
+							"transliteration": "kamaan"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"She slept",
+						"The day before yesterday"
+					]
+				},
+				{
+					"arabic": "إمبارح وأول إمبارح؟",
+					"arabicTashkeel": "إِمْبَارِح وِأَوِّل إِمْبَارِح؟",
+					"english": "Yesterday and the day before yesterday?",
+					"transliteration": "imbaarih w-awwil imbaarih?",
+					"wordAlignments": [
+						{
+							"arabic": "إمبارح",
+							"english": "yesterday",
+							"transliteration": "imbaarih"
+						},
+						{
+							"arabic": "وأول",
+							"english": "and the day before",
+							"transliteration": "w-awwil"
+						},
+						{
+							"arabic": "إمبارح؟",
+							"english": "yesterday",
+							"transliteration": "imbaarih?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Yesterday",
+						"The day before yesterday"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Who slept early?",
+				"options": [
+					"Dina's mother",
+					"Dina's father",
+					"Dina",
+					"The learner"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Done!",
+			"targetWords": [
+				"I finished",
+				"Yesterday"
+			],
+			"lines": [
+				{
+					"arabic": "خلصت الشغل؟",
+					"arabicTashkeel": "خَلَصْت الشُّغْل؟",
+					"english": "Did you finish the work?",
+					"transliteration": "khalast ish-shughl?",
+					"wordAlignments": [
+						{
+							"arabic": "خلصت",
+							"english": "you finished",
+							"transliteration": "khalast"
+						},
+						{
+							"arabic": "الشغل؟",
+							"english": "the work",
+							"transliteration": "ish-shughl?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I finished"
+					]
+				},
+				{
+					"arabic": "أيوه خلصت إمبارح",
+					"arabicTashkeel": "أَيْوَه خَلَصْت إِمْبَارِح",
+					"english": "Yes, I finished yesterday.",
+					"transliteration": "aywa khalast imbaarih",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "خلصت",
+							"english": "I finished",
+							"transliteration": "khalast"
+						},
+						{
+							"arabic": "إمبارح",
+							"english": "yesterday",
+							"transliteration": "imbaarih"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I finished",
+						"Yesterday"
+					]
+				},
+				{
+					"arabic": "برافو",
+					"arabicTashkeel": "بْرَافُو",
+					"english": "Bravo!",
+					"transliteration": "bravo",
+					"wordAlignments": [
+						{
+							"arabic": "برافو",
+							"english": "bravo",
+							"transliteration": "bravo"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				}
+			]
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"I went"
+			],
+			"targetWords": [
+				"You (masc.) went",
+				"I went"
+			],
+			"prompt": {
+				"arabic": "رحت فين؟",
+				"arabicTashkeel": "رُحْت فِين؟",
+				"english": "Where did you go?",
+				"transliteration": "ruht feen?",
+				"wordAlignments": [
+					{
+						"arabic": "رحت",
+						"english": "you went",
+						"transliteration": "ruht"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "رحت السوق",
+				"arabicTashkeel": "رُحْت السُّوق",
+				"english": "I went to the market.",
+				"transliteration": "ruht is-soo'",
+				"wordAlignments": [
+					{
+						"arabic": "رحت",
+						"english": "I went",
+						"transliteration": "ruht"
+					},
+					{
+						"arabic": "السوق",
+						"english": "the market",
+						"transliteration": "is-soo'"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"He went"
+			],
+			"targetWords": [
+				"He went"
+			],
+			"prompt": {
+				"arabic": "أخوك راح؟",
+				"arabicTashkeel": "أَخُوك رَاح؟",
+				"english": "Did your brother go?",
+				"transliteration": "akhook raah?",
+				"wordAlignments": [
+					{
+						"arabic": "أخوك",
+						"english": "your brother",
+						"transliteration": "akhook"
+					},
+					{
+						"arabic": "راح؟",
+						"english": "went",
+						"transliteration": "raah?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه راح",
+				"arabicTashkeel": "أَيْوَه رَاح",
+				"english": "Yes, he went.",
+				"transliteration": "aywa raah",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "راح",
+						"english": "he went",
+						"transliteration": "raah"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"She slept"
+			],
+			"targetWords": [
+				"She went",
+				"She slept"
+			],
+			"prompt": {
+				"arabic": "هي راحت الشغل؟",
+				"arabicTashkeel": "هِيَّ رَاحِت الشُّغْل؟",
+				"english": "Did she go to work?",
+				"transliteration": "hiyya raahit ish-shughl?",
+				"wordAlignments": [
+					{
+						"arabic": "هي",
+						"english": "she",
+						"transliteration": "hiyya"
+					},
+					{
+						"arabic": "راحت",
+						"english": "went",
+						"transliteration": "raahit"
+					},
+					{
+						"arabic": "الشغل؟",
+						"english": "work",
+						"transliteration": "ish-shughl?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ نامت",
+				"arabicTashkeel": "لَأ نَامِت",
+				"english": "No, she slept.",
+				"transliteration": "la' naamit",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "نامت",
+						"english": "she slept",
+						"transliteration": "naamit"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I ate"
+			],
+			"targetWords": [
+				"I ate"
+			],
+			"prompt": {
+				"arabic": "أكلت؟",
+				"arabicTashkeel": "أَكَلْت؟",
+				"english": "Did you eat?",
+				"transliteration": "akalt?",
+				"wordAlignments": [
+					{
+						"arabic": "أكلت؟",
+						"english": "you ate",
+						"transliteration": "akalt?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه أكلت",
+				"arabicTashkeel": "أَيْوَه أَكَلْت",
+				"english": "Yes, I ate.",
+				"transliteration": "aywa akalt",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "أكلت",
+						"english": "I ate",
+						"transliteration": "akalt"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"The day before yesterday"
+			],
+			"targetWords": [
+				"The day before yesterday"
+			],
+			"prompt": {
+				"arabic": "وصلت إمتى؟",
+				"arabicTashkeel": "وِصِلْت إِمْتَى؟",
+				"english": "When did you arrive?",
+				"transliteration": "wisilt imta?",
+				"wordAlignments": [
+					{
+						"arabic": "وصلت",
+						"english": "you arrived",
+						"transliteration": "wisilt"
+					},
+					{
+						"arabic": "إمتى؟",
+						"english": "when",
+						"transliteration": "imta?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أول إمبارح",
+				"arabicTashkeel": "أَوِّل إِمْبَارِح",
+				"english": "The day before yesterday.",
+				"transliteration": "awwil imbaarih",
+				"wordAlignments": [
+					{
+						"arabic": "أول",
+						"english": "the day before",
+						"transliteration": "awwil"
+					},
+					{
+						"arabic": "إمبارح",
+						"english": "yesterday",
+						"transliteration": "imbaarih"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I finished"
+			],
+			"targetWords": [
+				"I finished"
+			],
+			"prompt": {
+				"arabic": "خلصت؟",
+				"arabicTashkeel": "خَلَصْت؟",
+				"english": "Did you finish?",
+				"transliteration": "khalast?",
+				"wordAlignments": [
+					{
+						"arabic": "خلصت؟",
+						"english": "you finished",
+						"transliteration": "khalast?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه خلصت",
+				"arabicTashkeel": "أَيْوَه خَلَصْت",
+				"english": "Yes, I finished.",
+				"transliteration": "aywa khalast",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "خلصت",
+						"english": "I finished",
+						"transliteration": "khalast"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"He slept"
+			],
+			"targetWords": [
+				"He slept"
+			],
+			"prompt": {
+				"arabic": "أبوك فين؟",
+				"arabicTashkeel": "أَبُوك فِين؟",
+				"english": "Where's your father?",
+				"transliteration": "aboog feen?",
+				"wordAlignments": [
+					{
+						"arabic": "أبوك",
+						"english": "your father",
+						"transliteration": "aboog"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "نام",
+				"arabicTashkeel": "نَام",
+				"english": "He went to sleep.",
+				"transliteration": "naam",
+				"wordAlignments": [
+					{
+						"arabic": "نام",
+						"english": "he slept",
+						"transliteration": "naam"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "It's Sunday morning at work. Your coworker Dina asks how your weekend was.",
+		"studentRole": "a coworker back from the weekend",
+		"otherRole": "Dina, a friendly coworker",
+		"goalEnglish": "Tell Dina what you did over the weekend.",
+		"missions": [
+			"Say where you went",
+			"Say what you ate or drank"
+		],
+		"targetWords": [
+			"I went",
+			"I ate",
+			"Yesterday",
+			"He went",
+			"She went"
+		]
+	}
+}

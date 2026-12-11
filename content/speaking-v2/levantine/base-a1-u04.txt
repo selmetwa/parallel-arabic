@@ -1,0 +1,99 @@
+# base-a1-u04 Demonstratives (A1)
+@roles a=Abu Fadi (a shopkeeper) ; b=You ; learner=b
+
+@conversation In the shop
+a: This is nice. = This (masculine)
+هاد / haad / this (m) | حِلو / hilu / nice
+b: And this one? = This (feminine)
+وْهادي؟ / w-haadi? / and this (f)
+a: This one too. And these, and that one. = This (feminine); These; That (masculine)
+هادي / haadi / this (f) | كَمان / kaman / too | وْهادول / w-haadool / and these | وْهَداك / w-hadaak / and that (m)
+b: I want that one. = That (masculine)
+بَدّي / baddi / I want | هَداك / hadaak / that (m)
+?: Which one does the learner want? | This one | These | *That one | None
+
+@conversation What's this?
+a: What's this? = What is this? (masculine)
+شو / shu / what | هاد؟ / haad? / this (m)
+b: I don't know. And what's this? = What is this? (feminine)
+ما / ma / not | بَعْرِف / ba'rif / I know | وْشو / w-shu / and what | هادي؟ / haadi? / this (f)
+a: Look at that one, and those over there. = That (feminine); Those
+شوف / shuf / look at | هَديك / hadeek / that (f) | وْهَدولاك / w-hadoolaak / and those
+b: Those are beautiful! = Those
+هَدولاك / hadoolaak / those | حِلْوين / hilwin / beautiful
+?: What does the learner think of "those"? | Ugly | Expensive | *Beautiful | Small
+
+@conversation Who's this?
+a: Who's this in the photo? = Who is this? (masculine)
+مين / min / who | هاد / haad / this (m) | بِالصّورة؟ / bis-sura? / in the photo
+b: That's my brother. And who's this? = Who is this? (feminine)
+هاد / haad / this is | خَيّي / khayyi / my brother | وْمين / w-min / and who | هادي؟ / haadi? / this (f)
+a: My daughter. And this is a book from her. = This is a book.
+بِنْتي / binti / my daughter | وْهاد / w-haad / and this | كْتاب / ktab / a book | مِنها / minha / from her
+b: This is a book, and this is a car! = This is a book.; This is a car.
+هاد / haad / this | كْتاب / ktab / a book | وْهادي / w-haadi / and this | سَيّارة / sayyara / a car
+?: Who is in the photo, according to the learner? | His father | *His brother | His friend | His teacher
+
+@conversation Over there
+a: That's a house. My house! = That is a house.
+هَداك / hadaak / that | بَيْت / beit / a house | بَيْتي / beiti / my house
+b: And that's a girl. Your daughter? = That is a girl.
+وْهَديك / w-hadeek / and that | بِنْت / bint / a girl | بِنْتَك؟ / bintak? / your daughter
+a: Yes, that's a girl from my family. = That is a girl.
+إِي / ee / yes | هَديك / hadeek / that | بِنْت / bint / a girl | مِن / min / from | عيلْتي / 'elti / my family
+
+@exchange
+>: Which one? =
+أَيّا / ayya / which | واحَد؟ / wahad? / one
+<: This one. = This (masculine)
+هاد / haad / this (m)
+
+@exchange
+>: What's this? = What is this? (masculine)
+شو / shu / what | هاد؟ / haad? / this (m)
+<: This is a book. = This is a book.
+هاد / haad / this | كْتاب / ktab / a book
+
+@exchange
+>: And this one? = This (feminine)
+وْهادي؟ / w-haadi? / and this (f)
+<: This is a car. = This is a car.
+هادي / haadi / this | سَيّارة / sayyara / a car
+
+@exchange
+>: Do you want these? = These
+بَدَّك / baddak / do you want | هادول؟ / haadool? / these
+<: No, those. = Those
+لأ / la' / no | هَدولاك / hadoolaak / those
+
+@exchange
+>: Look at the photo. =
+شوف / shuf / look at | الصّورة / is-sura / the photo
+<: Who's this? = Who is this? (masculine)
+مين / min / who | هاد؟ / haad? / this (m)
+
+@exchange
+>: And her? =
+وْهِيِّ؟ / w-hiyye? / and her
+<: Who's this? = Who is this? (feminine)
+مين / min / who | هادي؟ / haadi? / this (f)
+
+@exchange
+>: What's that over there? = That (masculine)
+شو / shu / what | هَداك؟ / hadaak? / that (m)
+<: That's a house. = That is a house.
+هَداك / hadaak / that | بَيْت / beit / a house
+
+@exchange
+>: Who's that? = That (feminine)
+مين / min / who | هَديك؟ / hadeek? / that (f)
+<: That's a girl. = That is a girl.
+هَديك / hadeek / that | بِنْت / bint / a girl
+
+@roleplay
+situation: You're in a small shop in the old city of Damascus. You don't know the names of things, so you point and ask.
+studentRole: a shopper
+otherRole: Abu Fadi, a friendly shopkeeper
+goalEnglish: Point at things and ask what they are.
+missions: Ask what something is ; Say which one you want (this / that)
+targetWords: This (masculine) ; That (masculine) ; What is this? (masculine) ; These ; Those

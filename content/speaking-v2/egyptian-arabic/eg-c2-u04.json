@@ -1,0 +1,1107 @@
+{
+	"roles": {
+		"a": "Dr. Laila (a literature professor)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "The old days",
+			"targetWords": [
+				"Oh, the sweetness of life!",
+				"the good old days / beautiful time",
+				"Bayram al-Tunsi (poet's name)",
+				"colloquial poetry"
+			],
+			"lines": [
+				{
+					"arabic": "يا حلاوة الدنيا في أغانيه",
+					"arabicTashkeel": "يَا حَلَاوِة الدُّنْيَا فِي أَغَانِيه",
+					"english": "Oh, the sweetness of life in his songs!",
+					"transliteration": "ya halaawit id-dunya fi aghaneeh",
+					"wordAlignments": [
+						{
+							"arabic": "يا",
+							"english": "oh",
+							"transliteration": "ya"
+						},
+						{
+							"arabic": "حلاوة",
+							"english": "the sweetness of",
+							"transliteration": "halaawit"
+						},
+						{
+							"arabic": "الدنيا",
+							"english": "life",
+							"transliteration": "id-dunya"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "أغانيه",
+							"english": "his songs",
+							"transliteration": "aghaneeh"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Oh, the sweetness of life!"
+					]
+				},
+				{
+					"arabic": "بيفكرني بالزمن الجميل",
+					"arabicTashkeel": "بِيْفَكَّرْنِي بِالزَّمَن الْجَمِيل",
+					"english": "He reminds me of the good old days.",
+					"transliteration": "biyfakkarni biz-zaman ig-gameel",
+					"wordAlignments": [
+						{
+							"arabic": "بيفكرني",
+							"english": "he reminds me",
+							"transliteration": "biyfakkarni"
+						},
+						{
+							"arabic": "بالزمن",
+							"english": "of the time",
+							"transliteration": "biz-zaman"
+						},
+						{
+							"arabic": "الجميل",
+							"english": "beautiful",
+							"transliteration": "ig-gameel"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"the good old days / beautiful time"
+					]
+				},
+				{
+					"arabic": "بايرم التونسي عملاق في الشعر المصري",
+					"arabicTashkeel": "بَايْرَم التُّونْسِي عِمْلَاق فِي الشِّعْر الْمَصْرِي",
+					"english": "Bayram al-Tunsi is a giant of Egyptian poetry.",
+					"transliteration": "bayram it-toonsi 'imlaa' fi ish-shi'r il-masri",
+					"wordAlignments": [
+						{
+							"arabic": "بايرم",
+							"english": "Bayram",
+							"transliteration": "bayram"
+						},
+						{
+							"arabic": "التونسي",
+							"english": "al-Tunsi",
+							"transliteration": "it-toonsi"
+						},
+						{
+							"arabic": "عملاق",
+							"english": "a giant",
+							"transliteration": "'imlaa'"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "الشعر",
+							"english": "poetry",
+							"transliteration": "ish-shi'r"
+						},
+						{
+							"arabic": "المصري",
+							"english": "Egyptian",
+							"transliteration": "il-masri"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Bayram al-Tunsi (poet's name)"
+					]
+				},
+				{
+					"arabic": "وكتب شعر عامي مش فصحى",
+					"arabicTashkeel": "وِكَتَب شِعْر عَامِّي مِش فُصْحَى",
+					"english": "And he wrote colloquial poetry, not classical.",
+					"transliteration": "w-katab shi'r 'aammi mish fusha",
+					"wordAlignments": [
+						{
+							"arabic": "وكتب",
+							"english": "and he wrote",
+							"transliteration": "w-katab"
+						},
+						{
+							"arabic": "شعر",
+							"english": "poetry",
+							"transliteration": "shi'r"
+						},
+						{
+							"arabic": "عامي",
+							"english": "colloquial",
+							"transliteration": "'aammi"
+						},
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "فصحى",
+							"english": "classical",
+							"transliteration": "fusha"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"colloquial poetry"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What kind of poetry did Bayram write?",
+				"options": [
+					"Classical",
+					"Colloquial",
+					"English",
+					"Religious"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The language",
+			"targetWords": [
+				"Egyptian dialect",
+				"song lyrics",
+				"deep meanings",
+				"popular/colloquial vocabulary"
+			],
+			"lines": [
+				{
+					"arabic": "كتب باللهجة المصرية عشان الناس البسطا تفهم",
+					"arabicTashkeel": "كَتَب بِاللَّهْجَة الْمَصْرِيَّة عَشَان النَّاس الْبُسَطَا تِفْهَم",
+					"english": "He wrote in the Egyptian dialect so ordinary people could understand.",
+					"transliteration": "katab bil-lahga il-masriyya 'ashaan in-naas il-busata tifham",
+					"wordAlignments": [
+						{
+							"arabic": "كتب",
+							"english": "he wrote",
+							"transliteration": "katab"
+						},
+						{
+							"arabic": "باللهجة",
+							"english": "in the dialect",
+							"transliteration": "bil-lahga"
+						},
+						{
+							"arabic": "المصرية",
+							"english": "Egyptian",
+							"transliteration": "il-masriyya"
+						},
+						{
+							"arabic": "عشان",
+							"english": "so that",
+							"transliteration": "'ashaan"
+						},
+						{
+							"arabic": "الناس",
+							"english": "people",
+							"transliteration": "in-naas"
+						},
+						{
+							"arabic": "البسطا",
+							"english": "ordinary",
+							"transliteration": "il-busata"
+						},
+						{
+							"arabic": "تفهم",
+							"english": "understand",
+							"transliteration": "tifham"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Egyptian dialect"
+					]
+				},
+				{
+					"arabic": "وأم كلثوم غنت كلمات أغانيه",
+					"arabicTashkeel": "وِأُمّ كُلْثُوم غَنِّت كَلِمَات أَغَانِيه",
+					"english": "And Umm Kulthum sang his song lyrics.",
+					"transliteration": "w-umm kulsoom ghannit kalimaat aghaneeh",
+					"wordAlignments": [
+						{
+							"arabic": "وأم",
+							"english": "and Umm",
+							"transliteration": "w-umm"
+						},
+						{
+							"arabic": "كلثوم",
+							"english": "Kulthum",
+							"transliteration": "kulsoom"
+						},
+						{
+							"arabic": "غنت",
+							"english": "sang",
+							"transliteration": "ghannit"
+						},
+						{
+							"arabic": "كلمات",
+							"english": "the words of",
+							"transliteration": "kalimaat"
+						},
+						{
+							"arabic": "أغانيه",
+							"english": "his songs",
+							"transliteration": "aghaneeh"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"song lyrics"
+					]
+				},
+				{
+					"arabic": "كلام بسيط بس معاني عميقة",
+					"arabicTashkeel": "كَلَام بَسِيط بَسّ مَعَانِي عَمِيقَة",
+					"english": "Simple words, but deep meanings.",
+					"transliteration": "kalaam baseet bass ma'aani 'amee'a",
+					"wordAlignments": [
+						{
+							"arabic": "كلام",
+							"english": "words",
+							"transliteration": "kalaam"
+						},
+						{
+							"arabic": "بسيط",
+							"english": "simple",
+							"transliteration": "baseet"
+						},
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "معاني",
+							"english": "meanings",
+							"transliteration": "ma'aani"
+						},
+						{
+							"arabic": "عميقة",
+							"english": "deep",
+							"transliteration": "'amee'a"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"deep meanings"
+					]
+				},
+				{
+					"arabic": "بيستخدم مفردات شعبية",
+					"arabicTashkeel": "بِيِسْتَخْدِم مُفْرَدَات شَعْبِيَّة",
+					"english": "He uses everyday, popular vocabulary.",
+					"transliteration": "biyistakhdim mufradaat sha'biyya",
+					"wordAlignments": [
+						{
+							"arabic": "بيستخدم",
+							"english": "he uses",
+							"transliteration": "biyistakhdim"
+						},
+						{
+							"arabic": "مفردات",
+							"english": "vocabulary",
+							"transliteration": "mufradaat"
+						},
+						{
+							"arabic": "شعبية",
+							"english": "popular",
+							"transliteration": "sha'biyya"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"popular/colloquial vocabulary"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Who sang Bayram's lyrics?",
+				"options": [
+					"Abdel Halim",
+					"Umm Kulthum",
+					"Fairuz",
+					"Mohamed Mounir"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "His style",
+			"targetWords": [
+				"simplicity of expression",
+				"sense of humor / spirit of humor",
+				"social criticism",
+				"folk heritage"
+			],
+			"lines": [
+				{
+					"arabic": "اللي بحبه بساطة التعبير",
+					"arabicTashkeel": "اللِّي بَحِبُّه بَسَاطِة التَّعْبِير",
+					"english": "What I love is his simplicity of expression.",
+					"transliteration": "illi bahibbu basaatit it-ta'beer",
+					"wordAlignments": [
+						{
+							"arabic": "اللي",
+							"english": "what",
+							"transliteration": "illi"
+						},
+						{
+							"arabic": "بحبه",
+							"english": "I love",
+							"transliteration": "bahibbu"
+						},
+						{
+							"arabic": "بساطة",
+							"english": "the simplicity of",
+							"transliteration": "basaatit"
+						},
+						{
+							"arabic": "التعبير",
+							"english": "expression",
+							"transliteration": "it-ta'beer"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"simplicity of expression"
+					]
+				},
+				{
+					"arabic": "وروح الفكاهة حتى وهو زعلان",
+					"arabicTashkeel": "وِرُوح الْفُكَاهَة حَتَّى وِهُوَّ زَعْلَان",
+					"english": "And his sense of humour, even when he's angry.",
+					"transliteration": "w-rooh il-fukaaha hatta w-huwwa za'laan",
+					"wordAlignments": [
+						{
+							"arabic": "وروح",
+							"english": "and the spirit of",
+							"transliteration": "w-rooh"
+						},
+						{
+							"arabic": "الفكاهة",
+							"english": "humour",
+							"transliteration": "il-fukaaha"
+						},
+						{
+							"arabic": "حتى",
+							"english": "even",
+							"transliteration": "hatta"
+						},
+						{
+							"arabic": "وهو",
+							"english": "when he's",
+							"transliteration": "w-huwwa"
+						},
+						{
+							"arabic": "زعلان",
+							"english": "angry",
+							"transliteration": "za'laan"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"sense of humor / spirit of humor"
+					]
+				},
+				{
+					"arabic": "الفكاهة بتخبي نقد اجتماعي حاد",
+					"arabicTashkeel": "الْفُكَاهَة بِتِخَبِّي نَقْد اِجْتِمَاعِي حَادّ",
+					"english": "His humour hides sharp social criticism.",
+					"transliteration": "il-fukaaha bitkhabbi naqd igtimaa'i haadd",
+					"wordAlignments": [
+						{
+							"arabic": "الفكاهة",
+							"english": "the humour",
+							"transliteration": "il-fukaaha"
+						},
+						{
+							"arabic": "بتخبي",
+							"english": "hides",
+							"transliteration": "bitkhabbi"
+						},
+						{
+							"arabic": "نقد",
+							"english": "criticism",
+							"transliteration": "naqd"
+						},
+						{
+							"arabic": "اجتماعي",
+							"english": "social",
+							"transliteration": "igtimaa'i"
+						},
+						{
+							"arabic": "حاد",
+							"english": "sharp",
+							"transliteration": "haadd"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"social criticism"
+					]
+				},
+				{
+					"arabic": "عشان كده هو جزء من التراث الشعبي",
+					"arabicTashkeel": "عَشَان كِدَه هُوَّ جُزْء مِن التُّرَاث الشَّعْبِي",
+					"english": "That's why he's part of our folk heritage.",
+					"transliteration": "'ashaan kida huwwa guz' min it-turaas ish-sha'bi",
+					"wordAlignments": [
+						{
+							"arabic": "عشان",
+							"english": "for",
+							"transliteration": "'ashaan"
+						},
+						{
+							"arabic": "كده",
+							"english": "that",
+							"transliteration": "kida"
+						},
+						{
+							"arabic": "هو",
+							"english": "he's",
+							"transliteration": "huwwa"
+						},
+						{
+							"arabic": "جزء",
+							"english": "part",
+							"transliteration": "guz'"
+						},
+						{
+							"arabic": "من",
+							"english": "of",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "التراث",
+							"english": "the heritage",
+							"transliteration": "it-turaas"
+						},
+						{
+							"arabic": "الشعبي",
+							"english": "folk",
+							"transliteration": "ish-sha'bi"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"folk heritage"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does Bayram's humour hide?",
+				"options": [
+					"Sadness",
+					"Social criticism",
+					"Love",
+					"Fear"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The essence",
+			"targetWords": [
+				"Egyptian authenticity"
+			],
+			"lines": [
+				{
+					"arabic": "في كلمة واحدة أصالة مصرية",
+					"arabicTashkeel": "فِي كِلْمَة وَاحْدَة أَصَالَة مَصْرِيَّة",
+					"english": "In one word: Egyptian authenticity.",
+					"transliteration": "fi kilma wahda asaala masriyya",
+					"wordAlignments": [
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "كلمة",
+							"english": "a word",
+							"transliteration": "kilma"
+						},
+						{
+							"arabic": "واحدة",
+							"english": "one",
+							"transliteration": "wahda"
+						},
+						{
+							"arabic": "أصالة",
+							"english": "authenticity",
+							"transliteration": "asaala"
+						},
+						{
+							"arabic": "مصرية",
+							"english": "Egyptian",
+							"transliteration": "masriyya"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Egyptian authenticity"
+					]
+				},
+				{
+					"arabic": "أيوه أصالة مصرية بجد",
+					"arabicTashkeel": "أَيْوَه أَصَالَة مَصْرِيَّة بِجَدّ",
+					"english": "Yes, real Egyptian authenticity.",
+					"transliteration": "aywa asaala masriyya bigadd",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "أصالة",
+							"english": "authenticity",
+							"transliteration": "asaala"
+						},
+						{
+							"arabic": "مصرية",
+							"english": "Egyptian",
+							"transliteration": "masriyya"
+						},
+						{
+							"arabic": "بجد",
+							"english": "real",
+							"transliteration": "bigadd"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Egyptian authenticity"
+					]
+				}
+			]
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"Oh, the sweetness of life!"
+			],
+			"targetWords": [
+				"Oh, the sweetness of life!"
+			],
+			"prompt": {
+				"arabic": "اسمع الأغنية القديمة دي",
+				"arabicTashkeel": "اِسْمَع الْأُغْنِيَّة الْقَدِيمَة دِي",
+				"english": "Listen to this old song.",
+				"transliteration": "isma' il-ughniyya il-'adeema di",
+				"wordAlignments": [
+					{
+						"arabic": "اسمع",
+						"english": "listen to",
+						"transliteration": "isma'"
+					},
+					{
+						"arabic": "الأغنية",
+						"english": "the song",
+						"transliteration": "il-ughniyya"
+					},
+					{
+						"arabic": "القديمة",
+						"english": "old",
+						"transliteration": "il-'adeema"
+					},
+					{
+						"arabic": "دي",
+						"english": "this",
+						"transliteration": "di"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "يا حلاوة الدنيا",
+				"arabicTashkeel": "يَا حَلَاوِة الدُّنْيَا",
+				"english": "Oh, the sweetness of life!",
+				"transliteration": "ya halaawit id-dunya",
+				"wordAlignments": [
+					{
+						"arabic": "يا",
+						"english": "oh",
+						"transliteration": "ya"
+					},
+					{
+						"arabic": "حلاوة",
+						"english": "the sweetness of",
+						"transliteration": "halaawit"
+					},
+					{
+						"arabic": "الدنيا",
+						"english": "life",
+						"transliteration": "id-dunya"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"the good old days / beautiful time"
+			],
+			"targetWords": [
+				"the good old days / beautiful time"
+			],
+			"prompt": {
+				"arabic": "بتحب الأفلام الأبيض والإسود؟",
+				"arabicTashkeel": "بِتْحِبّ الْأَفْلَام الْأَبْيَض وِالْإِسْوِد؟",
+				"english": "Do you like black-and-white films?",
+				"transliteration": "bithibb il-aflaam il-abyad wil-iswid?",
+				"wordAlignments": [
+					{
+						"arabic": "بتحب",
+						"english": "you like",
+						"transliteration": "bithibb"
+					},
+					{
+						"arabic": "الأفلام",
+						"english": "films",
+						"transliteration": "il-aflaam"
+					},
+					{
+						"arabic": "الأبيض",
+						"english": "white",
+						"transliteration": "il-abyad"
+					},
+					{
+						"arabic": "والإسود؟",
+						"english": "and black",
+						"transliteration": "wil-iswid?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه الزمن الجميل",
+				"arabicTashkeel": "أَيْوَه الزَّمَن الْجَمِيل",
+				"english": "Yes, the good old days.",
+				"transliteration": "aywa iz-zaman ig-gameel",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "الزمن",
+						"english": "the time",
+						"transliteration": "iz-zaman"
+					},
+					{
+						"arabic": "الجميل",
+						"english": "beautiful",
+						"transliteration": "ig-gameel"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Bayram al-Tunsi (poet's name)"
+			],
+			"targetWords": [
+				"Bayram al-Tunsi (poet's name)"
+			],
+			"prompt": {
+				"arabic": "مين كتب الكلام ده؟",
+				"arabicTashkeel": "مِين كَتَب الْكَلَام دَه؟",
+				"english": "Who wrote these words?",
+				"transliteration": "meen katab il-kalaam da?",
+				"wordAlignments": [
+					{
+						"arabic": "مين",
+						"english": "who",
+						"transliteration": "meen"
+					},
+					{
+						"arabic": "كتب",
+						"english": "wrote",
+						"transliteration": "katab"
+					},
+					{
+						"arabic": "الكلام",
+						"english": "the words",
+						"transliteration": "il-kalaam"
+					},
+					{
+						"arabic": "ده؟",
+						"english": "these",
+						"transliteration": "da?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بايرم التونسي",
+				"arabicTashkeel": "بَايْرَم التُّونْسِي",
+				"english": "Bayram al-Tunsi.",
+				"transliteration": "bayram it-toonsi",
+				"wordAlignments": [
+					{
+						"arabic": "بايرم",
+						"english": "Bayram",
+						"transliteration": "bayram"
+					},
+					{
+						"arabic": "التونسي",
+						"english": "al-Tunsi",
+						"transliteration": "it-toonsi"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"colloquial poetry"
+			],
+			"targetWords": [
+				"colloquial poetry"
+			],
+			"prompt": {
+				"arabic": "ده شعر فصحى؟",
+				"arabicTashkeel": "دَه شِعْر فُصْحَى؟",
+				"english": "Is it classical poetry?",
+				"transliteration": "da shi'r fusha?",
+				"wordAlignments": [
+					{
+						"arabic": "ده",
+						"english": "is it",
+						"transliteration": "da"
+					},
+					{
+						"arabic": "شعر",
+						"english": "poetry",
+						"transliteration": "shi'r"
+					},
+					{
+						"arabic": "فصحى؟",
+						"english": "classical",
+						"transliteration": "fusha?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ شعر عامي",
+				"arabicTashkeel": "لَأ شِعْر عَامِّي",
+				"english": "No, colloquial poetry.",
+				"transliteration": "la' shi'r 'aammi",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "شعر",
+						"english": "poetry",
+						"transliteration": "shi'r"
+					},
+					{
+						"arabic": "عامي",
+						"english": "colloquial",
+						"transliteration": "'aammi"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Egyptian dialect"
+			],
+			"targetWords": [
+				"Egyptian dialect"
+			],
+			"prompt": {
+				"arabic": "ليه كتب زي ما الناس بتتكلم؟",
+				"arabicTashkeel": "لِيه كَتَب زَيّ مَا النَّاس بِتِتْكَلِّم؟",
+				"english": "Why did he write like people talk?",
+				"transliteration": "leh katab zayy ma in-naas bititkallim?",
+				"wordAlignments": [
+					{
+						"arabic": "ليه",
+						"english": "why",
+						"transliteration": "leh"
+					},
+					{
+						"arabic": "كتب",
+						"english": "he wrote",
+						"transliteration": "katab"
+					},
+					{
+						"arabic": "زي",
+						"english": "like",
+						"transliteration": "zayy"
+					},
+					{
+						"arabic": "ما",
+						"english": "how",
+						"transliteration": "ma"
+					},
+					{
+						"arabic": "الناس",
+						"english": "people",
+						"transliteration": "in-naas"
+					},
+					{
+						"arabic": "بتتكلم؟",
+						"english": "talk",
+						"transliteration": "bititkallim?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "عشان يستخدم اللهجة المصرية",
+				"arabicTashkeel": "عَشَان يِسْتَخْدِم اللَّهْجَة الْمَصْرِيَّة",
+				"english": "To use the Egyptian dialect.",
+				"transliteration": "'ashaan yistakhdim il-lahga il-masriyya",
+				"wordAlignments": [
+					{
+						"arabic": "عشان",
+						"english": "to",
+						"transliteration": "'ashaan"
+					},
+					{
+						"arabic": "يستخدم",
+						"english": "use",
+						"transliteration": "yistakhdim"
+					},
+					{
+						"arabic": "اللهجة",
+						"english": "the dialect",
+						"transliteration": "il-lahga"
+					},
+					{
+						"arabic": "المصرية",
+						"english": "Egyptian",
+						"transliteration": "il-masriyya"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"deep meanings"
+			],
+			"targetWords": [
+				"deep meanings"
+			],
+			"prompt": {
+				"arabic": "الكلام شكله سهل",
+				"arabicTashkeel": "الْكَلَام شَكْلُه سَهْل",
+				"english": "The words look easy.",
+				"transliteration": "il-kalaam shaklu sahl",
+				"wordAlignments": [
+					{
+						"arabic": "الكلام",
+						"english": "the words",
+						"transliteration": "il-kalaam"
+					},
+					{
+						"arabic": "شكله",
+						"english": "look",
+						"transliteration": "shaklu"
+					},
+					{
+						"arabic": "سهل",
+						"english": "easy",
+						"transliteration": "sahl"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بس المعاني عميقة",
+				"arabicTashkeel": "بَسّ الْمَعَانِي عَمِيقَة",
+				"english": "But the meanings are deep.",
+				"transliteration": "bass il-ma'aani 'amee'a",
+				"wordAlignments": [
+					{
+						"arabic": "بس",
+						"english": "but",
+						"transliteration": "bass"
+					},
+					{
+						"arabic": "المعاني",
+						"english": "the meanings",
+						"transliteration": "il-ma'aani"
+					},
+					{
+						"arabic": "عميقة",
+						"english": "deep",
+						"transliteration": "'amee'a"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"social criticism"
+			],
+			"targetWords": [
+				"social criticism"
+			],
+			"prompt": {
+				"arabic": "هو بس بيضحك؟",
+				"arabicTashkeel": "هُوَّ بَسّ بِيْضَحَّك؟",
+				"english": "Is he only funny?",
+				"transliteration": "huwwa bass biydahhak?",
+				"wordAlignments": [
+					{
+						"arabic": "هو",
+						"english": "is he",
+						"transliteration": "huwwa"
+					},
+					{
+						"arabic": "بس",
+						"english": "only",
+						"transliteration": "bass"
+					},
+					{
+						"arabic": "بيضحك؟",
+						"english": "funny",
+						"transliteration": "biydahhak?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ فيه نقد اجتماعي كمان",
+				"arabicTashkeel": "لَأ فِيه نَقْد اِجْتِمَاعِي كَمَان",
+				"english": "No, there's social criticism too.",
+				"transliteration": "la' fih naqd igtimaa'i kamaan",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "فيه",
+						"english": "there's",
+						"transliteration": "fih"
+					},
+					{
+						"arabic": "نقد",
+						"english": "criticism",
+						"transliteration": "naqd"
+					},
+					{
+						"arabic": "اجتماعي",
+						"english": "social",
+						"transliteration": "igtimaa'i"
+					},
+					{
+						"arabic": "كمان",
+						"english": "too",
+						"transliteration": "kamaan"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"folk heritage"
+			],
+			"targetWords": [
+				"folk heritage"
+			],
+			"prompt": {
+				"arabic": "ليه نحافظ على أشعاره؟",
+				"arabicTashkeel": "لِيه نِحَافِظ عَلَى أَشْعَارُه؟",
+				"english": "Why should we keep his poems?",
+				"transliteration": "leh nihaafiz 'ala ash'aaru?",
+				"wordAlignments": [
+					{
+						"arabic": "ليه",
+						"english": "why",
+						"transliteration": "leh"
+					},
+					{
+						"arabic": "نحافظ",
+						"english": "we keep",
+						"transliteration": "nihaafiz"
+					},
+					{
+						"arabic": "على",
+						"english": "on",
+						"transliteration": "'ala"
+					},
+					{
+						"arabic": "أشعاره؟",
+						"english": "his poems",
+						"transliteration": "ash'aaru?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "دي جزء من التراث الشعبي",
+				"arabicTashkeel": "دِي جُزْء مِن التُّرَاث الشَّعْبِي",
+				"english": "They're part of our folk heritage.",
+				"transliteration": "di guz' min it-turaas ish-sha'bi",
+				"wordAlignments": [
+					{
+						"arabic": "دي",
+						"english": "they're",
+						"transliteration": "di"
+					},
+					{
+						"arabic": "جزء",
+						"english": "part",
+						"transliteration": "guz'"
+					},
+					{
+						"arabic": "من",
+						"english": "of",
+						"transliteration": "min"
+					},
+					{
+						"arabic": "التراث",
+						"english": "the heritage",
+						"transliteration": "it-turaas"
+					},
+					{
+						"arabic": "الشعبي",
+						"english": "folk",
+						"transliteration": "ish-sha'bi"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "In a seminar on Egyptian colloquial poetry, Dr. Laila asks you to present what makes Bayram al-Tunsi's poetry special.",
+		"studentRole": "a student presenting in a seminar",
+		"otherRole": "Dr. Laila, a literature professor",
+		"goalEnglish": "Analyse Bayram al-Tunsi's style and why he matters.",
+		"missions": [
+			"Describe one feature of his style (language, humour, criticism...)",
+			"Say why his poetry still matters today"
+		],
+		"targetWords": [
+			"colloquial poetry",
+			"deep meanings",
+			"social criticism",
+			"simplicity of expression",
+			"Egyptian authenticity"
+		]
+	}
+}

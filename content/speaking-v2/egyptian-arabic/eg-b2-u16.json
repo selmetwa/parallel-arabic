@@ -1,0 +1,1044 @@
+{
+	"roles": {
+		"a": "Ustaz Hisham (a lawyer friend)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "A long day",
+			"targetWords": [
+				"the court",
+				"the law",
+				"human rights",
+				"justice"
+			],
+			"lines": [
+				{
+					"arabic": "قضيت اليوم كله في المحكمة",
+					"arabicTashkeel": "قَضِّيت الْيُوم كُلُّه فِي الْمَحْكَمَة",
+					"english": "I spent the whole day at the court.",
+					"transliteration": "'addeet il-yoom kullu fi il-mahkama",
+					"wordAlignments": [
+						{
+							"arabic": "قضيت",
+							"english": "I spent",
+							"transliteration": "'addeet"
+						},
+						{
+							"arabic": "اليوم",
+							"english": "the day",
+							"transliteration": "il-yoom"
+						},
+						{
+							"arabic": "كله",
+							"english": "all of it",
+							"transliteration": "kullu"
+						},
+						{
+							"arabic": "في",
+							"english": "at",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "المحكمة",
+							"english": "the court",
+							"transliteration": "il-mahkama"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"the court"
+					]
+				},
+				{
+					"arabic": "قضية إيه؟",
+					"arabicTashkeel": "قَضِيَّة إِيه؟",
+					"english": "What kind of case?",
+					"transliteration": "'adiyya eh?",
+					"wordAlignments": [
+						{
+							"arabic": "قضية",
+							"english": "a case",
+							"transliteration": "'adiyya"
+						},
+						{
+							"arabic": "إيه؟",
+							"english": "what",
+							"transliteration": "eh?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": []
+				},
+				{
+					"arabic": "قضية عن القانون وحقوق الإنسان",
+					"arabicTashkeel": "قَضِيَّة عَن الْقَانُون وِحُقُوق الْإِنْسَان",
+					"english": "A case about the law and human rights.",
+					"transliteration": "'adiyya 'an il-qanoon w-huqooq il-insaan",
+					"wordAlignments": [
+						{
+							"arabic": "قضية",
+							"english": "a case",
+							"transliteration": "'adiyya"
+						},
+						{
+							"arabic": "عن",
+							"english": "about",
+							"transliteration": "'an"
+						},
+						{
+							"arabic": "القانون",
+							"english": "the law",
+							"transliteration": "il-qanoon"
+						},
+						{
+							"arabic": "وحقوق",
+							"english": "and the rights of",
+							"transliteration": "w-huqooq"
+						},
+						{
+							"arabic": "الإنسان",
+							"english": "the human",
+							"transliteration": "il-insaan"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"the law",
+						"human rights"
+					]
+				},
+				{
+					"arabic": "أتمنى يكون فيه عدالة في الآخر",
+					"arabicTashkeel": "أَتْمَنَّى يِكُون فِيه عَدَالَة فِي الْآخِر",
+					"english": "I hope there's justice in the end.",
+					"transliteration": "atmanna yikoon fih 'adaala fi il-aakhir",
+					"wordAlignments": [
+						{
+							"arabic": "أتمنى",
+							"english": "I hope",
+							"transliteration": "atmanna"
+						},
+						{
+							"arabic": "يكون",
+							"english": "there is",
+							"transliteration": "yikoon"
+						},
+						{
+							"arabic": "فيه",
+							"english": "there",
+							"transliteration": "fih"
+						},
+						{
+							"arabic": "عدالة",
+							"english": "justice",
+							"transliteration": "'adaala"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "الآخر",
+							"english": "the end",
+							"transliteration": "il-aakhir"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"justice"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where did Ustaz Hisham spend the day?",
+				"options": [
+					"At the police station",
+					"At the court",
+					"At his office",
+					"At home"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The case",
+			"targetWords": [
+				"accused/defendant",
+				"crime",
+				"witness",
+				"lawyer"
+			],
+			"lines": [
+				{
+					"arabic": "مين المتهم؟",
+					"arabicTashkeel": "مِين الْمُتَّهَم؟",
+					"english": "Who's the accused?",
+					"transliteration": "meen il-muttaham?",
+					"wordAlignments": [
+						{
+							"arabic": "مين",
+							"english": "who",
+							"transliteration": "meen"
+						},
+						{
+							"arabic": "المتهم؟",
+							"english": "the accused",
+							"transliteration": "il-muttaham?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"accused/defendant"
+					]
+				},
+				{
+					"arabic": "شاب والجريمة كانت سرقة",
+					"arabicTashkeel": "شَابّ وِالْجَرِيمَة كَانِت سِرْقَة",
+					"english": "A young man. The crime was a theft.",
+					"transliteration": "shaabb wig-gareema kaanit sir'a",
+					"wordAlignments": [
+						{
+							"arabic": "شاب",
+							"english": "a young man",
+							"transliteration": "shaabb"
+						},
+						{
+							"arabic": "والجريمة",
+							"english": "and the crime",
+							"transliteration": "wig-gareema"
+						},
+						{
+							"arabic": "كانت",
+							"english": "was",
+							"transliteration": "kaanit"
+						},
+						{
+							"arabic": "سرقة",
+							"english": "a theft",
+							"transliteration": "sir'a"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"crime"
+					]
+				},
+				{
+					"arabic": "كان فيه شاهد؟",
+					"arabicTashkeel": "كَان فِيه شَاهِد؟",
+					"english": "Was there a witness?",
+					"transliteration": "kaan fih shaahid?",
+					"wordAlignments": [
+						{
+							"arabic": "كان",
+							"english": "was",
+							"transliteration": "kaan"
+						},
+						{
+							"arabic": "فيه",
+							"english": "there",
+							"transliteration": "fih"
+						},
+						{
+							"arabic": "شاهد؟",
+							"english": "a witness",
+							"transliteration": "shaahid?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"witness"
+					]
+				},
+				{
+					"arabic": "أيوه وأنا المحامي بتاعه",
+					"arabicTashkeel": "أَيْوَه وَأَنَا الْمُحَامِي بِتَاعُه",
+					"english": "Yes, and I'm his lawyer.",
+					"transliteration": "aywa w-ana il-muhaami bitaa'u",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "وأنا",
+							"english": "and I'm",
+							"transliteration": "w-ana"
+						},
+						{
+							"arabic": "المحامي",
+							"english": "the lawyer",
+							"transliteration": "il-muhaami"
+						},
+						{
+							"arabic": "بتاعه",
+							"english": "his",
+							"transliteration": "bitaa'u"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"lawyer"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What was the crime?",
+				"options": [
+					"A fight",
+					"A theft",
+					"Fraud",
+					"A traffic accident"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The verdict",
+			"targetWords": [
+				"verdict/ruling",
+				"police",
+				"violation/offense",
+				"legal procedures"
+			],
+			"lines": [
+				{
+					"arabic": "الحكم إمتى؟",
+					"arabicTashkeel": "الْحُكْم إِمْتَى؟",
+					"english": "When is the verdict?",
+					"transliteration": "il-hukm imta?",
+					"wordAlignments": [
+						{
+							"arabic": "الحكم",
+							"english": "the verdict",
+							"transliteration": "il-hukm"
+						},
+						{
+							"arabic": "إمتى؟",
+							"english": "when",
+							"transliteration": "imta?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"verdict/ruling"
+					]
+				},
+				{
+					"arabic": "الشهر الجاي والشرطة عملت مخالفة في القبض",
+					"arabicTashkeel": "الشَّهْر الْجَايّ وِالشُّرْطَة عَمَلِت مُخَالْفَة فِي الْقَبْض",
+					"english": "Next month. The police broke the rules in the arrest.",
+					"transliteration": "ish-shahr ig-gayy wish-shurta 'amalit mukhalfa fi il-'abd",
+					"wordAlignments": [
+						{
+							"arabic": "الشهر",
+							"english": "the month",
+							"transliteration": "ish-shahr"
+						},
+						{
+							"arabic": "الجاي",
+							"english": "next",
+							"transliteration": "ig-gayy"
+						},
+						{
+							"arabic": "والشرطة",
+							"english": "and the police",
+							"transliteration": "wish-shurta"
+						},
+						{
+							"arabic": "عملت",
+							"english": "made",
+							"transliteration": "'amalit"
+						},
+						{
+							"arabic": "مخالفة",
+							"english": "a violation",
+							"transliteration": "mukhalfa"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "القبض",
+							"english": "the arrest",
+							"transliteration": "il-'abd"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"police",
+						"violation/offense"
+					]
+				},
+				{
+					"arabic": "يبقى الإجراءات القانونية كانت غلط؟",
+					"arabicTashkeel": "يِبْقَى الْإِجْرَاءَات الْقَانُونِيَّة كَانِت غَلَط؟",
+					"english": "So the legal procedures were wrong?",
+					"transliteration": "yib'a il-igra'aat il-qanooniyya kaanit ghalat?",
+					"wordAlignments": [
+						{
+							"arabic": "يبقى",
+							"english": "so",
+							"transliteration": "yib'a"
+						},
+						{
+							"arabic": "الإجراءات",
+							"english": "the procedures",
+							"transliteration": "il-igra'aat"
+						},
+						{
+							"arabic": "القانونية",
+							"english": "legal",
+							"transliteration": "il-qanooniyya"
+						},
+						{
+							"arabic": "كانت",
+							"english": "were",
+							"transliteration": "kaanit"
+						},
+						{
+							"arabic": "غلط؟",
+							"english": "wrong",
+							"transliteration": "ghalat?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"legal procedures"
+					]
+				},
+				{
+					"arabic": "بالظبط",
+					"arabicTashkeel": "بِالظَّبْط",
+					"english": "Exactly.",
+					"transliteration": "biz-zabt",
+					"wordAlignments": [
+						{
+							"arabic": "بالظبط",
+							"english": "exactly",
+							"transliteration": "biz-zabt"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				}
+			],
+			"comprehension": {
+				"question": "What went wrong in the arrest?",
+				"options": [
+					"The witness lied",
+					"The police broke the rules",
+					"The lawyer was late",
+					"Nothing"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Rights",
+			"targetWords": [
+				"responsibility",
+				"right",
+				"lawyer"
+			],
+			"lines": [
+				{
+					"arabic": "مسؤوليتنا ندافع عن الكل",
+					"arabicTashkeel": "مَسْؤُولِيِّتْنَا نِدَافِع عَن الْكُلّ",
+					"english": "It's our responsibility to defend everyone.",
+					"transliteration": "mas'uliyyitna nidaafi' 'an il-kull",
+					"wordAlignments": [
+						{
+							"arabic": "مسؤوليتنا",
+							"english": "our responsibility",
+							"transliteration": "mas'uliyyitna"
+						},
+						{
+							"arabic": "ندافع",
+							"english": "to defend",
+							"transliteration": "nidaafi'"
+						},
+						{
+							"arabic": "عن",
+							"english": "for",
+							"transliteration": "'an"
+						},
+						{
+							"arabic": "الكل",
+							"english": "everyone",
+							"transliteration": "il-kull"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"responsibility"
+					]
+				},
+				{
+					"arabic": "كل واحد ليه الحق في محامي",
+					"arabicTashkeel": "كُلّ وَاحِد لِيه الْحَقّ فِي مُحَامِي",
+					"english": "Everyone has the right to a lawyer.",
+					"transliteration": "kull waahid leeh il-ha'' fi muhaami",
+					"wordAlignments": [
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kull"
+						},
+						{
+							"arabic": "واحد",
+							"english": "one",
+							"transliteration": "waahid"
+						},
+						{
+							"arabic": "ليه",
+							"english": "has",
+							"transliteration": "leeh"
+						},
+						{
+							"arabic": "الحق",
+							"english": "the right",
+							"transliteration": "il-ha''"
+						},
+						{
+							"arabic": "في",
+							"english": "to",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "محامي",
+							"english": "a lawyer",
+							"transliteration": "muhaami"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"right",
+						"lawyer"
+					]
+				},
+				{
+					"arabic": "ده حق أساسي",
+					"arabicTashkeel": "دَه حَقّ أَسَاسِي",
+					"english": "That's a basic right.",
+					"transliteration": "da ha'' asaasi",
+					"wordAlignments": [
+						{
+							"arabic": "ده",
+							"english": "that's",
+							"transliteration": "da"
+						},
+						{
+							"arabic": "حق",
+							"english": "a right",
+							"transliteration": "ha''"
+						},
+						{
+							"arabic": "أساسي",
+							"english": "basic",
+							"transliteration": "asaasi"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"right"
+					]
+				}
+			]
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"the court"
+			],
+			"targetWords": [
+				"lawyer",
+				"the court"
+			],
+			"prompt": {
+				"arabic": "المحامي فين؟",
+				"arabicTashkeel": "الْمُحَامِي فِين؟",
+				"english": "Where's the lawyer?",
+				"transliteration": "il-muhaami feen?",
+				"wordAlignments": [
+					{
+						"arabic": "المحامي",
+						"english": "the lawyer",
+						"transliteration": "il-muhaami"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "في المحكمة",
+				"arabicTashkeel": "فِي الْمَحْكَمَة",
+				"english": "At the court.",
+				"transliteration": "fi il-mahkama",
+				"wordAlignments": [
+					{
+						"arabic": "في",
+						"english": "at",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "المحكمة",
+						"english": "the court",
+						"transliteration": "il-mahkama"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"the law"
+			],
+			"targetWords": [
+				"the law"
+			],
+			"prompt": {
+				"arabic": "مسموح؟",
+				"arabicTashkeel": "مَسْمُوح؟",
+				"english": "Is it allowed?",
+				"transliteration": "masmooh?",
+				"wordAlignments": [
+					{
+						"arabic": "مسموح؟",
+						"english": "allowed",
+						"transliteration": "masmooh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ ضد القانون",
+				"arabicTashkeel": "لَأ ضِدّ الْقَانُون",
+				"english": "No, it's against the law.",
+				"transliteration": "la' didd il-qanoon",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "ضد",
+						"english": "against",
+						"transliteration": "didd"
+					},
+					{
+						"arabic": "القانون",
+						"english": "the law",
+						"transliteration": "il-qanoon"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"human rights"
+			],
+			"targetWords": [
+				"human rights"
+			],
+			"prompt": {
+				"arabic": "المنظمة بتشتغل في إيه؟",
+				"arabicTashkeel": "الْمُنَظَّمَة بِتِشْتَغَل فِي إِيه؟",
+				"english": "What does the organisation work on?",
+				"transliteration": "il-munazzama bitishtaghal fi eh?",
+				"wordAlignments": [
+					{
+						"arabic": "المنظمة",
+						"english": "the organisation",
+						"transliteration": "il-munazzama"
+					},
+					{
+						"arabic": "بتشتغل",
+						"english": "works",
+						"transliteration": "bitishtaghal"
+					},
+					{
+						"arabic": "في",
+						"english": "on",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "حقوق الإنسان",
+				"arabicTashkeel": "حُقُوق الْإِنْسَان",
+				"english": "Human rights.",
+				"transliteration": "huqooq il-insaan",
+				"wordAlignments": [
+					{
+						"arabic": "حقوق",
+						"english": "the rights of",
+						"transliteration": "huqooq"
+					},
+					{
+						"arabic": "الإنسان",
+						"english": "the human",
+						"transliteration": "il-insaan"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"accused/defendant"
+			],
+			"targetWords": [
+				"accused/defendant"
+			],
+			"prompt": {
+				"arabic": "مين الراجل اللي في القفص؟",
+				"arabicTashkeel": "مِين الرَّاجِل اللِّي فِي الْقَفَص؟",
+				"english": "Who's the man in the dock?",
+				"transliteration": "meen ir-raagil illi fi il-'afas?",
+				"wordAlignments": [
+					{
+						"arabic": "مين",
+						"english": "who",
+						"transliteration": "meen"
+					},
+					{
+						"arabic": "الراجل",
+						"english": "the man",
+						"transliteration": "ir-raagil"
+					},
+					{
+						"arabic": "اللي",
+						"english": "who's",
+						"transliteration": "illi"
+					},
+					{
+						"arabic": "في",
+						"english": "in",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "القفص؟",
+						"english": "the dock",
+						"transliteration": "il-'afas?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "المتهم",
+				"arabicTashkeel": "الْمُتَّهَم",
+				"english": "The accused.",
+				"transliteration": "il-muttaham",
+				"wordAlignments": [
+					{
+						"arabic": "المتهم",
+						"english": "the accused",
+						"transliteration": "il-muttaham"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"witness",
+				"crime"
+			],
+			"targetWords": [
+				"witness",
+				"crime"
+			],
+			"prompt": {
+				"arabic": "شاف إيه؟",
+				"arabicTashkeel": "شَاف إِيه؟",
+				"english": "What did he see?",
+				"transliteration": "shaaf eh?",
+				"wordAlignments": [
+					{
+						"arabic": "شاف",
+						"english": "he saw",
+						"transliteration": "shaaf"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "هو شاهد على الجريمة",
+				"arabicTashkeel": "هُوَّ شَاهِد عَلَى الْجَرِيمَة",
+				"english": "He's a witness to the crime.",
+				"transliteration": "huwwa shaahid 'ala ig-gareema",
+				"wordAlignments": [
+					{
+						"arabic": "هو",
+						"english": "he's",
+						"transliteration": "huwwa"
+					},
+					{
+						"arabic": "شاهد",
+						"english": "a witness",
+						"transliteration": "shaahid"
+					},
+					{
+						"arabic": "على",
+						"english": "to",
+						"transliteration": "'ala"
+					},
+					{
+						"arabic": "الجريمة",
+						"english": "the crime",
+						"transliteration": "ig-gareema"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"verdict/ruling"
+			],
+			"targetWords": [
+				"the court",
+				"verdict/ruling"
+			],
+			"prompt": {
+				"arabic": "حصل إيه في المحكمة؟",
+				"arabicTashkeel": "حَصَل إِيه فِي الْمَحْكَمَة؟",
+				"english": "What happened at court?",
+				"transliteration": "hasal eh fi il-mahkama?",
+				"wordAlignments": [
+					{
+						"arabic": "حصل",
+						"english": "happened",
+						"transliteration": "hasal"
+					},
+					{
+						"arabic": "إيه",
+						"english": "what",
+						"transliteration": "eh"
+					},
+					{
+						"arabic": "في",
+						"english": "at",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "المحكمة؟",
+						"english": "the court",
+						"transliteration": "il-mahkama?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "الحكم طلع",
+				"arabicTashkeel": "الْحُكْم طِلِع",
+				"english": "The verdict came out.",
+				"transliteration": "il-hukm tili'",
+				"wordAlignments": [
+					{
+						"arabic": "الحكم",
+						"english": "the verdict",
+						"transliteration": "il-hukm"
+					},
+					{
+						"arabic": "طلع",
+						"english": "came out",
+						"transliteration": "tili'"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"police"
+			],
+			"targetWords": [
+				"police"
+			],
+			"prompt": {
+				"arabic": "حد سرق عربيتي",
+				"arabicTashkeel": "حَدّ سَرَق عَرَبِيتِي",
+				"english": "Someone stole my car!",
+				"transliteration": "hadd sara' 'arabiyyiti",
+				"wordAlignments": [
+					{
+						"arabic": "حد",
+						"english": "someone",
+						"transliteration": "hadd"
+					},
+					{
+						"arabic": "سرق",
+						"english": "stole",
+						"transliteration": "sara'"
+					},
+					{
+						"arabic": "عربيتي",
+						"english": "my car",
+						"transliteration": "'arabiyyiti"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "كلم الشرطة",
+				"arabicTashkeel": "كَلِّم الشُّرْطَة",
+				"english": "Call the police.",
+				"transliteration": "kallim ish-shurta",
+				"wordAlignments": [
+					{
+						"arabic": "كلم",
+						"english": "call",
+						"transliteration": "kallim"
+					},
+					{
+						"arabic": "الشرطة",
+						"english": "the police",
+						"transliteration": "ish-shurta"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"violation/offense"
+			],
+			"targetWords": [
+				"violation/offense"
+			],
+			"prompt": {
+				"arabic": "دفعت فلوس ليه؟",
+				"arabicTashkeel": "دَفَعْت فُلُوس لِيه؟",
+				"english": "Why did you pay money?",
+				"transliteration": "dafa't filoos leh?",
+				"wordAlignments": [
+					{
+						"arabic": "دفعت",
+						"english": "you paid",
+						"transliteration": "dafa't"
+					},
+					{
+						"arabic": "فلوس",
+						"english": "money",
+						"transliteration": "filoos"
+					},
+					{
+						"arabic": "ليه؟",
+						"english": "why",
+						"transliteration": "leh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "مخالفة مرور",
+				"arabicTashkeel": "مُخَالْفِة مُرُور",
+				"english": "A traffic offence.",
+				"transliteration": "mukhalfit muroor",
+				"wordAlignments": [
+					{
+						"arabic": "مخالفة",
+						"english": "an offence of",
+						"transliteration": "mukhalfit"
+					},
+					{
+						"arabic": "مرور",
+						"english": "traffic",
+						"transliteration": "muroor"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"right"
+			],
+			"targetWords": [
+				"right"
+			],
+			"prompt": {
+				"arabic": "ممكن أشوف محامي؟",
+				"arabicTashkeel": "مُمْكِن أَشُوف مُحَامِي؟",
+				"english": "Can I see a lawyer?",
+				"transliteration": "mumkin ashoof muhaami?",
+				"wordAlignments": [
+					{
+						"arabic": "ممكن",
+						"english": "can I",
+						"transliteration": "mumkin"
+					},
+					{
+						"arabic": "أشوف",
+						"english": "see",
+						"transliteration": "ashoof"
+					},
+					{
+						"arabic": "محامي؟",
+						"english": "a lawyer",
+						"transliteration": "muhaami?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه ده حقك",
+				"arabicTashkeel": "أَيْوَه دَه حَقَّك",
+				"english": "Yes, it's your right.",
+				"transliteration": "aywa da ha''ak",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "ده",
+						"english": "it's",
+						"transliteration": "da"
+					},
+					{
+						"arabic": "حقك",
+						"english": "your right",
+						"transliteration": "ha''ak"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "Your friend Ustaz Hisham, a lawyer, has just come out of court. Over coffee he tells you about a case he's working on.",
+		"studentRole": "a curious friend",
+		"otherRole": "Ustaz Hisham, a dedicated defence lawyer",
+		"goalEnglish": "Understand the case and share your view on justice.",
+		"missions": [
+			"Ask about the case (the crime, the accused, the verdict)",
+			"Give your opinion on justice or rights"
+		],
+		"targetWords": [
+			"the court",
+			"the law",
+			"justice",
+			"lawyer",
+			"right"
+		]
+	}
+}

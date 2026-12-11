@@ -1,0 +1,1027 @@
+{
+	"roles": {
+		"a": "Abu Walid (a shopkeeper)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "In the shop",
+			"targetWords": [
+				"I want",
+				"How much is this?",
+				"How much does it cost?",
+				"supermarket"
+			],
+			"lines": [
+				{
+					"arabic": "أهلا شو بدك؟",
+					"arabicTashkeel": "أَهْلاً شو بِدَّك؟",
+					"english": "Welcome! What do you want?",
+					"transliteration": "ahlan shu biddak?",
+					"wordAlignments": [
+						{
+							"arabic": "أهلا",
+							"english": "welcome",
+							"transliteration": "ahlan"
+						},
+						{
+							"arabic": "شو",
+							"english": "what",
+							"transliteration": "shu"
+						},
+						{
+							"arabic": "بدك؟",
+							"english": "do you want",
+							"transliteration": "biddak?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I want"
+					]
+				},
+				{
+					"arabic": "بدي هالزيت زيتون بكام هاد؟",
+					"arabicTashkeel": "بِدّي هالزَّيْت زَيْتون بِكام هاد؟",
+					"english": "I want this olive oil. How much is this?",
+					"transliteration": "biddi haz-zeit zeitun bi-kam haad?",
+					"wordAlignments": [
+						{
+							"arabic": "بدي",
+							"english": "I want",
+							"transliteration": "biddi"
+						},
+						{
+							"arabic": "هالزيت",
+							"english": "this oil",
+							"transliteration": "haz-zeit"
+						},
+						{
+							"arabic": "زيتون",
+							"english": "olive",
+							"transliteration": "zeitun"
+						},
+						{
+							"arabic": "بكام",
+							"english": "how much",
+							"transliteration": "bi-kam"
+						},
+						{
+							"arabic": "هاد؟",
+							"english": "is this",
+							"transliteration": "haad?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I want",
+						"How much is this?"
+					]
+				},
+				{
+					"arabic": "بعشرة دنانير",
+					"arabicTashkeel": "بْعَشْرَة دَنانير",
+					"english": "Ten dinars.",
+					"transliteration": "b-'ashra dananir",
+					"wordAlignments": [
+						{
+							"arabic": "بعشرة",
+							"english": "ten",
+							"transliteration": "b-'ashra"
+						},
+						{
+							"arabic": "دنانير",
+							"english": "dinars",
+							"transliteration": "dananir"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "بعشرة؟ والجبنة قديش حقا؟",
+					"arabicTashkeel": "بْعَشْرَة؟ وِالْجِبْنِة قَدّيش حَقّا؟",
+					"english": "Ten? And the cheese, how much does it cost?",
+					"transliteration": "b-'ashra? wij-jibne addesh ha''a?",
+					"wordAlignments": [
+						{
+							"arabic": "بعشرة؟",
+							"english": "ten",
+							"transliteration": "b-'ashra?"
+						},
+						{
+							"arabic": "والجبنة",
+							"english": "and the cheese",
+							"transliteration": "wij-jibne"
+						},
+						{
+							"arabic": "قديش",
+							"english": "how much",
+							"transliteration": "addesh"
+						},
+						{
+							"arabic": "حقا؟",
+							"english": "does it cost",
+							"transliteration": "ha''a?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"How much does it cost?"
+					]
+				},
+				{
+					"arabic": "بخمسة أرخص من السوبرماركت",
+					"arabicTashkeel": "بْخَمْسِة أَرْخَص مِن السّوبَرْماركِت",
+					"english": "Five. Cheaper than the supermarket!",
+					"transliteration": "b-khamse arkhas min is-supermarket",
+					"wordAlignments": [
+						{
+							"arabic": "بخمسة",
+							"english": "five",
+							"transliteration": "b-khamse"
+						},
+						{
+							"arabic": "أرخص",
+							"english": "cheaper",
+							"transliteration": "arkhas"
+						},
+						{
+							"arabic": "من",
+							"english": "than",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "السوبرماركت",
+							"english": "the supermarket",
+							"transliteration": "is-supermarket"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"supermarket"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "How much is the olive oil?",
+				"options": [
+					"Five dinars",
+					"Ten dinars",
+					"Fifteen dinars",
+					"Twenty dinars"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Where to shop",
+			"targetWords": [
+				"mall",
+				"market",
+				"money",
+				"cash"
+			],
+			"lines": [
+				{
+					"arabic": "بتتسوق بالمول ولا بالسوق؟",
+					"arabicTashkeel": "بِتِتْسَوَّق بِالْمول وَلّا بِالسّوق؟",
+					"english": "Do you shop at the mall or the market?",
+					"transliteration": "bititsawwa' bil-mol walla bis-su'?",
+					"wordAlignments": [
+						{
+							"arabic": "بتتسوق",
+							"english": "do you shop",
+							"transliteration": "bititsawwa'"
+						},
+						{
+							"arabic": "بالمول",
+							"english": "at the mall",
+							"transliteration": "bil-mol"
+						},
+						{
+							"arabic": "ولا",
+							"english": "or",
+							"transliteration": "walla"
+						},
+						{
+							"arabic": "بالسوق؟",
+							"english": "at the market",
+							"transliteration": "bis-su'?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"mall",
+						"market"
+					]
+				},
+				{
+					"arabic": "بالسوق المول بياخد كل مصاري",
+					"arabicTashkeel": "بِالسّوق الْمول بْياخُد كِلّ مَصاري",
+					"english": "The market. The mall takes all my money!",
+					"transliteration": "bis-su' il-mol byakhud kill masari",
+					"wordAlignments": [
+						{
+							"arabic": "بالسوق",
+							"english": "at the market",
+							"transliteration": "bis-su'"
+						},
+						{
+							"arabic": "المول",
+							"english": "the mall",
+							"transliteration": "il-mol"
+						},
+						{
+							"arabic": "بياخد",
+							"english": "takes",
+							"transliteration": "byakhud"
+						},
+						{
+							"arabic": "كل",
+							"english": "all",
+							"transliteration": "kill"
+						},
+						{
+							"arabic": "مصاري",
+							"english": "my money",
+							"transliteration": "masari"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"market",
+						"mall",
+						"money"
+					]
+				},
+				{
+					"arabic": "ها بتدفع كاش؟",
+					"arabicTashkeel": "ها بْتِدْفَع كاش؟",
+					"english": "Ha! Do you pay cash?",
+					"transliteration": "ha btidfa' kash?",
+					"wordAlignments": [
+						{
+							"arabic": "ها",
+							"english": "ha",
+							"transliteration": "ha"
+						},
+						{
+							"arabic": "بتدفع",
+							"english": "do you pay",
+							"transliteration": "btidfa'"
+						},
+						{
+							"arabic": "كاش؟",
+							"english": "cash",
+							"transliteration": "kash?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"cash"
+					]
+				},
+				{
+					"arabic": "ما معي مصاري كفاية كاش",
+					"arabicTashkeel": "ما مَعي مَصاري كْفايِة كاش",
+					"english": "I don't have enough money in cash.",
+					"transliteration": "ma ma'i masari kfaye kash",
+					"wordAlignments": [
+						{
+							"arabic": "ما",
+							"english": "not",
+							"transliteration": "ma"
+						},
+						{
+							"arabic": "معي",
+							"english": "I have",
+							"transliteration": "ma'i"
+						},
+						{
+							"arabic": "مصاري",
+							"english": "money",
+							"transliteration": "masari"
+						},
+						{
+							"arabic": "كفاية",
+							"english": "enough",
+							"transliteration": "kfaye"
+						},
+						{
+							"arabic": "كاش",
+							"english": "in cash",
+							"transliteration": "kash"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"money",
+						"cash"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where does the learner prefer to shop?",
+				"options": [
+					"The mall",
+					"The market",
+					"Online",
+					"The supermarket"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Paying",
+			"targetWords": [
+				"credit card",
+				"discount",
+				"bill/receipt",
+				"salesperson"
+			],
+			"lines": [
+				{
+					"arabic": "فيني ادفع ببطاقة ائتمان؟",
+					"arabicTashkeel": "فيني اِدْفَع بِبِطاقَة ائْتِمان؟",
+					"english": "Can I pay by credit card?",
+					"transliteration": "fini idfa' bi-bita'at i'timan?",
+					"wordAlignments": [
+						{
+							"arabic": "فيني",
+							"english": "can I",
+							"transliteration": "fini"
+						},
+						{
+							"arabic": "ادفع",
+							"english": "pay",
+							"transliteration": "idfa'"
+						},
+						{
+							"arabic": "ببطاقة ائتمان؟",
+							"english": "by credit card",
+							"transliteration": "bi-bita'at i'timan?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"credit card"
+					]
+				},
+				{
+					"arabic": "إي وبتاخد خصم",
+					"arabicTashkeel": "إي وْبْتاخُد خَصِم",
+					"english": "Yes, and you get a discount!",
+					"transliteration": "ee w-btakhud khasim",
+					"wordAlignments": [
+						{
+							"arabic": "إي",
+							"english": "yes",
+							"transliteration": "ee"
+						},
+						{
+							"arabic": "وبتاخد",
+							"english": "and you get",
+							"transliteration": "w-btakhud"
+						},
+						{
+							"arabic": "خصم",
+							"english": "a discount",
+							"transliteration": "khasim"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"discount"
+					]
+				},
+				{
+					"arabic": "خصم؟ منيح والفاتورة من فضلك",
+					"arabicTashkeel": "خَصِم؟ مْنيح وِالْفاتورَة مِن فَضْلَك",
+					"english": "A discount? Great. And the receipt, please.",
+					"transliteration": "khasim? mnih wil-fatura min fadlak",
+					"wordAlignments": [
+						{
+							"arabic": "خصم؟",
+							"english": "a discount",
+							"transliteration": "khasim?"
+						},
+						{
+							"arabic": "منيح",
+							"english": "great",
+							"transliteration": "mnih"
+						},
+						{
+							"arabic": "والفاتورة",
+							"english": "and the receipt",
+							"transliteration": "wil-fatura"
+						},
+						{
+							"arabic": "من فضلك",
+							"english": "please",
+							"transliteration": "min fadlak"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"discount",
+						"bill/receipt"
+					]
+				},
+				{
+					"arabic": "البائع بيعطيك الفاتورة",
+					"arabicTashkeel": "الْبائِع بْيَعْطيك الْفاتورَة",
+					"english": "The salesperson will give you the receipt.",
+					"transliteration": "il-ba'i' by'tik il-fatura",
+					"wordAlignments": [
+						{
+							"arabic": "البائع",
+							"english": "the salesperson",
+							"transliteration": "il-ba'i'"
+						},
+						{
+							"arabic": "بيعطيك",
+							"english": "will give you",
+							"transliteration": "by'tik"
+						},
+						{
+							"arabic": "الفاتورة",
+							"english": "the receipt",
+							"transliteration": "il-fatura"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"salesperson",
+						"bill/receipt"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does the learner get for paying by card?",
+				"options": [
+					"A free bag",
+					"A discount",
+					"A gift",
+					"Nothing"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "At the till",
+			"targetWords": [
+				"customer",
+				"bag",
+				"cashier"
+			],
+			"lines": [
+				{
+					"arabic": "إنت زبون منيح بدك شنتة؟",
+					"arabicTashkeel": "إِنْتَ زْبون مْنيح بَدَّك شَنْتَة؟",
+					"english": "You're a good customer. Do you want a bag?",
+					"transliteration": "inta zbun mnih baddak shanta?",
+					"wordAlignments": [
+						{
+							"arabic": "إنت",
+							"english": "you're",
+							"transliteration": "inta"
+						},
+						{
+							"arabic": "زبون",
+							"english": "a customer",
+							"transliteration": "zbun"
+						},
+						{
+							"arabic": "منيح",
+							"english": "good",
+							"transliteration": "mnih"
+						},
+						{
+							"arabic": "بدك",
+							"english": "do you want",
+							"transliteration": "baddak"
+						},
+						{
+							"arabic": "شنتة؟",
+							"english": "a bag",
+							"transliteration": "shanta?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"customer",
+						"bag"
+					]
+				},
+				{
+					"arabic": "ما بدي شنتة شكرا وين الصراف؟",
+					"arabicTashkeel": "ما بِدّي شَنْتَة شُكْراً وين الصَّرّاف؟",
+					"english": "No bag, thanks. Where's the cashier?",
+					"transliteration": "ma biddi shanta shukran wen is-sarraf?",
+					"wordAlignments": [
+						{
+							"arabic": "ما",
+							"english": "no",
+							"transliteration": "ma"
+						},
+						{
+							"arabic": "بدي",
+							"english": "I want",
+							"transliteration": "biddi"
+						},
+						{
+							"arabic": "شنتة",
+							"english": "a bag",
+							"transliteration": "shanta"
+						},
+						{
+							"arabic": "شكرا",
+							"english": "thanks",
+							"transliteration": "shukran"
+						},
+						{
+							"arabic": "وين",
+							"english": "where's",
+							"transliteration": "wen"
+						},
+						{
+							"arabic": "الصراف؟",
+							"english": "the cashier",
+							"transliteration": "is-sarraf?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"bag",
+						"cashier"
+					]
+				},
+				{
+					"arabic": "الصراف جنب الباب كل زبون بيدفع هناك",
+					"arabicTashkeel": "الصَّرّاف جَنْب الْباب كِلّ زْبون بْيِدْفَع هْناك",
+					"english": "The cashier is next to the door. Every customer pays there.",
+					"transliteration": "is-sarraf janb il-bab kill zbun byidfa' hnak",
+					"wordAlignments": [
+						{
+							"arabic": "الصراف",
+							"english": "the cashier",
+							"transliteration": "is-sarraf"
+						},
+						{
+							"arabic": "جنب",
+							"english": "next to",
+							"transliteration": "janb"
+						},
+						{
+							"arabic": "الباب",
+							"english": "the door",
+							"transliteration": "il-bab"
+						},
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kill"
+						},
+						{
+							"arabic": "زبون",
+							"english": "customer",
+							"transliteration": "zbun"
+						},
+						{
+							"arabic": "بيدفع",
+							"english": "pays",
+							"transliteration": "byidfa'"
+						},
+						{
+							"arabic": "هناك",
+							"english": "there",
+							"transliteration": "hnak"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"cashier",
+						"customer"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where is the cashier?",
+				"options": [
+					"Behind the counter",
+					"Next to the door",
+					"Upstairs",
+					"Outside"
+				],
+				"correctIndex": 1
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"I want"
+			],
+			"targetWords": [
+				"I want"
+			],
+			"prompt": {
+				"arabic": "فيني ساعدك؟",
+				"arabicTashkeel": "فيني ساعْدَك؟",
+				"english": "Can I help you?",
+				"transliteration": "fini sa'dak?",
+				"wordAlignments": [
+					{
+						"arabic": "فيني",
+						"english": "can I",
+						"transliteration": "fini"
+					},
+					{
+						"arabic": "ساعدك؟",
+						"english": "help you",
+						"transliteration": "sa'dak?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بدي خبز",
+				"arabicTashkeel": "بِدّي خِبِز",
+				"english": "I want bread.",
+				"transliteration": "biddi khibiz",
+				"wordAlignments": [
+					{
+						"arabic": "بدي",
+						"english": "I want",
+						"transliteration": "biddi"
+					},
+					{
+						"arabic": "خبز",
+						"english": "bread",
+						"transliteration": "khibiz"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"How much is this?"
+			],
+			"targetWords": [
+				"How much is this?"
+			],
+			"prompt": {
+				"arabic": "شوف هالشنتة الحلوة",
+				"arabicTashkeel": "شوف هالشَّنْتَة الْحِلْوِة",
+				"english": "Look at this nice bag.",
+				"transliteration": "shuf hash-shanta il-hilwe",
+				"wordAlignments": [
+					{
+						"arabic": "شوف",
+						"english": "look at",
+						"transliteration": "shuf"
+					},
+					{
+						"arabic": "هالشنتة",
+						"english": "this bag",
+						"transliteration": "hash-shanta"
+					},
+					{
+						"arabic": "الحلوة",
+						"english": "nice",
+						"transliteration": "il-hilwe"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بكام هاد؟",
+				"arabicTashkeel": "بِكام هاد؟",
+				"english": "How much is this?",
+				"transliteration": "bi-kam haad?",
+				"wordAlignments": [
+					{
+						"arabic": "بكام",
+						"english": "how much",
+						"transliteration": "bi-kam"
+					},
+					{
+						"arabic": "هاد؟",
+						"english": "is this",
+						"transliteration": "haad?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"How much does it cost?"
+			],
+			"targetWords": [
+				"How much does it cost?"
+			],
+			"prompt": {
+				"arabic": "عجبك القميص؟",
+				"arabicTashkeel": "عَجَبَك الْقَميص؟",
+				"english": "Do you like the shirt?",
+				"transliteration": "'ajabak il-'amis?",
+				"wordAlignments": [
+					{
+						"arabic": "عجبك",
+						"english": "do you like",
+						"transliteration": "'ajabak"
+					},
+					{
+						"arabic": "القميص؟",
+						"english": "the shirt",
+						"transliteration": "il-'amis?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "إي قديش حقو؟",
+				"arabicTashkeel": "إي قَدّيش حَقّو؟",
+				"english": "Yes. How much does it cost?",
+				"transliteration": "ee addesh ha''o?",
+				"wordAlignments": [
+					{
+						"arabic": "إي",
+						"english": "yes",
+						"transliteration": "ee"
+					},
+					{
+						"arabic": "قديش",
+						"english": "how much",
+						"transliteration": "addesh"
+					},
+					{
+						"arabic": "حقو؟",
+						"english": "does it cost",
+						"transliteration": "ha''o?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"supermarket"
+			],
+			"targetWords": [
+				"supermarket"
+			],
+			"prompt": {
+				"arabic": "منين بتشتري حليب؟",
+				"arabicTashkeel": "مْنين بْتِشْتِري حَليب؟",
+				"english": "Where do you buy milk?",
+				"transliteration": "mnein btishtiri halib?",
+				"wordAlignments": [
+					{
+						"arabic": "منين",
+						"english": "where",
+						"transliteration": "mnein"
+					},
+					{
+						"arabic": "بتشتري",
+						"english": "do you buy",
+						"transliteration": "btishtiri"
+					},
+					{
+						"arabic": "حليب؟",
+						"english": "milk",
+						"transliteration": "halib?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "من السوبرماركت",
+				"arabicTashkeel": "مِن السّوبَرْماركِت",
+				"english": "From the supermarket.",
+				"transliteration": "min is-supermarket",
+				"wordAlignments": [
+					{
+						"arabic": "من",
+						"english": "from",
+						"transliteration": "min"
+					},
+					{
+						"arabic": "السوبرماركت",
+						"english": "the supermarket",
+						"transliteration": "is-supermarket"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"market"
+			],
+			"targetWords": [
+				"market"
+			],
+			"prompt": {
+				"arabic": "بدي اشتري خضرة",
+				"arabicTashkeel": "بِدّي اِشْتِري خُضْرَة",
+				"english": "I want to buy vegetables.",
+				"transliteration": "biddi ishtiri khudra",
+				"wordAlignments": [
+					{
+						"arabic": "بدي",
+						"english": "I want",
+						"transliteration": "biddi"
+					},
+					{
+						"arabic": "اشتري",
+						"english": "to buy",
+						"transliteration": "ishtiri"
+					},
+					{
+						"arabic": "خضرة",
+						"english": "vegetables",
+						"transliteration": "khudra"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "روح عالسوق",
+				"arabicTashkeel": "روح عالسّوق",
+				"english": "Go to the market.",
+				"transliteration": "ruh 'as-su'",
+				"wordAlignments": [
+					{
+						"arabic": "روح",
+						"english": "go",
+						"transliteration": "ruh"
+					},
+					{
+						"arabic": "عالسوق",
+						"english": "to the market",
+						"transliteration": "'as-su'"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"credit card"
+			],
+			"targetWords": [
+				"cash",
+				"credit card"
+			],
+			"prompt": {
+				"arabic": "بطاقة ولا كاش؟",
+				"arabicTashkeel": "بِطاقَة وَلّا كاش؟",
+				"english": "Card or cash?",
+				"transliteration": "bita'a walla kash?",
+				"wordAlignments": [
+					{
+						"arabic": "بطاقة",
+						"english": "card",
+						"transliteration": "bita'a"
+					},
+					{
+						"arabic": "ولا",
+						"english": "or",
+						"transliteration": "walla"
+					},
+					{
+						"arabic": "كاش؟",
+						"english": "cash",
+						"transliteration": "kash?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ببطاقة ائتمان",
+				"arabicTashkeel": "بِبِطاقَة ائْتِمان",
+				"english": "By credit card.",
+				"transliteration": "bi-bita'at i'timan",
+				"wordAlignments": [
+					{
+						"arabic": "ببطاقة ائتمان",
+						"english": "by credit card",
+						"transliteration": "bi-bita'at i'timan"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"discount"
+			],
+			"targetWords": [
+				"discount"
+			],
+			"prompt": {
+				"arabic": "غالي كتير",
+				"arabicTashkeel": "غالي كْتير",
+				"english": "It's too expensive!",
+				"transliteration": "ghali ktir",
+				"wordAlignments": [
+					{
+						"arabic": "غالي",
+						"english": "expensive",
+						"transliteration": "ghali"
+					},
+					{
+						"arabic": "كتير",
+						"english": "too",
+						"transliteration": "ktir"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "في خصم؟",
+				"arabicTashkeel": "في خَصِم؟",
+				"english": "Is there a discount?",
+				"transliteration": "fi khasim?",
+				"wordAlignments": [
+					{
+						"arabic": "في",
+						"english": "is there",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "خصم؟",
+						"english": "a discount",
+						"transliteration": "khasim?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"bill/receipt"
+			],
+			"targetWords": [
+				"bill/receipt"
+			],
+			"prompt": {
+				"arabic": "دفعت شي تاني؟",
+				"arabicTashkeel": "دَفَعِت شي تاني؟",
+				"english": "You paid. Anything else?",
+				"transliteration": "dafa'it shi tani?",
+				"wordAlignments": [
+					{
+						"arabic": "دفعت",
+						"english": "you paid",
+						"transliteration": "dafa'it"
+					},
+					{
+						"arabic": "شي",
+						"english": "anything",
+						"transliteration": "shi"
+					},
+					{
+						"arabic": "تاني؟",
+						"english": "else",
+						"transliteration": "tani?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "الفاتورة من فضلك",
+				"arabicTashkeel": "الْفاتورَة مِن فَضْلَك",
+				"english": "The receipt, please.",
+				"transliteration": "il-fatura min fadlak",
+				"wordAlignments": [
+					{
+						"arabic": "الفاتورة",
+						"english": "the receipt",
+						"transliteration": "il-fatura"
+					},
+					{
+						"arabic": "من فضلك",
+						"english": "please",
+						"transliteration": "min fadlak"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're shopping for groceries in a small shop in downtown Amman before a dinner party.",
+		"studentRole": "a customer",
+		"otherRole": "Abu Walid, a friendly shopkeeper who loves to bargain",
+		"goalEnglish": "Buy what you need, ask prices, and pay.",
+		"missions": [
+			"Ask the price of at least one item",
+			"Ask how you can pay or ask for a discount"
+		],
+		"targetWords": [
+			"I want",
+			"How much is this?",
+			"money",
+			"discount",
+			"bill/receipt"
+		]
+	}
+}

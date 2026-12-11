@@ -1,0 +1,1218 @@
+{
+	"roles": {
+		"a": "Ziad (a friend)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "The story begins",
+			"targetWords": [
+				"Once upon a time / One time",
+				"A while ago",
+				"Afterwards / Then",
+				"And after that"
+			],
+			"lines": [
+				{
+					"arabic": "احكيلي قصة سفر بتضحك",
+					"arabicTashkeel": "اِحْكيلي قِصِّة سَفَر بِتْضَحِّك",
+					"english": "Tell me a funny travel story!",
+					"transliteration": "ihkili 'isse safar bitdahhik",
+					"wordAlignments": [
+						{
+							"arabic": "احكيلي",
+							"english": "tell me",
+							"transliteration": "ihkili"
+						},
+						{
+							"arabic": "قصة",
+							"english": "a story",
+							"transliteration": "'isse"
+						},
+						{
+							"arabic": "سفر",
+							"english": "travel",
+							"transliteration": "safar"
+						},
+						{
+							"arabic": "بتضحك",
+							"english": "funny",
+							"transliteration": "bitdahhik"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "مرة من المرات ضعت بإسطنبول",
+					"arabicTashkeel": "مَرَّة مِن الْمَرّات ضِعِت بِإِسْطَنْبول",
+					"english": "Once, I got lost in Istanbul.",
+					"transliteration": "marra min il-marrat di'it bi-istanbul",
+					"wordAlignments": [
+						{
+							"arabic": "مرة من المرات",
+							"english": "one time",
+							"transliteration": "marra min il-marrat"
+						},
+						{
+							"arabic": "ضعت",
+							"english": "I got lost",
+							"transliteration": "di'it"
+						},
+						{
+							"arabic": "بإسطنبول",
+							"english": "in Istanbul",
+							"transliteration": "bi-istanbul"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Once upon a time / One time"
+					]
+				},
+				{
+					"arabic": "إيمتى؟",
+					"arabicTashkeel": "إيمْتى؟",
+					"english": "When?",
+					"transliteration": "emta?",
+					"wordAlignments": [
+						{
+							"arabic": "إيمتى؟",
+							"english": "when",
+							"transliteration": "emta?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "قبل فترة سنتين طلعت لحالي بالليل بعدين تلفوني طفي",
+					"arabicTashkeel": "قَبِل فَتْرَة سِنْتَيْن طْلِعِت لَحالي بِاللَّيْل بَعْدين تِلِفوني طِفي",
+					"english": "A while ago, two years. I went out alone at night. Afterwards, my phone died.",
+					"transliteration": "'abil fatra sintein tli'it lahali bil-leil ba'dein telefoni tifi",
+					"wordAlignments": [
+						{
+							"arabic": "قبل",
+							"english": "a",
+							"transliteration": "'abil"
+						},
+						{
+							"arabic": "فترة",
+							"english": "while ago",
+							"transliteration": "fatra"
+						},
+						{
+							"arabic": "سنتين",
+							"english": "two years",
+							"transliteration": "sintein"
+						},
+						{
+							"arabic": "طلعت",
+							"english": "I went out",
+							"transliteration": "tli'it"
+						},
+						{
+							"arabic": "لحالي",
+							"english": "alone",
+							"transliteration": "lahali"
+						},
+						{
+							"arabic": "بالليل",
+							"english": "at night",
+							"transliteration": "bil-leil"
+						},
+						{
+							"arabic": "بعدين",
+							"english": "afterwards",
+							"transliteration": "ba'dein"
+						},
+						{
+							"arabic": "تلفوني",
+							"english": "my phone",
+							"transliteration": "telefoni"
+						},
+						{
+							"arabic": "طفي",
+							"english": "died",
+							"transliteration": "tifi"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"A while ago",
+						"Afterwards / Then"
+					]
+				},
+				{
+					"arabic": "وبعدا؟",
+					"arabicTashkeel": "وْبَعْدا؟",
+					"english": "And after that?",
+					"transliteration": "w-ba'da?",
+					"wordAlignments": [
+						{
+							"arabic": "وبعدا؟",
+							"english": "and after that",
+							"transliteration": "w-ba'da?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"And after that"
+					]
+				},
+				{
+					"arabic": "وبعدا مشيت ساعة",
+					"arabicTashkeel": "وْبَعْدا مْشيت ساعَة",
+					"english": "And after that, I walked for an hour!",
+					"transliteration": "w-ba'da mshit sa'a",
+					"wordAlignments": [
+						{
+							"arabic": "وبعدا",
+							"english": "and after that",
+							"transliteration": "w-ba'da"
+						},
+						{
+							"arabic": "مشيت",
+							"english": "I walked",
+							"transliteration": "mshit"
+						},
+						{
+							"arabic": "ساعة",
+							"english": "for an hour",
+							"transliteration": "sa'a"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"And after that"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What happened to the learner's phone?",
+				"options": [
+					"It was stolen",
+					"It died",
+					"It fell in the sea",
+					"He forgot it"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The surprise",
+			"targetWords": [
+				"Suddenly",
+				"In the end",
+				"Honestly / Frankly",
+				"I felt that I"
+			],
+			"lines": [
+				{
+					"arabic": "وفجأة ختيار سألني \"ضايع؟\"",
+					"arabicTashkeel": "وْفَجْأَة خِتْيار سَأَلْني \"ضايِع؟\"",
+					"english": "Suddenly, an old man asked me: \"Are you lost?\"",
+					"transliteration": "w-faj'a khityar sa'alni da'i'?",
+					"wordAlignments": [
+						{
+							"arabic": "وفجأة",
+							"english": "suddenly",
+							"transliteration": "w-faj'a"
+						},
+						{
+							"arabic": "ختيار",
+							"english": "an old man",
+							"transliteration": "khityar"
+						},
+						{
+							"arabic": "سألني",
+							"english": "asked me",
+							"transliteration": "sa'alni"
+						},
+						{
+							"arabic": "\"ضايع؟\"",
+							"english": "are you lost",
+							"transliteration": "da'i'?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Suddenly"
+					]
+				},
+				{
+					"arabic": "بالعربي؟!",
+					"arabicTashkeel": "بِالْعَرَبي؟!",
+					"english": "In Arabic?!",
+					"transliteration": "bil-'arabi?!",
+					"wordAlignments": [
+						{
+							"arabic": "بالعربي؟!",
+							"english": "in Arabic",
+							"transliteration": "bil-'arabi?!"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "إي كان لبناني بالآخر وصلني عالفندق",
+					"arabicTashkeel": "إي كان لُبْناني بِالآخِر وَصَّلْني عالْفُنْدُق",
+					"english": "Yes! He was Lebanese! In the end, he walked me to my hotel.",
+					"transliteration": "ee kan lubnani bil-akhir wassalni 'al-fundu'",
+					"wordAlignments": [
+						{
+							"arabic": "إي",
+							"english": "yes",
+							"transliteration": "ee"
+						},
+						{
+							"arabic": "كان",
+							"english": "he was",
+							"transliteration": "kan"
+						},
+						{
+							"arabic": "لبناني",
+							"english": "Lebanese",
+							"transliteration": "lubnani"
+						},
+						{
+							"arabic": "بالآخر",
+							"english": "in the end",
+							"transliteration": "bil-akhir"
+						},
+						{
+							"arabic": "وصلني",
+							"english": "he walked me",
+							"transliteration": "wassalni"
+						},
+						{
+							"arabic": "عالفندق",
+							"english": "to the hotel",
+							"transliteration": "'al-fundu'"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"In the end"
+					]
+				},
+				{
+					"arabic": "بصراحة قصة حلوة",
+					"arabicTashkeel": "بِصَراحَة قِصِّة حِلْوِة",
+					"english": "Honestly, that's a great story!",
+					"transliteration": "bi-saraha 'isse hilwe",
+					"wordAlignments": [
+						{
+							"arabic": "بصراحة",
+							"english": "honestly",
+							"transliteration": "bi-saraha"
+						},
+						{
+							"arabic": "قصة",
+							"english": "a story",
+							"transliteration": "'isse"
+						},
+						{
+							"arabic": "حلوة",
+							"english": "great",
+							"transliteration": "hilwe"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Honestly / Frankly"
+					]
+				},
+				{
+					"arabic": "بصراحة حسيت إني ببيروت",
+					"arabicTashkeel": "بِصَراحَة حَسّيْت إِنّي بِبَيْروت",
+					"english": "Honestly, I felt that I was in Beirut!",
+					"transliteration": "bi-saraha hasseit inni bi-beirut",
+					"wordAlignments": [
+						{
+							"arabic": "بصراحة",
+							"english": "honestly",
+							"transliteration": "bi-saraha"
+						},
+						{
+							"arabic": "حسيت",
+							"english": "I felt",
+							"transliteration": "hasseit"
+						},
+						{
+							"arabic": "إني",
+							"english": "that I",
+							"transliteration": "inni"
+						},
+						{
+							"arabic": "ببيروت",
+							"english": "was in Beirut",
+							"transliteration": "bi-beirut"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Honestly / Frankly",
+						"I felt that I"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Who helped the learner?",
+				"options": [
+					"A police officer",
+					"A taxi driver",
+					"An old Lebanese man",
+					"A tourist"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Lessons learned",
+			"targetWords": [
+				"It was necessary / I should have",
+				"I didn't expect",
+				"What happened is",
+				"I remember one time"
+			],
+			"lines": [
+				{
+					"arabic": "شو تعلمت؟",
+					"arabicTashkeel": "شو تْعَلَّمْت؟",
+					"english": "What did you learn?",
+					"transliteration": "shu t'allamt?",
+					"wordAlignments": [
+						{
+							"arabic": "شو",
+							"english": "what",
+							"transliteration": "shu"
+						},
+						{
+							"arabic": "تعلمت؟",
+							"english": "did you learn",
+							"transliteration": "t'allamt?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "كان لازم إشحن تلفوني",
+					"arabicTashkeel": "كان لازِم إِشْحَن تِلِفوني",
+					"english": "I should have charged my phone!",
+					"transliteration": "kan lazim ishhan telefoni",
+					"wordAlignments": [
+						{
+							"arabic": "كان",
+							"english": "it was",
+							"transliteration": "kan"
+						},
+						{
+							"arabic": "لازم",
+							"english": "necessary",
+							"transliteration": "lazim"
+						},
+						{
+							"arabic": "إشحن",
+							"english": "to charge",
+							"transliteration": "ishhan"
+						},
+						{
+							"arabic": "تلفوني",
+							"english": "my phone",
+							"transliteration": "telefoni"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"It was necessary / I should have"
+					]
+				},
+				{
+					"arabic": "ها واللبناني؟",
+					"arabicTashkeel": "ها وِاللُّبْناني؟",
+					"english": "Ha! And the Lebanese man?",
+					"transliteration": "ha wil-lubnani?",
+					"wordAlignments": [
+						{
+							"arabic": "ها",
+							"english": "ha",
+							"transliteration": "ha"
+						},
+						{
+							"arabic": "واللبناني؟",
+							"english": "and the Lebanese man",
+							"transliteration": "wil-lubnani?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "ما توقعت لاقي لبناني هونيك اللي صار هو إنو كان طباخ بمطعم قريب",
+					"arabicTashkeel": "ما تْوَقَّعْت لاقي لُبْناني هونيك اللي صار هُوِّ إِنّو كان طَبّاخ بِمَطْعَم قْريب",
+					"english": "I didn't expect to find a Lebanese person there. What happened is, he was a cook in a restaurant nearby.",
+					"transliteration": "ma twa''a't la'i lubnani honik illi sar huwwe innu kan tabbakh bi-mat'am 'rib",
+					"wordAlignments": [
+						{
+							"arabic": "ما",
+							"english": "didn't",
+							"transliteration": "ma"
+						},
+						{
+							"arabic": "توقعت",
+							"english": "I expect",
+							"transliteration": "twa''a't"
+						},
+						{
+							"arabic": "لاقي",
+							"english": "to find",
+							"transliteration": "la'i"
+						},
+						{
+							"arabic": "لبناني",
+							"english": "a Lebanese",
+							"transliteration": "lubnani"
+						},
+						{
+							"arabic": "هونيك",
+							"english": "there",
+							"transliteration": "honik"
+						},
+						{
+							"arabic": "اللي",
+							"english": "what",
+							"transliteration": "illi"
+						},
+						{
+							"arabic": "صار",
+							"english": "happened",
+							"transliteration": "sar"
+						},
+						{
+							"arabic": "هو",
+							"english": "is",
+							"transliteration": "huwwe"
+						},
+						{
+							"arabic": "إنو",
+							"english": "that",
+							"transliteration": "innu"
+						},
+						{
+							"arabic": "كان",
+							"english": "he was",
+							"transliteration": "kan"
+						},
+						{
+							"arabic": "طباخ",
+							"english": "a cook",
+							"transliteration": "tabbakh"
+						},
+						{
+							"arabic": "بمطعم",
+							"english": "in a restaurant",
+							"transliteration": "bi-mat'am"
+						},
+						{
+							"arabic": "قريب",
+							"english": "nearby",
+							"transliteration": "'rib"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I didn't expect",
+						"What happened is"
+					]
+				},
+				{
+					"arabic": "هيدا ذكرني بتذكر مرة بباريس",
+					"arabicTashkeel": "هَيْدا ذَكَّرْني بِتْذَكَّر مَرَّة بِباريس",
+					"english": "That reminds me: I remember one time in Paris…",
+					"transliteration": "hayda zakkarni bitzakkar marra bi-paris",
+					"wordAlignments": [
+						{
+							"arabic": "هيدا",
+							"english": "that",
+							"transliteration": "hayda"
+						},
+						{
+							"arabic": "ذكرني",
+							"english": "reminds me",
+							"transliteration": "zakkarni"
+						},
+						{
+							"arabic": "بتذكر",
+							"english": "I remember",
+							"transliteration": "bitzakkar"
+						},
+						{
+							"arabic": "مرة",
+							"english": "one time",
+							"transliteration": "marra"
+						},
+						{
+							"arabic": "بباريس",
+							"english": "in Paris",
+							"transliteration": "bi-paris"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I remember one time"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What was the Lebanese man's job?",
+				"options": [
+					"Taxi driver",
+					"Cook in a restaurant",
+					"Hotel manager",
+					"Tour guide"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Ziad's turn",
+			"targetWords": [
+				"Since I was",
+				"Let me tell you"
+			],
+			"lines": [
+				{
+					"arabic": "من لما كنت زغير بخاف من المترو",
+					"arabicTashkeel": "مِن لَمّا كِنْت زْغير بْخاف مِن الْمِتْرو",
+					"english": "Since I was a child, I've been afraid of the metro!",
+					"transliteration": "min lamma kint zghir bkhaf min il-metro",
+					"wordAlignments": [
+						{
+							"arabic": "من",
+							"english": "since",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "لما",
+							"english": "when",
+							"transliteration": "lamma"
+						},
+						{
+							"arabic": "كنت",
+							"english": "I was",
+							"transliteration": "kint"
+						},
+						{
+							"arabic": "زغير",
+							"english": "a child",
+							"transliteration": "zghir"
+						},
+						{
+							"arabic": "بخاف",
+							"english": "I'm afraid",
+							"transliteration": "bkhaf"
+						},
+						{
+							"arabic": "من",
+							"english": "of",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "المترو",
+							"english": "the metro",
+							"transliteration": "il-metro"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Since I was"
+					]
+				},
+				{
+					"arabic": "من لما كنت زغير؟ ليش؟",
+					"arabicTashkeel": "مِن لَمّا كِنْت زْغير؟ لَيْش؟",
+					"english": "Since you were a child? Why?",
+					"transliteration": "min lamma kint zghir? lesh?",
+					"wordAlignments": [
+						{
+							"arabic": "من",
+							"english": "since",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "لما",
+							"english": "when",
+							"transliteration": "lamma"
+						},
+						{
+							"arabic": "كنت",
+							"english": "you were",
+							"transliteration": "kint"
+						},
+						{
+							"arabic": "زغير؟",
+							"english": "a child",
+							"transliteration": "zghir?"
+						},
+						{
+							"arabic": "ليش؟",
+							"english": "why",
+							"transliteration": "lesh?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Since I was"
+					]
+				},
+				{
+					"arabic": "خليني إحكيلك القصة كلا",
+					"arabicTashkeel": "خَلّيني إِحْكيلَك الْقِصِّة كِلّا",
+					"english": "Let me tell you the whole story!",
+					"transliteration": "khallini ihkilak il-'isse killa",
+					"wordAlignments": [
+						{
+							"arabic": "خليني",
+							"english": "let me",
+							"transliteration": "khallini"
+						},
+						{
+							"arabic": "إحكيلك",
+							"english": "tell you",
+							"transliteration": "ihkilak"
+						},
+						{
+							"arabic": "القصة",
+							"english": "the story",
+							"transliteration": "il-'isse"
+						},
+						{
+							"arabic": "كلا",
+							"english": "whole",
+							"transliteration": "killa"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Let me tell you"
+					]
+				},
+				{
+					"arabic": "ماشي خليني إحكيلك شي أول جايب قهوة",
+					"arabicTashkeel": "ماشي خَلّيني إِحْكيلَك شي أَوَّل جايِب قَهْوِة",
+					"english": "OK, let me tell you something first: I'm getting coffee!",
+					"transliteration": "mashi khallini ihkilak shi awwal jayib ahwe",
+					"wordAlignments": [
+						{
+							"arabic": "ماشي",
+							"english": "OK",
+							"transliteration": "mashi"
+						},
+						{
+							"arabic": "خليني",
+							"english": "let me",
+							"transliteration": "khallini"
+						},
+						{
+							"arabic": "إحكيلك",
+							"english": "tell you",
+							"transliteration": "ihkilak"
+						},
+						{
+							"arabic": "شي",
+							"english": "something",
+							"transliteration": "shi"
+						},
+						{
+							"arabic": "أول",
+							"english": "first",
+							"transliteration": "awwal"
+						},
+						{
+							"arabic": "جايب",
+							"english": "I'm getting",
+							"transliteration": "jayib"
+						},
+						{
+							"arabic": "قهوة",
+							"english": "coffee",
+							"transliteration": "ahwe"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Let me tell you"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What has Ziad been afraid of since childhood?",
+				"options": [
+					"Planes",
+					"The metro",
+					"Dogs",
+					"The sea"
+				],
+				"correctIndex": 1
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"Once upon a time / One time"
+			],
+			"targetWords": [
+				"Once upon a time / One time"
+			],
+			"prompt": {
+				"arabic": "شي مرة شفت حدا مشهور؟",
+				"arabicTashkeel": "شي مَرَّة شِفِت حَدا مَشْهور؟",
+				"english": "Have you ever met someone famous?",
+				"transliteration": "shi marra shifit hada mash-hur?",
+				"wordAlignments": [
+					{
+						"arabic": "شي",
+						"english": "ever",
+						"transliteration": "shi"
+					},
+					{
+						"arabic": "مرة",
+						"english": "once",
+						"transliteration": "marra"
+					},
+					{
+						"arabic": "شفت",
+						"english": "have you met",
+						"transliteration": "shifit"
+					},
+					{
+						"arabic": "حدا",
+						"english": "someone",
+						"transliteration": "hada"
+					},
+					{
+						"arabic": "مشهور؟",
+						"english": "famous",
+						"transliteration": "mash-hur?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "مرة من المرات شفت إبن فيروز",
+				"arabicTashkeel": "مَرَّة مِن الْمَرّات شِفِت إِبِن فَيْروز",
+				"english": "Once, I met Fairuz's son!",
+				"transliteration": "marra min il-marrat shifit ibin fairuz",
+				"wordAlignments": [
+					{
+						"arabic": "مرة من المرات",
+						"english": "one time",
+						"transliteration": "marra min il-marrat"
+					},
+					{
+						"arabic": "شفت",
+						"english": "I met",
+						"transliteration": "shifit"
+					},
+					{
+						"arabic": "إبن",
+						"english": "the son of",
+						"transliteration": "ibin"
+					},
+					{
+						"arabic": "فيروز",
+						"english": "Fairuz",
+						"transliteration": "fairuz"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"A while ago"
+			],
+			"targetWords": [
+				"A while ago"
+			],
+			"prompt": {
+				"arabic": "إيمتى انتقلت لهون؟",
+				"arabicTashkeel": "إيمْتى اِنْتَقَلْت لَهون؟",
+				"english": "When did you move here?",
+				"transliteration": "emta inta'alt la-hon?",
+				"wordAlignments": [
+					{
+						"arabic": "إيمتى",
+						"english": "when",
+						"transliteration": "emta"
+					},
+					{
+						"arabic": "انتقلت",
+						"english": "did you move",
+						"transliteration": "inta'alt"
+					},
+					{
+						"arabic": "لهون؟",
+						"english": "here",
+						"transliteration": "la-hon?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "قبل فترة",
+				"arabicTashkeel": "قَبِل فَتْرَة",
+				"english": "A while ago.",
+				"transliteration": "'abil fatra",
+				"wordAlignments": [
+					{
+						"arabic": "قبل",
+						"english": "a",
+						"transliteration": "'abil"
+					},
+					{
+						"arabic": "فترة",
+						"english": "while ago",
+						"transliteration": "fatra"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Afterwards / Then"
+			],
+			"targetWords": [
+				"Afterwards / Then"
+			],
+			"prompt": {
+				"arabic": "رحت عالبنك وبعدين؟",
+				"arabicTashkeel": "رِحْت عالْبَنْك وْبَعْدين؟",
+				"english": "You went to the bank. Then?",
+				"transliteration": "riht 'al-bank w-ba'dein?",
+				"wordAlignments": [
+					{
+						"arabic": "رحت",
+						"english": "you went",
+						"transliteration": "riht"
+					},
+					{
+						"arabic": "عالبنك",
+						"english": "to the bank",
+						"transliteration": "'al-bank"
+					},
+					{
+						"arabic": "وبعدين؟",
+						"english": "then",
+						"transliteration": "w-ba'dein?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بعدين رجعت عالبيت",
+				"arabicTashkeel": "بَعْدين رِجِعْت عالْبَيْت",
+				"english": "Afterwards, I went home.",
+				"transliteration": "ba'dein rij'it 'al-beit",
+				"wordAlignments": [
+					{
+						"arabic": "بعدين",
+						"english": "afterwards",
+						"transliteration": "ba'dein"
+					},
+					{
+						"arabic": "رجعت",
+						"english": "I went",
+						"transliteration": "rij'it"
+					},
+					{
+						"arabic": "عالبيت",
+						"english": "home",
+						"transliteration": "'al-beit"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Suddenly"
+			],
+			"targetWords": [
+				"Suddenly"
+			],
+			"prompt": {
+				"arabic": "ليش صرخت؟",
+				"arabicTashkeel": "لَيْش صَرَّخْت؟",
+				"english": "Why did you scream?",
+				"transliteration": "lesh sarrakht?",
+				"wordAlignments": [
+					{
+						"arabic": "ليش",
+						"english": "why",
+						"transliteration": "lesh"
+					},
+					{
+						"arabic": "صرخت؟",
+						"english": "did you scream",
+						"transliteration": "sarrakht?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "وفجأة راحت الكهربا",
+				"arabicTashkeel": "وْفَجْأَة راحِت الْكَهْرَبا",
+				"english": "Suddenly, the lights went out!",
+				"transliteration": "w-faj'a rahit il-kahraba",
+				"wordAlignments": [
+					{
+						"arabic": "وفجأة",
+						"english": "suddenly",
+						"transliteration": "w-faj'a"
+					},
+					{
+						"arabic": "راحت",
+						"english": "went",
+						"transliteration": "rahit"
+					},
+					{
+						"arabic": "الكهربا",
+						"english": "the electricity",
+						"transliteration": "il-kahraba"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"In the end"
+			],
+			"targetWords": [
+				"In the end"
+			],
+			"prompt": {
+				"arabic": "لاقيت مفاتيحك؟",
+				"arabicTashkeel": "لاقَيْت مَفاتيحَك؟",
+				"english": "Did you find your keys?",
+				"transliteration": "la'eit mafatihak?",
+				"wordAlignments": [
+					{
+						"arabic": "لاقيت",
+						"english": "did you find",
+						"transliteration": "la'eit"
+					},
+					{
+						"arabic": "مفاتيحك؟",
+						"english": "your keys",
+						"transliteration": "mafatihak?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بالآخر إي بجيبتي",
+				"arabicTashkeel": "بِالآخِر إي بِجَيْبْتي",
+				"english": "In the end, yes, in my pocket!",
+				"transliteration": "bil-akhir ee bi-jeibti",
+				"wordAlignments": [
+					{
+						"arabic": "بالآخر",
+						"english": "in the end",
+						"transliteration": "bil-akhir"
+					},
+					{
+						"arabic": "إي",
+						"english": "yes",
+						"transliteration": "ee"
+					},
+					{
+						"arabic": "بجيبتي",
+						"english": "in my pocket",
+						"transliteration": "bi-jeibti"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Honestly / Frankly"
+			],
+			"targetWords": [
+				"Honestly / Frankly"
+			],
+			"prompt": {
+				"arabic": "شو رأيك بطبخي؟",
+				"arabicTashkeel": "شو رَأْيَك بِطَبْخي؟",
+				"english": "What do you think of my cooking?",
+				"transliteration": "shu ra'yak bi-tabkhi?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "رأيك",
+						"english": "do you think",
+						"transliteration": "ra'yak"
+					},
+					{
+						"arabic": "بطبخي؟",
+						"english": "of my cooking",
+						"transliteration": "bi-tabkhi?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بصراحة؟ بدو ملح",
+				"arabicTashkeel": "بِصَراحَة؟ بِدّو مِلْح",
+				"english": "Honestly? It needs salt.",
+				"transliteration": "bi-saraha? biddo milh",
+				"wordAlignments": [
+					{
+						"arabic": "بصراحة؟",
+						"english": "honestly",
+						"transliteration": "bi-saraha?"
+					},
+					{
+						"arabic": "بدو",
+						"english": "it needs",
+						"transliteration": "biddo"
+					},
+					{
+						"arabic": "ملح",
+						"english": "salt",
+						"transliteration": "milh"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I felt that I"
+			],
+			"targetWords": [
+				"I felt that I"
+			],
+			"prompt": {
+				"arabic": "كيف حسيت بالمقابلة؟",
+				"arabicTashkeel": "كيف حَسّيْت بِالْمُقابْلِة؟",
+				"english": "How did you feel in the interview?",
+				"transliteration": "kif hasseit bil-mu'able?",
+				"wordAlignments": [
+					{
+						"arabic": "كيف",
+						"english": "how",
+						"transliteration": "kif"
+					},
+					{
+						"arabic": "حسيت",
+						"english": "did you feel",
+						"transliteration": "hasseit"
+					},
+					{
+						"arabic": "بالمقابلة؟",
+						"english": "in the interview",
+						"transliteration": "bil-mu'able?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "حسيت إني جاهز",
+				"arabicTashkeel": "حَسّيْت إِنّي جاهِز",
+				"english": "I felt that I was ready.",
+				"transliteration": "hasseit inni jahiz",
+				"wordAlignments": [
+					{
+						"arabic": "حسيت",
+						"english": "I felt",
+						"transliteration": "hasseit"
+					},
+					{
+						"arabic": "إني",
+						"english": "that I",
+						"transliteration": "inni"
+					},
+					{
+						"arabic": "جاهز",
+						"english": "was ready",
+						"transliteration": "jahiz"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I didn't expect"
+			],
+			"targetWords": [
+				"I didn't expect"
+			],
+			"prompt": {
+				"arabic": "ربحت الجايزة",
+				"arabicTashkeel": "رْبِحْت الْجايْزِة",
+				"english": "You won the prize!",
+				"transliteration": "rbiht ij-jayze",
+				"wordAlignments": [
+					{
+						"arabic": "ربحت",
+						"english": "you won",
+						"transliteration": "rbiht"
+					},
+					{
+						"arabic": "الجايزة",
+						"english": "the prize",
+						"transliteration": "ij-jayze"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ما توقعت هيك",
+				"arabicTashkeel": "ما تْوَقَّعْت هَيْك",
+				"english": "I didn't expect it!",
+				"transliteration": "ma twa''a't heik",
+				"wordAlignments": [
+					{
+						"arabic": "ما",
+						"english": "didn't",
+						"transliteration": "ma"
+					},
+					{
+						"arabic": "توقعت",
+						"english": "I expect",
+						"transliteration": "twa''a't"
+					},
+					{
+						"arabic": "هيك",
+						"english": "it",
+						"transliteration": "heik"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You and your friend Ziad are sitting in a café in Gemmayzeh, swapping travel stories.",
+		"studentRole": "a friend telling a story",
+		"otherRole": "Ziad, a friend who loves stories",
+		"goalEnglish": "Tell a personal story in order, with details and feelings.",
+		"missions": [
+			"Tell a story using sequence words (once, then, suddenly, in the end)",
+			"Say how you felt or what you didn't expect"
+		],
+		"targetWords": [
+			"Once upon a time / One time",
+			"Afterwards / Then",
+			"Suddenly",
+			"In the end",
+			"I didn't expect"
+		]
+	}
+}

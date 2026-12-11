@@ -26,7 +26,7 @@ import type {
 } from '$lib/schemas/lesson-v2-schema';
 
 const MIN_RECURRENCE = 8; // hard floor per word (the headline requirement)
-const CHUNK_SIZE = 4; // new words introduced per vocab-intro step
+export const CHUNK_SIZE = 4; // new words introduced per vocab-intro step
 const MAX_PRACTICE_STEPS = 600; // safety cap
 
 // Production exercise types the quota-fill phase rotates through.
@@ -80,7 +80,7 @@ export interface AssembleParams {
 }
 
 /** Strip metadata so a VocabItem/PracticeItem can render as a plain SentenceItem. */
-function toSentence(item: VocabItem | PracticeItem | SentenceItem): SentenceItem {
+export function toSentence(item: VocabItem | PracticeItem | SentenceItem): SentenceItem {
 	return {
 		arabic: item.arabic,
 		arabicTashkeel: item.arabicTashkeel,
@@ -132,7 +132,7 @@ export function assembleLessonV2(params: AssembleParams): GeneratedLessonV2 {
 	let cycleIdx = 0;
 
 	/** Build a word-recognition MCQ using ONLY already-introduced words. */
-	function vocabMcq(correct: VocabItem): LessonStepV2 {
+	function vocabMcq(correct: VocabItem): Extract<LessonStepV2, { type: 'multiple-choice' }> {
 		const others = introduced.filter((v) => v.arabic !== correct.arabic);
 		const distractors: VocabItem[] = [];
 		const seen = new Set<string>([correct.arabic]);

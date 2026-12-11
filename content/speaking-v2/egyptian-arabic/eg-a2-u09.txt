@@ -1,0 +1,99 @@
+# eg-a2-u09 Asking for Directions (A2)
+@roles a=Amm Mahmoud (a passer-by) ; b=You ; learner=b
+
+@conversation The nearest station
+b: Excuse me, where's the metro station? = Where?; Metro station
+لَوْ / law / if | سَمَحْت / samaht / you allow | فِين / feen / where | مَحَطِّة / mahattit / station of | الْمِتْرُو؟ / il-metro? / the metro
+a: The nearest one is Dokki. = Nearest
+أَقْرَب / a'rab / the nearest | وَاحْدَة / wahda / one | الدُّقِّي / id-do''i / Dokki
+b: How do I get to Dokki? = How do I go to?
+إِزَّاي / izzaay / how | أَرُوح / arooh / do I go | الدُّقِّي؟ / id-do''i? / Dokki
+a: It's close, ten minutes. =
+قُرَيِّبَة / 'urayyiba / close | عَشَر / 'ashar / ten | دَقَايِق / da'aayi' / minutes
+?: Which metro station is nearest? | Sadat | *Dokki | Giza | Tahrir
+
+@conversation The way
+b: Can I walk? = Is it possible? / Can I?
+مُمْكِن / mumkin / can | أَمْشِي؟ / amshi? / I walk
+a: Yes. Go straight ahead, then turn right. = Straight ahead; Turn right
+أَيْوَه / aywa / yes | اِمْشِي / imshi / walk | عَلَى / 'ala / on | طُول / tool / straight | وِبَعْدِين / w-ba'deen / and then | لِفّ / liff / turn | يِمِين / yimeen / right
+b: Straight, then right? = Straight ahead
+عَلَى / 'ala / on | طُول / tool / straight | وِبَعْدِين / w-ba'deen / and then | يِمِين؟ / yimeen? / right
+a: Yes, and then turn left at the bank. = Turn left
+أَيْوَه / aywa / yes | وِبَعْدِين / w-ba'deen / and then | لِفّ / liff / turn | شِمَال / shimaal / left | عِنْد / 'and / at | الْبَنْك / il-bank / the bank
+?: Where do you turn left? | At the mosque | *At the bank | At the pharmacy | At the station
+
+@conversation Landmarks
+b: Is the station in front of the bank? = In front of
+الْمَحَطَّة / il-mahatta / the station | قُدَّام / 'uddaam / in front of | الْبَنْك؟ / il-bank? / the bank
+a: No, behind it, next to the pharmacy. = Behind; Next to
+لَأ / la' / no | وَرَاه / waraah / behind it | جَنْب / gamb / next to | الصَّيْدَلِيَّة / is-saydaliyya / the pharmacy
+b: Here? = Here
+هِنَا؟ / hina? / here
+a: Yes, exactly here. = Here
+أَيْوَه / aywa / yes | هِنَا / hina / here | بِالظَّبْط / biz-zabt / exactly
+?: Where is the station? | In front of the bank | *Behind the bank, next to the pharmacy | Next to the mosque | Far away
+
+@conversation Thanks!
+a: Do you see the sign over there? = There
+شَايِف / shaayif / you see | الْيَافْطَة / il-yafta / the sign | هِنَاك؟ / hinaak? / there
+b: There? Yes. Thank you! = There; Thank you
+هِنَاك؟ / hinaak? / there | أَيْوَه / aywa / yes | شُكْرًا / shukran / thank you
+a: You're welcome. =
+الْعَفْو / il-'afw / you're welcome
+
+@exchange
+>: Can I help you? =
+أَيّ / ayy / any | خِدْمَة؟ / khidma? / service
+<: Where's the metro station? = Where?; Metro station
+فِين / feen / where | مَحَطِّة / mahattit / station of | الْمِتْرُو؟ / il-metro? / the metro
+
+@exchange
+>: Which station? =
+أَنْهِي / anhi / which | مَحَطَّة؟ / mahatta? / station
+<: The nearest station. = Nearest
+أَقْرَب / a'rab / the nearest | مَحَطَّة / mahatta / station
+
+@exchange
+>: You want Tahrir? =
+عَايِز / 'aayiz / you want | التَّحْرِير؟ / it-tahreer? / Tahrir
+<: Yes, how do I get to Tahrir? = How do I go to?
+أَيْوَه / aywa / yes | إِزَّاي / izzaay / how | أَرُوح / arooh / do I go | التَّحْرِير؟ / it-tahreer? / Tahrir
+
+@exchange
+>: Go straight ahead. = Straight ahead
+اِمْشِي / imshi / walk | عَلَى / 'ala / on | طُول / tool / straight
+<: Then turn right? = Turn right
+وِبَعْدِين / w-ba'deen / and then | لِفّ / liff / turn | يِمِين؟ / yimeen? / right
+
+@exchange
+>: Right or left? =
+يِمِين / yimeen / right | وَلَّا / walla / or | شِمَال؟ / shimaal? / left
+<: Turn left. = Turn left
+لِفّ / liff / turn | شِمَال / shimaal / left
+
+@exchange
+>: Where's the bank? =
+الْبَنْك / il-bank / the bank | فِين؟ / feen? / where
+<: Next to the pharmacy. = Next to
+جَنْب / gamb / next to | الصَّيْدَلِيَّة / is-saydaliyya / the pharmacy
+
+@exchange
+>: Where should I wait? =
+أَسْتَنَّى / astanna / I wait | فِين؟ / feen? / where
+<: Here, in front of the shop. = Here; In front of
+هِنَا / hina / here | قُدَّام / 'uddaam / in front of | الْمَحَلّ / il-mahall / the shop
+
+@exchange
+>: It's over there. = There
+هِيَّ / hiyya / it | هِنَاك / hinaak / there
+<: Thank you! = Thank you
+شُكْرًا / shukran / thank you
+
+@roleplay
+situation: You're lost in Dokki and need the nearest metro station. You stop Amm Mahmoud, a friendly man outside a kiosk.
+studentRole: a lost visitor
+otherRole: Amm Mahmoud, a helpful local
+goalEnglish: Find out how to walk to the nearest metro station.
+missions: Ask where the nearest metro station is ; Repeat the directions back (straight, right, left)
+targetWords: Nearest ; Metro station ; Straight ahead ; Turn right ; Turn left

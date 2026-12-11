@@ -1,0 +1,1194 @@
+{
+	"roles": {
+		"a": "Yasmine (a student at the university)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "After school",
+			"targetWords": [
+				"certificate/degree",
+				"grades/marks",
+				"major/specialization",
+				"university admission"
+			],
+			"lines": [
+				{
+					"arabic": "خلصت المدرسة؟ أخدت الشهادة؟",
+					"arabicTashkeel": "خَلَّصْت الْمَدْرَسِة؟ أَخَدْت الشَّهادِة؟",
+					"english": "You finished school? Did you get the certificate?",
+					"transliteration": "khallast il-madrase? akhadt ish-shahade?",
+					"wordAlignments": [
+						{
+							"arabic": "خلصت",
+							"english": "you finished",
+							"transliteration": "khallast"
+						},
+						{
+							"arabic": "المدرسة؟",
+							"english": "school",
+							"transliteration": "il-madrase?"
+						},
+						{
+							"arabic": "أخدت",
+							"english": "did you get",
+							"transliteration": "akhadt"
+						},
+						{
+							"arabic": "الشهادة؟",
+							"english": "the certificate",
+							"transliteration": "ish-shahade?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"certificate/degree"
+					]
+				},
+				{
+					"arabic": "إي بعلامات منيحة",
+					"arabicTashkeel": "إي بِعَلامات مْنيحَة",
+					"english": "Yes, with good grades!",
+					"transliteration": "ee bi-'alamat mniha",
+					"wordAlignments": [
+						{
+							"arabic": "إي",
+							"english": "yes",
+							"transliteration": "ee"
+						},
+						{
+							"arabic": "بعلامات",
+							"english": "with grades",
+							"transliteration": "bi-'alamat"
+						},
+						{
+							"arabic": "منيحة",
+							"english": "good",
+							"transliteration": "mniha"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"grades/marks"
+					]
+				},
+				{
+					"arabic": "شو التخصص اللي بدك ياه؟",
+					"arabicTashkeel": "شو التَّخَصُّص اللي بِدَّك ياه؟",
+					"english": "What major do you want?",
+					"transliteration": "shu it-takhassus illi biddak yah?",
+					"wordAlignments": [
+						{
+							"arabic": "شو",
+							"english": "what",
+							"transliteration": "shu"
+						},
+						{
+							"arabic": "التخصص",
+							"english": "major",
+							"transliteration": "it-takhassus"
+						},
+						{
+							"arabic": "اللي",
+							"english": "that",
+							"transliteration": "illi"
+						},
+						{
+							"arabic": "بدك",
+							"english": "you want",
+							"transliteration": "biddak"
+						},
+						{
+							"arabic": "ياه؟",
+							"english": "it",
+							"transliteration": "yah?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"major/specialization"
+					]
+				},
+				{
+					"arabic": "الهندسة بس القبول الجامعي صعب هون",
+					"arabicTashkeel": "الْهَنْدَسِة بَسّ الْقَبول الْجامْعي صَعِب هون",
+					"english": "Engineering. But university admission is hard here.",
+					"transliteration": "il-handase bass il-'abul ij-jam'i sa'ib hon",
+					"wordAlignments": [
+						{
+							"arabic": "الهندسة",
+							"english": "engineering",
+							"transliteration": "il-handase"
+						},
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "القبول",
+							"english": "admission",
+							"transliteration": "il-'abul"
+						},
+						{
+							"arabic": "الجامعي",
+							"english": "university",
+							"transliteration": "ij-jam'i"
+						},
+						{
+							"arabic": "صعب",
+							"english": "is hard",
+							"transliteration": "sa'ib"
+						},
+						{
+							"arabic": "هون",
+							"english": "here",
+							"transliteration": "hon"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"major/specialization",
+						"university admission"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does the learner want to study?",
+				"options": [
+					"Medicine",
+					"Law",
+					"Engineering",
+					"Business"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Money and exams",
+			"targetWords": [
+				"scholarship",
+				"I registered/enrolled",
+				"I graduated from",
+				"entrance exam"
+			],
+			"lines": [
+				{
+					"arabic": "قدم على منحة دراسية أنا أخدت وحدة",
+					"arabicTashkeel": "قَدِّم عَلى مِنْحَة دِراسِيِّة أَنا أَخَدْت وِحْدِة",
+					"english": "Apply for a scholarship! I got one.",
+					"transliteration": "'addim 'ala minha dirasiyye ana akhadt wihde",
+					"wordAlignments": [
+						{
+							"arabic": "قدم",
+							"english": "apply",
+							"transliteration": "'addim"
+						},
+						{
+							"arabic": "على",
+							"english": "for",
+							"transliteration": "'ala"
+						},
+						{
+							"arabic": "منحة",
+							"english": "a scholarship",
+							"transliteration": "minha"
+						},
+						{
+							"arabic": "دراسية",
+							"english": "study",
+							"transliteration": "dirasiyye"
+						},
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "أخدت",
+							"english": "got",
+							"transliteration": "akhadt"
+						},
+						{
+							"arabic": "وحدة",
+							"english": "one",
+							"transliteration": "wihde"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"scholarship"
+					]
+				},
+				{
+					"arabic": "سجلت مبارح عالمنحة",
+					"arabicTashkeel": "سَجَّلْت مْبارِح عالْمِنْحَة",
+					"english": "I registered yesterday for the scholarship.",
+					"transliteration": "sajjalt mbarih 'al-minha",
+					"wordAlignments": [
+						{
+							"arabic": "سجلت",
+							"english": "I registered",
+							"transliteration": "sajjalt"
+						},
+						{
+							"arabic": "مبارح",
+							"english": "yesterday",
+							"transliteration": "mbarih"
+						},
+						{
+							"arabic": "عالمنحة",
+							"english": "for the scholarship",
+							"transliteration": "'al-minha"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I registered/enrolled",
+						"scholarship"
+					]
+				},
+				{
+					"arabic": "حلو أنا تخرجت من نفس المدرسة بتعرف",
+					"arabicTashkeel": "حِلو أَنا تْخَرَّجْت مِن نَفْس الْمَدْرَسِة بْتِعْرَف",
+					"english": "Great. I graduated from the same high school, you know.",
+					"transliteration": "hilu ana tkharrajt min nafs il-madrase bti'raf",
+					"wordAlignments": [
+						{
+							"arabic": "حلو",
+							"english": "great",
+							"transliteration": "hilu"
+						},
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "تخرجت",
+							"english": "graduated",
+							"transliteration": "tkharrajt"
+						},
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "نفس",
+							"english": "the same",
+							"transliteration": "nafs"
+						},
+						{
+							"arabic": "المدرسة",
+							"english": "school",
+							"transliteration": "il-madrase"
+						},
+						{
+							"arabic": "بتعرف",
+							"english": "you know",
+							"transliteration": "bti'raf"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I graduated from"
+					]
+				},
+				{
+					"arabic": "عنجد؟ وامتحان القبول صعب؟",
+					"arabicTashkeel": "عَنْجَدّ؟ وِامْتِحان الْقَبول صَعِب؟",
+					"english": "Really? And the entrance exam, is it hard?",
+					"transliteration": "'anjadd? w-imtihan il-'abul sa'ib?",
+					"wordAlignments": [
+						{
+							"arabic": "عنجد؟",
+							"english": "really",
+							"transliteration": "'anjadd?"
+						},
+						{
+							"arabic": "وامتحان",
+							"english": "and the exam of",
+							"transliteration": "w-imtihan"
+						},
+						{
+							"arabic": "القبول",
+							"english": "entrance",
+							"transliteration": "il-'abul"
+						},
+						{
+							"arabic": "صعب؟",
+							"english": "is it hard",
+							"transliteration": "sa'ib?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"entrance exam"
+					]
+				},
+				{
+					"arabic": "امتحان القبول بالرياضيات والإنكليزي ادرس منيح",
+					"arabicTashkeel": "امْتِحان الْقَبول بِالرِّياضِيّات وِالإِنْكْليزي اُدْرُس مْنيح",
+					"english": "The entrance exam is in math and English. Study well!",
+					"transliteration": "imtihan il-'abul bir-riyadiyyat wil-inglizi udrus mnih",
+					"wordAlignments": [
+						{
+							"arabic": "امتحان",
+							"english": "the exam of",
+							"transliteration": "imtihan"
+						},
+						{
+							"arabic": "القبول",
+							"english": "entrance",
+							"transliteration": "il-'abul"
+						},
+						{
+							"arabic": "بالرياضيات",
+							"english": "in math",
+							"transliteration": "bir-riyadiyyat"
+						},
+						{
+							"arabic": "والإنكليزي",
+							"english": "and English",
+							"transliteration": "wil-inglizi"
+						},
+						{
+							"arabic": "ادرس",
+							"english": "study",
+							"transliteration": "udrus"
+						},
+						{
+							"arabic": "منيح",
+							"english": "well",
+							"transliteration": "mnih"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"entrance exam"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What subjects are on the entrance exam?",
+				"options": [
+					"Physics and Arabic",
+					"Math and English",
+					"Chemistry",
+					"History"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Yasmine's life",
+			"targetWords": [
+				"semester/academic term",
+				"master's thesis",
+				"PhD/doctorate",
+				"average/GPA"
+			],
+			"lines": [
+				{
+					"arabic": "بأي سنة إنت؟",
+					"arabicTashkeel": "بِأَيّ سِنِة إِنْتِ؟",
+					"english": "What year are you in?",
+					"transliteration": "bi-ayy sine inti?",
+					"wordAlignments": [
+						{
+							"arabic": "بأي",
+							"english": "in which",
+							"transliteration": "bi-ayy"
+						},
+						{
+							"arabic": "سنة",
+							"english": "year",
+							"transliteration": "sine"
+						},
+						{
+							"arabic": "إنت؟",
+							"english": "are you",
+							"transliteration": "inti?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": []
+				},
+				{
+					"arabic": "ماستر آخر فصل دراسي عم بكتب رسالة الماجستير",
+					"arabicTashkeel": "ماسْتِر آخِر فَصِل دِراسي عَمْ بِكْتُب رِسالِة الْماجِسْتير",
+					"english": "Master's, last semester. I'm writing my master's thesis.",
+					"transliteration": "master akhir fasil dirasi 'am biktub risalet il-majistir",
+					"wordAlignments": [
+						{
+							"arabic": "ماستر",
+							"english": "master's",
+							"transliteration": "master"
+						},
+						{
+							"arabic": "آخر",
+							"english": "the last",
+							"transliteration": "akhir"
+						},
+						{
+							"arabic": "فصل",
+							"english": "term",
+							"transliteration": "fasil"
+						},
+						{
+							"arabic": "دراسي",
+							"english": "academic",
+							"transliteration": "dirasi"
+						},
+						{
+							"arabic": "عم",
+							"english": "I'm",
+							"transliteration": "'am"
+						},
+						{
+							"arabic": "بكتب",
+							"english": "writing",
+							"transliteration": "biktub"
+						},
+						{
+							"arabic": "رسالة",
+							"english": "the thesis of",
+							"transliteration": "risalet"
+						},
+						{
+							"arabic": "الماجستير",
+							"english": "master's",
+							"transliteration": "il-majistir"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"semester/academic term",
+						"master's thesis"
+					]
+				},
+				{
+					"arabic": "وبعدين دكتوراه؟",
+					"arabicTashkeel": "وْبَعْدين دُكْتوراه؟",
+					"english": "And after, a PhD?",
+					"transliteration": "w-ba'dein doktora?",
+					"wordAlignments": [
+						{
+							"arabic": "وبعدين",
+							"english": "and after",
+							"transliteration": "w-ba'dein"
+						},
+						{
+							"arabic": "دكتوراه؟",
+							"english": "a PhD",
+							"transliteration": "doktora?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"PhD/doctorate"
+					]
+				},
+				{
+					"arabic": "يمكن دكتوراه إذا معدلي منيح",
+					"arabicTashkeel": "يِمْكِن دُكْتوراه إِذا مُعَدَّلي مْنيح",
+					"english": "Maybe a PhD, if my average is good.",
+					"transliteration": "yimkin doktora iza mu'addali mnih",
+					"wordAlignments": [
+						{
+							"arabic": "يمكن",
+							"english": "maybe",
+							"transliteration": "yimkin"
+						},
+						{
+							"arabic": "دكتوراه",
+							"english": "a PhD",
+							"transliteration": "doktora"
+						},
+						{
+							"arabic": "إذا",
+							"english": "if",
+							"transliteration": "iza"
+						},
+						{
+							"arabic": "معدلي",
+							"english": "my average",
+							"transliteration": "mu'addali"
+						},
+						{
+							"arabic": "منيح",
+							"english": "is good",
+							"transliteration": "mnih"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"PhD/doctorate",
+						"average/GPA"
+					]
+				},
+				{
+					"arabic": "معدلك ممتاز أكيد",
+					"arabicTashkeel": "مُعَدَّلِك مُمْتاز أَكيد",
+					"english": "Your average is excellent, for sure!",
+					"transliteration": "mu'addalik mumtaz akid",
+					"wordAlignments": [
+						{
+							"arabic": "معدلك",
+							"english": "your average",
+							"transliteration": "mu'addalik"
+						},
+						{
+							"arabic": "ممتاز",
+							"english": "is excellent",
+							"transliteration": "mumtaz"
+						},
+						{
+							"arabic": "أكيد",
+							"english": "for sure",
+							"transliteration": "akid"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"average/GPA"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What is Yasmine writing now?",
+				"options": [
+					"A novel",
+					"Her master's thesis",
+					"An exam",
+					"A CV"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Applying",
+			"targetWords": [
+				"I applied to",
+				"foundation year/preparatory year",
+				"education system"
+			],
+			"lines": [
+				{
+					"arabic": "قدمت لتلات جامعات",
+					"arabicTashkeel": "قَدَّمْت لَتْلات جامْعات",
+					"english": "I applied to three universities.",
+					"transliteration": "'addamt la-tlat jam'at",
+					"wordAlignments": [
+						{
+							"arabic": "قدمت",
+							"english": "I applied",
+							"transliteration": "'addamt"
+						},
+						{
+							"arabic": "لتلات",
+							"english": "to three",
+							"transliteration": "la-tlat"
+						},
+						{
+							"arabic": "جامعات",
+							"english": "universities",
+							"transliteration": "jam'at"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I applied to"
+					]
+				},
+				{
+					"arabic": "إذا الإنكليزي تبعك ضعيف في سنة تحضيرية",
+					"arabicTashkeel": "إِذا الإِنْكْليزي تَبَعَك ضْعيف في سِنِة تَحْضيرِيِّة",
+					"english": "If your English is weak, there's a foundation year.",
+					"transliteration": "iza il-inglizi taba'ak d'if fi sine tahdiriyye",
+					"wordAlignments": [
+						{
+							"arabic": "إذا",
+							"english": "if",
+							"transliteration": "iza"
+						},
+						{
+							"arabic": "الإنكليزي",
+							"english": "English",
+							"transliteration": "il-inglizi"
+						},
+						{
+							"arabic": "تبعك",
+							"english": "your",
+							"transliteration": "taba'ak"
+						},
+						{
+							"arabic": "ضعيف",
+							"english": "is weak",
+							"transliteration": "d'if"
+						},
+						{
+							"arabic": "في",
+							"english": "there's",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "سنة",
+							"english": "a year",
+							"transliteration": "sine"
+						},
+						{
+							"arabic": "تحضيرية",
+							"english": "foundation",
+							"transliteration": "tahdiriyye"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"foundation year/preparatory year"
+					]
+				},
+				{
+					"arabic": "نظام التعليم هون كتير مختلف عن تبعي",
+					"arabicTashkeel": "نِظام التَّعْليم هون كْتير مُخْتَلِف عَن تَبَعي",
+					"english": "The education system here is very different from mine!",
+					"transliteration": "nizam it-ta'lim hon ktir mukhtalif 'an taba'i",
+					"wordAlignments": [
+						{
+							"arabic": "نظام",
+							"english": "the system of",
+							"transliteration": "nizam"
+						},
+						{
+							"arabic": "التعليم",
+							"english": "education",
+							"transliteration": "it-ta'lim"
+						},
+						{
+							"arabic": "هون",
+							"english": "here",
+							"transliteration": "hon"
+						},
+						{
+							"arabic": "كتير",
+							"english": "very",
+							"transliteration": "ktir"
+						},
+						{
+							"arabic": "مختلف",
+							"english": "different",
+							"transliteration": "mukhtalif"
+						},
+						{
+							"arabic": "عن",
+							"english": "from",
+							"transliteration": "'an"
+						},
+						{
+							"arabic": "تبعي",
+							"english": "mine",
+							"transliteration": "taba'i"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"education system"
+					]
+				},
+				{
+					"arabic": "رح تتعود على نظام التعليم بسرعة",
+					"arabicTashkeel": "رَح تِتْعَوَّد عَلى نِظام التَّعْليم بْسُرْعَة",
+					"english": "You'll get used to the education system quickly.",
+					"transliteration": "rah tit'awwad 'ala nizam it-ta'lim b-sur'a",
+					"wordAlignments": [
+						{
+							"arabic": "رح",
+							"english": "you'll",
+							"transliteration": "rah"
+						},
+						{
+							"arabic": "تتعود",
+							"english": "get used to",
+							"transliteration": "tit'awwad"
+						},
+						{
+							"arabic": "على",
+							"english": "on",
+							"transliteration": "'ala"
+						},
+						{
+							"arabic": "نظام",
+							"english": "the system of",
+							"transliteration": "nizam"
+						},
+						{
+							"arabic": "التعليم",
+							"english": "education",
+							"transliteration": "it-ta'lim"
+						},
+						{
+							"arabic": "بسرعة",
+							"english": "quickly",
+							"transliteration": "b-sur'a"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"education system"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "How many universities did the learner apply to?",
+				"options": [
+					"One",
+					"Two",
+					"Three",
+					"Five"
+				],
+				"correctIndex": 2
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"certificate/degree"
+			],
+			"targetWords": [
+				"certificate/degree"
+			],
+			"prompt": {
+				"arabic": "شو بدك للشغلة؟",
+				"arabicTashkeel": "شو بِدَّك لَلشُّغْلِة؟",
+				"english": "What do you need for the job?",
+				"transliteration": "shu biddak lash-shughle?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "بدك",
+						"english": "do you need",
+						"transliteration": "biddak"
+					},
+					{
+						"arabic": "للشغلة؟",
+						"english": "for the job",
+						"transliteration": "lash-shughle?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "شهادة بالمحاسبة",
+				"arabicTashkeel": "شَهادِة بِالْمُحاسَبِة",
+				"english": "A certificate in accounting.",
+				"transliteration": "shahade bil-muhasabe",
+				"wordAlignments": [
+					{
+						"arabic": "شهادة",
+						"english": "a certificate",
+						"transliteration": "shahade"
+					},
+					{
+						"arabic": "بالمحاسبة",
+						"english": "in accounting",
+						"transliteration": "bil-muhasabe"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"grades/marks"
+			],
+			"targetWords": [
+				"grades/marks"
+			],
+			"prompt": {
+				"arabic": "كيف كان امتحانك؟",
+				"arabicTashkeel": "كيف كان امْتِحانَك؟",
+				"english": "How was your exam?",
+				"transliteration": "kif kan imtihanak?",
+				"wordAlignments": [
+					{
+						"arabic": "كيف",
+						"english": "how",
+						"transliteration": "kif"
+					},
+					{
+						"arabic": "كان",
+						"english": "was",
+						"transliteration": "kan"
+					},
+					{
+						"arabic": "امتحانك؟",
+						"english": "your exam",
+						"transliteration": "imtihanak?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أخدت علامات منيحة",
+				"arabicTashkeel": "أَخَدْت عَلامات مْنيحَة",
+				"english": "I got good grades.",
+				"transliteration": "akhadt 'alamat mniha",
+				"wordAlignments": [
+					{
+						"arabic": "أخدت",
+						"english": "I got",
+						"transliteration": "akhadt"
+					},
+					{
+						"arabic": "علامات",
+						"english": "grades",
+						"transliteration": "'alamat"
+					},
+					{
+						"arabic": "منيحة",
+						"english": "good",
+						"transliteration": "mniha"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"major/specialization"
+			],
+			"targetWords": [
+				"major/specialization"
+			],
+			"prompt": {
+				"arabic": "شو بتدرس؟",
+				"arabicTashkeel": "شو بْتِدْرُس؟",
+				"english": "What do you study?",
+				"transliteration": "shu btidrus?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "بتدرس؟",
+						"english": "do you study",
+						"transliteration": "btidrus?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "تخصصي الهندسة المعمارية",
+				"arabicTashkeel": "تَخَصُّصي الْهَنْدَسِة الْمِعْمارِيِّة",
+				"english": "My major is architecture.",
+				"transliteration": "takhassusi il-handase il-mi'mariyye",
+				"wordAlignments": [
+					{
+						"arabic": "تخصصي",
+						"english": "my major",
+						"transliteration": "takhassusi"
+					},
+					{
+						"arabic": "الهندسة",
+						"english": "engineering",
+						"transliteration": "il-handase"
+					},
+					{
+						"arabic": "المعمارية",
+						"english": "architectural",
+						"transliteration": "il-mi'mariyye"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"scholarship"
+			],
+			"targetWords": [
+				"scholarship"
+			],
+			"prompt": {
+				"arabic": "كيف بتدفع الجامعة؟",
+				"arabicTashkeel": "كيف بْتِدْفَع الْجامْعَة؟",
+				"english": "How do you pay for university?",
+				"transliteration": "kif btidfa' ij-jam'a?",
+				"wordAlignments": [
+					{
+						"arabic": "كيف",
+						"english": "how",
+						"transliteration": "kif"
+					},
+					{
+						"arabic": "بتدفع",
+						"english": "do you pay",
+						"transliteration": "btidfa'"
+					},
+					{
+						"arabic": "الجامعة؟",
+						"english": "for university",
+						"transliteration": "ij-jam'a?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "عندي منحة دراسية",
+				"arabicTashkeel": "عِنْدي مِنْحَة دِراسِيِّة",
+				"english": "I have a scholarship.",
+				"transliteration": "'indi minha dirasiyye",
+				"wordAlignments": [
+					{
+						"arabic": "عندي",
+						"english": "I have",
+						"transliteration": "'indi"
+					},
+					{
+						"arabic": "منحة",
+						"english": "a scholarship",
+						"transliteration": "minha"
+					},
+					{
+						"arabic": "دراسية",
+						"english": "study",
+						"transliteration": "dirasiyye"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I graduated from"
+			],
+			"targetWords": [
+				"I graduated from"
+			],
+			"prompt": {
+				"arabic": "وين درست؟",
+				"arabicTashkeel": "وين دَرَسْت؟",
+				"english": "Where did you study?",
+				"transliteration": "wen darast?",
+				"wordAlignments": [
+					{
+						"arabic": "وين",
+						"english": "where",
+						"transliteration": "wen"
+					},
+					{
+						"arabic": "درست؟",
+						"english": "did you study",
+						"transliteration": "darast?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "تخرجت من الجامعة اللبنانية",
+				"arabicTashkeel": "تْخَرَّجْت مِن الْجامْعَة اللُّبْنانِيِّة",
+				"english": "I graduated from the Lebanese University.",
+				"transliteration": "tkharrajt min ij-jam'a il-lubnaniyye",
+				"wordAlignments": [
+					{
+						"arabic": "تخرجت",
+						"english": "I graduated",
+						"transliteration": "tkharrajt"
+					},
+					{
+						"arabic": "من",
+						"english": "from",
+						"transliteration": "min"
+					},
+					{
+						"arabic": "الجامعة",
+						"english": "the University",
+						"transliteration": "ij-jam'a"
+					},
+					{
+						"arabic": "اللبنانية",
+						"english": "Lebanese",
+						"transliteration": "il-lubnaniyye"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"semester/academic term"
+			],
+			"targetWords": [
+				"semester/academic term"
+			],
+			"prompt": {
+				"arabic": "إيمتى الامتحانات النهائية؟",
+				"arabicTashkeel": "إيمْتى الامْتِحانات النِّهائِيِّة؟",
+				"english": "When are the final exams?",
+				"transliteration": "emta il-imtihanat in-niha'iyye?",
+				"wordAlignments": [
+					{
+						"arabic": "إيمتى",
+						"english": "when",
+						"transliteration": "emta"
+					},
+					{
+						"arabic": "الامتحانات",
+						"english": "the exams",
+						"transliteration": "il-imtihanat"
+					},
+					{
+						"arabic": "النهائية؟",
+						"english": "final",
+						"transliteration": "in-niha'iyye?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بآخر الفصل الدراسي",
+				"arabicTashkeel": "بِآخِر الْفَصِل الدِّراسي",
+				"english": "At the end of the semester.",
+				"transliteration": "bi-akhir il-fasil id-dirasi",
+				"wordAlignments": [
+					{
+						"arabic": "بآخر",
+						"english": "at the end of",
+						"transliteration": "bi-akhir"
+					},
+					{
+						"arabic": "الفصل",
+						"english": "the term",
+						"transliteration": "il-fasil"
+					},
+					{
+						"arabic": "الدراسي",
+						"english": "academic",
+						"transliteration": "id-dirasi"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"average/GPA"
+			],
+			"targetWords": [
+				"average/GPA"
+			],
+			"prompt": {
+				"arabic": "قديش معدلك هالسنة؟",
+				"arabicTashkeel": "قَدّيش مُعَدَّلَك هالسَّنِة؟",
+				"english": "What's your average this year?",
+				"transliteration": "addesh mu'addalak has-sane?",
+				"wordAlignments": [
+					{
+						"arabic": "قديش",
+						"english": "what's",
+						"transliteration": "addesh"
+					},
+					{
+						"arabic": "معدلك",
+						"english": "your average",
+						"transliteration": "mu'addalak"
+					},
+					{
+						"arabic": "هالسنة؟",
+						"english": "this year",
+						"transliteration": "has-sane?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "معدلي خمسة وتمانين",
+				"arabicTashkeel": "مُعَدَّلي خَمْسة وْتْمانين",
+				"english": "My average is 85.",
+				"transliteration": "mu'addali khamse w-tmanin",
+				"wordAlignments": [
+					{
+						"arabic": "معدلي",
+						"english": "my average",
+						"transliteration": "mu'addali"
+					},
+					{
+						"arabic": "خمسة",
+						"english": "five",
+						"transliteration": "khamse"
+					},
+					{
+						"arabic": "وتمانين",
+						"english": "and eighty",
+						"transliteration": "w-tmanin"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I applied to"
+			],
+			"targetWords": [
+				"I applied to"
+			],
+			"prompt": {
+				"arabic": "لاقيت جامعة؟",
+				"arabicTashkeel": "لاقَيْت جامْعَة؟",
+				"english": "Did you find a university?",
+				"transliteration": "la'eit jam'a?",
+				"wordAlignments": [
+					{
+						"arabic": "لاقيت",
+						"english": "did you find",
+						"transliteration": "la'eit"
+					},
+					{
+						"arabic": "جامعة؟",
+						"english": "a university",
+						"transliteration": "jam'a?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "قدمت لتنتين",
+				"arabicTashkeel": "قَدَّمْت لَتْنَتَيْن",
+				"english": "I applied to two.",
+				"transliteration": "'addamt la-tnatein",
+				"wordAlignments": [
+					{
+						"arabic": "قدمت",
+						"english": "I applied",
+						"transliteration": "'addamt"
+					},
+					{
+						"arabic": "لتنتين",
+						"english": "to two",
+						"transliteration": "la-tnatein"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You want to study at a university in Beirut. You meet Yasmine, a master's student, at the admissions office.",
+		"studentRole": "a future student",
+		"otherRole": "Yasmine, a helpful master's student",
+		"goalEnglish": "Find out how to get into university and talk about your study plans.",
+		"missions": [
+			"Say what you want to study and what you've already done (applied, registered…)",
+			"Ask about admission, exams or scholarships"
+		],
+		"targetWords": [
+			"major/specialization",
+			"university admission",
+			"scholarship",
+			"entrance exam",
+			"I applied to"
+		]
+	}
+}

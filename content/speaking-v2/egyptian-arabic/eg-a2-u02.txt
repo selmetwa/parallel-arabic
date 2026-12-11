@@ -1,0 +1,98 @@
+# eg-a2-u02 Clothing (A2)
+@roles a=Nadia (a shop assistant) ; b=You ; learner=b
+
+@conversation Work clothes
+a: Can I help you? =
+أَيّ / ayy / any | خِدْمَة؟ / khidma? / service
+b: I'm looking for work clothes: a shirt and trousers. = clothes; shirt; trousers/pants
+بَدَوَّر / badawwar / I'm looking | عَلَى / 'ala / for | هُدُوم / hudoom / clothes | لِلشُّغْل / lish-shughl / for work | قَمِيص / 'amees / shirt | وِبَنْطَلُون / w-bantaloon / and trousers
+a: And for your wife? We have a nice dress. = dress
+وِلِلْمَدَام؟ / w-lil-madaam? / and for madam | عَنْدِنَا / 'andina / we have | فُسْتَان / fustaan / dress | حِلْو / hilw / nice
+b: No thanks, just the shirt and trousers. = shirt; trousers/pants
+لَأ / la' / no | شُكْرًا / shukran / thanks | الْقَمِيص / il-'amees / the shirt | وِالْبَنْطَلُون / wil-bantaloon / and the trousers | بَسّ / bass / only
+?: What does the customer buy? | A dress | *A shirt and trousers | Shoes | A jacket
+
+@conversation For the winter
+a: We also have a skirt and a t-shirt on sale. = skirt; t-shirt
+عَنْدِنَا / 'andina / we have | كَمَان / kamaan / also | جِيبَة / geeba / skirt | وِتِي / w-tee / and t | شِيرْت / shirt / shirt | بِتَخْفِيض / bitakhfeed / on sale
+b: I want a t-shirt and a jacket for the winter. = t-shirt; jacket
+عَايِز / 'aayiz / I want | تِي / tee / t | شِيرْت / shirt / shirt | وِجَاكِيت / w-jakeet / and a jacket | لِلشِّتَا / lish-shita / for winter
+a: And shoes? = shoes
+وِشُوز؟ / w-shooz? / and shoes
+b: Yes, black shoes. = shoes
+أَيْوَه / aywa / yes | شُوز / shooz / shoes | إِسْوِد / iswid / black
+?: What colour shoes does the customer want? | White | Brown | *Black | Red
+
+@conversation Beach trip
+b: For the beach I need flip-flops. = slippers/flip-flops
+لِلْبَحْر / lil-bahr / for the beach | مِحْتَاج / mihtaag / I need | شِبْشِب / shibshib / flip-flops
+a: And a cap for the sun? = cap
+وِكَاب / w-kaab / and a cap | لِلشَّمْس؟ / lish-shams? / for the sun
+b: Yes, and socks. = socks
+أَيْوَه / aywa / yes | وِشَرَاب / w-sharaab / and socks
+a: And a beanie for the winter? = hat/beanie
+وِطَاقِيَّة / w-taa'iyya / and a beanie | لِلشِّتَا؟ / lish-shita? / for winter
+b: No, it's summer! =
+لَأ / la' / no | إِحْنَا / ihna / we | فِي / fi / in | الصِّيف / is-seef / summer
+?: What does the customer NOT want? | Flip-flops | A cap | Socks | *A beanie
+
+@conversation The right size
+a: What's your size? =
+مَقَاسَك / ma'aasak / your size | كَام؟ / kaam? / what
+b: My size is medium. This shirt is small. = my size; small (m/f)
+مَقَاسِي / ma'aasi / my size | مِيدْيَم / medium / medium | الْقَمِيص / il-'amees / the shirt | دَه / da / this | صَغِير / sughayyar / small
+a: Which size are you wearing now? =
+إِنْتَ / inta / you | لَابِس / laabis / wearing | مَقَاس / ma'aas / size | إِيه / eh / what | دِلْوَقْتِي؟ / dilwa'ti? / now
+b: I'm wearing a large now. = wearing (m/f)
+أَنَا / ana / I | لَابِس / laabis / wearing | لَارْج / large / large | دِلْوَقْتِي / dilwa'ti / now
+?: What's the problem with the shirt? | It's too big | *It's too small | It's the wrong colour | It's expensive
+
+@exchange
+>: What are you looking for? =
+بِتْدَوَّر / bitdawwar / you're looking | عَلَى / 'ala / for | إِيه؟ / eh? / what
+<: A shirt and trousers. = shirt; trousers/pants
+قَمِيص / 'amees / shirt | وِبَنْطَلُون / w-bantaloon / and trousers
+
+@exchange
+>: Is this dress nice? = dress
+الْفُسْتَان / il-fustaan / the dress | دَه / da / this | حِلْو؟ / hilw? / nice
+<: Yes, and the skirt is nice too. = skirt
+أَيْوَه / aywa / yes | وِالْجِيبَة / wil-geeba / and the skirt | حِلْوَة / hilwa / nice | كَمَان / kamaan / too
+
+@exchange
+>: It's cold outside. =
+الْجَوّ / il-gaww / the weather | بَرْد / bard / cold | بَرَّه / barra / outside
+<: I need a jacket. = jacket
+مِحْتَاج / mihtaag / I need | جَاكِيت / jakeet / jacket
+
+@exchange
+>: Where are your shoes? = shoes
+الشُّوز / ish-shooz / the shoes | بِتَاعَك / bitaa'ak / yours | فِين؟ / feen? / where
+<: I'm wearing flip-flops. = wearing (m/f); slippers/flip-flops
+أَنَا / ana / I | لَابِس / laabis / wearing | شِبْشِب / shibshib / flip-flops
+
+@exchange
+>: What's your size? =
+مَقَاسَك / ma'aasak / your size | كَام؟ / kaam? / what
+<: My size is large. = my size
+مَقَاسِي / ma'aasi / my size | لَارْج / large / large
+
+@exchange
+>: How's the t-shirt? = t-shirt
+التِّي / it-tee / the t | شِيرْت / shirt / shirt | عَامِل / 'aamil / doing | إِزَّاي؟ / izzaay? / how
+<: It's small. = small (m/f)
+صَغِير / sughayyar / small
+
+@exchange
+>: Do you want a cap? = cap
+عَايِز / 'aayiz / you want | كَاب؟ / kaab? / cap
+<: No, a beanie. = hat/beanie
+لَأ / la' / no | طَاقِيَّة / taa'iyya / beanie
+
+@roleplay
+situation: You're shopping for a trip at a clothing store in City Stars mall. A shop assistant comes to help.
+studentRole: a shopper getting ready for a trip
+otherRole: Nadia, a shop assistant
+goalEnglish: Buy the clothes you need for your trip.
+missions: Ask for two pieces of clothing ; Say your size, or that something is too small
+targetWords: clothes ; shirt ; jacket ; my size ; small (m/f)

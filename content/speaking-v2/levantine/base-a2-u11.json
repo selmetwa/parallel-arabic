@@ -1,0 +1,1079 @@
+{
+	"roles": {
+		"a": "Yara (a new friend)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Getting to know you",
+			"targetWords": [
+				"What's your favorite hobby?",
+				"hobbies",
+				"hobby",
+				"I like"
+			],
+			"lines": [
+				{
+					"arabic": "طيب شو هوايتك المفضلة؟",
+					"arabicTashkeel": "طَيِّب شو هِوايْتَك الْمُفَضَّلِة؟",
+					"english": "So, what's your favourite hobby?",
+					"transliteration": "tayyeb shu hwaytak il-mufaddale?",
+					"wordAlignments": [
+						{
+							"arabic": "طيب",
+							"english": "so",
+							"transliteration": "tayyeb"
+						},
+						{
+							"arabic": "شو",
+							"english": "what",
+							"transliteration": "shu"
+						},
+						{
+							"arabic": "هوايتك",
+							"english": "your hobby",
+							"transliteration": "hwaytak"
+						},
+						{
+							"arabic": "المفضلة؟",
+							"english": "favourite",
+							"transliteration": "il-mufaddale?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"What's your favorite hobby?"
+					]
+				},
+				{
+					"arabic": "عندي هوايات كتير",
+					"arabicTashkeel": "عِنْدي هِوايات كْتير",
+					"english": "I have lots of hobbies!",
+					"transliteration": "'indi hwayat ktir",
+					"wordAlignments": [
+						{
+							"arabic": "عندي",
+							"english": "I have",
+							"transliteration": "'indi"
+						},
+						{
+							"arabic": "هوايات",
+							"english": "hobbies",
+							"transliteration": "hwayat"
+						},
+						{
+							"arabic": "كتير",
+							"english": "lots of",
+							"transliteration": "ktir"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"hobbies"
+					]
+				},
+				{
+					"arabic": "كتير؟ نقي هواية وحدة",
+					"arabicTashkeel": "كْتير؟ نَقّي هِوايِة وْحْدِة",
+					"english": "Lots? Pick one hobby!",
+					"transliteration": "ktir? na''i hwaye whde",
+					"wordAlignments": [
+						{
+							"arabic": "كتير؟",
+							"english": "lots",
+							"transliteration": "ktir?"
+						},
+						{
+							"arabic": "نقي",
+							"english": "pick",
+							"transliteration": "na''i"
+						},
+						{
+							"arabic": "هواية",
+							"english": "hobby",
+							"transliteration": "hwaye"
+						},
+						{
+							"arabic": "وحدة",
+							"english": "one",
+							"transliteration": "whde"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"hobby"
+					]
+				},
+				{
+					"arabic": "ماشي أنا بحب المشي بالجبال وإنت؟",
+					"arabicTashkeel": "ماشي أَنا بْحِبّ الْمَشي بِالْجِبال وْإِنْتِ؟",
+					"english": "OK, I like walking in the mountains. And you?",
+					"transliteration": "mashi ana bhibb il-mashi bil-jibal w-inti?",
+					"wordAlignments": [
+						{
+							"arabic": "ماشي",
+							"english": "OK",
+							"transliteration": "mashi"
+						},
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "بحب",
+							"english": "like",
+							"transliteration": "bhibb"
+						},
+						{
+							"arabic": "المشي",
+							"english": "walking",
+							"transliteration": "il-mashi"
+						},
+						{
+							"arabic": "بالجبال",
+							"english": "in the mountains",
+							"transliteration": "bil-jibal"
+						},
+						{
+							"arabic": "وإنت؟",
+							"english": "and you",
+							"transliteration": "w-inti?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I like"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does the learner like?",
+				"options": [
+					"Swimming",
+					"Walking in the mountains",
+					"Cooking",
+					"Reading"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Books and food",
+			"targetWords": [
+				"I like",
+				"reading",
+				"I don't like",
+				"writing",
+				"cooking"
+			],
+			"lines": [
+				{
+					"arabic": "أنا بحب القراءة بس ما بحب الكتابة",
+					"arabicTashkeel": "أَنا بْحِبّ الْقِراءَة بَسّ ما بْحِبّ الْكِتابِة",
+					"english": "I like reading, but I don't like writing.",
+					"transliteration": "ana bhibb il-'ira'a bass ma bhibb il-ktabe",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "بحب",
+							"english": "like",
+							"transliteration": "bhibb"
+						},
+						{
+							"arabic": "القراءة",
+							"english": "reading",
+							"transliteration": "il-'ira'a"
+						},
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "ما",
+							"english": "don't",
+							"transliteration": "ma"
+						},
+						{
+							"arabic": "بحب",
+							"english": "like",
+							"transliteration": "bhibb"
+						},
+						{
+							"arabic": "الكتابة",
+							"english": "writing",
+							"transliteration": "il-ktabe"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I like",
+						"reading",
+						"I don't like",
+						"writing"
+					]
+				},
+				{
+					"arabic": "ما بحب القراءة كتير بحب الطبخ",
+					"arabicTashkeel": "ما بْحِبّ الْقِراءَة كْتير بْحِبّ الطَّبِخ",
+					"english": "I don't like reading much. I like cooking!",
+					"transliteration": "ma bhibb il-'ira'a ktir bhibb it-tabikh",
+					"wordAlignments": [
+						{
+							"arabic": "ما",
+							"english": "don't",
+							"transliteration": "ma"
+						},
+						{
+							"arabic": "بحب",
+							"english": "I like",
+							"transliteration": "bhibb"
+						},
+						{
+							"arabic": "القراءة",
+							"english": "reading",
+							"transliteration": "il-'ira'a"
+						},
+						{
+							"arabic": "كتير",
+							"english": "much",
+							"transliteration": "ktir"
+						},
+						{
+							"arabic": "بحب",
+							"english": "I like",
+							"transliteration": "bhibb"
+						},
+						{
+							"arabic": "الطبخ",
+							"english": "cooking",
+							"transliteration": "it-tabikh"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I don't like",
+						"reading",
+						"I like",
+						"cooking"
+					]
+				},
+				{
+					"arabic": "الطبخ؟ يعني بتطبخلي",
+					"arabicTashkeel": "الطَّبِخ؟ يَعْني بْتُطْبُخْلي",
+					"english": "Cooking? You'll cook for me then!",
+					"transliteration": "it-tabikh? ya'ni btutbukhli",
+					"wordAlignments": [
+						{
+							"arabic": "الطبخ؟",
+							"english": "cooking",
+							"transliteration": "it-tabikh?"
+						},
+						{
+							"arabic": "يعني",
+							"english": "then",
+							"transliteration": "ya'ni"
+						},
+						{
+							"arabic": "بتطبخلي",
+							"english": "you'll cook for me",
+							"transliteration": "btutbukhli"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"cooking"
+					]
+				},
+				{
+					"arabic": "إي وإنت بتعيريني كتاب ويمكن جرب الكتابة",
+					"arabicTashkeel": "إي وْإِنْتِ بْتْعيريني كْتاب وْيِمْكِن جَرِّب الْكِتابِة",
+					"english": "Yes, and you'll lend me a book. And maybe I'll try writing.",
+					"transliteration": "ee w-inti bt'irini ktab w-yimkin jarrib il-ktabe",
+					"wordAlignments": [
+						{
+							"arabic": "إي",
+							"english": "yes",
+							"transliteration": "ee"
+						},
+						{
+							"arabic": "وإنت",
+							"english": "and you",
+							"transliteration": "w-inti"
+						},
+						{
+							"arabic": "بتعيريني",
+							"english": "lend me",
+							"transliteration": "bt'irini"
+						},
+						{
+							"arabic": "كتاب",
+							"english": "a book",
+							"transliteration": "ktab"
+						},
+						{
+							"arabic": "ويمكن",
+							"english": "and maybe",
+							"transliteration": "w-yimkin"
+						},
+						{
+							"arabic": "جرب",
+							"english": "I'll try",
+							"transliteration": "jarrib"
+						},
+						{
+							"arabic": "الكتابة",
+							"english": "writing",
+							"transliteration": "il-ktabe"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"writing"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What doesn't Yara like?",
+				"options": [
+					"Reading",
+					"Writing",
+					"Cooking",
+					"Music"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Sport and art",
+			"targetWords": [
+				"sports",
+				"drawing",
+				"music",
+				"traveling"
+			],
+			"lines": [
+				{
+					"arabic": "بتعمل رياضة؟",
+					"arabicTashkeel": "بْتَعْمِل رِياضَة؟",
+					"english": "Do you do sports?",
+					"transliteration": "bta'mil riyada?",
+					"wordAlignments": [
+						{
+							"arabic": "بتعمل",
+							"english": "do you do",
+							"transliteration": "bta'mil"
+						},
+						{
+							"arabic": "رياضة؟",
+							"english": "sports",
+							"transliteration": "riyada?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"sports"
+					]
+				},
+				{
+					"arabic": "ساعات بس بفضل الرسم والموسيقى",
+					"arabicTashkeel": "ساعات بَسّ بْفَضِّل الرَّسِم وِالْموسيقى",
+					"english": "Sometimes. But I prefer drawing and music.",
+					"transliteration": "sa'at bass bfaddil ir-rasim wil-musi'a",
+					"wordAlignments": [
+						{
+							"arabic": "ساعات",
+							"english": "sometimes",
+							"transliteration": "sa'at"
+						},
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "بفضل",
+							"english": "I prefer",
+							"transliteration": "bfaddil"
+						},
+						{
+							"arabic": "الرسم",
+							"english": "drawing",
+							"transliteration": "ir-rasim"
+						},
+						{
+							"arabic": "والموسيقى",
+							"english": "and music",
+							"transliteration": "wil-musi'a"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"sports",
+						"drawing",
+						"music"
+					]
+				},
+				{
+					"arabic": "الموسيقى بموت بالموسيقى والسفر",
+					"arabicTashkeel": "الْموسيقى بْموت بِالْموسيقى وِالسَّفَر",
+					"english": "Music! I love music and traveling.",
+					"transliteration": "il-musi'a bmut bil-musi'a wis-safar",
+					"wordAlignments": [
+						{
+							"arabic": "الموسيقى",
+							"english": "music",
+							"transliteration": "il-musi'a"
+						},
+						{
+							"arabic": "بموت",
+							"english": "I love",
+							"transliteration": "bmut"
+						},
+						{
+							"arabic": "بالموسيقى",
+							"english": "music",
+							"transliteration": "bil-musi'a"
+						},
+						{
+							"arabic": "والسفر",
+							"english": "and traveling",
+							"transliteration": "wis-safar"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"music",
+						"traveling"
+					]
+				},
+				{
+					"arabic": "السفر المفضل عندي كمان",
+					"arabicTashkeel": "السَّفَر الْمُفَضَّل عِنْدي كَمان",
+					"english": "Traveling is my favourite too.",
+					"transliteration": "is-safar il-mufaddal 'indi kaman",
+					"wordAlignments": [
+						{
+							"arabic": "السفر",
+							"english": "traveling",
+							"transliteration": "is-safar"
+						},
+						{
+							"arabic": "المفضل",
+							"english": "my favourite",
+							"transliteration": "il-mufaddal"
+						},
+						{
+							"arabic": "عندي",
+							"english": "for me",
+							"transliteration": "'indi"
+						},
+						{
+							"arabic": "كمان",
+							"english": "too",
+							"transliteration": "kaman"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"traveling"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Which hobby do they both love?",
+				"options": [
+					"Drawing",
+					"Sports",
+					"Traveling",
+					"Reading"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Photos and games",
+			"targetWords": [
+				"photography",
+				"video games"
+			],
+			"lines": [
+				{
+					"arabic": "لما سافر هوايتي التصوير",
+					"arabicTashkeel": "لَمّا سافِر هِوايْتي التَّصْوير",
+					"english": "When I travel, my hobby is photography.",
+					"transliteration": "lamma safir hwayti it-taswir",
+					"wordAlignments": [
+						{
+							"arabic": "لما",
+							"english": "when",
+							"transliteration": "lamma"
+						},
+						{
+							"arabic": "سافر",
+							"english": "I travel",
+							"transliteration": "safir"
+						},
+						{
+							"arabic": "هوايتي",
+							"english": "my hobby",
+							"transliteration": "hwayti"
+						},
+						{
+							"arabic": "التصوير",
+							"english": "photography",
+							"transliteration": "it-taswir"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"photography"
+					]
+				},
+				{
+					"arabic": "بحب التصوير كمان وألعاب الفيديو بالبيت",
+					"arabicTashkeel": "بْحِبّ التَّصْوير كَمان وْأَلْعاب الْفيدْيو بِالْبَيْت",
+					"english": "I love photography too! And video games, at home.",
+					"transliteration": "bhibb it-taswir kaman w-al'ab il-video bil-beit",
+					"wordAlignments": [
+						{
+							"arabic": "بحب",
+							"english": "I love",
+							"transliteration": "bhibb"
+						},
+						{
+							"arabic": "التصوير",
+							"english": "photography",
+							"transliteration": "it-taswir"
+						},
+						{
+							"arabic": "كمان",
+							"english": "too",
+							"transliteration": "kaman"
+						},
+						{
+							"arabic": "وألعاب الفيديو",
+							"english": "and video games",
+							"transliteration": "w-al'ab il-video"
+						},
+						{
+							"arabic": "بالبيت",
+							"english": "at home",
+							"transliteration": "bil-beit"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"photography",
+						"video games"
+					]
+				},
+				{
+					"arabic": "ألعاب الفيديو؟ خيي بيلعب طول النهار",
+					"arabicTashkeel": "أَلْعاب الْفيدْيو؟ خَيّي بْيِلْعَب طول النْهار",
+					"english": "Video games? My brother plays all day!",
+					"transliteration": "al'ab il-video? khayyi byil'ab tul in-nhar",
+					"wordAlignments": [
+						{
+							"arabic": "ألعاب الفيديو؟",
+							"english": "video games",
+							"transliteration": "al'ab il-video?"
+						},
+						{
+							"arabic": "خيي",
+							"english": "my brother",
+							"transliteration": "khayyi"
+						},
+						{
+							"arabic": "بيلعب",
+							"english": "plays",
+							"transliteration": "byil'ab"
+						},
+						{
+							"arabic": "طول",
+							"english": "all",
+							"transliteration": "tul"
+						},
+						{
+							"arabic": "النهار",
+							"english": "day",
+							"transliteration": "in-nhar"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"video games"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Who plays video games all day?",
+				"options": [
+					"Yara",
+					"The learner",
+					"Yara's brother",
+					"Nobody"
+				],
+				"correctIndex": 2
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"hobbies"
+			],
+			"targetWords": [
+				"hobby",
+				"hobbies"
+			],
+			"prompt": {
+				"arabic": "عندك هواية؟",
+				"arabicTashkeel": "عِنْدَك هِوايِة؟",
+				"english": "Do you have a hobby?",
+				"transliteration": "'indak hwaye?",
+				"wordAlignments": [
+					{
+						"arabic": "عندك",
+						"english": "do you have",
+						"transliteration": "'indak"
+					},
+					{
+						"arabic": "هواية؟",
+						"english": "a hobby",
+						"transliteration": "hwaye?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "إي عندي هوايات كتير",
+				"arabicTashkeel": "إي عِنْدي هِوايات كْتير",
+				"english": "Yes, I have many hobbies.",
+				"transliteration": "ee 'indi hwayat ktir",
+				"wordAlignments": [
+					{
+						"arabic": "إي",
+						"english": "yes",
+						"transliteration": "ee"
+					},
+					{
+						"arabic": "عندي",
+						"english": "I have",
+						"transliteration": "'indi"
+					},
+					{
+						"arabic": "هوايات",
+						"english": "hobbies",
+						"transliteration": "hwayat"
+					},
+					{
+						"arabic": "كتير",
+						"english": "many",
+						"transliteration": "ktir"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"What's your favorite hobby?"
+			],
+			"targetWords": [
+				"What's your favorite hobby?"
+			],
+			"prompt": {
+				"arabic": "بحب أعرفك أكتر",
+				"arabicTashkeel": "بْحِبّ أَعْرْفَك أَكْتَر",
+				"english": "I'd like to know you better.",
+				"transliteration": "bhibb a'rfak aktar",
+				"wordAlignments": [
+					{
+						"arabic": "بحب",
+						"english": "I'd like",
+						"transliteration": "bhibb"
+					},
+					{
+						"arabic": "أعرفك",
+						"english": "to know you",
+						"transliteration": "a'rfak"
+					},
+					{
+						"arabic": "أكتر",
+						"english": "better",
+						"transliteration": "aktar"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "شو هوايتك المفضلة؟",
+				"arabicTashkeel": "شو هِوايْتَك الْمُفَضَّلِة؟",
+				"english": "What's your favourite hobby?",
+				"transliteration": "shu hwaytak il-mufaddale?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "هوايتك",
+						"english": "your hobby",
+						"transliteration": "hwaytak"
+					},
+					{
+						"arabic": "المفضلة؟",
+						"english": "favourite",
+						"transliteration": "il-mufaddale?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I like"
+			],
+			"targetWords": [
+				"I like"
+			],
+			"prompt": {
+				"arabic": "بتحب القهوة؟",
+				"arabicTashkeel": "بِتْحِبّ الْقَهْوِة؟",
+				"english": "Do you like coffee?",
+				"transliteration": "bithibb il-ahwe?",
+				"wordAlignments": [
+					{
+						"arabic": "بتحب",
+						"english": "do you like",
+						"transliteration": "bithibb"
+					},
+					{
+						"arabic": "القهوة؟",
+						"english": "coffee",
+						"transliteration": "il-ahwe?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "إي بحب القهوة",
+				"arabicTashkeel": "إي بْحِبّ الْقَهْوِة",
+				"english": "Yes, I like coffee.",
+				"transliteration": "ee bhibb il-ahwe",
+				"wordAlignments": [
+					{
+						"arabic": "إي",
+						"english": "yes",
+						"transliteration": "ee"
+					},
+					{
+						"arabic": "بحب",
+						"english": "I like",
+						"transliteration": "bhibb"
+					},
+					{
+						"arabic": "القهوة",
+						"english": "coffee",
+						"transliteration": "il-ahwe"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I don't like"
+			],
+			"targetWords": [
+				"I don't like"
+			],
+			"prompt": {
+				"arabic": "بتحب الفوتبول؟",
+				"arabicTashkeel": "بِتْحِبّ الْفوتْبول؟",
+				"english": "Do you like football?",
+				"transliteration": "bithibb il-futbol?",
+				"wordAlignments": [
+					{
+						"arabic": "بتحب",
+						"english": "do you like",
+						"transliteration": "bithibb"
+					},
+					{
+						"arabic": "الفوتبول؟",
+						"english": "football",
+						"transliteration": "il-futbol?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ ما بحب الفوتبول",
+				"arabicTashkeel": "لأ ما بْحِبّ الْفوتْبول",
+				"english": "No, I don't like football.",
+				"transliteration": "la' ma bhibb il-futbol",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "ما",
+						"english": "don't",
+						"transliteration": "ma"
+					},
+					{
+						"arabic": "بحب",
+						"english": "I like",
+						"transliteration": "bhibb"
+					},
+					{
+						"arabic": "الفوتبول",
+						"english": "football",
+						"transliteration": "il-futbol"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"reading"
+			],
+			"targetWords": [
+				"reading"
+			],
+			"prompt": {
+				"arabic": "شو بتعمل المسا؟",
+				"arabicTashkeel": "شو بْتَعْمِل الْمَسا؟",
+				"english": "What do you do in the evening?",
+				"transliteration": "shu bta'mil il-masa?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "بتعمل",
+						"english": "do you do",
+						"transliteration": "bta'mil"
+					},
+					{
+						"arabic": "المسا؟",
+						"english": "in the evening",
+						"transliteration": "il-masa?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "القراءة",
+				"arabicTashkeel": "الْقِراءَة",
+				"english": "Reading.",
+				"transliteration": "il-'ira'a",
+				"wordAlignments": [
+					{
+						"arabic": "القراءة",
+						"english": "reading",
+						"transliteration": "il-'ira'a"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"cooking"
+			],
+			"targetWords": [
+				"cooking"
+			],
+			"prompt": {
+				"arabic": "مين عمل هالعشا؟",
+				"arabicTashkeel": "مين عِمِل هالْعَشا؟",
+				"english": "Who made this dinner?",
+				"transliteration": "min 'imil hal-'asha?",
+				"wordAlignments": [
+					{
+						"arabic": "مين",
+						"english": "who",
+						"transliteration": "min"
+					},
+					{
+						"arabic": "عمل",
+						"english": "made",
+						"transliteration": "'imil"
+					},
+					{
+						"arabic": "هالعشا؟",
+						"english": "this dinner",
+						"transliteration": "hal-'asha?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أنا بحب الطبخ",
+				"arabicTashkeel": "أَنا بْحِبّ الطَّبِخ",
+				"english": "Me, I love cooking.",
+				"transliteration": "ana bhibb it-tabikh",
+				"wordAlignments": [
+					{
+						"arabic": "أنا",
+						"english": "me",
+						"transliteration": "ana"
+					},
+					{
+						"arabic": "بحب",
+						"english": "I love",
+						"transliteration": "bhibb"
+					},
+					{
+						"arabic": "الطبخ",
+						"english": "cooking",
+						"transliteration": "it-tabikh"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"drawing",
+				"hobby"
+			],
+			"targetWords": [
+				"drawing",
+				"hobby"
+			],
+			"prompt": {
+				"arabic": "ليش عندك أقلام كتير؟",
+				"arabicTashkeel": "لَيْش عِنْدَك أَقْلام كْتير؟",
+				"english": "Why do you have so many pencils?",
+				"transliteration": "lesh 'indak a'lam ktir?",
+				"wordAlignments": [
+					{
+						"arabic": "ليش",
+						"english": "why",
+						"transliteration": "lesh"
+					},
+					{
+						"arabic": "عندك",
+						"english": "you have",
+						"transliteration": "'indak"
+					},
+					{
+						"arabic": "أقلام",
+						"english": "pencils",
+						"transliteration": "a'lam"
+					},
+					{
+						"arabic": "كتير؟",
+						"english": "so many",
+						"transliteration": "ktir?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "الرسم هوايتي",
+				"arabicTashkeel": "الرَّسِم هِوايْتي",
+				"english": "Drawing is my hobby.",
+				"transliteration": "ir-rasim hwayti",
+				"wordAlignments": [
+					{
+						"arabic": "الرسم",
+						"english": "drawing",
+						"transliteration": "ir-rasim"
+					},
+					{
+						"arabic": "هوايتي",
+						"english": "my hobby",
+						"transliteration": "hwayti"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"traveling"
+			],
+			"targetWords": [
+				"traveling"
+			],
+			"prompt": {
+				"arabic": "وين كنت الصيف الماضي؟",
+				"arabicTashkeel": "وين كِنْت الصَّيْف الْماضي؟",
+				"english": "Where were you last summer?",
+				"transliteration": "wen kint is-seif il-madi?",
+				"wordAlignments": [
+					{
+						"arabic": "وين",
+						"english": "where",
+						"transliteration": "wen"
+					},
+					{
+						"arabic": "كنت",
+						"english": "were you",
+						"transliteration": "kint"
+					},
+					{
+						"arabic": "الصيف",
+						"english": "summer",
+						"transliteration": "is-seif"
+					},
+					{
+						"arabic": "الماضي؟",
+						"english": "last",
+						"transliteration": "il-madi?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بإيطاليا بحب السفر",
+				"arabicTashkeel": "بِإيطالْيا بْحِبّ السَّفَر",
+				"english": "In Italy, I love traveling.",
+				"transliteration": "bi-italya bhibb is-safar",
+				"wordAlignments": [
+					{
+						"arabic": "بإيطاليا",
+						"english": "in Italy",
+						"transliteration": "bi-italya"
+					},
+					{
+						"arabic": "بحب",
+						"english": "I love",
+						"transliteration": "bhibb"
+					},
+					{
+						"arabic": "السفر",
+						"english": "traveling",
+						"transliteration": "is-safar"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You meet Yara at a friend's birthday party in Beirut. You're trying to find things in common.",
+		"studentRole": "a guest at the party",
+		"otherRole": "Yara, a friendly guest who loves to chat",
+		"goalEnglish": "Talk about your hobbies and find something you both enjoy.",
+		"missions": [
+			"Say what hobbies you like and don't like",
+			"Ask about her favourite hobby"
+		],
+		"targetWords": [
+			"What's your favorite hobby?",
+			"I like",
+			"I don't like",
+			"music",
+			"traveling"
+		]
+	}
+}

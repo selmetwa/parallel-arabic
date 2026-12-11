@@ -1,0 +1,949 @@
+{
+	"roles": {
+		"a": "Ahmed (a coworker)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Getting to work",
+			"targetWords": [
+				"car",
+				"bus",
+				"metro/subway",
+				"taxi"
+			],
+			"lines": [
+				{
+					"arabic": "بتيجي الشغل إزاي؟ بالعربية؟",
+					"arabicTashkeel": "بِتِيجِي الشُّغْل إِزَّاي؟ بِالْعَرَبِيَّة؟",
+					"english": "How do you get to work? By car?",
+					"transliteration": "biteegi ish-shughl izzaay? bil-'arabiyya?",
+					"wordAlignments": [
+						{
+							"arabic": "بتيجي",
+							"english": "you come",
+							"transliteration": "biteegi"
+						},
+						{
+							"arabic": "الشغل",
+							"english": "to work",
+							"transliteration": "ish-shughl"
+						},
+						{
+							"arabic": "إزاي؟",
+							"english": "how",
+							"transliteration": "izzaay?"
+						},
+						{
+							"arabic": "بالعربية؟",
+							"english": "by car",
+							"transliteration": "bil-'arabiyya?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"car"
+					]
+				},
+				{
+					"arabic": "لأ بالأتوبيس أو المترو",
+					"arabicTashkeel": "لَأ بِالْأُتُوبِيس أَوْ الْمِتْرُو",
+					"english": "No, by bus or metro.",
+					"transliteration": "la' bil-utubees aw il-metro",
+					"wordAlignments": [
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "بالأتوبيس",
+							"english": "by bus",
+							"transliteration": "bil-utubees"
+						},
+						{
+							"arabic": "أو",
+							"english": "or",
+							"transliteration": "aw"
+						},
+						{
+							"arabic": "المترو",
+							"english": "the metro",
+							"transliteration": "il-metro"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"bus",
+						"metro/subway"
+					]
+				},
+				{
+					"arabic": "أنا باخد تاكسي المترو زحمة",
+					"arabicTashkeel": "أَنَا بَاخُد تَاكْسِي الْمِتْرُو زَحْمَة",
+					"english": "I take a taxi; the metro is crowded.",
+					"transliteration": "ana baakhud taksi il-metro zahma",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "باخد",
+							"english": "take",
+							"transliteration": "baakhud"
+						},
+						{
+							"arabic": "تاكسي",
+							"english": "a taxi",
+							"transliteration": "taksi"
+						},
+						{
+							"arabic": "المترو",
+							"english": "the metro",
+							"transliteration": "il-metro"
+						},
+						{
+							"arabic": "زحمة",
+							"english": "crowded",
+							"transliteration": "zahma"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"taxi",
+						"metro/subway"
+					]
+				},
+				{
+					"arabic": "تاكسي كل يوم؟ غالي",
+					"arabicTashkeel": "تَاكْسِي كُلّ يُوم؟ غَالِي",
+					"english": "A taxi every day? That's expensive!",
+					"transliteration": "taksi kull yoom? ghaali",
+					"wordAlignments": [
+						{
+							"arabic": "تاكسي",
+							"english": "a taxi",
+							"transliteration": "taksi"
+						},
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kull"
+						},
+						{
+							"arabic": "يوم؟",
+							"english": "day",
+							"transliteration": "yoom?"
+						},
+						{
+							"arabic": "غالي",
+							"english": "expensive",
+							"transliteration": "ghaali"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"taxi"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "How does Ahmed get to work?",
+				"options": [
+					"By car",
+					"By bus",
+					"By taxi",
+					"By metro"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Longer trips",
+			"targetWords": [
+				"motorcycle",
+				"train",
+				"flight/aviation",
+				"I walk"
+			],
+			"lines": [
+				{
+					"arabic": "أخويا عنده موتوسيكل",
+					"arabicTashkeel": "أَخُويَا عَنْدُه مُوتُوسِيكْل",
+					"english": "My brother has a motorcycle.",
+					"transliteration": "akhooya 'andu motoseekl",
+					"wordAlignments": [
+						{
+							"arabic": "أخويا",
+							"english": "my brother",
+							"transliteration": "akhooya"
+						},
+						{
+							"arabic": "عنده",
+							"english": "has",
+							"transliteration": "'andu"
+						},
+						{
+							"arabic": "موتوسيكل",
+							"english": "a motorcycle",
+							"transliteration": "motoseekl"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"motorcycle"
+					]
+				},
+				{
+					"arabic": "ولإسكندرية القطر ولا الطيران؟",
+					"arabicTashkeel": "وِلِإِسْكِنْدِرِيَّة الْقَطْر وَلَّا الطَّيَرَان؟",
+					"english": "And to Alexandria: the train or a flight?",
+					"transliteration": "w-li-iskindiriyya il-'atr walla it-tayaraan?",
+					"wordAlignments": [
+						{
+							"arabic": "ولإسكندرية",
+							"english": "and to Alexandria",
+							"transliteration": "w-li-iskindiriyya"
+						},
+						{
+							"arabic": "القطر",
+							"english": "the train",
+							"transliteration": "il-'atr"
+						},
+						{
+							"arabic": "ولا",
+							"english": "or",
+							"transliteration": "walla"
+						},
+						{
+							"arabic": "الطيران؟",
+							"english": "flying",
+							"transliteration": "it-tayaraan?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"train",
+						"flight/aviation"
+					]
+				},
+				{
+					"arabic": "القطر أحسن",
+					"arabicTashkeel": "الْقَطْر أَحْسَن",
+					"english": "The train is better.",
+					"transliteration": "il-'atr ahsan",
+					"wordAlignments": [
+						{
+							"arabic": "القطر",
+							"english": "the train",
+							"transliteration": "il-'atr"
+						},
+						{
+							"arabic": "أحسن",
+							"english": "better",
+							"transliteration": "ahsan"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"train"
+					]
+				},
+				{
+					"arabic": "وفي الزمالك بمشي",
+					"arabicTashkeel": "وِفِي الزَّمَالِك بَمْشِي",
+					"english": "And in Zamalek I walk.",
+					"transliteration": "w-fi iz-zamaalik bamshi",
+					"wordAlignments": [
+						{
+							"arabic": "وفي",
+							"english": "and in",
+							"transliteration": "w-fi"
+						},
+						{
+							"arabic": "الزمالك",
+							"english": "Zamalek",
+							"transliteration": "iz-zamaalik"
+						},
+						{
+							"arabic": "بمشي",
+							"english": "I walk",
+							"transliteration": "bamshi"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I walk"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "How does Ahmed recommend going to Alexandria?",
+				"options": [
+					"By plane",
+					"By train",
+					"By motorcycle",
+					"By car"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "To Tahrir",
+			"targetWords": [
+				"How do I go to...?",
+				"I ride/take (a vehicle)",
+				"I get off/down",
+				"I change (vehicle)"
+			],
+			"lines": [
+				{
+					"arabic": "إزاي أروح التحرير من هنا؟",
+					"arabicTashkeel": "إِزَّاي أَرُوح التَّحْرِير مِن هِنَا؟",
+					"english": "How do I get to Tahrir from here?",
+					"transliteration": "izzaay arooh it-tahreer min hina?",
+					"wordAlignments": [
+						{
+							"arabic": "إزاي",
+							"english": "how",
+							"transliteration": "izzaay"
+						},
+						{
+							"arabic": "أروح",
+							"english": "do I go",
+							"transliteration": "arooh"
+						},
+						{
+							"arabic": "التحرير",
+							"english": "Tahrir",
+							"transliteration": "it-tahreer"
+						},
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "هنا؟",
+							"english": "here",
+							"transliteration": "hina?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"How do I go to...?"
+					]
+				},
+				{
+					"arabic": "بركب المترو وبنزل في السادات",
+					"arabicTashkeel": "بَرْكَب الْمِتْرُو وِبَنْزِل فِي السَّادَات",
+					"english": "I take the metro and get off at Sadat.",
+					"transliteration": "barkab il-metro w-banzil fi is-sadaat",
+					"wordAlignments": [
+						{
+							"arabic": "بركب",
+							"english": "I take",
+							"transliteration": "barkab"
+						},
+						{
+							"arabic": "المترو",
+							"english": "the metro",
+							"transliteration": "il-metro"
+						},
+						{
+							"arabic": "وبنزل",
+							"english": "and I get off",
+							"transliteration": "w-banzil"
+						},
+						{
+							"arabic": "في",
+							"english": "at",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "السادات",
+							"english": "Sadat",
+							"transliteration": "is-sadaat"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I ride/take (a vehicle)",
+						"I get off/down"
+					]
+				},
+				{
+					"arabic": "بتغير؟",
+					"arabicTashkeel": "بِتْغَيَّر؟",
+					"english": "Do you change lines?",
+					"transliteration": "bitghayyar?",
+					"wordAlignments": [
+						{
+							"arabic": "بتغير؟",
+							"english": "you change",
+							"transliteration": "bitghayyar?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "أيوه بغير في الشهدا",
+					"arabicTashkeel": "أَيْوَه بَغَيَّر فِي الشُّهَدَا",
+					"english": "Yes, I change at Shohada.",
+					"transliteration": "aywa baghayyar fi ish-shuhada",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "بغير",
+							"english": "I change",
+							"transliteration": "baghayyar"
+						},
+						{
+							"arabic": "في",
+							"english": "at",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "الشهدا",
+							"english": "Shohada",
+							"transliteration": "ish-shuhada"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I change (vehicle)"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where does the learner get off?",
+				"options": [
+					"Shohada",
+					"Sadat",
+					"Dokki",
+					"Giza"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "To the airport",
+			"targetWords": [
+				"I want to go",
+				"distance",
+				"station",
+				"taxi"
+			],
+			"lines": [
+				{
+					"arabic": "عايز أروح المطار هو بعيد؟",
+					"arabicTashkeel": "عَايِز أَرُوح الْمَطَار هُوَّ بِعِيد؟",
+					"english": "I want to go to the airport. Is it far?",
+					"transliteration": "'aayiz arooh il-mataar huwwa bi'eed?",
+					"wordAlignments": [
+						{
+							"arabic": "عايز",
+							"english": "I want",
+							"transliteration": "'aayiz"
+						},
+						{
+							"arabic": "أروح",
+							"english": "to go",
+							"transliteration": "arooh"
+						},
+						{
+							"arabic": "المطار",
+							"english": "the airport",
+							"transliteration": "il-mataar"
+						},
+						{
+							"arabic": "هو",
+							"english": "is it",
+							"transliteration": "huwwa"
+						},
+						{
+							"arabic": "بعيد؟",
+							"english": "far",
+							"transliteration": "bi'eed?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I want to go"
+					]
+				},
+				{
+					"arabic": "المسافة كبيرة خد تاكسي من المحطة",
+					"arabicTashkeel": "الْمَسَافَة كْبِيرَة خُد تَاكْسِي مِن الْمَحَطَّة",
+					"english": "It's a long distance. Take a taxi from the station.",
+					"transliteration": "il-masaafa kbeera khud taksi min il-mahatta",
+					"wordAlignments": [
+						{
+							"arabic": "المسافة",
+							"english": "the distance",
+							"transliteration": "il-masaafa"
+						},
+						{
+							"arabic": "كبيرة",
+							"english": "big",
+							"transliteration": "kbeera"
+						},
+						{
+							"arabic": "خد",
+							"english": "take",
+							"transliteration": "khud"
+						},
+						{
+							"arabic": "تاكسي",
+							"english": "a taxi",
+							"transliteration": "taksi"
+						},
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "المحطة",
+							"english": "the station",
+							"transliteration": "il-mahatta"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"distance",
+						"station",
+						"taxi"
+					]
+				},
+				{
+					"arabic": "أنهي محطة؟",
+					"arabicTashkeel": "أَنْهِي مَحَطَّة؟",
+					"english": "Which station?",
+					"transliteration": "anhi mahatta?",
+					"wordAlignments": [
+						{
+							"arabic": "أنهي",
+							"english": "which",
+							"transliteration": "anhi"
+						},
+						{
+							"arabic": "محطة؟",
+							"english": "station",
+							"transliteration": "mahatta?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"station"
+					]
+				},
+				{
+					"arabic": "آخر محطة مترو",
+					"arabicTashkeel": "آخِر مَحَطَّة مِتْرُو",
+					"english": "The last metro station.",
+					"transliteration": "aakhir mahatta metro",
+					"wordAlignments": [
+						{
+							"arabic": "آخر",
+							"english": "the last",
+							"transliteration": "aakhir"
+						},
+						{
+							"arabic": "محطة",
+							"english": "station",
+							"transliteration": "mahatta"
+						},
+						{
+							"arabic": "مترو",
+							"english": "metro",
+							"transliteration": "metro"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"station"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Why should the learner take a taxi?",
+				"options": [
+					"The metro is closed",
+					"The airport is far",
+					"It's cheaper",
+					"It's raining"
+				],
+				"correctIndex": 1
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"car"
+			],
+			"targetWords": [
+				"car"
+			],
+			"prompt": {
+				"arabic": "بتروح الشغل إزاي؟",
+				"arabicTashkeel": "بِتْرُوح الشُّغْل إِزَّاي؟",
+				"english": "How do you get to work?",
+				"transliteration": "bitrooh ish-shughl izzaay?",
+				"wordAlignments": [
+					{
+						"arabic": "بتروح",
+						"english": "you go",
+						"transliteration": "bitrooh"
+					},
+					{
+						"arabic": "الشغل",
+						"english": "work",
+						"transliteration": "ish-shughl"
+					},
+					{
+						"arabic": "إزاي؟",
+						"english": "how",
+						"transliteration": "izzaay?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بالعربية",
+				"arabicTashkeel": "بِالْعَرَبِيَّة",
+				"english": "By car.",
+				"transliteration": "bil-'arabiyya",
+				"wordAlignments": [
+					{
+						"arabic": "بالعربية",
+						"english": "by car",
+						"transliteration": "bil-'arabiyya"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"metro/subway"
+			],
+			"targetWords": [
+				"bus",
+				"metro/subway"
+			],
+			"prompt": {
+				"arabic": "أتوبيس ولا مترو؟",
+				"arabicTashkeel": "أُتُوبِيس وَلَّا مِتْرُو؟",
+				"english": "Bus or metro?",
+				"transliteration": "utubees walla metro?",
+				"wordAlignments": [
+					{
+						"arabic": "أتوبيس",
+						"english": "bus",
+						"transliteration": "utubees"
+					},
+					{
+						"arabic": "ولا",
+						"english": "or",
+						"transliteration": "walla"
+					},
+					{
+						"arabic": "مترو؟",
+						"english": "metro",
+						"transliteration": "metro?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "المترو",
+				"arabicTashkeel": "الْمِتْرُو",
+				"english": "The metro.",
+				"transliteration": "il-metro",
+				"wordAlignments": [
+					{
+						"arabic": "المترو",
+						"english": "the metro",
+						"transliteration": "il-metro"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"taxi"
+			],
+			"targetWords": [
+				"taxi"
+			],
+			"prompt": {
+				"arabic": "بعيد؟",
+				"arabicTashkeel": "بِعِيد؟",
+				"english": "Is it far?",
+				"transliteration": "bi'eed?",
+				"wordAlignments": [
+					{
+						"arabic": "بعيد؟",
+						"english": "far",
+						"transliteration": "bi'eed?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه خد تاكسي",
+				"arabicTashkeel": "أَيْوَه خُد تَاكْسِي",
+				"english": "Yes, take a taxi.",
+				"transliteration": "aywa khud taksi",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "خد",
+						"english": "take",
+						"transliteration": "khud"
+					},
+					{
+						"arabic": "تاكسي",
+						"english": "a taxi",
+						"transliteration": "taksi"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I walk"
+			],
+			"targetWords": [
+				"car",
+				"I walk"
+			],
+			"prompt": {
+				"arabic": "عندك عربية؟",
+				"arabicTashkeel": "عَنْدَك عَرَبِيَّة؟",
+				"english": "Do you have a car?",
+				"transliteration": "'andak 'arabiyya?",
+				"wordAlignments": [
+					{
+						"arabic": "عندك",
+						"english": "you have",
+						"transliteration": "'andak"
+					},
+					{
+						"arabic": "عربية؟",
+						"english": "a car",
+						"transliteration": "'arabiyya?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ بمشي",
+				"arabicTashkeel": "لَأ بَمْشِي",
+				"english": "No, I walk.",
+				"transliteration": "la' bamshi",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "بمشي",
+						"english": "I walk",
+						"transliteration": "bamshi"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I get off/down",
+				"station"
+			],
+			"targetWords": [
+				"I get off/down",
+				"station"
+			],
+			"prompt": {
+				"arabic": "بتنزل فين؟",
+				"arabicTashkeel": "بِتِنْزِل فِين؟",
+				"english": "Where do you get off?",
+				"transliteration": "bitinzil feen?",
+				"wordAlignments": [
+					{
+						"arabic": "بتنزل",
+						"english": "you get off",
+						"transliteration": "bitinzil"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بنزل في المحطة",
+				"arabicTashkeel": "بَنْزِل فِي الْمَحَطَّة",
+				"english": "I get off at the station.",
+				"transliteration": "banzil fi il-mahatta",
+				"wordAlignments": [
+					{
+						"arabic": "بنزل",
+						"english": "I get off",
+						"transliteration": "banzil"
+					},
+					{
+						"arabic": "في",
+						"english": "at",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "المحطة",
+						"english": "the station",
+						"transliteration": "il-mahatta"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I want to go"
+			],
+			"targetWords": [
+				"I want to go"
+			],
+			"prompt": {
+				"arabic": "عايز تروح فين؟",
+				"arabicTashkeel": "عَايِز تِرُوح فِين؟",
+				"english": "Where do you want to go?",
+				"transliteration": "'aayiz tirooh feen?",
+				"wordAlignments": [
+					{
+						"arabic": "عايز",
+						"english": "you want",
+						"transliteration": "'aayiz"
+					},
+					{
+						"arabic": "تروح",
+						"english": "to go",
+						"transliteration": "tirooh"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "عايز أروح الجيزة",
+				"arabicTashkeel": "عَايِز أَرُوح الْجِيزَة",
+				"english": "I want to go to Giza.",
+				"transliteration": "'aayiz arooh ig-geeza",
+				"wordAlignments": [
+					{
+						"arabic": "عايز",
+						"english": "I want",
+						"transliteration": "'aayiz"
+					},
+					{
+						"arabic": "أروح",
+						"english": "to go",
+						"transliteration": "arooh"
+					},
+					{
+						"arabic": "الجيزة",
+						"english": "Giza",
+						"transliteration": "ig-geeza"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"How do I go to...?",
+				"station"
+			],
+			"targetWords": [
+				"How do I go to...?",
+				"station"
+			],
+			"prompt": {
+				"arabic": "لو سمحت",
+				"arabicTashkeel": "لَوْ سَمَحْت",
+				"english": "Excuse me.",
+				"transliteration": "law samaht",
+				"wordAlignments": [
+					{
+						"arabic": "لو",
+						"english": "if",
+						"transliteration": "law"
+					},
+					{
+						"arabic": "سمحت",
+						"english": "you allow",
+						"transliteration": "samaht"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "إزاي أروح المحطة؟",
+				"arabicTashkeel": "إِزَّاي أَرُوح الْمَحَطَّة؟",
+				"english": "How do I get to the station?",
+				"transliteration": "izzaay arooh il-mahatta?",
+				"wordAlignments": [
+					{
+						"arabic": "إزاي",
+						"english": "how",
+						"transliteration": "izzaay"
+					},
+					{
+						"arabic": "أروح",
+						"english": "do I go",
+						"transliteration": "arooh"
+					},
+					{
+						"arabic": "المحطة؟",
+						"english": "the station",
+						"transliteration": "il-mahatta?"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You need to get to a meeting in Heliopolis and ask your coworker Ahmed for the best way to get there.",
+		"studentRole": "a coworker who doesn't know the way",
+		"otherRole": "Ahmed, a coworker who knows Cairo well",
+		"goalEnglish": "Work out how you'll get to Heliopolis.",
+		"missions": [
+			"Ask how to get there",
+			"Say which transport you'll take and where you'll get off"
+		],
+		"targetWords": [
+			"How do I go to...?",
+			"I ride/take (a vehicle)",
+			"I get off/down",
+			"metro/subway",
+			"station"
+		]
+	}
+}

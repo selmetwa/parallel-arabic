@@ -1,0 +1,1133 @@
+{
+	"roles": {
+		"a": "Hassan (a hotel receptionist)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Getting around Amman",
+			"targetWords": [
+				"car",
+				"bus",
+				"taxi",
+				"motorcycle"
+			],
+			"lines": [
+				{
+					"arabic": "عندك سيارة؟",
+					"arabicTashkeel": "عِنْدَك سَيّارَة؟",
+					"english": "Do you have a car?",
+					"transliteration": "'indak sayyara?",
+					"wordAlignments": [
+						{
+							"arabic": "عندك",
+							"english": "do you have",
+							"transliteration": "'indak"
+						},
+						{
+							"arabic": "سيارة؟",
+							"english": "a car",
+							"transliteration": "sayyara?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"car"
+					]
+				},
+				{
+					"arabic": "لأ ما عندي سيارة في باص؟",
+					"arabicTashkeel": "لأ ما عِنْدي سَيّارَة في باص؟",
+					"english": "No car. Is there a bus?",
+					"transliteration": "la' ma 'indi sayyara fi bas?",
+					"wordAlignments": [
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "ما",
+							"english": "no",
+							"transliteration": "ma"
+						},
+						{
+							"arabic": "عندي",
+							"english": "I have",
+							"transliteration": "'indi"
+						},
+						{
+							"arabic": "سيارة",
+							"english": "a car",
+							"transliteration": "sayyara"
+						},
+						{
+							"arabic": "في",
+							"english": "is there",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "باص؟",
+							"english": "a bus",
+							"transliteration": "bas?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"car",
+						"bus"
+					]
+				},
+				{
+					"arabic": "في باص بس التاكسي أسرع",
+					"arabicTashkeel": "في باص بَسّ التّاكْسي أَسْرَع",
+					"english": "There's a bus, but a taxi is faster.",
+					"transliteration": "fi bas bass it-taksi asra'",
+					"wordAlignments": [
+						{
+							"arabic": "في",
+							"english": "there's",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "باص",
+							"english": "a bus",
+							"transliteration": "bas"
+						},
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "التاكسي",
+							"english": "a taxi",
+							"transliteration": "it-taksi"
+						},
+						{
+							"arabic": "أسرع",
+							"english": "faster",
+							"transliteration": "asra'"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"bus",
+						"taxi"
+					]
+				},
+				{
+					"arabic": "وموتور؟",
+					"arabicTashkeel": "وْموتور؟",
+					"english": "And what about a motorcycle?",
+					"transliteration": "w-motor?",
+					"wordAlignments": [
+						{
+							"arabic": "وموتور؟",
+							"english": "and a motorcycle",
+							"transliteration": "w-motor?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"motorcycle"
+					]
+				},
+				{
+					"arabic": "موتور بعمان؟ مستحيل خود تاكسي",
+					"arabicTashkeel": "موتور بْعَمّان؟ مُسْتَحيل خود تاكْسي",
+					"english": "A motorcycle in Amman? No way! Take a taxi.",
+					"transliteration": "motor b-'amman? mustahil khod taksi",
+					"wordAlignments": [
+						{
+							"arabic": "موتور",
+							"english": "a motorcycle",
+							"transliteration": "motor"
+						},
+						{
+							"arabic": "بعمان؟",
+							"english": "in Amman",
+							"transliteration": "b-'amman?"
+						},
+						{
+							"arabic": "مستحيل",
+							"english": "no way",
+							"transliteration": "mustahil"
+						},
+						{
+							"arabic": "خود",
+							"english": "take",
+							"transliteration": "khod"
+						},
+						{
+							"arabic": "تاكسي",
+							"english": "a taxi",
+							"transliteration": "taksi"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"motorcycle",
+						"taxi"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does Hassan recommend?",
+				"options": [
+					"A bus",
+					"A motorcycle",
+					"A taxi",
+					"Walking"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "To Aqaba",
+			"targetWords": [
+				"I want to go",
+				"train",
+				"plane",
+				"How can I get there?",
+				"bus"
+			],
+			"lines": [
+				{
+					"arabic": "بدي روح على العقبة بكرا",
+					"arabicTashkeel": "بَدّي روح عَلى الْعَقَبَة بُكْرا",
+					"english": "I want to go to Aqaba tomorrow.",
+					"transliteration": "baddi ruh 'ala il-'aqaba bukra",
+					"wordAlignments": [
+						{
+							"arabic": "بدي",
+							"english": "I want",
+							"transliteration": "baddi"
+						},
+						{
+							"arabic": "روح",
+							"english": "to go",
+							"transliteration": "ruh"
+						},
+						{
+							"arabic": "على",
+							"english": "to",
+							"transliteration": "'ala"
+						},
+						{
+							"arabic": "العقبة",
+							"english": "Aqaba",
+							"transliteration": "il-'aqaba"
+						},
+						{
+							"arabic": "بكرا",
+							"english": "tomorrow",
+							"transliteration": "bukra"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I want to go"
+					]
+				},
+				{
+					"arabic": "ما في قطار يمكن طيارة؟",
+					"arabicTashkeel": "ما في قِطار يِمْكِن طَيّارَة؟",
+					"english": "There's no train. Maybe a plane?",
+					"transliteration": "ma fi 'itar yimkin tayyara?",
+					"wordAlignments": [
+						{
+							"arabic": "ما",
+							"english": "no",
+							"transliteration": "ma"
+						},
+						{
+							"arabic": "في",
+							"english": "there's",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "قطار",
+							"english": "a train",
+							"transliteration": "'itar"
+						},
+						{
+							"arabic": "يمكن",
+							"english": "maybe",
+							"transliteration": "yimkin"
+						},
+						{
+							"arabic": "طيارة؟",
+							"english": "a plane",
+							"transliteration": "tayyara?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"train",
+						"plane"
+					]
+				},
+				{
+					"arabic": "الطيارة غالية كيف فيني أوصل؟",
+					"arabicTashkeel": "الطَّيّارَة غالْيِة كيف فيني أَوْصَل؟",
+					"english": "A plane is expensive. How can I get there?",
+					"transliteration": "it-tayyara ghalye kif fini awsal?",
+					"wordAlignments": [
+						{
+							"arabic": "الطيارة",
+							"english": "a plane",
+							"transliteration": "it-tayyara"
+						},
+						{
+							"arabic": "غالية",
+							"english": "expensive",
+							"transliteration": "ghalye"
+						},
+						{
+							"arabic": "كيف",
+							"english": "how",
+							"transliteration": "kif"
+						},
+						{
+							"arabic": "فيني",
+							"english": "can I",
+							"transliteration": "fini"
+						},
+						{
+							"arabic": "أوصل؟",
+							"english": "get there",
+							"transliteration": "awsal?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"plane",
+						"How can I get there?"
+					]
+				},
+				{
+					"arabic": "بالباص أربع ساعات",
+					"arabicTashkeel": "بِالْباص أَرْبَع ساعات",
+					"english": "By bus, four hours.",
+					"transliteration": "bil-bas arba' sa'at",
+					"wordAlignments": [
+						{
+							"arabic": "بالباص",
+							"english": "by bus",
+							"transliteration": "bil-bas"
+						},
+						{
+							"arabic": "أربع",
+							"english": "four",
+							"transliteration": "arba'"
+						},
+						{
+							"arabic": "ساعات",
+							"english": "hours",
+							"transliteration": "sa'at"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"bus"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Why doesn't the learner want to fly?",
+				"options": [
+					"It's slow",
+					"It's expensive",
+					"He's scared",
+					"There are no flights"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The bus station",
+			"targetWords": [
+				"I go by (means of transportation)",
+				"station",
+				"airport",
+				"trip/ride/errand"
+			],
+			"lines": [
+				{
+					"arabic": "بروح بالباص يعني وين المحطة؟",
+					"arabicTashkeel": "بْروح بِالْباص يَعْني وين الْمَحَطَّة؟",
+					"english": "I go by bus then. Where's the station?",
+					"transliteration": "bruh bil-bas ya'ni wen il-mahatta?",
+					"wordAlignments": [
+						{
+							"arabic": "بروح",
+							"english": "I go",
+							"transliteration": "bruh"
+						},
+						{
+							"arabic": "بالباص",
+							"english": "by bus",
+							"transliteration": "bil-bas"
+						},
+						{
+							"arabic": "يعني",
+							"english": "then",
+							"transliteration": "ya'ni"
+						},
+						{
+							"arabic": "وين",
+							"english": "where's",
+							"transliteration": "wen"
+						},
+						{
+							"arabic": "المحطة؟",
+							"english": "the station",
+							"transliteration": "il-mahatta?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I go by (means of transportation)",
+						"station"
+					]
+				},
+				{
+					"arabic": "المحطة قريبة من طريق المطار",
+					"arabicTashkeel": "الْمَحَطَّة قْريبِة مِن طَريق الْمَطار",
+					"english": "The station is near the airport road.",
+					"transliteration": "il-mahatta 'ribe min tari' il-matar",
+					"wordAlignments": [
+						{
+							"arabic": "المحطة",
+							"english": "the station",
+							"transliteration": "il-mahatta"
+						},
+						{
+							"arabic": "قريبة",
+							"english": "near",
+							"transliteration": "'ribe"
+						},
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "طريق",
+							"english": "the road of",
+							"transliteration": "tari'"
+						},
+						{
+							"arabic": "المطار",
+							"english": "the airport",
+							"transliteration": "il-matar"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"station",
+						"airport"
+					]
+				},
+				{
+					"arabic": "قريبة من المطار؟ مشوار طويل",
+					"arabicTashkeel": "قْريبِة مِن الْمَطار؟ مِشْوار طَويل",
+					"english": "Near the airport? Long trip!",
+					"transliteration": "'ribe min il-matar? mishwar tawil",
+					"wordAlignments": [
+						{
+							"arabic": "قريبة",
+							"english": "near",
+							"transliteration": "'ribe"
+						},
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "المطار؟",
+							"english": "the airport",
+							"transliteration": "il-matar?"
+						},
+						{
+							"arabic": "مشوار",
+							"english": "a trip",
+							"transliteration": "mishwar"
+						},
+						{
+							"arabic": "طويل",
+							"english": "long",
+							"transliteration": "tawil"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"airport",
+						"trip/ride/errand"
+					]
+				},
+				{
+					"arabic": "مش طويل مشوار صغير بالتاكسي",
+					"arabicTashkeel": "مِش طَويل مِشْوار صْغير بِالتّاكْسي",
+					"english": "Not long, a short taxi ride.",
+					"transliteration": "mish tawil mishwar zghir bit-taksi",
+					"wordAlignments": [
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "طويل",
+							"english": "long",
+							"transliteration": "tawil"
+						},
+						{
+							"arabic": "مشوار",
+							"english": "a ride",
+							"transliteration": "mishwar"
+						},
+						{
+							"arabic": "صغير",
+							"english": "short",
+							"transliteration": "zghir"
+						},
+						{
+							"arabic": "بالتاكسي",
+							"english": "by taxi",
+							"transliteration": "bit-taksi"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"trip/ride/errand"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where is the bus station?",
+				"options": [
+					"In the centre",
+					"Near the airport road",
+					"In Aqaba",
+					"Next to the hotel"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Travelling",
+			"targetWords": [
+				"to travel (past tense, he traveled)",
+				"I travel (present tense)"
+			],
+			"lines": [
+				{
+					"arabic": "سافرت كتير؟ خيي سافر على كندا",
+					"arabicTashkeel": "سافَرْت كْتير؟ خَيّي سافَر عَلى كَنَدا",
+					"english": "Have you travelled a lot? My brother travelled to Canada.",
+					"transliteration": "safart ktir? khayyi safar 'ala kanada",
+					"wordAlignments": [
+						{
+							"arabic": "سافرت",
+							"english": "have you travelled",
+							"transliteration": "safart"
+						},
+						{
+							"arabic": "كتير؟",
+							"english": "a lot",
+							"transliteration": "ktir?"
+						},
+						{
+							"arabic": "خيي",
+							"english": "my brother",
+							"transliteration": "khayyi"
+						},
+						{
+							"arabic": "سافر",
+							"english": "travelled",
+							"transliteration": "safar"
+						},
+						{
+							"arabic": "على",
+							"english": "to",
+							"transliteration": "'ala"
+						},
+						{
+							"arabic": "كندا",
+							"english": "Canada",
+							"transliteration": "kanada"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"to travel (past tense, he traveled)"
+					]
+				},
+				{
+					"arabic": "أنا بسافر كل سنة",
+					"arabicTashkeel": "أَنا بْسافِر كِلّ سَنِة",
+					"english": "I travel every year.",
+					"transliteration": "ana bsafir kill sane",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "بسافر",
+							"english": "travel",
+							"transliteration": "bsafir"
+						},
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kill"
+						},
+						{
+							"arabic": "سنة",
+							"english": "year",
+							"transliteration": "sane"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I travel (present tense)"
+					]
+				},
+				{
+					"arabic": "كل سنة؟ لوين بتسافر؟",
+					"arabicTashkeel": "كِلّ سَنِة؟ لَوين بِتْسافِر؟",
+					"english": "Every year? Where do you travel?",
+					"transliteration": "kill sane? la-wen bitsafir?",
+					"wordAlignments": [
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kill"
+						},
+						{
+							"arabic": "سنة؟",
+							"english": "year",
+							"transliteration": "sane?"
+						},
+						{
+							"arabic": "لوين",
+							"english": "where",
+							"transliteration": "la-wen"
+						},
+						{
+							"arabic": "بتسافر؟",
+							"english": "do you travel",
+							"transliteration": "bitsafir?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I travel (present tense)"
+					]
+				},
+				{
+					"arabic": "بسافر عالشرق الأوسط لأتعلم عربي",
+					"arabicTashkeel": "بْسافِر عَالشَّرْق الأَوْسَط لَأَتْعَلَّم عَرَبي",
+					"english": "I travel to the Middle East, to learn Arabic!",
+					"transliteration": "bsafir 'ash-shar' il-awsat la-at'allam 'arabi",
+					"wordAlignments": [
+						{
+							"arabic": "بسافر",
+							"english": "I travel",
+							"transliteration": "bsafir"
+						},
+						{
+							"arabic": "عالشرق",
+							"english": "to the East",
+							"transliteration": "'ash-shar'"
+						},
+						{
+							"arabic": "الأوسط",
+							"english": "Middle",
+							"transliteration": "il-awsat"
+						},
+						{
+							"arabic": "لأتعلم",
+							"english": "to learn",
+							"transliteration": "la-at'allam"
+						},
+						{
+							"arabic": "عربي",
+							"english": "Arabic",
+							"transliteration": "'arabi"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I travel (present tense)"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where did Hassan's brother travel?",
+				"options": [
+					"Aqaba",
+					"Europe",
+					"Canada",
+					"Lebanon"
+				],
+				"correctIndex": 2
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"car"
+			],
+			"targetWords": [
+				"car"
+			],
+			"prompt": {
+				"arabic": "كيف بتروح عالشغل؟",
+				"arabicTashkeel": "كيف بْتْروح عالشِّغِل؟",
+				"english": "How do you go to work?",
+				"transliteration": "kif btruh 'ash-shighil?",
+				"wordAlignments": [
+					{
+						"arabic": "كيف",
+						"english": "how",
+						"transliteration": "kif"
+					},
+					{
+						"arabic": "بتروح",
+						"english": "do you go",
+						"transliteration": "btruh"
+					},
+					{
+						"arabic": "عالشغل؟",
+						"english": "to work",
+						"transliteration": "'ash-shighil?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بالسيارة",
+				"arabicTashkeel": "بِالسَّيّارَة",
+				"english": "By car.",
+				"transliteration": "bis-sayyara",
+				"wordAlignments": [
+					{
+						"arabic": "بالسيارة",
+						"english": "by car",
+						"transliteration": "bis-sayyara"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"bus"
+			],
+			"targetWords": [
+				"bus"
+			],
+			"prompt": {
+				"arabic": "المدرسة بعيدة؟",
+				"arabicTashkeel": "الْمَدْرَسِة بْعيدِة؟",
+				"english": "Is the school far?",
+				"transliteration": "il-madrase b'ide?",
+				"wordAlignments": [
+					{
+						"arabic": "المدرسة",
+						"english": "the school",
+						"transliteration": "il-madrase"
+					},
+					{
+						"arabic": "بعيدة؟",
+						"english": "far",
+						"transliteration": "b'ide?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "إي الولاد بياخدوا الباص",
+				"arabicTashkeel": "إي الْوْلاد بْياخْدوا الْباص",
+				"english": "Yes, the kids take the bus.",
+				"transliteration": "ee il-wlad byakhdu il-bas",
+				"wordAlignments": [
+					{
+						"arabic": "إي",
+						"english": "yes",
+						"transliteration": "ee"
+					},
+					{
+						"arabic": "الولاد",
+						"english": "the kids",
+						"transliteration": "il-wlad"
+					},
+					{
+						"arabic": "بياخدوا",
+						"english": "take",
+						"transliteration": "byakhdu"
+					},
+					{
+						"arabic": "الباص",
+						"english": "the bus",
+						"transliteration": "il-bas"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"taxi"
+			],
+			"targetWords": [
+				"taxi"
+			],
+			"prompt": {
+				"arabic": "صار الوقت وما في باصات",
+				"arabicTashkeel": "صار الْوَقِت وْما في باصات",
+				"english": "It's late and there are no buses.",
+				"transliteration": "sar il-wa'it w-ma fi basat",
+				"wordAlignments": [
+					{
+						"arabic": "صار",
+						"english": "it's",
+						"transliteration": "sar"
+					},
+					{
+						"arabic": "الوقت",
+						"english": "late",
+						"transliteration": "il-wa'it"
+					},
+					{
+						"arabic": "وما",
+						"english": "and no",
+						"transliteration": "w-ma"
+					},
+					{
+						"arabic": "في",
+						"english": "there are",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "باصات",
+						"english": "buses",
+						"transliteration": "basat"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "خود تاكسي",
+				"arabicTashkeel": "خود تاكْسي",
+				"english": "Take a taxi.",
+				"transliteration": "khod taksi",
+				"wordAlignments": [
+					{
+						"arabic": "خود",
+						"english": "take",
+						"transliteration": "khod"
+					},
+					{
+						"arabic": "تاكسي",
+						"english": "a taxi",
+						"transliteration": "taksi"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"plane"
+			],
+			"targetWords": [
+				"plane"
+			],
+			"prompt": {
+				"arabic": "كيف رايح على باريس؟",
+				"arabicTashkeel": "كيف رايِح عَلى باريس؟",
+				"english": "How are you going to Paris?",
+				"transliteration": "kif rayih 'ala paris?",
+				"wordAlignments": [
+					{
+						"arabic": "كيف",
+						"english": "how",
+						"transliteration": "kif"
+					},
+					{
+						"arabic": "رايح",
+						"english": "are you going",
+						"transliteration": "rayih"
+					},
+					{
+						"arabic": "على",
+						"english": "to",
+						"transliteration": "'ala"
+					},
+					{
+						"arabic": "باريس؟",
+						"english": "Paris",
+						"transliteration": "paris?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بالطيارة",
+				"arabicTashkeel": "بِالطَّيّارَة",
+				"english": "By plane.",
+				"transliteration": "bit-tayyara",
+				"wordAlignments": [
+					{
+						"arabic": "بالطيارة",
+						"english": "by plane",
+						"transliteration": "bit-tayyara"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I want to go"
+			],
+			"targetWords": [
+				"I want to go"
+			],
+			"prompt": {
+				"arabic": "لوين بدك تروح؟",
+				"arabicTashkeel": "لَوين بَدَّك تْروح؟",
+				"english": "Where do you want to go?",
+				"transliteration": "la-wen baddak truh?",
+				"wordAlignments": [
+					{
+						"arabic": "لوين",
+						"english": "where",
+						"transliteration": "la-wen"
+					},
+					{
+						"arabic": "بدك",
+						"english": "do you want",
+						"transliteration": "baddak"
+					},
+					{
+						"arabic": "تروح؟",
+						"english": "to go",
+						"transliteration": "truh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بدي روح على البترا",
+				"arabicTashkeel": "بَدّي روح عَلى الْبَتْرا",
+				"english": "I want to go to Petra.",
+				"transliteration": "baddi ruh 'ala il-batra",
+				"wordAlignments": [
+					{
+						"arabic": "بدي",
+						"english": "I want",
+						"transliteration": "baddi"
+					},
+					{
+						"arabic": "روح",
+						"english": "to go",
+						"transliteration": "ruh"
+					},
+					{
+						"arabic": "على",
+						"english": "to",
+						"transliteration": "'ala"
+					},
+					{
+						"arabic": "البترا",
+						"english": "Petra",
+						"transliteration": "il-batra"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"How can I get there?"
+			],
+			"targetWords": [
+				"How can I get there?"
+			],
+			"prompt": {
+				"arabic": "المتحف بجبل عمان",
+				"arabicTashkeel": "الْمَتْحَف بِجَبَل عَمّان",
+				"english": "The museum is in Jabal Amman.",
+				"transliteration": "il-mathaf bi-jabal 'amman",
+				"wordAlignments": [
+					{
+						"arabic": "المتحف",
+						"english": "the museum",
+						"transliteration": "il-mathaf"
+					},
+					{
+						"arabic": "بجبل",
+						"english": "in Jabal",
+						"transliteration": "bi-jabal"
+					},
+					{
+						"arabic": "عمان",
+						"english": "Amman",
+						"transliteration": "'amman"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "كيف فيني أوصل؟",
+				"arabicTashkeel": "كيف فيني أَوْصَل؟",
+				"english": "How can I get there?",
+				"transliteration": "kif fini awsal?",
+				"wordAlignments": [
+					{
+						"arabic": "كيف",
+						"english": "how",
+						"transliteration": "kif"
+					},
+					{
+						"arabic": "فيني",
+						"english": "can I",
+						"transliteration": "fini"
+					},
+					{
+						"arabic": "أوصل؟",
+						"english": "get there",
+						"transliteration": "awsal?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"airport"
+			],
+			"targetWords": [
+				"airport"
+			],
+			"prompt": {
+				"arabic": "إيمتى رحلتك؟",
+				"arabicTashkeel": "إيمْتى رِحْلْتَك؟",
+				"english": "When is your flight?",
+				"transliteration": "emta rihltak?",
+				"wordAlignments": [
+					{
+						"arabic": "إيمتى",
+						"english": "when",
+						"transliteration": "emta"
+					},
+					{
+						"arabic": "رحلتك؟",
+						"english": "your flight",
+						"transliteration": "rihltak?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بكرا رايح عالمطار هلق",
+				"arabicTashkeel": "بُكْرا رايِح عالْمَطار هَلَّق",
+				"english": "Tomorrow, I'm going to the airport now.",
+				"transliteration": "bukra rayih 'al-matar halla'",
+				"wordAlignments": [
+					{
+						"arabic": "بكرا",
+						"english": "tomorrow",
+						"transliteration": "bukra"
+					},
+					{
+						"arabic": "رايح",
+						"english": "I'm going",
+						"transliteration": "rayih"
+					},
+					{
+						"arabic": "عالمطار",
+						"english": "to the airport",
+						"transliteration": "'al-matar"
+					},
+					{
+						"arabic": "هلق",
+						"english": "now",
+						"transliteration": "halla'"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"station"
+			],
+			"targetWords": [
+				"station"
+			],
+			"prompt": {
+				"arabic": "وين بشتري تذكرة قطار؟",
+				"arabicTashkeel": "وين بِشْتِري تَذْكَرَة قِطار؟",
+				"english": "Where do I buy a train ticket?",
+				"transliteration": "wen bishtiri tazkara 'itar?",
+				"wordAlignments": [
+					{
+						"arabic": "وين",
+						"english": "where",
+						"transliteration": "wen"
+					},
+					{
+						"arabic": "بشتري",
+						"english": "do I buy",
+						"transliteration": "bishtiri"
+					},
+					{
+						"arabic": "تذكرة",
+						"english": "a ticket",
+						"transliteration": "tazkara"
+					},
+					{
+						"arabic": "قطار؟",
+						"english": "train",
+						"transliteration": "'itar?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بالمحطة",
+				"arabicTashkeel": "بِالْمَحَطَّة",
+				"english": "At the station.",
+				"transliteration": "bil-mahatta",
+				"wordAlignments": [
+					{
+						"arabic": "بالمحطة",
+						"english": "at the station",
+						"transliteration": "bil-mahatta"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're at a hotel in Amman. You want to explore the city and travel to Wadi Rum and Aqaba, and you ask the receptionist for advice.",
+		"studentRole": "a tourist without a car",
+		"otherRole": "Hassan, a helpful hotel receptionist",
+		"goalEnglish": "Find out the best way to get around and travel.",
+		"missions": [
+			"Say where you want to go",
+			"Ask how to get there and choose a means of transport"
+		],
+		"targetWords": [
+			"bus",
+			"taxi",
+			"I want to go",
+			"How can I get there?",
+			"station"
+		]
+	}
+}

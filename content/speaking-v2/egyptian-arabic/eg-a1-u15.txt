@@ -1,0 +1,95 @@
+# eg-a1-u15 Food and Drink (A1)
+@roles a=Amm Hassan (a waiter) ; b=You ; learner=b
+
+@conversation Food and water
+a: Welcome! Food, or just drinks? = food
+أَهْلًا / ahlan / welcome | أَكْل / akl / food | وَلَّا / walla / or | مَشْرُوب / mashroob / a drink | بَسّ؟ / bass? / only
+b: Food. And water, please. = food; water
+أَكْل / akl / food | وِمَايَة / w-mayya / and water | لَوْ / law / if | سَمَحْت / samaht / you allow
+a: Bread with the food? = bread; food
+عِيش / 'eesh / bread | مَعَ / ma'a / with | الْأَكْل؟ / il-akl? / the food
+b: Yes, and tea afterwards. = tea
+أَيْوَه / aywa / yes | وِشَاي / w-shaay / and tea | بَعْدِين / ba'deen / afterwards
+?: What does the customer want after the meal? | Coffee | Juice | *Tea | Water
+
+@conversation Drinks and mains
+a: Coffee or juice? = coffee; juice
+قَهْوَة / 'ahwa / coffee | وَلَّا / walla / or | عَصِير؟ / 'aseer? / juice
+b: Mango juice. = juice
+عَصِير / 'aseer / juice | مَانْجَا / manga / mango
+a: Meat or chicken? = meat; chicken
+لَحْمَة / lahma / meat | وَلَّا / walla / or | فِرَاخ؟ / firaakh? / chicken
+b: Chicken, please. = chicken
+فِرَاخ / firaakh / chicken | لَوْ / law / if | سَمَحْت / samaht / you allow
+?: What does the customer order? | Meat and coffee | *Chicken and mango juice | Fish and tea | Only water
+
+@conversation Today's fish
+a: We have fresh fish today. = fish
+عَنْدِنَا / 'andina / we have | سَمَك / samak / fish | طَازَة / taaza / fresh | النَّهَارْدَه / innaharda / today
+b: Fish with rice? = fish; rice
+سَمَك / samak / fish | بِالرُّزّ؟ / bir-ruzz? / with rice
+a: Yes, and vegetables. = vegetables
+أَيْوَه / aywa / yes | وِخُضَار / w-khudaar / and vegetables
+b: And fruit after the food. = fruit; food
+وِفَاكْهَة / w-fakha / and fruit | بَعْد / ba'd / after | الْأَكْل / il-akl / the food
+?: What comes with the fish? | Bread | *Rice and vegetables | Chicken | Juice
+
+@conversation What do you want?
+a: What do you want? = I want (m)
+عَايِز / 'aayiz / you want | إِيه؟ / eh? / what
+b: I want fish. I eat fish every week. = I want (m); I eat; fish
+عَايِز / 'aayiz / I want | سَمَك / samak / fish | أَنَا / ana / I | بَاكُل / baakul / I eat | سَمَك / samak / fish | كُلّ / kull / every | أُسْبُوع / usboo' / week
+a: And what will you drink? =
+وِهَتِشْرَب / w-hatishrab / and you'll drink | إِيه؟ / eh? / what
+b: I drink tea. = I drink; tea
+بَشْرَب / bashrab / I drink | شَاي / shaay / tea
+
+@exchange
+>: What do you want? = I want (m)
+عَايِز / 'aayiz / you want | إِيه؟ / eh? / what
+<: I want water. = I want (m); water
+عَايِز / 'aayiz / I want | مَايَة / mayya / water
+
+@exchange
+>: Do you want bread? = bread
+عَايِز / 'aayiz / you want | عِيش؟ / 'eesh? / bread
+<: Yes, and tea. = tea
+أَيْوَه / aywa / yes | وِشَاي / w-shaay / and tea
+
+@exchange
+>: Coffee? = coffee
+قَهْوَة؟ / 'ahwa? / coffee
+<: No, juice please. = juice
+لَأ / la' / no | عَصِير / 'aseer / juice | لَوْ / law / if | سَمَحْت / samaht / you allow
+
+@exchange
+>: Meat or chicken? = meat; chicken
+لَحْمَة / lahma / meat | وَلَّا / walla / or | فِرَاخ؟ / firaakh? / chicken
+<: Meat. = meat
+لَحْمَة / lahma / meat
+
+@exchange
+>: Do you eat fish? = fish
+بِتَاكُل / bitaakul / you eat | سَمَك؟ / samak? / fish
+<: Yes, I eat fish. = I eat; fish
+أَيْوَه / aywa / yes | بَاكُل / baakul / I eat | سَمَك / samak / fish
+
+@exchange
+>: What do you drink in the morning? =
+بِتِشْرَب / bitishrab / you drink | إِيه / eh / what | الصُّبْح؟ / is-subh? / in the morning
+<: I drink coffee. = I drink; coffee
+بَشْرَب / bashrab / I drink | قَهْوَة / 'ahwa / coffee
+
+@exchange
+>: Rice or vegetables? = rice; vegetables
+رُزّ / ruzz / rice | وَلَّا / walla / or | خُضَار؟ / khudaar? / vegetables
+<: Vegetables and fruit. = vegetables; fruit
+خُضَار / khudaar / vegetables | وِفَاكْهَة / w-fakha / and fruit
+
+@roleplay
+situation: You're having lunch at a small local restaurant in Cairo. The waiter comes to take your order.
+studentRole: a hungry customer
+otherRole: Amm Hassan, a friendly waiter
+goalEnglish: Order lunch and a drink.
+missions: Order a main dish ; Order something to drink
+targetWords: I want (m) ; chicken ; fish ; rice ; water ; juice

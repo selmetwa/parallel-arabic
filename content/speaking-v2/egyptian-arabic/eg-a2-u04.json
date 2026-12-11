@@ -1,0 +1,969 @@
+{
+	"roles": {
+		"a": "Coach Tarek",
+		"b": "You (assistant coach)"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Warm-up",
+			"targetWords": [
+				"Run! (masculine singular)",
+				"Run! (feminine singular)",
+				"Run! (plural)",
+				"Play! (masculine singular)"
+			],
+			"lines": [
+				{
+					"arabic": "قول لعمر يجري",
+					"arabicTashkeel": "قُول لِعُمَر يِجْرِي",
+					"english": "Tell Omar to run.",
+					"transliteration": "'ool li-'omar yigri",
+					"wordAlignments": [
+						{
+							"arabic": "قول",
+							"english": "tell",
+							"transliteration": "'ool"
+						},
+						{
+							"arabic": "لعمر",
+							"english": "Omar",
+							"transliteration": "li-'omar"
+						},
+						{
+							"arabic": "يجري",
+							"english": "to run",
+							"transliteration": "yigri"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "يا عمر اجري",
+					"arabicTashkeel": "يَا عُمَر اِجْرِي",
+					"english": "Omar, run!",
+					"transliteration": "ya 'omar igri",
+					"wordAlignments": [
+						{
+							"arabic": "يا",
+							"english": "(calling)",
+							"transliteration": "ya"
+						},
+						{
+							"arabic": "عمر",
+							"english": "Omar",
+							"transliteration": "'omar"
+						},
+						{
+							"arabic": "اجري",
+							"english": "run",
+							"transliteration": "igri"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Run! (masculine singular)"
+					]
+				},
+				{
+					"arabic": "وليلى كمان",
+					"arabicTashkeel": "وِلَيْلَى كَمَان",
+					"english": "And Laila too.",
+					"transliteration": "w-layla kamaan",
+					"wordAlignments": [
+						{
+							"arabic": "وليلى",
+							"english": "and Laila",
+							"transliteration": "w-layla"
+						},
+						{
+							"arabic": "كمان",
+							"english": "too",
+							"transliteration": "kamaan"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "يا ليلى اجري",
+					"arabicTashkeel": "يَا لَيْلَى اِجْرِي",
+					"english": "Laila, run!",
+					"transliteration": "ya layla igri",
+					"wordAlignments": [
+						{
+							"arabic": "يا",
+							"english": "(calling)",
+							"transliteration": "ya"
+						},
+						{
+							"arabic": "ليلى",
+							"english": "Laila",
+							"transliteration": "layla"
+						},
+						{
+							"arabic": "اجري",
+							"english": "run (f)",
+							"transliteration": "igri"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Run! (feminine singular)"
+					]
+				},
+				{
+					"arabic": "دلوقتي الكل",
+					"arabicTashkeel": "دِلْوَقْتِي الْكُلّ",
+					"english": "Now everyone.",
+					"transliteration": "dilwa'ti il-kull",
+					"wordAlignments": [
+						{
+							"arabic": "دلوقتي",
+							"english": "now",
+							"transliteration": "dilwa'ti"
+						},
+						{
+							"arabic": "الكل",
+							"english": "everyone",
+							"transliteration": "il-kull"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "يلا اجروا كلكوا",
+					"arabicTashkeel": "يَلَّا اِجْرُوا كُلُّكُوا",
+					"english": "Come on, everyone run!",
+					"transliteration": "yalla igru kulluku",
+					"wordAlignments": [
+						{
+							"arabic": "يلا",
+							"english": "come on",
+							"transliteration": "yalla"
+						},
+						{
+							"arabic": "اجروا",
+							"english": "run (pl)",
+							"transliteration": "igru"
+						},
+						{
+							"arabic": "كلكوا",
+							"english": "all of you",
+							"transliteration": "kulluku"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Run! (plural)"
+					]
+				},
+				{
+					"arabic": "عمر عايز الكورة",
+					"arabicTashkeel": "عُمَر عَايِز الْكُورَة",
+					"english": "Omar wants the ball.",
+					"transliteration": "'omar 'aayiz il-kora",
+					"wordAlignments": [
+						{
+							"arabic": "عمر",
+							"english": "Omar",
+							"transliteration": "'omar"
+						},
+						{
+							"arabic": "عايز",
+							"english": "wants",
+							"transliteration": "'aayiz"
+						},
+						{
+							"arabic": "الكورة",
+							"english": "the ball",
+							"transliteration": "il-kora"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "ماشي يا عمر العب",
+					"arabicTashkeel": "مَاشِي يَا عُمَر اِلْعَب",
+					"english": "OK Omar, play!",
+					"transliteration": "maashi ya 'omar il'ab",
+					"wordAlignments": [
+						{
+							"arabic": "ماشي",
+							"english": "OK",
+							"transliteration": "maashi"
+						},
+						{
+							"arabic": "يا",
+							"english": "(calling)",
+							"transliteration": "ya"
+						},
+						{
+							"arabic": "عمر",
+							"english": "Omar",
+							"transliteration": "'omar"
+						},
+						{
+							"arabic": "العب",
+							"english": "play",
+							"transliteration": "il'ab"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Play! (masculine singular)"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Who does the coach mention first?",
+				"options": [
+					"Laila",
+					"Omar",
+					"Everyone",
+					"The coach"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Careful!",
+			"targetWords": [
+				"Play! (plural)",
+				"Watch out! / Be careful! (masculine singular)",
+				"Watch out! / Be careful! (plural)",
+				"Stand here! (masculine singular)"
+			],
+			"lines": [
+				{
+					"arabic": "يا ولاد العبوا",
+					"arabicTashkeel": "يَا وِلَاد اِلْعَبُوا",
+					"english": "Kids, play!",
+					"transliteration": "ya wilaad il'abu",
+					"wordAlignments": [
+						{
+							"arabic": "يا",
+							"english": "(calling)",
+							"transliteration": "ya"
+						},
+						{
+							"arabic": "ولاد",
+							"english": "kids",
+							"transliteration": "wilaad"
+						},
+						{
+							"arabic": "العبوا",
+							"english": "play (pl)",
+							"transliteration": "il'abu"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Play! (plural)"
+					]
+				},
+				{
+					"arabic": "خلي بالك الكورة",
+					"arabicTashkeel": "خَلِّي بَالَك الْكُورَة",
+					"english": "Watch out, the ball!",
+					"transliteration": "khalli baalak il-kora",
+					"wordAlignments": [
+						{
+							"arabic": "خلي",
+							"english": "keep",
+							"transliteration": "khalli"
+						},
+						{
+							"arabic": "بالك",
+							"english": "your mind",
+							"transliteration": "baalak"
+						},
+						{
+							"arabic": "الكورة",
+							"english": "the ball",
+							"transliteration": "il-kora"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Watch out! / Be careful! (masculine singular)"
+					]
+				},
+				{
+					"arabic": "يا ولاد خلي بالكوا",
+					"arabicTashkeel": "يَا وِلَاد خَلِّي بَالْكُوا",
+					"english": "Kids, be careful!",
+					"transliteration": "ya wilaad khalli balku",
+					"wordAlignments": [
+						{
+							"arabic": "يا",
+							"english": "(calling)",
+							"transliteration": "ya"
+						},
+						{
+							"arabic": "ولاد",
+							"english": "kids",
+							"transliteration": "wilaad"
+						},
+						{
+							"arabic": "خلي",
+							"english": "keep",
+							"transliteration": "khalli"
+						},
+						{
+							"arabic": "بالكوا",
+							"english": "your minds",
+							"transliteration": "balku"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Watch out! / Be careful! (plural)"
+					]
+				},
+				{
+					"arabic": "عمر واقف غلط",
+					"arabicTashkeel": "عُمَر وَاقِف غَلَط",
+					"english": "Omar is standing in the wrong place.",
+					"transliteration": "'omar waa'if ghalat",
+					"wordAlignments": [
+						{
+							"arabic": "عمر",
+							"english": "Omar",
+							"transliteration": "'omar"
+						},
+						{
+							"arabic": "واقف",
+							"english": "standing",
+							"transliteration": "waa'if"
+						},
+						{
+							"arabic": "غلط",
+							"english": "wrong",
+							"transliteration": "ghalat"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "يا عمر اقف هنا",
+					"arabicTashkeel": "يَا عُمَر اُقَف هِنَا",
+					"english": "Omar, stand here!",
+					"transliteration": "ya 'omar 'uf hina",
+					"wordAlignments": [
+						{
+							"arabic": "يا",
+							"english": "(calling)",
+							"transliteration": "ya"
+						},
+						{
+							"arabic": "عمر",
+							"english": "Omar",
+							"transliteration": "'omar"
+						},
+						{
+							"arabic": "اقف",
+							"english": "stand",
+							"transliteration": "'uf"
+						},
+						{
+							"arabic": "هنا",
+							"english": "here",
+							"transliteration": "hina"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Stand here! (masculine singular)"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What's wrong with Omar?",
+				"options": [
+					"He's tired",
+					"He's in the wrong place",
+					"He lost the ball",
+					"He's late"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "End of practice",
+			"targetWords": [
+				"Stand here! (feminine singular)",
+				"Stand here! (plural)",
+				"Walk! / Go! (masculine singular)",
+				"Walk! / Go! (plural)"
+			],
+			"lines": [
+				{
+					"arabic": "يا ليلى اقفي هنا",
+					"arabicTashkeel": "يَا لَيْلَى اُقْفِي هِنَا",
+					"english": "Laila, stand here!",
+					"transliteration": "ya layla 'ufi hina",
+					"wordAlignments": [
+						{
+							"arabic": "يا",
+							"english": "(calling)",
+							"transliteration": "ya"
+						},
+						{
+							"arabic": "ليلى",
+							"english": "Laila",
+							"transliteration": "layla"
+						},
+						{
+							"arabic": "اقفي",
+							"english": "stand (f)",
+							"transliteration": "'ufi"
+						},
+						{
+							"arabic": "هنا",
+							"english": "here",
+							"transliteration": "hina"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Stand here! (feminine singular)"
+					]
+				},
+				{
+					"arabic": "والولاد؟",
+					"arabicTashkeel": "وِالْوِلَاد؟",
+					"english": "And the boys?",
+					"transliteration": "wil-wilaad?",
+					"wordAlignments": [
+						{
+							"arabic": "والولاد؟",
+							"english": "and the boys",
+							"transliteration": "wil-wilaad?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "يا ولاد اقفوا هنا",
+					"arabicTashkeel": "يَا وِلَاد اُقْفُوا هِنَا",
+					"english": "Boys, stand here!",
+					"transliteration": "ya wilaad 'ufu hina",
+					"wordAlignments": [
+						{
+							"arabic": "يا",
+							"english": "(calling)",
+							"transliteration": "ya"
+						},
+						{
+							"arabic": "ولاد",
+							"english": "boys",
+							"transliteration": "wilaad"
+						},
+						{
+							"arabic": "اقفوا",
+							"english": "stand (pl)",
+							"transliteration": "'ufu"
+						},
+						{
+							"arabic": "هنا",
+							"english": "here",
+							"transliteration": "hina"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Stand here! (plural)"
+					]
+				},
+				{
+					"arabic": "التمرين خلص يا عمر امشي",
+					"arabicTashkeel": "التَّمْرِين خِلِص يَا عُمَر اِمْشِي",
+					"english": "Practice is over. Omar, off you go!",
+					"transliteration": "it-tamreen khilis ya 'omar imshi",
+					"wordAlignments": [
+						{
+							"arabic": "التمرين",
+							"english": "practice",
+							"transliteration": "it-tamreen"
+						},
+						{
+							"arabic": "خلص",
+							"english": "is over",
+							"transliteration": "khilis"
+						},
+						{
+							"arabic": "يا",
+							"english": "(calling)",
+							"transliteration": "ya"
+						},
+						{
+							"arabic": "عمر",
+							"english": "Omar",
+							"transliteration": "'omar"
+						},
+						{
+							"arabic": "امشي",
+							"english": "go",
+							"transliteration": "imshi"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Walk! / Go! (masculine singular)"
+					]
+				},
+				{
+					"arabic": "يلا امشوا على البيت",
+					"arabicTashkeel": "يَلَّا اِمْشُوا عَلَى الْبِيت",
+					"english": "Come on, everyone go home!",
+					"transliteration": "yalla imshu 'ala il-beet",
+					"wordAlignments": [
+						{
+							"arabic": "يلا",
+							"english": "come on",
+							"transliteration": "yalla"
+						},
+						{
+							"arabic": "امشوا",
+							"english": "go (pl)",
+							"transliteration": "imshu"
+						},
+						{
+							"arabic": "على",
+							"english": "to",
+							"transliteration": "'ala"
+						},
+						{
+							"arabic": "البيت",
+							"english": "home",
+							"transliteration": "il-beet"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Walk! / Go! (plural)"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What happens at the end?",
+				"options": [
+					"They run again",
+					"They play a match",
+					"Everyone goes home",
+					"They stand still"
+				],
+				"correctIndex": 2
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"Run! (masculine singular)"
+			],
+			"targetWords": [
+				"Run! (masculine singular)"
+			],
+			"prompt": {
+				"arabic": "عمر بطيء",
+				"arabicTashkeel": "عُمَر بَطِيء",
+				"english": "Omar is slow.",
+				"transliteration": "'omar bati'",
+				"wordAlignments": [
+					{
+						"arabic": "عمر",
+						"english": "Omar",
+						"transliteration": "'omar"
+					},
+					{
+						"arabic": "بطيء",
+						"english": "slow",
+						"transliteration": "bati'"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "يا عمر اجري",
+				"arabicTashkeel": "يَا عُمَر اِجْرِي",
+				"english": "Omar, run!",
+				"transliteration": "ya 'omar igri",
+				"wordAlignments": [
+					{
+						"arabic": "يا",
+						"english": "(calling)",
+						"transliteration": "ya"
+					},
+					{
+						"arabic": "عمر",
+						"english": "Omar",
+						"transliteration": "'omar"
+					},
+					{
+						"arabic": "اجري",
+						"english": "run",
+						"transliteration": "igri"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Run! (feminine singular)"
+			],
+			"targetWords": [
+				"Run! (feminine singular)"
+			],
+			"prompt": {
+				"arabic": "ليلى واقفة",
+				"arabicTashkeel": "لَيْلَى وَاقْفَة",
+				"english": "Laila is standing still.",
+				"transliteration": "layla waa'fa",
+				"wordAlignments": [
+					{
+						"arabic": "ليلى",
+						"english": "Laila",
+						"transliteration": "layla"
+					},
+					{
+						"arabic": "واقفة",
+						"english": "standing (f)",
+						"transliteration": "waa'fa"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "يا ليلى اجري",
+				"arabicTashkeel": "يَا لَيْلَى اِجْرِي",
+				"english": "Laila, run!",
+				"transliteration": "ya layla igri",
+				"wordAlignments": [
+					{
+						"arabic": "يا",
+						"english": "(calling)",
+						"transliteration": "ya"
+					},
+					{
+						"arabic": "ليلى",
+						"english": "Laila",
+						"transliteration": "layla"
+					},
+					{
+						"arabic": "اجري",
+						"english": "run (f)",
+						"transliteration": "igri"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Run! (plural)"
+			],
+			"targetWords": [
+				"Run! (plural)"
+			],
+			"prompt": {
+				"arabic": "الولاد واقفين",
+				"arabicTashkeel": "الْوِلَاد وَاقْفِين",
+				"english": "The kids are standing around.",
+				"transliteration": "il-wilaad waa'feen",
+				"wordAlignments": [
+					{
+						"arabic": "الولاد",
+						"english": "the kids",
+						"transliteration": "il-wilaad"
+					},
+					{
+						"arabic": "واقفين",
+						"english": "standing",
+						"transliteration": "waa'feen"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "يا ولاد اجروا",
+				"arabicTashkeel": "يَا وِلَاد اِجْرُوا",
+				"english": "Kids, run!",
+				"transliteration": "ya wilaad igru",
+				"wordAlignments": [
+					{
+						"arabic": "يا",
+						"english": "(calling)",
+						"transliteration": "ya"
+					},
+					{
+						"arabic": "ولاد",
+						"english": "kids",
+						"transliteration": "wilaad"
+					},
+					{
+						"arabic": "اجروا",
+						"english": "run (pl)",
+						"transliteration": "igru"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Play! (masculine singular)"
+			],
+			"targetWords": [
+				"Play! (masculine singular)"
+			],
+			"prompt": {
+				"arabic": "ممكن ألعب؟",
+				"arabicTashkeel": "مُمْكِن أَلْعَب؟",
+				"english": "Can I play?",
+				"transliteration": "mumkin al'ab?",
+				"wordAlignments": [
+					{
+						"arabic": "ممكن",
+						"english": "can",
+						"transliteration": "mumkin"
+					},
+					{
+						"arabic": "ألعب؟",
+						"english": "I play",
+						"transliteration": "al'ab?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه العب",
+				"arabicTashkeel": "أَيْوَه اِلْعَب",
+				"english": "Yes, play!",
+				"transliteration": "aywa il'ab",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "العب",
+						"english": "play",
+						"transliteration": "il'ab"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Watch out! / Be careful! (plural)"
+			],
+			"targetWords": [
+				"Watch out! / Be careful! (plural)"
+			],
+			"prompt": {
+				"arabic": "فيه عربية جاية",
+				"arabicTashkeel": "فِيه عَرَبِيَّة جَايَّة",
+				"english": "There's a car coming!",
+				"transliteration": "fih 'arabiyya gayya",
+				"wordAlignments": [
+					{
+						"arabic": "فيه",
+						"english": "there's",
+						"transliteration": "fih"
+					},
+					{
+						"arabic": "عربية",
+						"english": "a car",
+						"transliteration": "'arabiyya"
+					},
+					{
+						"arabic": "جاية",
+						"english": "coming",
+						"transliteration": "gayya"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "يا ولاد خلي بالكوا",
+				"arabicTashkeel": "يَا وِلَاد خَلِّي بَالْكُوا",
+				"english": "Kids, watch out!",
+				"transliteration": "ya wilaad khalli balku",
+				"wordAlignments": [
+					{
+						"arabic": "يا",
+						"english": "(calling)",
+						"transliteration": "ya"
+					},
+					{
+						"arabic": "ولاد",
+						"english": "kids",
+						"transliteration": "wilaad"
+					},
+					{
+						"arabic": "خلي",
+						"english": "keep",
+						"transliteration": "khalli"
+					},
+					{
+						"arabic": "بالكوا",
+						"english": "your minds",
+						"transliteration": "balku"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Stand here! (masculine singular)"
+			],
+			"targetWords": [
+				"Stand here! (masculine singular)"
+			],
+			"prompt": {
+				"arabic": "أقف فين؟",
+				"arabicTashkeel": "أُقَف فِين؟",
+				"english": "Where should I stand?",
+				"transliteration": "a'af feen?",
+				"wordAlignments": [
+					{
+						"arabic": "أقف",
+						"english": "I stand",
+						"transliteration": "a'af"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "اقف هنا",
+				"arabicTashkeel": "اُقَف هِنَا",
+				"english": "Stand here!",
+				"transliteration": "'uf hina",
+				"wordAlignments": [
+					{
+						"arabic": "اقف",
+						"english": "stand",
+						"transliteration": "'uf"
+					},
+					{
+						"arabic": "هنا",
+						"english": "here",
+						"transliteration": "hina"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Stand here! (plural)"
+			],
+			"targetWords": [
+				"Stand here! (plural)"
+			],
+			"prompt": {
+				"arabic": "نقف فين؟",
+				"arabicTashkeel": "نُقَف فِين؟",
+				"english": "Where do we stand?",
+				"transliteration": "nu'af feen?",
+				"wordAlignments": [
+					{
+						"arabic": "نقف",
+						"english": "we stand",
+						"transliteration": "nu'af"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "اقفوا هنا",
+				"arabicTashkeel": "اُقْفُوا هِنَا",
+				"english": "Stand here!",
+				"transliteration": "'ufu hina",
+				"wordAlignments": [
+					{
+						"arabic": "اقفوا",
+						"english": "stand (pl)",
+						"transliteration": "'ufu"
+					},
+					{
+						"arabic": "هنا",
+						"english": "here",
+						"transliteration": "hina"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Walk! / Go! (plural)"
+			],
+			"targetWords": [
+				"Walk! / Go! (plural)"
+			],
+			"prompt": {
+				"arabic": "خلصنا",
+				"arabicTashkeel": "خَلَّصْنَا",
+				"english": "We're done.",
+				"transliteration": "khallasna",
+				"wordAlignments": [
+					{
+						"arabic": "خلصنا",
+						"english": "we're done",
+						"transliteration": "khallasna"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ماشي امشوا",
+				"arabicTashkeel": "مَاشِي اِمْشُوا",
+				"english": "OK, off you go!",
+				"transliteration": "maashi imshu",
+				"wordAlignments": [
+					{
+						"arabic": "ماشي",
+						"english": "OK",
+						"transliteration": "maashi"
+					},
+					{
+						"arabic": "امشوا",
+						"english": "go (pl)",
+						"transliteration": "imshu"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're helping Coach Tarek run a kids' football practice at a club in Heliopolis. He wants you to direct the kids.",
+		"studentRole": "an assistant coach",
+		"otherRole": "Coach Tarek, who tells you what's happening on the pitch",
+		"goalEnglish": "Give the kids clear instructions during practice.",
+		"missions": [
+			"Tell one child what to do",
+			"Tell the whole group what to do"
+		],
+		"targetWords": [
+			"Run! (plural)",
+			"Play! (plural)",
+			"Stand here! (masculine singular)",
+			"Watch out! / Be careful! (plural)"
+		]
+	}
+}

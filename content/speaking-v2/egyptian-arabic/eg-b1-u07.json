@@ -1,0 +1,1067 @@
+{
+	"roles": {
+		"a": "Youssef (a coworker)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Prayer and fasting",
+			"targetWords": [
+				"prayer",
+				"he prays",
+				"he fasts",
+				"fasting"
+			],
+			"lines": [
+				{
+					"arabic": "أحمد فين؟",
+					"arabicTashkeel": "أَحْمَد فِين؟",
+					"english": "Where's Ahmed?",
+					"transliteration": "ahmad feen?",
+					"wordAlignments": [
+						{
+							"arabic": "أحمد",
+							"english": "Ahmed",
+							"transliteration": "ahmad"
+						},
+						{
+							"arabic": "فين؟",
+							"english": "where",
+							"transliteration": "feen?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": []
+				},
+				{
+					"arabic": "راح الصلاة بيصلي الضهر",
+					"arabicTashkeel": "رَاح الصَّلَاة بِيْصَلِّي الضُّهْر",
+					"english": "He went to pray. He prays the noon prayer.",
+					"transliteration": "raah is-salaah biysalli id-duhr",
+					"wordAlignments": [
+						{
+							"arabic": "راح",
+							"english": "he went",
+							"transliteration": "raah"
+						},
+						{
+							"arabic": "الصلاة",
+							"english": "to the prayer",
+							"transliteration": "is-salaah"
+						},
+						{
+							"arabic": "بيصلي",
+							"english": "he prays",
+							"transliteration": "biysalli"
+						},
+						{
+							"arabic": "الضهر",
+							"english": "the noon prayer",
+							"transliteration": "id-duhr"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"prayer",
+						"he prays"
+					]
+				},
+				{
+					"arabic": "وفي رمضان بيصوم؟",
+					"arabicTashkeel": "وِفِي رَمَضَان بِيْصُوم؟",
+					"english": "And in Ramadan, does he fast?",
+					"transliteration": "w-fi ramadaan biysoom?",
+					"wordAlignments": [
+						{
+							"arabic": "وفي",
+							"english": "and in",
+							"transliteration": "w-fi"
+						},
+						{
+							"arabic": "رمضان",
+							"english": "Ramadan",
+							"transliteration": "ramadaan"
+						},
+						{
+							"arabic": "بيصوم؟",
+							"english": "does he fast",
+							"transliteration": "biysoom?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"he fasts"
+					]
+				},
+				{
+					"arabic": "أيوه الصوم في رمضان مهم بالنسباله",
+					"arabicTashkeel": "أَيْوَه الصُّوم فِي رَمَضَان مُهِمّ بِالنِّسْبَالُه",
+					"english": "Yes, fasting in Ramadan is important to him.",
+					"transliteration": "aywa is-soom fi ramadaan muhimm bin-nisbaalu",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "الصوم",
+							"english": "fasting",
+							"transliteration": "is-soom"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "رمضان",
+							"english": "Ramadan",
+							"transliteration": "ramadaan"
+						},
+						{
+							"arabic": "مهم",
+							"english": "important",
+							"transliteration": "muhimm"
+						},
+						{
+							"arabic": "بالنسباله",
+							"english": "for him",
+							"transliteration": "bin-nisbaalu"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"fasting"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where did Ahmed go?",
+				"options": [
+					"Home",
+					"To pray",
+					"To lunch",
+					"To a meeting"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Pillars",
+			"targetWords": [
+				"zakat (charity)",
+				"Hajj (pilgrimage)",
+				"Umrah (minor pilgrimage)",
+				"worship"
+			],
+			"lines": [
+				{
+					"arabic": "والزكاة؟ زي الصدقة؟",
+					"arabicTashkeel": "وِالزَّكَاة؟ زَيّ الصَّدَقَة؟",
+					"english": "And zakat? Is it like charity?",
+					"transliteration": "wiz-zakaah? zayy is-sada'a?",
+					"wordAlignments": [
+						{
+							"arabic": "والزكاة؟",
+							"english": "and zakat",
+							"transliteration": "wiz-zakaah?"
+						},
+						{
+							"arabic": "زي",
+							"english": "like",
+							"transliteration": "zayy"
+						},
+						{
+							"arabic": "الصدقة؟",
+							"english": "charity",
+							"transliteration": "is-sada'a?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"zakat (charity)"
+					]
+				},
+				{
+					"arabic": "أيوه فلوس للفقرا وأبوه عمل الحج السنة اللي فاتت",
+					"arabicTashkeel": "أَيْوَه فُلُوس لِلْفُقَرَا وِأَبُوه عَمَل الْحَجّ السَّنَة اللِّي فَاتِت",
+					"english": "Yes, it's money for the poor. And his father did the Hajj last year.",
+					"transliteration": "aywa filoos lil-fu'ara w-aboo 'amal il-hagg is-sana illi faatit",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "فلوس",
+							"english": "money",
+							"transliteration": "filoos"
+						},
+						{
+							"arabic": "للفقرا",
+							"english": "for the poor",
+							"transliteration": "lil-fu'ara"
+						},
+						{
+							"arabic": "وأبوه",
+							"english": "and his father",
+							"transliteration": "w-aboo"
+						},
+						{
+							"arabic": "عمل",
+							"english": "did",
+							"transliteration": "'amal"
+						},
+						{
+							"arabic": "الحج",
+							"english": "the Hajj",
+							"transliteration": "il-hagg"
+						},
+						{
+							"arabic": "السنة",
+							"english": "the year",
+							"transliteration": "is-sana"
+						},
+						{
+							"arabic": "اللي",
+							"english": "that",
+							"transliteration": "illi"
+						},
+						{
+							"arabic": "فاتت",
+							"english": "passed",
+							"transliteration": "faatit"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Hajj (pilgrimage)"
+					]
+				},
+				{
+					"arabic": "والعمرة؟ مختلفة؟",
+					"arabicTashkeel": "وِالْعُمْرَة؟ مُخْتَلْفَة؟",
+					"english": "And Umrah? Is it different?",
+					"transliteration": "wil-'umra? mukhtalfa?",
+					"wordAlignments": [
+						{
+							"arabic": "والعمرة؟",
+							"english": "and Umrah",
+							"transliteration": "wil-'umra?"
+						},
+						{
+							"arabic": "مختلفة؟",
+							"english": "different",
+							"transliteration": "mukhtalfa?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Umrah (minor pilgrimage)"
+					]
+				},
+				{
+					"arabic": "العمرة أصغر في أي وقت كله عبادة",
+					"arabicTashkeel": "الْعُمْرَة أَصْغَر فِي أَيّ وَقْت كُلُّه عِبَادَة",
+					"english": "Umrah is smaller, at any time of year. It's all worship.",
+					"transliteration": "il-'umra asghar fi ayy wa't kullu 'ibaada",
+					"wordAlignments": [
+						{
+							"arabic": "العمرة",
+							"english": "Umrah",
+							"transliteration": "il-'umra"
+						},
+						{
+							"arabic": "أصغر",
+							"english": "smaller",
+							"transliteration": "asghar"
+						},
+						{
+							"arabic": "في",
+							"english": "at",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "أي",
+							"english": "any",
+							"transliteration": "ayy"
+						},
+						{
+							"arabic": "وقت",
+							"english": "time",
+							"transliteration": "wa't"
+						},
+						{
+							"arabic": "كله",
+							"english": "all of it",
+							"transliteration": "kullu"
+						},
+						{
+							"arabic": "عبادة",
+							"english": "worship",
+							"transliteration": "'ibaada"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Umrah (minor pilgrimage)",
+						"worship"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Who did the Hajj last year?",
+				"options": [
+					"Youssef",
+					"Ahmed",
+					"Ahmed's father",
+					"Nobody"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "One street, two faiths",
+			"targetWords": [
+				"religion",
+				"church",
+				"mosque",
+				"holiday/feast"
+			],
+			"lines": [
+				{
+					"arabic": "وانت يا يوسف دينك إيه؟",
+					"arabicTashkeel": "وِانْتَ يَا يُوسِف دِينَك إِيه؟",
+					"english": "And you, Youssef? What's your religion?",
+					"transliteration": "w-inta ya yoosif deenak eh?",
+					"wordAlignments": [
+						{
+							"arabic": "وانت",
+							"english": "and you",
+							"transliteration": "w-inta"
+						},
+						{
+							"arabic": "يا",
+							"english": "(calling)",
+							"transliteration": "ya"
+						},
+						{
+							"arabic": "يوسف",
+							"english": "Youssef",
+							"transliteration": "yoosif"
+						},
+						{
+							"arabic": "دينك",
+							"english": "your religion",
+							"transliteration": "deenak"
+						},
+						{
+							"arabic": "إيه؟",
+							"english": "what",
+							"transliteration": "eh?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"religion"
+					]
+				},
+				{
+					"arabic": "أنا مسيحي بروح الكنيسة يوم الحد",
+					"arabicTashkeel": "أَنَا مَسِيحِي بَرُوح الْكِنِيسَة يُوم الْحَدّ",
+					"english": "I'm Christian. I go to church on Sunday.",
+					"transliteration": "ana maseehi barooh il-kineesa yoom il-hadd",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "مسيحي",
+							"english": "Christian",
+							"transliteration": "maseehi"
+						},
+						{
+							"arabic": "بروح",
+							"english": "I go",
+							"transliteration": "barooh"
+						},
+						{
+							"arabic": "الكنيسة",
+							"english": "to church",
+							"transliteration": "il-kineesa"
+						},
+						{
+							"arabic": "يوم",
+							"english": "on",
+							"transliteration": "yoom"
+						},
+						{
+							"arabic": "الحد",
+							"english": "Sunday",
+							"transliteration": "il-hadd"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"church"
+					]
+				},
+				{
+					"arabic": "وفي شارعنا المسجد والكنيسة جنب بعض",
+					"arabicTashkeel": "وِفِي شَارِعْنَا الْمَسْجِد وِالْكِنِيسَة جَنْب بَعْض",
+					"english": "And on our street the mosque and the church are next to each other.",
+					"transliteration": "w-fi shaari'na il-masgid wil-kineesa gamb ba'd",
+					"wordAlignments": [
+						{
+							"arabic": "وفي",
+							"english": "and on",
+							"transliteration": "w-fi"
+						},
+						{
+							"arabic": "شارعنا",
+							"english": "our street",
+							"transliteration": "shaari'na"
+						},
+						{
+							"arabic": "المسجد",
+							"english": "the mosque",
+							"transliteration": "il-masgid"
+						},
+						{
+							"arabic": "والكنيسة",
+							"english": "and the church",
+							"transliteration": "wil-kineesa"
+						},
+						{
+							"arabic": "جنب",
+							"english": "next to",
+							"transliteration": "gamb"
+						},
+						{
+							"arabic": "بعض",
+							"english": "each other",
+							"transliteration": "ba'd"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"mosque",
+						"church"
+					]
+				},
+				{
+					"arabic": "أيوه وكل عيد بنحتفل سوا",
+					"arabicTashkeel": "أَيْوَه وِكُلّ عِيد بِنِحْتِفِل سَوَا",
+					"english": "Yes, and we celebrate every feast together.",
+					"transliteration": "aywa w-kull 'eed binihtifil sawa",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "وكل",
+							"english": "and every",
+							"transliteration": "w-kull"
+						},
+						{
+							"arabic": "عيد",
+							"english": "feast",
+							"transliteration": "'eed"
+						},
+						{
+							"arabic": "بنحتفل",
+							"english": "we celebrate",
+							"transliteration": "binihtifil"
+						},
+						{
+							"arabic": "سوا",
+							"english": "together",
+							"transliteration": "sawa"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"holiday/feast"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "When does Youssef go to church?",
+				"options": [
+					"Friday",
+					"Saturday",
+					"Sunday",
+					"Every day"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Christmas",
+			"targetWords": [
+				"he celebrates",
+				"rituals"
+			],
+			"lines": [
+				{
+					"arabic": "عيلتك بتحتفل بالكريسماس إزاي؟",
+					"arabicTashkeel": "عِيلْتَك بِتِحْتِفِل بِالْكْرِيسْمَاس إِزَّاي؟",
+					"english": "How does your family celebrate Christmas?",
+					"transliteration": "'eeltak bitihtifil bil-krismas izzaay?",
+					"wordAlignments": [
+						{
+							"arabic": "عيلتك",
+							"english": "your family",
+							"transliteration": "'eeltak"
+						},
+						{
+							"arabic": "بتحتفل",
+							"english": "celebrates",
+							"transliteration": "bitihtifil"
+						},
+						{
+							"arabic": "بالكريسماس",
+							"english": "Christmas",
+							"transliteration": "bil-krismas"
+						},
+						{
+							"arabic": "إزاي؟",
+							"english": "how",
+							"transliteration": "izzaay?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"he celebrates"
+					]
+				},
+				{
+					"arabic": "أبويا بيحتفل بغدا كبير وفيه طقوس في الكنيسة بالليل",
+					"arabicTashkeel": "أَبُويَا بِيِحْتِفِل بِغَدَا كْبِير وِفِيه طُقُوس فِي الْكِنِيسَة بِاللِّيل",
+					"english": "My father celebrates with a big lunch, and there are church rituals at night.",
+					"transliteration": "abooya biyihtifil bi-ghada kbeer w-fih tu'oos fi il-kineesa bil-leel",
+					"wordAlignments": [
+						{
+							"arabic": "أبويا",
+							"english": "my father",
+							"transliteration": "abooya"
+						},
+						{
+							"arabic": "بيحتفل",
+							"english": "celebrates",
+							"transliteration": "biyihtifil"
+						},
+						{
+							"arabic": "بغدا",
+							"english": "with a lunch",
+							"transliteration": "bi-ghada"
+						},
+						{
+							"arabic": "كبير",
+							"english": "big",
+							"transliteration": "kbeer"
+						},
+						{
+							"arabic": "وفيه",
+							"english": "and there are",
+							"transliteration": "w-fih"
+						},
+						{
+							"arabic": "طقوس",
+							"english": "rituals",
+							"transliteration": "tu'oos"
+						},
+						{
+							"arabic": "في",
+							"english": "at",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "الكنيسة",
+							"english": "the church",
+							"transliteration": "il-kineesa"
+						},
+						{
+							"arabic": "بالليل",
+							"english": "at night",
+							"transliteration": "bil-leel"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"he celebrates",
+						"rituals"
+					]
+				},
+				{
+					"arabic": "نفسي أشوف الطقوس",
+					"arabicTashkeel": "نِفْسِي أَشُوف الطُّقُوس",
+					"english": "I'd love to see the rituals.",
+					"transliteration": "nifsi ashoof it-tu'oos",
+					"wordAlignments": [
+						{
+							"arabic": "نفسي",
+							"english": "I'd love",
+							"transliteration": "nifsi"
+						},
+						{
+							"arabic": "أشوف",
+							"english": "to see",
+							"transliteration": "ashoof"
+						},
+						{
+							"arabic": "الطقوس",
+							"english": "the rituals",
+							"transliteration": "it-tu'oos"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"rituals"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "When are the church rituals?",
+				"options": [
+					"In the morning",
+					"At lunch",
+					"At night",
+					"At dawn"
+				],
+				"correctIndex": 2
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"he prays"
+			],
+			"targetWords": [
+				"he prays"
+			],
+			"prompt": {
+				"arabic": "أبوك فين؟",
+				"arabicTashkeel": "أَبُوك فِين؟",
+				"english": "Where's your father?",
+				"transliteration": "aboog feen?",
+				"wordAlignments": [
+					{
+						"arabic": "أبوك",
+						"english": "your father",
+						"transliteration": "aboog"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بيصلي",
+				"arabicTashkeel": "بِيْصَلِّي",
+				"english": "He's praying.",
+				"transliteration": "biysalli",
+				"wordAlignments": [
+					{
+						"arabic": "بيصلي",
+						"english": "he's praying",
+						"transliteration": "biysalli"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"prayer"
+			],
+			"targetWords": [
+				"prayer"
+			],
+			"prompt": {
+				"arabic": "الصلاة إمتى؟",
+				"arabicTashkeel": "الصَّلَاة إِمْتَى؟",
+				"english": "When is the prayer?",
+				"transliteration": "is-salaah imta?",
+				"wordAlignments": [
+					{
+						"arabic": "الصلاة",
+						"english": "the prayer",
+						"transliteration": "is-salaah"
+					},
+					{
+						"arabic": "إمتى؟",
+						"english": "when",
+						"transliteration": "imta?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "الصلاة الضهر",
+				"arabicTashkeel": "الصَّلَاة الضُّهْر",
+				"english": "The prayer is at noon.",
+				"transliteration": "is-salaah id-duhr",
+				"wordAlignments": [
+					{
+						"arabic": "الصلاة",
+						"english": "the prayer",
+						"transliteration": "is-salaah"
+					},
+					{
+						"arabic": "الضهر",
+						"english": "at noon",
+						"transliteration": "id-duhr"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"he fasts"
+			],
+			"targetWords": [
+				"he fasts"
+			],
+			"prompt": {
+				"arabic": "هو مش بياكل؟",
+				"arabicTashkeel": "هُوَّ مِش بِيَاكُل؟",
+				"english": "Isn't he eating?",
+				"transliteration": "huwwa mish biyaakul?",
+				"wordAlignments": [
+					{
+						"arabic": "هو",
+						"english": "he",
+						"transliteration": "huwwa"
+					},
+					{
+						"arabic": "مش",
+						"english": "not",
+						"transliteration": "mish"
+					},
+					{
+						"arabic": "بياكل؟",
+						"english": "eating",
+						"transliteration": "biyaakul?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ بيصوم يوم الاتنين",
+				"arabicTashkeel": "لَأ بِيْصُوم يُوم الِاتْنِين",
+				"english": "No, he fasts on Mondays.",
+				"transliteration": "la' biysoom yoom il-itneen",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "بيصوم",
+						"english": "he fasts",
+						"transliteration": "biysoom"
+					},
+					{
+						"arabic": "يوم",
+						"english": "on",
+						"transliteration": "yoom"
+					},
+					{
+						"arabic": "الاتنين",
+						"english": "Monday",
+						"transliteration": "il-itneen"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Hajj (pilgrimage)"
+			],
+			"targetWords": [
+				"Hajj (pilgrimage)"
+			],
+			"prompt": {
+				"arabic": "الحج إمتى؟",
+				"arabicTashkeel": "الْحَجّ إِمْتَى؟",
+				"english": "When is the Hajj?",
+				"transliteration": "il-hagg imta?",
+				"wordAlignments": [
+					{
+						"arabic": "الحج",
+						"english": "the Hajj",
+						"transliteration": "il-hagg"
+					},
+					{
+						"arabic": "إمتى؟",
+						"english": "when",
+						"transliteration": "imta?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "الحج بعد رمضان",
+				"arabicTashkeel": "الْحَجّ بَعْد رَمَضَان",
+				"english": "The Hajj is after Ramadan.",
+				"transliteration": "il-hagg ba'd ramadaan",
+				"wordAlignments": [
+					{
+						"arabic": "الحج",
+						"english": "the Hajj",
+						"transliteration": "il-hagg"
+					},
+					{
+						"arabic": "بعد",
+						"english": "after",
+						"transliteration": "ba'd"
+					},
+					{
+						"arabic": "رمضان",
+						"english": "Ramadan",
+						"transliteration": "ramadaan"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"mosque"
+			],
+			"targetWords": [
+				"church",
+				"mosque"
+			],
+			"prompt": {
+				"arabic": "الكنيسة فين؟",
+				"arabicTashkeel": "الْكِنِيسَة فِين؟",
+				"english": "Where's the church?",
+				"transliteration": "il-kineesa feen?",
+				"wordAlignments": [
+					{
+						"arabic": "الكنيسة",
+						"english": "the church",
+						"transliteration": "il-kineesa"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "جنب المسجد",
+				"arabicTashkeel": "جَنْب الْمَسْجِد",
+				"english": "Next to the mosque.",
+				"transliteration": "gamb il-masgid",
+				"wordAlignments": [
+					{
+						"arabic": "جنب",
+						"english": "next to",
+						"transliteration": "gamb"
+					},
+					{
+						"arabic": "المسجد",
+						"english": "the mosque",
+						"transliteration": "il-masgid"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"holiday/feast"
+			],
+			"targetWords": [
+				"holiday/feast"
+			],
+			"prompt": {
+				"arabic": "العيد إمتى؟",
+				"arabicTashkeel": "الْعِيد إِمْتَى؟",
+				"english": "When is the feast?",
+				"transliteration": "il-'eed imta?",
+				"wordAlignments": [
+					{
+						"arabic": "العيد",
+						"english": "the feast",
+						"transliteration": "il-'eed"
+					},
+					{
+						"arabic": "إمتى؟",
+						"english": "when",
+						"transliteration": "imta?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "العيد الأسبوع الجاي",
+				"arabicTashkeel": "الْعِيد الْأُسْبُوع الْجَايّ",
+				"english": "The feast is next week.",
+				"transliteration": "il-'eed il-usboo' ig-gayy",
+				"wordAlignments": [
+					{
+						"arabic": "العيد",
+						"english": "the feast",
+						"transliteration": "il-'eed"
+					},
+					{
+						"arabic": "الأسبوع",
+						"english": "the week",
+						"transliteration": "il-usboo'"
+					},
+					{
+						"arabic": "الجاي",
+						"english": "next",
+						"transliteration": "ig-gayy"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"he celebrates"
+			],
+			"targetWords": [
+				"he celebrates"
+			],
+			"prompt": {
+				"arabic": "أخوك بيحتفل إزاي؟",
+				"arabicTashkeel": "أَخُوك بِيِحْتِفِل إِزَّاي؟",
+				"english": "How does your brother celebrate?",
+				"transliteration": "akhook biyihtifil izzaay?",
+				"wordAlignments": [
+					{
+						"arabic": "أخوك",
+						"english": "your brother",
+						"transliteration": "akhook"
+					},
+					{
+						"arabic": "بيحتفل",
+						"english": "celebrates",
+						"transliteration": "biyihtifil"
+					},
+					{
+						"arabic": "إزاي؟",
+						"english": "how",
+						"transliteration": "izzaay?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بيحتفل مع العيلة",
+				"arabicTashkeel": "بِيِحْتِفِل مَعَ الْعِيلَة",
+				"english": "He celebrates with the family.",
+				"transliteration": "biyihtifil ma'a il-'eela",
+				"wordAlignments": [
+					{
+						"arabic": "بيحتفل",
+						"english": "he celebrates",
+						"transliteration": "biyihtifil"
+					},
+					{
+						"arabic": "مع",
+						"english": "with",
+						"transliteration": "ma'a"
+					},
+					{
+						"arabic": "العيلة",
+						"english": "the family",
+						"transliteration": "il-'eela"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"zakat (charity)"
+			],
+			"targetWords": [
+				"zakat (charity)"
+			],
+			"prompt": {
+				"arabic": "بتدي فلوس للفقرا؟",
+				"arabicTashkeel": "بِتِدِّي فُلُوس لِلْفُقَرَا؟",
+				"english": "Do you give money to the poor?",
+				"transliteration": "bitiddi filoos lil-fu'ara?",
+				"wordAlignments": [
+					{
+						"arabic": "بتدي",
+						"english": "you give",
+						"transliteration": "bitiddi"
+					},
+					{
+						"arabic": "فلوس",
+						"english": "money",
+						"transliteration": "filoos"
+					},
+					{
+						"arabic": "للفقرا؟",
+						"english": "to the poor",
+						"transliteration": "lil-fu'ara?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه زكاة كل سنة",
+				"arabicTashkeel": "أَيْوَه زَكَاة كُلّ سَنَة",
+				"english": "Yes, zakat every year.",
+				"transliteration": "aywa zakaah kull sana",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "زكاة",
+						"english": "zakat",
+						"transliteration": "zakaah"
+					},
+					{
+						"arabic": "كل",
+						"english": "every",
+						"transliteration": "kull"
+					},
+					{
+						"arabic": "سنة",
+						"english": "year",
+						"transliteration": "sana"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "It's the week before the Eid holiday. Your coworker Youssef is telling you how his neighborhood gets ready for it.",
+		"studentRole": "a curious coworker",
+		"otherRole": "Youssef, a coworker happy to explain",
+		"goalEnglish": "Learn how people celebrate, and share a tradition of your own.",
+		"missions": [
+			"Ask how a feast is celebrated",
+			"Talk about a holiday or tradition from your own country"
+		],
+		"targetWords": [
+			"holiday/feast",
+			"he celebrates",
+			"rituals",
+			"religion"
+		]
+	}
+}

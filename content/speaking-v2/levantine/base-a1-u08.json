@@ -1,0 +1,1015 @@
+{
+	"roles": {
+		"a": "Hala (a shop assistant)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Red or green?",
+			"targetWords": [
+				"red (masculine)",
+				"red (feminine)",
+				"green (masculine)",
+				"green (feminine)"
+			],
+			"lines": [
+				{
+					"arabic": "بدك القميص الأحمر ولا الشنطة الحمرا؟",
+					"arabicTashkeel": "بَدَّك الْقَميص الأَحْمَر وَلّا الشَّنْطَة الْحَمْرا؟",
+					"english": "Do you want the red shirt or the red bag?",
+					"transliteration": "baddak il-amis il-ahmar walla ish-shanta il-hamra?",
+					"wordAlignments": [
+						{
+							"arabic": "بدك",
+							"english": "do you want",
+							"transliteration": "baddak"
+						},
+						{
+							"arabic": "القميص",
+							"english": "the shirt",
+							"transliteration": "il-amis"
+						},
+						{
+							"arabic": "الأحمر",
+							"english": "red (m)",
+							"transliteration": "il-ahmar"
+						},
+						{
+							"arabic": "ولا",
+							"english": "or",
+							"transliteration": "walla"
+						},
+						{
+							"arabic": "الشنطة",
+							"english": "the bag",
+							"transliteration": "ish-shanta"
+						},
+						{
+							"arabic": "الحمرا؟",
+							"english": "red (f)",
+							"transliteration": "il-hamra?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"red (masculine)",
+						"red (feminine)"
+					]
+				},
+				{
+					"arabic": "الشنطة الحمرا في قميص أخضر؟",
+					"arabicTashkeel": "الشَّنْطَة الْحَمْرا في قَميص أَخْضَر؟",
+					"english": "The red bag. Is there a green shirt?",
+					"transliteration": "ish-shanta il-hamra fi amis akhdar?",
+					"wordAlignments": [
+						{
+							"arabic": "الشنطة",
+							"english": "the bag",
+							"transliteration": "ish-shanta"
+						},
+						{
+							"arabic": "الحمرا",
+							"english": "red (f)",
+							"transliteration": "il-hamra"
+						},
+						{
+							"arabic": "في",
+							"english": "is there",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "قميص",
+							"english": "a shirt",
+							"transliteration": "amis"
+						},
+						{
+							"arabic": "أخضر؟",
+							"english": "green (m)",
+							"transliteration": "akhdar?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"red (feminine)",
+						"green (masculine)"
+					]
+				},
+				{
+					"arabic": "إي في أخضر وشنطة خضرا",
+					"arabicTashkeel": "إِي في أَخْضَر وْشَنْطَة خَضْرا",
+					"english": "Yes, and a green bag too.",
+					"transliteration": "ee fi akhdar w-shanta khadra",
+					"wordAlignments": [
+						{
+							"arabic": "إي",
+							"english": "yes",
+							"transliteration": "ee"
+						},
+						{
+							"arabic": "في",
+							"english": "there's",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "أخضر",
+							"english": "green (m)",
+							"transliteration": "akhdar"
+						},
+						{
+							"arabic": "وشنطة",
+							"english": "and a bag",
+							"transliteration": "w-shanta"
+						},
+						{
+							"arabic": "خضرا",
+							"english": "green (f)",
+							"transliteration": "khadra"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"green (masculine)",
+						"green (feminine)"
+					]
+				},
+				{
+					"arabic": "الشنطة الخضرا حلوة",
+					"arabicTashkeel": "الشَّنْطَة الْخَضْرا حِلْوِة",
+					"english": "The green bag is nice!",
+					"transliteration": "ish-shanta il-khadra hilwe",
+					"wordAlignments": [
+						{
+							"arabic": "الشنطة",
+							"english": "the bag",
+							"transliteration": "ish-shanta"
+						},
+						{
+							"arabic": "الخضرا",
+							"english": "green (f)",
+							"transliteration": "il-khadra"
+						},
+						{
+							"arabic": "حلوة",
+							"english": "nice",
+							"transliteration": "hilwe"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"green (feminine)"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does the learner like?",
+				"options": [
+					"The red shirt",
+					"The green bag",
+					"The red bag only",
+					"Nothing"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Blue and yellow",
+			"targetWords": [
+				"blue (masculine)",
+				"blue (feminine)",
+				"yellow (masculine)",
+				"yellow (feminine)"
+			],
+			"lines": [
+				{
+					"arabic": "في قميص أزرق؟",
+					"arabicTashkeel": "في قَميص أَزْرَق؟",
+					"english": "Is there a blue shirt?",
+					"transliteration": "fi amis azra'?",
+					"wordAlignments": [
+						{
+							"arabic": "في",
+							"english": "is there",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "قميص",
+							"english": "a shirt",
+							"transliteration": "amis"
+						},
+						{
+							"arabic": "أزرق؟",
+							"english": "blue (m)",
+							"transliteration": "azra'?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"blue (masculine)"
+					]
+				},
+				{
+					"arabic": "أزرق إي وفسطان أزرق وشنطة زرقا",
+					"arabicTashkeel": "أَزْرَق إِي وْفُسْطان أَزْرَق وْشَنْطَة زَرْقا",
+					"english": "Blue, yes. And a blue dress.",
+					"transliteration": "azra' ee w-fustan azra' w-shanta zar'a",
+					"wordAlignments": [
+						{
+							"arabic": "أزرق",
+							"english": "blue (m)",
+							"transliteration": "azra'"
+						},
+						{
+							"arabic": "إي",
+							"english": "yes",
+							"transliteration": "ee"
+						},
+						{
+							"arabic": "وفسطان",
+							"english": "and a dress",
+							"transliteration": "w-fustan"
+						},
+						{
+							"arabic": "أزرق",
+							"english": "blue",
+							"transliteration": "azra'"
+						},
+						{
+							"arabic": "وشنطة",
+							"english": "and a bag",
+							"transliteration": "w-shanta"
+						},
+						{
+							"arabic": "زرقا",
+							"english": "blue (f)",
+							"transliteration": "zar'a"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"blue (masculine)",
+						"blue (feminine)"
+					]
+				},
+				{
+					"arabic": "وبرنيطة صفرا؟ أو شي أصفر؟",
+					"arabicTashkeel": "وْبُرْنَيْطَة صَفْرا؟ أَوْ شي أَصْفَر؟",
+					"english": "And a yellow hat?",
+					"transliteration": "w-burneita safra? aw shi asfar?",
+					"wordAlignments": [
+						{
+							"arabic": "وبرنيطة",
+							"english": "and a hat",
+							"transliteration": "w-burneita"
+						},
+						{
+							"arabic": "صفرا؟",
+							"english": "yellow (f)",
+							"transliteration": "safra?"
+						},
+						{
+							"arabic": "أو",
+							"english": "or",
+							"transliteration": "aw"
+						},
+						{
+							"arabic": "شي",
+							"english": "something",
+							"transliteration": "shi"
+						},
+						{
+							"arabic": "أصفر؟",
+							"english": "yellow (m)",
+							"transliteration": "asfar?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"yellow (masculine)"
+					]
+				},
+				{
+					"arabic": "صفرا إي الأصفر ماشي هالصيف",
+					"arabicTashkeel": "صَفْرا إِي الأَصْفَر ماشي هالصَّيْف",
+					"english": "Yellow, yes. Yellow is popular this summer.",
+					"transliteration": "safra ee il-asfar mashi has-seif",
+					"wordAlignments": [
+						{
+							"arabic": "صفرا",
+							"english": "yellow (f)",
+							"transliteration": "safra"
+						},
+						{
+							"arabic": "إي",
+							"english": "yes",
+							"transliteration": "ee"
+						},
+						{
+							"arabic": "الأصفر",
+							"english": "yellow (m)",
+							"transliteration": "il-asfar"
+						},
+						{
+							"arabic": "ماشي",
+							"english": "popular",
+							"transliteration": "mashi"
+						},
+						{
+							"arabic": "هالصيف",
+							"english": "this summer",
+							"transliteration": "has-seif"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"yellow (feminine)",
+						"yellow (masculine)"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What colour is popular this summer?",
+				"options": [
+					"Red",
+					"Blue",
+					"Yellow",
+					"Green"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Black and white",
+			"targetWords": [
+				"white (masculine)",
+				"black (masculine)",
+				"black (feminine)",
+				"white (feminine)"
+			],
+			"lines": [
+				{
+					"arabic": "بتحب الأبيض ولا الأسود؟",
+					"arabicTashkeel": "بِتْحِبّ الأَبْيَض وَلّا الأَسْوَد؟",
+					"english": "Do you prefer white or black?",
+					"transliteration": "bithibb il-abyad walla il-aswad?",
+					"wordAlignments": [
+						{
+							"arabic": "بتحب",
+							"english": "do you prefer",
+							"transliteration": "bithibb"
+						},
+						{
+							"arabic": "الأبيض",
+							"english": "white (m)",
+							"transliteration": "il-abyad"
+						},
+						{
+							"arabic": "ولا",
+							"english": "or",
+							"transliteration": "walla"
+						},
+						{
+							"arabic": "الأسود؟",
+							"english": "black (m)",
+							"transliteration": "il-aswad?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"white (masculine)",
+						"black (masculine)"
+					]
+				},
+				{
+					"arabic": "قميص أبيض وشنطة سودا",
+					"arabicTashkeel": "قَميص أَبْيَض وْشَنْطَة سَوْدا",
+					"english": "A white shirt and a black bag.",
+					"transliteration": "amis abyad w-shanta sawda",
+					"wordAlignments": [
+						{
+							"arabic": "قميص",
+							"english": "a shirt",
+							"transliteration": "amis"
+						},
+						{
+							"arabic": "أبيض",
+							"english": "white (m)",
+							"transliteration": "abyad"
+						},
+						{
+							"arabic": "وشنطة",
+							"english": "and a bag",
+							"transliteration": "w-shanta"
+						},
+						{
+							"arabic": "سودا",
+							"english": "black (f)",
+							"transliteration": "sawda"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"white (masculine)",
+						"black (feminine)"
+					]
+				},
+				{
+					"arabic": "وهاي الجاكيت البيضا والكبوت الأسود؟",
+					"arabicTashkeel": "وْهاي الْجاكيت الْبَيْضا وِالْكَبّوت الأَسْوَد؟",
+					"english": "And this white jacket and black coat?",
+					"transliteration": "w-hay ij-jakeit il-beida wil-kabbut il-aswad?",
+					"wordAlignments": [
+						{
+							"arabic": "وهاي",
+							"english": "and this",
+							"transliteration": "w-hay"
+						},
+						{
+							"arabic": "الجاكيت",
+							"english": "jacket",
+							"transliteration": "ij-jakeit"
+						},
+						{
+							"arabic": "البيضا",
+							"english": "white (f)",
+							"transliteration": "il-beida"
+						},
+						{
+							"arabic": "والكبوت",
+							"english": "and the coat",
+							"transliteration": "wil-kabbut"
+						},
+						{
+							"arabic": "الأسود؟",
+							"english": "black (m)",
+							"transliteration": "il-aswad?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"white (feminine)",
+						"black (masculine)"
+					]
+				},
+				{
+					"arabic": "لأ أبيض وأسود بس",
+					"arabicTashkeel": "لأ أَبْيَض وْأَسْوَد بَسّ",
+					"english": "No, white and black only.",
+					"transliteration": "la' abyad w-aswad bass",
+					"wordAlignments": [
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "أبيض",
+							"english": "white",
+							"transliteration": "abyad"
+						},
+						{
+							"arabic": "وأسود",
+							"english": "and black",
+							"transliteration": "w-aswad"
+						},
+						{
+							"arabic": "بس",
+							"english": "only",
+							"transliteration": "bass"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"white (masculine)",
+						"black (masculine)"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What colour bag does the learner choose?",
+				"options": [
+					"White",
+					"Black",
+					"Red",
+					"Blue"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The size",
+			"targetWords": [
+				"big (masculine)",
+				"small (masculine)",
+				"big (feminine)"
+			],
+			"lines": [
+				{
+					"arabic": "كبير ولا صغير؟",
+					"arabicTashkeel": "كْبير وَلّا صْغير؟",
+					"english": "Big or small?",
+					"transliteration": "kbir walla zghir?",
+					"wordAlignments": [
+						{
+							"arabic": "كبير",
+							"english": "big",
+							"transliteration": "kbir"
+						},
+						{
+							"arabic": "ولا",
+							"english": "or",
+							"transliteration": "walla"
+						},
+						{
+							"arabic": "صغير؟",
+							"english": "small",
+							"transliteration": "zghir?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"big (masculine)",
+						"small (masculine)"
+					]
+				},
+				{
+					"arabic": "القميص صغير بدي واحد كبير والشنطة كبيرة",
+					"arabicTashkeel": "الْقَميص صْغير بَدّي واحَد كْبير وِالشَّنْطَة كْبيرِة",
+					"english": "The shirt is small. A big one, please. And the bag, a big one.",
+					"transliteration": "il-amis zghir baddi wahad kbir wish-shanta kbire",
+					"wordAlignments": [
+						{
+							"arabic": "القميص",
+							"english": "the shirt",
+							"transliteration": "il-amis"
+						},
+						{
+							"arabic": "صغير",
+							"english": "small",
+							"transliteration": "zghir"
+						},
+						{
+							"arabic": "بدي",
+							"english": "I want",
+							"transliteration": "baddi"
+						},
+						{
+							"arabic": "واحد",
+							"english": "one",
+							"transliteration": "wahad"
+						},
+						{
+							"arabic": "كبير",
+							"english": "big",
+							"transliteration": "kbir"
+						},
+						{
+							"arabic": "والشنطة",
+							"english": "and the bag",
+							"transliteration": "wish-shanta"
+						},
+						{
+							"arabic": "كبيرة",
+							"english": "big (f)",
+							"transliteration": "kbire"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"small (masculine)",
+						"big (masculine)",
+						"big (feminine)"
+					]
+				},
+				{
+					"arabic": "تفضل قميص كبير وشنطة كبيرة",
+					"arabicTashkeel": "تْفَضَّل قَميص كْبير وْشَنْطَة كْبيرِة",
+					"english": "Here's a big shirt and a big bag.",
+					"transliteration": "tfaddal amis kbir w-shanta kbire",
+					"wordAlignments": [
+						{
+							"arabic": "تفضل",
+							"english": "here's",
+							"transliteration": "tfaddal"
+						},
+						{
+							"arabic": "قميص",
+							"english": "a shirt",
+							"transliteration": "amis"
+						},
+						{
+							"arabic": "كبير",
+							"english": "big",
+							"transliteration": "kbir"
+						},
+						{
+							"arabic": "وشنطة",
+							"english": "and a bag",
+							"transliteration": "w-shanta"
+						},
+						{
+							"arabic": "كبيرة",
+							"english": "big (f)",
+							"transliteration": "kbire"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"big (masculine)",
+						"big (feminine)"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What's wrong with the shirt?",
+				"options": [
+					"Too big",
+					"Too small",
+					"Wrong colour",
+					"Too expensive"
+				],
+				"correctIndex": 1
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"red (feminine)"
+			],
+			"targetWords": [
+				"red (feminine)"
+			],
+			"prompt": {
+				"arabic": "شو لون الشنطة؟",
+				"arabicTashkeel": "شو لون الشَّنْطَة؟",
+				"english": "What colour is the bag?",
+				"transliteration": "shu lon ish-shanta?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "لون",
+						"english": "colour",
+						"transliteration": "lon"
+					},
+					{
+						"arabic": "الشنطة؟",
+						"english": "the bag",
+						"transliteration": "ish-shanta?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "حمرا",
+				"arabicTashkeel": "حَمْرا",
+				"english": "Red.",
+				"transliteration": "hamra",
+				"wordAlignments": [
+					{
+						"arabic": "حمرا",
+						"english": "red (f)",
+						"transliteration": "hamra"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"green (feminine)"
+			],
+			"targetWords": [
+				"green (feminine)"
+			],
+			"prompt": {
+				"arabic": "والسيارة؟",
+				"arabicTashkeel": "وِالسَّيّارة؟",
+				"english": "And the car?",
+				"transliteration": "wis-sayyara?",
+				"wordAlignments": [
+					{
+						"arabic": "والسيارة؟",
+						"english": "and the car",
+						"transliteration": "wis-sayyara?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "خضرا",
+				"arabicTashkeel": "خَضْرا",
+				"english": "Green.",
+				"transliteration": "khadra",
+				"wordAlignments": [
+					{
+						"arabic": "خضرا",
+						"english": "green (f)",
+						"transliteration": "khadra"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"blue (masculine)"
+			],
+			"targetWords": [
+				"blue (masculine)"
+			],
+			"prompt": {
+				"arabic": "شو لون قميصك؟",
+				"arabicTashkeel": "شو لون قَميصَك؟",
+				"english": "What colour is your shirt?",
+				"transliteration": "shu lon amisak?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "لون",
+						"english": "colour",
+						"transliteration": "lon"
+					},
+					{
+						"arabic": "قميصك؟",
+						"english": "your shirt",
+						"transliteration": "amisak?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أزرق",
+				"arabicTashkeel": "أَزْرَق",
+				"english": "Blue.",
+				"transliteration": "azra'",
+				"wordAlignments": [
+					{
+						"arabic": "أزرق",
+						"english": "blue (m)",
+						"transliteration": "azra'"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"red (masculine)"
+			],
+			"targetWords": [
+				"yellow (feminine)",
+				"red (masculine)"
+			],
+			"prompt": {
+				"arabic": "بدك البرنيطة الصفرا؟",
+				"arabicTashkeel": "بَدَّك الْبُرْنَيْطَة الصَّفْرا؟",
+				"english": "Do you want the yellow hat?",
+				"transliteration": "baddak il-burneita is-safra?",
+				"wordAlignments": [
+					{
+						"arabic": "بدك",
+						"english": "do you want",
+						"transliteration": "baddak"
+					},
+					{
+						"arabic": "البرنيطة",
+						"english": "the hat",
+						"transliteration": "il-burneita"
+					},
+					{
+						"arabic": "الصفرا؟",
+						"english": "yellow",
+						"transliteration": "is-safra?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ الأحمر",
+				"arabicTashkeel": "لأ الأَحْمَر",
+				"english": "No, the red one.",
+				"transliteration": "la' il-ahmar",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "الأحمر",
+						"english": "red",
+						"transliteration": "il-ahmar"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"black (masculine)"
+			],
+			"targetWords": [
+				"white (masculine)",
+				"black (masculine)"
+			],
+			"prompt": {
+				"arabic": "أبيض ولا أسود؟",
+				"arabicTashkeel": "أَبْيَض وَلّا أَسْوَد؟",
+				"english": "White or black?",
+				"transliteration": "abyad walla aswad?",
+				"wordAlignments": [
+					{
+						"arabic": "أبيض",
+						"english": "white",
+						"transliteration": "abyad"
+					},
+					{
+						"arabic": "ولا",
+						"english": "or",
+						"transliteration": "walla"
+					},
+					{
+						"arabic": "أسود؟",
+						"english": "black",
+						"transliteration": "aswad?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أسود",
+				"arabicTashkeel": "أَسْوَد",
+				"english": "Black.",
+				"transliteration": "aswad",
+				"wordAlignments": [
+					{
+						"arabic": "أسود",
+						"english": "black",
+						"transliteration": "aswad"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"small (masculine)"
+			],
+			"targetWords": [
+				"small (masculine)"
+			],
+			"prompt": {
+				"arabic": "البيت كبير؟",
+				"arabicTashkeel": "الْبَيْت كْبير؟",
+				"english": "Is the house big?",
+				"transliteration": "il-beit kbir?",
+				"wordAlignments": [
+					{
+						"arabic": "البيت",
+						"english": "the house",
+						"transliteration": "il-beit"
+					},
+					{
+						"arabic": "كبير؟",
+						"english": "big",
+						"transliteration": "kbir?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ صغير",
+				"arabicTashkeel": "لأ صْغير",
+				"english": "No, it's small.",
+				"transliteration": "la' zghir",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "صغير",
+						"english": "small",
+						"transliteration": "zghir"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"big (masculine)",
+				"white (masculine)"
+			],
+			"targetWords": [
+				"big (masculine)",
+				"white (masculine)"
+			],
+			"prompt": {
+				"arabic": "والمطبخ؟",
+				"arabicTashkeel": "وِالْمَطْبَخ؟",
+				"english": "And the kitchen?",
+				"transliteration": "wil-matbakh?",
+				"wordAlignments": [
+					{
+						"arabic": "والمطبخ؟",
+						"english": "and the kitchen",
+						"transliteration": "wil-matbakh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "كبير وأبيض",
+				"arabicTashkeel": "كْبير وْأَبْيَض",
+				"english": "It's big and white.",
+				"transliteration": "kbir w-abyad",
+				"wordAlignments": [
+					{
+						"arabic": "كبير",
+						"english": "big",
+						"transliteration": "kbir"
+					},
+					{
+						"arabic": "وأبيض",
+						"english": "and white",
+						"transliteration": "w-abyad"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"white (feminine)",
+				"black (feminine)"
+			],
+			"targetWords": [
+				"white (feminine)",
+				"black (feminine)"
+			],
+			"prompt": {
+				"arabic": "شو لون البسة؟",
+				"arabicTashkeel": "شو لون الْبِسِّة؟",
+				"english": "What colour is the cat?",
+				"transliteration": "shu lon il-bisse?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "لون",
+						"english": "colour",
+						"transliteration": "lon"
+					},
+					{
+						"arabic": "البسة؟",
+						"english": "the cat",
+						"transliteration": "il-bisse?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بيضا وسودا",
+				"arabicTashkeel": "بَيْضا وْسَوْدا",
+				"english": "White and black.",
+				"transliteration": "beida w-sawda",
+				"wordAlignments": [
+					{
+						"arabic": "بيضا",
+						"english": "white (f)",
+						"transliteration": "beida"
+					},
+					{
+						"arabic": "وسودا",
+						"english": "and black (f)",
+						"transliteration": "w-sawda"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're shopping for clothes in Hamra Street, Beirut. The shop assistant keeps showing you different colours and sizes.",
+		"studentRole": "a shopper",
+		"otherRole": "Hala, an enthusiastic shop assistant",
+		"goalEnglish": "Choose clothes by colour and size.",
+		"missions": [
+			"Say which colour you want",
+			"Ask for a bigger or smaller size"
+		],
+		"targetWords": [
+			"red (masculine)",
+			"blue (masculine)",
+			"black (masculine)",
+			"big (masculine)",
+			"small (masculine)"
+		]
+	}
+}

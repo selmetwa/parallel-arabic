@@ -1,0 +1,102 @@
+# base-b1-u18 Eating Habits (B1)
+@roles a=Dr. Lama (a nutritionist) ; b=You ; learner=b
+
+@conversation Your day
+a: How many meals do you eat a day? = meal
+كَم / kam / how many | وَجْبِة / wajbe / meals | بْتاكُل / btakul / do you eat | بِالنْهار؟ / bin-nhar? / a day
+b: Two meals. I don't eat breakfast, I just drink coffee. = meal; I eat breakfast
+وَجْبْتَيْن / wajbtein / two meals | ما / ma / don't | بَفْطَر / baftar / I eat breakfast | بَسّ / bass / just | بِشْرَب / bishrab / I drink | قَهْوِة / ahwe / coffee
+a: And when do you eat lunch? = I eat lunch
+وْإيمْتى / w-emta / and when | بْتِتْغَدّى؟ / btitghadda? / do you eat lunch
+b: I eat lunch at three, and I eat dinner at eleven. = I eat lunch; I eat dinner
+بَتْغَدّى / batghadda / I eat lunch | السّاعَة / is-sa'a / at | تْلاتِة / tlate / three | وْبَتْعَشّى / w-bat'ashsha / and I eat dinner | السّاعَة / is-sa'a / at | إِحْدَعْش / ihda'sh / eleven
+a: Dinner at eleven? That's late! = I eat dinner
+الْعَشا / il-'asha / dinner | السّاعَة / is-sa'a / at | إِحْدَعْش؟ / ihda'sh? / eleven | مْتَأَخِّر / mt'akhkhir / late | كْتير / ktir / very
+?: What does the learner have instead of breakfast? | Tea | Juice | *Coffee | Nothing at all
+
+@conversation What you eat
+a: Do you eat healthy food? = healthy food
+بْتاكُل / btakul / do you eat | أَكِل / akil / food | صِحّي؟ / sihhi? / healthy
+b: Honestly, a lot of unhealthy food: burgers, chips… = unhealthy food
+بِصَراحَة / bi-saraha / honestly | أَكِل / akil / food | غَيْر / gheir / un | صِحّي / sihhi / healthy | كْتير / ktir / a lot | بَرْغَر / bargar / burgers | تْشيبْس / chips / chips
+a: Your eating habits need to change. Do you drink water? = eating habits; I drink water
+عاداتَك / 'adatak / your habits | بِالأَكِل / bil-akil / of eating | لازِم / lazim / need to | تِتْغَيَّر / titghayyar / change | بْتِشْرَب / btishrab / do you drink | مَيّ؟ / mayy? / water
+b: I drink water, but only one bottle. = I drink water
+بِشْرَب / bishrab / I drink | مَيّ / mayy / water | بَسّ / bass / but | قَنّينِة / 'annine / a bottle | وْحْدِة / whde / one | بَسّ / bass / only
+?: How much water does the learner drink? | None | *One bottle | Two litres | A lot
+
+@conversation Hunger
+a: Eat more vegetables and fruits. = vegetables; fruits
+كول / kul / eat | خُضْرا / khudra / vegetables | وْفَواكِه / w-fawakih / and fruits | أَكْتَر / aktar / more
+b: But with vegetables I get hungry quickly! = vegetables; I get hungry
+بَسّ / bass / but | مَعَ / ma' / with | الْخُضْرا / il-khudra / vegetables | بْجوع / bju' / I get hungry | بْسُرْعَة / b-sur'a / quickly
+a: Add lentils and bread, and you'll get full. = I get full
+زيد / zid / add | عَدَس / 'adas / lentils | وْخِبِز / w-khibiz / and bread | وْبْتِشْبَع / w-btishba' / and you'll get full
+b: I get full with fruits too, like bananas. = I get full; fruits
+بَشْبَع / bashba' / I get full | مِن / min / with | الْفَواكِه / il-fawakih / fruits | كَمان / kaman / too | مِتِل / mitil / like | الْمَوْز / il-moz / bananas
+?: What problem does the learner have with vegetables? | He doesn't like them | *He gets hungry quickly | They're expensive | He's allergic
+
+@conversation The plan
+a: I'll give you a diet, but not a strict one. = diet
+رَح / rah / I'll | عْطيك / 'tik / give you | حِمْيِة / himye / a diet | غِذائِيِّة / ghiza'iyye / nutritional | بَسّ / bass / but | مِش / mish / not | صارْمِة / sarme / strict
+b: A diet? I prefer to change slowly. = diet; I prefer
+حِمْيِة؟ / himye? / a diet | بْفَضِّل / bfaddil / I prefer | غَيِّر / ghayyir / to change | شْوَيّ / shwayy / little | شْوَيّ / shwayy / by little
+a: Good, I prefer that too. Step by step. = I prefer
+مْنيح / mnih / good | أَنا / ana / I | كَمان / kaman / too | بْفَضِّل / bfaddil / prefer | هَيْك / heik / that | خَطْوِة / khatwe / step | خَطْوِة / khatwe / by step
+?: How does the learner prefer to change? | Immediately | *Slowly, step by step | Never | With medicine
+
+@exchange
+>: What's your favourite meal of the day? =
+شو / shu / what | الْوَجْبِة / il-wajbe / the meal | الْمُفَضَّلِة / il-mufaddale / favourite | عِنْدَك؟ / 'indak? / for you
+<: Lunch, it's the biggest meal. = meal
+الْغَدا / il-ghada / lunch | أَكْبَر / akbar / the biggest | وَجْبِة / wajbe / meal
+
+@exchange
+>: What time do you eat breakfast? =
+إيمْتى / emta / what time | بْتِفْطَر؟ / btiftar? / do you eat breakfast
+<: I eat breakfast at seven. = I eat breakfast
+بَفْطَر / baftar / I eat breakfast | السّاعَة / is-sa'a / at | سَبْعَة / sab'a / seven
+
+@exchange
+>: Do you eat lunch at work? =
+بْتِتْغَدّى / btitghadda / do you eat lunch | بِالشِّغِل؟ / bish-shighil? / at work
+<: Yes, I eat lunch at the office. = I eat lunch
+إي / ee / yes | بَتْغَدّى / batghadda / I eat lunch | بِالْمَكْتَب / bil-maktab / at the office
+
+@exchange
+>: Why are you so healthy? =
+لَيْش / lesh / why | صِحّْتَك / sihhtak / your health | مْنيحَة / mniha / good | هَيْك؟ / heik? / so
+<: I eat healthy food. = healthy food
+باكُل / bakul / I eat | أَكِل / akil / food | صِحّي / sihhi / healthy
+
+@exchange
+>: Do you like fast food? =
+بِتْحِبّ / bithibb / do you like | الْفاسْت فود؟ / il-fast fud? / fast food
+<: No, it's unhealthy food. = unhealthy food
+لأ / la' / no | هَيْدا / hayda / it's | أَكِل / akil / food | غَيْر / gheir / un | صِحّي / sihhi / healthy
+
+@exchange
+>: It's so hot today! =
+شوب / shob / hot | كْتير / ktir / so | الْيوم / il-yom / today
+<: I drink a lot of water. = I drink water
+بِشْرَب / bishrab / I drink | مَيّ / mayy / water | كْتير / ktir / a lot
+
+@exchange
+>: Why do you eat so much at night? =
+لَيْش / lesh / why | بْتاكُل / btakul / do you eat | كْتير / ktir / so much | بِاللَّيْل؟ / bil-leil? / at night
+<: I get hungry at night. = I get hungry
+بْجوع / bju' / I get hungry | بِاللَّيْل / bil-leil / at night
+
+@exchange
+>: Want more rice? =
+بِدَّك / biddak / want | رِزّ / rizz / rice | كَمان؟ / kaman? / more
+<: No thanks, I'm full. = I get full
+لأ / la' / no | شُكْراً / shukran / thanks | شْبِعْت / shbi't / I'm full
+
+@roleplay
+situation: You're seeing Dr. Lama, a nutritionist in Beirut, because you want to eat better. She asks about your daily eating habits.
+studentRole: a patient wanting to eat better
+otherRole: Dr. Lama, a friendly but honest nutritionist
+goalEnglish: Describe your eating habits and agree on small changes.
+missions: Describe when and what you eat in a day ; Say what you prefer or what you'll change
+targetWords: meal ; healthy food ; eating habits ; I get hungry ; I prefer

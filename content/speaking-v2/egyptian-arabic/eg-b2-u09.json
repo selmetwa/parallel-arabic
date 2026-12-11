@@ -1,0 +1,1260 @@
+{
+	"roles": {
+		"a": "Karim (a friend)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Always online",
+			"targetWords": [
+				"the internet",
+				"modern technology",
+				"social media platforms",
+				"advantages and disadvantages"
+			],
+			"lines": [
+				{
+					"arabic": "تقدر تعيش من غير الإنترنت؟",
+					"arabicTashkeel": "تِقْدَر تِعِيش مِن غِير الْإِنْتِرْنِت؟",
+					"english": "Could you live without the internet?",
+					"transliteration": "ti'dar ti'eesh min gheer il-internet?",
+					"wordAlignments": [
+						{
+							"arabic": "تقدر",
+							"english": "could you",
+							"transliteration": "ti'dar"
+						},
+						{
+							"arabic": "تعيش",
+							"english": "live",
+							"transliteration": "ti'eesh"
+						},
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "غير",
+							"english": "without",
+							"transliteration": "gheer"
+						},
+						{
+							"arabic": "الإنترنت؟",
+							"english": "the internet",
+							"transliteration": "il-internet?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"the internet"
+					]
+				},
+				{
+					"arabic": "لأ التكنولوجيا الحديثة في كل حتة",
+					"arabicTashkeel": "لَأ التِّكْنُولُوجْيَا الْحَدِيثَة فِي كُلّ حِتَّة",
+					"english": "No! Modern technology is everywhere.",
+					"transliteration": "la' it-teknolojya il-hadeesa fi kull hitta",
+					"wordAlignments": [
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "التكنولوجيا",
+							"english": "technology",
+							"transliteration": "it-teknolojya"
+						},
+						{
+							"arabic": "الحديثة",
+							"english": "modern",
+							"transliteration": "il-hadeesa"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kull"
+						},
+						{
+							"arabic": "حتة",
+							"english": "place",
+							"transliteration": "hitta"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"modern technology"
+					]
+				},
+				{
+					"arabic": "ومواقع التواصل الاجتماعي بتاخد كل وقتي",
+					"arabicTashkeel": "وِمَوَاقِع التَّوَاصُل الِاجْتِمَاعِي بِتَاخُد كُلّ وَقْتِي",
+					"english": "And social media takes up all my time.",
+					"transliteration": "w-mawaa'i' it-tawaasul il-igtimaa'i bitaakhud kull wa'ti",
+					"wordAlignments": [
+						{
+							"arabic": "ومواقع",
+							"english": "and the sites of",
+							"transliteration": "w-mawaa'i'"
+						},
+						{
+							"arabic": "التواصل",
+							"english": "communication",
+							"transliteration": "it-tawaasul"
+						},
+						{
+							"arabic": "الاجتماعي",
+							"english": "social",
+							"transliteration": "il-igtimaa'i"
+						},
+						{
+							"arabic": "بتاخد",
+							"english": "take",
+							"transliteration": "bitaakhud"
+						},
+						{
+							"arabic": "كل",
+							"english": "all",
+							"transliteration": "kull"
+						},
+						{
+							"arabic": "وقتي",
+							"english": "my time",
+							"transliteration": "wa'ti"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"social media platforms"
+					]
+				},
+				{
+					"arabic": "كل حاجة ليها مميزات وعيوب",
+					"arabicTashkeel": "كُلّ حَاجَة لِيهَا مُمَيِّزَات وِعُيُوب",
+					"english": "Everything has its advantages and disadvantages.",
+					"transliteration": "kull haaga leeha mumayyizaat w-'uyoob",
+					"wordAlignments": [
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kull"
+						},
+						{
+							"arabic": "حاجة",
+							"english": "thing",
+							"transliteration": "haaga"
+						},
+						{
+							"arabic": "ليها",
+							"english": "has",
+							"transliteration": "leeha"
+						},
+						{
+							"arabic": "مميزات",
+							"english": "advantages",
+							"transliteration": "mumayyizaat"
+						},
+						{
+							"arabic": "وعيوب",
+							"english": "and disadvantages",
+							"transliteration": "w-'uyoob"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"advantages and disadvantages"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What takes up all of Karim's time?",
+				"options": [
+					"Work",
+					"TV",
+					"Social media",
+					"Video games"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Risks",
+			"targetWords": [
+				"artificial intelligence (AI)",
+				"privacy",
+				"information security",
+				"spread of fake news"
+			],
+			"lines": [
+				{
+					"arabic": "رأيك إيه في الذكاء الاصطناعي؟",
+					"arabicTashkeel": "رَأْيَك إِيه فِي الذَّكَاء الِاصْطِنَاعِي؟",
+					"english": "What do you think about artificial intelligence?",
+					"transliteration": "ra'yak eh fi iz-zakaa' il-istinaa'i?",
+					"wordAlignments": [
+						{
+							"arabic": "رأيك",
+							"english": "your opinion",
+							"transliteration": "ra'yak"
+						},
+						{
+							"arabic": "إيه",
+							"english": "what",
+							"transliteration": "eh"
+						},
+						{
+							"arabic": "في",
+							"english": "about",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "الذكاء",
+							"english": "intelligence",
+							"transliteration": "iz-zakaa'"
+						},
+						{
+							"arabic": "الاصطناعي؟",
+							"english": "artificial",
+							"transliteration": "il-istinaa'i?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"artificial intelligence (AI)"
+					]
+				},
+				{
+					"arabic": "مفيد بس أنا قلقان على الخصوصية",
+					"arabicTashkeel": "مُفِيد بَسّ أَنَا قَلْقَان عَلَى الْخُصُوصِيَّة",
+					"english": "It's useful, but I'm worried about privacy.",
+					"transliteration": "mufeed bass ana 'al'aan 'ala il-khususiyya",
+					"wordAlignments": [
+						{
+							"arabic": "مفيد",
+							"english": "useful",
+							"transliteration": "mufeed"
+						},
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "أنا",
+							"english": "I'm",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "قلقان",
+							"english": "worried",
+							"transliteration": "'al'aan"
+						},
+						{
+							"arabic": "على",
+							"english": "about",
+							"transliteration": "'ala"
+						},
+						{
+							"arabic": "الخصوصية",
+							"english": "privacy",
+							"transliteration": "il-khususiyya"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"privacy"
+					]
+				},
+				{
+					"arabic": "أمن المعلومات مشكلة كبيرة",
+					"arabicTashkeel": "أَمْن الْمَعْلُومَات مُشْكِلَة كْبِيرَة",
+					"english": "Information security is a big problem.",
+					"transliteration": "amn il-ma'loomaat mushkila kbeera",
+					"wordAlignments": [
+						{
+							"arabic": "أمن",
+							"english": "the security of",
+							"transliteration": "amn"
+						},
+						{
+							"arabic": "المعلومات",
+							"english": "information",
+							"transliteration": "il-ma'loomaat"
+						},
+						{
+							"arabic": "مشكلة",
+							"english": "a problem",
+							"transliteration": "mushkila"
+						},
+						{
+							"arabic": "كبيرة",
+							"english": "big",
+							"transliteration": "kbeera"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"information security"
+					]
+				},
+				{
+					"arabic": "وانتشار الأخبار الكاذبة كمان",
+					"arabicTashkeel": "وِانْتِشَار الْأَخْبَار الْكَاذْبَة كَمَان",
+					"english": "And so is the spread of fake news.",
+					"transliteration": "w-intishaar il-akhbaar il-kazba kamaan",
+					"wordAlignments": [
+						{
+							"arabic": "وانتشار",
+							"english": "and the spread of",
+							"transliteration": "w-intishaar"
+						},
+						{
+							"arabic": "الأخبار",
+							"english": "news",
+							"transliteration": "il-akhbaar"
+						},
+						{
+							"arabic": "الكاذبة",
+							"english": "fake",
+							"transliteration": "il-kazba"
+						},
+						{
+							"arabic": "كمان",
+							"english": "too",
+							"transliteration": "kamaan"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"spread of fake news"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What is the learner worried about?",
+				"options": [
+					"Prices",
+					"Privacy",
+					"Speed",
+					"Jobs"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Changes",
+			"targetWords": [
+				"digital addiction",
+				"distance learning",
+				"online shopping",
+				"technological development"
+			],
+			"lines": [
+				{
+					"arabic": "ابني عنده إدمان رقمي على الموبايل على طول",
+					"arabicTashkeel": "اِبْنِي عَنْدُه إِدْمَان رَقْمِي عَلَى الْمُوبَايِل عَلَى طُول",
+					"english": "My son is addicted to screens; he's always on his phone.",
+					"transliteration": "ibni 'andu idmaan raqmi 'ala il-mobayl 'ala tool",
+					"wordAlignments": [
+						{
+							"arabic": "ابني",
+							"english": "my son",
+							"transliteration": "ibni"
+						},
+						{
+							"arabic": "عنده",
+							"english": "has",
+							"transliteration": "'andu"
+						},
+						{
+							"arabic": "إدمان",
+							"english": "addiction",
+							"transliteration": "idmaan"
+						},
+						{
+							"arabic": "رقمي",
+							"english": "digital",
+							"transliteration": "raqmi"
+						},
+						{
+							"arabic": "على",
+							"english": "on",
+							"transliteration": "'ala"
+						},
+						{
+							"arabic": "الموبايل",
+							"english": "the phone",
+							"transliteration": "il-mobayl"
+						},
+						{
+							"arabic": "على",
+							"english": "all",
+							"transliteration": "'ala"
+						},
+						{
+							"arabic": "طول",
+							"english": "the time",
+							"transliteration": "tool"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"digital addiction"
+					]
+				},
+				{
+					"arabic": "بس التعليم عن بعد ساعده أيام الكورونا",
+					"arabicTashkeel": "بَسّ التَّعْلِيم عَن بُعْد سَاعْدُه أَيَّام الْكُورُونَا",
+					"english": "But distance learning helped him during the pandemic.",
+					"transliteration": "bass it-ta'leem 'an bu'd sa'du ayyaam il-korona",
+					"wordAlignments": [
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "التعليم",
+							"english": "learning",
+							"transliteration": "it-ta'leem"
+						},
+						{
+							"arabic": "عن",
+							"english": "from",
+							"transliteration": "'an"
+						},
+						{
+							"arabic": "بعد",
+							"english": "a distance",
+							"transliteration": "bu'd"
+						},
+						{
+							"arabic": "ساعده",
+							"english": "helped him",
+							"transliteration": "sa'du"
+						},
+						{
+							"arabic": "أيام",
+							"english": "in the days of",
+							"transliteration": "ayyaam"
+						},
+						{
+							"arabic": "الكورونا",
+							"english": "the pandemic",
+							"transliteration": "il-korona"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"distance learning"
+					]
+				},
+				{
+					"arabic": "صح وأنا دلوقتي بعمل التسوق الإلكتروني بس",
+					"arabicTashkeel": "صَحّ وَأَنَا دِلْوَقْتِي بَعْمِل التَّسَوُّق الْإِلِكْتِرُونِي بَسّ",
+					"english": "True. And I do all my shopping online now.",
+					"transliteration": "sahh w-ana dilwa'ti ba'mil it-tasawwu' il-iliktrooni bass",
+					"wordAlignments": [
+						{
+							"arabic": "صح",
+							"english": "true",
+							"transliteration": "sahh"
+						},
+						{
+							"arabic": "وأنا",
+							"english": "and I",
+							"transliteration": "w-ana"
+						},
+						{
+							"arabic": "دلوقتي",
+							"english": "now",
+							"transliteration": "dilwa'ti"
+						},
+						{
+							"arabic": "بعمل",
+							"english": "do",
+							"transliteration": "ba'mil"
+						},
+						{
+							"arabic": "التسوق",
+							"english": "shopping",
+							"transliteration": "it-tasawwu'"
+						},
+						{
+							"arabic": "الإلكتروني",
+							"english": "online",
+							"transliteration": "il-iliktrooni"
+						},
+						{
+							"arabic": "بس",
+							"english": "only",
+							"transliteration": "bass"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"online shopping"
+					]
+				},
+				{
+					"arabic": "التطور التكنولوجي سريع أوي",
+					"arabicTashkeel": "التَّطَوُّر التِّكْنُولُوجِي سَرِيع أَوِي",
+					"english": "Technological development is so fast!",
+					"transliteration": "it-tatawwur it-teknoloji saree' awi",
+					"wordAlignments": [
+						{
+							"arabic": "التطور",
+							"english": "development",
+							"transliteration": "it-tatawwur"
+						},
+						{
+							"arabic": "التكنولوجي",
+							"english": "technological",
+							"transliteration": "it-teknoloji"
+						},
+						{
+							"arabic": "سريع",
+							"english": "fast",
+							"transliteration": "saree'"
+						},
+						{
+							"arabic": "أوي",
+							"english": "very",
+							"transliteration": "awi"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"technological development"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "How did technology help Karim's son?",
+				"options": [
+					"Video games",
+					"Distance learning",
+					"Online shopping",
+					"Video calls"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Family",
+			"targetWords": [
+				"video calls",
+				"it affects (on)"
+			],
+			"lines": [
+				{
+					"arabic": "بكلم أمي في أسوان مكالمات فيديو",
+					"arabicTashkeel": "بَكَلِّم أُمِّي فِي أَسْوَان مُكَالْمَات فِيدْيُو",
+					"english": "I talk to my mother in Aswan on video calls.",
+					"transliteration": "bakallim ommi fi aswaan mukalmaat video",
+					"wordAlignments": [
+						{
+							"arabic": "بكلم",
+							"english": "I talk to",
+							"transliteration": "bakallim"
+						},
+						{
+							"arabic": "أمي",
+							"english": "my mother",
+							"transliteration": "ommi"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "أسوان",
+							"english": "Aswan",
+							"transliteration": "aswaan"
+						},
+						{
+							"arabic": "مكالمات",
+							"english": "calls",
+							"transliteration": "mukalmaat"
+						},
+						{
+							"arabic": "فيديو",
+							"english": "video",
+							"transliteration": "video"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"video calls"
+					]
+				},
+				{
+					"arabic": "التكنولوجيا بتأثر على علاقاتنا بالحلو والوحش",
+					"arabicTashkeel": "التِّكْنُولُوجْيَا بِتْأَثَّر عَلَى عَلَاقَاتْنَا بِالْحِلْو وِالْوِحِش",
+					"english": "Technology affects our relationships, for better and worse.",
+					"transliteration": "it-teknolojya bit'assar 'ala 'ala'atna bil-hilw wil-wihish",
+					"wordAlignments": [
+						{
+							"arabic": "التكنولوجيا",
+							"english": "technology",
+							"transliteration": "it-teknolojya"
+						},
+						{
+							"arabic": "بتأثر",
+							"english": "affects",
+							"transliteration": "bit'assar"
+						},
+						{
+							"arabic": "على",
+							"english": "on",
+							"transliteration": "'ala"
+						},
+						{
+							"arabic": "علاقاتنا",
+							"english": "our relationships",
+							"transliteration": "'ala'atna"
+						},
+						{
+							"arabic": "بالحلو",
+							"english": "with the good",
+							"transliteration": "bil-hilw"
+						},
+						{
+							"arabic": "والوحش",
+							"english": "and the bad",
+							"transliteration": "wil-wihish"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"it affects (on)"
+					]
+				},
+				{
+					"arabic": "أيوه بتأثر على كل حاجة",
+					"arabicTashkeel": "أَيْوَه بِتْأَثَّر عَلَى كُلّ حَاجَة",
+					"english": "Yes, it affects everything.",
+					"transliteration": "aywa bit'assar 'ala kull haaga",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "بتأثر",
+							"english": "it affects",
+							"transliteration": "bit'assar"
+						},
+						{
+							"arabic": "على",
+							"english": "on",
+							"transliteration": "'ala"
+						},
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kull"
+						},
+						{
+							"arabic": "حاجة",
+							"english": "thing",
+							"transliteration": "haaga"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"it affects (on)"
+					]
+				}
+			]
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"the internet"
+			],
+			"targetWords": [
+				"the internet"
+			],
+			"prompt": {
+				"arabic": "فيه واي فاي في البيت؟",
+				"arabicTashkeel": "فِيه وَاي فَاي فِي الْبِيت؟",
+				"english": "Is there Wi-Fi at home?",
+				"transliteration": "fih wai fai fi il-beet?",
+				"wordAlignments": [
+					{
+						"arabic": "فيه",
+						"english": "is there",
+						"transliteration": "fih"
+					},
+					{
+						"arabic": "واي",
+						"english": "Wi",
+						"transliteration": "wai"
+					},
+					{
+						"arabic": "فاي",
+						"english": "Fi",
+						"transliteration": "fai"
+					},
+					{
+						"arabic": "في",
+						"english": "at",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "البيت؟",
+						"english": "home",
+						"transliteration": "il-beet?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه الإنترنت سريع",
+				"arabicTashkeel": "أَيْوَه الْإِنْتِرْنِت سَرِيع",
+				"english": "Yes, the internet is fast.",
+				"transliteration": "aywa il-internet saree'",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "الإنترنت",
+						"english": "the internet",
+						"transliteration": "il-internet"
+					},
+					{
+						"arabic": "سريع",
+						"english": "fast",
+						"transliteration": "saree'"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"social media platforms"
+			],
+			"targetWords": [
+				"social media platforms"
+			],
+			"prompt": {
+				"arabic": "بتقرا الأخبار فين؟",
+				"arabicTashkeel": "بِتِقْرَا الْأَخْبَار فِين؟",
+				"english": "Where do you read the news?",
+				"transliteration": "biti'ra il-akhbaar feen?",
+				"wordAlignments": [
+					{
+						"arabic": "بتقرا",
+						"english": "you read",
+						"transliteration": "biti'ra"
+					},
+					{
+						"arabic": "الأخبار",
+						"english": "the news",
+						"transliteration": "il-akhbaar"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "على مواقع التواصل الاجتماعي",
+				"arabicTashkeel": "عَلَى مَوَاقِع التَّوَاصُل الِاجْتِمَاعِي",
+				"english": "On social media.",
+				"transliteration": "'ala mawaa'i' it-tawaasul il-igtimaa'i",
+				"wordAlignments": [
+					{
+						"arabic": "على",
+						"english": "on",
+						"transliteration": "'ala"
+					},
+					{
+						"arabic": "مواقع",
+						"english": "the sites of",
+						"transliteration": "mawaa'i'"
+					},
+					{
+						"arabic": "التواصل",
+						"english": "communication",
+						"transliteration": "it-tawaasul"
+					},
+					{
+						"arabic": "الاجتماعي",
+						"english": "social",
+						"transliteration": "il-igtimaa'i"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"advantages and disadvantages"
+			],
+			"targetWords": [
+				"advantages and disadvantages"
+			],
+			"prompt": {
+				"arabic": "التكنولوجيا كويسة؟",
+				"arabicTashkeel": "التِّكْنُولُوجْيَا كُوَيِّسَة؟",
+				"english": "Is technology a good thing?",
+				"transliteration": "it-teknolojya kuwayyisa?",
+				"wordAlignments": [
+					{
+						"arabic": "التكنولوجيا",
+						"english": "technology",
+						"transliteration": "it-teknolojya"
+					},
+					{
+						"arabic": "كويسة؟",
+						"english": "good",
+						"transliteration": "kuwayyisa?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ليها مميزات وعيوب",
+				"arabicTashkeel": "لِيهَا مُمَيِّزَات وِعُيُوب",
+				"english": "It has advantages and disadvantages.",
+				"transliteration": "leeha mumayyizaat w-'uyoob",
+				"wordAlignments": [
+					{
+						"arabic": "ليها",
+						"english": "it has",
+						"transliteration": "leeha"
+					},
+					{
+						"arabic": "مميزات",
+						"english": "advantages",
+						"transliteration": "mumayyizaat"
+					},
+					{
+						"arabic": "وعيوب",
+						"english": "and disadvantages",
+						"transliteration": "w-'uyoob"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"artificial intelligence (AI)"
+			],
+			"targetWords": [
+				"artificial intelligence (AI)"
+			],
+			"prompt": {
+				"arabic": "مين كتب الكلام ده؟",
+				"arabicTashkeel": "مِين كَتَب الْكَلَام دَه؟",
+				"english": "Who wrote this text?",
+				"transliteration": "meen katab il-kalaam da?",
+				"wordAlignments": [
+					{
+						"arabic": "مين",
+						"english": "who",
+						"transliteration": "meen"
+					},
+					{
+						"arabic": "كتب",
+						"english": "wrote",
+						"transliteration": "katab"
+					},
+					{
+						"arabic": "الكلام",
+						"english": "the text",
+						"transliteration": "il-kalaam"
+					},
+					{
+						"arabic": "ده؟",
+						"english": "this",
+						"transliteration": "da?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "الذكاء الاصطناعي",
+				"arabicTashkeel": "الذَّكَاء الِاصْطِنَاعِي",
+				"english": "Artificial intelligence.",
+				"transliteration": "iz-zakaa' il-istinaa'i",
+				"wordAlignments": [
+					{
+						"arabic": "الذكاء",
+						"english": "intelligence",
+						"transliteration": "iz-zakaa'"
+					},
+					{
+						"arabic": "الاصطناعي",
+						"english": "artificial",
+						"transliteration": "il-istinaa'i"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"privacy"
+			],
+			"targetWords": [
+				"privacy"
+			],
+			"prompt": {
+				"arabic": "مبتنزلش صور ليه؟",
+				"arabicTashkeel": "مَبْتِنَزِّلْش صُوَر لِيه؟",
+				"english": "Why don't you post photos?",
+				"transliteration": "mabtinazzilsh suwar leh?",
+				"wordAlignments": [
+					{
+						"arabic": "مبتنزلش",
+						"english": "you don't post",
+						"transliteration": "mabtinazzilsh"
+					},
+					{
+						"arabic": "صور",
+						"english": "photos",
+						"transliteration": "suwar"
+					},
+					{
+						"arabic": "ليه؟",
+						"english": "why",
+						"transliteration": "leh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "عشان الخصوصية",
+				"arabicTashkeel": "عَشَان الْخُصُوصِيَّة",
+				"english": "Because of privacy.",
+				"transliteration": "'ashaan il-khususiyya",
+				"wordAlignments": [
+					{
+						"arabic": "عشان",
+						"english": "because of",
+						"transliteration": "'ashaan"
+					},
+					{
+						"arabic": "الخصوصية",
+						"english": "privacy",
+						"transliteration": "il-khususiyya"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"spread of fake news"
+			],
+			"targetWords": [
+				"spread of fake news"
+			],
+			"prompt": {
+				"arabic": "الخبر ده صح؟",
+				"arabicTashkeel": "الْخَبَر دَه صَحّ؟",
+				"english": "Is this news true?",
+				"transliteration": "il-khabar da sahh?",
+				"wordAlignments": [
+					{
+						"arabic": "الخبر",
+						"english": "the news",
+						"transliteration": "il-khabar"
+					},
+					{
+						"arabic": "ده",
+						"english": "this",
+						"transliteration": "da"
+					},
+					{
+						"arabic": "صح؟",
+						"english": "true",
+						"transliteration": "sahh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ ده من انتشار الأخبار الكاذبة",
+				"arabicTashkeel": "لَأ دَه مِن اِنْتِشَار الْأَخْبَار الْكَاذْبَة",
+				"english": "No, it's part of the spread of fake news.",
+				"transliteration": "la' da min intishaar il-akhbaar il-kazba",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "ده",
+						"english": "it's",
+						"transliteration": "da"
+					},
+					{
+						"arabic": "من",
+						"english": "from",
+						"transliteration": "min"
+					},
+					{
+						"arabic": "انتشار",
+						"english": "the spread of",
+						"transliteration": "intishaar"
+					},
+					{
+						"arabic": "الأخبار",
+						"english": "news",
+						"transliteration": "il-akhbaar"
+					},
+					{
+						"arabic": "الكاذبة",
+						"english": "fake",
+						"transliteration": "il-kazba"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"distance learning"
+			],
+			"targetWords": [
+				"distance learning"
+			],
+			"prompt": {
+				"arabic": "بنتك بتذاكر إزاي؟",
+				"arabicTashkeel": "بِنْتَك بِتْذَاكِر إِزَّاي؟",
+				"english": "How does your daughter study?",
+				"transliteration": "bintak bitzaakir izzaay?",
+				"wordAlignments": [
+					{
+						"arabic": "بنتك",
+						"english": "your daughter",
+						"transliteration": "bintak"
+					},
+					{
+						"arabic": "بتذاكر",
+						"english": "studies",
+						"transliteration": "bitzaakir"
+					},
+					{
+						"arabic": "إزاي؟",
+						"english": "how",
+						"transliteration": "izzaay?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "تعليم عن بعد",
+				"arabicTashkeel": "تَعْلِيم عَن بُعْد",
+				"english": "Distance learning.",
+				"transliteration": "ta'leem 'an bu'd",
+				"wordAlignments": [
+					{
+						"arabic": "تعليم",
+						"english": "learning",
+						"transliteration": "ta'leem"
+					},
+					{
+						"arabic": "عن",
+						"english": "from",
+						"transliteration": "'an"
+					},
+					{
+						"arabic": "بعد",
+						"english": "a distance",
+						"transliteration": "bu'd"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"online shopping"
+			],
+			"targetWords": [
+				"online shopping"
+			],
+			"prompt": {
+				"arabic": "اشتريت ده منين؟",
+				"arabicTashkeel": "اِشْتَرِيت دَه مِنِين؟",
+				"english": "Where did you buy that?",
+				"transliteration": "ishtareet da mineen?",
+				"wordAlignments": [
+					{
+						"arabic": "اشتريت",
+						"english": "you bought",
+						"transliteration": "ishtareet"
+					},
+					{
+						"arabic": "ده",
+						"english": "this",
+						"transliteration": "da"
+					},
+					{
+						"arabic": "منين؟",
+						"english": "from where",
+						"transliteration": "mineen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "تسوق إلكتروني",
+				"arabicTashkeel": "تَسَوُّق إِلِكْتِرُونِي",
+				"english": "Online.",
+				"transliteration": "tasawwu' iliktrooni",
+				"wordAlignments": [
+					{
+						"arabic": "تسوق",
+						"english": "shopping",
+						"transliteration": "tasawwu'"
+					},
+					{
+						"arabic": "إلكتروني",
+						"english": "online",
+						"transliteration": "iliktrooni"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"video calls"
+			],
+			"targetWords": [
+				"video calls"
+			],
+			"prompt": {
+				"arabic": "بتكلم أهلك إزاي؟",
+				"arabicTashkeel": "بِتْكَلِّم أَهْلَك إِزَّاي؟",
+				"english": "How do you talk to your family?",
+				"transliteration": "bitkallim ahlak izzaay?",
+				"wordAlignments": [
+					{
+						"arabic": "بتكلم",
+						"english": "you talk to",
+						"transliteration": "bitkallim"
+					},
+					{
+						"arabic": "أهلك",
+						"english": "your family",
+						"transliteration": "ahlak"
+					},
+					{
+						"arabic": "إزاي؟",
+						"english": "how",
+						"transliteration": "izzaay?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "مكالمات فيديو",
+				"arabicTashkeel": "مُكَالْمَات فِيدْيُو",
+				"english": "Video calls.",
+				"transliteration": "mukalmaat video",
+				"wordAlignments": [
+					{
+						"arabic": "مكالمات",
+						"english": "calls",
+						"transliteration": "mukalmaat"
+					},
+					{
+						"arabic": "فيديو",
+						"english": "video",
+						"transliteration": "video"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"it affects (on)"
+			],
+			"targetWords": [
+				"it affects (on)"
+			],
+			"prompt": {
+				"arabic": "الموبايل وحش للعيال؟",
+				"arabicTashkeel": "الْمُوبَايِل وِحِش لِلْعِيَال؟",
+				"english": "Are phones bad for kids?",
+				"transliteration": "il-mobayl wihish lil-'iyaal?",
+				"wordAlignments": [
+					{
+						"arabic": "الموبايل",
+						"english": "the phone",
+						"transliteration": "il-mobayl"
+					},
+					{
+						"arabic": "وحش",
+						"english": "bad",
+						"transliteration": "wihish"
+					},
+					{
+						"arabic": "للعيال؟",
+						"english": "for kids",
+						"transliteration": "lil-'iyaal?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بيأثر على نومهم",
+				"arabicTashkeel": "بِيْأَثَّر عَلَى نُومْهُم",
+				"english": "It affects their sleep.",
+				"transliteration": "biy'assar 'ala noomhum",
+				"wordAlignments": [
+					{
+						"arabic": "بيأثر",
+						"english": "it affects",
+						"transliteration": "biy'assar"
+					},
+					{
+						"arabic": "على",
+						"english": "on",
+						"transliteration": "'ala"
+					},
+					{
+						"arabic": "نومهم",
+						"english": "their sleep",
+						"transliteration": "noomhum"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "Over shisha at a café in Dokki, your friend Karim starts a debate: is technology making our lives better or worse?",
+		"studentRole": "a friend with an opinion",
+		"otherRole": "Karim, a friend who loves to argue",
+		"goalEnglish": "Debate the good and bad sides of technology.",
+		"missions": [
+			"Name one advantage and one disadvantage of technology",
+			"Give your opinion about artificial intelligence or social media"
+		],
+		"targetWords": [
+			"advantages and disadvantages",
+			"social media platforms",
+			"privacy",
+			"it affects (on)",
+			"artificial intelligence (AI)"
+		]
+	}
+}

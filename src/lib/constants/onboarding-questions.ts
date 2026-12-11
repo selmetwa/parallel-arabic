@@ -4,6 +4,7 @@
  * aim for. Shared by the screens, /api/onboarding and the reminder crons.
  */
 import type { DailyGoal, GoalItem } from './daily-goal';
+import { supportsSpeaking } from './lesson-tracks';
 
 export type ChallengeId = 'listening' | 'speaking' | 'where_to_start' | 'motivation' | 'grammar' | 'vocabulary';
 
@@ -63,13 +64,20 @@ export function challengeHelp(id: ChallengeId, dialect: string, dialectName: str
 						tryStep: 'read'
 					};
 		case 'speaking':
-			return {
-				title: 'Speak from day one',
-				body: `Talk out loud with the AI Tutor. It answers in ${name} and corrects you as you go.`,
-				goal: { kind: 'speak', target: 5 },
-				tryStep: 'conversation',
-				start: { href: '/tutor', title: 'A conversation with your tutor' }
-			};
+			return supportsSpeaking(dialect)
+				? {
+						title: 'Speak from day one',
+						body: `Speaking lessons in ${name}: short conversations where you hear a line, say yours, and get feedback on every word.`,
+						goal: { kind: 'speak', target: 5 },
+						tryStep: 'conversation',
+						start: { href: `/lessons/structured/${dialect}?track=speaking`, title: 'Your first speaking lesson' }
+					}
+				: {
+						title: 'Speak from day one',
+						body: `Every lesson in ${name} has you saying words and sentences out loud, with feedback as you go.`,
+						goal: { kind: 'speak', target: 5 },
+						tryStep: 'conversation'
+					};
 		case 'where_to_start':
 			return {
 				title: 'A clear path',

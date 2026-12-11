@@ -1,0 +1,102 @@
+# base-a2-u13 The Farm (A2)
+@roles a=Abu Elias (a farmer) ; b=You ; learner=b
+
+@conversation Welcome to the farm
+a: Welcome to my farm! = farm
+أَهْلاً / ahlan / welcome | بِمَزْرَعْتي / bi-mazra'ti / to my farm
+b: What a beautiful farm! Do you have animals? = farm; animals
+شو / shu / what | حِلْوِة / hilwe / beautiful | الْمَزْرَعَة / il-mazra'a / farm | عِنْدَك / 'indak / do you have | حَيَوانات؟ / hayawanat? / animals
+a: Lots of animals, and birds too. = animals; birds
+حَيَوانات / hayawanat / animals | كْتير / ktir / lots of | وْطْيور / w-tyur / and birds | كَمان / kaman / too
+b: And cows? = cows
+وْبَقَر؟ / w-ba'ar? / and cows
+a: Five cows, over there. = cows
+خَمْس / khams / five | بَقَرات / ba'arat / cows | هْناك / hnak / over there
+?: How many cows does Abu Elias have? | Three | *Five | Ten | None
+
+@conversation More animals
+b: Is that a sheep? = sheep (singular)
+هَيْدا / hayda / is that | خاروف؟ / kharuf? / a sheep
+a: Yes, a sheep, and the chickens are behind it. = sheep (singular); chickens
+إي / ee / yes | خاروف / kharuf / a sheep | وِالدِّجاج / wid-dijaj / and the chickens | وَراه / warah / behind it
+b: Wow, a horse! = horse
+واو / wow / wow | حْصان / hsan / a horse
+a: The horse and the goat are friends! = horse; goat
+الْحْصان / il-hsan / the horse | وِالْعَنْزِة / wil-'anze / and the goat | رْفْقات / rf'at / friends
+?: Which two animals are friends? | The cow and the sheep | *The horse and the goat | The chickens and the duck | The goat and the cow
+
+@conversation Farm life
+b: And a duck! I see a duck in the water. = duck; I see
+وْبَطَّة / w-batta / and a duck | بْشوف / bshuf / I see | بَطَّة / batta / a duck | بِالْمَيّ / bil-mayy / in the water
+a: I eat eggs from my chickens every day. = I eat; chickens
+باكُل / bakul / I eat | بَيْض / beid / eggs | مِن / min / from | دِجاجاتي / dijajati / my chickens | كِلّ / kill / every | يوم / yom / day
+b: And milk? =
+وِالْحَليب؟ / wil-halib? / and milk
+a: I drink milk from the cows. = I drink; cows
+بِشْرَب / bishrab / I drink | حَليب / halib / milk | مِن / min / from | الْبَقَر / il-ba'ar / the cows
+?: What does Abu Elias eat every day? | Cheese | *Eggs | Meat | Bread
+
+@conversation Big and small
+b: The horse is big! = big; horse
+الْحْصان / il-hsan / the horse | كْبير / kbir / big
+a: And this little goat is small, only two weeks old. = small
+وْهالْعَنْزِة / w-hal-'anze / and this goat | صْغيرِة / zghire / small | عُمْرا / 'umra / her age | جِمْعْتين / jim'tein / two weeks | بَسّ / bass / only
+b: Small and cute! Big farm, small animals. = small; big
+صْغيرِة / zghire / small | وْحِلْوِة / w-hilwe / and cute | مَزْرَعَة / mazra'a / farm | كْبيرِة / kbire / big | حَيَوانات / hayawanat / animals | صْغيرِة / zghire / small
+?: How old is the little goat? | Two days | *Two weeks | Two months | Two years
+
+@exchange
+>: Where does the milk come from? =
+مْنين / mnein / where from | بْيِجي / byiji / comes | الْحَليب؟ / il-halib? / the milk
+<: From the farm. = farm
+مِن / min / from | الْمَزْرَعَة / il-mazra'a / the farm
+
+@exchange
+>: What's singing in the trees? =
+شو / shu / what | عَمْ / 'am / is | بِغَنّي / bighanni / singing | بِالشَّجَر؟ / bish-shajar? / in the trees
+<: Birds. = birds
+طْيور / tyur / birds
+
+@exchange
+>: Where does the wool come from? =
+مْنين / mnein / where from | بْيِجي / byiji / comes | الصّوف؟ / is-suf? / the wool
+<: From the sheep. = sheep (singular)
+مِن / min / from | الْخاروف / il-kharuf / the sheep
+
+@exchange
+>: Where are the eggs from? =
+مْنين / mnein / where from | الْبَيْض؟ / il-beid? / the eggs
+<: From the chickens. = chickens
+مِن / min / from | الدِّجاج / id-dijaj / the chickens
+
+@exchange
+>: Can I ride something? =
+فيني / fini / can I | اِرْكَب / irkab / ride | شي؟ / shi? / something
+<: Ride the horse! = horse
+اِرْكَب / irkab / ride | الْحْصان / il-hsan / the horse
+
+@exchange
+>: What's eating the grass? =
+شو / shu / what | عَمْ / 'am / is | ياكُل / yakul / eating | الْعِشِب؟ / il-'ishib? / the grass
+<: The goat. = goat
+الْعَنْزِة / il-'anze / the goat
+
+@exchange
+>: What's in the lake? =
+شو / shu / what | في / fi / is there | بِالْبُحَيْرَة؟ / bil-buhaira? / in the lake
+<: I see a duck. = I see; duck
+بْشوف / bshuf / I see | بَطَّة / batta / a duck
+
+@exchange
+>: What do you have for breakfast? =
+شو / shu / what | بْتاكُل / btakul / do you eat | عالْفْطور؟ / 'al-ftur? / for breakfast
+<: I eat eggs. = I eat
+باكُل / bakul / I eat | بَيْض / beid / eggs
+
+@roleplay
+situation: You're spending a day at Abu Elias's farm in the Bekaa Valley, Lebanon. He's proud of every animal.
+studentRole: a visitor from the city
+otherRole: Abu Elias, a proud and chatty farmer
+goalEnglish: Talk about the farm animals and what the farm produces.
+missions: Name some animals you see on the farm ; Ask what he eats or drinks from the farm
+targetWords: farm ; animals ; horse ; I see ; big

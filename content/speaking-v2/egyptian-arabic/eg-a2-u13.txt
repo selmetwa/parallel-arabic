@@ -1,0 +1,95 @@
+# eg-a2-u13 The Farm (A2)
+@roles a=Amm Saad (a farmer) ; b=You ; learner=b
+
+@conversation Welcome to the farm
+a: Welcome to my farm! = farm
+أَهْلًا / ahlan / welcome | بِيك / beek / to you | فِي / fi / in | الْمَزْرَعَة / il-mazra'a / the farm | بِتَاعْتِي / bitaa'ti / mine
+b: The farm is big! Are there many animals? = farm; animals
+الْمَزْرَعَة / il-mazra'a / the farm | كْبِيرَة / kbeera / big | فِيه / fih / are there | حَيَوَانَات / hayawanaat / animals | كْتِير؟ / kteer? / many
+a: Yes, animals and birds. = animals; birds
+أَيْوَه / aywa / yes | حَيَوَانَات / hayawanaat / animals | وِطُيُور / w-tuyoor / and birds
+b: Is that a cow? = cow
+دِي / di / this | بَقَرَة؟ / ba'ara? / a cow
+?: What does the farm have? | Only cows | *Animals and birds | Only birds | Nothing
+
+@conversation In the barn
+a: Yes, and that's a horse, next to the sheep. = horse; sheep
+أَيْوَه / aywa / yes | وِدَه / w-da / and this | حُصَان / husaan / a horse | جَنْب / gamb / next to | الْخَرُوف / il-kharoof / the sheep
+b: Is that a hen or a duck? = chicken (hen); duck
+دِي / di / this | فَرْخَة / farkha / a hen | وَلَّا / walla / or | بَطَّة؟ / batta? / a duck
+a: A duck. The hens are over there. = duck
+بَطَّة / batta / a duck | الْفِرَاخ / il-firaakh / the hens | هِنَاك / hinaak / over there
+b: And the sheep is small! = sheep
+وِالْخَرُوف / wil-kharoof / and the sheep | صُغَيَّر / sughayyar / small
+?: Where is the horse? | Next to the cow | *Next to the sheep | With the hens | Outside
+
+@conversation Farm work
+a: The horse eats clover and the cow drinks water. = he eats; she drinks
+الْحُصَان / il-husaan / the horse | بْيَاكُل / byaakul / eats | بِرْسِيم / birseem / clover | وِالْبَقَرَة / wil-ba'ara / and the cow | بْتِشْرَب / btishrab / drinks | مَايَة / mayya / water
+b: What do you grow? =
+إِنْتَ / inta / you | بْتِزْرَع / btizra' / grow | إِيه؟ / eh? / what
+a: My son grows corn. = he plants/grows
+اِبْنِي / ibni / my son | بْيِزْرَع / byizra' / grows | دُرَة / dura / corn
+b: And does the cow give milk? = milk
+وِالْبَقَرَة / wil-ba'ara / and the cow | بِتِدِّي / bitiddi / gives | لَبَن؟ / laban? / milk
+?: What does Amm Saad's son grow? | Wheat | Rice | *Corn | Clover
+
+@conversation Fresh food
+a: Every morning I collect the eggs. = eggs
+كُلّ / kull / every | يُوم / yoom / day | الصُّبْح / is-subh / morning | بَلِمّ / balimm / I collect | الْبِيض / il-beed / the eggs
+b: A farmer's work is hard! = farmer
+شُغْل / shughl / work of | الْفَلَّاح / il-fallaah / the farmer | صَعْب / sa'b / hard
+a: Yes, but the food is fresh. = food
+أَيْوَه / aywa / yes | بَسّ / bass / but | الْأَكْل / il-akl / the food | طَازَة / taaza / fresh
+b: Fresh eggs and milk, lovely! = eggs; milk
+بِيض / beed / eggs | وِلَبَن / w-laban / and milk | طَازَة / taaza / fresh | حِلْو / hilw / lovely | أَوِي / awi / very
+
+@exchange
+>: What's on the farm? = farm
+إِيه / eh / what | اللِّي / illi / that's | فِي / fi / on | الْمَزْرَعَة؟ / il-mazra'a? / the farm
+<: Animals and birds. = animals; birds
+حَيَوَانَات / hayawanaat / animals | وِطُيُور / w-tuyoor / and birds
+
+@exchange
+>: Is that a horse? = horse
+دَه / da / this | حُصَان؟ / husaan? / a horse
+<: No, it's a cow. = cow
+لَأ / la' / no | دِي / di / this | بَقَرَة / ba'ara / a cow
+
+@exchange
+>: A hen or a duck? = chicken (hen); duck
+فَرْخَة / farkha / a hen | وَلَّا / walla / or | بَطَّة؟ / batta? / a duck
+<: A duck. = duck
+بَطَّة / batta / a duck
+
+@exchange
+>: What does the horse eat? = horse
+الْحُصَان / il-husaan / the horse | بْيَاكُل / byaakul / eats | إِيه؟ / eh? / what
+<: It eats clover. = he eats
+بْيَاكُل / byaakul / it eats | بِرْسِيم / birseem / clover
+
+@exchange
+>: What does the cow give? = cow
+الْبَقَرَة / il-ba'ara / the cow | بِتِدِّي / bitiddi / gives | إِيه؟ / eh? / what
+<: She gives milk. = milk
+بِتِدِّي / bitiddi / she gives | لَبَن / laban / milk
+
+@exchange
+>: What does the hen give? = chicken (hen)
+الْفَرْخَة / il-farkha / the hen | بِتِدِّي / bitiddi / gives | إِيه؟ / eh? / what
+<: Eggs. = eggs
+بِيض / beed / eggs
+
+@exchange
+>: Who works on the farm? = farm
+مِين / meen / who | بْيِشْتَغَل / byishtaghal / works | فِي / fi / on | الْمَزْرَعَة؟ / il-mazra'a? / the farm
+<: The farmer. = farmer
+الْفَلَّاح / il-fallaah / the farmer
+
+@roleplay
+situation: You're visiting a family farm in Fayoum. Amm Saad, the farmer, shows you around.
+studentRole: a visitor from the city
+otherRole: Amm Saad, a proud farmer
+goalEnglish: Learn about the farm and its animals.
+missions: Ask about one of the animals ; Ask what the farmer grows or what an animal gives
+targetWords: farm ; cow ; milk ; eggs ; farmer

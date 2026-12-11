@@ -1,0 +1,986 @@
+{
+	"roles": {
+		"a": "Abu Georges (a greengrocer)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Vegetables",
+			"targetWords": [
+				"vegetables",
+				"fruits",
+				"tomato",
+				"cucumber"
+			],
+			"lines": [
+				{
+					"arabic": "صباح الخير خضرة ولا فواكه اليوم؟",
+					"arabicTashkeel": "صَباح الْخَيْر خُضْرَة وَلّا فَواكِه الْيوم؟",
+					"english": "Good morning! Vegetables or fruits today?",
+					"transliteration": "sabah il-kheir khudra walla fawakih il-yom?",
+					"wordAlignments": [
+						{
+							"arabic": "صباح الخير",
+							"english": "good morning",
+							"transliteration": "sabah il-kheir"
+						},
+						{
+							"arabic": "خضرة",
+							"english": "vegetables",
+							"transliteration": "khudra"
+						},
+						{
+							"arabic": "ولا",
+							"english": "or",
+							"transliteration": "walla"
+						},
+						{
+							"arabic": "فواكه",
+							"english": "fruits",
+							"transliteration": "fawakih"
+						},
+						{
+							"arabic": "اليوم؟",
+							"english": "today",
+							"transliteration": "il-yom?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"vegetables",
+						"fruits"
+					]
+				},
+				{
+					"arabic": "خضرة أول كيلوين بندورة",
+					"arabicTashkeel": "خُضْرَة أَوَّل كيلوين بَنَدورَة",
+					"english": "Vegetables first. Two kilos of tomatoes.",
+					"transliteration": "khudra awwal kiloyn banadora",
+					"wordAlignments": [
+						{
+							"arabic": "خضرة",
+							"english": "vegetables",
+							"transliteration": "khudra"
+						},
+						{
+							"arabic": "أول",
+							"english": "first",
+							"transliteration": "awwal"
+						},
+						{
+							"arabic": "كيلوين",
+							"english": "two kilos",
+							"transliteration": "kiloyn"
+						},
+						{
+							"arabic": "بندورة",
+							"english": "tomatoes",
+							"transliteration": "banadora"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"vegetables",
+						"tomato"
+					]
+				},
+				{
+					"arabic": "بندورة وخيار؟ طازة",
+					"arabicTashkeel": "بَنَدورَة وْخْيار؟ طازَة",
+					"english": "Tomatoes, and cucumbers? They're fresh.",
+					"transliteration": "banadora w-khyar? taza",
+					"wordAlignments": [
+						{
+							"arabic": "بندورة",
+							"english": "tomatoes",
+							"transliteration": "banadora"
+						},
+						{
+							"arabic": "وخيار؟",
+							"english": "and cucumbers",
+							"transliteration": "w-khyar?"
+						},
+						{
+							"arabic": "طازة",
+							"english": "fresh",
+							"transliteration": "taza"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"tomato",
+						"cucumber"
+					]
+				},
+				{
+					"arabic": "إي كيلو خيار",
+					"arabicTashkeel": "إي كيلو خْيار",
+					"english": "Yes, one kilo of cucumbers.",
+					"transliteration": "ee kilo khyar",
+					"wordAlignments": [
+						{
+							"arabic": "إي",
+							"english": "yes",
+							"transliteration": "ee"
+						},
+						{
+							"arabic": "كيلو",
+							"english": "a kilo",
+							"transliteration": "kilo"
+						},
+						{
+							"arabic": "خيار",
+							"english": "of cucumbers",
+							"transliteration": "khyar"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"cucumber"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "How many kilos of tomatoes does the learner buy?",
+				"options": [
+					"One",
+					"Two",
+					"Three",
+					"Four"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Fruit",
+			"targetWords": [
+				"potato",
+				"apple",
+				"orange",
+				"grapes"
+			],
+			"lines": [
+				{
+					"arabic": "بطاطا؟",
+					"arabicTashkeel": "بَطاطا؟",
+					"english": "Potatoes?",
+					"transliteration": "batata?",
+					"wordAlignments": [
+						{
+							"arabic": "بطاطا؟",
+							"english": "potatoes",
+							"transliteration": "batata?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"potato"
+					]
+				},
+				{
+					"arabic": "ما بدي بطاطا عندك تفاح؟",
+					"arabicTashkeel": "ما بِدّي بَطاطا عِنْدَك تُفّاح؟",
+					"english": "No potatoes. Do you have apples?",
+					"transliteration": "ma biddi batata 'indak tuffah?",
+					"wordAlignments": [
+						{
+							"arabic": "ما",
+							"english": "no",
+							"transliteration": "ma"
+						},
+						{
+							"arabic": "بدي",
+							"english": "I want",
+							"transliteration": "biddi"
+						},
+						{
+							"arabic": "بطاطا",
+							"english": "potatoes",
+							"transliteration": "batata"
+						},
+						{
+							"arabic": "عندك",
+							"english": "do you have",
+							"transliteration": "'indak"
+						},
+						{
+							"arabic": "تفاح؟",
+							"english": "apples",
+							"transliteration": "tuffah?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"potato",
+						"apple"
+					]
+				},
+				{
+					"arabic": "تفاح برتقان وعنب من زحلة",
+					"arabicTashkeel": "تُفّاح بُرْتْقان وْعِنَب مِن زَحْلِة",
+					"english": "Apples, oranges, and grapes from Zahle!",
+					"transliteration": "tuffah burd'an w-'inab min zahle",
+					"wordAlignments": [
+						{
+							"arabic": "تفاح",
+							"english": "apples",
+							"transliteration": "tuffah"
+						},
+						{
+							"arabic": "برتقان",
+							"english": "oranges",
+							"transliteration": "burd'an"
+						},
+						{
+							"arabic": "وعنب",
+							"english": "and grapes",
+							"transliteration": "w-'inab"
+						},
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "زحلة",
+							"english": "Zahle",
+							"transliteration": "zahle"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"apple",
+						"orange",
+						"grapes"
+					]
+				},
+				{
+					"arabic": "عنب وبرتقان من فضلك",
+					"arabicTashkeel": "عِنَب وْبُرْتْقان مِن فَضْلَك",
+					"english": "Grapes and oranges, please.",
+					"transliteration": "'inab w-burd'an min fadlak",
+					"wordAlignments": [
+						{
+							"arabic": "عنب",
+							"english": "grapes",
+							"transliteration": "'inab"
+						},
+						{
+							"arabic": "وبرتقان",
+							"english": "and oranges",
+							"transliteration": "w-burd'an"
+						},
+						{
+							"arabic": "من فضلك",
+							"english": "please",
+							"transliteration": "min fadlak"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"grapes",
+						"orange"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where are the grapes from?",
+				"options": [
+					"Beirut",
+					"Zahle",
+					"Tripoli",
+					"Damascus"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Dinner plans",
+			"targetWords": [
+				"food",
+				"cooking",
+				"mutabbal (eggplant dip)",
+				"fattoush (salad)"
+			],
+			"lines": [
+				{
+					"arabic": "عم تعمل أكل لضيوف؟",
+					"arabicTashkeel": "عَمْ تِعْمِل أَكِل لَضْيوف؟",
+					"english": "Are you making food for guests?",
+					"transliteration": "'am ti'mil akil la-dyuf?",
+					"wordAlignments": [
+						{
+							"arabic": "عم",
+							"english": "are you",
+							"transliteration": "'am"
+						},
+						{
+							"arabic": "تعمل",
+							"english": "making",
+							"transliteration": "ti'mil"
+						},
+						{
+							"arabic": "أكل",
+							"english": "food",
+							"transliteration": "akil"
+						},
+						{
+							"arabic": "لضيوف؟",
+							"english": "for guests",
+							"transliteration": "la-dyuf?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"food"
+					]
+				},
+				{
+					"arabic": "إي بحب الطبخ عم إعمل متبل",
+					"arabicTashkeel": "إي بْحِبّ الطَّبِخ عَمْ إِعْمِل مْتَبَّل",
+					"english": "Yes! I love cooking. I'm making mutabbal.",
+					"transliteration": "ee bhibb it-tabikh 'am i'mil mtabbal",
+					"wordAlignments": [
+						{
+							"arabic": "إي",
+							"english": "yes",
+							"transliteration": "ee"
+						},
+						{
+							"arabic": "بحب",
+							"english": "I love",
+							"transliteration": "bhibb"
+						},
+						{
+							"arabic": "الطبخ",
+							"english": "cooking",
+							"transliteration": "it-tabikh"
+						},
+						{
+							"arabic": "عم",
+							"english": "I'm",
+							"transliteration": "'am"
+						},
+						{
+							"arabic": "إعمل",
+							"english": "making",
+							"transliteration": "i'mil"
+						},
+						{
+							"arabic": "متبل",
+							"english": "mutabbal",
+							"transliteration": "mtabbal"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"cooking",
+						"mutabbal (eggplant dip)"
+					]
+				},
+				{
+					"arabic": "متبل وفتوش أحلى أكل",
+					"arabicTashkeel": "مْتَبَّل وْفَتّوش أَحْلى أَكِل",
+					"english": "Mutabbal and fattoush, the perfect food!",
+					"transliteration": "mtabbal w-fattush ahla akil",
+					"wordAlignments": [
+						{
+							"arabic": "متبل",
+							"english": "mutabbal",
+							"transliteration": "mtabbal"
+						},
+						{
+							"arabic": "وفتوش",
+							"english": "and fattoush",
+							"transliteration": "w-fattush"
+						},
+						{
+							"arabic": "أحلى",
+							"english": "the best",
+							"transliteration": "ahla"
+						},
+						{
+							"arabic": "أكل",
+							"english": "food",
+							"transliteration": "akil"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"mutabbal (eggplant dip)",
+						"fattoush (salad)",
+						"food"
+					]
+				},
+				{
+					"arabic": "فتوش فكرة حلوة لهيك بدي الخيار",
+					"arabicTashkeel": "فَتّوش فِكْرَة حِلْوِة لَهَيْك بَدّي الْخْيار",
+					"english": "Fattoush, good idea! That's why I need the cucumbers.",
+					"transliteration": "fattush fikra hilwe la-heik baddi il-khyar",
+					"wordAlignments": [
+						{
+							"arabic": "فتوش",
+							"english": "fattoush",
+							"transliteration": "fattush"
+						},
+						{
+							"arabic": "فكرة",
+							"english": "an idea",
+							"transliteration": "fikra"
+						},
+						{
+							"arabic": "حلوة",
+							"english": "good",
+							"transliteration": "hilwe"
+						},
+						{
+							"arabic": "لهيك",
+							"english": "that's why",
+							"transliteration": "la-heik"
+						},
+						{
+							"arabic": "بدي",
+							"english": "I need",
+							"transliteration": "baddi"
+						},
+						{
+							"arabic": "الخيار",
+							"english": "the cucumbers",
+							"transliteration": "il-khyar"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"fattoush (salad)"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What is the learner making?",
+				"options": [
+					"Hummus",
+					"Mutabbal",
+					"Kibbeh",
+					"Tabbouleh"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Breakfast",
+			"targetWords": [
+				"man'ousheh (flatbread)",
+				"plate"
+			],
+			"lines": [
+				{
+					"arabic": "وبكرا الصبح منقوشة زعتر",
+					"arabicTashkeel": "وْبُكْرا الصُّبُح مَنْقوشِة زَعْتَر",
+					"english": "And tomorrow morning, a man'ousheh with za'tar!",
+					"transliteration": "w-bukra is-subuh man'ushe za'tar",
+					"wordAlignments": [
+						{
+							"arabic": "وبكرا",
+							"english": "and tomorrow",
+							"transliteration": "w-bukra"
+						},
+						{
+							"arabic": "الصبح",
+							"english": "morning",
+							"transliteration": "is-subuh"
+						},
+						{
+							"arabic": "منقوشة",
+							"english": "a man'ousheh",
+							"transliteration": "man'ushe"
+						},
+						{
+							"arabic": "زعتر",
+							"english": "with za'tar",
+							"transliteration": "za'tar"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"man'ousheh (flatbread)"
+					]
+				},
+				{
+					"arabic": "منقوشة عصحن كبير",
+					"arabicTashkeel": "مَنْقوشِة عَصَحِن كْبير",
+					"english": "A man'ousheh on a big plate!",
+					"transliteration": "man'ushe 'a-sahin kbir",
+					"wordAlignments": [
+						{
+							"arabic": "منقوشة",
+							"english": "a man'ousheh",
+							"transliteration": "man'ushe"
+						},
+						{
+							"arabic": "عصحن",
+							"english": "on a plate",
+							"transliteration": "'a-sahin"
+						},
+						{
+							"arabic": "كبير",
+							"english": "big",
+							"transliteration": "kbir"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"man'ousheh (flatbread)",
+						"plate"
+					]
+				},
+				{
+					"arabic": "ها صحن لكل ضيف",
+					"arabicTashkeel": "ها صَحِن لَكِلّ ضَيْف",
+					"english": "Ha! One plate for each guest.",
+					"transliteration": "ha sahin la-kill deif",
+					"wordAlignments": [
+						{
+							"arabic": "ها",
+							"english": "ha",
+							"transliteration": "ha"
+						},
+						{
+							"arabic": "صحن",
+							"english": "a plate",
+							"transliteration": "sahin"
+						},
+						{
+							"arabic": "لكل",
+							"english": "for each",
+							"transliteration": "la-kill"
+						},
+						{
+							"arabic": "ضيف",
+							"english": "guest",
+							"transliteration": "deif"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"plate"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does Abu Georges suggest for breakfast?",
+				"options": [
+					"Fattoush",
+					"Man'ousheh",
+					"Mutabbal",
+					"Fruit"
+				],
+				"correctIndex": 1
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"vegetables"
+			],
+			"targetWords": [
+				"vegetables"
+			],
+			"prompt": {
+				"arabic": "شو بدك للسلطة؟",
+				"arabicTashkeel": "شو بَدَّك لَلسَّلَطَة؟",
+				"english": "What do you need for the salad?",
+				"transliteration": "shu baddak las-salata?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "بدك",
+						"english": "do you need",
+						"transliteration": "baddak"
+					},
+					{
+						"arabic": "للسلطة؟",
+						"english": "for the salad",
+						"transliteration": "las-salata?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "خضرة",
+				"arabicTashkeel": "خُضْرَة",
+				"english": "Vegetables.",
+				"transliteration": "khudra",
+				"wordAlignments": [
+					{
+						"arabic": "خضرة",
+						"english": "vegetables",
+						"transliteration": "khudra"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"fruits"
+			],
+			"targetWords": [
+				"fruits"
+			],
+			"prompt": {
+				"arabic": "شو في حلو؟",
+				"arabicTashkeel": "شو في حِلو؟",
+				"english": "What's for dessert?",
+				"transliteration": "shu fi hilu?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "في",
+						"english": "is there",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "حلو؟",
+						"english": "for dessert",
+						"transliteration": "hilu?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "فواكه",
+				"arabicTashkeel": "فَواكِه",
+				"english": "Fruits.",
+				"transliteration": "fawakih",
+				"wordAlignments": [
+					{
+						"arabic": "فواكه",
+						"english": "fruits",
+						"transliteration": "fawakih"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"tomato"
+			],
+			"targetWords": [
+				"tomato"
+			],
+			"prompt": {
+				"arabic": "شو الأحمر بالسلطة؟",
+				"arabicTashkeel": "شو الأَحْمَر بِالسَّلَطَة؟",
+				"english": "What's red in the salad?",
+				"transliteration": "shu il-ahmar bis-salata?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "الأحمر",
+						"english": "is red",
+						"transliteration": "il-ahmar"
+					},
+					{
+						"arabic": "بالسلطة؟",
+						"english": "in the salad",
+						"transliteration": "bis-salata?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بندورة",
+				"arabicTashkeel": "بَنَدورَة",
+				"english": "Tomato.",
+				"transliteration": "banadora",
+				"wordAlignments": [
+					{
+						"arabic": "بندورة",
+						"english": "tomato",
+						"transliteration": "banadora"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"potato"
+			],
+			"targetWords": [
+				"potato"
+			],
+			"prompt": {
+				"arabic": "من شو بتعمل بطاطا مقلية؟",
+				"arabicTashkeel": "مِن شو بْتِعْمِل بَطاطا مَقْلِيِّة؟",
+				"english": "What do you make fries from?",
+				"transliteration": "min shu bti'mil batata ma'liyye?",
+				"wordAlignments": [
+					{
+						"arabic": "من",
+						"english": "from",
+						"transliteration": "min"
+					},
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "بتعمل",
+						"english": "do you make",
+						"transliteration": "bti'mil"
+					},
+					{
+						"arabic": "بطاطا",
+						"english": "fries",
+						"transliteration": "batata"
+					},
+					{
+						"arabic": "مقلية؟",
+						"english": "fried",
+						"transliteration": "ma'liyye?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "من البطاطا",
+				"arabicTashkeel": "مِن الْبَطاطا",
+				"english": "From potatoes!",
+				"transliteration": "min il-batata",
+				"wordAlignments": [
+					{
+						"arabic": "من",
+						"english": "from",
+						"transliteration": "min"
+					},
+					{
+						"arabic": "البطاطا",
+						"english": "potatoes",
+						"transliteration": "il-batata"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"apple"
+			],
+			"targetWords": [
+				"apple"
+			],
+			"prompt": {
+				"arabic": "أي فاكهة بتحب؟",
+				"arabicTashkeel": "أَيّ فاكْهَة بِتْحِبّ؟",
+				"english": "What fruit do you like?",
+				"transliteration": "ayy fakha bithibb?",
+				"wordAlignments": [
+					{
+						"arabic": "أي",
+						"english": "which",
+						"transliteration": "ayy"
+					},
+					{
+						"arabic": "فاكهة",
+						"english": "fruit",
+						"transliteration": "fakha"
+					},
+					{
+						"arabic": "بتحب؟",
+						"english": "do you like",
+						"transliteration": "bithibb?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "تفاح",
+				"arabicTashkeel": "تُفّاح",
+				"english": "Apples.",
+				"transliteration": "tuffah",
+				"wordAlignments": [
+					{
+						"arabic": "تفاح",
+						"english": "apples",
+						"transliteration": "tuffah"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"orange"
+			],
+			"targetWords": [
+				"orange"
+			],
+			"prompt": {
+				"arabic": "بدك عصير؟",
+				"arabicTashkeel": "بَدَّك عَصير؟",
+				"english": "Do you want juice?",
+				"transliteration": "baddak 'asir?",
+				"wordAlignments": [
+					{
+						"arabic": "بدك",
+						"english": "do you want",
+						"transliteration": "baddak"
+					},
+					{
+						"arabic": "عصير؟",
+						"english": "juice",
+						"transliteration": "'asir?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "عصير برتقان",
+				"arabicTashkeel": "عَصير بُرْتْقان",
+				"english": "Orange juice.",
+				"transliteration": "'asir burd'an",
+				"wordAlignments": [
+					{
+						"arabic": "عصير",
+						"english": "juice",
+						"transliteration": "'asir"
+					},
+					{
+						"arabic": "برتقان",
+						"english": "orange",
+						"transliteration": "burd'an"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"fattoush (salad)"
+			],
+			"targetWords": [
+				"fattoush (salad)"
+			],
+			"prompt": {
+				"arabic": "شو سلطتك اللبنانية المفضلة؟",
+				"arabicTashkeel": "شو سَلَطْتَك اللُّبْنانِيِّة الْمُفَضَّلِة؟",
+				"english": "What's your favourite Lebanese salad?",
+				"transliteration": "shu salattak il-lubnaniyye il-mufaddale?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "سلطتك",
+						"english": "your salad",
+						"transliteration": "salattak"
+					},
+					{
+						"arabic": "اللبنانية",
+						"english": "Lebanese",
+						"transliteration": "il-lubnaniyye"
+					},
+					{
+						"arabic": "المفضلة؟",
+						"english": "favourite",
+						"transliteration": "il-mufaddale?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "فتوش",
+				"arabicTashkeel": "فَتّوش",
+				"english": "Fattoush!",
+				"transliteration": "fattush",
+				"wordAlignments": [
+					{
+						"arabic": "فتوش",
+						"english": "fattoush",
+						"transliteration": "fattush"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"man'ousheh (flatbread)"
+			],
+			"targetWords": [
+				"man'ousheh (flatbread)"
+			],
+			"prompt": {
+				"arabic": "شو بتاكل عالفطور بلبنان؟",
+				"arabicTashkeel": "شو بْتاكُل عالْفْطور بِلُبْنان؟",
+				"english": "What do you eat for breakfast in Lebanon?",
+				"transliteration": "shu btakul 'al-ftur bi-lubnan?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "بتاكل",
+						"english": "do you eat",
+						"transliteration": "btakul"
+					},
+					{
+						"arabic": "عالفطور",
+						"english": "for breakfast",
+						"transliteration": "'al-ftur"
+					},
+					{
+						"arabic": "بلبنان؟",
+						"english": "in Lebanon",
+						"transliteration": "bi-lubnan?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "منقوشة",
+				"arabicTashkeel": "مَنْقوشِة",
+				"english": "Man'ousheh!",
+				"transliteration": "man'ushe",
+				"wordAlignments": [
+					{
+						"arabic": "منقوشة",
+						"english": "man'ousheh",
+						"transliteration": "man'ushe"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're buying fruit and vegetables at Abu Georges's shop in Mar Mikhael. You're having friends over for a Lebanese dinner.",
+		"studentRole": "a customer planning a dinner",
+		"otherRole": "Abu Georges, a friendly greengrocer with lots of advice",
+		"goalEnglish": "Buy what you need and talk about the dishes you're making.",
+		"missions": [
+			"Ask for some vegetables or fruits",
+			"Say which Lebanese dish you're cooking"
+		],
+		"targetWords": [
+			"vegetables",
+			"fruits",
+			"tomato",
+			"cooking",
+			"fattoush (salad)"
+		]
+	}
+}

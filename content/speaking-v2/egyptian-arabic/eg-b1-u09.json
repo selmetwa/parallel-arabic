@@ -1,0 +1,1202 @@
+{
+	"roles": {
+		"a": "Mr. Tamer (the receptionist)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Checking in",
+			"targetWords": [
+				"room",
+				"single room",
+				"double room",
+				"swimming pool"
+			],
+			"lines": [
+				{
+					"arabic": "مساء الخير عندكو أوضة؟",
+					"arabicTashkeel": "مَسَاء الْخِير عَنْدُكُو أُوضَة؟",
+					"english": "Good evening. Do you have a room?",
+					"transliteration": "masaa' il-kheer 'anduku ooda?",
+					"wordAlignments": [
+						{
+							"arabic": "مساء",
+							"english": "evening",
+							"transliteration": "masaa'"
+						},
+						{
+							"arabic": "الخير",
+							"english": "good",
+							"transliteration": "il-kheer"
+						},
+						{
+							"arabic": "عندكو",
+							"english": "you have",
+							"transliteration": "'anduku"
+						},
+						{
+							"arabic": "أوضة؟",
+							"english": "a room",
+							"transliteration": "ooda?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"room"
+					]
+				},
+				{
+					"arabic": "أوضة سنجل ولا أوضة دبل؟",
+					"arabicTashkeel": "أُوضَة سِنْجِل وَلَّا أُوضَة دَبِل؟",
+					"english": "A single room or a double room?",
+					"transliteration": "ooda single walla ooda dabil?",
+					"wordAlignments": [
+						{
+							"arabic": "أوضة",
+							"english": "a room",
+							"transliteration": "ooda"
+						},
+						{
+							"arabic": "سنجل",
+							"english": "single",
+							"transliteration": "single"
+						},
+						{
+							"arabic": "ولا",
+							"english": "or",
+							"transliteration": "walla"
+						},
+						{
+							"arabic": "أوضة",
+							"english": "a room",
+							"transliteration": "ooda"
+						},
+						{
+							"arabic": "دبل؟",
+							"english": "double",
+							"transliteration": "dabil?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"single room",
+						"double room"
+					]
+				},
+				{
+					"arabic": "أوضة دبل لو سمحت فيه حمام سباحة؟",
+					"arabicTashkeel": "أُوضَة دَبِل لَوْ سَمَحْت فِيه حَمَّام سِبَاحَة؟",
+					"english": "A double room, please. Is there a swimming pool?",
+					"transliteration": "ooda dabil law samaht fih hammaam sibaaha?",
+					"wordAlignments": [
+						{
+							"arabic": "أوضة",
+							"english": "a room",
+							"transliteration": "ooda"
+						},
+						{
+							"arabic": "دبل",
+							"english": "double",
+							"transliteration": "dabil"
+						},
+						{
+							"arabic": "لو",
+							"english": "if",
+							"transliteration": "law"
+						},
+						{
+							"arabic": "سمحت",
+							"english": "you allow",
+							"transliteration": "samaht"
+						},
+						{
+							"arabic": "فيه",
+							"english": "is there",
+							"transliteration": "fih"
+						},
+						{
+							"arabic": "حمام",
+							"english": "a pool",
+							"transliteration": "hammaam"
+						},
+						{
+							"arabic": "سباحة؟",
+							"english": "swimming",
+							"transliteration": "sibaaha?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"double room",
+						"swimming pool"
+					]
+				},
+				{
+					"arabic": "أيوه حمام السباحة فوق السطح",
+					"arabicTashkeel": "أَيْوَه حَمَّام السِّبَاحَة فُوق السَّطْح",
+					"english": "Yes, the pool is on the roof.",
+					"transliteration": "aywa hammaam is-sibaaha foo' is-sath",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "حمام",
+							"english": "the pool",
+							"transliteration": "hammaam"
+						},
+						{
+							"arabic": "السباحة",
+							"english": "swimming",
+							"transliteration": "is-sibaaha"
+						},
+						{
+							"arabic": "فوق",
+							"english": "on",
+							"transliteration": "foo'"
+						},
+						{
+							"arabic": "السطح",
+							"english": "the roof",
+							"transliteration": "is-sath"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"swimming pool"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where is the pool?",
+				"options": [
+					"In the garden",
+					"On the roof",
+					"There isn't one",
+					"Next to the room"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Booking",
+			"targetWords": [
+				"I want to book",
+				"breakfast",
+				"Is there Wi-Fi?",
+				"room service"
+			],
+			"lines": [
+				{
+					"arabic": "عايز أحجز ليا ولمراتي الفطار معاها؟",
+					"arabicTashkeel": "عَايِز أَحْجِز لِيَّا وِلِمِرَاتِي الْفِطَار مَعَاهَا؟",
+					"english": "I'd like to book for my wife and me. Is breakfast included?",
+					"transliteration": "'aayiz ahgiz liyya w-li-miraati il-fitaar ma'aaha?",
+					"wordAlignments": [
+						{
+							"arabic": "عايز",
+							"english": "I want",
+							"transliteration": "'aayiz"
+						},
+						{
+							"arabic": "أحجز",
+							"english": "to book",
+							"transliteration": "ahgiz"
+						},
+						{
+							"arabic": "ليا",
+							"english": "for me",
+							"transliteration": "liyya"
+						},
+						{
+							"arabic": "ولمراتي",
+							"english": "and my wife",
+							"transliteration": "w-li-miraati"
+						},
+						{
+							"arabic": "الفطار",
+							"english": "breakfast",
+							"transliteration": "il-fitaar"
+						},
+						{
+							"arabic": "معاها؟",
+							"english": "with it",
+							"transliteration": "ma'aaha?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I want to book",
+						"breakfast"
+					]
+				},
+				{
+					"arabic": "أيوه الفطار من سبعة لعشرة",
+					"arabicTashkeel": "أَيْوَه الْفِطَار مِن سَبْعَة لِعَشَرَة",
+					"english": "Yes, breakfast is from seven to ten.",
+					"transliteration": "aywa il-fitaar min sab'a li-'ashara",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "الفطار",
+							"english": "breakfast",
+							"transliteration": "il-fitaar"
+						},
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "سبعة",
+							"english": "seven",
+							"transliteration": "sab'a"
+						},
+						{
+							"arabic": "لعشرة",
+							"english": "to ten",
+							"transliteration": "li-'ashara"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"breakfast"
+					]
+				},
+				{
+					"arabic": "فيه واي فاي؟",
+					"arabicTashkeel": "فِيه وَاي فَاي؟",
+					"english": "Is there Wi-Fi?",
+					"transliteration": "fih wai fai?",
+					"wordAlignments": [
+						{
+							"arabic": "فيه",
+							"english": "is there",
+							"transliteration": "fih"
+						},
+						{
+							"arabic": "واي",
+							"english": "Wi",
+							"transliteration": "wai"
+						},
+						{
+							"arabic": "فاي؟",
+							"english": "Fi",
+							"transliteration": "fai?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Is there Wi-Fi?"
+					]
+				},
+				{
+					"arabic": "أيوه واي فاي ببلاش وخدمة الغرف لحد نص الليل",
+					"arabicTashkeel": "أَيْوَه وَاي فَاي بِبَلَاش وِخِدْمِة الْغُرَف لِحَدّ نُصّ اللِّيل",
+					"english": "Yes, free Wi-Fi, and room service until midnight.",
+					"transliteration": "aywa wai fai bibalaash w-khidmit il-ghuraf lihadd nuss il-leel",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "واي",
+							"english": "Wi",
+							"transliteration": "wai"
+						},
+						{
+							"arabic": "فاي",
+							"english": "Fi",
+							"transliteration": "fai"
+						},
+						{
+							"arabic": "ببلاش",
+							"english": "free",
+							"transliteration": "bibalaash"
+						},
+						{
+							"arabic": "وخدمة",
+							"english": "and service of",
+							"transliteration": "w-khidmit"
+						},
+						{
+							"arabic": "الغرف",
+							"english": "the rooms",
+							"transliteration": "il-ghuraf"
+						},
+						{
+							"arabic": "لحد",
+							"english": "until",
+							"transliteration": "lihadd"
+						},
+						{
+							"arabic": "نص",
+							"english": "half",
+							"transliteration": "nuss"
+						},
+						{
+							"arabic": "الليل",
+							"english": "the night",
+							"transliteration": "il-leel"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"room service"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Until when is there room service?",
+				"options": [
+					"Ten",
+					"Midnight",
+					"Seven",
+					"All night"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "A problem",
+			"targetWords": [
+				"The room is not clean.",
+				"Can I see the room?",
+				"How many nights?",
+				"the bill"
+			],
+			"lines": [
+				{
+					"arabic": "لو سمحت الأوضة مش نضيفة ممكن أشوف أوضة تانية؟",
+					"arabicTashkeel": "لَوْ سَمَحْت الْأُوضَة مِش نِضِيفَة مُمْكِن أَشُوف أُوضَة تَانْيَة؟",
+					"english": "Excuse me, the room isn't clean. Can I see another room?",
+					"transliteration": "law samaht il-ooda mish nideefa mumkin ashoof ooda tanya?",
+					"wordAlignments": [
+						{
+							"arabic": "لو",
+							"english": "if",
+							"transliteration": "law"
+						},
+						{
+							"arabic": "سمحت",
+							"english": "you allow",
+							"transliteration": "samaht"
+						},
+						{
+							"arabic": "الأوضة",
+							"english": "the room",
+							"transliteration": "il-ooda"
+						},
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "نضيفة",
+							"english": "clean",
+							"transliteration": "nideefa"
+						},
+						{
+							"arabic": "ممكن",
+							"english": "can I",
+							"transliteration": "mumkin"
+						},
+						{
+							"arabic": "أشوف",
+							"english": "see",
+							"transliteration": "ashoof"
+						},
+						{
+							"arabic": "أوضة",
+							"english": "a room",
+							"transliteration": "ooda"
+						},
+						{
+							"arabic": "تانية؟",
+							"english": "another",
+							"transliteration": "tanya?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"The room is not clean.",
+						"Can I see the room?"
+					]
+				},
+				{
+					"arabic": "آسفين جدا طبعا كام ليلة؟",
+					"arabicTashkeel": "آسْفِين جِدًّا طَبْعًا كَام لِيلَة؟",
+					"english": "I'm so sorry, of course. How many nights?",
+					"transliteration": "asfeen giddan tab'an kaam leela?",
+					"wordAlignments": [
+						{
+							"arabic": "آسفين",
+							"english": "we're sorry",
+							"transliteration": "asfeen"
+						},
+						{
+							"arabic": "جدا",
+							"english": "very",
+							"transliteration": "giddan"
+						},
+						{
+							"arabic": "طبعا",
+							"english": "of course",
+							"transliteration": "tab'an"
+						},
+						{
+							"arabic": "كام",
+							"english": "how many",
+							"transliteration": "kaam"
+						},
+						{
+							"arabic": "ليلة؟",
+							"english": "nights",
+							"transliteration": "leela?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"How many nights?"
+					]
+				},
+				{
+					"arabic": "تلات ليالي ممكن الفاتورة في الآخر؟",
+					"arabicTashkeel": "تَلَات لَيَالِي مُمْكِن الْفَاتُورَة فِي الْآخِر؟",
+					"english": "Three nights. Can I have the bill at the end?",
+					"transliteration": "talat layaali mumkin il-fatoora fi il-aakhir?",
+					"wordAlignments": [
+						{
+							"arabic": "تلات",
+							"english": "three",
+							"transliteration": "talat"
+						},
+						{
+							"arabic": "ليالي",
+							"english": "nights",
+							"transliteration": "layaali"
+						},
+						{
+							"arabic": "ممكن",
+							"english": "can I have",
+							"transliteration": "mumkin"
+						},
+						{
+							"arabic": "الفاتورة",
+							"english": "the bill",
+							"transliteration": "il-fatoora"
+						},
+						{
+							"arabic": "في",
+							"english": "at",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "الآخر؟",
+							"english": "the end",
+							"transliteration": "il-aakhir?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"the bill"
+					]
+				},
+				{
+					"arabic": "طبعا الفاتورة هتبقى في الاستقبال",
+					"arabicTashkeel": "طَبْعًا الْفَاتُورَة هَتِبْقَى فِي الِاسْتِقْبَال",
+					"english": "Of course, the bill will be at reception.",
+					"transliteration": "tab'an il-fatoora hatib'a fi il-istiqbaal",
+					"wordAlignments": [
+						{
+							"arabic": "طبعا",
+							"english": "of course",
+							"transliteration": "tab'an"
+						},
+						{
+							"arabic": "الفاتورة",
+							"english": "the bill",
+							"transliteration": "il-fatoora"
+						},
+						{
+							"arabic": "هتبقى",
+							"english": "will be",
+							"transliteration": "hatib'a"
+						},
+						{
+							"arabic": "في",
+							"english": "at",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "الاستقبال",
+							"english": "reception",
+							"transliteration": "il-istiqbaal"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"the bill"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "How many nights will the learner stay?",
+				"options": [
+					"One",
+					"Two",
+					"Three",
+					"A week"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "No hot water",
+			"targetWords": [
+				"The water is not hot."
+			],
+			"lines": [
+				{
+					"arabic": "آسف تاني الماية مش سخنة",
+					"arabicTashkeel": "آسِف تَانِي الْمَايَة مِش سُخْنَة",
+					"english": "Sorry to bother you again: the water isn't hot.",
+					"transliteration": "aasif taani il-mayya mish sukhna",
+					"wordAlignments": [
+						{
+							"arabic": "آسف",
+							"english": "sorry",
+							"transliteration": "aasif"
+						},
+						{
+							"arabic": "تاني",
+							"english": "again",
+							"transliteration": "taani"
+						},
+						{
+							"arabic": "الماية",
+							"english": "the water",
+							"transliteration": "il-mayya"
+						},
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "سخنة",
+							"english": "hot",
+							"transliteration": "sukhna"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"The water is not hot."
+					]
+				},
+				{
+					"arabic": "هنصلحها حالا",
+					"arabicTashkeel": "هَنْصَلَّحْهَا حَالًا",
+					"english": "We'll fix it right away.",
+					"transliteration": "hansallahha haalan",
+					"wordAlignments": [
+						{
+							"arabic": "هنصلحها",
+							"english": "we'll fix it",
+							"transliteration": "hansallahha"
+						},
+						{
+							"arabic": "حالا",
+							"english": "right away",
+							"transliteration": "haalan"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "شكرا",
+					"arabicTashkeel": "شُكْرًا",
+					"english": "Thank you.",
+					"transliteration": "shukran",
+					"wordAlignments": [
+						{
+							"arabic": "شكرا",
+							"english": "thank you",
+							"transliteration": "shukran"
+						}
+					],
+					"speaker": "b",
+					"keyWords": []
+				}
+			]
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"I want to book",
+				"room"
+			],
+			"targetWords": [
+				"I want to book",
+				"room"
+			],
+			"prompt": {
+				"arabic": "أهلا بيك في الفندق",
+				"arabicTashkeel": "أَهْلًا بِيك فِي الْفُنْدُق",
+				"english": "Welcome to the hotel.",
+				"transliteration": "ahlan beek fi il-funduq",
+				"wordAlignments": [
+					{
+						"arabic": "أهلا",
+						"english": "welcome",
+						"transliteration": "ahlan"
+					},
+					{
+						"arabic": "بيك",
+						"english": "to you",
+						"transliteration": "beek"
+					},
+					{
+						"arabic": "في",
+						"english": "in",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "الفندق",
+						"english": "the hotel",
+						"transliteration": "il-funduq"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "عايز أحجز أوضة",
+				"arabicTashkeel": "عَايِز أَحْجِز أُوضَة",
+				"english": "I'd like to book a room.",
+				"transliteration": "'aayiz ahgiz ooda",
+				"wordAlignments": [
+					{
+						"arabic": "عايز",
+						"english": "I want",
+						"transliteration": "'aayiz"
+					},
+					{
+						"arabic": "أحجز",
+						"english": "to book",
+						"transliteration": "ahgiz"
+					},
+					{
+						"arabic": "أوضة",
+						"english": "a room",
+						"transliteration": "ooda"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"single room"
+			],
+			"targetWords": [
+				"single room",
+				"double room"
+			],
+			"prompt": {
+				"arabic": "سنجل ولا دبل؟",
+				"arabicTashkeel": "سِنْجِل وَلَّا دَبِل؟",
+				"english": "Single or double?",
+				"transliteration": "single walla dabil?",
+				"wordAlignments": [
+					{
+						"arabic": "سنجل",
+						"english": "single",
+						"transliteration": "single"
+					},
+					{
+						"arabic": "ولا",
+						"english": "or",
+						"transliteration": "walla"
+					},
+					{
+						"arabic": "دبل؟",
+						"english": "double",
+						"transliteration": "dabil?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أوضة سنجل",
+				"arabicTashkeel": "أُوضَة سِنْجِل",
+				"english": "A single room.",
+				"transliteration": "ooda single",
+				"wordAlignments": [
+					{
+						"arabic": "أوضة",
+						"english": "a room",
+						"transliteration": "ooda"
+					},
+					{
+						"arabic": "سنجل",
+						"english": "single",
+						"transliteration": "single"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"breakfast"
+			],
+			"targetWords": [
+				"breakfast"
+			],
+			"prompt": {
+				"arabic": "عايز فطار؟",
+				"arabicTashkeel": "عَايِز فِطَار؟",
+				"english": "Would you like breakfast?",
+				"transliteration": "'aayiz fitaar?",
+				"wordAlignments": [
+					{
+						"arabic": "عايز",
+						"english": "you want",
+						"transliteration": "'aayiz"
+					},
+					{
+						"arabic": "فطار؟",
+						"english": "breakfast",
+						"transliteration": "fitaar?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه فطار لو سمحت",
+				"arabicTashkeel": "أَيْوَه فِطَار لَوْ سَمَحْت",
+				"english": "Yes, breakfast please.",
+				"transliteration": "aywa fitaar law samaht",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "فطار",
+						"english": "breakfast",
+						"transliteration": "fitaar"
+					},
+					{
+						"arabic": "لو",
+						"english": "if",
+						"transliteration": "law"
+					},
+					{
+						"arabic": "سمحت",
+						"english": "you allow",
+						"transliteration": "samaht"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Is there Wi-Fi?"
+			],
+			"targetWords": [
+				"Is there Wi-Fi?"
+			],
+			"prompt": {
+				"arabic": "حاجة تانية؟",
+				"arabicTashkeel": "حَاجَة تَانْيَة؟",
+				"english": "Anything else?",
+				"transliteration": "haaga tanya?",
+				"wordAlignments": [
+					{
+						"arabic": "حاجة",
+						"english": "something",
+						"transliteration": "haaga"
+					},
+					{
+						"arabic": "تانية؟",
+						"english": "else",
+						"transliteration": "tanya?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "فيه واي فاي؟",
+				"arabicTashkeel": "فِيه وَاي فَاي؟",
+				"english": "Is there Wi-Fi?",
+				"transliteration": "fih wai fai?",
+				"wordAlignments": [
+					{
+						"arabic": "فيه",
+						"english": "is there",
+						"transliteration": "fih"
+					},
+					{
+						"arabic": "واي",
+						"english": "Wi",
+						"transliteration": "wai"
+					},
+					{
+						"arabic": "فاي؟",
+						"english": "Fi",
+						"transliteration": "fai?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"The room is not clean."
+			],
+			"targetWords": [
+				"The room is not clean."
+			],
+			"prompt": {
+				"arabic": "الأوضة عاملة إيه؟",
+				"arabicTashkeel": "الْأُوضَة عَامْلَة إِيه؟",
+				"english": "How's the room?",
+				"transliteration": "il-ooda 'amla eh?",
+				"wordAlignments": [
+					{
+						"arabic": "الأوضة",
+						"english": "the room",
+						"transliteration": "il-ooda"
+					},
+					{
+						"arabic": "عاملة",
+						"english": "like",
+						"transliteration": "'amla"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "الأوضة مش نضيفة",
+				"arabicTashkeel": "الْأُوضَة مِش نِضِيفَة",
+				"english": "The room isn't clean.",
+				"transliteration": "il-ooda mish nideefa",
+				"wordAlignments": [
+					{
+						"arabic": "الأوضة",
+						"english": "the room",
+						"transliteration": "il-ooda"
+					},
+					{
+						"arabic": "مش",
+						"english": "not",
+						"transliteration": "mish"
+					},
+					{
+						"arabic": "نضيفة",
+						"english": "clean",
+						"transliteration": "nideefa"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Can I see the room?"
+			],
+			"targetWords": [
+				"Can I see the room?"
+			],
+			"prompt": {
+				"arabic": "ده المفتاح",
+				"arabicTashkeel": "دَه الْمُفْتَاح",
+				"english": "Here's your key.",
+				"transliteration": "da il-muftaah",
+				"wordAlignments": [
+					{
+						"arabic": "ده",
+						"english": "this is",
+						"transliteration": "da"
+					},
+					{
+						"arabic": "المفتاح",
+						"english": "the key",
+						"transliteration": "il-muftaah"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ممكن أشوف الأوضة الأول؟",
+				"arabicTashkeel": "مُمْكِن أَشُوف الْأُوضَة الْأَوِّل؟",
+				"english": "Can I see the room first?",
+				"transliteration": "mumkin ashoof il-ooda il-awwil?",
+				"wordAlignments": [
+					{
+						"arabic": "ممكن",
+						"english": "can I",
+						"transliteration": "mumkin"
+					},
+					{
+						"arabic": "أشوف",
+						"english": "see",
+						"transliteration": "ashoof"
+					},
+					{
+						"arabic": "الأوضة",
+						"english": "the room",
+						"transliteration": "il-ooda"
+					},
+					{
+						"arabic": "الأول؟",
+						"english": "first",
+						"transliteration": "il-awwil?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"the bill"
+			],
+			"targetWords": [
+				"the bill"
+			],
+			"prompt": {
+				"arabic": "إقامتك خلصت",
+				"arabicTashkeel": "إِقَامْتَك خِلْصِت",
+				"english": "Your stay is over.",
+				"transliteration": "iqamtak khilsit",
+				"wordAlignments": [
+					{
+						"arabic": "إقامتك",
+						"english": "your stay",
+						"transliteration": "iqamtak"
+					},
+					{
+						"arabic": "خلصت",
+						"english": "is over",
+						"transliteration": "khilsit"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ممكن الفاتورة؟",
+				"arabicTashkeel": "مُمْكِن الْفَاتُورَة؟",
+				"english": "Can I have the bill?",
+				"transliteration": "mumkin il-fatoora?",
+				"wordAlignments": [
+					{
+						"arabic": "ممكن",
+						"english": "can I have",
+						"transliteration": "mumkin"
+					},
+					{
+						"arabic": "الفاتورة؟",
+						"english": "the bill",
+						"transliteration": "il-fatoora?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"The water is not hot."
+			],
+			"targetWords": [
+				"The water is not hot."
+			],
+			"prompt": {
+				"arabic": "كله تمام؟",
+				"arabicTashkeel": "كُلُّه تَمَام؟",
+				"english": "Is everything OK?",
+				"transliteration": "kullu tamaam?",
+				"wordAlignments": [
+					{
+						"arabic": "كله",
+						"english": "everything",
+						"transliteration": "kullu"
+					},
+					{
+						"arabic": "تمام؟",
+						"english": "OK",
+						"transliteration": "tamaam?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ الماية مش سخنة",
+				"arabicTashkeel": "لَأ الْمَايَة مِش سُخْنَة",
+				"english": "No, the water isn't hot.",
+				"transliteration": "la' il-mayya mish sukhna",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "الماية",
+						"english": "the water",
+						"transliteration": "il-mayya"
+					},
+					{
+						"arabic": "مش",
+						"english": "not",
+						"transliteration": "mish"
+					},
+					{
+						"arabic": "سخنة",
+						"english": "hot",
+						"transliteration": "sukhna"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"swimming pool"
+			],
+			"targetWords": [
+				"swimming pool"
+			],
+			"prompt": {
+				"arabic": "عايز تعوم؟",
+				"arabicTashkeel": "عَايِز تِعُوم؟",
+				"english": "Do you want to swim?",
+				"transliteration": "'aayiz ti'oom?",
+				"wordAlignments": [
+					{
+						"arabic": "عايز",
+						"english": "you want",
+						"transliteration": "'aayiz"
+					},
+					{
+						"arabic": "تعوم؟",
+						"english": "to swim",
+						"transliteration": "ti'oom?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه فين حمام السباحة؟",
+				"arabicTashkeel": "أَيْوَه فِين حَمَّام السِّبَاحَة؟",
+				"english": "Yes, where's the swimming pool?",
+				"transliteration": "aywa feen hammaam is-sibaaha?",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "فين",
+						"english": "where",
+						"transliteration": "feen"
+					},
+					{
+						"arabic": "حمام",
+						"english": "the pool",
+						"transliteration": "hammaam"
+					},
+					{
+						"arabic": "السباحة؟",
+						"english": "swimming",
+						"transliteration": "is-sibaaha?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"room service"
+			],
+			"targetWords": [
+				"room service"
+			],
+			"prompt": {
+				"arabic": "محتاج حاجة؟",
+				"arabicTashkeel": "مِحْتَاج حَاجَة؟",
+				"english": "Do you need anything?",
+				"transliteration": "mihtaag haaga?",
+				"wordAlignments": [
+					{
+						"arabic": "محتاج",
+						"english": "you need",
+						"transliteration": "mihtaag"
+					},
+					{
+						"arabic": "حاجة؟",
+						"english": "anything",
+						"transliteration": "haaga?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "خدمة الغرف لو سمحت",
+				"arabicTashkeel": "خِدْمِة الْغُرَف لَوْ سَمَحْت",
+				"english": "Room service, please.",
+				"transliteration": "khidmit il-ghuraf law samaht",
+				"wordAlignments": [
+					{
+						"arabic": "خدمة",
+						"english": "service of",
+						"transliteration": "khidmit"
+					},
+					{
+						"arabic": "الغرف",
+						"english": "the rooms",
+						"transliteration": "il-ghuraf"
+					},
+					{
+						"arabic": "لو",
+						"english": "if",
+						"transliteration": "law"
+					},
+					{
+						"arabic": "سمحت",
+						"english": "you allow",
+						"transliteration": "samaht"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You've just arrived at a hotel in Luxor late in the evening. You go to reception to check in, and later there's a problem with your room.",
+		"studentRole": "a hotel guest",
+		"otherRole": "Mr. Tamer, a polite receptionist",
+		"goalEnglish": "Get a room and sort out any problems.",
+		"missions": [
+			"Book a room and ask about breakfast or Wi-Fi",
+			"Complain about a problem with the room"
+		],
+		"targetWords": [
+			"I want to book",
+			"double room",
+			"breakfast",
+			"The room is not clean.",
+			"The water is not hot."
+		]
+	}
+}

@@ -1,0 +1,1211 @@
+{
+	"roles": {
+		"a": "Omar (a colleague)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Phones for kids",
+			"targetWords": [
+				"I think",
+				"In my opinion",
+				"According to my opinion"
+			],
+			"lines": [
+				{
+					"arabic": "إبني بدو تلفون عمرو تسعة أنا بفكر إنو بكير كتير",
+					"arabicTashkeel": "إِبْني بِدّو تِلِفون عُمْرو تِسْعَة أَنا بْفَكِّر إِنّو بَكّير كْتير",
+					"english": "My son wants a phone. He's nine. I think it's too early.",
+					"transliteration": "ibni biddo telefon 'umro tis'a ana bfakkir innu bakkir ktir",
+					"wordAlignments": [
+						{
+							"arabic": "إبني",
+							"english": "my son",
+							"transliteration": "ibni"
+						},
+						{
+							"arabic": "بدو",
+							"english": "wants",
+							"transliteration": "biddo"
+						},
+						{
+							"arabic": "تلفون",
+							"english": "a phone",
+							"transliteration": "telefon"
+						},
+						{
+							"arabic": "عمرو",
+							"english": "he's",
+							"transliteration": "'umro"
+						},
+						{
+							"arabic": "تسعة",
+							"english": "nine",
+							"transliteration": "tis'a"
+						},
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "بفكر",
+							"english": "think",
+							"transliteration": "bfakkir"
+						},
+						{
+							"arabic": "إنو",
+							"english": "that it's",
+							"transliteration": "innu"
+						},
+						{
+							"arabic": "بكير",
+							"english": "early",
+							"transliteration": "bakkir"
+						},
+						{
+							"arabic": "كتير",
+							"english": "too",
+							"transliteration": "ktir"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I think"
+					]
+				},
+				{
+					"arabic": "باعتقادي بكير كمان",
+					"arabicTashkeel": "بِاعْتِقادي بَكّير كَمان",
+					"english": "In my opinion, it's early too.",
+					"transliteration": "bi'tiqadi bakkir kaman",
+					"wordAlignments": [
+						{
+							"arabic": "باعتقادي",
+							"english": "in my opinion",
+							"transliteration": "bi'tiqadi"
+						},
+						{
+							"arabic": "بكير",
+							"english": "it's early",
+							"transliteration": "bakkir"
+						},
+						{
+							"arabic": "كمان",
+							"english": "too",
+							"transliteration": "kaman"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"In my opinion"
+					]
+				},
+				{
+					"arabic": "بس كل رفقاتو عندن تلفونات",
+					"arabicTashkeel": "بَسّ كِلّ رْفْقاتو عِنْدُن تِلِفونات",
+					"english": "But all his friends have phones!",
+					"transliteration": "bass kill rf'ato 'indun telefonat",
+					"wordAlignments": [
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "كل",
+							"english": "all",
+							"transliteration": "kill"
+						},
+						{
+							"arabic": "رفقاتو",
+							"english": "his friends",
+							"transliteration": "rf'ato"
+						},
+						{
+							"arabic": "عندن",
+							"english": "have",
+							"transliteration": "'indun"
+						},
+						{
+							"arabic": "تلفونات",
+							"english": "phones",
+							"transliteration": "telefonat"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "حسب رأيي على الأقل هيدا مش سبب",
+					"arabicTashkeel": "حَسَب رَأْيي عَلى الأَقَلّ هَيْدا مِش سَبَب",
+					"english": "According to my opinion, at least, that's not a reason.",
+					"transliteration": "hasab ra'yi 'ala il-a'all hayda mish sabab",
+					"wordAlignments": [
+						{
+							"arabic": "حسب",
+							"english": "according to",
+							"transliteration": "hasab"
+						},
+						{
+							"arabic": "رأيي",
+							"english": "my opinion",
+							"transliteration": "ra'yi"
+						},
+						{
+							"arabic": "على",
+							"english": "at",
+							"transliteration": "'ala"
+						},
+						{
+							"arabic": "الأقل",
+							"english": "least",
+							"transliteration": "il-a'all"
+						},
+						{
+							"arabic": "هيدا",
+							"english": "that's",
+							"transliteration": "hayda"
+						},
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "سبب",
+							"english": "a reason",
+							"transliteration": "sabab"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"According to my opinion"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "How old is Omar's son?",
+				"options": [
+					"Seven",
+					"Nine",
+					"Twelve",
+					"Fifteen"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Pros and cons",
+			"targetWords": [
+				"It might be",
+				"I see that",
+				"This is good",
+				"This is not good"
+			],
+			"lines": [
+				{
+					"arabic": "ممكن يكون مفيد للطوارئ",
+					"arabicTashkeel": "مُمْكِن يْكون مُفيد لَلطَّوارِئ",
+					"english": "It might be useful for emergencies.",
+					"transliteration": "mumkin ykun mufid lat-tawari'",
+					"wordAlignments": [
+						{
+							"arabic": "ممكن",
+							"english": "it might",
+							"transliteration": "mumkin"
+						},
+						{
+							"arabic": "يكون",
+							"english": "be",
+							"transliteration": "ykun"
+						},
+						{
+							"arabic": "مفيد",
+							"english": "useful",
+							"transliteration": "mufid"
+						},
+						{
+							"arabic": "للطوارئ",
+							"english": "for emergencies",
+							"transliteration": "lat-tawari'"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"It might be"
+					]
+				},
+				{
+					"arabic": "أنا بشوف إنو تلفون بسيط منيح بلا إنترنت",
+					"arabicTashkeel": "أَنا بْشوف إِنّو تِلِفون بَسيط مْنيح بَلا إِنْتِرْنِت",
+					"english": "I see that a simple phone is fine, without internet.",
+					"transliteration": "ana bshuf innu telefon basit mnih bala internet",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "بشوف",
+							"english": "see",
+							"transliteration": "bshuf"
+						},
+						{
+							"arabic": "إنو",
+							"english": "that",
+							"transliteration": "innu"
+						},
+						{
+							"arabic": "تلفون",
+							"english": "a phone",
+							"transliteration": "telefon"
+						},
+						{
+							"arabic": "بسيط",
+							"english": "simple",
+							"transliteration": "basit"
+						},
+						{
+							"arabic": "منيح",
+							"english": "is fine",
+							"transliteration": "mnih"
+						},
+						{
+							"arabic": "بلا",
+							"english": "without",
+							"transliteration": "bala"
+						},
+						{
+							"arabic": "إنترنت",
+							"english": "internet",
+							"transliteration": "internet"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I see that"
+					]
+				},
+				{
+					"arabic": "تلفون بسيط؟ هيدا شي منيح",
+					"arabicTashkeel": "تِلِفون بَسيط؟ هَيْدا شي مْنيح",
+					"english": "A simple phone? This is good!",
+					"transliteration": "telefon basit? hayda shi mnih",
+					"wordAlignments": [
+						{
+							"arabic": "تلفون",
+							"english": "a phone",
+							"transliteration": "telefon"
+						},
+						{
+							"arabic": "بسيط؟",
+							"english": "simple",
+							"transliteration": "basit?"
+						},
+						{
+							"arabic": "هيدا",
+							"english": "this",
+							"transliteration": "hayda"
+						},
+						{
+							"arabic": "شي",
+							"english": "thing",
+							"transliteration": "shi"
+						},
+						{
+							"arabic": "منيح",
+							"english": "is good",
+							"transliteration": "mnih"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"This is good"
+					]
+				},
+				{
+					"arabic": "بس سمارت فون طول النهار هيدا شي مش منيح",
+					"arabicTashkeel": "بَسّ سْمارْت فون طول النْهار هَيْدا شي مِش مْنيح",
+					"english": "But a smartphone all day, this is not good.",
+					"transliteration": "bass smart fon tul in-nhar hayda shi mish mnih",
+					"wordAlignments": [
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "سمارت",
+							"english": "a smart",
+							"transliteration": "smart"
+						},
+						{
+							"arabic": "فون",
+							"english": "phone",
+							"transliteration": "fon"
+						},
+						{
+							"arabic": "طول",
+							"english": "all",
+							"transliteration": "tul"
+						},
+						{
+							"arabic": "النهار",
+							"english": "day",
+							"transliteration": "in-nhar"
+						},
+						{
+							"arabic": "هيدا",
+							"english": "this",
+							"transliteration": "hayda"
+						},
+						{
+							"arabic": "شي",
+							"english": "thing",
+							"transliteration": "shi"
+						},
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "منيح",
+							"english": "good",
+							"transliteration": "mnih"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"This is not good"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What kind of phone does the learner suggest?",
+				"options": [
+					"A smartphone",
+					"A simple phone without internet",
+					"A tablet",
+					"No phone ever"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Certainty",
+			"targetWords": [
+				"I am sure (m)",
+				"I am sure (f)",
+				"I don't think so",
+				"I suppose that"
+			],
+			"lines": [
+				{
+					"arabic": "إنت متأكد؟",
+					"arabicTashkeel": "إِنْتَ مِتْأَكِّد؟",
+					"english": "Are you sure?",
+					"transliteration": "inta mit'akkid?",
+					"wordAlignments": [
+						{
+							"arabic": "إنت",
+							"english": "are you",
+							"transliteration": "inta"
+						},
+						{
+							"arabic": "متأكد؟",
+							"english": "sure",
+							"transliteration": "mit'akkid?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I am sure (m)"
+					]
+				},
+				{
+					"arabic": "أنا متأكد ومرتي متأكدة كمان هي معلمة",
+					"arabicTashkeel": "أَنا مِتْأَكِّد وْمَرْتي مِتْأَكّْدِة كَمان هِيِّ مْعَلّْمِة",
+					"english": "I'm sure. And my wife is sure too, she's a teacher.",
+					"transliteration": "ana mit'akkid w-marti mit'akkde kaman hiyye m'allme",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "متأكد",
+							"english": "am sure",
+							"transliteration": "mit'akkid"
+						},
+						{
+							"arabic": "ومرتي",
+							"english": "and my wife",
+							"transliteration": "w-marti"
+						},
+						{
+							"arabic": "متأكدة",
+							"english": "is sure",
+							"transliteration": "mit'akkde"
+						},
+						{
+							"arabic": "كمان",
+							"english": "too",
+							"transliteration": "kaman"
+						},
+						{
+							"arabic": "هي",
+							"english": "she's",
+							"transliteration": "hiyye"
+						},
+						{
+							"arabic": "معلمة",
+							"english": "a teacher",
+							"transliteration": "m'allme"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I am sure (m)",
+						"I am sure (f)"
+					]
+				},
+				{
+					"arabic": "رح يزعل؟ أنا ما بفكر هيك",
+					"arabicTashkeel": "رَح يِزْعَل؟ أَنا ما بْفَكِّر هَيْك",
+					"english": "Will he be angry? I don't think so.",
+					"transliteration": "rah yiz'al? ana ma bfakkir heik",
+					"wordAlignments": [
+						{
+							"arabic": "رح",
+							"english": "will",
+							"transliteration": "rah"
+						},
+						{
+							"arabic": "يزعل؟",
+							"english": "he be angry",
+							"transliteration": "yiz'al?"
+						},
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "ما",
+							"english": "don't",
+							"transliteration": "ma"
+						},
+						{
+							"arabic": "بفكر",
+							"english": "think",
+							"transliteration": "bfakkir"
+						},
+						{
+							"arabic": "هيك",
+							"english": "so",
+							"transliteration": "heik"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I don't think so"
+					]
+				},
+				{
+					"arabic": "بظن إنو رح يفهم إذا شرحتلو",
+					"arabicTashkeel": "بْظُنّ إِنّو رَح يِفْهَم إِذا شَرَحْتِلّو",
+					"english": "I suppose that he'll understand, if you explain.",
+					"transliteration": "bzunn innu rah yifham iza sharahtillo",
+					"wordAlignments": [
+						{
+							"arabic": "بظن",
+							"english": "I suppose",
+							"transliteration": "bzunn"
+						},
+						{
+							"arabic": "إنو",
+							"english": "that",
+							"transliteration": "innu"
+						},
+						{
+							"arabic": "رح",
+							"english": "he'll",
+							"transliteration": "rah"
+						},
+						{
+							"arabic": "يفهم",
+							"english": "understand",
+							"transliteration": "yifham"
+						},
+						{
+							"arabic": "إذا",
+							"english": "if",
+							"transliteration": "iza"
+						},
+						{
+							"arabic": "شرحتلو",
+							"english": "you explain to him",
+							"transliteration": "sharahtillo"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I suppose that"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What is the learner's wife's job?",
+				"options": [
+					"Doctor",
+					"Teacher",
+					"Engineer",
+					"Lawyer"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Final words",
+			"targetWords": [
+				"Right/Correct",
+				"This is my opinion",
+				"Wrong"
+			],
+			"lines": [
+				{
+					"arabic": "يعني تلفون بسيط عالتنعش؟",
+					"arabicTashkeel": "يَعْني تِلِفون بَسيط عالْتْنَعْش؟",
+					"english": "So, a simple phone at twelve?",
+					"transliteration": "ya'ni telefon basit 'at-tna'sh?",
+					"wordAlignments": [
+						{
+							"arabic": "يعني",
+							"english": "so",
+							"transliteration": "ya'ni"
+						},
+						{
+							"arabic": "تلفون",
+							"english": "a phone",
+							"transliteration": "telefon"
+						},
+						{
+							"arabic": "بسيط",
+							"english": "simple",
+							"transliteration": "basit"
+						},
+						{
+							"arabic": "عالتنعش؟",
+							"english": "at twelve",
+							"transliteration": "'at-tna'sh?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "إي صح هيدا رأيي",
+					"arabicTashkeel": "إي صَحّ هَيْدا رَأْيي",
+					"english": "Yes, that's right. This is my opinion.",
+					"transliteration": "ee sahh hayda ra'yi",
+					"wordAlignments": [
+						{
+							"arabic": "إي",
+							"english": "yes",
+							"transliteration": "ee"
+						},
+						{
+							"arabic": "صح",
+							"english": "right",
+							"transliteration": "sahh"
+						},
+						{
+							"arabic": "هيدا",
+							"english": "this is",
+							"transliteration": "hayda"
+						},
+						{
+							"arabic": "رأيي",
+							"english": "my opinion",
+							"transliteration": "ra'yi"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Right/Correct",
+						"This is my opinion"
+					]
+				},
+				{
+					"arabic": "وإنو نعطيه سمارت فون هلق غلط",
+					"arabicTashkeel": "وْإِنّو نَعْطيه سْمارْت فون هَلَّق غَلَط",
+					"english": "And giving him a smartphone now would be wrong.",
+					"transliteration": "w-innu na'tih smart fon halla' ghalat",
+					"wordAlignments": [
+						{
+							"arabic": "وإنو",
+							"english": "and that",
+							"transliteration": "w-innu"
+						},
+						{
+							"arabic": "نعطيه",
+							"english": "we give him",
+							"transliteration": "na'tih"
+						},
+						{
+							"arabic": "سمارت",
+							"english": "a smart",
+							"transliteration": "smart"
+						},
+						{
+							"arabic": "فون",
+							"english": "phone",
+							"transliteration": "fon"
+						},
+						{
+							"arabic": "هلق",
+							"english": "now",
+							"transliteration": "halla'"
+						},
+						{
+							"arabic": "غلط",
+							"english": "wrong",
+							"transliteration": "ghalat"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Wrong"
+					]
+				},
+				{
+					"arabic": "غلط إي قرار صح",
+					"arabicTashkeel": "غَلَط إي قَرار صَحّ",
+					"english": "Wrong, yes. Right decision!",
+					"transliteration": "ghalat ee 'arar sahh",
+					"wordAlignments": [
+						{
+							"arabic": "غلط",
+							"english": "wrong",
+							"transliteration": "ghalat"
+						},
+						{
+							"arabic": "إي",
+							"english": "yes",
+							"transliteration": "ee"
+						},
+						{
+							"arabic": "قرار",
+							"english": "a decision",
+							"transliteration": "'arar"
+						},
+						{
+							"arabic": "صح",
+							"english": "right",
+							"transliteration": "sahh"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Wrong",
+						"Right/Correct"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "At what age will the son get a simple phone?",
+				"options": [
+					"Nine",
+					"Ten",
+					"Twelve",
+					"Fifteen"
+				],
+				"correctIndex": 2
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"I think"
+			],
+			"targetWords": [
+				"I think"
+			],
+			"prompt": {
+				"arabic": "المطعم منيح؟",
+				"arabicTashkeel": "الْمَطْعَم مْنيح؟",
+				"english": "Is the restaurant good?",
+				"transliteration": "il-mat'am mnih?",
+				"wordAlignments": [
+					{
+						"arabic": "المطعم",
+						"english": "the restaurant",
+						"transliteration": "il-mat'am"
+					},
+					{
+						"arabic": "منيح؟",
+						"english": "good",
+						"transliteration": "mnih?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أنا بفكر إنو منيح",
+				"arabicTashkeel": "أَنا بْفَكِّر إِنّو مْنيح",
+				"english": "I think it's good.",
+				"transliteration": "ana bfakkir innu mnih",
+				"wordAlignments": [
+					{
+						"arabic": "أنا",
+						"english": "I",
+						"transliteration": "ana"
+					},
+					{
+						"arabic": "بفكر",
+						"english": "think",
+						"transliteration": "bfakkir"
+					},
+					{
+						"arabic": "إنو",
+						"english": "that it's",
+						"transliteration": "innu"
+					},
+					{
+						"arabic": "منيح",
+						"english": "good",
+						"transliteration": "mnih"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"In my opinion"
+			],
+			"targetWords": [
+				"In my opinion"
+			],
+			"prompt": {
+				"arabic": "بيروت أحسن من عمان؟",
+				"arabicTashkeel": "بَيْروت أَحْسَن مِن عَمّان؟",
+				"english": "Is Beirut better than Amman?",
+				"transliteration": "beirut ahsan min 'amman?",
+				"wordAlignments": [
+					{
+						"arabic": "بيروت",
+						"english": "Beirut",
+						"transliteration": "beirut"
+					},
+					{
+						"arabic": "أحسن",
+						"english": "better",
+						"transliteration": "ahsan"
+					},
+					{
+						"arabic": "من",
+						"english": "than",
+						"transliteration": "min"
+					},
+					{
+						"arabic": "عمان؟",
+						"english": "Amman",
+						"transliteration": "'amman?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "برأيي الاتنين حلوين",
+				"arabicTashkeel": "بِرَأْيي الِاتْنَيْن حِلْوين",
+				"english": "In my opinion, both are beautiful.",
+				"transliteration": "bi-ra'yi il-itnein hilwin",
+				"wordAlignments": [
+					{
+						"arabic": "برأيي",
+						"english": "in my opinion",
+						"transliteration": "bi-ra'yi"
+					},
+					{
+						"arabic": "الاتنين",
+						"english": "both",
+						"transliteration": "il-itnein"
+					},
+					{
+						"arabic": "حلوين",
+						"english": "beautiful",
+						"transliteration": "hilwin"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"It might be"
+			],
+			"targetWords": [
+				"It might be"
+			],
+			"prompt": {
+				"arabic": "رح تشتي بكرا؟",
+				"arabicTashkeel": "رَح تْشَتّي بُكْرا؟",
+				"english": "Will it rain tomorrow?",
+				"transliteration": "rah tshatti bukra?",
+				"wordAlignments": [
+					{
+						"arabic": "رح",
+						"english": "will",
+						"transliteration": "rah"
+					},
+					{
+						"arabic": "تشتي",
+						"english": "it rain",
+						"transliteration": "tshatti"
+					},
+					{
+						"arabic": "بكرا؟",
+						"english": "tomorrow",
+						"transliteration": "bukra?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ممكن يكون",
+				"arabicTashkeel": "مُمْكِن يْكون",
+				"english": "It might be.",
+				"transliteration": "mumkin ykun",
+				"wordAlignments": [
+					{
+						"arabic": "ممكن",
+						"english": "it might",
+						"transliteration": "mumkin"
+					},
+					{
+						"arabic": "يكون",
+						"english": "be",
+						"transliteration": "ykun"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"This is good"
+			],
+			"targetWords": [
+				"This is good"
+			],
+			"prompt": {
+				"arabic": "شو رأيك بالقانون الجديد؟",
+				"arabicTashkeel": "شو رَأْيَك بِالْقانون الْجْديد؟",
+				"english": "What do you think of the new law?",
+				"transliteration": "shu ra'yak bil-qanun ij-jdid?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "رأيك",
+						"english": "your opinion",
+						"transliteration": "ra'yak"
+					},
+					{
+						"arabic": "بالقانون",
+						"english": "of the law",
+						"transliteration": "bil-qanun"
+					},
+					{
+						"arabic": "الجديد؟",
+						"english": "new",
+						"transliteration": "ij-jdid?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "هيدا شي منيح",
+				"arabicTashkeel": "هَيْدا شي مْنيح",
+				"english": "This is good.",
+				"transliteration": "hayda shi mnih",
+				"wordAlignments": [
+					{
+						"arabic": "هيدا",
+						"english": "this",
+						"transliteration": "hayda"
+					},
+					{
+						"arabic": "شي",
+						"english": "thing",
+						"transliteration": "shi"
+					},
+					{
+						"arabic": "منيح",
+						"english": "is good",
+						"transliteration": "mnih"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"This is not good"
+			],
+			"targetWords": [
+				"This is not good"
+			],
+			"prompt": {
+				"arabic": "بيسوق كتير بسرعة",
+				"arabicTashkeel": "بْيِسوق كْتير بْسُرْعَة",
+				"english": "He drives very fast.",
+				"transliteration": "byisu' ktir b-sur'a",
+				"wordAlignments": [
+					{
+						"arabic": "بيسوق",
+						"english": "he drives",
+						"transliteration": "byisu'"
+					},
+					{
+						"arabic": "كتير",
+						"english": "very",
+						"transliteration": "ktir"
+					},
+					{
+						"arabic": "بسرعة",
+						"english": "fast",
+						"transliteration": "b-sur'a"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "هيدا شي مش منيح",
+				"arabicTashkeel": "هَيْدا شي مِش مْنيح",
+				"english": "This is not good.",
+				"transliteration": "hayda shi mish mnih",
+				"wordAlignments": [
+					{
+						"arabic": "هيدا",
+						"english": "this",
+						"transliteration": "hayda"
+					},
+					{
+						"arabic": "شي",
+						"english": "thing",
+						"transliteration": "shi"
+					},
+					{
+						"arabic": "مش",
+						"english": "not",
+						"transliteration": "mish"
+					},
+					{
+						"arabic": "منيح",
+						"english": "good",
+						"transliteration": "mnih"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I am sure (m)"
+			],
+			"targetWords": [
+				"I am sure (m)"
+			],
+			"prompt": {
+				"arabic": "المحل فاتح هلق؟",
+				"arabicTashkeel": "الْمَحَلّ فاتِح هَلَّق؟",
+				"english": "Is the shop open now?",
+				"transliteration": "il-mahall fatih halla'?",
+				"wordAlignments": [
+					{
+						"arabic": "المحل",
+						"english": "the shop",
+						"transliteration": "il-mahall"
+					},
+					{
+						"arabic": "فاتح",
+						"english": "open",
+						"transliteration": "fatih"
+					},
+					{
+						"arabic": "هلق؟",
+						"english": "now",
+						"transliteration": "halla'?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "إي أنا متأكد",
+				"arabicTashkeel": "إي أَنا مِتْأَكِّد",
+				"english": "Yes, I'm sure.",
+				"transliteration": "ee ana mit'akkid",
+				"wordAlignments": [
+					{
+						"arabic": "إي",
+						"english": "yes",
+						"transliteration": "ee"
+					},
+					{
+						"arabic": "أنا",
+						"english": "I'm",
+						"transliteration": "ana"
+					},
+					{
+						"arabic": "متأكد",
+						"english": "sure",
+						"transliteration": "mit'akkid"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I don't think so"
+			],
+			"targetWords": [
+				"I don't think so"
+			],
+			"prompt": {
+				"arabic": "رح يجي سامي متأخر؟",
+				"arabicTashkeel": "رَح يِجي سامي مْتَأَخِّر؟",
+				"english": "Will Sami come late?",
+				"transliteration": "rah yiji sami mt'akhkhir?",
+				"wordAlignments": [
+					{
+						"arabic": "رح",
+						"english": "will",
+						"transliteration": "rah"
+					},
+					{
+						"arabic": "يجي",
+						"english": "come",
+						"transliteration": "yiji"
+					},
+					{
+						"arabic": "سامي",
+						"english": "Sami",
+						"transliteration": "sami"
+					},
+					{
+						"arabic": "متأخر؟",
+						"english": "late",
+						"transliteration": "mt'akhkhir?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أنا ما بفكر هيك",
+				"arabicTashkeel": "أَنا ما بْفَكِّر هَيْك",
+				"english": "I don't think so.",
+				"transliteration": "ana ma bfakkir heik",
+				"wordAlignments": [
+					{
+						"arabic": "أنا",
+						"english": "I",
+						"transliteration": "ana"
+					},
+					{
+						"arabic": "ما",
+						"english": "don't",
+						"transliteration": "ma"
+					},
+					{
+						"arabic": "بفكر",
+						"english": "think",
+						"transliteration": "bfakkir"
+					},
+					{
+						"arabic": "هيك",
+						"english": "so",
+						"transliteration": "heik"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Wrong"
+			],
+			"targetWords": [
+				"Wrong"
+			],
+			"prompt": {
+				"arabic": "خمسة وخمسة إحدعش؟",
+				"arabicTashkeel": "خَمْسِة وْخَمْسِة إِحْدَعْش؟",
+				"english": "Is 5 plus 5 eleven?",
+				"transliteration": "khamse w-khamse ihda'sh?",
+				"wordAlignments": [
+					{
+						"arabic": "خمسة",
+						"english": "five",
+						"transliteration": "khamse"
+					},
+					{
+						"arabic": "وخمسة",
+						"english": "and five",
+						"transliteration": "w-khamse"
+					},
+					{
+						"arabic": "إحدعش؟",
+						"english": "eleven",
+						"transliteration": "ihda'sh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ هيدا غلط",
+				"arabicTashkeel": "لأ هَيْدا غَلَط",
+				"english": "No, that's wrong!",
+				"transliteration": "la' hayda ghalat",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "هيدا",
+						"english": "that's",
+						"transliteration": "hayda"
+					},
+					{
+						"arabic": "غلط",
+						"english": "wrong",
+						"transliteration": "ghalat"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "Your colleague Omar asks for your opinion: should he give his nine-year-old son a phone? You discuss it over coffee in Beirut.",
+		"studentRole": "a colleague giving advice",
+		"otherRole": "Omar, a worried father",
+		"goalEnglish": "Give your opinion and explain whether you're sure or not.",
+		"missions": [
+			"Give your opinion with \"in my opinion\" or \"I think\"",
+			"Say if something is good or not good and how sure you are"
+		],
+		"targetWords": [
+			"I think",
+			"In my opinion",
+			"This is good",
+			"I am sure (m)",
+			"I don't think so"
+		]
+	}
+}

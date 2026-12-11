@@ -1,0 +1,97 @@
+# eg-a1-u14 At School (A1)
+@roles a=Mariam (a classmate) ; b=You ; learner=b
+
+@conversation First day
+a: Is this your first day at school? = school
+دَه / da / this | أَوِّل / awwil / first | يُوم / yoom / day | لِيك / leek / for you | فِي / fi / at | الْمَدْرَسَة؟ / il-madrasa? / the school
+b: Yes. Where's the classroom? = classroom
+أَيْوَه / aywa / yes | الْفَصْل / il-fasl / the classroom | فِين؟ / feen? / where
+a: Here. Do you have the book? = book
+هِنَا / hina / here | مَعَاك / ma'aak / with you | الْكِتَاب؟ / il-kitaab? / the book
+b: Yes, the book and a pen. = book; pen/pencil
+أَيْوَه / aywa / yes | الْكِتَاب / il-kitaab / the book | وِقَلَم / w-'alam / and a pen
+?: What does the learner have? | Only a pen | *The book and a pen | A notebook | Nothing
+
+@conversation Teachers
+a: Where's your notebook? = notebook
+فِين / feen / where | الْكُرَّاسَة / il-kurraasa / the notebook | بِتَاعْتَك؟ / bitaa'tak? / yours
+b: In my bag. = bag
+فِي / fi / in | الشَّنْطَة / ish-shanta / the bag
+a: The teacher is here! = teacher (male)
+الْمُدَرِّس / il-mudarris / the teacher | وِصِل / wisil / arrived
+b: And where's the teacher, Miss Hala? = teacher (female)
+وِفِين / w-feen / and where | الْمُدَرِّسَة / il-mudarrisa / the teacher (f) | مِس / miss / Miss | هَالَة؟ / haala? / Hala
+a: She's coming tomorrow. =
+جَايَّة / gayya / coming (f) | بُكْرَه / bukra / tomorrow
+?: When is Miss Hala coming? | Today | *Tomorrow | Next week | She's here
+
+@conversation Classmates
+b: Who is that student? = student (male)
+مِين / meen / who | الطَّالِب / it-taalib / the student | دَه؟ / da? / this
+a: That's Ali. He reads a lot. = he reads
+دَه / da / this | عَلِي / ali / Ali | بِيِقْرَا / biyi'ra / he reads | كْتِير / kteer / a lot
+b: And that student? = student (female)
+وِالطَّالْبَة / wit-taalba / and the student (f) | دِي؟ / di? / this (f)
+a: That's Laila. She writes stories. = she writes
+دِي / di / this (f) | لَيْلَى / layla / Laila | بِتِكْتِب / bitiktib / she writes | قِصَص / qisas / stories
+?: What does Laila do? | She reads a lot | *She writes stories | She teaches | She sings
+
+@conversation Ali's bag
+b: What is this? = What is this?
+دَه / da / this | إِيه؟ / eh? / what
+a: This is a bag, Ali's bag. = This is a bag.
+دِي / di / this (f) | شَنْطَة / shanta / bag | بِتَاعِة / bitaa'it / belonging to | عَلِي / ali / Ali
+b: Where's Ali? =
+فِين / feen / where | عَلِي؟ / ali? / Ali
+a: He goes home at two. = he goes
+بِيِرُوح / biyrooh / he goes | الْبِيت / il-beet / home | السَّاعَة / is-saa'a / at | اِتْنِين / itneen / two
+
+@exchange
+>: Where are you going? =
+رَايِح / raayih / going | فِين؟ / feen? / where
+<: To school. = school
+الْمَدْرَسَة / il-madrasa / the school
+
+@exchange
+>: Where's the classroom? = classroom
+الْفَصْل / il-fasl / the classroom | فِين؟ / feen? / where
+<: The classroom is here. = classroom
+الْفَصْل / il-fasl / the classroom | هِنَا / hina / here
+
+@exchange
+>: Do you have a pen? = pen/pencil
+مَعَاك / ma'aak / with you | قَلَم؟ / 'alam? / pen
+<: Yes, and a notebook. = notebook
+أَيْوَه / aywa / yes | وِكُرَّاسَة / w-kurraasa / and a notebook
+
+@exchange
+>: Who's that? =
+مِين / meen / who | دَه؟ / da? / this
+<: That's the teacher. = teacher (male)
+دَه / da / this | الْمُدَرِّس / il-mudarris / the teacher
+
+@exchange
+>: Is she a teacher? = teacher (female)
+هِيَّ / hiyya / she | مُدَرِّسَة؟ / mudarrisa? / teacher (f)
+<: No, she's a student. = student (female)
+لَأ / la' / no | هِيَّ / hiyya / she | طَالْبَة / taalba / student (f)
+
+@exchange
+>: What is this? = What is this?
+دَه / da / this | إِيه؟ / eh? / what
+<: This is a bag. = This is a bag.
+دِي / di / this (f) | شَنْطَة / shanta / bag
+
+@exchange
+>: What does Ali do? =
+عَلِي / ali / Ali | بِيِعْمِل / biyi'mil / does | إِيه؟ / eh? / what
+<: He reads a book. = he reads; book
+بِيِقْرَا / biyi'ra / he reads | كِتَاب / kitaab / book
+
+@roleplay
+situation: It's your first day in an Arabic class in Cairo. Mariam, a classmate, helps you find your way.
+studentRole: a new student
+otherRole: Mariam, a helpful classmate
+goalEnglish: Find your classroom and get ready for the lesson.
+missions: Ask where something is (the classroom, the teacher...) ; Say what you have in your bag
+targetWords: classroom ; book ; pen/pencil ; notebook ; teacher (female)

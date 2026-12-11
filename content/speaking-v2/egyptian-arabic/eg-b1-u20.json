@@ -1,0 +1,1134 @@
+{
+	"roles": {
+		"a": "Sara (a new neighbor)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Living alone",
+			"targetWords": [
+				"I live alone",
+				"relative",
+				"relatives"
+			],
+			"lines": [
+				{
+					"arabic": "عايش مع عيلتك؟",
+					"arabicTashkeel": "عَايِش مَعَ عِيلْتَك؟",
+					"english": "Do you live with your family?",
+					"transliteration": "'aayish ma'a 'eeltak?",
+					"wordAlignments": [
+						{
+							"arabic": "عايش",
+							"english": "you live",
+							"transliteration": "'aayish"
+						},
+						{
+							"arabic": "مع",
+							"english": "with",
+							"transliteration": "ma'a"
+						},
+						{
+							"arabic": "عيلتك؟",
+							"english": "your family",
+							"transliteration": "'eeltak?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "لأ أنا عايش لوحدي وانتي؟",
+					"arabicTashkeel": "لَأ أَنَا عَايِش لِوَحْدِي وِانْتِي؟",
+					"english": "No, I live alone. And you?",
+					"transliteration": "la' ana 'aayish liwahdi w-inti?",
+					"wordAlignments": [
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "عايش",
+							"english": "live",
+							"transliteration": "'aayish"
+						},
+						{
+							"arabic": "لوحدي",
+							"english": "alone",
+							"transliteration": "liwahdi"
+						},
+						{
+							"arabic": "وانتي؟",
+							"english": "and you",
+							"transliteration": "w-inti?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I live alone"
+					]
+				},
+				{
+					"arabic": "أنا كمان عايشة لوحدي بس ليا قريب جنبي",
+					"arabicTashkeel": "أَنَا كَمَان عَايْشَة لِوَحْدِي بَسّ لِيَّا قَرِيب جَنْبِي",
+					"english": "I live alone too, but I have a relative nearby.",
+					"transliteration": "ana kamaan 'aysha liwahdi bass liyya 'areeb gambi",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "كمان",
+							"english": "too",
+							"transliteration": "kamaan"
+						},
+						{
+							"arabic": "عايشة",
+							"english": "live (f)",
+							"transliteration": "'aysha"
+						},
+						{
+							"arabic": "لوحدي",
+							"english": "alone",
+							"transliteration": "liwahdi"
+						},
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "ليا",
+							"english": "I have",
+							"transliteration": "liyya"
+						},
+						{
+							"arabic": "قريب",
+							"english": "a relative",
+							"transliteration": "'areeb"
+						},
+						{
+							"arabic": "جنبي",
+							"english": "near me",
+							"transliteration": "gambi"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I live alone",
+						"relative"
+					]
+				},
+				{
+					"arabic": "محظوظة قرايبي كلهم في لندن",
+					"arabicTashkeel": "مَحْظُوظَة قَرَايْبِي كُلُّهُم فِي لَنْدَن",
+					"english": "Lucky you! My relatives are all in London.",
+					"transliteration": "mahzooza 'araybi kulluhum fi landan",
+					"wordAlignments": [
+						{
+							"arabic": "محظوظة",
+							"english": "lucky (f)",
+							"transliteration": "mahzooza"
+						},
+						{
+							"arabic": "قرايبي",
+							"english": "my relatives",
+							"transliteration": "'araybi"
+						},
+						{
+							"arabic": "كلهم",
+							"english": "all of them",
+							"transliteration": "kulluhum"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "لندن",
+							"english": "London",
+							"transliteration": "landan"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"relatives"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where are the learner's relatives?",
+				"options": [
+					"In Cairo",
+					"Next door",
+					"In London",
+					"In Alexandria"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "The neighbors",
+			"targetWords": [
+				"neighbor",
+				"neighbors",
+				"apartment building"
+			],
+			"lines": [
+				{
+					"arabic": "تعرف جارنا في الدور التالت؟",
+					"arabicTashkeel": "تِعْرَف جَارْنَا فِي الدُّور التَّالِت؟",
+					"english": "Do you know our neighbor on the third floor?",
+					"transliteration": "ti'raf gaarna fi id-door it-taalit?",
+					"wordAlignments": [
+						{
+							"arabic": "تعرف",
+							"english": "you know",
+							"transliteration": "ti'raf"
+						},
+						{
+							"arabic": "جارنا",
+							"english": "our neighbor",
+							"transliteration": "gaarna"
+						},
+						{
+							"arabic": "في",
+							"english": "on",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "الدور",
+							"english": "the floor",
+							"transliteration": "id-door"
+						},
+						{
+							"arabic": "التالت؟",
+							"english": "third",
+							"transliteration": "it-taalit?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"neighbor"
+					]
+				},
+				{
+					"arabic": "أيوه ومراته جارة لطيفة كمان",
+					"arabicTashkeel": "أَيْوَه وِمِرَاتُه جَارَة لَطِيفَة كَمَان",
+					"english": "Yes, and his wife is a lovely neighbor too.",
+					"transliteration": "aywa w-miraatu gaara lateefa kamaan",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "ومراته",
+							"english": "and his wife",
+							"transliteration": "w-miraatu"
+						},
+						{
+							"arabic": "جارة",
+							"english": "a neighbor (f)",
+							"transliteration": "gaara"
+						},
+						{
+							"arabic": "لطيفة",
+							"english": "lovely",
+							"transliteration": "lateefa"
+						},
+						{
+							"arabic": "كمان",
+							"english": "too",
+							"transliteration": "kamaan"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"neighbor"
+					]
+				},
+				{
+					"arabic": "الجيران هنا طيبين أوي",
+					"arabicTashkeel": "الْجِيرَان هِنَا طَيِّبِين أَوِي",
+					"english": "The neighbors here are very kind.",
+					"transliteration": "ig-geeraan hina tayyibeen awi",
+					"wordAlignments": [
+						{
+							"arabic": "الجيران",
+							"english": "the neighbors",
+							"transliteration": "ig-geeraan"
+						},
+						{
+							"arabic": "هنا",
+							"english": "here",
+							"transliteration": "hina"
+						},
+						{
+							"arabic": "طيبين",
+							"english": "kind",
+							"transliteration": "tayyibeen"
+						},
+						{
+							"arabic": "أوي",
+							"english": "very",
+							"transliteration": "awi"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"neighbors"
+					]
+				},
+				{
+					"arabic": "أيوه العمارة كلها زي العيلة",
+					"arabicTashkeel": "أَيْوَه الْعِمَارَة كُلَّهَا زَيّ الْعِيلَة",
+					"english": "Yes, the whole building is like a family.",
+					"transliteration": "aywa il-'imaara kullaha zayy il-'eela",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "العمارة",
+							"english": "the building",
+							"transliteration": "il-'imaara"
+						},
+						{
+							"arabic": "كلها",
+							"english": "all of it",
+							"transliteration": "kullaha"
+						},
+						{
+							"arabic": "زي",
+							"english": "like",
+							"transliteration": "zayy"
+						},
+						{
+							"arabic": "العيلة",
+							"english": "a family",
+							"transliteration": "il-'eela"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"apartment building"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What is the building like, according to the learner?",
+				"options": [
+					"Noisy",
+					"Empty",
+					"Like a family",
+					"Old"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "A flat for rent",
+			"targetWords": [
+				"apartment for rent",
+				"landlord",
+				"landlady",
+				"rental contract"
+			],
+			"lines": [
+				{
+					"arabic": "فيه شقة للإيجار في العمارة؟",
+					"arabicTashkeel": "فِيه شَقَّة لِلْإِيجَار فِي الْعِمَارَة؟",
+					"english": "Is there a flat for rent in the building?",
+					"transliteration": "fih sha''a lil-igaar fi il-'imaara?",
+					"wordAlignments": [
+						{
+							"arabic": "فيه",
+							"english": "is there",
+							"transliteration": "fih"
+						},
+						{
+							"arabic": "شقة",
+							"english": "a flat",
+							"transliteration": "sha''a"
+						},
+						{
+							"arabic": "للإيجار",
+							"english": "for rent",
+							"transliteration": "lil-igaar"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "العمارة؟",
+							"english": "the building",
+							"transliteration": "il-'imaara?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"apartment for rent"
+					]
+				},
+				{
+					"arabic": "اسألي صاحب البيت الحاج صلاح",
+					"arabicTashkeel": "اِسْأَلِي صَاحِب الْبِيت الْحَاجّ صَلَاح",
+					"english": "Ask the landlord, Hagg Salah.",
+					"transliteration": "is'ali saahib il-beet il-haagg salaah",
+					"wordAlignments": [
+						{
+							"arabic": "اسألي",
+							"english": "ask (f)",
+							"transliteration": "is'ali"
+						},
+						{
+							"arabic": "صاحب",
+							"english": "the owner of",
+							"transliteration": "saahib"
+						},
+						{
+							"arabic": "البيت",
+							"english": "the house",
+							"transliteration": "il-beet"
+						},
+						{
+							"arabic": "الحاج",
+							"english": "Hagg",
+							"transliteration": "il-haagg"
+						},
+						{
+							"arabic": "صلاح",
+							"english": "Salah",
+							"transliteration": "salaah"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"landlord"
+					]
+				},
+				{
+					"arabic": "ولا مراته صاحبة البيت؟",
+					"arabicTashkeel": "وَلَّا مِرَاتُه صَاحْبِة الْبِيت؟",
+					"english": "Or his wife, the landlady?",
+					"transliteration": "walla miraatu sahbit il-beet?",
+					"wordAlignments": [
+						{
+							"arabic": "ولا",
+							"english": "or",
+							"transliteration": "walla"
+						},
+						{
+							"arabic": "مراته",
+							"english": "his wife",
+							"transliteration": "miraatu"
+						},
+						{
+							"arabic": "صاحبة",
+							"english": "the owner (f) of",
+							"transliteration": "sahbit"
+						},
+						{
+							"arabic": "البيت؟",
+							"english": "the house",
+							"transliteration": "il-beet?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"landlady"
+					]
+				},
+				{
+					"arabic": "أيوه واقري عقد الإيجار كويس",
+					"arabicTashkeel": "أَيْوَه وِاقْرِي عَقْد الْإِيجَار كُوَيِّس",
+					"english": "Yes, and read the rental contract carefully.",
+					"transliteration": "aywa w-i'ri 'a'd il-igaar kuwayyis",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "واقري",
+							"english": "and read (f)",
+							"transliteration": "w-i'ri"
+						},
+						{
+							"arabic": "عقد",
+							"english": "the contract of",
+							"transliteration": "'a'd"
+						},
+						{
+							"arabic": "الإيجار",
+							"english": "rent",
+							"transliteration": "il-igaar"
+						},
+						{
+							"arabic": "كويس",
+							"english": "carefully",
+							"transliteration": "kuwayyis"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"rental contract"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Who should Sara ask about the flat?",
+				"options": [
+					"The doorman",
+					"The landlord or his wife",
+					"The learner's relative",
+					"The police"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "My flat",
+			"targetWords": [
+				"I rented an apartment",
+				"rent (noun)"
+			],
+			"lines": [
+				{
+					"arabic": "أجرت شقتك إمتى؟",
+					"arabicTashkeel": "أَجَّرْت شَقِّتَك إِمْتَى؟",
+					"english": "When did you rent your flat?",
+					"transliteration": "aggart sha''itak imta?",
+					"wordAlignments": [
+						{
+							"arabic": "أجرت",
+							"english": "you rented",
+							"transliteration": "aggart"
+						},
+						{
+							"arabic": "شقتك",
+							"english": "your flat",
+							"transliteration": "sha''itak"
+						},
+						{
+							"arabic": "إمتى؟",
+							"english": "when",
+							"transliteration": "imta?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "أجرت شقة هنا السنة اللي فاتت",
+					"arabicTashkeel": "أَجَّرْت شَقَّة هِنَا السَّنَة اللِّي فَاتِت",
+					"english": "I rented a flat here last year.",
+					"transliteration": "aggart sha''a hina is-sana illi faatit",
+					"wordAlignments": [
+						{
+							"arabic": "أجرت",
+							"english": "I rented",
+							"transliteration": "aggart"
+						},
+						{
+							"arabic": "شقة",
+							"english": "a flat",
+							"transliteration": "sha''a"
+						},
+						{
+							"arabic": "هنا",
+							"english": "here",
+							"transliteration": "hina"
+						},
+						{
+							"arabic": "السنة",
+							"english": "the year",
+							"transliteration": "is-sana"
+						},
+						{
+							"arabic": "اللي",
+							"english": "that",
+							"transliteration": "illi"
+						},
+						{
+							"arabic": "فاتت",
+							"english": "passed",
+							"transliteration": "faatit"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I rented an apartment"
+					]
+				},
+				{
+					"arabic": "والإيجار؟ غالي؟",
+					"arabicTashkeel": "وِالْإِيجَار؟ غَالِي؟",
+					"english": "And the rent? Is it expensive?",
+					"transliteration": "wil-igaar? ghaali?",
+					"wordAlignments": [
+						{
+							"arabic": "والإيجار؟",
+							"english": "and the rent",
+							"transliteration": "wil-igaar?"
+						},
+						{
+							"arabic": "غالي؟",
+							"english": "expensive",
+							"transliteration": "ghaali?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"rent (noun)"
+					]
+				},
+				{
+					"arabic": "الإيجار معقول مش غالي أوي",
+					"arabicTashkeel": "الْإِيجَار مَعْقُول مِش غَالِي أَوِي",
+					"english": "The rent is reasonable, not too expensive.",
+					"transliteration": "il-igaar ma'ool mish ghaali awi",
+					"wordAlignments": [
+						{
+							"arabic": "الإيجار",
+							"english": "the rent",
+							"transliteration": "il-igaar"
+						},
+						{
+							"arabic": "معقول",
+							"english": "reasonable",
+							"transliteration": "ma'ool"
+						},
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "غالي",
+							"english": "expensive",
+							"transliteration": "ghaali"
+						},
+						{
+							"arabic": "أوي",
+							"english": "too",
+							"transliteration": "awi"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"rent (noun)"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does the learner say about the rent?",
+				"options": [
+					"Very expensive",
+					"Reasonable",
+					"Free",
+					"He doesn't know"
+				],
+				"correctIndex": 1
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"I live alone"
+			],
+			"targetWords": [
+				"I live alone"
+			],
+			"prompt": {
+				"arabic": "عايش مع مين؟",
+				"arabicTashkeel": "عَايِش مَعَ مِين؟",
+				"english": "Who do you live with?",
+				"transliteration": "'aayish ma'a meen?",
+				"wordAlignments": [
+					{
+						"arabic": "عايش",
+						"english": "you live",
+						"transliteration": "'aayish"
+					},
+					{
+						"arabic": "مع",
+						"english": "with",
+						"transliteration": "ma'a"
+					},
+					{
+						"arabic": "مين؟",
+						"english": "who",
+						"transliteration": "meen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "عايش لوحدي",
+				"arabicTashkeel": "عَايِش لِوَحْدِي",
+				"english": "I live alone.",
+				"transliteration": "'aayish liwahdi",
+				"wordAlignments": [
+					{
+						"arabic": "عايش",
+						"english": "I live",
+						"transliteration": "'aayish"
+					},
+					{
+						"arabic": "لوحدي",
+						"english": "alone",
+						"transliteration": "liwahdi"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"relative"
+			],
+			"targetWords": [
+				"relative"
+			],
+			"prompt": {
+				"arabic": "مين الراجل ده؟",
+				"arabicTashkeel": "مِين الرَّاجِل دَه؟",
+				"english": "Who's that man?",
+				"transliteration": "meen ir-raagil da?",
+				"wordAlignments": [
+					{
+						"arabic": "مين",
+						"english": "who",
+						"transliteration": "meen"
+					},
+					{
+						"arabic": "الراجل",
+						"english": "the man",
+						"transliteration": "ir-raagil"
+					},
+					{
+						"arabic": "ده؟",
+						"english": "this",
+						"transliteration": "da?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ده قريبي",
+				"arabicTashkeel": "دَه قَرِيبِي",
+				"english": "He's a relative of mine.",
+				"transliteration": "da 'areebi",
+				"wordAlignments": [
+					{
+						"arabic": "ده",
+						"english": "he's",
+						"transliteration": "da"
+					},
+					{
+						"arabic": "قريبي",
+						"english": "my relative",
+						"transliteration": "'areebi"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"relatives"
+			],
+			"targetWords": [
+				"relatives"
+			],
+			"prompt": {
+				"arabic": "عيلتك هنا؟",
+				"arabicTashkeel": "عِيلْتَك هِنَا؟",
+				"english": "Is your family here?",
+				"transliteration": "'eeltak hina?",
+				"wordAlignments": [
+					{
+						"arabic": "عيلتك",
+						"english": "your family",
+						"transliteration": "'eeltak"
+					},
+					{
+						"arabic": "هنا؟",
+						"english": "here",
+						"transliteration": "hina?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ قرايبي بره",
+				"arabicTashkeel": "لَأ قَرَايْبِي بَرَّه",
+				"english": "No, my relatives are abroad.",
+				"transliteration": "la' 'araybi barra",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "قرايبي",
+						"english": "my relatives",
+						"transliteration": "'araybi"
+					},
+					{
+						"arabic": "بره",
+						"english": "abroad",
+						"transliteration": "barra"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"neighbor"
+			],
+			"targetWords": [
+				"neighbor"
+			],
+			"prompt": {
+				"arabic": "مين بيخبط؟",
+				"arabicTashkeel": "مِين بِيْخَبَّط؟",
+				"english": "Who's knocking?",
+				"transliteration": "meen biykhabbat?",
+				"wordAlignments": [
+					{
+						"arabic": "مين",
+						"english": "who",
+						"transliteration": "meen"
+					},
+					{
+						"arabic": "بيخبط؟",
+						"english": "knocking",
+						"transliteration": "biykhabbat?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "جارنا",
+				"arabicTashkeel": "جَارْنَا",
+				"english": "Our neighbor.",
+				"transliteration": "gaarna",
+				"wordAlignments": [
+					{
+						"arabic": "جارنا",
+						"english": "our neighbor",
+						"transliteration": "gaarna"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"neighbors"
+			],
+			"targetWords": [
+				"neighbors"
+			],
+			"prompt": {
+				"arabic": "الجيران كويسين؟",
+				"arabicTashkeel": "الْجِيرَان كُوَيِّسِين؟",
+				"english": "Are the neighbors nice?",
+				"transliteration": "ig-geeraan kuwayyiseen?",
+				"wordAlignments": [
+					{
+						"arabic": "الجيران",
+						"english": "the neighbors",
+						"transliteration": "ig-geeraan"
+					},
+					{
+						"arabic": "كويسين؟",
+						"english": "nice",
+						"transliteration": "kuwayyiseen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه جيران كويسين جدا",
+				"arabicTashkeel": "أَيْوَه جِيرَان كُوَيِّسِين جِدًّا",
+				"english": "Yes, very nice neighbors.",
+				"transliteration": "aywa geeraan kuwayyiseen giddan",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "جيران",
+						"english": "neighbors",
+						"transliteration": "geeraan"
+					},
+					{
+						"arabic": "كويسين",
+						"english": "nice",
+						"transliteration": "kuwayyiseen"
+					},
+					{
+						"arabic": "جدا",
+						"english": "very",
+						"transliteration": "giddan"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"apartment for rent",
+				"apartment building"
+			],
+			"targetWords": [
+				"apartment for rent",
+				"apartment building"
+			],
+			"prompt": {
+				"arabic": "بدور على شقة",
+				"arabicTashkeel": "بَدَوَّر عَلَى شَقَّة",
+				"english": "I'm looking for a flat.",
+				"transliteration": "badawwar 'ala sha''a",
+				"wordAlignments": [
+					{
+						"arabic": "بدور",
+						"english": "I'm looking",
+						"transliteration": "badawwar"
+					},
+					{
+						"arabic": "على",
+						"english": "for",
+						"transliteration": "'ala"
+					},
+					{
+						"arabic": "شقة",
+						"english": "a flat",
+						"transliteration": "sha''a"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "فيه شقة للإيجار في عمارتنا",
+				"arabicTashkeel": "فِيه شَقَّة لِلْإِيجَار فِي عِمَارِتْنَا",
+				"english": "There's a flat for rent in our building.",
+				"transliteration": "fih sha''a lil-igaar fi 'imaaritna",
+				"wordAlignments": [
+					{
+						"arabic": "فيه",
+						"english": "there's",
+						"transliteration": "fih"
+					},
+					{
+						"arabic": "شقة",
+						"english": "a flat",
+						"transliteration": "sha''a"
+					},
+					{
+						"arabic": "للإيجار",
+						"english": "for rent",
+						"transliteration": "lil-igaar"
+					},
+					{
+						"arabic": "في",
+						"english": "in",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "عمارتنا",
+						"english": "our building",
+						"transliteration": "'imaaritna"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"landlord"
+			],
+			"targetWords": [
+				"landlord"
+			],
+			"prompt": {
+				"arabic": "أدفع لمين؟",
+				"arabicTashkeel": "أَدْفَع لِمِين؟",
+				"english": "Who do I pay?",
+				"transliteration": "adfa' limeen?",
+				"wordAlignments": [
+					{
+						"arabic": "أدفع",
+						"english": "I pay",
+						"transliteration": "adfa'"
+					},
+					{
+						"arabic": "لمين؟",
+						"english": "to whom",
+						"transliteration": "limeen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ادفع لصاحب البيت",
+				"arabicTashkeel": "اِدْفَع لِصَاحِب الْبِيت",
+				"english": "Pay the landlord.",
+				"transliteration": "idfa' li-saahib il-beet",
+				"wordAlignments": [
+					{
+						"arabic": "ادفع",
+						"english": "pay",
+						"transliteration": "idfa'"
+					},
+					{
+						"arabic": "لصاحب",
+						"english": "the owner of",
+						"transliteration": "li-saahib"
+					},
+					{
+						"arabic": "البيت",
+						"english": "the house",
+						"transliteration": "il-beet"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"rental contract"
+			],
+			"targetWords": [
+				"rental contract"
+			],
+			"prompt": {
+				"arabic": "مضيت؟",
+				"arabicTashkeel": "مَضِيت؟",
+				"english": "Did you sign?",
+				"transliteration": "madeet?",
+				"wordAlignments": [
+					{
+						"arabic": "مضيت؟",
+						"english": "you signed",
+						"transliteration": "madeet?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه مضيت عقد الإيجار",
+				"arabicTashkeel": "أَيْوَه مَضِيت عَقْد الْإِيجَار",
+				"english": "Yes, I signed the rental contract.",
+				"transliteration": "aywa madeet 'a'd il-igaar",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "مضيت",
+						"english": "I signed",
+						"transliteration": "madeet"
+					},
+					{
+						"arabic": "عقد",
+						"english": "the contract of",
+						"transliteration": "'a'd"
+					},
+					{
+						"arabic": "الإيجار",
+						"english": "rent",
+						"transliteration": "il-igaar"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"rent (noun)"
+			],
+			"targetWords": [
+				"rent (noun)"
+			],
+			"prompt": {
+				"arabic": "الإيجار كام؟",
+				"arabicTashkeel": "الْإِيجَار كَام؟",
+				"english": "How much is the rent?",
+				"transliteration": "il-igaar kaam?",
+				"wordAlignments": [
+					{
+						"arabic": "الإيجار",
+						"english": "the rent",
+						"transliteration": "il-igaar"
+					},
+					{
+						"arabic": "كام؟",
+						"english": "how much",
+						"transliteration": "kaam?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "الإيجار خمس تلاف",
+				"arabicTashkeel": "الْإِيجَار خَمَس تُلَاف",
+				"english": "The rent is five thousand.",
+				"transliteration": "il-igaar khamas tulaaf",
+				"wordAlignments": [
+					{
+						"arabic": "الإيجار",
+						"english": "the rent",
+						"transliteration": "il-igaar"
+					},
+					{
+						"arabic": "خمس",
+						"english": "five",
+						"transliteration": "khamas"
+					},
+					{
+						"arabic": "تلاف",
+						"english": "thousand",
+						"transliteration": "tulaaf"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You meet Sara, a new neighbor, on the stairs of your building in Agouza. She's looking for a flat for her cousin.",
+		"studentRole": "a resident of the building",
+		"otherRole": "Sara, a friendly new neighbor",
+		"goalEnglish": "Get to know your neighbor and help her with the flat.",
+		"missions": [
+			"Tell her about your living situation",
+			"Explain who to ask about a flat for rent"
+		],
+		"targetWords": [
+			"I live alone",
+			"neighbors",
+			"apartment for rent",
+			"landlord",
+			"rent (noun)"
+		]
+	}
+}

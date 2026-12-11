@@ -1,0 +1,924 @@
+{
+	"roles": {
+		"a": "Youssef (your neighbor's son)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "The big cats",
+			"targetWords": [
+				"lion",
+				"tiger",
+				"bear",
+				"wolf"
+			],
+			"lines": [
+				{
+					"arabic": "بص أسد",
+					"arabicTashkeel": "بُصّ أَسَد",
+					"english": "Look, a lion!",
+					"transliteration": "bus asad",
+					"wordAlignments": [
+						{
+							"arabic": "بص",
+							"english": "look",
+							"transliteration": "bus"
+						},
+						{
+							"arabic": "أسد",
+							"english": "a lion",
+							"transliteration": "asad"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"lion"
+					]
+				},
+				{
+					"arabic": "وجنبه نمر",
+					"arabicTashkeel": "وِجَنْبُه نِمْر",
+					"english": "And next to it, a tiger.",
+					"transliteration": "w-ganbu nimr",
+					"wordAlignments": [
+						{
+							"arabic": "وجنبه",
+							"english": "and next to it",
+							"transliteration": "w-ganbu"
+						},
+						{
+							"arabic": "نمر",
+							"english": "a tiger",
+							"transliteration": "nimr"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"tiger"
+					]
+				},
+				{
+					"arabic": "فيه دب؟",
+					"arabicTashkeel": "فِيه دِبّ؟",
+					"english": "Is there a bear?",
+					"transliteration": "fih dibb?",
+					"wordAlignments": [
+						{
+							"arabic": "فيه",
+							"english": "is there",
+							"transliteration": "fih"
+						},
+						{
+							"arabic": "دب؟",
+							"english": "a bear",
+							"transliteration": "dibb?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"bear"
+					]
+				},
+				{
+					"arabic": "أيوه دب وذئب",
+					"arabicTashkeel": "أَيْوَه دِبّ وِذِئْب",
+					"english": "Yes, a bear and a wolf.",
+					"transliteration": "aywa dibb w-di'b",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "دب",
+							"english": "a bear",
+							"transliteration": "dibb"
+						},
+						{
+							"arabic": "وذئب",
+							"english": "and a wolf",
+							"transliteration": "w-di'b"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"bear",
+						"wolf"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What is next to the lion?",
+				"options": [
+					"A bear",
+					"A tiger",
+					"A wolf",
+					"A monkey"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Fast, scary and funny",
+			"targetWords": [
+				"cheetah/leopard",
+				"crocodile",
+				"snake",
+				"monkey"
+			],
+			"lines": [
+				{
+					"arabic": "الفهد سريع",
+					"arabicTashkeel": "الْفَهْد سَرِيع",
+					"english": "The cheetah is fast!",
+					"transliteration": "il-fahd saree'",
+					"wordAlignments": [
+						{
+							"arabic": "الفهد",
+							"english": "the cheetah",
+							"transliteration": "il-fahd"
+						},
+						{
+							"arabic": "سريع",
+							"english": "fast",
+							"transliteration": "saree'"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"cheetah/leopard"
+					]
+				},
+				{
+					"arabic": "والتمساح في الماية",
+					"arabicTashkeel": "وِالتِّمْسَاح فِي الْمَايَة",
+					"english": "And the crocodile is in the water.",
+					"transliteration": "wit-timsaah fi il-mayya",
+					"wordAlignments": [
+						{
+							"arabic": "والتمساح",
+							"english": "and the crocodile",
+							"transliteration": "wit-timsaah"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "الماية",
+							"english": "the water",
+							"transliteration": "il-mayya"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"crocodile"
+					]
+				},
+				{
+					"arabic": "أنا خايف من الثعبان",
+					"arabicTashkeel": "أَنَا خَايِف مِن الثُّعْبَان",
+					"english": "I'm scared of the snake.",
+					"transliteration": "ana khaayif min it-tu'baan",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "خايف",
+							"english": "scared",
+							"transliteration": "khaayif"
+						},
+						{
+							"arabic": "من",
+							"english": "of",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "الثعبان",
+							"english": "the snake",
+							"transliteration": "it-tu'baan"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"snake"
+					]
+				},
+				{
+					"arabic": "يلا نشوف القرد القرد دمه خفيف",
+					"arabicTashkeel": "يَلَّا نِشُوف الْقِرْد الْقِرْد دَمُّه خَفِيف",
+					"english": "Let's see the monkey. The monkey is funny.",
+					"transliteration": "yalla nishoof il-'ird il-'ird dammu khafeef",
+					"wordAlignments": [
+						{
+							"arabic": "يلا",
+							"english": "let's",
+							"transliteration": "yalla"
+						},
+						{
+							"arabic": "نشوف",
+							"english": "see",
+							"transliteration": "nishoof"
+						},
+						{
+							"arabic": "القرد",
+							"english": "the monkey",
+							"transliteration": "il-'ird"
+						},
+						{
+							"arabic": "القرد",
+							"english": "the monkey",
+							"transliteration": "il-'ird"
+						},
+						{
+							"arabic": "دمه",
+							"english": "his blood",
+							"transliteration": "dammu"
+						},
+						{
+							"arabic": "خفيف",
+							"english": "light",
+							"transliteration": "khafeef"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"monkey"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What is Youssef scared of?",
+				"options": [
+					"The crocodile",
+					"The monkey",
+					"The snake",
+					"The cheetah"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Hunters",
+			"targetWords": [
+				"jungle/forest",
+				"predatory animal",
+				"he hunts",
+				"he eats meat"
+			],
+			"lines": [
+				{
+					"arabic": "الأسد عايش فين؟",
+					"arabicTashkeel": "الْأَسَد عَايِش فِين؟",
+					"english": "Where does the lion live?",
+					"transliteration": "il-asad 'aayish feen?",
+					"wordAlignments": [
+						{
+							"arabic": "الأسد",
+							"english": "the lion",
+							"transliteration": "il-asad"
+						},
+						{
+							"arabic": "عايش",
+							"english": "lives",
+							"transliteration": "'aayish"
+						},
+						{
+							"arabic": "فين؟",
+							"english": "where",
+							"transliteration": "feen?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "في الغابة هو حيوان مفترس",
+					"arabicTashkeel": "فِي الْغَابَة هُوَّ حَيَوَان مُفْتَرِس",
+					"english": "In the jungle. It's a predator.",
+					"transliteration": "fi il-ghaaba huwwa hayawaan muftaris",
+					"wordAlignments": [
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "الغابة",
+							"english": "the jungle",
+							"transliteration": "il-ghaaba"
+						},
+						{
+							"arabic": "هو",
+							"english": "it",
+							"transliteration": "huwwa"
+						},
+						{
+							"arabic": "حيوان",
+							"english": "an animal",
+							"transliteration": "hayawaan"
+						},
+						{
+							"arabic": "مفترس",
+							"english": "predatory",
+							"transliteration": "muftaris"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"jungle/forest",
+						"predatory animal"
+					]
+				},
+				{
+					"arabic": "بياكل إيه؟",
+					"arabicTashkeel": "بِيَاكُل إِيه؟",
+					"english": "What does it eat?",
+					"transliteration": "biyaakul eh?",
+					"wordAlignments": [
+						{
+							"arabic": "بياكل",
+							"english": "it eats",
+							"transliteration": "biyaakul"
+						},
+						{
+							"arabic": "إيه؟",
+							"english": "what",
+							"transliteration": "eh?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "بيصطاد وبياكل لحمة",
+					"arabicTashkeel": "بِيِصْطَاد وِبِيَاكُل لَحْمَة",
+					"english": "It hunts and eats meat.",
+					"transliteration": "biyistaad w-biyaakul lahma",
+					"wordAlignments": [
+						{
+							"arabic": "بيصطاد",
+							"english": "it hunts",
+							"transliteration": "biyistaad"
+						},
+						{
+							"arabic": "وبياكل",
+							"english": "and eats",
+							"transliteration": "w-biyaakul"
+						},
+						{
+							"arabic": "لحمة",
+							"english": "meat",
+							"transliteration": "lahma"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"he hunts",
+						"he eats meat"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does the lion eat?",
+				"options": [
+					"Grass",
+					"Fruit",
+					"Meat",
+					"Fish"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Dangerous!",
+			"targetWords": [
+				"dangerous",
+				"strong"
+			],
+			"lines": [
+				{
+					"arabic": "التمساح خطير؟",
+					"arabicTashkeel": "التِّمْسَاح خَطِير؟",
+					"english": "Is the crocodile dangerous?",
+					"transliteration": "it-timsaah khateer?",
+					"wordAlignments": [
+						{
+							"arabic": "التمساح",
+							"english": "the crocodile",
+							"transliteration": "it-timsaah"
+						},
+						{
+							"arabic": "خطير؟",
+							"english": "dangerous",
+							"transliteration": "khateer?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"dangerous"
+					]
+				},
+				{
+					"arabic": "أيوه خطير جدا وقوي",
+					"arabicTashkeel": "أَيْوَه خَطِير جِدًّا وِقَوِي",
+					"english": "Yes, very dangerous and strong.",
+					"transliteration": "aywa khateer giddan w-'awi",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "خطير",
+							"english": "dangerous",
+							"transliteration": "khateer"
+						},
+						{
+							"arabic": "جدا",
+							"english": "very",
+							"transliteration": "giddan"
+						},
+						{
+							"arabic": "وقوي",
+							"english": "and strong",
+							"transliteration": "w-'awi"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"dangerous",
+						"strong"
+					]
+				},
+				{
+					"arabic": "أقوى من الأسد؟",
+					"arabicTashkeel": "أَقْوَى مِن الْأَسَد؟",
+					"english": "Stronger than the lion?",
+					"transliteration": "a'wa min il-asad?",
+					"wordAlignments": [
+						{
+							"arabic": "أقوى",
+							"english": "stronger",
+							"transliteration": "a'wa"
+						},
+						{
+							"arabic": "من",
+							"english": "than",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "الأسد؟",
+							"english": "the lion",
+							"transliteration": "il-asad?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "يمكن",
+					"arabicTashkeel": "يِمْكِن",
+					"english": "Maybe!",
+					"transliteration": "yimkin",
+					"wordAlignments": [
+						{
+							"arabic": "يمكن",
+							"english": "maybe",
+							"transliteration": "yimkin"
+						}
+					],
+					"speaker": "b",
+					"keyWords": []
+				}
+			]
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"lion"
+			],
+			"targetWords": [
+				"lion"
+			],
+			"prompt": {
+				"arabic": "الحيوان ده إيه؟",
+				"arabicTashkeel": "الْحَيَوَان دَه إِيه؟",
+				"english": "What's this animal?",
+				"transliteration": "il-hayawaan da eh?",
+				"wordAlignments": [
+					{
+						"arabic": "الحيوان",
+						"english": "the animal",
+						"transliteration": "il-hayawaan"
+					},
+					{
+						"arabic": "ده",
+						"english": "this",
+						"transliteration": "da"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ده أسد",
+				"arabicTashkeel": "دَه أَسَد",
+				"english": "That's a lion.",
+				"transliteration": "da asad",
+				"wordAlignments": [
+					{
+						"arabic": "ده",
+						"english": "this",
+						"transliteration": "da"
+					},
+					{
+						"arabic": "أسد",
+						"english": "a lion",
+						"transliteration": "asad"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"tiger"
+			],
+			"targetWords": [
+				"tiger",
+				"lion"
+			],
+			"prompt": {
+				"arabic": "نمر ولا أسد؟",
+				"arabicTashkeel": "نِمْر وَلَّا أَسَد؟",
+				"english": "A tiger or a lion?",
+				"transliteration": "nimr walla asad?",
+				"wordAlignments": [
+					{
+						"arabic": "نمر",
+						"english": "a tiger",
+						"transliteration": "nimr"
+					},
+					{
+						"arabic": "ولا",
+						"english": "or",
+						"transliteration": "walla"
+					},
+					{
+						"arabic": "أسد؟",
+						"english": "a lion",
+						"transliteration": "asad?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "نمر",
+				"arabicTashkeel": "نِمْر",
+				"english": "A tiger.",
+				"transliteration": "nimr",
+				"wordAlignments": [
+					{
+						"arabic": "نمر",
+						"english": "a tiger",
+						"transliteration": "nimr"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"bear"
+			],
+			"targetWords": [
+				"monkey",
+				"bear"
+			],
+			"prompt": {
+				"arabic": "القرد فين؟",
+				"arabicTashkeel": "الْقِرْد فِين؟",
+				"english": "Where's the monkey?",
+				"transliteration": "il-'ird feen?",
+				"wordAlignments": [
+					{
+						"arabic": "القرد",
+						"english": "the monkey",
+						"transliteration": "il-'ird"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "جنب الدب",
+				"arabicTashkeel": "جَنْب الدِّبّ",
+				"english": "Next to the bear.",
+				"transliteration": "gamb id-dibb",
+				"wordAlignments": [
+					{
+						"arabic": "جنب",
+						"english": "next to",
+						"transliteration": "gamb"
+					},
+					{
+						"arabic": "الدب",
+						"english": "the bear",
+						"transliteration": "id-dibb"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"crocodile"
+			],
+			"targetWords": [
+				"crocodile"
+			],
+			"prompt": {
+				"arabic": "إيه اللي في الماية؟",
+				"arabicTashkeel": "إِيه اللِّي فِي الْمَايَة؟",
+				"english": "What's in the water?",
+				"transliteration": "eh illi fi il-mayya?",
+				"wordAlignments": [
+					{
+						"arabic": "إيه",
+						"english": "what",
+						"transliteration": "eh"
+					},
+					{
+						"arabic": "اللي",
+						"english": "that's",
+						"transliteration": "illi"
+					},
+					{
+						"arabic": "في",
+						"english": "in",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "الماية؟",
+						"english": "the water",
+						"transliteration": "il-mayya?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "تمساح",
+				"arabicTashkeel": "تِمْسَاح",
+				"english": "A crocodile.",
+				"transliteration": "timsaah",
+				"wordAlignments": [
+					{
+						"arabic": "تمساح",
+						"english": "a crocodile",
+						"transliteration": "timsaah"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"jungle/forest"
+			],
+			"targetWords": [
+				"tiger",
+				"jungle/forest"
+			],
+			"prompt": {
+				"arabic": "النمر عايش فين؟",
+				"arabicTashkeel": "النِّمْر عَايِش فِين؟",
+				"english": "Where does the tiger live?",
+				"transliteration": "in-nimr 'aayish feen?",
+				"wordAlignments": [
+					{
+						"arabic": "النمر",
+						"english": "the tiger",
+						"transliteration": "in-nimr"
+					},
+					{
+						"arabic": "عايش",
+						"english": "lives",
+						"transliteration": "'aayish"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "في الغابة",
+				"arabicTashkeel": "فِي الْغَابَة",
+				"english": "In the jungle.",
+				"transliteration": "fi il-ghaaba",
+				"wordAlignments": [
+					{
+						"arabic": "في",
+						"english": "in",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "الغابة",
+						"english": "the jungle",
+						"transliteration": "il-ghaaba"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"he eats meat"
+			],
+			"targetWords": [
+				"wolf",
+				"he eats meat"
+			],
+			"prompt": {
+				"arabic": "الذئب بياكل عشب؟",
+				"arabicTashkeel": "الذِّئْب بِيَاكُل عُشْب؟",
+				"english": "Does the wolf eat grass?",
+				"transliteration": "iz-zi'b biyaakul 'ushb?",
+				"wordAlignments": [
+					{
+						"arabic": "الذئب",
+						"english": "the wolf",
+						"transliteration": "iz-zi'b"
+					},
+					{
+						"arabic": "بياكل",
+						"english": "eats",
+						"transliteration": "biyaakul"
+					},
+					{
+						"arabic": "عشب؟",
+						"english": "grass",
+						"transliteration": "'ushb?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ بياكل لحمة",
+				"arabicTashkeel": "لَأ بِيَاكُل لَحْمَة",
+				"english": "No, it eats meat.",
+				"transliteration": "la' biyaakul lahma",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "بياكل",
+						"english": "it eats",
+						"transliteration": "biyaakul"
+					},
+					{
+						"arabic": "لحمة",
+						"english": "meat",
+						"transliteration": "lahma"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"dangerous"
+			],
+			"targetWords": [
+				"snake",
+				"dangerous"
+			],
+			"prompt": {
+				"arabic": "الثعبان خطير؟",
+				"arabicTashkeel": "الثُّعْبَان خَطِير؟",
+				"english": "Is the snake dangerous?",
+				"transliteration": "it-tu'baan khateer?",
+				"wordAlignments": [
+					{
+						"arabic": "الثعبان",
+						"english": "the snake",
+						"transliteration": "it-tu'baan"
+					},
+					{
+						"arabic": "خطير؟",
+						"english": "dangerous",
+						"transliteration": "khateer?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه خطير جدا",
+				"arabicTashkeel": "أَيْوَه خَطِير جِدًّا",
+				"english": "Yes, very dangerous.",
+				"transliteration": "aywa khateer giddan",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "خطير",
+						"english": "dangerous",
+						"transliteration": "khateer"
+					},
+					{
+						"arabic": "جدا",
+						"english": "very",
+						"transliteration": "giddan"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"strong"
+			],
+			"targetWords": [
+				"bear",
+				"strong"
+			],
+			"prompt": {
+				"arabic": "الدب قوي؟",
+				"arabicTashkeel": "الدِّبّ قَوِي؟",
+				"english": "Is the bear strong?",
+				"transliteration": "id-dibb 'awi?",
+				"wordAlignments": [
+					{
+						"arabic": "الدب",
+						"english": "the bear",
+						"transliteration": "id-dibb"
+					},
+					{
+						"arabic": "قوي؟",
+						"english": "strong",
+						"transliteration": "'awi?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه قوي جدا",
+				"arabicTashkeel": "أَيْوَه قَوِي جِدًّا",
+				"english": "Yes, very strong.",
+				"transliteration": "aywa 'awi giddan",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "قوي",
+						"english": "strong",
+						"transliteration": "'awi"
+					},
+					{
+						"arabic": "جدا",
+						"english": "very",
+						"transliteration": "giddan"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You've taken your neighbor's son Youssef to Giza Zoo. He's curious about every animal.",
+		"studentRole": "a grown-up visiting the zoo",
+		"otherRole": "Youssef, a curious eight-year-old",
+		"goalEnglish": "Talk with Youssef about the animals you see.",
+		"missions": [
+			"Name an animal you can see",
+			"Say something about it (dangerous, strong, eats meat...)"
+		],
+		"targetWords": [
+			"lion",
+			"monkey",
+			"dangerous",
+			"strong",
+			"he eats meat"
+		]
+	}
+}

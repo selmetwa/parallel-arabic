@@ -1,0 +1,100 @@
+# base-a2-u06 The Body and Health (A2)
+@roles a=Dr. Maher (a doctor) ; b=You ; learner=b
+
+@conversation At the clinic
+a: What's wrong? Your head? = head
+شو / shu / what | بَكْ؟ / bak? / is wrong with you | راسَك؟ / rasak? / your head
+b: No, not my head. My eye is red. = head; eye
+لأ / la' / no | مِش / mish / not | راسي / rasi / my head | عَيْني / 'eini / my eye | حَمْرا / hamra / red
+a: Let me see the eye. And your hand? = eye; hand
+خَلّيني / khallini / let me | شوف / shuf / see | الْعَيْن / il-'ein / the eye | وْإيدَك؟ / w-idak? / and your hand
+b: My hand is fine, but my leg is swollen. = hand; leg/foot
+إيدي / idi / my hand | مْنيحَة / mniha / fine | بَسّ / bass / but | إِجْري / ijri / my leg | وارْمِة / warme / swollen
+?: What's wrong with the learner's eye? | It's swollen | *It's red | It's fine | He can't see
+
+@conversation More problems
+a: Anything else? Your stomach? = stomach
+في / fi / is there | شي / shi / anything | تاني؟ / tani? / else | بَطْنَك؟ / batnak? / your stomach
+b: My stomach is OK, but my back... = stomach; back
+بَطْني / batni / my stomach | ماشي / mashi / OK | بَسّ / bass / but | ضَهْري / dahri / my back
+a: Your back? And your heart, any problem? = back; heart
+ضَهْرَك؟ / dahrak? / your back | وْقَلْبَك / w-albak / and your heart | في / fi / any | مُشْكْلِة؟ / mushkle? / problem
+b: No, my heart is fine. Just pain in my back. = heart; pain
+لأ / la' / no | قَلْبي / albi / my heart | مْنيح / mnih / fine | بَسّ / bass / just | وَجَع / waja' / pain | بِضَهْري / bi-dahri / in my back
+?: Where is the learner's pain? | In his stomach | In his heart | *In his back | In his head
+
+@conversation Symptoms
+a: Do you have a headache? = I have a headache
+عِنْدَك / 'indak / do you have | وَجَع / waja' / pain in | راس؟ / ras? / the head
+b: Yes, I have a headache, and my stomach hurts now. = I have a headache; My stomach hurts me (literally: my stomach is hurting me)
+إي / ee / yes | عِنْدي / 'indi / I have | وَجَع / waja' / pain in | راس / ras / the head | وْبَطْني / w-batni / and my stomach | عَمْ / 'am / is | توجَعْني / tuja'ni / hurting me | هَلَّق / halla' / now
+a: Your stomach hurts? And your hand? = My stomach hurts me (literally: my stomach is hurting me); My hand hurts me (literally: my hand is hurting me)
+بَطْنَك / batnak / your stomach | عَمْ / 'am / is | توجْعَك؟ / tuj'ak? / hurting you | وْإيدَك؟ / w-idak? / and your hand
+b: My hand hurts a little too. I'm tired. = My hand hurts me (literally: my hand is hurting me); I am tired (masculine/feminine)
+إيدي / idi / my hand | عَمْ / 'am / is | توجَعْني / tuja'ni / hurting me | شْوَيّ / shwayy / a little | أَنا / ana / I'm | تَعْبان / ta'ban / tired
+?: What new problem does the learner mention now? | A sore eye | *His stomach hurts | A sore heart | A broken leg
+
+@conversation The diagnosis
+a: You're sick: it's the flu. = sick (masculine/feminine)
+إِنْتَ / inta / you're | مَريض / marid / sick | عِنْدَك / 'indak / you have | رَشْح / rash-h / the flu
+b: Sick? What should I do for my health? = sick (masculine/feminine); health
+مَريض؟ / marid? / sick | شو / shu / what | لازِم / lazim / should | أَعْمِل / a'mil / I do | لَصِحّْتي؟ / la-sihhti? / for my health
+a: Rest and drink water. Your health comes first! = health
+اِرْتاح / irtah / rest | وِاشْرَب / w-ishrab / and drink | مَيّ / mayy / water | الصِّحَّة / is-sihha / health | أَوَّل / awwal / first
+?: What does the doctor say the learner has? | A broken leg | *The flu | A heart problem | Nothing
+
+@exchange
+>: Where does it hurt? =
+وين / wen / where | عَمْ / 'am / is | يوجْعَك؟ / yuj'ak? / it hurting you
+<: My head. = head
+راسي / rasi / my head
+
+@exchange
+>: Why are you wearing sunglasses? =
+لَيْش / lesh / why | لابِس / labis / wearing | نَضّارات؟ / naddarat? / sunglasses
+<: My eye is red. = eye
+عَيْني / 'eini / my eye | حَمْرا / hamra / red
+
+@exchange
+>: Why can't you walk? =
+لَيْش / lesh / why | ما / ma / not | فيك / fik / you can | تِمْشي؟ / timshi? / walk
+<: My leg hurts. = leg/foot; pain
+عِنْدي / 'indi / I have | وَجَع / waja' / pain | بِإِجْري / bi-ijri / in my leg
+
+@exchange
+>: Why don't you carry the box? =
+لَيْش / lesh / why | ما / ma / not | بْتِحْمِل / btihmil / do you carry | الْكَرْتونِة؟ / il-kartone? / the box
+<: My back hurts. = back
+ضَهْري / dahri / my back | عَمْ / 'am / is | يوجَعْني / yuja'ni / hurting me
+
+@exchange
+>: Why aren't you eating? =
+لَيْش / lesh / why | ما / ma / not | عَمْ / 'am / are | تاكُل؟ / takul? / you eating
+<: My stomach hurts. = My stomach hurts me (literally: my stomach is hurting me)
+بَطْني / batni / my stomach | عَمْ / 'am / is | توجَعْني / tuja'ni / hurting me
+
+@exchange
+>: Why don't you write? =
+لَيْش / lesh / why | ما / ma / not | عَمْ / 'am / are | تِكْتُب؟ / tiktub? / you writing
+<: My hand hurts. = My hand hurts me (literally: my hand is hurting me)
+إيدي / idi / my hand | عَمْ / 'am / is | توجَعْني / tuja'ni / hurting me
+
+@exchange
+>: Shall we go out tonight? =
+مْنِطْلَع / mnitla' / shall we go out | اللَّيْلِة؟ / il-leile? / tonight
+<: No, I have a headache and I'm tired. = I have a headache; I am tired (masculine/feminine)
+لأ / la' / no | عِنْدي / 'indi / I have | وَجَع / waja' / pain in | راس / ras / the head | وْأَنا / w-ana / and I'm | تَعْبان / ta'ban / tired
+
+@exchange
+>: Where's Sami? =
+وين / wen / where | سامي؟ / sami? / Sami
+<: At home, he's sick. = sick (masculine/feminine)
+بِالْبَيْت / bil-beit / at home | هُوِّ / huwwe / he's | مَريض / marid / sick
+
+@roleplay
+situation: You're at a doctor's clinic in Amman because you haven't felt well for three days.
+studentRole: a patient
+otherRole: Dr. Maher, a calm and thorough doctor
+goalEnglish: Explain your symptoms and understand the doctor's advice.
+missions: Say what hurts and for how long ; Ask what you should do for your health
+targetWords: head ; pain ; I have a headache ; I am tired (masculine/feminine) ; sick (masculine/feminine)

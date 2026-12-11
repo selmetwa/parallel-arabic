@@ -1,0 +1,100 @@
+# base-a2-u11 Favorite Hobbies (A2)
+@roles a=Yara (a new friend) ; b=You ; learner=b
+
+@conversation Getting to know you
+a: So, what's your favourite hobby? = What's your favorite hobby?
+طَيِّب / tayyeb / so | شو / shu / what | هِوايْتَك / hwaytak / your hobby | الْمُفَضَّلِة؟ / il-mufaddale? / favourite
+b: I have lots of hobbies! = hobbies
+عِنْدي / 'indi / I have | هِوايات / hwayat / hobbies | كْتير / ktir / lots of
+a: Lots? Pick one hobby! = hobby
+كْتير؟ / ktir? / lots | نَقّي / na''i / pick | هِوايِة / hwaye / hobby | وْحْدِة / whde / one
+b: OK, I like walking in the mountains. And you? = I like
+ماشي / mashi / OK | أَنا / ana / I | بْحِبّ / bhibb / like | الْمَشي / il-mashi / walking | بِالْجِبال / bil-jibal / in the mountains | وْإِنْتِ؟ / w-inti? / and you
+?: What does the learner like? | Swimming | *Walking in the mountains | Cooking | Reading
+
+@conversation Books and food
+a: I like reading, but I don't like writing. = I like; reading; I don't like; writing
+أَنا / ana / I | بْحِبّ / bhibb / like | الْقِراءَة / il-'ira'a / reading | بَسّ / bass / but | ما / ma / don't | بْحِبّ / bhibb / like | الْكِتابِة / il-ktabe / writing
+b: I don't like reading much. I like cooking! = I don't like; reading; I like; cooking
+ما / ma / don't | بْحِبّ / bhibb / I like | الْقِراءَة / il-'ira'a / reading | كْتير / ktir / much | بْحِبّ / bhibb / I like | الطَّبِخ / it-tabikh / cooking
+a: Cooking? You'll cook for me then! = cooking
+الطَّبِخ؟ / it-tabikh? / cooking | يَعْني / ya'ni / then | بْتُطْبُخْلي / btutbukhli / you'll cook for me
+b: Yes, and you'll lend me a book. And maybe I'll try writing. = writing
+إي / ee / yes | وْإِنْتِ / w-inti / and you | بْتْعيريني / bt'irini / lend me | كْتاب / ktab / a book | وْيِمْكِن / w-yimkin / and maybe | جَرِّب / jarrib / I'll try | الْكِتابِة / il-ktabe / writing
+?: What doesn't Yara like? | Reading | *Writing | Cooking | Music
+
+@conversation Sport and art
+a: Do you do sports? = sports
+بْتَعْمِل / bta'mil / do you do | رِياضَة؟ / riyada? / sports
+b: Sometimes. But I prefer drawing and music. = sports; drawing; music
+ساعات / sa'at / sometimes | بَسّ / bass / but | بْفَضِّل / bfaddil / I prefer | الرَّسِم / ir-rasim / drawing | وِالْموسيقى / wil-musi'a / and music
+a: Music! I love music and traveling. = music; traveling
+الْموسيقى / il-musi'a / music | بْموت / bmut / I love | بِالْموسيقى / bil-musi'a / music | وِالسَّفَر / wis-safar / and traveling
+b: Traveling is my favourite too. = traveling
+السَّفَر / is-safar / traveling | الْمُفَضَّل / il-mufaddal / my favourite | عِنْدي / 'indi / for me | كَمان / kaman / too
+?: Which hobby do they both love? | Drawing | Sports | *Traveling | Reading
+
+@conversation Photos and games
+a: When I travel, my hobby is photography. = photography
+لَمّا / lamma / when | سافِر / safir / I travel | هِوايْتي / hwayti / my hobby | التَّصْوير / it-taswir / photography
+b: I love photography too! And video games, at home. = photography; video games
+بْحِبّ / bhibb / I love | التَّصْوير / it-taswir / photography | كَمان / kaman / too | وْأَلْعاب الْفيدْيو / w-al'ab il-video / and video games | بِالْبَيْت / bil-beit / at home
+a: Video games? My brother plays all day! = video games
+أَلْعاب الْفيدْيو؟ / al'ab il-video? / video games | خَيّي / khayyi / my brother | بْيِلْعَب / byil'ab / plays | طول / tul / all | النْهار / in-nhar / day
+?: Who plays video games all day? | Yara | The learner | *Yara's brother | Nobody
+
+@exchange
+>: Do you have a hobby? = hobby
+عِنْدَك / 'indak / do you have | هِوايِة؟ / hwaye? / a hobby
+<: Yes, I have many hobbies. = hobbies
+إي / ee / yes | عِنْدي / 'indi / I have | هِوايات / hwayat / hobbies | كْتير / ktir / many
+
+@exchange
+>: I'd like to know you better. =
+بْحِبّ / bhibb / I'd like | أَعْرْفَك / a'rfak / to know you | أَكْتَر / aktar / better
+<: What's your favourite hobby? = What's your favorite hobby?
+شو / shu / what | هِوايْتَك / hwaytak / your hobby | الْمُفَضَّلِة؟ / il-mufaddale? / favourite
+
+@exchange
+>: Do you like coffee? =
+بِتْحِبّ / bithibb / do you like | الْقَهْوِة؟ / il-ahwe? / coffee
+<: Yes, I like coffee. = I like
+إي / ee / yes | بْحِبّ / bhibb / I like | الْقَهْوِة / il-ahwe / coffee
+
+@exchange
+>: Do you like football? =
+بِتْحِبّ / bithibb / do you like | الْفوتْبول؟ / il-futbol? / football
+<: No, I don't like football. = I don't like
+لأ / la' / no | ما / ma / don't | بْحِبّ / bhibb / I like | الْفوتْبول / il-futbol / football
+
+@exchange
+>: What do you do in the evening? =
+شو / shu / what | بْتَعْمِل / bta'mil / do you do | الْمَسا؟ / il-masa? / in the evening
+<: Reading. = reading
+الْقِراءَة / il-'ira'a / reading
+
+@exchange
+>: Who made this dinner? =
+مين / min / who | عِمِل / 'imil / made | هالْعَشا؟ / hal-'asha? / this dinner
+<: Me, I love cooking. = cooking
+أَنا / ana / me | بْحِبّ / bhibb / I love | الطَّبِخ / it-tabikh / cooking
+
+@exchange
+>: Why do you have so many pencils? =
+لَيْش / lesh / why | عِنْدَك / 'indak / you have | أَقْلام / a'lam / pencils | كْتير؟ / ktir? / so many
+<: Drawing is my hobby. = drawing; hobby
+الرَّسِم / ir-rasim / drawing | هِوايْتي / hwayti / my hobby
+
+@exchange
+>: Where were you last summer? =
+وين / wen / where | كِنْت / kint / were you | الصَّيْف / is-seif / summer | الْماضي؟ / il-madi? / last
+<: In Italy, I love traveling. = traveling
+بِإيطالْيا / bi-italya / in Italy | بْحِبّ / bhibb / I love | السَّفَر / is-safar / traveling
+
+@roleplay
+situation: You meet Yara at a friend's birthday party in Beirut. You're trying to find things in common.
+studentRole: a guest at the party
+otherRole: Yara, a friendly guest who loves to chat
+goalEnglish: Talk about your hobbies and find something you both enjoy.
+missions: Say what hobbies you like and don't like ; Ask about her favourite hobby
+targetWords: What's your favorite hobby? ; I like ; I don't like ; music ; traveling

@@ -1,0 +1,950 @@
+{
+	"roles": {
+		"a": "Ziad (a colleague)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "My watch",
+			"targetWords": [
+				"What time is it?",
+				"hour/clock/watch",
+				"time",
+				"morning"
+			],
+			"lines": [
+				{
+					"arabic": "كم الساعة؟",
+					"arabicTashkeel": "كَم السّاعَة؟",
+					"english": "What time is it?",
+					"transliteration": "kam is-sa'a?",
+					"wordAlignments": [
+						{
+							"arabic": "كم",
+							"english": "what",
+							"transliteration": "kam"
+						},
+						{
+							"arabic": "الساعة؟",
+							"english": "time is it",
+							"transliteration": "is-sa'a?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"What time is it?"
+					]
+				},
+				{
+					"arabic": "ما معي ساعة اسأل رامي",
+					"arabicTashkeel": "ما مَعي ساعَة اِسْأَل رامي",
+					"english": "I don't have a watch! Ask Rami.",
+					"transliteration": "ma ma'i sa'a is'al rami",
+					"wordAlignments": [
+						{
+							"arabic": "ما",
+							"english": "not",
+							"transliteration": "ma"
+						},
+						{
+							"arabic": "معي",
+							"english": "I have",
+							"transliteration": "ma'i"
+						},
+						{
+							"arabic": "ساعة",
+							"english": "a watch",
+							"transliteration": "sa'a"
+						},
+						{
+							"arabic": "اسأل",
+							"english": "ask",
+							"transliteration": "is'al"
+						},
+						{
+							"arabic": "رامي",
+							"english": "Rami",
+							"transliteration": "rami"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"hour/clock/watch"
+					]
+				},
+				{
+					"arabic": "ما في وقت صباح الخير يا رامي كم الساعة؟",
+					"arabicTashkeel": "ما في وَقْت صَباح الْخَيْر يا رامي كَم السّاعَة؟",
+					"english": "There's no time! Good morning, Rami! What time is it?",
+					"transliteration": "ma fi wa't sabah il-kheir ya rami kam is-sa'a?",
+					"wordAlignments": [
+						{
+							"arabic": "ما",
+							"english": "no",
+							"transliteration": "ma"
+						},
+						{
+							"arabic": "في",
+							"english": "there's",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "وقت",
+							"english": "time",
+							"transliteration": "wa't"
+						},
+						{
+							"arabic": "صباح الخير",
+							"english": "good morning",
+							"transliteration": "sabah il-kheir"
+						},
+						{
+							"arabic": "يا",
+							"english": "O",
+							"transliteration": "ya"
+						},
+						{
+							"arabic": "رامي",
+							"english": "Rami",
+							"transliteration": "rami"
+						},
+						{
+							"arabic": "كم",
+							"english": "what",
+							"transliteration": "kam"
+						},
+						{
+							"arabic": "الساعة؟",
+							"english": "time is it",
+							"transliteration": "is-sa'a?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"time",
+						"morning",
+						"What time is it?"
+					]
+				},
+				{
+					"arabic": "صباح النور وقت القهوة",
+					"arabicTashkeel": "صَباح النّور وَقْت الْقَهْوِة",
+					"english": "Good morning! Time for coffee!",
+					"transliteration": "sabah in-nur wa't il-ahwe",
+					"wordAlignments": [
+						{
+							"arabic": "صباح",
+							"english": "morning",
+							"transliteration": "sabah"
+						},
+						{
+							"arabic": "النور",
+							"english": "of light",
+							"transliteration": "in-nur"
+						},
+						{
+							"arabic": "وقت",
+							"english": "time for",
+							"transliteration": "wa't"
+						},
+						{
+							"arabic": "القهوة",
+							"english": "coffee",
+							"transliteration": "il-ahwe"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"morning",
+						"time"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Why can't Ziad tell the time?",
+				"options": [
+					"He's busy",
+					"He has no watch",
+					"His phone is dead",
+					"He's late"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The schedule",
+			"targetWords": [
+				"the morning",
+				"noon",
+				"afternoon",
+				"evening"
+			],
+			"lines": [
+				{
+					"arabic": "الاجتماع الصبح؟",
+					"arabicTashkeel": "الاجْتِماع الصُّبُح؟",
+					"english": "The meeting is in the morning?",
+					"transliteration": "il-ijtima' is-subuh?",
+					"wordAlignments": [
+						{
+							"arabic": "الاجتماع",
+							"english": "the meeting",
+							"transliteration": "il-ijtima'"
+						},
+						{
+							"arabic": "الصبح؟",
+							"english": "in the morning",
+							"transliteration": "is-subuh?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"the morning"
+					]
+				},
+				{
+					"arabic": "لأ الظهر",
+					"arabicTashkeel": "لأ الظُّهِر",
+					"english": "No, at noon.",
+					"transliteration": "la' iz-zuhr",
+					"wordAlignments": [
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "الظهر",
+							"english": "at noon",
+							"transliteration": "iz-zuhr"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"noon"
+					]
+				},
+				{
+					"arabic": "الظهر؟ فكرتو بعد الظهر",
+					"arabicTashkeel": "الظُّهِر؟ فَكَّرْتو بَعْد الظُّهِر",
+					"english": "Noon? I thought it was in the afternoon.",
+					"transliteration": "iz-zuhr? fakkarto ba'd iz-zuhr",
+					"wordAlignments": [
+						{
+							"arabic": "الظهر؟",
+							"english": "noon",
+							"transliteration": "iz-zuhr?"
+						},
+						{
+							"arabic": "فكرتو",
+							"english": "I thought it was",
+							"transliteration": "fakkarto"
+						},
+						{
+							"arabic": "بعد الظهر",
+							"english": "in the afternoon",
+							"transliteration": "ba'd iz-zuhr"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"noon",
+						"afternoon"
+					]
+				},
+				{
+					"arabic": "اللي بعد الظهر بكرا والعشا المسا",
+					"arabicTashkeel": "اللي بَعْد الظُّهِر بُكْرا وِالْعَشا الْمَسا",
+					"english": "The afternoon one is tomorrow. And dinner is in the evening.",
+					"transliteration": "illi ba'd iz-zuhr bukra wil-'asha il-masa",
+					"wordAlignments": [
+						{
+							"arabic": "اللي",
+							"english": "the one",
+							"transliteration": "illi"
+						},
+						{
+							"arabic": "بعد الظهر",
+							"english": "in the afternoon",
+							"transliteration": "ba'd iz-zuhr"
+						},
+						{
+							"arabic": "بكرا",
+							"english": "tomorrow",
+							"transliteration": "bukra"
+						},
+						{
+							"arabic": "والعشا",
+							"english": "and dinner",
+							"transliteration": "wil-'asha"
+						},
+						{
+							"arabic": "المسا",
+							"english": "in the evening",
+							"transliteration": "il-masa"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"afternoon",
+						"evening"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "When is today's meeting?",
+				"options": [
+					"In the morning",
+					"At noon",
+					"In the afternoon",
+					"In the evening"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Exactly when?",
+			"targetWords": [
+				"night",
+				"half",
+				"quarter",
+				"minus/to (as in 'quarter to')"
+			],
+			"lines": [
+				{
+					"arabic": "العشا بالليل؟",
+					"arabicTashkeel": "الْعَشا بِاللَّيْل؟",
+					"english": "Dinner's at night?",
+					"transliteration": "il-'asha bil-leil?",
+					"wordAlignments": [
+						{
+							"arabic": "العشا",
+							"english": "dinner",
+							"transliteration": "il-'asha"
+						},
+						{
+							"arabic": "بالليل؟",
+							"english": "at night",
+							"transliteration": "bil-leil?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"night"
+					]
+				},
+				{
+					"arabic": "إي الساعة تمانية ونص",
+					"arabicTashkeel": "إي السّاعَة تْمانْيِة وْنُصّ",
+					"english": "Yes, at eight and a half.",
+					"transliteration": "ee is-sa'a tmanye w-nuss",
+					"wordAlignments": [
+						{
+							"arabic": "إي",
+							"english": "yes",
+							"transliteration": "ee"
+						},
+						{
+							"arabic": "الساعة",
+							"english": "at",
+							"transliteration": "is-sa'a"
+						},
+						{
+							"arabic": "تمانية",
+							"english": "eight",
+							"transliteration": "tmanye"
+						},
+						{
+							"arabic": "ونص",
+							"english": "and a half",
+							"transliteration": "w-nuss"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"half"
+					]
+				},
+				{
+					"arabic": "تمانية ونص ولا تسعة إلا ربع؟",
+					"arabicTashkeel": "تْمانْيِة وْنُصّ وَلّا تِسْعَة إِلّا رُبْع؟",
+					"english": "Eight and a half, or a quarter to nine?",
+					"transliteration": "tmanye w-nuss walla tis'a illa rub'?",
+					"wordAlignments": [
+						{
+							"arabic": "تمانية",
+							"english": "eight",
+							"transliteration": "tmanye"
+						},
+						{
+							"arabic": "ونص",
+							"english": "and a half",
+							"transliteration": "w-nuss"
+						},
+						{
+							"arabic": "ولا",
+							"english": "or",
+							"transliteration": "walla"
+						},
+						{
+							"arabic": "تسعة",
+							"english": "nine",
+							"transliteration": "tis'a"
+						},
+						{
+							"arabic": "إلا",
+							"english": "to",
+							"transliteration": "illa"
+						},
+						{
+							"arabic": "ربع؟",
+							"english": "a quarter",
+							"transliteration": "rub'?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"half",
+						"quarter",
+						"minus/to (as in 'quarter to')"
+					]
+				},
+				{
+					"arabic": "تسعة إلا ربع أحسن",
+					"arabicTashkeel": "تِسْعَة إِلّا رُبْع أَحْسَن",
+					"english": "Quarter to nine is better.",
+					"transliteration": "tis'a illa rub' ahsan",
+					"wordAlignments": [
+						{
+							"arabic": "تسعة",
+							"english": "nine",
+							"transliteration": "tis'a"
+						},
+						{
+							"arabic": "إلا",
+							"english": "to",
+							"transliteration": "illa"
+						},
+						{
+							"arabic": "ربع",
+							"english": "a quarter",
+							"transliteration": "rub'"
+						},
+						{
+							"arabic": "أحسن",
+							"english": "better",
+							"transliteration": "ahsan"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"quarter",
+						"minus/to (as in 'quarter to')"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What time is dinner finally?",
+				"options": [
+					"8:30",
+					"8:45",
+					"9:00",
+					"9:15"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Late!",
+			"targetWords": [
+				"and/past (as in 'quarter past')",
+				"minute",
+				"quarter"
+			],
+			"lines": [
+				{
+					"arabic": "الساعة تسعة وعشرة دقايق تأخرت",
+					"arabicTashkeel": "السّاعَة تِسْعَة وْعَشْرَة دَقايِق تْأَخَّرْت",
+					"english": "It's ten past nine. You're late!",
+					"transliteration": "is-sa'a tis'a w-'ashra da'aye' t'akhkhart",
+					"wordAlignments": [
+						{
+							"arabic": "الساعة",
+							"english": "it's",
+							"transliteration": "is-sa'a"
+						},
+						{
+							"arabic": "تسعة",
+							"english": "nine",
+							"transliteration": "tis'a"
+						},
+						{
+							"arabic": "وعشرة",
+							"english": "and ten",
+							"transliteration": "w-'ashra"
+						},
+						{
+							"arabic": "دقايق",
+							"english": "minutes",
+							"transliteration": "da'aye'"
+						},
+						{
+							"arabic": "تأخرت",
+							"english": "you're late",
+							"transliteration": "t'akhkhart"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"and/past (as in 'quarter past')",
+						"minute"
+					]
+				},
+				{
+					"arabic": "بس دقيقة",
+					"arabicTashkeel": "بَسّ دَقيقَة",
+					"english": "Just one minute!",
+					"transliteration": "bass da'i'a",
+					"wordAlignments": [
+						{
+							"arabic": "بس",
+							"english": "just",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "دقيقة",
+							"english": "a minute",
+							"transliteration": "da'i'a"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"minute"
+					]
+				},
+				{
+					"arabic": "دقيقة؟ صارت تسعة وربع هلق",
+					"arabicTashkeel": "دَقيقَة؟ صارِت تِسْعَة وْرُبْع هَلَّق",
+					"english": "One minute? It's quarter past nine now!",
+					"transliteration": "da'i'a? sarit tis'a w-rub' halla'",
+					"wordAlignments": [
+						{
+							"arabic": "دقيقة؟",
+							"english": "a minute",
+							"transliteration": "da'i'a?"
+						},
+						{
+							"arabic": "صارت",
+							"english": "it's",
+							"transliteration": "sarit"
+						},
+						{
+							"arabic": "تسعة",
+							"english": "nine",
+							"transliteration": "tis'a"
+						},
+						{
+							"arabic": "وربع",
+							"english": "and a quarter",
+							"transliteration": "w-rub'"
+						},
+						{
+							"arabic": "هلق",
+							"english": "now",
+							"transliteration": "halla'"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"minute",
+						"and/past (as in 'quarter past')",
+						"quarter"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What time is it at the end?",
+				"options": [
+					"9:10",
+					"9:15",
+					"9:00",
+					"8:45"
+				],
+				"correctIndex": 1
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"What time is it?"
+			],
+			"targetWords": [
+				"What time is it?"
+			],
+			"prompt": {
+				"arabic": "لو سمحت",
+				"arabicTashkeel": "لَوْ سَمَحْت",
+				"english": "Excuse me!",
+				"transliteration": "law samaht",
+				"wordAlignments": [
+					{
+						"arabic": "لو سمحت",
+						"english": "excuse me",
+						"transliteration": "law samaht"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "كم الساعة؟",
+				"arabicTashkeel": "كَم السّاعَة؟",
+				"english": "What time is it?",
+				"transliteration": "kam is-sa'a?",
+				"wordAlignments": [
+					{
+						"arabic": "كم",
+						"english": "what",
+						"transliteration": "kam"
+					},
+					{
+						"arabic": "الساعة؟",
+						"english": "time is it",
+						"transliteration": "is-sa'a?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"time"
+			],
+			"targetWords": [
+				"time"
+			],
+			"prompt": {
+				"arabic": "في معك وقت؟",
+				"arabicTashkeel": "في مَعَك وَقْت؟",
+				"english": "Do you have time?",
+				"transliteration": "fi ma'ak wa't?",
+				"wordAlignments": [
+					{
+						"arabic": "في",
+						"english": "is there",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "معك",
+						"english": "with you",
+						"transliteration": "ma'ak"
+					},
+					{
+						"arabic": "وقت؟",
+						"english": "time",
+						"transliteration": "wa't?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ ما معي وقت",
+				"arabicTashkeel": "لأ ما مَعي وَقْت",
+				"english": "No, I don't have time.",
+				"transliteration": "la' ma ma'i wa't",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "ما",
+						"english": "not",
+						"transliteration": "ma"
+					},
+					{
+						"arabic": "معي",
+						"english": "I have",
+						"transliteration": "ma'i"
+					},
+					{
+						"arabic": "وقت",
+						"english": "time",
+						"transliteration": "wa't"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [],
+			"targetWords": [
+				"hour/clock/watch"
+			],
+			"prompt": {
+				"arabic": "ساعة حلوة",
+				"arabicTashkeel": "ساعَة حِلْوِة",
+				"english": "Nice watch!",
+				"transliteration": "sa'a hilwe",
+				"wordAlignments": [
+					{
+						"arabic": "ساعة",
+						"english": "a watch",
+						"transliteration": "sa'a"
+					},
+					{
+						"arabic": "حلوة",
+						"english": "nice",
+						"transliteration": "hilwe"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "شكرا جديدة",
+				"arabicTashkeel": "شُكْراً جْديدِة",
+				"english": "Thanks, it's new.",
+				"transliteration": "shukran jdide",
+				"wordAlignments": [
+					{
+						"arabic": "شكرا",
+						"english": "thanks",
+						"transliteration": "shukran"
+					},
+					{
+						"arabic": "جديدة",
+						"english": "it's new",
+						"transliteration": "jdide"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"the morning"
+			],
+			"targetWords": [
+				"the morning"
+			],
+			"prompt": {
+				"arabic": "إيمتى بتشرب قهوة؟",
+				"arabicTashkeel": "إيمْتى بْتِشْرَب قَهْوِة؟",
+				"english": "When do you drink coffee?",
+				"transliteration": "emta btishrab ahwe?",
+				"wordAlignments": [
+					{
+						"arabic": "إيمتى",
+						"english": "when",
+						"transliteration": "emta"
+					},
+					{
+						"arabic": "بتشرب",
+						"english": "do you drink",
+						"transliteration": "btishrab"
+					},
+					{
+						"arabic": "قهوة؟",
+						"english": "coffee",
+						"transliteration": "ahwe?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "الصبح",
+				"arabicTashkeel": "الصُّبُح",
+				"english": "In the morning.",
+				"transliteration": "is-subuh",
+				"wordAlignments": [
+					{
+						"arabic": "الصبح",
+						"english": "in the morning",
+						"transliteration": "is-subuh"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"noon"
+			],
+			"targetWords": [
+				"noon"
+			],
+			"prompt": {
+				"arabic": "إيمتى بتتغدى؟",
+				"arabicTashkeel": "إيمْتى بْتِتْغَدّى؟",
+				"english": "When do you eat lunch?",
+				"transliteration": "emta btitghadda?",
+				"wordAlignments": [
+					{
+						"arabic": "إيمتى",
+						"english": "when",
+						"transliteration": "emta"
+					},
+					{
+						"arabic": "بتتغدى؟",
+						"english": "do you eat lunch",
+						"transliteration": "btitghadda?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "الظهر",
+				"arabicTashkeel": "الظُّهِر",
+				"english": "At noon.",
+				"transliteration": "iz-zuhr",
+				"wordAlignments": [
+					{
+						"arabic": "الظهر",
+						"english": "at noon",
+						"transliteration": "iz-zuhr"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"evening"
+			],
+			"targetWords": [
+				"evening"
+			],
+			"prompt": {
+				"arabic": "إيمتى بتطلع؟",
+				"arabicTashkeel": "إيمْتى بْتِطْلَع؟",
+				"english": "When do you go out?",
+				"transliteration": "emta btitla'?",
+				"wordAlignments": [
+					{
+						"arabic": "إيمتى",
+						"english": "when",
+						"transliteration": "emta"
+					},
+					{
+						"arabic": "بتطلع؟",
+						"english": "do you go out",
+						"transliteration": "btitla'?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "المسا",
+				"arabicTashkeel": "الْمَسا",
+				"english": "In the evening.",
+				"transliteration": "il-masa",
+				"wordAlignments": [
+					{
+						"arabic": "المسا",
+						"english": "in the evening",
+						"transliteration": "il-masa"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"half"
+			],
+			"targetWords": [
+				"half"
+			],
+			"prompt": {
+				"arabic": "الساعة تلاتة؟",
+				"arabicTashkeel": "السّاعَة تْلاتِة؟",
+				"english": "Is it three?",
+				"transliteration": "is-sa'a tlate?",
+				"wordAlignments": [
+					{
+						"arabic": "الساعة",
+						"english": "is it",
+						"transliteration": "is-sa'a"
+					},
+					{
+						"arabic": "تلاتة؟",
+						"english": "three",
+						"transliteration": "tlate?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ تلاتة ونص",
+				"arabicTashkeel": "لأ تْلاتِة وْنُصّ",
+				"english": "No, half past three.",
+				"transliteration": "la' tlate w-nuss",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "تلاتة",
+						"english": "three",
+						"transliteration": "tlate"
+					},
+					{
+						"arabic": "ونص",
+						"english": "and a half",
+						"transliteration": "w-nuss"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"minute"
+			],
+			"targetWords": [
+				"minute"
+			],
+			"prompt": {
+				"arabic": "استناني",
+				"arabicTashkeel": "اِسْتَنّاني",
+				"english": "Wait for me!",
+				"transliteration": "istannani",
+				"wordAlignments": [
+					{
+						"arabic": "استناني",
+						"english": "wait for me",
+						"transliteration": "istannani"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "دقيقة؟",
+				"arabicTashkeel": "دَقيقَة؟",
+				"english": "One minute?",
+				"transliteration": "da'i'a?",
+				"wordAlignments": [
+					{
+						"arabic": "دقيقة؟",
+						"english": "a minute",
+						"transliteration": "da'i'a?"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You and your colleague Ziad are planning a busy day at the office in Amman: a meeting, lunch and dinner with clients.",
+		"studentRole": "an office worker",
+		"otherRole": "Ziad, a disorganised colleague",
+		"goalEnglish": "Agree on the times for the day's plans.",
+		"missions": [
+			"Ask what time it is or what time something is",
+			"Say a time using half, quarter, past or to"
+		],
+		"targetWords": [
+			"What time is it?",
+			"the morning",
+			"evening",
+			"half",
+			"quarter"
+		]
+	}
+}

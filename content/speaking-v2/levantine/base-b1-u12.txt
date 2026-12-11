@@ -1,0 +1,106 @@
+# base-b1-u12 Electrical and Household Appliances (B1)
+@roles a=Abu Hassan (a repairman) ; b=You ; learner=b
+
+@conversation The kitchen
+a: Hello! What's the problem? =
+مَرْحَبا / marhaba / hello | شو / shu / what's | الْمُشْكْلِة؟ / il-mushkle? / the problem
+b: Many problems! First the fridge, it's warm inside. = refrigerator
+مَشاكِل / mashakil / problems | كْتير / ktir / many | أَوَّل / awwal / first | الْبَرّاد / il-barrad / the fridge | سُخْن / sukhn / warm | مِن / min / from | جُوّا / juwwa / inside
+a: The fridge, OK. What else? = refrigerator
+الْبَرّاد / il-barrad / the fridge | ماشي / mashi / OK | شو / shu / what | كَمان؟ / kaman? / else
+b: The washing machine makes noise, and the oven doesn't heat. = washing machine; oven
+الْغَسّالِة / il-ghassale / the washing machine | بْتِعْمِل / bti'mil / makes | صوت / sot / noise | وِالْفُرُن / wil-furun / and the oven | ما / ma / doesn't | بْيِسْخَن / byiskhan / heat
+a: And the vacuum cleaner? = vacuum cleaner
+وِالْمِكْنْسِة / wil-miknse / and the vacuum | الْكَهْرَبائِيِّة؟ / il-kahraba'iyye? / cleaner
+b: The vacuum cleaner is fine, thank God! = vacuum cleaner
+الْمِكْنْسِة / il-miknse / the vacuum | الْكَهْرَبائِيِّة / il-kahraba'iyye / cleaner | مْنيحَة / mniha / is fine | الْحَمْدِلله / il-hamdilla / thank God
+?: What's wrong with the fridge? | It's noisy | *It's warm inside | It's leaking | Nothing
+
+@conversation The living room
+a: Anything else in the living room? =
+شي / shi / anything | كَمان / kaman / else | بِغُرْفِة الْقَعْدِة؟ / bi-ghurfit il-'a'de? / in the living room
+b: The television has no picture, and the air conditioner is weak. = television; air conditioner
+التِّلِفِزْيون / it-tilifizyon / the television | ما / ma / no | في / fi / there's | صورَة / sura / picture | وِالْمُكَيِّف / wil-mukayyif / and the air conditioner | ضْعيف / d'if / weak
+a: In August, the air conditioner is the most important! = air conditioner
+بِآب / bi-ab / in August | الْمُكَيِّف / il-mukayyif / the air conditioner | أَهَمّ / ahamm / the most important | شي / shi / thing
+b: And in the kitchen, the dishwasher and the blender! = dishwasher; blender
+وْبِالْمَطْبَخ / w-bil-matbakh / and in the kitchen | جَلّايِة / jallayit / the washer of | الصُّحون / is-suhun / dishes | وِالْخَلّاط / wil-khallat / and the blender
+a: You need a new house, not a repairman! =
+بِدَّك / biddak / you need | بَيْت / beit / a house | جْديد / jdid / new | مِش / mish / not | مْصَلِّح / msallih / a repairman
+?: Which appliance does Abu Hassan say is most important in August? | The fridge | The TV | *The air conditioner | The fan
+
+@conversation Winter and summer
+b: The microwave works. But the heater… = microwave
+الْميكْرُوِيف / il-mikroweif / the microwave | مْنيح / mnih / works | بَسّ / bass / but | الْمِدْفَأَة / il-midfa'a / the heater
+a: The heater in summer? You need a fan! = heater; fan
+الْمِدْفَأَة / il-midfa'a / the heater | بِالصَّيْف؟ / bis-seif? / in summer | بِدَّك / biddak / you need | مِرْوَحَة / mirwaha / a fan
+b: I have a fan. And the iron burned my shirt! = fan; iron (appliance)
+عِنْدي / 'indi / I have | مِرْوَحَة / mirwaha / a fan | وِالْمِكْواة / wil-mikwa / and the iron | حَرَقِت / haraqit / burned | قَميصي / 'amisi / my shirt
+a: The iron is too hot. I'll fix it. = iron (appliance)
+الْمِكْواة / il-mikwa / the iron | سُخْنِة / sukhne / hot | كْتير / ktir / too | رَح / rah / I'll | صَلِّحا / sallha / fix it
+?: What happened with the iron? | It's cold | *It burned a shirt | It's missing | It's new
+
+@conversation The last one
+b: And the kettle, does it work? = kettle; it works (feminine/plural)
+وْغَلّايِة / w-ghallayit / and the kettle | الْمَيّ / il-mayy / of water | بْتِشْتِغِل؟ / btishtighil? / does it work
+a: The kettle works. But the fridge motor is broken. = kettle; it works (feminine/plural); broken (masculine)
+الْغَلّايِة / il-ghallaye / the kettle | بْتِشْتِغِل / btishtighil / works | بَسّ / bass / but | موتور / motor / the motor of | الْبَرّاد / il-barrad / the fridge | خَرْبان / kharban / broken
+b: Broken? How much to fix it? = broken (masculine)
+خَرْبان؟ / kharban? / broken | قَدّيش / addesh / how much | لَتْصَلّْحو؟ / la-tsallho? / to fix it
+?: What is broken in the fridge? | The door | The light | *The motor | Nothing
+
+@exchange
+>: Where's the milk? =
+وين / wen / where | الْحَليب؟ / il-halib? / the milk
+<: In the fridge. = refrigerator
+بِالْبَرّاد / bil-barrad / in the fridge
+
+@exchange
+>: Your clothes are dirty! =
+تْيابَك / tyabak / your clothes | وِسْخين / wiskhin / dirty
+<: I'll put them in the washing machine. = washing machine
+رَح / rah / I'll | حُطُّن / huttun / put them | بِالْغَسّالِة / bil-ghassale / in the washing machine
+
+@exchange
+>: How do I cook the chicken? =
+كيف / kif / how | بُطْبُخ / butbukh / do I cook | الْجاج؟ / ij-jaj? / the chicken
+<: In the oven. = oven
+بِالْفُرُن / bil-furun / in the oven
+
+@exchange
+>: It's so hot! =
+شوب / shob / hot | كْتير / ktir / so
+<: Turn on the air conditioner. = air conditioner
+شَغِّل / shaghghil / turn on | الْمُكَيِّف / il-mukayyif / the air conditioner
+
+@exchange
+>: How do I warm up the food quickly? =
+كيف / kif / how | بْسَخِّن / bsakhkhin / do I warm up | الأَكِل / il-akil / the food | بْسُرْعَة؟ / b-sur'a? / quickly
+<: In the microwave. = microwave
+بِالْميكْرُوِيف / bil-mikroweif / in the microwave
+
+@exchange
+>: It's freezing in the room! =
+الْغُرْفِة / il-ghurfe / the room | بارْدِة / barde / freezing | كْتير / ktir / very
+<: Turn on the heater. = heater
+شَغِّل / shaghghil / turn on | الْمِدْفَأَة / il-midfa'a / the heater
+
+@exchange
+>: Shall I make tea? =
+بِعْمِل / bi'mil / shall I make | شاي؟ / shai? / tea
+<: Yes, the kettle is there. = kettle
+إي / ee / yes | الْغَلّايِة / il-ghallaye / the kettle | هْناك / hnak / is there
+
+@exchange
+>: Why don't you use the old TV? =
+لَيْش / lesh / why | ما / ma / don't | بْتِسْتَعْمِل / btista'mil / you use | التِّلِفِزْيون / it-tilifizyon / the TV | الْقَديم؟ / il-'adim? / old
+<: It's broken. = broken (masculine)
+خَرْبان / kharban / broken
+
+@roleplay
+situation: Many appliances in your rented flat in Amman have stopped working. Abu Hassan, a repairman, comes to check them.
+studentRole: a tenant with a lot of problems
+otherRole: Abu Hassan, an experienced and funny repairman
+goalEnglish: Explain which appliances are broken and what's wrong with them.
+missions: Name at least two broken appliances and their problem ; Ask if something works or how much the repair costs
+targetWords: refrigerator ; washing machine ; air conditioner ; it works (feminine/plural) ; broken (masculine)

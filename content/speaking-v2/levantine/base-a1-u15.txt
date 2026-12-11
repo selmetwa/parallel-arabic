@@ -1,0 +1,102 @@
+# base-a1-u15 Food and Drink (A1)
+@roles a=Imm Khaled (your host mother) ; b=You ; learner=b
+
+@conversation Breakfast
+a: Good morning! Bread and tea? = bread; tea
+صَباح الْخَيْر / sabah il-kheir / good morning | خِبِز / khibiz / bread | وْشاي؟ / w-shai? / and tea
+b: Bread, yes. And coffee, please. = bread; coffee
+خِبِز / khibiz / bread | إي / ee / yes | وْقَهْوِة / w-ahwe / and coffee | مِن فَضْلِك / min fadlik / please
+a: Coffee or tea? And water? = coffee; tea; water
+قَهْوِة / ahwe / coffee | وَلّا / walla / or | شاي؟ / shai? / tea | وْمَيّ؟ / w-mayy? / and water
+b: Coffee and water. = coffee; water
+قَهْوِة / ahwe / coffee | وْمَيّ / w-mayy / and water
+?: What does the learner drink? | Tea | *Coffee and water | Juice | Tea and water
+
+@conversation More?
+a: Juice? I made orange juice. = juice
+عَصير؟ / 'asir? / juice | عْمِلْت / 'milt / I made | عَصير / 'asir / juice | بُرْتْقان / burd'an / orange
+b: I want juice, yes! = I want; juice
+بِدّي / biddi / I want | عَصير / 'asir / juice | إي / ee / yes
+a: And more food? = food
+وْأَكِل / w-akil / and food | كَمان؟ / kaman? / more
+b: No, thank you, I don't want more food. = I don't want; food
+لأ / la' / no | شُكْراً / shukran / thank you | ما / ma / not | بِدّي / biddi / I want | أَكِل / akil / food | كَمان / kaman / more
+?: What did Imm Khaled make? | Coffee | *Orange juice | Bread | Tea
+
+@conversation Lunch time
+a: Are you hungry? = hungry (m)
+إِنْتَ / inta / you | جَوْعان؟ / jaw'an? / hungry
+b: Very hungry! And Lina is hungry too. = hungry (m); hungry (f)
+كْتير / ktir / very | جَوْعان / jaw'an / hungry | وْلينا / w-lina / and Lina | جَوْعانِة / jaw'ane / hungry (f) | كَمان / kaman / too
+a: And thirsty? = thirsty (m)
+وْعَطْشان؟ / w-'atshan? / and thirsty
+b: I'm thirsty, and Lina is thirsty too. = thirsty (m); thirsty (f)
+أَنا / ana / I | عَطْشان / 'atshan / thirsty | وْلينا / w-lina / and Lina | عَطْشانِة / 'atshane / thirsty (f) | كَمان / kaman / too
+?: Who is hungry? | Only the learner | Only Lina | *The learner and Lina | Nobody
+
+@conversation Tasty
+b: The food is delicious! = delicious (m)
+الأَكِل / il-akil / the food | لَذيذ / laziz / delicious
+a: And the soup? =
+وِالشّوربَة؟ / wish-shorba? / and the soup
+b: The soup is delicious too! = delicious (f)
+الشّوربَة / ish-shorba / the soup | لَذيذِة / lazize / delicious (f) | كَمان / kaman / too
+a: Delicious, and healthy! = delicious (m)
+لَذيذ / laziz / delicious | وْصِحّي / w-sihhi / and healthy
+?: What does the learner think of the soup? | Salty | Cold | *Delicious | Too hot
+
+@exchange
+>: What do you eat with hummus? =
+شو / shu / what | بْتاكُل / btakul / you eat | مَعَ / ma' / with | الْحُمُّص؟ / il-hummus? / hummus
+<: Bread. = bread
+خِبِز / khibiz / bread
+
+@exchange
+>: What do you want to drink? =
+شو / shu / what | بِدَّك / biddak / you want | تِشْرَب؟ / tishrab? / to drink
+<: Water, please. = water
+مَيّ / mayy / water | مِن فَضْلَك / min fadlak / please
+
+@exchange
+>: Tea or coffee? = tea; coffee
+شاي / shai / tea | وَلّا / walla / or | قَهْوِة؟ / ahwe? / coffee
+<: Tea. = tea
+شاي / shai / tea
+
+@exchange
+>: What would you like? =
+شو / shu / what | بِتْحِبّ؟ / bithibb? / would you like
+<: I want juice. = I want; juice
+بِدّي / biddi / I want | عَصير / 'asir / juice
+
+@exchange
+>: More food? = food
+أَكِل / akil / food | كَمان؟ / kaman? / more
+<: I don't want, thanks. = I don't want
+ما / ma / not | بِدّي / biddi / I want | شُكْراً / shukran / thanks
+
+@exchange
+>: Why are you eating so fast? =
+لَيْش / lesh / why | عَمْ / 'am / are | تاكُل / takul / you eating | بْسُرْعَة؟ / b-sur'a? / fast
+<: I'm hungry! = hungry (m)
+أَنا / ana / I | جَوْعان / jaw'an / hungry
+
+@exchange
+>: Do you want water? =
+بِدَّك / biddak / do you want | مَيّ؟ / mayy? / water
+<: Yes, I'm thirsty. = thirsty (m)
+إي / ee / yes | أَنا / ana / I | عَطْشان / 'atshan / thirsty
+
+@exchange
+>: How's the falafel? =
+كيف / kif / how | الْفلافِل؟ / il-falafil? / the falafel
+<: Delicious! = delicious (m)
+لَذيذ / laziz / delicious
+
+@roleplay
+situation: You're staying with a host family in Damascus. Your host mother, Imm Khaled, wants to make sure you eat and drink enough.
+studentRole: a guest
+otherRole: Imm Khaled, a very generous host mother
+goalEnglish: Say what you want and don't want to eat and drink.
+missions: Ask for a drink or some food ; Politely refuse something and say the food is delicious
+targetWords: water ; coffee ; I want ; I don't want ; delicious (m)

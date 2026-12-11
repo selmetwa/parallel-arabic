@@ -1,0 +1,94 @@
+# eg-a2-u06 The Body and Health (A2)
+@roles a=Dr. Mona ; b=You ; learner=b
+
+@conversation Where does it hurt?
+a: What's wrong? Your whole body? = body
+مَالَك؟ / maalak? / what's wrong | جِسْمَك / gismak / your body | كُلُّه؟ / kullu? / all of it
+b: No, my head and my ear. = head; ear
+لَأ / la' / no | رَاسِي / raasi / my head | وِوِدْنِي / w-widni / and my ear
+a: And your eye? = eye
+وِعِينَك؟ / w-'eenak? / and your eye
+b: My eye is fine. = eye
+عِينِي / 'eeni / my eye | كُوَيِّسَة / kuwayyisa / fine
+?: What hurts? | His eye | *His head and ear | His whole body | His hand
+
+@conversation The check-up
+a: Open your mouth. = mouth
+اِفْتَح / iftah / open | بُقَّك / bu''ak / your mouth
+b: My hand hurts too. = hand
+إِيدِي / eedi / my hand | بِتُوجَعْنِي / bitwga'ni / hurts me | كَمَان / kamaan / too
+a: Your hand and your leg? = hand; leg/foot
+إِيدَك / eedak / your hand | وِرِجْلَك؟ / w-riglak? / and your leg
+b: No, just my stomach a little. = stomach
+لَأ / la' / no | بَطْنِي / batni / my stomach | بَسّ / bass / only | شُوَيَّة / shwayya / a little
+?: Does his leg hurt? | Yes, a lot | *No | A little | The doctor doesn't ask
+
+@conversation Tired
+a: Your heart is fine. Are you tired? = heart; I am tired (masc.)
+قَلْبَك / 'albak / your heart | سَلِيم / saleem / healthy | إِنْتَ / inta / you | تَعْبَان؟ / ta'baan? / tired
+b: Yes, I'm tired and I have a headache. = I am tired (masc.); I have a headache
+أَيْوَه / aywa / yes | أَنَا / ana / I | تَعْبَان / ta'baan / tired | وِعَنْدِي / w-'andi / and I have | صُدَاع / sudaa' / a headache
+a: I'm tired too, it's a long day! = I am tired (fem.)
+وَأَنَا / w-ana / and I | كَمَان / kamaan / too | تَعْبَانَة / ta'baana / tired (f) | الْيُوم / il-yoom / the day | طَوِيل / taweel / long
+?: What does the doctor say about his heart? | It's weak | *It's healthy | She doesn't check it | It hurts
+
+@conversation After eating
+b: And my stomach hurts after food. = My stomach hurts
+وِبَطْنِي / w-batni / and my stomach | وَجْعَانِي / wag'aani / hurts me | بَعْد / ba'd / after | الْأَكْل / il-akl / food
+a: Do you feel pain here? = I feel pain (masc.)
+حَاسِس / haasis / you feel | بِوَجَع / biwaga' / pain | هِنَا؟ / hina? / here
+b: Yes, I feel pain here. = I feel pain (masc.)
+أَيْوَه / aywa / yes | حَاسِس / haasis / I feel | بِوَجَع / biwaga' / pain | هِنَا / hina / here
+a: Don't worry. I feel pain here sometimes too. = I feel pain (fem.)
+مَتِقْلَقْش / mati'la'sh / don't worry | أَنَا / ana / I | كَمَان / kamaan / too | سَاعَات / sa'aat / sometimes | بَبْقَى / bab'a / I am | حَاسَّة / hassa / feeling (f) | بِوَجَع / biwaga' / pain | هِنَا / hina / here
+?: When does his stomach hurt? | In the morning | *After eating | At night | All the time
+
+@exchange
+>: What hurts? =
+إِيه / eh / what | اللِّي / illi / that | بِيُوجَعَك؟ / biywga'ak? / hurts you
+<: My head. = head
+رَاسِي / raasi / my head
+
+@exchange
+>: Is it your ear? = ear
+وِدْنَك؟ / widnak? / your ear
+<: No, my eye. = eye
+لَأ / la' / no | عِينِي / 'eeni / my eye
+
+@exchange
+>: Does your hand hurt? = hand
+إِيدَك / eedak / your hand | بِتُوجَعَك؟ / bitwga'ak? / hurts you
+<: No, my leg. = leg/foot
+لَأ / la' / no | رِجْلِي / rigli / my leg
+
+@exchange
+>: How are you? =
+عَامِل / 'aamil / doing | إِيه؟ / eh? / what
+<: I'm tired. = I am tired (masc.)
+أَنَا / ana / I | تَعْبَان / ta'baan / tired
+
+@exchange
+>: What's wrong? =
+مَالَك؟ / maalak? / what's wrong
+<: I have a headache. = I have a headache
+عَنْدِي / 'andi / I have | صُدَاع / sudaa' / a headache
+
+@exchange
+>: Did you eat? =
+أَكَلْت؟ / akalt? / you ate
+<: Yes, and now my stomach hurts. = My stomach hurts
+أَيْوَه / aywa / yes | وِدِلْوَقْتِي / w-dilwa'ti / and now | بَطْنِي / batni / my stomach | وَجْعَانِي / wag'aani / hurts me
+
+@exchange
+>: Do you feel pain? = I feel pain (masc.)
+حَاسِس / haasis / you feel | بِوَجَع؟ / biwaga'? / pain
+<: Yes, in my stomach. = stomach
+أَيْوَه / aywa / yes | فِي / fi / in | بَطْنِي / batni / my stomach
+
+@roleplay
+situation: You're not feeling well and go into a pharmacy in Dokki. The pharmacist asks what's wrong.
+studentRole: someone who feels unwell
+otherRole: a kind pharmacist
+goalEnglish: Explain how you feel so the pharmacist can help.
+missions: Say where it hurts ; Say how you feel (tired, headache...)
+targetWords: I have a headache ; My stomach hurts ; I am tired (masc.) ; head ; I feel pain (masc.)

@@ -1,0 +1,890 @@
+{
+	"roles": {
+		"a": "Youssef (a coworker)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Are you free?",
+			"targetWords": [
+				"today",
+				"tomorrow",
+				"yesterday",
+				"day"
+			],
+			"lines": [
+				{
+					"arabic": "إنت فاضي النهارده؟",
+					"arabicTashkeel": "إِنْتَ فَاضِي النَّهَارْدَه؟",
+					"english": "Are you free today?",
+					"transliteration": "inta faadi innaharda?",
+					"wordAlignments": [
+						{
+							"arabic": "إنت",
+							"english": "you",
+							"transliteration": "inta"
+						},
+						{
+							"arabic": "فاضي",
+							"english": "free",
+							"transliteration": "faadi"
+						},
+						{
+							"arabic": "النهارده؟",
+							"english": "today",
+							"transliteration": "innaharda?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"today"
+					]
+				},
+				{
+					"arabic": "لأ بس بكره آه",
+					"arabicTashkeel": "لَأ بَسّ بُكْرَه آه",
+					"english": "No, but tomorrow yes.",
+					"transliteration": "la' bass bukra aah",
+					"wordAlignments": [
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "بكره",
+							"english": "tomorrow",
+							"transliteration": "bukra"
+						},
+						{
+							"arabic": "آه",
+							"english": "yes",
+							"transliteration": "aah"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"tomorrow"
+					]
+				},
+				{
+					"arabic": "أنا كلمتك إمبارح",
+					"arabicTashkeel": "أَنَا كَلِّمْتَك إِمْبَارِح",
+					"english": "I called you yesterday.",
+					"transliteration": "ana kallimtak imbaarih",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "كلمتك",
+							"english": "called you",
+							"transliteration": "kallimtak"
+						},
+						{
+							"arabic": "إمبارح",
+							"english": "yesterday",
+							"transliteration": "imbaarih"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"yesterday"
+					]
+				},
+				{
+					"arabic": "آسف كان يوم طويل",
+					"arabicTashkeel": "آسِف كَان يُوم طَوِيل",
+					"english": "Sorry, it was a long day.",
+					"transliteration": "aasif kaan yoom taweel",
+					"wordAlignments": [
+						{
+							"arabic": "آسف",
+							"english": "sorry",
+							"transliteration": "aasif"
+						},
+						{
+							"arabic": "كان",
+							"english": "it was",
+							"transliteration": "kaan"
+						},
+						{
+							"arabic": "يوم",
+							"english": "day",
+							"transliteration": "yoom"
+						},
+						{
+							"arabic": "طويل",
+							"english": "long",
+							"transliteration": "taweel"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"day"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "When is the learner free?",
+				"options": [
+					"Today",
+					"Tomorrow",
+					"Yesterday",
+					"Never"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "How long are you staying?",
+			"targetWords": [
+				"week",
+				"month",
+				"year",
+				"Saturday"
+			],
+			"lines": [
+				{
+					"arabic": "إنت هنا أسبوع؟",
+					"arabicTashkeel": "إِنْتَ هِنَا أُسْبُوع؟",
+					"english": "Are you here for a week?",
+					"transliteration": "inta hina usboo'?",
+					"wordAlignments": [
+						{
+							"arabic": "إنت",
+							"english": "you",
+							"transliteration": "inta"
+						},
+						{
+							"arabic": "هنا",
+							"english": "here",
+							"transliteration": "hina"
+						},
+						{
+							"arabic": "أسبوع؟",
+							"english": "a week",
+							"transliteration": "usboo'?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"week"
+					]
+				},
+				{
+					"arabic": "لأ شهر",
+					"arabicTashkeel": "لَأ شَهْر",
+					"english": "No, a month.",
+					"transliteration": "la' shahr",
+					"wordAlignments": [
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "شهر",
+							"english": "month",
+							"transliteration": "shahr"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"month"
+					]
+				},
+				{
+					"arabic": "شهر بس؟ خليها سنة",
+					"arabicTashkeel": "شَهْر بَسّ؟ خَلِّيهَا سَنَة",
+					"english": "Only a month? Make it a year!",
+					"transliteration": "shahr bass? khalleeha sana",
+					"wordAlignments": [
+						{
+							"arabic": "شهر",
+							"english": "month",
+							"transliteration": "shahr"
+						},
+						{
+							"arabic": "بس؟",
+							"english": "only",
+							"transliteration": "bass?"
+						},
+						{
+							"arabic": "خليها",
+							"english": "make it",
+							"transliteration": "khalleeha"
+						},
+						{
+							"arabic": "سنة",
+							"english": "year",
+							"transliteration": "sana"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"month",
+						"year"
+					]
+				},
+				{
+					"arabic": "يمكن أنا مسافر يوم السبت",
+					"arabicTashkeel": "يِمْكِن أَنَا مِسَافِر يُوم السَّبْت",
+					"english": "Maybe. I'm travelling on Saturday.",
+					"transliteration": "yimkin ana misaafir yoom is-sabt",
+					"wordAlignments": [
+						{
+							"arabic": "يمكن",
+							"english": "maybe",
+							"transliteration": "yimkin"
+						},
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "مسافر",
+							"english": "travelling",
+							"transliteration": "misaafir"
+						},
+						{
+							"arabic": "يوم",
+							"english": "day",
+							"transliteration": "yoom"
+						},
+						{
+							"arabic": "السبت",
+							"english": "Saturday",
+							"transliteration": "is-sabt"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Saturday"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "How long is the learner staying?",
+				"options": [
+					"A week",
+					"A month",
+					"A year",
+					"A day"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Busy week",
+			"targetWords": [
+				"Sunday",
+				"Monday",
+				"Tuesday",
+				"Wednesday"
+			],
+			"lines": [
+				{
+					"arabic": "الاجتماع يوم الأحد ولا الاتنين؟",
+					"arabicTashkeel": "الِاجْتِمَاع يُوم الْأَحَد وَلَّا الِاتْنِين؟",
+					"english": "Is the meeting on Sunday or Monday?",
+					"transliteration": "il-igtimaa' yoom il-ahad walla il-itneen?",
+					"wordAlignments": [
+						{
+							"arabic": "الاجتماع",
+							"english": "the meeting",
+							"transliteration": "il-igtimaa'"
+						},
+						{
+							"arabic": "يوم",
+							"english": "day",
+							"transliteration": "yoom"
+						},
+						{
+							"arabic": "الأحد",
+							"english": "Sunday",
+							"transliteration": "il-ahad"
+						},
+						{
+							"arabic": "ولا",
+							"english": "or",
+							"transliteration": "walla"
+						},
+						{
+							"arabic": "الاتنين؟",
+							"english": "Monday",
+							"transliteration": "il-itneen?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Sunday",
+						"Monday"
+					]
+				},
+				{
+					"arabic": "يوم الاتنين والدرس يوم التلات",
+					"arabicTashkeel": "يُوم الِاتْنِين وِالدَّرْس يُوم التَّلَات",
+					"english": "Monday. And the class is on Tuesday.",
+					"transliteration": "yoom il-itneen wid-dars yoom it-talaat",
+					"wordAlignments": [
+						{
+							"arabic": "يوم",
+							"english": "day",
+							"transliteration": "yoom"
+						},
+						{
+							"arabic": "الاتنين",
+							"english": "Monday",
+							"transliteration": "il-itneen"
+						},
+						{
+							"arabic": "والدرس",
+							"english": "and the class",
+							"transliteration": "wid-dars"
+						},
+						{
+							"arabic": "يوم",
+							"english": "day",
+							"transliteration": "yoom"
+						},
+						{
+							"arabic": "التلات",
+							"english": "Tuesday",
+							"transliteration": "it-talaat"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Monday",
+						"Tuesday"
+					]
+				},
+				{
+					"arabic": "ويوم الأربعا؟",
+					"arabicTashkeel": "وِيُوم الْأَرْبَعَا؟",
+					"english": "And Wednesday?",
+					"transliteration": "w-yoom il-arba'a?",
+					"wordAlignments": [
+						{
+							"arabic": "ويوم",
+							"english": "and day",
+							"transliteration": "w-yoom"
+						},
+						{
+							"arabic": "الأربعا؟",
+							"english": "Wednesday",
+							"transliteration": "il-arba'a?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Wednesday"
+					]
+				},
+				{
+					"arabic": "يوم الأربعا أنا فاضي",
+					"arabicTashkeel": "يُوم الْأَرْبَعَا أَنَا فَاضِي",
+					"english": "On Wednesday I'm free.",
+					"transliteration": "yoom il-arba'a ana faadi",
+					"wordAlignments": [
+						{
+							"arabic": "يوم",
+							"english": "day",
+							"transliteration": "yoom"
+						},
+						{
+							"arabic": "الأربعا",
+							"english": "Wednesday",
+							"transliteration": "il-arba'a"
+						},
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "فاضي",
+							"english": "free",
+							"transliteration": "faadi"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Wednesday"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "When is the class?",
+				"options": [
+					"Sunday",
+					"Monday",
+					"Tuesday",
+					"Wednesday"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "The weekend",
+			"targetWords": [
+				"Friday",
+				"Thursday"
+			],
+			"lines": [
+				{
+					"arabic": "بتعمل إيه يوم الجمعة؟",
+					"arabicTashkeel": "بِتِعْمِل إِيه يُوم الْجُمْعَة؟",
+					"english": "What do you do on Friday?",
+					"transliteration": "bit'imil eh yoom il-gum'a?",
+					"wordAlignments": [
+						{
+							"arabic": "بتعمل",
+							"english": "you do",
+							"transliteration": "bit'imil"
+						},
+						{
+							"arabic": "إيه",
+							"english": "what",
+							"transliteration": "eh"
+						},
+						{
+							"arabic": "يوم",
+							"english": "day",
+							"transliteration": "yoom"
+						},
+						{
+							"arabic": "الجمعة؟",
+							"english": "Friday",
+							"transliteration": "il-gum'a?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Friday"
+					]
+				},
+				{
+					"arabic": "يوم الخميس بخرج ويوم الجمعة برتاح",
+					"arabicTashkeel": "يُوم الْخَمِيس بَخْرُج وِيُوم الْجُمْعَة بَرْتَاح",
+					"english": "On Thursday I go out, and on Friday I rest.",
+					"transliteration": "yoom il-khamees bakhrug w-yoom il-gum'a bartaah",
+					"wordAlignments": [
+						{
+							"arabic": "يوم",
+							"english": "day",
+							"transliteration": "yoom"
+						},
+						{
+							"arabic": "الخميس",
+							"english": "Thursday",
+							"transliteration": "il-khamees"
+						},
+						{
+							"arabic": "بخرج",
+							"english": "I go out",
+							"transliteration": "bakhrug"
+						},
+						{
+							"arabic": "ويوم",
+							"english": "and day",
+							"transliteration": "w-yoom"
+						},
+						{
+							"arabic": "الجمعة",
+							"english": "Friday",
+							"transliteration": "il-gum'a"
+						},
+						{
+							"arabic": "برتاح",
+							"english": "I rest",
+							"transliteration": "bartaah"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Thursday",
+						"Friday"
+					]
+				},
+				{
+					"arabic": "حلو يلا نخرج الخميس",
+					"arabicTashkeel": "حِلْو يَلَّا نِخْرُج الْخَمِيس",
+					"english": "Nice. Let's go out on Thursday!",
+					"transliteration": "hilw yalla nukhrug il-khamees",
+					"wordAlignments": [
+						{
+							"arabic": "حلو",
+							"english": "nice",
+							"transliteration": "hilw"
+						},
+						{
+							"arabic": "يلا",
+							"english": "let's",
+							"transliteration": "yalla"
+						},
+						{
+							"arabic": "نخرج",
+							"english": "go out",
+							"transliteration": "nukhrug"
+						},
+						{
+							"arabic": "الخميس",
+							"english": "Thursday",
+							"transliteration": "il-khamees"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Thursday"
+					]
+				},
+				{
+					"arabic": "ماشي",
+					"arabicTashkeel": "مَاشِي",
+					"english": "Sure.",
+					"transliteration": "maashi",
+					"wordAlignments": [
+						{
+							"arabic": "ماشي",
+							"english": "OK",
+							"transliteration": "maashi"
+						}
+					],
+					"speaker": "b",
+					"keyWords": []
+				}
+			]
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"tomorrow"
+			],
+			"targetWords": [
+				"tomorrow"
+			],
+			"prompt": {
+				"arabic": "جاي إمتى؟",
+				"arabicTashkeel": "جَايّ إِمْتَى؟",
+				"english": "When are you coming?",
+				"transliteration": "gayy imta?",
+				"wordAlignments": [
+					{
+						"arabic": "جاي",
+						"english": "coming",
+						"transliteration": "gayy"
+					},
+					{
+						"arabic": "إمتى؟",
+						"english": "when",
+						"transliteration": "imta?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بكره",
+				"arabicTashkeel": "بُكْرَه",
+				"english": "Tomorrow.",
+				"transliteration": "bukra",
+				"wordAlignments": [
+					{
+						"arabic": "بكره",
+						"english": "tomorrow",
+						"transliteration": "bukra"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"yesterday"
+			],
+			"targetWords": [
+				"yesterday"
+			],
+			"prompt": {
+				"arabic": "وصلت إمتى؟",
+				"arabicTashkeel": "وِصِلْت إِمْتَى؟",
+				"english": "When did you arrive?",
+				"transliteration": "wisilt imta?",
+				"wordAlignments": [
+					{
+						"arabic": "وصلت",
+						"english": "you arrived",
+						"transliteration": "wisilt"
+					},
+					{
+						"arabic": "إمتى؟",
+						"english": "when",
+						"transliteration": "imta?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "إمبارح",
+				"arabicTashkeel": "إِمْبَارِح",
+				"english": "Yesterday.",
+				"transliteration": "imbaarih",
+				"wordAlignments": [
+					{
+						"arabic": "إمبارح",
+						"english": "yesterday",
+						"transliteration": "imbaarih"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"week"
+			],
+			"targetWords": [
+				"week"
+			],
+			"prompt": {
+				"arabic": "قاعد قد إيه؟",
+				"arabicTashkeel": "قَاعِد قَدّ إِيه؟",
+				"english": "How long are you staying?",
+				"transliteration": "'aa'id 'add eh?",
+				"wordAlignments": [
+					{
+						"arabic": "قاعد",
+						"english": "staying",
+						"transliteration": "'aa'id"
+					},
+					{
+						"arabic": "قد",
+						"english": "how",
+						"transliteration": "'add"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "much",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أسبوع واحد",
+				"arabicTashkeel": "أُسْبُوع وَاحِد",
+				"english": "One week.",
+				"transliteration": "usboo' waahid",
+				"wordAlignments": [
+					{
+						"arabic": "أسبوع",
+						"english": "week",
+						"transliteration": "usboo'"
+					},
+					{
+						"arabic": "واحد",
+						"english": "one",
+						"transliteration": "waahid"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Sunday"
+			],
+			"targetWords": [
+				"Saturday",
+				"Sunday"
+			],
+			"prompt": {
+				"arabic": "الرحلة يوم السبت؟",
+				"arabicTashkeel": "الرِّحْلَة يُوم السَّبْت؟",
+				"english": "Is the trip on Saturday?",
+				"transliteration": "ir-rihla yoom is-sabt?",
+				"wordAlignments": [
+					{
+						"arabic": "الرحلة",
+						"english": "the trip",
+						"transliteration": "ir-rihla"
+					},
+					{
+						"arabic": "يوم",
+						"english": "day",
+						"transliteration": "yoom"
+					},
+					{
+						"arabic": "السبت؟",
+						"english": "Saturday",
+						"transliteration": "is-sabt?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ يوم الأحد",
+				"arabicTashkeel": "لَأ يُوم الْأَحَد",
+				"english": "No, on Sunday.",
+				"transliteration": "la' yoom il-ahad",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "يوم",
+						"english": "day",
+						"transliteration": "yoom"
+					},
+					{
+						"arabic": "الأحد",
+						"english": "Sunday",
+						"transliteration": "il-ahad"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Tuesday"
+			],
+			"targetWords": [
+				"Tuesday"
+			],
+			"prompt": {
+				"arabic": "الدرس إمتى؟",
+				"arabicTashkeel": "الدَّرْس إِمْتَى؟",
+				"english": "When is the class?",
+				"transliteration": "id-dars imta?",
+				"wordAlignments": [
+					{
+						"arabic": "الدرس",
+						"english": "the class",
+						"transliteration": "id-dars"
+					},
+					{
+						"arabic": "إمتى؟",
+						"english": "when",
+						"transliteration": "imta?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "يوم التلات",
+				"arabicTashkeel": "يُوم التَّلَات",
+				"english": "On Tuesday.",
+				"transliteration": "yoom it-talaat",
+				"wordAlignments": [
+					{
+						"arabic": "يوم",
+						"english": "day",
+						"transliteration": "yoom"
+					},
+					{
+						"arabic": "التلات",
+						"english": "Tuesday",
+						"transliteration": "it-talaat"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Friday"
+			],
+			"targetWords": [
+				"Friday"
+			],
+			"prompt": {
+				"arabic": "إنت فاضي يوم الجمعة؟",
+				"arabicTashkeel": "إِنْتَ فَاضِي يُوم الْجُمْعَة؟",
+				"english": "Are you free on Friday?",
+				"transliteration": "inta faadi yoom il-gum'a?",
+				"wordAlignments": [
+					{
+						"arabic": "إنت",
+						"english": "you",
+						"transliteration": "inta"
+					},
+					{
+						"arabic": "فاضي",
+						"english": "free",
+						"transliteration": "faadi"
+					},
+					{
+						"arabic": "يوم",
+						"english": "day",
+						"transliteration": "yoom"
+					},
+					{
+						"arabic": "الجمعة؟",
+						"english": "Friday",
+						"transliteration": "il-gum'a?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه يوم الجمعة أنا فاضي",
+				"arabicTashkeel": "أَيْوَه يُوم الْجُمْعَة أَنَا فَاضِي",
+				"english": "Yes, on Friday I'm free.",
+				"transliteration": "aywa yoom il-gum'a ana faadi",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "يوم",
+						"english": "day",
+						"transliteration": "yoom"
+					},
+					{
+						"arabic": "الجمعة",
+						"english": "Friday",
+						"transliteration": "il-gum'a"
+					},
+					{
+						"arabic": "أنا",
+						"english": "I",
+						"transliteration": "ana"
+					},
+					{
+						"arabic": "فاضي",
+						"english": "free",
+						"transliteration": "faadi"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "Your coworker Youssef wants to meet up this week, but you both have busy schedules.",
+		"studentRole": "a coworker",
+		"otherRole": "Youssef, a friendly coworker",
+		"goalEnglish": "Find a day this week when you can both meet.",
+		"missions": [
+			"Say a day when you are busy",
+			"Suggest a day to meet"
+		],
+		"targetWords": [
+			"today",
+			"tomorrow",
+			"Thursday",
+			"Friday",
+			"week"
+		]
+	}
+}

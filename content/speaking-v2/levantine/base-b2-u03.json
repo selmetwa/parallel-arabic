@@ -1,0 +1,1185 @@
+{
+	"roles": {
+		"a": "Abu Omar (a shopkeeper in Tripoli)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "The month",
+			"targetWords": [
+				"month of Ramadan",
+				"Eid al-Fitr (holiday at end of Ramadan)",
+				"Eid al-Adha (holiday of sacrifice)",
+				"fasting"
+			],
+			"lines": [
+				{
+					"arabic": "أهلا إجيت بشهر رمضان أحلى وقت",
+					"arabicTashkeel": "أَهْلاً إِجيت بِشَهْر رَمَضان أَحْلى وَقِت",
+					"english": "Welcome! You've come during the month of Ramadan, the best time.",
+					"transliteration": "ahlan ijit bi-shahr ramadan ahla wa'it",
+					"wordAlignments": [
+						{
+							"arabic": "أهلا",
+							"english": "welcome",
+							"transliteration": "ahlan"
+						},
+						{
+							"arabic": "إجيت",
+							"english": "you've come",
+							"transliteration": "ijit"
+						},
+						{
+							"arabic": "بشهر",
+							"english": "in the month of",
+							"transliteration": "bi-shahr"
+						},
+						{
+							"arabic": "رمضان",
+							"english": "Ramadan",
+							"transliteration": "ramadan"
+						},
+						{
+							"arabic": "أحلى",
+							"english": "the best",
+							"transliteration": "ahla"
+						},
+						{
+							"arabic": "وقت",
+							"english": "time",
+							"transliteration": "wa'it"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"month of Ramadan"
+					]
+				},
+				{
+					"arabic": "وبعدو بيجي عيد الفطر صح؟",
+					"arabicTashkeel": "وْبَعْدو بْيِجي عيد الْفِطِر صَح؟",
+					"english": "And after it comes Eid al-Fitr, right?",
+					"transliteration": "w-ba'do byiji 'id il-fitir sah?",
+					"wordAlignments": [
+						{
+							"arabic": "وبعدو",
+							"english": "and after it",
+							"transliteration": "w-ba'do"
+						},
+						{
+							"arabic": "بيجي",
+							"english": "comes",
+							"transliteration": "byiji"
+						},
+						{
+							"arabic": "عيد الفطر",
+							"english": "Eid al-Fitr",
+							"transliteration": "'id il-fitir"
+						},
+						{
+							"arabic": "صح؟",
+							"english": "right",
+							"transliteration": "sah?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Eid al-Fitr (holiday at end of Ramadan)"
+					]
+				},
+				{
+					"arabic": "إي وبعد شهرين عيد الأضحى",
+					"arabicTashkeel": "إي وْبَعْد شَهْرَيْن عيد الأَضْحى",
+					"english": "Yes, and two months later, Eid al-Adha.",
+					"transliteration": "ee w-ba'd shahrein 'id il-adha",
+					"wordAlignments": [
+						{
+							"arabic": "إي",
+							"english": "yes",
+							"transliteration": "ee"
+						},
+						{
+							"arabic": "وبعد",
+							"english": "and after",
+							"transliteration": "w-ba'd"
+						},
+						{
+							"arabic": "شهرين",
+							"english": "two months",
+							"transliteration": "shahrein"
+						},
+						{
+							"arabic": "عيد الأضحى",
+							"english": "Eid al-Adha",
+							"transliteration": "'id il-adha"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Eid al-Adha (holiday of sacrifice)"
+					]
+				},
+				{
+					"arabic": "الصيام صعب بالصيف؟",
+					"arabicTashkeel": "الصِّيام صَعِب بِالصَّيْف؟",
+					"english": "Is fasting hard in summer?",
+					"transliteration": "is-siyam sa'ib bis-seif?",
+					"wordAlignments": [
+						{
+							"arabic": "الصيام",
+							"english": "fasting",
+							"transliteration": "is-siyam"
+						},
+						{
+							"arabic": "صعب",
+							"english": "hard",
+							"transliteration": "sa'ib"
+						},
+						{
+							"arabic": "بالصيف؟",
+							"english": "in summer",
+							"transliteration": "bis-seif?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"fasting"
+					]
+				},
+				{
+					"arabic": "الصيام بآب امتحان حقيقي",
+					"arabicTashkeel": "الصِّيام بِآب اِمْتِحان حَقيقي",
+					"english": "Fasting in August is a real test!",
+					"transliteration": "is-siyam bi-ab imtihan ha'i'i",
+					"wordAlignments": [
+						{
+							"arabic": "الصيام",
+							"english": "fasting",
+							"transliteration": "is-siyam"
+						},
+						{
+							"arabic": "بآب",
+							"english": "in August",
+							"transliteration": "bi-ab"
+						},
+						{
+							"arabic": "امتحان",
+							"english": "a test",
+							"transliteration": "imtihan"
+						},
+						{
+							"arabic": "حقيقي",
+							"english": "real",
+							"transliteration": "ha'i'i"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"fasting"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What comes right after Ramadan?",
+				"options": [
+					"Eid al-Adha",
+					"Eid al-Fitr",
+					"Christmas",
+					"New Year"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Meals",
+			"targetWords": [
+				"I fast",
+				"breakfast / breaking fast (iftar)",
+				"suhoor (pre-dawn meal in Ramadan)",
+				"Eid greetings"
+			],
+			"lines": [
+				{
+					"arabic": "أنا بصوم كمان هالسنة لجرب",
+					"arabicTashkeel": "أَنا بَصوم كَمان هالسَّنِة لَجَرِّب",
+					"english": "I fast too this year, to try.",
+					"transliteration": "ana basum kaman has-sane la-jarrib",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "بصوم",
+							"english": "fast",
+							"transliteration": "basum"
+						},
+						{
+							"arabic": "كمان",
+							"english": "too",
+							"transliteration": "kaman"
+						},
+						{
+							"arabic": "هالسنة",
+							"english": "this year",
+							"transliteration": "has-sane"
+						},
+						{
+							"arabic": "لجرب",
+							"english": "to try",
+							"transliteration": "la-jarrib"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I fast"
+					]
+				},
+				{
+					"arabic": "برافو تعا عالفطور عندي",
+					"arabicTashkeel": "بْرافو تَعا عالْفُطور عِنْدي",
+					"english": "Bravo! Come for iftar at my house.",
+					"transliteration": "bravo ta'a 'al-futur 'indi",
+					"wordAlignments": [
+						{
+							"arabic": "برافو",
+							"english": "bravo",
+							"transliteration": "bravo"
+						},
+						{
+							"arabic": "تعا",
+							"english": "come",
+							"transliteration": "ta'a"
+						},
+						{
+							"arabic": "عالفطور",
+							"english": "for iftar",
+							"transliteration": "'al-futur"
+						},
+						{
+							"arabic": "عندي",
+							"english": "at my house",
+							"transliteration": "'indi"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"breakfast / breaking fast (iftar)"
+					]
+				},
+				{
+					"arabic": "شكرا والسحور شو بتاكلوا؟",
+					"arabicTashkeel": "شُكْراً وِالسَّحور شو بْتاكْلوا؟",
+					"english": "Thank you! And suhoor, what do you eat?",
+					"transliteration": "shukran wis-sahur shu btaklu?",
+					"wordAlignments": [
+						{
+							"arabic": "شكرا",
+							"english": "thank you",
+							"transliteration": "shukran"
+						},
+						{
+							"arabic": "والسحور",
+							"english": "and suhoor",
+							"transliteration": "wis-sahur"
+						},
+						{
+							"arabic": "شو",
+							"english": "what",
+							"transliteration": "shu"
+						},
+						{
+							"arabic": "بتاكلوا؟",
+							"english": "do you eat",
+							"transliteration": "btaklu?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"suhoor (pre-dawn meal in Ramadan)"
+					]
+				},
+				{
+					"arabic": "شغلات خفيفة للسحور لبنة خبز شاي",
+					"arabicTashkeel": "شَغْلات خَفيفِة لَلسَّحور لَبْنِة خِبِز شاي",
+					"english": "Light things for suhoor: labneh, bread, tea.",
+					"transliteration": "shaghlat khafife las-sahur labne khibiz shai",
+					"wordAlignments": [
+						{
+							"arabic": "شغلات",
+							"english": "things",
+							"transliteration": "shaghlat"
+						},
+						{
+							"arabic": "خفيفة",
+							"english": "light",
+							"transliteration": "khafife"
+						},
+						{
+							"arabic": "للسحور",
+							"english": "for suhoor",
+							"transliteration": "las-sahur"
+						},
+						{
+							"arabic": "لبنة",
+							"english": "labneh",
+							"transliteration": "labne"
+						},
+						{
+							"arabic": "خبز",
+							"english": "bread",
+							"transliteration": "khibiz"
+						},
+						{
+							"arabic": "شاي",
+							"english": "tea",
+							"transliteration": "shai"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"suhoor (pre-dawn meal in Ramadan)"
+					]
+				},
+				{
+					"arabic": "وبالآخر تهاني العيد",
+					"arabicTashkeel": "وْبِالآخِر تَهاني الْعيد",
+					"english": "And at the end, the Eid greetings!",
+					"transliteration": "w-bil-akhir tahani il-'id",
+					"wordAlignments": [
+						{
+							"arabic": "وبالآخر",
+							"english": "and at the end",
+							"transliteration": "w-bil-akhir"
+						},
+						{
+							"arabic": "تهاني",
+							"english": "the greetings of",
+							"transliteration": "tahani"
+						},
+						{
+							"arabic": "العيد",
+							"english": "Eid",
+							"transliteration": "il-'id"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Eid greetings"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does Abu Omar eat at suhoor?",
+				"options": [
+					"A big meal",
+					"Labneh, bread and tea",
+					"Nothing",
+					"Meat and rice"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The nights",
+			"targetWords": [
+				"Happy new year / May you be well every year (common greeting for holidays)",
+				"Taraweeh prayers (during Ramadan)",
+				"Zakat al-Fitr (charity given before Eid al-Fitr)",
+				"you (plural) celebrate the Eid"
+			],
+			"lines": [
+				{
+					"arabic": "بالعيد منقول كل عام وإنت بخير",
+					"arabicTashkeel": "بِالْعيد مْنْقول كِلّ عام وْإِنْتَ بْخَيْر",
+					"english": "For Eid we say: may you be well every year!",
+					"transliteration": "bil-'id mn'ul kill 'am w-inta b-kheir",
+					"wordAlignments": [
+						{
+							"arabic": "بالعيد",
+							"english": "for Eid",
+							"transliteration": "bil-'id"
+						},
+						{
+							"arabic": "منقول",
+							"english": "we say",
+							"transliteration": "mn'ul"
+						},
+						{
+							"arabic": "كل عام وإنت بخير",
+							"english": "may you be well every year",
+							"transliteration": "kill 'am w-inta b-kheir"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Happy new year / May you be well every year (common greeting for holidays)"
+					]
+				},
+				{
+					"arabic": "وبالليل الجوامع مليانة لصلاة التراويح",
+					"arabicTashkeel": "وْبِاللَّيْل الْجَوامِع مَلْيانِة لَصَلاة التَّراويح",
+					"english": "And at night, the mosques are full for Taraweeh prayers.",
+					"transliteration": "w-bil-leil ij-jawami' malyane la-salat it-tarawih",
+					"wordAlignments": [
+						{
+							"arabic": "وبالليل",
+							"english": "and at night",
+							"transliteration": "w-bil-leil"
+						},
+						{
+							"arabic": "الجوامع",
+							"english": "the mosques",
+							"transliteration": "ij-jawami'"
+						},
+						{
+							"arabic": "مليانة",
+							"english": "are full",
+							"transliteration": "malyane"
+						},
+						{
+							"arabic": "لصلاة",
+							"english": "for the prayer of",
+							"transliteration": "la-salat"
+						},
+						{
+							"arabic": "التراويح",
+							"english": "Taraweeh",
+							"transliteration": "it-tarawih"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Taraweeh prayers (during Ramadan)"
+					]
+				},
+				{
+					"arabic": "وقبل العيد الكل بيعطي زكاة الفطر للفقرا",
+					"arabicTashkeel": "وْقَبِل الْعيد الْكِلّ بْيِعْطي زَكاة الْفِطِر لَلْفُقَرا",
+					"english": "And before Eid, everyone gives Zakat al-Fitr to the poor.",
+					"transliteration": "w-'abil il-'id il-kill byi'ti zakat il-fitir lal-fu'ara",
+					"wordAlignments": [
+						{
+							"arabic": "وقبل",
+							"english": "and before",
+							"transliteration": "w-'abil"
+						},
+						{
+							"arabic": "العيد",
+							"english": "Eid",
+							"transliteration": "il-'id"
+						},
+						{
+							"arabic": "الكل",
+							"english": "everyone",
+							"transliteration": "il-kill"
+						},
+						{
+							"arabic": "بيعطي",
+							"english": "gives",
+							"transliteration": "byi'ti"
+						},
+						{
+							"arabic": "زكاة الفطر",
+							"english": "Zakat al-Fitr",
+							"transliteration": "zakat il-fitir"
+						},
+						{
+							"arabic": "للفقرا",
+							"english": "to the poor",
+							"transliteration": "lal-fu'ara"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Zakat al-Fitr (charity given before Eid al-Fitr)"
+					]
+				},
+				{
+					"arabic": "كيف بتحتفلوا بالعيد بطرابلس؟",
+					"arabicTashkeel": "كيف بْتِحْتِفْلوا بِالْعيد بِطَرابْلُس؟",
+					"english": "How do you celebrate Eid in Tripoli?",
+					"transliteration": "kif btihtiflu bil-'id bi-tarablus?",
+					"wordAlignments": [
+						{
+							"arabic": "كيف",
+							"english": "how",
+							"transliteration": "kif"
+						},
+						{
+							"arabic": "بتحتفلوا",
+							"english": "do you celebrate",
+							"transliteration": "btihtiflu"
+						},
+						{
+							"arabic": "بالعيد",
+							"english": "the Eid",
+							"transliteration": "bil-'id"
+						},
+						{
+							"arabic": "بطرابلس؟",
+							"english": "in Tripoli",
+							"transliteration": "bi-tarablus?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"you (plural) celebrate the Eid"
+					]
+				},
+				{
+					"arabic": "منحتفل بالعيد بزيارات العيلة والمعمول",
+					"arabicTashkeel": "مْنِحْتِفِل بِالْعيد بِزْيارات الْعَيْلِة وِالْمَعْمول",
+					"english": "We celebrate the Eid with family visits and ma'moul.",
+					"transliteration": "mnihtifil bil-'id bi-zyarat il-'eile wil-ma'mul",
+					"wordAlignments": [
+						{
+							"arabic": "منحتفل",
+							"english": "we celebrate",
+							"transliteration": "mnihtifil"
+						},
+						{
+							"arabic": "بالعيد",
+							"english": "the Eid",
+							"transliteration": "bil-'id"
+						},
+						{
+							"arabic": "بزيارات",
+							"english": "with visits",
+							"transliteration": "bi-zyarat"
+						},
+						{
+							"arabic": "العيلة",
+							"english": "family",
+							"transliteration": "il-'eile"
+						},
+						{
+							"arabic": "والمعمول",
+							"english": "and ma'moul",
+							"transliteration": "wil-ma'mul"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"you (plural) celebrate the Eid"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Who receives Zakat al-Fitr?",
+				"options": [
+					"Children",
+					"The mosque",
+					"The poor",
+					"Guests"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "The streets",
+			"targetWords": [
+				"festive atmosphere"
+			],
+			"lines": [
+				{
+					"arabic": "الشوارع فيها أجواء احتفالية بالليل",
+					"arabicTashkeel": "الشَّوارِع فيها أَجْواء اِحْتِفالِيِّة بِاللَّيْل",
+					"english": "The streets have a festive atmosphere at night!",
+					"transliteration": "ish-shawari' fiha ajwa' ihtifaliyye bil-leil",
+					"wordAlignments": [
+						{
+							"arabic": "الشوارع",
+							"english": "the streets",
+							"transliteration": "ish-shawari'"
+						},
+						{
+							"arabic": "فيها",
+							"english": "have",
+							"transliteration": "fiha"
+						},
+						{
+							"arabic": "أجواء",
+							"english": "an atmosphere",
+							"transliteration": "ajwa'"
+						},
+						{
+							"arabic": "احتفالية",
+							"english": "festive",
+							"transliteration": "ihtifaliyye"
+						},
+						{
+							"arabic": "بالليل",
+							"english": "at night",
+							"transliteration": "bil-leil"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"festive atmosphere"
+					]
+				},
+				{
+					"arabic": "إي أضواء موسيقى حلويات أجواء احتفالية للسحور",
+					"arabicTashkeel": "إي أَضْواء موسيقى حِلْوِيّات أَجْواء اِحْتِفالِيِّة لَلسَّحور",
+					"english": "Yes, lights, music, sweets. A festive atmosphere until suhoor!",
+					"transliteration": "ee adwa' musi'a hilwiyyat ajwa' ihtifaliyye las-sahur",
+					"wordAlignments": [
+						{
+							"arabic": "إي",
+							"english": "yes",
+							"transliteration": "ee"
+						},
+						{
+							"arabic": "أضواء",
+							"english": "lights",
+							"transliteration": "adwa'"
+						},
+						{
+							"arabic": "موسيقى",
+							"english": "music",
+							"transliteration": "musi'a"
+						},
+						{
+							"arabic": "حلويات",
+							"english": "sweets",
+							"transliteration": "hilwiyyat"
+						},
+						{
+							"arabic": "أجواء",
+							"english": "an atmosphere",
+							"transliteration": "ajwa'"
+						},
+						{
+							"arabic": "احتفالية",
+							"english": "festive",
+							"transliteration": "ihtifaliyye"
+						},
+						{
+							"arabic": "للسحور",
+							"english": "until suhoor",
+							"transliteration": "las-sahur"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"festive atmosphere"
+					]
+				},
+				{
+					"arabic": "ما رح إنسى هالأجواء الاحتفالية",
+					"arabicTashkeel": "ما رَح إِنْسى هالأَجْواء الاِحْتِفالِيِّة",
+					"english": "I'll never forget this festive atmosphere.",
+					"transliteration": "ma rah insa hal-ajwa' il-ihtifaliyye",
+					"wordAlignments": [
+						{
+							"arabic": "ما",
+							"english": "never",
+							"transliteration": "ma"
+						},
+						{
+							"arabic": "رح",
+							"english": "will",
+							"transliteration": "rah"
+						},
+						{
+							"arabic": "إنسى",
+							"english": "I forget",
+							"transliteration": "insa"
+						},
+						{
+							"arabic": "هالأجواء",
+							"english": "this atmosphere",
+							"transliteration": "hal-ajwa'"
+						},
+						{
+							"arabic": "الاحتفالية",
+							"english": "festive",
+							"transliteration": "il-ihtifaliyye"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"festive atmosphere"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Until when does the festive atmosphere last?",
+				"options": [
+					"Midnight",
+					"Suhoor",
+					"Morning prayer",
+					"Iftar"
+				],
+				"correctIndex": 1
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"month of Ramadan"
+			],
+			"targetWords": [
+				"month of Ramadan"
+			],
+			"prompt": {
+				"arabic": "إيمتى رمضان هالسنة؟",
+				"arabicTashkeel": "إيمْتى رَمَضان هالسَّنِة؟",
+				"english": "When is Ramadan this year?",
+				"transliteration": "emta ramadan has-sane?",
+				"wordAlignments": [
+					{
+						"arabic": "إيمتى",
+						"english": "when",
+						"transliteration": "emta"
+					},
+					{
+						"arabic": "رمضان",
+						"english": "Ramadan",
+						"transliteration": "ramadan"
+					},
+					{
+						"arabic": "هالسنة؟",
+						"english": "this year",
+						"transliteration": "has-sane?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "شهر رمضان بيبدا الجمعة الجاية",
+				"arabicTashkeel": "شَهْر رَمَضان بْيِبْدا الْجِمْعَة الْجايِة",
+				"english": "The month of Ramadan starts next week.",
+				"transliteration": "shahr ramadan byibda ij-jim'a ij-jaye",
+				"wordAlignments": [
+					{
+						"arabic": "شهر",
+						"english": "the month of",
+						"transliteration": "shahr"
+					},
+					{
+						"arabic": "رمضان",
+						"english": "Ramadan",
+						"transliteration": "ramadan"
+					},
+					{
+						"arabic": "بيبدا",
+						"english": "starts",
+						"transliteration": "byibda"
+					},
+					{
+						"arabic": "الجمعة",
+						"english": "week",
+						"transliteration": "ij-jim'a"
+					},
+					{
+						"arabic": "الجاية",
+						"english": "next",
+						"transliteration": "ij-jaye"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Eid al-Fitr (holiday at end of Ramadan)"
+			],
+			"targetWords": [
+				"Eid al-Fitr (holiday at end of Ramadan)"
+			],
+			"prompt": {
+				"arabic": "ليش المحلات مسكرة تلات أيام؟",
+				"arabicTashkeel": "لَيْش الْمَحَلّات مْسَكّْرَة تْلات أَيّام؟",
+				"english": "Why are the shops closed for three days?",
+				"transliteration": "lesh il-mahallat msakkra tlat ayyam?",
+				"wordAlignments": [
+					{
+						"arabic": "ليش",
+						"english": "why",
+						"transliteration": "lesh"
+					},
+					{
+						"arabic": "المحلات",
+						"english": "the shops",
+						"transliteration": "il-mahallat"
+					},
+					{
+						"arabic": "مسكرة",
+						"english": "closed",
+						"transliteration": "msakkra"
+					},
+					{
+						"arabic": "تلات",
+						"english": "three",
+						"transliteration": "tlat"
+					},
+					{
+						"arabic": "أيام؟",
+						"english": "days",
+						"transliteration": "ayyam?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "هيدا عيد الفطر",
+				"arabicTashkeel": "هَيْدا عيد الْفِطِر",
+				"english": "It's Eid al-Fitr.",
+				"transliteration": "hayda 'id il-fitir",
+				"wordAlignments": [
+					{
+						"arabic": "هيدا",
+						"english": "it's",
+						"transliteration": "hayda"
+					},
+					{
+						"arabic": "عيد الفطر",
+						"english": "Eid al-Fitr",
+						"transliteration": "'id il-fitir"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Eid al-Adha (holiday of sacrifice)"
+			],
+			"targetWords": [
+				"Eid al-Adha (holiday of sacrifice)"
+			],
+			"prompt": {
+				"arabic": "ليش في خواريف كتير بالسوق؟",
+				"arabicTashkeel": "لَيْش في خْواريف كْتير بِالسّوق؟",
+				"english": "Why are there so many sheep in the market?",
+				"transliteration": "lesh fi khwarif ktir bis-su'?",
+				"wordAlignments": [
+					{
+						"arabic": "ليش",
+						"english": "why",
+						"transliteration": "lesh"
+					},
+					{
+						"arabic": "في",
+						"english": "are there",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "خواريف",
+						"english": "sheep",
+						"transliteration": "khwarif"
+					},
+					{
+						"arabic": "كتير",
+						"english": "so many",
+						"transliteration": "ktir"
+					},
+					{
+						"arabic": "بالسوق؟",
+						"english": "in the market",
+						"transliteration": "bis-su'?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لعيد الأضحى",
+				"arabicTashkeel": "لَعيد الأَضْحى",
+				"english": "For Eid al-Adha.",
+				"transliteration": "la-'id il-adha",
+				"wordAlignments": [
+					{
+						"arabic": "لعيد الأضحى",
+						"english": "for Eid al-Adha",
+						"transliteration": "la-'id il-adha"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I fast"
+			],
+			"targetWords": [
+				"I fast"
+			],
+			"prompt": {
+				"arabic": "ليش ما بتاكل بالنهار؟",
+				"arabicTashkeel": "لَيْش ما بْتاكُل بِالنْهار؟",
+				"english": "Why don't you eat in the day?",
+				"transliteration": "lesh ma btakul bin-nhar?",
+				"wordAlignments": [
+					{
+						"arabic": "ليش",
+						"english": "why",
+						"transliteration": "lesh"
+					},
+					{
+						"arabic": "ما",
+						"english": "don't",
+						"transliteration": "ma"
+					},
+					{
+						"arabic": "بتاكل",
+						"english": "you eat",
+						"transliteration": "btakul"
+					},
+					{
+						"arabic": "بالنهار؟",
+						"english": "in the day",
+						"transliteration": "bin-nhar?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بصوم برمضان",
+				"arabicTashkeel": "بَصوم بِرَمَضان",
+				"english": "I fast in Ramadan.",
+				"transliteration": "basum bi-ramadan",
+				"wordAlignments": [
+					{
+						"arabic": "بصوم",
+						"english": "I fast",
+						"transliteration": "basum"
+					},
+					{
+						"arabic": "برمضان",
+						"english": "in Ramadan",
+						"transliteration": "bi-ramadan"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"breakfast / breaking fast (iftar)"
+			],
+			"targetWords": [
+				"breakfast / breaking fast (iftar)"
+			],
+			"prompt": {
+				"arabic": "إيمتى بتاكل برمضان؟",
+				"arabicTashkeel": "إيمْتى بْتاكُل بِرَمَضان؟",
+				"english": "When do you eat in Ramadan?",
+				"transliteration": "emta btakul bi-ramadan?",
+				"wordAlignments": [
+					{
+						"arabic": "إيمتى",
+						"english": "when",
+						"transliteration": "emta"
+					},
+					{
+						"arabic": "بتاكل",
+						"english": "do you eat",
+						"transliteration": "btakul"
+					},
+					{
+						"arabic": "برمضان؟",
+						"english": "in Ramadan",
+						"transliteration": "bi-ramadan?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "عالفطور مع المغرب",
+				"arabicTashkeel": "عالْفُطور مَعَ الْمَغْرِب",
+				"english": "At iftar, at sunset.",
+				"transliteration": "'al-futur ma' il-maghrib",
+				"wordAlignments": [
+					{
+						"arabic": "عالفطور",
+						"english": "at iftar",
+						"transliteration": "'al-futur"
+					},
+					{
+						"arabic": "مع",
+						"english": "at",
+						"transliteration": "ma'"
+					},
+					{
+						"arabic": "المغرب",
+						"english": "sunset",
+						"transliteration": "il-maghrib"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"suhoor (pre-dawn meal in Ramadan)"
+			],
+			"targetWords": [
+				"suhoor (pre-dawn meal in Ramadan)"
+			],
+			"prompt": {
+				"arabic": "ليش فايق الساعة تلاتة الفجر؟",
+				"arabicTashkeel": "لَيْش فايِق السّاعَة تْلاتِة الْفَجِر؟",
+				"english": "Why are you up at 3 a.m.?",
+				"transliteration": "lesh fayi' is-sa'a tlate il-fajir?",
+				"wordAlignments": [
+					{
+						"arabic": "ليش",
+						"english": "why",
+						"transliteration": "lesh"
+					},
+					{
+						"arabic": "فايق",
+						"english": "are you up",
+						"transliteration": "fayi'"
+					},
+					{
+						"arabic": "الساعة",
+						"english": "at",
+						"transliteration": "is-sa'a"
+					},
+					{
+						"arabic": "تلاتة",
+						"english": "three",
+						"transliteration": "tlate"
+					},
+					{
+						"arabic": "الفجر؟",
+						"english": "dawn",
+						"transliteration": "il-fajir?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "للسحور",
+				"arabicTashkeel": "لَلسَّحور",
+				"english": "For suhoor.",
+				"transliteration": "las-sahur",
+				"wordAlignments": [
+					{
+						"arabic": "للسحور",
+						"english": "for suhoor",
+						"transliteration": "las-sahur"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Happy new year / May you be well every year (common greeting for holidays)"
+			],
+			"targetWords": [
+				"Happy new year / May you be well every year (common greeting for holidays)"
+			],
+			"prompt": {
+				"arabic": "عيد مبارك",
+				"arabicTashkeel": "عيد مُبارَك",
+				"english": "Eid Mubarak!",
+				"transliteration": "'id mubarak",
+				"wordAlignments": [
+					{
+						"arabic": "عيد",
+						"english": "Eid",
+						"transliteration": "'id"
+					},
+					{
+						"arabic": "مبارك",
+						"english": "blessed",
+						"transliteration": "mubarak"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "كل عام وإنت بخير",
+				"arabicTashkeel": "كِلّ عام وْإِنْتَ بْخَيْر",
+				"english": "May you be well every year!",
+				"transliteration": "kill 'am w-inta b-kheir",
+				"wordAlignments": [
+					{
+						"arabic": "كل عام وإنت بخير",
+						"english": "may you be well every year",
+						"transliteration": "kill 'am w-inta b-kheir"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Taraweeh prayers (during Ramadan)"
+			],
+			"targetWords": [
+				"Taraweeh prayers (during Ramadan)"
+			],
+			"prompt": {
+				"arabic": "لوين رايح بعد الفطور؟",
+				"arabicTashkeel": "لَوين رايِح بَعْد الْفُطور؟",
+				"english": "Where are you going after iftar?",
+				"transliteration": "la-wen rayih ba'd il-futur?",
+				"wordAlignments": [
+					{
+						"arabic": "لوين",
+						"english": "where",
+						"transliteration": "la-wen"
+					},
+					{
+						"arabic": "رايح",
+						"english": "are you going",
+						"transliteration": "rayih"
+					},
+					{
+						"arabic": "بعد",
+						"english": "after",
+						"transliteration": "ba'd"
+					},
+					{
+						"arabic": "الفطور؟",
+						"english": "iftar",
+						"transliteration": "il-futur?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "على صلاة التراويح",
+				"arabicTashkeel": "عَلى صَلاة التَّراويح",
+				"english": "To Taraweeh prayers.",
+				"transliteration": "'ala salat it-tarawih",
+				"wordAlignments": [
+					{
+						"arabic": "على",
+						"english": "to",
+						"transliteration": "'ala"
+					},
+					{
+						"arabic": "صلاة",
+						"english": "the prayer of",
+						"transliteration": "salat"
+					},
+					{
+						"arabic": "التراويح",
+						"english": "Taraweeh",
+						"transliteration": "it-tarawih"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're visiting Tripoli, in northern Lebanon, during Ramadan. Abu Omar, a sweets-shop owner, explains the traditions of the month.",
+		"studentRole": "a visitor discovering Ramadan",
+		"otherRole": "Abu Omar, a generous sweets-shop owner",
+		"goalEnglish": "Learn about Ramadan and Eid traditions and share your own experience.",
+		"missions": [
+			"Ask about a Ramadan or Eid tradition (iftar, suhoor, Taraweeh…)",
+			"Use a holiday greeting correctly"
+		],
+		"targetWords": [
+			"month of Ramadan",
+			"fasting",
+			"breakfast / breaking fast (iftar)",
+			"Eid greetings",
+			"festive atmosphere"
+		]
+	}
+}

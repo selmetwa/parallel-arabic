@@ -1,0 +1,100 @@
+# eg-b1-u12 Electrical and Household Appliances (B1)
+@roles a=Mr. Adel (the landlord) ; b=You ; learner=b
+
+@conversation The kitchen
+b: Is the flat furnished? Is there a fridge? = refrigerator
+الشَّقَّة / ish-sha''a / the flat | مَفْرُوشَة؟ / mafroosha? / furnished | فِيه / fih / is there | تَلَّاجَة؟ / tallaaga? / a fridge
+a: Yes, a fridge and a washing machine. = refrigerator; washing machine
+أَيْوَه / aywa / yes | تَلَّاجَة / tallaaga / a fridge | وِغَسَّالَة / w-ghassaala / and a washing machine
+b: And a cooker and a microwave? = stove/cooker; microwave
+وِبُوتَاجَاز / w-butagaaz / and a cooker | وِمِيكْرُوَيْف؟ / w-mikroweif? / and a microwave
+a: A cooker yes, a microwave no. = stove/cooker; microwave
+بُوتَاجَاز / butagaaz / a cooker | آه / aah / yes | مِيكْرُوَيْف / mikroweif / a microwave | لَأ / la' / no
+?: What does the flat NOT have? | A fridge | A washing machine | A cooker | *A microwave
+
+@conversation The rest of the flat
+b: Is there air conditioning? It's very hot. = air conditioner
+فِيه / fih / is there | تَكْيِيف؟ / takyeef? / air conditioning | الْجَوّ / il-gaww / the weather | حَرّ / harr / hot | أَوِي / awi / very
+a: In the bedroom. And there's a new TV. = TV screen
+فِي / fi / in | أُوضِة / oodit / the room of | النُّوم / in-noom / sleep | وِفِيه / w-fih / and there's | شَاشَة / shaasha / a screen | تِلِفِزْيُون / tilifizyoon / TV | جِدِيدَة / gideeda / new
+b: Great. And a vacuum cleaner? = vacuum cleaner
+حِلْو / hilw / great | وِمَكْنَسَة / w-maknasa / and a vacuum | كَهْرَبَا؟ / kahraba? / electric
+a: Yes, and a blender in the kitchen. = blender
+أَيْوَه / aywa / yes | وِخَلَّاط / w-khallaat / and a blender | فِي / fi / in | الْمَطْبَخ / il-matbakh / the kitchen
+?: Where is the air conditioning? | In the living room | *In the bedroom | In the kitchen | Everywhere
+
+@conversation A month later
+b: Mr. Adel, the electricity is off and the water heater isn't working. = electricity; water heater
+يَا / ya / (calling) | أُسْتَاذ / ustaaz / Mr. | عَادِل / 'aadil / Adel | الْكَهْرَبَا / il-kahraba / the electricity | قَاطْعَة / 'at'a / is off | وِالسَّخَّان / wis-sakhkhaan / and the water heater | مِش / mish / not | شَغَّال / shaghghaal / working
+a: The electricity will be back in an hour. = electricity
+الْكَهْرَبَا / il-kahraba / the electricity | هَتِرْجَع / hatirga' / will come back | كَمَان / kamaan / in | سَاعَة / saa'a / an hour
+b: And in winter I'll need a heater. = heater
+وِفِي / w-fi / and in | الشِّتَا / ish-shita / winter | مِحْتَاج / mihtaag / I need | دَفَّايَة / daffaaya / a heater
+a: There's a heater in the wardrobe, next to the iron. = heater; iron (for clothes)
+فِيه / fih / there's | دَفَّايَة / daffaaya / a heater | فِي / fi / in | الدُّولَاب / id-dulaab / the wardrobe | جَنْب / gamb / next to | الْمَكْوَة / il-makwa / the iron
+?: Where is the heater? | In the kitchen | *In the wardrobe | Under the bed | There isn't one
+
+@conversation The charger
+b: And my phone charger isn't working. = charger
+وِالشَّاحِن / wish-shaahin / and the charger | بِتَاعِي / bitaa'i / mine | مِش / mish / not | شَغَّال / shaghghaal / working
+a: Maybe the plug is the problem. = plug (electrical)
+يِمْكِن / yimkin / maybe | الْفِيشَة / il-feesha / the plug | هِيَّ / hiyya / is | الْمُشْكِلَة / il-mushkila / the problem
+b: You're right, the plug is broken! = plug (electrical)
+عَنْدَك / 'andak / you have | حَقّ / ha'' / right | الْفِيشَة / il-feesha / the plug | بَايْظَة / bayza / broken
+?: What was the real problem? | The phone | The charger | *The plug | The electricity
+
+@exchange
+>: Where's the milk? =
+اللَّبَن / il-laban / the milk | فِين؟ / feen? / where
+<: In the fridge. = refrigerator
+فِي / fi / in | التَّلَّاجَة / it-tallaaga / the fridge
+
+@exchange
+>: Where are your clothes? =
+هُدُومَك / hudoomak / your clothes | فِين؟ / feen? / where
+<: In the washing machine. = washing machine
+فِي / fi / in | الْغَسَّالَة / il-ghassaala / the washing machine
+
+@exchange
+>: How do I heat up the food? =
+أَسَخَّن / asakhkhan / I heat | الْأَكْل / il-akl / the food | إِزَّاي؟ / izzaay? / how
+<: In the microwave. = microwave
+فِي / fi / in | الْمِيكْرُوَيْف / il-mikroweif / the microwave
+
+@exchange
+>: It's very hot. =
+الْجَوّ / il-gaww / the weather | حَرّ / harr / hot | أَوِي / awi / very
+<: Turn on the air conditioning. = air conditioner
+شَغَّل / shaghghal / turn on | التَّكْيِيف / it-takyeef / the air conditioning
+
+@exchange
+>: The shirt is creased. =
+الْقَمِيص / il-'amees / the shirt | مِكَرْمِش / mikarmish / creased
+<: Where's the iron? = iron (for clothes)
+فِين / feen / where | الْمَكْوَة؟ / il-makwa? / the iron
+
+@exchange
+>: The water is cold. =
+الْمَايَة / il-mayya / the water | سَاقْعَة / sa'a / cold
+<: Turn on the water heater. = water heater
+شَغَّل / shaghghal / turn on | السَّخَّان / is-sakhkhaan / the water heater
+
+@exchange
+>: My phone is dead. =
+الْمُوبَايِل / il-mobayl / the phone | فَصَل / fasal / died
+<: Take my charger. = charger
+خُد / khud / take | الشَّاحِن / ish-shaahin / the charger | بِتَاعِي / bitaa'i / mine
+
+@exchange
+>: The lights are out! =
+النُّور / in-noor / the light | قَاطِع / 'aati' / is out
+<: The electricity is off. = electricity
+الْكَهْرَبَا / il-kahraba / the electricity | قَاطْعَة / 'at'a / is off
+
+@roleplay
+situation: You've been renting a furnished flat in Mohandessin for a month. Something has stopped working, so you call your landlord, Mr. Adel.
+studentRole: a tenant
+otherRole: Mr. Adel, the landlord
+goalEnglish: Get your landlord to sort out the problem.
+missions: Say what isn't working ; Ask when someone can come to fix it
+targetWords: electricity ; water heater ; air conditioner ; washing machine

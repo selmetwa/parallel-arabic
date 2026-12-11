@@ -1,0 +1,1284 @@
+{
+	"roles": {
+		"a": "Dr. Tarek (a culture lecturer)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Travels",
+			"targetWords": [
+				"the Arab world/homeland",
+				"Arab culture",
+				"traditions and customs",
+				"traditional clothing"
+			],
+			"lines": [
+				{
+					"arabic": "سافرت في الوطن العربي؟",
+					"arabicTashkeel": "سَافِرْت فِي الْوَطَن الْعَرَبِي؟",
+					"english": "Have you travelled around the Arab world?",
+					"transliteration": "saafirt fi il-watan il-'arabi?",
+					"wordAlignments": [
+						{
+							"arabic": "سافرت",
+							"english": "you travelled",
+							"transliteration": "saafirt"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "الوطن",
+							"english": "the homeland",
+							"transliteration": "il-watan"
+						},
+						{
+							"arabic": "العربي؟",
+							"english": "Arab",
+							"transliteration": "il-'arabi?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"the Arab world/homeland"
+					]
+				},
+				{
+					"arabic": "أيوه الأردن والمغرب بحب الثقافة العربية",
+					"arabicTashkeel": "أَيْوَه الْأُرْدُن وِالْمَغْرِب بَحِبّ الثَّقَافَة الْعَرَبِيَّة",
+					"english": "Yes, Jordan and Morocco. I love Arab culture.",
+					"transliteration": "aywa il-urdun wil-maghrib bahibb is-saqaafa il-'arabiyya",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "الأردن",
+							"english": "Jordan",
+							"transliteration": "il-urdun"
+						},
+						{
+							"arabic": "والمغرب",
+							"english": "and Morocco",
+							"transliteration": "wil-maghrib"
+						},
+						{
+							"arabic": "بحب",
+							"english": "I love",
+							"transliteration": "bahibb"
+						},
+						{
+							"arabic": "الثقافة",
+							"english": "the culture",
+							"transliteration": "is-saqaafa"
+						},
+						{
+							"arabic": "العربية",
+							"english": "Arab",
+							"transliteration": "il-'arabiyya"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Arab culture"
+					]
+				},
+				{
+					"arabic": "كل بلد ليها التقاليد والعادات بتاعتها",
+					"arabicTashkeel": "كُلّ بَلَد لِيهَا التَّقَالِيد وِالْعَادَات بِتَاعِتْهَا",
+					"english": "Every country has its own traditions and customs.",
+					"transliteration": "kull balad leeha it-taqaaleed wil-'aadaat bitaa'itha",
+					"wordAlignments": [
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kull"
+						},
+						{
+							"arabic": "بلد",
+							"english": "country",
+							"transliteration": "balad"
+						},
+						{
+							"arabic": "ليها",
+							"english": "has",
+							"transliteration": "leeha"
+						},
+						{
+							"arabic": "التقاليد",
+							"english": "the traditions",
+							"transliteration": "it-taqaaleed"
+						},
+						{
+							"arabic": "والعادات",
+							"english": "and customs",
+							"transliteration": "wil-'aadaat"
+						},
+						{
+							"arabic": "بتاعتها",
+							"english": "of its own",
+							"transliteration": "bitaa'itha"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"traditions and customs"
+					]
+				},
+				{
+					"arabic": "واللبس التقليدي زي الجلابية المغربي",
+					"arabicTashkeel": "وِاللِّبْس التَّقْلِيدِي زَيّ الْجَلَّابِيَّة الْمَغْرِبِي",
+					"english": "And its traditional clothing, like the Moroccan djellaba.",
+					"transliteration": "wil-libs it-taqleedi zayy ig-gallabiyya il-maghribi",
+					"wordAlignments": [
+						{
+							"arabic": "واللبس",
+							"english": "and the clothing",
+							"transliteration": "wil-libs"
+						},
+						{
+							"arabic": "التقليدي",
+							"english": "traditional",
+							"transliteration": "it-taqleedi"
+						},
+						{
+							"arabic": "زي",
+							"english": "like",
+							"transliteration": "zayy"
+						},
+						{
+							"arabic": "الجلابية",
+							"english": "the djellaba",
+							"transliteration": "ig-gallabiyya"
+						},
+						{
+							"arabic": "المغربي",
+							"english": "Moroccan",
+							"transliteration": "il-maghribi"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"traditional clothing"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Which countries has the learner visited?",
+				"options": [
+					"Egypt and Syria",
+					"Jordan and Morocco",
+					"Tunisia and Lebanon",
+					"None"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "What we share",
+			"targetWords": [
+				"religious holidays",
+				"cultural diversity",
+				"shared values",
+				"Arab identity"
+			],
+			"lines": [
+				{
+					"arabic": "بس الأعياد الدينية واحدة في كل حتة",
+					"arabicTashkeel": "بَسّ الْأَعْيَاد الدِّينِيَّة وَاحْدَة فِي كُلّ حِتَّة",
+					"english": "But the religious holidays are the same everywhere.",
+					"transliteration": "bass il-a'yaad id-diniyya wahda fi kull hitta",
+					"wordAlignments": [
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "الأعياد",
+							"english": "the holidays",
+							"transliteration": "il-a'yaad"
+						},
+						{
+							"arabic": "الدينية",
+							"english": "religious",
+							"transliteration": "id-diniyya"
+						},
+						{
+							"arabic": "واحدة",
+							"english": "the same",
+							"transliteration": "wahda"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kull"
+						},
+						{
+							"arabic": "حتة",
+							"english": "place",
+							"transliteration": "hitta"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"religious holidays"
+					]
+				},
+				{
+					"arabic": "أيوه فيه تنوع ثقافي بس فيه قيم مشتركة",
+					"arabicTashkeel": "أَيْوَه فِيه تَنَوُّع ثَقَافِي بَسّ فِيه قِيَم مُشْتَرَكَة",
+					"english": "Yes, there's cultural diversity, but also shared values.",
+					"transliteration": "aywa fih tanawwu' saqaafi bass fih qiyam mushtaraka",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "فيه",
+							"english": "there's",
+							"transliteration": "fih"
+						},
+						{
+							"arabic": "تنوع",
+							"english": "diversity",
+							"transliteration": "tanawwu'"
+						},
+						{
+							"arabic": "ثقافي",
+							"english": "cultural",
+							"transliteration": "saqaafi"
+						},
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "فيه",
+							"english": "there are",
+							"transliteration": "fih"
+						},
+						{
+							"arabic": "قيم",
+							"english": "values",
+							"transliteration": "qiyam"
+						},
+						{
+							"arabic": "مشتركة",
+							"english": "shared",
+							"transliteration": "mushtaraka"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"cultural diversity",
+						"shared values"
+					]
+				},
+				{
+					"arabic": "زي الكرم والعيلة",
+					"arabicTashkeel": "زَيّ الْكَرَم وِالْعِيلَة",
+					"english": "Like generosity and family.",
+					"transliteration": "zayy il-karam wil-'eela",
+					"wordAlignments": [
+						{
+							"arabic": "زي",
+							"english": "like",
+							"transliteration": "zayy"
+						},
+						{
+							"arabic": "الكرم",
+							"english": "generosity",
+							"transliteration": "il-karam"
+						},
+						{
+							"arabic": "والعيلة",
+							"english": "and family",
+							"transliteration": "wil-'eela"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "دي الهوية العربية في رأيي",
+					"arabicTashkeel": "دِي الْهَوِيَّة الْعَرَبِيَّة فِي رَأْيِي",
+					"english": "That's the Arab identity, in my opinion.",
+					"transliteration": "di il-hawiyya il-'arabiyya fi ra'yi",
+					"wordAlignments": [
+						{
+							"arabic": "دي",
+							"english": "that's",
+							"transliteration": "di"
+						},
+						{
+							"arabic": "الهوية",
+							"english": "the identity",
+							"transliteration": "il-hawiyya"
+						},
+						{
+							"arabic": "العربية",
+							"english": "Arab",
+							"transliteration": "il-'arabiyya"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "رأيي",
+							"english": "my opinion",
+							"transliteration": "ra'yi"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Arab identity"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Which shared values does Dr. Tarek mention?",
+				"options": [
+					"Music and food",
+					"Generosity and family",
+					"Religion and language",
+					"Sport and art"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Differences",
+			"targetWords": [
+				"ancient/rich history",
+				"Arab cuisine",
+				"different dialects",
+				"peaceful coexistence"
+			],
+			"lines": [
+				{
+					"arabic": "كل بلد ليها تاريخ عريق",
+					"arabicTashkeel": "كُلّ بَلَد لِيهَا تَارِيخ عَرِيق",
+					"english": "Every country has an ancient, rich history.",
+					"transliteration": "kull balad leeha taareekh 'aree'",
+					"wordAlignments": [
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kull"
+						},
+						{
+							"arabic": "بلد",
+							"english": "country",
+							"transliteration": "balad"
+						},
+						{
+							"arabic": "ليها",
+							"english": "has",
+							"transliteration": "leeha"
+						},
+						{
+							"arabic": "تاريخ",
+							"english": "a history",
+							"transliteration": "taareekh"
+						},
+						{
+							"arabic": "عريق",
+							"english": "ancient",
+							"transliteration": "'aree'"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"ancient/rich history"
+					]
+				},
+				{
+					"arabic": "والمطبخ العربي مختلف في كل بلد",
+					"arabicTashkeel": "وِالْمَطْبَخ الْعَرَبِي مُخْتَلِف فِي كُلّ بَلَد",
+					"english": "And Arab cuisine is different in every country.",
+					"transliteration": "wil-matbakh il-'arabi mukhtalif fi kull balad",
+					"wordAlignments": [
+						{
+							"arabic": "والمطبخ",
+							"english": "and the cuisine",
+							"transliteration": "wil-matbakh"
+						},
+						{
+							"arabic": "العربي",
+							"english": "Arab",
+							"transliteration": "il-'arabi"
+						},
+						{
+							"arabic": "مختلف",
+							"english": "is different",
+							"transliteration": "mukhtalif"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kull"
+						},
+						{
+							"arabic": "بلد",
+							"english": "country",
+							"transliteration": "balad"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Arab cuisine"
+					]
+				},
+				{
+					"arabic": "زي اللهجات المختلفة",
+					"arabicTashkeel": "زَيّ اللَّهَجَات الْمُخْتَلْفَة",
+					"english": "Just like the different dialects!",
+					"transliteration": "zayy il-lahagaat il-mukhtalfa",
+					"wordAlignments": [
+						{
+							"arabic": "زي",
+							"english": "like",
+							"transliteration": "zayy"
+						},
+						{
+							"arabic": "اللهجات",
+							"english": "the dialects",
+							"transliteration": "il-lahagaat"
+						},
+						{
+							"arabic": "المختلفة",
+							"english": "different",
+							"transliteration": "il-mukhtalfa"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"different dialects"
+					]
+				},
+				{
+					"arabic": "وفي مصر بشوف التعايش السلمي بين المسلمين والمسيحيين",
+					"arabicTashkeel": "وِفِي مَصْر بَشُوف التَّعَايُش السِّلْمِي بِين الْمُسْلِمِين وِالْمَسِيحِيِّين",
+					"english": "And in Egypt I see peaceful coexistence between Muslims and Christians.",
+					"transliteration": "w-fi masr bashoof it-ta'aayush is-silmi been il-muslimeen wil-maseehiyyeen",
+					"wordAlignments": [
+						{
+							"arabic": "وفي",
+							"english": "and in",
+							"transliteration": "w-fi"
+						},
+						{
+							"arabic": "مصر",
+							"english": "Egypt",
+							"transliteration": "masr"
+						},
+						{
+							"arabic": "بشوف",
+							"english": "I see",
+							"transliteration": "bashoof"
+						},
+						{
+							"arabic": "التعايش",
+							"english": "coexistence",
+							"transliteration": "it-ta'aayush"
+						},
+						{
+							"arabic": "السلمي",
+							"english": "peaceful",
+							"transliteration": "is-silmi"
+						},
+						{
+							"arabic": "بين",
+							"english": "between",
+							"transliteration": "been"
+						},
+						{
+							"arabic": "المسلمين",
+							"english": "Muslims",
+							"transliteration": "il-muslimeen"
+						},
+						{
+							"arabic": "والمسيحيين",
+							"english": "and Christians",
+							"transliteration": "wil-maseehiyyeen"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"peaceful coexistence"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does the learner notice in Egypt?",
+				"options": [
+					"Many dialects",
+					"Peaceful coexistence",
+					"Traditional clothing",
+					"Different cuisine"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Heritage",
+			"targetWords": [
+				"cultural heritage",
+				"folk arts"
+			],
+			"lines": [
+				{
+					"arabic": "لازم نحافظ على التراث الثقافي",
+					"arabicTashkeel": "لَازِم نِحَافِظ عَلَى التُّرَاث الثَّقَافِي",
+					"english": "We have to protect our cultural heritage.",
+					"transliteration": "laazim nihaafiz 'ala it-turaas is-saqaafi",
+					"wordAlignments": [
+						{
+							"arabic": "لازم",
+							"english": "we must",
+							"transliteration": "laazim"
+						},
+						{
+							"arabic": "نحافظ",
+							"english": "protect",
+							"transliteration": "nihaafiz"
+						},
+						{
+							"arabic": "على",
+							"english": "on",
+							"transliteration": "'ala"
+						},
+						{
+							"arabic": "التراث",
+							"english": "the heritage",
+							"transliteration": "it-turaas"
+						},
+						{
+							"arabic": "الثقافي",
+							"english": "cultural",
+							"transliteration": "is-saqaafi"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"cultural heritage"
+					]
+				},
+				{
+					"arabic": "خصوصا الفنون الشعبية زي التنورة",
+					"arabicTashkeel": "خُصُوصًا الْفُنُون الشَّعْبِيَّة زَيّ التَّنُّورَة",
+					"english": "Especially the folk arts, like tanoura.",
+					"transliteration": "khusoosan il-funoon ish-sha'biyya zayy it-tannoora",
+					"wordAlignments": [
+						{
+							"arabic": "خصوصا",
+							"english": "especially",
+							"transliteration": "khusoosan"
+						},
+						{
+							"arabic": "الفنون",
+							"english": "the arts",
+							"transliteration": "il-funoon"
+						},
+						{
+							"arabic": "الشعبية",
+							"english": "folk",
+							"transliteration": "ish-sha'biyya"
+						},
+						{
+							"arabic": "زي",
+							"english": "like",
+							"transliteration": "zayy"
+						},
+						{
+							"arabic": "التنورة",
+							"english": "tanoura",
+							"transliteration": "it-tannoora"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"folk arts"
+					]
+				},
+				{
+					"arabic": "شفت التنورة في وكالة الغوري؟",
+					"arabicTashkeel": "شُفْت التَّنُّورَة فِي وِكَالِة الْغُورِي؟",
+					"english": "Have you seen tanoura at Wekalet El Ghouri?",
+					"transliteration": "shuft it-tannoora fi wikaalit il-ghoori?",
+					"wordAlignments": [
+						{
+							"arabic": "شفت",
+							"english": "you saw",
+							"transliteration": "shuft"
+						},
+						{
+							"arabic": "التنورة",
+							"english": "tanoura",
+							"transliteration": "it-tannoora"
+						},
+						{
+							"arabic": "في",
+							"english": "at",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "وكالة",
+							"english": "Wekalet",
+							"transliteration": "wikaalit"
+						},
+						{
+							"arabic": "الغوري؟",
+							"english": "El Ghouri",
+							"transliteration": "il-ghoori?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "أيوه الفنون الشعبية هناك تحفة",
+					"arabicTashkeel": "أَيْوَه الْفُنُون الشَّعْبِيَّة هِنَاك تُحْفَة",
+					"english": "Yes! The folk arts there are amazing.",
+					"transliteration": "aywa il-funoon ish-sha'biyya hinaak tuhfa",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "الفنون",
+							"english": "the arts",
+							"transliteration": "il-funoon"
+						},
+						{
+							"arabic": "الشعبية",
+							"english": "folk",
+							"transliteration": "ish-sha'biyya"
+						},
+						{
+							"arabic": "هناك",
+							"english": "there",
+							"transliteration": "hinaak"
+						},
+						{
+							"arabic": "تحفة",
+							"english": "amazing",
+							"transliteration": "tuhfa"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"folk arts"
+					]
+				}
+			]
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"Arab culture"
+			],
+			"targetWords": [
+				"Arab culture"
+			],
+			"prompt": {
+				"arabic": "إيه اللي عاجبك في المنطقة؟",
+				"arabicTashkeel": "إِيه اللِّي عَاجْبَك فِي الْمِنْطَقَة؟",
+				"english": "What do you like about the region?",
+				"transliteration": "eh illi 'aagbak fi il-mintaqa?",
+				"wordAlignments": [
+					{
+						"arabic": "إيه",
+						"english": "what",
+						"transliteration": "eh"
+					},
+					{
+						"arabic": "اللي",
+						"english": "that",
+						"transliteration": "illi"
+					},
+					{
+						"arabic": "عاجبك",
+						"english": "you like",
+						"transliteration": "'aagbak"
+					},
+					{
+						"arabic": "في",
+						"english": "in",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "المنطقة؟",
+						"english": "the region",
+						"transliteration": "il-mintaqa?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بحب الثقافة العربية",
+				"arabicTashkeel": "بَحِبّ الثَّقَافَة الْعَرَبِيَّة",
+				"english": "I love Arab culture.",
+				"transliteration": "bahibb is-saqaafa il-'arabiyya",
+				"wordAlignments": [
+					{
+						"arabic": "بحب",
+						"english": "I love",
+						"transliteration": "bahibb"
+					},
+					{
+						"arabic": "الثقافة",
+						"english": "the culture",
+						"transliteration": "is-saqaafa"
+					},
+					{
+						"arabic": "العربية",
+						"english": "Arab",
+						"transliteration": "il-'arabiyya"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"traditions and customs"
+			],
+			"targetWords": [
+				"traditions and customs"
+			],
+			"prompt": {
+				"arabic": "مصر مختلفة عن المغرب؟",
+				"arabicTashkeel": "مَصْر مُخْتَلْفَة عَن الْمَغْرِب؟",
+				"english": "Is Egypt different from Morocco?",
+				"transliteration": "masr mukhtalfa 'an il-maghrib?",
+				"wordAlignments": [
+					{
+						"arabic": "مصر",
+						"english": "Egypt",
+						"transliteration": "masr"
+					},
+					{
+						"arabic": "مختلفة",
+						"english": "different",
+						"transliteration": "mukhtalfa"
+					},
+					{
+						"arabic": "عن",
+						"english": "from",
+						"transliteration": "'an"
+					},
+					{
+						"arabic": "المغرب؟",
+						"english": "Morocco",
+						"transliteration": "il-maghrib?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه التقاليد والعادات مختلفة",
+				"arabicTashkeel": "أَيْوَه التَّقَالِيد وِالْعَادَات مُخْتَلْفَة",
+				"english": "Yes, the traditions and customs are different.",
+				"transliteration": "aywa it-taqaaleed wil-'aadaat mukhtalfa",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "التقاليد",
+						"english": "the traditions",
+						"transliteration": "it-taqaaleed"
+					},
+					{
+						"arabic": "والعادات",
+						"english": "and customs",
+						"transliteration": "wil-'aadaat"
+					},
+					{
+						"arabic": "مختلفة",
+						"english": "are different",
+						"transliteration": "mukhtalfa"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"traditional clothing"
+			],
+			"targetWords": [
+				"traditional clothing"
+			],
+			"prompt": {
+				"arabic": "بيلبسوا إيه في الأفراح؟",
+				"arabicTashkeel": "بِيِلْبِسُوا إِيه فِي الْأَفْرَاح؟",
+				"english": "What do they wear at weddings?",
+				"transliteration": "biyilbisu eh fi il-afraah?",
+				"wordAlignments": [
+					{
+						"arabic": "بيلبسوا",
+						"english": "they wear",
+						"transliteration": "biyilbisu"
+					},
+					{
+						"arabic": "إيه",
+						"english": "what",
+						"transliteration": "eh"
+					},
+					{
+						"arabic": "في",
+						"english": "at",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "الأفراح؟",
+						"english": "weddings",
+						"transliteration": "il-afraah?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "اللبس التقليدي",
+				"arabicTashkeel": "اللِّبْس التَّقْلِيدِي",
+				"english": "Traditional clothing.",
+				"transliteration": "il-libs it-taqleedi",
+				"wordAlignments": [
+					{
+						"arabic": "اللبس",
+						"english": "the clothing",
+						"transliteration": "il-libs"
+					},
+					{
+						"arabic": "التقليدي",
+						"english": "traditional",
+						"transliteration": "it-taqleedi"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"religious holidays"
+			],
+			"targetWords": [
+				"religious holidays"
+			],
+			"prompt": {
+				"arabic": "تعرف أنهي أعياد؟",
+				"arabicTashkeel": "تِعْرَف أَنْهِي أَعْيَاد؟",
+				"english": "Which holidays do you know?",
+				"transliteration": "ti'raf anhi a'yaad?",
+				"wordAlignments": [
+					{
+						"arabic": "تعرف",
+						"english": "you know",
+						"transliteration": "ti'raf"
+					},
+					{
+						"arabic": "أنهي",
+						"english": "which",
+						"transliteration": "anhi"
+					},
+					{
+						"arabic": "أعياد؟",
+						"english": "holidays",
+						"transliteration": "a'yaad?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "الأعياد الدينية زي العيد",
+				"arabicTashkeel": "الْأَعْيَاد الدِّينِيَّة زَيّ الْعِيد",
+				"english": "The religious holidays, like Eid.",
+				"transliteration": "il-a'yaad id-diniyya zayy il-'eed",
+				"wordAlignments": [
+					{
+						"arabic": "الأعياد",
+						"english": "the holidays",
+						"transliteration": "il-a'yaad"
+					},
+					{
+						"arabic": "الدينية",
+						"english": "religious",
+						"transliteration": "id-diniyya"
+					},
+					{
+						"arabic": "زي",
+						"english": "like",
+						"transliteration": "zayy"
+					},
+					{
+						"arabic": "العيد",
+						"english": "Eid",
+						"transliteration": "il-'eed"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"cultural diversity"
+			],
+			"targetWords": [
+				"cultural diversity"
+			],
+			"prompt": {
+				"arabic": "العرب كلهم زي بعض؟",
+				"arabicTashkeel": "الْعَرَب كُلُّهُم زَيّ بَعْض؟",
+				"english": "Are all Arabs the same?",
+				"transliteration": "il-'arab kulluhum zayy ba'd?",
+				"wordAlignments": [
+					{
+						"arabic": "العرب",
+						"english": "the Arabs",
+						"transliteration": "il-'arab"
+					},
+					{
+						"arabic": "كلهم",
+						"english": "all of them",
+						"transliteration": "kulluhum"
+					},
+					{
+						"arabic": "زي",
+						"english": "like",
+						"transliteration": "zayy"
+					},
+					{
+						"arabic": "بعض؟",
+						"english": "each other",
+						"transliteration": "ba'd?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ فيه تنوع ثقافي كتير",
+				"arabicTashkeel": "لَأ فِيه تَنَوُّع ثَقَافِي كْتِير",
+				"english": "No, there's a lot of cultural diversity.",
+				"transliteration": "la' fih tanawwu' saqaafi kteer",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "فيه",
+						"english": "there's",
+						"transliteration": "fih"
+					},
+					{
+						"arabic": "تنوع",
+						"english": "diversity",
+						"transliteration": "tanawwu'"
+					},
+					{
+						"arabic": "ثقافي",
+						"english": "cultural",
+						"transliteration": "saqaafi"
+					},
+					{
+						"arabic": "كتير",
+						"english": "a lot",
+						"transliteration": "kteer"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"different dialects"
+			],
+			"targetWords": [
+				"different dialects"
+			],
+			"prompt": {
+				"arabic": "بتفهم كل العرب؟",
+				"arabicTashkeel": "بِتِفْهَم كُلّ الْعَرَب؟",
+				"english": "Do you understand all Arabs?",
+				"transliteration": "bitifham kull il-'arab?",
+				"wordAlignments": [
+					{
+						"arabic": "بتفهم",
+						"english": "you understand",
+						"transliteration": "bitifham"
+					},
+					{
+						"arabic": "كل",
+						"english": "all",
+						"transliteration": "kull"
+					},
+					{
+						"arabic": "العرب؟",
+						"english": "the Arabs",
+						"transliteration": "il-'arab?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "مش دايما فيه لهجات مختلفة",
+				"arabicTashkeel": "مِش دَايْمًا فِيه لَهَجَات مُخْتَلْفَة",
+				"english": "Not always; there are different dialects.",
+				"transliteration": "mish daayman fih lahagaat mukhtalfa",
+				"wordAlignments": [
+					{
+						"arabic": "مش",
+						"english": "not",
+						"transliteration": "mish"
+					},
+					{
+						"arabic": "دايما",
+						"english": "always",
+						"transliteration": "daayman"
+					},
+					{
+						"arabic": "فيه",
+						"english": "there are",
+						"transliteration": "fih"
+					},
+					{
+						"arabic": "لهجات",
+						"english": "dialects",
+						"transliteration": "lahagaat"
+					},
+					{
+						"arabic": "مختلفة",
+						"english": "different",
+						"transliteration": "mukhtalfa"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Arab cuisine"
+			],
+			"targetWords": [
+				"Arab cuisine"
+			],
+			"prompt": {
+				"arabic": "أكلك المفضل إيه؟",
+				"arabicTashkeel": "أَكْلَك الْمُفَضَّل إِيه؟",
+				"english": "What's your favourite food?",
+				"transliteration": "aklak il-mufaddal eh?",
+				"wordAlignments": [
+					{
+						"arabic": "أكلك",
+						"english": "your food",
+						"transliteration": "aklak"
+					},
+					{
+						"arabic": "المفضل",
+						"english": "favourite",
+						"transliteration": "il-mufaddal"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أي حاجة من المطبخ العربي",
+				"arabicTashkeel": "أَيّ حَاجَة مِن الْمَطْبَخ الْعَرَبِي",
+				"english": "Anything from Arab cuisine!",
+				"transliteration": "ayy haaga min il-matbakh il-'arabi",
+				"wordAlignments": [
+					{
+						"arabic": "أي",
+						"english": "any",
+						"transliteration": "ayy"
+					},
+					{
+						"arabic": "حاجة",
+						"english": "thing",
+						"transliteration": "haaga"
+					},
+					{
+						"arabic": "من",
+						"english": "from",
+						"transliteration": "min"
+					},
+					{
+						"arabic": "المطبخ",
+						"english": "the cuisine",
+						"transliteration": "il-matbakh"
+					},
+					{
+						"arabic": "العربي",
+						"english": "Arab",
+						"transliteration": "il-'arabi"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"cultural heritage"
+			],
+			"targetWords": [
+				"cultural heritage"
+			],
+			"prompt": {
+				"arabic": "المتحف ده مهم ليه؟",
+				"arabicTashkeel": "الْمَتْحَف دَه مُهِمّ لِيه؟",
+				"english": "Why is this museum important?",
+				"transliteration": "il-mathaf da muhimm leh?",
+				"wordAlignments": [
+					{
+						"arabic": "المتحف",
+						"english": "the museum",
+						"transliteration": "il-mathaf"
+					},
+					{
+						"arabic": "ده",
+						"english": "this",
+						"transliteration": "da"
+					},
+					{
+						"arabic": "مهم",
+						"english": "important",
+						"transliteration": "muhimm"
+					},
+					{
+						"arabic": "ليه؟",
+						"english": "why",
+						"transliteration": "leh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بيحافظ على التراث الثقافي",
+				"arabicTashkeel": "بِيْحَافِظ عَلَى التُّرَاث الثَّقَافِي",
+				"english": "It protects the cultural heritage.",
+				"transliteration": "biyhaafiz 'ala it-turaas is-saqaafi",
+				"wordAlignments": [
+					{
+						"arabic": "بيحافظ",
+						"english": "it protects",
+						"transliteration": "biyhaafiz"
+					},
+					{
+						"arabic": "على",
+						"english": "on",
+						"transliteration": "'ala"
+					},
+					{
+						"arabic": "التراث",
+						"english": "the heritage",
+						"transliteration": "it-turaas"
+					},
+					{
+						"arabic": "الثقافي",
+						"english": "cultural",
+						"transliteration": "is-saqaafi"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"ancient/rich history"
+			],
+			"targetWords": [
+				"ancient/rich history"
+			],
+			"prompt": {
+				"arabic": "تاريخ مصر قديم؟",
+				"arabicTashkeel": "تَارِيخ مَصْر قَدِيم؟",
+				"english": "Is Egypt's history old?",
+				"transliteration": "taareekh masr 'adeem?",
+				"wordAlignments": [
+					{
+						"arabic": "تاريخ",
+						"english": "the history of",
+						"transliteration": "taareekh"
+					},
+					{
+						"arabic": "مصر",
+						"english": "Egypt",
+						"transliteration": "masr"
+					},
+					{
+						"arabic": "قديم؟",
+						"english": "old",
+						"transliteration": "'adeem?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه تاريخ عريق",
+				"arabicTashkeel": "أَيْوَه تَارِيخ عَرِيق",
+				"english": "Yes, an ancient and rich history.",
+				"transliteration": "aywa taareekh 'aree'",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "تاريخ",
+						"english": "a history",
+						"transliteration": "taareekh"
+					},
+					{
+						"arabic": "عريق",
+						"english": "ancient",
+						"transliteration": "'aree'"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "After a public lecture on Arab cultures at the Cairo Opera House, you chat with the speaker, Dr. Tarek, over coffee.",
+		"studentRole": "an audience member who has travelled in the region",
+		"otherRole": "Dr. Tarek, a friendly lecturer",
+		"goalEnglish": "Discuss what makes Arab cultures different and what they share.",
+		"missions": [
+			"Compare two Arab countries you know",
+			"Say what you think Arab cultures share"
+		],
+		"targetWords": [
+			"Arab culture",
+			"traditions and customs",
+			"cultural diversity",
+			"shared values",
+			"different dialects"
+		]
+	}
+}

@@ -1,0 +1,1072 @@
+{
+	"roles": {
+		"a": "Mona (a friend in Alexandria)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Hot and cold",
+			"targetWords": [
+				"the weather",
+				"hot",
+				"sun",
+				"cold"
+			],
+			"lines": [
+				{
+					"arabic": "الجو في القاهرة حر النهارده؟",
+					"arabicTashkeel": "الْجَوّ فِي الْقَاهِرَة حَرّ النَّهَارْدَه؟",
+					"english": "Is the weather hot in Cairo today?",
+					"transliteration": "il-gaww fi il-qaahira harr innaharda?",
+					"wordAlignments": [
+						{
+							"arabic": "الجو",
+							"english": "the weather",
+							"transliteration": "il-gaww"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "القاهرة",
+							"english": "Cairo",
+							"transliteration": "il-qaahira"
+						},
+						{
+							"arabic": "حر",
+							"english": "hot",
+							"transliteration": "harr"
+						},
+						{
+							"arabic": "النهارده؟",
+							"english": "today",
+							"transliteration": "innaharda?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"the weather",
+						"hot"
+					]
+				},
+				{
+					"arabic": "حر أوي وشمس جامدة",
+					"arabicTashkeel": "حَرّ أَوِي وِشَمْس جَامْدَة",
+					"english": "Very hot, and lots of sun.",
+					"transliteration": "harr awi w-shams gamda",
+					"wordAlignments": [
+						{
+							"arabic": "حر",
+							"english": "hot",
+							"transliteration": "harr"
+						},
+						{
+							"arabic": "أوي",
+							"english": "very",
+							"transliteration": "awi"
+						},
+						{
+							"arabic": "وشمس",
+							"english": "and sun",
+							"transliteration": "w-shams"
+						},
+						{
+							"arabic": "جامدة",
+							"english": "strong",
+							"transliteration": "gamda"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"hot",
+						"sun"
+					]
+				},
+				{
+					"arabic": "هنا في إسكندرية برد",
+					"arabicTashkeel": "هِنَا فِي إِسْكِنْدِرِيَّة بَرْد",
+					"english": "Here in Alexandria it's cold.",
+					"transliteration": "hina fi iskindiriyya bard",
+					"wordAlignments": [
+						{
+							"arabic": "هنا",
+							"english": "here",
+							"transliteration": "hina"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "إسكندرية",
+							"english": "Alexandria",
+							"transliteration": "iskindiriyya"
+						},
+						{
+							"arabic": "برد",
+							"english": "cold",
+							"transliteration": "bard"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"cold"
+					]
+				},
+				{
+					"arabic": "برد؟ يا بختك",
+					"arabicTashkeel": "بَرْد؟ يَا بَخْتِك",
+					"english": "Cold? Lucky you!",
+					"transliteration": "bard? ya bakhtik",
+					"wordAlignments": [
+						{
+							"arabic": "برد؟",
+							"english": "cold",
+							"transliteration": "bard?"
+						},
+						{
+							"arabic": "يا",
+							"english": "oh",
+							"transliteration": "ya"
+						},
+						{
+							"arabic": "بختك",
+							"english": "your luck",
+							"transliteration": "bakhtik"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"cold"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What's the weather like in Alexandria?",
+				"options": [
+					"Hot",
+					"Sunny",
+					"Cold",
+					"Nice"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Four seasons in a day",
+			"targetWords": [
+				"rain",
+				"wind",
+				"summer",
+				"seasons of the year"
+			],
+			"lines": [
+				{
+					"arabic": "وفيه مطر ورياح",
+					"arabicTashkeel": "وِفِيه مَطَر وِرِيَاح",
+					"english": "And there's rain and wind.",
+					"transliteration": "w-fih matar w-riyaah",
+					"wordAlignments": [
+						{
+							"arabic": "وفيه",
+							"english": "and there's",
+							"transliteration": "w-fih"
+						},
+						{
+							"arabic": "مطر",
+							"english": "rain",
+							"transliteration": "matar"
+						},
+						{
+							"arabic": "ورياح",
+							"english": "and wind",
+							"transliteration": "w-riyaah"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"rain",
+						"wind"
+					]
+				},
+				{
+					"arabic": "مطر في الصيف؟",
+					"arabicTashkeel": "مَطَر فِي الصِّيف؟",
+					"english": "Rain in summer?",
+					"transliteration": "matar fi is-seef?",
+					"wordAlignments": [
+						{
+							"arabic": "مطر",
+							"english": "rain",
+							"transliteration": "matar"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "الصيف؟",
+							"english": "summer",
+							"transliteration": "is-seef?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"rain",
+						"summer"
+					]
+				},
+				{
+					"arabic": "إسكندرية فيها فصول السنة كلها في يوم",
+					"arabicTashkeel": "إِسْكِنْدِرِيَّة فِيهَا فُصُول السَّنَة كُلَّهَا فِي يُوم",
+					"english": "Alexandria has all the seasons of the year in one day!",
+					"transliteration": "iskindiriyya feeha fusool is-sana kullaha fi yoom",
+					"wordAlignments": [
+						{
+							"arabic": "إسكندرية",
+							"english": "Alexandria",
+							"transliteration": "iskindiriyya"
+						},
+						{
+							"arabic": "فيها",
+							"english": "has",
+							"transliteration": "feeha"
+						},
+						{
+							"arabic": "فصول",
+							"english": "seasons",
+							"transliteration": "fusool"
+						},
+						{
+							"arabic": "السنة",
+							"english": "of the year",
+							"transliteration": "is-sana"
+						},
+						{
+							"arabic": "كلها",
+							"english": "all",
+							"transliteration": "kullaha"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "يوم",
+							"english": "a day",
+							"transliteration": "yoom"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"seasons of the year"
+					]
+				},
+				{
+					"arabic": "هه أنا بحب الصيف",
+					"arabicTashkeel": "هَهْ أَنَا بَحِبّ الصِّيف",
+					"english": "Ha, I love summer.",
+					"transliteration": "hah ana bahibb is-seef",
+					"wordAlignments": [
+						{
+							"arabic": "هه",
+							"english": "ha",
+							"transliteration": "hah"
+						},
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "بحب",
+							"english": "love",
+							"transliteration": "bahibb"
+						},
+						{
+							"arabic": "الصيف",
+							"english": "summer",
+							"transliteration": "is-seef"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"summer"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Which season does the learner love?",
+				"options": [
+					"Winter",
+					"Spring",
+					"Summer",
+					"Autumn"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "The other seasons",
+			"targetWords": [
+				"How's the weather?",
+				"winter",
+				"spring",
+				"autumn/fall"
+			],
+			"lines": [
+				{
+					"arabic": "الجو عامل إيه في الشتا؟",
+					"arabicTashkeel": "الْجَوّ عَامِل إِيه فِي الشِّتَا؟",
+					"english": "How's the weather in winter?",
+					"transliteration": "il-gaww 'aamil eh fi ish-shita?",
+					"wordAlignments": [
+						{
+							"arabic": "الجو",
+							"english": "the weather",
+							"transliteration": "il-gaww"
+						},
+						{
+							"arabic": "عامل",
+							"english": "doing",
+							"transliteration": "'aamil"
+						},
+						{
+							"arabic": "إيه",
+							"english": "what",
+							"transliteration": "eh"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "الشتا؟",
+							"english": "winter",
+							"transliteration": "ish-shita?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"How's the weather?",
+						"winter"
+					]
+				},
+				{
+					"arabic": "برد ومطر بس الربيع حلو",
+					"arabicTashkeel": "بَرْد وِمَطَر بَسّ الرَّبِيع حِلْو",
+					"english": "Cold and rainy. But spring is lovely.",
+					"transliteration": "bard w-matar bass ir-rabee' hilw",
+					"wordAlignments": [
+						{
+							"arabic": "برد",
+							"english": "cold",
+							"transliteration": "bard"
+						},
+						{
+							"arabic": "ومطر",
+							"english": "and rain",
+							"transliteration": "w-matar"
+						},
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "الربيع",
+							"english": "spring",
+							"transliteration": "ir-rabee'"
+						},
+						{
+							"arabic": "حلو",
+							"english": "lovely",
+							"transliteration": "hilw"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"spring"
+					]
+				},
+				{
+					"arabic": "والخريف؟",
+					"arabicTashkeel": "وِالْخَرِيف؟",
+					"english": "And autumn?",
+					"transliteration": "wil-khareef?",
+					"wordAlignments": [
+						{
+							"arabic": "والخريف؟",
+							"english": "and autumn",
+							"transliteration": "wil-khareef?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"autumn/fall"
+					]
+				},
+				{
+					"arabic": "الخريف حلو كمان مش حر",
+					"arabicTashkeel": "الْخَرِيف حِلْو كَمَان مِش حَرّ",
+					"english": "Autumn is nice too, not hot.",
+					"transliteration": "il-khareef hilw kamaan mish harr",
+					"wordAlignments": [
+						{
+							"arabic": "الخريف",
+							"english": "autumn",
+							"transliteration": "il-khareef"
+						},
+						{
+							"arabic": "حلو",
+							"english": "nice",
+							"transliteration": "hilw"
+						},
+						{
+							"arabic": "كمان",
+							"english": "too",
+							"transliteration": "kamaan"
+						},
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "حر",
+							"english": "hot",
+							"transliteration": "harr"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"autumn/fall"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What is winter like in Alexandria?",
+				"options": [
+					"Hot and sunny",
+					"Cold and rainy",
+					"Windy only",
+					"Nice"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Weekend plans",
+			"targetWords": [
+				"How's the weather?",
+				"The weather is nice.",
+				"The weather is bad."
+			],
+			"lines": [
+				{
+					"arabic": "تعالى زورنا آخر الأسبوع",
+					"arabicTashkeel": "تَعَالَى زُورْنَا آخِر الْأُسْبُوع",
+					"english": "Come and visit us this weekend!",
+					"transliteration": "ta'aala zurna aakhir il-usboo'",
+					"wordAlignments": [
+						{
+							"arabic": "تعالى",
+							"english": "come",
+							"transliteration": "ta'aala"
+						},
+						{
+							"arabic": "زورنا",
+							"english": "visit us",
+							"transliteration": "zurna"
+						},
+						{
+							"arabic": "آخر",
+							"english": "end of",
+							"transliteration": "aakhir"
+						},
+						{
+							"arabic": "الأسبوع",
+							"english": "the week",
+							"transliteration": "il-usboo'"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "الجو عامل إيه آخر الأسبوع؟",
+					"arabicTashkeel": "الْجَوّ عَامِل إِيه آخِر الْأُسْبُوع؟",
+					"english": "How's the weather this weekend?",
+					"transliteration": "il-gaww 'aamil eh aakhir il-usboo'?",
+					"wordAlignments": [
+						{
+							"arabic": "الجو",
+							"english": "the weather",
+							"transliteration": "il-gaww"
+						},
+						{
+							"arabic": "عامل",
+							"english": "doing",
+							"transliteration": "'aamil"
+						},
+						{
+							"arabic": "إيه",
+							"english": "what",
+							"transliteration": "eh"
+						},
+						{
+							"arabic": "آخر",
+							"english": "end of",
+							"transliteration": "aakhir"
+						},
+						{
+							"arabic": "الأسبوع؟",
+							"english": "the week",
+							"transliteration": "il-usboo'?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"How's the weather?"
+					]
+				},
+				{
+					"arabic": "الجو حلو يوم الجمعة",
+					"arabicTashkeel": "الْجَوّ حِلْو يُوم الْجُمْعَة",
+					"english": "The weather is nice on Friday.",
+					"transliteration": "il-gaww hilw yoom il-gum'a",
+					"wordAlignments": [
+						{
+							"arabic": "الجو",
+							"english": "the weather",
+							"transliteration": "il-gaww"
+						},
+						{
+							"arabic": "حلو",
+							"english": "nice",
+							"transliteration": "hilw"
+						},
+						{
+							"arabic": "يوم",
+							"english": "on",
+							"transliteration": "yoom"
+						},
+						{
+							"arabic": "الجمعة",
+							"english": "Friday",
+							"transliteration": "il-gum'a"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"The weather is nice."
+					]
+				},
+				{
+					"arabic": "والسبت؟",
+					"arabicTashkeel": "وِالسَّبْت؟",
+					"english": "And Saturday?",
+					"transliteration": "wis-sabt?",
+					"wordAlignments": [
+						{
+							"arabic": "والسبت؟",
+							"english": "and Saturday",
+							"transliteration": "wis-sabt?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": []
+				},
+				{
+					"arabic": "السبت الجو وحش",
+					"arabicTashkeel": "السَّبْت الْجَوّ وِحِش",
+					"english": "On Saturday the weather is bad.",
+					"transliteration": "is-sabt il-gaww wihish",
+					"wordAlignments": [
+						{
+							"arabic": "السبت",
+							"english": "Saturday",
+							"transliteration": "is-sabt"
+						},
+						{
+							"arabic": "الجو",
+							"english": "the weather",
+							"transliteration": "il-gaww"
+						},
+						{
+							"arabic": "وحش",
+							"english": "bad",
+							"transliteration": "wihish"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"The weather is bad."
+					]
+				},
+				{
+					"arabic": "يبقى هاجي الجمعة",
+					"arabicTashkeel": "يِبْقَى هَاجِي الْجُمْعَة",
+					"english": "So I'll come on Friday.",
+					"transliteration": "yib'a haagi il-gum'a",
+					"wordAlignments": [
+						{
+							"arabic": "يبقى",
+							"english": "so",
+							"transliteration": "yib'a"
+						},
+						{
+							"arabic": "هاجي",
+							"english": "I'll come",
+							"transliteration": "haagi"
+						},
+						{
+							"arabic": "الجمعة",
+							"english": "Friday",
+							"transliteration": "il-gum'a"
+						}
+					],
+					"speaker": "b",
+					"keyWords": []
+				}
+			],
+			"comprehension": {
+				"question": "When will the learner visit?",
+				"options": [
+					"Thursday",
+					"Friday",
+					"Saturday",
+					"Next week"
+				],
+				"correctIndex": 1
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"cold"
+			],
+			"targetWords": [
+				"the weather",
+				"hot",
+				"cold"
+			],
+			"prompt": {
+				"arabic": "الجو حر؟",
+				"arabicTashkeel": "الْجَوّ حَرّ؟",
+				"english": "Is it hot?",
+				"transliteration": "il-gaww harr?",
+				"wordAlignments": [
+					{
+						"arabic": "الجو",
+						"english": "the weather",
+						"transliteration": "il-gaww"
+					},
+					{
+						"arabic": "حر؟",
+						"english": "hot",
+						"transliteration": "harr?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ برد",
+				"arabicTashkeel": "لَأ بَرْد",
+				"english": "No, it's cold.",
+				"transliteration": "la' bard",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "برد",
+						"english": "cold",
+						"transliteration": "bard"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"rain"
+			],
+			"targetWords": [
+				"sun",
+				"rain"
+			],
+			"prompt": {
+				"arabic": "فيه شمس؟",
+				"arabicTashkeel": "فِيه شَمْس؟",
+				"english": "Is there sun?",
+				"transliteration": "fih shams?",
+				"wordAlignments": [
+					{
+						"arabic": "فيه",
+						"english": "is there",
+						"transliteration": "fih"
+					},
+					{
+						"arabic": "شمس؟",
+						"english": "sun",
+						"transliteration": "shams?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ فيه مطر",
+				"arabicTashkeel": "لَأ فِيه مَطَر",
+				"english": "No, there's rain.",
+				"transliteration": "la' fih matar",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "فيه",
+						"english": "there's",
+						"transliteration": "fih"
+					},
+					{
+						"arabic": "مطر",
+						"english": "rain",
+						"transliteration": "matar"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"summer"
+			],
+			"targetWords": [
+				"summer"
+			],
+			"prompt": {
+				"arabic": "بتحب أنهي فصل؟",
+				"arabicTashkeel": "بِتْحِبّ أَنْهِي فَصْل؟",
+				"english": "Which season do you like?",
+				"transliteration": "bithibb anhi fasl?",
+				"wordAlignments": [
+					{
+						"arabic": "بتحب",
+						"english": "you like",
+						"transliteration": "bithibb"
+					},
+					{
+						"arabic": "أنهي",
+						"english": "which",
+						"transliteration": "anhi"
+					},
+					{
+						"arabic": "فصل؟",
+						"english": "season",
+						"transliteration": "fasl?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بحب الصيف",
+				"arabicTashkeel": "بَحِبّ الصِّيف",
+				"english": "I like summer.",
+				"transliteration": "bahibb is-seef",
+				"wordAlignments": [
+					{
+						"arabic": "بحب",
+						"english": "I like",
+						"transliteration": "bahibb"
+					},
+					{
+						"arabic": "الصيف",
+						"english": "summer",
+						"transliteration": "is-seef"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"winter",
+				"cold"
+			],
+			"targetWords": [
+				"winter",
+				"cold"
+			],
+			"prompt": {
+				"arabic": "والشتا؟",
+				"arabicTashkeel": "وِالشِّتَا؟",
+				"english": "And winter?",
+				"transliteration": "wish-shita?",
+				"wordAlignments": [
+					{
+						"arabic": "والشتا؟",
+						"english": "and winter",
+						"transliteration": "wish-shita?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "الشتا برد",
+				"arabicTashkeel": "الشِّتَا بَرْد",
+				"english": "Winter is cold.",
+				"transliteration": "ish-shita bard",
+				"wordAlignments": [
+					{
+						"arabic": "الشتا",
+						"english": "winter",
+						"transliteration": "ish-shita"
+					},
+					{
+						"arabic": "برد",
+						"english": "cold",
+						"transliteration": "bard"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"wind"
+			],
+			"targetWords": [
+				"wind"
+			],
+			"prompt": {
+				"arabic": "فيه رياح النهارده؟",
+				"arabicTashkeel": "فِيه رِيَاح النَّهَارْدَه؟",
+				"english": "Is there wind today?",
+				"transliteration": "fih riyaah innaharda?",
+				"wordAlignments": [
+					{
+						"arabic": "فيه",
+						"english": "is there",
+						"transliteration": "fih"
+					},
+					{
+						"arabic": "رياح",
+						"english": "wind",
+						"transliteration": "riyaah"
+					},
+					{
+						"arabic": "النهارده؟",
+						"english": "today",
+						"transliteration": "innaharda?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه رياح كتير",
+				"arabicTashkeel": "أَيْوَه رِيَاح كْتِير",
+				"english": "Yes, lots of wind.",
+				"transliteration": "aywa riyaah kteer",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "رياح",
+						"english": "wind",
+						"transliteration": "riyaah"
+					},
+					{
+						"arabic": "كتير",
+						"english": "a lot",
+						"transliteration": "kteer"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"How's the weather?"
+			],
+			"targetWords": [
+				"How's the weather?"
+			],
+			"prompt": {
+				"arabic": "أنا رايحة البحر",
+				"arabicTashkeel": "أَنَا رَايْحَة الْبَحْر",
+				"english": "I'm going to the beach.",
+				"transliteration": "ana rayha il-bahr",
+				"wordAlignments": [
+					{
+						"arabic": "أنا",
+						"english": "I",
+						"transliteration": "ana"
+					},
+					{
+						"arabic": "رايحة",
+						"english": "going (f)",
+						"transliteration": "rayha"
+					},
+					{
+						"arabic": "البحر",
+						"english": "the beach",
+						"transliteration": "il-bahr"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "الجو عامل إيه؟",
+				"arabicTashkeel": "الْجَوّ عَامِل إِيه؟",
+				"english": "How's the weather?",
+				"transliteration": "il-gaww 'aamil eh?",
+				"wordAlignments": [
+					{
+						"arabic": "الجو",
+						"english": "the weather",
+						"transliteration": "il-gaww"
+					},
+					{
+						"arabic": "عامل",
+						"english": "doing",
+						"transliteration": "'aamil"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"The weather is nice."
+			],
+			"targetWords": [
+				"How's the weather?",
+				"The weather is nice."
+			],
+			"prompt": {
+				"arabic": "الجو عامل إيه النهارده؟",
+				"arabicTashkeel": "الْجَوّ عَامِل إِيه النَّهَارْدَه؟",
+				"english": "How's the weather today?",
+				"transliteration": "il-gaww 'aamil eh innaharda?",
+				"wordAlignments": [
+					{
+						"arabic": "الجو",
+						"english": "the weather",
+						"transliteration": "il-gaww"
+					},
+					{
+						"arabic": "عامل",
+						"english": "doing",
+						"transliteration": "'aamil"
+					},
+					{
+						"arabic": "إيه",
+						"english": "what",
+						"transliteration": "eh"
+					},
+					{
+						"arabic": "النهارده؟",
+						"english": "today",
+						"transliteration": "innaharda?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "الجو حلو",
+				"arabicTashkeel": "الْجَوّ حِلْو",
+				"english": "The weather is nice.",
+				"transliteration": "il-gaww hilw",
+				"wordAlignments": [
+					{
+						"arabic": "الجو",
+						"english": "the weather",
+						"transliteration": "il-gaww"
+					},
+					{
+						"arabic": "حلو",
+						"english": "nice",
+						"transliteration": "hilw"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"The weather is bad."
+			],
+			"targetWords": [
+				"The weather is bad."
+			],
+			"prompt": {
+				"arabic": "نخرج؟",
+				"arabicTashkeel": "نِخْرُج؟",
+				"english": "Shall we go out?",
+				"transliteration": "nukhrug?",
+				"wordAlignments": [
+					{
+						"arabic": "نخرج؟",
+						"english": "we go out",
+						"transliteration": "nukhrug?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ الجو وحش",
+				"arabicTashkeel": "لَأ الْجَوّ وِحِش",
+				"english": "No, the weather is bad.",
+				"transliteration": "la' il-gaww wihish",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "الجو",
+						"english": "the weather",
+						"transliteration": "il-gaww"
+					},
+					{
+						"arabic": "وحش",
+						"english": "bad",
+						"transliteration": "wihish"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're planning a weekend trip to Alexandria and call your friend Mona to ask about the weather there.",
+		"studentRole": "a friend planning a trip",
+		"otherRole": "Mona, your friend who lives in Alexandria",
+		"goalEnglish": "Decide on the best day to visit based on the weather.",
+		"missions": [
+			"Ask how the weather is",
+			"Say what weather you like or don't like"
+		],
+		"targetWords": [
+			"How's the weather?",
+			"The weather is nice.",
+			"The weather is bad.",
+			"hot",
+			"cold"
+		]
+	}
+}

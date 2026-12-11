@@ -1,0 +1,1061 @@
+{
+	"roles": {
+		"a": "Hoda (a coworker)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "The meeting",
+			"targetWords": [
+				"certainly / definitely",
+				"sure / certain (m)",
+				"sure / certain (f)",
+				"possibly / maybe"
+			],
+			"lines": [
+				{
+					"arabic": "الاجتماع بكره؟",
+					"arabicTashkeel": "الِاجْتِمَاع بُكْرَه؟",
+					"english": "Is the meeting tomorrow?",
+					"transliteration": "il-igtimaa' bukra?",
+					"wordAlignments": [
+						{
+							"arabic": "الاجتماع",
+							"english": "the meeting",
+							"transliteration": "il-igtimaa'"
+						},
+						{
+							"arabic": "بكره؟",
+							"english": "tomorrow",
+							"transliteration": "bukra?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "أكيد أنا متأكد",
+					"arabicTashkeel": "أَكِيد أَنَا مِتْأَكِّد",
+					"english": "Definitely, I'm sure.",
+					"transliteration": "akeed ana mit'akkid",
+					"wordAlignments": [
+						{
+							"arabic": "أكيد",
+							"english": "definitely",
+							"transliteration": "akeed"
+						},
+						{
+							"arabic": "أنا",
+							"english": "I'm",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "متأكد",
+							"english": "sure",
+							"transliteration": "mit'akkid"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"certainly / definitely",
+						"sure / certain (m)"
+					]
+				},
+				{
+					"arabic": "وأنا متأكدة كمان بس ممكن المدير يتأخر",
+					"arabicTashkeel": "وَأَنَا مِتْأَكِّدَة كَمَان بَسّ مُمْكِن الْمُدِير يِتْأَخَّر",
+					"english": "I'm sure too. But the manager might be late.",
+					"transliteration": "w-ana mit'akkida kamaan bass mumkin il-mudeer yit'akhkhar",
+					"wordAlignments": [
+						{
+							"arabic": "وأنا",
+							"english": "and I'm",
+							"transliteration": "w-ana"
+						},
+						{
+							"arabic": "متأكدة",
+							"english": "sure (f)",
+							"transliteration": "mit'akkida"
+						},
+						{
+							"arabic": "كمان",
+							"english": "too",
+							"transliteration": "kamaan"
+						},
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "ممكن",
+							"english": "maybe",
+							"transliteration": "mumkin"
+						},
+						{
+							"arabic": "المدير",
+							"english": "the manager",
+							"transliteration": "il-mudeer"
+						},
+						{
+							"arabic": "يتأخر",
+							"english": "will be late",
+							"transliteration": "yit'akhkhar"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"sure / certain (f)",
+						"possibly / maybe"
+					]
+				},
+				{
+					"arabic": "ممكن زي كل مرة",
+					"arabicTashkeel": "مُمْكِن زَيّ كُلّ مَرَّة",
+					"english": "Possibly, like every time!",
+					"transliteration": "mumkin zayy kull marra",
+					"wordAlignments": [
+						{
+							"arabic": "ممكن",
+							"english": "possibly",
+							"transliteration": "mumkin"
+						},
+						{
+							"arabic": "زي",
+							"english": "like",
+							"transliteration": "zayy"
+						},
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kull"
+						},
+						{
+							"arabic": "مرة",
+							"english": "time",
+							"transliteration": "marra"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"possibly / maybe"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What might happen tomorrow?",
+				"options": [
+					"The meeting is cancelled",
+					"The manager is late",
+					"Hoda is late",
+					"It rains"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Rain?",
+			"targetWords": [
+				"probability / possibility",
+				"probably / usually",
+				"not sure (f)",
+				"not sure (m)"
+			],
+			"lines": [
+				{
+					"arabic": "فيه احتمال مطر بكره؟",
+					"arabicTashkeel": "فِيه اِحْتِمَال مَطَر بُكْرَه؟",
+					"english": "Is there a chance of rain tomorrow?",
+					"transliteration": "fih ihtimaal matar bukra?",
+					"wordAlignments": [
+						{
+							"arabic": "فيه",
+							"english": "is there",
+							"transliteration": "fih"
+						},
+						{
+							"arabic": "احتمال",
+							"english": "a chance",
+							"transliteration": "ihtimaal"
+						},
+						{
+							"arabic": "مطر",
+							"english": "of rain",
+							"transliteration": "matar"
+						},
+						{
+							"arabic": "بكره؟",
+							"english": "tomorrow",
+							"transliteration": "bukra?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"probability / possibility"
+					]
+				},
+				{
+					"arabic": "غالبا لأ غالبا الجو شمس في مايو",
+					"arabicTashkeel": "غَالِبًا لَأ غَالِبًا الْجَوّ شَمْس فِي مَايُو",
+					"english": "Probably not; it's usually sunny in May.",
+					"transliteration": "ghaaliban la' ghaaliban il-gaww shams fi maayu",
+					"wordAlignments": [
+						{
+							"arabic": "غالبا",
+							"english": "probably",
+							"transliteration": "ghaaliban"
+						},
+						{
+							"arabic": "لأ",
+							"english": "not",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "غالبا",
+							"english": "usually",
+							"transliteration": "ghaaliban"
+						},
+						{
+							"arabic": "الجو",
+							"english": "the weather",
+							"transliteration": "il-gaww"
+						},
+						{
+							"arabic": "شمس",
+							"english": "sunny",
+							"transliteration": "shams"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "مايو",
+							"english": "May",
+							"transliteration": "maayu"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"probably / usually"
+					]
+				},
+				{
+					"arabic": "أنا مش متأكدة النشرة قالت مطر",
+					"arabicTashkeel": "أَنَا مِش مِتْأَكِّدَة النَّشْرَة قَالِت مَطَر",
+					"english": "I'm not sure; the forecast said rain.",
+					"transliteration": "ana mish mit'akkida in-nashra 'aalit matar",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I'm",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "متأكدة",
+							"english": "sure (f)",
+							"transliteration": "mit'akkida"
+						},
+						{
+							"arabic": "النشرة",
+							"english": "the forecast",
+							"transliteration": "in-nashra"
+						},
+						{
+							"arabic": "قالت",
+							"english": "said",
+							"transliteration": "'aalit"
+						},
+						{
+							"arabic": "مطر",
+							"english": "rain",
+							"transliteration": "matar"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"not sure (f)"
+					]
+				},
+				{
+					"arabic": "يبقى أنا كمان مش متأكد",
+					"arabicTashkeel": "يِبْقَى أَنَا كَمَان مِش مِتْأَكِّد",
+					"english": "Then I'm not sure either.",
+					"transliteration": "yib'a ana kamaan mish mit'akkid",
+					"wordAlignments": [
+						{
+							"arabic": "يبقى",
+							"english": "then",
+							"transliteration": "yib'a"
+						},
+						{
+							"arabic": "أنا",
+							"english": "I'm",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "كمان",
+							"english": "also",
+							"transliteration": "kamaan"
+						},
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "متأكد",
+							"english": "sure",
+							"transliteration": "mit'akkid"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"not sure (m)"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What did the forecast say?",
+				"options": [
+					"Sun",
+					"Wind",
+					"Rain",
+					"Snow"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Unbelievable",
+			"targetWords": [
+				"unbelievable / impossible",
+				"I don't think so",
+				"I think / I believe",
+				"100% / absolutely"
+			],
+			"lines": [
+				{
+					"arabic": "أحمد بيقول هيخلص المشروع في يوم",
+					"arabicTashkeel": "أَحْمَد بِيْقُول هَيْخَلَّص الْمَشْرُوع فِي يُوم",
+					"english": "Ahmed says he'll finish the project in one day.",
+					"transliteration": "ahmad biy'ool haykhallas il-mashroo' fi yoom",
+					"wordAlignments": [
+						{
+							"arabic": "أحمد",
+							"english": "Ahmed",
+							"transliteration": "ahmad"
+						},
+						{
+							"arabic": "بيقول",
+							"english": "says",
+							"transliteration": "biy'ool"
+						},
+						{
+							"arabic": "هيخلص",
+							"english": "he'll finish",
+							"transliteration": "haykhallas"
+						},
+						{
+							"arabic": "المشروع",
+							"english": "the project",
+							"transliteration": "il-mashroo'"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "يوم",
+							"english": "a day",
+							"transliteration": "yoom"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "مش معقول ما أعتقدش",
+					"arabicTashkeel": "مِش مَعْقُول مَا أَعْتَقِدْش",
+					"english": "That's unbelievable! I don't think so.",
+					"transliteration": "mish ma'ool ma a'taqidsh",
+					"wordAlignments": [
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "معقول",
+							"english": "believable",
+							"transliteration": "ma'ool"
+						},
+						{
+							"arabic": "ما",
+							"english": "not",
+							"transliteration": "ma"
+						},
+						{
+							"arabic": "أعتقدش",
+							"english": "I think",
+							"transliteration": "a'taqidsh"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"unbelievable / impossible",
+						"I don't think so"
+					]
+				},
+				{
+					"arabic": "أعتقد إنه يقدر هو سريع أوي",
+					"arabicTashkeel": "أَعْتَقِد إِنُّه يِقْدَر هُوَّ سَرِيع أَوِي",
+					"english": "I think he can; he's very fast.",
+					"transliteration": "a'taqid innu yi'dar huwwa saree' awi",
+					"wordAlignments": [
+						{
+							"arabic": "أعتقد",
+							"english": "I think",
+							"transliteration": "a'taqid"
+						},
+						{
+							"arabic": "إنه",
+							"english": "that he",
+							"transliteration": "innu"
+						},
+						{
+							"arabic": "يقدر",
+							"english": "can",
+							"transliteration": "yi'dar"
+						},
+						{
+							"arabic": "هو",
+							"english": "he's",
+							"transliteration": "huwwa"
+						},
+						{
+							"arabic": "سريع",
+							"english": "fast",
+							"transliteration": "saree'"
+						},
+						{
+							"arabic": "أوي",
+							"english": "very",
+							"transliteration": "awi"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I think / I believe"
+					]
+				},
+				{
+					"arabic": "مية في المية مستحيل",
+					"arabicTashkeel": "مِيَّة فِي الْمِيَّة مُسْتَحِيل",
+					"english": "100% impossible!",
+					"transliteration": "meyya fi il-meyya mustaheel",
+					"wordAlignments": [
+						{
+							"arabic": "مية",
+							"english": "a hundred",
+							"transliteration": "meyya"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "المية",
+							"english": "the hundred",
+							"transliteration": "il-meyya"
+						},
+						{
+							"arabic": "مستحيل",
+							"english": "impossible",
+							"transliteration": "mustaheel"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"100% / absolutely"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Who believes Ahmed can do it?",
+				"options": [
+					"The learner",
+					"Hoda",
+					"Nobody",
+					"The manager"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Are you sure?",
+			"targetWords": [
+				"maybe / perhaps",
+				"Are you sure? (f)",
+				"Are you sure? (m)",
+				"100% / absolutely"
+			],
+			"lines": [
+				{
+					"arabic": "يمكن يفاجئنا",
+					"arabicTashkeel": "يِمْكِن يْفَاجِئْنَا",
+					"english": "Maybe he'll surprise us.",
+					"transliteration": "yimkin yfaagi'na",
+					"wordAlignments": [
+						{
+							"arabic": "يمكن",
+							"english": "maybe",
+							"transliteration": "yimkin"
+						},
+						{
+							"arabic": "يفاجئنا",
+							"english": "he'll surprise us",
+							"transliteration": "yfaagi'na"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"maybe / perhaps"
+					]
+				},
+				{
+					"arabic": "إنتي متأكدة؟",
+					"arabicTashkeel": "إِنْتِي مِتْأَكِّدَة؟",
+					"english": "Are you sure?",
+					"transliteration": "inti mit'akkida?",
+					"wordAlignments": [
+						{
+							"arabic": "إنتي",
+							"english": "are you",
+							"transliteration": "inti"
+						},
+						{
+							"arabic": "متأكدة؟",
+							"english": "sure (f)",
+							"transliteration": "mit'akkida?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Are you sure? (f)"
+					]
+				},
+				{
+					"arabic": "وانت متأكد إنه مش هيقدر؟",
+					"arabicTashkeel": "وِانْتَ مِتْأَكِّد إِنُّه مِش هَيِقْدَر؟",
+					"english": "And you, are you sure he can't?",
+					"transliteration": "w-inta mit'akkid innu mish hayi'dar?",
+					"wordAlignments": [
+						{
+							"arabic": "وانت",
+							"english": "and are you",
+							"transliteration": "w-inta"
+						},
+						{
+							"arabic": "متأكد",
+							"english": "sure",
+							"transliteration": "mit'akkid"
+						},
+						{
+							"arabic": "إنه",
+							"english": "that he",
+							"transliteration": "innu"
+						},
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "هيقدر؟",
+							"english": "will be able",
+							"transliteration": "hayi'dar?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Are you sure? (m)"
+					]
+				},
+				{
+					"arabic": "يمكن مش مية في المية",
+					"arabicTashkeel": "يِمْكِن مِش مِيَّة فِي الْمِيَّة",
+					"english": "Maybe not 100%.",
+					"transliteration": "yimkin mish meyya fi il-meyya",
+					"wordAlignments": [
+						{
+							"arabic": "يمكن",
+							"english": "maybe",
+							"transliteration": "yimkin"
+						},
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "مية",
+							"english": "a hundred",
+							"transliteration": "meyya"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "المية",
+							"english": "the hundred",
+							"transliteration": "il-meyya"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"maybe / perhaps",
+						"100% / absolutely"
+					]
+				}
+			]
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"certainly / definitely"
+			],
+			"targetWords": [
+				"certainly / definitely"
+			],
+			"prompt": {
+				"arabic": "جاي؟",
+				"arabicTashkeel": "جَايّ؟",
+				"english": "Are you coming?",
+				"transliteration": "gayy?",
+				"wordAlignments": [
+					{
+						"arabic": "جاي؟",
+						"english": "coming",
+						"transliteration": "gayy?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أكيد",
+				"arabicTashkeel": "أَكِيد",
+				"english": "Definitely!",
+				"transliteration": "akeed",
+				"wordAlignments": [
+					{
+						"arabic": "أكيد",
+						"english": "definitely",
+						"transliteration": "akeed"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"possibly / maybe"
+			],
+			"targetWords": [
+				"possibly / maybe"
+			],
+			"prompt": {
+				"arabic": "المحل فاتح؟",
+				"arabicTashkeel": "الْمَحَلّ فَاتِح؟",
+				"english": "Is the shop open?",
+				"transliteration": "il-mahall faatih?",
+				"wordAlignments": [
+					{
+						"arabic": "المحل",
+						"english": "the shop",
+						"transliteration": "il-mahall"
+					},
+					{
+						"arabic": "فاتح؟",
+						"english": "open",
+						"transliteration": "faatih?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ممكن",
+				"arabicTashkeel": "مُمْكِن",
+				"english": "Possibly.",
+				"transliteration": "mumkin",
+				"wordAlignments": [
+					{
+						"arabic": "ممكن",
+						"english": "possibly",
+						"transliteration": "mumkin"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"probably / usually"
+			],
+			"targetWords": [
+				"probably / usually"
+			],
+			"prompt": {
+				"arabic": "هييجي متأخر؟",
+				"arabicTashkeel": "هَيِيجِي مِتْأَخَّر؟",
+				"english": "Will he be late?",
+				"transliteration": "hayeegi mit'akhkhar?",
+				"wordAlignments": [
+					{
+						"arabic": "هييجي",
+						"english": "will he come",
+						"transliteration": "hayeegi"
+					},
+					{
+						"arabic": "متأخر؟",
+						"english": "late",
+						"transliteration": "mit'akhkhar?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "غالبا زي العادة",
+				"arabicTashkeel": "غَالِبًا زَيّ الْعَادَة",
+				"english": "Probably, as usual.",
+				"transliteration": "ghaaliban zayy il-'aada",
+				"wordAlignments": [
+					{
+						"arabic": "غالبا",
+						"english": "probably",
+						"transliteration": "ghaaliban"
+					},
+					{
+						"arabic": "زي",
+						"english": "like",
+						"transliteration": "zayy"
+					},
+					{
+						"arabic": "العادة",
+						"english": "usual",
+						"transliteration": "il-'aada"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"not sure (m)"
+			],
+			"targetWords": [
+				"not sure (m)"
+			],
+			"prompt": {
+				"arabic": "الإجابة صح؟",
+				"arabicTashkeel": "الْإِجَابَة صَحّ؟",
+				"english": "Is the answer right?",
+				"transliteration": "il-igaaba sahh?",
+				"wordAlignments": [
+					{
+						"arabic": "الإجابة",
+						"english": "the answer",
+						"transliteration": "il-igaaba"
+					},
+					{
+						"arabic": "صح؟",
+						"english": "right",
+						"transliteration": "sahh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "مش متأكد",
+				"arabicTashkeel": "مِش مِتْأَكِّد",
+				"english": "I'm not sure.",
+				"transliteration": "mish mit'akkid",
+				"wordAlignments": [
+					{
+						"arabic": "مش",
+						"english": "not",
+						"transliteration": "mish"
+					},
+					{
+						"arabic": "متأكد",
+						"english": "sure",
+						"transliteration": "mit'akkid"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"unbelievable / impossible"
+			],
+			"targetWords": [
+				"unbelievable / impossible"
+			],
+			"prompt": {
+				"arabic": "كسب اليانصيب",
+				"arabicTashkeel": "كِسِب الْيَانَصِيب",
+				"english": "He won the lottery!",
+				"transliteration": "kisib il-yanaseeb",
+				"wordAlignments": [
+					{
+						"arabic": "كسب",
+						"english": "he won",
+						"transliteration": "kisib"
+					},
+					{
+						"arabic": "اليانصيب",
+						"english": "the lottery",
+						"transliteration": "il-yanaseeb"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "مش معقول",
+				"arabicTashkeel": "مِش مَعْقُول",
+				"english": "Unbelievable!",
+				"transliteration": "mish ma'ool",
+				"wordAlignments": [
+					{
+						"arabic": "مش",
+						"english": "not",
+						"transliteration": "mish"
+					},
+					{
+						"arabic": "معقول",
+						"english": "believable",
+						"transliteration": "ma'ool"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I don't think so"
+			],
+			"targetWords": [
+				"I don't think so"
+			],
+			"prompt": {
+				"arabic": "هتمطر؟",
+				"arabicTashkeel": "هَتْمَطَّر؟",
+				"english": "Will it rain?",
+				"transliteration": "hatmattar?",
+				"wordAlignments": [
+					{
+						"arabic": "هتمطر؟",
+						"english": "will it rain",
+						"transliteration": "hatmattar?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ما أعتقدش",
+				"arabicTashkeel": "مَا أَعْتَقِدْش",
+				"english": "I don't think so.",
+				"transliteration": "ma a'taqidsh",
+				"wordAlignments": [
+					{
+						"arabic": "ما",
+						"english": "not",
+						"transliteration": "ma"
+					},
+					{
+						"arabic": "أعتقدش",
+						"english": "I think",
+						"transliteration": "a'taqidsh"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"100% / absolutely"
+			],
+			"targetWords": [
+				"100% / absolutely"
+			],
+			"prompt": {
+				"arabic": "موافق؟",
+				"arabicTashkeel": "مُوَافِق؟",
+				"english": "Do you agree?",
+				"transliteration": "muwaafi'?",
+				"wordAlignments": [
+					{
+						"arabic": "موافق؟",
+						"english": "you agree",
+						"transliteration": "muwaafi'?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "مية في المية",
+				"arabicTashkeel": "مِيَّة فِي الْمِيَّة",
+				"english": "100%!",
+				"transliteration": "meyya fi il-meyya",
+				"wordAlignments": [
+					{
+						"arabic": "مية",
+						"english": "a hundred",
+						"transliteration": "meyya"
+					},
+					{
+						"arabic": "في",
+						"english": "in",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "المية",
+						"english": "the hundred",
+						"transliteration": "il-meyya"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Are you sure? (m)"
+			],
+			"targetWords": [
+				"Are you sure? (m)"
+			],
+			"prompt": {
+				"arabic": "القطر بيطلع الساعة ستة",
+				"arabicTashkeel": "الْقَطْر بِيِطْلَع السَّاعَة سِتَّة",
+				"english": "The train leaves at six.",
+				"transliteration": "il-'atr biyitla' is-saa'a sitta",
+				"wordAlignments": [
+					{
+						"arabic": "القطر",
+						"english": "the train",
+						"transliteration": "il-'atr"
+					},
+					{
+						"arabic": "بيطلع",
+						"english": "leaves",
+						"transliteration": "biyitla'"
+					},
+					{
+						"arabic": "الساعة",
+						"english": "at",
+						"transliteration": "is-saa'a"
+					},
+					{
+						"arabic": "ستة",
+						"english": "six",
+						"transliteration": "sitta"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "إنت متأكد؟",
+				"arabicTashkeel": "إِنْتَ مِتْأَكِّد؟",
+				"english": "Are you sure?",
+				"transliteration": "inta mit'akkid?",
+				"wordAlignments": [
+					{
+						"arabic": "إنت",
+						"english": "are you",
+						"transliteration": "inta"
+					},
+					{
+						"arabic": "متأكد؟",
+						"english": "sure",
+						"transliteration": "mit'akkid?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I think / I believe",
+				"maybe / perhaps"
+			],
+			"targetWords": [
+				"I think / I believe",
+				"maybe / perhaps"
+			],
+			"prompt": {
+				"arabic": "هي في البيت؟",
+				"arabicTashkeel": "هِيَّ فِي الْبِيت؟",
+				"english": "Is she at home?",
+				"transliteration": "hiyya fi il-beet?",
+				"wordAlignments": [
+					{
+						"arabic": "هي",
+						"english": "is she",
+						"transliteration": "hiyya"
+					},
+					{
+						"arabic": "في",
+						"english": "at",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "البيت؟",
+						"english": "home",
+						"transliteration": "il-beet?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أعتقد يمكن",
+				"arabicTashkeel": "أَعْتَقِد يِمْكِن",
+				"english": "I think so. Maybe.",
+				"transliteration": "a'taqid yimkin",
+				"wordAlignments": [
+					{
+						"arabic": "أعتقد",
+						"english": "I think",
+						"transliteration": "a'taqid"
+					},
+					{
+						"arabic": "يمكن",
+						"english": "maybe",
+						"transliteration": "yimkin"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "At the office coffee machine, your coworker Hoda shares some rumours: new manager, a company trip, a pay rise...",
+		"studentRole": "a coworker who doesn't believe everything",
+		"otherRole": "Hoda, a coworker who loves office gossip",
+		"goalEnglish": "React to the rumours and say what you believe.",
+		"missions": [
+			"Say how sure you are about something",
+			"Question something you don't believe"
+		],
+		"targetWords": [
+			"certainly / definitely",
+			"not sure (m)",
+			"I don't think so",
+			"Are you sure? (f)",
+			"probably / usually"
+		]
+	}
+}

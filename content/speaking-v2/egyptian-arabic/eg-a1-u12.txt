@@ -1,0 +1,95 @@
+# eg-a1-u12 At Home (A1)
+@roles a=Mr. Adel (the landlord) ; b=You ; learner=b
+
+@conversation Welcome
+a: Welcome to the house. = house/home
+أَهْلًا / ahlan / welcome | بِيك / beek / to you | فِي / fi / in | الْبِيت / il-beet / the house
+b: The house is nice. How many rooms are there? = house/home; room
+الْبِيت / il-beet / the house | حِلْو / hilw / nice | فِيه / fih / there is | كَام / kaam / how many | أُوضَة؟ / ooda? / room
+a: Three rooms: two bedrooms and a dining room. = room; bedroom; dining room
+تَلَات / talat / three | أُوَض / uwad / rooms | أُوضْتِين / odteen / two rooms | نُوم / noom / sleep | وِأُوضَة / w-ooda / and a room | سُفْرَة / sufra / dining
+b: Where's the bedroom? = bedroom
+فِين / feen / where | أُوضَة / oodit / room of | النُّوم؟ / in-noom? / sleep
+?: How many bedrooms are there? | One | *Two | Three | Four
+
+@conversation Kitchen and bathroom
+a: This is the living room. = living room
+دِي / di / this | أُوضَة / oodit / room of | الْقَعْدَة / il-'a'da / sitting
+b: And the kitchen? = kitchen
+وِالْمَطْبَخ؟ / wil-matbakh? / and the kitchen
+a: The kitchen is here, next to the bathroom. = kitchen; bathroom
+الْمَطْبَخ / il-matbakh / the kitchen | هِنَا / hina / here | جَنْب / gamb / next to | الْحَمَّام / il-hammaam / the bathroom
+b: Is there a bed in the bedroom? = bed; bedroom
+فِيه / fih / is there | سِرِير / sireer / bed | فِي / fi / in | أُوضَة / oodit / room of | النُّوم؟ / in-noom? / sleep
+a: Yes, a big bed. = bed
+أَيْوَه / aywa / yes | سِرِير / sireer / bed | كْبِير / kbeer / big
+?: Where is the kitchen? | Next to the bedroom | *Next to the bathroom | Upstairs | Next to the door
+
+@conversation Furniture
+b: There's no chair in the living room. = chair; living room
+مَفِيش / mafeesh / there isn't | كُرْسِي / kursi / chair | فِي / fi / in | أُوضَة / oodit / room of | الْقَعْدَة / il-'a'da / sitting
+a: There's a sofa and a table. = sofa; table
+فِيه / fih / there is | كَنَبَة / kanaba / sofa | وِتَرَابِيزَة / w-tarabeeza / and a table
+b: And the window is big. = window
+وِالشِّبَّاك / wish-shibbaak / and the window | كْبِير / kbeer / big
+a: Yes, the window is lovely. = window
+أَيْوَه / aywa / yes | الشِّبَّاك / ish-shibbaak / the window | حِلْو / hilw / nice
+?: What is in the living room? | A bed and a chair | *A sofa and a table | Only chairs | Nothing
+
+@conversation The key
+b: Where's the key to the door? = door
+فِين / feen / where | مُفْتَاح / muftaah / key | الْبَاب؟ / il-baab? / the door
+a: Here it is. Lock the door well. = door
+أَهُو / ahu / here it is | اِقْفِل / i'fil / lock | الْبَاب / il-baab / the door | كُوَيِّس / kuwayyis / well
+b: Sure. Thank you! =
+حَاضِر / haadir / sure | شُكْرًا / shukran / thanks
+
+@exchange
+>: Where is the kitchen? = kitchen
+فِين / feen / where | الْمَطْبَخ؟ / il-matbakh? / the kitchen
+<: The kitchen is here. = kitchen
+الْمَطْبَخ / il-matbakh / the kitchen | هِنَا / hina / here
+
+@exchange
+>: How many rooms are in the house? = house/home; room
+الْبِيت / il-beet / the house | فِيه / fih / there is | كَام / kaam / how many | أُوضَة؟ / ooda? / room
+<: Four rooms. = room
+أَرْبَع / arba' / four | أُوَض / uwad / rooms
+
+@exchange
+>: Where's the bathroom? = bathroom
+فِين / feen / where | الْحَمَّام؟ / il-hammaam? / the bathroom
+<: Next to the bedroom. = bedroom
+جَنْب / gamb / next to | أُوضَة / oodit / room of | النُّوم / in-noom / sleep
+
+@exchange
+>: Where do you eat? =
+بِتَاكْلُوا / bitakluu / you eat | فِين؟ / feen? / where
+<: In the dining room. = dining room
+فِي / fi / in | أُوضَة / oodit / room of | السُّفْرَة / is-sufra / dining
+
+@exchange
+>: Where's the TV? =
+التِّلِفِزْيُون / it-tilifizyoon / the TV | فِين؟ / feen? / where
+<: In the living room. = living room
+فِي / fi / in | أُوضَة / oodit / room of | الْقَعْدَة / il-'a'da / sitting
+
+@exchange
+>: Do you want a chair? = chair
+عَايِز / 'aayiz / you want | كُرْسِي؟ / kursi? / chair
+<: No, I'll sit on the sofa. = sofa
+لَأ / la' / no | هَقْعُد / ha'ud / I'll sit | عَلَى / 'ala / on | الْكَنَبَة / il-kanaba / the sofa
+
+@exchange
+>: Open the window, please. = window
+اِفْتَح / iftah / open | الشِّبَّاك / ish-shibbaak / the window | لَوْ / law / if | سَمَحْت / samaht / you allow
+<: And the door? = door
+وِالْبَاب؟ / wil-baab? / and the door
+
+@roleplay
+situation: You're viewing an apartment for rent in Maadi. The landlord, Mr. Adel, is showing you around.
+studentRole: someone looking for an apartment
+otherRole: Mr. Adel, the landlord
+goalEnglish: Find out about the rooms in the apartment.
+missions: Ask how many rooms there are ; Ask where a room is (the kitchen, the bathroom...)
+targetWords: room ; kitchen ; bathroom ; bedroom ; house/home

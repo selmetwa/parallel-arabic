@@ -1,0 +1,100 @@
+# base-a1-u14 At School (A1)
+@roles a=Zeina (a new classmate) ; b=You ; learner=b
+
+@conversation First day
+a: Is this your school? = school
+هاي / hay / this | مَدْرَسْتَك؟ / madrastak? / your school
+b: Yes. This is the classroom. = classroom
+إي / ee / yes | هاد / haad / this is | الصَّفّ / is-saff / the classroom
+a: Who's the teacher? A man or a woman? = teacher (male); teacher (female)
+مين / min / who | الأُسْتاذ؟ / il-ustaz? / the teacher (m) | وَلّا / walla / or | الأُسْتاذِة؟ / il-ustaze? / the teacher (f)
+b: The teacher is Ms Rana. = teacher (female)
+الأُسْتاذِة / il-ustaze / the teacher (f) | رَنا / rana / Rana
+?: Who is the teacher? | Mr Karim | *Ms Rana | Zeina | Nobody
+
+@conversation Classmates
+a: Is he a student here too? = student (male)
+هُوِّ / huwwe / he | طالِب / talib / a student | هون / hon / here | كَمان؟ / kaman? / too
+b: Yes, and she's a student too. = student (female)
+إي / ee / yes | وْهِيِّ / w-hiyye / and she | طالْبِة / talbe / a student | كَمان / kaman / too
+a: I forgot my book! = book
+نْسيت / nsit / I forgot | كْتابي / ktabi / my book
+b: Take my book. I have a notebook. = book; notebook
+خِدي / khidi / take | كْتابي / ktabi / my book | عِنْدي / 'indi / I have | دَفْتَر / daftar / a notebook
+?: What did Zeina forget? | Her pen | Her bag | *Her book | Her notebook
+
+@conversation Studies
+a: Do you have a pen? My bag is empty! = pen/pencil; bag
+مَعَك / ma'ak / do you have | قَلَم؟ / 'alam? / a pen | شَنْطْتي / shanti / my bag | فاضْيِة / fadye / empty
+b: Here's a pen. I go to school every day with a full bag! = pen/pencil; I go to school; bag
+تْفَضَّلي / tfaddali / here's | قَلَم / 'alam / a pen | أَنا / ana / I | بْروح / bruh / go | عالْمَدْرَسِة / 'al-madrase / to school | كِلّ / kill / every | يوم / yom / day | بِشَنْطَة / bi-shanta / with a bag | مَلْيانِة / malyane / full
+a: Ha! What do you study? = What do you study? (m)
+ها / ha / ha | شو / shu / what | بْتِدْرُس؟ / btidrus? / do you study
+b: I go to school to learn languages. = I go to school
+أَنا / ana / I | بْروح / bruh / go | عالْمَدْرَسِة / 'al-madrase / to school | لَأَتْعَلَّم / la-at'allam / to learn | لُغات / lughat / languages
+?: What is in Zeina's bag? | Books | *Nothing | Pens | Food
+
+@conversation Arabic class
+b: I study Arabic. Where's the classroom? = I study Arabic; Where is the classroom?
+أَنا / ana / I | بِدْرُس / bidrus / study | عَرَبي / 'arabi / Arabic | وين / wen / where | الصَّفّ؟ / is-saff? / the classroom
+a: Where's the classroom? Upstairs, on the right. = Where is the classroom?
+وين / wen / where | الصَّفّ؟ / is-saff? / the classroom | فوق / fo' / upstairs | عاليَمين / 'al-yamin / on the right
+b: Let's go! I study Arabic with you then. = I study Arabic
+يَلّا / yalla / let's go | أَنا / ana / I | بِدْرُس / bidrus / study | عَرَبي / 'arabi / Arabic | مَعِك / ma'ik / with you
+?: Where is the classroom? | Downstairs | *Upstairs, on the right | Outside | Next door
+
+@exchange
+>: Where are you going? =
+لَوين / la-wen / where | رايِح؟ / rayih? / going
+<: To school. = school
+عالْمَدْرَسِة / 'al-madrase / to school
+
+@exchange
+>: Where are the students? =
+وين / wen / where | الطُّلّاب؟ / it-tullab? / the students
+<: In the classroom. = classroom
+بِالصَّفّ / bis-saff / in the classroom
+
+@exchange
+>: Who's that man? =
+مين / min / who | هَداك / hadaak / that | الرَّجّال؟ / ir-rijjal? / man
+<: The teacher. = teacher (male)
+الأُسْتاذ / il-ustaz / the teacher (m)
+
+@exchange
+>: Is Sara a teacher? = teacher (female)
+سارَة / sara / Sara | أُسْتاذِة؟ / ustaze? / a teacher (f)
+<: No, she's a student. = student (female)
+لأ / la' / no | هِيِّ / hiyye / she | طالْبِة / talbe / a student
+
+@exchange
+>: What do you write in? =
+بْشو / b-shu / in what | بْتِكْتُب؟ / btiktub? / do you write
+<: In my notebook. = notebook
+بِدَفْتَري / bi-daftari / in my notebook
+
+@exchange
+>: Write your name. =
+اُكْتُب / uktub / write | اِسْمَك / ismak / your name
+<: I don't have a pen. = pen/pencil
+ما / ma / not | مَعي / ma'i / I have | قَلَم / 'alam / a pen
+
+@exchange
+>: What do you study? = What do you study? (m)
+شو / shu / what | بْتِدْرُس؟ / btidrus? / do you study
+<: I study Arabic. = I study Arabic
+أَنا / ana / I | بِدْرُس / bidrus / study | عَرَبي / 'arabi / Arabic
+
+@exchange
+>: I'm lost. =
+أَنا / ana / I | ضايِع / da'i' / lost
+<: Where is the classroom? = Where is the classroom?
+وين / wen / where | الصَّفّ؟ / is-saff? / the classroom
+
+@roleplay
+situation: It's your first day at an Arabic language school in Amman. You meet a new classmate in the corridor.
+studentRole: a new student
+otherRole: Zeina, another new student
+goalEnglish: Talk about school, what you study, and find your classroom.
+missions: Say what you study ; Ask where the classroom is
+targetWords: school ; teacher (female) ; book ; I study Arabic ; Where is the classroom?

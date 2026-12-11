@@ -1,0 +1,1207 @@
+{
+	"roles": {
+		"a": "Elie (a hotel receptionist)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Checking in",
+			"targetWords": [
+				"I want to book a room.",
+				"For how many people?",
+				"Double room",
+				"Single room"
+			],
+			"lines": [
+				{
+					"arabic": "مسا الخير أهلا بالفندق",
+					"arabicTashkeel": "مَسا الْخَيْر أَهْلاً بِالْفُنْدُق",
+					"english": "Good evening, welcome to the hotel!",
+					"transliteration": "masa il-kheir ahlan bil-fundu'",
+					"wordAlignments": [
+						{
+							"arabic": "مسا الخير",
+							"english": "good evening",
+							"transliteration": "masa il-kheir"
+						},
+						{
+							"arabic": "أهلا",
+							"english": "welcome",
+							"transliteration": "ahlan"
+						},
+						{
+							"arabic": "بالفندق",
+							"english": "to the hotel",
+							"transliteration": "bil-fundu'"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "مسا النور بدي احجز غرفة",
+					"arabicTashkeel": "مَسا النّور بِدّي اِحْجُز غُرْفِة",
+					"english": "Good evening. I want to book a room.",
+					"transliteration": "masa in-nur biddi ihjuz ghurfe",
+					"wordAlignments": [
+						{
+							"arabic": "مسا النور",
+							"english": "good evening",
+							"transliteration": "masa in-nur"
+						},
+						{
+							"arabic": "بدي",
+							"english": "I want",
+							"transliteration": "biddi"
+						},
+						{
+							"arabic": "احجز",
+							"english": "to book",
+							"transliteration": "ihjuz"
+						},
+						{
+							"arabic": "غرفة",
+							"english": "a room",
+							"transliteration": "ghurfe"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I want to book a room."
+					]
+				},
+				{
+					"arabic": "لكم شخص؟",
+					"arabicTashkeel": "لَكَم شَخْص؟",
+					"english": "For how many people?",
+					"transliteration": "la-kam shakhs?",
+					"wordAlignments": [
+						{
+							"arabic": "لكم",
+							"english": "for how many",
+							"transliteration": "la-kam"
+						},
+						{
+							"arabic": "شخص؟",
+							"english": "people",
+							"transliteration": "shakhs?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"For how many people?"
+					]
+				},
+				{
+					"arabic": "تنين غرفة مزدوجة من فضلك",
+					"arabicTashkeel": "تْنَيْن غُرْفِة مُزْدَوَجَة مِن فَضْلَك",
+					"english": "Two. A double room, please.",
+					"transliteration": "tnein ghurfe muzdawaje min fadlak",
+					"wordAlignments": [
+						{
+							"arabic": "تنين",
+							"english": "two",
+							"transliteration": "tnein"
+						},
+						{
+							"arabic": "غرفة",
+							"english": "a room",
+							"transliteration": "ghurfe"
+						},
+						{
+							"arabic": "مزدوجة",
+							"english": "double",
+							"transliteration": "muzdawaje"
+						},
+						{
+							"arabic": "من فضلك",
+							"english": "please",
+							"transliteration": "min fadlak"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Double room"
+					]
+				},
+				{
+					"arabic": "بس في غرفة مفردة آسف",
+					"arabicTashkeel": "بَسّ في غُرْفِة مُفْرَدَة آسِف",
+					"english": "Only a single room is left, sorry.",
+					"transliteration": "bass fi ghurfe mufrade asif",
+					"wordAlignments": [
+						{
+							"arabic": "بس",
+							"english": "only",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "في",
+							"english": "there is",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "غرفة",
+							"english": "a room",
+							"transliteration": "ghurfe"
+						},
+						{
+							"arabic": "مفردة",
+							"english": "single",
+							"transliteration": "mufrade"
+						},
+						{
+							"arabic": "آسف",
+							"english": "sorry",
+							"transliteration": "asif"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Single room"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What kind of room is left?",
+				"options": [
+					"A double room",
+					"A single room",
+					"A suite",
+					"Nothing"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Details",
+			"targetWords": [
+				"Single room",
+				"With breakfast?",
+				"I want to see the room.",
+				"Is there Wi-Fi?",
+				"It's not working."
+			],
+			"lines": [
+				{
+					"arabic": "تنين بغرفة مفردة؟ ماشي مع فطور؟",
+					"arabicTashkeel": "تْنَيْن بِغُرْفِة مُفْرَدَة؟ ماشي مَعَ فْطور؟",
+					"english": "Two in a single room? Fine. With breakfast?",
+					"transliteration": "tnein bi-ghurfe mufrade? mashi ma' ftur?",
+					"wordAlignments": [
+						{
+							"arabic": "تنين",
+							"english": "two",
+							"transliteration": "tnein"
+						},
+						{
+							"arabic": "بغرفة",
+							"english": "in a room",
+							"transliteration": "bi-ghurfe"
+						},
+						{
+							"arabic": "مفردة؟",
+							"english": "single",
+							"transliteration": "mufrade?"
+						},
+						{
+							"arabic": "ماشي",
+							"english": "fine",
+							"transliteration": "mashi"
+						},
+						{
+							"arabic": "مع",
+							"english": "with",
+							"transliteration": "ma'"
+						},
+						{
+							"arabic": "فطور؟",
+							"english": "breakfast",
+							"transliteration": "ftur?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Single room",
+						"With breakfast?"
+					]
+				},
+				{
+					"arabic": "إي مع فطور من سبعة لعشرة",
+					"arabicTashkeel": "إي مَعَ فْطور مِن سَبْعَة لَعَشْرَة",
+					"english": "Yes, with breakfast, from seven to ten.",
+					"transliteration": "ee ma' ftur min sab'a la-'ashra",
+					"wordAlignments": [
+						{
+							"arabic": "إي",
+							"english": "yes",
+							"transliteration": "ee"
+						},
+						{
+							"arabic": "مع",
+							"english": "with",
+							"transliteration": "ma'"
+						},
+						{
+							"arabic": "فطور",
+							"english": "breakfast",
+							"transliteration": "ftur"
+						},
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "سبعة",
+							"english": "seven",
+							"transliteration": "sab'a"
+						},
+						{
+							"arabic": "لعشرة",
+							"english": "to ten",
+							"transliteration": "la-'ashra"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"With breakfast?"
+					]
+				},
+				{
+					"arabic": "بدي شوف الغرفة أول في واي فاي؟",
+					"arabicTashkeel": "بِدّي شوف الْغُرْفِة أَوَّل في واي فاي؟",
+					"english": "I want to see the room first. Is there Wi-Fi?",
+					"transliteration": "biddi shuf il-ghurfe awwal fi wai fai?",
+					"wordAlignments": [
+						{
+							"arabic": "بدي",
+							"english": "I want",
+							"transliteration": "biddi"
+						},
+						{
+							"arabic": "شوف",
+							"english": "to see",
+							"transliteration": "shuf"
+						},
+						{
+							"arabic": "الغرفة",
+							"english": "the room",
+							"transliteration": "il-ghurfe"
+						},
+						{
+							"arabic": "أول",
+							"english": "first",
+							"transliteration": "awwal"
+						},
+						{
+							"arabic": "في",
+							"english": "is there",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "واي فاي؟",
+							"english": "Wi-Fi",
+							"transliteration": "wai fai?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I want to see the room.",
+						"Is there Wi-Fi?"
+					]
+				},
+				{
+					"arabic": "في واي فاي بس ما عم يشتغل بالغرف الليلة",
+					"arabicTashkeel": "في واي فاي بَسّ ما عَمْ يِشْتِغِل بِالْغُرَف اللَّيْلِة",
+					"english": "There's Wi-Fi, but it's not working in the rooms tonight.",
+					"transliteration": "fi wai fai bass ma 'am yishtighil bil-ghuraf il-leile",
+					"wordAlignments": [
+						{
+							"arabic": "في",
+							"english": "there's",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "واي فاي",
+							"english": "Wi-Fi",
+							"transliteration": "wai fai"
+						},
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "ما",
+							"english": "not",
+							"transliteration": "ma"
+						},
+						{
+							"arabic": "عم",
+							"english": "is",
+							"transliteration": "'am"
+						},
+						{
+							"arabic": "يشتغل",
+							"english": "working",
+							"transliteration": "yishtighil"
+						},
+						{
+							"arabic": "بالغرف",
+							"english": "in the rooms",
+							"transliteration": "bil-ghuraf"
+						},
+						{
+							"arabic": "الليلة",
+							"english": "tonight",
+							"transliteration": "il-leile"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Is there Wi-Fi?",
+						"It's not working."
+					]
+				},
+				{
+					"arabic": "ما عم يشتغل؟ هيدي مشكلة",
+					"arabicTashkeel": "ما عَمْ يِشْتِغِل؟ هَيْدي مُشْكْلِة",
+					"english": "It's not working? That's a problem!",
+					"transliteration": "ma 'am yishtighil? haydi mushkle",
+					"wordAlignments": [
+						{
+							"arabic": "ما",
+							"english": "not",
+							"transliteration": "ma"
+						},
+						{
+							"arabic": "عم",
+							"english": "is",
+							"transliteration": "'am"
+						},
+						{
+							"arabic": "يشتغل؟",
+							"english": "working",
+							"transliteration": "yishtighil?"
+						},
+						{
+							"arabic": "هيدي",
+							"english": "that's",
+							"transliteration": "haydi"
+						},
+						{
+							"arabic": "مشكلة",
+							"english": "a problem",
+							"transliteration": "mushkle"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"It's not working."
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What time is breakfast?",
+				"options": [
+					"Six to nine",
+					"Seven to ten",
+					"Eight to eleven",
+					"All day"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Problems",
+			"targetWords": [
+				"The price",
+				"Very expensive",
+				"Can I get some help?",
+				"The bathroom isn't clean."
+			],
+			"lines": [
+				{
+					"arabic": "والسعر؟",
+					"arabicTashkeel": "وِالسِّعِر؟",
+					"english": "And the price?",
+					"transliteration": "wis-si'ir?",
+					"wordAlignments": [
+						{
+							"arabic": "والسعر؟",
+							"english": "and the price",
+							"transliteration": "wis-si'ir?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"The price"
+					]
+				},
+				{
+					"arabic": "السعر مية وخمسين دولار بالليلة",
+					"arabicTashkeel": "السِّعِر مِيِّة وْخَمْسين دولار بِاللَّيْلِة",
+					"english": "The price is 150 dollars a night.",
+					"transliteration": "is-si'ir miyye w-khamsin dolar bil-leile",
+					"wordAlignments": [
+						{
+							"arabic": "السعر",
+							"english": "the price",
+							"transliteration": "is-si'ir"
+						},
+						{
+							"arabic": "مية",
+							"english": "a hundred",
+							"transliteration": "miyye"
+						},
+						{
+							"arabic": "وخمسين",
+							"english": "and fifty",
+							"transliteration": "w-khamsin"
+						},
+						{
+							"arabic": "دولار",
+							"english": "dollars",
+							"transliteration": "dolar"
+						},
+						{
+							"arabic": "بالليلة",
+							"english": "a night",
+							"transliteration": "bil-leile"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"The price"
+					]
+				},
+				{
+					"arabic": "كتير غالي لغرفة مفردة",
+					"arabicTashkeel": "كْتير غالي لَغُرْفِة مُفْرَدَة",
+					"english": "Very expensive for a single room!",
+					"transliteration": "ktir ghali la-ghurfe mufrade",
+					"wordAlignments": [
+						{
+							"arabic": "كتير",
+							"english": "very",
+							"transliteration": "ktir"
+						},
+						{
+							"arabic": "غالي",
+							"english": "expensive",
+							"transliteration": "ghali"
+						},
+						{
+							"arabic": "لغرفة",
+							"english": "for a room",
+							"transliteration": "la-ghurfe"
+						},
+						{
+							"arabic": "مفردة",
+							"english": "single",
+							"transliteration": "mufrade"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Very expensive"
+					]
+				},
+				{
+					"arabic": "بعطيك خصم",
+					"arabicTashkeel": "بَعْطيك خَصِم",
+					"english": "I'll give you a discount.",
+					"transliteration": "ba'tik khasim",
+					"wordAlignments": [
+						{
+							"arabic": "بعطيك",
+							"english": "I'll give you",
+							"transliteration": "ba'tik"
+						},
+						{
+							"arabic": "خصم",
+							"english": "a discount",
+							"transliteration": "khasim"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "ألو ممكن مساعدة؟ الحمام مش نضيف",
+					"arabicTashkeel": "أَلو مُمْكِن مُساعَدِة؟ الْحَمّام مِش نْضيف",
+					"english": "(Later) Hello, can I get some help? The bathroom isn't clean.",
+					"transliteration": "alo mumkin musa'ade? il-hammam mish ndif",
+					"wordAlignments": [
+						{
+							"arabic": "ألو",
+							"english": "hello",
+							"transliteration": "alo"
+						},
+						{
+							"arabic": "ممكن",
+							"english": "can I get",
+							"transliteration": "mumkin"
+						},
+						{
+							"arabic": "مساعدة؟",
+							"english": "some help",
+							"transliteration": "musa'ade?"
+						},
+						{
+							"arabic": "الحمام",
+							"english": "the bathroom",
+							"transliteration": "il-hammam"
+						},
+						{
+							"arabic": "مش",
+							"english": "isn't",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "نضيف",
+							"english": "clean",
+							"transliteration": "ndif"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Can I get some help?",
+						"The bathroom isn't clean."
+					]
+				},
+				{
+					"arabic": "آسف حدا جايي هلق",
+					"arabicTashkeel": "آسِف حَدا جايي هَلَّق",
+					"english": "Sorry! Someone's coming now.",
+					"transliteration": "asif hada jayi halla'",
+					"wordAlignments": [
+						{
+							"arabic": "آسف",
+							"english": "sorry",
+							"transliteration": "asif"
+						},
+						{
+							"arabic": "حدا",
+							"english": "someone",
+							"transliteration": "hada"
+						},
+						{
+							"arabic": "جايي",
+							"english": "is coming",
+							"transliteration": "jayi"
+						},
+						{
+							"arabic": "هلق",
+							"english": "now",
+							"transliteration": "halla'"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				}
+			],
+			"comprehension": {
+				"question": "How much is the room per night?",
+				"options": [
+					"100 dollars",
+					"150 dollars",
+					"200 dollars",
+					"50 dollars"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Leaving",
+			"targetWords": [
+				"I want to check out.",
+				"Room key"
+			],
+			"lines": [
+				{
+					"arabic": "صباح الخير بدي اعمل تشيك أوت",
+					"arabicTashkeel": "صَباح الْخَيْر بِدّي اِعْمِل تْشيك أوت",
+					"english": "Good morning. I want to check out.",
+					"transliteration": "sabah il-kheir biddi i'mil check out",
+					"wordAlignments": [
+						{
+							"arabic": "صباح الخير",
+							"english": "good morning",
+							"transliteration": "sabah il-kheir"
+						},
+						{
+							"arabic": "بدي",
+							"english": "I want",
+							"transliteration": "biddi"
+						},
+						{
+							"arabic": "اعمل",
+							"english": "to do",
+							"transliteration": "i'mil"
+						},
+						{
+							"arabic": "تشيك أوت",
+							"english": "check out",
+							"transliteration": "check out"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I want to check out."
+					]
+				},
+				{
+					"arabic": "أكيد مفتاح الغرفة من فضلك",
+					"arabicTashkeel": "أَكيد مِفْتاح الْغُرْفِة مِن فَضْلَك",
+					"english": "Of course. The room key, please.",
+					"transliteration": "akid miftah il-ghurfe min fadlak",
+					"wordAlignments": [
+						{
+							"arabic": "أكيد",
+							"english": "of course",
+							"transliteration": "akid"
+						},
+						{
+							"arabic": "مفتاح",
+							"english": "the key of",
+							"transliteration": "miftah"
+						},
+						{
+							"arabic": "الغرفة",
+							"english": "the room",
+							"transliteration": "il-ghurfe"
+						},
+						{
+							"arabic": "من فضلك",
+							"english": "please",
+							"transliteration": "min fadlak"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Room key"
+					]
+				},
+				{
+					"arabic": "تفضل مفتاح الغرفة شكرا على كل شي",
+					"arabicTashkeel": "تْفَضَّل مِفْتاح الْغُرْفِة شُكْراً عَلى كِلّ شي",
+					"english": "Here's the room key. Thank you for everything.",
+					"transliteration": "tfaddal miftah il-ghurfe shukran 'ala kill shi",
+					"wordAlignments": [
+						{
+							"arabic": "تفضل",
+							"english": "here's",
+							"transliteration": "tfaddal"
+						},
+						{
+							"arabic": "مفتاح",
+							"english": "the key of",
+							"transliteration": "miftah"
+						},
+						{
+							"arabic": "الغرفة",
+							"english": "the room",
+							"transliteration": "il-ghurfe"
+						},
+						{
+							"arabic": "شكرا",
+							"english": "thank you",
+							"transliteration": "shukran"
+						},
+						{
+							"arabic": "على",
+							"english": "for",
+							"transliteration": "'ala"
+						},
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kill"
+						},
+						{
+							"arabic": "شي",
+							"english": "thing",
+							"transliteration": "shi"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Room key"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does the receptionist ask for at check-out?",
+				"options": [
+					"The passport",
+					"The room key",
+					"The payment",
+					"A review"
+				],
+				"correctIndex": 1
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"I want to book a room."
+			],
+			"targetWords": [
+				"I want to book a room."
+			],
+			"prompt": {
+				"arabic": "مرحبا كيف فيني ساعدك؟",
+				"arabicTashkeel": "مَرْحَبا كيف فيني ساعْدَك؟",
+				"english": "Hello, how can I help you?",
+				"transliteration": "marhaba kif fini sa'dak?",
+				"wordAlignments": [
+					{
+						"arabic": "مرحبا",
+						"english": "hello",
+						"transliteration": "marhaba"
+					},
+					{
+						"arabic": "كيف",
+						"english": "how",
+						"transliteration": "kif"
+					},
+					{
+						"arabic": "فيني",
+						"english": "can I",
+						"transliteration": "fini"
+					},
+					{
+						"arabic": "ساعدك؟",
+						"english": "help you",
+						"transliteration": "sa'dak?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بدي احجز غرفة",
+				"arabicTashkeel": "بِدّي اِحْجُز غُرْفِة",
+				"english": "I want to book a room.",
+				"transliteration": "biddi ihjuz ghurfe",
+				"wordAlignments": [
+					{
+						"arabic": "بدي",
+						"english": "I want",
+						"transliteration": "biddi"
+					},
+					{
+						"arabic": "احجز",
+						"english": "to book",
+						"transliteration": "ihjuz"
+					},
+					{
+						"arabic": "غرفة",
+						"english": "a room",
+						"transliteration": "ghurfe"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"For how many people?"
+			],
+			"targetWords": [
+				"For how many people?"
+			],
+			"prompt": {
+				"arabic": "بدي طاولة من فضلك",
+				"arabicTashkeel": "بِدّي طاوْلِة مِن فَضْلَك",
+				"english": "I'd like a table, please.",
+				"transliteration": "biddi tawle min fadlak",
+				"wordAlignments": [
+					{
+						"arabic": "بدي",
+						"english": "I'd like",
+						"transliteration": "biddi"
+					},
+					{
+						"arabic": "طاولة",
+						"english": "a table",
+						"transliteration": "tawle"
+					},
+					{
+						"arabic": "من فضلك",
+						"english": "please",
+						"transliteration": "min fadlak"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لكم شخص؟",
+				"arabicTashkeel": "لَكَم شَخْص؟",
+				"english": "For how many people?",
+				"transliteration": "la-kam shakhs?",
+				"wordAlignments": [
+					{
+						"arabic": "لكم",
+						"english": "for how many",
+						"transliteration": "la-kam"
+					},
+					{
+						"arabic": "شخص؟",
+						"english": "people",
+						"transliteration": "shakhs?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Single room"
+			],
+			"targetWords": [
+				"Single room"
+			],
+			"prompt": {
+				"arabic": "مسافر لحالك؟",
+				"arabicTashkeel": "مْسافِر لَحالَك؟",
+				"english": "Are you travelling alone?",
+				"transliteration": "msafir lahalak?",
+				"wordAlignments": [
+					{
+						"arabic": "مسافر",
+						"english": "are you travelling",
+						"transliteration": "msafir"
+					},
+					{
+						"arabic": "لحالك؟",
+						"english": "alone",
+						"transliteration": "lahalak?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "إي غرفة مفردة",
+				"arabicTashkeel": "إي غُرْفِة مُفْرَدَة",
+				"english": "Yes, a single room.",
+				"transliteration": "ee ghurfe mufrade",
+				"wordAlignments": [
+					{
+						"arabic": "إي",
+						"english": "yes",
+						"transliteration": "ee"
+					},
+					{
+						"arabic": "غرفة",
+						"english": "a room",
+						"transliteration": "ghurfe"
+					},
+					{
+						"arabic": "مفردة",
+						"english": "single",
+						"transliteration": "mufrade"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"With breakfast?"
+			],
+			"targetWords": [
+				"With breakfast?"
+			],
+			"prompt": {
+				"arabic": "الغرفة بمية دولار",
+				"arabicTashkeel": "الْغُرْفِة بِمِيِّة دولار",
+				"english": "The room is 100 dollars.",
+				"transliteration": "il-ghurfe bi-miyye dolar",
+				"wordAlignments": [
+					{
+						"arabic": "الغرفة",
+						"english": "the room",
+						"transliteration": "il-ghurfe"
+					},
+					{
+						"arabic": "بمية",
+						"english": "a hundred",
+						"transliteration": "bi-miyye"
+					},
+					{
+						"arabic": "دولار",
+						"english": "dollars",
+						"transliteration": "dolar"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "مع فطور؟",
+				"arabicTashkeel": "مَعَ فْطور؟",
+				"english": "With breakfast?",
+				"transliteration": "ma' ftur?",
+				"wordAlignments": [
+					{
+						"arabic": "مع",
+						"english": "with",
+						"transliteration": "ma'"
+					},
+					{
+						"arabic": "فطور؟",
+						"english": "breakfast",
+						"transliteration": "ftur?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"It's not working."
+			],
+			"targetWords": [
+				"It's not working."
+			],
+			"prompt": {
+				"arabic": "التلفزيون بغرفتي",
+				"arabicTashkeel": "التِّلِفِزْيون بِغُرْفْتي",
+				"english": "The TV in my room...",
+				"transliteration": "it-tilifizyon bi-ghurfti",
+				"wordAlignments": [
+					{
+						"arabic": "التلفزيون",
+						"english": "the TV",
+						"transliteration": "it-tilifizyon"
+					},
+					{
+						"arabic": "بغرفتي",
+						"english": "in my room",
+						"transliteration": "bi-ghurfti"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ما عم يشتغل؟",
+				"arabicTashkeel": "ما عَمْ يِشْتِغِل؟",
+				"english": "It's not working?",
+				"transliteration": "ma 'am yishtighil?",
+				"wordAlignments": [
+					{
+						"arabic": "ما",
+						"english": "not",
+						"transliteration": "ma"
+					},
+					{
+						"arabic": "عم",
+						"english": "is",
+						"transliteration": "'am"
+					},
+					{
+						"arabic": "يشتغل؟",
+						"english": "working",
+						"transliteration": "yishtighil?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Very expensive"
+			],
+			"targetWords": [
+				"Very expensive"
+			],
+			"prompt": {
+				"arabic": "هالفندق بتلات مية دولار بالليلة",
+				"arabicTashkeel": "هالْفُنْدُق بِتْلات مِيِّة دولار بِاللَّيْلِة",
+				"english": "This hotel is 300 dollars a night.",
+				"transliteration": "hal-fundu' bi-tlat miyye dolar bil-leile",
+				"wordAlignments": [
+					{
+						"arabic": "هالفندق",
+						"english": "this hotel",
+						"transliteration": "hal-fundu'"
+					},
+					{
+						"arabic": "بتلات",
+						"english": "three",
+						"transliteration": "bi-tlat"
+					},
+					{
+						"arabic": "مية",
+						"english": "hundred",
+						"transliteration": "miyye"
+					},
+					{
+						"arabic": "دولار",
+						"english": "dollars",
+						"transliteration": "dolar"
+					},
+					{
+						"arabic": "بالليلة",
+						"english": "a night",
+						"transliteration": "bil-leile"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "كتير غالي",
+				"arabicTashkeel": "كْتير غالي",
+				"english": "Very expensive!",
+				"transliteration": "ktir ghali",
+				"wordAlignments": [
+					{
+						"arabic": "كتير",
+						"english": "very",
+						"transliteration": "ktir"
+					},
+					{
+						"arabic": "غالي",
+						"english": "expensive",
+						"transliteration": "ghali"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"The bathroom isn't clean."
+			],
+			"targetWords": [
+				"The bathroom isn't clean."
+			],
+			"prompt": {
+				"arabic": "كل شي منيح بالغرفة؟",
+				"arabicTashkeel": "كِلّ شي مْنيح بِالْغُرْفِة؟",
+				"english": "Is everything OK with the room?",
+				"transliteration": "kill shi mnih bil-ghurfe?",
+				"wordAlignments": [
+					{
+						"arabic": "كل",
+						"english": "every",
+						"transliteration": "kill"
+					},
+					{
+						"arabic": "شي",
+						"english": "thing",
+						"transliteration": "shi"
+					},
+					{
+						"arabic": "منيح",
+						"english": "OK",
+						"transliteration": "mnih"
+					},
+					{
+						"arabic": "بالغرفة؟",
+						"english": "with the room",
+						"transliteration": "bil-ghurfe?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ الحمام مش نضيف",
+				"arabicTashkeel": "لأ الْحَمّام مِش نْضيف",
+				"english": "No, the bathroom isn't clean.",
+				"transliteration": "la' il-hammam mish ndif",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "الحمام",
+						"english": "the bathroom",
+						"transliteration": "il-hammam"
+					},
+					{
+						"arabic": "مش",
+						"english": "isn't",
+						"transliteration": "mish"
+					},
+					{
+						"arabic": "نضيف",
+						"english": "clean",
+						"transliteration": "ndif"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I want to check out."
+			],
+			"targetWords": [
+				"I want to check out."
+			],
+			"prompt": {
+				"arabic": "فالل اليوم؟",
+				"arabicTashkeel": "فالِل الْيوم؟",
+				"english": "Are you leaving today?",
+				"transliteration": "falil il-yom?",
+				"wordAlignments": [
+					{
+						"arabic": "فالل",
+						"english": "are you leaving",
+						"transliteration": "falil"
+					},
+					{
+						"arabic": "اليوم؟",
+						"english": "today",
+						"transliteration": "il-yom?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "إي بدي اعمل تشيك أوت",
+				"arabicTashkeel": "إي بِدّي اِعْمِل تْشيك أوت",
+				"english": "Yes, I want to check out.",
+				"transliteration": "ee biddi i'mil check out",
+				"wordAlignments": [
+					{
+						"arabic": "إي",
+						"english": "yes",
+						"transliteration": "ee"
+					},
+					{
+						"arabic": "بدي",
+						"english": "I want",
+						"transliteration": "biddi"
+					},
+					{
+						"arabic": "اعمل",
+						"english": "to do",
+						"transliteration": "i'mil"
+					},
+					{
+						"arabic": "تشيك أوت",
+						"english": "check out",
+						"transliteration": "check out"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You arrive late at night at a hotel in Byblos. You need a room, and then there are a few problems.",
+		"studentRole": "a hotel guest",
+		"otherRole": "Elie, a polite night receptionist",
+		"goalEnglish": "Book a room, ask about services, and solve a problem.",
+		"missions": [
+			"Book a room and ask about the price or breakfast",
+			"Complain about a problem politely and ask for help"
+		],
+		"targetWords": [
+			"I want to book a room.",
+			"With breakfast?",
+			"Is there Wi-Fi?",
+			"The price",
+			"Can I get some help?"
+		]
+	}
+}

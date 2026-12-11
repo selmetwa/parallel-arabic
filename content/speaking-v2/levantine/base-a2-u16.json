@@ -1,0 +1,1101 @@
+{
+	"roles": {
+		"a": "Mr. Fouad (an interviewer)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Starting the interview",
+			"targetWords": [
+				"job interview",
+				"What do you do (for work)?",
+				"I work (as)",
+				"experience"
+			],
+			"lines": [
+				{
+					"arabic": "أهلا بمقابلة العمل تفضل اقعد",
+					"arabicTashkeel": "أَهْلاً بِمُقابَلِة الْعَمَل تْفَضَّل اُقْعُد",
+					"english": "Welcome to the job interview. Sit down, please.",
+					"transliteration": "ahlan bi-mu'abalit il-'amal tfaddal u'ud",
+					"wordAlignments": [
+						{
+							"arabic": "أهلا",
+							"english": "welcome",
+							"transliteration": "ahlan"
+						},
+						{
+							"arabic": "بمقابلة",
+							"english": "to the interview of",
+							"transliteration": "bi-mu'abalit"
+						},
+						{
+							"arabic": "العمل",
+							"english": "work",
+							"transliteration": "il-'amal"
+						},
+						{
+							"arabic": "تفضل",
+							"english": "please",
+							"transliteration": "tfaddal"
+						},
+						{
+							"arabic": "اقعد",
+							"english": "sit down",
+							"transliteration": "u'ud"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"job interview"
+					]
+				},
+				{
+					"arabic": "شكرا شوي متوتر من مقابلة العمل",
+					"arabicTashkeel": "شُكْراً شْوَيّ مِتْوَتِّر مِن مُقابَلِة الْعَمَل",
+					"english": "Thank you. I'm a bit nervous about the job interview!",
+					"transliteration": "shukran shwayy mitwattir min mu'abalit il-'amal",
+					"wordAlignments": [
+						{
+							"arabic": "شكرا",
+							"english": "thank you",
+							"transliteration": "shukran"
+						},
+						{
+							"arabic": "شوي",
+							"english": "a bit",
+							"transliteration": "shwayy"
+						},
+						{
+							"arabic": "متوتر",
+							"english": "nervous",
+							"transliteration": "mitwattir"
+						},
+						{
+							"arabic": "من",
+							"english": "about",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "مقابلة",
+							"english": "the interview of",
+							"transliteration": "mu'abalit"
+						},
+						{
+							"arabic": "العمل",
+							"english": "work",
+							"transliteration": "il-'amal"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"job interview"
+					]
+				},
+				{
+					"arabic": "ولا يهمك شو بتشتغل؟",
+					"arabicTashkeel": "وَلا يْهِمَّك شو بْتِشْتِغِل؟",
+					"english": "Don't worry. What do you do for work?",
+					"transliteration": "wala yhimmak shu btishtighil?",
+					"wordAlignments": [
+						{
+							"arabic": "ولا",
+							"english": "don't",
+							"transliteration": "wala"
+						},
+						{
+							"arabic": "يهمك",
+							"english": "worry",
+							"transliteration": "yhimmak"
+						},
+						{
+							"arabic": "شو",
+							"english": "what",
+							"transliteration": "shu"
+						},
+						{
+							"arabic": "بتشتغل؟",
+							"english": "do you do",
+							"transliteration": "btishtighil?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"What do you do (for work)?"
+					]
+				},
+				{
+					"arabic": "أنا بشتغل محاسب عندي خمس سنين خبرة",
+					"arabicTashkeel": "أَنا بِشْتِغِل مُحاسِب عِنْدي خَمِس سْنين خِبْرَة",
+					"english": "I work as an accountant. I have five years' experience.",
+					"transliteration": "ana bishtighil muhasib 'indi khamis snin khibra",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "بشتغل",
+							"english": "work as",
+							"transliteration": "bishtighil"
+						},
+						{
+							"arabic": "محاسب",
+							"english": "an accountant",
+							"transliteration": "muhasib"
+						},
+						{
+							"arabic": "عندي",
+							"english": "I have",
+							"transliteration": "'indi"
+						},
+						{
+							"arabic": "خمس",
+							"english": "five",
+							"transliteration": "khamis"
+						},
+						{
+							"arabic": "سنين",
+							"english": "years",
+							"transliteration": "snin"
+						},
+						{
+							"arabic": "خبرة",
+							"english": "experience",
+							"transliteration": "khibra"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I work (as)",
+						"experience"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What is the learner's job?",
+				"options": [
+					"Teacher",
+					"Accountant",
+					"Engineer",
+					"Doctor"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Experience",
+			"targetWords": [
+				"qualifications",
+				"I have experience",
+				"Where did you work before?",
+				"I work at/in"
+			],
+			"lines": [
+				{
+					"arabic": "شو مؤهلاتك؟",
+					"arabicTashkeel": "شو مُؤَهِّلاتَك؟",
+					"english": "What are your qualifications?",
+					"transliteration": "shu mu'ahhilatak?",
+					"wordAlignments": [
+						{
+							"arabic": "شو",
+							"english": "what",
+							"transliteration": "shu"
+						},
+						{
+							"arabic": "مؤهلاتك؟",
+							"english": "are your qualifications",
+							"transliteration": "mu'ahhilatak?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"qualifications"
+					]
+				},
+				{
+					"arabic": "شهادة محاسبة وأنا عندي خبرة مع زباين كبار",
+					"arabicTashkeel": "شَهادِة مُحاسَبِة وْأَنا عِنْدي خِبْرَة مَعَ زْبايِن كْبار",
+					"english": "A degree in accounting, and I have experience with big clients.",
+					"transliteration": "shahadit muhasabe w-ana 'indi khibra ma' zbayin kbar",
+					"wordAlignments": [
+						{
+							"arabic": "شهادة",
+							"english": "a degree in",
+							"transliteration": "shahadit"
+						},
+						{
+							"arabic": "محاسبة",
+							"english": "accounting",
+							"transliteration": "muhasabe"
+						},
+						{
+							"arabic": "وأنا",
+							"english": "and I",
+							"transliteration": "w-ana"
+						},
+						{
+							"arabic": "عندي",
+							"english": "have",
+							"transliteration": "'indi"
+						},
+						{
+							"arabic": "خبرة",
+							"english": "experience",
+							"transliteration": "khibra"
+						},
+						{
+							"arabic": "مع",
+							"english": "with",
+							"transliteration": "ma'"
+						},
+						{
+							"arabic": "زباين",
+							"english": "clients",
+							"transliteration": "zbayin"
+						},
+						{
+							"arabic": "كبار",
+							"english": "big",
+							"transliteration": "kbar"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"qualifications",
+						"I have experience"
+					]
+				},
+				{
+					"arabic": "منيح وين اشتغلت قبل؟",
+					"arabicTashkeel": "مْنيح وين اِشْتَغَلْت قَبِل؟",
+					"english": "Good. Where did you work before?",
+					"transliteration": "mnih wen ishtaghalt 'abil?",
+					"wordAlignments": [
+						{
+							"arabic": "منيح",
+							"english": "good",
+							"transliteration": "mnih"
+						},
+						{
+							"arabic": "وين",
+							"english": "where",
+							"transliteration": "wen"
+						},
+						{
+							"arabic": "اشتغلت",
+							"english": "did you work",
+							"transliteration": "ishtaghalt"
+						},
+						{
+							"arabic": "قبل؟",
+							"english": "before",
+							"transliteration": "'abil?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Where did you work before?"
+					]
+				},
+				{
+					"arabic": "قبل بلندن هلق أنا بشتغل ببنك ببيروت",
+					"arabicTashkeel": "قَبِل بِلَنْدَن هَلَّق أَنا بِشْتِغِل بِبَنْك بِبَيْروت",
+					"english": "Before, in London. Now I work at a bank in Beirut.",
+					"transliteration": "'abil bi-landan halla' ana bishtighil bi-bank bi-beirut",
+					"wordAlignments": [
+						{
+							"arabic": "قبل",
+							"english": "before",
+							"transliteration": "'abil"
+						},
+						{
+							"arabic": "بلندن",
+							"english": "in London",
+							"transliteration": "bi-landan"
+						},
+						{
+							"arabic": "هلق",
+							"english": "now",
+							"transliteration": "halla'"
+						},
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "بشتغل",
+							"english": "work",
+							"transliteration": "bishtighil"
+						},
+						{
+							"arabic": "ببنك",
+							"english": "at a bank",
+							"transliteration": "bi-bank"
+						},
+						{
+							"arabic": "ببيروت",
+							"english": "in Beirut",
+							"transliteration": "bi-beirut"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I work at/in"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where does the learner work now?",
+				"options": [
+					"In London",
+					"At a bank in Beirut",
+					"At home",
+					"Nowhere"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The offer",
+			"targetWords": [
+				"CV / resume",
+				"How much is the salary?",
+				"salary",
+				"job opportunity"
+			],
+			"lines": [
+				{
+					"arabic": "قريت سيرتك الذاتية كتير منيحة",
+					"arabicTashkeel": "قَرَيْت سيرْتَك الذّاتِيِّة كْتير مْنيحَة",
+					"english": "I read your CV. It's very good.",
+					"transliteration": "'areit sirtak iz-zatiyye ktir mniha",
+					"wordAlignments": [
+						{
+							"arabic": "قريت",
+							"english": "I read",
+							"transliteration": "'areit"
+						},
+						{
+							"arabic": "سيرتك",
+							"english": "your CV",
+							"transliteration": "sirtak"
+						},
+						{
+							"arabic": "الذاتية",
+							"english": "personal",
+							"transliteration": "iz-zatiyye"
+						},
+						{
+							"arabic": "كتير",
+							"english": "very",
+							"transliteration": "ktir"
+						},
+						{
+							"arabic": "منيحة",
+							"english": "good",
+							"transliteration": "mniha"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"CV / resume"
+					]
+				},
+				{
+					"arabic": "شكرا فيني إسأل كم الراتب؟",
+					"arabicTashkeel": "شُكْراً فيني إِسْأَل كَم الرّاتِب؟",
+					"english": "Thank you. Can I ask, how much is the salary?",
+					"transliteration": "shukran fini is'al kam ir-ratib?",
+					"wordAlignments": [
+						{
+							"arabic": "شكرا",
+							"english": "thank you",
+							"transliteration": "shukran"
+						},
+						{
+							"arabic": "فيني",
+							"english": "can I",
+							"transliteration": "fini"
+						},
+						{
+							"arabic": "إسأل",
+							"english": "ask",
+							"transliteration": "is'al"
+						},
+						{
+							"arabic": "كم",
+							"english": "how much",
+							"transliteration": "kam"
+						},
+						{
+							"arabic": "الراتب؟",
+							"english": "is the salary",
+							"transliteration": "ir-ratib?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"How much is the salary?"
+					]
+				},
+				{
+					"arabic": "الراتب منيح وهيدي فرصة عمل كتير حلوة",
+					"arabicTashkeel": "الرّاتِب مْنيح وْهَيْدي فُرْصِة عَمَل كْتير حِلْوِة",
+					"english": "The salary is good, and it's a great job opportunity.",
+					"transliteration": "ir-ratib mnih w-haydi fursit 'amal ktir hilwe",
+					"wordAlignments": [
+						{
+							"arabic": "الراتب",
+							"english": "the salary",
+							"transliteration": "ir-ratib"
+						},
+						{
+							"arabic": "منيح",
+							"english": "good",
+							"transliteration": "mnih"
+						},
+						{
+							"arabic": "وهيدي",
+							"english": "and this is",
+							"transliteration": "w-haydi"
+						},
+						{
+							"arabic": "فرصة",
+							"english": "an opportunity of",
+							"transliteration": "fursit"
+						},
+						{
+							"arabic": "عمل",
+							"english": "work",
+							"transliteration": "'amal"
+						},
+						{
+							"arabic": "كتير",
+							"english": "very",
+							"transliteration": "ktir"
+						},
+						{
+							"arabic": "حلوة",
+							"english": "great",
+							"transliteration": "hilwe"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"salary",
+						"job opportunity"
+					]
+				},
+				{
+					"arabic": "فرصة عمل متل هيك نادرة",
+					"arabicTashkeel": "فُرْصِة عَمَل مِتِل هَيْك نادْرَة",
+					"english": "A job opportunity like this is rare.",
+					"transliteration": "fursit 'amal mitil heik nadra",
+					"wordAlignments": [
+						{
+							"arabic": "فرصة",
+							"english": "an opportunity of",
+							"transliteration": "fursit"
+						},
+						{
+							"arabic": "عمل",
+							"english": "work",
+							"transliteration": "'amal"
+						},
+						{
+							"arabic": "متل",
+							"english": "like",
+							"transliteration": "mitil"
+						},
+						{
+							"arabic": "هيك",
+							"english": "this",
+							"transliteration": "heik"
+						},
+						{
+							"arabic": "نادرة",
+							"english": "rare",
+							"transliteration": "nadra"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"job opportunity"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does Mr. Fouad say about the CV?",
+				"options": [
+					"It's too short",
+					"It's very good",
+					"It's missing",
+					"It's in English"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The company",
+			"targetWords": [
+				"company",
+				"manager"
+			],
+			"lines": [
+				{
+					"arabic": "شركتنا صغيرة بس عم تكبر",
+					"arabicTashkeel": "شِرْكِتْنا صْغيرِة بَسّ عَمْ تِكْبَر",
+					"english": "Our company is small, but growing.",
+					"transliteration": "shirkitna zghire bass 'am tikbar",
+					"wordAlignments": [
+						{
+							"arabic": "شركتنا",
+							"english": "our company",
+							"transliteration": "shirkitna"
+						},
+						{
+							"arabic": "صغيرة",
+							"english": "small",
+							"transliteration": "zghire"
+						},
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "عم",
+							"english": "is",
+							"transliteration": "'am"
+						},
+						{
+							"arabic": "تكبر",
+							"english": "growing",
+							"transliteration": "tikbar"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"company"
+					]
+				},
+				{
+					"arabic": "مين رح يكون المدير تبعي؟",
+					"arabicTashkeel": "مين رَح يْكون الْمُدير تَبَعي؟",
+					"english": "Who will be my manager?",
+					"transliteration": "min rah ykun il-mudir taba'i?",
+					"wordAlignments": [
+						{
+							"arabic": "مين",
+							"english": "who",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "رح",
+							"english": "will",
+							"transliteration": "rah"
+						},
+						{
+							"arabic": "يكون",
+							"english": "be",
+							"transliteration": "ykun"
+						},
+						{
+							"arabic": "المدير",
+							"english": "the manager",
+							"transliteration": "il-mudir"
+						},
+						{
+							"arabic": "تبعي؟",
+							"english": "mine",
+							"transliteration": "taba'i?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"manager"
+					]
+				},
+				{
+					"arabic": "أنا المدير أهلا بالشركة",
+					"arabicTashkeel": "أَنا الْمُدير أَهْلاً بِالشِّرْكِة",
+					"english": "I'm the manager! Welcome to the company.",
+					"transliteration": "ana il-mudir ahlan bish-shirke",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I'm",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "المدير",
+							"english": "the manager",
+							"transliteration": "il-mudir"
+						},
+						{
+							"arabic": "أهلا",
+							"english": "welcome",
+							"transliteration": "ahlan"
+						},
+						{
+							"arabic": "بالشركة",
+							"english": "to the company",
+							"transliteration": "bish-shirke"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"manager",
+						"company"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Who will be the learner's manager?",
+				"options": [
+					"Nobody",
+					"A woman",
+					"Mr. Fouad",
+					"The owner"
+				],
+				"correctIndex": 2
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"job interview"
+			],
+			"targetWords": [
+				"job interview"
+			],
+			"prompt": {
+				"arabic": "لوين رايح بالبدلة؟",
+				"arabicTashkeel": "لَوين رايِح بِالْبَدْلِة؟",
+				"english": "Where are you going in a suit?",
+				"transliteration": "la-wen rayih bil-badle?",
+				"wordAlignments": [
+					{
+						"arabic": "لوين",
+						"english": "where",
+						"transliteration": "la-wen"
+					},
+					{
+						"arabic": "رايح",
+						"english": "are you going",
+						"transliteration": "rayih"
+					},
+					{
+						"arabic": "بالبدلة؟",
+						"english": "in a suit",
+						"transliteration": "bil-badle?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "على مقابلة عمل",
+				"arabicTashkeel": "عَلى مُقابَلِة عَمَل",
+				"english": "To a job interview.",
+				"transliteration": "'ala mu'abalit 'amal",
+				"wordAlignments": [
+					{
+						"arabic": "على",
+						"english": "to",
+						"transliteration": "'ala"
+					},
+					{
+						"arabic": "مقابلة",
+						"english": "an interview of",
+						"transliteration": "mu'abalit"
+					},
+					{
+						"arabic": "عمل",
+						"english": "work",
+						"transliteration": "'amal"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"What do you do (for work)?"
+			],
+			"targetWords": [
+				"What do you do (for work)?"
+			],
+			"prompt": {
+				"arabic": "تشرفنا",
+				"arabicTashkeel": "تْشَرَّفْنا",
+				"english": "Nice to meet you!",
+				"transliteration": "tsharrafna",
+				"wordAlignments": [
+					{
+						"arabic": "تشرفنا",
+						"english": "nice to meet you",
+						"transliteration": "tsharrafna"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "تشرفنا شو بتشتغل؟",
+				"arabicTashkeel": "تْشَرَّفْنا شو بْتِشْتِغِل؟",
+				"english": "Nice to meet you. What do you do for work?",
+				"transliteration": "tsharrafna shu btishtighil?",
+				"wordAlignments": [
+					{
+						"arabic": "تشرفنا",
+						"english": "nice to meet you",
+						"transliteration": "tsharrafna"
+					},
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "بتشتغل؟",
+						"english": "do you do",
+						"transliteration": "btishtighil?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I work (as)"
+			],
+			"targetWords": [
+				"I work (as)"
+			],
+			"prompt": {
+				"arabic": "شو شغلك؟",
+				"arabicTashkeel": "شو شِغْلَك؟",
+				"english": "What's your job?",
+				"transliteration": "shu shighlak?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "شغلك؟",
+						"english": "your job",
+						"transliteration": "shighlak?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أنا بشتغل أستاذ",
+				"arabicTashkeel": "أَنا بِشْتِغِل أُسْتاذ",
+				"english": "I work as a teacher.",
+				"transliteration": "ana bishtighil ustaz",
+				"wordAlignments": [
+					{
+						"arabic": "أنا",
+						"english": "I",
+						"transliteration": "ana"
+					},
+					{
+						"arabic": "بشتغل",
+						"english": "work as",
+						"transliteration": "bishtighil"
+					},
+					{
+						"arabic": "أستاذ",
+						"english": "a teacher",
+						"transliteration": "ustaz"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I have experience"
+			],
+			"targetWords": [
+				"I have experience"
+			],
+			"prompt": {
+				"arabic": "عملت هالشغل قبل؟",
+				"arabicTashkeel": "عْمِلْت هالشِّغِل قَبِل؟",
+				"english": "Have you done this work before?",
+				"transliteration": "'milt hash-shighil 'abil?",
+				"wordAlignments": [
+					{
+						"arabic": "عملت",
+						"english": "have you done",
+						"transliteration": "'milt"
+					},
+					{
+						"arabic": "هالشغل",
+						"english": "this work",
+						"transliteration": "hash-shighil"
+					},
+					{
+						"arabic": "قبل؟",
+						"english": "before",
+						"transliteration": "'abil?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "إي أنا عندي خبرة",
+				"arabicTashkeel": "إي أَنا عِنْدي خِبْرَة",
+				"english": "Yes, I have experience.",
+				"transliteration": "ee ana 'indi khibra",
+				"wordAlignments": [
+					{
+						"arabic": "إي",
+						"english": "yes",
+						"transliteration": "ee"
+					},
+					{
+						"arabic": "أنا",
+						"english": "I",
+						"transliteration": "ana"
+					},
+					{
+						"arabic": "عندي",
+						"english": "have",
+						"transliteration": "'indi"
+					},
+					{
+						"arabic": "خبرة",
+						"english": "experience",
+						"transliteration": "khibra"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Where did you work before?"
+			],
+			"targetWords": [
+				"Where did you work before?"
+			],
+			"prompt": {
+				"arabic": "اشتغلت بفندق",
+				"arabicTashkeel": "اِشْتَغَلْت بِفُنْدُق",
+				"english": "I worked at a hotel.",
+				"transliteration": "ishtaghalt bi-fundu'",
+				"wordAlignments": [
+					{
+						"arabic": "اشتغلت",
+						"english": "I worked",
+						"transliteration": "ishtaghalt"
+					},
+					{
+						"arabic": "بفندق",
+						"english": "at a hotel",
+						"transliteration": "bi-fundu'"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "وين اشتغلت قبل؟",
+				"arabicTashkeel": "وين اِشْتَغَلْت قَبِل؟",
+				"english": "Where did you work before that?",
+				"transliteration": "wen ishtaghalt 'abil?",
+				"wordAlignments": [
+					{
+						"arabic": "وين",
+						"english": "where",
+						"transliteration": "wen"
+					},
+					{
+						"arabic": "اشتغلت",
+						"english": "did you work",
+						"transliteration": "ishtaghalt"
+					},
+					{
+						"arabic": "قبل؟",
+						"english": "before",
+						"transliteration": "'abil?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"CV / resume"
+			],
+			"targetWords": [
+				"CV / resume"
+			],
+			"prompt": {
+				"arabic": "ابعتلنا أوراقك",
+				"arabicTashkeel": "اِبْعَتْلْنا أَوْراقَك",
+				"english": "Send us your documents.",
+				"transliteration": "ib'atlna awra'ak",
+				"wordAlignments": [
+					{
+						"arabic": "ابعتلنا",
+						"english": "send us",
+						"transliteration": "ib'atlna"
+					},
+					{
+						"arabic": "أوراقك",
+						"english": "your documents",
+						"transliteration": "awra'ak"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "تفضل سيرتي الذاتية",
+				"arabicTashkeel": "تْفَضَّل سيرْتي الذّاتِيِّة",
+				"english": "Here's my CV.",
+				"transliteration": "tfaddal sirti iz-zatiyye",
+				"wordAlignments": [
+					{
+						"arabic": "تفضل",
+						"english": "here's",
+						"transliteration": "tfaddal"
+					},
+					{
+						"arabic": "سيرتي",
+						"english": "my CV",
+						"transliteration": "sirti"
+					},
+					{
+						"arabic": "الذاتية",
+						"english": "personal",
+						"transliteration": "iz-zatiyye"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"How much is the salary?"
+			],
+			"targetWords": [
+				"How much is the salary?"
+			],
+			"prompt": {
+				"arabic": "عندك أسئلة؟",
+				"arabicTashkeel": "عِنْدَك أَسْئِلِة؟",
+				"english": "Do you have questions?",
+				"transliteration": "'indak as'ile?",
+				"wordAlignments": [
+					{
+						"arabic": "عندك",
+						"english": "do you have",
+						"transliteration": "'indak"
+					},
+					{
+						"arabic": "أسئلة؟",
+						"english": "questions",
+						"transliteration": "as'ile?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "كم الراتب؟",
+				"arabicTashkeel": "كَم الرّاتِب؟",
+				"english": "How much is the salary?",
+				"transliteration": "kam ir-ratib?",
+				"wordAlignments": [
+					{
+						"arabic": "كم",
+						"english": "how much",
+						"transliteration": "kam"
+					},
+					{
+						"arabic": "الراتب؟",
+						"english": "is the salary",
+						"transliteration": "ir-ratib?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I work at/in",
+				"company"
+			],
+			"targetWords": [
+				"I work at/in",
+				"company"
+			],
+			"prompt": {
+				"arabic": "وين بتشتغل؟",
+				"arabicTashkeel": "وين بْتِشْتِغِل؟",
+				"english": "Where do you work?",
+				"transliteration": "wen btishtighil?",
+				"wordAlignments": [
+					{
+						"arabic": "وين",
+						"english": "where",
+						"transliteration": "wen"
+					},
+					{
+						"arabic": "بتشتغل؟",
+						"english": "do you work",
+						"transliteration": "btishtighil?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أنا بشتغل بشركة كبيرة",
+				"arabicTashkeel": "أَنا بِشْتِغِل بِشِرْكِة كْبيرِة",
+				"english": "I work at a big company.",
+				"transliteration": "ana bishtighil bi-shirke kbire",
+				"wordAlignments": [
+					{
+						"arabic": "أنا",
+						"english": "I",
+						"transliteration": "ana"
+					},
+					{
+						"arabic": "بشتغل",
+						"english": "work",
+						"transliteration": "bishtighil"
+					},
+					{
+						"arabic": "بشركة",
+						"english": "at a company",
+						"transliteration": "bi-shirke"
+					},
+					{
+						"arabic": "كبيرة",
+						"english": "big",
+						"transliteration": "kbire"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You have a job interview at a company in Beirut. Mr. Fouad, the manager, is interviewing you.",
+		"studentRole": "a job candidate",
+		"otherRole": "Mr. Fouad, a friendly but serious manager",
+		"goalEnglish": "Present your work, experience and ask about the job.",
+		"missions": [
+			"Say what you do and where you worked before",
+			"Ask a question about the job (salary, company, manager…)"
+		],
+		"targetWords": [
+			"I work (as)",
+			"I have experience",
+			"Where did you work before?",
+			"salary",
+			"company"
+		]
+	}
+}

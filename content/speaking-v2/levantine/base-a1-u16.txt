@@ -1,0 +1,100 @@
+# base-a1-u16 Singular and Plural (A1)
+@roles a=Fadi (a neighbour) ; b=You ; learner=b
+
+@conversation In the park
+a: Is that your boy? = boy
+هَداك / hadaak / that | الْوَلَد / il-walad / boy | إِبْنَك؟ / ibnak? / your son
+b: Yes, one boy. And the other boys are my nephews. = boy; boys
+إي / ee / yes | وَلَد / walad / boy | واحَد / wahad / one | وِالْوْلاد / wil-wlad / and the boys | التّانْيين / it-tanyin / other | وْلاد / wlad / children of | أُخْتي / ukhti / my sister
+a: And the girl? = girl
+وِالْبِنْت؟ / wil-bint? / and the girl
+b: The girls are my neighbour's. = girls
+الْبَنات / il-banat / the girls | لَجارْتي / la-jarti / my neighbour's
+?: How many sons does the learner have? | *One | Two | Three | None
+
+@conversation Moving house
+a: You have so many books! = books
+عِنْدَك / 'indak / you have | كْتير / ktir / many | كْتُب / ktub / books
+b: Every book is a memory. = book
+كِلّ / kill / every | كْتاب / ktab / book | ذِكْرى / zikra / a memory
+a: Where are you moving? A house or a flat? = house
+لَوين / la-wen / where | مْنِقْلين؟ / mni'lin? / are you moving | بَيْت / beit / a house | وَلّا / walla / or | شَقَّة؟ / sha''a? / a flat
+b: A house. Houses here are expensive! = house; houses
+بَيْت / beit / a house | الْبْيوت / il-byut / houses | هون / hon / here | غالْيِة / ghalye / expensive
+?: Where is the learner moving to? | A flat | *A house | A hotel | Another city
+
+@conversation The truck
+a: Is the car ready? = car
+السَّيّارة / is-sayyara / the car | جاهْزِة؟ / jahze? / ready
+b: We need more cars! = cars
+بِدْنا / bidna / we need | سَيّارات / sayyarat / cars | كَمان / kaman / more
+a: For this table? = table
+لَهالطّاوْلِة؟ / la-hat-tawle? / for this table
+b: For the tables, all of them. = tables
+لَلطّاوْلات / lat-tawlat / for the tables | كِلّْها / killha / all of them
+?: What does the learner need? | *More cars | A bigger house | New chairs | A table
+
+@conversation Chairs
+a: How many chairs? One chair? = chair
+كَم / kam / how many | كِرْسي؟ / kirsi? / chair | واحَد؟ / wahad? / one
+b: No, ten chairs! = chairs
+لأ / la' / no | عَشَر / 'ashar / ten | كَراسي / karasi / chairs
+a: Ten chairs? You're having a party! = chairs
+عَشَر / 'ashar / ten | كَراسي؟ / karasi? / chairs | عامِل / 'amil / you're having | حَفْلِة / hafle / a party
+?: How many chairs does the learner have? | One | Five | *Ten | Twenty
+
+@exchange
+>: Who's in the garden? =
+مين / min / who | بِالْجْنَيْنِة؟ / bil-jneine? / in the garden
+<: A boy. = boy
+وَلَد / walad / a boy
+
+@exchange
+>: And who's playing football? =
+وْمين / w-min / and who | عَمْ / 'am / is | يِلْعَب / yil'ab / playing | فوتْبول؟ / futbol? / football
+<: The boys. = boys
+الْوْلاد / il-wlad / the boys
+
+@exchange
+>: Who's that? =
+مين / min / who | هَيدي؟ / haydi? / that
+<: A girl from school. = girl
+بِنْت / bint / a girl | مِن / min / from | الْمَدْرَسِة / il-madrase / school
+
+@exchange
+>: And them? =
+وْهِنِّن؟ / w-hinnin? / and them
+<: The girls from school. = girls
+الْبَنات / il-banat / the girls | مِن / min / from | الْمَدْرَسِة / il-madrase / school
+
+@exchange
+>: What's on the shelf? =
+شو / shu / what | عالرَّفّ؟ / 'ar-raff? / on the shelf
+<: Books. = books
+كْتُب / ktub / books
+
+@exchange
+>: How many houses are on the street? =
+كَم / kam / how many | بَيْت / beit / house | بِالشّارِع؟ / bish-shari'? / on the street
+<: Five houses. = houses
+خَمِس / khamis / five | بْيوت / byut / houses
+
+@exchange
+>: What's in the street? =
+شو / shu / what | في / fi / is there | بِالشّارِع؟ / bish-shari'? / in the street
+<: Cars, lots of cars. = cars
+سَيّارات / sayyarat / cars | كْتير / ktir / lots of | سَيّارات / sayyarat / cars
+
+@exchange
+>: Where do we eat? =
+وين / wen / where | مْناكُل؟ / mnakul? / do we eat
+<: At the table. = table
+عالطّاوْلِة / 'at-tawle / at the table
+
+@roleplay
+situation: You're moving to a new house in Beirut. Your neighbour Fadi comes to help and asks about everything you're carrying.
+studentRole: someone moving house
+otherRole: Fadi, a helpful neighbour
+goalEnglish: Talk about your things using singular and plural.
+missions: Say how many of something you have ; Use a plural word (books, chairs, cars…)
+targetWords: boys ; books ; houses ; cars ; chairs

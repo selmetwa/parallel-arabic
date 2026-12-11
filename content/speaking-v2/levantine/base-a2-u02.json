@@ -1,0 +1,1115 @@
+{
+	"roles": {
+		"a": "Rasha (a shop assistant)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Welcome",
+			"targetWords": [
+				"clothes",
+				"shirt",
+				"pants",
+				"blouse/top"
+			],
+			"lines": [
+				{
+					"arabic": "أهلا عم تدور على تياب إلك؟",
+					"arabicTashkeel": "أَهْلاً عَمْ تْدَوِّر عَلى تْياب إِلَك؟",
+					"english": "Welcome! Are you looking for clothes for yourself?",
+					"transliteration": "ahlan 'am tdawwir 'ala tyab ilak?",
+					"wordAlignments": [
+						{
+							"arabic": "أهلا",
+							"english": "welcome",
+							"transliteration": "ahlan"
+						},
+						{
+							"arabic": "عم",
+							"english": "are",
+							"transliteration": "'am"
+						},
+						{
+							"arabic": "تدور",
+							"english": "you looking",
+							"transliteration": "tdawwir"
+						},
+						{
+							"arabic": "على",
+							"english": "for",
+							"transliteration": "'ala"
+						},
+						{
+							"arabic": "تياب",
+							"english": "clothes",
+							"transliteration": "tyab"
+						},
+						{
+							"arabic": "إلك؟",
+							"english": "for yourself",
+							"transliteration": "ilak?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"clothes"
+					]
+				},
+				{
+					"arabic": "إي قميص للشغل",
+					"arabicTashkeel": "إي قَميص لَلشِّغِل",
+					"english": "Yes, a shirt for work.",
+					"transliteration": "ee 'amis lash-shighil",
+					"wordAlignments": [
+						{
+							"arabic": "إي",
+							"english": "yes",
+							"transliteration": "ee"
+						},
+						{
+							"arabic": "قميص",
+							"english": "a shirt",
+							"transliteration": "'amis"
+						},
+						{
+							"arabic": "للشغل",
+							"english": "for work",
+							"transliteration": "lash-shighil"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"shirt"
+					]
+				},
+				{
+					"arabic": "هالقميص الأبيض جديد وبنطلون؟",
+					"arabicTashkeel": "هالْقَميص الأَبْيَض جْديد وْبَنْطَلون؟",
+					"english": "This white shirt is new. And pants?",
+					"transliteration": "hal-'amis il-abyad jdid w-bantalon?",
+					"wordAlignments": [
+						{
+							"arabic": "هالقميص",
+							"english": "this shirt",
+							"transliteration": "hal-'amis"
+						},
+						{
+							"arabic": "الأبيض",
+							"english": "white",
+							"transliteration": "il-abyad"
+						},
+						{
+							"arabic": "جديد",
+							"english": "new",
+							"transliteration": "jdid"
+						},
+						{
+							"arabic": "وبنطلون؟",
+							"english": "and pants",
+							"transliteration": "w-bantalon?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"shirt",
+						"pants"
+					]
+				},
+				{
+					"arabic": "بنطلون أسود من فضلك وبلوزة لأختي",
+					"arabicTashkeel": "بَنْطَلون أَسْوَد مِن فَضْلِك وْبْلوزِة لَأُخْتي",
+					"english": "Black pants, please. And a blouse for my sister.",
+					"transliteration": "bantalon aswad min fadlik w-bluze la-ukhti",
+					"wordAlignments": [
+						{
+							"arabic": "بنطلون",
+							"english": "pants",
+							"transliteration": "bantalon"
+						},
+						{
+							"arabic": "أسود",
+							"english": "black",
+							"transliteration": "aswad"
+						},
+						{
+							"arabic": "من فضلك",
+							"english": "please",
+							"transliteration": "min fadlik"
+						},
+						{
+							"arabic": "وبلوزة",
+							"english": "and a blouse",
+							"transliteration": "w-bluze"
+						},
+						{
+							"arabic": "لأختي",
+							"english": "for my sister",
+							"transliteration": "la-ukhti"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"pants",
+						"blouse/top"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What colour pants does the learner want?",
+				"options": [
+					"White",
+					"Blue",
+					"Black",
+					"Grey"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "For the wedding",
+			"targetWords": [
+				"dress",
+				"skirt",
+				"jacket",
+				"shoe"
+			],
+			"lines": [
+				{
+					"arabic": "أختك رايحة على عرس؟ فستان؟",
+					"arabicTashkeel": "أُخْتَك رايْحَة عَلى عِرِس؟ فُسْتان؟",
+					"english": "Is your sister going to a wedding? A dress?",
+					"transliteration": "ukhtak rayha 'ala 'iris? fustan?",
+					"wordAlignments": [
+						{
+							"arabic": "أختك",
+							"english": "your sister",
+							"transliteration": "ukhtak"
+						},
+						{
+							"arabic": "رايحة",
+							"english": "going",
+							"transliteration": "rayha"
+						},
+						{
+							"arabic": "على",
+							"english": "to",
+							"transliteration": "'ala"
+						},
+						{
+							"arabic": "عرس؟",
+							"english": "a wedding",
+							"transliteration": "'iris?"
+						},
+						{
+							"arabic": "فستان؟",
+							"english": "a dress",
+							"transliteration": "fustan?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"dress"
+					]
+				},
+				{
+					"arabic": "لأ تنورة أحسن إلا",
+					"arabicTashkeel": "لأ تَنّورَة أَحْسَن إِلا",
+					"english": "No, a skirt is better for her.",
+					"transliteration": "la' tannura ahsan ila",
+					"wordAlignments": [
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "تنورة",
+							"english": "a skirt",
+							"transliteration": "tannura"
+						},
+						{
+							"arabic": "أحسن",
+							"english": "better",
+							"transliteration": "ahsan"
+						},
+						{
+							"arabic": "إلا",
+							"english": "for her",
+							"transliteration": "ila"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"skirt"
+					]
+				},
+				{
+					"arabic": "وإلك؟ جاكيت للعرس؟",
+					"arabicTashkeel": "وْإِلَك؟ جاكيت لَلْعِرِس؟",
+					"english": "And for you? A jacket for the wedding?",
+					"transliteration": "w-ilak? jakeit lal-'iris?",
+					"wordAlignments": [
+						{
+							"arabic": "وإلك؟",
+							"english": "and for you",
+							"transliteration": "w-ilak?"
+						},
+						{
+							"arabic": "جاكيت",
+							"english": "a jacket",
+							"transliteration": "jakeit"
+						},
+						{
+							"arabic": "للعرس؟",
+							"english": "for the wedding",
+							"transliteration": "lal-'iris?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"jacket"
+					]
+				},
+				{
+					"arabic": "إي جاكيت وكندرة",
+					"arabicTashkeel": "إي جاكيت وْكَنْدَرَة",
+					"english": "Yes, a jacket and shoes.",
+					"transliteration": "ee jakeit w-kandara",
+					"wordAlignments": [
+						{
+							"arabic": "إي",
+							"english": "yes",
+							"transliteration": "ee"
+						},
+						{
+							"arabic": "جاكيت",
+							"english": "a jacket",
+							"transliteration": "jakeit"
+						},
+						{
+							"arabic": "وكندرة",
+							"english": "and shoes",
+							"transliteration": "w-kandara"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"jacket",
+						"shoe"
+					]
+				},
+				{
+					"arabic": "الكنادر هناك",
+					"arabicTashkeel": "الْكَنادِر هْناك",
+					"english": "The shoes are over there.",
+					"transliteration": "il-kanadir hnak",
+					"wordAlignments": [
+						{
+							"arabic": "الكنادر",
+							"english": "the shoes",
+							"transliteration": "il-kanadir"
+						},
+						{
+							"arabic": "هناك",
+							"english": "over there",
+							"transliteration": "hnak"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"shoe"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does the learner choose for his sister?",
+				"options": [
+					"A dress",
+					"A skirt",
+					"A jacket",
+					"Shoes"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Summer things",
+			"targetWords": [
+				"sneaker/sport shoe",
+				"sandal",
+				"socks",
+				"hat/cap"
+			],
+			"lines": [
+				{
+					"arabic": "بدي كمان حذاء رياضي للجيم",
+					"arabicTashkeel": "بَدّي كَمان حِذاء رِياضي لَلْجيم",
+					"english": "I also need sneakers for the gym.",
+					"transliteration": "baddi kaman hiza' riyadi lal-jim",
+					"wordAlignments": [
+						{
+							"arabic": "بدي",
+							"english": "I need",
+							"transliteration": "baddi"
+						},
+						{
+							"arabic": "كمان",
+							"english": "also",
+							"transliteration": "kaman"
+						},
+						{
+							"arabic": "حذاء رياضي",
+							"english": "sneakers",
+							"transliteration": "hiza' riyadi"
+						},
+						{
+							"arabic": "للجيم",
+							"english": "for the gym",
+							"transliteration": "lal-jim"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"sneaker/sport shoe"
+					]
+				},
+				{
+					"arabic": "حذاء رياضي صندل للبحر",
+					"arabicTashkeel": "حِذاء رِياضي صَنْدَل لَلْبَحِر",
+					"english": "Sneakers, sandals for the beach...",
+					"transliteration": "hiza' riyadi sandal lal-bahir",
+					"wordAlignments": [
+						{
+							"arabic": "حذاء رياضي",
+							"english": "sneakers",
+							"transliteration": "hiza' riyadi"
+						},
+						{
+							"arabic": "صندل",
+							"english": "sandals",
+							"transliteration": "sandal"
+						},
+						{
+							"arabic": "للبحر",
+							"english": "for the beach",
+							"transliteration": "lal-bahir"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"sneaker/sport shoe",
+						"sandal"
+					]
+				},
+				{
+					"arabic": "لأ صندل شكرا بس جرابات إي",
+					"arabicTashkeel": "لأ صَنْدَل شُكْراً بَسّ جْرابات إي",
+					"english": "No sandals, thanks. But socks, yes.",
+					"transliteration": "la' sandal shukran bass jrabat ee",
+					"wordAlignments": [
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "صندل",
+							"english": "sandals",
+							"transliteration": "sandal"
+						},
+						{
+							"arabic": "شكرا",
+							"english": "thanks",
+							"transliteration": "shukran"
+						},
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "جرابات",
+							"english": "socks",
+							"transliteration": "jrabat"
+						},
+						{
+							"arabic": "إي",
+							"english": "yes",
+							"transliteration": "ee"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"sandal",
+						"socks"
+					]
+				},
+				{
+					"arabic": "وطاقية للشمس؟",
+					"arabicTashkeel": "وْطاقِيِّة لَلشَّمِس؟",
+					"english": "And a cap for the sun?",
+					"transliteration": "w-ta'iyye lash-shamis?",
+					"wordAlignments": [
+						{
+							"arabic": "وطاقية",
+							"english": "and a cap",
+							"transliteration": "w-ta'iyye"
+						},
+						{
+							"arabic": "للشمس؟",
+							"english": "for the sun",
+							"transliteration": "lash-shamis?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"hat/cap"
+					]
+				},
+				{
+					"arabic": "فكرة حلوة طاقية",
+					"arabicTashkeel": "فِكْرَة حِلْوِة طاقِيِّة",
+					"english": "Good idea, a cap.",
+					"transliteration": "fikra hilwe ta'iyye",
+					"wordAlignments": [
+						{
+							"arabic": "فكرة",
+							"english": "an idea",
+							"transliteration": "fikra"
+						},
+						{
+							"arabic": "حلوة",
+							"english": "good",
+							"transliteration": "hilwe"
+						},
+						{
+							"arabic": "طاقية",
+							"english": "a cap",
+							"transliteration": "ta'iyye"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"hat/cap"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does the learner refuse?",
+				"options": [
+					"Socks",
+					"A cap",
+					"Sandals",
+					"Sneakers"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Last thing",
+			"targetWords": [
+				"belt",
+				"he wore",
+				"I want to buy new clothes"
+			],
+			"lines": [
+				{
+					"arabic": "وحزام للبنطلون؟",
+					"arabicTashkeel": "وْحْزام لَلْبَنْطَلون؟",
+					"english": "And a belt for the pants?",
+					"transliteration": "w-hzam lal-bantalon?",
+					"wordAlignments": [
+						{
+							"arabic": "وحزام",
+							"english": "and a belt",
+							"transliteration": "w-hzam"
+						},
+						{
+							"arabic": "للبنطلون؟",
+							"english": "for the pants",
+							"transliteration": "lal-bantalon?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"belt"
+					]
+				},
+				{
+					"arabic": "إي حزام أسود خيي لبس واحد بني بعرسو",
+					"arabicTashkeel": "إي حْزام أَسْوَد خَيّي لِبِس واحَد بِنّي بِعِرْسو",
+					"english": "Yes, a black belt. My brother wore a brown one at his wedding.",
+					"transliteration": "ee hzam aswad khayyi libis wahad binni bi-'irso",
+					"wordAlignments": [
+						{
+							"arabic": "إي",
+							"english": "yes",
+							"transliteration": "ee"
+						},
+						{
+							"arabic": "حزام",
+							"english": "a belt",
+							"transliteration": "hzam"
+						},
+						{
+							"arabic": "أسود",
+							"english": "black",
+							"transliteration": "aswad"
+						},
+						{
+							"arabic": "خيي",
+							"english": "my brother",
+							"transliteration": "khayyi"
+						},
+						{
+							"arabic": "لبس",
+							"english": "wore",
+							"transliteration": "libis"
+						},
+						{
+							"arabic": "واحد",
+							"english": "one",
+							"transliteration": "wahad"
+						},
+						{
+							"arabic": "بني",
+							"english": "brown",
+							"transliteration": "binni"
+						},
+						{
+							"arabic": "بعرسو",
+							"english": "at his wedding",
+							"transliteration": "bi-'irso"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"belt",
+						"he wore"
+					]
+				},
+				{
+					"arabic": "لبس بني؟ الأسود أشيك",
+					"arabicTashkeel": "لِبِس بِنّي؟ الأَسْوَد أَشْيَك",
+					"english": "He wore brown? Black is more elegant.",
+					"transliteration": "libis binni? il-aswad ashyak",
+					"wordAlignments": [
+						{
+							"arabic": "لبس",
+							"english": "he wore",
+							"transliteration": "libis"
+						},
+						{
+							"arabic": "بني؟",
+							"english": "brown",
+							"transliteration": "binni?"
+						},
+						{
+							"arabic": "الأسود",
+							"english": "black",
+							"transliteration": "il-aswad"
+						},
+						{
+							"arabic": "أشيك",
+							"english": "more elegant",
+							"transliteration": "ashyak"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"he wore"
+					]
+				},
+				{
+					"arabic": "بدي اشتري تياب جديدة كل شهر",
+					"arabicTashkeel": "بَدّي اِشْتِري تْياب جْديدِة كِلّ شَهِر",
+					"english": "I want to buy new clothes every month!",
+					"transliteration": "baddi ishtiri tyab jdide kill shahir",
+					"wordAlignments": [
+						{
+							"arabic": "بدي",
+							"english": "I want",
+							"transliteration": "baddi"
+						},
+						{
+							"arabic": "اشتري",
+							"english": "to buy",
+							"transliteration": "ishtiri"
+						},
+						{
+							"arabic": "تياب",
+							"english": "clothes",
+							"transliteration": "tyab"
+						},
+						{
+							"arabic": "جديدة",
+							"english": "new",
+							"transliteration": "jdide"
+						},
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kill"
+						},
+						{
+							"arabic": "شهر",
+							"english": "month",
+							"transliteration": "shahir"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I want to buy new clothes"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What colour belt does the learner choose?",
+				"options": [
+					"Brown",
+					"Black",
+					"White",
+					"Blue"
+				],
+				"correctIndex": 1
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"I want to buy new clothes"
+			],
+			"targetWords": [
+				"I want to buy new clothes"
+			],
+			"prompt": {
+				"arabic": "ليش رايح عالمول؟",
+				"arabicTashkeel": "لَيْش رايِح عالْمول؟",
+				"english": "Why are you going to the mall?",
+				"transliteration": "lesh rayih 'al-mol?",
+				"wordAlignments": [
+					{
+						"arabic": "ليش",
+						"english": "why",
+						"transliteration": "lesh"
+					},
+					{
+						"arabic": "رايح",
+						"english": "going",
+						"transliteration": "rayih"
+					},
+					{
+						"arabic": "عالمول؟",
+						"english": "to the mall",
+						"transliteration": "'al-mol?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بدي اشتري تياب جديدة",
+				"arabicTashkeel": "بَدّي اِشْتِري تْياب جْديدِة",
+				"english": "I want to buy new clothes.",
+				"transliteration": "baddi ishtiri tyab jdide",
+				"wordAlignments": [
+					{
+						"arabic": "بدي",
+						"english": "I want",
+						"transliteration": "baddi"
+					},
+					{
+						"arabic": "اشتري",
+						"english": "to buy",
+						"transliteration": "ishtiri"
+					},
+					{
+						"arabic": "تياب",
+						"english": "clothes",
+						"transliteration": "tyab"
+					},
+					{
+						"arabic": "جديدة",
+						"english": "new",
+						"transliteration": "jdide"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"shirt",
+				"pants"
+			],
+			"targetWords": [
+				"shirt",
+				"pants"
+			],
+			"prompt": {
+				"arabic": "شو بتلبس للشغل؟",
+				"arabicTashkeel": "شو بْتِلْبِس لَلشِّغِل؟",
+				"english": "What do you wear to work?",
+				"transliteration": "shu btilbis lash-shighil?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "بتلبس",
+						"english": "do you wear",
+						"transliteration": "btilbis"
+					},
+					{
+						"arabic": "للشغل؟",
+						"english": "to work",
+						"transliteration": "lash-shighil?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "قميص وبنطلون",
+				"arabicTashkeel": "قَميص وْبَنْطَلون",
+				"english": "A shirt and pants.",
+				"transliteration": "'amis w-bantalon",
+				"wordAlignments": [
+					{
+						"arabic": "قميص",
+						"english": "a shirt",
+						"transliteration": "'amis"
+					},
+					{
+						"arabic": "وبنطلون",
+						"english": "and pants",
+						"transliteration": "w-bantalon"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"dress"
+			],
+			"targetWords": [
+				"dress"
+			],
+			"prompt": {
+				"arabic": "شو لابسة لينا؟",
+				"arabicTashkeel": "شو لابْسِة لينا؟",
+				"english": "What's Lina wearing?",
+				"transliteration": "shu labse lina?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "لابسة",
+						"english": "is wearing",
+						"transliteration": "labse"
+					},
+					{
+						"arabic": "لينا؟",
+						"english": "Lina",
+						"transliteration": "lina?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "فستان أزرق",
+				"arabicTashkeel": "فُسْتان أَزْرَق",
+				"english": "A blue dress.",
+				"transliteration": "fustan azra'",
+				"wordAlignments": [
+					{
+						"arabic": "فستان",
+						"english": "a dress",
+						"transliteration": "fustan"
+					},
+					{
+						"arabic": "أزرق",
+						"english": "blue",
+						"transliteration": "azra'"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"jacket"
+			],
+			"targetWords": [
+				"jacket"
+			],
+			"prompt": {
+				"arabic": "برد برا",
+				"arabicTashkeel": "بَرْد بَرّا",
+				"english": "It's cold outside.",
+				"transliteration": "bard barra",
+				"wordAlignments": [
+					{
+						"arabic": "برد",
+						"english": "it's cold",
+						"transliteration": "bard"
+					},
+					{
+						"arabic": "برا",
+						"english": "outside",
+						"transliteration": "barra"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "البس جاكيت",
+				"arabicTashkeel": "اِلْبِس جاكيت",
+				"english": "Wear a jacket.",
+				"transliteration": "ilbis jakeit",
+				"wordAlignments": [
+					{
+						"arabic": "البس",
+						"english": "wear",
+						"transliteration": "ilbis"
+					},
+					{
+						"arabic": "جاكيت",
+						"english": "a jacket",
+						"transliteration": "jakeit"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"sneaker/sport shoe"
+			],
+			"targetWords": [
+				"shoe",
+				"sneaker/sport shoe"
+			],
+			"prompt": {
+				"arabic": "هالكندرة زغيرة كتير",
+				"arabicTashkeel": "هالْكَنْدَرَة زْغيرِة كْتير",
+				"english": "These shoes are too small.",
+				"transliteration": "hal-kandara zghire ktir",
+				"wordAlignments": [
+					{
+						"arabic": "هالكندرة",
+						"english": "these shoes",
+						"transliteration": "hal-kandara"
+					},
+					{
+						"arabic": "زغيرة",
+						"english": "small",
+						"transliteration": "zghire"
+					},
+					{
+						"arabic": "كتير",
+						"english": "too",
+						"transliteration": "ktir"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "جرب حذاء رياضي",
+				"arabicTashkeel": "جَرِّب حِذاء رِياضي",
+				"english": "Try sneakers.",
+				"transliteration": "jarrib hiza' riyadi",
+				"wordAlignments": [
+					{
+						"arabic": "جرب",
+						"english": "try",
+						"transliteration": "jarrib"
+					},
+					{
+						"arabic": "حذاء رياضي",
+						"english": "sneakers",
+						"transliteration": "hiza' riyadi"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"sandal",
+				"hat/cap"
+			],
+			"targetWords": [
+				"sandal",
+				"hat/cap"
+			],
+			"prompt": {
+				"arabic": "شو بتلبس عالبحر؟",
+				"arabicTashkeel": "شو بْتِلْبِس عالْبَحِر؟",
+				"english": "What do you wear to the beach?",
+				"transliteration": "shu btilbis 'al-bahir?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "بتلبس",
+						"english": "do you wear",
+						"transliteration": "btilbis"
+					},
+					{
+						"arabic": "عالبحر؟",
+						"english": "to the beach",
+						"transliteration": "'al-bahir?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "صندل وطاقية",
+				"arabicTashkeel": "صَنْدَل وْطاقِيِّة",
+				"english": "Sandals and a cap.",
+				"transliteration": "sandal w-ta'iyye",
+				"wordAlignments": [
+					{
+						"arabic": "صندل",
+						"english": "sandals",
+						"transliteration": "sandal"
+					},
+					{
+						"arabic": "وطاقية",
+						"english": "and a cap",
+						"transliteration": "w-ta'iyye"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"socks"
+			],
+			"targetWords": [
+				"socks"
+			],
+			"prompt": {
+				"arabic": "إجري باردين",
+				"arabicTashkeel": "إِجْرَيّ بارْدين",
+				"english": "My feet are cold.",
+				"transliteration": "ijrayy bardin",
+				"wordAlignments": [
+					{
+						"arabic": "إجري",
+						"english": "my feet",
+						"transliteration": "ijrayy"
+					},
+					{
+						"arabic": "باردين",
+						"english": "cold",
+						"transliteration": "bardin"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "البس جرابات",
+				"arabicTashkeel": "اِلْبِس جْرابات",
+				"english": "Wear socks.",
+				"transliteration": "ilbis jrabat",
+				"wordAlignments": [
+					{
+						"arabic": "البس",
+						"english": "wear",
+						"transliteration": "ilbis"
+					},
+					{
+						"arabic": "جرابات",
+						"english": "socks",
+						"transliteration": "jrabat"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"he wore",
+				"jacket"
+			],
+			"targetWords": [
+				"he wore",
+				"jacket"
+			],
+			"prompt": {
+				"arabic": "شو لبس سامي للحفلة؟",
+				"arabicTashkeel": "شو لِبِس سامي لَلْحَفْلِة؟",
+				"english": "What did Sami wear to the party?",
+				"transliteration": "shu libis sami lal-hafle?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "لبس",
+						"english": "did he wear",
+						"transliteration": "libis"
+					},
+					{
+						"arabic": "سامي",
+						"english": "Sami",
+						"transliteration": "sami"
+					},
+					{
+						"arabic": "للحفلة؟",
+						"english": "to the party",
+						"transliteration": "lal-hafle?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لبس جاكيت سودا",
+				"arabicTashkeel": "لِبِس جاكيت سَوْدا",
+				"english": "He wore a black jacket.",
+				"transliteration": "libis jakeit sawda",
+				"wordAlignments": [
+					{
+						"arabic": "لبس",
+						"english": "he wore",
+						"transliteration": "libis"
+					},
+					{
+						"arabic": "جاكيت",
+						"english": "a jacket",
+						"transliteration": "jakeit"
+					},
+					{
+						"arabic": "سودا",
+						"english": "black",
+						"transliteration": "sawda"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're shopping in a clothes shop in ABC Mall in Beirut before a wedding. The shop assistant wants to sell you everything.",
+		"studentRole": "a shopper with a wedding next week",
+		"otherRole": "Rasha, an enthusiastic shop assistant",
+		"goalEnglish": "Buy the clothes you need for the wedding.",
+		"missions": [
+			"Say which clothes you need",
+			"Say what you don't want"
+		],
+		"targetWords": [
+			"clothes",
+			"shirt",
+			"jacket",
+			"shoe",
+			"I want to buy new clothes"
+		]
+	}
+}

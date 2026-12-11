@@ -1,0 +1,108 @@
+# eg-b1-u04 Travel and Booking Tickets (B1)
+@roles a=Mr. Samir (a ticket clerk) ; b=You ; learner=b
+
+@conversation At the window
+b: Good morning. Is this the train station ticket office? = train station; ticket
+صَبَاح / sabaah / morning | الْخِير / il-kheer / good | دَه / da / is this | شُبَّاك / shubbaak / the window of | تَذَاكِر / tazaakir / tickets | مَحَطِّة / mahattit / the station of | الْقَطْر؟ / il-'atr? / the train
+a: Yes. Where are you going? =
+أَيْوَه / aywa / yes | رَايِح / raayih / going | فِين؟ / feen? / where
+b: To Aswan. My friend's flying from the airport, but I prefer the train. = airport
+أَسْوَان / aswaan / Aswan | صَاحْبِي / saahbi / my friend | مِسَافِر / misaafir / travelling | مِن / min / from | الْمَطَار / il-mataar / the airport | بَسّ / bass / but | أَنَا / ana / I | بَفَضَّل / bafaddal / prefer | الْقَطْر / il-'atr / the train
+a: Good choice. Book now; the tickets sell out. = book (command); ticket
+اِخْتِيَار / ikhtiyaar / a choice | حِلْو / hilw / good | اِحْجِز / ihgiz / book | دِلْوَقْتِي / dilwa'ti / now | التَّذَاكِر / it-tazaakir / the tickets | بِتِخْلَص / bitikhlas / run out
+?: How is the learner's friend travelling? | By train | By bus | *By plane | By car
+
+@conversation The schedule
+b: When does it leave? = When will it depart?
+هَتِطْلَع / hatitla' / it will leave | إِمْتَى؟ / imta? / when
+a: The trip is at eight in the evening; that time is fixed. = trip / flight; appointment / schedule time
+الرِّحْلَة / ir-rihla / the trip | السَّاعَة / is-saa'a / at | تَمَانْيَة / tamanya / eight | بِاللِّيل / bil-leel / in the evening | وِالْمِيعَاد / wil-mi'aad / and the time | ثَابِت / saabit / fixed
+b: One way, please. = one way
+اِتِّجَاه / ittigaah / direction | وَاحِد / waahid / one | لَوْ / law / if | سَمَحْت / samaht / you allow
+a: One way, fine. = one way
+اِتِّجَاه / ittigaah / direction | وَاحِد / waahid / one | مَاشِي / maashi / fine
+?: When does the train leave? | 8 a.m. | *8 p.m. | 9 p.m. | Midnight
+
+@conversation Class and price
+a: Not a return? = round trip
+مِش / mish / not | ذَهَاب / zahaab / going | وِعَوْدَة؟ / w-'awda? / and returning
+b: No. First class or second class? = first class; second class
+لَأ / la' / no | دَرَجَة / daraga / class | أُولَى / oola / first | وَلَّا / walla / or | دَرَجَة / daraga / class | تَانْيَة؟ / tanya? / second
+a: Whichever you like. =
+زَيّ / zayy / as | مَا / ma / what | تِحِبّ / tihibb / you like
+b: How much is a first-class ticket? = How much is the ticket?; first class
+بِكَام / bikaam / how much | التَّذْكَرَة / it-tazkara / the ticket | دَرَجَة / daraga / class | أُولَى؟ / oola? / first
+a: Three hundred pounds. =
+بِتَلَتْمِيَّة / bitalatmiyya / three hundred | جِنِيه / gineeh / pounds
+?: What kind of ticket does the learner buy? | Return, second class | *One way | Return, first class | No ticket
+
+@conversation Coming back
+b: Can I see the timetable for the way back? = Can I know the schedules?
+مُمْكِن / mumkin / can I | أَعْرَف / a'raf / know | الْمَوَاعِيد / il-mawa'eed / the times | لِلرُّجُوع؟ / lir-rugoo'? / for coming back
+a: Here's the timetable. There's a train every day at eight. =
+دِي / di / these are | الْمَوَاعِيد / il-mawa'eed / the times | فِيه / fih / there's | قَطْر / 'atr / a train | كُلّ / kull / every | يُوم / yoom / day | السَّاعَة / is-saa'a / at | تَمَانْيَة / tamanya / eight
+b: Great, thanks. =
+تَمَام / tamaam / great | شُكْرًا / shukran / thanks
+?: How often is there a train back? | Once a week | *Every day | Twice a day | Only on Fridays
+
+@exchange
+>: Where are you going? =
+رَايِح / raayih / going | فِين؟ / feen? / where
+<: To the airport. = airport
+الْمَطَار / il-mataar / the airport
+
+@exchange
+>: Where do I buy a ticket? = ticket
+أَشْتِرِي / ashtiri / I buy | تَذْكَرَة / tazkara / a ticket | مِنِين؟ / mineen? / from where
+<: At the train station. = train station
+مِن / min / from | مَحَطِّة / mahattit / the station of | الْقَطْر / il-'atr / the train
+
+@exchange
+>: There are only two seats left. =
+فَاضِل / faadil / there are left | كُرْسِيِّين / kursiyyeen / two seats | بَسّ / bass / only
+<: Book now! = book (command)
+اِحْجِز / ihgiz / book | دِلْوَقْتِي / dilwa'ti / now
+
+@exchange
+>: The train to Luxor. =
+قَطْر / 'atr / the train | الْأُقْصُر / il-u'sur / Luxor
+<: When does it leave? = When will it depart?
+هَتِطْلَع / hatitla' / it will leave | إِمْتَى؟ / imta? / when
+
+@exchange
+>: What time is your flight? = trip / flight
+رِحْلْتَك / rihltak / your flight | السَّاعَة / is-saa'a / at | كَام؟ / kaam? / what
+<: It's at ten. = appointment / schedule time
+الْمِيعَاد / il-mi'aad / the time | السَّاعَة / is-saa'a / at | عَشَرَة / 'ashara / ten
+
+@exchange
+>: One way or return? = one way; round trip
+اِتِّجَاه / ittigaah / direction | وَاحِد / waahid / one | وَلَّا / walla / or | ذَهَاب / zahaab / going | وِعَوْدَة؟ / w-'awda? / and returning
+<: Return, please. = round trip
+ذَهَاب / zahaab / going | وِعَوْدَة / w-'awda / and returning | لَوْ / law / if | سَمَحْت / samaht / you allow
+
+@exchange
+>: Which class? =
+أَنْهِي / anhi / which | دَرَجَة؟ / daraga? / class
+<: Second class. = second class
+دَرَجَة / daraga / class | تَانْيَة / tanya / second
+
+@exchange
+>: Anything else? =
+حَاجَة / haaga / something | تَانْيَة؟ / tanya? / else
+<: How much is the ticket? = How much is the ticket?
+بِكَام / bikaam / how much | التَّذْكَرَة؟ / it-tazkara? / the ticket
+
+@exchange
+>: Any questions? =
+عَنْدَك / 'andak / you have | أَسْئِلَة؟ / as'ila? / questions
+<: Can I see the timetable? = Can I know the schedules?
+مُمْكِن / mumkin / can I | أَعْرَف / a'raf / know | الْمَوَاعِيد؟ / il-mawa'eed? / the times
+
+@roleplay
+situation: You're at the ticket window at Ramses Station in Cairo, buying a ticket for the overnight train to Aswan.
+studentRole: a traveller
+otherRole: Mr. Samir, a ticket clerk
+goalEnglish: Buy the right train ticket to Aswan.
+missions: Ask when the train leaves and how much the ticket is ; Choose one way or return, and the class
+targetWords: When will it depart? ; How much is the ticket? ; round trip ; first class ; Can I know the schedules?

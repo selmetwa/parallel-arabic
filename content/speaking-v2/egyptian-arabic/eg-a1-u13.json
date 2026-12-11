@@ -1,0 +1,891 @@
+{
+	"roles": {
+		"a": "Hoda (your host mother)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Lost keys",
+			"targetWords": [
+				"above, on",
+				"under, below",
+				"beside, next to",
+				"in front of"
+			],
+			"lines": [
+				{
+					"arabic": "مفاتيحك فوق الترابيزة",
+					"arabicTashkeel": "مَفَاتِيحَك فُوق التَّرَابِيزَة",
+					"english": "Your keys are on the table.",
+					"transliteration": "mafateehak foo' it-tarabeeza",
+					"wordAlignments": [
+						{
+							"arabic": "مفاتيحك",
+							"english": "your keys",
+							"transliteration": "mafateehak"
+						},
+						{
+							"arabic": "فوق",
+							"english": "on",
+							"transliteration": "foo'"
+						},
+						{
+							"arabic": "الترابيزة",
+							"english": "the table",
+							"transliteration": "it-tarabeeza"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"above, on"
+					]
+				},
+				{
+					"arabic": "فوق الترابيزة؟ لأ دي تحت الترابيزة",
+					"arabicTashkeel": "فُوق التَّرَابِيزَة؟ لَأ دِي تَحْت التَّرَابِيزَة",
+					"english": "On the table? No, they're under the table!",
+					"transliteration": "foo' it-tarabeeza? la' di taht it-tarabeeza",
+					"wordAlignments": [
+						{
+							"arabic": "فوق",
+							"english": "on",
+							"transliteration": "foo'"
+						},
+						{
+							"arabic": "الترابيزة؟",
+							"english": "the table",
+							"transliteration": "it-tarabeeza?"
+						},
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "دي",
+							"english": "they",
+							"transliteration": "di"
+						},
+						{
+							"arabic": "تحت",
+							"english": "under",
+							"transliteration": "taht"
+						},
+						{
+							"arabic": "الترابيزة",
+							"english": "the table",
+							"transliteration": "it-tarabeeza"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"above, on",
+						"under, below"
+					]
+				},
+				{
+					"arabic": "وشنطتك جنب الباب",
+					"arabicTashkeel": "وِشَنْطِتَك جَنْب الْبَاب",
+					"english": "And your bag is next to the door.",
+					"transliteration": "w-shantitak gamb il-baab",
+					"wordAlignments": [
+						{
+							"arabic": "وشنطتك",
+							"english": "and your bag",
+							"transliteration": "w-shantitak"
+						},
+						{
+							"arabic": "جنب",
+							"english": "next to",
+							"transliteration": "gamb"
+						},
+						{
+							"arabic": "الباب",
+							"english": "the door",
+							"transliteration": "il-baab"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"beside, next to"
+					]
+				},
+				{
+					"arabic": "والموبايل قدام التلفزيون",
+					"arabicTashkeel": "وِالْمُوبَايِل قُدَّام التِّلِفِزْيُون",
+					"english": "And my phone is in front of the TV.",
+					"transliteration": "wil-mobayl 'uddaam it-tilifizyoon",
+					"wordAlignments": [
+						{
+							"arabic": "والموبايل",
+							"english": "and the phone",
+							"transliteration": "wil-mobayl"
+						},
+						{
+							"arabic": "قدام",
+							"english": "in front of",
+							"transliteration": "'uddaam"
+						},
+						{
+							"arabic": "التلفزيون",
+							"english": "the TV",
+							"transliteration": "it-tilifizyoon"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"in front of"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where are the keys really?",
+				"options": [
+					"On the table",
+					"Under the table",
+					"Next to the door",
+					"In the bag"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Right or left?",
+			"targetWords": [
+				"right",
+				"left",
+				"behind",
+				"here"
+			],
+			"lines": [
+				{
+					"arabic": "الصيدلية يمين ولا شمال؟",
+					"arabicTashkeel": "الصَّيْدَلِيَّة يِمِين وَلَّا شِمَال؟",
+					"english": "The pharmacy: right or left?",
+					"transliteration": "is-saydaliyya yimeen walla shimaal?",
+					"wordAlignments": [
+						{
+							"arabic": "الصيدلية",
+							"english": "the pharmacy",
+							"transliteration": "is-saydaliyya"
+						},
+						{
+							"arabic": "يمين",
+							"english": "right",
+							"transliteration": "yimeen"
+						},
+						{
+							"arabic": "ولا",
+							"english": "or",
+							"transliteration": "walla"
+						},
+						{
+							"arabic": "شمال؟",
+							"english": "left",
+							"transliteration": "shimaal?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"right",
+						"left"
+					]
+				},
+				{
+					"arabic": "شمال ورا الجامع",
+					"arabicTashkeel": "شِمَال وَرَا الْجَامِع",
+					"english": "Left, behind the mosque.",
+					"transliteration": "shimaal wara il-gaami'",
+					"wordAlignments": [
+						{
+							"arabic": "شمال",
+							"english": "left",
+							"transliteration": "shimaal"
+						},
+						{
+							"arabic": "ورا",
+							"english": "behind",
+							"transliteration": "wara"
+						},
+						{
+							"arabic": "الجامع",
+							"english": "the mosque",
+							"transliteration": "il-gaami'"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"left",
+						"behind"
+					]
+				},
+				{
+					"arabic": "هنا؟",
+					"arabicTashkeel": "هِنَا؟",
+					"english": "Here?",
+					"transliteration": "hina?",
+					"wordAlignments": [
+						{
+							"arabic": "هنا؟",
+							"english": "here",
+							"transliteration": "hina?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"here"
+					]
+				},
+				{
+					"arabic": "أيوه هنا على اليمين",
+					"arabicTashkeel": "أَيْوَه هِنَا عَلَى الْيِمِين",
+					"english": "Yes, here, on the right.",
+					"transliteration": "aywa hina 'ala il-yimeen",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "هنا",
+							"english": "here",
+							"transliteration": "hina"
+						},
+						{
+							"arabic": "على",
+							"english": "on",
+							"transliteration": "'ala"
+						},
+						{
+							"arabic": "اليمين",
+							"english": "the right",
+							"transliteration": "il-yimeen"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"here",
+						"right"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where is the pharmacy?",
+				"options": [
+					"In front of the mosque",
+					"Behind the mosque",
+					"Next to the house",
+					"Far away"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The cat",
+			"targetWords": [
+				"where?",
+				"there",
+				"outside",
+				"inside"
+			],
+			"lines": [
+				{
+					"arabic": "القطة فين؟",
+					"arabicTashkeel": "الْقُطَّة فِين؟",
+					"english": "Where's the cat?",
+					"transliteration": "il-'utta feen?",
+					"wordAlignments": [
+						{
+							"arabic": "القطة",
+							"english": "the cat",
+							"transliteration": "il-'utta"
+						},
+						{
+							"arabic": "فين؟",
+							"english": "where",
+							"transliteration": "feen?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"where?"
+					]
+				},
+				{
+					"arabic": "هناك بره",
+					"arabicTashkeel": "هِنَاك بَرَّه",
+					"english": "Over there, outside.",
+					"transliteration": "hinaak barra",
+					"wordAlignments": [
+						{
+							"arabic": "هناك",
+							"english": "there",
+							"transliteration": "hinaak"
+						},
+						{
+							"arabic": "بره",
+							"english": "outside",
+							"transliteration": "barra"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"there",
+						"outside"
+					]
+				},
+				{
+					"arabic": "بره؟ دخلها جوه",
+					"arabicTashkeel": "بَرَّه؟ دَخَّلْهَا جُوَّه",
+					"english": "Outside? Bring her inside.",
+					"transliteration": "barra? dakhkhalha guwwa",
+					"wordAlignments": [
+						{
+							"arabic": "بره؟",
+							"english": "outside",
+							"transliteration": "barra?"
+						},
+						{
+							"arabic": "دخلها",
+							"english": "bring her in",
+							"transliteration": "dakhkhalha"
+						},
+						{
+							"arabic": "جوه",
+							"english": "inside",
+							"transliteration": "guwwa"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"outside",
+						"inside"
+					]
+				},
+				{
+					"arabic": "حاضر هي جوه دلوقتي",
+					"arabicTashkeel": "حَاضِر هِيَّ جُوَّه دِلْوَقْتِي",
+					"english": "OK, she's inside now.",
+					"transliteration": "haadir hiyya guwwa dilwa'ti",
+					"wordAlignments": [
+						{
+							"arabic": "حاضر",
+							"english": "OK",
+							"transliteration": "haadir"
+						},
+						{
+							"arabic": "هي",
+							"english": "she",
+							"transliteration": "hiyya"
+						},
+						{
+							"arabic": "جوه",
+							"english": "inside",
+							"transliteration": "guwwa"
+						},
+						{
+							"arabic": "دلوقتي",
+							"english": "now",
+							"transliteration": "dilwa'ti"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"inside"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where is the cat at the end?",
+				"options": [
+					"Outside",
+					"Inside",
+					"On the table",
+					"Behind the house"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Where are you?",
+			"targetWords": [
+				"where?",
+				"in, at",
+				"beside, next to"
+			],
+			"lines": [
+				{
+					"arabic": "إنت فين؟ في البيت؟",
+					"arabicTashkeel": "إِنْتَ فِين؟ فِي الْبِيت؟",
+					"english": "Where are you? At home?",
+					"transliteration": "inta feen? fi il-beet?",
+					"wordAlignments": [
+						{
+							"arabic": "إنت",
+							"english": "you",
+							"transliteration": "inta"
+						},
+						{
+							"arabic": "فين؟",
+							"english": "where",
+							"transliteration": "feen?"
+						},
+						{
+							"arabic": "في",
+							"english": "at",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "البيت؟",
+							"english": "home",
+							"transliteration": "il-beet?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"where?",
+						"in, at"
+					]
+				},
+				{
+					"arabic": "لأ أنا في القهوة جنب البنك",
+					"arabicTashkeel": "لَأ أَنَا فِي الْقَهْوَة جَنْب الْبَنْك",
+					"english": "No, I'm at the café, next to the bank.",
+					"transliteration": "la' ana fi il-'ahwa gamb il-bank",
+					"wordAlignments": [
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "في",
+							"english": "at",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "القهوة",
+							"english": "the café",
+							"transliteration": "il-'ahwa"
+						},
+						{
+							"arabic": "جنب",
+							"english": "next to",
+							"transliteration": "gamb"
+						},
+						{
+							"arabic": "البنك",
+							"english": "the bank",
+							"transliteration": "il-bank"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"in, at",
+						"beside, next to"
+					]
+				},
+				{
+					"arabic": "ماشي أنا جاية",
+					"arabicTashkeel": "مَاشِي أَنَا جَايَّة",
+					"english": "OK, I'm coming.",
+					"transliteration": "maashi ana gayya",
+					"wordAlignments": [
+						{
+							"arabic": "ماشي",
+							"english": "OK",
+							"transliteration": "maashi"
+						},
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "جاية",
+							"english": "coming (f)",
+							"transliteration": "gayya"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				}
+			]
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"above, on"
+			],
+			"targetWords": [
+				"where?",
+				"above, on"
+			],
+			"prompt": {
+				"arabic": "الكتاب فين؟",
+				"arabicTashkeel": "الْكِتَاب فِين؟",
+				"english": "Where's the book?",
+				"transliteration": "il-kitaab feen?",
+				"wordAlignments": [
+					{
+						"arabic": "الكتاب",
+						"english": "the book",
+						"transliteration": "il-kitaab"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "فوق الترابيزة",
+				"arabicTashkeel": "فُوق التَّرَابِيزَة",
+				"english": "On the table.",
+				"transliteration": "foo' it-tarabeeza",
+				"wordAlignments": [
+					{
+						"arabic": "فوق",
+						"english": "on",
+						"transliteration": "foo'"
+					},
+					{
+						"arabic": "الترابيزة",
+						"english": "the table",
+						"transliteration": "it-tarabeeza"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"under, below"
+			],
+			"targetWords": [
+				"above, on",
+				"under, below"
+			],
+			"prompt": {
+				"arabic": "القطة فوق السرير؟",
+				"arabicTashkeel": "الْقُطَّة فُوق السِّرِير؟",
+				"english": "Is the cat on the bed?",
+				"transliteration": "il-'utta foo' is-sireer?",
+				"wordAlignments": [
+					{
+						"arabic": "القطة",
+						"english": "the cat",
+						"transliteration": "il-'utta"
+					},
+					{
+						"arabic": "فوق",
+						"english": "on",
+						"transliteration": "foo'"
+					},
+					{
+						"arabic": "السرير؟",
+						"english": "the bed",
+						"transliteration": "is-sireer?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ تحت السرير",
+				"arabicTashkeel": "لَأ تَحْت السِّرِير",
+				"english": "No, under the bed.",
+				"transliteration": "la' taht is-sireer",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "تحت",
+						"english": "under",
+						"transliteration": "taht"
+					},
+					{
+						"arabic": "السرير",
+						"english": "the bed",
+						"transliteration": "is-sireer"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"beside, next to"
+			],
+			"targetWords": [
+				"where?",
+				"beside, next to"
+			],
+			"prompt": {
+				"arabic": "البنك فين؟",
+				"arabicTashkeel": "الْبَنْك فِين؟",
+				"english": "Where's the bank?",
+				"transliteration": "il-bank feen?",
+				"wordAlignments": [
+					{
+						"arabic": "البنك",
+						"english": "the bank",
+						"transliteration": "il-bank"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "جنب المدرسة",
+				"arabicTashkeel": "جَنْب الْمَدْرَسَة",
+				"english": "Next to the school.",
+				"transliteration": "gamb il-madrasa",
+				"wordAlignments": [
+					{
+						"arabic": "جنب",
+						"english": "next to",
+						"transliteration": "gamb"
+					},
+					{
+						"arabic": "المدرسة",
+						"english": "the school",
+						"transliteration": "il-madrasa"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"left"
+			],
+			"targetWords": [
+				"right",
+				"left"
+			],
+			"prompt": {
+				"arabic": "يمين ولا شمال؟",
+				"arabicTashkeel": "يِمِين وَلَّا شِمَال؟",
+				"english": "Right or left?",
+				"transliteration": "yimeen walla shimaal?",
+				"wordAlignments": [
+					{
+						"arabic": "يمين",
+						"english": "right",
+						"transliteration": "yimeen"
+					},
+					{
+						"arabic": "ولا",
+						"english": "or",
+						"transliteration": "walla"
+					},
+					{
+						"arabic": "شمال؟",
+						"english": "left",
+						"transliteration": "shimaal?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "شمال",
+				"arabicTashkeel": "شِمَال",
+				"english": "Left.",
+				"transliteration": "shimaal",
+				"wordAlignments": [
+					{
+						"arabic": "شمال",
+						"english": "left",
+						"transliteration": "shimaal"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"behind"
+			],
+			"targetWords": [
+				"where?",
+				"behind"
+			],
+			"prompt": {
+				"arabic": "العربية فين؟",
+				"arabicTashkeel": "الْعَرَبِيَّة فِين؟",
+				"english": "Where's the car?",
+				"transliteration": "il-'arabiyya feen?",
+				"wordAlignments": [
+					{
+						"arabic": "العربية",
+						"english": "the car",
+						"transliteration": "il-'arabiyya"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ورا البيت",
+				"arabicTashkeel": "وَرَا الْبِيت",
+				"english": "Behind the house.",
+				"transliteration": "wara il-beet",
+				"wordAlignments": [
+					{
+						"arabic": "ورا",
+						"english": "behind",
+						"transliteration": "wara"
+					},
+					{
+						"arabic": "البيت",
+						"english": "the house",
+						"transliteration": "il-beet"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"outside"
+			],
+			"targetWords": [
+				"inside",
+				"outside"
+			],
+			"prompt": {
+				"arabic": "العيال جوه؟",
+				"arabicTashkeel": "الْعِيَال جُوَّه؟",
+				"english": "Are the kids inside?",
+				"transliteration": "il-'iyaal guwwa?",
+				"wordAlignments": [
+					{
+						"arabic": "العيال",
+						"english": "the kids",
+						"transliteration": "il-'iyaal"
+					},
+					{
+						"arabic": "جوه؟",
+						"english": "inside",
+						"transliteration": "guwwa?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ هم بره",
+				"arabicTashkeel": "لَأ هُمَّ بَرَّه",
+				"english": "No, they're outside.",
+				"transliteration": "la' humma barra",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "هم",
+						"english": "they",
+						"transliteration": "humma"
+					},
+					{
+						"arabic": "بره",
+						"english": "outside",
+						"transliteration": "barra"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"here",
+				"in front of"
+			],
+			"targetWords": [
+				"where?",
+				"here",
+				"in front of"
+			],
+			"prompt": {
+				"arabic": "إنت فين؟",
+				"arabicTashkeel": "إِنْتَ فِين؟",
+				"english": "Where are you?",
+				"transliteration": "inta feen?",
+				"wordAlignments": [
+					{
+						"arabic": "إنت",
+						"english": "you",
+						"transliteration": "inta"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أنا هنا قدام الباب",
+				"arabicTashkeel": "أَنَا هِنَا قُدَّام الْبَاب",
+				"english": "I'm here, in front of the door.",
+				"transliteration": "ana hina 'uddaam il-baab",
+				"wordAlignments": [
+					{
+						"arabic": "أنا",
+						"english": "I",
+						"transliteration": "ana"
+					},
+					{
+						"arabic": "هنا",
+						"english": "here",
+						"transliteration": "hina"
+					},
+					{
+						"arabic": "قدام",
+						"english": "in front of",
+						"transliteration": "'uddaam"
+					},
+					{
+						"arabic": "الباب",
+						"english": "the door",
+						"transliteration": "il-baab"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're walking around Zamalek looking for a pharmacy and stop a friendly passer-by to ask the way.",
+		"studentRole": "a visitor looking for a pharmacy",
+		"otherRole": "a helpful passer-by",
+		"goalEnglish": "Find out how to get to the pharmacy.",
+		"missions": [
+			"Ask where the pharmacy is",
+			"Check whether to go right or left"
+		],
+		"targetWords": [
+			"where?",
+			"right",
+			"left",
+			"beside, next to",
+			"behind"
+		]
+	}
+}

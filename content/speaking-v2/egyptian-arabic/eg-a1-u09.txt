@@ -1,0 +1,89 @@
+# eg-a1-u09 Days of the Week and Months (A1)
+@roles a=Youssef (a coworker) ; b=You ; learner=b
+
+@conversation Are you free?
+a: Are you free today? = today
+إِنْتَ / inta / you | فَاضِي / faadi / free | النَّهَارْدَه؟ / innaharda? / today
+b: No, but tomorrow yes. = tomorrow
+لَأ / la' / no | بَسّ / bass / but | بُكْرَه / bukra / tomorrow | آه / aah / yes
+a: I called you yesterday. = yesterday
+أَنَا / ana / I | كَلِّمْتَك / kallimtak / called you | إِمْبَارِح / imbaarih / yesterday
+b: Sorry, it was a long day. = day
+آسِف / aasif / sorry | كَان / kaan / it was | يُوم / yoom / day | طَوِيل / taweel / long
+?: When is the learner free? | Today | *Tomorrow | Yesterday | Never
+
+@conversation How long are you staying?
+a: Are you here for a week? = week
+إِنْتَ / inta / you | هِنَا / hina / here | أُسْبُوع؟ / usboo'? / a week
+b: No, a month. = month
+لَأ / la' / no | شَهْر / shahr / month
+a: Only a month? Make it a year! = month; year
+شَهْر / shahr / month | بَسّ؟ / bass? / only | خَلِّيهَا / khalleeha / make it | سَنَة / sana / year
+b: Maybe. I'm travelling on Saturday. = Saturday
+يِمْكِن / yimkin / maybe | أَنَا / ana / I | مِسَافِر / misaafir / travelling | يُوم / yoom / day | السَّبْت / is-sabt / Saturday
+?: How long is the learner staying? | A week | *A month | A year | A day
+
+@conversation Busy week
+a: Is the meeting on Sunday or Monday? = Sunday; Monday
+الِاجْتِمَاع / il-igtimaa' / the meeting | يُوم / yoom / day | الْأَحَد / il-ahad / Sunday | وَلَّا / walla / or | الِاتْنِين؟ / il-itneen? / Monday
+b: Monday. And the class is on Tuesday. = Monday; Tuesday
+يُوم / yoom / day | الِاتْنِين / il-itneen / Monday | وِالدَّرْس / wid-dars / and the class | يُوم / yoom / day | التَّلَات / it-talaat / Tuesday
+a: And Wednesday? = Wednesday
+وِيُوم / w-yoom / and day | الْأَرْبَعَا؟ / il-arba'a? / Wednesday
+b: On Wednesday I'm free. = Wednesday
+يُوم / yoom / day | الْأَرْبَعَا / il-arba'a / Wednesday | أَنَا / ana / I | فَاضِي / faadi / free
+?: When is the class? | Sunday | Monday | *Tuesday | Wednesday
+
+@conversation The weekend
+a: What do you do on Friday? = Friday
+بِتِعْمِل / bit'imil / you do | إِيه / eh / what | يُوم / yoom / day | الْجُمْعَة؟ / il-gum'a? / Friday
+b: On Thursday I go out, and on Friday I rest. = Thursday; Friday
+يُوم / yoom / day | الْخَمِيس / il-khamees / Thursday | بَخْرُج / bakhrug / I go out | وِيُوم / w-yoom / and day | الْجُمْعَة / il-gum'a / Friday | بَرْتَاح / bartaah / I rest
+a: Nice. Let's go out on Thursday! = Thursday
+حِلْو / hilw / nice | يَلَّا / yalla / let's | نِخْرُج / nukhrug / go out | الْخَمِيس / il-khamees / Thursday
+b: Sure. =
+مَاشِي / maashi / OK
+
+@exchange
+>: When are you coming? =
+جَايّ / gayy / coming | إِمْتَى؟ / imta? / when
+<: Tomorrow. = tomorrow
+بُكْرَه / bukra / tomorrow
+
+@exchange
+>: When did you arrive? =
+وِصِلْت / wisilt / you arrived | إِمْتَى؟ / imta? / when
+<: Yesterday. = yesterday
+إِمْبَارِح / imbaarih / yesterday
+
+@exchange
+>: How long are you staying? =
+قَاعِد / 'aa'id / staying | قَدّ / 'add / how | إِيه؟ / eh? / much
+<: One week. = week
+أُسْبُوع / usboo' / week | وَاحِد / waahid / one
+
+@exchange
+>: Is the trip on Saturday? = Saturday
+الرِّحْلَة / ir-rihla / the trip | يُوم / yoom / day | السَّبْت؟ / is-sabt? / Saturday
+<: No, on Sunday. = Sunday
+لَأ / la' / no | يُوم / yoom / day | الْأَحَد / il-ahad / Sunday
+
+@exchange
+>: When is the class? =
+الدَّرْس / id-dars / the class | إِمْتَى؟ / imta? / when
+<: On Tuesday. = Tuesday
+يُوم / yoom / day | التَّلَات / it-talaat / Tuesday
+
+@exchange
+>: Are you free on Friday? = Friday
+إِنْتَ / inta / you | فَاضِي / faadi / free | يُوم / yoom / day | الْجُمْعَة؟ / il-gum'a? / Friday
+<: Yes, on Friday I'm free. = Friday
+أَيْوَه / aywa / yes | يُوم / yoom / day | الْجُمْعَة / il-gum'a / Friday | أَنَا / ana / I | فَاضِي / faadi / free
+
+@roleplay
+situation: Your coworker Youssef wants to meet up this week, but you both have busy schedules.
+studentRole: a coworker
+otherRole: Youssef, a friendly coworker
+goalEnglish: Find a day this week when you can both meet.
+missions: Say a day when you are busy ; Suggest a day to meet
+targetWords: today ; tomorrow ; Thursday ; Friday ; week

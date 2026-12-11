@@ -1,0 +1,970 @@
+{
+	"roles": {
+		"a": "Layal (a friend)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "The trip",
+			"targetWords": [
+				"I went",
+				"I ate",
+				"I drank",
+				"I came"
+			],
+			"lines": [
+				{
+					"arabic": "كيف كانت جبيل؟",
+					"arabicTashkeel": "كيف كانِت جْبَيْل؟",
+					"english": "How was Byblos?",
+					"transliteration": "kif kanit jbeil?",
+					"wordAlignments": [
+						{
+							"arabic": "كيف",
+							"english": "how",
+							"transliteration": "kif"
+						},
+						{
+							"arabic": "كانت",
+							"english": "was",
+							"transliteration": "kanit"
+						},
+						{
+							"arabic": "جبيل؟",
+							"english": "Byblos",
+							"transliteration": "jbeil?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "حلوة رحت مع رفقاتي وأكلت سمك",
+					"arabicTashkeel": "حِلْوِة رِحْت مَعَ رْفْقاتي وْأَكَلْت سَمَك",
+					"english": "Beautiful! I went with friends and ate fish.",
+					"transliteration": "hilwe riht ma' rf'ati w-akalt samak",
+					"wordAlignments": [
+						{
+							"arabic": "حلوة",
+							"english": "beautiful",
+							"transliteration": "hilwe"
+						},
+						{
+							"arabic": "رحت",
+							"english": "I went",
+							"transliteration": "riht"
+						},
+						{
+							"arabic": "مع",
+							"english": "with",
+							"transliteration": "ma'"
+						},
+						{
+							"arabic": "رفقاتي",
+							"english": "my friends",
+							"transliteration": "rf'ati"
+						},
+						{
+							"arabic": "وأكلت",
+							"english": "and I ate",
+							"transliteration": "w-akalt"
+						},
+						{
+							"arabic": "سمك",
+							"english": "fish",
+							"transliteration": "samak"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I went",
+						"I ate"
+					]
+				},
+				{
+					"arabic": "وشو شربت؟",
+					"arabicTashkeel": "وْشو شْرِبْت؟",
+					"english": "And what did you drink?",
+					"transliteration": "w-shu shribt?",
+					"wordAlignments": [
+						{
+							"arabic": "وشو",
+							"english": "and what",
+							"transliteration": "w-shu"
+						},
+						{
+							"arabic": "شربت؟",
+							"english": "did you drink",
+							"transliteration": "shribt?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "شربت ليموناضة وإجيت بالليل",
+					"arabicTashkeel": "شْرِبْت لَيْموناضَة وْإِجيت بِاللَّيْل",
+					"english": "I drank lemonade. And I came back at night.",
+					"transliteration": "shribt leimonada w-ijit bil-leil",
+					"wordAlignments": [
+						{
+							"arabic": "شربت",
+							"english": "I drank",
+							"transliteration": "shribt"
+						},
+						{
+							"arabic": "ليموناضة",
+							"english": "lemonade",
+							"transliteration": "leimonada"
+						},
+						{
+							"arabic": "وإجيت",
+							"english": "and I came",
+							"transliteration": "w-ijit"
+						},
+						{
+							"arabic": "بالليل",
+							"english": "at night",
+							"transliteration": "bil-leil"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I drank",
+						"I came"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What did the learner eat in Byblos?",
+				"options": [
+					"Falafel",
+					"Fish",
+					"Meat",
+					"Pizza"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "People",
+			"targetWords": [
+				"I saw",
+				"I spoke",
+				"he studied",
+				"she studied"
+			],
+			"lines": [
+				{
+					"arabic": "شفت المينا القديمة",
+					"arabicTashkeel": "شِفْت الْمينا الْقَديمِة",
+					"english": "I saw the old port.",
+					"transliteration": "shift il-mina il-'adime",
+					"wordAlignments": [
+						{
+							"arabic": "شفت",
+							"english": "I saw",
+							"transliteration": "shift"
+						},
+						{
+							"arabic": "المينا",
+							"english": "the port",
+							"transliteration": "il-mina"
+						},
+						{
+							"arabic": "القديمة",
+							"english": "old",
+							"transliteration": "il-'adime"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I saw"
+					]
+				},
+				{
+					"arabic": "حكيت عربي هناك؟",
+					"arabicTashkeel": "حْكيت عَرَبي هْناك؟",
+					"english": "Did you speak Arabic there?",
+					"transliteration": "hkit 'arabi hnak?",
+					"wordAlignments": [
+						{
+							"arabic": "حكيت",
+							"english": "did you speak",
+							"transliteration": "hkit"
+						},
+						{
+							"arabic": "عربي",
+							"english": "Arabic",
+							"transliteration": "'arabi"
+						},
+						{
+							"arabic": "هناك؟",
+							"english": "there",
+							"transliteration": "hnak?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I spoke"
+					]
+				},
+				{
+					"arabic": "إي حكيت مع صياد هو درس بلندن",
+					"arabicTashkeel": "إي حْكيت مَعَ صَيّاد هُوِّ دَرَس بْلَنْدَن",
+					"english": "Yes, I spoke with a fisherman. He studied in London!",
+					"transliteration": "ee hkit ma' sayyad huwwe daras b-landan",
+					"wordAlignments": [
+						{
+							"arabic": "إي",
+							"english": "yes",
+							"transliteration": "ee"
+						},
+						{
+							"arabic": "حكيت",
+							"english": "I spoke",
+							"transliteration": "hkit"
+						},
+						{
+							"arabic": "مع",
+							"english": "with",
+							"transliteration": "ma'"
+						},
+						{
+							"arabic": "صياد",
+							"english": "a fisherman",
+							"transliteration": "sayyad"
+						},
+						{
+							"arabic": "هو",
+							"english": "he",
+							"transliteration": "huwwe"
+						},
+						{
+							"arabic": "درس",
+							"english": "studied",
+							"transliteration": "daras"
+						},
+						{
+							"arabic": "بلندن",
+							"english": "in London",
+							"transliteration": "b-landan"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I spoke",
+						"he studied"
+					]
+				},
+				{
+					"arabic": "ها أختي درست بلندن كمان",
+					"arabicTashkeel": "ها أُخْتي دَرْسِت بْلَنْدَن كَمان",
+					"english": "Ha! My sister studied in London too.",
+					"transliteration": "ha ukhti darsit b-landan kaman",
+					"wordAlignments": [
+						{
+							"arabic": "ها",
+							"english": "ha",
+							"transliteration": "ha"
+						},
+						{
+							"arabic": "أختي",
+							"english": "my sister",
+							"transliteration": "ukhti"
+						},
+						{
+							"arabic": "درست",
+							"english": "studied",
+							"transliteration": "darsit"
+						},
+						{
+							"arabic": "بلندن",
+							"english": "in London",
+							"transliteration": "b-landan"
+						},
+						{
+							"arabic": "كمان",
+							"english": "too",
+							"transliteration": "kaman"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"she studied"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where did the fisherman study?",
+				"options": [
+					"Paris",
+					"London",
+					"Beirut",
+					"Amman"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Yesterday",
+			"targetWords": [
+				"I did/made",
+				"yesterday",
+				"he slept",
+				"she slept"
+			],
+			"lines": [
+				{
+					"arabic": "شو عملت مبارح؟",
+					"arabicTashkeel": "شو عْمِلْت مْبارِح؟",
+					"english": "What did you do yesterday?",
+					"transliteration": "shu 'milt mbarih?",
+					"wordAlignments": [
+						{
+							"arabic": "شو",
+							"english": "what",
+							"transliteration": "shu"
+						},
+						{
+							"arabic": "عملت",
+							"english": "did you do",
+							"transliteration": "'milt"
+						},
+						{
+							"arabic": "مبارح؟",
+							"english": "yesterday",
+							"transliteration": "mbarih?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I did/made",
+						"yesterday"
+					]
+				},
+				{
+					"arabic": "مبارح عملت كاتو لخيي",
+					"arabicTashkeel": "مْبارِح عْمِلْت كاتو لَخَيّي",
+					"english": "Yesterday I made a cake for my brother.",
+					"transliteration": "mbarih 'milt gato la-khayyi",
+					"wordAlignments": [
+						{
+							"arabic": "مبارح",
+							"english": "yesterday",
+							"transliteration": "mbarih"
+						},
+						{
+							"arabic": "عملت",
+							"english": "I made",
+							"transliteration": "'milt"
+						},
+						{
+							"arabic": "كاتو",
+							"english": "a cake",
+							"transliteration": "gato"
+						},
+						{
+							"arabic": "لخيي",
+							"english": "for my brother",
+							"transliteration": "la-khayyi"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"yesterday",
+						"I did/made"
+					]
+				},
+				{
+					"arabic": "وعجبو؟",
+					"arabicTashkeel": "وْعَجَبو؟",
+					"english": "And did he like it?",
+					"transliteration": "w-'ajabo?",
+					"wordAlignments": [
+						{
+							"arabic": "وعجبو؟",
+							"english": "and did he like it",
+							"transliteration": "w-'ajabo?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "أكل ونام وأختي نامت كمان",
+					"arabicTashkeel": "أَكَل وْنام وْأُخْتي نامِت كَمان",
+					"english": "He ate and slept! And my sister slept too.",
+					"transliteration": "akal w-nam w-ukhti namit kaman",
+					"wordAlignments": [
+						{
+							"arabic": "أكل",
+							"english": "he ate",
+							"transliteration": "akal"
+						},
+						{
+							"arabic": "ونام",
+							"english": "and slept",
+							"transliteration": "w-nam"
+						},
+						{
+							"arabic": "وأختي",
+							"english": "and my sister",
+							"transliteration": "w-ukhti"
+						},
+						{
+							"arabic": "نامت",
+							"english": "slept",
+							"transliteration": "namit"
+						},
+						{
+							"arabic": "كمان",
+							"english": "too",
+							"transliteration": "kaman"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"he slept",
+						"she slept"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What did the learner make yesterday?",
+				"options": [
+					"Dinner",
+					"A cake",
+					"Coffee",
+					"Bread"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The past",
+			"targetWords": [
+				"last week",
+				"last month",
+				"I went",
+				"last year"
+			],
+			"lines": [
+				{
+					"arabic": "الأسبوع الماضي كنت بطرابلس",
+					"arabicTashkeel": "الأُسْبوع الْماضي كِنْت بْطَرابْلُس",
+					"english": "Last week I was in Tripoli.",
+					"transliteration": "il-usbu' il-madi kint b-tarablus",
+					"wordAlignments": [
+						{
+							"arabic": "الأسبوع",
+							"english": "week",
+							"transliteration": "il-usbu'"
+						},
+						{
+							"arabic": "الماضي",
+							"english": "last",
+							"transliteration": "il-madi"
+						},
+						{
+							"arabic": "كنت",
+							"english": "I was",
+							"transliteration": "kint"
+						},
+						{
+							"arabic": "بطرابلس",
+							"english": "in Tripoli",
+							"transliteration": "b-tarablus"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"last week"
+					]
+				},
+				{
+					"arabic": "أنا رحت لهناك الشهر الماضي",
+					"arabicTashkeel": "أَنا رِحْت لَهْناك الشَّهِر الْماضي",
+					"english": "I went there last month.",
+					"transliteration": "ana riht la-hnak ish-shahr il-madi",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "رحت",
+							"english": "went",
+							"transliteration": "riht"
+						},
+						{
+							"arabic": "لهناك",
+							"english": "there",
+							"transliteration": "la-hnak"
+						},
+						{
+							"arabic": "الشهر",
+							"english": "month",
+							"transliteration": "ish-shahr"
+						},
+						{
+							"arabic": "الماضي",
+							"english": "last",
+							"transliteration": "il-madi"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"last month",
+						"I went"
+					]
+				},
+				{
+					"arabic": "والسنة الماضية رحنا على بعلبك سوا متذكر؟",
+					"arabicTashkeel": "وِالسَّنِة الْماضْيِة رِحْنا عَلى بَعْلَبَك سَوا مِتْذَكِّر؟",
+					"english": "And last year we went to Baalbek together, remember?",
+					"transliteration": "wis-sane il-madye rihna 'ala ba'labak sawa mitzakkir?",
+					"wordAlignments": [
+						{
+							"arabic": "والسنة",
+							"english": "and year",
+							"transliteration": "wis-sane"
+						},
+						{
+							"arabic": "الماضية",
+							"english": "last",
+							"transliteration": "il-madye"
+						},
+						{
+							"arabic": "رحنا",
+							"english": "we went",
+							"transliteration": "rihna"
+						},
+						{
+							"arabic": "على",
+							"english": "to",
+							"transliteration": "'ala"
+						},
+						{
+							"arabic": "بعلبك",
+							"english": "Baalbek",
+							"transliteration": "ba'labak"
+						},
+						{
+							"arabic": "سوا",
+							"english": "together",
+							"transliteration": "sawa"
+						},
+						{
+							"arabic": "متذكر؟",
+							"english": "remember",
+							"transliteration": "mitzakkir?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"last year"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where did they go together last year?",
+				"options": [
+					"Byblos",
+					"Tripoli",
+					"Baalbek",
+					"Beirut"
+				],
+				"correctIndex": 2
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"I ate"
+			],
+			"targetWords": [
+				"I ate"
+			],
+			"prompt": {
+				"arabic": "جوعان؟",
+				"arabicTashkeel": "جَوْعان؟",
+				"english": "Are you hungry?",
+				"transliteration": "jaw'an?",
+				"wordAlignments": [
+					{
+						"arabic": "جوعان؟",
+						"english": "are you hungry",
+						"transliteration": "jaw'an?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ أكلت",
+				"arabicTashkeel": "لأ أَكَلْت",
+				"english": "No, I ate.",
+				"transliteration": "la' akalt",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "أكلت",
+						"english": "I ate",
+						"transliteration": "akalt"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I drank"
+			],
+			"targetWords": [
+				"I drank"
+			],
+			"prompt": {
+				"arabic": "بدك مي؟",
+				"arabicTashkeel": "بِدَّك مَيّ؟",
+				"english": "Do you want water?",
+				"transliteration": "biddak mayy?",
+				"wordAlignments": [
+					{
+						"arabic": "بدك",
+						"english": "do you want",
+						"transliteration": "biddak"
+					},
+					{
+						"arabic": "مي؟",
+						"english": "water",
+						"transliteration": "mayy?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ شكرا شربت",
+				"arabicTashkeel": "لأ شُكْراً شْرِبْت",
+				"english": "No thanks, I drank.",
+				"transliteration": "la' shukran shribt",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "شكرا",
+						"english": "thanks",
+						"transliteration": "shukran"
+					},
+					{
+						"arabic": "شربت",
+						"english": "I drank",
+						"transliteration": "shribt"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I went"
+			],
+			"targetWords": [
+				"I went"
+			],
+			"prompt": {
+				"arabic": "وين كنت؟",
+				"arabicTashkeel": "وين كِنْت؟",
+				"english": "Where were you?",
+				"transliteration": "wen kint?",
+				"wordAlignments": [
+					{
+						"arabic": "وين",
+						"english": "where",
+						"transliteration": "wen"
+					},
+					{
+						"arabic": "كنت؟",
+						"english": "were you",
+						"transliteration": "kint?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "رحت عالسوق",
+				"arabicTashkeel": "رِحْت عالسّوق",
+				"english": "I went to the market.",
+				"transliteration": "riht 'as-su'",
+				"wordAlignments": [
+					{
+						"arabic": "رحت",
+						"english": "I went",
+						"transliteration": "riht"
+					},
+					{
+						"arabic": "عالسوق",
+						"english": "to the market",
+						"transliteration": "'as-su'"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I came",
+				"yesterday"
+			],
+			"targetWords": [
+				"I came",
+				"yesterday"
+			],
+			"prompt": {
+				"arabic": "إيمتى وصلت؟",
+				"arabicTashkeel": "إيمْتى وْصِلِت؟",
+				"english": "When did you arrive?",
+				"transliteration": "emta wsilit?",
+				"wordAlignments": [
+					{
+						"arabic": "إيمتى",
+						"english": "when",
+						"transliteration": "emta"
+					},
+					{
+						"arabic": "وصلت؟",
+						"english": "did you arrive",
+						"transliteration": "wsilit?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "إجيت مبارح",
+				"arabicTashkeel": "إِجيت مْبارِح",
+				"english": "I came yesterday.",
+				"transliteration": "ijit mbarih",
+				"wordAlignments": [
+					{
+						"arabic": "إجيت",
+						"english": "I came",
+						"transliteration": "ijit"
+					},
+					{
+						"arabic": "مبارح",
+						"english": "yesterday",
+						"transliteration": "mbarih"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I saw"
+			],
+			"targetWords": [
+				"I saw"
+			],
+			"prompt": {
+				"arabic": "شفت الفيلم؟",
+				"arabicTashkeel": "شِفِت الْفيلْم؟",
+				"english": "Did you see the film?",
+				"transliteration": "shifit il-film?",
+				"wordAlignments": [
+					{
+						"arabic": "شفت",
+						"english": "did you see",
+						"transliteration": "shifit"
+					},
+					{
+						"arabic": "الفيلم؟",
+						"english": "the film",
+						"transliteration": "il-film?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "إي شفتو",
+				"arabicTashkeel": "إي شِفْتو",
+				"english": "Yes, I saw it.",
+				"transliteration": "ee shifto",
+				"wordAlignments": [
+					{
+						"arabic": "إي",
+						"english": "yes",
+						"transliteration": "ee"
+					},
+					{
+						"arabic": "شفتو",
+						"english": "I saw it",
+						"transliteration": "shifto"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"he studied"
+			],
+			"targetWords": [
+				"he studied"
+			],
+			"prompt": {
+				"arabic": "كريم درس؟",
+				"arabicTashkeel": "كَريم دَرَس؟",
+				"english": "Did Karim study?",
+				"transliteration": "karim daras?",
+				"wordAlignments": [
+					{
+						"arabic": "كريم",
+						"english": "Karim",
+						"transliteration": "karim"
+					},
+					{
+						"arabic": "درس؟",
+						"english": "did he study",
+						"transliteration": "daras?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "إي درس",
+				"arabicTashkeel": "إي دَرَس",
+				"english": "Yes, he studied.",
+				"transliteration": "ee daras",
+				"wordAlignments": [
+					{
+						"arabic": "إي",
+						"english": "yes",
+						"transliteration": "ee"
+					},
+					{
+						"arabic": "درس",
+						"english": "he studied",
+						"transliteration": "daras"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"she slept"
+			],
+			"targetWords": [
+				"she slept"
+			],
+			"prompt": {
+				"arabic": "وين لينا؟",
+				"arabicTashkeel": "وين لينا؟",
+				"english": "Where's Lina?",
+				"transliteration": "wen lina?",
+				"wordAlignments": [
+					{
+						"arabic": "وين",
+						"english": "where",
+						"transliteration": "wen"
+					},
+					{
+						"arabic": "لينا؟",
+						"english": "Lina",
+						"transliteration": "lina?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "نامت",
+				"arabicTashkeel": "نامِت",
+				"english": "She slept.",
+				"transliteration": "namit",
+				"wordAlignments": [
+					{
+						"arabic": "نامت",
+						"english": "she slept",
+						"transliteration": "namit"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"last year"
+			],
+			"targetWords": [
+				"last year"
+			],
+			"prompt": {
+				"arabic": "إيمتى رحت على باريس؟",
+				"arabicTashkeel": "إيمْتى رِحْت عَلى باريس؟",
+				"english": "When did you go to Paris?",
+				"transliteration": "emta riht 'ala paris?",
+				"wordAlignments": [
+					{
+						"arabic": "إيمتى",
+						"english": "when",
+						"transliteration": "emta"
+					},
+					{
+						"arabic": "رحت",
+						"english": "did you go",
+						"transliteration": "riht"
+					},
+					{
+						"arabic": "على",
+						"english": "to",
+						"transliteration": "'ala"
+					},
+					{
+						"arabic": "باريس؟",
+						"english": "Paris",
+						"transliteration": "paris?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "السنة الماضية",
+				"arabicTashkeel": "السَّنِة الْماضْيِة",
+				"english": "Last year.",
+				"transliteration": "is-sane il-madye",
+				"wordAlignments": [
+					{
+						"arabic": "السنة",
+						"english": "the year",
+						"transliteration": "is-sane"
+					},
+					{
+						"arabic": "الماضية",
+						"english": "last",
+						"transliteration": "il-madye"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You just got back from a weekend trip around Lebanon. Your friend Layal wants to hear everything.",
+		"studentRole": "a traveller back from a trip",
+		"otherRole": "Layal, a curious friend",
+		"goalEnglish": "Tell your friend what you did on your trip.",
+		"missions": [
+			"Say where you went and what you ate or drank",
+			"Say what you did yesterday or last week"
+		],
+		"targetWords": [
+			"I went",
+			"I ate",
+			"I saw",
+			"yesterday",
+			"last week"
+		]
+	}
+}

@@ -1,0 +1,963 @@
+{
+	"roles": {
+		"a": "Dina (a friend)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Mornings",
+			"targetWords": [
+				"you (m) go",
+				"I go",
+				"you (f) go",
+				"he goes"
+			],
+			"lines": [
+				{
+					"arabic": "إنت بتروح فين الصبح؟",
+					"arabicTashkeel": "إِنْتَ بِتْرُوح فِين الصُّبْح؟",
+					"english": "Where do you go in the morning?",
+					"transliteration": "inta bitrooh feen is-subh?",
+					"wordAlignments": [
+						{
+							"arabic": "إنت",
+							"english": "you",
+							"transliteration": "inta"
+						},
+						{
+							"arabic": "بتروح",
+							"english": "you go",
+							"transliteration": "bitrooh"
+						},
+						{
+							"arabic": "فين",
+							"english": "where",
+							"transliteration": "feen"
+						},
+						{
+							"arabic": "الصبح؟",
+							"english": "in the morning",
+							"transliteration": "is-subh?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"you (m) go"
+					]
+				},
+				{
+					"arabic": "أنا بروح الشغل وانتي؟",
+					"arabicTashkeel": "أَنَا بَرُوح الشُّغْل وِانْتِي؟",
+					"english": "I go to work. And you?",
+					"transliteration": "ana barooh ish-shughl w-inti?",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "بروح",
+							"english": "I go",
+							"transliteration": "barooh"
+						},
+						{
+							"arabic": "الشغل",
+							"english": "work",
+							"transliteration": "ish-shughl"
+						},
+						{
+							"arabic": "وانتي؟",
+							"english": "and you",
+							"transliteration": "w-inti?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I go"
+					]
+				},
+				{
+					"arabic": "أنا بروح الجيم",
+					"arabicTashkeel": "أَنَا بَرُوح الْجِيم",
+					"english": "I go to the gym.",
+					"transliteration": "ana barooh il-gym",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "بروح",
+							"english": "I go",
+							"transliteration": "barooh"
+						},
+						{
+							"arabic": "الجيم",
+							"english": "the gym",
+							"transliteration": "il-gym"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I go"
+					]
+				},
+				{
+					"arabic": "إنتي بتروحي كل يوم؟",
+					"arabicTashkeel": "إِنْتِي بِتْرُوحِي كُلّ يُوم؟",
+					"english": "You go every day?",
+					"transliteration": "inti bitroohi kull yoom?",
+					"wordAlignments": [
+						{
+							"arabic": "إنتي",
+							"english": "you (f)",
+							"transliteration": "inti"
+						},
+						{
+							"arabic": "بتروحي",
+							"english": "you go (f)",
+							"transliteration": "bitroohi"
+						},
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kull"
+						},
+						{
+							"arabic": "يوم؟",
+							"english": "day",
+							"transliteration": "yoom?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"you (f) go"
+					]
+				},
+				{
+					"arabic": "أيوه وأخويا بيروح معايا",
+					"arabicTashkeel": "أَيْوَه وِأَخُويَا بِيْرُوح مَعَايَا",
+					"english": "Yes, and my brother goes with me.",
+					"transliteration": "aywa w-akhooya biyrooh ma'aaya",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "وأخويا",
+							"english": "and my brother",
+							"transliteration": "w-akhooya"
+						},
+						{
+							"arabic": "بيروح",
+							"english": "he goes",
+							"transliteration": "biyrooh"
+						},
+						{
+							"arabic": "معايا",
+							"english": "with me",
+							"transliteration": "ma'aaya"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"he goes"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Who goes to the gym with Dina?",
+				"options": [
+					"Her sister",
+					"Her brother",
+					"The learner",
+					"Nobody"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Coffee and sleep",
+			"targetWords": [
+				"she goes",
+				"you (m) drink",
+				"I eat",
+				"you (f) sleep"
+			],
+			"lines": [
+				{
+					"arabic": "وأختك بتروح كمان؟",
+					"arabicTashkeel": "وِأُخْتِك بِتْرُوح كَمَان؟",
+					"english": "Does your sister go too?",
+					"transliteration": "w-okhtik bitrooh kamaan?",
+					"wordAlignments": [
+						{
+							"arabic": "وأختك",
+							"english": "and your sister",
+							"transliteration": "w-okhtik"
+						},
+						{
+							"arabic": "بتروح",
+							"english": "she goes",
+							"transliteration": "bitrooh"
+						},
+						{
+							"arabic": "كمان؟",
+							"english": "too",
+							"transliteration": "kamaan?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"she goes"
+					]
+				},
+				{
+					"arabic": "لأ إنت بتشرب قهوة الصبح؟",
+					"arabicTashkeel": "لَأ إِنْتَ بِتِشْرَب قَهْوَة الصُّبْح؟",
+					"english": "No. Do you drink coffee in the morning?",
+					"transliteration": "la' inta bitishrab 'ahwa is-subh?",
+					"wordAlignments": [
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "إنت",
+							"english": "you",
+							"transliteration": "inta"
+						},
+						{
+							"arabic": "بتشرب",
+							"english": "you drink",
+							"transliteration": "bitishrab"
+						},
+						{
+							"arabic": "قهوة",
+							"english": "coffee",
+							"transliteration": "'ahwa"
+						},
+						{
+							"arabic": "الصبح؟",
+							"english": "in the morning",
+							"transliteration": "is-subh?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"you (m) drink"
+					]
+				},
+				{
+					"arabic": "أيوه وباكل عيش وجبنة",
+					"arabicTashkeel": "أَيْوَه وِبَاكُل عِيش وِجِبْنَة",
+					"english": "Yes, and I eat bread and cheese.",
+					"transliteration": "aywa w-baakul 'eesh w-gibna",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "وباكل",
+							"english": "and I eat",
+							"transliteration": "w-baakul"
+						},
+						{
+							"arabic": "عيش",
+							"english": "bread",
+							"transliteration": "'eesh"
+						},
+						{
+							"arabic": "وجبنة",
+							"english": "and cheese",
+							"transliteration": "w-gibna"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I eat"
+					]
+				},
+				{
+					"arabic": "وانتي بتنامي بدري؟",
+					"arabicTashkeel": "وِانْتِي بِتْنَامِي بَدْرِي؟",
+					"english": "And you, do you sleep early?",
+					"transliteration": "w-inti bitnaami badri?",
+					"wordAlignments": [
+						{
+							"arabic": "وانتي",
+							"english": "and you (f)",
+							"transliteration": "w-inti"
+						},
+						{
+							"arabic": "بتنامي",
+							"english": "you sleep (f)",
+							"transliteration": "bitnaami"
+						},
+						{
+							"arabic": "بدري؟",
+							"english": "early",
+							"transliteration": "badri?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"you (f) sleep"
+					]
+				},
+				{
+					"arabic": "لأ بنام متأخر",
+					"arabicTashkeel": "لَأ بَنَام مِتْأَخَّر",
+					"english": "No, I sleep late.",
+					"transliteration": "la' banaam mit'akhkhar",
+					"wordAlignments": [
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "بنام",
+							"english": "I sleep",
+							"transliteration": "banaam"
+						},
+						{
+							"arabic": "متأخر",
+							"english": "late",
+							"transliteration": "mit'akhkhar"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				}
+			],
+			"comprehension": {
+				"question": "What does the learner eat in the morning?",
+				"options": [
+					"Fish",
+					"Bread and cheese",
+					"Nothing",
+					"Fruit"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Work and study",
+			"targetWords": [
+				"he works",
+				"where",
+				"she studies",
+				"now"
+			],
+			"lines": [
+				{
+					"arabic": "أخوكي بيشتغل فين؟",
+					"arabicTashkeel": "أَخُوكِي بِيِشْتَغَل فِين؟",
+					"english": "Where does your brother work?",
+					"transliteration": "akhooki biyishtaghal feen?",
+					"wordAlignments": [
+						{
+							"arabic": "أخوكي",
+							"english": "your brother",
+							"transliteration": "akhooki"
+						},
+						{
+							"arabic": "بيشتغل",
+							"english": "he works",
+							"transliteration": "biyishtaghal"
+						},
+						{
+							"arabic": "فين؟",
+							"english": "where",
+							"transliteration": "feen?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"he works",
+						"where"
+					]
+				},
+				{
+					"arabic": "بيشتغل في بنك وأختي بتذاكر طب",
+					"arabicTashkeel": "بِيِشْتَغَل فِي بَنْك وِأُخْتِي بِتْذَاكِر طِبّ",
+					"english": "He works at a bank, and my sister studies medicine.",
+					"transliteration": "biyishtaghal fi bank w-okhti bitzaakir tibb",
+					"wordAlignments": [
+						{
+							"arabic": "بيشتغل",
+							"english": "he works",
+							"transliteration": "biyishtaghal"
+						},
+						{
+							"arabic": "في",
+							"english": "at",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "بنك",
+							"english": "a bank",
+							"transliteration": "bank"
+						},
+						{
+							"arabic": "وأختي",
+							"english": "and my sister",
+							"transliteration": "w-okhti"
+						},
+						{
+							"arabic": "بتذاكر",
+							"english": "she studies",
+							"transliteration": "bitzaakir"
+						},
+						{
+							"arabic": "طب",
+							"english": "medicine",
+							"transliteration": "tibb"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"he works",
+						"she studies"
+					]
+				},
+				{
+					"arabic": "هي بتذاكر دلوقتي؟",
+					"arabicTashkeel": "هِيَّ بِتْذَاكِر دِلْوَقْتِي؟",
+					"english": "Is she studying now?",
+					"transliteration": "hiyya bitzaakir dilwa'ti?",
+					"wordAlignments": [
+						{
+							"arabic": "هي",
+							"english": "she",
+							"transliteration": "hiyya"
+						},
+						{
+							"arabic": "بتذاكر",
+							"english": "she studies",
+							"transliteration": "bitzaakir"
+						},
+						{
+							"arabic": "دلوقتي؟",
+							"english": "now",
+							"transliteration": "dilwa'ti?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"she studies",
+						"now"
+					]
+				},
+				{
+					"arabic": "أيوه دلوقتي في المكتبة",
+					"arabicTashkeel": "أَيْوَه دِلْوَقْتِي فِي الْمَكْتَبَة",
+					"english": "Yes, right now she's at the library.",
+					"transliteration": "aywa dilwa'ti fi il-maktaba",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "دلوقتي",
+							"english": "now",
+							"transliteration": "dilwa'ti"
+						},
+						{
+							"arabic": "في",
+							"english": "at",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "المكتبة",
+							"english": "the library",
+							"transliteration": "il-maktaba"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"now"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where does Dina's brother work?",
+				"options": [
+					"At a hospital",
+					"At a bank",
+					"At a school",
+					"At home"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "What now?",
+			"targetWords": [
+				"what",
+				"now",
+				"I want (m)",
+				"I want (f)"
+			],
+			"lines": [
+				{
+					"arabic": "عايز تعمل إيه دلوقتي؟",
+					"arabicTashkeel": "عَايِز تِعْمِل إِيه دِلْوَقْتِي؟",
+					"english": "What do you want to do now?",
+					"transliteration": "'aayiz ti'mil eh dilwa'ti?",
+					"wordAlignments": [
+						{
+							"arabic": "عايز",
+							"english": "you want",
+							"transliteration": "'aayiz"
+						},
+						{
+							"arabic": "تعمل",
+							"english": "to do",
+							"transliteration": "ti'mil"
+						},
+						{
+							"arabic": "إيه",
+							"english": "what",
+							"transliteration": "eh"
+						},
+						{
+							"arabic": "دلوقتي؟",
+							"english": "now",
+							"transliteration": "dilwa'ti?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"what",
+						"now"
+					]
+				},
+				{
+					"arabic": "أنا عايز آكل وانتي؟",
+					"arabicTashkeel": "أَنَا عَايِز آكُل وِانْتِي؟",
+					"english": "I want to eat. And you?",
+					"transliteration": "ana 'aayiz aakul w-inti?",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "عايز",
+							"english": "want",
+							"transliteration": "'aayiz"
+						},
+						{
+							"arabic": "آكل",
+							"english": "to eat",
+							"transliteration": "aakul"
+						},
+						{
+							"arabic": "وانتي؟",
+							"english": "and you",
+							"transliteration": "w-inti?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I want (m)"
+					]
+				},
+				{
+					"arabic": "أنا عايزة قهوة",
+					"arabicTashkeel": "أَنَا عَايْزَة قَهْوَة",
+					"english": "I want coffee.",
+					"transliteration": "ana 'ayza 'ahwa",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "عايزة",
+							"english": "want (f)",
+							"transliteration": "'ayza"
+						},
+						{
+							"arabic": "قهوة",
+							"english": "coffee",
+							"transliteration": "'ahwa"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I want (f)"
+					]
+				},
+				{
+					"arabic": "ماشي يلا",
+					"arabicTashkeel": "مَاشِي يَلَّا",
+					"english": "OK, let's go.",
+					"transliteration": "maashi yalla",
+					"wordAlignments": [
+						{
+							"arabic": "ماشي",
+							"english": "OK",
+							"transliteration": "maashi"
+						},
+						{
+							"arabic": "يلا",
+							"english": "let's go",
+							"transliteration": "yalla"
+						}
+					],
+					"speaker": "b",
+					"keyWords": []
+				}
+			]
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"I go"
+			],
+			"targetWords": [
+				"you (m) go",
+				"I go"
+			],
+			"prompt": {
+				"arabic": "بتروح فين كل يوم؟",
+				"arabicTashkeel": "بِتْرُوح فِين كُلّ يُوم؟",
+				"english": "Where do you go every day?",
+				"transliteration": "bitrooh feen kull yoom?",
+				"wordAlignments": [
+					{
+						"arabic": "بتروح",
+						"english": "you go",
+						"transliteration": "bitrooh"
+					},
+					{
+						"arabic": "فين",
+						"english": "where",
+						"transliteration": "feen"
+					},
+					{
+						"arabic": "كل",
+						"english": "every",
+						"transliteration": "kull"
+					},
+					{
+						"arabic": "يوم؟",
+						"english": "day",
+						"transliteration": "yoom?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بروح الشغل",
+				"arabicTashkeel": "بَرُوح الشُّغْل",
+				"english": "I go to work.",
+				"transliteration": "barooh ish-shughl",
+				"wordAlignments": [
+					{
+						"arabic": "بروح",
+						"english": "I go",
+						"transliteration": "barooh"
+					},
+					{
+						"arabic": "الشغل",
+						"english": "work",
+						"transliteration": "ish-shughl"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"he goes"
+			],
+			"targetWords": [
+				"he goes"
+			],
+			"prompt": {
+				"arabic": "هو بيروح المدرسة؟",
+				"arabicTashkeel": "هُوَّ بِيْرُوح الْمَدْرَسَة؟",
+				"english": "Does he go to school?",
+				"transliteration": "huwwa biyrooh il-madrasa?",
+				"wordAlignments": [
+					{
+						"arabic": "هو",
+						"english": "he",
+						"transliteration": "huwwa"
+					},
+					{
+						"arabic": "بيروح",
+						"english": "he goes",
+						"transliteration": "biyrooh"
+					},
+					{
+						"arabic": "المدرسة؟",
+						"english": "school",
+						"transliteration": "il-madrasa?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه بيروح كل يوم",
+				"arabicTashkeel": "أَيْوَه بِيْرُوح كُلّ يُوم",
+				"english": "Yes, he goes every day.",
+				"transliteration": "aywa biyrooh kull yoom",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "بيروح",
+						"english": "he goes",
+						"transliteration": "biyrooh"
+					},
+					{
+						"arabic": "كل",
+						"english": "every",
+						"transliteration": "kull"
+					},
+					{
+						"arabic": "يوم",
+						"english": "day",
+						"transliteration": "yoom"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I eat"
+			],
+			"targetWords": [
+				"I eat"
+			],
+			"prompt": {
+				"arabic": "بتاكل لحمة؟",
+				"arabicTashkeel": "بِتَاكُل لَحْمَة؟",
+				"english": "Do you eat meat?",
+				"transliteration": "bitaakul lahma?",
+				"wordAlignments": [
+					{
+						"arabic": "بتاكل",
+						"english": "you eat",
+						"transliteration": "bitaakul"
+					},
+					{
+						"arabic": "لحمة؟",
+						"english": "meat",
+						"transliteration": "lahma?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه باكل لحمة",
+				"arabicTashkeel": "أَيْوَه بَاكُل لَحْمَة",
+				"english": "Yes, I eat meat.",
+				"transliteration": "aywa baakul lahma",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "باكل",
+						"english": "I eat",
+						"transliteration": "baakul"
+					},
+					{
+						"arabic": "لحمة",
+						"english": "meat",
+						"transliteration": "lahma"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"he works"
+			],
+			"targetWords": [
+				"he works",
+				"where"
+			],
+			"prompt": {
+				"arabic": "أبوك بيشتغل فين؟",
+				"arabicTashkeel": "أَبُوك بِيِشْتَغَل فِين؟",
+				"english": "Where does your father work?",
+				"transliteration": "aboog biyishtaghal feen?",
+				"wordAlignments": [
+					{
+						"arabic": "أبوك",
+						"english": "your father",
+						"transliteration": "aboog"
+					},
+					{
+						"arabic": "بيشتغل",
+						"english": "he works",
+						"transliteration": "biyishtaghal"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بيشتغل في القاهرة",
+				"arabicTashkeel": "بِيِشْتَغَل فِي الْقَاهِرَة",
+				"english": "He works in Cairo.",
+				"transliteration": "biyishtaghal fi il-qaahira",
+				"wordAlignments": [
+					{
+						"arabic": "بيشتغل",
+						"english": "he works",
+						"transliteration": "biyishtaghal"
+					},
+					{
+						"arabic": "في",
+						"english": "in",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "القاهرة",
+						"english": "Cairo",
+						"transliteration": "il-qaahira"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"she studies"
+			],
+			"targetWords": [
+				"what",
+				"now",
+				"she studies"
+			],
+			"prompt": {
+				"arabic": "بتعمل إيه دلوقتي؟",
+				"arabicTashkeel": "بِتِعْمِل إِيه دِلْوَقْتِي؟",
+				"english": "What is she doing now?",
+				"transliteration": "bit'imil eh dilwa'ti?",
+				"wordAlignments": [
+					{
+						"arabic": "بتعمل",
+						"english": "she's doing",
+						"transliteration": "bit'imil"
+					},
+					{
+						"arabic": "إيه",
+						"english": "what",
+						"transliteration": "eh"
+					},
+					{
+						"arabic": "دلوقتي؟",
+						"english": "now",
+						"transliteration": "dilwa'ti?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بتذاكر",
+				"arabicTashkeel": "بِتْذَاكِر",
+				"english": "She's studying.",
+				"transliteration": "bitzaakir",
+				"wordAlignments": [
+					{
+						"arabic": "بتذاكر",
+						"english": "she studies",
+						"transliteration": "bitzaakir"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I want (m)"
+			],
+			"targetWords": [
+				"what",
+				"I want (m)"
+			],
+			"prompt": {
+				"arabic": "عايز إيه؟",
+				"arabicTashkeel": "عَايِز إِيه؟",
+				"english": "What do you want?",
+				"transliteration": "'aayiz eh?",
+				"wordAlignments": [
+					{
+						"arabic": "عايز",
+						"english": "you want",
+						"transliteration": "'aayiz"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "عايز ماية",
+				"arabicTashkeel": "عَايِز مَايَة",
+				"english": "I want water.",
+				"transliteration": "'aayiz mayya",
+				"wordAlignments": [
+					{
+						"arabic": "عايز",
+						"english": "I want",
+						"transliteration": "'aayiz"
+					},
+					{
+						"arabic": "ماية",
+						"english": "water",
+						"transliteration": "mayya"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're having tea with Dina, a new friend, and you start talking about what you each do every day.",
+		"studentRole": "a friend",
+		"otherRole": "Dina, a curious new friend",
+		"goalEnglish": "Tell Dina about your day and ask about hers.",
+		"missions": [
+			"Say where you go every day",
+			"Ask what she does or where someone in her family works"
+		],
+		"targetWords": [
+			"I go",
+			"he works",
+			"she studies",
+			"now",
+			"I want (m)"
+		]
+	}
+}

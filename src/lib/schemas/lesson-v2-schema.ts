@@ -96,6 +96,13 @@ export function createScenarioBriefSchema() {
 
 const mcqOptionSchema = sentenceItemSchema.extend({ isCorrect: z.boolean() });
 
+// Speaking track: one line of a scripted conversation. `keyWords` are english
+// glosses from the lesson vocab, shown as the first-level hint.
+export const conversationLineSchema = sentenceItemSchema.extend({
+	speaker: z.enum(['a', 'b']),
+	keyWords: z.array(z.string())
+});
+
 // Alphabet lessons: one letter, its shapes, how the learner's dialect says it, and a word with it.
 export const letterSchema = z.object({
 	key: z.string(), // matches /letters/audios/{key}.mp3
@@ -149,7 +156,9 @@ export const lessonStepV2Schema = z.discriminatedUnion('type', [
 		sentence: sentenceItemSchema,
 		options: z.array(mcqOptionSchema),
 		correctIndex: z.number(),
-		targetWords: z.array(z.string())
+		targetWords: z.array(z.string()),
+		// Listening: play the audio with the Arabic hidden until answered
+		audioOnly: z.boolean().optional()
 	}),
 	// Speaking: record and score against the target sentence
 	z.object({
@@ -170,6 +179,29 @@ export const lessonStepV2Schema = z.discriminatedUnion('type', [
 		studentRole: z.string(),
 		otherRole: z.string(),
 		goalEnglish: z.string(),
+		targetWords: z.array(z.string()),
+		// Speaking track: goals that tick off during the role-play
+		missions: z.array(z.string()).optional()
+	}),
+	// Speaking track: hear the partner's line, answer out loud
+	z.object({
+		type: z.literal('respond'),
+		prompt: sentenceItemSchema,
+		reply: sentenceItemSchema,
+		alternates: z.array(z.string()),
+		keyWords: z.array(z.string()),
+		targetWords: z.array(z.string())
+	}),
+	// Speaking track: a short scripted scene — listen through, then play your side
+	z.object({
+		type: z.literal('conversation'),
+		title: z.string(),
+		roles: z.object({ a: z.string(), b: z.string() }),
+		learnerRole: z.enum(['a', 'b']),
+		lines: z.array(conversationLineSchema),
+		comprehension: z
+			.object({ question: z.string(), options: z.array(z.string()), correctIndex: z.number() })
+			.optional(),
 		targetWords: z.array(z.string())
 	}),
 	// Alphabet: meet a letter
@@ -198,7 +230,49 @@ export const generatedLessonV2Schema = z.object({
 	vocab: z.array(vocabItemSchema),
 	steps: z.array(lessonStepV2Schema),
 	// Tutor-notes lessons: typing steps are played with a keyboard instead of as word tiles.
-	writing: z.boolean().optional()
+	writing: z.boolean().optional(),
+	// Speaking-track lesson (built by assemble-speaking-v2.ts)
+	track: z.literal('speaking').optional()
+});
+
+// ---------------------------------------------------------------------------
+// Speaking-track source file: content/speaking-v2/<dialect>/<topicId>.json
+// Written by hand; assemble-speaking-v2.ts combines it with the stored v2 lesson.
+// All glosses (targetWords / keyWords) are english glosses from that lesson's vocab.
+// ---------------------------------------------------------------------------
+
+export const speakingSourceSchema = z.object({
+	roles: z.object({ a: z.string(), b: z.string() }),
+	learnerRole: z.enum(['a', 'b']),
+	conversations: z
+		.array(
+			z.object({
+				title: z.string(),
+				targetWords: z.array(z.string()),
+				lines: z.array(conversationLineSchema).min(2),
+				comprehension: z
+					.object({ question: z.string(), options: z.array(z.string()).min(2), correctIndex: z.number() })
+					.optional()
+			})
+		)
+		.min(1),
+	exchanges: z.array(
+		z.object({
+			prompt: sentenceItemSchema,
+			reply: sentenceItemSchema,
+			alternates: z.array(z.string()).default([]),
+			keyWords: z.array(z.string()),
+			targetWords: z.array(z.string())
+		})
+	),
+	roleplay: z.object({
+		situation: z.string(),
+		studentRole: z.string(),
+		otherRole: z.string(),
+		goalEnglish: z.string(),
+		missions: z.array(z.string()).min(1),
+		targetWords: z.array(z.string())
+	})
 });
 
 // ---------------------------------------------------------------------------
@@ -212,6 +286,8 @@ export type PracticeItem = z.infer<typeof practiceItemSchema>;
 export type LessonStepV2 = z.infer<typeof lessonStepV2Schema>;
 export type LessonLetter = z.infer<typeof letterSchema>;
 export type GeneratedLessonV2 = z.infer<typeof generatedLessonV2Schema>;
+export type ConversationLine = z.infer<typeof conversationLineSchema>;
+export type SpeakingSource = z.infer<typeof speakingSourceSchema>;
 
 export type LessonVocabResponse = z.infer<ReturnType<typeof createLessonVocabSchema>['zodSchema']>;
 export type PracticePoolResponse = z.infer<ReturnType<typeof createPracticePoolSchema>['zodSchema']>;

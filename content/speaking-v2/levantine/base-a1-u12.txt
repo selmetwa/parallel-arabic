@@ -1,0 +1,100 @@
+# base-a1-u12 At Home (A1)
+@roles a=Abu Samer (a landlord) ; b=You ; learner=b
+
+@conversation The flat
+a: Welcome to the house! It has three rooms. = house/home; room
+أَهْلاً / ahlan / welcome | بِالْبَيْت / bil-beit / to the house | فيه / fi / it has | تْلات / tlat / three | غُرَف / ghuraf / rooms
+b: Where's the bedroom? = bedroom
+وين / wen / where | غُرْفِة النّوم؟ / ghurfit in-nom? / the bedroom
+a: The bedroom is big. And this is the living room. = bedroom; living room
+غُرْفِة النّوم / ghurfit in-nom / the bedroom | كْبيرِة / kbire / big | وْهاي / w-hay / and this | غُرْفِة الْقَعْدِة / ghurfit il-a'de / the living room
+b: Nice living room! = living room
+غُرْفِة الْقَعْدِة / ghurfit il-a'de / the living room | حِلْوِة / hilwe / nice
+?: How many rooms does the house have? | Two | *Three | Four | Five
+
+@conversation Kitchen and bathroom
+b: And the kitchen? = kitchen
+وِالْمَطْبَخ؟ / wil-matbakh? / and the kitchen
+a: The kitchen is new, and the bathroom too. = kitchen; bathroom
+الْمَطْبَخ / il-matbakh / the kitchen | جْديد / jdid / new | وِالْحَمّام / wil-hammam / and the bathroom | كَمان / kaman / too
+b: Is there a table in the kitchen? = table
+في / fi / is there | طاوْلِة / tawle / a table | بِالْمَطْبَخ؟ / bil-matbakh? / in the kitchen
+a: Yes, a table and four chairs. = table; chair
+إي / ee / yes | طاوْلِة / tawle / a table | وْأَرْبَع / w-arba' / and four | كَراسي / karasi / chairs
+?: How many chairs are in the kitchen? | Two | Three | *Four | Six
+
+@conversation The furniture
+b: Is there a bed in the bedroom? = bed
+في / fi / is there | تَخْت / takht / a bed | بِغُرْفِة النّوم؟ / bi-ghurfit in-nom? / in the bedroom
+a: A bed and a wardrobe. And a sofa in the living room. = bed; wardrobe/cupboard; sofa
+تَخْت / takht / a bed | وْخْزانِة / w-khzane / and a wardrobe | وْكَنَبايِة / w-kanabaye / and a sofa
+b: The sofa is comfortable! And the window is big. = sofa; window
+الْكَنَبايِة / il-kanabaye / the sofa | مْريحَة / mriha / comfortable | وِالشِّبّاك / wish-shibbak / and the window | كْبير / kbir / big
+a: The window looks over the sea. = window
+الشِّبّاك / ish-shibbak / the window | عالْبَحِر / 'al-bahir / over the sea
+?: What does the window look over? | The street | A garden | *The sea | The mountains
+
+@conversation The key
+b: Where's the key? = where
+وين / wen / where | الْمِفْتاح؟ / il-miftah? / the key
+a: Here, next to the door. = here; door
+هون / hon / here | جَنْب / janb / next to | الْباب / il-bab / the door
+b: Here? I see it. Where's the front door? = here; where; door
+هون؟ / hon? / here | شايْفو / shayfo / I see it | وين / wen / where | باب / bab / the door | الْبَيْت؟ / il-beit? / of the house
+?: Where is the key? | *Next to the door | On the table | In the kitchen | Under the bed
+
+@exchange
+>: Where do you live? =
+وين / wen / where | ساكِن؟ / sakin? / do you live
+<: In a small house. = house/home
+بْبَيْت / b-beit / in a house | صْغير / zghir / small
+
+@exchange
+>: Where are you sleeping? =
+وين / wen / where | نايِم؟ / nayim? / sleeping
+<: In the bedroom. = bedroom
+بِغُرْفِة النّوم / bi-ghurfit in-nom / in the bedroom
+
+@exchange
+>: Where's the TV? =
+وين / wen / where | التِّلْفِزْيون؟ / it-tilifizyon? / the TV
+<: In the living room. = living room
+بِغُرْفِة الْقَعْدِة / bi-ghurfit il-a'de / in the living room
+
+@exchange
+>: Where's Mum? =
+وين / wen / where | ماما؟ / mama? / Mum
+<: In the kitchen. = kitchen
+بِالْمَطْبَخ / bil-matbakh / in the kitchen
+
+@exchange
+>: Where can I wash my hands? =
+وين / wen / where | بَغْسِل / baghsil / I wash | إيدَيّ؟ / idayy? / my hands
+<: In the bathroom. = bathroom
+بِالْحَمّام / bil-hammam / in the bathroom
+
+@exchange
+>: Where should I sit? =
+وين / wen / where | بْقْعُد؟ / b'ud? / should I sit
+<: On the sofa or the chair. = sofa; chair
+عالْكَنَبايِة / 'al-kanabaye / on the sofa | أَوْ / aw / or | عالْكُرْسي / 'al-kursi / on the chair
+
+@exchange
+>: Where are my clothes? =
+وين / wen / where | تْيابي؟ / tyabi? / my clothes
+<: In the wardrobe. = wardrobe/cupboard
+بِالْخِزانِة / bil-khizane / in the wardrobe
+
+@exchange
+>: It's hot! =
+شوب / shob / it's hot
+<: Open the window. = window
+اِفْتَح / iftah / open | الشِّبّاك / ish-shibbak / the window
+
+@roleplay
+situation: You're viewing a flat to rent in Beirut. The landlord, Abu Samer, is showing you around.
+studentRole: someone looking for a flat
+otherRole: Abu Samer, a talkative landlord
+goalEnglish: Ask about the rooms and furniture in the flat.
+missions: Ask where a room is ; Ask what furniture there is
+targetWords: room ; bedroom ; kitchen ; bed ; window

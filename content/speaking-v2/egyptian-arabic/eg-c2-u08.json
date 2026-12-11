@@ -1,0 +1,1104 @@
+{
+	"roles": {
+		"a": "Dr. Laila (a literature professor)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "A satirist",
+			"targetWords": [
+				"We support your excellency (sarcastic)",
+				"colloquial poet",
+				"hegemony, dominance",
+				"suppression, oppression"
+			],
+			"lines": [
+				{
+					"arabic": "نجم كتب سطور زي نؤيد سيادتك مليانة تريقة",
+					"arabicTashkeel": "نَجْم كَتَب سُطُور زَيّ نُؤَيِّد سِيَادْتَك مَلْيَانَة تَرِيقَة",
+					"english": "Negm wrote lines like \"We support your excellency\", full of sarcasm.",
+					"transliteration": "nagm katab sutoor zayy nu'ayyid siyadtak malyaana taree'a",
+					"wordAlignments": [
+						{
+							"arabic": "نجم",
+							"english": "Negm",
+							"transliteration": "nagm"
+						},
+						{
+							"arabic": "كتب",
+							"english": "wrote",
+							"transliteration": "katab"
+						},
+						{
+							"arabic": "سطور",
+							"english": "lines",
+							"transliteration": "sutoor"
+						},
+						{
+							"arabic": "زي",
+							"english": "like",
+							"transliteration": "zayy"
+						},
+						{
+							"arabic": "نؤيد",
+							"english": "we support",
+							"transliteration": "nu'ayyid"
+						},
+						{
+							"arabic": "سيادتك",
+							"english": "your excellency",
+							"transliteration": "siyadtak"
+						},
+						{
+							"arabic": "مليانة",
+							"english": "full of",
+							"transliteration": "malyaana"
+						},
+						{
+							"arabic": "تريقة",
+							"english": "mockery",
+							"transliteration": "taree'a"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"We support your excellency (sarcastic)"
+					]
+				},
+				{
+					"arabic": "كان شاعر العامية بيكتب للناس البسطا",
+					"arabicTashkeel": "كَان شَاعِر الْعَامِّيَّة بِيِكْتِب لِلنَّاس الْبُسَطَا",
+					"english": "He was a colloquial poet who wrote for ordinary people.",
+					"transliteration": "kaan shaa'ir il-'ammiyya biyiktib lin-naas il-busata",
+					"wordAlignments": [
+						{
+							"arabic": "كان",
+							"english": "he was",
+							"transliteration": "kaan"
+						},
+						{
+							"arabic": "شاعر",
+							"english": "a poet of",
+							"transliteration": "shaa'ir"
+						},
+						{
+							"arabic": "العامية",
+							"english": "colloquial Arabic",
+							"transliteration": "il-'ammiyya"
+						},
+						{
+							"arabic": "بيكتب",
+							"english": "writing",
+							"transliteration": "biyiktib"
+						},
+						{
+							"arabic": "للناس",
+							"english": "for people",
+							"transliteration": "lin-naas"
+						},
+						{
+							"arabic": "البسطا",
+							"english": "ordinary",
+							"transliteration": "il-busata"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"colloquial poet"
+					]
+				},
+				{
+					"arabic": "قصايده بتهاجم هيمنة الأقويا",
+					"arabicTashkeel": "قَصَايْدُه بِتْهَاجِم هَيْمَنِة الْأَقْوِيَا",
+					"english": "His poems attack the hegemony of the powerful.",
+					"transliteration": "'asaydu bithaagim haymanit il-a'wiya",
+					"wordAlignments": [
+						{
+							"arabic": "قصايده",
+							"english": "his poems",
+							"transliteration": "'asaydu"
+						},
+						{
+							"arabic": "بتهاجم",
+							"english": "attack",
+							"transliteration": "bithaagim"
+						},
+						{
+							"arabic": "هيمنة",
+							"english": "the dominance of",
+							"transliteration": "haymanit"
+						},
+						{
+							"arabic": "الأقويا",
+							"english": "the powerful",
+							"transliteration": "il-a'wiya"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"hegemony, dominance"
+					]
+				},
+				{
+					"arabic": "وقمع الأصوات الحرة",
+					"arabicTashkeel": "وِقَمْع الْأَصْوَات الْحُرَّة",
+					"english": "And the suppression of free voices.",
+					"transliteration": "w-'am' il-aswaat il-hurra",
+					"wordAlignments": [
+						{
+							"arabic": "وقمع",
+							"english": "and the suppression of",
+							"transliteration": "w-'am'"
+						},
+						{
+							"arabic": "الأصوات",
+							"english": "voices",
+							"transliteration": "il-aswaat"
+						},
+						{
+							"arabic": "الحرة",
+							"english": "free",
+							"transliteration": "il-hurra"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"suppression, oppression"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What tone does Negm use in \"We support your excellency\"?",
+				"options": [
+					"Praise",
+					"Sarcasm",
+					"Sadness",
+					"Love"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "His targets",
+			"targetWords": [
+				"tyranny, despotism",
+				"corruption",
+				"sarcasm, irony",
+				"biting criticism"
+			],
+			"lines": [
+				{
+					"arabic": "كتب ضد الاستبداد في كل عصر",
+					"arabicTashkeel": "كَتَب ضِدّ الِاسْتِبْدَاد فِي كُلّ عَصْر",
+					"english": "He wrote against tyranny in every era.",
+					"transliteration": "katab didd il-istibdaad fi kull 'asr",
+					"wordAlignments": [
+						{
+							"arabic": "كتب",
+							"english": "he wrote",
+							"transliteration": "katab"
+						},
+						{
+							"arabic": "ضد",
+							"english": "against",
+							"transliteration": "didd"
+						},
+						{
+							"arabic": "الاستبداد",
+							"english": "tyranny",
+							"transliteration": "il-istibdaad"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kull"
+						},
+						{
+							"arabic": "عصر",
+							"english": "era",
+							"transliteration": "'asr"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"tyranny, despotism"
+					]
+				},
+				{
+					"arabic": "وضد الفساد بابتسامة",
+					"arabicTashkeel": "وِضِدّ الْفَسَاد بِابْتِسَامَة",
+					"english": "And against corruption, with a smile.",
+					"transliteration": "w-didd il-fasaad bi-ibtisaama",
+					"wordAlignments": [
+						{
+							"arabic": "وضد",
+							"english": "and against",
+							"transliteration": "w-didd"
+						},
+						{
+							"arabic": "الفساد",
+							"english": "corruption",
+							"transliteration": "il-fasaad"
+						},
+						{
+							"arabic": "بابتسامة",
+							"english": "with a smile",
+							"transliteration": "bi-ibtisaama"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"corruption"
+					]
+				},
+				{
+					"arabic": "السخرية كانت سلاحه",
+					"arabicTashkeel": "السُّخْرِيَة كَانِت سِلَاحُه",
+					"english": "Sarcasm was his weapon.",
+					"transliteration": "is-sukhriya kaanit silaahu",
+					"wordAlignments": [
+						{
+							"arabic": "السخرية",
+							"english": "sarcasm",
+							"transliteration": "is-sukhriya"
+						},
+						{
+							"arabic": "كانت",
+							"english": "was",
+							"transliteration": "kaanit"
+						},
+						{
+							"arabic": "سلاحه",
+							"english": "his weapon",
+							"transliteration": "silaahu"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"sarcasm, irony"
+					]
+				},
+				{
+					"arabic": "مضحك من بره بس نقد لاذع من جوه",
+					"arabicTashkeel": "مُضْحِك مِن بَرَّه بَسّ نَقْد لَاذِع مِن جُوَّه",
+					"english": "Funny on the surface, but biting criticism underneath.",
+					"transliteration": "mudhik min barra bass naqd laazi' min guwwa",
+					"wordAlignments": [
+						{
+							"arabic": "مضحك",
+							"english": "funny",
+							"transliteration": "mudhik"
+						},
+						{
+							"arabic": "من",
+							"english": "on",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "بره",
+							"english": "the outside",
+							"transliteration": "barra"
+						},
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "نقد",
+							"english": "criticism",
+							"transliteration": "naqd"
+						},
+						{
+							"arabic": "لاذع",
+							"english": "biting",
+							"transliteration": "laazi'"
+						},
+						{
+							"arabic": "من",
+							"english": "on",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "جوه",
+							"english": "the inside",
+							"transliteration": "guwwa"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"biting criticism"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What was Negm's weapon?",
+				"options": [
+					"Violence",
+					"Sarcasm",
+					"Silence",
+					"Money"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The people's poet",
+			"targetWords": [
+				"political poetry",
+				"to express",
+				"the voice of the people",
+				"the opposition"
+			],
+			"lines": [
+				{
+					"arabic": "ده شعر سياسي بجد",
+					"arabicTashkeel": "دَه شِعْر سِيَاسِي بِجَدّ",
+					"english": "That's real political poetry.",
+					"transliteration": "da shi'r siyaasi bigadd",
+					"wordAlignments": [
+						{
+							"arabic": "ده",
+							"english": "that's",
+							"transliteration": "da"
+						},
+						{
+							"arabic": "شعر",
+							"english": "poetry",
+							"transliteration": "shi'r"
+						},
+						{
+							"arabic": "سياسي",
+							"english": "political",
+							"transliteration": "siyaasi"
+						},
+						{
+							"arabic": "بجد",
+							"english": "real",
+							"transliteration": "bigadd"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"political poetry"
+					]
+				},
+				{
+					"arabic": "بيعبر عن اللي الناس كانت خايفة تقوله",
+					"arabicTashkeel": "بِيْعَبَّر عَن اللِّي النَّاس كَانِت خَايْفَة تِقُولُه",
+					"english": "He expresses what people were afraid to say.",
+					"transliteration": "biy'abbar 'an illi in-naas kaanit khayfa ti'oolu",
+					"wordAlignments": [
+						{
+							"arabic": "بيعبر",
+							"english": "he expresses",
+							"transliteration": "biy'abbar"
+						},
+						{
+							"arabic": "عن",
+							"english": "about",
+							"transliteration": "'an"
+						},
+						{
+							"arabic": "اللي",
+							"english": "what",
+							"transliteration": "illi"
+						},
+						{
+							"arabic": "الناس",
+							"english": "people",
+							"transliteration": "in-naas"
+						},
+						{
+							"arabic": "كانت",
+							"english": "were",
+							"transliteration": "kaanit"
+						},
+						{
+							"arabic": "خايفة",
+							"english": "afraid",
+							"transliteration": "khayfa"
+						},
+						{
+							"arabic": "تقوله",
+							"english": "to say it",
+							"transliteration": "ti'oolu"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"to express"
+					]
+				},
+				{
+					"arabic": "الناس سموه صوت الشعب",
+					"arabicTashkeel": "النَّاس سَمُّوه صُوت الشَّعْب",
+					"english": "People called him the voice of the people.",
+					"transliteration": "in-naas sammooh soot ish-sha'b",
+					"wordAlignments": [
+						{
+							"arabic": "الناس",
+							"english": "people",
+							"transliteration": "in-naas"
+						},
+						{
+							"arabic": "سموه",
+							"english": "called him",
+							"transliteration": "sammooh"
+						},
+						{
+							"arabic": "صوت",
+							"english": "the voice of",
+							"transliteration": "soot"
+						},
+						{
+							"arabic": "الشعب",
+							"english": "the people",
+							"transliteration": "ish-sha'b"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"the voice of the people"
+					]
+				},
+				{
+					"arabic": "حتى المعارضة كانت بتقتبس منه",
+					"arabicTashkeel": "حَتَّى الْمُعَارْضَة كَانِت بِتِقْتِبِس مِنُّه",
+					"english": "Even the opposition quoted him.",
+					"transliteration": "hatta il-mu'arda kaanit bitiqtibis minnu",
+					"wordAlignments": [
+						{
+							"arabic": "حتى",
+							"english": "even",
+							"transliteration": "hatta"
+						},
+						{
+							"arabic": "المعارضة",
+							"english": "the opposition",
+							"transliteration": "il-mu'arda"
+						},
+						{
+							"arabic": "كانت",
+							"english": "was",
+							"transliteration": "kaanit"
+						},
+						{
+							"arabic": "بتقتبس",
+							"english": "quoting",
+							"transliteration": "bitiqtibis"
+						},
+						{
+							"arabic": "منه",
+							"english": "from him",
+							"transliteration": "minnu"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"the opposition"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What did people call Negm?",
+				"options": [
+					"The king of poets",
+					"The voice of the people",
+					"The angry man",
+					"The comedian"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The system",
+			"targetWords": [
+				"the regime, the system"
+			],
+			"lines": [
+				{
+					"arabic": "اتسجن أكتر من مرة من النظام في وقته",
+					"arabicTashkeel": "اِتْسَجِن أَكْتَر مِن مَرَّة مِن النِّظَام فِي وَقْتُه",
+					"english": "He was jailed more than once by the regime of his time.",
+					"transliteration": "itsagan aktar min marra min in-nizaam fi wa'tu",
+					"wordAlignments": [
+						{
+							"arabic": "اتسجن",
+							"english": "he was jailed",
+							"transliteration": "itsagan"
+						},
+						{
+							"arabic": "أكتر",
+							"english": "more",
+							"transliteration": "aktar"
+						},
+						{
+							"arabic": "من",
+							"english": "than",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "مرة",
+							"english": "once",
+							"transliteration": "marra"
+						},
+						{
+							"arabic": "من",
+							"english": "by",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "النظام",
+							"english": "the regime",
+							"transliteration": "in-nizaam"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "وقته",
+							"english": "his time",
+							"transliteration": "wa'tu"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"the regime, the system"
+					]
+				},
+				{
+					"arabic": "بس مفيش نظام قدر يسكت شعره",
+					"arabicTashkeel": "بَسّ مَفِيش نِظَام قِدِر يِسْكِت شِعْرُه",
+					"english": "But no system could silence his poetry.",
+					"transliteration": "bass mafeesh nizaam 'idir yiskit shi'ru",
+					"wordAlignments": [
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "مفيش",
+							"english": "no",
+							"transliteration": "mafeesh"
+						},
+						{
+							"arabic": "نظام",
+							"english": "system",
+							"transliteration": "nizaam"
+						},
+						{
+							"arabic": "قدر",
+							"english": "could",
+							"transliteration": "'idir"
+						},
+						{
+							"arabic": "يسكت",
+							"english": "silence",
+							"transliteration": "yiskit"
+						},
+						{
+							"arabic": "شعره",
+							"english": "his poetry",
+							"transliteration": "shi'ru"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"the regime, the system"
+					]
+				}
+			]
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"We support your excellency (sarcastic)"
+			],
+			"targetWords": [
+				"We support your excellency (sarcastic)"
+			],
+			"prompt": {
+				"arabic": "إيه أشهر سطر ساخر ليه؟",
+				"arabicTashkeel": "إِيه أَشْهَر سَطْر سَاخِر لِيه؟",
+				"english": "What's his most famous sarcastic line?",
+				"transliteration": "eh ashhar satr saakhir leeh?",
+				"wordAlignments": [
+					{
+						"arabic": "إيه",
+						"english": "what",
+						"transliteration": "eh"
+					},
+					{
+						"arabic": "أشهر",
+						"english": "the most famous",
+						"transliteration": "ashhar"
+					},
+					{
+						"arabic": "سطر",
+						"english": "line",
+						"transliteration": "satr"
+					},
+					{
+						"arabic": "ساخر",
+						"english": "sarcastic",
+						"transliteration": "saakhir"
+					},
+					{
+						"arabic": "ليه؟",
+						"english": "of his",
+						"transliteration": "leeh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "نؤيد سيادتك",
+				"arabicTashkeel": "نُؤَيِّد سِيَادْتَك",
+				"english": "\"We support your excellency.\"",
+				"transliteration": "nu'ayyid siyadtak",
+				"wordAlignments": [
+					{
+						"arabic": "نؤيد",
+						"english": "we support",
+						"transliteration": "nu'ayyid"
+					},
+					{
+						"arabic": "سيادتك",
+						"english": "your excellency",
+						"transliteration": "siyadtak"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"colloquial poet"
+			],
+			"targetWords": [
+				"colloquial poet"
+			],
+			"prompt": {
+				"arabic": "نجم كان شاعر فصحى؟",
+				"arabicTashkeel": "نَجْم كَان شَاعِر فُصْحَى؟",
+				"english": "Was Negm a classical poet?",
+				"transliteration": "nagm kaan shaa'ir fusha?",
+				"wordAlignments": [
+					{
+						"arabic": "نجم",
+						"english": "Negm",
+						"transliteration": "nagm"
+					},
+					{
+						"arabic": "كان",
+						"english": "was",
+						"transliteration": "kaan"
+					},
+					{
+						"arabic": "شاعر",
+						"english": "a poet",
+						"transliteration": "shaa'ir"
+					},
+					{
+						"arabic": "فصحى؟",
+						"english": "classical",
+						"transliteration": "fusha?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ شاعر العامية",
+				"arabicTashkeel": "لَأ شَاعِر الْعَامِّيَّة",
+				"english": "No, a colloquial poet.",
+				"transliteration": "la' shaa'ir il-'ammiyya",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "شاعر",
+						"english": "a poet of",
+						"transliteration": "shaa'ir"
+					},
+					{
+						"arabic": "العامية",
+						"english": "colloquial Arabic",
+						"transliteration": "il-'ammiyya"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"tyranny, despotism",
+				"corruption"
+			],
+			"targetWords": [
+				"tyranny, despotism",
+				"corruption"
+			],
+			"prompt": {
+				"arabic": "كتب ضد إيه؟",
+				"arabicTashkeel": "كَتَب ضِدّ إِيه؟",
+				"english": "What did he write against?",
+				"transliteration": "katab didd eh?",
+				"wordAlignments": [
+					{
+						"arabic": "كتب",
+						"english": "he wrote",
+						"transliteration": "katab"
+					},
+					{
+						"arabic": "ضد",
+						"english": "against",
+						"transliteration": "didd"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ضد الاستبداد والفساد",
+				"arabicTashkeel": "ضِدّ الِاسْتِبْدَاد وِالْفَسَاد",
+				"english": "Against tyranny and corruption.",
+				"transliteration": "didd il-istibdaad wil-fasaad",
+				"wordAlignments": [
+					{
+						"arabic": "ضد",
+						"english": "against",
+						"transliteration": "didd"
+					},
+					{
+						"arabic": "الاستبداد",
+						"english": "tyranny",
+						"transliteration": "il-istibdaad"
+					},
+					{
+						"arabic": "والفساد",
+						"english": "and corruption",
+						"transliteration": "wil-fasaad"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"biting criticism"
+			],
+			"targetWords": [
+				"biting criticism"
+			],
+			"prompt": {
+				"arabic": "شعره هادي؟",
+				"arabicTashkeel": "شِعْرُه هَادِي؟",
+				"english": "Is his poetry gentle?",
+				"transliteration": "shi'ru haadi?",
+				"wordAlignments": [
+					{
+						"arabic": "شعره",
+						"english": "his poetry",
+						"transliteration": "shi'ru"
+					},
+					{
+						"arabic": "هادي؟",
+						"english": "gentle",
+						"transliteration": "haadi?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ ده نقد لاذع",
+				"arabicTashkeel": "لَأ دَه نَقْد لَاذِع",
+				"english": "No, it's biting criticism.",
+				"transliteration": "la' da naqd laazi'",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "ده",
+						"english": "it's",
+						"transliteration": "da"
+					},
+					{
+						"arabic": "نقد",
+						"english": "criticism",
+						"transliteration": "naqd"
+					},
+					{
+						"arabic": "لاذع",
+						"english": "biting",
+						"transliteration": "laazi'"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"political poetry"
+			],
+			"targetWords": [
+				"political poetry"
+			],
+			"prompt": {
+				"arabic": "ده شعر نوعه إيه؟",
+				"arabicTashkeel": "دَه شِعْر نُوعُه إِيه؟",
+				"english": "What kind of poetry is this?",
+				"transliteration": "da shi'r noo'u eh?",
+				"wordAlignments": [
+					{
+						"arabic": "ده",
+						"english": "this",
+						"transliteration": "da"
+					},
+					{
+						"arabic": "شعر",
+						"english": "poetry",
+						"transliteration": "shi'r"
+					},
+					{
+						"arabic": "نوعه",
+						"english": "its kind",
+						"transliteration": "noo'u"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "شعر سياسي",
+				"arabicTashkeel": "شِعْر سِيَاسِي",
+				"english": "Political poetry.",
+				"transliteration": "shi'r siyaasi",
+				"wordAlignments": [
+					{
+						"arabic": "شعر",
+						"english": "poetry",
+						"transliteration": "shi'r"
+					},
+					{
+						"arabic": "سياسي",
+						"english": "political",
+						"transliteration": "siyaasi"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"the voice of the people"
+			],
+			"targetWords": [
+				"the voice of the people"
+			],
+			"prompt": {
+				"arabic": "الناس بتحبه ليه؟",
+				"arabicTashkeel": "النَّاس بِتْحِبُّه لِيه؟",
+				"english": "Why do people love him?",
+				"transliteration": "in-naas bithibbu leh?",
+				"wordAlignments": [
+					{
+						"arabic": "الناس",
+						"english": "people",
+						"transliteration": "in-naas"
+					},
+					{
+						"arabic": "بتحبه",
+						"english": "love him",
+						"transliteration": "bithibbu"
+					},
+					{
+						"arabic": "ليه؟",
+						"english": "why",
+						"transliteration": "leh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "كان صوت الشعب",
+				"arabicTashkeel": "كَان صُوت الشَّعْب",
+				"english": "He was the voice of the people.",
+				"transliteration": "kaan soot ish-sha'b",
+				"wordAlignments": [
+					{
+						"arabic": "كان",
+						"english": "he was",
+						"transliteration": "kaan"
+					},
+					{
+						"arabic": "صوت",
+						"english": "the voice of",
+						"transliteration": "soot"
+					},
+					{
+						"arabic": "الشعب",
+						"english": "the people",
+						"transliteration": "ish-sha'b"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"the opposition"
+			],
+			"targetWords": [
+				"the opposition"
+			],
+			"prompt": {
+				"arabic": "مين استخدم قصايده في المظاهرات؟",
+				"arabicTashkeel": "مِين اِسْتَخْدَم قَصَايْدُه فِي الْمُظَاهْرَات؟",
+				"english": "Who used his poems in protests?",
+				"transliteration": "meen istakhdam 'asaydu fi il-muzahraat?",
+				"wordAlignments": [
+					{
+						"arabic": "مين",
+						"english": "who",
+						"transliteration": "meen"
+					},
+					{
+						"arabic": "استخدم",
+						"english": "used",
+						"transliteration": "istakhdam"
+					},
+					{
+						"arabic": "قصايده",
+						"english": "his poems",
+						"transliteration": "'asaydu"
+					},
+					{
+						"arabic": "في",
+						"english": "in",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "المظاهرات؟",
+						"english": "protests",
+						"transliteration": "il-muzahraat?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "المعارضة",
+				"arabicTashkeel": "الْمُعَارْضَة",
+				"english": "The opposition.",
+				"transliteration": "il-mu'arda",
+				"wordAlignments": [
+					{
+						"arabic": "المعارضة",
+						"english": "the opposition",
+						"transliteration": "il-mu'arda"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"the regime, the system"
+			],
+			"targetWords": [
+				"the regime, the system"
+			],
+			"prompt": {
+				"arabic": "كان في السجن ليه؟",
+				"arabicTashkeel": "كَان فِي السِّجْن لِيه؟",
+				"english": "Why was he in prison?",
+				"transliteration": "kaan fi is-sign leh?",
+				"wordAlignments": [
+					{
+						"arabic": "كان",
+						"english": "was he",
+						"transliteration": "kaan"
+					},
+					{
+						"arabic": "في",
+						"english": "in",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "السجن",
+						"english": "prison",
+						"transliteration": "is-sign"
+					},
+					{
+						"arabic": "ليه؟",
+						"english": "why",
+						"transliteration": "leh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "النظام مكانش عاجبه شعره",
+				"arabicTashkeel": "النِّظَام مَكَانْش عَاجْبُه شِعْرُه",
+				"english": "The regime didn't like his poems.",
+				"transliteration": "in-nizaam makaansh 'agbu shi'ru",
+				"wordAlignments": [
+					{
+						"arabic": "النظام",
+						"english": "the regime",
+						"transliteration": "in-nizaam"
+					},
+					{
+						"arabic": "مكانش",
+						"english": "didn't",
+						"transliteration": "makaansh"
+					},
+					{
+						"arabic": "عاجبه",
+						"english": "like",
+						"transliteration": "'agbu"
+					},
+					{
+						"arabic": "شعره",
+						"english": "his poetry",
+						"transliteration": "shi'ru"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "In Dr. Laila's seminar on Egyptian colloquial poetry, you're presenting Ahmed Fouad Negm and how he used satire.",
+		"studentRole": "a student presenting on Negm",
+		"otherRole": "Dr. Laila, a literature professor",
+		"goalEnglish": "Explain how Negm's satire worked and why it mattered.",
+		"missions": [
+			"Explain how Negm used sarcasm or humour",
+			"Say why his poetry still speaks to people today"
+		],
+		"targetWords": [
+			"colloquial poet",
+			"sarcasm, irony",
+			"biting criticism",
+			"political poetry",
+			"the voice of the people"
+		]
+	}
+}

@@ -1,0 +1,887 @@
+{
+	"roles": {
+		"a": "Amm Sayed (a taxi driver)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "How old?",
+			"targetWords": [
+				"eleven",
+				"twelve",
+				"fifteen",
+				"twenty"
+			],
+			"lines": [
+				{
+					"arabic": "ابني عنده حدشر سنة وبنتي اتناشر",
+					"arabicTashkeel": "اِبْنِي عَنْدُه حَدَشَر سَنَة وِبِنْتِي اِتْنَاشَر",
+					"english": "My son is eleven and my daughter is twelve.",
+					"transliteration": "ibni 'andu hadashar sana w-binti itnaashar",
+					"wordAlignments": [
+						{
+							"arabic": "ابني",
+							"english": "my son",
+							"transliteration": "ibni"
+						},
+						{
+							"arabic": "عنده",
+							"english": "he has",
+							"transliteration": "'andu"
+						},
+						{
+							"arabic": "حدشر",
+							"english": "eleven",
+							"transliteration": "hadashar"
+						},
+						{
+							"arabic": "سنة",
+							"english": "year",
+							"transliteration": "sana"
+						},
+						{
+							"arabic": "وبنتي",
+							"english": "and my daughter",
+							"transliteration": "w-binti"
+						},
+						{
+							"arabic": "اتناشر",
+							"english": "twelve",
+							"transliteration": "itnaashar"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"eleven",
+						"twelve"
+					]
+				},
+				{
+					"arabic": "أخويا عنده خمستاشر سنة",
+					"arabicTashkeel": "أَخُويَا عَنْدُه خَمَسْتَاشَر سَنَة",
+					"english": "My brother is fifteen.",
+					"transliteration": "akhooya 'andu khamastaashar sana",
+					"wordAlignments": [
+						{
+							"arabic": "أخويا",
+							"english": "my brother",
+							"transliteration": "akhooya"
+						},
+						{
+							"arabic": "عنده",
+							"english": "he has",
+							"transliteration": "'andu"
+						},
+						{
+							"arabic": "خمستاشر",
+							"english": "fifteen",
+							"transliteration": "khamastaashar"
+						},
+						{
+							"arabic": "سنة",
+							"english": "year",
+							"transliteration": "sana"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"fifteen"
+					]
+				},
+				{
+					"arabic": "وانت؟ عشرين؟",
+					"arabicTashkeel": "وِانْتَ؟ عِشْرِين؟",
+					"english": "And you? Twenty?",
+					"transliteration": "w-inta? 'ishreen?",
+					"wordAlignments": [
+						{
+							"arabic": "وانت؟",
+							"english": "and you",
+							"transliteration": "w-inta?"
+						},
+						{
+							"arabic": "عشرين؟",
+							"english": "twenty",
+							"transliteration": "'ishreen?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"twenty"
+					]
+				},
+				{
+					"arabic": "أيوه عشرين",
+					"arabicTashkeel": "أَيْوَه عِشْرِين",
+					"english": "Yes, twenty.",
+					"transliteration": "aywa 'ishreen",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "عشرين",
+							"english": "twenty",
+							"transliteration": "'ishreen"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"twenty"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "How old is the driver's daughter?",
+				"options": [
+					"Eleven",
+					"Twelve",
+					"Fifteen",
+					"Twenty"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The fare",
+			"targetWords": [
+				"sixty",
+				"thirty",
+				"fifty",
+				"forty"
+			],
+			"lines": [
+				{
+					"arabic": "ستين جنيه",
+					"arabicTashkeel": "سِتِّين جِنِيه",
+					"english": "Sixty pounds.",
+					"transliteration": "sitteen gineeh",
+					"wordAlignments": [
+						{
+							"arabic": "ستين",
+							"english": "sixty",
+							"transliteration": "sitteen"
+						},
+						{
+							"arabic": "جنيه",
+							"english": "pounds",
+							"transliteration": "gineeh"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"sixty"
+					]
+				},
+				{
+					"arabic": "ستين؟ لأ تلاتين",
+					"arabicTashkeel": "سِتِّين؟ لَأ تَلَاتِين",
+					"english": "Sixty? No, thirty.",
+					"transliteration": "sitteen? la' talaateen",
+					"wordAlignments": [
+						{
+							"arabic": "ستين؟",
+							"english": "sixty",
+							"transliteration": "sitteen?"
+						},
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "تلاتين",
+							"english": "thirty",
+							"transliteration": "talaateen"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"sixty",
+						"thirty"
+					]
+				},
+				{
+					"arabic": "خمسين",
+					"arabicTashkeel": "خَمْسِين",
+					"english": "Fifty.",
+					"transliteration": "khamseen",
+					"wordAlignments": [
+						{
+							"arabic": "خمسين",
+							"english": "fifty",
+							"transliteration": "khamseen"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"fifty"
+					]
+				},
+				{
+					"arabic": "أربعين",
+					"arabicTashkeel": "أَرْبِعِين",
+					"english": "Forty.",
+					"transliteration": "arbi'een",
+					"wordAlignments": [
+						{
+							"arabic": "أربعين",
+							"english": "forty",
+							"transliteration": "arbi'een"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"forty"
+					]
+				},
+				{
+					"arabic": "ماشي أربعين",
+					"arabicTashkeel": "مَاشِي أَرْبِعِين",
+					"english": "OK, forty.",
+					"transliteration": "maashi arbi'een",
+					"wordAlignments": [
+						{
+							"arabic": "ماشي",
+							"english": "OK",
+							"transliteration": "maashi"
+						},
+						{
+							"arabic": "أربعين",
+							"english": "forty",
+							"transliteration": "arbi'een"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"forty"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What fare do they agree on?",
+				"options": [
+					"Sixty",
+					"Fifty",
+					"Forty",
+					"Thirty"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "The jacket",
+			"targetWords": [
+				"ninety",
+				"one hundred",
+				"seventy",
+				"eighty"
+			],
+			"lines": [
+				{
+					"arabic": "الجاكت ده بتسعين؟",
+					"arabicTashkeel": "الْجَاكِت دَه بِتِسْعِين؟",
+					"english": "This jacket is ninety?",
+					"transliteration": "il-jakit da bi-tis'een?",
+					"wordAlignments": [
+						{
+							"arabic": "الجاكت",
+							"english": "the jacket",
+							"transliteration": "il-jakit"
+						},
+						{
+							"arabic": "ده",
+							"english": "this",
+							"transliteration": "da"
+						},
+						{
+							"arabic": "بتسعين؟",
+							"english": "for ninety",
+							"transliteration": "bi-tis'een?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"ninety"
+					]
+				},
+				{
+					"arabic": "لأ بمية",
+					"arabicTashkeel": "لَأ بِمِيَّة",
+					"english": "No, a hundred.",
+					"transliteration": "la' bi-meyya",
+					"wordAlignments": [
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "بمية",
+							"english": "for a hundred",
+							"transliteration": "bi-meyya"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"one hundred"
+					]
+				},
+				{
+					"arabic": "بسبعين",
+					"arabicTashkeel": "بِسَبْعِين",
+					"english": "Seventy.",
+					"transliteration": "bi-sab'een",
+					"wordAlignments": [
+						{
+							"arabic": "بسبعين",
+							"english": "for seventy",
+							"transliteration": "bi-sab'een"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"seventy"
+					]
+				},
+				{
+					"arabic": "بتمانين وخلاص",
+					"arabicTashkeel": "بِتَمَانِين وِخَلَاص",
+					"english": "Eighty, final price.",
+					"transliteration": "bi-tamaneen w-khalaas",
+					"wordAlignments": [
+						{
+							"arabic": "بتمانين",
+							"english": "for eighty",
+							"transliteration": "bi-tamaneen"
+						},
+						{
+							"arabic": "وخلاص",
+							"english": "and that's it",
+							"transliteration": "w-khalaas"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"eighty"
+					]
+				},
+				{
+					"arabic": "ماشي تمانين",
+					"arabicTashkeel": "مَاشِي تَمَانِين",
+					"english": "OK, eighty.",
+					"transliteration": "maashi tamaneen",
+					"wordAlignments": [
+						{
+							"arabic": "ماشي",
+							"english": "OK",
+							"transliteration": "maashi"
+						},
+						{
+							"arabic": "تمانين",
+							"english": "eighty",
+							"transliteration": "tamaneen"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"eighty"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "How much does the jacket cost in the end?",
+				"options": [
+					"Ninety",
+					"A hundred",
+					"Seventy",
+					"Eighty"
+				],
+				"correctIndex": 3
+			}
+		},
+		{
+			"title": "What's your number?",
+			"targetWords": [
+				"number",
+				"how many?",
+				"eleven",
+				"twelve",
+				"twenty"
+			],
+			"lines": [
+				{
+					"arabic": "رقمك كام؟",
+					"arabicTashkeel": "رَقَمَك كَام؟",
+					"english": "What's your number?",
+					"transliteration": "ra'amak kaam?",
+					"wordAlignments": [
+						{
+							"arabic": "رقمك",
+							"english": "your number",
+							"transliteration": "ra'amak"
+						},
+						{
+							"arabic": "كام؟",
+							"english": "how much",
+							"transliteration": "kaam?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"number",
+						"how many?"
+					]
+				},
+				{
+					"arabic": "حدشر اتناشر عشرين",
+					"arabicTashkeel": "حَدَشَر اِتْنَاشَر عِشْرِين",
+					"english": "Eleven, twelve, twenty.",
+					"transliteration": "hadashar itnaashar 'ishreen",
+					"wordAlignments": [
+						{
+							"arabic": "حدشر",
+							"english": "eleven",
+							"transliteration": "hadashar"
+						},
+						{
+							"arabic": "اتناشر",
+							"english": "twelve",
+							"transliteration": "itnaashar"
+						},
+						{
+							"arabic": "عشرين",
+							"english": "twenty",
+							"transliteration": "'ishreen"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"eleven",
+						"twelve",
+						"twenty"
+					]
+				},
+				{
+					"arabic": "اتناشر ولا عشرين؟",
+					"arabicTashkeel": "اِتْنَاشَر وَلَّا عِشْرِين؟",
+					"english": "Twelve or twenty?",
+					"transliteration": "itnaashar walla 'ishreen?",
+					"wordAlignments": [
+						{
+							"arabic": "اتناشر",
+							"english": "twelve",
+							"transliteration": "itnaashar"
+						},
+						{
+							"arabic": "ولا",
+							"english": "or",
+							"transliteration": "walla"
+						},
+						{
+							"arabic": "عشرين؟",
+							"english": "twenty",
+							"transliteration": "'ishreen?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"twelve",
+						"twenty"
+					]
+				},
+				{
+					"arabic": "اتناشر وبعدين عشرين",
+					"arabicTashkeel": "اِتْنَاشَر وِبَعْدِين عِشْرِين",
+					"english": "Twelve, then twenty.",
+					"transliteration": "itnaashar w-ba'deen 'ishreen",
+					"wordAlignments": [
+						{
+							"arabic": "اتناشر",
+							"english": "twelve",
+							"transliteration": "itnaashar"
+						},
+						{
+							"arabic": "وبعدين",
+							"english": "and then",
+							"transliteration": "w-ba'deen"
+						},
+						{
+							"arabic": "عشرين",
+							"english": "twenty",
+							"transliteration": "'ishreen"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"twelve",
+						"twenty"
+					]
+				}
+			]
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"twenty"
+			],
+			"targetWords": [
+				"how many?",
+				"twenty"
+			],
+			"prompt": {
+				"arabic": "عندك كام سنة؟",
+				"arabicTashkeel": "عَنْدَك كَام سَنَة؟",
+				"english": "How old are you?",
+				"transliteration": "'andak kaam sana?",
+				"wordAlignments": [
+					{
+						"arabic": "عندك",
+						"english": "you have",
+						"transliteration": "'andak"
+					},
+					{
+						"arabic": "كام",
+						"english": "how many",
+						"transliteration": "kaam"
+					},
+					{
+						"arabic": "سنة؟",
+						"english": "years",
+						"transliteration": "sana?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "عندي عشرين سنة",
+				"arabicTashkeel": "عَنْدِي عِشْرِين سَنَة",
+				"english": "I'm twenty.",
+				"transliteration": "'andi 'ishreen sana",
+				"wordAlignments": [
+					{
+						"arabic": "عندي",
+						"english": "I have",
+						"transliteration": "'andi"
+					},
+					{
+						"arabic": "عشرين",
+						"english": "twenty",
+						"transliteration": "'ishreen"
+					},
+					{
+						"arabic": "سنة",
+						"english": "years",
+						"transliteration": "sana"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"thirty"
+			],
+			"targetWords": [
+				"how many?",
+				"thirty"
+			],
+			"prompt": {
+				"arabic": "كام طالب؟",
+				"arabicTashkeel": "كَام طَالِب؟",
+				"english": "How many students are there?",
+				"transliteration": "kaam taalib?",
+				"wordAlignments": [
+					{
+						"arabic": "كام",
+						"english": "how many",
+						"transliteration": "kaam"
+					},
+					{
+						"arabic": "طالب؟",
+						"english": "student",
+						"transliteration": "taalib?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "تلاتين طالب",
+				"arabicTashkeel": "تَلَاتِين طَالِب",
+				"english": "Thirty students.",
+				"transliteration": "talaateen taalib",
+				"wordAlignments": [
+					{
+						"arabic": "تلاتين",
+						"english": "thirty",
+						"transliteration": "talaateen"
+					},
+					{
+						"arabic": "طالب",
+						"english": "student",
+						"transliteration": "taalib"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"fifty"
+			],
+			"targetWords": [
+				"fifty"
+			],
+			"prompt": {
+				"arabic": "القميص بكام؟",
+				"arabicTashkeel": "الْقَمِيص بِكَام؟",
+				"english": "How much is the shirt?",
+				"transliteration": "il-'amees bikaam?",
+				"wordAlignments": [
+					{
+						"arabic": "القميص",
+						"english": "the shirt",
+						"transliteration": "il-'amees"
+					},
+					{
+						"arabic": "بكام؟",
+						"english": "how much",
+						"transliteration": "bikaam?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بخمسين جنيه",
+				"arabicTashkeel": "بِخَمْسِين جِنِيه",
+				"english": "Fifty pounds.",
+				"transliteration": "bi-khamseen gineeh",
+				"wordAlignments": [
+					{
+						"arabic": "بخمسين",
+						"english": "for fifty",
+						"transliteration": "bi-khamseen"
+					},
+					{
+						"arabic": "جنيه",
+						"english": "pounds",
+						"transliteration": "gineeh"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"number",
+				"twelve"
+			],
+			"targetWords": [
+				"number",
+				"twelve"
+			],
+			"prompt": {
+				"arabic": "رقم أوضتك كام؟",
+				"arabicTashkeel": "رَقَم أُوضْتَك كَام؟",
+				"english": "What's your room number?",
+				"transliteration": "ra'am odtak kaam?",
+				"wordAlignments": [
+					{
+						"arabic": "رقم",
+						"english": "number",
+						"transliteration": "ra'am"
+					},
+					{
+						"arabic": "أوضتك",
+						"english": "your room",
+						"transliteration": "odtak"
+					},
+					{
+						"arabic": "كام؟",
+						"english": "what",
+						"transliteration": "kaam?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "رقم أوضتي اتناشر",
+				"arabicTashkeel": "رَقَم أُوضْتِي اِتْنَاشَر",
+				"english": "My room number is twelve.",
+				"transliteration": "ra'am odti itnaashar",
+				"wordAlignments": [
+					{
+						"arabic": "رقم",
+						"english": "number",
+						"transliteration": "ra'am"
+					},
+					{
+						"arabic": "أوضتي",
+						"english": "my room",
+						"transliteration": "odti"
+					},
+					{
+						"arabic": "اتناشر",
+						"english": "twelve",
+						"transliteration": "itnaashar"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"seventy"
+			],
+			"targetWords": [
+				"sixty",
+				"seventy"
+			],
+			"prompt": {
+				"arabic": "ستين؟",
+				"arabicTashkeel": "سِتِّين؟",
+				"english": "Sixty?",
+				"transliteration": "sitteen?",
+				"wordAlignments": [
+					{
+						"arabic": "ستين؟",
+						"english": "sixty",
+						"transliteration": "sitteen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ سبعين",
+				"arabicTashkeel": "لَأ سَبْعِين",
+				"english": "No, seventy.",
+				"transliteration": "la' sab'een",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "سبعين",
+						"english": "seventy",
+						"transliteration": "sab'een"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"ninety"
+			],
+			"targetWords": [
+				"one hundred",
+				"ninety"
+			],
+			"prompt": {
+				"arabic": "بمية؟",
+				"arabicTashkeel": "بِمِيَّة؟",
+				"english": "A hundred?",
+				"transliteration": "bi-meyya?",
+				"wordAlignments": [
+					{
+						"arabic": "بمية؟",
+						"english": "for a hundred",
+						"transliteration": "bi-meyya?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ بتسعين",
+				"arabicTashkeel": "لَأ بِتِسْعِين",
+				"english": "No, ninety.",
+				"transliteration": "la' bi-tis'een",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "بتسعين",
+						"english": "for ninety",
+						"transliteration": "bi-tis'een"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"eleven"
+			],
+			"targetWords": [
+				"fifteen",
+				"eleven"
+			],
+			"prompt": {
+				"arabic": "أخوك عنده خمستاشر؟",
+				"arabicTashkeel": "أَخُوك عَنْدُه خَمَسْتَاشَر؟",
+				"english": "Is your brother fifteen?",
+				"transliteration": "akhook 'andu khamastaashar?",
+				"wordAlignments": [
+					{
+						"arabic": "أخوك",
+						"english": "your brother",
+						"transliteration": "akhook"
+					},
+					{
+						"arabic": "عنده",
+						"english": "he has",
+						"transliteration": "'andu"
+					},
+					{
+						"arabic": "خمستاشر؟",
+						"english": "fifteen",
+						"transliteration": "khamastaashar?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ عنده حدشر",
+				"arabicTashkeel": "لَأ عَنْدُه حَدَشَر",
+				"english": "No, he's eleven.",
+				"transliteration": "la' 'andu hadashar",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "عنده",
+						"english": "he has",
+						"transliteration": "'andu"
+					},
+					{
+						"arabic": "حدشر",
+						"english": "eleven",
+						"transliteration": "hadashar"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You get into a taxi in downtown Cairo and need to agree on the fare before you go.",
+		"studentRole": "a passenger",
+		"otherRole": "Amm Sayed, a chatty taxi driver",
+		"goalEnglish": "Agree on a fair price for the ride.",
+		"missions": [
+			"Ask the driver how much the ride is",
+			"Offer a lower price and agree on one"
+		],
+		"targetWords": [
+			"fifty",
+			"forty",
+			"thirty",
+			"one hundred"
+		]
+	}
+}

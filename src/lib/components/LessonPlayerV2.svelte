@@ -13,6 +13,10 @@
 	import LessonReorderStep from '$lib/components/lesson-v2/LessonReorderStep.svelte';
 	import { fitVisualViewport } from '$lib/actions/fit-visual-viewport';
 	import LessonWriteStep from '$lib/components/lesson-v2/LessonWriteStep.svelte';
+	import LessonSayLine from '$lib/components/lesson-v2/LessonSayLine.svelte';
+	import LessonRespondStep from '$lib/components/lesson-v2/LessonRespondStep.svelte';
+	import LessonConversationStep from '$lib/components/lesson-v2/LessonConversationStep.svelte';
+	import { SPEAK_PREFIX } from '$lib/constants/lesson-tracks';
 	import LessonLetterStep from '$lib/components/lesson-v2/LessonLetterStep.svelte';
 	import { userXp, userLevel } from '$lib/store/xp-store';
 	import { showXpToast } from '$lib/helpers/toast-helpers';
@@ -71,12 +75,22 @@
 		speaking: 'Speak',
 		reading: 'Read',
 		'tutor-conversation': 'Converse',
+		respond: 'Respond',
+		conversation: 'Conversation',
 		'letter-intro': 'New letter',
 		'letter-quiz': 'Quiz'
 	};
-	let stepLabel = $derived(
-		currentStep ? (currentStep.type === 'typing' && lesson.writing ? 'Write' : (STEP_LABELS[currentStep.type] ?? '')) : ''
-	);
+	let stepLabel = $derived.by(() => {
+		if (!currentStep) return '';
+		if (currentStep.type === 'typing' && lesson.writing) return 'Write';
+		if (currentStep.type === 'translate' && currentStep.audioOnly) return 'Listen';
+		if (currentStep.type === 'tutor-conversation' && isSpeaking) return 'Role-play';
+		return STEP_LABELS[currentStep.type] ?? '';
+	});
+
+	// Speaking-track lessons: all listening and speaking, tracked as `speak:<topicId>`.
+	let isSpeaking = $derived(lesson.track === 'speaking');
+	let progressTopicId = $derived(isSpeaking ? `${SPEAK_PREFIX}${lesson.topicId}` : lesson.topicId);
 
 	// Tutor-notes lessons are the learner's own; they have no curriculum level.
 	let isTutorLesson = $derived(lesson.topicId.startsWith('tutor-'));
@@ -92,8 +106,25 @@
 
 	// Global interlinear toggles (per-word English / transliteration / tashkeel).
 	let showEnglish = $state(false);
-	let showTransliteration = $state(true);
-	let showTashkeel = $state(true);
+	let showTransliteration = $state(readToggle('lesson-show-translit'));
+	let showTashkeel = $state(readToggle('lesson-show-tashkeel'));
+
+	// Transliteration and tashkeel default on; turning one off is remembered on this device.
+	function readToggle(key: string): boolean {
+		try {
+			return localStorage.getItem(key) !== 'off';
+		} catch {
+			return true;
+		}
+	}
+	$effect(() => {
+		const values = { 'lesson-show-translit': showTransliteration, 'lesson-show-tashkeel': showTashkeel };
+		try {
+			for (const [key, on] of Object.entries(values)) localStorage.setItem(key, on ? 'on' : 'off');
+		} catch {
+			// Storage blocked: the toggles still work for this lesson.
+		}
+	});
 
 	/** With tashkeel off, blank arabicTashkeel so every display falls back to the clean `arabic`. */
 	function tk<T extends { arabicTashkeel?: string }>(s: T): T {
@@ -132,7 +163,7 @@
 			headers: { 'Content-Type': 'application/json' },
 			body: JSON.stringify({
 				last_content_type: 'lessons',
-				last_content_id: lesson.topicId,
+				last_content_id: progressTopicId,
 				last_content_position: currentStepIndex,
 				last_content_dialect: lesson.dialect
 			})
@@ -168,7 +199,7 @@
 			const res = await fetch('/api/structured-lessons/complete', {
 				method: 'POST',
 				headers: { 'Content-Type': 'application/json' },
-				body: JSON.stringify({ topicId: lesson.topicId, dialect: lesson.dialect })
+				body: JSON.stringify({ topicId: progressTopicId, dialect: lesson.dialect })
 			});
 			if (res.ok) {
 				const data = await res.json().catch(() => null);
@@ -268,7 +299,11 @@
 				{#if lesson.topicId.startsWith('alphabet-')}
 					<p>You heard each new letter, spotted its shapes, and read, wrote and said a word with it.</p>
 				{:else}
-					<p>You practiced every new word many times over — across reading, speaking, building and translating. That's how it sticks.</p>
+					<p>
+						{isSpeaking
+							? 'You heard every new word, said it out loud and used it in real conversations. That’s how speaking sticks.'
+							: "You practiced every new word many times over — across reading, speaking, building and translating. That's how it sticks."}
+					</p>
 				{/if}
 				<button class="primary" onclick={handleFinish}>Finish &amp; continue</button>
 				<TodayNext justFinished="lesson" beforeGo={markComplete} />
@@ -341,6 +376,7 @@
 								correctIndex={currentStep.correctIndex}
 								{dialect}
 								{showTransliteration}
+								audioOnly={currentStep.audioOnly}
 								onContinue={goNext}
 								onResult={report(
 									currentStep.sentence.arabic,
@@ -371,6 +407,52 @@
 								{dialect}
 								onContinue={goNext}
 								onResult={report(currentStep.sentence.english, currentStep.sentence.arabic, currentStep.sentence.arabic)}
+							/>
+						</section>
+					{:else if currentStep.type === 'speaking' && isSpeaking}
+						<section class="card pad">
+							<div class="eyebrow">Speak</div>
+							<h2 class="head">Say it out loud</h2>
+							<p class="text">{currentStep.sentence.english}</p>
+							<LessonSayLine
+								target={tk(currentStep.sentence)}
+								keyWords={currentStep.targetWords}
+								vocab={lesson.vocab}
+								{dialect}
+								{showTransliteration}
+								{showTashkeel}
+								reveal
+								onDone={goNext}
+							/>
+						</section>
+					{:else if currentStep.type === 'respond'}
+						<section class="card pad">
+							<LessonRespondStep
+								prompt={currentStep.prompt}
+								reply={tk(currentStep.reply)}
+								alternates={currentStep.alternates}
+								keyWords={currentStep.keyWords}
+								vocab={lesson.vocab}
+								{dialect}
+								{showTransliteration}
+								{showTashkeel}
+								onContinue={goNext}
+							/>
+						</section>
+					{:else if currentStep.type === 'conversation'}
+						<section class="card pad">
+							<LessonConversationStep
+								title={currentStep.title}
+								roles={currentStep.roles}
+								learnerRole={currentStep.learnerRole}
+								lines={currentStep.lines}
+								comprehension={currentStep.comprehension}
+								vocab={lesson.vocab}
+								{dialect}
+								{showTransliteration}
+								{showTashkeel}
+								{showEnglish}
+								onContinue={goNext}
 							/>
 						</section>
 					{:else if currentStep.type === 'speaking'}
@@ -408,6 +490,7 @@
 								goalEnglish={currentStep.goalEnglish}
 								targetWords={currentStep.targetWords}
 								vocab={lesson.vocab}
+								missions={currentStep.missions}
 								onDone={goNext}
 							/>
 						</section>

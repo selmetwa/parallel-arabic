@@ -1,0 +1,95 @@
+# eg-a2-u14 Vegetables, Fruits, and Dishes (A2)
+@roles a=Mama Amal (your host mother) ; b=You ; learner=b
+
+@conversation Lunch plans
+a: What do you want for lunch? Vegetables? = vegetables
+عَايِز / 'aayiz / you want | إِيه / eh / what | عَلَى / 'ala / for | الْغَدَا؟ / il-ghada? / lunch | خُضَار؟ / khudaar? / vegetables
+b: Yes, vegetables and rice. = vegetables; rice
+أَيْوَه / aywa / yes | خُضَار / khudaar / vegetables | وِرُزّ / w-ruzz / and rice
+a: And fruit after the meal. = fruit
+وِفَاكْهَة / w-fakha / and fruit | بَعْد / ba'd / after | الْأَكْل / il-akl / the meal
+b: Give me a big plate! = dish / plate
+اِدِّينِي / iddeeni / give me | طَبَق / taba' / a plate | كْبِير / kbeer / big
+?: What comes after the meal? | Tea | *Fruit | Rice | Dessert
+
+@conversation The main dish
+a: Chicken, meat or fish? = chicken; meat; fish
+فِرَاخ / firaakh / chicken | وَلَّا / walla / or | لَحْمَة / lahma / meat | وَلَّا / walla / or | سَمَك؟ / samak? / fish
+b: Fish, please. = fish
+سَمَك / samak / fish | لَوْ / law / if | سَمَحْتِي / samahti / you allow
+a: With potatoes? = potatoes
+بِالْبَطَاطِس؟ / bil-bataatis? / with potatoes
+b: Yes, fish and potatoes. = fish; potatoes
+أَيْوَه / aywa / yes | سَمَك / samak / fish | وِبَطَاطِس / w-bataatis / and potatoes
+?: What will they cook? | Chicken and rice | *Fish and potatoes | Meat and vegetables | Only salad
+
+@conversation At the market
+a: We need tomatoes and onions for the salad. = tomatoes; onions
+مِحْتَاجِين / mihtageen / we need | طَمَاطِم / tamaatim / tomatoes | وِبَصَل / w-basal / and onions | لِلسَّلَطَة / lis-salata / for the salad
+b: And bananas for breakfast. = banana
+وِمُوز / w-mooz / and bananas | لِلْفِطَار / lil-fitaar / for breakfast
+a: And apples? = apples
+وِتُفَّاح؟ / w-tuffaah? / and apples
+b: Yes, a kilo of apples. = apples
+أَيْوَه / aywa / yes | كِيلُو / kilo / a kilo | تُفَّاح / tuffaah / apples
+?: What are the bananas for? | The salad | Lunch | *Breakfast | Dinner
+
+@conversation Favourites
+a: Do you like oranges? = oranges
+بِتْحِبّ / bithibb / you like | الْبُرْتُقَان؟ / il-burtu'aan? / oranges
+b: Yes, I like to eat oranges in winter. = I like to eat; oranges
+أَيْوَه / aywa / yes | بَحِبّ / bahibb / I like | آكُل / aakul / to eat | بُرْتُقَان / burtu'aan / oranges | فِي / fi / in | الشِّتَا / ish-shita / winter
+a: And today? =
+وِالنَّهَارْدَه؟ / w-innaharda? / and today
+b: Today I'll eat fish and potatoes! = I will eat
+النَّهَارْدَه / innaharda / today | هَاكُل / haakul / I'll eat | سَمَك / samak / fish | وِبَطَاطِس / w-bataatis / and potatoes
+
+@exchange
+>: What do you want with the chicken? = chicken
+عَايِز / 'aayiz / you want | إِيه / eh / what | مَعَ / ma'a / with | الْفِرَاخ؟ / il-firaakh? / the chicken
+<: Rice and vegetables. = rice; vegetables
+رُزّ / ruzz / rice | وِخُضَار / w-khudaar / and vegetables
+
+@exchange
+>: Meat or fish? = meat; fish
+لَحْمَة / lahma / meat | وَلَّا / walla / or | سَمَك؟ / samak? / fish
+<: Meat, please. = meat
+لَحْمَة / lahma / meat | لَوْ / law / if | سَمَحْتِي / samahti / you allow
+
+@exchange
+>: Do you want potatoes? = potatoes
+عَايِز / 'aayiz / you want | بَطَاطِس؟ / bataatis? / potatoes
+<: Yes, a big plate. = dish / plate
+أَيْوَه / aywa / yes | طَبَق / taba' / a plate | كْبِير / kbeer / big
+
+@exchange
+>: What do we need for the salad? =
+مِحْتَاجِين / mihtageen / we need | إِيه / eh / what | لِلسَّلَطَة؟ / lis-salata? / for the salad
+<: Tomatoes and onions. = tomatoes; onions
+طَمَاطِم / tamaatim / tomatoes | وِبَصَل / w-basal / and onions
+
+@exchange
+>: Which fruit do you like? = fruit
+بِتْحِبّ / bithibb / you like | أَنْهِي / anhi / which | فَاكْهَة؟ / fakha? / fruit
+<: I like bananas and apples. = banana; apples
+بَحِبّ / bahibb / I like | الْمُوز / il-mooz / bananas | وِالتُّفَّاح / wit-tuffaah / and apples
+
+@exchange
+>: What do you like to eat? =
+بِتْحِبّ / bithibb / you like | تَاكُل / taakul / to eat | إِيه؟ / eh? / what
+<: I like to eat fish. = I like to eat; fish
+بَحِبّ / bahibb / I like | آكُل / aakul / to eat | سَمَك / samak / fish
+
+@exchange
+>: What will you eat tonight? =
+هَتَاكُل / hataakul / you'll eat | إِيه / eh / what | بِاللِّيل؟ / bil-leel? / tonight
+<: I'll eat oranges. = I will eat; oranges
+هَاكُل / haakul / I'll eat | بُرْتُقَان / burtu'aan / oranges
+
+@roleplay
+situation: You're at the market with your host mother, Mama Amal, deciding what to buy and cook for dinner.
+studentRole: a guest staying with the family
+otherRole: Mama Amal, a warm host mother
+goalEnglish: Decide together what to cook tonight.
+missions: Say what you like to eat ; Choose what to cook tonight
+targetWords: I like to eat ; I will eat ; vegetables ; fruit ; chicken

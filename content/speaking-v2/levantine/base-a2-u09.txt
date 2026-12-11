@@ -1,0 +1,100 @@
+# base-a2-u09 Asking for Directions (A2)
+@roles a=Abu Tony (a shop owner on the street) ; b=You ; learner=b
+
+@conversation Lost
+b: Excuse me! How do I get to Hamra Street? = Excuse me (to a male); How do I get to...?
+لَوْ سَمَحْت / law samaht / excuse me | كيف / kif / how | بوصَل / busal / do I get | لَشارِع / la-shari' / to Street | الْحَمْرا؟ / il-hamra? / Hamra
+a: Hamra? Where are you now, exactly? = Where?
+الْحَمْرا؟ / il-hamra? / Hamra | وين / wen / where | إِنْتَ / inta / are you | هَلَّق / halla' / now | بِالظَّبْط؟ / biz-zabt? / exactly
+b: I don't know! Excuse me, madam, where are we? = Excuse me (to a female); Where?
+ما / ma / don't | بَعْرِف / ba'rif / I know | لَوْ سَمَحْتي / law samahti / excuse me (f) | وين / wen / where | نِحْنا؟ / nihna? / are we
+a: Ha, you're in Achrafieh! =
+ها / ha / ha | إِنْتَ / inta / you're | بِالأَشْرَفِيِّة / bil-ashrafiyye / in Achrafieh
+?: Where does the learner want to go? | Achrafieh | *Hamra Street | The airport | Downtown
+
+@conversation A favour
+b: Can you help me? I need a pharmacy first. = Can you help me?; pharmacy
+مُمْكِن / mumkin / can | تْساعِدْني؟ / tsa'idni? / you help me | بَدّي / baddi / I need | صَيْدَلِيِّة / saydaliyye / a pharmacy | أَوَّل / awwal / first
+a: Of course. The pharmacy is next to the hospital. = pharmacy; hospital
+أَكيد / akid / of course | الصَّيْدَلِيِّة / is-saydaliyye / the pharmacy | جَنْب / janb / next to | الْمُسْتَشْفى / il-mustashfa / the hospital
+b: The hospital? And is there a bus stop near it? = hospital; bus stop
+الْمُسْتَشْفى؟ / il-mustashfa? / the hospital | وْفي / w-fi / and is there | مَوْقِف باص / maw'af bas / a bus stop | قْريب / 'rib / near | مِنّا؟ / minna? / it
+a: Yes, the bus stop is in front of the hospital. = bus stop; hospital
+إي / ee / yes | مَوْقِف الْباص / maw'af il-bas / the bus stop | قِدّام / 'iddam / in front of | الْمُسْتَشْفى / il-mustashfa / the hospital
+?: Where is the pharmacy? | Next to the bus stop | *Next to the hospital | In Hamra | Behind the shop
+
+@conversation The way
+a: Go straight, then right. = straight; right
+روح / ruh / go | دُغْري / dughri / straight | وْبَعْدين / w-ba'dein / and then | يَمين / yamin / right
+b: Straight, then right. Not left? = straight; right; left
+دُغْري / dughri / straight | وْبَعْدين / w-ba'dein / and then | يَمين / yamin / right | مِش / mish / not | شْمال؟ / shmal? / left
+a: Not left, right. The hospital is right here, close by. = left; right; here
+مِش / mish / not | شْمال / shmal / left | يَمين / yamin / right | الْمُسْتَشْفى / il-mustashfa / the hospital | هون / hon / here | قْريب / 'rib / close by
+b: Here, close by? Great! = here
+هون / hon / here | قْريب؟ / 'rib? / close by | مْنيح / mnih / great
+?: Which way should the learner turn? | Left | *Right | Back | No turn
+
+@conversation Then Hamra
+b: And after that, to Hamra? = after that / then
+وْبَعْدين / w-ba'dein / and after that | عالْحَمْرا؟ / 'al-hamra? / to Hamra
+a: Take the bus from there. Get off at the first turn after the university. = there; first turn
+خود / khod / take | الْباص / il-bas / the bus | مِن / min / from | هْناك / hnak / there | اِنْزَل / inzal / get off | عِنْد / 'ind / at | أَوَّل / awwal / first | لَفِّة / laffe / turn | بَعْد / ba'd / after | الْجامْعَة / ij-jam'a / the university
+b: From there, then the first turn. Thank you! = there; first turn; after that / then
+مِن / min / from | هْناك / hnak / there | وْبَعْدين / w-ba'dein / then | أَوَّل / awwal / first | لَفِّة / laffe / turn | شُكْراً / shukran / thank you
+?: Where should the learner get off the bus? | At the hospital | *At the first turn after the university | At the pharmacy | At the last stop
+
+@exchange
+>: I'm looking for the bank. =
+عَمْ / 'am / I'm | دَوِّر / dawwir / looking | عالْبَنْك / 'al-bank / for the bank
+<: Where is it? = Where?
+وين / wen / where | هُوِّ؟ / huwwe? / is it
+
+@exchange
+>: Yes? =
+نَعَم؟ / na'am? / yes
+<: Excuse me, how do I get to the museum? = Excuse me (to a male); How do I get to...?
+لَوْ سَمَحْت / law samaht / excuse me | كيف / kif / how | بوصَل / busal / do I get | لَلْمَتْحَف؟ / lal-mathaf? / to the museum
+
+@exchange
+>: (A woman asks) Can I help you? =
+فيني / fini / can I | ساعْدَك؟ / sa'dak? / help you
+<: Excuse me, where's the pharmacy? = Excuse me (to a female); pharmacy
+لَوْ سَمَحْتي / law samahti / excuse me (f) | وين / wen / where's | الصَّيْدَلِيِّة؟ / is-saydaliyye? / the pharmacy
+
+@exchange
+>: You look lost. =
+شَكْلَك / shaklak / you look | ضايِع / da'i' / lost
+<: Yes, can you help me? = Can you help me?
+إي / ee / yes | مُمْكِن / mumkin / can | تْساعِدْني؟ / tsa'idni? / you help me
+
+@exchange
+>: I cut my hand badly! =
+جَرَحْت / jaraht / I cut | إيدي / idi / my hand | كْتير / ktir / badly
+<: Go to the hospital! = hospital
+روح / ruh / go | عالْمُسْتَشْفى / 'al-mustashfa / to the hospital
+
+@exchange
+>: Where do I wait for the bus? =
+وين / wen / where | بِسْتَنّى / bistanna / do I wait | الْباص؟ / il-bas? / for the bus
+<: At the bus stop. = bus stop
+عَمَوْقِف الْباص / 'a-maw'af il-bas / at the bus stop
+
+@exchange
+>: Left or right? =
+شْمال / shmal / left | وَلّا / walla / or | يَمين؟ / yamin? / right
+<: Straight. = straight
+دُغْري / dughri / straight
+
+@exchange
+>: Is the café far? =
+الْقَهْوِة / il-ahwe / the café | بْعيدِة؟ / b'ide? / far
+<: No, it's there. = there
+لأ / la' / no | هِيِّ / hiyye / it's | هْناك / hnak / there
+
+@roleplay
+situation: You're lost in Achrafieh, Beirut. Your phone is dead, so you ask a shop owner how to get to your hotel near Hamra.
+studentRole: a lost tourist
+otherRole: Abu Tony, a friendly shop owner who gives very detailed directions
+goalEnglish: Ask for directions and repeat them to check you understood.
+missions: Politely ask for help or for directions ; Repeat the directions (straight, right, left…) to check
+targetWords: Excuse me (to a male) ; How do I get to...? ; Can you help me? ; straight ; right

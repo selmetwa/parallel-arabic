@@ -1,0 +1,102 @@
+# base-a2-u15 Health and Illness (A2)
+@roles a=Sarah (a colleague) ; b=You ; learner=b
+
+@conversation At the office
+a: You look tired. Are you sick? = sick / patient
+شَكْلَك / shaklak / you look | تَعْبان / ta'ban / tired | إِنْتَ / inta / are you | مَريض؟ / marid? / sick
+b: Yes, I'm sick. And Lina is sick too. = sick / patient
+إي / ee / yes | أَنا / ana / I'm | مَريض / marid / sick | وْلينا / w-lina / and Lina | مَريضَة / marida / sick | كَمان / kaman / too
+a: Do you have pain? A fever? = pain / ache; fever / temperature
+عِنْدَك / 'indak / do you have | وَجَع؟ / waja'? / pain | حَرارَة؟ / harara? / a fever
+b: Pain in my throat, and a bit of a fever. = pain / ache; fever / temperature
+وَجَع / waja' / pain | بِزَوْري / bi-zori / in my throat | وْشْوَيّ / w-shwayy / and a bit of | حَرارَة / harara / fever
+?: Who else is sick? | Sarah | *Lina | The boss | Nobody
+
+@conversation What to do
+a: Take medicine. There's a pharmacy downstairs. = medicine; pharmacy
+خود / khod / take | دَوا / dawa / medicine | في / fi / there's | صَيْدَلِيِّة / saydaliyye / a pharmacy | تَحْت / taht / downstairs
+b: Medicine from the pharmacy, or should I see a doctor? = medicine; pharmacy; doctor
+دَوا / dawa / medicine | مِن / min / from | الصَّيْدَلِيِّة / is-saydaliyye / the pharmacy | وَلّا / walla / or | لازِم / lazim / should | شوف / shuf / I see | دُكْتور؟ / doktor? / a doctor
+a: See a doctor. My doctor is very good. = doctor
+شوف / shuf / see | دُكْتور / doktor / a doctor | الدُّكْتورَة / id-doktora / the doctor (f) | تَبَعي / taba'i / mine | كْتير / ktir / very | مْنيحَة / mniha / good
+b: A woman doctor? What's her name? = doctor
+دُكْتورَة؟ / doktora? / a doctor (f) | شو / shu / what | اِسْمَا؟ / isma? / her name
+?: Where is the pharmacy? | Next door | *Downstairs | Far away | In the hospital
+
+@conversation The call
+a: I'll call her. Tell me exactly: where do you feel pain? = I feel pain
+رَح / rah / I'll | إِتْصِل / itsil / call | فيا / fiya / her | قِلّي / 'illi / tell me | بِالظَّبْط / biz-zabt / exactly | وين / wen / where | حاسِس / hasis / do you feel | بِوَجَع؟ / bi-waja'? / pain
+b: I feel pain in my head and throat. = I feel pain
+حاسِس / hasis / I feel | بِوَجَع / bi-waja' / pain | بِراسي / bi-rasi / in my head | وْزَوْري / w-zori / and throat
+a: And Lina said, "I feel pain everywhere." = I feel pain
+وْلينا / w-lina / and Lina | قالِت / 'alit / said | حاسِّة / hasse / I feel | بِوَجَع / bi-waja' / pain | بِكِلّ / bi-kill / in every | مَحَلّ / mahall / place
+b: I have a fever since yesterday. = I have a fever; yesterday
+عِنْدي / 'indi / I have | حَرارَة / harara / a fever | مِن / min / since | مْبارِح / mbarih / yesterday
+?: Since when does the learner have a fever? | Today | *Yesterday | Last week | Two days
+
+@conversation The doctor's questions
+a: The doctor asks: since when? = since when?
+الدُّكْتورَة / id-doktora / the doctor | عَمْ / 'am / is | تِسْأَل / tis'al / asking | مِن / min / since | إيمْتى؟ / emta? / when
+b: Since yesterday morning. = since when?; yesterday
+مِن / min / since | مْبارِح / mbarih / yesterday | الصُّبُح / is-subuh / morning
+a: And she asks: what's wrong with you, exactly? = What's wrong with you? (What happened with you?)
+وْعَمْ / w-'am / and she's | تِسْأَل / tis'al / asking | شو / shu / what | صايِر / sayir / happened | مَعَك / ma'ak / with you | بِالظَّبْط؟ / biz-zabt? / exactly
+b: What's wrong with me? I'm just very tired! = What's wrong with you? (What happened with you?)
+شو / shu / what | صايِر / sayir / happened | مَعي؟ / ma'i? / with me | بَسّ / bass / just | تَعْبان / ta'ban / tired | كْتير / ktir / very
+?: When did the learner start feeling sick? | Last night | *Yesterday morning | Today | A week ago
+
+@exchange
+>: Where's Karim today? =
+وين / wen / where | كَريم / karim / Karim | الْيوم؟ / il-yom? / today
+<: He's sick. = sick / patient
+هُوِّ / huwwe / he's | مَريض / marid / sick
+
+@exchange
+>: Why are you holding your back? =
+لَيْش / lesh / why | ماسِك / masik / are you holding | ضَهْرَك؟ / dahrak? / your back
+<: I have pain. = pain / ache
+عِنْدي / 'indi / I have | وَجَع / waja' / pain
+
+@exchange
+>: You're hot! =
+إِنْتَ / inta / you're | سُخْن / sukhn / hot
+<: I have a fever. = I have a fever
+عِنْدي / 'indi / I have | حَرارَة / harara / a fever
+
+@exchange
+>: What did the doctor give you? =
+شو / shu / what | عَطاك / 'atak / gave you | الدُّكْتور؟ / id-doktor? / the doctor
+<: Medicine. = medicine
+دَوا / dawa / medicine
+
+@exchange
+>: Where do I buy medicine? = medicine
+مْنين / mnein / where | بِشْتِري / bishtiri / do I buy | دَوا؟ / dawa? / medicine
+<: From the pharmacy. = pharmacy
+مِن / min / from | الصَّيْدَلِيِّة / is-saydaliyye / the pharmacy
+
+@exchange
+>: I'm really sick. = sick / patient
+أَنا / ana / I'm | مَريض / marid / sick | كْتير / ktir / really
+<: Go to the doctor. = doctor
+روح / ruh / go | عالدُّكْتور / 'ad-doktor / to the doctor
+
+@exchange
+>: You don't look well. =
+شَكْلَك / shaklak / you look | مِش / mish / not | مْنيح / mnih / well
+<: I feel pain. = I feel pain
+حاسِس / hasis / I feel | بِوَجَع / bi-waja' / pain
+
+@exchange
+>: You look pale! =
+شَكْلَك / shaklak / you look | أَصْفَر / asfar / pale
+<: What's wrong with me? = What's wrong with you? (What happened with you?)
+شو / shu / what | صايِر / sayir / happened | مَعي؟ / ma'i? / with me
+
+@roleplay
+situation: You feel ill at work in Amman. Your colleague Sarah notices and helps you get to a doctor.
+studentRole: a sick employee
+otherRole: Sarah, a caring colleague
+goalEnglish: Explain how you feel and decide what to do.
+missions: Say what hurts and since when ; Ask about a doctor, pharmacy or medicine
+targetWords: sick / patient ; fever / temperature ; medicine ; I have a fever ; since when?

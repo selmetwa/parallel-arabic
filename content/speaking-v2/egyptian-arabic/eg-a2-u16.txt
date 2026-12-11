@@ -1,0 +1,97 @@
+# eg-a2-u16 Job Interview 1 (A2)
+@roles a=Ms. Rasha (HR manager) ; b=You ; learner=b
+
+@conversation Welcome
+a: Welcome to the job interview. = job interview
+أَهْلًا / ahlan / welcome | بِيك / beek / to you | فِي / fi / in | مُقَابْلِة / mu'ablit / the interview of | الشُّغْل / ish-shughl / work
+b: Thank you. I'm here for the job. = job/position
+شُكْرًا / shukran / thank you | أَنَا / ana / I | هِنَا / hina / here | عَشَان / 'ashaan / for | الْوَظِيفَة / il-wazeefa / the job
+a: Do you have experience? = experience
+عَنْدَك / 'andak / you have | خِبْرَة؟ / khibra? / experience
+b: Yes, three years of experience, and good qualifications. = experience; qualifications
+أَيْوَه / aywa / yes | تَلَات / talat / three | سِنِين / sineen / years | خِبْرَة / khibra / experience | وِمُؤَهِّلَات / w-mu'ahhilaat / and qualifications | كُوَيِّسَة / kuwayyisa / good
+?: How much experience does the learner have? | One year | Two years | *Three years | Five years
+
+@conversation Your current job
+a: Where do you work now? =
+بِتِشْتَغَل / bitishtaghal / you work | فِين / feen / where | دِلْوَقْتِي؟ / dilwa'ti? / now
+b: I work at a small company. = I work; company
+بَشْتَغَل / bashtaghal / I work | فِي / fi / at | شِرْكَة / shirka / a company | صُغَيَّرَة / sughayyara / small
+a: Who's your manager? = manager
+مِين / meen / who | الْمُدِير / il-mudeer / the manager | بِتَاعَك؟ / bitaa'ak? / yours
+b: Mr. Hesham. But the salary is small. = salary
+أُسْتَاذ / ustaaz / Mr. | هِشَام / hishaam / Hesham | بَسّ / bass / but | الْمُرَتَّب / il-murattab / the salary | صُغَيَّر / sughayyar / small
+?: Why might the learner want a new job? | The manager is bad | *The salary is small | The company is far | The hours are long
+
+@conversation Your background
+a: Where did you work before? =
+اِشْتَغَلْت / ishtaghalt / you worked | فِين / feen / where | قَبْل / 'abl / before | كِدَه؟ / kida? / that
+b: I worked in a bank. Here's my CV. = I worked; CV/resume
+اِشْتَغَلْت / ishtaghalt / I worked | فِي / fi / in | بَنْك / bank / a bank | دِي / di / this is | السِّيرَة / is-seera / the CV | الذَّاتِيَّة / iz-zatiyya / personal | بِتَاعْتِي / bitaa'ti / mine
+a: What do you want from the new job? = job/position
+عَايِز / 'aayiz / you want | إِيه / eh / what | مِن / min / from | الْوَظِيفَة / il-wazeefa / the job | الْجِدِيدَة؟ / ig-gideeda? / new
+b: I want to learn more. = I want (masculine)
+عَايِز / 'aayiz / I want | أَتْعَلِّم / at'allim / to learn | أَكْتَر / aktar / more
+a: And I want someone serious. = I want (feminine)
+وَأَنَا / w-ana / and I | عَايْزَة / 'ayza / want (f) | حَدّ / hadd / someone | جَدّ / gadd / serious
+?: Where did the learner work before? | A school | *A bank | A hotel | A shop
+
+@conversation Skills and hours
+a: What are your skills? = skills
+إِيه / eh / what | مَهَارَاتَك؟ / maharaatak? / your skills
+b: My skills are Excel and English. = skills
+مَهَارَاتِي / maharaati / my skills | الْإِكْسِل / il-excel / Excel | وِالْإِنْجِلِيزِي / wil-ingileezi / and English
+a: The work hours are from nine to five. = work hours
+مَوَاعِيد / mawa'eed / hours of | الشُّغْل / ish-shughl / work | مِن / min / from | تِسْعَة / tis'a / nine | لِخَمْسَة / li-khamsa / to five
+b: The work hours are good. = work hours
+مَوَاعِيد / mawa'eed / hours of | الشُّغْل / ish-shughl / work | كُوَيِّسَة / kuwayyisa / good
+
+@exchange
+>: Why are you here? =
+إِنْتَ / inta / you | هِنَا / hina / here | لِيه؟ / leh? / why
+<: For the job interview. = job interview
+عَشَان / 'ashaan / for | مُقَابْلِة / mu'ablit / the interview of | الشُّغْل / ish-shughl / work
+
+@exchange
+>: Do you have experience? = experience
+عَنْدَك / 'andak / you have | خِبْرَة؟ / khibra? / experience
+<: Yes, five years of experience. = experience
+أَيْوَه / aywa / yes | خَمَس / khamas / five | سِنِين / sineen / years | خِبْرَة / khibra / experience
+
+@exchange
+>: Where do you work? =
+بِتِشْتَغَل / bitishtaghal / you work | فِين؟ / feen? / where
+<: I work at a big company. = I work; company
+بَشْتَغَل / bashtaghal / I work | فِي / fi / at | شِرْكَة / shirka / a company | كْبِيرَة / kbeera / big
+
+@exchange
+>: How much is the salary? = salary
+الْمُرَتَّب / il-murattab / the salary | كَام؟ / kaam? / how much
+<: Ask the manager. = manager
+اِسْأَل / is'al / ask | الْمُدِير / il-mudeer / the manager
+
+@exchange
+>: Where did you work before? =
+اِشْتَغَلْت / ishtaghalt / you worked | فِين / feen / where | قَبْل / 'abl / before | كِدَه؟ / kida? / that
+<: I worked in a hotel. = I worked
+اِشْتَغَلْت / ishtaghalt / I worked | فِي / fi / in | فُنْدُق / funduq / a hotel
+
+@exchange
+>: Do you have a CV? = CV/resume
+مَعَاك / ma'aak / with you | سِيرَة / seera / a CV | ذَاتِيَّة؟ / zatiyya? / personal
+<: Yes, here's my CV. = CV/resume
+أَيْوَه / aywa / yes | دِي / di / this is | السِّيرَة / is-seera / the CV | الذَّاتِيَّة / iz-zatiyya / personal | بِتَاعْتِي / bitaa'ti / mine
+
+@exchange
+>: What do you want? =
+عَايِز / 'aayiz / you want | إِيه؟ / eh? / what
+<: I want a good job. = I want (masculine); job/position
+عَايِز / 'aayiz / I want | وَظِيفَة / wazeefa / a job | كُوَيِّسَة / kuwayyisa / good
+
+@roleplay
+situation: You're in a job interview at a tech company in New Cairo. Ms. Rasha from HR is asking the questions.
+studentRole: a job candidate
+otherRole: Ms. Rasha, the HR manager
+goalEnglish: Make a good impression and find out about the job.
+missions: Talk about your experience or where you worked ; Ask about the salary or the work hours
+targetWords: experience ; I worked ; salary ; work hours ; skills

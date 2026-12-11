@@ -1,0 +1,824 @@
+{
+	"roles": {
+		"a": "Salma (a friend)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Tall and short",
+			"targetWords": [
+				"tall",
+				"short"
+			],
+			"lines": [
+				{
+					"arabic": "أخوك طويل؟",
+					"arabicTashkeel": "أَخُوك طَوِيل؟",
+					"english": "Is your brother tall?",
+					"transliteration": "akhook taweel?",
+					"wordAlignments": [
+						{
+							"arabic": "أخوك",
+							"english": "your brother",
+							"transliteration": "akhook"
+						},
+						{
+							"arabic": "طويل؟",
+							"english": "tall",
+							"transliteration": "taweel?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"tall"
+					]
+				},
+				{
+					"arabic": "أيوه طويل وأختي قصيرة",
+					"arabicTashkeel": "أَيْوَه طَوِيل وِأُخْتِي قَصِيرَة",
+					"english": "Yes, tall, and my sister is short.",
+					"transliteration": "aywa taweel w-okhti 'aseera",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "طويل",
+							"english": "tall",
+							"transliteration": "taweel"
+						},
+						{
+							"arabic": "وأختي",
+							"english": "and my sister",
+							"transliteration": "w-okhti"
+						},
+						{
+							"arabic": "قصيرة",
+							"english": "short (f)",
+							"transliteration": "'aseera"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"tall",
+						"short"
+					]
+				},
+				{
+					"arabic": "أنا كمان قصيرة",
+					"arabicTashkeel": "أَنَا كَمَان قَصِيرَة",
+					"english": "I'm short too.",
+					"transliteration": "ana kamaan 'aseera",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "كمان",
+							"english": "too",
+							"transliteration": "kamaan"
+						},
+						{
+							"arabic": "قصيرة",
+							"english": "short (f)",
+							"transliteration": "'aseera"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"short"
+					]
+				},
+				{
+					"arabic": "لأ إنتي طويلة",
+					"arabicTashkeel": "لَأ إِنْتِي طَوِيلَة",
+					"english": "No, you're tall!",
+					"transliteration": "la' inti taweela",
+					"wordAlignments": [
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "إنتي",
+							"english": "you (f)",
+							"transliteration": "inti"
+						},
+						{
+							"arabic": "طويلة",
+							"english": "tall (f)",
+							"transliteration": "taweela"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"tall"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Who is short?",
+				"options": [
+					"The learner's brother",
+					"The learner's sister",
+					"Nobody",
+					"The learner"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Thin or chubby?",
+			"targetWords": [
+				"thin",
+				"fat/chubby"
+			],
+			"lines": [
+				{
+					"arabic": "هو رفيع؟",
+					"arabicTashkeel": "هُوَّ رَفِيع؟",
+					"english": "Is he thin?",
+					"transliteration": "huwwa rafee'?",
+					"wordAlignments": [
+						{
+							"arabic": "هو",
+							"english": "he",
+							"transliteration": "huwwa"
+						},
+						{
+							"arabic": "رفيع؟",
+							"english": "thin",
+							"transliteration": "rafee'?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"thin"
+					]
+				},
+				{
+					"arabic": "لأ تخين شوية",
+					"arabicTashkeel": "لَأ تِخِين شُوَيَّة",
+					"english": "No, he's a bit chubby.",
+					"transliteration": "la' tikheen shwayya",
+					"wordAlignments": [
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "تخين",
+							"english": "chubby",
+							"transliteration": "tikheen"
+						},
+						{
+							"arabic": "شوية",
+							"english": "a bit",
+							"transliteration": "shwayya"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"fat/chubby"
+					]
+				},
+				{
+					"arabic": "وأختك رفيعة؟",
+					"arabicTashkeel": "وِأُخْتَك رَفِيعَة؟",
+					"english": "And your sister, is she thin?",
+					"transliteration": "w-okhtak rafee'a?",
+					"wordAlignments": [
+						{
+							"arabic": "وأختك",
+							"english": "and your sister",
+							"transliteration": "w-okhtak"
+						},
+						{
+							"arabic": "رفيعة؟",
+							"english": "thin (f)",
+							"transliteration": "rafee'a?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"thin"
+					]
+				},
+				{
+					"arabic": "أيوه رفيعة جدا",
+					"arabicTashkeel": "أَيْوَه رَفِيعَة جِدًّا",
+					"english": "Yes, very thin.",
+					"transliteration": "aywa rafee'a giddan",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "رفيعة",
+							"english": "thin (f)",
+							"transliteration": "rafee'a"
+						},
+						{
+							"arabic": "جدا",
+							"english": "very",
+							"transliteration": "giddan"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"thin"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What is the brother like?",
+				"options": [
+					"Very thin",
+					"A bit chubby",
+					"Short",
+					"Tall and thin"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Hair and eyes",
+			"targetWords": [
+				"hair",
+				"eyes",
+				"skin/complexion",
+				"eye"
+			],
+			"lines": [
+				{
+					"arabic": "شعره لونه إيه؟",
+					"arabicTashkeel": "شَعْرُه لُونُه إِيه؟",
+					"english": "What colour is his hair?",
+					"transliteration": "sha'ru loonu eh?",
+					"wordAlignments": [
+						{
+							"arabic": "شعره",
+							"english": "his hair",
+							"transliteration": "sha'ru"
+						},
+						{
+							"arabic": "لونه",
+							"english": "its colour",
+							"transliteration": "loonu"
+						},
+						{
+							"arabic": "إيه؟",
+							"english": "what",
+							"transliteration": "eh?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"hair"
+					]
+				},
+				{
+					"arabic": "إسود وعيونه بني",
+					"arabicTashkeel": "إِسْوِد وِعِيُونُه بُنِّي",
+					"english": "Black, and his eyes are brown.",
+					"transliteration": "iswid w-'iyoonu bunni",
+					"wordAlignments": [
+						{
+							"arabic": "إسود",
+							"english": "black",
+							"transliteration": "iswid"
+						},
+						{
+							"arabic": "وعيونه",
+							"english": "and his eyes",
+							"transliteration": "w-'iyoonu"
+						},
+						{
+							"arabic": "بني",
+							"english": "brown",
+							"transliteration": "bunni"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"eyes"
+					]
+				},
+				{
+					"arabic": "وبشرته؟",
+					"arabicTashkeel": "وِبَشَرْتُه؟",
+					"english": "And his skin?",
+					"transliteration": "w-bashartu?",
+					"wordAlignments": [
+						{
+							"arabic": "وبشرته؟",
+							"english": "and his skin",
+							"transliteration": "w-bashartu?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"skin/complexion"
+					]
+				},
+				{
+					"arabic": "بشرته قمحي وعنده علامة تحت عينه",
+					"arabicTashkeel": "بَشَرْتُه قَمْحِي وِعَنْدُه عَلَامَة تَحْت عِينُه",
+					"english": "Olive skin, and he has a small mark under his eye.",
+					"transliteration": "bashartu 'amhi w-'andu 'alaama taht 'eenu",
+					"wordAlignments": [
+						{
+							"arabic": "بشرته",
+							"english": "his skin",
+							"transliteration": "bashartu"
+						},
+						{
+							"arabic": "قمحي",
+							"english": "olive",
+							"transliteration": "'amhi"
+						},
+						{
+							"arabic": "وعنده",
+							"english": "and he has",
+							"transliteration": "w-'andu"
+						},
+						{
+							"arabic": "علامة",
+							"english": "a mark",
+							"transliteration": "'alaama"
+						},
+						{
+							"arabic": "تحت",
+							"english": "under",
+							"transliteration": "taht"
+						},
+						{
+							"arabic": "عينه",
+							"english": "his eye",
+							"transliteration": "'eenu"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"skin/complexion",
+						"eye"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What colour are his eyes?",
+				"options": [
+					"Black",
+					"Green",
+					"Brown",
+					"Blue"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "What does he look like?",
+			"targetWords": [
+				"What does he look like?",
+				"tall",
+				"beautiful/handsome",
+				"beautiful"
+			],
+			"lines": [
+				{
+					"arabic": "شكله إيه؟",
+					"arabicTashkeel": "شَكْلُه إِيه؟",
+					"english": "What does he look like?",
+					"transliteration": "shaklu eh?",
+					"wordAlignments": [
+						{
+							"arabic": "شكله",
+							"english": "his look",
+							"transliteration": "shaklu"
+						},
+						{
+							"arabic": "إيه؟",
+							"english": "what",
+							"transliteration": "eh?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"What does he look like?"
+					]
+				},
+				{
+					"arabic": "طويل وجميل",
+					"arabicTashkeel": "طَوِيل وِجَمِيل",
+					"english": "Tall and handsome.",
+					"transliteration": "taweel w-gameel",
+					"wordAlignments": [
+						{
+							"arabic": "طويل",
+							"english": "tall",
+							"transliteration": "taweel"
+						},
+						{
+							"arabic": "وجميل",
+							"english": "and handsome",
+							"transliteration": "w-gameel"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"tall",
+						"beautiful/handsome"
+					]
+				},
+				{
+					"arabic": "وأخته جميلة كمان",
+					"arabicTashkeel": "وِأُخْتُه جَمِيلَة كَمَان",
+					"english": "And his sister is beautiful too.",
+					"transliteration": "w-okhtu gameela kamaan",
+					"wordAlignments": [
+						{
+							"arabic": "وأخته",
+							"english": "and his sister",
+							"transliteration": "w-okhtu"
+						},
+						{
+							"arabic": "جميلة",
+							"english": "beautiful (f)",
+							"transliteration": "gameela"
+						},
+						{
+							"arabic": "كمان",
+							"english": "too",
+							"transliteration": "kamaan"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"beautiful"
+					]
+				}
+			]
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"tall"
+			],
+			"targetWords": [
+				"tall",
+				"short"
+			],
+			"prompt": {
+				"arabic": "هو طويل ولا قصير؟",
+				"arabicTashkeel": "هُوَّ طَوِيل وَلَّا قَصِير؟",
+				"english": "Is he tall or short?",
+				"transliteration": "huwwa taweel walla 'aseer?",
+				"wordAlignments": [
+					{
+						"arabic": "هو",
+						"english": "he",
+						"transliteration": "huwwa"
+					},
+					{
+						"arabic": "طويل",
+						"english": "tall",
+						"transliteration": "taweel"
+					},
+					{
+						"arabic": "ولا",
+						"english": "or",
+						"transliteration": "walla"
+					},
+					{
+						"arabic": "قصير؟",
+						"english": "short",
+						"transliteration": "'aseer?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "طويل",
+				"arabicTashkeel": "طَوِيل",
+				"english": "He's tall.",
+				"transliteration": "taweel",
+				"wordAlignments": [
+					{
+						"arabic": "طويل",
+						"english": "tall",
+						"transliteration": "taweel"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"tall"
+			],
+			"targetWords": [
+				"short",
+				"tall"
+			],
+			"prompt": {
+				"arabic": "هي قصيرة؟",
+				"arabicTashkeel": "هِيَّ قَصِيرَة؟",
+				"english": "Is she short?",
+				"transliteration": "hiyya 'aseera?",
+				"wordAlignments": [
+					{
+						"arabic": "هي",
+						"english": "she",
+						"transliteration": "hiyya"
+					},
+					{
+						"arabic": "قصيرة؟",
+						"english": "short (f)",
+						"transliteration": "'aseera?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ طويلة",
+				"arabicTashkeel": "لَأ طَوِيلَة",
+				"english": "No, she's tall.",
+				"transliteration": "la' taweela",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "طويلة",
+						"english": "tall (f)",
+						"transliteration": "taweela"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"fat/chubby"
+			],
+			"targetWords": [
+				"thin",
+				"fat/chubby"
+			],
+			"prompt": {
+				"arabic": "صاحبك رفيع؟",
+				"arabicTashkeel": "صَاحْبَك رَفِيع؟",
+				"english": "Is your friend thin?",
+				"transliteration": "saahbak rafee'?",
+				"wordAlignments": [
+					{
+						"arabic": "صاحبك",
+						"english": "your friend",
+						"transliteration": "saahbak"
+					},
+					{
+						"arabic": "رفيع؟",
+						"english": "thin",
+						"transliteration": "rafee'?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ تخين",
+				"arabicTashkeel": "لَأ تِخِين",
+				"english": "No, he's chubby.",
+				"transliteration": "la' tikheen",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "تخين",
+						"english": "chubby",
+						"transliteration": "tikheen"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"hair"
+			],
+			"targetWords": [
+				"hair"
+			],
+			"prompt": {
+				"arabic": "شعرها عامل إزاي؟",
+				"arabicTashkeel": "شَعْرَهَا عَامِل إِزَّاي؟",
+				"english": "What's her hair like?",
+				"transliteration": "sha'raha 'aamil izzaay?",
+				"wordAlignments": [
+					{
+						"arabic": "شعرها",
+						"english": "her hair",
+						"transliteration": "sha'raha"
+					},
+					{
+						"arabic": "عامل",
+						"english": "like",
+						"transliteration": "'aamil"
+					},
+					{
+						"arabic": "إزاي؟",
+						"english": "how",
+						"transliteration": "izzaay?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "شعرها طويل",
+				"arabicTashkeel": "شَعْرَهَا طَوِيل",
+				"english": "Her hair is long.",
+				"transliteration": "sha'raha taweel",
+				"wordAlignments": [
+					{
+						"arabic": "شعرها",
+						"english": "her hair",
+						"transliteration": "sha'raha"
+					},
+					{
+						"arabic": "طويل",
+						"english": "long",
+						"transliteration": "taweel"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"eyes"
+			],
+			"targetWords": [
+				"eyes"
+			],
+			"prompt": {
+				"arabic": "عيونه لونها إيه؟",
+				"arabicTashkeel": "عِيُونُه لُونْهَا إِيه؟",
+				"english": "What colour are his eyes?",
+				"transliteration": "'iyoonu lonha eh?",
+				"wordAlignments": [
+					{
+						"arabic": "عيونه",
+						"english": "his eyes",
+						"transliteration": "'iyoonu"
+					},
+					{
+						"arabic": "لونها",
+						"english": "their colour",
+						"transliteration": "lonha"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "عيونه خضرا",
+				"arabicTashkeel": "عِيُونُه خَضْرَا",
+				"english": "His eyes are green.",
+				"transliteration": "'iyoonu khadra",
+				"wordAlignments": [
+					{
+						"arabic": "عيونه",
+						"english": "his eyes",
+						"transliteration": "'iyoonu"
+					},
+					{
+						"arabic": "خضرا",
+						"english": "green",
+						"transliteration": "khadra"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"beautiful/handsome"
+			],
+			"targetWords": [
+				"What does he look like?",
+				"beautiful/handsome"
+			],
+			"prompt": {
+				"arabic": "شكله إيه؟",
+				"arabicTashkeel": "شَكْلُه إِيه؟",
+				"english": "What does he look like?",
+				"transliteration": "shaklu eh?",
+				"wordAlignments": [
+					{
+						"arabic": "شكله",
+						"english": "his look",
+						"transliteration": "shaklu"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "هو جميل",
+				"arabicTashkeel": "هُوَّ جَمِيل",
+				"english": "He's handsome.",
+				"transliteration": "huwwa gameel",
+				"wordAlignments": [
+					{
+						"arabic": "هو",
+						"english": "he",
+						"transliteration": "huwwa"
+					},
+					{
+						"arabic": "جميل",
+						"english": "handsome",
+						"transliteration": "gameel"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"beautiful"
+			],
+			"targetWords": [
+				"beautiful"
+			],
+			"prompt": {
+				"arabic": "العروسة شكلها إيه؟",
+				"arabicTashkeel": "الْعَرُوسَة شَكْلَهَا إِيه؟",
+				"english": "What does the bride look like?",
+				"transliteration": "il-'aroosa shaklaha eh?",
+				"wordAlignments": [
+					{
+						"arabic": "العروسة",
+						"english": "the bride",
+						"transliteration": "il-'aroosa"
+					},
+					{
+						"arabic": "شكلها",
+						"english": "her look",
+						"transliteration": "shaklaha"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "جميلة",
+				"arabicTashkeel": "جَمِيلَة",
+				"english": "She's beautiful.",
+				"transliteration": "gameela",
+				"wordAlignments": [
+					{
+						"arabic": "جميلة",
+						"english": "beautiful (f)",
+						"transliteration": "gameela"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're at Cairo airport to pick up Salma's cousin, but you've never met him. You call Salma to ask what he looks like.",
+		"studentRole": "a friend doing a favour",
+		"otherRole": "Salma, your friend on the phone",
+		"goalEnglish": "Find out what her cousin looks like so you can spot him.",
+		"missions": [
+			"Ask what he looks like",
+			"Describe someone you can see to check it's him"
+		],
+		"targetWords": [
+			"What does he look like?",
+			"tall",
+			"short",
+			"hair"
+		]
+	}
+}

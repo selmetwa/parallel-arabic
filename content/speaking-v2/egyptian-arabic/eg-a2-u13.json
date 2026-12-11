@@ -1,0 +1,957 @@
+{
+	"roles": {
+		"a": "Amm Saad (a farmer)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Welcome to the farm",
+			"targetWords": [
+				"farm",
+				"animals",
+				"birds",
+				"cow"
+			],
+			"lines": [
+				{
+					"arabic": "أهلا بيك في المزرعة بتاعتي",
+					"arabicTashkeel": "أَهْلًا بِيك فِي الْمَزْرَعَة بِتَاعْتِي",
+					"english": "Welcome to my farm!",
+					"transliteration": "ahlan beek fi il-mazra'a bitaa'ti",
+					"wordAlignments": [
+						{
+							"arabic": "أهلا",
+							"english": "welcome",
+							"transliteration": "ahlan"
+						},
+						{
+							"arabic": "بيك",
+							"english": "to you",
+							"transliteration": "beek"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "المزرعة",
+							"english": "the farm",
+							"transliteration": "il-mazra'a"
+						},
+						{
+							"arabic": "بتاعتي",
+							"english": "mine",
+							"transliteration": "bitaa'ti"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"farm"
+					]
+				},
+				{
+					"arabic": "المزرعة كبيرة فيه حيوانات كتير؟",
+					"arabicTashkeel": "الْمَزْرَعَة كْبِيرَة فِيه حَيَوَانَات كْتِير؟",
+					"english": "The farm is big! Are there many animals?",
+					"transliteration": "il-mazra'a kbeera fih hayawanaat kteer?",
+					"wordAlignments": [
+						{
+							"arabic": "المزرعة",
+							"english": "the farm",
+							"transliteration": "il-mazra'a"
+						},
+						{
+							"arabic": "كبيرة",
+							"english": "big",
+							"transliteration": "kbeera"
+						},
+						{
+							"arabic": "فيه",
+							"english": "are there",
+							"transliteration": "fih"
+						},
+						{
+							"arabic": "حيوانات",
+							"english": "animals",
+							"transliteration": "hayawanaat"
+						},
+						{
+							"arabic": "كتير؟",
+							"english": "many",
+							"transliteration": "kteer?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"farm",
+						"animals"
+					]
+				},
+				{
+					"arabic": "أيوه حيوانات وطيور",
+					"arabicTashkeel": "أَيْوَه حَيَوَانَات وِطُيُور",
+					"english": "Yes, animals and birds.",
+					"transliteration": "aywa hayawanaat w-tuyoor",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "حيوانات",
+							"english": "animals",
+							"transliteration": "hayawanaat"
+						},
+						{
+							"arabic": "وطيور",
+							"english": "and birds",
+							"transliteration": "w-tuyoor"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"animals",
+						"birds"
+					]
+				},
+				{
+					"arabic": "دي بقرة؟",
+					"arabicTashkeel": "دِي بَقَرَة؟",
+					"english": "Is that a cow?",
+					"transliteration": "di ba'ara?",
+					"wordAlignments": [
+						{
+							"arabic": "دي",
+							"english": "this",
+							"transliteration": "di"
+						},
+						{
+							"arabic": "بقرة؟",
+							"english": "a cow",
+							"transliteration": "ba'ara?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"cow"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does the farm have?",
+				"options": [
+					"Only cows",
+					"Animals and birds",
+					"Only birds",
+					"Nothing"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "In the barn",
+			"targetWords": [
+				"horse",
+				"sheep",
+				"chicken (hen)",
+				"duck"
+			],
+			"lines": [
+				{
+					"arabic": "أيوه وده حصان جنب الخروف",
+					"arabicTashkeel": "أَيْوَه وِدَه حُصَان جَنْب الْخَرُوف",
+					"english": "Yes, and that's a horse, next to the sheep.",
+					"transliteration": "aywa w-da husaan gamb il-kharoof",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "وده",
+							"english": "and this",
+							"transliteration": "w-da"
+						},
+						{
+							"arabic": "حصان",
+							"english": "a horse",
+							"transliteration": "husaan"
+						},
+						{
+							"arabic": "جنب",
+							"english": "next to",
+							"transliteration": "gamb"
+						},
+						{
+							"arabic": "الخروف",
+							"english": "the sheep",
+							"transliteration": "il-kharoof"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"horse",
+						"sheep"
+					]
+				},
+				{
+					"arabic": "دي فرخة ولا بطة؟",
+					"arabicTashkeel": "دِي فَرْخَة وَلَّا بَطَّة؟",
+					"english": "Is that a hen or a duck?",
+					"transliteration": "di farkha walla batta?",
+					"wordAlignments": [
+						{
+							"arabic": "دي",
+							"english": "this",
+							"transliteration": "di"
+						},
+						{
+							"arabic": "فرخة",
+							"english": "a hen",
+							"transliteration": "farkha"
+						},
+						{
+							"arabic": "ولا",
+							"english": "or",
+							"transliteration": "walla"
+						},
+						{
+							"arabic": "بطة؟",
+							"english": "a duck",
+							"transliteration": "batta?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"chicken (hen)",
+						"duck"
+					]
+				},
+				{
+					"arabic": "بطة الفراخ هناك",
+					"arabicTashkeel": "بَطَّة الْفِرَاخ هِنَاك",
+					"english": "A duck. The hens are over there.",
+					"transliteration": "batta il-firaakh hinaak",
+					"wordAlignments": [
+						{
+							"arabic": "بطة",
+							"english": "a duck",
+							"transliteration": "batta"
+						},
+						{
+							"arabic": "الفراخ",
+							"english": "the hens",
+							"transliteration": "il-firaakh"
+						},
+						{
+							"arabic": "هناك",
+							"english": "over there",
+							"transliteration": "hinaak"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"duck"
+					]
+				},
+				{
+					"arabic": "والخروف صغير",
+					"arabicTashkeel": "وِالْخَرُوف صُغَيَّر",
+					"english": "And the sheep is small!",
+					"transliteration": "wil-kharoof sughayyar",
+					"wordAlignments": [
+						{
+							"arabic": "والخروف",
+							"english": "and the sheep",
+							"transliteration": "wil-kharoof"
+						},
+						{
+							"arabic": "صغير",
+							"english": "small",
+							"transliteration": "sughayyar"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"sheep"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where is the horse?",
+				"options": [
+					"Next to the cow",
+					"Next to the sheep",
+					"With the hens",
+					"Outside"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Farm work",
+			"targetWords": [
+				"he eats",
+				"she drinks",
+				"he plants/grows",
+				"milk"
+			],
+			"lines": [
+				{
+					"arabic": "الحصان بياكل برسيم والبقرة بتشرب ماية",
+					"arabicTashkeel": "الْحُصَان بْيَاكُل بِرْسِيم وِالْبَقَرَة بْتِشْرَب مَايَة",
+					"english": "The horse eats clover and the cow drinks water.",
+					"transliteration": "il-husaan byaakul birseem wil-ba'ara btishrab mayya",
+					"wordAlignments": [
+						{
+							"arabic": "الحصان",
+							"english": "the horse",
+							"transliteration": "il-husaan"
+						},
+						{
+							"arabic": "بياكل",
+							"english": "eats",
+							"transliteration": "byaakul"
+						},
+						{
+							"arabic": "برسيم",
+							"english": "clover",
+							"transliteration": "birseem"
+						},
+						{
+							"arabic": "والبقرة",
+							"english": "and the cow",
+							"transliteration": "wil-ba'ara"
+						},
+						{
+							"arabic": "بتشرب",
+							"english": "drinks",
+							"transliteration": "btishrab"
+						},
+						{
+							"arabic": "ماية",
+							"english": "water",
+							"transliteration": "mayya"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"he eats",
+						"she drinks"
+					]
+				},
+				{
+					"arabic": "إنت بتزرع إيه؟",
+					"arabicTashkeel": "إِنْتَ بْتِزْرَع إِيه؟",
+					"english": "What do you grow?",
+					"transliteration": "inta btizra' eh?",
+					"wordAlignments": [
+						{
+							"arabic": "إنت",
+							"english": "you",
+							"transliteration": "inta"
+						},
+						{
+							"arabic": "بتزرع",
+							"english": "grow",
+							"transliteration": "btizra'"
+						},
+						{
+							"arabic": "إيه؟",
+							"english": "what",
+							"transliteration": "eh?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": []
+				},
+				{
+					"arabic": "ابني بيزرع درة",
+					"arabicTashkeel": "اِبْنِي بْيِزْرَع دُرَة",
+					"english": "My son grows corn.",
+					"transliteration": "ibni byizra' dura",
+					"wordAlignments": [
+						{
+							"arabic": "ابني",
+							"english": "my son",
+							"transliteration": "ibni"
+						},
+						{
+							"arabic": "بيزرع",
+							"english": "grows",
+							"transliteration": "byizra'"
+						},
+						{
+							"arabic": "درة",
+							"english": "corn",
+							"transliteration": "dura"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"he plants/grows"
+					]
+				},
+				{
+					"arabic": "والبقرة بتدي لبن؟",
+					"arabicTashkeel": "وِالْبَقَرَة بِتِدِّي لَبَن؟",
+					"english": "And does the cow give milk?",
+					"transliteration": "wil-ba'ara bitiddi laban?",
+					"wordAlignments": [
+						{
+							"arabic": "والبقرة",
+							"english": "and the cow",
+							"transliteration": "wil-ba'ara"
+						},
+						{
+							"arabic": "بتدي",
+							"english": "gives",
+							"transliteration": "bitiddi"
+						},
+						{
+							"arabic": "لبن؟",
+							"english": "milk",
+							"transliteration": "laban?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"milk"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does Amm Saad's son grow?",
+				"options": [
+					"Wheat",
+					"Rice",
+					"Corn",
+					"Clover"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Fresh food",
+			"targetWords": [
+				"eggs",
+				"farmer",
+				"food",
+				"milk"
+			],
+			"lines": [
+				{
+					"arabic": "كل يوم الصبح بلم البيض",
+					"arabicTashkeel": "كُلّ يُوم الصُّبْح بَلِمّ الْبِيض",
+					"english": "Every morning I collect the eggs.",
+					"transliteration": "kull yoom is-subh balimm il-beed",
+					"wordAlignments": [
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kull"
+						},
+						{
+							"arabic": "يوم",
+							"english": "day",
+							"transliteration": "yoom"
+						},
+						{
+							"arabic": "الصبح",
+							"english": "morning",
+							"transliteration": "is-subh"
+						},
+						{
+							"arabic": "بلم",
+							"english": "I collect",
+							"transliteration": "balimm"
+						},
+						{
+							"arabic": "البيض",
+							"english": "the eggs",
+							"transliteration": "il-beed"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"eggs"
+					]
+				},
+				{
+					"arabic": "شغل الفلاح صعب",
+					"arabicTashkeel": "شُغْل الْفَلَّاح صَعْب",
+					"english": "A farmer's work is hard!",
+					"transliteration": "shughl il-fallaah sa'b",
+					"wordAlignments": [
+						{
+							"arabic": "شغل",
+							"english": "work of",
+							"transliteration": "shughl"
+						},
+						{
+							"arabic": "الفلاح",
+							"english": "the farmer",
+							"transliteration": "il-fallaah"
+						},
+						{
+							"arabic": "صعب",
+							"english": "hard",
+							"transliteration": "sa'b"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"farmer"
+					]
+				},
+				{
+					"arabic": "أيوه بس الأكل طازة",
+					"arabicTashkeel": "أَيْوَه بَسّ الْأَكْل طَازَة",
+					"english": "Yes, but the food is fresh.",
+					"transliteration": "aywa bass il-akl taaza",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "الأكل",
+							"english": "the food",
+							"transliteration": "il-akl"
+						},
+						{
+							"arabic": "طازة",
+							"english": "fresh",
+							"transliteration": "taaza"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"food"
+					]
+				},
+				{
+					"arabic": "بيض ولبن طازة حلو أوي",
+					"arabicTashkeel": "بِيض وِلَبَن طَازَة حِلْو أَوِي",
+					"english": "Fresh eggs and milk, lovely!",
+					"transliteration": "beed w-laban taaza hilw awi",
+					"wordAlignments": [
+						{
+							"arabic": "بيض",
+							"english": "eggs",
+							"transliteration": "beed"
+						},
+						{
+							"arabic": "ولبن",
+							"english": "and milk",
+							"transliteration": "w-laban"
+						},
+						{
+							"arabic": "طازة",
+							"english": "fresh",
+							"transliteration": "taaza"
+						},
+						{
+							"arabic": "حلو",
+							"english": "lovely",
+							"transliteration": "hilw"
+						},
+						{
+							"arabic": "أوي",
+							"english": "very",
+							"transliteration": "awi"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"eggs",
+						"milk"
+					]
+				}
+			]
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"animals",
+				"birds"
+			],
+			"targetWords": [
+				"farm",
+				"animals",
+				"birds"
+			],
+			"prompt": {
+				"arabic": "إيه اللي في المزرعة؟",
+				"arabicTashkeel": "إِيه اللِّي فِي الْمَزْرَعَة؟",
+				"english": "What's on the farm?",
+				"transliteration": "eh illi fi il-mazra'a?",
+				"wordAlignments": [
+					{
+						"arabic": "إيه",
+						"english": "what",
+						"transliteration": "eh"
+					},
+					{
+						"arabic": "اللي",
+						"english": "that's",
+						"transliteration": "illi"
+					},
+					{
+						"arabic": "في",
+						"english": "on",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "المزرعة؟",
+						"english": "the farm",
+						"transliteration": "il-mazra'a?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "حيوانات وطيور",
+				"arabicTashkeel": "حَيَوَانَات وِطُيُور",
+				"english": "Animals and birds.",
+				"transliteration": "hayawanaat w-tuyoor",
+				"wordAlignments": [
+					{
+						"arabic": "حيوانات",
+						"english": "animals",
+						"transliteration": "hayawanaat"
+					},
+					{
+						"arabic": "وطيور",
+						"english": "and birds",
+						"transliteration": "w-tuyoor"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"cow"
+			],
+			"targetWords": [
+				"horse",
+				"cow"
+			],
+			"prompt": {
+				"arabic": "ده حصان؟",
+				"arabicTashkeel": "دَه حُصَان؟",
+				"english": "Is that a horse?",
+				"transliteration": "da husaan?",
+				"wordAlignments": [
+					{
+						"arabic": "ده",
+						"english": "this",
+						"transliteration": "da"
+					},
+					{
+						"arabic": "حصان؟",
+						"english": "a horse",
+						"transliteration": "husaan?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ دي بقرة",
+				"arabicTashkeel": "لَأ دِي بَقَرَة",
+				"english": "No, it's a cow.",
+				"transliteration": "la' di ba'ara",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "دي",
+						"english": "this",
+						"transliteration": "di"
+					},
+					{
+						"arabic": "بقرة",
+						"english": "a cow",
+						"transliteration": "ba'ara"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"duck"
+			],
+			"targetWords": [
+				"chicken (hen)",
+				"duck"
+			],
+			"prompt": {
+				"arabic": "فرخة ولا بطة؟",
+				"arabicTashkeel": "فَرْخَة وَلَّا بَطَّة؟",
+				"english": "A hen or a duck?",
+				"transliteration": "farkha walla batta?",
+				"wordAlignments": [
+					{
+						"arabic": "فرخة",
+						"english": "a hen",
+						"transliteration": "farkha"
+					},
+					{
+						"arabic": "ولا",
+						"english": "or",
+						"transliteration": "walla"
+					},
+					{
+						"arabic": "بطة؟",
+						"english": "a duck",
+						"transliteration": "batta?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بطة",
+				"arabicTashkeel": "بَطَّة",
+				"english": "A duck.",
+				"transliteration": "batta",
+				"wordAlignments": [
+					{
+						"arabic": "بطة",
+						"english": "a duck",
+						"transliteration": "batta"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"he eats"
+			],
+			"targetWords": [
+				"horse",
+				"he eats"
+			],
+			"prompt": {
+				"arabic": "الحصان بياكل إيه؟",
+				"arabicTashkeel": "الْحُصَان بْيَاكُل إِيه؟",
+				"english": "What does the horse eat?",
+				"transliteration": "il-husaan byaakul eh?",
+				"wordAlignments": [
+					{
+						"arabic": "الحصان",
+						"english": "the horse",
+						"transliteration": "il-husaan"
+					},
+					{
+						"arabic": "بياكل",
+						"english": "eats",
+						"transliteration": "byaakul"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بياكل برسيم",
+				"arabicTashkeel": "بْيَاكُل بِرْسِيم",
+				"english": "It eats clover.",
+				"transliteration": "byaakul birseem",
+				"wordAlignments": [
+					{
+						"arabic": "بياكل",
+						"english": "it eats",
+						"transliteration": "byaakul"
+					},
+					{
+						"arabic": "برسيم",
+						"english": "clover",
+						"transliteration": "birseem"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"milk"
+			],
+			"targetWords": [
+				"cow",
+				"milk"
+			],
+			"prompt": {
+				"arabic": "البقرة بتدي إيه؟",
+				"arabicTashkeel": "الْبَقَرَة بِتِدِّي إِيه؟",
+				"english": "What does the cow give?",
+				"transliteration": "il-ba'ara bitiddi eh?",
+				"wordAlignments": [
+					{
+						"arabic": "البقرة",
+						"english": "the cow",
+						"transliteration": "il-ba'ara"
+					},
+					{
+						"arabic": "بتدي",
+						"english": "gives",
+						"transliteration": "bitiddi"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بتدي لبن",
+				"arabicTashkeel": "بِتِدِّي لَبَن",
+				"english": "She gives milk.",
+				"transliteration": "bitiddi laban",
+				"wordAlignments": [
+					{
+						"arabic": "بتدي",
+						"english": "she gives",
+						"transliteration": "bitiddi"
+					},
+					{
+						"arabic": "لبن",
+						"english": "milk",
+						"transliteration": "laban"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"eggs"
+			],
+			"targetWords": [
+				"chicken (hen)",
+				"eggs"
+			],
+			"prompt": {
+				"arabic": "الفرخة بتدي إيه؟",
+				"arabicTashkeel": "الْفَرْخَة بِتِدِّي إِيه؟",
+				"english": "What does the hen give?",
+				"transliteration": "il-farkha bitiddi eh?",
+				"wordAlignments": [
+					{
+						"arabic": "الفرخة",
+						"english": "the hen",
+						"transliteration": "il-farkha"
+					},
+					{
+						"arabic": "بتدي",
+						"english": "gives",
+						"transliteration": "bitiddi"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بيض",
+				"arabicTashkeel": "بِيض",
+				"english": "Eggs.",
+				"transliteration": "beed",
+				"wordAlignments": [
+					{
+						"arabic": "بيض",
+						"english": "eggs",
+						"transliteration": "beed"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"farmer"
+			],
+			"targetWords": [
+				"farm",
+				"farmer"
+			],
+			"prompt": {
+				"arabic": "مين بيشتغل في المزرعة؟",
+				"arabicTashkeel": "مِين بْيِشْتَغَل فِي الْمَزْرَعَة؟",
+				"english": "Who works on the farm?",
+				"transliteration": "meen byishtaghal fi il-mazra'a?",
+				"wordAlignments": [
+					{
+						"arabic": "مين",
+						"english": "who",
+						"transliteration": "meen"
+					},
+					{
+						"arabic": "بيشتغل",
+						"english": "works",
+						"transliteration": "byishtaghal"
+					},
+					{
+						"arabic": "في",
+						"english": "on",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "المزرعة؟",
+						"english": "the farm",
+						"transliteration": "il-mazra'a?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "الفلاح",
+				"arabicTashkeel": "الْفَلَّاح",
+				"english": "The farmer.",
+				"transliteration": "il-fallaah",
+				"wordAlignments": [
+					{
+						"arabic": "الفلاح",
+						"english": "the farmer",
+						"transliteration": "il-fallaah"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're visiting a family farm in Fayoum. Amm Saad, the farmer, shows you around.",
+		"studentRole": "a visitor from the city",
+		"otherRole": "Amm Saad, a proud farmer",
+		"goalEnglish": "Learn about the farm and its animals.",
+		"missions": [
+			"Ask about one of the animals",
+			"Ask what the farmer grows or what an animal gives"
+		],
+		"targetWords": [
+			"farm",
+			"cow",
+			"milk",
+			"eggs",
+			"farmer"
+		]
+	}
+}

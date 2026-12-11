@@ -1,0 +1,984 @@
+{
+	"roles": {
+		"a": "Dina (a new acquaintance)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "What do you do?",
+			"targetWords": [
+				"engineer",
+				"doctor",
+				"engineer (female)",
+				"doctor (female)"
+			],
+			"lines": [
+				{
+					"arabic": "بتشتغل إيه؟ إنت مهندس؟",
+					"arabicTashkeel": "بِتِشْتَغَل إِيه؟ إِنْتَ مُهَنْدِس؟",
+					"english": "What do you do? Are you an engineer?",
+					"transliteration": "bitishtaghal eh? inta muhandis?",
+					"wordAlignments": [
+						{
+							"arabic": "بتشتغل",
+							"english": "you work",
+							"transliteration": "bitishtaghal"
+						},
+						{
+							"arabic": "إيه؟",
+							"english": "what",
+							"transliteration": "eh?"
+						},
+						{
+							"arabic": "إنت",
+							"english": "you",
+							"transliteration": "inta"
+						},
+						{
+							"arabic": "مهندس؟",
+							"english": "an engineer",
+							"transliteration": "muhandis?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"engineer"
+					]
+				},
+				{
+					"arabic": "لأ أنا دكتور وانتي؟",
+					"arabicTashkeel": "لَأ أَنَا دُكْتُور وِانْتِي؟",
+					"english": "No, I'm a doctor. And you?",
+					"transliteration": "la' ana doktoor w-inti?",
+					"wordAlignments": [
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "أنا",
+							"english": "I'm",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "دكتور",
+							"english": "a doctor",
+							"transliteration": "doktoor"
+						},
+						{
+							"arabic": "وانتي؟",
+							"english": "and you",
+							"transliteration": "w-inti?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"doctor"
+					]
+				},
+				{
+					"arabic": "أنا مهندسة وأختي دكتورة",
+					"arabicTashkeel": "أَنَا مُهَنْدِسَة وِأُخْتِي دُكْتُورَة",
+					"english": "I'm an engineer, and my sister is a doctor.",
+					"transliteration": "ana muhandisa w-okhti doktoora",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I'm",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "مهندسة",
+							"english": "an engineer (f)",
+							"transliteration": "muhandisa"
+						},
+						{
+							"arabic": "وأختي",
+							"english": "and my sister",
+							"transliteration": "w-okhti"
+						},
+						{
+							"arabic": "دكتورة",
+							"english": "a doctor (f)",
+							"transliteration": "doktoora"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"engineer (female)",
+						"doctor (female)"
+					]
+				},
+				{
+					"arabic": "مهندسة ودكتورة يا سلام",
+					"arabicTashkeel": "مُهَنْدِسَة وِدُكْتُورَة يَا سَلَام",
+					"english": "An engineer and a doctor, wow!",
+					"transliteration": "muhandisa w-doktoora ya salaam",
+					"wordAlignments": [
+						{
+							"arabic": "مهندسة",
+							"english": "an engineer (f)",
+							"transliteration": "muhandisa"
+						},
+						{
+							"arabic": "ودكتورة",
+							"english": "and a doctor (f)",
+							"transliteration": "w-doktoora"
+						},
+						{
+							"arabic": "يا",
+							"english": "oh",
+							"transliteration": "ya"
+						},
+						{
+							"arabic": "سلام",
+							"english": "wow",
+							"transliteration": "salaam"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"engineer (female)",
+						"doctor (female)"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does Dina do?",
+				"options": [
+					"She's a doctor",
+					"She's an engineer",
+					"She's a teacher",
+					"She's a lawyer"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Families",
+			"targetWords": [
+				"teacher",
+				"teacher (female)",
+				"lawyer",
+				"lawyer (female)"
+			],
+			"lines": [
+				{
+					"arabic": "وعيلتك؟",
+					"arabicTashkeel": "وِعِيلْتَك؟",
+					"english": "And your family?",
+					"transliteration": "w-'eeltak?",
+					"wordAlignments": [
+						{
+							"arabic": "وعيلتك؟",
+							"english": "and your family",
+							"transliteration": "w-'eeltak?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "أبويا مدرس وأمي مدرسة كمان",
+					"arabicTashkeel": "أَبُويَا مُدَرِّس وِأُمِّي مُدَرِّسَة كَمَان",
+					"english": "My father is a teacher and my mother is a teacher too.",
+					"transliteration": "abooya mudarris w-ommi mudarrisa kamaan",
+					"wordAlignments": [
+						{
+							"arabic": "أبويا",
+							"english": "my father",
+							"transliteration": "abooya"
+						},
+						{
+							"arabic": "مدرس",
+							"english": "a teacher",
+							"transliteration": "mudarris"
+						},
+						{
+							"arabic": "وأمي",
+							"english": "and my mother",
+							"transliteration": "w-ommi"
+						},
+						{
+							"arabic": "مدرسة",
+							"english": "a teacher (f)",
+							"transliteration": "mudarrisa"
+						},
+						{
+							"arabic": "كمان",
+							"english": "too",
+							"transliteration": "kamaan"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"teacher",
+						"teacher (female)"
+					]
+				},
+				{
+					"arabic": "أبويا محامي وخالتي محامية كمان",
+					"arabicTashkeel": "أَبُويَا مُحَامِي وِخَالْتِي مُحَامِيَة كَمَان",
+					"english": "My father's a lawyer, and my aunt is a lawyer too.",
+					"transliteration": "abooya muhaami w-khalti muhamiya kamaan",
+					"wordAlignments": [
+						{
+							"arabic": "أبويا",
+							"english": "my father",
+							"transliteration": "abooya"
+						},
+						{
+							"arabic": "محامي",
+							"english": "a lawyer",
+							"transliteration": "muhaami"
+						},
+						{
+							"arabic": "وخالتي",
+							"english": "and my aunt",
+							"transliteration": "w-khalti"
+						},
+						{
+							"arabic": "محامية",
+							"english": "a lawyer (f)",
+							"transliteration": "muhamiya"
+						},
+						{
+							"arabic": "كمان",
+							"english": "too",
+							"transliteration": "kamaan"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"lawyer",
+						"lawyer (female)"
+					]
+				},
+				{
+					"arabic": "محاميين كتير في عيلتك",
+					"arabicTashkeel": "مُحَامِيِّين كْتِير فِي عِيلْتِك",
+					"english": "Lots of lawyers in your family!",
+					"transliteration": "muhamiyyeen kteer fi 'eeltik",
+					"wordAlignments": [
+						{
+							"arabic": "محاميين",
+							"english": "lawyers",
+							"transliteration": "muhamiyyeen"
+						},
+						{
+							"arabic": "كتير",
+							"english": "many",
+							"transliteration": "kteer"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "عيلتك",
+							"english": "your family",
+							"transliteration": "'eeltik"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"lawyer"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What do the learner's parents do?",
+				"options": [
+					"They're doctors",
+					"They're teachers",
+					"They're lawyers",
+					"They're engineers"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Where they work",
+			"targetWords": [
+				"work/job",
+				"he works",
+				"company",
+				"she works"
+			],
+			"lines": [
+				{
+					"arabic": "الشغل عامل إيه؟",
+					"arabicTashkeel": "الشُّغْل عَامِل إِيه؟",
+					"english": "How's work?",
+					"transliteration": "ish-shughl 'aamil eh?",
+					"wordAlignments": [
+						{
+							"arabic": "الشغل",
+							"english": "work",
+							"transliteration": "ish-shughl"
+						},
+						{
+							"arabic": "عامل",
+							"english": "doing",
+							"transliteration": "'aamil"
+						},
+						{
+							"arabic": "إيه؟",
+							"english": "what",
+							"transliteration": "eh?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"work/job"
+					]
+				},
+				{
+					"arabic": "زحمة أخويا بيشتغل في شركة كبيرة",
+					"arabicTashkeel": "زَحْمَة أَخُويَا بِيِشْتَغَل فِي شِرْكَة كْبِيرَة",
+					"english": "Busy. My brother works at a big company.",
+					"transliteration": "zahma akhooya biyishtaghal fi shirka kbeera",
+					"wordAlignments": [
+						{
+							"arabic": "زحمة",
+							"english": "busy",
+							"transliteration": "zahma"
+						},
+						{
+							"arabic": "أخويا",
+							"english": "my brother",
+							"transliteration": "akhooya"
+						},
+						{
+							"arabic": "بيشتغل",
+							"english": "works",
+							"transliteration": "biyishtaghal"
+						},
+						{
+							"arabic": "في",
+							"english": "at",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "شركة",
+							"english": "a company",
+							"transliteration": "shirka"
+						},
+						{
+							"arabic": "كبيرة",
+							"english": "big",
+							"transliteration": "kbeera"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"he works",
+						"company"
+					]
+				},
+				{
+					"arabic": "وأختك؟",
+					"arabicTashkeel": "وِأُخْتَك؟",
+					"english": "And your sister?",
+					"transliteration": "w-okhtak?",
+					"wordAlignments": [
+						{
+							"arabic": "وأختك؟",
+							"english": "and your sister",
+							"transliteration": "w-okhtak?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "بتشتغل من البيت",
+					"arabicTashkeel": "بِتِشْتَغَل مِن الْبِيت",
+					"english": "She works from home.",
+					"transliteration": "bitishtaghal min il-beet",
+					"wordAlignments": [
+						{
+							"arabic": "بتشتغل",
+							"english": "she works",
+							"transliteration": "bitishtaghal"
+						},
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "البيت",
+							"english": "home",
+							"transliteration": "il-beet"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"she works"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where does the learner's sister work?",
+				"options": [
+					"At a company",
+					"At a school",
+					"From home",
+					"At a hospital"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Workplaces",
+			"targetWords": [
+				"office",
+				"hospital",
+				"she works",
+				"school"
+			],
+			"lines": [
+				{
+					"arabic": "مكتبك فين؟",
+					"arabicTashkeel": "مَكْتَبَك فِين؟",
+					"english": "Where's your office?",
+					"transliteration": "maktabak feen?",
+					"wordAlignments": [
+						{
+							"arabic": "مكتبك",
+							"english": "your office",
+							"transliteration": "maktabak"
+						},
+						{
+							"arabic": "فين؟",
+							"english": "where",
+							"transliteration": "feen?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"office"
+					]
+				},
+				{
+					"arabic": "معنديش مكتب بشتغل في مستشفى",
+					"arabicTashkeel": "مَعَنْدِيش مَكْتَب بَشْتَغَل فِي مُسْتَشْفَى",
+					"english": "I don't have an office; I work at a hospital.",
+					"transliteration": "ma'andeesh maktab bashtaghal fi mustashfa",
+					"wordAlignments": [
+						{
+							"arabic": "معنديش",
+							"english": "I don't have",
+							"transliteration": "ma'andeesh"
+						},
+						{
+							"arabic": "مكتب",
+							"english": "an office",
+							"transliteration": "maktab"
+						},
+						{
+							"arabic": "بشتغل",
+							"english": "I work",
+							"transliteration": "bashtaghal"
+						},
+						{
+							"arabic": "في",
+							"english": "at",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "مستشفى",
+							"english": "a hospital",
+							"transliteration": "mustashfa"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"office",
+						"hospital"
+					]
+				},
+				{
+					"arabic": "أمي بتشتغل في مدرسة جنب المستشفى",
+					"arabicTashkeel": "أُمِّي بِتِشْتَغَل فِي مَدْرَسَة جَنْب الْمُسْتَشْفَى",
+					"english": "My mother works at a school near the hospital.",
+					"transliteration": "ommi bitishtaghal fi madrasa gamb il-mustashfa",
+					"wordAlignments": [
+						{
+							"arabic": "أمي",
+							"english": "my mother",
+							"transliteration": "ommi"
+						},
+						{
+							"arabic": "بتشتغل",
+							"english": "works",
+							"transliteration": "bitishtaghal"
+						},
+						{
+							"arabic": "في",
+							"english": "at",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "مدرسة",
+							"english": "a school",
+							"transliteration": "madrasa"
+						},
+						{
+							"arabic": "جنب",
+							"english": "next to",
+							"transliteration": "gamb"
+						},
+						{
+							"arabic": "المستشفى",
+							"english": "the hospital",
+							"transliteration": "il-mustashfa"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"she works",
+						"school",
+						"hospital"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where does Dina's mother work?",
+				"options": [
+					"At a hospital",
+					"At a school",
+					"At an office",
+					"At home"
+				],
+				"correctIndex": 1
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"engineer"
+			],
+			"targetWords": [
+				"engineer"
+			],
+			"prompt": {
+				"arabic": "بتشتغل إيه؟",
+				"arabicTashkeel": "بِتِشْتَغَل إِيه؟",
+				"english": "What do you do?",
+				"transliteration": "bitishtaghal eh?",
+				"wordAlignments": [
+					{
+						"arabic": "بتشتغل",
+						"english": "you work",
+						"transliteration": "bitishtaghal"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أنا مهندس",
+				"arabicTashkeel": "أَنَا مُهَنْدِس",
+				"english": "I'm an engineer.",
+				"transliteration": "ana muhandis",
+				"wordAlignments": [
+					{
+						"arabic": "أنا",
+						"english": "I'm",
+						"transliteration": "ana"
+					},
+					{
+						"arabic": "مهندس",
+						"english": "an engineer",
+						"transliteration": "muhandis"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"engineer (female)"
+			],
+			"targetWords": [
+				"doctor (female)",
+				"engineer (female)"
+			],
+			"prompt": {
+				"arabic": "أختك دكتورة؟",
+				"arabicTashkeel": "أُخْتَك دُكْتُورَة؟",
+				"english": "Is your sister a doctor?",
+				"transliteration": "okhtak doktoora?",
+				"wordAlignments": [
+					{
+						"arabic": "أختك",
+						"english": "your sister",
+						"transliteration": "okhtak"
+					},
+					{
+						"arabic": "دكتورة؟",
+						"english": "a doctor (f)",
+						"transliteration": "doktoora?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ مهندسة",
+				"arabicTashkeel": "لَأ مُهَنْدِسَة",
+				"english": "No, she's an engineer.",
+				"transliteration": "la' muhandisa",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "مهندسة",
+						"english": "an engineer (f)",
+						"transliteration": "muhandisa"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"teacher"
+			],
+			"targetWords": [
+				"teacher"
+			],
+			"prompt": {
+				"arabic": "أبوك بيشتغل إيه؟",
+				"arabicTashkeel": "أَبُوك بِيِشْتَغَل إِيه؟",
+				"english": "What does your father do?",
+				"transliteration": "aboog biyishtaghal eh?",
+				"wordAlignments": [
+					{
+						"arabic": "أبوك",
+						"english": "your father",
+						"transliteration": "aboog"
+					},
+					{
+						"arabic": "بيشتغل",
+						"english": "works",
+						"transliteration": "biyishtaghal"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "مدرس",
+				"arabicTashkeel": "مُدَرِّس",
+				"english": "He's a teacher.",
+				"transliteration": "mudarris",
+				"wordAlignments": [
+					{
+						"arabic": "مدرس",
+						"english": "a teacher",
+						"transliteration": "mudarris"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"lawyer (female)"
+			],
+			"targetWords": [
+				"lawyer",
+				"lawyer (female)"
+			],
+			"prompt": {
+				"arabic": "أنا محتاج محامي",
+				"arabicTashkeel": "أَنَا مِحْتَاج مُحَامِي",
+				"english": "I need a lawyer.",
+				"transliteration": "ana mihtaag muhaami",
+				"wordAlignments": [
+					{
+						"arabic": "أنا",
+						"english": "I",
+						"transliteration": "ana"
+					},
+					{
+						"arabic": "محتاج",
+						"english": "need",
+						"transliteration": "mihtaag"
+					},
+					{
+						"arabic": "محامي",
+						"english": "a lawyer",
+						"transliteration": "muhaami"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "خالتي محامية",
+				"arabicTashkeel": "خَالْتِي مُحَامِيَة",
+				"english": "My aunt is a lawyer.",
+				"transliteration": "khalti muhamiya",
+				"wordAlignments": [
+					{
+						"arabic": "خالتي",
+						"english": "my aunt",
+						"transliteration": "khalti"
+					},
+					{
+						"arabic": "محامية",
+						"english": "a lawyer (f)",
+						"transliteration": "muhamiya"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"he works",
+				"company"
+			],
+			"targetWords": [
+				"he works",
+				"company"
+			],
+			"prompt": {
+				"arabic": "بيشتغل فين؟",
+				"arabicTashkeel": "بِيِشْتَغَل فِين؟",
+				"english": "Where does he work?",
+				"transliteration": "biyishtaghal feen?",
+				"wordAlignments": [
+					{
+						"arabic": "بيشتغل",
+						"english": "he works",
+						"transliteration": "biyishtaghal"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بيشتغل في شركة",
+				"arabicTashkeel": "بِيِشْتَغَل فِي شِرْكَة",
+				"english": "He works at a company.",
+				"transliteration": "biyishtaghal fi shirka",
+				"wordAlignments": [
+					{
+						"arabic": "بيشتغل",
+						"english": "he works",
+						"transliteration": "biyishtaghal"
+					},
+					{
+						"arabic": "في",
+						"english": "at",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "شركة",
+						"english": "a company",
+						"transliteration": "shirka"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"she works",
+				"school"
+			],
+			"targetWords": [
+				"she works",
+				"school"
+			],
+			"prompt": {
+				"arabic": "أمك بتشتغل فين؟",
+				"arabicTashkeel": "أُمَّك بِتِشْتَغَل فِين؟",
+				"english": "Where does your mother work?",
+				"transliteration": "ommak bitishtaghal feen?",
+				"wordAlignments": [
+					{
+						"arabic": "أمك",
+						"english": "your mother",
+						"transliteration": "ommak"
+					},
+					{
+						"arabic": "بتشتغل",
+						"english": "works",
+						"transliteration": "bitishtaghal"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بتشتغل في مدرسة",
+				"arabicTashkeel": "بِتِشْتَغَل فِي مَدْرَسَة",
+				"english": "She works at a school.",
+				"transliteration": "bitishtaghal fi madrasa",
+				"wordAlignments": [
+					{
+						"arabic": "بتشتغل",
+						"english": "she works",
+						"transliteration": "bitishtaghal"
+					},
+					{
+						"arabic": "في",
+						"english": "at",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "مدرسة",
+						"english": "a school",
+						"transliteration": "madrasa"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"hospital"
+			],
+			"targetWords": [
+				"doctor",
+				"office",
+				"hospital"
+			],
+			"prompt": {
+				"arabic": "الدكتور في مكتبه؟",
+				"arabicTashkeel": "الدُّكْتُور فِي مَكْتَبُه؟",
+				"english": "Is the doctor in his office?",
+				"transliteration": "id-doktoor fi maktabu?",
+				"wordAlignments": [
+					{
+						"arabic": "الدكتور",
+						"english": "the doctor",
+						"transliteration": "id-doktoor"
+					},
+					{
+						"arabic": "في",
+						"english": "in",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "مكتبه؟",
+						"english": "his office",
+						"transliteration": "maktabu?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ في المستشفى",
+				"arabicTashkeel": "لَأ فِي الْمُسْتَشْفَى",
+				"english": "No, he's at the hospital.",
+				"transliteration": "la' fi il-mustashfa",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "في",
+						"english": "at",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "المستشفى",
+						"english": "the hospital",
+						"transliteration": "il-mustashfa"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"work/job"
+			],
+			"targetWords": [
+				"work/job"
+			],
+			"prompt": {
+				"arabic": "بتحب شغلك؟",
+				"arabicTashkeel": "بِتْحِبّ شُغْلَك؟",
+				"english": "Do you like your job?",
+				"transliteration": "bithibb shughlak?",
+				"wordAlignments": [
+					{
+						"arabic": "بتحب",
+						"english": "you like",
+						"transliteration": "bithibb"
+					},
+					{
+						"arabic": "شغلك؟",
+						"english": "your work",
+						"transliteration": "shughlak?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه بحب شغلي",
+				"arabicTashkeel": "أَيْوَه بَحِبّ شُغْلِي",
+				"english": "Yes, I love my work.",
+				"transliteration": "aywa bahibb shughli",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "بحب",
+						"english": "I love",
+						"transliteration": "bahibb"
+					},
+					{
+						"arabic": "شغلي",
+						"english": "my work",
+						"transliteration": "shughli"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're at a friend's wedding in Nasr City, sitting at a table with people you've just met. Everyone is asking what everyone else does.",
+		"studentRole": "a wedding guest",
+		"otherRole": "Dina, a chatty guest at your table",
+		"goalEnglish": "Make small talk about work and families.",
+		"missions": [
+			"Say what you do for work",
+			"Ask what someone in her family does"
+		],
+		"targetWords": [
+			"work/job",
+			"he works",
+			"she works",
+			"company",
+			"engineer"
+		]
+	}
+}

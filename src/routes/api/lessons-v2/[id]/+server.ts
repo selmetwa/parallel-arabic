@@ -4,13 +4,14 @@ import { loadLessonV2 } from '$lib/helpers/lesson-file-helper';
 export const GET = async ({ params, url, setHeaders }) => {
 	const { id } = params;
 	const dialect = url.searchParams.get('dialect') || 'egyptian-arabic';
+	const track = url.searchParams.get('track') === 'speaking' ? 'speaking' : 'lessons';
 
 	if (!id) {
 		return json({ error: 'Lesson ID required' }, { status: 400 });
 	}
 
 	try {
-		const lesson = await loadLessonV2(id, dialect);
+		const lesson = await loadLessonV2(id, dialect, track);
 		if (!lesson) {
 			return json({ error: 'Lesson not found' }, { status: 404 });
 		}

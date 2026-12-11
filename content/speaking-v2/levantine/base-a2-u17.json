@@ -1,0 +1,972 @@
+{
+	"roles": {
+		"a": "Fadi (a waiter)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Ordering",
+			"targetWords": [
+				"What would you like to order?",
+				"I want",
+				"Please (to a male)",
+				"Please (to a female)"
+			],
+			"lines": [
+				{
+					"arabic": "مسا الخير شو بتحب تطلب؟",
+					"arabicTashkeel": "مَسا الْخَيْر شو بِتْحِبّ تُطْلُب؟",
+					"english": "Good evening! What would you like to order?",
+					"transliteration": "masa il-kheir shu bithibb tutlub?",
+					"wordAlignments": [
+						{
+							"arabic": "مسا الخير",
+							"english": "good evening",
+							"transliteration": "masa il-kheir"
+						},
+						{
+							"arabic": "شو",
+							"english": "what",
+							"transliteration": "shu"
+						},
+						{
+							"arabic": "بتحب",
+							"english": "would you like",
+							"transliteration": "bithibb"
+						},
+						{
+							"arabic": "تطلب؟",
+							"english": "to order",
+							"transliteration": "tutlub?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"What would you like to order?"
+					]
+				},
+				{
+					"arabic": "بدي حمص من فضلك",
+					"arabicTashkeel": "بِدّي حُمُّص مِن فَضْلَك",
+					"english": "I want hummus, please.",
+					"transliteration": "biddi hummus min fadlak",
+					"wordAlignments": [
+						{
+							"arabic": "بدي",
+							"english": "I want",
+							"transliteration": "biddi"
+						},
+						{
+							"arabic": "حمص",
+							"english": "hummus",
+							"transliteration": "hummus"
+						},
+						{
+							"arabic": "من فضلك",
+							"english": "please",
+							"transliteration": "min fadlak"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I want",
+						"Please (to a male)"
+					]
+				},
+				{
+					"arabic": "حمص ورفيقتك؟",
+					"arabicTashkeel": "حُمُّص وْرْفيقْتَك؟",
+					"english": "Hummus. And your friend?",
+					"transliteration": "hummus w-rfi'tak?",
+					"wordAlignments": [
+						{
+							"arabic": "حمص",
+							"english": "hummus",
+							"transliteration": "hummus"
+						},
+						{
+							"arabic": "ورفيقتك؟",
+							"english": "and your friend",
+							"transliteration": "w-rfi'tak?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "لينا اطلبي من فضلك",
+					"arabicTashkeel": "لينا اُطْلُبي مِن فَضْلِك",
+					"english": "Lina, order, please!",
+					"transliteration": "lina utlubi min fadlik",
+					"wordAlignments": [
+						{
+							"arabic": "لينا",
+							"english": "Lina",
+							"transliteration": "lina"
+						},
+						{
+							"arabic": "اطلبي",
+							"english": "order",
+							"transliteration": "utlubi"
+						},
+						{
+							"arabic": "من فضلك",
+							"english": "please",
+							"transliteration": "min fadlik"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Please (to a female)"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does the learner order?",
+				"options": [
+					"Falafel",
+					"Hummus",
+					"Tabbouleh",
+					"Kebab"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The table",
+			"targetWords": [
+				"Table",
+				"Menu",
+				"Drinks",
+				"Bill / Check"
+			],
+			"lines": [
+				{
+					"arabic": "فينا نغير الطاولة؟ هالطاولة صغيرة",
+					"arabicTashkeel": "فينا نْغَيِّر الطّاوْلِة؟ هالطّاوْلِة صْغيرِة",
+					"english": "Can we change table? This table is small.",
+					"transliteration": "fina nghayyir it-tawle? hat-tawle zghire",
+					"wordAlignments": [
+						{
+							"arabic": "فينا",
+							"english": "can we",
+							"transliteration": "fina"
+						},
+						{
+							"arabic": "نغير",
+							"english": "change",
+							"transliteration": "nghayyir"
+						},
+						{
+							"arabic": "الطاولة؟",
+							"english": "the table",
+							"transliteration": "it-tawle?"
+						},
+						{
+							"arabic": "هالطاولة",
+							"english": "this table",
+							"transliteration": "hat-tawle"
+						},
+						{
+							"arabic": "صغيرة",
+							"english": "small",
+							"transliteration": "zghire"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Table"
+					]
+				},
+				{
+					"arabic": "أكيد وهيدي قائمة الطعام كمان",
+					"arabicTashkeel": "أَكيد وْهَيْدي قائِمِة الطَّعام كَمان",
+					"english": "Of course. Here's the menu too.",
+					"transliteration": "akid w-haydi qa'imit it-ta'am kaman",
+					"wordAlignments": [
+						{
+							"arabic": "أكيد",
+							"english": "of course",
+							"transliteration": "akid"
+						},
+						{
+							"arabic": "وهيدي",
+							"english": "and here's",
+							"transliteration": "w-haydi"
+						},
+						{
+							"arabic": "قائمة الطعام",
+							"english": "the menu",
+							"transliteration": "qa'imit it-ta'am"
+						},
+						{
+							"arabic": "كمان",
+							"english": "too",
+							"transliteration": "kaman"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Menu"
+					]
+				},
+				{
+					"arabic": "شو عندكن مشروبات؟",
+					"arabicTashkeel": "شو عِنْدْكُن مَشْروبات؟",
+					"english": "What drinks do you have?",
+					"transliteration": "shu 'indkun mashrubat?",
+					"wordAlignments": [
+						{
+							"arabic": "شو",
+							"english": "what",
+							"transliteration": "shu"
+						},
+						{
+							"arabic": "عندكن",
+							"english": "do you have",
+							"transliteration": "'indkun"
+						},
+						{
+							"arabic": "مشروبات؟",
+							"english": "drinks",
+							"transliteration": "mashrubat?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Drinks"
+					]
+				},
+				{
+					"arabic": "كل المشروبات عصير ليموناضة شاي بالنعنع والفاتورة بالآخر",
+					"arabicTashkeel": "كِلّ الْمَشْروبات عَصير لَيْموناضَة شاي بِالنَّعْنَع وِالْفاتورَة بِالآخِر",
+					"english": "All drinks: juice, lemonade, mint tea. And the bill at the end.",
+					"transliteration": "kill il-mashrubat 'asir leimonada shai bin-na'na' wil-fatura bil-akhir",
+					"wordAlignments": [
+						{
+							"arabic": "كل",
+							"english": "all",
+							"transliteration": "kill"
+						},
+						{
+							"arabic": "المشروبات",
+							"english": "drinks",
+							"transliteration": "il-mashrubat"
+						},
+						{
+							"arabic": "عصير",
+							"english": "juice",
+							"transliteration": "'asir"
+						},
+						{
+							"arabic": "ليموناضة",
+							"english": "lemonade",
+							"transliteration": "leimonada"
+						},
+						{
+							"arabic": "شاي",
+							"english": "tea",
+							"transliteration": "shai"
+						},
+						{
+							"arabic": "بالنعنع",
+							"english": "with mint",
+							"transliteration": "bin-na'na'"
+						},
+						{
+							"arabic": "والفاتورة",
+							"english": "and the bill",
+							"transliteration": "wil-fatura"
+						},
+						{
+							"arabic": "بالآخر",
+							"english": "at the end",
+							"transliteration": "bil-akhir"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Drinks",
+						"Bill / Check"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Why does the learner want a new table?",
+				"options": [
+					"It's dirty",
+					"It's small",
+					"It's near the door",
+					"It's outside"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The food",
+			"targetWords": [
+				"Delicious",
+				"Very / A lot",
+				"Thank you",
+				"Here you go / Please (to a male)"
+			],
+			"lines": [
+				{
+					"arabic": "كيف الأكل؟",
+					"arabicTashkeel": "كيف الأَكِل؟",
+					"english": "How's the food?",
+					"transliteration": "kif il-akil?",
+					"wordAlignments": [
+						{
+							"arabic": "كيف",
+							"english": "how's",
+							"transliteration": "kif"
+						},
+						{
+							"arabic": "الأكل؟",
+							"english": "the food",
+							"transliteration": "il-akil?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "لذيذ كتير لذيذ",
+					"arabicTashkeel": "لَذيذ كْتير لَذيذ",
+					"english": "Delicious! Very delicious!",
+					"transliteration": "laziz ktir laziz",
+					"wordAlignments": [
+						{
+							"arabic": "لذيذ",
+							"english": "delicious",
+							"transliteration": "laziz"
+						},
+						{
+							"arabic": "كتير",
+							"english": "very",
+							"transliteration": "ktir"
+						},
+						{
+							"arabic": "لذيذ",
+							"english": "delicious",
+							"transliteration": "laziz"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Delicious",
+						"Very / A lot"
+					]
+				},
+				{
+					"arabic": "شكرا تفضل شوية خبز",
+					"arabicTashkeel": "شُكْراً تْفَضَّل شْوَيِّة خِبِز",
+					"english": "Thank you! Here you go, some bread.",
+					"transliteration": "shukran tfaddal shwayyit khibiz",
+					"wordAlignments": [
+						{
+							"arabic": "شكرا",
+							"english": "thank you",
+							"transliteration": "shukran"
+						},
+						{
+							"arabic": "تفضل",
+							"english": "here you go",
+							"transliteration": "tfaddal"
+						},
+						{
+							"arabic": "شوية",
+							"english": "some",
+							"transliteration": "shwayyit"
+						},
+						{
+							"arabic": "خبز",
+							"english": "bread",
+							"transliteration": "khibiz"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Thank you",
+						"Here you go / Please (to a male)"
+					]
+				},
+				{
+					"arabic": "شكرا كتير",
+					"arabicTashkeel": "شُكْراً كْتير",
+					"english": "Thank you very much!",
+					"transliteration": "shukran ktir",
+					"wordAlignments": [
+						{
+							"arabic": "شكرا",
+							"english": "thank you",
+							"transliteration": "shukran"
+						},
+						{
+							"arabic": "كتير",
+							"english": "very much",
+							"transliteration": "ktir"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Thank you",
+						"Very / A lot"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does the waiter bring?",
+				"options": [
+					"Water",
+					"Bread",
+					"The bill",
+					"Dessert"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The end",
+			"targetWords": [
+				"Here you go / Please (to a female)",
+				"Possible / Can I (have)...?",
+				"Bill / Check",
+				"I am coming"
+			],
+			"lines": [
+				{
+					"arabic": "تفضلي يا لينا الحلو",
+					"arabicTashkeel": "تْفَضَّلي يا لينا الْحِلو",
+					"english": "Here you go, Lina, dessert.",
+					"transliteration": "tfaddali ya lina il-hilu",
+					"wordAlignments": [
+						{
+							"arabic": "تفضلي",
+							"english": "here you go",
+							"transliteration": "tfaddali"
+						},
+						{
+							"arabic": "يا",
+							"english": "O",
+							"transliteration": "ya"
+						},
+						{
+							"arabic": "لينا",
+							"english": "Lina",
+							"transliteration": "lina"
+						},
+						{
+							"arabic": "الحلو",
+							"english": "dessert",
+							"transliteration": "il-hilu"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Here you go / Please (to a female)"
+					]
+				},
+				{
+					"arabic": "ممكن الفاتورة من فضلك؟",
+					"arabicTashkeel": "مُمْكِن الْفاتورَة مِن فَضْلَك؟",
+					"english": "Can I have the bill, please?",
+					"transliteration": "mumkin il-fatura min fadlak?",
+					"wordAlignments": [
+						{
+							"arabic": "ممكن",
+							"english": "can I have",
+							"transliteration": "mumkin"
+						},
+						{
+							"arabic": "الفاتورة",
+							"english": "the bill",
+							"transliteration": "il-fatura"
+						},
+						{
+							"arabic": "من فضلك؟",
+							"english": "please",
+							"transliteration": "min fadlak?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Possible / Can I (have)...?",
+						"Bill / Check"
+					]
+				},
+				{
+					"arabic": "أكيد أنا جايي",
+					"arabicTashkeel": "أَكيد أَنا جايي",
+					"english": "Of course, I'm coming!",
+					"transliteration": "akid ana jayi",
+					"wordAlignments": [
+						{
+							"arabic": "أكيد",
+							"english": "of course",
+							"transliteration": "akid"
+						},
+						{
+							"arabic": "أنا",
+							"english": "I'm",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "جايي",
+							"english": "coming",
+							"transliteration": "jayi"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I am coming"
+					]
+				},
+				{
+					"arabic": "ممكن ادفع بالبطاقة؟",
+					"arabicTashkeel": "مُمْكِن اِدْفَع بِالْبِطاقَة؟",
+					"english": "Can I pay by card?",
+					"transliteration": "mumkin idfa' bil-bita'a?",
+					"wordAlignments": [
+						{
+							"arabic": "ممكن",
+							"english": "can I",
+							"transliteration": "mumkin"
+						},
+						{
+							"arabic": "ادفع",
+							"english": "pay",
+							"transliteration": "idfa'"
+						},
+						{
+							"arabic": "بالبطاقة؟",
+							"english": "by card",
+							"transliteration": "bil-bita'a?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Possible / Can I (have)...?"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does the learner ask for at the end?",
+				"options": [
+					"More bread",
+					"The bill",
+					"The menu",
+					"A drink"
+				],
+				"correctIndex": 1
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"I want"
+			],
+			"targetWords": [
+				"I want"
+			],
+			"prompt": {
+				"arabic": "مرحبا جاهز؟",
+				"arabicTashkeel": "مَرْحَبا جاهِز؟",
+				"english": "Hello, are you ready?",
+				"transliteration": "marhaba jahiz?",
+				"wordAlignments": [
+					{
+						"arabic": "مرحبا",
+						"english": "hello",
+						"transliteration": "marhaba"
+					},
+					{
+						"arabic": "جاهز؟",
+						"english": "are you ready",
+						"transliteration": "jahiz?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "إي بدي فلافل",
+				"arabicTashkeel": "إي بِدّي فَلافِل",
+				"english": "Yes, I want falafel.",
+				"transliteration": "ee biddi falafil",
+				"wordAlignments": [
+					{
+						"arabic": "إي",
+						"english": "yes",
+						"transliteration": "ee"
+					},
+					{
+						"arabic": "بدي",
+						"english": "I want",
+						"transliteration": "biddi"
+					},
+					{
+						"arabic": "فلافل",
+						"english": "falafel",
+						"transliteration": "falafil"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Menu",
+				"Please (to a male)"
+			],
+			"targetWords": [
+				"Menu",
+				"Please (to a male)"
+			],
+			"prompt": {
+				"arabic": "مسا الخير أستاذ",
+				"arabicTashkeel": "مَسا الْخَيْر أُسْتاذ",
+				"english": "Good evening, sir!",
+				"transliteration": "masa il-kheir ustaz",
+				"wordAlignments": [
+					{
+						"arabic": "مسا الخير",
+						"english": "good evening",
+						"transliteration": "masa il-kheir"
+					},
+					{
+						"arabic": "أستاذ",
+						"english": "sir",
+						"transliteration": "ustaz"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "قائمة الطعام من فضلك",
+				"arabicTashkeel": "قائِمِة الطَّعام مِن فَضْلَك",
+				"english": "The menu, please.",
+				"transliteration": "qa'imit it-ta'am min fadlak",
+				"wordAlignments": [
+					{
+						"arabic": "قائمة الطعام",
+						"english": "the menu",
+						"transliteration": "qa'imit it-ta'am"
+					},
+					{
+						"arabic": "من فضلك",
+						"english": "please",
+						"transliteration": "min fadlak"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Table"
+			],
+			"targetWords": [
+				"Table"
+			],
+			"prompt": {
+				"arabic": "وين بتحب تقعد؟",
+				"arabicTashkeel": "وين بِتْحِبّ تُقْعُد؟",
+				"english": "Where would you like to sit?",
+				"transliteration": "wen bithibb tu'ud?",
+				"wordAlignments": [
+					{
+						"arabic": "وين",
+						"english": "where",
+						"transliteration": "wen"
+					},
+					{
+						"arabic": "بتحب",
+						"english": "would you like",
+						"transliteration": "bithibb"
+					},
+					{
+						"arabic": "تقعد؟",
+						"english": "to sit",
+						"transliteration": "tu'ud?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "طاولة جنب الشباك",
+				"arabicTashkeel": "طاوْلِة جَنْب الشِّبّاك",
+				"english": "A table by the window.",
+				"transliteration": "tawle janb ish-shibbak",
+				"wordAlignments": [
+					{
+						"arabic": "طاولة",
+						"english": "a table",
+						"transliteration": "tawle"
+					},
+					{
+						"arabic": "جنب",
+						"english": "by",
+						"transliteration": "janb"
+					},
+					{
+						"arabic": "الشباك",
+						"english": "the window",
+						"transliteration": "ish-shibbak"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Drinks"
+			],
+			"targetWords": [
+				"Drinks"
+			],
+			"prompt": {
+				"arabic": "شي تشرب؟",
+				"arabicTashkeel": "شي تِشْرَب؟",
+				"english": "Something to drink?",
+				"transliteration": "shi tishrab?",
+				"wordAlignments": [
+					{
+						"arabic": "شي",
+						"english": "something",
+						"transliteration": "shi"
+					},
+					{
+						"arabic": "تشرب؟",
+						"english": "to drink",
+						"transliteration": "tishrab?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "شو عندكن مشروبات؟",
+				"arabicTashkeel": "شو عِنْدْكُن مَشْروبات؟",
+				"english": "What drinks do you have?",
+				"transliteration": "shu 'indkun mashrubat?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "عندكن",
+						"english": "do you have",
+						"transliteration": "'indkun"
+					},
+					{
+						"arabic": "مشروبات؟",
+						"english": "drinks",
+						"transliteration": "mashrubat?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Delicious",
+				"Very / A lot"
+			],
+			"targetWords": [
+				"Delicious",
+				"Very / A lot"
+			],
+			"prompt": {
+				"arabic": "عجبتك الكبة؟",
+				"arabicTashkeel": "عَجْبِتَك الْكِبِّة؟",
+				"english": "Did you like the kibbeh?",
+				"transliteration": "'ajbitak il-kibbe?",
+				"wordAlignments": [
+					{
+						"arabic": "عجبتك",
+						"english": "did you like",
+						"transliteration": "'ajbitak"
+					},
+					{
+						"arabic": "الكبة؟",
+						"english": "the kibbeh",
+						"transliteration": "il-kibbe?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "كتير لذيذة",
+				"arabicTashkeel": "كْتير لَذيذِة",
+				"english": "Very delicious!",
+				"transliteration": "ktir lazize",
+				"wordAlignments": [
+					{
+						"arabic": "كتير",
+						"english": "very",
+						"transliteration": "ktir"
+					},
+					{
+						"arabic": "لذيذة",
+						"english": "delicious",
+						"transliteration": "lazize"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Thank you"
+			],
+			"targetWords": [
+				"Thank you"
+			],
+			"prompt": {
+				"arabic": "هيدي قهوتك",
+				"arabicTashkeel": "هَيْدي قَهْوْتَك",
+				"english": "Here's your coffee.",
+				"transliteration": "haydi ahwtak",
+				"wordAlignments": [
+					{
+						"arabic": "هيدي",
+						"english": "here's",
+						"transliteration": "haydi"
+					},
+					{
+						"arabic": "قهوتك",
+						"english": "your coffee",
+						"transliteration": "ahwtak"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "شكرا",
+				"arabicTashkeel": "شُكْراً",
+				"english": "Thank you!",
+				"transliteration": "shukran",
+				"wordAlignments": [
+					{
+						"arabic": "شكرا",
+						"english": "thank you",
+						"transliteration": "shukran"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I am coming"
+			],
+			"targetWords": [
+				"I am coming"
+			],
+			"prompt": {
+				"arabic": "الأكل إجا تعا",
+				"arabicTashkeel": "الأَكِل إِجا تَعا",
+				"english": "Lina: The food is here, come!",
+				"transliteration": "il-akil ija ta'a",
+				"wordAlignments": [
+					{
+						"arabic": "الأكل",
+						"english": "the food",
+						"transliteration": "il-akil"
+					},
+					{
+						"arabic": "إجا",
+						"english": "is here",
+						"transliteration": "ija"
+					},
+					{
+						"arabic": "تعا",
+						"english": "come",
+						"transliteration": "ta'a"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أنا جايي",
+				"arabicTashkeel": "أَنا جايي",
+				"english": "I'm coming!",
+				"transliteration": "ana jayi",
+				"wordAlignments": [
+					{
+						"arabic": "أنا",
+						"english": "I'm",
+						"transliteration": "ana"
+					},
+					{
+						"arabic": "جايي",
+						"english": "coming",
+						"transliteration": "jayi"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Bill / Check",
+				"Please (to a male)"
+			],
+			"targetWords": [
+				"Bill / Check",
+				"Please (to a male)"
+			],
+			"prompt": {
+				"arabic": "شي تاني؟",
+				"arabicTashkeel": "شي تاني؟",
+				"english": "Anything else?",
+				"transliteration": "shi tani?",
+				"wordAlignments": [
+					{
+						"arabic": "شي",
+						"english": "anything",
+						"transliteration": "shi"
+					},
+					{
+						"arabic": "تاني؟",
+						"english": "else",
+						"transliteration": "tani?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "الفاتورة من فضلك",
+				"arabicTashkeel": "الْفاتورَة مِن فَضْلَك",
+				"english": "The bill, please.",
+				"transliteration": "il-fatura min fadlak",
+				"wordAlignments": [
+					{
+						"arabic": "الفاتورة",
+						"english": "the bill",
+						"transliteration": "il-fatura"
+					},
+					{
+						"arabic": "من فضلك",
+						"english": "please",
+						"transliteration": "min fadlak"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're having dinner with your friend Lina at a Lebanese restaurant in Gemmayzeh. Fadi is your waiter.",
+		"studentRole": "a customer",
+		"otherRole": "Fadi, a friendly and fast waiter",
+		"goalEnglish": "Order food and drinks, comment on the food, and pay.",
+		"missions": [
+			"Order a dish and a drink politely",
+			"Ask for the bill"
+		],
+		"targetWords": [
+			"I want",
+			"Menu",
+			"Drinks",
+			"Delicious",
+			"Bill / Check"
+		]
+	}
+}

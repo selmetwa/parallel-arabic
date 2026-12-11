@@ -1,0 +1,99 @@
+# eg-b2-u19 The Economy (B2)
+@roles a=Tarek (a banker friend) ; b=You ; learner=b
+
+@conversation Where to put money
+b: Do you invest on the stock exchange? = stock exchange
+إِنْتَ / inta / you | بِتِسْتَثْمِر / bitistasmir / invest | فِي / fi / in | الْبُورْصَة؟ / il-borsa? / the stock exchange
+a: A little in shares, but mostly in bonds. = shares (stocks); bonds
+شُوَيَّة / shwayya / a little | فِي / fi / in | الْأَسْهُم / il-ashum / shares | بَسّ / bass / but | أَغْلَب / aghlab / most of | فُلُوسِي / filoosi / my money | فِي / fi / in | السَّنَدَات / is-sanadaat / bonds
+b: My mother only trusts gold. = gold
+أُمِّي / ommi / my mother | مِش / mish / not | بِتِثِق / bitisi' / trusts | غِير / gheer / except | فِي / fi / in | الدَّهَب / id-dahab / gold
+a: Gold is safe, and Egyptians love it. = gold
+الدَّهَب / id-dahab / gold | أَمَان / amaan / safe | وِالْمَصْرِيِّين / wil-masriyyeen / and Egyptians | بِيْحِبُّوه / biyhibbu / love it
+?: Where does Tarek put most of his money? | Shares | *Bonds | Gold | Property
+
+@conversation Prices
+b: Why have prices gone up so much? =
+الْأَسْعَار / il-as'aar / prices | غِلْيِت / ghilyit / went up | كِدَه / kida / like this | لِيه؟ / leh? / why
+a: The exchange rate changed, and inflation is high. = exchange rate; inflation
+سِعْر / si'r / the rate of | الصَّرْف / is-sarf / exchange | اِتْغَيَّر / itghayyar / changed | وِالتَّضَخُّم / wit-tadakhkhum / and inflation | عَالِي / 'aali / is high
+b: Is there an economic recession? = economic recession
+فِيه / fih / is there | رُكُود / rukood / a recession | اِقْتِصَادِي؟ / iqtisaadi? / economic
+a: A small one. The general budget is under pressure. = general budget
+شُوَيَّة / shwayya / a little | وِالْمُوَازْنَة / wil-muwazna / and the budget | الْعَامَّة / il-'aamma / general | تَحْت / taht / under | ضَغْط / daght / pressure
+?: Why have prices gone up? | Bad weather | *The exchange rate and inflation | Taxes | Holidays
+
+@conversation The big picture
+a: Public debt is the big problem. = public debt
+الدِّين / id-deen / the debt | الْعَام / il-'aam / public | هُوَّ / huwwa / is | الْمُشْكِلَة / il-mushkila / the problem | الْكْبِيرَة / il-kbeera / big
+b: So we need more investment. = investment
+يِبْقَى / yib'a / so | مِحْتَاجِين / mihtageen / we need | اِسْتِثْمَار / istismaar / investment | أَكْتَر / aktar / more
+a: Yes, but interest rates are high now. = interest (on money)
+أَيْوَه / aywa / yes | بَسّ / bass / but | الْفَايْدَة / il-fayda / interest | عَالْيَة / 'alya / high | دِلْوَقْتِي / dilwa'ti / now
+b: Because of monetary policy? = monetary policy
+بِسَبَب / bisabab / because of | السِّيَاسَة / is-siyaasa / policy | النَّقْدِيَّة؟ / in-naqdiyya? / monetary
+?: What does Tarek call the big problem? | Gold | *Public debt | Tourism | Exports
+
+@conversation Growth
+a: The private sector has to grow. = private sector
+الْقِطَاع / il-qitaa' / the sector | الْخَاصّ / il-khaass / private | لَازِم / laazim / must | يِكْبَر / yikbar / grow
+b: To raise GDP? = Gross Domestic Product (GDP)
+عَشَان / 'ashaan / so that | النَّاتِج / in-naatig / the product | الْمَحَلِّي / il-mahalli / domestic | الْإِجْمَالِي / il-igmaali / gross | يِزِيد؟ / yizeed? / increases
+a: Exactly. Growth in GDP means jobs. = Gross Domestic Product (GDP)
+بِالظَّبْط / biz-zabt / exactly | زِيَادِة / ziyaadit / an increase in | النَّاتِج / in-naatig / the product | الْمَحَلِّي / il-mahalli / domestic | الْإِجْمَالِي / il-igmaali / gross | مَعْنَاهَا / ma'naaha / means | شُغْل / shughl / jobs
+
+@exchange
+>: Where do you invest? =
+بِتِسْتَثْمِر / bitistasmir / you invest | فِين؟ / feen? / where
+<: On the stock exchange. = stock exchange
+فِي / fi / in | الْبُورْصَة / il-borsa / the stock exchange
+
+@exchange
+>: What did you buy? =
+اِشْتَرِيت / ishtareet / you bought | إِيه؟ / eh? / what
+<: Shares in a bank. = shares (stocks)
+أَسْهُم / ashum / shares | فِي / fi / in | بَنْك / bank / a bank
+
+@exchange
+>: What's the safest thing? =
+إِيه / eh / what | أَأْمَن / a'man / the safest | حَاجَة؟ / haaga? / thing
+<: Gold. = gold
+الدَّهَب / id-dahab / gold
+
+@exchange
+>: How much is the dollar? =
+الدُّولَار / id-dolaar / the dollar | بِكَام؟ / bikaam? / how much
+<: The exchange rate changes every day. = exchange rate
+سِعْر / si'r / the rate of | الصَّرْف / is-sarf / exchange | بِيِتْغَيَّر / biyitghayyar / changes | كُلّ / kull / every | يُوم / yoom / day
+
+@exchange
+>: Why are prices high? =
+الْأَسْعَار / il-as'aar / prices | عَالْيَة / 'alya / high | لِيه؟ / leh? / why
+<: Because of inflation. = inflation
+بِسَبَب / bisabab / because of | التَّضَخُّم / it-tadakhkhum / inflation
+
+@exchange
+>: What does the country need? =
+الْبَلَد / il-balad / the country | مِحْتَاجَة / mihtaaga / needs | إِيه؟ / eh? / what
+<: More investment. = investment
+اِسْتِثْمَار / istismaar / investment | أَكْتَر / aktar / more
+
+@exchange
+>: Should I save in the bank? =
+أَحَوِّش / ahawwish / I save | فِي / fi / in | الْبَنْك؟ / il-bank? / the bank
+<: Yes, the interest is good. = interest (on money)
+أَيْوَه / aywa / yes | الْفَايْدَة / il-fayda / the interest | كُوَيِّسَة / kuwayyisa / good
+
+@exchange
+>: Who creates jobs? =
+مِين / meen / who | بِيْعْمِل / biy'mil / makes | فُرَص / furas / opportunities | شُغْل؟ / shughl? / of work
+<: The private sector. = private sector
+الْقِطَاع / il-qitaa' / the sector | الْخَاصّ / il-khaass / private
+
+@roleplay
+situation: You've saved some money and aren't sure what to do with it. You ask your friend Tarek, who works at a bank in Garden City, for advice.
+studentRole: someone with savings to protect
+otherRole: Tarek, a friendly banker
+goalEnglish: Understand your options and decide what to do with your savings.
+missions: Ask where to put your money (gold, shares, the bank...) ; Ask why prices or the exchange rate have changed
+targetWords: gold ; inflation ; exchange rate ; investment ; interest (on money)

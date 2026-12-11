@@ -1,0 +1,892 @@
+{
+	"roles": {
+		"a": "Fadi (a neighbour)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "In the park",
+			"targetWords": [
+				"boy",
+				"boys",
+				"girl",
+				"girls"
+			],
+			"lines": [
+				{
+					"arabic": "هداك الولد إبنك؟",
+					"arabicTashkeel": "هَداك الْوَلَد إِبْنَك؟",
+					"english": "Is that your boy?",
+					"transliteration": "hadaak il-walad ibnak?",
+					"wordAlignments": [
+						{
+							"arabic": "هداك",
+							"english": "that",
+							"transliteration": "hadaak"
+						},
+						{
+							"arabic": "الولد",
+							"english": "boy",
+							"transliteration": "il-walad"
+						},
+						{
+							"arabic": "إبنك؟",
+							"english": "your son",
+							"transliteration": "ibnak?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"boy"
+					]
+				},
+				{
+					"arabic": "إي ولد واحد والولاد التانيين ولاد أختي",
+					"arabicTashkeel": "إي وَلَد واحَد وِالْوْلاد التّانْيين وْلاد أُخْتي",
+					"english": "Yes, one boy. And the other boys are my nephews.",
+					"transliteration": "ee walad wahad wil-wlad it-tanyin wlad ukhti",
+					"wordAlignments": [
+						{
+							"arabic": "إي",
+							"english": "yes",
+							"transliteration": "ee"
+						},
+						{
+							"arabic": "ولد",
+							"english": "boy",
+							"transliteration": "walad"
+						},
+						{
+							"arabic": "واحد",
+							"english": "one",
+							"transliteration": "wahad"
+						},
+						{
+							"arabic": "والولاد",
+							"english": "and the boys",
+							"transliteration": "wil-wlad"
+						},
+						{
+							"arabic": "التانيين",
+							"english": "other",
+							"transliteration": "it-tanyin"
+						},
+						{
+							"arabic": "ولاد",
+							"english": "children of",
+							"transliteration": "wlad"
+						},
+						{
+							"arabic": "أختي",
+							"english": "my sister",
+							"transliteration": "ukhti"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"boy",
+						"boys"
+					]
+				},
+				{
+					"arabic": "والبنت؟",
+					"arabicTashkeel": "وِالْبِنْت؟",
+					"english": "And the girl?",
+					"transliteration": "wil-bint?",
+					"wordAlignments": [
+						{
+							"arabic": "والبنت؟",
+							"english": "and the girl",
+							"transliteration": "wil-bint?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"girl"
+					]
+				},
+				{
+					"arabic": "البنات لجارتي",
+					"arabicTashkeel": "الْبَنات لَجارْتي",
+					"english": "The girls are my neighbour's.",
+					"transliteration": "il-banat la-jarti",
+					"wordAlignments": [
+						{
+							"arabic": "البنات",
+							"english": "the girls",
+							"transliteration": "il-banat"
+						},
+						{
+							"arabic": "لجارتي",
+							"english": "my neighbour's",
+							"transliteration": "la-jarti"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"girls"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "How many sons does the learner have?",
+				"options": [
+					"One",
+					"Two",
+					"Three",
+					"None"
+				],
+				"correctIndex": 0
+			}
+		},
+		{
+			"title": "Moving house",
+			"targetWords": [
+				"books",
+				"book",
+				"house",
+				"houses"
+			],
+			"lines": [
+				{
+					"arabic": "عندك كتير كتب",
+					"arabicTashkeel": "عِنْدَك كْتير كْتُب",
+					"english": "You have so many books!",
+					"transliteration": "'indak ktir ktub",
+					"wordAlignments": [
+						{
+							"arabic": "عندك",
+							"english": "you have",
+							"transliteration": "'indak"
+						},
+						{
+							"arabic": "كتير",
+							"english": "many",
+							"transliteration": "ktir"
+						},
+						{
+							"arabic": "كتب",
+							"english": "books",
+							"transliteration": "ktub"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"books"
+					]
+				},
+				{
+					"arabic": "كل كتاب ذكرى",
+					"arabicTashkeel": "كِلّ كْتاب ذِكْرى",
+					"english": "Every book is a memory.",
+					"transliteration": "kill ktab zikra",
+					"wordAlignments": [
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kill"
+						},
+						{
+							"arabic": "كتاب",
+							"english": "book",
+							"transliteration": "ktab"
+						},
+						{
+							"arabic": "ذكرى",
+							"english": "a memory",
+							"transliteration": "zikra"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"book"
+					]
+				},
+				{
+					"arabic": "لوين منقلين؟ بيت ولا شقة؟",
+					"arabicTashkeel": "لَوين مْنِقْلين؟ بَيْت وَلّا شَقَّة؟",
+					"english": "Where are you moving? A house or a flat?",
+					"transliteration": "la-wen mni'lin? beit walla sha''a?",
+					"wordAlignments": [
+						{
+							"arabic": "لوين",
+							"english": "where",
+							"transliteration": "la-wen"
+						},
+						{
+							"arabic": "منقلين؟",
+							"english": "are you moving",
+							"transliteration": "mni'lin?"
+						},
+						{
+							"arabic": "بيت",
+							"english": "a house",
+							"transliteration": "beit"
+						},
+						{
+							"arabic": "ولا",
+							"english": "or",
+							"transliteration": "walla"
+						},
+						{
+							"arabic": "شقة؟",
+							"english": "a flat",
+							"transliteration": "sha''a?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"house"
+					]
+				},
+				{
+					"arabic": "بيت البيوت هون غالية",
+					"arabicTashkeel": "بَيْت الْبْيوت هون غالْيِة",
+					"english": "A house. Houses here are expensive!",
+					"transliteration": "beit il-byut hon ghalye",
+					"wordAlignments": [
+						{
+							"arabic": "بيت",
+							"english": "a house",
+							"transliteration": "beit"
+						},
+						{
+							"arabic": "البيوت",
+							"english": "houses",
+							"transliteration": "il-byut"
+						},
+						{
+							"arabic": "هون",
+							"english": "here",
+							"transliteration": "hon"
+						},
+						{
+							"arabic": "غالية",
+							"english": "expensive",
+							"transliteration": "ghalye"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"house",
+						"houses"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where is the learner moving to?",
+				"options": [
+					"A flat",
+					"A house",
+					"A hotel",
+					"Another city"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The truck",
+			"targetWords": [
+				"car",
+				"cars",
+				"table",
+				"tables"
+			],
+			"lines": [
+				{
+					"arabic": "السيارة جاهزة؟",
+					"arabicTashkeel": "السَّيّارة جاهْزِة؟",
+					"english": "Is the car ready?",
+					"transliteration": "is-sayyara jahze?",
+					"wordAlignments": [
+						{
+							"arabic": "السيارة",
+							"english": "the car",
+							"transliteration": "is-sayyara"
+						},
+						{
+							"arabic": "جاهزة؟",
+							"english": "ready",
+							"transliteration": "jahze?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"car"
+					]
+				},
+				{
+					"arabic": "بدنا سيارات كمان",
+					"arabicTashkeel": "بِدْنا سَيّارات كَمان",
+					"english": "We need more cars!",
+					"transliteration": "bidna sayyarat kaman",
+					"wordAlignments": [
+						{
+							"arabic": "بدنا",
+							"english": "we need",
+							"transliteration": "bidna"
+						},
+						{
+							"arabic": "سيارات",
+							"english": "cars",
+							"transliteration": "sayyarat"
+						},
+						{
+							"arabic": "كمان",
+							"english": "more",
+							"transliteration": "kaman"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"cars"
+					]
+				},
+				{
+					"arabic": "لهالطاولة؟",
+					"arabicTashkeel": "لَهالطّاوْلِة؟",
+					"english": "For this table?",
+					"transliteration": "la-hat-tawle?",
+					"wordAlignments": [
+						{
+							"arabic": "لهالطاولة؟",
+							"english": "for this table",
+							"transliteration": "la-hat-tawle?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"table"
+					]
+				},
+				{
+					"arabic": "للطاولات كلها",
+					"arabicTashkeel": "لَلطّاوْلات كِلّْها",
+					"english": "For the tables, all of them.",
+					"transliteration": "lat-tawlat killha",
+					"wordAlignments": [
+						{
+							"arabic": "للطاولات",
+							"english": "for the tables",
+							"transliteration": "lat-tawlat"
+						},
+						{
+							"arabic": "كلها",
+							"english": "all of them",
+							"transliteration": "killha"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"tables"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does the learner need?",
+				"options": [
+					"More cars",
+					"A bigger house",
+					"New chairs",
+					"A table"
+				],
+				"correctIndex": 0
+			}
+		},
+		{
+			"title": "Chairs",
+			"targetWords": [
+				"chair",
+				"chairs"
+			],
+			"lines": [
+				{
+					"arabic": "كم كرسي؟ واحد؟",
+					"arabicTashkeel": "كَم كِرْسي؟ واحَد؟",
+					"english": "How many chairs? One chair?",
+					"transliteration": "kam kirsi? wahad?",
+					"wordAlignments": [
+						{
+							"arabic": "كم",
+							"english": "how many",
+							"transliteration": "kam"
+						},
+						{
+							"arabic": "كرسي؟",
+							"english": "chair",
+							"transliteration": "kirsi?"
+						},
+						{
+							"arabic": "واحد؟",
+							"english": "one",
+							"transliteration": "wahad?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"chair"
+					]
+				},
+				{
+					"arabic": "لأ عشر كراسي",
+					"arabicTashkeel": "لأ عَشَر كَراسي",
+					"english": "No, ten chairs!",
+					"transliteration": "la' 'ashar karasi",
+					"wordAlignments": [
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "عشر",
+							"english": "ten",
+							"transliteration": "'ashar"
+						},
+						{
+							"arabic": "كراسي",
+							"english": "chairs",
+							"transliteration": "karasi"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"chairs"
+					]
+				},
+				{
+					"arabic": "عشر كراسي؟ عامل حفلة",
+					"arabicTashkeel": "عَشَر كَراسي؟ عامِل حَفْلِة",
+					"english": "Ten chairs? You're having a party!",
+					"transliteration": "'ashar karasi? 'amil hafle",
+					"wordAlignments": [
+						{
+							"arabic": "عشر",
+							"english": "ten",
+							"transliteration": "'ashar"
+						},
+						{
+							"arabic": "كراسي؟",
+							"english": "chairs",
+							"transliteration": "karasi?"
+						},
+						{
+							"arabic": "عامل",
+							"english": "you're having",
+							"transliteration": "'amil"
+						},
+						{
+							"arabic": "حفلة",
+							"english": "a party",
+							"transliteration": "hafle"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"chairs"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "How many chairs does the learner have?",
+				"options": [
+					"One",
+					"Five",
+					"Ten",
+					"Twenty"
+				],
+				"correctIndex": 2
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"boy"
+			],
+			"targetWords": [
+				"boy"
+			],
+			"prompt": {
+				"arabic": "مين بالجنينة؟",
+				"arabicTashkeel": "مين بِالْجْنَيْنِة؟",
+				"english": "Who's in the garden?",
+				"transliteration": "min bil-jneine?",
+				"wordAlignments": [
+					{
+						"arabic": "مين",
+						"english": "who",
+						"transliteration": "min"
+					},
+					{
+						"arabic": "بالجنينة؟",
+						"english": "in the garden",
+						"transliteration": "bil-jneine?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ولد",
+				"arabicTashkeel": "وَلَد",
+				"english": "A boy.",
+				"transliteration": "walad",
+				"wordAlignments": [
+					{
+						"arabic": "ولد",
+						"english": "a boy",
+						"transliteration": "walad"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"boys"
+			],
+			"targetWords": [
+				"boys"
+			],
+			"prompt": {
+				"arabic": "ومين عم يلعب فوتبول؟",
+				"arabicTashkeel": "وْمين عَمْ يِلْعَب فوتْبول؟",
+				"english": "And who's playing football?",
+				"transliteration": "w-min 'am yil'ab futbol?",
+				"wordAlignments": [
+					{
+						"arabic": "ومين",
+						"english": "and who",
+						"transliteration": "w-min"
+					},
+					{
+						"arabic": "عم",
+						"english": "is",
+						"transliteration": "'am"
+					},
+					{
+						"arabic": "يلعب",
+						"english": "playing",
+						"transliteration": "yil'ab"
+					},
+					{
+						"arabic": "فوتبول؟",
+						"english": "football",
+						"transliteration": "futbol?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "الولاد",
+				"arabicTashkeel": "الْوْلاد",
+				"english": "The boys.",
+				"transliteration": "il-wlad",
+				"wordAlignments": [
+					{
+						"arabic": "الولاد",
+						"english": "the boys",
+						"transliteration": "il-wlad"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"girl"
+			],
+			"targetWords": [
+				"girl"
+			],
+			"prompt": {
+				"arabic": "مين هيدي؟",
+				"arabicTashkeel": "مين هَيدي؟",
+				"english": "Who's that?",
+				"transliteration": "min haydi?",
+				"wordAlignments": [
+					{
+						"arabic": "مين",
+						"english": "who",
+						"transliteration": "min"
+					},
+					{
+						"arabic": "هيدي؟",
+						"english": "that",
+						"transliteration": "haydi?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بنت من المدرسة",
+				"arabicTashkeel": "بِنْت مِن الْمَدْرَسِة",
+				"english": "A girl from school.",
+				"transliteration": "bint min il-madrase",
+				"wordAlignments": [
+					{
+						"arabic": "بنت",
+						"english": "a girl",
+						"transliteration": "bint"
+					},
+					{
+						"arabic": "من",
+						"english": "from",
+						"transliteration": "min"
+					},
+					{
+						"arabic": "المدرسة",
+						"english": "school",
+						"transliteration": "il-madrase"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"girls"
+			],
+			"targetWords": [
+				"girls"
+			],
+			"prompt": {
+				"arabic": "وهنن؟",
+				"arabicTashkeel": "وْهِنِّن؟",
+				"english": "And them?",
+				"transliteration": "w-hinnin?",
+				"wordAlignments": [
+					{
+						"arabic": "وهنن؟",
+						"english": "and them",
+						"transliteration": "w-hinnin?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "البنات من المدرسة",
+				"arabicTashkeel": "الْبَنات مِن الْمَدْرَسِة",
+				"english": "The girls from school.",
+				"transliteration": "il-banat min il-madrase",
+				"wordAlignments": [
+					{
+						"arabic": "البنات",
+						"english": "the girls",
+						"transliteration": "il-banat"
+					},
+					{
+						"arabic": "من",
+						"english": "from",
+						"transliteration": "min"
+					},
+					{
+						"arabic": "المدرسة",
+						"english": "school",
+						"transliteration": "il-madrase"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"books"
+			],
+			"targetWords": [
+				"books"
+			],
+			"prompt": {
+				"arabic": "شو عالرف؟",
+				"arabicTashkeel": "شو عالرَّفّ؟",
+				"english": "What's on the shelf?",
+				"transliteration": "shu 'ar-raff?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "عالرف؟",
+						"english": "on the shelf",
+						"transliteration": "'ar-raff?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "كتب",
+				"arabicTashkeel": "كْتُب",
+				"english": "Books.",
+				"transliteration": "ktub",
+				"wordAlignments": [
+					{
+						"arabic": "كتب",
+						"english": "books",
+						"transliteration": "ktub"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"houses"
+			],
+			"targetWords": [
+				"houses"
+			],
+			"prompt": {
+				"arabic": "كم بيت بالشارع؟",
+				"arabicTashkeel": "كَم بَيْت بِالشّارِع؟",
+				"english": "How many houses are on the street?",
+				"transliteration": "kam beit bish-shari'?",
+				"wordAlignments": [
+					{
+						"arabic": "كم",
+						"english": "how many",
+						"transliteration": "kam"
+					},
+					{
+						"arabic": "بيت",
+						"english": "house",
+						"transliteration": "beit"
+					},
+					{
+						"arabic": "بالشارع؟",
+						"english": "on the street",
+						"transliteration": "bish-shari'?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "خمس بيوت",
+				"arabicTashkeel": "خَمِس بْيوت",
+				"english": "Five houses.",
+				"transliteration": "khamis byut",
+				"wordAlignments": [
+					{
+						"arabic": "خمس",
+						"english": "five",
+						"transliteration": "khamis"
+					},
+					{
+						"arabic": "بيوت",
+						"english": "houses",
+						"transliteration": "byut"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"cars"
+			],
+			"targetWords": [
+				"cars"
+			],
+			"prompt": {
+				"arabic": "شو في بالشارع؟",
+				"arabicTashkeel": "شو في بِالشّارِع؟",
+				"english": "What's in the street?",
+				"transliteration": "shu fi bish-shari'?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "في",
+						"english": "is there",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "بالشارع؟",
+						"english": "in the street",
+						"transliteration": "bish-shari'?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "سيارات كتير سيارات",
+				"arabicTashkeel": "سَيّارات كْتير سَيّارات",
+				"english": "Cars, lots of cars.",
+				"transliteration": "sayyarat ktir sayyarat",
+				"wordAlignments": [
+					{
+						"arabic": "سيارات",
+						"english": "cars",
+						"transliteration": "sayyarat"
+					},
+					{
+						"arabic": "كتير",
+						"english": "lots of",
+						"transliteration": "ktir"
+					},
+					{
+						"arabic": "سيارات",
+						"english": "cars",
+						"transliteration": "sayyarat"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"table"
+			],
+			"targetWords": [
+				"table"
+			],
+			"prompt": {
+				"arabic": "وين مناكل؟",
+				"arabicTashkeel": "وين مْناكُل؟",
+				"english": "Where do we eat?",
+				"transliteration": "wen mnakul?",
+				"wordAlignments": [
+					{
+						"arabic": "وين",
+						"english": "where",
+						"transliteration": "wen"
+					},
+					{
+						"arabic": "مناكل؟",
+						"english": "do we eat",
+						"transliteration": "mnakul?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "عالطاولة",
+				"arabicTashkeel": "عالطّاوْلِة",
+				"english": "At the table.",
+				"transliteration": "'at-tawle",
+				"wordAlignments": [
+					{
+						"arabic": "عالطاولة",
+						"english": "at the table",
+						"transliteration": "'at-tawle"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're moving to a new house in Beirut. Your neighbour Fadi comes to help and asks about everything you're carrying.",
+		"studentRole": "someone moving house",
+		"otherRole": "Fadi, a helpful neighbour",
+		"goalEnglish": "Talk about your things using singular and plural.",
+		"missions": [
+			"Say how many of something you have",
+			"Use a plural word (books, chairs, cars…)"
+		],
+		"targetWords": [
+			"boys",
+			"books",
+			"houses",
+			"cars",
+			"chairs"
+		]
+	}
+}

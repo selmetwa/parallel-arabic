@@ -1,0 +1,101 @@
+# eg-a2-u12 Animals (A2)
+@roles a=Youssef (your neighbor's son) ; b=You ; learner=b
+
+@conversation The big cats
+a: Look, a lion! = lion
+بُصّ / bus / look | أَسَد / asad / a lion
+b: And next to it, a tiger. = tiger
+وِجَنْبُه / w-ganbu / and next to it | نِمْر / nimr / a tiger
+a: Is there a bear? = bear
+فِيه / fih / is there | دِبّ؟ / dibb? / a bear
+b: Yes, a bear and a wolf. = bear; wolf
+أَيْوَه / aywa / yes | دِبّ / dibb / a bear | وِذِئْب / w-di'b / and a wolf
+?: What is next to the lion? | A bear | *A tiger | A wolf | A monkey
+
+@conversation Fast, scary and funny
+a: The cheetah is fast! = cheetah/leopard
+الْفَهْد / il-fahd / the cheetah | سَرِيع / saree' / fast
+b: And the crocodile is in the water. = crocodile
+وِالتِّمْسَاح / wit-timsaah / and the crocodile | فِي / fi / in | الْمَايَة / il-mayya / the water
+a: I'm scared of the snake. = snake
+أَنَا / ana / I | خَايِف / khaayif / scared | مِن / min / of | الثُّعْبَان / it-tu'baan / the snake
+b: Let's see the monkey. The monkey is funny. = monkey
+يَلَّا / yalla / let's | نِشُوف / nishoof / see | الْقِرْد / il-'ird / the monkey | الْقِرْد / il-'ird / the monkey | دَمُّه / dammu / his blood | خَفِيف / khafeef / light
+?: What is Youssef scared of? | The crocodile | The monkey | *The snake | The cheetah
+
+@conversation Hunters
+a: Where does the lion live? =
+الْأَسَد / il-asad / the lion | عَايِش / 'aayish / lives | فِين؟ / feen? / where
+b: In the jungle. It's a predator. = jungle/forest; predatory animal
+فِي / fi / in | الْغَابَة / il-ghaaba / the jungle | هُوَّ / huwwa / it | حَيَوَان / hayawaan / an animal | مُفْتَرِس / muftaris / predatory
+a: What does it eat? =
+بِيَاكُل / biyaakul / it eats | إِيه؟ / eh? / what
+b: It hunts and eats meat. = he hunts; he eats meat
+بِيِصْطَاد / biyistaad / it hunts | وِبِيَاكُل / w-biyaakul / and eats | لَحْمَة / lahma / meat
+?: What does the lion eat? | Grass | Fruit | *Meat | Fish
+
+@conversation Dangerous!
+a: Is the crocodile dangerous? = dangerous
+التِّمْسَاح / it-timsaah / the crocodile | خَطِير؟ / khateer? / dangerous
+b: Yes, very dangerous and strong. = dangerous; strong
+أَيْوَه / aywa / yes | خَطِير / khateer / dangerous | جِدًّا / giddan / very | وِقَوِي / w-'awi / and strong
+a: Stronger than the lion? =
+أَقْوَى / a'wa / stronger | مِن / min / than | الْأَسَد؟ / il-asad? / the lion
+b: Maybe! =
+يِمْكِن / yimkin / maybe
+
+@exchange
+>: What's this animal? =
+الْحَيَوَان / il-hayawaan / the animal | دَه / da / this | إِيه؟ / eh? / what
+<: That's a lion. = lion
+دَه / da / this | أَسَد / asad / a lion
+
+@exchange
+>: A tiger or a lion? = tiger; lion
+نِمْر / nimr / a tiger | وَلَّا / walla / or | أَسَد؟ / asad? / a lion
+<: A tiger. = tiger
+نِمْر / nimr / a tiger
+
+@exchange
+>: Where's the monkey? = monkey
+الْقِرْد / il-'ird / the monkey | فِين؟ / feen? / where
+<: Next to the bear. = bear
+جَنْب / gamb / next to | الدِّبّ / id-dibb / the bear
+
+@exchange
+>: What's in the water? =
+إِيه / eh / what | اللِّي / illi / that's | فِي / fi / in | الْمَايَة؟ / il-mayya? / the water
+<: A crocodile. = crocodile
+تِمْسَاح / timsaah / a crocodile
+
+@exchange
+>: Where does the tiger live? = tiger
+النِّمْر / in-nimr / the tiger | عَايِش / 'aayish / lives | فِين؟ / feen? / where
+<: In the jungle. = jungle/forest
+فِي / fi / in | الْغَابَة / il-ghaaba / the jungle
+
+@exchange
+>: Does the wolf eat grass? = wolf
+الذِّئْب / iz-zi'b / the wolf | بِيَاكُل / biyaakul / eats | عُشْب؟ / 'ushb? / grass
+<: No, it eats meat. = he eats meat
+لَأ / la' / no | بِيَاكُل / biyaakul / it eats | لَحْمَة / lahma / meat
+
+@exchange
+>: Is the snake dangerous? = snake; dangerous
+الثُّعْبَان / it-tu'baan / the snake | خَطِير؟ / khateer? / dangerous
+<: Yes, very dangerous. = dangerous
+أَيْوَه / aywa / yes | خَطِير / khateer / dangerous | جِدًّا / giddan / very
+
+@exchange
+>: Is the bear strong? = bear; strong
+الدِّبّ / id-dibb / the bear | قَوِي؟ / 'awi? / strong
+<: Yes, very strong. = strong
+أَيْوَه / aywa / yes | قَوِي / 'awi / strong | جِدًّا / giddan / very
+
+@roleplay
+situation: You've taken your neighbor's son Youssef to Giza Zoo. He's curious about every animal.
+studentRole: a grown-up visiting the zoo
+otherRole: Youssef, a curious eight-year-old
+goalEnglish: Talk with Youssef about the animals you see.
+missions: Name an animal you can see ; Say something about it (dangerous, strong, eats meat...)
+targetWords: lion ; monkey ; dangerous ; strong ; he eats meat

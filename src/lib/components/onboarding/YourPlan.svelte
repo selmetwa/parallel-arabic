@@ -109,9 +109,6 @@
 			<button type="button" class="press" onclick={() => start(lesson.href)}>
 				Start: {lesson.title}
 			</button>
-			<button type="button" class="secondary" onclick={() => start('/tutor')}>
-				Talk to the tutor instead
-			</button>
 		{/if}
 		{#if !proficiencyLevel || proficiencyLevel === 'A1'}
 			<button type="button" class="secondary" onclick={() => start('/alphabet/learn')}>

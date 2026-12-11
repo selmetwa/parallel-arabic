@@ -1,0 +1,1082 @@
+{
+	"roles": {
+		"a": "Dr. Hala (a nutritionist)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Your meals",
+			"targetWords": [
+				"breakfast",
+				"lunch",
+				"dinner",
+				"snack"
+			],
+			"lines": [
+				{
+					"arabic": "بتاكل إيه في الفطار؟",
+					"arabicTashkeel": "بِتَاكُل إِيه فِي الْفِطَار؟",
+					"english": "What do you have for breakfast?",
+					"transliteration": "bitaakul eh fi il-fitaar?",
+					"wordAlignments": [
+						{
+							"arabic": "بتاكل",
+							"english": "you eat",
+							"transliteration": "bitaakul"
+						},
+						{
+							"arabic": "إيه",
+							"english": "what",
+							"transliteration": "eh"
+						},
+						{
+							"arabic": "في",
+							"english": "for",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "الفطار؟",
+							"english": "breakfast",
+							"transliteration": "il-fitaar?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"breakfast"
+					]
+				},
+				{
+					"arabic": "قهوة بس بسيب الفطار وباكل غدا كبير",
+					"arabicTashkeel": "قَهْوَة بَسّ بَسِيب الْفِطَار وِبَاكُل غَدَا كْبِير",
+					"english": "Just coffee. I skip breakfast and have a big lunch.",
+					"transliteration": "'ahwa bass baseeb il-fitaar w-baakul ghada kbeer",
+					"wordAlignments": [
+						{
+							"arabic": "قهوة",
+							"english": "coffee",
+							"transliteration": "'ahwa"
+						},
+						{
+							"arabic": "بس",
+							"english": "only",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "بسيب",
+							"english": "I skip",
+							"transliteration": "baseeb"
+						},
+						{
+							"arabic": "الفطار",
+							"english": "breakfast",
+							"transliteration": "il-fitaar"
+						},
+						{
+							"arabic": "وباكل",
+							"english": "and I eat",
+							"transliteration": "w-baakul"
+						},
+						{
+							"arabic": "غدا",
+							"english": "a lunch",
+							"transliteration": "ghada"
+						},
+						{
+							"arabic": "كبير",
+							"english": "big",
+							"transliteration": "kbeer"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"breakfast",
+						"lunch"
+					]
+				},
+				{
+					"arabic": "والعشا؟",
+					"arabicTashkeel": "وِالْعَشَا؟",
+					"english": "And dinner?",
+					"transliteration": "wil-'asha?",
+					"wordAlignments": [
+						{
+							"arabic": "والعشا؟",
+							"english": "and dinner",
+							"transliteration": "wil-'asha?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"dinner"
+					]
+				},
+				{
+					"arabic": "عشا متأخر ووجبة خفيفة بالليل",
+					"arabicTashkeel": "عَشَا مِتْأَخَّر وِوَجْبَة خَفِيفَة بِاللِّيل",
+					"english": "A late dinner, and a snack at night.",
+					"transliteration": "'asha mit'akhkhar w-wagba khafeefa bil-leel",
+					"wordAlignments": [
+						{
+							"arabic": "عشا",
+							"english": "dinner",
+							"transliteration": "'asha"
+						},
+						{
+							"arabic": "متأخر",
+							"english": "late",
+							"transliteration": "mit'akhkhar"
+						},
+						{
+							"arabic": "ووجبة",
+							"english": "and a meal",
+							"transliteration": "w-wagba"
+						},
+						{
+							"arabic": "خفيفة",
+							"english": "light",
+							"transliteration": "khafeefa"
+						},
+						{
+							"arabic": "بالليل",
+							"english": "at night",
+							"transliteration": "bil-leel"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"dinner",
+						"snack"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does the learner have for breakfast?",
+				"options": [
+					"Bread and cheese",
+					"Just coffee",
+					"Eggs",
+					"Fruit"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The family",
+			"targetWords": [
+				"he eats",
+				"she drinks",
+				"unhealthy",
+				"healthy"
+			],
+			"lines": [
+				{
+					"arabic": "وأخوك بياكل أكل سريع؟",
+					"arabicTashkeel": "وِأَخُوك بْيَاكُل أَكْل سَرِيع؟",
+					"english": "And your brother? Does he eat fast food?",
+					"transliteration": "w-akhook byaakul akl saree'?",
+					"wordAlignments": [
+						{
+							"arabic": "وأخوك",
+							"english": "and your brother",
+							"transliteration": "w-akhook"
+						},
+						{
+							"arabic": "بياكل",
+							"english": "does he eat",
+							"transliteration": "byaakul"
+						},
+						{
+							"arabic": "أكل",
+							"english": "food",
+							"transliteration": "akl"
+						},
+						{
+							"arabic": "سريع؟",
+							"english": "fast",
+							"transliteration": "saree'?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"he eats"
+					]
+				},
+				{
+					"arabic": "أيوه بياكل برجر كل يوم وأختي بتشرب حاجة ساقعة كتير",
+					"arabicTashkeel": "أَيْوَه بْيَاكُل بِرْجَر كُلّ يُوم وِأُخْتِي بِتِشْرَب حَاجَة سَاقْعَة كْتِير",
+					"english": "Yes, he eats burgers every day, and my sister drinks lots of fizzy drinks.",
+					"transliteration": "aywa byaakul burger kull yoom w-okhti bitishrab haaga sa'a kteer",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "بياكل",
+							"english": "he eats",
+							"transliteration": "byaakul"
+						},
+						{
+							"arabic": "برجر",
+							"english": "burgers",
+							"transliteration": "burger"
+						},
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kull"
+						},
+						{
+							"arabic": "يوم",
+							"english": "day",
+							"transliteration": "yoom"
+						},
+						{
+							"arabic": "وأختي",
+							"english": "and my sister",
+							"transliteration": "w-okhti"
+						},
+						{
+							"arabic": "بتشرب",
+							"english": "drinks",
+							"transliteration": "bitishrab"
+						},
+						{
+							"arabic": "حاجة",
+							"english": "something",
+							"transliteration": "haaga"
+						},
+						{
+							"arabic": "ساقعة",
+							"english": "cold",
+							"transliteration": "sa'a"
+						},
+						{
+							"arabic": "كتير",
+							"english": "a lot",
+							"transliteration": "kteer"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"he eats",
+						"she drinks"
+					]
+				},
+				{
+					"arabic": "ده مش صحي",
+					"arabicTashkeel": "دَه مِش صِحِّي",
+					"english": "That's not healthy.",
+					"transliteration": "da mish sihhi",
+					"wordAlignments": [
+						{
+							"arabic": "ده",
+							"english": "that's",
+							"transliteration": "da"
+						},
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "صحي",
+							"english": "healthy",
+							"transliteration": "sihhi"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"unhealthy"
+					]
+				},
+				{
+					"arabic": "عارف أنا عايز حاجة صحي",
+					"arabicTashkeel": "عَارِف أَنَا عَايِز حَاجَة صِحِّي",
+					"english": "I know. I want something healthy.",
+					"transliteration": "'aarif ana 'aayiz haaga sihhi",
+					"wordAlignments": [
+						{
+							"arabic": "عارف",
+							"english": "I know",
+							"transliteration": "'aarif"
+						},
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "عايز",
+							"english": "want",
+							"transliteration": "'aayiz"
+						},
+						{
+							"arabic": "حاجة",
+							"english": "something",
+							"transliteration": "haaga"
+						},
+						{
+							"arabic": "صحي",
+							"english": "healthy",
+							"transliteration": "sihhi"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"healthy"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does the learner's sister drink a lot of?",
+				"options": [
+					"Water",
+					"Juice",
+					"Fizzy drinks",
+					"Coffee"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "A plan",
+			"targetWords": [
+				"diet",
+				"eating times",
+				"I'm hungry",
+				"I'm full"
+			],
+			"lines": [
+				{
+					"arabic": "محتاج نظام غذائي ومواعيد أكل ثابتة",
+					"arabicTashkeel": "مِحْتَاج نِظَام غِذَائِي وِمَوَاعِيد أَكْل ثَابْتَة",
+					"english": "You need a diet with fixed mealtimes.",
+					"transliteration": "mihtaag nizaam ghizaa'i w-mawa'eed akl sabta",
+					"wordAlignments": [
+						{
+							"arabic": "محتاج",
+							"english": "you need",
+							"transliteration": "mihtaag"
+						},
+						{
+							"arabic": "نظام",
+							"english": "a system",
+							"transliteration": "nizaam"
+						},
+						{
+							"arabic": "غذائي",
+							"english": "of food",
+							"transliteration": "ghizaa'i"
+						},
+						{
+							"arabic": "ومواعيد",
+							"english": "and times",
+							"transliteration": "w-mawa'eed"
+						},
+						{
+							"arabic": "أكل",
+							"english": "of eating",
+							"transliteration": "akl"
+						},
+						{
+							"arabic": "ثابتة",
+							"english": "fixed",
+							"transliteration": "sabta"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"diet",
+						"eating times"
+					]
+				},
+				{
+					"arabic": "بس بجوع في الشغل",
+					"arabicTashkeel": "بَسّ بَجُوع فِي الشُّغْل",
+					"english": "But I get hungry at work.",
+					"transliteration": "bass bagoo' fi ish-shughl",
+					"wordAlignments": [
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "بجوع",
+							"english": "I get hungry",
+							"transliteration": "bagoo'"
+						},
+						{
+							"arabic": "في",
+							"english": "at",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "الشغل",
+							"english": "work",
+							"transliteration": "ish-shughl"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I'm hungry"
+					]
+				},
+				{
+					"arabic": "كل بالراحة هتحس إنك شبعت",
+					"arabicTashkeel": "كُل بِالرَّاحَة هَتِحِسّ إِنَّك شِبِعْت",
+					"english": "Eat slowly and you'll feel full.",
+					"transliteration": "kul bir-raaha hatihiss innak shibi't",
+					"wordAlignments": [
+						{
+							"arabic": "كل",
+							"english": "eat",
+							"transliteration": "kul"
+						},
+						{
+							"arabic": "بالراحة",
+							"english": "slowly",
+							"transliteration": "bir-raaha"
+						},
+						{
+							"arabic": "هتحس",
+							"english": "you'll feel",
+							"transliteration": "hatihiss"
+						},
+						{
+							"arabic": "إنك",
+							"english": "that you",
+							"transliteration": "innak"
+						},
+						{
+							"arabic": "شبعت",
+							"english": "are full",
+							"transliteration": "shibi't"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I'm full"
+					]
+				},
+				{
+					"arabic": "ماشي لما أحس إني شبعت هبطل",
+					"arabicTashkeel": "مَاشِي لَمَّا أَحِسّ إِنِّي شِبِعْت هَبَطَّل",
+					"english": "OK, when I feel full, I'll stop.",
+					"transliteration": "maashi lamma ahiss inni shibi't habattal",
+					"wordAlignments": [
+						{
+							"arabic": "ماشي",
+							"english": "OK",
+							"transliteration": "maashi"
+						},
+						{
+							"arabic": "لما",
+							"english": "when",
+							"transliteration": "lamma"
+						},
+						{
+							"arabic": "أحس",
+							"english": "I feel",
+							"transliteration": "ahiss"
+						},
+						{
+							"arabic": "إني",
+							"english": "that I",
+							"transliteration": "inni"
+						},
+						{
+							"arabic": "شبعت",
+							"english": "am full",
+							"transliteration": "shibi't"
+						},
+						{
+							"arabic": "هبطل",
+							"english": "I'll stop",
+							"transliteration": "habattal"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I'm full"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "When does the learner get hungry?",
+				"options": [
+					"At night",
+					"At work",
+					"In the morning",
+					"Never"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Favourites",
+			"targetWords": [
+				"What do you like to eat?",
+				"How many times a day?",
+				"snack"
+			],
+			"lines": [
+				{
+					"arabic": "بتحب تاكل إيه؟",
+					"arabicTashkeel": "بِتْحِبّ تَاكُل إِيه؟",
+					"english": "What do you like to eat?",
+					"transliteration": "bithibb taakul eh?",
+					"wordAlignments": [
+						{
+							"arabic": "بتحب",
+							"english": "you like",
+							"transliteration": "bithibb"
+						},
+						{
+							"arabic": "تاكل",
+							"english": "to eat",
+							"transliteration": "taakul"
+						},
+						{
+							"arabic": "إيه؟",
+							"english": "what",
+							"transliteration": "eh?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"What do you like to eat?"
+					]
+				},
+				{
+					"arabic": "بحب السمك والسلطة وآكل كام مرة في اليوم؟",
+					"arabicTashkeel": "بَحِبّ السَّمَك وِالسَّلَطَة وِآكُل كَام مَرَّة فِي الْيُوم؟",
+					"english": "I like fish and salad. And how many times a day should I eat?",
+					"transliteration": "bahibb is-samak wis-salata w-aakul kaam marra fi il-yoom?",
+					"wordAlignments": [
+						{
+							"arabic": "بحب",
+							"english": "I like",
+							"transliteration": "bahibb"
+						},
+						{
+							"arabic": "السمك",
+							"english": "fish",
+							"transliteration": "is-samak"
+						},
+						{
+							"arabic": "والسلطة",
+							"english": "and salad",
+							"transliteration": "wis-salata"
+						},
+						{
+							"arabic": "وآكل",
+							"english": "and should I eat",
+							"transliteration": "w-aakul"
+						},
+						{
+							"arabic": "كام",
+							"english": "how many",
+							"transliteration": "kaam"
+						},
+						{
+							"arabic": "مرة",
+							"english": "times",
+							"transliteration": "marra"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "اليوم؟",
+							"english": "the day",
+							"transliteration": "il-yoom?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"How many times a day?"
+					]
+				},
+				{
+					"arabic": "تلات وجبات ووجبتين خفيفين",
+					"arabicTashkeel": "تَلَات وَجَبَات وِوَجْبِتِين خَفِيفِين",
+					"english": "Three meals and two snacks.",
+					"transliteration": "talat wagabaat w-wagbiteen khafeefeen",
+					"wordAlignments": [
+						{
+							"arabic": "تلات",
+							"english": "three",
+							"transliteration": "talat"
+						},
+						{
+							"arabic": "وجبات",
+							"english": "meals",
+							"transliteration": "wagabaat"
+						},
+						{
+							"arabic": "ووجبتين",
+							"english": "and two meals",
+							"transliteration": "w-wagbiteen"
+						},
+						{
+							"arabic": "خفيفين",
+							"english": "light",
+							"transliteration": "khafeefeen"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"snack"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "How many snacks does Dr. Hala recommend?",
+				"options": [
+					"None",
+					"One",
+					"Two",
+					"Three"
+				],
+				"correctIndex": 2
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"breakfast"
+			],
+			"targetWords": [
+				"breakfast"
+			],
+			"prompt": {
+				"arabic": "فطرت؟",
+				"arabicTashkeel": "فِطِرْت؟",
+				"english": "Did you have breakfast?",
+				"transliteration": "fitirt?",
+				"wordAlignments": [
+					{
+						"arabic": "فطرت؟",
+						"english": "you had breakfast",
+						"transliteration": "fitirt?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه فطار صغير",
+				"arabicTashkeel": "أَيْوَه فِطَار صُغَيَّر",
+				"english": "Yes, a small breakfast.",
+				"transliteration": "aywa fitaar sughayyar",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "فطار",
+						"english": "breakfast",
+						"transliteration": "fitaar"
+					},
+					{
+						"arabic": "صغير",
+						"english": "small",
+						"transliteration": "sughayyar"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"lunch"
+			],
+			"targetWords": [
+				"lunch"
+			],
+			"prompt": {
+				"arabic": "الغدا إمتى؟",
+				"arabicTashkeel": "الْغَدَا إِمْتَى؟",
+				"english": "When is lunch?",
+				"transliteration": "il-ghada imta?",
+				"wordAlignments": [
+					{
+						"arabic": "الغدا",
+						"english": "lunch",
+						"transliteration": "il-ghada"
+					},
+					{
+						"arabic": "إمتى؟",
+						"english": "when",
+						"transliteration": "imta?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "الغدا الساعة تلاتة",
+				"arabicTashkeel": "الْغَدَا السَّاعَة تَلَاتَة",
+				"english": "Lunch is at three.",
+				"transliteration": "il-ghada is-saa'a talaata",
+				"wordAlignments": [
+					{
+						"arabic": "الغدا",
+						"english": "lunch",
+						"transliteration": "il-ghada"
+					},
+					{
+						"arabic": "الساعة",
+						"english": "at",
+						"transliteration": "is-saa'a"
+					},
+					{
+						"arabic": "تلاتة",
+						"english": "three",
+						"transliteration": "talaata"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"he eats"
+			],
+			"targetWords": [
+				"he eats"
+			],
+			"prompt": {
+				"arabic": "ابنك بياكل إيه؟",
+				"arabicTashkeel": "اِبْنَك بْيَاكُل إِيه؟",
+				"english": "What does your son eat?",
+				"transliteration": "ibnak byaakul eh?",
+				"wordAlignments": [
+					{
+						"arabic": "ابنك",
+						"english": "your son",
+						"transliteration": "ibnak"
+					},
+					{
+						"arabic": "بياكل",
+						"english": "eats",
+						"transliteration": "byaakul"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بياكل كل حاجة",
+				"arabicTashkeel": "بْيَاكُل كُلّ حَاجَة",
+				"english": "He eats everything!",
+				"transliteration": "byaakul kull haaga",
+				"wordAlignments": [
+					{
+						"arabic": "بياكل",
+						"english": "he eats",
+						"transliteration": "byaakul"
+					},
+					{
+						"arabic": "كل",
+						"english": "every",
+						"transliteration": "kull"
+					},
+					{
+						"arabic": "حاجة",
+						"english": "thing",
+						"transliteration": "haaga"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"unhealthy"
+			],
+			"targetWords": [
+				"unhealthy"
+			],
+			"prompt": {
+				"arabic": "الأكل السريع كويس؟",
+				"arabicTashkeel": "الْأَكْل السَّرِيع كُوَيِّس؟",
+				"english": "Is fast food good?",
+				"transliteration": "il-akl is-saree' kuwayyis?",
+				"wordAlignments": [
+					{
+						"arabic": "الأكل",
+						"english": "food",
+						"transliteration": "il-akl"
+					},
+					{
+						"arabic": "السريع",
+						"english": "fast",
+						"transliteration": "is-saree'"
+					},
+					{
+						"arabic": "كويس؟",
+						"english": "good",
+						"transliteration": "kuwayyis?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ مش صحي",
+				"arabicTashkeel": "لَأ مِش صِحِّي",
+				"english": "No, it's unhealthy.",
+				"transliteration": "la' mish sihhi",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "مش",
+						"english": "not",
+						"transliteration": "mish"
+					},
+					{
+						"arabic": "صحي",
+						"english": "healthy",
+						"transliteration": "sihhi"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I'm full"
+			],
+			"targetWords": [
+				"I'm full"
+			],
+			"prompt": {
+				"arabic": "عايز تاني؟",
+				"arabicTashkeel": "عَايِز تَانِي؟",
+				"english": "Do you want more?",
+				"transliteration": "'aayiz taani?",
+				"wordAlignments": [
+					{
+						"arabic": "عايز",
+						"english": "you want",
+						"transliteration": "'aayiz"
+					},
+					{
+						"arabic": "تاني؟",
+						"english": "more",
+						"transliteration": "taani?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ شكرا شبعت",
+				"arabicTashkeel": "لَأ شُكْرًا شِبِعْت",
+				"english": "No thanks, I'm full.",
+				"transliteration": "la' shukran shibi't",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "شكرا",
+						"english": "thanks",
+						"transliteration": "shukran"
+					},
+					{
+						"arabic": "شبعت",
+						"english": "I'm full",
+						"transliteration": "shibi't"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I'm hungry"
+			],
+			"targetWords": [
+				"I'm hungry"
+			],
+			"prompt": {
+				"arabic": "ناكل؟",
+				"arabicTashkeel": "نَاكُل؟",
+				"english": "Shall we eat?",
+				"transliteration": "naakul?",
+				"wordAlignments": [
+					{
+						"arabic": "ناكل؟",
+						"english": "shall we eat",
+						"transliteration": "naakul?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه أنا بجوع",
+				"arabicTashkeel": "أَيْوَه أَنَا بَجُوع",
+				"english": "Yes, I'm hungry.",
+				"transliteration": "aywa ana bagoo'",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "أنا",
+						"english": "I",
+						"transliteration": "ana"
+					},
+					{
+						"arabic": "بجوع",
+						"english": "am hungry",
+						"transliteration": "bagoo'"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"diet",
+				"healthy"
+			],
+			"targetWords": [
+				"diet",
+				"healthy"
+			],
+			"prompt": {
+				"arabic": "عايز أخس",
+				"arabicTashkeel": "عَايِز أَخِسّ",
+				"english": "I want to lose weight.",
+				"transliteration": "'aayiz akhiss",
+				"wordAlignments": [
+					{
+						"arabic": "عايز",
+						"english": "I want",
+						"transliteration": "'aayiz"
+					},
+					{
+						"arabic": "أخس",
+						"english": "to lose weight",
+						"transliteration": "akhiss"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "محتاج نظام غذائي صحي",
+				"arabicTashkeel": "مِحْتَاج نِظَام غِذَائِي صِحِّي",
+				"english": "You need a healthy diet.",
+				"transliteration": "mihtaag nizaam ghizaa'i sihhi",
+				"wordAlignments": [
+					{
+						"arabic": "محتاج",
+						"english": "you need",
+						"transliteration": "mihtaag"
+					},
+					{
+						"arabic": "نظام",
+						"english": "a system",
+						"transliteration": "nizaam"
+					},
+					{
+						"arabic": "غذائي",
+						"english": "of food",
+						"transliteration": "ghizaa'i"
+					},
+					{
+						"arabic": "صحي",
+						"english": "healthy",
+						"transliteration": "sihhi"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"How many times a day?"
+			],
+			"targetWords": [
+				"How many times a day?"
+			],
+			"prompt": {
+				"arabic": "دي الفيتامينات",
+				"arabicTashkeel": "دِي الْفِيتَامِينَات",
+				"english": "Here are the vitamins.",
+				"transliteration": "di il-vitameenaat",
+				"wordAlignments": [
+					{
+						"arabic": "دي",
+						"english": "these are",
+						"transliteration": "di"
+					},
+					{
+						"arabic": "الفيتامينات",
+						"english": "the vitamins",
+						"transliteration": "il-vitameenaat"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "كام مرة في اليوم؟",
+				"arabicTashkeel": "كَام مَرَّة فِي الْيُوم؟",
+				"english": "How many times a day?",
+				"transliteration": "kaam marra fi il-yoom?",
+				"wordAlignments": [
+					{
+						"arabic": "كام",
+						"english": "how many",
+						"transliteration": "kaam"
+					},
+					{
+						"arabic": "مرة",
+						"english": "times",
+						"transliteration": "marra"
+					},
+					{
+						"arabic": "في",
+						"english": "in",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "اليوم؟",
+						"english": "the day",
+						"transliteration": "il-yoom?"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You've booked an appointment with Dr. Hala, a nutritionist in Heliopolis, to talk about your eating habits.",
+		"studentRole": "a patient who wants to eat better",
+		"otherRole": "Dr. Hala, a friendly nutritionist",
+		"goalEnglish": "Explain your eating habits and get advice.",
+		"missions": [
+			"Describe what you usually eat in a day",
+			"Ask what's healthy, or how often you should eat"
+		],
+		"targetWords": [
+			"breakfast",
+			"healthy",
+			"unhealthy",
+			"I'm hungry",
+			"How many times a day?"
+		]
+	}
+}

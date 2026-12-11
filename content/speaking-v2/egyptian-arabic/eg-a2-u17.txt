@@ -1,0 +1,101 @@
+# eg-a2-u17 At the Restaurant (A2)
+@roles a=Hany (a waiter) ; b=You ; learner=b
+
+@conversation Getting started
+b: Excuse me! I'd like the menu, please. = excuse me / please; I want (m); please
+لَوْ / law / if | سَمَحْت / samaht / you allow | عَايِز / 'aayiz / I want | الْمِنْيُو / il-menu / the menu | مِن / min / from | فَضْلَك / fadlak / your kindness
+a: Here you are. And for the lady? =
+اِتْفَضَّل / itfaddal / here you are | وِالْمَدَام؟ / wil-madaam? / and the lady
+b: She says: "I want water." = I want (f)
+بِتْقُول / bit'ool / she says | عَايْزَة / 'ayza / I want (f) | مَايَة / mayya / water
+a: Right away. =
+حَالًا / haalan / right away
+?: What does the lady want? | Juice | Tea | *Water | Nothing
+
+@conversation On the menu
+b: What is this? = What is this?
+إِيه / eh / what | دَه؟ / da? / this
+a: That's molokhia. There's fish today too. = there is / there are
+دِي / di / this | مُلُوخِيَّة / molokhiyya / molokhia | وِفِيه / w-fih / and there's | سَمَك / samak / fish | النَّهَارْدَه / innaharda / today
+b: Fish, thank you. = thank you
+سَمَك / samak / fish | شُكْرًا / shukran / thank you
+a: Anything else? =
+حَاجَة / haaga / something | تَانْيَة؟ / tanya? / else
+b: Just the bill later, please. = the bill; please
+الْحِسَاب / il-hisaab / the bill | بَعْدِين / ba'deen / later | مِن / min / from | فَضْلَك / fadlak / your kindness
+?: What does the customer order? | Molokhia | *Fish | Kofta | Shawarma
+
+@conversation Ordering
+b: Is there kofta? = there is / there are
+فِيه / fih / is there | كُفْتَة؟ / kofta? / kofta
+a: Sorry, there's no kofta today. = there isn't / there aren't
+آسِف / aasif / sorry | مَفِيش / mafeesh / there isn't | كُفْتَة / kofta / kofta | النَّهَارْدَه / innaharda / today
+b: Can I have one shawarma and one Pepsi? = possible / can I have; one (f); one (m)
+مُمْكِن / mumkin / can I have | شَاوِرْمَا / shawerma / shawarma | وَاحْدَة / wahda / one (f) | وِبِيبْسِي / w-pepsi / and Pepsi | وَاحِد؟ / waahid? / one (m)
+a: One shawarma and one Pepsi, coming up. = one (f); one (m)
+شَاوِرْمَا / shawerma / shawarma | وَاحْدَة / wahda / one (f) | وِبِيبْسِي / w-pepsi / and Pepsi | وَاحِد / waahid / one (m) | حَاضِر / haadir / coming up
+?: Why can't the customer have kofta? | It's too expensive | *There isn't any today | It's not on the menu | The kitchen is closed
+
+@conversation Leaving
+a: How do you like the restaurant? = restaurant
+الْمَطْعَم / il-mat'am / the restaurant | عَاجِبَك؟ / 'aagibak? / you like
+b: The restaurant is great! Thank you. = restaurant; thank you
+الْمَطْعَم / il-mat'am / the restaurant | حِلْو / hilw / great | أَوِي / awi / very | شُكْرًا / shukran / thank you
+a: Come back any time. =
+تِنَوَّر / tinawwar / you light up the place | فِي / fi / at | أَيّ / ayy / any | وَقْت / wa't / time
+
+@exchange
+>: Yes, sir? =
+أَيْوَه / aywa / yes | يَا / ya / (calling) | فَنْدِم؟ / fandim? / sir
+<: I'd like tea, please. = I want (m); please
+عَايِز / 'aayiz / I want | شَاي / shaay / tea | مِن / min / from | فَضْلَك / fadlak / your kindness
+
+@exchange
+>: Anything else? =
+حَاجَة / haaga / something | تَانْيَة؟ / tanya? / else
+<: The bill, please. = the bill; excuse me / please
+الْحِسَاب / il-hisaab / the bill | لَوْ / law / if | سَمَحْت / samaht / you allow
+
+@exchange
+>: This is for you. =
+دَه / da / this | لِيك / leek / for you
+<: What is this? = What is this?
+إِيه / eh / what | دَه؟ / da? / this
+
+@exchange
+>: What would you like to eat? =
+تِحِبّ / tihibb / you'd like | تَاكُل / taakul / to eat | إِيه؟ / eh? / what
+<: Is there fish? = there is / there are
+فِيه / fih / is there | سَمَك؟ / samak? / fish
+
+@exchange
+>: We have juice. =
+عَنْدِنَا / 'andina / we have | عَصِير / 'aseer / juice
+<: Can I have one juice? = possible / can I have; one (m)
+مُمْكِن / mumkin / can I have | عَصِير / 'aseer / juice | وَاحِد؟ / waahid? / one
+
+@exchange
+>: Here's your food. =
+اِتْفَضَّل / itfaddal / here you are | الْأَكْل / il-akl / the food
+<: Thank you! = thank you
+شُكْرًا / shukran / thank you
+
+@exchange
+>: How many plates? =
+كَام / kaam / how many | طَبَق؟ / taba'? / plates
+<: One plate. = one (m)
+طَبَق / taba' / plate | وَاحِد / waahid / one
+
+@exchange
+>: Do you like the restaurant? = restaurant
+الْمَطْعَم / il-mat'am / the restaurant | عَاجِبَك؟ / 'aagibak? / you like
+<: Yes, there's none better! = there isn't / there aren't
+أَيْوَه / aywa / yes | مَفِيش / mafeesh / there isn't | أَحْسَن / ahsan / better | مِنُّه / minnu / than it
+
+@roleplay
+situation: You're having dinner at a busy grill restaurant downtown. Hany, the waiter, comes to your table.
+studentRole: a customer
+otherRole: Hany, a quick and cheerful waiter
+goalEnglish: Order your dinner and pay at the end.
+missions: Ask what something on the menu is, then order ; Ask for the bill
+targetWords: I want (m) ; What is this? ; possible / can I have ; the bill ; please

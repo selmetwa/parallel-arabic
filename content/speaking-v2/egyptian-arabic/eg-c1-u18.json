@@ -1,0 +1,1083 @@
+{
+	"roles": {
+		"a": "Hend (a friend getting married)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "The steps",
+			"targetWords": [
+				"engagement",
+				"marriage contract signing (Islamic)",
+				"civil marriage contract",
+				"deferred dowry (paid upon divorce or death of husband)"
+			],
+			"lines": [
+				{
+					"arabic": "تعرف خطوبتي الشهر الجاي",
+					"arabicTashkeel": "تِعْرَف خُطُوبْتِي الشَّهْر الْجَايّ",
+					"english": "Guess what: my engagement is next month!",
+					"transliteration": "ti'raf khutubti ish-shahr ig-gayy",
+					"wordAlignments": [
+						{
+							"arabic": "تعرف",
+							"english": "you know",
+							"transliteration": "ti'raf"
+						},
+						{
+							"arabic": "خطوبتي",
+							"english": "my engagement",
+							"transliteration": "khutubti"
+						},
+						{
+							"arabic": "الشهر",
+							"english": "the month",
+							"transliteration": "ish-shahr"
+						},
+						{
+							"arabic": "الجاي",
+							"english": "next",
+							"transliteration": "ig-gayy"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"engagement"
+					]
+				},
+				{
+					"arabic": "ألف مبروك وكتب الكتاب؟",
+					"arabicTashkeel": "أَلْف مَبْرُوك وِكَتْب الْكِتَاب؟",
+					"english": "Congratulations! And the katb el-ketab?",
+					"transliteration": "alf mabrook w-katb il-kitaab?",
+					"wordAlignments": [
+						{
+							"arabic": "ألف",
+							"english": "a thousand",
+							"transliteration": "alf"
+						},
+						{
+							"arabic": "مبروك",
+							"english": "congratulations",
+							"transliteration": "mabrook"
+						},
+						{
+							"arabic": "وكتب",
+							"english": "and the writing of",
+							"transliteration": "w-katb"
+						},
+						{
+							"arabic": "الكتاب؟",
+							"english": "the contract",
+							"transliteration": "il-kitaab?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"marriage contract signing (Islamic)"
+					]
+				},
+				{
+					"arabic": "بعد سنة وبنت خالتي في فرنسا عملت عقد مدني كمان",
+					"arabicTashkeel": "بَعْد سَنَة وِبِنْت خَالْتِي فِي فَرَنْسَا عَمَلِت عَقْد مَدَنِي كَمَان",
+					"english": "In a year. My cousin in France also did a civil marriage contract.",
+					"transliteration": "ba'd sana w-bint khalti fi faransa 'amalit 'a'd madani kamaan",
+					"wordAlignments": [
+						{
+							"arabic": "بعد",
+							"english": "after",
+							"transliteration": "ba'd"
+						},
+						{
+							"arabic": "سنة",
+							"english": "a year",
+							"transliteration": "sana"
+						},
+						{
+							"arabic": "وبنت",
+							"english": "and the daughter of",
+							"transliteration": "w-bint"
+						},
+						{
+							"arabic": "خالتي",
+							"english": "my aunt",
+							"transliteration": "khalti"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "فرنسا",
+							"english": "France",
+							"transliteration": "faransa"
+						},
+						{
+							"arabic": "عملت",
+							"english": "did",
+							"transliteration": "'amalit"
+						},
+						{
+							"arabic": "عقد",
+							"english": "a contract",
+							"transliteration": "'a'd"
+						},
+						{
+							"arabic": "مدني",
+							"english": "civil",
+							"transliteration": "madani"
+						},
+						{
+							"arabic": "كمان",
+							"english": "too",
+							"transliteration": "kamaan"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"civil marriage contract"
+					]
+				},
+				{
+					"arabic": "ومؤخر الصداق بيتكتب في العقد؟",
+					"arabicTashkeel": "وِمُؤَخَّر الصَّدَاق بِيِتْكِتِب فِي الْعَقْد؟",
+					"english": "And the deferred dowry, is it written in the contract?",
+					"transliteration": "w-mu'akhkhar is-sadaa' biyitkitib fi il-'a'd?",
+					"wordAlignments": [
+						{
+							"arabic": "ومؤخر",
+							"english": "and the deferred",
+							"transliteration": "w-mu'akhkhar"
+						},
+						{
+							"arabic": "الصداق",
+							"english": "dowry",
+							"transliteration": "is-sadaa'"
+						},
+						{
+							"arabic": "بيتكتب",
+							"english": "is written",
+							"transliteration": "biyitkitib"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "العقد؟",
+							"english": "the contract",
+							"transliteration": "il-'a'd?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"deferred dowry (paid upon divorce or death of husband)"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "When is Hend's engagement?",
+				"options": [
+					"Next week",
+					"Next month",
+					"Next year",
+					"It already happened"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The home",
+			"targetWords": [
+				"list of household items (bridal registry)",
+				"marital home/apartment",
+				"wedding ceremony/rites",
+				"marriage costs"
+			],
+			"lines": [
+				{
+					"arabic": "أيوه وقايمة المنقولات كمان",
+					"arabicTashkeel": "أَيْوَه وِقَايْمِة الْمَنْقُولَات كَمَان",
+					"english": "Yes, and the list of household items too.",
+					"transliteration": "aywa w-'aymit il-man'ulaat kamaan",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "وقايمة",
+							"english": "and the list of",
+							"transliteration": "w-'aymit"
+						},
+						{
+							"arabic": "المنقولات",
+							"english": "the furnishings",
+							"transliteration": "il-man'ulaat"
+						},
+						{
+							"arabic": "كمان",
+							"english": "too",
+							"transliteration": "kamaan"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"list of household items (bridal registry)"
+					]
+				},
+				{
+					"arabic": "لقيتوا شقة الزوجية؟",
+					"arabicTashkeel": "لَقِيتُوا شَقِّة الزَّوْجِيَّة؟",
+					"english": "Have you found your marital home?",
+					"transliteration": "la'eetu sha''it iz-zawgiyya?",
+					"wordAlignments": [
+						{
+							"arabic": "لقيتوا",
+							"english": "you found",
+							"transliteration": "la'eetu"
+						},
+						{
+							"arabic": "شقة",
+							"english": "the flat of",
+							"transliteration": "sha''it"
+						},
+						{
+							"arabic": "الزوجية؟",
+							"english": "marriage",
+							"transliteration": "iz-zawgiyya?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"marital home/apartment"
+					]
+				},
+				{
+					"arabic": "أيوه في الشيخ زايد ومراسم الزفاف هتبقى في فندق",
+					"arabicTashkeel": "أَيْوَه فِي الشِّيخ زَايِد وِمَرَاسِم الزِّفَاف هَتِبْقَى فِي فُنْدُق",
+					"english": "Yes, in Sheikh Zayed. The wedding ceremony will be in a hotel.",
+					"transliteration": "aywa fi ish-sheekh zaayid w-maraasim iz-zifaaf hatib'a fi funduq",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "الشيخ",
+							"english": "Sheikh",
+							"transliteration": "ish-sheekh"
+						},
+						{
+							"arabic": "زايد",
+							"english": "Zayed",
+							"transliteration": "zaayid"
+						},
+						{
+							"arabic": "ومراسم",
+							"english": "and the rites of",
+							"transliteration": "w-maraasim"
+						},
+						{
+							"arabic": "الزفاف",
+							"english": "the wedding",
+							"transliteration": "iz-zifaaf"
+						},
+						{
+							"arabic": "هتبقى",
+							"english": "will be",
+							"transliteration": "hatib'a"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "فندق",
+							"english": "a hotel",
+							"transliteration": "funduq"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"wedding ceremony/rites"
+					]
+				},
+				{
+					"arabic": "تكاليف الجواز في مصر عالية أوي",
+					"arabicTashkeel": "تَكَالِيف الْجَوَاز فِي مَصْر عَالْيَة أَوِي",
+					"english": "The cost of getting married in Egypt is so high!",
+					"transliteration": "takaaleef ig-gawaaz fi masr 'alya awi",
+					"wordAlignments": [
+						{
+							"arabic": "تكاليف",
+							"english": "the costs of",
+							"transliteration": "takaaleef"
+						},
+						{
+							"arabic": "الجواز",
+							"english": "marriage",
+							"transliteration": "ig-gawaaz"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "مصر",
+							"english": "Egypt",
+							"transliteration": "masr"
+						},
+						{
+							"arabic": "عالية",
+							"english": "high",
+							"transliteration": "'alya"
+						},
+						{
+							"arabic": "أوي",
+							"english": "very",
+							"transliteration": "awi"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"marriage costs"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where will the wedding ceremony be?",
+				"options": [
+					"At home",
+					"In a garden",
+					"In a hotel",
+					"On a boat"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Traditions",
+			"targetWords": [
+				"customs and traditions",
+				"honeymoon",
+				"they exchange rings",
+				"they prepare the marital nest/home"
+			],
+			"lines": [
+				{
+					"arabic": "دي العادات والتقاليد والعيلات بتصمم",
+					"arabicTashkeel": "دِي الْعَادَات وِالتَّقَالِيد وِالْعِيلَات بِتْصِمِّم",
+					"english": "It's the customs and traditions; families insist.",
+					"transliteration": "di il-'aadaat wit-taqaaleed wil-'eelaat bitsammim",
+					"wordAlignments": [
+						{
+							"arabic": "دي",
+							"english": "it's",
+							"transliteration": "di"
+						},
+						{
+							"arabic": "العادات",
+							"english": "the customs",
+							"transliteration": "il-'aadaat"
+						},
+						{
+							"arabic": "والتقاليد",
+							"english": "and traditions",
+							"transliteration": "wit-taqaaleed"
+						},
+						{
+							"arabic": "والعيلات",
+							"english": "and the families",
+							"transliteration": "wil-'eelaat"
+						},
+						{
+							"arabic": "بتصمم",
+							"english": "insist",
+							"transliteration": "bitsammim"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"customs and traditions"
+					]
+				},
+				{
+					"arabic": "وشهر العسل فين؟",
+					"arabicTashkeel": "وِشَهْر الْعَسَل فِين؟",
+					"english": "And the honeymoon? Where?",
+					"transliteration": "w-shahr il-'asal feen?",
+					"wordAlignments": [
+						{
+							"arabic": "وشهر",
+							"english": "and the month of",
+							"transliteration": "w-shahr"
+						},
+						{
+							"arabic": "العسل",
+							"english": "honey",
+							"transliteration": "il-'asal"
+						},
+						{
+							"arabic": "فين؟",
+							"english": "where",
+							"transliteration": "feen?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"honeymoon"
+					]
+				},
+				{
+					"arabic": "شرم وفي الخطوبة بيلبسوا الدبل",
+					"arabicTashkeel": "شَرْم وِفِي الْخُطُوبَة بِيِلْبِسُوا الدِّبَل",
+					"english": "Sharm. At the engagement, they exchange rings.",
+					"transliteration": "sharm w-fi il-khutooba biyilbisu id-dibal",
+					"wordAlignments": [
+						{
+							"arabic": "شرم",
+							"english": "Sharm",
+							"transliteration": "sharm"
+						},
+						{
+							"arabic": "وفي",
+							"english": "and at",
+							"transliteration": "w-fi"
+						},
+						{
+							"arabic": "الخطوبة",
+							"english": "the engagement",
+							"transliteration": "il-khutooba"
+						},
+						{
+							"arabic": "بيلبسوا",
+							"english": "they put on",
+							"transliteration": "biyilbisu"
+						},
+						{
+							"arabic": "الدبل",
+							"english": "the rings",
+							"transliteration": "id-dibal"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"they exchange rings"
+					]
+				},
+				{
+					"arabic": "وبعدين بيجهزوا العش الزوجي سوا",
+					"arabicTashkeel": "وِبَعْدِين بِيْجَهِّزُوا الْعِشّ الزَّوْجِي سَوَا",
+					"english": "And then they get the marital home ready together.",
+					"transliteration": "w-ba'deen biygahhizu il-'ishsh iz-zawgi sawa",
+					"wordAlignments": [
+						{
+							"arabic": "وبعدين",
+							"english": "and then",
+							"transliteration": "w-ba'deen"
+						},
+						{
+							"arabic": "بيجهزوا",
+							"english": "they prepare",
+							"transliteration": "biygahhizu"
+						},
+						{
+							"arabic": "العش",
+							"english": "the nest",
+							"transliteration": "il-'ishsh"
+						},
+						{
+							"arabic": "الزوجي",
+							"english": "marital",
+							"transliteration": "iz-zawgi"
+						},
+						{
+							"arabic": "سوا",
+							"english": "together",
+							"transliteration": "sawa"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"they prepare the marital nest/home"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where is the honeymoon?",
+				"options": [
+					"Paris",
+					"Alexandria",
+					"Sharm",
+					"Aswan"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "The big night",
+			"targetWords": [
+				"they celebrate",
+				"they have dinner"
+			],
+			"lines": [
+				{
+					"arabic": "بعد الفرح العيلتين بيحتفلوا طول الليل",
+					"arabicTashkeel": "بَعْد الْفَرَح الْعِيلْتِين بِيِحْتِفْلُوا طُول اللِّيل",
+					"english": "After the wedding, both families celebrate all night.",
+					"transliteration": "ba'd il-farah il-'eelteen biyihtiflu tool il-leel",
+					"wordAlignments": [
+						{
+							"arabic": "بعد",
+							"english": "after",
+							"transliteration": "ba'd"
+						},
+						{
+							"arabic": "الفرح",
+							"english": "the wedding",
+							"transliteration": "il-farah"
+						},
+						{
+							"arabic": "العيلتين",
+							"english": "both families",
+							"transliteration": "il-'eelteen"
+						},
+						{
+							"arabic": "بيحتفلوا",
+							"english": "celebrate",
+							"transliteration": "biyihtiflu"
+						},
+						{
+							"arabic": "طول",
+							"english": "all",
+							"transliteration": "tool"
+						},
+						{
+							"arabic": "الليل",
+							"english": "night",
+							"transliteration": "il-leel"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"they celebrate"
+					]
+				},
+				{
+					"arabic": "وبيتعشوا في الفندق؟",
+					"arabicTashkeel": "وِبِيِتْعَشُّوا فِي الْفُنْدُق؟",
+					"english": "And they have dinner at the hotel?",
+					"transliteration": "w-biyit'ashshu fi il-funduq?",
+					"wordAlignments": [
+						{
+							"arabic": "وبيتعشوا",
+							"english": "and they have dinner",
+							"transliteration": "w-biyit'ashshu"
+						},
+						{
+							"arabic": "في",
+							"english": "at",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "الفندق؟",
+							"english": "the hotel",
+							"transliteration": "il-funduq?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"they have dinner"
+					]
+				},
+				{
+					"arabic": "أيوه بوفيه كبير",
+					"arabicTashkeel": "أَيْوَه بُوفِيه كْبِير",
+					"english": "Yes, a big buffet.",
+					"transliteration": "aywa boofeeh kbeer",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "بوفيه",
+							"english": "a buffet",
+							"transliteration": "boofeeh"
+						},
+						{
+							"arabic": "كبير",
+							"english": "big",
+							"transliteration": "kbeer"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				}
+			]
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"engagement"
+			],
+			"targetWords": [
+				"engagement"
+			],
+			"prompt": {
+				"arabic": "الفرح إمتى؟",
+				"arabicTashkeel": "الْفَرَح إِمْتَى؟",
+				"english": "When is the wedding?",
+				"transliteration": "il-farah imta?",
+				"wordAlignments": [
+					{
+						"arabic": "الفرح",
+						"english": "the wedding",
+						"transliteration": "il-farah"
+					},
+					{
+						"arabic": "إمتى؟",
+						"english": "when",
+						"transliteration": "imta?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "الخطوبة الأول",
+				"arabicTashkeel": "الْخُطُوبَة الْأَوِّل",
+				"english": "The engagement comes first.",
+				"transliteration": "il-khutooba il-awwil",
+				"wordAlignments": [
+					{
+						"arabic": "الخطوبة",
+						"english": "the engagement",
+						"transliteration": "il-khutooba"
+					},
+					{
+						"arabic": "الأول",
+						"english": "first",
+						"transliteration": "il-awwil"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"marriage contract signing (Islamic)"
+			],
+			"targetWords": [
+				"marriage contract signing (Islamic)"
+			],
+			"prompt": {
+				"arabic": "بيمضوا إمتى؟",
+				"arabicTashkeel": "بِيِمْضُوا إِمْتَى؟",
+				"english": "When do they sign?",
+				"transliteration": "biyimdu imta?",
+				"wordAlignments": [
+					{
+						"arabic": "بيمضوا",
+						"english": "they sign",
+						"transliteration": "biyimdu"
+					},
+					{
+						"arabic": "إمتى؟",
+						"english": "when",
+						"transliteration": "imta?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "في كتب الكتاب",
+				"arabicTashkeel": "فِي كَتْب الْكِتَاب",
+				"english": "At the katb el-ketab.",
+				"transliteration": "fi katb il-kitaab",
+				"wordAlignments": [
+					{
+						"arabic": "في",
+						"english": "at",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "كتب",
+						"english": "the writing of",
+						"transliteration": "katb"
+					},
+					{
+						"arabic": "الكتاب",
+						"english": "the contract",
+						"transliteration": "il-kitaab"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"marital home/apartment"
+			],
+			"targetWords": [
+				"marital home/apartment"
+			],
+			"prompt": {
+				"arabic": "لقوا شقة؟",
+				"arabicTashkeel": "لَقُوا شَقَّة؟",
+				"english": "Did they find a flat?",
+				"transliteration": "la'u sha''a?",
+				"wordAlignments": [
+					{
+						"arabic": "لقوا",
+						"english": "they found",
+						"transliteration": "la'u"
+					},
+					{
+						"arabic": "شقة؟",
+						"english": "a flat",
+						"transliteration": "sha''a?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه شقة الزوجية جاهزة",
+				"arabicTashkeel": "أَيْوَه شَقِّة الزَّوْجِيَّة جَاهْزَة",
+				"english": "Yes, the marital home is ready.",
+				"transliteration": "aywa sha''it iz-zawgiyya gahza",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "شقة",
+						"english": "the flat of",
+						"transliteration": "sha''it"
+					},
+					{
+						"arabic": "الزوجية",
+						"english": "marriage",
+						"transliteration": "iz-zawgiyya"
+					},
+					{
+						"arabic": "جاهزة",
+						"english": "ready",
+						"transliteration": "gahza"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"marriage costs"
+			],
+			"targetWords": [
+				"marriage costs"
+			],
+			"prompt": {
+				"arabic": "الجواز صعب على الشباب ليه؟",
+				"arabicTashkeel": "الْجَوَاز صَعْب عَلَى الشَّبَاب لِيه؟",
+				"english": "Why is marriage hard for young people?",
+				"transliteration": "ig-gawaaz sa'b 'ala ish-shabaab leh?",
+				"wordAlignments": [
+					{
+						"arabic": "الجواز",
+						"english": "marriage",
+						"transliteration": "ig-gawaaz"
+					},
+					{
+						"arabic": "صعب",
+						"english": "hard",
+						"transliteration": "sa'b"
+					},
+					{
+						"arabic": "على",
+						"english": "for",
+						"transliteration": "'ala"
+					},
+					{
+						"arabic": "الشباب",
+						"english": "young people",
+						"transliteration": "ish-shabaab"
+					},
+					{
+						"arabic": "ليه؟",
+						"english": "why",
+						"transliteration": "leh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "تكاليف الجواز",
+				"arabicTashkeel": "تَكَالِيف الْجَوَاز",
+				"english": "The cost of getting married.",
+				"transliteration": "takaaleef ig-gawaaz",
+				"wordAlignments": [
+					{
+						"arabic": "تكاليف",
+						"english": "the costs of",
+						"transliteration": "takaaleef"
+					},
+					{
+						"arabic": "الجواز",
+						"english": "marriage",
+						"transliteration": "ig-gawaaz"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"customs and traditions"
+			],
+			"targetWords": [
+				"customs and traditions"
+			],
+			"prompt": {
+				"arabic": "ليه قواعد كتير كده؟",
+				"arabicTashkeel": "لِيه قَوَاعِد كْتِير كِدَه؟",
+				"english": "Why so many rules?",
+				"transliteration": "leh qawaa'id kteer kida?",
+				"wordAlignments": [
+					{
+						"arabic": "ليه",
+						"english": "why",
+						"transliteration": "leh"
+					},
+					{
+						"arabic": "قواعد",
+						"english": "rules",
+						"transliteration": "qawaa'id"
+					},
+					{
+						"arabic": "كتير",
+						"english": "many",
+						"transliteration": "kteer"
+					},
+					{
+						"arabic": "كده؟",
+						"english": "like this",
+						"transliteration": "kida?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "العادات والتقاليد",
+				"arabicTashkeel": "الْعَادَات وِالتَّقَالِيد",
+				"english": "Customs and traditions.",
+				"transliteration": "il-'aadaat wit-taqaaleed",
+				"wordAlignments": [
+					{
+						"arabic": "العادات",
+						"english": "the customs",
+						"transliteration": "il-'aadaat"
+					},
+					{
+						"arabic": "والتقاليد",
+						"english": "and traditions",
+						"transliteration": "wit-taqaaleed"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"honeymoon"
+			],
+			"targetWords": [
+				"honeymoon"
+			],
+			"prompt": {
+				"arabic": "رايحين فين بعد الفرح؟",
+				"arabicTashkeel": "رَايْحِين فِين بَعْد الْفَرَح؟",
+				"english": "Where are they going after the wedding?",
+				"transliteration": "rayheen feen ba'd il-farah?",
+				"wordAlignments": [
+					{
+						"arabic": "رايحين",
+						"english": "going",
+						"transliteration": "rayheen"
+					},
+					{
+						"arabic": "فين",
+						"english": "where",
+						"transliteration": "feen"
+					},
+					{
+						"arabic": "بعد",
+						"english": "after",
+						"transliteration": "ba'd"
+					},
+					{
+						"arabic": "الفرح؟",
+						"english": "the wedding",
+						"transliteration": "il-farah?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "شهر العسل",
+				"arabicTashkeel": "شَهْر الْعَسَل",
+				"english": "On their honeymoon.",
+				"transliteration": "shahr il-'asal",
+				"wordAlignments": [
+					{
+						"arabic": "شهر",
+						"english": "the month of",
+						"transliteration": "shahr"
+					},
+					{
+						"arabic": "العسل",
+						"english": "honey",
+						"transliteration": "il-'asal"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"they exchange rings"
+			],
+			"targetWords": [
+				"they exchange rings"
+			],
+			"prompt": {
+				"arabic": "إيه اللي بيحصل في الخطوبة؟",
+				"arabicTashkeel": "إِيه اللِّي بِيِحْصَل فِي الْخُطُوبَة؟",
+				"english": "What happens at the engagement?",
+				"transliteration": "eh illi biyihsal fi il-khutooba?",
+				"wordAlignments": [
+					{
+						"arabic": "إيه",
+						"english": "what",
+						"transliteration": "eh"
+					},
+					{
+						"arabic": "اللي",
+						"english": "that",
+						"transliteration": "illi"
+					},
+					{
+						"arabic": "بيحصل",
+						"english": "happens",
+						"transliteration": "biyihsal"
+					},
+					{
+						"arabic": "في",
+						"english": "at",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "الخطوبة؟",
+						"english": "the engagement",
+						"transliteration": "il-khutooba?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بيلبسوا الدبل",
+				"arabicTashkeel": "بِيِلْبِسُوا الدِّبَل",
+				"english": "They exchange rings.",
+				"transliteration": "biyilbisu id-dibal",
+				"wordAlignments": [
+					{
+						"arabic": "بيلبسوا",
+						"english": "they put on",
+						"transliteration": "biyilbisu"
+					},
+					{
+						"arabic": "الدبل",
+						"english": "the rings",
+						"transliteration": "id-dibal"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"they celebrate"
+			],
+			"targetWords": [
+				"they celebrate"
+			],
+			"prompt": {
+				"arabic": "العيلات بيعملوا إيه الليلة؟",
+				"arabicTashkeel": "الْعِيلَات بِيِعْمِلُوا إِيه اللِّيلَة؟",
+				"english": "What are the families doing tonight?",
+				"transliteration": "il-'eelaat biyi'milu eh il-leela?",
+				"wordAlignments": [
+					{
+						"arabic": "العيلات",
+						"english": "the families",
+						"transliteration": "il-'eelaat"
+					},
+					{
+						"arabic": "بيعملوا",
+						"english": "are doing",
+						"transliteration": "biyi'milu"
+					},
+					{
+						"arabic": "إيه",
+						"english": "what",
+						"transliteration": "eh"
+					},
+					{
+						"arabic": "الليلة؟",
+						"english": "tonight",
+						"transliteration": "il-leela?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بيحتفلوا",
+				"arabicTashkeel": "بِيِحْتِفْلُوا",
+				"english": "They're celebrating.",
+				"transliteration": "biyihtiflu",
+				"wordAlignments": [
+					{
+						"arabic": "بيحتفلوا",
+						"english": "they're celebrating",
+						"transliteration": "biyihtiflu"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "Your friend Hend is getting married next year. Over coffee, she walks you through all the steps of an Egyptian wedding.",
+		"studentRole": "a curious friend from abroad",
+		"otherRole": "Hend, an excited bride-to-be",
+		"goalEnglish": "Understand Egyptian wedding customs and compare them with your own.",
+		"missions": [
+			"Ask about a wedding step or custom",
+			"Compare it with marriage customs in your country"
+		],
+		"targetWords": [
+			"engagement",
+			"marriage costs",
+			"customs and traditions",
+			"honeymoon",
+			"they celebrate"
+		]
+	}
+}

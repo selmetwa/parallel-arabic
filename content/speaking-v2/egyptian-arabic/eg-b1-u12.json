@@ -1,0 +1,999 @@
+{
+	"roles": {
+		"a": "Mr. Adel (the landlord)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "The kitchen",
+			"targetWords": [
+				"refrigerator",
+				"washing machine",
+				"stove/cooker",
+				"microwave"
+			],
+			"lines": [
+				{
+					"arabic": "الشقة مفروشة؟ فيه تلاجة؟",
+					"arabicTashkeel": "الشَّقَّة مَفْرُوشَة؟ فِيه تَلَّاجَة؟",
+					"english": "Is the flat furnished? Is there a fridge?",
+					"transliteration": "ish-sha''a mafroosha? fih tallaaga?",
+					"wordAlignments": [
+						{
+							"arabic": "الشقة",
+							"english": "the flat",
+							"transliteration": "ish-sha''a"
+						},
+						{
+							"arabic": "مفروشة؟",
+							"english": "furnished",
+							"transliteration": "mafroosha?"
+						},
+						{
+							"arabic": "فيه",
+							"english": "is there",
+							"transliteration": "fih"
+						},
+						{
+							"arabic": "تلاجة؟",
+							"english": "a fridge",
+							"transliteration": "tallaaga?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"refrigerator"
+					]
+				},
+				{
+					"arabic": "أيوه تلاجة وغسالة",
+					"arabicTashkeel": "أَيْوَه تَلَّاجَة وِغَسَّالَة",
+					"english": "Yes, a fridge and a washing machine.",
+					"transliteration": "aywa tallaaga w-ghassaala",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "تلاجة",
+							"english": "a fridge",
+							"transliteration": "tallaaga"
+						},
+						{
+							"arabic": "وغسالة",
+							"english": "and a washing machine",
+							"transliteration": "w-ghassaala"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"refrigerator",
+						"washing machine"
+					]
+				},
+				{
+					"arabic": "وبوتاجاز وميكرويف؟",
+					"arabicTashkeel": "وِبُوتَاجَاز وِمِيكْرُوَيْف؟",
+					"english": "And a cooker and a microwave?",
+					"transliteration": "w-butagaaz w-mikroweif?",
+					"wordAlignments": [
+						{
+							"arabic": "وبوتاجاز",
+							"english": "and a cooker",
+							"transliteration": "w-butagaaz"
+						},
+						{
+							"arabic": "وميكرويف؟",
+							"english": "and a microwave",
+							"transliteration": "w-mikroweif?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"stove/cooker",
+						"microwave"
+					]
+				},
+				{
+					"arabic": "بوتاجاز آه ميكرويف لأ",
+					"arabicTashkeel": "بُوتَاجَاز آه مِيكْرُوَيْف لَأ",
+					"english": "A cooker yes, a microwave no.",
+					"transliteration": "butagaaz aah mikroweif la'",
+					"wordAlignments": [
+						{
+							"arabic": "بوتاجاز",
+							"english": "a cooker",
+							"transliteration": "butagaaz"
+						},
+						{
+							"arabic": "آه",
+							"english": "yes",
+							"transliteration": "aah"
+						},
+						{
+							"arabic": "ميكرويف",
+							"english": "a microwave",
+							"transliteration": "mikroweif"
+						},
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"stove/cooker",
+						"microwave"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does the flat NOT have?",
+				"options": [
+					"A fridge",
+					"A washing machine",
+					"A cooker",
+					"A microwave"
+				],
+				"correctIndex": 3
+			}
+		},
+		{
+			"title": "The rest of the flat",
+			"targetWords": [
+				"air conditioner",
+				"TV screen",
+				"vacuum cleaner",
+				"blender"
+			],
+			"lines": [
+				{
+					"arabic": "فيه تكييف؟ الجو حر أوي",
+					"arabicTashkeel": "فِيه تَكْيِيف؟ الْجَوّ حَرّ أَوِي",
+					"english": "Is there air conditioning? It's very hot.",
+					"transliteration": "fih takyeef? il-gaww harr awi",
+					"wordAlignments": [
+						{
+							"arabic": "فيه",
+							"english": "is there",
+							"transliteration": "fih"
+						},
+						{
+							"arabic": "تكييف؟",
+							"english": "air conditioning",
+							"transliteration": "takyeef?"
+						},
+						{
+							"arabic": "الجو",
+							"english": "the weather",
+							"transliteration": "il-gaww"
+						},
+						{
+							"arabic": "حر",
+							"english": "hot",
+							"transliteration": "harr"
+						},
+						{
+							"arabic": "أوي",
+							"english": "very",
+							"transliteration": "awi"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"air conditioner"
+					]
+				},
+				{
+					"arabic": "في أوضة النوم وفيه شاشة تلفزيون جديدة",
+					"arabicTashkeel": "فِي أُوضِة النُّوم وِفِيه شَاشَة تِلِفِزْيُون جِدِيدَة",
+					"english": "In the bedroom. And there's a new TV.",
+					"transliteration": "fi oodit in-noom w-fih shaasha tilifizyoon gideeda",
+					"wordAlignments": [
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "أوضة",
+							"english": "the room of",
+							"transliteration": "oodit"
+						},
+						{
+							"arabic": "النوم",
+							"english": "sleep",
+							"transliteration": "in-noom"
+						},
+						{
+							"arabic": "وفيه",
+							"english": "and there's",
+							"transliteration": "w-fih"
+						},
+						{
+							"arabic": "شاشة",
+							"english": "a screen",
+							"transliteration": "shaasha"
+						},
+						{
+							"arabic": "تلفزيون",
+							"english": "TV",
+							"transliteration": "tilifizyoon"
+						},
+						{
+							"arabic": "جديدة",
+							"english": "new",
+							"transliteration": "gideeda"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"TV screen"
+					]
+				},
+				{
+					"arabic": "حلو ومكنسة كهربا؟",
+					"arabicTashkeel": "حِلْو وِمَكْنَسَة كَهْرَبَا؟",
+					"english": "Great. And a vacuum cleaner?",
+					"transliteration": "hilw w-maknasa kahraba?",
+					"wordAlignments": [
+						{
+							"arabic": "حلو",
+							"english": "great",
+							"transliteration": "hilw"
+						},
+						{
+							"arabic": "ومكنسة",
+							"english": "and a vacuum",
+							"transliteration": "w-maknasa"
+						},
+						{
+							"arabic": "كهربا؟",
+							"english": "electric",
+							"transliteration": "kahraba?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"vacuum cleaner"
+					]
+				},
+				{
+					"arabic": "أيوه وخلاط في المطبخ",
+					"arabicTashkeel": "أَيْوَه وِخَلَّاط فِي الْمَطْبَخ",
+					"english": "Yes, and a blender in the kitchen.",
+					"transliteration": "aywa w-khallaat fi il-matbakh",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "وخلاط",
+							"english": "and a blender",
+							"transliteration": "w-khallaat"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "المطبخ",
+							"english": "the kitchen",
+							"transliteration": "il-matbakh"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"blender"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where is the air conditioning?",
+				"options": [
+					"In the living room",
+					"In the bedroom",
+					"In the kitchen",
+					"Everywhere"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "A month later",
+			"targetWords": [
+				"electricity",
+				"water heater",
+				"heater",
+				"iron (for clothes)"
+			],
+			"lines": [
+				{
+					"arabic": "يا أستاذ عادل الكهربا قاطعة والسخان مش شغال",
+					"arabicTashkeel": "يَا أُسْتَاذ عَادِل الْكَهْرَبَا قَاطْعَة وِالسَّخَّان مِش شَغَّال",
+					"english": "Mr. Adel, the electricity is off and the water heater isn't working.",
+					"transliteration": "ya ustaaz 'aadil il-kahraba 'at'a wis-sakhkhaan mish shaghghaal",
+					"wordAlignments": [
+						{
+							"arabic": "يا",
+							"english": "(calling)",
+							"transliteration": "ya"
+						},
+						{
+							"arabic": "أستاذ",
+							"english": "Mr.",
+							"transliteration": "ustaaz"
+						},
+						{
+							"arabic": "عادل",
+							"english": "Adel",
+							"transliteration": "'aadil"
+						},
+						{
+							"arabic": "الكهربا",
+							"english": "the electricity",
+							"transliteration": "il-kahraba"
+						},
+						{
+							"arabic": "قاطعة",
+							"english": "is off",
+							"transliteration": "'at'a"
+						},
+						{
+							"arabic": "والسخان",
+							"english": "and the water heater",
+							"transliteration": "wis-sakhkhaan"
+						},
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "شغال",
+							"english": "working",
+							"transliteration": "shaghghaal"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"electricity",
+						"water heater"
+					]
+				},
+				{
+					"arabic": "الكهربا هترجع كمان ساعة",
+					"arabicTashkeel": "الْكَهْرَبَا هَتِرْجَع كَمَان سَاعَة",
+					"english": "The electricity will be back in an hour.",
+					"transliteration": "il-kahraba hatirga' kamaan saa'a",
+					"wordAlignments": [
+						{
+							"arabic": "الكهربا",
+							"english": "the electricity",
+							"transliteration": "il-kahraba"
+						},
+						{
+							"arabic": "هترجع",
+							"english": "will come back",
+							"transliteration": "hatirga'"
+						},
+						{
+							"arabic": "كمان",
+							"english": "in",
+							"transliteration": "kamaan"
+						},
+						{
+							"arabic": "ساعة",
+							"english": "an hour",
+							"transliteration": "saa'a"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"electricity"
+					]
+				},
+				{
+					"arabic": "وفي الشتا محتاج دفاية",
+					"arabicTashkeel": "وِفِي الشِّتَا مِحْتَاج دَفَّايَة",
+					"english": "And in winter I'll need a heater.",
+					"transliteration": "w-fi ish-shita mihtaag daffaaya",
+					"wordAlignments": [
+						{
+							"arabic": "وفي",
+							"english": "and in",
+							"transliteration": "w-fi"
+						},
+						{
+							"arabic": "الشتا",
+							"english": "winter",
+							"transliteration": "ish-shita"
+						},
+						{
+							"arabic": "محتاج",
+							"english": "I need",
+							"transliteration": "mihtaag"
+						},
+						{
+							"arabic": "دفاية",
+							"english": "a heater",
+							"transliteration": "daffaaya"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"heater"
+					]
+				},
+				{
+					"arabic": "فيه دفاية في الدولاب جنب المكوة",
+					"arabicTashkeel": "فِيه دَفَّايَة فِي الدُّولَاب جَنْب الْمَكْوَة",
+					"english": "There's a heater in the wardrobe, next to the iron.",
+					"transliteration": "fih daffaaya fi id-dulaab gamb il-makwa",
+					"wordAlignments": [
+						{
+							"arabic": "فيه",
+							"english": "there's",
+							"transliteration": "fih"
+						},
+						{
+							"arabic": "دفاية",
+							"english": "a heater",
+							"transliteration": "daffaaya"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "الدولاب",
+							"english": "the wardrobe",
+							"transliteration": "id-dulaab"
+						},
+						{
+							"arabic": "جنب",
+							"english": "next to",
+							"transliteration": "gamb"
+						},
+						{
+							"arabic": "المكوة",
+							"english": "the iron",
+							"transliteration": "il-makwa"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"heater",
+						"iron (for clothes)"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where is the heater?",
+				"options": [
+					"In the kitchen",
+					"In the wardrobe",
+					"Under the bed",
+					"There isn't one"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The charger",
+			"targetWords": [
+				"charger",
+				"plug (electrical)"
+			],
+			"lines": [
+				{
+					"arabic": "والشاحن بتاعي مش شغال",
+					"arabicTashkeel": "وِالشَّاحِن بِتَاعِي مِش شَغَّال",
+					"english": "And my phone charger isn't working.",
+					"transliteration": "wish-shaahin bitaa'i mish shaghghaal",
+					"wordAlignments": [
+						{
+							"arabic": "والشاحن",
+							"english": "and the charger",
+							"transliteration": "wish-shaahin"
+						},
+						{
+							"arabic": "بتاعي",
+							"english": "mine",
+							"transliteration": "bitaa'i"
+						},
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "شغال",
+							"english": "working",
+							"transliteration": "shaghghaal"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"charger"
+					]
+				},
+				{
+					"arabic": "يمكن الفيشة هي المشكلة",
+					"arabicTashkeel": "يِمْكِن الْفِيشَة هِيَّ الْمُشْكِلَة",
+					"english": "Maybe the plug is the problem.",
+					"transliteration": "yimkin il-feesha hiyya il-mushkila",
+					"wordAlignments": [
+						{
+							"arabic": "يمكن",
+							"english": "maybe",
+							"transliteration": "yimkin"
+						},
+						{
+							"arabic": "الفيشة",
+							"english": "the plug",
+							"transliteration": "il-feesha"
+						},
+						{
+							"arabic": "هي",
+							"english": "is",
+							"transliteration": "hiyya"
+						},
+						{
+							"arabic": "المشكلة",
+							"english": "the problem",
+							"transliteration": "il-mushkila"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"plug (electrical)"
+					]
+				},
+				{
+					"arabic": "عندك حق الفيشة بايظة",
+					"arabicTashkeel": "عَنْدَك حَقّ الْفِيشَة بَايْظَة",
+					"english": "You're right, the plug is broken!",
+					"transliteration": "'andak ha'' il-feesha bayza",
+					"wordAlignments": [
+						{
+							"arabic": "عندك",
+							"english": "you have",
+							"transliteration": "'andak"
+						},
+						{
+							"arabic": "حق",
+							"english": "right",
+							"transliteration": "ha''"
+						},
+						{
+							"arabic": "الفيشة",
+							"english": "the plug",
+							"transliteration": "il-feesha"
+						},
+						{
+							"arabic": "بايظة",
+							"english": "broken",
+							"transliteration": "bayza"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"plug (electrical)"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What was the real problem?",
+				"options": [
+					"The phone",
+					"The charger",
+					"The plug",
+					"The electricity"
+				],
+				"correctIndex": 2
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"refrigerator"
+			],
+			"targetWords": [
+				"refrigerator"
+			],
+			"prompt": {
+				"arabic": "اللبن فين؟",
+				"arabicTashkeel": "اللَّبَن فِين؟",
+				"english": "Where's the milk?",
+				"transliteration": "il-laban feen?",
+				"wordAlignments": [
+					{
+						"arabic": "اللبن",
+						"english": "the milk",
+						"transliteration": "il-laban"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "في التلاجة",
+				"arabicTashkeel": "فِي التَّلَّاجَة",
+				"english": "In the fridge.",
+				"transliteration": "fi it-tallaaga",
+				"wordAlignments": [
+					{
+						"arabic": "في",
+						"english": "in",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "التلاجة",
+						"english": "the fridge",
+						"transliteration": "it-tallaaga"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"washing machine"
+			],
+			"targetWords": [
+				"washing machine"
+			],
+			"prompt": {
+				"arabic": "هدومك فين؟",
+				"arabicTashkeel": "هُدُومَك فِين؟",
+				"english": "Where are your clothes?",
+				"transliteration": "hudoomak feen?",
+				"wordAlignments": [
+					{
+						"arabic": "هدومك",
+						"english": "your clothes",
+						"transliteration": "hudoomak"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "في الغسالة",
+				"arabicTashkeel": "فِي الْغَسَّالَة",
+				"english": "In the washing machine.",
+				"transliteration": "fi il-ghassaala",
+				"wordAlignments": [
+					{
+						"arabic": "في",
+						"english": "in",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "الغسالة",
+						"english": "the washing machine",
+						"transliteration": "il-ghassaala"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"microwave"
+			],
+			"targetWords": [
+				"microwave"
+			],
+			"prompt": {
+				"arabic": "أسخن الأكل إزاي؟",
+				"arabicTashkeel": "أَسَخَّن الْأَكْل إِزَّاي؟",
+				"english": "How do I heat up the food?",
+				"transliteration": "asakhkhan il-akl izzaay?",
+				"wordAlignments": [
+					{
+						"arabic": "أسخن",
+						"english": "I heat",
+						"transliteration": "asakhkhan"
+					},
+					{
+						"arabic": "الأكل",
+						"english": "the food",
+						"transliteration": "il-akl"
+					},
+					{
+						"arabic": "إزاي؟",
+						"english": "how",
+						"transliteration": "izzaay?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "في الميكرويف",
+				"arabicTashkeel": "فِي الْمِيكْرُوَيْف",
+				"english": "In the microwave.",
+				"transliteration": "fi il-mikroweif",
+				"wordAlignments": [
+					{
+						"arabic": "في",
+						"english": "in",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "الميكرويف",
+						"english": "the microwave",
+						"transliteration": "il-mikroweif"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"air conditioner"
+			],
+			"targetWords": [
+				"air conditioner"
+			],
+			"prompt": {
+				"arabic": "الجو حر أوي",
+				"arabicTashkeel": "الْجَوّ حَرّ أَوِي",
+				"english": "It's very hot.",
+				"transliteration": "il-gaww harr awi",
+				"wordAlignments": [
+					{
+						"arabic": "الجو",
+						"english": "the weather",
+						"transliteration": "il-gaww"
+					},
+					{
+						"arabic": "حر",
+						"english": "hot",
+						"transliteration": "harr"
+					},
+					{
+						"arabic": "أوي",
+						"english": "very",
+						"transliteration": "awi"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "شغل التكييف",
+				"arabicTashkeel": "شَغَّل التَّكْيِيف",
+				"english": "Turn on the air conditioning.",
+				"transliteration": "shaghghal it-takyeef",
+				"wordAlignments": [
+					{
+						"arabic": "شغل",
+						"english": "turn on",
+						"transliteration": "shaghghal"
+					},
+					{
+						"arabic": "التكييف",
+						"english": "the air conditioning",
+						"transliteration": "it-takyeef"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"iron (for clothes)"
+			],
+			"targetWords": [
+				"iron (for clothes)"
+			],
+			"prompt": {
+				"arabic": "القميص مكرمش",
+				"arabicTashkeel": "الْقَمِيص مِكَرْمِش",
+				"english": "The shirt is creased.",
+				"transliteration": "il-'amees mikarmish",
+				"wordAlignments": [
+					{
+						"arabic": "القميص",
+						"english": "the shirt",
+						"transliteration": "il-'amees"
+					},
+					{
+						"arabic": "مكرمش",
+						"english": "creased",
+						"transliteration": "mikarmish"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "فين المكوة؟",
+				"arabicTashkeel": "فِين الْمَكْوَة؟",
+				"english": "Where's the iron?",
+				"transliteration": "feen il-makwa?",
+				"wordAlignments": [
+					{
+						"arabic": "فين",
+						"english": "where",
+						"transliteration": "feen"
+					},
+					{
+						"arabic": "المكوة؟",
+						"english": "the iron",
+						"transliteration": "il-makwa?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"water heater"
+			],
+			"targetWords": [
+				"water heater"
+			],
+			"prompt": {
+				"arabic": "الماية ساقعة",
+				"arabicTashkeel": "الْمَايَة سَاقْعَة",
+				"english": "The water is cold.",
+				"transliteration": "il-mayya sa'a",
+				"wordAlignments": [
+					{
+						"arabic": "الماية",
+						"english": "the water",
+						"transliteration": "il-mayya"
+					},
+					{
+						"arabic": "ساقعة",
+						"english": "cold",
+						"transliteration": "sa'a"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "شغل السخان",
+				"arabicTashkeel": "شَغَّل السَّخَّان",
+				"english": "Turn on the water heater.",
+				"transliteration": "shaghghal is-sakhkhaan",
+				"wordAlignments": [
+					{
+						"arabic": "شغل",
+						"english": "turn on",
+						"transliteration": "shaghghal"
+					},
+					{
+						"arabic": "السخان",
+						"english": "the water heater",
+						"transliteration": "is-sakhkhaan"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"charger"
+			],
+			"targetWords": [
+				"charger"
+			],
+			"prompt": {
+				"arabic": "الموبايل فصل",
+				"arabicTashkeel": "الْمُوبَايِل فَصَل",
+				"english": "My phone is dead.",
+				"transliteration": "il-mobayl fasal",
+				"wordAlignments": [
+					{
+						"arabic": "الموبايل",
+						"english": "the phone",
+						"transliteration": "il-mobayl"
+					},
+					{
+						"arabic": "فصل",
+						"english": "died",
+						"transliteration": "fasal"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "خد الشاحن بتاعي",
+				"arabicTashkeel": "خُد الشَّاحِن بِتَاعِي",
+				"english": "Take my charger.",
+				"transliteration": "khud ish-shaahin bitaa'i",
+				"wordAlignments": [
+					{
+						"arabic": "خد",
+						"english": "take",
+						"transliteration": "khud"
+					},
+					{
+						"arabic": "الشاحن",
+						"english": "the charger",
+						"transliteration": "ish-shaahin"
+					},
+					{
+						"arabic": "بتاعي",
+						"english": "mine",
+						"transliteration": "bitaa'i"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"electricity"
+			],
+			"targetWords": [
+				"electricity"
+			],
+			"prompt": {
+				"arabic": "النور قاطع",
+				"arabicTashkeel": "النُّور قَاطِع",
+				"english": "The lights are out!",
+				"transliteration": "in-noor 'aati'",
+				"wordAlignments": [
+					{
+						"arabic": "النور",
+						"english": "the light",
+						"transliteration": "in-noor"
+					},
+					{
+						"arabic": "قاطع",
+						"english": "is out",
+						"transliteration": "'aati'"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "الكهربا قاطعة",
+				"arabicTashkeel": "الْكَهْرَبَا قَاطْعَة",
+				"english": "The electricity is off.",
+				"transliteration": "il-kahraba 'at'a",
+				"wordAlignments": [
+					{
+						"arabic": "الكهربا",
+						"english": "the electricity",
+						"transliteration": "il-kahraba"
+					},
+					{
+						"arabic": "قاطعة",
+						"english": "is off",
+						"transliteration": "'at'a"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You've been renting a furnished flat in Mohandessin for a month. Something has stopped working, so you call your landlord, Mr. Adel.",
+		"studentRole": "a tenant",
+		"otherRole": "Mr. Adel, the landlord",
+		"goalEnglish": "Get your landlord to sort out the problem.",
+		"missions": [
+			"Say what isn't working",
+			"Ask when someone can come to fix it"
+		],
+		"targetWords": [
+			"electricity",
+			"water heater",
+			"air conditioner",
+			"washing machine"
+		]
+	}
+}

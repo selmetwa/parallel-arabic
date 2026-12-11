@@ -1,0 +1,102 @@
+# eg-b1-u14 The News Bulletin (B1)
+@roles a=Uncle Mahmoud (your host father) ; b=You ; learner=b
+
+@conversation Turn on the TV
+a: Turn on the TV, the news is on. = news bulletin
+شَغَّل / shaghghal / turn on | التِّلِفِزْيُون / it-tilifizyoon / the TV | دِي / di / it's | نَشْرِة / nashrit / the bulletin of | الْأَخْبَار / il-akhbaar / the news
+b: I want the latest news about the weather. = latest news
+عَايِز / 'aayiz / I want | آخِر / aakhir / the latest | الْأَخْبَار / il-akhbaar / news | عَن / 'an / about | الْجَوّ / il-gaww / the weather
+a: Look, the news anchor is reading breaking news. = news anchor; breaking news
+بُصّ / bus / look | مُذِيع / muzee' / the anchor of | الْأَخْبَار / il-akhbaar / the news | بِيِقْرَا / biyi'ra / is reading | خَبَر / khabar / news | عَاجِل / 'aagil / breaking
+b: Breaking news? About what? = breaking news
+خَبَر / khabar / news | عَاجِل؟ / 'aagil? / breaking | عَن / 'an / about | إِيه؟ / eh? / what
+?: What news does the learner want? | Sports | *The weather | Politics | Business
+
+@conversation The headlines
+a: These are the headlines. = news headlines
+دِي / di / these are | عَنَاوِين / 'anaween / the headlines of | الْأَخْبَار / il-akhbaar / the news
+b: And today's events? The football match? = today's events
+وِأَحْدَاث / w-ahdaas / and the events of | الْيُوم؟ / il-yoom? / today | الْمَاتْش؟ / il-match? / the match
+a: There's a report about the match after the news. = report
+فِيه / fih / there's | تَقْرِير / taqreer / a report | عَن / 'an / about | الْمَاتْش / il-match / the match | بَعْد / ba'd / after | النَّشْرَة / in-nashra / the bulletin
+b: Is the match being broadcast live? = live broadcast
+الْمَاتْش / il-match / the match | بَثّ / bass / broadcast | مُبَاشِر؟ / mubaashir? / live
+?: When is the report about the match? | Before the news | *After the news | Tomorrow | There isn't one
+
+@conversation Something happened
+a: The minister is talking about the new metro line. = he talks about
+الْوَزِير / il-wazeer / the minister | بِيِتْكَلِّم / biyitkallim / is talking | عَن / 'an / about | خَطّ / khatt / the line of | الْمِتْرُو / il-metro / the metro | الْجِدِيد / ig-gideed / new
+b: They're broadcasting it on every channel! = they broadcast
+بِيذِيعُوه / biyzee'oo / they broadcast it | عَلَى / 'ala / on | كُلّ / kull / all | الْقَنَوَات / il-qanawaat / the channels
+a: Wait, what happened? There's a fire downtown. = what happened?
+اِسْتَنَّى / istanna / wait | حَصَل / hasal / happened | إِيه؟ / eh? / what | فِيه / fih / there's | حَرِيقَة / haree'a / a fire | فِي / fi / in | وِسْط / wust / the centre of | الْبَلَد / il-balad / town
+b: This is important, turn it up. = this is important
+دَه / da / this | مُهِمّ / muhimm / is important | عَلِّي / 'alli / raise | الصُّوت / is-soot / the volume
+?: What is the minister talking about? | A fire | The weather | *The new metro line | A football match
+
+@conversation Opinions
+a: What do you think about the new metro? =
+إِيه / eh / what | رَأْيَك / ra'yak / your opinion | فِي / fi / about | الْمِتْرُو / il-metro / the metro | الْجِدِيد؟ / ig-gideed? / new
+b: My opinion is that it'll help a lot. = my opinion is that
+رَأْيِي / ra'yi / my opinion | إِنّ / inn / is that | هُوَّ / huwwa / it | هَيْسَاعِد / haysaa'id / will help | كْتِير / kteer / a lot
+a: From my point of view, the traffic is still a problem. = from my point of view
+مِن / min / from | وِجْهِة / wighit / point of | نَظَرِي / nazari / my view | الزَّحْمَة / iz-zahma / the traffic | لِسَّه / lissa / still | مُشْكِلَة / mushkila / a problem
+b: From my point of view, it's a good start. = from my point of view
+مِن / min / from | وِجْهِة / wighit / point of | نَظَرِي / nazari / my view | دِي / di / it's | بِدَايَة / bidaaya / a start | كُوَيِّسَة / kuwayyisa / good
+?: What does Uncle Mahmoud worry about? | The price | *The traffic | The fire | The weather
+
+@exchange
+>: When is the news? =
+الْأَخْبَار / il-akhbaar / the news | إِمْتَى؟ / imta? / when
+<: The news bulletin is at nine. = news bulletin
+نَشْرِة / nashrit / the bulletin of | الْأَخْبَار / il-akhbaar / the news | السَّاعَة / is-saa'a / at | تِسْعَة / tis'a / nine
+
+@exchange
+>: Anything new? =
+فِيه / fih / is there | جِدِيد؟ / gideed? / anything new
+<: Breaking news on TV! = breaking news
+خَبَر / khabar / news | عَاجِل / 'aagil / breaking | فِي / fi / on | التِّلِفِزْيُون / it-tilifizyoon / TV
+
+@exchange
+>: Who's that on TV? =
+مِين / meen / who | دَه / da / that | فِي / fi / on | التِّلِفِزْيُون؟ / it-tilifizyoon? / TV
+<: The news anchor. = news anchor
+مُذِيع / muzee' / the anchor of | الْأَخْبَار / il-akhbaar / the news
+
+@exchange
+>: Is the match recorded? =
+الْمَاتْش / il-match / the match | مِتْسَجِّل؟ / mitsaggil? / recorded
+<: No, it's live. = live broadcast
+لَأ / la' / no | بَثّ / bass / broadcast | مُبَاشِر / mubaashir / live
+
+@exchange
+>: What's the doctor saying? =
+الدُّكْتُور / id-doktoor / the doctor | بِيْقُول / biy'ool / is saying | إِيه؟ / eh? / what
+<: He's talking about the new hospital. = he talks about
+بِيِتْكَلِّم / biyitkallim / he's talking | عَن / 'an / about | الْمُسْتَشْفَى / il-mustashfa / the hospital | الْجِدِيدَة / ig-gideeda / new
+
+@exchange
+>: There's smoke outside! =
+فِيه / fih / there's | دُخَّان / dukhkhaan / smoke | بَرَّه / barra / outside
+<: What happened? = what happened?
+حَصَل / hasal / happened | إِيه؟ / eh? / what
+
+@exchange
+>: Listen to this report. = report
+اِسْمَع / isma' / listen to | التَّقْرِير / it-taqreer / the report | دَه / da / this
+<: Yes, this is important. = this is important
+أَيْوَه / aywa / yes | دَه / da / this | مُهِمّ / muhimm / is important
+
+@exchange
+>: Is the new metro good? =
+الْمِتْرُو / il-metro / the metro | الْجِدِيد / ig-gideed / new | كُوَيِّس؟ / kuwayyis? / good
+<: My opinion is that it's very good. = my opinion is that
+رَأْيِي / ra'yi / my opinion | إِنّ / inn / is that | هُوَّ / huwwa / it | كُوَيِّس / kuwayyis / good | جِدًّا / giddan / very
+
+@roleplay
+situation: You're watching the evening news with your host father, Uncle Mahmoud. A big story comes on, and he wants to know what you think.
+studentRole: a guest living with an Egyptian family
+otherRole: Uncle Mahmoud, a host father who loves discussing the news
+goalEnglish: Talk about a news story and share your opinion.
+missions: Ask what happened in a news story ; Give your opinion about it
+targetWords: what happened? ; my opinion is that ; from my point of view ; this is important ; breaking news

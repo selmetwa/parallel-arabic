@@ -25,6 +25,7 @@ import { join } from 'path';
 import dotenv from 'dotenv';
 import { createClient } from '@supabase/supabase-js';
 import { baseCurriculumV2A1B2 } from '../src/lib/data/curriculum-base-v2';
+import { checkAlignments, checkGlosses, checkLetters } from './lib/lesson-source-checks';
 import { assembleLessonV2, recurrenceHistogram } from '../src/lib/server/assemble-lesson-v2';
 import { assembleAssessmentV2, type HarvestedSentence } from '../src/lib/server/assemble-assessment-v2';
 import {
@@ -56,32 +57,6 @@ const norm = (s: string) => s.trim().toLowerCase();
 const REVIEW_RE = /\b(review|assessment|test)\b/i;
 const ALPHABET_RE = /alphabet/i;
 const MAX_ASSESSMENT_VOCAB = 30;
-
-/** Every gloss used in a sentence's targetWords must be a lesson vocab gloss. */
-function checkGlosses(topicId: string, glosses: string[], used: string[], where: string): string[] {
-	const known = new Set(glosses.map(norm));
-	return used.filter((g) => !known.has(norm(g))).map((g) => `${topicId}: ${where} uses unknown gloss "${g}"`);
-}
-
-/** Each word alignment must match a word of the sentence, in order. */
-function checkAlignments(topicId: string, items: { arabic: string; wordAlignments: { arabic: string }[] }[]): string[] {
-	const strip = (s: string) => s.replace(/[ً-ْٰ؟?!.,،:"«»]/g, '');
-	const problems: string[] = [];
-	for (const item of items) {
-		const words = item.arabic.split(/\s+/).map(strip).filter(Boolean);
-		const aligned = item.wordAlignments.flatMap((a) => a.arabic.split(/\s+/)).map(strip).filter(Boolean);
-		if (words.join(' ') !== aligned.join(' ')) {
-			problems.push(`${topicId}: alignments don't match "${item.arabic}"`);
-		}
-	}
-	return problems;
-}
-
-/** Content uses standard letters only: normalizeArabicText strips چ گ پ ڤ, so typing checks would fail. */
-function checkLetters(topicId: string, source: unknown): string[] {
-	const found = JSON.stringify(source).match(/[چگپڤ]/g);
-	return found ? [`${topicId}: uses ${[...new Set(found)].join(' ')}; write the standard letter instead`] : [];
-}
 
 function findTopic(topicId: string) {
 	for (const module of baseCurriculumV2A1B2) {

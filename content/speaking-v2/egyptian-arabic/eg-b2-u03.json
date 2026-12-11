@@ -1,0 +1,1195 @@
+{
+	"roles": {
+		"a": "Hagga Nabila (your neighbor)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Ramadan starts tomorrow",
+			"targetWords": [
+				"the month of Ramadan",
+				"fasting",
+				"to break one's fast"
+			],
+			"lines": [
+				{
+					"arabic": "شهر رمضان بيبدأ بكره هتصوم معانا؟",
+					"arabicTashkeel": "شَهْر رَمَضَان بِيِبْدَأ بُكْرَه هَتْصُوم مَعَانَا؟",
+					"english": "Ramadan starts tomorrow. Will you fast with us?",
+					"transliteration": "shahr ramadaan biyibda' bukra hatsoom ma'aana?",
+					"wordAlignments": [
+						{
+							"arabic": "شهر",
+							"english": "the month of",
+							"transliteration": "shahr"
+						},
+						{
+							"arabic": "رمضان",
+							"english": "Ramadan",
+							"transliteration": "ramadaan"
+						},
+						{
+							"arabic": "بيبدأ",
+							"english": "starts",
+							"transliteration": "biyibda'"
+						},
+						{
+							"arabic": "بكره",
+							"english": "tomorrow",
+							"transliteration": "bukra"
+						},
+						{
+							"arabic": "هتصوم",
+							"english": "will you fast",
+							"transliteration": "hatsoom"
+						},
+						{
+							"arabic": "معانا؟",
+							"english": "with us",
+							"transliteration": "ma'aana?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"the month of Ramadan"
+					]
+				},
+				{
+					"arabic": "هجرب الصيام صعب في الصيف؟",
+					"arabicTashkeel": "هَجَرَّب الصِّيَام صَعْب فِي الصِّيف؟",
+					"english": "I'll try. Is fasting hard in the summer?",
+					"transliteration": "hagarrab is-siyaam sa'b fi is-seef?",
+					"wordAlignments": [
+						{
+							"arabic": "هجرب",
+							"english": "I'll try",
+							"transliteration": "hagarrab"
+						},
+						{
+							"arabic": "الصيام",
+							"english": "fasting",
+							"transliteration": "is-siyaam"
+						},
+						{
+							"arabic": "صعب",
+							"english": "hard",
+							"transliteration": "sa'b"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "الصيف؟",
+							"english": "summer",
+							"transliteration": "is-seef?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"fasting"
+					]
+				},
+				{
+					"arabic": "شوية بس الصوم بيعلم الصبر",
+					"arabicTashkeel": "شُوَيَّة بَسّ الصُّوم بِيْعَلِّم الصَّبْر",
+					"english": "A bit, but fasting teaches you patience.",
+					"transliteration": "shwayya bass is-soom biy'allim is-sabr",
+					"wordAlignments": [
+						{
+							"arabic": "شوية",
+							"english": "a bit",
+							"transliteration": "shwayya"
+						},
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "الصوم",
+							"english": "fasting",
+							"transliteration": "is-soom"
+						},
+						{
+							"arabic": "بيعلم",
+							"english": "teaches",
+							"transliteration": "biy'allim"
+						},
+						{
+							"arabic": "الصبر",
+							"english": "patience",
+							"transliteration": "is-sabr"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"fasting"
+					]
+				},
+				{
+					"arabic": "وبنفطر إمتى؟",
+					"arabicTashkeel": "وِبِنِفْطَر إِمْتَى؟",
+					"english": "And when do we break the fast?",
+					"transliteration": "w-binfitar imta?",
+					"wordAlignments": [
+						{
+							"arabic": "وبنفطر",
+							"english": "and we break the fast",
+							"transliteration": "w-binfitar"
+						},
+						{
+							"arabic": "إمتى؟",
+							"english": "when",
+							"transliteration": "imta?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"to break one's fast"
+					]
+				},
+				{
+					"arabic": "المغرب مع الأدان",
+					"arabicTashkeel": "الْمَغْرِب مَعَ الْأَدَان",
+					"english": "At sunset, with the call to prayer.",
+					"transliteration": "il-maghrib ma'a il-adaan",
+					"wordAlignments": [
+						{
+							"arabic": "المغرب",
+							"english": "at sunset",
+							"transliteration": "il-maghrib"
+						},
+						{
+							"arabic": "مع",
+							"english": "with",
+							"transliteration": "ma'a"
+						},
+						{
+							"arabic": "الأدان",
+							"english": "the call to prayer",
+							"transliteration": "il-adaan"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				}
+			],
+			"comprehension": {
+				"question": "When do people break the fast?",
+				"options": [
+					"At noon",
+					"At midnight",
+					"At sunset",
+					"At dawn"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Iftar and suhoor",
+			"targetWords": [
+				"breakfast (meal to break fast)",
+				"pre-dawn meal",
+				"iftar cannon",
+				"Ramadan lantern"
+			],
+			"lines": [
+				{
+					"arabic": "تعالى الفطار عندنا أول يوم",
+					"arabicTashkeel": "تَعَالَى الْفِطَار عَنْدِنَا أَوِّل يُوم",
+					"english": "Come and have iftar with us on the first day.",
+					"transliteration": "ta'aala il-fitaar 'andina awwil yoom",
+					"wordAlignments": [
+						{
+							"arabic": "تعالى",
+							"english": "come",
+							"transliteration": "ta'aala"
+						},
+						{
+							"arabic": "الفطار",
+							"english": "for iftar",
+							"transliteration": "il-fitaar"
+						},
+						{
+							"arabic": "عندنا",
+							"english": "at our place",
+							"transliteration": "'andina"
+						},
+						{
+							"arabic": "أول",
+							"english": "the first",
+							"transliteration": "awwil"
+						},
+						{
+							"arabic": "يوم",
+							"english": "day",
+							"transliteration": "yoom"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"breakfast (meal to break fast)"
+					]
+				},
+				{
+					"arabic": "شكرا والسحور؟ بتاكلوا إيه؟",
+					"arabicTashkeel": "شُكْرًا وِالسُّحُور؟ بِتَاكْلُوا إِيه؟",
+					"english": "Thank you! And suhoor? What do you eat?",
+					"transliteration": "shukran wis-suhoor? bitakluu eh?",
+					"wordAlignments": [
+						{
+							"arabic": "شكرا",
+							"english": "thank you",
+							"transliteration": "shukran"
+						},
+						{
+							"arabic": "والسحور؟",
+							"english": "and suhoor",
+							"transliteration": "wis-suhoor?"
+						},
+						{
+							"arabic": "بتاكلوا",
+							"english": "you eat",
+							"transliteration": "bitakluu"
+						},
+						{
+							"arabic": "إيه؟",
+							"english": "what",
+							"transliteration": "eh?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"pre-dawn meal"
+					]
+				},
+				{
+					"arabic": "فول وزبادي واسمع مدفع الإفطار في التلفزيون",
+					"arabicTashkeel": "فُول وِزَبَادِي وِاسْمَع مَدْفَع الْإِفْطَار فِي التِّلِفِزْيُون",
+					"english": "Fuul and yoghurt. And listen for the iftar cannon on TV!",
+					"transliteration": "fool w-zabaadi w-isma' madfa' il-iftaar fi it-tilifizyoon",
+					"wordAlignments": [
+						{
+							"arabic": "فول",
+							"english": "fuul",
+							"transliteration": "fool"
+						},
+						{
+							"arabic": "وزبادي",
+							"english": "and yoghurt",
+							"transliteration": "w-zabaadi"
+						},
+						{
+							"arabic": "واسمع",
+							"english": "and listen to",
+							"transliteration": "w-isma'"
+						},
+						{
+							"arabic": "مدفع",
+							"english": "the cannon of",
+							"transliteration": "madfa'"
+						},
+						{
+							"arabic": "الإفطار",
+							"english": "iftar",
+							"transliteration": "il-iftaar"
+						},
+						{
+							"arabic": "في",
+							"english": "on",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "التلفزيون",
+							"english": "TV",
+							"transliteration": "it-tilifizyoon"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"iftar cannon"
+					]
+				},
+				{
+					"arabic": "اشتريت فانوس رمضان للبلكونة",
+					"arabicTashkeel": "اِشْتَرِيت فَانُوس رَمَضَان لِلْبَلَكُونَة",
+					"english": "I bought a Ramadan lantern for the balcony.",
+					"transliteration": "ishtareet fanoos ramadaan lil-balakoona",
+					"wordAlignments": [
+						{
+							"arabic": "اشتريت",
+							"english": "I bought",
+							"transliteration": "ishtareet"
+						},
+						{
+							"arabic": "فانوس",
+							"english": "a lantern",
+							"transliteration": "fanoos"
+						},
+						{
+							"arabic": "رمضان",
+							"english": "Ramadan",
+							"transliteration": "ramadaan"
+						},
+						{
+							"arabic": "للبلكونة",
+							"english": "for the balcony",
+							"transliteration": "lil-balakoona"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Ramadan lantern"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What do they eat for suhoor?",
+				"options": [
+					"Kunafa",
+					"Molokhia",
+					"Fuul and yoghurt",
+					"Nothing"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Nights of Ramadan",
+			"targetWords": [
+				"Ramadan drummer (who wakes people for suhur)",
+				"kunafa (Ramadan dessert)",
+				"qataif (Ramadan dessert)",
+				"Tarawih prayer"
+			],
+			"lines": [
+				{
+					"arabic": "الساعة اتنين بالليل المسحراتي بيعدي في الشارع",
+					"arabicTashkeel": "السَّاعَة اِتْنِين بِاللِّيل الْمِسَحَّرَاتِي بِيْعَدِّي فِي الشَّارِع",
+					"english": "At two in the morning the mesaharati walks down the street.",
+					"transliteration": "is-saa'a itneen bil-leel il-misahharaati biy'addi fi ish-shaari'",
+					"wordAlignments": [
+						{
+							"arabic": "الساعة",
+							"english": "at",
+							"transliteration": "is-saa'a"
+						},
+						{
+							"arabic": "اتنين",
+							"english": "two",
+							"transliteration": "itneen"
+						},
+						{
+							"arabic": "بالليل",
+							"english": "at night",
+							"transliteration": "bil-leel"
+						},
+						{
+							"arabic": "المسحراتي",
+							"english": "the mesaharati",
+							"transliteration": "il-misahharaati"
+						},
+						{
+							"arabic": "بيعدي",
+							"english": "passes",
+							"transliteration": "biy'addi"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "الشارع",
+							"english": "the street",
+							"transliteration": "ish-shaari'"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Ramadan drummer (who wakes people for suhur)"
+					]
+				},
+				{
+					"arabic": "بالطبلة؟ حلو أوي والحلويات كنافة ولا قطايف؟",
+					"arabicTashkeel": "بِالطَّبْلَة؟ حِلْو أَوِي وِالْحَلَوِيَّات كُنَافَة وَلَّا قَطَايِف؟",
+					"english": "With his drum? Lovely! And dessert: kunafa or qatayef?",
+					"transliteration": "bit-tabla? hilw awi wil-halawiyyaat kunaafa walla 'ataayif?",
+					"wordAlignments": [
+						{
+							"arabic": "بالطبلة؟",
+							"english": "with the drum",
+							"transliteration": "bit-tabla?"
+						},
+						{
+							"arabic": "حلو",
+							"english": "lovely",
+							"transliteration": "hilw"
+						},
+						{
+							"arabic": "أوي",
+							"english": "very",
+							"transliteration": "awi"
+						},
+						{
+							"arabic": "والحلويات",
+							"english": "and the sweets",
+							"transliteration": "wil-halawiyyaat"
+						},
+						{
+							"arabic": "كنافة",
+							"english": "kunafa",
+							"transliteration": "kunaafa"
+						},
+						{
+							"arabic": "ولا",
+							"english": "or",
+							"transliteration": "walla"
+						},
+						{
+							"arabic": "قطايف؟",
+							"english": "qatayef",
+							"transliteration": "'ataayif?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"kunafa (Ramadan dessert)",
+						"qataif (Ramadan dessert)"
+					]
+				},
+				{
+					"arabic": "الاتنين بعد صلاة التراويح",
+					"arabicTashkeel": "الِاتْنِين بَعْد صَلَاة التَّرَاوِيح",
+					"english": "Both! After the Tarawih prayer.",
+					"transliteration": "il-itneen ba'd salaat it-taraaweeh",
+					"wordAlignments": [
+						{
+							"arabic": "الاتنين",
+							"english": "both",
+							"transliteration": "il-itneen"
+						},
+						{
+							"arabic": "بعد",
+							"english": "after",
+							"transliteration": "ba'd"
+						},
+						{
+							"arabic": "صلاة",
+							"english": "the prayer of",
+							"transliteration": "salaat"
+						},
+						{
+							"arabic": "التراويح",
+							"english": "Tarawih",
+							"transliteration": "it-taraaweeh"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Tarawih prayer"
+					]
+				},
+				{
+					"arabic": "صلاة التراويح فين؟",
+					"arabicTashkeel": "صَلَاة التَّرَاوِيح فِين؟",
+					"english": "Where is the Tarawih prayer?",
+					"transliteration": "salaat it-taraaweeh feen?",
+					"wordAlignments": [
+						{
+							"arabic": "صلاة",
+							"english": "the prayer of",
+							"transliteration": "salaat"
+						},
+						{
+							"arabic": "التراويح",
+							"english": "Tarawih",
+							"transliteration": "it-taraaweeh"
+						},
+						{
+							"arabic": "فين؟",
+							"english": "where",
+							"transliteration": "feen?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Tarawih prayer"
+					]
+				},
+				{
+					"arabic": "في الجامع اللي على الناصية",
+					"arabicTashkeel": "فِي الْجَامِع اللِّي عَلَى النَّاصْيَة",
+					"english": "At the mosque on the corner.",
+					"transliteration": "fi ig-gaami' illi 'ala in-nasya",
+					"wordAlignments": [
+						{
+							"arabic": "في",
+							"english": "at",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "الجامع",
+							"english": "the mosque",
+							"transliteration": "ig-gaami'"
+						},
+						{
+							"arabic": "اللي",
+							"english": "that's",
+							"transliteration": "illi"
+						},
+						{
+							"arabic": "على",
+							"english": "on",
+							"transliteration": "'ala"
+						},
+						{
+							"arabic": "الناصية",
+							"english": "the corner",
+							"transliteration": "in-nasya"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				}
+			],
+			"comprehension": {
+				"question": "What does the mesaharati do?",
+				"options": [
+					"Sells sweets",
+					"Walks the street at night with a drum",
+					"Leads the prayer",
+					"Fires the cannon"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The invitation",
+			"targetWords": [
+				"invitation (especially to a meal)",
+				"kunafa (Ramadan dessert)"
+			],
+			"lines": [
+				{
+					"arabic": "يبقى قبلت العزومة؟",
+					"arabicTashkeel": "يِبْقَى قَبِلْت الْعِزُومَة؟",
+					"english": "So, you accept the invitation?",
+					"transliteration": "yib'a 'abilt il-'izooma?",
+					"wordAlignments": [
+						{
+							"arabic": "يبقى",
+							"english": "so",
+							"transliteration": "yib'a"
+						},
+						{
+							"arabic": "قبلت",
+							"english": "you accepted",
+							"transliteration": "'abilt"
+						},
+						{
+							"arabic": "العزومة؟",
+							"english": "the invitation",
+							"transliteration": "il-'izooma?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"invitation (especially to a meal)"
+					]
+				},
+				{
+					"arabic": "طبعا قابل العزومة هجيب كنافة",
+					"arabicTashkeel": "طَبْعًا قَابِل الْعِزُومَة هَجِيب كُنَافَة",
+					"english": "Of course I accept! I'll bring kunafa.",
+					"transliteration": "tab'an 'aabil il-'izooma hageeb kunaafa",
+					"wordAlignments": [
+						{
+							"arabic": "طبعا",
+							"english": "of course",
+							"transliteration": "tab'an"
+						},
+						{
+							"arabic": "قابل",
+							"english": "I accept",
+							"transliteration": "'aabil"
+						},
+						{
+							"arabic": "العزومة",
+							"english": "the invitation",
+							"transliteration": "il-'izooma"
+						},
+						{
+							"arabic": "هجيب",
+							"english": "I'll bring",
+							"transliteration": "hageeb"
+						},
+						{
+							"arabic": "كنافة",
+							"english": "kunafa",
+							"transliteration": "kunaafa"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"invitation (especially to a meal)",
+						"kunafa (Ramadan dessert)"
+					]
+				},
+				{
+					"arabic": "تنور",
+					"arabicTashkeel": "تِنَوَّر",
+					"english": "You're always welcome.",
+					"transliteration": "tinawwar",
+					"wordAlignments": [
+						{
+							"arabic": "تنور",
+							"english": "you light up the place",
+							"transliteration": "tinawwar"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				}
+			]
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"the month of Ramadan"
+			],
+			"targetWords": [
+				"the month of Ramadan"
+			],
+			"prompt": {
+				"arabic": "رمضان إمتى؟",
+				"arabicTashkeel": "رَمَضَان إِمْتَى؟",
+				"english": "When is Ramadan?",
+				"transliteration": "ramadaan imta?",
+				"wordAlignments": [
+					{
+						"arabic": "رمضان",
+						"english": "Ramadan",
+						"transliteration": "ramadaan"
+					},
+					{
+						"arabic": "إمتى؟",
+						"english": "when",
+						"transliteration": "imta?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "شهر رمضان بيبدأ بكره",
+				"arabicTashkeel": "شَهْر رَمَضَان بِيِبْدَأ بُكْرَه",
+				"english": "Ramadan starts tomorrow.",
+				"transliteration": "shahr ramadaan biyibda' bukra",
+				"wordAlignments": [
+					{
+						"arabic": "شهر",
+						"english": "the month of",
+						"transliteration": "shahr"
+					},
+					{
+						"arabic": "رمضان",
+						"english": "Ramadan",
+						"transliteration": "ramadaan"
+					},
+					{
+						"arabic": "بيبدأ",
+						"english": "starts",
+						"transliteration": "biyibda'"
+					},
+					{
+						"arabic": "بكره",
+						"english": "tomorrow",
+						"transliteration": "bukra"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"fasting"
+			],
+			"targetWords": [
+				"fasting"
+			],
+			"prompt": {
+				"arabic": "إنت صايم؟",
+				"arabicTashkeel": "إِنْتَ صَايِم؟",
+				"english": "Are you fasting?",
+				"transliteration": "inta saayim?",
+				"wordAlignments": [
+					{
+						"arabic": "إنت",
+						"english": "are you",
+						"transliteration": "inta"
+					},
+					{
+						"arabic": "صايم؟",
+						"english": "fasting",
+						"transliteration": "saayim?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه الصيام سهل النهارده",
+				"arabicTashkeel": "أَيْوَه الصِّيَام سَهْل النَّهَارْدَه",
+				"english": "Yes, fasting is easy today.",
+				"transliteration": "aywa is-siyaam sahl innaharda",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "الصيام",
+						"english": "fasting",
+						"transliteration": "is-siyaam"
+					},
+					{
+						"arabic": "سهل",
+						"english": "easy",
+						"transliteration": "sahl"
+					},
+					{
+						"arabic": "النهارده",
+						"english": "today",
+						"transliteration": "innaharda"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"to break one's fast"
+			],
+			"targetWords": [
+				"to break one's fast"
+			],
+			"prompt": {
+				"arabic": "بتفطر إمتى؟",
+				"arabicTashkeel": "بِتِفْطَر إِمْتَى؟",
+				"english": "When do you break your fast?",
+				"transliteration": "bitiftar imta?",
+				"wordAlignments": [
+					{
+						"arabic": "بتفطر",
+						"english": "you break the fast",
+						"transliteration": "bitiftar"
+					},
+					{
+						"arabic": "إمتى؟",
+						"english": "when",
+						"transliteration": "imta?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بنفطر المغرب",
+				"arabicTashkeel": "بِنِفْطَر الْمَغْرِب",
+				"english": "We break our fast at sunset.",
+				"transliteration": "binfitar il-maghrib",
+				"wordAlignments": [
+					{
+						"arabic": "بنفطر",
+						"english": "we break the fast",
+						"transliteration": "binfitar"
+					},
+					{
+						"arabic": "المغرب",
+						"english": "at sunset",
+						"transliteration": "il-maghrib"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"breakfast (meal to break fast)"
+			],
+			"targetWords": [
+				"breakfast (meal to break fast)"
+			],
+			"prompt": {
+				"arabic": "إيه الفطار النهارده؟",
+				"arabicTashkeel": "إِيه الْفِطَار النَّهَارْدَه؟",
+				"english": "What's for iftar today?",
+				"transliteration": "eh il-fitaar innaharda?",
+				"wordAlignments": [
+					{
+						"arabic": "إيه",
+						"english": "what",
+						"transliteration": "eh"
+					},
+					{
+						"arabic": "الفطار",
+						"english": "iftar",
+						"transliteration": "il-fitaar"
+					},
+					{
+						"arabic": "النهارده؟",
+						"english": "today",
+						"transliteration": "innaharda?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "الفطار ملوخية",
+				"arabicTashkeel": "الْفِطَار مُلُوخِيَّة",
+				"english": "Iftar is molokhia.",
+				"transliteration": "il-fitaar molokhiyya",
+				"wordAlignments": [
+					{
+						"arabic": "الفطار",
+						"english": "iftar",
+						"transliteration": "il-fitaar"
+					},
+					{
+						"arabic": "ملوخية",
+						"english": "molokhia",
+						"transliteration": "molokhiyya"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"pre-dawn meal"
+			],
+			"targetWords": [
+				"pre-dawn meal"
+			],
+			"prompt": {
+				"arabic": "اتسحرت؟",
+				"arabicTashkeel": "اِتْسَحَّرْت؟",
+				"english": "Did you have suhoor?",
+				"transliteration": "itsahhart?",
+				"wordAlignments": [
+					{
+						"arabic": "اتسحرت؟",
+						"english": "you had suhoor",
+						"transliteration": "itsahhart?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه كلت السحور الساعة تلاتة",
+				"arabicTashkeel": "أَيْوَه كَلْت السُّحُور السَّاعَة تَلَاتَة",
+				"english": "Yes, I had suhoor at three.",
+				"transliteration": "aywa kalt is-suhoor is-saa'a talaata",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "كلت",
+						"english": "I ate",
+						"transliteration": "kalt"
+					},
+					{
+						"arabic": "السحور",
+						"english": "suhoor",
+						"transliteration": "is-suhoor"
+					},
+					{
+						"arabic": "الساعة",
+						"english": "at",
+						"transliteration": "is-saa'a"
+					},
+					{
+						"arabic": "تلاتة",
+						"english": "three",
+						"transliteration": "talaata"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"iftar cannon"
+			],
+			"targetWords": [
+				"iftar cannon"
+			],
+			"prompt": {
+				"arabic": "إيه الصوت ده؟",
+				"arabicTashkeel": "إِيه الصُّوت دَه؟",
+				"english": "What's that sound?",
+				"transliteration": "eh is-soot da?",
+				"wordAlignments": [
+					{
+						"arabic": "إيه",
+						"english": "what",
+						"transliteration": "eh"
+					},
+					{
+						"arabic": "الصوت",
+						"english": "the sound",
+						"transliteration": "is-soot"
+					},
+					{
+						"arabic": "ده؟",
+						"english": "this",
+						"transliteration": "da?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "مدفع الإفطار",
+				"arabicTashkeel": "مَدْفَع الْإِفْطَار",
+				"english": "The iftar cannon!",
+				"transliteration": "madfa' il-iftaar",
+				"wordAlignments": [
+					{
+						"arabic": "مدفع",
+						"english": "the cannon of",
+						"transliteration": "madfa'"
+					},
+					{
+						"arabic": "الإفطار",
+						"english": "iftar",
+						"transliteration": "il-iftaar"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Ramadan lantern"
+			],
+			"targetWords": [
+				"Ramadan lantern"
+			],
+			"prompt": {
+				"arabic": "اشتريت إيه للعيال؟",
+				"arabicTashkeel": "اِشْتَرِيت إِيه لِلْعِيَال؟",
+				"english": "What did you buy for the kids?",
+				"transliteration": "ishtareet eh lil-'iyaal?",
+				"wordAlignments": [
+					{
+						"arabic": "اشتريت",
+						"english": "you bought",
+						"transliteration": "ishtareet"
+					},
+					{
+						"arabic": "إيه",
+						"english": "what",
+						"transliteration": "eh"
+					},
+					{
+						"arabic": "للعيال؟",
+						"english": "for the kids",
+						"transliteration": "lil-'iyaal?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "فانوس رمضان",
+				"arabicTashkeel": "فَانُوس رَمَضَان",
+				"english": "A Ramadan lantern.",
+				"transliteration": "fanoos ramadaan",
+				"wordAlignments": [
+					{
+						"arabic": "فانوس",
+						"english": "a lantern",
+						"transliteration": "fanoos"
+					},
+					{
+						"arabic": "رمضان",
+						"english": "Ramadan",
+						"transliteration": "ramadaan"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Ramadan drummer (who wakes people for suhur)"
+			],
+			"targetWords": [
+				"Ramadan drummer (who wakes people for suhur)"
+			],
+			"prompt": {
+				"arabic": "مين بيطبل بره؟",
+				"arabicTashkeel": "مِين بِيْطَبَّل بَرَّه؟",
+				"english": "Who's drumming outside?",
+				"transliteration": "meen biytabbil barra?",
+				"wordAlignments": [
+					{
+						"arabic": "مين",
+						"english": "who",
+						"transliteration": "meen"
+					},
+					{
+						"arabic": "بيطبل",
+						"english": "drumming",
+						"transliteration": "biytabbil"
+					},
+					{
+						"arabic": "بره؟",
+						"english": "outside",
+						"transliteration": "barra?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "المسحراتي",
+				"arabicTashkeel": "الْمِسَحَّرَاتِي",
+				"english": "The mesaharati.",
+				"transliteration": "il-misahharaati",
+				"wordAlignments": [
+					{
+						"arabic": "المسحراتي",
+						"english": "the mesaharati",
+						"transliteration": "il-misahharaati"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"qataif (Ramadan dessert)"
+			],
+			"targetWords": [
+				"kunafa (Ramadan dessert)",
+				"qataif (Ramadan dessert)"
+			],
+			"prompt": {
+				"arabic": "كنافة ولا قطايف؟",
+				"arabicTashkeel": "كُنَافَة وَلَّا قَطَايِف؟",
+				"english": "Kunafa or qatayef?",
+				"transliteration": "kunaafa walla 'ataayif?",
+				"wordAlignments": [
+					{
+						"arabic": "كنافة",
+						"english": "kunafa",
+						"transliteration": "kunaafa"
+					},
+					{
+						"arabic": "ولا",
+						"english": "or",
+						"transliteration": "walla"
+					},
+					{
+						"arabic": "قطايف؟",
+						"english": "qatayef",
+						"transliteration": "'ataayif?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "قطايف لو سمحتي",
+				"arabicTashkeel": "قَطَايِف لَوْ سَمَحْتِي",
+				"english": "Qatayef, please.",
+				"transliteration": "'ataayif law samahti",
+				"wordAlignments": [
+					{
+						"arabic": "قطايف",
+						"english": "qatayef",
+						"transliteration": "'ataayif"
+					},
+					{
+						"arabic": "لو",
+						"english": "if",
+						"transliteration": "law"
+					},
+					{
+						"arabic": "سمحتي",
+						"english": "you allow",
+						"transliteration": "samahti"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Tarawih prayer"
+			],
+			"targetWords": [
+				"Tarawih prayer"
+			],
+			"prompt": {
+				"arabic": "رايح فين بعد الفطار؟",
+				"arabicTashkeel": "رَايِح فِين بَعْد الْفِطَار؟",
+				"english": "Where are you going after iftar?",
+				"transliteration": "raayih feen ba'd il-fitaar?",
+				"wordAlignments": [
+					{
+						"arabic": "رايح",
+						"english": "going",
+						"transliteration": "raayih"
+					},
+					{
+						"arabic": "فين",
+						"english": "where",
+						"transliteration": "feen"
+					},
+					{
+						"arabic": "بعد",
+						"english": "after",
+						"transliteration": "ba'd"
+					},
+					{
+						"arabic": "الفطار؟",
+						"english": "iftar",
+						"transliteration": "il-fitaar?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "صلاة التراويح",
+				"arabicTashkeel": "صَلَاة التَّرَاوِيح",
+				"english": "To the Tarawih prayer.",
+				"transliteration": "salaat it-taraaweeh",
+				"wordAlignments": [
+					{
+						"arabic": "صلاة",
+						"english": "the prayer of",
+						"transliteration": "salaat"
+					},
+					{
+						"arabic": "التراويح",
+						"english": "Tarawih",
+						"transliteration": "it-taraaweeh"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "It's the first week of Ramadan. Your neighbor, Hagga Nabila, knocks on your door to invite you to iftar with her family.",
+		"studentRole": "a neighbor living in Sayeda Zeinab",
+		"otherRole": "Hagga Nabila, a generous neighbor",
+		"goalEnglish": "Accept the invitation and learn about Ramadan traditions.",
+		"missions": [
+			"Accept the invitation and ask what to bring",
+			"Ask about a Ramadan tradition (the lantern, the mesaharati, the desserts...)"
+		],
+		"targetWords": [
+			"invitation (especially to a meal)",
+			"breakfast (meal to break fast)",
+			"Ramadan lantern",
+			"kunafa (Ramadan dessert)",
+			"the month of Ramadan"
+		]
+	}
+}

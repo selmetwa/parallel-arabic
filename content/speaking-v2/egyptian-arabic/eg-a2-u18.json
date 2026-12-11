@@ -1,0 +1,915 @@
+{
+	"roles": {
+		"a": "Rania (a friend)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Two phones",
+			"targetWords": [
+				"more than",
+				"less than",
+				"better / preferred",
+				"better / best"
+			],
+			"lines": [
+				{
+					"arabic": "الموبايل ده بأكتر من ده",
+					"arabicTashkeel": "الْمُوبَايِل دَه بِأَكْتَر مِن دَه",
+					"english": "This phone costs more than that one.",
+					"transliteration": "il-mobayl da bi-aktar min da",
+					"wordAlignments": [
+						{
+							"arabic": "الموبايل",
+							"english": "the phone",
+							"transliteration": "il-mobayl"
+						},
+						{
+							"arabic": "ده",
+							"english": "this",
+							"transliteration": "da"
+						},
+						{
+							"arabic": "بأكتر",
+							"english": "costs more",
+							"transliteration": "bi-aktar"
+						},
+						{
+							"arabic": "من",
+							"english": "than",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "ده",
+							"english": "that",
+							"transliteration": "da"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"more than"
+					]
+				},
+				{
+					"arabic": "والبطارية أقل من التاني",
+					"arabicTashkeel": "وِالْبَطَّارِيَّة أَقَلّ مِن التَّانِي",
+					"english": "And its battery is less than the other one.",
+					"transliteration": "wil-battariyya a'all min it-taani",
+					"wordAlignments": [
+						{
+							"arabic": "والبطارية",
+							"english": "and the battery",
+							"transliteration": "wil-battariyya"
+						},
+						{
+							"arabic": "أقل",
+							"english": "less",
+							"transliteration": "a'all"
+						},
+						{
+							"arabic": "من",
+							"english": "than",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "التاني",
+							"english": "the other",
+							"transliteration": "it-taani"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"less than"
+					]
+				},
+				{
+					"arabic": "يبقى أنهي أفضل؟",
+					"arabicTashkeel": "يِبْقَى أَنْهِي أَفْضَل؟",
+					"english": "So which one is better?",
+					"transliteration": "yib'a anhi afdal?",
+					"wordAlignments": [
+						{
+							"arabic": "يبقى",
+							"english": "so",
+							"transliteration": "yib'a"
+						},
+						{
+							"arabic": "أنهي",
+							"english": "which",
+							"transliteration": "anhi"
+						},
+						{
+							"arabic": "أفضل؟",
+							"english": "better",
+							"transliteration": "afdal?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"better / preferred"
+					]
+				},
+				{
+					"arabic": "الأولاني أحسن",
+					"arabicTashkeel": "الْأَوِّلَانِي أَحْسَن",
+					"english": "The first one is the best.",
+					"transliteration": "il-awwalaani ahsan",
+					"wordAlignments": [
+						{
+							"arabic": "الأولاني",
+							"english": "the first",
+							"transliteration": "il-awwalaani"
+						},
+						{
+							"arabic": "أحسن",
+							"english": "best",
+							"transliteration": "ahsan"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"better / best"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Which phone costs more?",
+				"options": [
+					"The first one",
+					"The second one",
+					"They're the same",
+					"Neither"
+				],
+				"correctIndex": 0
+			}
+		},
+		{
+			"title": "Pros and cons",
+			"targetWords": [
+				"worse / worst",
+				"more expensive",
+				"cheaper",
+				"taller / longer"
+			],
+			"lines": [
+				{
+					"arabic": "كاميرة التاني أسوأ",
+					"arabicTashkeel": "كَامِيرَة التَّانِي أَسْوَأ",
+					"english": "The second one's camera is worse.",
+					"transliteration": "kamera it-taani aswa'",
+					"wordAlignments": [
+						{
+							"arabic": "كاميرة",
+							"english": "the camera of",
+							"transliteration": "kamera"
+						},
+						{
+							"arabic": "التاني",
+							"english": "the second",
+							"transliteration": "it-taani"
+						},
+						{
+							"arabic": "أسوأ",
+							"english": "worse",
+							"transliteration": "aswa'"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"worse / worst"
+					]
+				},
+				{
+					"arabic": "بس الأولاني أغلى",
+					"arabicTashkeel": "بَسّ الْأَوِّلَانِي أَغْلَى",
+					"english": "But the first one is more expensive.",
+					"transliteration": "bass il-awwalaani aghla",
+					"wordAlignments": [
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "الأولاني",
+							"english": "the first",
+							"transliteration": "il-awwalaani"
+						},
+						{
+							"arabic": "أغلى",
+							"english": "more expensive",
+							"transliteration": "aghla"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"more expensive"
+					]
+				},
+				{
+					"arabic": "التاني أرخص",
+					"arabicTashkeel": "التَّانِي أَرْخَص",
+					"english": "The second one is cheaper.",
+					"transliteration": "it-taani arkhas",
+					"wordAlignments": [
+						{
+							"arabic": "التاني",
+							"english": "the second",
+							"transliteration": "it-taani"
+						},
+						{
+							"arabic": "أرخص",
+							"english": "cheaper",
+							"transliteration": "arkhas"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"cheaper"
+					]
+				},
+				{
+					"arabic": "والبطارية بتاعته أطول",
+					"arabicTashkeel": "وِالْبَطَّارِيَّة بِتَاعْتُه أَطْوَل",
+					"english": "And its battery lasts longer.",
+					"transliteration": "wil-battariyya bitaa'tu atwal",
+					"wordAlignments": [
+						{
+							"arabic": "والبطارية",
+							"english": "and the battery",
+							"transliteration": "wil-battariyya"
+						},
+						{
+							"arabic": "بتاعته",
+							"english": "its",
+							"transliteration": "bitaa'tu"
+						},
+						{
+							"arabic": "أطول",
+							"english": "longer",
+							"transliteration": "atwal"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"taller / longer"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What's good about the second phone?",
+				"options": [
+					"Better camera",
+					"It's cheaper",
+					"It's more beautiful",
+					"It's bigger"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Choosing",
+			"targetWords": [
+				"shorter",
+				"more beautiful",
+				"I prefer",
+				"I choose"
+			],
+			"lines": [
+				{
+					"arabic": "بس الكابل أقصر",
+					"arabicTashkeel": "بَسّ الْكَابْل أَقْصَر",
+					"english": "The cable is shorter, though.",
+					"transliteration": "bass il-kabl a'sar",
+					"wordAlignments": [
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "الكابل",
+							"english": "the cable",
+							"transliteration": "il-kabl"
+						},
+						{
+							"arabic": "أقصر",
+							"english": "shorter",
+							"transliteration": "a'sar"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"shorter"
+					]
+				},
+				{
+					"arabic": "أيوه بس اللون أجمل",
+					"arabicTashkeel": "أَيْوَه بَسّ اللُّون أَجْمَل",
+					"english": "Yes, but the colour is more beautiful.",
+					"transliteration": "aywa bass il-loon agmal",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "اللون",
+							"english": "the colour",
+							"transliteration": "il-loon"
+						},
+						{
+							"arabic": "أجمل",
+							"english": "more beautiful",
+							"transliteration": "agmal"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"more beautiful"
+					]
+				},
+				{
+					"arabic": "بتفضل أنهي؟",
+					"arabicTashkeel": "بِتْفَضَّل أَنْهِي؟",
+					"english": "Which do you prefer?",
+					"transliteration": "bitfaddal anhi?",
+					"wordAlignments": [
+						{
+							"arabic": "بتفضل",
+							"english": "you prefer",
+							"transliteration": "bitfaddal"
+						},
+						{
+							"arabic": "أنهي؟",
+							"english": "which",
+							"transliteration": "anhi?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "بفضل الأولاني أختار ده",
+					"arabicTashkeel": "بَفَضَّل الْأَوِّلَانِي أَخْتَار دَه",
+					"english": "I prefer the first one. I'm choosing this one.",
+					"transliteration": "bafaddal il-awwalaani akhtaar da",
+					"wordAlignments": [
+						{
+							"arabic": "بفضل",
+							"english": "I prefer",
+							"transliteration": "bafaddal"
+						},
+						{
+							"arabic": "الأولاني",
+							"english": "the first",
+							"transliteration": "il-awwalaani"
+						},
+						{
+							"arabic": "أختار",
+							"english": "I choose",
+							"transliteration": "akhtaar"
+						},
+						{
+							"arabic": "ده",
+							"english": "this",
+							"transliteration": "da"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I prefer",
+						"I choose"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Which phone does the learner choose?",
+				"options": [
+					"The first one",
+					"The second one",
+					"Neither",
+					"Both"
+				],
+				"correctIndex": 0
+			}
+		},
+		{
+			"title": "Colours",
+			"targetWords": [
+				"What's your opinion about...?",
+				"this is nicer"
+			],
+			"lines": [
+				{
+					"arabic": "إيه رأيك في الأزرق؟",
+					"arabicTashkeel": "إِيه رَأْيَك فِي الْأَزْرَق؟",
+					"english": "What do you think of the blue one?",
+					"transliteration": "eh ra'yak fi il-azra'?",
+					"wordAlignments": [
+						{
+							"arabic": "إيه",
+							"english": "what",
+							"transliteration": "eh"
+						},
+						{
+							"arabic": "رأيك",
+							"english": "your opinion",
+							"transliteration": "ra'yak"
+						},
+						{
+							"arabic": "في",
+							"english": "about",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "الأزرق؟",
+							"english": "the blue",
+							"transliteration": "il-azra'?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"What's your opinion about...?"
+					]
+				},
+				{
+					"arabic": "ده أحلى",
+					"arabicTashkeel": "دَه أَحْلَى",
+					"english": "This one is nicer!",
+					"transliteration": "da ahla",
+					"wordAlignments": [
+						{
+							"arabic": "ده",
+							"english": "this",
+							"transliteration": "da"
+						},
+						{
+							"arabic": "أحلى",
+							"english": "nicer",
+							"transliteration": "ahla"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"this is nicer"
+					]
+				},
+				{
+					"arabic": "خلاص خد الأزرق",
+					"arabicTashkeel": "خَلَاص خُد الْأَزْرَق",
+					"english": "Then take the blue one.",
+					"transliteration": "khalaas khud il-azra'",
+					"wordAlignments": [
+						{
+							"arabic": "خلاص",
+							"english": "then",
+							"transliteration": "khalaas"
+						},
+						{
+							"arabic": "خد",
+							"english": "take",
+							"transliteration": "khud"
+						},
+						{
+							"arabic": "الأزرق",
+							"english": "the blue",
+							"transliteration": "il-azra'"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				}
+			]
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"better / best"
+			],
+			"targetWords": [
+				"better / best"
+			],
+			"prompt": {
+				"arabic": "أنهي أحسن؟",
+				"arabicTashkeel": "أَنْهِي أَحْسَن؟",
+				"english": "Which is better?",
+				"transliteration": "anhi ahsan?",
+				"wordAlignments": [
+					{
+						"arabic": "أنهي",
+						"english": "which",
+						"transliteration": "anhi"
+					},
+					{
+						"arabic": "أحسن؟",
+						"english": "better",
+						"transliteration": "ahsan?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ده أحسن",
+				"arabicTashkeel": "دَه أَحْسَن",
+				"english": "This one is better.",
+				"transliteration": "da ahsan",
+				"wordAlignments": [
+					{
+						"arabic": "ده",
+						"english": "this",
+						"transliteration": "da"
+					},
+					{
+						"arabic": "أحسن",
+						"english": "better",
+						"transliteration": "ahsan"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"less than"
+			],
+			"targetWords": [
+				"more than",
+				"less than"
+			],
+			"prompt": {
+				"arabic": "بأكتر من مية؟",
+				"arabicTashkeel": "بِأَكْتَر مِن مِيَّة؟",
+				"english": "Is it more than a hundred?",
+				"transliteration": "bi-aktar min meyya?",
+				"wordAlignments": [
+					{
+						"arabic": "بأكتر",
+						"english": "for more",
+						"transliteration": "bi-aktar"
+					},
+					{
+						"arabic": "من",
+						"english": "than",
+						"transliteration": "min"
+					},
+					{
+						"arabic": "مية؟",
+						"english": "a hundred",
+						"transliteration": "meyya?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ أقل من مية",
+				"arabicTashkeel": "لَأ أَقَلّ مِن مِيَّة",
+				"english": "No, less than a hundred.",
+				"transliteration": "la' a'all min meyya",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "أقل",
+						"english": "less",
+						"transliteration": "a'all"
+					},
+					{
+						"arabic": "من",
+						"english": "than",
+						"transliteration": "min"
+					},
+					{
+						"arabic": "مية",
+						"english": "a hundred",
+						"transliteration": "meyya"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"cheaper"
+			],
+			"targetWords": [
+				"cheaper"
+			],
+			"prompt": {
+				"arabic": "ده غالي",
+				"arabicTashkeel": "دَه غَالِي",
+				"english": "This one is expensive.",
+				"transliteration": "da ghaali",
+				"wordAlignments": [
+					{
+						"arabic": "ده",
+						"english": "this",
+						"transliteration": "da"
+					},
+					{
+						"arabic": "غالي",
+						"english": "expensive",
+						"transliteration": "ghaali"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ده أرخص",
+				"arabicTashkeel": "دَه أَرْخَص",
+				"english": "That one is cheaper.",
+				"transliteration": "da arkhas",
+				"wordAlignments": [
+					{
+						"arabic": "ده",
+						"english": "that",
+						"transliteration": "da"
+					},
+					{
+						"arabic": "أرخص",
+						"english": "cheaper",
+						"transliteration": "arkhas"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"more expensive"
+			],
+			"targetWords": [
+				"more expensive"
+			],
+			"prompt": {
+				"arabic": "أنهي أغلى؟",
+				"arabicTashkeel": "أَنْهِي أَغْلَى؟",
+				"english": "Which one is more expensive?",
+				"transliteration": "anhi aghla?",
+				"wordAlignments": [
+					{
+						"arabic": "أنهي",
+						"english": "which",
+						"transliteration": "anhi"
+					},
+					{
+						"arabic": "أغلى؟",
+						"english": "more expensive",
+						"transliteration": "aghla?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "الإسود أغلى",
+				"arabicTashkeel": "الْإِسْوِد أَغْلَى",
+				"english": "The black one is more expensive.",
+				"transliteration": "il-iswid aghla",
+				"wordAlignments": [
+					{
+						"arabic": "الإسود",
+						"english": "the black",
+						"transliteration": "il-iswid"
+					},
+					{
+						"arabic": "أغلى",
+						"english": "more expensive",
+						"transliteration": "aghla"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"shorter"
+			],
+			"targetWords": [
+				"taller / longer",
+				"shorter"
+			],
+			"prompt": {
+				"arabic": "أخوك أطول منك؟",
+				"arabicTashkeel": "أَخُوك أَطْوَل مِنَّك؟",
+				"english": "Is your brother taller than you?",
+				"transliteration": "akhook atwal minnak?",
+				"wordAlignments": [
+					{
+						"arabic": "أخوك",
+						"english": "your brother",
+						"transliteration": "akhook"
+					},
+					{
+						"arabic": "أطول",
+						"english": "taller",
+						"transliteration": "atwal"
+					},
+					{
+						"arabic": "منك؟",
+						"english": "than you",
+						"transliteration": "minnak?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ هو أقصر",
+				"arabicTashkeel": "لَأ هُوَّ أَقْصَر",
+				"english": "No, he's shorter.",
+				"transliteration": "la' huwwa a'sar",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "هو",
+						"english": "he",
+						"transliteration": "huwwa"
+					},
+					{
+						"arabic": "أقصر",
+						"english": "shorter",
+						"transliteration": "a'sar"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I prefer"
+			],
+			"targetWords": [
+				"I prefer"
+			],
+			"prompt": {
+				"arabic": "شاي ولا قهوة؟",
+				"arabicTashkeel": "شَاي وَلَّا قَهْوَة؟",
+				"english": "Tea or coffee?",
+				"transliteration": "shaay walla 'ahwa?",
+				"wordAlignments": [
+					{
+						"arabic": "شاي",
+						"english": "tea",
+						"transliteration": "shaay"
+					},
+					{
+						"arabic": "ولا",
+						"english": "or",
+						"transliteration": "walla"
+					},
+					{
+						"arabic": "قهوة؟",
+						"english": "coffee",
+						"transliteration": "'ahwa?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بفضل الشاي",
+				"arabicTashkeel": "بَفَضَّل الشَّاي",
+				"english": "I prefer tea.",
+				"transliteration": "bafaddal ish-shaay",
+				"wordAlignments": [
+					{
+						"arabic": "بفضل",
+						"english": "I prefer",
+						"transliteration": "bafaddal"
+					},
+					{
+						"arabic": "الشاي",
+						"english": "tea",
+						"transliteration": "ish-shaay"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"this is nicer"
+			],
+			"targetWords": [
+				"What's your opinion about...?",
+				"this is nicer"
+			],
+			"prompt": {
+				"arabic": "إيه رأيك في الفيلم؟",
+				"arabicTashkeel": "إِيه رَأْيَك فِي الْفِيلْم؟",
+				"english": "What did you think of the film?",
+				"transliteration": "eh ra'yak fi il-film?",
+				"wordAlignments": [
+					{
+						"arabic": "إيه",
+						"english": "what",
+						"transliteration": "eh"
+					},
+					{
+						"arabic": "رأيك",
+						"english": "your opinion",
+						"transliteration": "ra'yak"
+					},
+					{
+						"arabic": "في",
+						"english": "about",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "الفيلم؟",
+						"english": "the film",
+						"transliteration": "il-film?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "الأولاني أحلى",
+				"arabicTashkeel": "الْأَوِّلَانِي أَحْلَى",
+				"english": "The first one was nicer.",
+				"transliteration": "il-awwalaani ahla",
+				"wordAlignments": [
+					{
+						"arabic": "الأولاني",
+						"english": "the first",
+						"transliteration": "il-awwalaani"
+					},
+					{
+						"arabic": "أحلى",
+						"english": "nicer",
+						"transliteration": "ahla"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I choose"
+			],
+			"targetWords": [
+				"I choose"
+			],
+			"prompt": {
+				"arabic": "تختار أنهي؟",
+				"arabicTashkeel": "تِخْتَار أَنْهِي؟",
+				"english": "Which one will you choose?",
+				"transliteration": "tikhtaar anhi?",
+				"wordAlignments": [
+					{
+						"arabic": "تختار",
+						"english": "you choose",
+						"transliteration": "tikhtaar"
+					},
+					{
+						"arabic": "أنهي؟",
+						"english": "which",
+						"transliteration": "anhi?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أختار الأحمر",
+				"arabicTashkeel": "أَخْتَار الْأَحْمَر",
+				"english": "I'll choose the red one.",
+				"transliteration": "akhtaar il-ahmar",
+				"wordAlignments": [
+					{
+						"arabic": "أختار",
+						"english": "I choose",
+						"transliteration": "akhtaar"
+					},
+					{
+						"arabic": "الأحمر",
+						"english": "the red",
+						"transliteration": "il-ahmar"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're in a phone shop on Abbas el-Akkad Street with your friend Rania, trying to choose between two phones.",
+		"studentRole": "a shopper",
+		"otherRole": "Rania, a friend with strong opinions",
+		"goalEnglish": "Compare the phones and pick one.",
+		"missions": [
+			"Compare two phones (cheaper, better, more expensive...)",
+			"Say which one you prefer or choose"
+		],
+		"targetWords": [
+			"better / best",
+			"cheaper",
+			"more expensive",
+			"I prefer",
+			"What's your opinion about...?"
+		]
+	}
+}

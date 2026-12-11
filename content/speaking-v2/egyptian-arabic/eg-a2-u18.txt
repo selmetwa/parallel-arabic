@@ -1,0 +1,99 @@
+# eg-a2-u18 Preferences (A2)
+@roles a=Rania (a friend) ; b=You ; learner=b
+
+@conversation Two phones
+a: This phone costs more than that one. = more than
+الْمُوبَايِل / il-mobayl / the phone | دَه / da / this | بِأَكْتَر / bi-aktar / costs more | مِن / min / than | دَه / da / that
+b: And its battery is less than the other one. = less than
+وِالْبَطَّارِيَّة / wil-battariyya / and the battery | أَقَلّ / a'all / less | مِن / min / than | التَّانِي / it-taani / the other
+a: So which one is better? = better / preferred
+يِبْقَى / yib'a / so | أَنْهِي / anhi / which | أَفْضَل؟ / afdal? / better
+b: The first one is the best. = better / best
+الْأَوِّلَانِي / il-awwalaani / the first | أَحْسَن / ahsan / best
+?: Which phone costs more? | *The first one | The second one | They're the same | Neither
+
+@conversation Pros and cons
+a: The second one's camera is worse. = worse / worst
+كَامِيرَة / kamera / the camera of | التَّانِي / it-taani / the second | أَسْوَأ / aswa' / worse
+b: But the first one is more expensive. = more expensive
+بَسّ / bass / but | الْأَوِّلَانِي / il-awwalaani / the first | أَغْلَى / aghla / more expensive
+a: The second one is cheaper. = cheaper
+التَّانِي / it-taani / the second | أَرْخَص / arkhas / cheaper
+b: And its battery lasts longer. = taller / longer
+وِالْبَطَّارِيَّة / wil-battariyya / and the battery | بِتَاعْتُه / bitaa'tu / its | أَطْوَل / atwal / longer
+?: What's good about the second phone? | Better camera | *It's cheaper | It's more beautiful | It's bigger
+
+@conversation Choosing
+a: The cable is shorter, though. = shorter
+بَسّ / bass / but | الْكَابْل / il-kabl / the cable | أَقْصَر / a'sar / shorter
+b: Yes, but the colour is more beautiful. = more beautiful
+أَيْوَه / aywa / yes | بَسّ / bass / but | اللُّون / il-loon / the colour | أَجْمَل / agmal / more beautiful
+a: Which do you prefer? =
+بِتْفَضَّل / bitfaddal / you prefer | أَنْهِي؟ / anhi? / which
+b: I prefer the first one. I'm choosing this one. = I prefer; I choose
+بَفَضَّل / bafaddal / I prefer | الْأَوِّلَانِي / il-awwalaani / the first | أَخْتَار / akhtaar / I choose | دَه / da / this
+?: Which phone does the learner choose? | *The first one | The second one | Neither | Both
+
+@conversation Colours
+a: What do you think of the blue one? = What's your opinion about...?
+إِيه / eh / what | رَأْيَك / ra'yak / your opinion | فِي / fi / about | الْأَزْرَق؟ / il-azra'? / the blue
+b: This one is nicer! = this is nicer
+دَه / da / this | أَحْلَى / ahla / nicer
+a: Then take the blue one. =
+خَلَاص / khalaas / then | خُد / khud / take | الْأَزْرَق / il-azra' / the blue
+
+@exchange
+>: Which is better? = better / best
+أَنْهِي / anhi / which | أَحْسَن؟ / ahsan? / better
+<: This one is better. = better / best
+دَه / da / this | أَحْسَن / ahsan / better
+
+@exchange
+>: Is it more than a hundred? = more than
+بِأَكْتَر / bi-aktar / for more | مِن / min / than | مِيَّة؟ / meyya? / a hundred
+<: No, less than a hundred. = less than
+لَأ / la' / no | أَقَلّ / a'all / less | مِن / min / than | مِيَّة / meyya / a hundred
+
+@exchange
+>: This one is expensive. =
+دَه / da / this | غَالِي / ghaali / expensive
+<: That one is cheaper. = cheaper
+دَه / da / that | أَرْخَص / arkhas / cheaper
+
+@exchange
+>: Which one is more expensive? = more expensive
+أَنْهِي / anhi / which | أَغْلَى؟ / aghla? / more expensive
+<: The black one is more expensive. = more expensive
+الْإِسْوِد / il-iswid / the black | أَغْلَى / aghla / more expensive
+
+@exchange
+>: Is your brother taller than you? = taller / longer
+أَخُوك / akhook / your brother | أَطْوَل / atwal / taller | مِنَّك؟ / minnak? / than you
+<: No, he's shorter. = shorter
+لَأ / la' / no | هُوَّ / huwwa / he | أَقْصَر / a'sar / shorter
+
+@exchange
+>: Tea or coffee? =
+شَاي / shaay / tea | وَلَّا / walla / or | قَهْوَة؟ / 'ahwa? / coffee
+<: I prefer tea. = I prefer
+بَفَضَّل / bafaddal / I prefer | الشَّاي / ish-shaay / tea
+
+@exchange
+>: What did you think of the film? = What's your opinion about...?
+إِيه / eh / what | رَأْيَك / ra'yak / your opinion | فِي / fi / about | الْفِيلْم؟ / il-film? / the film
+<: The first one was nicer. = this is nicer
+الْأَوِّلَانِي / il-awwalaani / the first | أَحْلَى / ahla / nicer
+
+@exchange
+>: Which one will you choose? =
+تِخْتَار / tikhtaar / you choose | أَنْهِي؟ / anhi? / which
+<: I'll choose the red one. = I choose
+أَخْتَار / akhtaar / I choose | الْأَحْمَر / il-ahmar / the red
+
+@roleplay
+situation: You're in a phone shop on Abbas el-Akkad Street with your friend Rania, trying to choose between two phones.
+studentRole: a shopper
+otherRole: Rania, a friend with strong opinions
+goalEnglish: Compare the phones and pick one.
+missions: Compare two phones (cheaper, better, more expensive...) ; Say which one you prefer or choose
+targetWords: better / best ; cheaper ; more expensive ; I prefer ; What's your opinion about...?

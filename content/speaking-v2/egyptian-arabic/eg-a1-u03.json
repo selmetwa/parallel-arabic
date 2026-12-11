@@ -1,0 +1,911 @@
+{
+	"roles": {
+		"a": "Mona (a classmate)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Who's who?",
+			"targetWords": [
+				"I/me",
+				"you (masculine singular)",
+				"you (feminine singular)",
+				"he/him"
+			],
+			"lines": [
+				{
+					"arabic": "أنا منى وانت؟",
+					"arabicTashkeel": "أَنَا مُنَى وِانْتَ؟",
+					"english": "I'm Mona. And you?",
+					"transliteration": "ana mona w-inta?",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "منى",
+							"english": "Mona",
+							"transliteration": "mona"
+						},
+						{
+							"arabic": "وانت؟",
+							"english": "and you (m)",
+							"transliteration": "w-inta?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I/me",
+						"you (masculine singular)"
+					]
+				},
+				{
+					"arabic": "أنا سام وانتي من هنا؟",
+					"arabicTashkeel": "أَنَا سَام وِانْتِي مِن هِنَا؟",
+					"english": "I'm Sam. And you, are you from here?",
+					"transliteration": "ana saam w-inti min hina?",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "سام",
+							"english": "Sam",
+							"transliteration": "saam"
+						},
+						{
+							"arabic": "وانتي",
+							"english": "and you (f)",
+							"transliteration": "w-inti"
+						},
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "هنا؟",
+							"english": "here",
+							"transliteration": "hina?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I/me",
+						"you (feminine singular)"
+					]
+				},
+				{
+					"arabic": "أيوه وهو مين؟",
+					"arabicTashkeel": "أَيْوَه وِهُوَّ مِين؟",
+					"english": "Yes. And who is he?",
+					"transliteration": "aywa w-huwwa meen?",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "وهو",
+							"english": "and he",
+							"transliteration": "w-huwwa"
+						},
+						{
+							"arabic": "مين؟",
+							"english": "who",
+							"transliteration": "meen?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"he/him"
+					]
+				},
+				{
+					"arabic": "هو كريم صاحبي",
+					"arabicTashkeel": "هُوَّ كَرِيم صَاحْبِي",
+					"english": "He's Karim, my friend.",
+					"transliteration": "huwwa kareem sahbi",
+					"wordAlignments": [
+						{
+							"arabic": "هو",
+							"english": "he",
+							"transliteration": "huwwa"
+						},
+						{
+							"arabic": "كريم",
+							"english": "Karim",
+							"transliteration": "kareem"
+						},
+						{
+							"arabic": "صاحبي",
+							"english": "my friend",
+							"transliteration": "sahbi"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"he/him"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Who is Karim?",
+				"options": [
+					"Mona's brother",
+					"Sam's friend",
+					"The teacher",
+					"Mona's father"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "She, we and they",
+			"targetWords": [
+				"My name is",
+				"she/her",
+				"we/us",
+				"they/them"
+			],
+			"lines": [
+				{
+					"arabic": "أهلا أنا اسمي منى",
+					"arabicTashkeel": "أَهْلًا أَنَا اِسْمِي مُنَى",
+					"english": "Hi, my name is Mona.",
+					"transliteration": "ahlan ana ismi mona",
+					"wordAlignments": [
+						{
+							"arabic": "أهلا",
+							"english": "hello",
+							"transliteration": "ahlan"
+						},
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "اسمي",
+							"english": "my name",
+							"transliteration": "ismi"
+						},
+						{
+							"arabic": "منى",
+							"english": "Mona",
+							"transliteration": "mona"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"My name is"
+					]
+				},
+				{
+					"arabic": "أنا اسمي سام هي مين؟",
+					"arabicTashkeel": "أَنَا اِسْمِي سَام هِيَّ مِين؟",
+					"english": "My name is Sam. Who is she?",
+					"transliteration": "ana ismi saam hiyya meen?",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "اسمي",
+							"english": "my name",
+							"transliteration": "ismi"
+						},
+						{
+							"arabic": "سام",
+							"english": "Sam",
+							"transliteration": "saam"
+						},
+						{
+							"arabic": "هي",
+							"english": "she",
+							"transliteration": "hiyya"
+						},
+						{
+							"arabic": "مين؟",
+							"english": "who",
+							"transliteration": "meen?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"My name is",
+						"she/her"
+					]
+				},
+				{
+					"arabic": "هي نور واحنا جيران",
+					"arabicTashkeel": "هِيَّ نُور وِاحْنَا جِيرَان",
+					"english": "She's Nour, and we are neighbors.",
+					"transliteration": "hiyya noor w-ihna giraan",
+					"wordAlignments": [
+						{
+							"arabic": "هي",
+							"english": "she",
+							"transliteration": "hiyya"
+						},
+						{
+							"arabic": "نور",
+							"english": "Nour",
+							"transliteration": "noor"
+						},
+						{
+							"arabic": "واحنا",
+							"english": "and we",
+							"transliteration": "w-ihna"
+						},
+						{
+							"arabic": "جيران",
+							"english": "neighbors",
+							"transliteration": "giraan"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"she/her",
+						"we/us"
+					]
+				},
+				{
+					"arabic": "وهم مين؟",
+					"arabicTashkeel": "وِهُمَّ مِين؟",
+					"english": "And who are they?",
+					"transliteration": "w-humma meen?",
+					"wordAlignments": [
+						{
+							"arabic": "وهم",
+							"english": "and they",
+							"transliteration": "w-humma"
+						},
+						{
+							"arabic": "مين؟",
+							"english": "who",
+							"transliteration": "meen?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"they/them"
+					]
+				},
+				{
+					"arabic": "هم إخواتي",
+					"arabicTashkeel": "هُمَّ إِخْوَاتِي",
+					"english": "They're my brothers.",
+					"transliteration": "humma ikhwaati",
+					"wordAlignments": [
+						{
+							"arabic": "هم",
+							"english": "they",
+							"transliteration": "humma"
+						},
+						{
+							"arabic": "إخواتي",
+							"english": "my brothers",
+							"transliteration": "ikhwaati"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"they/them"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Who is Nour?",
+				"options": [
+					"Mona's sister",
+					"Mona's neighbor",
+					"Sam's friend",
+					"A teacher"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Where are they from?",
+			"targetWords": [
+				"What is your name? (masculine singular)",
+				"My name is",
+				"What is your name? (feminine singular)",
+				"He is Egyptian",
+				"She is Egyptian"
+			],
+			"lines": [
+				{
+					"arabic": "إنت اسمك إيه؟",
+					"arabicTashkeel": "إِنْتَ اِسْمَك إِيه؟",
+					"english": "What's your name?",
+					"transliteration": "inta ismak eh?",
+					"wordAlignments": [
+						{
+							"arabic": "إنت",
+							"english": "you (m)",
+							"transliteration": "inta"
+						},
+						{
+							"arabic": "اسمك",
+							"english": "your name",
+							"transliteration": "ismak"
+						},
+						{
+							"arabic": "إيه؟",
+							"english": "what",
+							"transliteration": "eh?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"What is your name? (masculine singular)"
+					]
+				},
+				{
+					"arabic": "أنا اسمي سام وانتي اسمك إيه؟",
+					"arabicTashkeel": "أَنَا اِسْمِي سَام وِانْتِي اِسْمِك إِيه؟",
+					"english": "My name is Sam. And you, what's your name?",
+					"transliteration": "ana ismi saam w-inti ismik eh?",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "اسمي",
+							"english": "my name",
+							"transliteration": "ismi"
+						},
+						{
+							"arabic": "سام",
+							"english": "Sam",
+							"transliteration": "saam"
+						},
+						{
+							"arabic": "وانتي",
+							"english": "and you (f)",
+							"transliteration": "w-inti"
+						},
+						{
+							"arabic": "اسمك",
+							"english": "your name",
+							"transliteration": "ismik"
+						},
+						{
+							"arabic": "إيه؟",
+							"english": "what",
+							"transliteration": "eh?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"My name is",
+						"What is your name? (feminine singular)"
+					]
+				},
+				{
+					"arabic": "سلمى وده أحمد هو مصري",
+					"arabicTashkeel": "سَلْمَى وِده أَحْمَد هُوَّ مَصْرِي",
+					"english": "Salma. This is Ahmed. He's Egyptian.",
+					"transliteration": "salma w-da ahmad huwwa masri",
+					"wordAlignments": [
+						{
+							"arabic": "سلمى",
+							"english": "Salma",
+							"transliteration": "salma"
+						},
+						{
+							"arabic": "وده",
+							"english": "and this",
+							"transliteration": "w-da"
+						},
+						{
+							"arabic": "أحمد",
+							"english": "Ahmed",
+							"transliteration": "ahmad"
+						},
+						{
+							"arabic": "هو",
+							"english": "he",
+							"transliteration": "huwwa"
+						},
+						{
+							"arabic": "مصري",
+							"english": "Egyptian",
+							"transliteration": "masri"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"He is Egyptian"
+					]
+				},
+				{
+					"arabic": "وهي مصرية؟",
+					"arabicTashkeel": "وِهِيَّ مَصْرِيَّة؟",
+					"english": "And her? Is she Egyptian?",
+					"transliteration": "w-hiyya masriyya?",
+					"wordAlignments": [
+						{
+							"arabic": "وهي",
+							"english": "and she",
+							"transliteration": "w-hiyya"
+						},
+						{
+							"arabic": "مصرية؟",
+							"english": "Egyptian (f)",
+							"transliteration": "masriyya?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"She is Egyptian"
+					]
+				},
+				{
+					"arabic": "أيوه هي مصرية",
+					"arabicTashkeel": "أَيْوَه هِيَّ مَصْرِيَّة",
+					"english": "Yes, she's Egyptian.",
+					"transliteration": "aywa hiyya masriyya",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "هي",
+							"english": "she",
+							"transliteration": "hiyya"
+						},
+						{
+							"arabic": "مصرية",
+							"english": "Egyptian (f)",
+							"transliteration": "masriyya"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"She is Egyptian"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Who is Egyptian?",
+				"options": [
+					"Only Ahmed",
+					"Only Sam",
+					"Ahmed and the woman",
+					"Nobody"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Friends and students",
+			"targetWords": [
+				"they/them",
+				"They are students",
+				"We are friends"
+			],
+			"lines": [
+				{
+					"arabic": "هم مين؟",
+					"arabicTashkeel": "هُمَّ مِين؟",
+					"english": "Who are they?",
+					"transliteration": "humma meen?",
+					"wordAlignments": [
+						{
+							"arabic": "هم",
+							"english": "they",
+							"transliteration": "humma"
+						},
+						{
+							"arabic": "مين؟",
+							"english": "who",
+							"transliteration": "meen?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"they/them"
+					]
+				},
+				{
+					"arabic": "هم طلاب واحنا أصحاب",
+					"arabicTashkeel": "هُمَّ طُلَّاب وِاحْنَا أَصْحَاب",
+					"english": "They're students, and we are friends.",
+					"transliteration": "humma tullaab w-ihna ashaab",
+					"wordAlignments": [
+						{
+							"arabic": "هم",
+							"english": "they",
+							"transliteration": "humma"
+						},
+						{
+							"arabic": "طلاب",
+							"english": "students",
+							"transliteration": "tullaab"
+						},
+						{
+							"arabic": "واحنا",
+							"english": "and we",
+							"transliteration": "w-ihna"
+						},
+						{
+							"arabic": "أصحاب",
+							"english": "friends",
+							"transliteration": "ashaab"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"They are students",
+						"We are friends"
+					]
+				},
+				{
+					"arabic": "حلو إحنا كمان أصحاب",
+					"arabicTashkeel": "حِلْو إِحْنَا كَمَان أَصْحَاب",
+					"english": "Nice! We are friends too.",
+					"transliteration": "hilw ihna kamaan ashaab",
+					"wordAlignments": [
+						{
+							"arabic": "حلو",
+							"english": "nice",
+							"transliteration": "hilw"
+						},
+						{
+							"arabic": "إحنا",
+							"english": "we",
+							"transliteration": "ihna"
+						},
+						{
+							"arabic": "كمان",
+							"english": "too",
+							"transliteration": "kamaan"
+						},
+						{
+							"arabic": "أصحاب",
+							"english": "friends",
+							"transliteration": "ashaab"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"We are friends"
+					]
+				}
+			]
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"he/him"
+			],
+			"targetWords": [
+				"he/him"
+			],
+			"prompt": {
+				"arabic": "هو مين؟",
+				"arabicTashkeel": "هُوَّ مِين؟",
+				"english": "Who is he?",
+				"transliteration": "huwwa meen?",
+				"wordAlignments": [
+					{
+						"arabic": "هو",
+						"english": "he",
+						"transliteration": "huwwa"
+					},
+					{
+						"arabic": "مين؟",
+						"english": "who",
+						"transliteration": "meen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "هو كريم",
+				"arabicTashkeel": "هُوَّ كَرِيم",
+				"english": "He's Karim.",
+				"transliteration": "huwwa kareem",
+				"wordAlignments": [
+					{
+						"arabic": "هو",
+						"english": "he",
+						"transliteration": "huwwa"
+					},
+					{
+						"arabic": "كريم",
+						"english": "Karim",
+						"transliteration": "kareem"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"My name is"
+			],
+			"targetWords": [
+				"What is your name? (masculine singular)",
+				"My name is"
+			],
+			"prompt": {
+				"arabic": "إنت اسمك إيه؟",
+				"arabicTashkeel": "إِنْتَ اِسْمَك إِيه؟",
+				"english": "What's your name?",
+				"transliteration": "inta ismak eh?",
+				"wordAlignments": [
+					{
+						"arabic": "إنت",
+						"english": "you (m)",
+						"transliteration": "inta"
+					},
+					{
+						"arabic": "اسمك",
+						"english": "your name",
+						"transliteration": "ismak"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أنا اسمي سام",
+				"arabicTashkeel": "أَنَا اِسْمِي سَام",
+				"english": "My name is Sam.",
+				"transliteration": "ana ismi saam",
+				"wordAlignments": [
+					{
+						"arabic": "أنا",
+						"english": "I",
+						"transliteration": "ana"
+					},
+					{
+						"arabic": "اسمي",
+						"english": "my name",
+						"transliteration": "ismi"
+					},
+					{
+						"arabic": "سام",
+						"english": "Sam",
+						"transliteration": "saam"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"She is Egyptian"
+			],
+			"targetWords": [
+				"she/her",
+				"She is Egyptian"
+			],
+			"prompt": {
+				"arabic": "هي مصرية؟",
+				"arabicTashkeel": "هِيَّ مَصْرِيَّة؟",
+				"english": "Is she Egyptian?",
+				"transliteration": "hiyya masriyya?",
+				"wordAlignments": [
+					{
+						"arabic": "هي",
+						"english": "she",
+						"transliteration": "hiyya"
+					},
+					{
+						"arabic": "مصرية؟",
+						"english": "Egyptian (f)",
+						"transliteration": "masriyya?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه هي مصرية",
+				"arabicTashkeel": "أَيْوَه هِيَّ مَصْرِيَّة",
+				"english": "Yes, she's Egyptian.",
+				"transliteration": "aywa hiyya masriyya",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "هي",
+						"english": "she",
+						"transliteration": "hiyya"
+					},
+					{
+						"arabic": "مصرية",
+						"english": "Egyptian (f)",
+						"transliteration": "masriyya"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"He is Egyptian"
+			],
+			"targetWords": [
+				"he/him",
+				"He is Egyptian"
+			],
+			"prompt": {
+				"arabic": "هو مصري؟",
+				"arabicTashkeel": "هُوَّ مَصْرِي؟",
+				"english": "Is he Egyptian?",
+				"transliteration": "huwwa masri?",
+				"wordAlignments": [
+					{
+						"arabic": "هو",
+						"english": "he",
+						"transliteration": "huwwa"
+					},
+					{
+						"arabic": "مصري؟",
+						"english": "Egyptian",
+						"transliteration": "masri?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه هو مصري",
+				"arabicTashkeel": "أَيْوَه هُوَّ مَصْرِي",
+				"english": "Yes, he's Egyptian.",
+				"transliteration": "aywa huwwa masri",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "هو",
+						"english": "he",
+						"transliteration": "huwwa"
+					},
+					{
+						"arabic": "مصري",
+						"english": "Egyptian",
+						"transliteration": "masri"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"They are students"
+			],
+			"targetWords": [
+				"they/them",
+				"They are students"
+			],
+			"prompt": {
+				"arabic": "هم مين؟",
+				"arabicTashkeel": "هُمَّ مِين؟",
+				"english": "Who are they?",
+				"transliteration": "humma meen?",
+				"wordAlignments": [
+					{
+						"arabic": "هم",
+						"english": "they",
+						"transliteration": "humma"
+					},
+					{
+						"arabic": "مين؟",
+						"english": "who",
+						"transliteration": "meen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "هم طلاب",
+				"arabicTashkeel": "هُمَّ طُلَّاب",
+				"english": "They're students.",
+				"transliteration": "humma tullaab",
+				"wordAlignments": [
+					{
+						"arabic": "هم",
+						"english": "they",
+						"transliteration": "humma"
+					},
+					{
+						"arabic": "طلاب",
+						"english": "students",
+						"transliteration": "tullaab"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"We are friends"
+			],
+			"targetWords": [
+				"We are friends"
+			],
+			"prompt": {
+				"arabic": "إنتو أصحاب؟",
+				"arabicTashkeel": "إِنْتُو أَصْحَاب؟",
+				"english": "Are you two friends?",
+				"transliteration": "intu ashaab?",
+				"wordAlignments": [
+					{
+						"arabic": "إنتو",
+						"english": "you (pl)",
+						"transliteration": "intu"
+					},
+					{
+						"arabic": "أصحاب؟",
+						"english": "friends",
+						"transliteration": "ashaab?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه إحنا أصحاب",
+				"arabicTashkeel": "أَيْوَه إِحْنَا أَصْحَاب",
+				"english": "Yes, we are friends.",
+				"transliteration": "aywa ihna ashaab",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "إحنا",
+						"english": "we",
+						"transliteration": "ihna"
+					},
+					{
+						"arabic": "أصحاب",
+						"english": "friends",
+						"transliteration": "ashaab"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "It's your first day at a language school in Cairo. Salma, another student, starts chatting with you in the café and points at people around you.",
+		"studentRole": "a new student",
+		"otherRole": "Salma, a friendly student",
+		"goalEnglish": "Introduce yourself and find out who the people around you are.",
+		"missions": [
+			"Tell Salma your name and ask hers",
+			"Ask who someone is, or say who they are"
+		],
+		"targetWords": [
+			"My name is",
+			"What is your name? (feminine singular)",
+			"he/him",
+			"they/them",
+			"We are friends"
+		]
+	}
+}
