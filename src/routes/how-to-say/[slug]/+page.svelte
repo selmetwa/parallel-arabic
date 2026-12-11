@@ -65,7 +65,7 @@
 							{/if}
 							<a
 								class="text-sm text-text-200 underline hover:text-text-300"
-								href={resolve('/dictionary/[dialect=dialect]/[id]', { dialect, id: word.id })}
+								href={resolve('/dictionary/[dialect=dialect]/[slug]', { dialect, slug: word.slug ?? word.id })}
 							>
 								Plural, root and examples
 							</a>

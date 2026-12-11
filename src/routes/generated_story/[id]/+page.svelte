@@ -387,6 +387,7 @@
   title={story?.title ?? {}}
   {sentences}
   {keyVocab}
+  vocabHrefs={data.vocabHrefs}
   {quiz}
   dialect={storyDialect}
   difficulty={storyDifficulty}

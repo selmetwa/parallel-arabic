@@ -55,7 +55,8 @@
     "generate:room-hunt-scenario": "vite-node scripts/generate-room-hunt-scenario.ts",
     "screenshots:room-hunt": "vite-node scripts/capture-room-hunt-media.ts",
     "build:dialect-words": "npx tsx scripts/build-dialect-words.ts",
-    "upload:word-details": "npx tsx scripts/upload-word-details.ts"
+    "upload:word-details": "npx tsx scripts/upload-word-details.ts",
+    "backfill:word-slugs": "npx tsx scripts/backfill-word-slugs.ts"
   },
   "devDependencies": {
     "@capacitor/assets": "^3.0.5",

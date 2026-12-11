@@ -3,6 +3,7 @@
 	import { untrack } from 'svelte';
 	import type { PageData } from './$types';
 	import { formatDialectName } from '$lib/utils/seo';
+	import { dictionaryHref } from '$lib/data/dictionary';
 
 	let { data }: { data: PageData } = $props();
 
@@ -23,11 +24,6 @@
 			});
 		}, 300);
 	}
-
-	function pickCategory(category: string) {
-		query = '';
-		goto(category ? `?category=${encodeURIComponent(category)}` : '?', { noScroll: true });
-	}
 </script>
 
 <div class="mx-auto max-w-3xl px-4 py-8">
@@ -47,14 +43,10 @@
 		/>
 	</label>
 
-	{#if data.q || data.category}
+	{#if data.q}
 		<p class="mt-4 text-sm text-text-200">
 			{data.results.length}
 			{data.results.length === 1 ? 'word' : 'words'}
-			{#if data.category && !data.q}
-				in {data.categories.find((c) => c.value === data.category)?.label ?? data.category}
-				· <button type="button" class="underline hover:text-text-300" onclick={() => pickCategory('')}>all topics</button>
-			{/if}
 		</p>
 
 		{#if data.results.length}
@@ -62,7 +54,7 @@
 				{#each data.results as word (word.id)}
 					<li>
 						<a
-							href="/dictionary/{data.dialect}/{word.id}"
+							href={dictionaryHref(data.dialect, word)}
 							class="flex items-center gap-4 px-4 py-3 transition-colors hover:bg-tile-400"
 						>
 							<div class="min-w-0 flex-1">
@@ -85,23 +77,42 @@
 		{/if}
 	{/if}
 
-	{#if !data.q && data.categories.length}
-		<section class="mt-8">
-			<h2 class="mb-3 text-sm font-bold uppercase tracking-[0.1em] text-text-200">Browse by topic</h2>
-			<div class="flex flex-wrap gap-2">
-				{#each data.categories as c (c.value)}
-					<button
-						type="button"
-						onclick={() => pickCategory(c.value)}
-						aria-pressed={data.category === c.value}
-						class="rounded-full border px-3 py-1 text-sm transition-colors {data.category === c.value
-							? 'border-tile-400 bg-tile-500 font-semibold text-text-300'
-							: 'border-tile-600 bg-tile-300 text-text-200 hover:text-text-300'}"
-					>
-						{c.label}
-					</button>
-				{/each}
-			</div>
-		</section>
+	{#if !data.q}
+		{#if data.topics.length}
+			<section class="mt-8">
+				<h2 class="mb-3 text-sm font-bold uppercase tracking-[0.1em] text-text-200">Browse by topic</h2>
+				<ul class="flex flex-wrap gap-2">
+					{#each data.topics as topic (topic.slug)}
+						<li>
+							<a
+								href="/dictionary/{data.dialect}/topic/{topic.slug}"
+								class="inline-block rounded-full border border-tile-600 bg-tile-300 px-3 py-1 text-sm text-text-200 transition-colors hover:text-text-300"
+							>
+								{topic.label} <span class="text-xs">({topic.count})</span>
+							</a>
+						</li>
+					{/each}
+				</ul>
+			</section>
+		{/if}
+
+		{#if data.common.length}
+			<section class="mt-8">
+				<h2 class="mb-3 text-sm font-bold uppercase tracking-[0.1em] text-text-200">Common {dialectName} words</h2>
+				<ul class="grid grid-cols-2 gap-2 sm:grid-cols-3">
+					{#each data.common as word (word.id)}
+						<li>
+							<a
+								href={dictionaryHref(data.dialect, word)}
+								class="block rounded-xl border border-tile-500 bg-tile-300 px-3 py-2 transition-colors hover:bg-tile-400"
+							>
+								<span class="block truncate text-sm text-text-300">{word.english}</span>
+								<span class="block text-lg font-semibold text-text-300" dir="rtl" lang="ar">{word.arabic}</span>
+							</a>
+						</li>
+					{/each}
+				</ul>
+			</section>
+		{/if}
 	{/if}
 </div>
