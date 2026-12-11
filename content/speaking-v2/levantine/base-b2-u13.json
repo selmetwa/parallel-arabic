@@ -1,0 +1,1150 @@
+{
+	"roles": {
+		"a": "Karim (an environmental activist)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "The beach clean-up",
+			"targetWords": [
+				"the environment",
+				"pollution",
+				"climate change",
+				"global warming"
+			],
+			"lines": [
+				{
+					"arabic": "شكرا إنك إجيت نحنا هون لنساعد البيئة",
+					"arabicTashkeel": "شُكْراً إِنَّك إِجيت نِحْنا هون لَنْساعِد الْبيئَة",
+					"english": "Thanks for coming! We're here to help the environment.",
+					"transliteration": "shukran innak ijit nihna hon la-nsa'id il-bi'a",
+					"wordAlignments": [
+						{
+							"arabic": "شكرا",
+							"english": "thanks",
+							"transliteration": "shukran"
+						},
+						{
+							"arabic": "إنك",
+							"english": "for",
+							"transliteration": "innak"
+						},
+						{
+							"arabic": "إجيت",
+							"english": "coming",
+							"transliteration": "ijit"
+						},
+						{
+							"arabic": "نحنا",
+							"english": "we're",
+							"transliteration": "nihna"
+						},
+						{
+							"arabic": "هون",
+							"english": "here",
+							"transliteration": "hon"
+						},
+						{
+							"arabic": "لنساعد",
+							"english": "to help",
+							"transliteration": "la-nsa'id"
+						},
+						{
+							"arabic": "البيئة",
+							"english": "the environment",
+							"transliteration": "il-bi'a"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"the environment"
+					]
+				},
+				{
+					"arabic": "التلوث على هالشط فظيع",
+					"arabicTashkeel": "التَّلَوُّث عَلى هالشَّطّ فَظيع",
+					"english": "The pollution on this beach is terrible.",
+					"transliteration": "it-talawwus 'ala hash-shatt fazi'",
+					"wordAlignments": [
+						{
+							"arabic": "التلوث",
+							"english": "the pollution",
+							"transliteration": "it-talawwus"
+						},
+						{
+							"arabic": "على",
+							"english": "on",
+							"transliteration": "'ala"
+						},
+						{
+							"arabic": "هالشط",
+							"english": "this beach",
+							"transliteration": "hash-shatt"
+						},
+						{
+							"arabic": "فظيع",
+							"english": "terrible",
+							"transliteration": "fazi'"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"pollution"
+					]
+				},
+				{
+					"arabic": "وتغير المناخ عم يخلي كل شي أسوأ",
+					"arabicTashkeel": "وْتَغَيُّر الْمُناخ عَمْ يْخَلّي كِلّ شي أَسْوَأ",
+					"english": "And climate change makes everything worse.",
+					"transliteration": "w-taghayyur il-munakh 'am ykhalli kill shi aswa'",
+					"wordAlignments": [
+						{
+							"arabic": "وتغير",
+							"english": "and the change of",
+							"transliteration": "w-taghayyur"
+						},
+						{
+							"arabic": "المناخ",
+							"english": "the climate",
+							"transliteration": "il-munakh"
+						},
+						{
+							"arabic": "عم",
+							"english": "is",
+							"transliteration": "'am"
+						},
+						{
+							"arabic": "يخلي",
+							"english": "making",
+							"transliteration": "ykhalli"
+						},
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kill"
+						},
+						{
+							"arabic": "شي",
+							"english": "thing",
+							"transliteration": "shi"
+						},
+						{
+							"arabic": "أسوأ",
+							"english": "worse",
+							"transliteration": "aswa'"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"climate change"
+					]
+				},
+				{
+					"arabic": "الاحتباس الحراري عم يعلي مستوى البحر",
+					"arabicTashkeel": "الاِحْتِباس الْحَراري عَمْ يْعَلّي مِسْتَوى الْبَحِر",
+					"english": "Global warming is raising the sea level.",
+					"transliteration": "il-ihtibas il-harari 'am y'alli mistawa il-bahir",
+					"wordAlignments": [
+						{
+							"arabic": "الاحتباس",
+							"english": "warming",
+							"transliteration": "il-ihtibas"
+						},
+						{
+							"arabic": "الحراري",
+							"english": "global",
+							"transliteration": "il-harari"
+						},
+						{
+							"arabic": "عم",
+							"english": "is",
+							"transliteration": "'am"
+						},
+						{
+							"arabic": "يعلي",
+							"english": "raising",
+							"transliteration": "y'alli"
+						},
+						{
+							"arabic": "مستوى",
+							"english": "the level of",
+							"transliteration": "mistawa"
+						},
+						{
+							"arabic": "البحر",
+							"english": "the sea",
+							"transliteration": "il-bahir"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"global warming"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does the learner say about the beach?",
+				"options": [
+					"It's beautiful",
+					"The pollution is terrible",
+					"It's empty",
+					"It's closed"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Solutions",
+			"targetWords": [
+				"renewable energy",
+				"waste/garbage",
+				"recycling",
+				"natural resources"
+			],
+			"lines": [
+				{
+					"arabic": "لبنان بحاجة لطاقة متجددة متل الألواح الشمسية",
+					"arabicTashkeel": "لُبْنان بِحاجِة لَطاقَة مُتَجَدِّدِة مِتِل الأَلْواح الشَّمْسِيِّة",
+					"english": "Lebanon needs renewable energy, like solar panels.",
+					"transliteration": "lubnan bi-haje la-ta'a mutajaddide mitil il-alwah ish-shamsiyye",
+					"wordAlignments": [
+						{
+							"arabic": "لبنان",
+							"english": "Lebanon",
+							"transliteration": "lubnan"
+						},
+						{
+							"arabic": "بحاجة",
+							"english": "needs",
+							"transliteration": "bi-haje"
+						},
+						{
+							"arabic": "لطاقة",
+							"english": "energy",
+							"transliteration": "la-ta'a"
+						},
+						{
+							"arabic": "متجددة",
+							"english": "renewable",
+							"transliteration": "mutajaddide"
+						},
+						{
+							"arabic": "متل",
+							"english": "like",
+							"transliteration": "mitil"
+						},
+						{
+							"arabic": "الألواح",
+							"english": "panels",
+							"transliteration": "il-alwah"
+						},
+						{
+							"arabic": "الشمسية",
+							"english": "solar",
+							"transliteration": "ish-shamsiyye"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"renewable energy"
+					]
+				},
+				{
+					"arabic": "وحل للنفايات الزبالة بكل محل",
+					"arabicTashkeel": "وْحَلّ لَلنِّفايات الزْبالِة بِكِلّ مَحَلّ",
+					"english": "And a solution for the waste! The garbage is everywhere.",
+					"transliteration": "w-hall lan-nifayat iz-zbale bi-kill mahall",
+					"wordAlignments": [
+						{
+							"arabic": "وحل",
+							"english": "and a solution",
+							"transliteration": "w-hall"
+						},
+						{
+							"arabic": "للنفايات",
+							"english": "for the waste",
+							"transliteration": "lan-nifayat"
+						},
+						{
+							"arabic": "الزبالة",
+							"english": "the garbage",
+							"transliteration": "iz-zbale"
+						},
+						{
+							"arabic": "بكل",
+							"english": "in every",
+							"transliteration": "bi-kill"
+						},
+						{
+							"arabic": "محل",
+							"english": "place",
+							"transliteration": "mahall"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"waste/garbage"
+					]
+				},
+				{
+					"arabic": "إعادة التدوير هي أول خطوة",
+					"arabicTashkeel": "إِعادِة التَّدْوير هِيِّ أَوَّل خَطْوِة",
+					"english": "Recycling is the first step.",
+					"transliteration": "i'adet it-tadwir hiyye awwal khatwe",
+					"wordAlignments": [
+						{
+							"arabic": "إعادة",
+							"english": "re",
+							"transliteration": "i'adet"
+						},
+						{
+							"arabic": "التدوير",
+							"english": "cycling",
+							"transliteration": "it-tadwir"
+						},
+						{
+							"arabic": "هي",
+							"english": "is",
+							"transliteration": "hiyye"
+						},
+						{
+							"arabic": "أول",
+							"english": "the first",
+							"transliteration": "awwal"
+						},
+						{
+							"arabic": "خطوة",
+							"english": "step",
+							"transliteration": "khatwe"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"recycling"
+					]
+				},
+				{
+					"arabic": "إعادة التدوير بتوفر الموارد الطبيعية",
+					"arabicTashkeel": "إِعادِة التَّدْوير بِتْوَفِّر الْمَوارِد الطَّبيعِيِّة",
+					"english": "Recycling saves natural resources.",
+					"transliteration": "i'adet it-tadwir bitwaffir il-mawarid it-tabi'iyye",
+					"wordAlignments": [
+						{
+							"arabic": "إعادة",
+							"english": "re",
+							"transliteration": "i'adet"
+						},
+						{
+							"arabic": "التدوير",
+							"english": "cycling",
+							"transliteration": "it-tadwir"
+						},
+						{
+							"arabic": "بتوفر",
+							"english": "saves",
+							"transliteration": "bitwaffir"
+						},
+						{
+							"arabic": "الموارد",
+							"english": "resources",
+							"transliteration": "il-mawarid"
+						},
+						{
+							"arabic": "الطبيعية",
+							"english": "natural",
+							"transliteration": "it-tabi'iyye"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"recycling",
+						"natural resources"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does Karim say is the first step?",
+				"options": [
+					"Solar panels",
+					"Recycling",
+					"Planting trees",
+					"New laws"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Responsibility",
+			"targetWords": [
+				"to protect (he protects)",
+				"to preserve/maintain (he preserves)",
+				"sustainability",
+				"environmental degradation"
+			],
+			"lines": [
+				{
+					"arabic": "كل واحد لازم يحمي الطبيعة",
+					"arabicTashkeel": "كِلّ واحَد لازِم يِحْمي الطَّبيعَة",
+					"english": "Everyone must protect nature.",
+					"transliteration": "kill wahad lazim yihmi it-tabi'a",
+					"wordAlignments": [
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kill"
+						},
+						{
+							"arabic": "واحد",
+							"english": "one",
+							"transliteration": "wahad"
+						},
+						{
+							"arabic": "لازم",
+							"english": "must",
+							"transliteration": "lazim"
+						},
+						{
+							"arabic": "يحمي",
+							"english": "protect",
+							"transliteration": "yihmi"
+						},
+						{
+							"arabic": "الطبيعة",
+							"english": "nature",
+							"transliteration": "it-tabi'a"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"to protect (he protects)"
+					]
+				},
+				{
+					"arabic": "ويحافظ على المي كل نقطة مهمة",
+					"arabicTashkeel": "وْيْحافِظ عَلى الْمَيّ كِلّ نُقْطَة مُهِمِّة",
+					"english": "And preserve the water. Every drop matters.",
+					"transliteration": "w-yhafiz 'ala il-mayy kill nu'ta muhimme",
+					"wordAlignments": [
+						{
+							"arabic": "ويحافظ",
+							"english": "and preserve",
+							"transliteration": "w-yhafiz"
+						},
+						{
+							"arabic": "على",
+							"english": "on",
+							"transliteration": "'ala"
+						},
+						{
+							"arabic": "المي",
+							"english": "the water",
+							"transliteration": "il-mayy"
+						},
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kill"
+						},
+						{
+							"arabic": "نقطة",
+							"english": "drop",
+							"transliteration": "nu'ta"
+						},
+						{
+							"arabic": "مهمة",
+							"english": "matters",
+							"transliteration": "muhimme"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"to preserve/maintain (he preserves)"
+					]
+				},
+				{
+					"arabic": "الاستدامة مش رفاهية هي ضرورة",
+					"arabicTashkeel": "الاِسْتِدامِة مِش رَفاهِيِّة هِيِّ ضَرورَة",
+					"english": "Sustainability isn't a luxury, it's a necessity.",
+					"transliteration": "il-istidame mish rafahiyye hiyye darura",
+					"wordAlignments": [
+						{
+							"arabic": "الاستدامة",
+							"english": "sustainability",
+							"transliteration": "il-istidame"
+						},
+						{
+							"arabic": "مش",
+							"english": "isn't",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "رفاهية",
+							"english": "a luxury",
+							"transliteration": "rafahiyye"
+						},
+						{
+							"arabic": "هي",
+							"english": "it's",
+							"transliteration": "hiyye"
+						},
+						{
+							"arabic": "ضرورة",
+							"english": "a necessity",
+							"transliteration": "darura"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"sustainability"
+					]
+				},
+				{
+					"arabic": "وإلا التدهور البيئي رح يكمل",
+					"arabicTashkeel": "وْإِلّا التَّدَهْوُر الْبيئي رَح يْكَمِّل",
+					"english": "Otherwise environmental degradation will continue.",
+					"transliteration": "w-illa it-tadahwur il-bi'i rah ykammil",
+					"wordAlignments": [
+						{
+							"arabic": "وإلا",
+							"english": "otherwise",
+							"transliteration": "w-illa"
+						},
+						{
+							"arabic": "التدهور",
+							"english": "the degradation",
+							"transliteration": "it-tadahwur"
+						},
+						{
+							"arabic": "البيئي",
+							"english": "environmental",
+							"transliteration": "il-bi'i"
+						},
+						{
+							"arabic": "رح",
+							"english": "will",
+							"transliteration": "rah"
+						},
+						{
+							"arabic": "يكمل",
+							"english": "continue",
+							"transliteration": "ykammil"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"environmental degradation"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "According to Karim, sustainability is…?",
+				"options": [
+					"A luxury",
+					"A necessity",
+					"Too expensive",
+					"Impossible"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The future",
+			"targetWords": [
+				"sustainable solutions"
+			],
+			"lines": [
+				{
+					"arabic": "بدنا حلول مستدامة مش ترقيع",
+					"arabicTashkeel": "بَدْنا حُلول مُسْتَدامِة مِش تَرْقيع",
+					"english": "We need sustainable solutions, not quick fixes.",
+					"transliteration": "badna hulul mustadame mish tar'i'",
+					"wordAlignments": [
+						{
+							"arabic": "بدنا",
+							"english": "we need",
+							"transliteration": "badna"
+						},
+						{
+							"arabic": "حلول",
+							"english": "solutions",
+							"transliteration": "hulul"
+						},
+						{
+							"arabic": "مستدامة",
+							"english": "sustainable",
+							"transliteration": "mustadame"
+						},
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "ترقيع",
+							"english": "quick fixes",
+							"transliteration": "tar'i'"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"sustainable solutions"
+					]
+				},
+				{
+					"arabic": "متل شو؟ أي حلول مستدامة؟",
+					"arabicTashkeel": "مِتِل شو؟ أَيّ حُلول مُسْتَدامِة؟",
+					"english": "Like what? What sustainable solutions?",
+					"transliteration": "mitil shu? ayy hulul mustadame?",
+					"wordAlignments": [
+						{
+							"arabic": "متل",
+							"english": "like",
+							"transliteration": "mitil"
+						},
+						{
+							"arabic": "شو؟",
+							"english": "what",
+							"transliteration": "shu?"
+						},
+						{
+							"arabic": "أي",
+							"english": "which",
+							"transliteration": "ayy"
+						},
+						{
+							"arabic": "حلول",
+							"english": "solutions",
+							"transliteration": "hulul"
+						},
+						{
+							"arabic": "مستدامة؟",
+							"english": "sustainable",
+							"transliteration": "mustadame?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"sustainable solutions"
+					]
+				},
+				{
+					"arabic": "فرز النفايات بالبيت النقل العام الطاقة الشمسية",
+					"arabicTashkeel": "فَرْز النِّفايات بِالْبَيْت النَّقِل الْعامّ الطّاقَة الشَّمْسِيِّة",
+					"english": "Sorting waste at home, public transport, solar energy.",
+					"transliteration": "farz in-nifayat bil-beit in-na'il il-'amm it-ta'a ish-shamsiyye",
+					"wordAlignments": [
+						{
+							"arabic": "فرز",
+							"english": "sorting",
+							"transliteration": "farz"
+						},
+						{
+							"arabic": "النفايات",
+							"english": "waste",
+							"transliteration": "in-nifayat"
+						},
+						{
+							"arabic": "بالبيت",
+							"english": "at home",
+							"transliteration": "bil-beit"
+						},
+						{
+							"arabic": "النقل",
+							"english": "transport",
+							"transliteration": "in-na'il"
+						},
+						{
+							"arabic": "العام",
+							"english": "public",
+							"transliteration": "il-'amm"
+						},
+						{
+							"arabic": "الطاقة",
+							"english": "energy",
+							"transliteration": "it-ta'a"
+						},
+						{
+							"arabic": "الشمسية",
+							"english": "solar",
+							"transliteration": "ish-shamsiyye"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				}
+			],
+			"comprehension": {
+				"question": "Which solution is NOT mentioned by Karim?",
+				"options": [
+					"Sorting waste",
+					"Public transport",
+					"Solar energy",
+					"Electric cars"
+				],
+				"correctIndex": 3
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"the environment"
+			],
+			"targetWords": [
+				"the environment"
+			],
+			"prompt": {
+				"arabic": "شو بتدرس؟",
+				"arabicTashkeel": "شو بْتِدْرُس؟",
+				"english": "What do you study?",
+				"transliteration": "shu btidrus?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "بتدرس؟",
+						"english": "do you study",
+						"transliteration": "btidrus?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "علوم البيئة",
+				"arabicTashkeel": "عُلوم الْبيئَة",
+				"english": "Science of the environment.",
+				"transliteration": "'ulum il-bi'a",
+				"wordAlignments": [
+					{
+						"arabic": "علوم",
+						"english": "sciences of",
+						"transliteration": "'ulum"
+					},
+					{
+						"arabic": "البيئة",
+						"english": "the environment",
+						"transliteration": "il-bi'a"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"pollution"
+			],
+			"targetWords": [
+				"pollution"
+			],
+			"prompt": {
+				"arabic": "ليش السما رمادية فوق المدينة؟",
+				"arabicTashkeel": "لَيْش السَّما رْمادِيِّة فوق الْمَدينِة؟",
+				"english": "Why is the sky grey over the city?",
+				"transliteration": "lesh is-sama rmadiyye fo' il-madine?",
+				"wordAlignments": [
+					{
+						"arabic": "ليش",
+						"english": "why",
+						"transliteration": "lesh"
+					},
+					{
+						"arabic": "السما",
+						"english": "the sky",
+						"transliteration": "is-sama"
+					},
+					{
+						"arabic": "رمادية",
+						"english": "grey",
+						"transliteration": "rmadiyye"
+					},
+					{
+						"arabic": "فوق",
+						"english": "over",
+						"transliteration": "fo'"
+					},
+					{
+						"arabic": "المدينة؟",
+						"english": "the city",
+						"transliteration": "il-madine?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "التلوث",
+				"arabicTashkeel": "التَّلَوُّث",
+				"english": "Pollution.",
+				"transliteration": "it-talawwus",
+				"wordAlignments": [
+					{
+						"arabic": "التلوث",
+						"english": "pollution",
+						"transliteration": "it-talawwus"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"global warming"
+			],
+			"targetWords": [
+				"global warming"
+			],
+			"prompt": {
+				"arabic": "ليش الصيفيات عم تصير أشوب؟",
+				"arabicTashkeel": "لَيْش الصَّيْفِيِّات عَمْ تْصير أَشْوَب؟",
+				"english": "Why are summers getting hotter?",
+				"transliteration": "lesh is-seifiyyat 'am tsir ashwab?",
+				"wordAlignments": [
+					{
+						"arabic": "ليش",
+						"english": "why",
+						"transliteration": "lesh"
+					},
+					{
+						"arabic": "الصيفيات",
+						"english": "summers",
+						"transliteration": "is-seifiyyat"
+					},
+					{
+						"arabic": "عم",
+						"english": "are",
+						"transliteration": "'am"
+					},
+					{
+						"arabic": "تصير",
+						"english": "getting",
+						"transliteration": "tsir"
+					},
+					{
+						"arabic": "أشوب؟",
+						"english": "hotter",
+						"transliteration": "ashwab?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "الاحتباس الحراري",
+				"arabicTashkeel": "الاِحْتِباس الْحَراري",
+				"english": "Global warming.",
+				"transliteration": "il-ihtibas il-harari",
+				"wordAlignments": [
+					{
+						"arabic": "الاحتباس",
+						"english": "warming",
+						"transliteration": "il-ihtibas"
+					},
+					{
+						"arabic": "الحراري",
+						"english": "global",
+						"transliteration": "il-harari"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"renewable energy"
+			],
+			"targetWords": [
+				"renewable energy"
+			],
+			"prompt": {
+				"arabic": "منين بتجيب كهربا للبيت؟",
+				"arabicTashkeel": "مْنين بْتْجيب كَهْرَبا لَلْبَيْت؟",
+				"english": "How do you get electricity at home?",
+				"transliteration": "mnein btjib kahraba lal-beit?",
+				"wordAlignments": [
+					{
+						"arabic": "منين",
+						"english": "from where",
+						"transliteration": "mnein"
+					},
+					{
+						"arabic": "بتجيب",
+						"english": "do you get",
+						"transliteration": "btjib"
+					},
+					{
+						"arabic": "كهربا",
+						"english": "electricity",
+						"transliteration": "kahraba"
+					},
+					{
+						"arabic": "للبيت؟",
+						"english": "for the house",
+						"transliteration": "lal-beit?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "طاقة متجددة ألواح شمسية",
+				"arabicTashkeel": "طاقَة مُتَجَدِّدِة أَلْواح شَمْسِيِّة",
+				"english": "Renewable energy, solar panels.",
+				"transliteration": "ta'a mutajaddide alwah shamsiyye",
+				"wordAlignments": [
+					{
+						"arabic": "طاقة",
+						"english": "energy",
+						"transliteration": "ta'a"
+					},
+					{
+						"arabic": "متجددة",
+						"english": "renewable",
+						"transliteration": "mutajaddide"
+					},
+					{
+						"arabic": "ألواح",
+						"english": "panels",
+						"transliteration": "alwah"
+					},
+					{
+						"arabic": "شمسية",
+						"english": "solar",
+						"transliteration": "shamsiyye"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"recycling"
+			],
+			"targetWords": [
+				"recycling"
+			],
+			"prompt": {
+				"arabic": "شو بعمل بهالقناني البلاستيك؟",
+				"arabicTashkeel": "شو بَعْمِل بِهالْقَناني الْبْلاسْتيك؟",
+				"english": "What do I do with these plastic bottles?",
+				"transliteration": "shu ba'mil bi-hal-'anani il-plastik?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "بعمل",
+						"english": "do I do",
+						"transliteration": "ba'mil"
+					},
+					{
+						"arabic": "بهالقناني",
+						"english": "with these bottles",
+						"transliteration": "bi-hal-'anani"
+					},
+					{
+						"arabic": "البلاستيك؟",
+						"english": "plastic",
+						"transliteration": "il-plastik?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "إعادة التدوير",
+				"arabicTashkeel": "إِعادِة التَّدْوير",
+				"english": "Recycling.",
+				"transliteration": "i'adet it-tadwir",
+				"wordAlignments": [
+					{
+						"arabic": "إعادة",
+						"english": "re",
+						"transliteration": "i'adet"
+					},
+					{
+						"arabic": "التدوير",
+						"english": "cycling",
+						"transliteration": "it-tadwir"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"natural resources",
+				"to protect (he protects)"
+			],
+			"targetWords": [
+				"natural resources",
+				"to protect (he protects)"
+			],
+			"prompt": {
+				"arabic": "ليش منوفر مي؟",
+				"arabicTashkeel": "لَيْش مْنْوَفِّر مَيّ؟",
+				"english": "Why do we save water?",
+				"transliteration": "lesh mnwaffir mayy?",
+				"wordAlignments": [
+					{
+						"arabic": "ليش",
+						"english": "why",
+						"transliteration": "lesh"
+					},
+					{
+						"arabic": "منوفر",
+						"english": "do we save",
+						"transliteration": "mnwaffir"
+					},
+					{
+						"arabic": "مي؟",
+						"english": "water",
+						"transliteration": "mayy?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لنحمي الموارد الطبيعية",
+				"arabicTashkeel": "لَنِحْمي الْمَوارِد الطَّبيعِيِّة",
+				"english": "To protect natural resources.",
+				"transliteration": "la-nihmi il-mawarid it-tabi'iyye",
+				"wordAlignments": [
+					{
+						"arabic": "لنحمي",
+						"english": "to protect",
+						"transliteration": "la-nihmi"
+					},
+					{
+						"arabic": "الموارد",
+						"english": "resources",
+						"transliteration": "il-mawarid"
+					},
+					{
+						"arabic": "الطبيعية",
+						"english": "natural",
+						"transliteration": "it-tabi'iyye"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"environmental degradation"
+			],
+			"targetWords": [
+				"environmental degradation"
+			],
+			"prompt": {
+				"arabic": "ليش اختفت الغابات هون؟",
+				"arabicTashkeel": "لَيْش اِخْتَفِت الْغابات هون؟",
+				"english": "Why did the forests disappear here?",
+				"transliteration": "lesh ikhtafit il-ghabat hon?",
+				"wordAlignments": [
+					{
+						"arabic": "ليش",
+						"english": "why",
+						"transliteration": "lesh"
+					},
+					{
+						"arabic": "اختفت",
+						"english": "did disappear",
+						"transliteration": "ikhtafit"
+					},
+					{
+						"arabic": "الغابات",
+						"english": "forests",
+						"transliteration": "il-ghabat"
+					},
+					{
+						"arabic": "هون؟",
+						"english": "here",
+						"transliteration": "hon?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "التدهور البيئي",
+				"arabicTashkeel": "التَّدَهْوُر الْبيئي",
+				"english": "Environmental degradation.",
+				"transliteration": "it-tadahwur il-bi'i",
+				"wordAlignments": [
+					{
+						"arabic": "التدهور",
+						"english": "degradation",
+						"transliteration": "it-tadahwur"
+					},
+					{
+						"arabic": "البيئي",
+						"english": "environmental",
+						"transliteration": "il-bi'i"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"sustainability"
+			],
+			"targetWords": [
+				"sustainability"
+			],
+			"prompt": {
+				"arabic": "شو أهم كلمة بشركتك؟",
+				"arabicTashkeel": "شو أَهَمّ كِلْمِة بِشِرِكْتَك؟",
+				"english": "What's the most important word in your company?",
+				"transliteration": "shu ahamm kilme bi-shirktak?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "أهم",
+						"english": "the most important",
+						"transliteration": "ahamm"
+					},
+					{
+						"arabic": "كلمة",
+						"english": "word",
+						"transliteration": "kilme"
+					},
+					{
+						"arabic": "بشركتك؟",
+						"english": "in your company",
+						"transliteration": "bi-shirktak?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "الاستدامة",
+				"arabicTashkeel": "الاِسْتِدامِة",
+				"english": "Sustainability.",
+				"transliteration": "il-istidame",
+				"wordAlignments": [
+					{
+						"arabic": "الاستدامة",
+						"english": "sustainability",
+						"transliteration": "il-istidame"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're volunteering at a beach clean-up south of Beirut. Karim, an environmental activist, organises the event.",
+		"studentRole": "a volunteer",
+		"otherRole": "Karim, a passionate environmental activist",
+		"goalEnglish": "Discuss environmental problems in Lebanon and possible solutions.",
+		"missions": [
+			"Describe one environmental problem you see",
+			"Suggest one solution and explain why it would help"
+		],
+		"targetWords": [
+			"pollution",
+			"climate change",
+			"recycling",
+			"sustainability",
+			"sustainable solutions"
+		]
+	}
+}
