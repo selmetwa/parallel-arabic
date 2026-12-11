@@ -1,0 +1,1027 @@
+{
+	"roles": {
+		"a": "Hani (a friend at the airport)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "At arrivals",
+			"targetWords": [
+				"tall",
+				"short"
+			],
+			"lines": [
+				{
+					"arabic": "ولاد عمك جايين؟ كيف شكلن؟ طوال؟",
+					"arabicTashkeel": "وْلاد عَمَّك جايين؟ كيف شَكْلُن؟ طْوال؟",
+					"english": "Your cousins are coming? What do they look like? Tall?",
+					"transliteration": "wlad 'ammak jayin? kif shaklun? twal?",
+					"wordAlignments": [
+						{
+							"arabic": "ولاد",
+							"english": "your cousins",
+							"transliteration": "wlad"
+						},
+						{
+							"arabic": "عمك",
+							"english": "your uncle's",
+							"transliteration": "'ammak"
+						},
+						{
+							"arabic": "جايين؟",
+							"english": "coming",
+							"transliteration": "jayin?"
+						},
+						{
+							"arabic": "كيف",
+							"english": "how",
+							"transliteration": "kif"
+						},
+						{
+							"arabic": "شكلن؟",
+							"english": "they look",
+							"transliteration": "shaklun?"
+						},
+						{
+							"arabic": "طوال؟",
+							"english": "tall",
+							"transliteration": "twal?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"tall"
+					]
+				},
+				{
+					"arabic": "سامي طويل ومايا طويلة كمان",
+					"arabicTashkeel": "سامي طَويل وْمايا طَويلِة كَمان",
+					"english": "Sami is tall, and Maya is tall too.",
+					"transliteration": "sami tawil w-maya tawile kaman",
+					"wordAlignments": [
+						{
+							"arabic": "سامي",
+							"english": "Sami",
+							"transliteration": "sami"
+						},
+						{
+							"arabic": "طويل",
+							"english": "tall",
+							"transliteration": "tawil"
+						},
+						{
+							"arabic": "ومايا",
+							"english": "and Maya",
+							"transliteration": "w-maya"
+						},
+						{
+							"arabic": "طويلة",
+							"english": "tall",
+							"transliteration": "tawile"
+						},
+						{
+							"arabic": "كمان",
+							"english": "too",
+							"transliteration": "kaman"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"tall"
+					]
+				},
+				{
+					"arabic": "هيدي هي؟ الست القصيرة؟",
+					"arabicTashkeel": "هَيْدي هِيِّ؟ السِّتّ الْقَصيرَة؟",
+					"english": "Is that her? The short woman?",
+					"transliteration": "haydi hiyye? is-sitt il-'asira?",
+					"wordAlignments": [
+						{
+							"arabic": "هيدي",
+							"english": "is that",
+							"transliteration": "haydi"
+						},
+						{
+							"arabic": "هي؟",
+							"english": "her",
+							"transliteration": "hiyye?"
+						},
+						{
+							"arabic": "الست",
+							"english": "the woman",
+							"transliteration": "is-sitt"
+						},
+						{
+							"arabic": "القصيرة؟",
+							"english": "short",
+							"transliteration": "il-'asira?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"short"
+					]
+				},
+				{
+					"arabic": "لأ هي مش قصيرة وهداك القصير مش سامي",
+					"arabicTashkeel": "لأ هِيِّ مِش قَصيرَة وْهَداك الْقَصير مِش سامي",
+					"english": "No, she's not short. And that short man isn't Sami.",
+					"transliteration": "la' hiyye mish 'asira w-hadaak il-'asir mish sami",
+					"wordAlignments": [
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "هي",
+							"english": "she",
+							"transliteration": "hiyye"
+						},
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "قصيرة",
+							"english": "short",
+							"transliteration": "'asira"
+						},
+						{
+							"arabic": "وهداك",
+							"english": "and that",
+							"transliteration": "w-hadaak"
+						},
+						{
+							"arabic": "القصير",
+							"english": "short man",
+							"transliteration": "il-'asir"
+						},
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "سامي",
+							"english": "Sami",
+							"transliteration": "sami"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"short"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Are the cousins tall or short?",
+				"options": [
+					"Both tall",
+					"Both short",
+					"Sami tall, Maya short",
+					"Sami short, Maya tall"
+				],
+				"correctIndex": 0
+			}
+		},
+		{
+			"title": "More details",
+			"targetWords": [
+				"fat / heavy-set",
+				"thin / slim"
+			],
+			"lines": [
+				{
+					"arabic": "سامي سمين ولا نحيف؟",
+					"arabicTashkeel": "سامي سَمين وَلّا نَحيف؟",
+					"english": "Is Sami heavy-set or slim?",
+					"transliteration": "sami samin walla nahif?",
+					"wordAlignments": [
+						{
+							"arabic": "سامي",
+							"english": "Sami",
+							"transliteration": "sami"
+						},
+						{
+							"arabic": "سمين",
+							"english": "heavy-set",
+							"transliteration": "samin"
+						},
+						{
+							"arabic": "ولا",
+							"english": "or",
+							"transliteration": "walla"
+						},
+						{
+							"arabic": "نحيف؟",
+							"english": "slim",
+							"transliteration": "nahif?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"fat / heavy-set",
+						"thin / slim"
+					]
+				},
+				{
+					"arabic": "هو شوي سمين ومايا نحيفة",
+					"arabicTashkeel": "هُوِّ شْوَيّ سَمين وْمايا نَحيفِة",
+					"english": "He's a bit heavy-set, and Maya is slim.",
+					"transliteration": "huwwe shwayy samin w-maya nahife",
+					"wordAlignments": [
+						{
+							"arabic": "هو",
+							"english": "he",
+							"transliteration": "huwwe"
+						},
+						{
+							"arabic": "شوي",
+							"english": "a bit",
+							"transliteration": "shwayy"
+						},
+						{
+							"arabic": "سمين",
+							"english": "heavy-set",
+							"transliteration": "samin"
+						},
+						{
+							"arabic": "ومايا",
+							"english": "and Maya",
+							"transliteration": "w-maya"
+						},
+						{
+							"arabic": "نحيفة",
+							"english": "slim",
+							"transliteration": "nahife"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"fat / heavy-set",
+						"thin / slim"
+					]
+				},
+				{
+					"arabic": "هديك الست نحيفة واللي جنبا سمينة",
+					"arabicTashkeel": "هَديك السِّتّ نَحيفِة وِاللي جَنْبا سَمينِة",
+					"english": "That woman is slim. And the one next to her is heavy-set.",
+					"transliteration": "hadeek is-sitt nahife w-illi janba samine",
+					"wordAlignments": [
+						{
+							"arabic": "هديك",
+							"english": "that",
+							"transliteration": "hadeek"
+						},
+						{
+							"arabic": "الست",
+							"english": "woman",
+							"transliteration": "is-sitt"
+						},
+						{
+							"arabic": "نحيفة",
+							"english": "slim",
+							"transliteration": "nahife"
+						},
+						{
+							"arabic": "واللي",
+							"english": "and the one",
+							"transliteration": "w-illi"
+						},
+						{
+							"arabic": "جنبا",
+							"english": "next to her",
+							"transliteration": "janba"
+						},
+						{
+							"arabic": "سمينة",
+							"english": "heavy-set",
+							"transliteration": "samine"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"thin / slim",
+						"fat / heavy-set"
+					]
+				},
+				{
+					"arabic": "لأ مايا مش مع ست",
+					"arabicTashkeel": "لأ مايا مِش مَعَ سِتّ",
+					"english": "No, Maya isn't with a woman.",
+					"transliteration": "la' maya mish ma' sitt",
+					"wordAlignments": [
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "مايا",
+							"english": "Maya",
+							"transliteration": "maya"
+						},
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "مع",
+							"english": "with",
+							"transliteration": "ma'"
+						},
+						{
+							"arabic": "ست",
+							"english": "a woman",
+							"transliteration": "sitt"
+						}
+					],
+					"speaker": "b",
+					"keyWords": []
+				}
+			],
+			"comprehension": {
+				"question": "How does the learner describe Sami?",
+				"options": [
+					"Tall and slim",
+					"Tall and a bit heavy-set",
+					"Short and slim",
+					"Short and heavy-set"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Faces",
+			"targetWords": [
+				"hair",
+				"eyes",
+				"face",
+				"eye"
+			],
+			"lines": [
+				{
+					"arabic": "وشعرا؟ شعر",
+					"arabicTashkeel": "وْشَعْرا؟ شَعِر",
+					"english": "What about her hair?",
+					"transliteration": "w-sha'ra? sha'ir",
+					"wordAlignments": [
+						{
+							"arabic": "وشعرا؟",
+							"english": "and her hair",
+							"transliteration": "w-sha'ra?"
+						},
+						{
+							"arabic": "شعر",
+							"english": "hair",
+							"transliteration": "sha'ir"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"hair"
+					]
+				},
+				{
+					"arabic": "شعرا طويل وأسود وعيونا خضر",
+					"arabicTashkeel": "شَعْرا طَويل وْأَسْوَد وْعُيونا خُضِر",
+					"english": "Her hair is long and black, and she has green eyes.",
+					"transliteration": "sha'ra tawil w-aswad w-'yuna khudr",
+					"wordAlignments": [
+						{
+							"arabic": "شعرا",
+							"english": "her hair",
+							"transliteration": "sha'ra"
+						},
+						{
+							"arabic": "طويل",
+							"english": "long",
+							"transliteration": "tawil"
+						},
+						{
+							"arabic": "وأسود",
+							"english": "and black",
+							"transliteration": "w-aswad"
+						},
+						{
+							"arabic": "وعيونا",
+							"english": "and her eyes",
+							"transliteration": "w-'yuna"
+						},
+						{
+							"arabic": "خضر",
+							"english": "green",
+							"transliteration": "khudr"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"hair",
+						"eyes"
+					]
+				},
+				{
+					"arabic": "ووج سامي؟",
+					"arabicTashkeel": "وْوِجّ سامي؟",
+					"english": "And Sami's face?",
+					"transliteration": "w-wijj sami?",
+					"wordAlignments": [
+						{
+							"arabic": "ووج",
+							"english": "and the face of",
+							"transliteration": "w-wijj"
+						},
+						{
+							"arabic": "سامي؟",
+							"english": "Sami",
+							"transliteration": "sami?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"face"
+					]
+				},
+				{
+					"arabic": "وجو مدور وعين زغيرة شوي",
+					"arabicTashkeel": "وِجّو مْدَوَّر وْعَيْن زْغيرِة شْوَيّ",
+					"english": "A round face, and one eye is a bit small!",
+					"transliteration": "wijjo mdawwar w-'ein zghire shwayy",
+					"wordAlignments": [
+						{
+							"arabic": "وجو",
+							"english": "his face",
+							"transliteration": "wijjo"
+						},
+						{
+							"arabic": "مدور",
+							"english": "round",
+							"transliteration": "mdawwar"
+						},
+						{
+							"arabic": "وعين",
+							"english": "and one eye",
+							"transliteration": "w-'ein"
+						},
+						{
+							"arabic": "زغيرة",
+							"english": "small",
+							"transliteration": "zghire"
+						},
+						{
+							"arabic": "شوي",
+							"english": "a bit",
+							"transliteration": "shwayy"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"face",
+						"eye"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What colour are Maya's eyes?",
+				"options": [
+					"Black",
+					"Blue",
+					"Green",
+					"Brown"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "There they are!",
+			"targetWords": [
+				"He is tall.",
+				"She is short."
+			],
+			"lines": [
+				{
+					"arabic": "شوف هداك الرجال هو طويل",
+					"arabicTashkeel": "شوف هَداك الرَّجّال هُوِّ طَويل",
+					"english": "Look, that man! He's tall.",
+					"transliteration": "shuf hadaak ir-rijjal huwwe tawil",
+					"wordAlignments": [
+						{
+							"arabic": "شوف",
+							"english": "look",
+							"transliteration": "shuf"
+						},
+						{
+							"arabic": "هداك",
+							"english": "that",
+							"transliteration": "hadaak"
+						},
+						{
+							"arabic": "الرجال",
+							"english": "man",
+							"transliteration": "ir-rijjal"
+						},
+						{
+							"arabic": "هو",
+							"english": "he",
+							"transliteration": "huwwe"
+						},
+						{
+							"arabic": "طويل",
+							"english": "tall",
+							"transliteration": "tawil"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"He is tall."
+					]
+				},
+				{
+					"arabic": "إي هو طويل هيدا سامي بس مين هي؟",
+					"arabicTashkeel": "إي هُوِّ طَويل هَيْدا سامي بَسّ مين هِيِّ؟",
+					"english": "Yes, he's tall, that's Sami! But who's she?",
+					"transliteration": "ee huwwe tawil hayda sami bass min hiyye?",
+					"wordAlignments": [
+						{
+							"arabic": "إي",
+							"english": "yes",
+							"transliteration": "ee"
+						},
+						{
+							"arabic": "هو",
+							"english": "he",
+							"transliteration": "huwwe"
+						},
+						{
+							"arabic": "طويل",
+							"english": "tall",
+							"transliteration": "tawil"
+						},
+						{
+							"arabic": "هيدا",
+							"english": "that's",
+							"transliteration": "hayda"
+						},
+						{
+							"arabic": "سامي",
+							"english": "Sami",
+							"transliteration": "sami"
+						},
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "مين",
+							"english": "who",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "هي؟",
+							"english": "she",
+							"transliteration": "hiyye?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"He is tall."
+					]
+				},
+				{
+					"arabic": "مرتو ريما هي قصيرة",
+					"arabicTashkeel": "مَرْتو ريما هِيِّ قَصيرَة",
+					"english": "His wife, Rima. She's short!",
+					"transliteration": "marto rima hiyye 'asira",
+					"wordAlignments": [
+						{
+							"arabic": "مرتو",
+							"english": "his wife",
+							"transliteration": "marto"
+						},
+						{
+							"arabic": "ريما",
+							"english": "Rima",
+							"transliteration": "rima"
+						},
+						{
+							"arabic": "هي",
+							"english": "she",
+							"transliteration": "hiyye"
+						},
+						{
+							"arabic": "قصيرة",
+							"english": "short",
+							"transliteration": "'asira"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"She is short."
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Who is with Sami?",
+				"options": [
+					"Maya",
+					"His wife Rima",
+					"His mother",
+					"Nobody"
+				],
+				"correctIndex": 1
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"He is tall."
+			],
+			"targetWords": [
+				"He is tall."
+			],
+			"prompt": {
+				"arabic": "خيك طويل؟",
+				"arabicTashkeel": "خَيَّك طَويل؟",
+				"english": "Is your brother tall?",
+				"transliteration": "khayyak tawil?",
+				"wordAlignments": [
+					{
+						"arabic": "خيك",
+						"english": "your brother",
+						"transliteration": "khayyak"
+					},
+					{
+						"arabic": "طويل؟",
+						"english": "tall",
+						"transliteration": "tawil?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "إي هو طويل",
+				"arabicTashkeel": "إي هُوِّ طَويل",
+				"english": "Yes, he's tall.",
+				"transliteration": "ee huwwe tawil",
+				"wordAlignments": [
+					{
+						"arabic": "إي",
+						"english": "yes",
+						"transliteration": "ee"
+					},
+					{
+						"arabic": "هو",
+						"english": "he",
+						"transliteration": "huwwe"
+					},
+					{
+						"arabic": "طويل",
+						"english": "tall",
+						"transliteration": "tawil"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"She is short."
+			],
+			"targetWords": [
+				"She is short."
+			],
+			"prompt": {
+				"arabic": "وأختك؟",
+				"arabicTashkeel": "وْأُخْتَك؟",
+				"english": "And your sister?",
+				"transliteration": "w-ukhtak?",
+				"wordAlignments": [
+					{
+						"arabic": "وأختك؟",
+						"english": "and your sister",
+						"transliteration": "w-ukhtak?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "هي قصيرة",
+				"arabicTashkeel": "هِيِّ قَصيرَة",
+				"english": "She's short.",
+				"transliteration": "hiyye 'asira",
+				"wordAlignments": [
+					{
+						"arabic": "هي",
+						"english": "she",
+						"transliteration": "hiyye"
+					},
+					{
+						"arabic": "قصيرة",
+						"english": "short",
+						"transliteration": "'asira"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"tall"
+			],
+			"targetWords": [
+				"tall"
+			],
+			"prompt": {
+				"arabic": "بيك قصير؟",
+				"arabicTashkeel": "بَيَّك قَصير؟",
+				"english": "Is your father short?",
+				"transliteration": "bayyak 'asir?",
+				"wordAlignments": [
+					{
+						"arabic": "بيك",
+						"english": "your father",
+						"transliteration": "bayyak"
+					},
+					{
+						"arabic": "قصير؟",
+						"english": "short",
+						"transliteration": "'asir?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ طويل",
+				"arabicTashkeel": "لأ طَويل",
+				"english": "No, he's tall.",
+				"transliteration": "la' tawil",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "طويل",
+						"english": "tall",
+						"transliteration": "tawil"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"thin / slim"
+			],
+			"targetWords": [
+				"thin / slim"
+			],
+			"prompt": {
+				"arabic": "البسة سمينة؟",
+				"arabicTashkeel": "الْبِسِّة سَمينِة؟",
+				"english": "Is the cat fat?",
+				"transliteration": "il-bisse samine?",
+				"wordAlignments": [
+					{
+						"arabic": "البسة",
+						"english": "the cat",
+						"transliteration": "il-bisse"
+					},
+					{
+						"arabic": "سمينة؟",
+						"english": "fat",
+						"transliteration": "samine?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ نحيفة",
+				"arabicTashkeel": "لأ نَحيفِة",
+				"english": "No, she's slim.",
+				"transliteration": "la' nahife",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "نحيفة",
+						"english": "slim",
+						"transliteration": "nahife"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [],
+			"targetWords": [
+				"hair"
+			],
+			"prompt": {
+				"arabic": "شو لون شعرك؟",
+				"arabicTashkeel": "شو لون شَعْرَك؟",
+				"english": "What colour is your hair?",
+				"transliteration": "shu lon sha'rak?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "لون",
+						"english": "colour",
+						"transliteration": "lon"
+					},
+					{
+						"arabic": "شعرك؟",
+						"english": "your hair",
+						"transliteration": "sha'rak?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أسود",
+				"arabicTashkeel": "أَسْوَد",
+				"english": "Black.",
+				"transliteration": "aswad",
+				"wordAlignments": [
+					{
+						"arabic": "أسود",
+						"english": "black",
+						"transliteration": "aswad"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"eyes"
+			],
+			"targetWords": [
+				"eyes"
+			],
+			"prompt": {
+				"arabic": "ليش لابس نضارات؟",
+				"arabicTashkeel": "لَيْش لابِس نَضّارات؟",
+				"english": "Why are you wearing glasses?",
+				"transliteration": "lesh labis naddarat?",
+				"wordAlignments": [
+					{
+						"arabic": "ليش",
+						"english": "why",
+						"transliteration": "lesh"
+					},
+					{
+						"arabic": "لابس",
+						"english": "wearing",
+						"transliteration": "labis"
+					},
+					{
+						"arabic": "نضارات؟",
+						"english": "glasses",
+						"transliteration": "naddarat?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "عيوني تعبانين",
+				"arabicTashkeel": "عُيوني تَعْبانِين",
+				"english": "My eyes are tired.",
+				"transliteration": "'yuni ta'banin",
+				"wordAlignments": [
+					{
+						"arabic": "عيوني",
+						"english": "my eyes",
+						"transliteration": "'yuni"
+					},
+					{
+						"arabic": "تعبانين",
+						"english": "tired",
+						"transliteration": "ta'banin"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"fat / heavy-set",
+				"short"
+			],
+			"targetWords": [
+				"fat / heavy-set",
+				"short"
+			],
+			"prompt": {
+				"arabic": "بتعرف كريم؟",
+				"arabicTashkeel": "بْتَعْرِف كَريم؟",
+				"english": "Do you know Karim?",
+				"transliteration": "bta'rif karim?",
+				"wordAlignments": [
+					{
+						"arabic": "بتعرف",
+						"english": "do you know",
+						"transliteration": "bta'rif"
+					},
+					{
+						"arabic": "كريم؟",
+						"english": "Karim",
+						"transliteration": "karim?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "إي هو سمين وقصير",
+				"arabicTashkeel": "إي هُوِّ سَمين وْقَصير",
+				"english": "Yes, he's fat and short.",
+				"transliteration": "ee huwwe samin w-'asir",
+				"wordAlignments": [
+					{
+						"arabic": "إي",
+						"english": "yes",
+						"transliteration": "ee"
+					},
+					{
+						"arabic": "هو",
+						"english": "he",
+						"transliteration": "huwwe"
+					},
+					{
+						"arabic": "سمين",
+						"english": "heavy-set",
+						"transliteration": "samin"
+					},
+					{
+						"arabic": "وقصير",
+						"english": "and short",
+						"transliteration": "w-'asir"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [],
+			"targetWords": [
+				"face"
+			],
+			"prompt": {
+				"arabic": "غسل وجك",
+				"arabicTashkeel": "غَسِّل وِجَّك",
+				"english": "Wash your face!",
+				"transliteration": "ghassil wijjak",
+				"wordAlignments": [
+					{
+						"arabic": "غسل",
+						"english": "wash",
+						"transliteration": "ghassil"
+					},
+					{
+						"arabic": "وجك",
+						"english": "your face",
+						"transliteration": "wijjak"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "خلص",
+				"arabicTashkeel": "خَلَص",
+				"english": "Done!",
+				"transliteration": "khalas",
+				"wordAlignments": [
+					{
+						"arabic": "خلص",
+						"english": "done",
+						"transliteration": "khalas"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're at Beirut airport with your friend Hani, waiting for your cousins. Hani has never met them, so you describe them.",
+		"studentRole": "someone waiting at arrivals",
+		"otherRole": "Hani, a helpful friend scanning the crowd",
+		"goalEnglish": "Describe what people look like so your friend can find them.",
+		"missions": [
+			"Describe someone's height or build",
+			"Describe someone's hair, eyes or face"
+		],
+		"targetWords": [
+			"tall",
+			"short",
+			"hair",
+			"eyes",
+			"He is tall."
+		]
+	}
+}
