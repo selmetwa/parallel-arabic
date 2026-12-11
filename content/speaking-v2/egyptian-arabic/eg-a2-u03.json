@@ -1,0 +1,986 @@
+{
+	"roles": {
+		"a": "Teta Fatma (your host grandmother)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Teta's kitchen",
+			"targetWords": [
+				"kitchen",
+				"refrigerator",
+				"stove",
+				"oven"
+			],
+			"lines": [
+				{
+					"arabic": "أهلا بيك في المطبخ بتاعي",
+					"arabicTashkeel": "أَهْلًا بِيك فِي الْمَطْبَخ بِتَاعِي",
+					"english": "Welcome to my kitchen.",
+					"transliteration": "ahlan beek fi il-matbakh bitaa'i",
+					"wordAlignments": [
+						{
+							"arabic": "أهلا",
+							"english": "welcome",
+							"transliteration": "ahlan"
+						},
+						{
+							"arabic": "بيك",
+							"english": "to you",
+							"transliteration": "beek"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "المطبخ",
+							"english": "the kitchen",
+							"transliteration": "il-matbakh"
+						},
+						{
+							"arabic": "بتاعي",
+							"english": "mine",
+							"transliteration": "bitaa'i"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"kitchen"
+					]
+				},
+				{
+					"arabic": "فين اللبن؟ في التلاجة؟",
+					"arabicTashkeel": "فِين اللَّبَن؟ فِي التَّلَّاجَة؟",
+					"english": "Where's the milk? In the fridge?",
+					"transliteration": "feen il-laban? fi it-tallaaga?",
+					"wordAlignments": [
+						{
+							"arabic": "فين",
+							"english": "where",
+							"transliteration": "feen"
+						},
+						{
+							"arabic": "اللبن؟",
+							"english": "the milk",
+							"transliteration": "il-laban?"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "التلاجة؟",
+							"english": "the fridge",
+							"transliteration": "it-tallaaga?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"refrigerator"
+					]
+				},
+				{
+					"arabic": "أيوه في التلاجة والأكل على البوتاجاز",
+					"arabicTashkeel": "أَيْوَه فِي التَّلَّاجَة وِالْأَكْل عَلَى الْبُوتَاجَاز",
+					"english": "Yes, in the fridge. And the food is on the stove.",
+					"transliteration": "aywa fi it-tallaaga wil-akl 'ala il-butagaaz",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "التلاجة",
+							"english": "the fridge",
+							"transliteration": "it-tallaaga"
+						},
+						{
+							"arabic": "والأكل",
+							"english": "and the food",
+							"transliteration": "wil-akl"
+						},
+						{
+							"arabic": "على",
+							"english": "on",
+							"transliteration": "'ala"
+						},
+						{
+							"arabic": "البوتاجاز",
+							"english": "the stove",
+							"transliteration": "il-butagaaz"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"refrigerator",
+						"stove"
+					]
+				},
+				{
+					"arabic": "والعيش؟ في الفرن؟",
+					"arabicTashkeel": "وِالْعِيش؟ فِي الْفُرْن؟",
+					"english": "And the bread? In the oven?",
+					"transliteration": "wil-'eesh? fi il-furn?",
+					"wordAlignments": [
+						{
+							"arabic": "والعيش؟",
+							"english": "and the bread",
+							"transliteration": "wil-'eesh?"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "الفرن؟",
+							"english": "the oven",
+							"transliteration": "il-furn?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"oven"
+					]
+				},
+				{
+					"arabic": "أيوه بيسخن في الفرن",
+					"arabicTashkeel": "أَيْوَه بِيِسْخَن فِي الْفُرْن",
+					"english": "Yes, it's warming in the oven.",
+					"transliteration": "aywa biyiskhan fi il-furn",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "بيسخن",
+							"english": "warming",
+							"transliteration": "biyiskhan"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "الفرن",
+							"english": "the oven",
+							"transliteration": "il-furn"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"oven"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where is the food?",
+				"options": [
+					"In the fridge",
+					"On the stove",
+					"In the oven",
+					"In the sink"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Setting the table",
+			"targetWords": [
+				"plate",
+				"cup/glass",
+				"sink",
+				"spoon"
+			],
+			"lines": [
+				{
+					"arabic": "هات طبق وكوباية",
+					"arabicTashkeel": "هَات طَبَق وِكُوبَايَة",
+					"english": "Bring a plate and a cup.",
+					"transliteration": "haat taba' w-kubaaya",
+					"wordAlignments": [
+						{
+							"arabic": "هات",
+							"english": "bring",
+							"transliteration": "haat"
+						},
+						{
+							"arabic": "طبق",
+							"english": "a plate",
+							"transliteration": "taba'"
+						},
+						{
+							"arabic": "وكوباية",
+							"english": "and a cup",
+							"transliteration": "w-kubaaya"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"plate",
+						"cup/glass"
+					]
+				},
+				{
+					"arabic": "الأطباق فين؟ جنب الحوض؟",
+					"arabicTashkeel": "الْأَطْبَاق فِين؟ جَنْب الْحُوض؟",
+					"english": "Where are the plates? Next to the sink?",
+					"transliteration": "il-atbaa' feen? gamb il-hood?",
+					"wordAlignments": [
+						{
+							"arabic": "الأطباق",
+							"english": "the plates",
+							"transliteration": "il-atbaa'"
+						},
+						{
+							"arabic": "فين؟",
+							"english": "where",
+							"transliteration": "feen?"
+						},
+						{
+							"arabic": "جنب",
+							"english": "next to",
+							"transliteration": "gamb"
+						},
+						{
+							"arabic": "الحوض؟",
+							"english": "the sink",
+							"transliteration": "il-hood?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"sink",
+						"plate"
+					]
+				},
+				{
+					"arabic": "أيوه ومعلقة للشوربة",
+					"arabicTashkeel": "أَيْوَه وِمَعْلَقَة لِلشُّورْبَة",
+					"english": "Yes. And a spoon for the soup.",
+					"transliteration": "aywa w-ma'la'a lish-shorba",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "ومعلقة",
+							"english": "and a spoon",
+							"transliteration": "w-ma'la'a"
+						},
+						{
+							"arabic": "للشوربة",
+							"english": "for the soup",
+							"transliteration": "lish-shorba"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"spoon"
+					]
+				},
+				{
+					"arabic": "معلقة وكوباية",
+					"arabicTashkeel": "مَعْلَقَة وِكُوبَايَة",
+					"english": "One spoon and one cup.",
+					"transliteration": "ma'la'a w-kubaaya",
+					"wordAlignments": [
+						{
+							"arabic": "معلقة",
+							"english": "a spoon",
+							"transliteration": "ma'la'a"
+						},
+						{
+							"arabic": "وكوباية",
+							"english": "and a cup",
+							"transliteration": "w-kubaaya"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"spoon",
+						"cup/glass"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What is the spoon for?",
+				"options": [
+					"The rice",
+					"The soup",
+					"The tea",
+					"The salad"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Pots and pans",
+			"targetWords": [
+				"fork",
+				"knife",
+				"pot",
+				"sink",
+				"pan"
+			],
+			"lines": [
+				{
+					"arabic": "محتاجة شوكة وسكينة؟",
+					"arabicTashkeel": "مِحْتَاجَة شُوكَة وِسِكِّينَة؟",
+					"english": "Do you need a fork and a knife?",
+					"transliteration": "mihtaaga shooka w-sikkeena?",
+					"wordAlignments": [
+						{
+							"arabic": "محتاجة",
+							"english": "you need (f)",
+							"transliteration": "mihtaaga"
+						},
+						{
+							"arabic": "شوكة",
+							"english": "a fork",
+							"transliteration": "shooka"
+						},
+						{
+							"arabic": "وسكينة؟",
+							"english": "and a knife",
+							"transliteration": "w-sikkeena?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"fork",
+						"knife"
+					]
+				},
+				{
+					"arabic": "السكينة بس للعيش",
+					"arabicTashkeel": "السِّكِّينَة بَسّ لِلْعِيش",
+					"english": "Just the knife, for the bread.",
+					"transliteration": "is-sikkeena bass lil-'eesh",
+					"wordAlignments": [
+						{
+							"arabic": "السكينة",
+							"english": "the knife",
+							"transliteration": "is-sikkeena"
+						},
+						{
+							"arabic": "بس",
+							"english": "only",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "للعيش",
+							"english": "for the bread",
+							"transliteration": "lil-'eesh"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"knife"
+					]
+				},
+				{
+					"arabic": "وفين الحلة الكبيرة؟",
+					"arabicTashkeel": "وِفِين الْحَلَّة الْكْبِيرَة؟",
+					"english": "And where's the big pot?",
+					"transliteration": "w-feen il-halla il-kbeera?",
+					"wordAlignments": [
+						{
+							"arabic": "وفين",
+							"english": "and where",
+							"transliteration": "w-feen"
+						},
+						{
+							"arabic": "الحلة",
+							"english": "the pot",
+							"transliteration": "il-halla"
+						},
+						{
+							"arabic": "الكبيرة؟",
+							"english": "the big",
+							"transliteration": "il-kbeera?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"pot"
+					]
+				},
+				{
+					"arabic": "تحت الحوض جنب الطاسة",
+					"arabicTashkeel": "تَحْت الْحُوض جَنْب الطَّاسَة",
+					"english": "Under the sink, next to the pan.",
+					"transliteration": "taht il-hood gamb it-taasa",
+					"wordAlignments": [
+						{
+							"arabic": "تحت",
+							"english": "under",
+							"transliteration": "taht"
+						},
+						{
+							"arabic": "الحوض",
+							"english": "the sink",
+							"transliteration": "il-hood"
+						},
+						{
+							"arabic": "جنب",
+							"english": "next to",
+							"transliteration": "gamb"
+						},
+						{
+							"arabic": "الطاسة",
+							"english": "the pan",
+							"transliteration": "it-taasa"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"sink",
+						"pan"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where is the big pot?",
+				"options": [
+					"On the stove",
+					"In the oven",
+					"Under the sink",
+					"In the fridge"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Who cooks?",
+			"targetWords": [
+				"to cook (he/she)",
+				"to wash (he/she)",
+				"plate"
+			],
+			"lines": [
+				{
+					"arabic": "مين بيطبخ في بيتكو؟",
+					"arabicTashkeel": "مِين بِيِطْبَخ فِي بِيتْكُو؟",
+					"english": "Who cooks in your house?",
+					"transliteration": "meen biyitbakh fi beetku?",
+					"wordAlignments": [
+						{
+							"arabic": "مين",
+							"english": "who",
+							"transliteration": "meen"
+						},
+						{
+							"arabic": "بيطبخ",
+							"english": "cooks",
+							"transliteration": "biyitbakh"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "بيتكو؟",
+							"english": "your house",
+							"transliteration": "beetku?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"to cook (he/she)"
+					]
+				},
+				{
+					"arabic": "ماما بتطبخ وبابا بيغسل الأطباق",
+					"arabicTashkeel": "مَامَا بِتِطْبَخ وِبَابَا بِيِغْسِل الْأَطْبَاق",
+					"english": "My mother cooks, and my father washes the dishes.",
+					"transliteration": "mama bititbakh w-baba biyighsil il-atbaa'",
+					"wordAlignments": [
+						{
+							"arabic": "ماما",
+							"english": "my mom",
+							"transliteration": "mama"
+						},
+						{
+							"arabic": "بتطبخ",
+							"english": "she cooks",
+							"transliteration": "bititbakh"
+						},
+						{
+							"arabic": "وبابا",
+							"english": "and my dad",
+							"transliteration": "w-baba"
+						},
+						{
+							"arabic": "بيغسل",
+							"english": "he washes",
+							"transliteration": "biyighsil"
+						},
+						{
+							"arabic": "الأطباق",
+							"english": "the plates",
+							"transliteration": "il-atbaa'"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"to cook (he/she)",
+						"to wash (he/she)"
+					]
+				},
+				{
+					"arabic": "حلو النهارده إنت تغسل الأطباق",
+					"arabicTashkeel": "حِلْو النَّهَارْدَه إِنْتَ تِغْسِل الْأَطْبَاق",
+					"english": "Good! Today you wash the plates.",
+					"transliteration": "hilw innaharda inta tighsil il-atbaa'",
+					"wordAlignments": [
+						{
+							"arabic": "حلو",
+							"english": "good",
+							"transliteration": "hilw"
+						},
+						{
+							"arabic": "النهارده",
+							"english": "today",
+							"transliteration": "innaharda"
+						},
+						{
+							"arabic": "إنت",
+							"english": "you",
+							"transliteration": "inta"
+						},
+						{
+							"arabic": "تغسل",
+							"english": "wash",
+							"transliteration": "tighsil"
+						},
+						{
+							"arabic": "الأطباق",
+							"english": "the plates",
+							"transliteration": "il-atbaa'"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"to wash (he/she)",
+						"plate"
+					]
+				},
+				{
+					"arabic": "حاضر يا تيتا",
+					"arabicTashkeel": "حَاضِر يَا تِيتَا",
+					"english": "Yes, Teta!",
+					"transliteration": "haadir ya teta",
+					"wordAlignments": [
+						{
+							"arabic": "حاضر",
+							"english": "yes",
+							"transliteration": "haadir"
+						},
+						{
+							"arabic": "يا",
+							"english": "(calling)",
+							"transliteration": "ya"
+						},
+						{
+							"arabic": "تيتا",
+							"english": "grandma",
+							"transliteration": "teta"
+						}
+					],
+					"speaker": "b",
+					"keyWords": []
+				}
+			],
+			"comprehension": {
+				"question": "Who washes the dishes in the learner's house?",
+				"options": [
+					"The mother",
+					"The father",
+					"The learner",
+					"Teta"
+				],
+				"correctIndex": 1
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"refrigerator"
+			],
+			"targetWords": [
+				"refrigerator"
+			],
+			"prompt": {
+				"arabic": "الماية فين؟",
+				"arabicTashkeel": "الْمَايَة فِين؟",
+				"english": "Where's the water?",
+				"transliteration": "il-mayya feen?",
+				"wordAlignments": [
+					{
+						"arabic": "الماية",
+						"english": "the water",
+						"transliteration": "il-mayya"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "في التلاجة",
+				"arabicTashkeel": "فِي التَّلَّاجَة",
+				"english": "In the fridge.",
+				"transliteration": "fi it-tallaaga",
+				"wordAlignments": [
+					{
+						"arabic": "في",
+						"english": "in",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "التلاجة",
+						"english": "the fridge",
+						"transliteration": "it-tallaaga"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"oven"
+			],
+			"targetWords": [
+				"oven"
+			],
+			"prompt": {
+				"arabic": "العيش فين؟",
+				"arabicTashkeel": "الْعِيش فِين؟",
+				"english": "Where's the bread?",
+				"transliteration": "il-'eesh feen?",
+				"wordAlignments": [
+					{
+						"arabic": "العيش",
+						"english": "the bread",
+						"transliteration": "il-'eesh"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "في الفرن",
+				"arabicTashkeel": "فِي الْفُرْن",
+				"english": "In the oven.",
+				"transliteration": "fi il-furn",
+				"wordAlignments": [
+					{
+						"arabic": "في",
+						"english": "in",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "الفرن",
+						"english": "the oven",
+						"transliteration": "il-furn"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"plate"
+			],
+			"targetWords": [
+				"cup/glass",
+				"plate"
+			],
+			"prompt": {
+				"arabic": "عايز كوباية؟",
+				"arabicTashkeel": "عَايِز كُوبَايَة؟",
+				"english": "Do you want a cup?",
+				"transliteration": "'aayiz kubaaya?",
+				"wordAlignments": [
+					{
+						"arabic": "عايز",
+						"english": "you want",
+						"transliteration": "'aayiz"
+					},
+					{
+						"arabic": "كوباية؟",
+						"english": "a cup",
+						"transliteration": "kubaaya?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه وطبق",
+				"arabicTashkeel": "أَيْوَه وِطَبَق",
+				"english": "Yes, and a plate.",
+				"transliteration": "aywa w-taba'",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "وطبق",
+						"english": "and a plate",
+						"transliteration": "w-taba'"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"sink"
+			],
+			"targetWords": [
+				"spoon",
+				"sink"
+			],
+			"prompt": {
+				"arabic": "المعلقة فين؟",
+				"arabicTashkeel": "الْمَعْلَقَة فِين؟",
+				"english": "Where's the spoon?",
+				"transliteration": "il-ma'la'a feen?",
+				"wordAlignments": [
+					{
+						"arabic": "المعلقة",
+						"english": "the spoon",
+						"transliteration": "il-ma'la'a"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "جنب الحوض",
+				"arabicTashkeel": "جَنْب الْحُوض",
+				"english": "Next to the sink.",
+				"transliteration": "gamb il-hood",
+				"wordAlignments": [
+					{
+						"arabic": "جنب",
+						"english": "next to",
+						"transliteration": "gamb"
+					},
+					{
+						"arabic": "الحوض",
+						"english": "the sink",
+						"transliteration": "il-hood"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"fork"
+			],
+			"targetWords": [
+				"fork",
+				"knife"
+			],
+			"prompt": {
+				"arabic": "شوكة ولا سكينة؟",
+				"arabicTashkeel": "شُوكَة وَلَّا سِكِّينَة؟",
+				"english": "A fork or a knife?",
+				"transliteration": "shooka walla sikkeena?",
+				"wordAlignments": [
+					{
+						"arabic": "شوكة",
+						"english": "a fork",
+						"transliteration": "shooka"
+					},
+					{
+						"arabic": "ولا",
+						"english": "or",
+						"transliteration": "walla"
+					},
+					{
+						"arabic": "سكينة؟",
+						"english": "a knife",
+						"transliteration": "sikkeena?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "شوكة لو سمحتي",
+				"arabicTashkeel": "شُوكَة لَوْ سَمَحْتِي",
+				"english": "A fork, please.",
+				"transliteration": "shooka law samahti",
+				"wordAlignments": [
+					{
+						"arabic": "شوكة",
+						"english": "a fork",
+						"transliteration": "shooka"
+					},
+					{
+						"arabic": "لو",
+						"english": "if",
+						"transliteration": "law"
+					},
+					{
+						"arabic": "سمحتي",
+						"english": "you allow",
+						"transliteration": "samahti"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"pan"
+			],
+			"targetWords": [
+				"pot",
+				"pan"
+			],
+			"prompt": {
+				"arabic": "الحلة ولا الطاسة؟",
+				"arabicTashkeel": "الْحَلَّة وَلَّا الطَّاسَة؟",
+				"english": "The pot or the pan?",
+				"transliteration": "il-halla walla it-taasa?",
+				"wordAlignments": [
+					{
+						"arabic": "الحلة",
+						"english": "the pot",
+						"transliteration": "il-halla"
+					},
+					{
+						"arabic": "ولا",
+						"english": "or",
+						"transliteration": "walla"
+					},
+					{
+						"arabic": "الطاسة؟",
+						"english": "the pan",
+						"transliteration": "it-taasa?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "الطاسة للبيض",
+				"arabicTashkeel": "الطَّاسَة لِلْبِيض",
+				"english": "The pan, for the eggs.",
+				"transliteration": "it-taasa lil-beed",
+				"wordAlignments": [
+					{
+						"arabic": "الطاسة",
+						"english": "the pan",
+						"transliteration": "it-taasa"
+					},
+					{
+						"arabic": "للبيض",
+						"english": "for the eggs",
+						"transliteration": "lil-beed"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"to cook (he/she)"
+			],
+			"targetWords": [
+				"to cook (he/she)"
+			],
+			"prompt": {
+				"arabic": "مين بيطبخ في البيت؟",
+				"arabicTashkeel": "مِين بِيِطْبَخ فِي الْبِيت؟",
+				"english": "Who cooks at home?",
+				"transliteration": "meen biyitbakh fi il-beet?",
+				"wordAlignments": [
+					{
+						"arabic": "مين",
+						"english": "who",
+						"transliteration": "meen"
+					},
+					{
+						"arabic": "بيطبخ",
+						"english": "cooks",
+						"transliteration": "biyitbakh"
+					},
+					{
+						"arabic": "في",
+						"english": "in",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "البيت؟",
+						"english": "the house",
+						"transliteration": "il-beet?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أختي بتطبخ",
+				"arabicTashkeel": "أُخْتِي بِتِطْبَخ",
+				"english": "My sister cooks.",
+				"transliteration": "okhti bititbakh",
+				"wordAlignments": [
+					{
+						"arabic": "أختي",
+						"english": "my sister",
+						"transliteration": "okhti"
+					},
+					{
+						"arabic": "بتطبخ",
+						"english": "she cooks",
+						"transliteration": "bititbakh"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're staying with an Egyptian family. Teta Fatma is cooking dinner and you offer to help in the kitchen.",
+		"studentRole": "a guest helping in the kitchen",
+		"otherRole": "Teta Fatma, a warm host grandmother",
+		"goalEnglish": "Help Teta get dinner ready.",
+		"missions": [
+			"Ask where something is in the kitchen",
+			"Offer to help (wash something or bring something)"
+		],
+		"targetWords": [
+			"refrigerator",
+			"plate",
+			"spoon",
+			"pot",
+			"to wash (he/she)"
+		]
+	}
+}

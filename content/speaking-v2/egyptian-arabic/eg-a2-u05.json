@@ -1,0 +1,966 @@
+{
+	"roles": {
+		"a": "Omar (a friend)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Which ball?",
+			"targetWords": [
+				"football",
+				"basketball",
+				"handball",
+				"ball"
+			],
+			"lines": [
+				{
+					"arabic": "بتلعب كورة قدم؟",
+					"arabicTashkeel": "بِتِلْعَب كُورَة قَدَم؟",
+					"english": "Do you play football?",
+					"transliteration": "bitil'ab kora 'adam?",
+					"wordAlignments": [
+						{
+							"arabic": "بتلعب",
+							"english": "you play",
+							"transliteration": "bitil'ab"
+						},
+						{
+							"arabic": "كورة",
+							"english": "ball",
+							"transliteration": "kora"
+						},
+						{
+							"arabic": "قدم؟",
+							"english": "foot",
+							"transliteration": "'adam?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"football"
+					]
+				},
+				{
+					"arabic": "لأ بلعب كورة سلة وانت؟",
+					"arabicTashkeel": "لَأ بَلْعَب كُورَة سَلَّة وِانْتَ؟",
+					"english": "No, I play basketball. And you?",
+					"transliteration": "la' bal'ab kora salla w-inta?",
+					"wordAlignments": [
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "بلعب",
+							"english": "I play",
+							"transliteration": "bal'ab"
+						},
+						{
+							"arabic": "كورة",
+							"english": "ball",
+							"transliteration": "kora"
+						},
+						{
+							"arabic": "سلة",
+							"english": "basket",
+							"transliteration": "salla"
+						},
+						{
+							"arabic": "وانت؟",
+							"english": "and you",
+							"transliteration": "w-inta?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"basketball"
+					]
+				},
+				{
+					"arabic": "أنا بلعب كورة يد في النادي",
+					"arabicTashkeel": "أَنَا بَلْعَب كُورَة يَد فِي النَّادِي",
+					"english": "I play handball at the club.",
+					"transliteration": "ana bal'ab kora yad fi in-naadi",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "بلعب",
+							"english": "play",
+							"transliteration": "bal'ab"
+						},
+						{
+							"arabic": "كورة",
+							"english": "ball",
+							"transliteration": "kora"
+						},
+						{
+							"arabic": "يد",
+							"english": "hand",
+							"transliteration": "yad"
+						},
+						{
+							"arabic": "في",
+							"english": "at",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "النادي",
+							"english": "the club",
+							"transliteration": "in-naadi"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"handball"
+					]
+				},
+				{
+					"arabic": "معاك كورة؟ يلا نلعب",
+					"arabicTashkeel": "مَعَاك كُورَة؟ يَلَّا نِلْعَب",
+					"english": "Have you got a ball? Let's play.",
+					"transliteration": "ma'aak kora? yalla nil'ab",
+					"wordAlignments": [
+						{
+							"arabic": "معاك",
+							"english": "with you",
+							"transliteration": "ma'aak"
+						},
+						{
+							"arabic": "كورة؟",
+							"english": "a ball",
+							"transliteration": "kora?"
+						},
+						{
+							"arabic": "يلا",
+							"english": "let's",
+							"transliteration": "yalla"
+						},
+						{
+							"arabic": "نلعب",
+							"english": "play",
+							"transliteration": "nil'ab"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"ball"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does Omar play?",
+				"options": [
+					"Football",
+					"Basketball",
+					"Handball",
+					"Tennis"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Racket sports",
+			"targetWords": [
+				"tennis",
+				"squash",
+				"padel",
+				"sport"
+			],
+			"lines": [
+				{
+					"arabic": "بتحب التنس؟",
+					"arabicTashkeel": "بِتْحِبّ التِّنِس؟",
+					"english": "Do you like tennis?",
+					"transliteration": "bithibb it-tenis?",
+					"wordAlignments": [
+						{
+							"arabic": "بتحب",
+							"english": "you like",
+							"transliteration": "bithibb"
+						},
+						{
+							"arabic": "التنس؟",
+							"english": "tennis",
+							"transliteration": "it-tenis?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"tennis"
+					]
+				},
+				{
+					"arabic": "التنس لأ الاسكواش آه",
+					"arabicTashkeel": "التِّنِس لَأ الِاسْكْوَاش آه",
+					"english": "Tennis, no. Squash, yes.",
+					"transliteration": "it-tenis la' il-iskwash aah",
+					"wordAlignments": [
+						{
+							"arabic": "التنس",
+							"english": "tennis",
+							"transliteration": "it-tenis"
+						},
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "الاسكواش",
+							"english": "squash",
+							"transliteration": "il-iskwash"
+						},
+						{
+							"arabic": "آه",
+							"english": "yes",
+							"transliteration": "aah"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"tennis",
+						"squash"
+					]
+				},
+				{
+					"arabic": "البادل مشهور أوي دلوقتي",
+					"arabicTashkeel": "الْبَادِل مَشْهُور أَوِي دِلْوَقْتِي",
+					"english": "Padel is really popular now.",
+					"transliteration": "il-padel mashhoor awi dilwa'ti",
+					"wordAlignments": [
+						{
+							"arabic": "البادل",
+							"english": "padel",
+							"transliteration": "il-padel"
+						},
+						{
+							"arabic": "مشهور",
+							"english": "popular",
+							"transliteration": "mashhoor"
+						},
+						{
+							"arabic": "أوي",
+							"english": "very",
+							"transliteration": "awi"
+						},
+						{
+							"arabic": "دلوقتي",
+							"english": "now",
+							"transliteration": "dilwa'ti"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"padel"
+					]
+				},
+				{
+					"arabic": "أيوه البادل رياضة حلوة",
+					"arabicTashkeel": "أَيْوَه الْبَادِل رِيَاضَة حِلْوَة",
+					"english": "Yes, padel is a fun sport.",
+					"transliteration": "aywa il-padel riyaada hilwa",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "البادل",
+							"english": "padel",
+							"transliteration": "il-padel"
+						},
+						{
+							"arabic": "رياضة",
+							"english": "a sport",
+							"transliteration": "riyaada"
+						},
+						{
+							"arabic": "حلوة",
+							"english": "fun",
+							"transliteration": "hilwa"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"padel",
+						"sport"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Which sport does the learner like?",
+				"options": [
+					"Tennis",
+					"Squash",
+					"Handball",
+					"None"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Our team",
+			"targetWords": [
+				"I play sports",
+				"team",
+				"I like / I love",
+				"I watch a match"
+			],
+			"lines": [
+				{
+					"arabic": "بتلعب رياضة كل يوم؟",
+					"arabicTashkeel": "بِتِلْعَب رِيَاضَة كُلّ يُوم؟",
+					"english": "Do you play sports every day?",
+					"transliteration": "bitil'ab riyaada kull yoom?",
+					"wordAlignments": [
+						{
+							"arabic": "بتلعب",
+							"english": "you play",
+							"transliteration": "bitil'ab"
+						},
+						{
+							"arabic": "رياضة",
+							"english": "sports",
+							"transliteration": "riyaada"
+						},
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kull"
+						},
+						{
+							"arabic": "يوم؟",
+							"english": "day",
+							"transliteration": "yoom?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I play sports"
+					]
+				},
+				{
+					"arabic": "بلعب رياضة تلات مرات في الأسبوع",
+					"arabicTashkeel": "بَلْعَب رِيَاضَة تَلَات مَرَّات فِي الْأُسْبُوع",
+					"english": "I play sports three times a week.",
+					"transliteration": "bal'ab riyaada talat marraat fi il-usboo'",
+					"wordAlignments": [
+						{
+							"arabic": "بلعب",
+							"english": "I play",
+							"transliteration": "bal'ab"
+						},
+						{
+							"arabic": "رياضة",
+							"english": "sports",
+							"transliteration": "riyaada"
+						},
+						{
+							"arabic": "تلات",
+							"english": "three",
+							"transliteration": "talat"
+						},
+						{
+							"arabic": "مرات",
+							"english": "times",
+							"transliteration": "marraat"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "الأسبوع",
+							"english": "the week",
+							"transliteration": "il-usboo'"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I play sports"
+					]
+				},
+				{
+					"arabic": "بتحب أنهي فريق؟",
+					"arabicTashkeel": "بِتْحِبّ أَنْهِي فَرِيق؟",
+					"english": "Which team do you love?",
+					"transliteration": "bithibb anhi faree'?",
+					"wordAlignments": [
+						{
+							"arabic": "بتحب",
+							"english": "you love",
+							"transliteration": "bithibb"
+						},
+						{
+							"arabic": "أنهي",
+							"english": "which",
+							"transliteration": "anhi"
+						},
+						{
+							"arabic": "فريق؟",
+							"english": "team",
+							"transliteration": "faree'?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"team",
+						"I like / I love"
+					]
+				},
+				{
+					"arabic": "بحب الأهلي بتفرج على كل ماتش",
+					"arabicTashkeel": "بَحِبّ الْأَهْلِي بَتْفَرَّج عَلَى كُلّ مَاتْش",
+					"english": "I love Al Ahly. I watch every match.",
+					"transliteration": "bahibb il-ahli batfarrag 'ala kull match",
+					"wordAlignments": [
+						{
+							"arabic": "بحب",
+							"english": "I love",
+							"transliteration": "bahibb"
+						},
+						{
+							"arabic": "الأهلي",
+							"english": "Al Ahly",
+							"transliteration": "il-ahli"
+						},
+						{
+							"arabic": "بتفرج",
+							"english": "I watch",
+							"transliteration": "batfarrag"
+						},
+						{
+							"arabic": "على",
+							"english": "on",
+							"transliteration": "'ala"
+						},
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kull"
+						},
+						{
+							"arabic": "ماتش",
+							"english": "match",
+							"transliteration": "match"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I like / I love",
+						"I watch a match"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "How often does the learner play sports?",
+				"options": [
+					"Every day",
+					"Three times a week",
+					"Once a week",
+					"Never"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Last night's match",
+			"targetWords": [
+				"win",
+				"loss"
+			],
+			"lines": [
+				{
+					"arabic": "شفت ماتش إمبارح؟ مكسب كبير",
+					"arabicTashkeel": "شُفْت مَاتْش إِمْبَارِح؟ مَكْسَب كْبِير",
+					"english": "Did you see yesterday's match? A big win!",
+					"transliteration": "shuft match imbaarih? maksab kbeer",
+					"wordAlignments": [
+						{
+							"arabic": "شفت",
+							"english": "you saw",
+							"transliteration": "shuft"
+						},
+						{
+							"arabic": "ماتش",
+							"english": "match",
+							"transliteration": "match"
+						},
+						{
+							"arabic": "إمبارح؟",
+							"english": "yesterday",
+							"transliteration": "imbaarih?"
+						},
+						{
+							"arabic": "مكسب",
+							"english": "a win",
+							"transliteration": "maksab"
+						},
+						{
+							"arabic": "كبير",
+							"english": "big",
+							"transliteration": "kbeer"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"win"
+					]
+				},
+				{
+					"arabic": "مكسب لينا وخسارة للزمالك",
+					"arabicTashkeel": "مَكْسَب لِينَا وِخَسَارَة لِلزَّمَالِك",
+					"english": "A win for us and a loss for Zamalek!",
+					"transliteration": "maksab leena w-khasaara liz-zamaalik",
+					"wordAlignments": [
+						{
+							"arabic": "مكسب",
+							"english": "a win",
+							"transliteration": "maksab"
+						},
+						{
+							"arabic": "لينا",
+							"english": "for us",
+							"transliteration": "leena"
+						},
+						{
+							"arabic": "وخسارة",
+							"english": "and a loss",
+							"transliteration": "w-khasaara"
+						},
+						{
+							"arabic": "للزمالك",
+							"english": "for Zamalek",
+							"transliteration": "liz-zamaalik"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"win",
+						"loss"
+					]
+				},
+				{
+					"arabic": "هه المرة الجاية",
+					"arabicTashkeel": "هَهْ الْمَرَّة الْجَايَّة",
+					"english": "Ha! Next time.",
+					"transliteration": "hah il-marra il-gayya",
+					"wordAlignments": [
+						{
+							"arabic": "هه",
+							"english": "ha",
+							"transliteration": "hah"
+						},
+						{
+							"arabic": "المرة",
+							"english": "the time",
+							"transliteration": "il-marra"
+						},
+						{
+							"arabic": "الجاية",
+							"english": "next",
+							"transliteration": "il-gayya"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				}
+			]
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"football"
+			],
+			"targetWords": [
+				"football"
+			],
+			"prompt": {
+				"arabic": "بتلعب إيه؟",
+				"arabicTashkeel": "بِتِلْعَب إِيه؟",
+				"english": "What do you play?",
+				"transliteration": "bitil'ab eh?",
+				"wordAlignments": [
+					{
+						"arabic": "بتلعب",
+						"english": "you play",
+						"transliteration": "bitil'ab"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بلعب كورة قدم",
+				"arabicTashkeel": "بَلْعَب كُورَة قَدَم",
+				"english": "I play football.",
+				"transliteration": "bal'ab kora 'adam",
+				"wordAlignments": [
+					{
+						"arabic": "بلعب",
+						"english": "I play",
+						"transliteration": "bal'ab"
+					},
+					{
+						"arabic": "كورة",
+						"english": "ball",
+						"transliteration": "kora"
+					},
+					{
+						"arabic": "قدم",
+						"english": "foot",
+						"transliteration": "'adam"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"basketball"
+			],
+			"targetWords": [
+				"basketball",
+				"handball"
+			],
+			"prompt": {
+				"arabic": "كورة سلة ولا كورة يد؟",
+				"arabicTashkeel": "كُورَة سَلَّة وَلَّا كُورَة يَد؟",
+				"english": "Basketball or handball?",
+				"transliteration": "kora salla walla kora yad?",
+				"wordAlignments": [
+					{
+						"arabic": "كورة",
+						"english": "ball",
+						"transliteration": "kora"
+					},
+					{
+						"arabic": "سلة",
+						"english": "basket",
+						"transliteration": "salla"
+					},
+					{
+						"arabic": "ولا",
+						"english": "or",
+						"transliteration": "walla"
+					},
+					{
+						"arabic": "كورة",
+						"english": "ball",
+						"transliteration": "kora"
+					},
+					{
+						"arabic": "يد؟",
+						"english": "hand",
+						"transliteration": "yad?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "كورة سلة",
+				"arabicTashkeel": "كُورَة سَلَّة",
+				"english": "Basketball.",
+				"transliteration": "kora salla",
+				"wordAlignments": [
+					{
+						"arabic": "كورة",
+						"english": "ball",
+						"transliteration": "kora"
+					},
+					{
+						"arabic": "سلة",
+						"english": "basket",
+						"transliteration": "salla"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"padel"
+			],
+			"targetWords": [
+				"tennis",
+				"padel"
+			],
+			"prompt": {
+				"arabic": "بتلعب تنس؟",
+				"arabicTashkeel": "بِتِلْعَب تِنِس؟",
+				"english": "Do you play tennis?",
+				"transliteration": "bitil'ab tenis?",
+				"wordAlignments": [
+					{
+						"arabic": "بتلعب",
+						"english": "you play",
+						"transliteration": "bitil'ab"
+					},
+					{
+						"arabic": "تنس؟",
+						"english": "tennis",
+						"transliteration": "tenis?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ بلعب بادل",
+				"arabicTashkeel": "لَأ بَلْعَب بَادِل",
+				"english": "No, I play padel.",
+				"transliteration": "la' bal'ab padel",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "بلعب",
+						"english": "I play",
+						"transliteration": "bal'ab"
+					},
+					{
+						"arabic": "بادل",
+						"english": "padel",
+						"transliteration": "padel"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I like / I love",
+				"sport"
+			],
+			"targetWords": [
+				"sport",
+				"I like / I love"
+			],
+			"prompt": {
+				"arabic": "بتحب الرياضة؟",
+				"arabicTashkeel": "بِتْحِبّ الرِّيَاضَة؟",
+				"english": "Do you like sport?",
+				"transliteration": "bithibb ir-riyaada?",
+				"wordAlignments": [
+					{
+						"arabic": "بتحب",
+						"english": "you like",
+						"transliteration": "bithibb"
+					},
+					{
+						"arabic": "الرياضة؟",
+						"english": "sport",
+						"transliteration": "ir-riyaada?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه بحب الرياضة",
+				"arabicTashkeel": "أَيْوَه بَحِبّ الرِّيَاضَة",
+				"english": "Yes, I love sport.",
+				"transliteration": "aywa bahibb ir-riyaada",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "بحب",
+						"english": "I love",
+						"transliteration": "bahibb"
+					},
+					{
+						"arabic": "الرياضة",
+						"english": "sport",
+						"transliteration": "ir-riyaada"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I watch a match"
+			],
+			"targetWords": [
+				"I watch a match"
+			],
+			"prompt": {
+				"arabic": "هتعمل إيه بالليل؟",
+				"arabicTashkeel": "هَتِعْمِل إِيه بِاللِّيل؟",
+				"english": "What are you doing tonight?",
+				"transliteration": "hat'imil eh bil-leel?",
+				"wordAlignments": [
+					{
+						"arabic": "هتعمل",
+						"english": "you'll do",
+						"transliteration": "hat'imil"
+					},
+					{
+						"arabic": "إيه",
+						"english": "what",
+						"transliteration": "eh"
+					},
+					{
+						"arabic": "بالليل؟",
+						"english": "tonight",
+						"transliteration": "bil-leel?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بتفرج على ماتش",
+				"arabicTashkeel": "بَتْفَرَّج عَلَى مَاتْش",
+				"english": "I'm watching a match.",
+				"transliteration": "batfarrag 'ala match",
+				"wordAlignments": [
+					{
+						"arabic": "بتفرج",
+						"english": "I watch",
+						"transliteration": "batfarrag"
+					},
+					{
+						"arabic": "على",
+						"english": "on",
+						"transliteration": "'ala"
+					},
+					{
+						"arabic": "ماتش",
+						"english": "a match",
+						"transliteration": "match"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"team"
+			],
+			"targetWords": [
+				"team"
+			],
+			"prompt": {
+				"arabic": "فريقك إيه؟",
+				"arabicTashkeel": "فَرِيقَك إِيه؟",
+				"english": "What's your team?",
+				"transliteration": "faree'ak eh?",
+				"wordAlignments": [
+					{
+						"arabic": "فريقك",
+						"english": "your team",
+						"transliteration": "faree'ak"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "فريقي الزمالك",
+				"arabicTashkeel": "فَرِيقِي الزَّمَالِك",
+				"english": "My team is Zamalek.",
+				"transliteration": "faree'i iz-zamaalik",
+				"wordAlignments": [
+					{
+						"arabic": "فريقي",
+						"english": "my team",
+						"transliteration": "faree'i"
+					},
+					{
+						"arabic": "الزمالك",
+						"english": "Zamalek",
+						"transliteration": "iz-zamaalik"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"loss"
+			],
+			"targetWords": [
+				"loss"
+			],
+			"prompt": {
+				"arabic": "الماتش كان عامل إيه؟",
+				"arabicTashkeel": "الْمَاتْش كَان عَامِل إِيه؟",
+				"english": "How was the match?",
+				"transliteration": "il-match kaan 'aamil eh?",
+				"wordAlignments": [
+					{
+						"arabic": "الماتش",
+						"english": "the match",
+						"transliteration": "il-match"
+					},
+					{
+						"arabic": "كان",
+						"english": "was",
+						"transliteration": "kaan"
+					},
+					{
+						"arabic": "عامل",
+						"english": "like",
+						"transliteration": "'aamil"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "خسارة للأسف",
+				"arabicTashkeel": "خَسَارَة لِلْأَسَف",
+				"english": "A loss, unfortunately.",
+				"transliteration": "khasaara lil-asaf",
+				"wordAlignments": [
+					{
+						"arabic": "خسارة",
+						"english": "a loss",
+						"transliteration": "khasaara"
+					},
+					{
+						"arabic": "للأسف",
+						"english": "unfortunately",
+						"transliteration": "lil-asaf"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You've just joined a sports club in Nasr City. Omar, a friendly member, chats with you at the café by the courts.",
+		"studentRole": "a new club member",
+		"otherRole": "Omar, a sports-mad club member",
+		"goalEnglish": "Talk about the sports you play and follow.",
+		"missions": [
+			"Say what sport you play or like",
+			"Ask about his favourite team or a recent match"
+		],
+		"targetWords": [
+			"I play sports",
+			"I like / I love",
+			"team",
+			"I watch a match"
+		]
+	}
+}

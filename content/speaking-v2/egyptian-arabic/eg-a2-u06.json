@@ -1,0 +1,878 @@
+{
+	"roles": {
+		"a": "Dr. Mona",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Where does it hurt?",
+			"targetWords": [
+				"body",
+				"head",
+				"ear",
+				"eye"
+			],
+			"lines": [
+				{
+					"arabic": "مالك؟ جسمك كله؟",
+					"arabicTashkeel": "مَالَك؟ جِسْمَك كُلُّه؟",
+					"english": "What's wrong? Your whole body?",
+					"transliteration": "maalak? gismak kullu?",
+					"wordAlignments": [
+						{
+							"arabic": "مالك؟",
+							"english": "what's wrong",
+							"transliteration": "maalak?"
+						},
+						{
+							"arabic": "جسمك",
+							"english": "your body",
+							"transliteration": "gismak"
+						},
+						{
+							"arabic": "كله؟",
+							"english": "all of it",
+							"transliteration": "kullu?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"body"
+					]
+				},
+				{
+					"arabic": "لأ راسي وودني",
+					"arabicTashkeel": "لَأ رَاسِي وِوِدْنِي",
+					"english": "No, my head and my ear.",
+					"transliteration": "la' raasi w-widni",
+					"wordAlignments": [
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "راسي",
+							"english": "my head",
+							"transliteration": "raasi"
+						},
+						{
+							"arabic": "وودني",
+							"english": "and my ear",
+							"transliteration": "w-widni"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"head",
+						"ear"
+					]
+				},
+				{
+					"arabic": "وعينك؟",
+					"arabicTashkeel": "وِعِينَك؟",
+					"english": "And your eye?",
+					"transliteration": "w-'eenak?",
+					"wordAlignments": [
+						{
+							"arabic": "وعينك؟",
+							"english": "and your eye",
+							"transliteration": "w-'eenak?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"eye"
+					]
+				},
+				{
+					"arabic": "عيني كويسة",
+					"arabicTashkeel": "عِينِي كُوَيِّسَة",
+					"english": "My eye is fine.",
+					"transliteration": "'eeni kuwayyisa",
+					"wordAlignments": [
+						{
+							"arabic": "عيني",
+							"english": "my eye",
+							"transliteration": "'eeni"
+						},
+						{
+							"arabic": "كويسة",
+							"english": "fine",
+							"transliteration": "kuwayyisa"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"eye"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What hurts?",
+				"options": [
+					"His eye",
+					"His head and ear",
+					"His whole body",
+					"His hand"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The check-up",
+			"targetWords": [
+				"mouth",
+				"hand",
+				"leg/foot",
+				"stomach"
+			],
+			"lines": [
+				{
+					"arabic": "افتح بقك",
+					"arabicTashkeel": "اِفْتَح بُقَّك",
+					"english": "Open your mouth.",
+					"transliteration": "iftah bu''ak",
+					"wordAlignments": [
+						{
+							"arabic": "افتح",
+							"english": "open",
+							"transliteration": "iftah"
+						},
+						{
+							"arabic": "بقك",
+							"english": "your mouth",
+							"transliteration": "bu''ak"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"mouth"
+					]
+				},
+				{
+					"arabic": "إيدي بتوجعني كمان",
+					"arabicTashkeel": "إِيدِي بِتُوجَعْنِي كَمَان",
+					"english": "My hand hurts too.",
+					"transliteration": "eedi bitwga'ni kamaan",
+					"wordAlignments": [
+						{
+							"arabic": "إيدي",
+							"english": "my hand",
+							"transliteration": "eedi"
+						},
+						{
+							"arabic": "بتوجعني",
+							"english": "hurts me",
+							"transliteration": "bitwga'ni"
+						},
+						{
+							"arabic": "كمان",
+							"english": "too",
+							"transliteration": "kamaan"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"hand"
+					]
+				},
+				{
+					"arabic": "إيدك ورجلك؟",
+					"arabicTashkeel": "إِيدَك وِرِجْلَك؟",
+					"english": "Your hand and your leg?",
+					"transliteration": "eedak w-riglak?",
+					"wordAlignments": [
+						{
+							"arabic": "إيدك",
+							"english": "your hand",
+							"transliteration": "eedak"
+						},
+						{
+							"arabic": "ورجلك؟",
+							"english": "and your leg",
+							"transliteration": "w-riglak?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"hand",
+						"leg/foot"
+					]
+				},
+				{
+					"arabic": "لأ بطني بس شوية",
+					"arabicTashkeel": "لَأ بَطْنِي بَسّ شُوَيَّة",
+					"english": "No, just my stomach a little.",
+					"transliteration": "la' batni bass shwayya",
+					"wordAlignments": [
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "بطني",
+							"english": "my stomach",
+							"transliteration": "batni"
+						},
+						{
+							"arabic": "بس",
+							"english": "only",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "شوية",
+							"english": "a little",
+							"transliteration": "shwayya"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"stomach"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Does his leg hurt?",
+				"options": [
+					"Yes, a lot",
+					"No",
+					"A little",
+					"The doctor doesn't ask"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Tired",
+			"targetWords": [
+				"heart",
+				"I am tired (masc.)",
+				"I have a headache",
+				"I am tired (fem.)"
+			],
+			"lines": [
+				{
+					"arabic": "قلبك سليم إنت تعبان؟",
+					"arabicTashkeel": "قَلْبَك سَلِيم إِنْتَ تَعْبَان؟",
+					"english": "Your heart is fine. Are you tired?",
+					"transliteration": "'albak saleem inta ta'baan?",
+					"wordAlignments": [
+						{
+							"arabic": "قلبك",
+							"english": "your heart",
+							"transliteration": "'albak"
+						},
+						{
+							"arabic": "سليم",
+							"english": "healthy",
+							"transliteration": "saleem"
+						},
+						{
+							"arabic": "إنت",
+							"english": "you",
+							"transliteration": "inta"
+						},
+						{
+							"arabic": "تعبان؟",
+							"english": "tired",
+							"transliteration": "ta'baan?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"heart",
+						"I am tired (masc.)"
+					]
+				},
+				{
+					"arabic": "أيوه أنا تعبان وعندي صداع",
+					"arabicTashkeel": "أَيْوَه أَنَا تَعْبَان وِعَنْدِي صُدَاع",
+					"english": "Yes, I'm tired and I have a headache.",
+					"transliteration": "aywa ana ta'baan w-'andi sudaa'",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "تعبان",
+							"english": "tired",
+							"transliteration": "ta'baan"
+						},
+						{
+							"arabic": "وعندي",
+							"english": "and I have",
+							"transliteration": "w-'andi"
+						},
+						{
+							"arabic": "صداع",
+							"english": "a headache",
+							"transliteration": "sudaa'"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I am tired (masc.)",
+						"I have a headache"
+					]
+				},
+				{
+					"arabic": "وأنا كمان تعبانة اليوم طويل",
+					"arabicTashkeel": "وَأَنَا كَمَان تَعْبَانَة الْيُوم طَوِيل",
+					"english": "I'm tired too, it's a long day!",
+					"transliteration": "w-ana kamaan ta'baana il-yoom taweel",
+					"wordAlignments": [
+						{
+							"arabic": "وأنا",
+							"english": "and I",
+							"transliteration": "w-ana"
+						},
+						{
+							"arabic": "كمان",
+							"english": "too",
+							"transliteration": "kamaan"
+						},
+						{
+							"arabic": "تعبانة",
+							"english": "tired (f)",
+							"transliteration": "ta'baana"
+						},
+						{
+							"arabic": "اليوم",
+							"english": "the day",
+							"transliteration": "il-yoom"
+						},
+						{
+							"arabic": "طويل",
+							"english": "long",
+							"transliteration": "taweel"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I am tired (fem.)"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does the doctor say about his heart?",
+				"options": [
+					"It's weak",
+					"It's healthy",
+					"She doesn't check it",
+					"It hurts"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "After eating",
+			"targetWords": [
+				"My stomach hurts",
+				"I feel pain (masc.)",
+				"I feel pain (fem.)"
+			],
+			"lines": [
+				{
+					"arabic": "وبطني وجعاني بعد الأكل",
+					"arabicTashkeel": "وِبَطْنِي وَجْعَانِي بَعْد الْأَكْل",
+					"english": "And my stomach hurts after food.",
+					"transliteration": "w-batni wag'aani ba'd il-akl",
+					"wordAlignments": [
+						{
+							"arabic": "وبطني",
+							"english": "and my stomach",
+							"transliteration": "w-batni"
+						},
+						{
+							"arabic": "وجعاني",
+							"english": "hurts me",
+							"transliteration": "wag'aani"
+						},
+						{
+							"arabic": "بعد",
+							"english": "after",
+							"transliteration": "ba'd"
+						},
+						{
+							"arabic": "الأكل",
+							"english": "food",
+							"transliteration": "il-akl"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"My stomach hurts"
+					]
+				},
+				{
+					"arabic": "حاسس بوجع هنا؟",
+					"arabicTashkeel": "حَاسِس بِوَجَع هِنَا؟",
+					"english": "Do you feel pain here?",
+					"transliteration": "haasis biwaga' hina?",
+					"wordAlignments": [
+						{
+							"arabic": "حاسس",
+							"english": "you feel",
+							"transliteration": "haasis"
+						},
+						{
+							"arabic": "بوجع",
+							"english": "pain",
+							"transliteration": "biwaga'"
+						},
+						{
+							"arabic": "هنا؟",
+							"english": "here",
+							"transliteration": "hina?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I feel pain (masc.)"
+					]
+				},
+				{
+					"arabic": "أيوه حاسس بوجع هنا",
+					"arabicTashkeel": "أَيْوَه حَاسِس بِوَجَع هِنَا",
+					"english": "Yes, I feel pain here.",
+					"transliteration": "aywa haasis biwaga' hina",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "حاسس",
+							"english": "I feel",
+							"transliteration": "haasis"
+						},
+						{
+							"arabic": "بوجع",
+							"english": "pain",
+							"transliteration": "biwaga'"
+						},
+						{
+							"arabic": "هنا",
+							"english": "here",
+							"transliteration": "hina"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I feel pain (masc.)"
+					]
+				},
+				{
+					"arabic": "متقلقش أنا كمان ساعات ببقى حاسة بوجع هنا",
+					"arabicTashkeel": "مَتِقْلَقْش أَنَا كَمَان سَاعَات بَبْقَى حَاسَّة بِوَجَع هِنَا",
+					"english": "Don't worry. I feel pain here sometimes too.",
+					"transliteration": "mati'la'sh ana kamaan sa'aat bab'a hassa biwaga' hina",
+					"wordAlignments": [
+						{
+							"arabic": "متقلقش",
+							"english": "don't worry",
+							"transliteration": "mati'la'sh"
+						},
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "كمان",
+							"english": "too",
+							"transliteration": "kamaan"
+						},
+						{
+							"arabic": "ساعات",
+							"english": "sometimes",
+							"transliteration": "sa'aat"
+						},
+						{
+							"arabic": "ببقى",
+							"english": "I am",
+							"transliteration": "bab'a"
+						},
+						{
+							"arabic": "حاسة",
+							"english": "feeling (f)",
+							"transliteration": "hassa"
+						},
+						{
+							"arabic": "بوجع",
+							"english": "pain",
+							"transliteration": "biwaga'"
+						},
+						{
+							"arabic": "هنا",
+							"english": "here",
+							"transliteration": "hina"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I feel pain (fem.)"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "When does his stomach hurt?",
+				"options": [
+					"In the morning",
+					"After eating",
+					"At night",
+					"All the time"
+				],
+				"correctIndex": 1
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"head"
+			],
+			"targetWords": [
+				"head"
+			],
+			"prompt": {
+				"arabic": "إيه اللي بيوجعك؟",
+				"arabicTashkeel": "إِيه اللِّي بِيُوجَعَك؟",
+				"english": "What hurts?",
+				"transliteration": "eh illi biywga'ak?",
+				"wordAlignments": [
+					{
+						"arabic": "إيه",
+						"english": "what",
+						"transliteration": "eh"
+					},
+					{
+						"arabic": "اللي",
+						"english": "that",
+						"transliteration": "illi"
+					},
+					{
+						"arabic": "بيوجعك؟",
+						"english": "hurts you",
+						"transliteration": "biywga'ak?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "راسي",
+				"arabicTashkeel": "رَاسِي",
+				"english": "My head.",
+				"transliteration": "raasi",
+				"wordAlignments": [
+					{
+						"arabic": "راسي",
+						"english": "my head",
+						"transliteration": "raasi"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"eye"
+			],
+			"targetWords": [
+				"ear",
+				"eye"
+			],
+			"prompt": {
+				"arabic": "ودنك؟",
+				"arabicTashkeel": "وِدْنَك؟",
+				"english": "Is it your ear?",
+				"transliteration": "widnak?",
+				"wordAlignments": [
+					{
+						"arabic": "ودنك؟",
+						"english": "your ear",
+						"transliteration": "widnak?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ عيني",
+				"arabicTashkeel": "لَأ عِينِي",
+				"english": "No, my eye.",
+				"transliteration": "la' 'eeni",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "عيني",
+						"english": "my eye",
+						"transliteration": "'eeni"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"leg/foot"
+			],
+			"targetWords": [
+				"hand",
+				"leg/foot"
+			],
+			"prompt": {
+				"arabic": "إيدك بتوجعك؟",
+				"arabicTashkeel": "إِيدَك بِتُوجَعَك؟",
+				"english": "Does your hand hurt?",
+				"transliteration": "eedak bitwga'ak?",
+				"wordAlignments": [
+					{
+						"arabic": "إيدك",
+						"english": "your hand",
+						"transliteration": "eedak"
+					},
+					{
+						"arabic": "بتوجعك؟",
+						"english": "hurts you",
+						"transliteration": "bitwga'ak?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ رجلي",
+				"arabicTashkeel": "لَأ رِجْلِي",
+				"english": "No, my leg.",
+				"transliteration": "la' rigli",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "رجلي",
+						"english": "my leg",
+						"transliteration": "rigli"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I am tired (masc.)"
+			],
+			"targetWords": [
+				"I am tired (masc.)"
+			],
+			"prompt": {
+				"arabic": "عامل إيه؟",
+				"arabicTashkeel": "عَامِل إِيه؟",
+				"english": "How are you?",
+				"transliteration": "'aamil eh?",
+				"wordAlignments": [
+					{
+						"arabic": "عامل",
+						"english": "doing",
+						"transliteration": "'aamil"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أنا تعبان",
+				"arabicTashkeel": "أَنَا تَعْبَان",
+				"english": "I'm tired.",
+				"transliteration": "ana ta'baan",
+				"wordAlignments": [
+					{
+						"arabic": "أنا",
+						"english": "I",
+						"transliteration": "ana"
+					},
+					{
+						"arabic": "تعبان",
+						"english": "tired",
+						"transliteration": "ta'baan"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I have a headache"
+			],
+			"targetWords": [
+				"I have a headache"
+			],
+			"prompt": {
+				"arabic": "مالك؟",
+				"arabicTashkeel": "مَالَك؟",
+				"english": "What's wrong?",
+				"transliteration": "maalak?",
+				"wordAlignments": [
+					{
+						"arabic": "مالك؟",
+						"english": "what's wrong",
+						"transliteration": "maalak?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "عندي صداع",
+				"arabicTashkeel": "عَنْدِي صُدَاع",
+				"english": "I have a headache.",
+				"transliteration": "'andi sudaa'",
+				"wordAlignments": [
+					{
+						"arabic": "عندي",
+						"english": "I have",
+						"transliteration": "'andi"
+					},
+					{
+						"arabic": "صداع",
+						"english": "a headache",
+						"transliteration": "sudaa'"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"My stomach hurts"
+			],
+			"targetWords": [
+				"My stomach hurts"
+			],
+			"prompt": {
+				"arabic": "أكلت؟",
+				"arabicTashkeel": "أَكَلْت؟",
+				"english": "Did you eat?",
+				"transliteration": "akalt?",
+				"wordAlignments": [
+					{
+						"arabic": "أكلت؟",
+						"english": "you ate",
+						"transliteration": "akalt?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه ودلوقتي بطني وجعاني",
+				"arabicTashkeel": "أَيْوَه وِدِلْوَقْتِي بَطْنِي وَجْعَانِي",
+				"english": "Yes, and now my stomach hurts.",
+				"transliteration": "aywa w-dilwa'ti batni wag'aani",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "ودلوقتي",
+						"english": "and now",
+						"transliteration": "w-dilwa'ti"
+					},
+					{
+						"arabic": "بطني",
+						"english": "my stomach",
+						"transliteration": "batni"
+					},
+					{
+						"arabic": "وجعاني",
+						"english": "hurts me",
+						"transliteration": "wag'aani"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"stomach"
+			],
+			"targetWords": [
+				"I feel pain (masc.)",
+				"stomach"
+			],
+			"prompt": {
+				"arabic": "حاسس بوجع؟",
+				"arabicTashkeel": "حَاسِس بِوَجَع؟",
+				"english": "Do you feel pain?",
+				"transliteration": "haasis biwaga'?",
+				"wordAlignments": [
+					{
+						"arabic": "حاسس",
+						"english": "you feel",
+						"transliteration": "haasis"
+					},
+					{
+						"arabic": "بوجع؟",
+						"english": "pain",
+						"transliteration": "biwaga'?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه في بطني",
+				"arabicTashkeel": "أَيْوَه فِي بَطْنِي",
+				"english": "Yes, in my stomach.",
+				"transliteration": "aywa fi batni",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "في",
+						"english": "in",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "بطني",
+						"english": "my stomach",
+						"transliteration": "batni"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're not feeling well and go into a pharmacy in Dokki. The pharmacist asks what's wrong.",
+		"studentRole": "someone who feels unwell",
+		"otherRole": "a kind pharmacist",
+		"goalEnglish": "Explain how you feel so the pharmacist can help.",
+		"missions": [
+			"Say where it hurts",
+			"Say how you feel (tired, headache...)"
+		],
+		"targetWords": [
+			"I have a headache",
+			"My stomach hurts",
+			"I am tired (masc.)",
+			"head",
+			"I feel pain (masc.)"
+		]
+	}
+}

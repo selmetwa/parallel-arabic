@@ -1,0 +1,93 @@
+# eg-a2-u05 Sports (A2)
+@roles a=Omar (a friend) ; b=You ; learner=b
+
+@conversation Which ball?
+a: Do you play football? = football
+بِتِلْعَب / bitil'ab / you play | كُورَة / kora / ball | قَدَم؟ / 'adam? / foot
+b: No, I play basketball. And you? = basketball
+لَأ / la' / no | بَلْعَب / bal'ab / I play | كُورَة / kora / ball | سَلَّة / salla / basket | وِانْتَ؟ / w-inta? / and you
+a: I play handball at the club. = handball
+أَنَا / ana / I | بَلْعَب / bal'ab / play | كُورَة / kora / ball | يَد / yad / hand | فِي / fi / at | النَّادِي / in-naadi / the club
+b: Have you got a ball? Let's play. = ball
+مَعَاك / ma'aak / with you | كُورَة؟ / kora? / a ball | يَلَّا / yalla / let's | نِلْعَب / nil'ab / play
+?: What does Omar play? | Football | Basketball | *Handball | Tennis
+
+@conversation Racket sports
+a: Do you like tennis? = tennis
+بِتْحِبّ / bithibb / you like | التِّنِس؟ / it-tenis? / tennis
+b: Tennis, no. Squash, yes. = tennis; squash
+التِّنِس / it-tenis / tennis | لَأ / la' / no | الِاسْكْوَاش / il-iskwash / squash | آه / aah / yes
+a: Padel is really popular now. = padel
+الْبَادِل / il-padel / padel | مَشْهُور / mashhoor / popular | أَوِي / awi / very | دِلْوَقْتِي / dilwa'ti / now
+b: Yes, padel is a fun sport. = padel; sport
+أَيْوَه / aywa / yes | الْبَادِل / il-padel / padel | رِيَاضَة / riyaada / a sport | حِلْوَة / hilwa / fun
+?: Which sport does the learner like? | Tennis | *Squash | Handball | None
+
+@conversation Our team
+a: Do you play sports every day? = I play sports
+بِتِلْعَب / bitil'ab / you play | رِيَاضَة / riyaada / sports | كُلّ / kull / every | يُوم؟ / yoom? / day
+b: I play sports three times a week. = I play sports
+بَلْعَب / bal'ab / I play | رِيَاضَة / riyaada / sports | تَلَات / talat / three | مَرَّات / marraat / times | فِي / fi / in | الْأُسْبُوع / il-usboo' / the week
+a: Which team do you love? = team; I like / I love
+بِتْحِبّ / bithibb / you love | أَنْهِي / anhi / which | فَرِيق؟ / faree'? / team
+b: I love Al Ahly. I watch every match. = I like / I love; I watch a match
+بَحِبّ / bahibb / I love | الْأَهْلِي / il-ahli / Al Ahly | بَتْفَرَّج / batfarrag / I watch | عَلَى / 'ala / on | كُلّ / kull / every | مَاتْش / match / match
+?: How often does the learner play sports? | Every day | *Three times a week | Once a week | Never
+
+@conversation Last night's match
+a: Did you see yesterday's match? A big win! = win
+شُفْت / shuft / you saw | مَاتْش / match / match | إِمْبَارِح؟ / imbaarih? / yesterday | مَكْسَب / maksab / a win | كْبِير / kbeer / big
+b: A win for us and a loss for Zamalek! = win; loss
+مَكْسَب / maksab / a win | لِينَا / leena / for us | وِخَسَارَة / w-khasaara / and a loss | لِلزَّمَالِك / liz-zamaalik / for Zamalek
+a: Ha! Next time. =
+هَهْ / hah / ha | الْمَرَّة / il-marra / the time | الْجَايَّة / il-gayya / next
+
+@exchange
+>: What do you play? =
+بِتِلْعَب / bitil'ab / you play | إِيه؟ / eh? / what
+<: I play football. = football
+بَلْعَب / bal'ab / I play | كُورَة / kora / ball | قَدَم / 'adam / foot
+
+@exchange
+>: Basketball or handball? = basketball; handball
+كُورَة / kora / ball | سَلَّة / salla / basket | وَلَّا / walla / or | كُورَة / kora / ball | يَد؟ / yad? / hand
+<: Basketball. = basketball
+كُورَة / kora / ball | سَلَّة / salla / basket
+
+@exchange
+>: Do you play tennis? = tennis
+بِتِلْعَب / bitil'ab / you play | تِنِس؟ / tenis? / tennis
+<: No, I play padel. = padel
+لَأ / la' / no | بَلْعَب / bal'ab / I play | بَادِل / padel / padel
+
+@exchange
+>: Do you like sport? = sport
+بِتْحِبّ / bithibb / you like | الرِّيَاضَة؟ / ir-riyaada? / sport
+<: Yes, I love sport. = I like / I love; sport
+أَيْوَه / aywa / yes | بَحِبّ / bahibb / I love | الرِّيَاضَة / ir-riyaada / sport
+
+@exchange
+>: What are you doing tonight? =
+هَتِعْمِل / hat'imil / you'll do | إِيه / eh / what | بِاللِّيل؟ / bil-leel? / tonight
+<: I'm watching a match. = I watch a match
+بَتْفَرَّج / batfarrag / I watch | عَلَى / 'ala / on | مَاتْش / match / a match
+
+@exchange
+>: What's your team? = team
+فَرِيقَك / faree'ak / your team | إِيه؟ / eh? / what
+<: My team is Zamalek. = team
+فَرِيقِي / faree'i / my team | الزَّمَالِك / iz-zamaalik / Zamalek
+
+@exchange
+>: How was the match? =
+الْمَاتْش / il-match / the match | كَان / kaan / was | عَامِل / 'aamil / like | إِيه؟ / eh? / what
+<: A loss, unfortunately. = loss
+خَسَارَة / khasaara / a loss | لِلْأَسَف / lil-asaf / unfortunately
+
+@roleplay
+situation: You've just joined a sports club in Nasr City. Omar, a friendly member, chats with you at the café by the courts.
+studentRole: a new club member
+otherRole: Omar, a sports-mad club member
+goalEnglish: Talk about the sports you play and follow.
+missions: Say what sport you play or like ; Ask about his favourite team or a recent match
+targetWords: I play sports ; I like / I love ; team ; I watch a match
