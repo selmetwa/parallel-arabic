@@ -1,0 +1,99 @@
+# base-a1-u05 Numbers from 1 to 10 (A1)
+@roles a=Abu Ali (a falafel seller) ; b=You ; learner=b
+
+@conversation Falafel
+a: Hello! One sandwich? = one
+مَرْحَبا / marhaba / hello | سَنْدْويشِة / sandwishe / sandwich | وِحْدِة؟ / wihde? / one
+b: Two, please. And one tea. = two; one
+تْنين / tnein / two | مِن فَضْلَك / min fadlak / please | وْشاي / w-shai / and tea | واحِد / wahad / one
+a: Two sandwiches and one tea. And three falafel balls free! = two; one; three
+تْنين / tnein / two | وْشاي / w-shai / and tea | واحِد / wahad / one | وْتْلاتِة / w-tlate / and three | أَقْراص / a'ras / balls | بِبَلاش / bi-balash / free
+b: Three? Thank you! = three
+تْلاتِة؟ / tlate? / three | شُكْراً / shukran / thank you
+?: How many sandwiches does the learner order? | One | *Two | Three | Four
+
+@conversation For the family
+b: Actually, four sandwiches. = four
+لأ / la' / actually no | أَرْبْعَة / arb'a / four | سَنْدْويشات / sandwishat / sandwiches
+a: Four? Or five? = four; five
+أَرْبْعَة؟ / arb'a? / four | وَلّا / walla / or | خَمْسِة؟ / khamse? / five
+b: Six! We're six at home. = six
+سِتِّة / sitte / six | نِحْنا / nihna / we | سِتِّة / sitte / six | بِالْبَيْت / bil-beit / at home
+a: Six sandwiches, in seven minutes. = six; seven
+سِتِّة / sitte / six | سَنْدْويشات / sandwishat / sandwiches | بِسَبْعَة / bi-sab'a / in seven | دَقايِق / da'aye' / minutes
+?: How many people are at the learner's home? | Four | Five | *Six | Seven
+
+@conversation Paying
+b: How much? = How many? / How much?
+كَم؟ / kam? / how much
+a: Eight, nine... ten dollars. = eight; nine; ten
+تْمانْيِة / tmanye / eight | تِسْعَة / tis'a / nine | عَشْرَة / 'ashra / ten | دولار / dolar / dollars
+b: Ten? How many sandwiches is that? = ten; How many? / How much?
+عَشْرَة؟ / 'ashra? / ten | كَم / kam / how many | سَنْدْويشِة؟ / sandwishe? / sandwiches
+a: Eight sandwiches and nine teas, ha ha! No, six. = eight; nine
+تْمانْيِة / tmanye / eight | سَنْدْويشات / sandwishat / sandwiches | وْتِسْعَة / w-tis'a / and nine | شاي / shai / teas | لأ / la' / no | سِتِّة / sitte / six
+?: How much does Abu Ali say it costs? | Six dollars | Eight dollars | *Ten dollars | Nine dollars
+
+@conversation The price
+b: And this juice, how much is it? = its price (masculine)
+وْهاد / w-haad / and this | الْعَصير / il-'asir / juice | قَدّيش / addesh / how much | حَقّو؟ / ha''o? / its price
+a: Its price is two. And the bottle of water, its price is one. = its price (masculine); its price (feminine)
+حَقّو / ha''o / its price | تْنين / tnein / two | وِالْقَنّينِة / wil-'annine / and the bottle | حَقّا / ha''a / its price | واحِد / wahad / one
+b: What's its price? The bottle? = its price (feminine)
+قَدّيش / addesh / how much | حَقّا؟ / ha''a? / its price | الْقَنّينِة؟ / il-'annine? / the bottle
+
+@exchange
+>: How many teas? = How many? / How much?
+كَم / kam / how many | شاي؟ / shai? / tea
+<: One. = one
+واحِد / wahad / one
+
+@exchange
+>: How many sandwiches? = How many? / How much?
+كَم / kam / how many | سَنْدْويشِة؟ / sandwishe? / sandwiches
+<: Two. = two
+تْنين / tnein / two
+
+@exchange
+>: Two or three? = two; three
+تْنين / tnein / two | وَلّا / walla / or | تْلاتِة؟ / tlate? / three
+<: Three, please. = three
+تْلاتِة / tlate / three | مِن فَضْلَك / min fadlak / please
+
+@exchange
+>: How many are you? = How many? / How much?
+كَم / kam / how many | واحَد / wahad / one | إِنْتو؟ / intu? / you all
+<: We're five. = five
+نِحْنا / nihna / we | خَمْسِة / khamse / five
+
+@exchange
+>: Four or five? = four; five
+أَرْبْعَة / arb'a / four | وَلّا / walla / or | خَمْسِة؟ / khamse? / five
+<: Seven! = seven
+سَبْعَة / sab'a / seven
+
+@exchange
+>: How much is it? = How many? / How much?
+كَم / kam / how much | دولار؟ / dolar? / dollars
+<: Nine. = nine
+تِسْعَة / tis'a / nine
+
+@exchange
+>: How much is this book? = its price (masculine)
+قَدّيش / addesh / how much | حَقّو / ha''o / its price | لِلْكْتاب؟ / lil-ktab? / the book
+<: Its price is eight. = its price (masculine); eight
+حَقّو / ha''o / its price | تْمانْيِة / tmanye / eight
+
+@exchange
+>: And the bag? =
+وِالشَّنْطَة؟ / wish-shanta? / and the bag
+<: Its price is ten. = its price (feminine); ten
+حَقّا / ha''a / its price | عَشْرَة / 'ashra / ten
+
+@roleplay
+situation: You're buying lunch for your family at a falafel stand in Beirut. The seller talks fast, so count carefully.
+studentRole: a customer
+otherRole: Abu Ali, a cheerful falafel seller
+goalEnglish: Order a number of sandwiches and ask the price.
+missions: Order a number of sandwiches or drinks ; Ask how much it costs
+targetWords: two ; three ; five ; How many? / How much? ; its price (masculine)

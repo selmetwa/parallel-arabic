@@ -1,0 +1,986 @@
+{
+	"roles": {
+		"a": "Teta Samira (your friend's grandmother)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "The bus",
+			"targetWords": [
+				"eleven",
+				"twelve",
+				"twenty",
+				"thirty"
+			],
+			"lines": [
+				{
+					"arabic": "أيا باص؟ إحدعش ولا تنعش؟",
+					"arabicTashkeel": "أَيّا باص؟ إِحْدَعَش وَلّا تْنَعَش؟",
+					"english": "Which bus? Eleven or twelve?",
+					"transliteration": "ayya bas? ihda'ash walla tna'ash?",
+					"wordAlignments": [
+						{
+							"arabic": "أيا",
+							"english": "which",
+							"transliteration": "ayya"
+						},
+						{
+							"arabic": "باص؟",
+							"english": "bus",
+							"transliteration": "bas?"
+						},
+						{
+							"arabic": "إحدعش",
+							"english": "eleven",
+							"transliteration": "ihda'ash"
+						},
+						{
+							"arabic": "ولا",
+							"english": "or",
+							"transliteration": "walla"
+						},
+						{
+							"arabic": "تنعش؟",
+							"english": "twelve",
+							"transliteration": "tna'ash?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"eleven",
+						"twelve"
+					]
+				},
+				{
+					"arabic": "تنعش بياخد عشرين دقيقة",
+					"arabicTashkeel": "تْنَعَش بْياخُد عِشْرين دْقيقَة",
+					"english": "Twelve. It takes twenty minutes.",
+					"transliteration": "tna'ash byakhud 'ishrin d'i'a",
+					"wordAlignments": [
+						{
+							"arabic": "تنعش",
+							"english": "twelve",
+							"transliteration": "tna'ash"
+						},
+						{
+							"arabic": "بياخد",
+							"english": "it takes",
+							"transliteration": "byakhud"
+						},
+						{
+							"arabic": "عشرين",
+							"english": "twenty",
+							"transliteration": "'ishrin"
+						},
+						{
+							"arabic": "دقيقة",
+							"english": "minutes",
+							"transliteration": "d'i'a"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"twelve",
+						"twenty"
+					]
+				},
+				{
+					"arabic": "عشرين؟ آخر مرة كان تلاتين",
+					"arabicTashkeel": "عِشْرين؟ آخِر مَرَّة كان تْلاتين",
+					"english": "Twenty? Last time it was thirty!",
+					"transliteration": "'ishrin? akhir marra kan tlatin",
+					"wordAlignments": [
+						{
+							"arabic": "عشرين؟",
+							"english": "twenty",
+							"transliteration": "'ishrin?"
+						},
+						{
+							"arabic": "آخر",
+							"english": "last",
+							"transliteration": "akhir"
+						},
+						{
+							"arabic": "مرة",
+							"english": "time",
+							"transliteration": "marra"
+						},
+						{
+							"arabic": "كان",
+							"english": "it was",
+							"transliteration": "kan"
+						},
+						{
+							"arabic": "تلاتين",
+							"english": "thirty",
+							"transliteration": "tlatin"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"twenty",
+						"thirty"
+					]
+				},
+				{
+					"arabic": "تلاتين مع العجقة",
+					"arabicTashkeel": "تْلاتين مَعَ الْعَجْقَة",
+					"english": "Thirty with traffic!",
+					"transliteration": "tlatin ma' il-'aj'a",
+					"wordAlignments": [
+						{
+							"arabic": "تلاتين",
+							"english": "thirty",
+							"transliteration": "tlatin"
+						},
+						{
+							"arabic": "مع",
+							"english": "with",
+							"transliteration": "ma'"
+						},
+						{
+							"arabic": "العجقة",
+							"english": "traffic",
+							"transliteration": "il-'aj'a"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"thirty"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Which bus do they take?",
+				"options": [
+					"Eleven",
+					"Twelve",
+					"Twenty",
+					"Thirty"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The market",
+			"targetWords": [
+				"forty",
+				"fifty",
+				"sixty",
+				"seventy"
+			],
+			"lines": [
+				{
+					"arabic": "البندورة بأربعين والخيار بخمسين",
+					"arabicTashkeel": "الْبَنَدورَة بِأَرْبْعين وِالْخْيار بِخَمْسين",
+					"english": "Tomatoes are forty, cucumbers fifty.",
+					"transliteration": "il-banadora bi-arb'in wil-khyar bi-khamsin",
+					"wordAlignments": [
+						{
+							"arabic": "البندورة",
+							"english": "tomatoes",
+							"transliteration": "il-banadora"
+						},
+						{
+							"arabic": "بأربعين",
+							"english": "at forty",
+							"transliteration": "bi-arb'in"
+						},
+						{
+							"arabic": "والخيار",
+							"english": "and cucumbers",
+							"transliteration": "wil-khyar"
+						},
+						{
+							"arabic": "بخمسين",
+							"english": "at fifty",
+							"transliteration": "bi-khamsin"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"forty",
+						"fifty"
+					]
+				},
+				{
+					"arabic": "والتفاح؟ ستين؟",
+					"arabicTashkeel": "وِالتُّفّاح؟ سِتّين؟",
+					"english": "And the apples? Sixty?",
+					"transliteration": "wit-tuffah? sittin?",
+					"wordAlignments": [
+						{
+							"arabic": "والتفاح؟",
+							"english": "and the apples",
+							"transliteration": "wit-tuffah?"
+						},
+						{
+							"arabic": "ستين؟",
+							"english": "sixty",
+							"transliteration": "sittin?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"sixty"
+					]
+				},
+				{
+					"arabic": "لأ سبعين كل شي غالي",
+					"arabicTashkeel": "لأ سَبْعين كِلّ شي غالي",
+					"english": "No, seventy! Everything is expensive.",
+					"transliteration": "la' sab'in kill shi ghali",
+					"wordAlignments": [
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "سبعين",
+							"english": "seventy",
+							"transliteration": "sab'in"
+						},
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kill"
+						},
+						{
+							"arabic": "شي",
+							"english": "thing",
+							"transliteration": "shi"
+						},
+						{
+							"arabic": "غالي",
+							"english": "expensive",
+							"transliteration": "ghali"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"seventy"
+					]
+				},
+				{
+					"arabic": "سبعين؟ يا ساتر",
+					"arabicTashkeel": "سَبْعين؟ يا ساتِر",
+					"english": "Seventy? Wow.",
+					"transliteration": "sab'in? ya satir",
+					"wordAlignments": [
+						{
+							"arabic": "سبعين؟",
+							"english": "seventy",
+							"transliteration": "sab'in?"
+						},
+						{
+							"arabic": "يا",
+							"english": "oh",
+							"transliteration": "ya"
+						},
+						{
+							"arabic": "ساتر",
+							"english": "wow",
+							"transliteration": "satir"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"seventy"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "How much are the apples?",
+				"options": [
+					"Forty",
+					"Fifty",
+					"Sixty",
+					"Seventy"
+				],
+				"correctIndex": 3
+			}
+		},
+		{
+			"title": "How old?",
+			"targetWords": [
+				"How old are you? (m)",
+				"eighty",
+				"ninety",
+				"hundred"
+			],
+			"lines": [
+				{
+					"arabic": "تيتا كم عمرك؟",
+					"arabicTashkeel": "تيتا كَم عُمْرَك؟",
+					"english": "Teta, how old are you?",
+					"transliteration": "teta kam 'umrak?",
+					"wordAlignments": [
+						{
+							"arabic": "تيتا",
+							"english": "grandma",
+							"transliteration": "teta"
+						},
+						{
+							"arabic": "كم",
+							"english": "how many",
+							"transliteration": "kam"
+						},
+						{
+							"arabic": "عمرك؟",
+							"english": "your age",
+							"transliteration": "'umrak?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"How old are you? (m)"
+					]
+				},
+				{
+					"arabic": "تمانين أختي تسعين",
+					"arabicTashkeel": "تْمانين أُخْتي تِسْعين",
+					"english": "Eighty! My sister is ninety.",
+					"transliteration": "tmanin ukhti tis'in",
+					"wordAlignments": [
+						{
+							"arabic": "تمانين",
+							"english": "eighty",
+							"transliteration": "tmanin"
+						},
+						{
+							"arabic": "أختي",
+							"english": "my sister",
+							"transliteration": "ukhti"
+						},
+						{
+							"arabic": "تسعين",
+							"english": "ninety",
+							"transliteration": "tis'in"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"eighty",
+						"ninety"
+					]
+				},
+				{
+					"arabic": "تسعين جدي عاش مية سنة",
+					"arabicTashkeel": "تِسْعين جِدّي عاش مِيِّة سَنِة",
+					"english": "Ninety! My grandfather lived to a hundred.",
+					"transliteration": "tis'in jiddi 'ash miyye sane",
+					"wordAlignments": [
+						{
+							"arabic": "تسعين",
+							"english": "ninety",
+							"transliteration": "tis'in"
+						},
+						{
+							"arabic": "جدي",
+							"english": "my grandfather",
+							"transliteration": "jiddi"
+						},
+						{
+							"arabic": "عاش",
+							"english": "lived",
+							"transliteration": "'ash"
+						},
+						{
+							"arabic": "مية",
+							"english": "a hundred",
+							"transliteration": "miyye"
+						},
+						{
+							"arabic": "سنة",
+							"english": "years",
+							"transliteration": "sane"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"ninety",
+						"hundred"
+					]
+				},
+				{
+					"arabic": "مية الله يرحمو",
+					"arabicTashkeel": "مِيِّة الله يِرْحَمو",
+					"english": "A hundred! God bless him.",
+					"transliteration": "miyye alla yirhamo",
+					"wordAlignments": [
+						{
+							"arabic": "مية",
+							"english": "a hundred",
+							"transliteration": "miyye"
+						},
+						{
+							"arabic": "الله",
+							"english": "God",
+							"transliteration": "alla"
+						},
+						{
+							"arabic": "يرحمو",
+							"english": "bless him",
+							"transliteration": "yirhamo"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"hundred"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "How old is Teta Samira's sister?",
+				"options": [
+					"Eighty",
+					"Ninety",
+					"A hundred",
+					"Seventy"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "And you?",
+			"targetWords": [
+				"How old are you? (m)",
+				"I am thirty years old.",
+				"I have twenty-five books."
+			],
+			"lines": [
+				{
+					"arabic": "وإنت كم عمرك؟",
+					"arabicTashkeel": "وْإِنْتَ كَم عُمْرَك؟",
+					"english": "And you, how old are you?",
+					"transliteration": "w-inta kam 'umrak?",
+					"wordAlignments": [
+						{
+							"arabic": "وإنت",
+							"english": "and you",
+							"transliteration": "w-inta"
+						},
+						{
+							"arabic": "كم",
+							"english": "how many",
+							"transliteration": "kam"
+						},
+						{
+							"arabic": "عمرك؟",
+							"english": "your age",
+							"transliteration": "'umrak?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"How old are you? (m)"
+					]
+				},
+				{
+					"arabic": "عمري تلاتين سنة",
+					"arabicTashkeel": "عُمْري تْلاتين سَنِة",
+					"english": "I'm thirty years old.",
+					"transliteration": "'umri tlatin sane",
+					"wordAlignments": [
+						{
+							"arabic": "عمري",
+							"english": "my age",
+							"transliteration": "'umri"
+						},
+						{
+							"arabic": "تلاتين",
+							"english": "thirty",
+							"transliteration": "tlatin"
+						},
+						{
+							"arabic": "سنة",
+							"english": "years",
+							"transliteration": "sane"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I am thirty years old."
+					]
+				},
+				{
+					"arabic": "بتقرا؟ عندي خمسة وعشرين كتاب",
+					"arabicTashkeel": "بْتِقْرا؟ عِنْدي خَمْسَة وْعِشْرين كِتاب",
+					"english": "Do you read? I have twenty-five books!",
+					"transliteration": "bti'ra? 'indi khamse w-'ishrin kitab",
+					"wordAlignments": [
+						{
+							"arabic": "بتقرا؟",
+							"english": "do you read",
+							"transliteration": "bti'ra?"
+						},
+						{
+							"arabic": "عندي",
+							"english": "I have",
+							"transliteration": "'indi"
+						},
+						{
+							"arabic": "خمسة",
+							"english": "five",
+							"transliteration": "khamse"
+						},
+						{
+							"arabic": "وعشرين",
+							"english": "and twenty",
+							"transliteration": "w-'ishrin"
+						},
+						{
+							"arabic": "كتاب",
+							"english": "books",
+							"transliteration": "kitab"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I have twenty-five books."
+					]
+				},
+				{
+					"arabic": "أنا كمان عندي خمسة وعشرين كتاب",
+					"arabicTashkeel": "أَنا كَمان عِنْدي خَمْسَة وْعِشْرين كِتاب",
+					"english": "I have twenty-five books too!",
+					"transliteration": "ana kaman 'indi khamse w-'ishrin kitab",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "كمان",
+							"english": "too",
+							"transliteration": "kaman"
+						},
+						{
+							"arabic": "عندي",
+							"english": "I have",
+							"transliteration": "'indi"
+						},
+						{
+							"arabic": "خمسة",
+							"english": "five",
+							"transliteration": "khamse"
+						},
+						{
+							"arabic": "وعشرين",
+							"english": "and twenty",
+							"transliteration": "w-'ishrin"
+						},
+						{
+							"arabic": "كتاب",
+							"english": "books",
+							"transliteration": "kitab"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I have twenty-five books."
+					]
+				}
+			]
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"eleven"
+			],
+			"targetWords": [
+				"eleven"
+			],
+			"prompt": {
+				"arabic": "أيا باص؟",
+				"arabicTashkeel": "أَيّا باص؟",
+				"english": "Which bus?",
+				"transliteration": "ayya bas?",
+				"wordAlignments": [
+					{
+						"arabic": "أيا",
+						"english": "which",
+						"transliteration": "ayya"
+					},
+					{
+						"arabic": "باص؟",
+						"english": "bus",
+						"transliteration": "bas?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "إحدعش",
+				"arabicTashkeel": "إِحْدَعَش",
+				"english": "Eleven.",
+				"transliteration": "ihda'ash",
+				"wordAlignments": [
+					{
+						"arabic": "إحدعش",
+						"english": "eleven",
+						"transliteration": "ihda'ash"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"twelve"
+			],
+			"targetWords": [
+				"twelve"
+			],
+			"prompt": {
+				"arabic": "كم بيضة؟",
+				"arabicTashkeel": "كَم بَيْضَة؟",
+				"english": "How many eggs?",
+				"transliteration": "kam beida?",
+				"wordAlignments": [
+					{
+						"arabic": "كم",
+						"english": "how many",
+						"transliteration": "kam"
+					},
+					{
+						"arabic": "بيضة؟",
+						"english": "eggs",
+						"transliteration": "beida?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "تنعش",
+				"arabicTashkeel": "تْنَعَش",
+				"english": "Twelve.",
+				"transliteration": "tna'ash",
+				"wordAlignments": [
+					{
+						"arabic": "تنعش",
+						"english": "twelve",
+						"transliteration": "tna'ash"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"twenty"
+			],
+			"targetWords": [
+				"twenty"
+			],
+			"prompt": {
+				"arabic": "كم طالب بالصف؟",
+				"arabicTashkeel": "كَم طالِب بِالصَّفّ؟",
+				"english": "How many students in the class?",
+				"transliteration": "kam talib bis-saff?",
+				"wordAlignments": [
+					{
+						"arabic": "كم",
+						"english": "how many",
+						"transliteration": "kam"
+					},
+					{
+						"arabic": "طالب",
+						"english": "students",
+						"transliteration": "talib"
+					},
+					{
+						"arabic": "بالصف؟",
+						"english": "in the class",
+						"transliteration": "bis-saff?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "عشرين",
+				"arabicTashkeel": "عِشْرين",
+				"english": "Twenty.",
+				"transliteration": "'ishrin",
+				"wordAlignments": [
+					{
+						"arabic": "عشرين",
+						"english": "twenty",
+						"transliteration": "'ishrin"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"forty"
+			],
+			"targetWords": [
+				"forty"
+			],
+			"prompt": {
+				"arabic": "قديش القهوة؟",
+				"arabicTashkeel": "قَدّيش الْقَهْوِة؟",
+				"english": "How much is the coffee?",
+				"transliteration": "addesh il-ahwe?",
+				"wordAlignments": [
+					{
+						"arabic": "قديش",
+						"english": "how much",
+						"transliteration": "addesh"
+					},
+					{
+						"arabic": "القهوة؟",
+						"english": "the coffee",
+						"transliteration": "il-ahwe?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أربعين",
+				"arabicTashkeel": "أَرْبْعين",
+				"english": "Forty.",
+				"transliteration": "arb'in",
+				"wordAlignments": [
+					{
+						"arabic": "أربعين",
+						"english": "forty",
+						"transliteration": "arb'in"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"sixty"
+			],
+			"targetWords": [
+				"fifty",
+				"sixty"
+			],
+			"prompt": {
+				"arabic": "خمسين ولا ستين؟",
+				"arabicTashkeel": "خَمْسين وَلّا سِتّين؟",
+				"english": "Fifty or sixty?",
+				"transliteration": "khamsin walla sittin?",
+				"wordAlignments": [
+					{
+						"arabic": "خمسين",
+						"english": "fifty",
+						"transliteration": "khamsin"
+					},
+					{
+						"arabic": "ولا",
+						"english": "or",
+						"transliteration": "walla"
+					},
+					{
+						"arabic": "ستين؟",
+						"english": "sixty",
+						"transliteration": "sittin?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ستين",
+				"arabicTashkeel": "سِتّين",
+				"english": "Sixty.",
+				"transliteration": "sittin",
+				"wordAlignments": [
+					{
+						"arabic": "ستين",
+						"english": "sixty",
+						"transliteration": "sittin"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"eighty"
+			],
+			"targetWords": [
+				"eighty"
+			],
+			"prompt": {
+				"arabic": "جدك كم عمرو؟",
+				"arabicTashkeel": "جِدَّك كَم عُمْرو؟",
+				"english": "How old is your grandfather?",
+				"transliteration": "jiddak kam 'umro?",
+				"wordAlignments": [
+					{
+						"arabic": "جدك",
+						"english": "your grandfather",
+						"transliteration": "jiddak"
+					},
+					{
+						"arabic": "كم",
+						"english": "how many",
+						"transliteration": "kam"
+					},
+					{
+						"arabic": "عمرو؟",
+						"english": "his age",
+						"transliteration": "'umro?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "تمانين",
+				"arabicTashkeel": "تْمانين",
+				"english": "Eighty.",
+				"transliteration": "tmanin",
+				"wordAlignments": [
+					{
+						"arabic": "تمانين",
+						"english": "eighty",
+						"transliteration": "tmanin"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"How old are you? (m)"
+			],
+			"targetWords": [
+				"I am thirty years old.",
+				"How old are you? (m)"
+			],
+			"prompt": {
+				"arabic": "تيتا عمري تلاتين سنة",
+				"arabicTashkeel": "تيتا عُمْري تْلاتين سَنِة",
+				"english": "Teta, I'm thirty.",
+				"transliteration": "teta 'umri tlatin sane",
+				"wordAlignments": [
+					{
+						"arabic": "تيتا",
+						"english": "grandma",
+						"transliteration": "teta"
+					},
+					{
+						"arabic": "عمري",
+						"english": "my age",
+						"transliteration": "'umri"
+					},
+					{
+						"arabic": "تلاتين",
+						"english": "thirty",
+						"transliteration": "tlatin"
+					},
+					{
+						"arabic": "سنة",
+						"english": "years",
+						"transliteration": "sane"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "وإنت كم عمرك؟",
+				"arabicTashkeel": "وْإِنْتَ كَم عُمْرَك؟",
+				"english": "And you, how old are you?",
+				"transliteration": "w-inta kam 'umrak?",
+				"wordAlignments": [
+					{
+						"arabic": "وإنت",
+						"english": "and you",
+						"transliteration": "w-inta"
+					},
+					{
+						"arabic": "كم",
+						"english": "how many",
+						"transliteration": "kam"
+					},
+					{
+						"arabic": "عمرك؟",
+						"english": "your age",
+						"transliteration": "'umrak?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I have twenty-five books."
+			],
+			"targetWords": [
+				"I have twenty-five books."
+			],
+			"prompt": {
+				"arabic": "كم كتاب عندك؟",
+				"arabicTashkeel": "كَم كِتاب عِنْدَك؟",
+				"english": "How many books do you have?",
+				"transliteration": "kam kitab 'indak?",
+				"wordAlignments": [
+					{
+						"arabic": "كم",
+						"english": "how many",
+						"transliteration": "kam"
+					},
+					{
+						"arabic": "كتاب",
+						"english": "books",
+						"transliteration": "kitab"
+					},
+					{
+						"arabic": "عندك؟",
+						"english": "do you have",
+						"transliteration": "'indak?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "عندي خمسة وعشرين كتاب",
+				"arabicTashkeel": "عِنْدي خَمْسَة وْعِشْرين كِتاب",
+				"english": "I have twenty-five books.",
+				"transliteration": "'indi khamse w-'ishrin kitab",
+				"wordAlignments": [
+					{
+						"arabic": "عندي",
+						"english": "I have",
+						"transliteration": "'indi"
+					},
+					{
+						"arabic": "خمسة",
+						"english": "five",
+						"transliteration": "khamse"
+					},
+					{
+						"arabic": "وعشرين",
+						"english": "and twenty",
+						"transliteration": "w-'ishrin"
+					},
+					{
+						"arabic": "كتاب",
+						"english": "books",
+						"transliteration": "kitab"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're visiting your friend's grandmother, Teta Samira, in Damascus. She loves numbers: ages, prices, bus routes.",
+		"studentRole": "a visiting friend",
+		"otherRole": "Teta Samira, a sharp and curious grandmother",
+		"goalEnglish": "Talk about ages and prices using big numbers.",
+		"missions": [
+			"Say how old you are",
+			"Ask her age or the price of something"
+		],
+		"targetWords": [
+			"twenty",
+			"thirty",
+			"hundred",
+			"How old are you? (m)",
+			"I am thirty years old."
+		]
+	}
+}

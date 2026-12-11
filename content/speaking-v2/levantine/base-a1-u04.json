@@ -1,0 +1,864 @@
+{
+	"roles": {
+		"a": "Abu Fadi (a shopkeeper)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "In the shop",
+			"targetWords": [
+				"This (masculine)",
+				"This (feminine)",
+				"These",
+				"That (masculine)"
+			],
+			"lines": [
+				{
+					"arabic": "هاد حلو",
+					"arabicTashkeel": "هاد حِلو",
+					"english": "This is nice.",
+					"transliteration": "haad hilu",
+					"wordAlignments": [
+						{
+							"arabic": "هاد",
+							"english": "this (m)",
+							"transliteration": "haad"
+						},
+						{
+							"arabic": "حلو",
+							"english": "nice",
+							"transliteration": "hilu"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"This (masculine)"
+					]
+				},
+				{
+					"arabic": "وهادي؟",
+					"arabicTashkeel": "وْهادي؟",
+					"english": "And this one?",
+					"transliteration": "w-haadi?",
+					"wordAlignments": [
+						{
+							"arabic": "وهادي؟",
+							"english": "and this (f)",
+							"transliteration": "w-haadi?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"This (feminine)"
+					]
+				},
+				{
+					"arabic": "هادي كمان وهادول وهداك",
+					"arabicTashkeel": "هادي كَمان وْهادول وْهَداك",
+					"english": "This one too. And these, and that one.",
+					"transliteration": "haadi kaman w-haadool w-hadaak",
+					"wordAlignments": [
+						{
+							"arabic": "هادي",
+							"english": "this (f)",
+							"transliteration": "haadi"
+						},
+						{
+							"arabic": "كمان",
+							"english": "too",
+							"transliteration": "kaman"
+						},
+						{
+							"arabic": "وهادول",
+							"english": "and these",
+							"transliteration": "w-haadool"
+						},
+						{
+							"arabic": "وهداك",
+							"english": "and that (m)",
+							"transliteration": "w-hadaak"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"This (feminine)",
+						"These",
+						"That (masculine)"
+					]
+				},
+				{
+					"arabic": "بدي هداك",
+					"arabicTashkeel": "بَدّي هَداك",
+					"english": "I want that one.",
+					"transliteration": "baddi hadaak",
+					"wordAlignments": [
+						{
+							"arabic": "بدي",
+							"english": "I want",
+							"transliteration": "baddi"
+						},
+						{
+							"arabic": "هداك",
+							"english": "that (m)",
+							"transliteration": "hadaak"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"That (masculine)"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Which one does the learner want?",
+				"options": [
+					"This one",
+					"These",
+					"That one",
+					"None"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "What's this?",
+			"targetWords": [
+				"What is this? (masculine)",
+				"What is this? (feminine)",
+				"That (feminine)",
+				"Those"
+			],
+			"lines": [
+				{
+					"arabic": "شو هاد؟",
+					"arabicTashkeel": "شو هاد؟",
+					"english": "What's this?",
+					"transliteration": "shu haad?",
+					"wordAlignments": [
+						{
+							"arabic": "شو",
+							"english": "what",
+							"transliteration": "shu"
+						},
+						{
+							"arabic": "هاد؟",
+							"english": "this (m)",
+							"transliteration": "haad?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"What is this? (masculine)"
+					]
+				},
+				{
+					"arabic": "ما بعرف وشو هادي؟",
+					"arabicTashkeel": "ما بَعْرِف وْشو هادي؟",
+					"english": "I don't know. And what's this?",
+					"transliteration": "ma ba'rif w-shu haadi?",
+					"wordAlignments": [
+						{
+							"arabic": "ما",
+							"english": "not",
+							"transliteration": "ma"
+						},
+						{
+							"arabic": "بعرف",
+							"english": "I know",
+							"transliteration": "ba'rif"
+						},
+						{
+							"arabic": "وشو",
+							"english": "and what",
+							"transliteration": "w-shu"
+						},
+						{
+							"arabic": "هادي؟",
+							"english": "this (f)",
+							"transliteration": "haadi?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"What is this? (feminine)"
+					]
+				},
+				{
+					"arabic": "شوف هديك وهدولاك",
+					"arabicTashkeel": "شوف هَديك وْهَدولاك",
+					"english": "Look at that one, and those over there.",
+					"transliteration": "shuf hadeek w-hadoolaak",
+					"wordAlignments": [
+						{
+							"arabic": "شوف",
+							"english": "look at",
+							"transliteration": "shuf"
+						},
+						{
+							"arabic": "هديك",
+							"english": "that (f)",
+							"transliteration": "hadeek"
+						},
+						{
+							"arabic": "وهدولاك",
+							"english": "and those",
+							"transliteration": "w-hadoolaak"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"That (feminine)",
+						"Those"
+					]
+				},
+				{
+					"arabic": "هدولاك حلوين",
+					"arabicTashkeel": "هَدولاك حِلْوين",
+					"english": "Those are beautiful!",
+					"transliteration": "hadoolaak hilwin",
+					"wordAlignments": [
+						{
+							"arabic": "هدولاك",
+							"english": "those",
+							"transliteration": "hadoolaak"
+						},
+						{
+							"arabic": "حلوين",
+							"english": "beautiful",
+							"transliteration": "hilwin"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Those"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does the learner think of \"those\"?",
+				"options": [
+					"Ugly",
+					"Expensive",
+					"Beautiful",
+					"Small"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Who's this?",
+			"targetWords": [
+				"Who is this? (masculine)",
+				"Who is this? (feminine)",
+				"This is a book.",
+				"This is a car."
+			],
+			"lines": [
+				{
+					"arabic": "مين هاد بالصورة؟",
+					"arabicTashkeel": "مين هاد بِالصّورة؟",
+					"english": "Who's this in the photo?",
+					"transliteration": "min haad bis-sura?",
+					"wordAlignments": [
+						{
+							"arabic": "مين",
+							"english": "who",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "هاد",
+							"english": "this (m)",
+							"transliteration": "haad"
+						},
+						{
+							"arabic": "بالصورة؟",
+							"english": "in the photo",
+							"transliteration": "bis-sura?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Who is this? (masculine)"
+					]
+				},
+				{
+					"arabic": "هاد خيي ومين هادي؟",
+					"arabicTashkeel": "هاد خَيّي وْمين هادي؟",
+					"english": "That's my brother. And who's this?",
+					"transliteration": "haad khayyi w-min haadi?",
+					"wordAlignments": [
+						{
+							"arabic": "هاد",
+							"english": "this is",
+							"transliteration": "haad"
+						},
+						{
+							"arabic": "خيي",
+							"english": "my brother",
+							"transliteration": "khayyi"
+						},
+						{
+							"arabic": "ومين",
+							"english": "and who",
+							"transliteration": "w-min"
+						},
+						{
+							"arabic": "هادي؟",
+							"english": "this (f)",
+							"transliteration": "haadi?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Who is this? (feminine)"
+					]
+				},
+				{
+					"arabic": "بنتي وهاد كتاب منها",
+					"arabicTashkeel": "بِنْتي وْهاد كْتاب مِنها",
+					"english": "My daughter. And this is a book from her.",
+					"transliteration": "binti w-haad ktab minha",
+					"wordAlignments": [
+						{
+							"arabic": "بنتي",
+							"english": "my daughter",
+							"transliteration": "binti"
+						},
+						{
+							"arabic": "وهاد",
+							"english": "and this",
+							"transliteration": "w-haad"
+						},
+						{
+							"arabic": "كتاب",
+							"english": "a book",
+							"transliteration": "ktab"
+						},
+						{
+							"arabic": "منها",
+							"english": "from her",
+							"transliteration": "minha"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"This is a book."
+					]
+				},
+				{
+					"arabic": "هاد كتاب وهادي سيارة",
+					"arabicTashkeel": "هاد كْتاب وْهادي سَيّارة",
+					"english": "This is a book, and this is a car!",
+					"transliteration": "haad ktab w-haadi sayyara",
+					"wordAlignments": [
+						{
+							"arabic": "هاد",
+							"english": "this",
+							"transliteration": "haad"
+						},
+						{
+							"arabic": "كتاب",
+							"english": "a book",
+							"transliteration": "ktab"
+						},
+						{
+							"arabic": "وهادي",
+							"english": "and this",
+							"transliteration": "w-haadi"
+						},
+						{
+							"arabic": "سيارة",
+							"english": "a car",
+							"transliteration": "sayyara"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"This is a book.",
+						"This is a car."
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Who is in the photo, according to the learner?",
+				"options": [
+					"His father",
+					"His brother",
+					"His friend",
+					"His teacher"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Over there",
+			"targetWords": [
+				"That is a house.",
+				"That is a girl."
+			],
+			"lines": [
+				{
+					"arabic": "هداك بيت بيتي",
+					"arabicTashkeel": "هَداك بَيْت بَيْتي",
+					"english": "That's a house. My house!",
+					"transliteration": "hadaak beit beiti",
+					"wordAlignments": [
+						{
+							"arabic": "هداك",
+							"english": "that",
+							"transliteration": "hadaak"
+						},
+						{
+							"arabic": "بيت",
+							"english": "a house",
+							"transliteration": "beit"
+						},
+						{
+							"arabic": "بيتي",
+							"english": "my house",
+							"transliteration": "beiti"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"That is a house."
+					]
+				},
+				{
+					"arabic": "وهديك بنت بنتك؟",
+					"arabicTashkeel": "وْهَديك بِنْت بِنْتَك؟",
+					"english": "And that's a girl. Your daughter?",
+					"transliteration": "w-hadeek bint bintak?",
+					"wordAlignments": [
+						{
+							"arabic": "وهديك",
+							"english": "and that",
+							"transliteration": "w-hadeek"
+						},
+						{
+							"arabic": "بنت",
+							"english": "a girl",
+							"transliteration": "bint"
+						},
+						{
+							"arabic": "بنتك؟",
+							"english": "your daughter",
+							"transliteration": "bintak?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"That is a girl."
+					]
+				},
+				{
+					"arabic": "إي هديك بنت من عيلتي",
+					"arabicTashkeel": "إِي هَديك بِنْت مِن عيلْتي",
+					"english": "Yes, that's a girl from my family.",
+					"transliteration": "ee hadeek bint min 'elti",
+					"wordAlignments": [
+						{
+							"arabic": "إي",
+							"english": "yes",
+							"transliteration": "ee"
+						},
+						{
+							"arabic": "هديك",
+							"english": "that",
+							"transliteration": "hadeek"
+						},
+						{
+							"arabic": "بنت",
+							"english": "a girl",
+							"transliteration": "bint"
+						},
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "عيلتي",
+							"english": "my family",
+							"transliteration": "'elti"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"That is a girl."
+					]
+				}
+			]
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"This (masculine)"
+			],
+			"targetWords": [
+				"This (masculine)"
+			],
+			"prompt": {
+				"arabic": "أيا واحد؟",
+				"arabicTashkeel": "أَيّا واحَد؟",
+				"english": "Which one?",
+				"transliteration": "ayya wahad?",
+				"wordAlignments": [
+					{
+						"arabic": "أيا",
+						"english": "which",
+						"transliteration": "ayya"
+					},
+					{
+						"arabic": "واحد؟",
+						"english": "one",
+						"transliteration": "wahad?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "هاد",
+				"arabicTashkeel": "هاد",
+				"english": "This one.",
+				"transliteration": "haad",
+				"wordAlignments": [
+					{
+						"arabic": "هاد",
+						"english": "this (m)",
+						"transliteration": "haad"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"This is a book."
+			],
+			"targetWords": [
+				"What is this? (masculine)",
+				"This is a book."
+			],
+			"prompt": {
+				"arabic": "شو هاد؟",
+				"arabicTashkeel": "شو هاد؟",
+				"english": "What's this?",
+				"transliteration": "shu haad?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "هاد؟",
+						"english": "this (m)",
+						"transliteration": "haad?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "هاد كتاب",
+				"arabicTashkeel": "هاد كْتاب",
+				"english": "This is a book.",
+				"transliteration": "haad ktab",
+				"wordAlignments": [
+					{
+						"arabic": "هاد",
+						"english": "this",
+						"transliteration": "haad"
+					},
+					{
+						"arabic": "كتاب",
+						"english": "a book",
+						"transliteration": "ktab"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"This is a car."
+			],
+			"targetWords": [
+				"This (feminine)",
+				"This is a car."
+			],
+			"prompt": {
+				"arabic": "وهادي؟",
+				"arabicTashkeel": "وْهادي؟",
+				"english": "And this one?",
+				"transliteration": "w-haadi?",
+				"wordAlignments": [
+					{
+						"arabic": "وهادي؟",
+						"english": "and this (f)",
+						"transliteration": "w-haadi?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "هادي سيارة",
+				"arabicTashkeel": "هادي سَيّارة",
+				"english": "This is a car.",
+				"transliteration": "haadi sayyara",
+				"wordAlignments": [
+					{
+						"arabic": "هادي",
+						"english": "this",
+						"transliteration": "haadi"
+					},
+					{
+						"arabic": "سيارة",
+						"english": "a car",
+						"transliteration": "sayyara"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Those"
+			],
+			"targetWords": [
+				"These",
+				"Those"
+			],
+			"prompt": {
+				"arabic": "بدك هادول؟",
+				"arabicTashkeel": "بَدَّك هادول؟",
+				"english": "Do you want these?",
+				"transliteration": "baddak haadool?",
+				"wordAlignments": [
+					{
+						"arabic": "بدك",
+						"english": "do you want",
+						"transliteration": "baddak"
+					},
+					{
+						"arabic": "هادول؟",
+						"english": "these",
+						"transliteration": "haadool?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ هدولاك",
+				"arabicTashkeel": "لأ هَدولاك",
+				"english": "No, those.",
+				"transliteration": "la' hadoolaak",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "هدولاك",
+						"english": "those",
+						"transliteration": "hadoolaak"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Who is this? (masculine)"
+			],
+			"targetWords": [
+				"Who is this? (masculine)"
+			],
+			"prompt": {
+				"arabic": "شوف الصورة",
+				"arabicTashkeel": "شوف الصّورة",
+				"english": "Look at the photo.",
+				"transliteration": "shuf is-sura",
+				"wordAlignments": [
+					{
+						"arabic": "شوف",
+						"english": "look at",
+						"transliteration": "shuf"
+					},
+					{
+						"arabic": "الصورة",
+						"english": "the photo",
+						"transliteration": "is-sura"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "مين هاد؟",
+				"arabicTashkeel": "مين هاد؟",
+				"english": "Who's this?",
+				"transliteration": "min haad?",
+				"wordAlignments": [
+					{
+						"arabic": "مين",
+						"english": "who",
+						"transliteration": "min"
+					},
+					{
+						"arabic": "هاد؟",
+						"english": "this (m)",
+						"transliteration": "haad?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Who is this? (feminine)"
+			],
+			"targetWords": [
+				"Who is this? (feminine)"
+			],
+			"prompt": {
+				"arabic": "وهي؟",
+				"arabicTashkeel": "وْهِيِّ؟",
+				"english": "And her?",
+				"transliteration": "w-hiyye?",
+				"wordAlignments": [
+					{
+						"arabic": "وهي؟",
+						"english": "and her",
+						"transliteration": "w-hiyye?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "مين هادي؟",
+				"arabicTashkeel": "مين هادي؟",
+				"english": "Who's this?",
+				"transliteration": "min haadi?",
+				"wordAlignments": [
+					{
+						"arabic": "مين",
+						"english": "who",
+						"transliteration": "min"
+					},
+					{
+						"arabic": "هادي؟",
+						"english": "this (f)",
+						"transliteration": "haadi?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"That is a house."
+			],
+			"targetWords": [
+				"That (masculine)",
+				"That is a house."
+			],
+			"prompt": {
+				"arabic": "شو هداك؟",
+				"arabicTashkeel": "شو هَداك؟",
+				"english": "What's that over there?",
+				"transliteration": "shu hadaak?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "هداك؟",
+						"english": "that (m)",
+						"transliteration": "hadaak?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "هداك بيت",
+				"arabicTashkeel": "هَداك بَيْت",
+				"english": "That's a house.",
+				"transliteration": "hadaak beit",
+				"wordAlignments": [
+					{
+						"arabic": "هداك",
+						"english": "that",
+						"transliteration": "hadaak"
+					},
+					{
+						"arabic": "بيت",
+						"english": "a house",
+						"transliteration": "beit"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"That is a girl."
+			],
+			"targetWords": [
+				"That (feminine)",
+				"That is a girl."
+			],
+			"prompt": {
+				"arabic": "مين هديك؟",
+				"arabicTashkeel": "مين هَديك؟",
+				"english": "Who's that?",
+				"transliteration": "min hadeek?",
+				"wordAlignments": [
+					{
+						"arabic": "مين",
+						"english": "who",
+						"transliteration": "min"
+					},
+					{
+						"arabic": "هديك؟",
+						"english": "that (f)",
+						"transliteration": "hadeek?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "هديك بنت",
+				"arabicTashkeel": "هَديك بِنْت",
+				"english": "That's a girl.",
+				"transliteration": "hadeek bint",
+				"wordAlignments": [
+					{
+						"arabic": "هديك",
+						"english": "that",
+						"transliteration": "hadeek"
+					},
+					{
+						"arabic": "بنت",
+						"english": "a girl",
+						"transliteration": "bint"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're in a small shop in the old city of Damascus. You don't know the names of things, so you point and ask.",
+		"studentRole": "a shopper",
+		"otherRole": "Abu Fadi, a friendly shopkeeper",
+		"goalEnglish": "Point at things and ask what they are.",
+		"missions": [
+			"Ask what something is",
+			"Say which one you want (this / that)"
+		],
+		"targetWords": [
+			"This (masculine)",
+			"That (masculine)",
+			"What is this? (masculine)",
+			"These",
+			"Those"
+		]
+	}
+}

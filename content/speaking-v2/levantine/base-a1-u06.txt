@@ -1,0 +1,101 @@
+# base-a1-u06 Numbers from 11 to 100 (A1)
+@roles a=Teta Samira (your friend's grandmother) ; b=You ; learner=b
+
+@conversation The bus
+a: Which bus? Eleven or twelve? = eleven; twelve
+أَيّا / ayya / which | باص؟ / bas? / bus | إِحْدَعَش / ihda'ash / eleven | وَلّا / walla / or | تْنَعَش؟ / tna'ash? / twelve
+b: Twelve. It takes twenty minutes. = twelve; twenty
+تْنَعَش / tna'ash / twelve | بْياخُد / byakhud / it takes | عِشْرين / 'ishrin / twenty | دْقيقَة / d'i'a / minutes
+a: Twenty? Last time it was thirty! = twenty; thirty
+عِشْرين؟ / 'ishrin? / twenty | آخِر / akhir / last | مَرَّة / marra / time | كان / kan / it was | تْلاتين / tlatin / thirty
+b: Thirty with traffic! = thirty
+تْلاتين / tlatin / thirty | مَعَ / ma' / with | الْعَجْقَة / il-'aj'a / traffic
+?: Which bus do they take? | Eleven | *Twelve | Twenty | Thirty
+
+@conversation The market
+a: Tomatoes are forty, cucumbers fifty. = forty; fifty
+الْبَنَدورَة / il-banadora / tomatoes | بِأَرْبْعين / bi-arb'in / at forty | وِالْخْيار / wil-khyar / and cucumbers | بِخَمْسين / bi-khamsin / at fifty
+b: And the apples? Sixty? = sixty
+وِالتُّفّاح؟ / wit-tuffah? / and the apples | سِتّين؟ / sittin? / sixty
+a: No, seventy! Everything is expensive. = seventy
+لأ / la' / no | سَبْعين / sab'in / seventy | كِلّ / kill / every | شي / shi / thing | غالي / ghali / expensive
+b: Seventy? Wow. = seventy
+سَبْعين؟ / sab'in? / seventy | يا / ya / oh | ساتِر / satir / wow
+?: How much are the apples? | Forty | Fifty | Sixty | *Seventy
+
+@conversation How old?
+b: Teta, how old are you? = How old are you? (m)
+تيتا / teta / grandma | كَم / kam / how many | عُمْرَك؟ / 'umrak? / your age
+a: Eighty! My sister is ninety. = eighty; ninety
+تْمانين / tmanin / eighty | أُخْتي / ukhti / my sister | تِسْعين / tis'in / ninety
+b: Ninety! My grandfather lived to a hundred. = ninety; hundred
+تِسْعين / tis'in / ninety | جِدّي / jiddi / my grandfather | عاش / 'ash / lived | مِيِّة / miyye / a hundred | سَنِة / sane / years
+a: A hundred! God bless him. = hundred
+مِيِّة / miyye / a hundred | الله / alla / God | يِرْحَمو / yirhamo / bless him
+?: How old is Teta Samira's sister? | Eighty | *Ninety | A hundred | Seventy
+
+@conversation And you?
+a: And you, how old are you? = How old are you? (m)
+وْإِنْتَ / w-inta / and you | كَم / kam / how many | عُمْرَك؟ / 'umrak? / your age
+b: I'm thirty years old. = I am thirty years old.
+عُمْري / 'umri / my age | تْلاتين / tlatin / thirty | سَنِة / sane / years
+a: Do you read? I have twenty-five books! = I have twenty-five books.
+بْتِقْرا؟ / bti'ra? / do you read | عِنْدي / 'indi / I have | خَمْسَة / khamse / five | وْعِشْرين / w-'ishrin / and twenty | كِتاب / kitab / books
+b: I have twenty-five books too! = I have twenty-five books.
+أَنا / ana / I | كَمان / kaman / too | عِنْدي / 'indi / I have | خَمْسَة / khamse / five | وْعِشْرين / w-'ishrin / and twenty | كِتاب / kitab / books
+
+@exchange
+>: Which bus? =
+أَيّا / ayya / which | باص؟ / bas? / bus
+<: Eleven. = eleven
+إِحْدَعَش / ihda'ash / eleven
+
+@exchange
+>: How many eggs? =
+كَم / kam / how many | بَيْضَة؟ / beida? / eggs
+<: Twelve. = twelve
+تْنَعَش / tna'ash / twelve
+
+@exchange
+>: How many students in the class? =
+كَم / kam / how many | طالِب / talib / students | بِالصَّفّ؟ / bis-saff? / in the class
+<: Twenty. = twenty
+عِشْرين / 'ishrin / twenty
+
+@exchange
+>: How much is the coffee? =
+قَدّيش / addesh / how much | الْقَهْوِة؟ / il-ahwe? / the coffee
+<: Forty. = forty
+أَرْبْعين / arb'in / forty
+
+@exchange
+>: Fifty or sixty? = fifty; sixty
+خَمْسين / khamsin / fifty | وَلّا / walla / or | سِتّين؟ / sittin? / sixty
+<: Sixty. = sixty
+سِتّين / sittin / sixty
+
+@exchange
+>: How old is your grandfather? =
+جِدَّك / jiddak / your grandfather | كَم / kam / how many | عُمْرو؟ / 'umro? / his age
+<: Eighty. = eighty
+تْمانين / tmanin / eighty
+
+@exchange
+>: Teta, I'm thirty. = I am thirty years old.
+تيتا / teta / grandma | عُمْري / 'umri / my age | تْلاتين / tlatin / thirty | سَنِة / sane / years
+<: And you, how old are you? = How old are you? (m)
+وْإِنْتَ / w-inta / and you | كَم / kam / how many | عُمْرَك؟ / 'umrak? / your age
+
+@exchange
+>: How many books do you have? =
+كَم / kam / how many | كِتاب / kitab / books | عِنْدَك؟ / 'indak? / do you have
+<: I have twenty-five books. = I have twenty-five books.
+عِنْدي / 'indi / I have | خَمْسَة / khamse / five | وْعِشْرين / w-'ishrin / and twenty | كِتاب / kitab / books
+
+@roleplay
+situation: You're visiting your friend's grandmother, Teta Samira, in Damascus. She loves numbers: ages, prices, bus routes.
+studentRole: a visiting friend
+otherRole: Teta Samira, a sharp and curious grandmother
+goalEnglish: Talk about ages and prices using big numbers.
+missions: Say how old you are ; Ask her age or the price of something
+targetWords: twenty ; thirty ; hundred ; How old are you? (m) ; I am thirty years old.

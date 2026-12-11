@@ -1,0 +1,1028 @@
+{
+	"roles": {
+		"a": "Rami (a neighbour)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Hello!",
+			"targetWords": [
+				"Hello",
+				"How are you? (to male)",
+				"Praise be to God (response to 'how are you?')",
+				"How are you? (to female)"
+			],
+			"lines": [
+				{
+					"arabic": "مرحبا كيفك؟",
+					"arabicTashkeel": "مَرْحَبا كِيفَك؟",
+					"english": "Hello! How are you?",
+					"transliteration": "marhaba kifak?",
+					"wordAlignments": [
+						{
+							"arabic": "مرحبا",
+							"english": "hello",
+							"transliteration": "marhaba"
+						},
+						{
+							"arabic": "كيفك؟",
+							"english": "how are you (m)",
+							"transliteration": "kifak?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Hello",
+						"How are you? (to male)"
+					]
+				},
+				{
+					"arabic": "الحمد لله كيفك؟",
+					"arabicTashkeel": "الْحَمْدُ لِلّه كِيفَك؟",
+					"english": "Praise be to God. How are you?",
+					"transliteration": "il-hamdilla kifak?",
+					"wordAlignments": [
+						{
+							"arabic": "الحمد لله",
+							"english": "praise be to God",
+							"transliteration": "il-hamdilla"
+						},
+						{
+							"arabic": "كيفك؟",
+							"english": "how are you (m)",
+							"transliteration": "kifak?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Praise be to God (response to 'how are you?')",
+						"How are you? (to male)"
+					]
+				},
+				{
+					"arabic": "الحمد لله هاي مرتي لينا",
+					"arabicTashkeel": "الْحَمْدُ لِلّه هاي مَرْتي لينا",
+					"english": "Praise be to God. This is my wife, Lina.",
+					"transliteration": "il-hamdilla hay marti lina",
+					"wordAlignments": [
+						{
+							"arabic": "الحمد لله",
+							"english": "praise be to God",
+							"transliteration": "il-hamdilla"
+						},
+						{
+							"arabic": "هاي",
+							"english": "this is",
+							"transliteration": "hay"
+						},
+						{
+							"arabic": "مرتي",
+							"english": "my wife",
+							"transliteration": "marti"
+						},
+						{
+							"arabic": "لينا",
+							"english": "Lina",
+							"transliteration": "lina"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Praise be to God (response to 'how are you?')"
+					]
+				},
+				{
+					"arabic": "مرحبا ست لينا كيفك؟",
+					"arabicTashkeel": "مَرْحَبا سِتّ لينا كِيفِك؟",
+					"english": "Hello Mrs Lina! How are you?",
+					"transliteration": "marhaba sitt lina kifik?",
+					"wordAlignments": [
+						{
+							"arabic": "مرحبا",
+							"english": "hello",
+							"transliteration": "marhaba"
+						},
+						{
+							"arabic": "ست",
+							"english": "Mrs",
+							"transliteration": "sitt"
+						},
+						{
+							"arabic": "لينا",
+							"english": "Lina",
+							"transliteration": "lina"
+						},
+						{
+							"arabic": "كيفك؟",
+							"english": "how are you (f)",
+							"transliteration": "kifik?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Hello",
+						"How are you? (to female)"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "How does Rami answer \"How are you?\"",
+				"options": [
+					"Praise be to God",
+					"Goodbye",
+					"My name is Rami",
+					"Nice to meet you"
+				],
+				"correctIndex": 0
+			}
+		},
+		{
+			"title": "Names",
+			"targetWords": [
+				"Welcome",
+				"My name is",
+				"What is your name? (to male)",
+				"Nice to meet you"
+			],
+			"lines": [
+				{
+					"arabic": "أهلا وسهلا اسمي رامي شو اسمك؟",
+					"arabicTashkeel": "أَهْلاً وَسَهْلاً اِسْمِي رامي شو اِسْمَك؟",
+					"english": "Welcome! My name is Rami. What's your name?",
+					"transliteration": "ahlan w sahlan ismi rami shu ismak?",
+					"wordAlignments": [
+						{
+							"arabic": "أهلا وسهلا",
+							"english": "welcome",
+							"transliteration": "ahlan w sahlan"
+						},
+						{
+							"arabic": "اسمي",
+							"english": "my name is",
+							"transliteration": "ismi"
+						},
+						{
+							"arabic": "رامي",
+							"english": "Rami",
+							"transliteration": "rami"
+						},
+						{
+							"arabic": "شو",
+							"english": "what",
+							"transliteration": "shu"
+						},
+						{
+							"arabic": "اسمك؟",
+							"english": "your name (m)",
+							"transliteration": "ismak?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Welcome",
+						"My name is",
+						"What is your name? (to male)"
+					]
+				},
+				{
+					"arabic": "اسمي سام تشرفنا",
+					"arabicTashkeel": "اِسْمِي سام تْشَرَّفْنا",
+					"english": "My name is Sam. Nice to meet you.",
+					"transliteration": "ismi sam tsharrafna",
+					"wordAlignments": [
+						{
+							"arabic": "اسمي",
+							"english": "my name is",
+							"transliteration": "ismi"
+						},
+						{
+							"arabic": "سام",
+							"english": "Sam",
+							"transliteration": "sam"
+						},
+						{
+							"arabic": "تشرفنا",
+							"english": "nice to meet you",
+							"transliteration": "tsharrafna"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"My name is",
+						"Nice to meet you"
+					]
+				},
+				{
+					"arabic": "تشرفنا وأختك شو اسمها؟",
+					"arabicTashkeel": "تْشَرَّفْنا وْأُخْتَك شو اِسْمَها؟",
+					"english": "Nice to meet you! And your sister, what's her name?",
+					"transliteration": "tsharrafna w-ukhtak shu isma?",
+					"wordAlignments": [
+						{
+							"arabic": "تشرفنا",
+							"english": "nice to meet you",
+							"transliteration": "tsharrafna"
+						},
+						{
+							"arabic": "وأختك",
+							"english": "and your sister",
+							"transliteration": "w-ukhtak"
+						},
+						{
+							"arabic": "شو",
+							"english": "what",
+							"transliteration": "shu"
+						},
+						{
+							"arabic": "اسمها؟",
+							"english": "her name",
+							"transliteration": "isma?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Nice to meet you"
+					]
+				},
+				{
+					"arabic": "اسألها",
+					"arabicTashkeel": "اِسْأَلْها",
+					"english": "Ask her!",
+					"transliteration": "is'ala",
+					"wordAlignments": [
+						{
+							"arabic": "اسألها",
+							"english": "ask her",
+							"transliteration": "is'ala"
+						}
+					],
+					"speaker": "b",
+					"keyWords": []
+				}
+			],
+			"comprehension": {
+				"question": "What is the neighbour's name?",
+				"options": [
+					"Sam",
+					"Rami",
+					"Ahmad",
+					"Lina"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Where from?",
+			"targetWords": [
+				"Where are you from? (to male)",
+				"I am from",
+				"Hello",
+				"Where are you from? (to female)",
+				"How are you? (to female)"
+			],
+			"lines": [
+				{
+					"arabic": "من وين إنت؟",
+					"arabicTashkeel": "مِن وَين إِنْتَ؟",
+					"english": "Where are you from?",
+					"transliteration": "min wen inta?",
+					"wordAlignments": [
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "وين",
+							"english": "where",
+							"transliteration": "wen"
+						},
+						{
+							"arabic": "إنت؟",
+							"english": "you (m)",
+							"transliteration": "inta?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Where are you from? (to male)"
+					]
+				},
+				{
+					"arabic": "أنا من لندن وإنت؟",
+					"arabicTashkeel": "أَنا مِن لَنْدَن وْإِنْتَ؟",
+					"english": "I'm from London. And you?",
+					"transliteration": "ana min landan w-inta?",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "لندن",
+							"english": "London",
+							"transliteration": "landan"
+						},
+						{
+							"arabic": "وإنت؟",
+							"english": "and you",
+							"transliteration": "w-inta?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I am from"
+					]
+				},
+				{
+					"arabic": "أنا من بيروت مرحبا لينا من وين إنت؟",
+					"arabicTashkeel": "أَنا مِن بَيْروت مَرْحَبا لينا مِن وَين إِنْتِ؟",
+					"english": "I'm from Beirut. Hello, Lina! Where are you from?",
+					"transliteration": "ana min beirut marhaba lina min wen inti?",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "بيروت",
+							"english": "Beirut",
+							"transliteration": "beirut"
+						},
+						{
+							"arabic": "مرحبا",
+							"english": "hello",
+							"transliteration": "marhaba"
+						},
+						{
+							"arabic": "لينا",
+							"english": "Lina",
+							"transliteration": "lina"
+						},
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "وين",
+							"english": "where",
+							"transliteration": "wen"
+						},
+						{
+							"arabic": "إنت؟",
+							"english": "you (f)",
+							"transliteration": "inti?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I am from",
+						"Hello",
+						"Where are you from? (to female)"
+					]
+				},
+				{
+					"arabic": "مرحبا لينا كيفك؟",
+					"arabicTashkeel": "مَرْحَبا لينا كِيفِك؟",
+					"english": "Hello, Lina! How are you?",
+					"transliteration": "marhaba lina kifik?",
+					"wordAlignments": [
+						{
+							"arabic": "مرحبا",
+							"english": "hello",
+							"transliteration": "marhaba"
+						},
+						{
+							"arabic": "لينا",
+							"english": "Lina",
+							"transliteration": "lina"
+						},
+						{
+							"arabic": "كيفك؟",
+							"english": "how are you (f)",
+							"transliteration": "kifik?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Hello",
+						"How are you? (to female)"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where is Rami from?",
+				"options": [
+					"London",
+					"Damascus",
+					"Beirut",
+					"Amman"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Work",
+			"targetWords": [
+				"What do you do? (to male)",
+				"What do you do? (to female)",
+				"What is your name? (to female)",
+				"Goodbye"
+			],
+			"lines": [
+				{
+					"arabic": "شو بتشتغل؟",
+					"arabicTashkeel": "شو بْتِشْتِغِل؟",
+					"english": "What do you do?",
+					"transliteration": "shu btishtighil?",
+					"wordAlignments": [
+						{
+							"arabic": "شو",
+							"english": "what",
+							"transliteration": "shu"
+						},
+						{
+							"arabic": "بتشتغل؟",
+							"english": "do you do (m)",
+							"transliteration": "btishtighil?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"What do you do? (to male)"
+					]
+				},
+				{
+					"arabic": "أنا أستاذ لينا شو بتشتغلي؟",
+					"arabicTashkeel": "أَنا أُسْتاذ لينا شو بْتِشْتِغْلي؟",
+					"english": "I'm a teacher. Lina, what do you do?",
+					"transliteration": "ana ustaz lina shu btishtighli?",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "أستاذ",
+							"english": "a teacher",
+							"transliteration": "ustaz"
+						},
+						{
+							"arabic": "لينا",
+							"english": "Lina",
+							"transliteration": "lina"
+						},
+						{
+							"arabic": "شو",
+							"english": "what",
+							"transliteration": "shu"
+						},
+						{
+							"arabic": "بتشتغلي؟",
+							"english": "do you do (f)",
+							"transliteration": "btishtighli?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"What do you do? (to female)"
+					]
+				},
+				{
+					"arabic": "لينا شو اسمك بالإنجليزي؟ مع السلامة",
+					"arabicTashkeel": "لينا شو اِسْمِك بِالإِنْجْليزي؟ مَعَ السَّلامة",
+					"english": "Lina, what's your name in English? Ha! Goodbye!",
+					"transliteration": "lina shu ismik bil-inglizi? ma' is-salame",
+					"wordAlignments": [
+						{
+							"arabic": "لينا",
+							"english": "Lina",
+							"transliteration": "lina"
+						},
+						{
+							"arabic": "شو",
+							"english": "what",
+							"transliteration": "shu"
+						},
+						{
+							"arabic": "اسمك",
+							"english": "your name (f)",
+							"transliteration": "ismik"
+						},
+						{
+							"arabic": "بالإنجليزي؟",
+							"english": "in English",
+							"transliteration": "bil-inglizi?"
+						},
+						{
+							"arabic": "مع السلامة",
+							"english": "goodbye",
+							"transliteration": "ma' is-salame"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"What is your name? (to female)",
+						"Goodbye"
+					]
+				},
+				{
+					"arabic": "مع السلامة",
+					"arabicTashkeel": "مَعَ السَّلامة",
+					"english": "Goodbye!",
+					"transliteration": "ma' is-salame",
+					"wordAlignments": [
+						{
+							"arabic": "مع السلامة",
+							"english": "goodbye",
+							"transliteration": "ma' is-salame"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Goodbye"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does the learner do?",
+				"options": [
+					"A doctor",
+					"A teacher",
+					"A student",
+					"An engineer"
+				],
+				"correctIndex": 1
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"Hello",
+				"How are you? (to male)"
+			],
+			"targetWords": [
+				"Hello",
+				"How are you? (to male)"
+			],
+			"prompt": {
+				"arabic": "مرحبا",
+				"arabicTashkeel": "مَرْحَبا",
+				"english": "Hello!",
+				"transliteration": "marhaba",
+				"wordAlignments": [
+					{
+						"arabic": "مرحبا",
+						"english": "hello",
+						"transliteration": "marhaba"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "مرحبا كيفك؟",
+				"arabicTashkeel": "مَرْحَبا كِيفَك؟",
+				"english": "Hello! How are you?",
+				"transliteration": "marhaba kifak?",
+				"wordAlignments": [
+					{
+						"arabic": "مرحبا",
+						"english": "hello",
+						"transliteration": "marhaba"
+					},
+					{
+						"arabic": "كيفك؟",
+						"english": "how are you (m)",
+						"transliteration": "kifak?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Praise be to God (response to 'how are you?')"
+			],
+			"targetWords": [
+				"How are you? (to male)",
+				"Praise be to God (response to 'how are you?')"
+			],
+			"prompt": {
+				"arabic": "كيفك؟",
+				"arabicTashkeel": "كِيفَك؟",
+				"english": "How are you?",
+				"transliteration": "kifak?",
+				"wordAlignments": [
+					{
+						"arabic": "كيفك؟",
+						"english": "how are you (m)",
+						"transliteration": "kifak?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "الحمد لله",
+				"arabicTashkeel": "الْحَمْدُ لِلّه",
+				"english": "Praise be to God.",
+				"transliteration": "il-hamdilla",
+				"wordAlignments": [
+					{
+						"arabic": "الحمد لله",
+						"english": "praise be to God",
+						"transliteration": "il-hamdilla"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Nice to meet you"
+			],
+			"targetWords": [
+				"My name is",
+				"Nice to meet you"
+			],
+			"prompt": {
+				"arabic": "اسمي رامي",
+				"arabicTashkeel": "اِسْمِي رامي",
+				"english": "My name is Rami.",
+				"transliteration": "ismi rami",
+				"wordAlignments": [
+					{
+						"arabic": "اسمي",
+						"english": "my name is",
+						"transliteration": "ismi"
+					},
+					{
+						"arabic": "رامي",
+						"english": "Rami",
+						"transliteration": "rami"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "تشرفنا",
+				"arabicTashkeel": "تْشَرَّفْنا",
+				"english": "Nice to meet you.",
+				"transliteration": "tsharrafna",
+				"wordAlignments": [
+					{
+						"arabic": "تشرفنا",
+						"english": "nice to meet you",
+						"transliteration": "tsharrafna"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"My name is"
+			],
+			"targetWords": [
+				"What is your name? (to male)",
+				"My name is"
+			],
+			"prompt": {
+				"arabic": "شو اسمك؟",
+				"arabicTashkeel": "شو اِسْمَك؟",
+				"english": "What's your name?",
+				"transliteration": "shu ismak?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "اسمك؟",
+						"english": "your name (m)",
+						"transliteration": "ismak?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "اسمي سام",
+				"arabicTashkeel": "اِسْمِي سام",
+				"english": "My name is Sam.",
+				"transliteration": "ismi sam",
+				"wordAlignments": [
+					{
+						"arabic": "اسمي",
+						"english": "my name is",
+						"transliteration": "ismi"
+					},
+					{
+						"arabic": "سام",
+						"english": "Sam",
+						"transliteration": "sam"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I am from"
+			],
+			"targetWords": [
+				"Where are you from? (to male)",
+				"I am from"
+			],
+			"prompt": {
+				"arabic": "من وين إنت؟",
+				"arabicTashkeel": "مِن وَين إِنْتَ؟",
+				"english": "Where are you from?",
+				"transliteration": "min wen inta?",
+				"wordAlignments": [
+					{
+						"arabic": "من",
+						"english": "from",
+						"transliteration": "min"
+					},
+					{
+						"arabic": "وين",
+						"english": "where",
+						"transliteration": "wen"
+					},
+					{
+						"arabic": "إنت؟",
+						"english": "you (m)",
+						"transliteration": "inta?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أنا من لندن",
+				"arabicTashkeel": "أَنا مِن لَنْدَن",
+				"english": "I'm from London.",
+				"transliteration": "ana min landan",
+				"wordAlignments": [
+					{
+						"arabic": "أنا",
+						"english": "I",
+						"transliteration": "ana"
+					},
+					{
+						"arabic": "من",
+						"english": "from",
+						"transliteration": "min"
+					},
+					{
+						"arabic": "لندن",
+						"english": "London",
+						"transliteration": "landan"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Welcome",
+				"Where are you from? (to female)"
+			],
+			"targetWords": [
+				"Welcome",
+				"Where are you from? (to female)"
+			],
+			"prompt": {
+				"arabic": "أنا لينا",
+				"arabicTashkeel": "أَنا لينا",
+				"english": "I'm Lina.",
+				"transliteration": "ana lina",
+				"wordAlignments": [
+					{
+						"arabic": "أنا",
+						"english": "I",
+						"transliteration": "ana"
+					},
+					{
+						"arabic": "لينا",
+						"english": "Lina",
+						"transliteration": "lina"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أهلا وسهلا من وين إنت؟",
+				"arabicTashkeel": "أَهْلاً وَسَهْلاً مِن وَين إِنْتِ؟",
+				"english": "Welcome! Where are you from?",
+				"transliteration": "ahlan w sahlan min wen inti?",
+				"wordAlignments": [
+					{
+						"arabic": "أهلا وسهلا",
+						"english": "welcome",
+						"transliteration": "ahlan w sahlan"
+					},
+					{
+						"arabic": "من",
+						"english": "from",
+						"transliteration": "min"
+					},
+					{
+						"arabic": "وين",
+						"english": "where",
+						"transliteration": "wen"
+					},
+					{
+						"arabic": "إنت؟",
+						"english": "you (f)",
+						"transliteration": "inti?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Hello",
+				"How are you? (to female)"
+			],
+			"targetWords": [
+				"Hello",
+				"How are you? (to female)"
+			],
+			"prompt": {
+				"arabic": "أنا مايا",
+				"arabicTashkeel": "أَنا مايا",
+				"english": "I'm Maya.",
+				"transliteration": "ana maya",
+				"wordAlignments": [
+					{
+						"arabic": "أنا",
+						"english": "I",
+						"transliteration": "ana"
+					},
+					{
+						"arabic": "مايا",
+						"english": "Maya",
+						"transliteration": "maya"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "مرحبا مايا كيفك؟",
+				"arabicTashkeel": "مَرْحَبا مايا كِيفِك؟",
+				"english": "Hello Maya, how are you?",
+				"transliteration": "marhaba maya kifik?",
+				"wordAlignments": [
+					{
+						"arabic": "مرحبا",
+						"english": "hello",
+						"transliteration": "marhaba"
+					},
+					{
+						"arabic": "مايا",
+						"english": "Maya",
+						"transliteration": "maya"
+					},
+					{
+						"arabic": "كيفك؟",
+						"english": "how are you (f)",
+						"transliteration": "kifik?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"What do you do? (to female)"
+			],
+			"targetWords": [
+				"What do you do? (to female)"
+			],
+			"prompt": {
+				"arabic": "أنا دكتور وإنت؟",
+				"arabicTashkeel": "أَنا دُكْتور وْإِنْتَ؟",
+				"english": "I'm a doctor. And you?",
+				"transliteration": "ana doktor w-inta?",
+				"wordAlignments": [
+					{
+						"arabic": "أنا",
+						"english": "I",
+						"transliteration": "ana"
+					},
+					{
+						"arabic": "دكتور",
+						"english": "a doctor",
+						"transliteration": "doktor"
+					},
+					{
+						"arabic": "وإنت؟",
+						"english": "and you",
+						"transliteration": "w-inta?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أنا أستاذ شو بتشتغلي يا لينا؟",
+				"arabicTashkeel": "أَنا أُسْتاذ شو بْتِشْتِغْلي يا لينا؟",
+				"english": "I'm a teacher. What do you do, Lina?",
+				"transliteration": "ana ustaz shu btishtighli ya lina?",
+				"wordAlignments": [
+					{
+						"arabic": "أنا",
+						"english": "I",
+						"transliteration": "ana"
+					},
+					{
+						"arabic": "أستاذ",
+						"english": "a teacher",
+						"transliteration": "ustaz"
+					},
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "بتشتغلي",
+						"english": "do you do (f)",
+						"transliteration": "btishtighli"
+					},
+					{
+						"arabic": "يا",
+						"english": "O",
+						"transliteration": "ya"
+					},
+					{
+						"arabic": "لينا؟",
+						"english": "Lina",
+						"transliteration": "lina?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Goodbye"
+			],
+			"targetWords": [
+				"Goodbye"
+			],
+			"prompt": {
+				"arabic": "مع السلامة",
+				"arabicTashkeel": "مَعَ السَّلامة",
+				"english": "Goodbye!",
+				"transliteration": "ma' is-salame",
+				"wordAlignments": [
+					{
+						"arabic": "مع السلامة",
+						"english": "goodbye",
+						"transliteration": "ma' is-salame"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "مع السلامة",
+				"arabicTashkeel": "مَعَ السَّلامة",
+				"english": "Goodbye!",
+				"transliteration": "ma' is-salame",
+				"wordAlignments": [
+					{
+						"arabic": "مع السلامة",
+						"english": "goodbye",
+						"transliteration": "ma' is-salame"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "It's your first day in a new building in Beirut. Your neighbour knocks on the door to say hello.",
+		"studentRole": "a new neighbour",
+		"otherRole": "Rami, a friendly neighbour",
+		"goalEnglish": "Greet your neighbour and introduce yourself.",
+		"missions": [
+			"Say hello and ask how he is",
+			"Say your name and where you're from"
+		],
+		"targetWords": [
+			"Hello",
+			"How are you? (to male)",
+			"My name is",
+			"I am from",
+			"Nice to meet you"
+		]
+	}
+}
