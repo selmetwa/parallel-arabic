@@ -1,0 +1,1128 @@
+{
+	"roles": {
+		"a": "Rania (a new coworker)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Mornings",
+			"targetWords": [
+				"I wake up",
+				"I sleep",
+				"I eat",
+				"I drink"
+			],
+			"lines": [
+				{
+					"arabic": "بتصحى إمتى؟",
+					"arabicTashkeel": "بِتِصْحَى إِمْتَى؟",
+					"english": "When do you wake up?",
+					"transliteration": "bitis-ha imta?",
+					"wordAlignments": [
+						{
+							"arabic": "بتصحى",
+							"english": "you wake up",
+							"transliteration": "bitis-ha"
+						},
+						{
+							"arabic": "إمتى؟",
+							"english": "when",
+							"transliteration": "imta?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "بصحى الساعة سبعة وبنام الساعة حدشر",
+					"arabicTashkeel": "بَصْحَى السَّاعَة سَبْعَة وِبَنَام السَّاعَة حَدَشَر",
+					"english": "I wake up at seven and go to sleep at eleven.",
+					"transliteration": "bas-ha is-saa'a sab'a w-banaam is-saa'a hadashar",
+					"wordAlignments": [
+						{
+							"arabic": "بصحى",
+							"english": "I wake up",
+							"transliteration": "bas-ha"
+						},
+						{
+							"arabic": "الساعة",
+							"english": "at",
+							"transliteration": "is-saa'a"
+						},
+						{
+							"arabic": "سبعة",
+							"english": "seven",
+							"transliteration": "sab'a"
+						},
+						{
+							"arabic": "وبنام",
+							"english": "and I sleep",
+							"transliteration": "w-banaam"
+						},
+						{
+							"arabic": "الساعة",
+							"english": "at",
+							"transliteration": "is-saa'a"
+						},
+						{
+							"arabic": "حدشر",
+							"english": "eleven",
+							"transliteration": "hadashar"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I wake up",
+						"I sleep"
+					]
+				},
+				{
+					"arabic": "بتفطر؟",
+					"arabicTashkeel": "بِتِفْطَر؟",
+					"english": "Do you have breakfast?",
+					"transliteration": "bitiftar?",
+					"wordAlignments": [
+						{
+							"arabic": "بتفطر؟",
+							"english": "you have breakfast",
+							"transliteration": "bitiftar?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "باكل حاجة صغيرة وبشرب قهوة",
+					"arabicTashkeel": "بَاكُل حَاجَة صُغَيَّرَة وِبَشْرَب قَهْوَة",
+					"english": "I eat something small and drink coffee.",
+					"transliteration": "baakul haaga sughayyara w-bashrab 'ahwa",
+					"wordAlignments": [
+						{
+							"arabic": "باكل",
+							"english": "I eat",
+							"transliteration": "baakul"
+						},
+						{
+							"arabic": "حاجة",
+							"english": "something",
+							"transliteration": "haaga"
+						},
+						{
+							"arabic": "صغيرة",
+							"english": "small",
+							"transliteration": "sughayyara"
+						},
+						{
+							"arabic": "وبشرب",
+							"english": "and I drink",
+							"transliteration": "w-bashrab"
+						},
+						{
+							"arabic": "قهوة",
+							"english": "coffee",
+							"transliteration": "'ahwa"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I eat",
+						"I drink"
+					]
+				},
+				{
+					"arabic": "قهوة بس؟ مش كفاية",
+					"arabicTashkeel": "قَهْوَة بَسّ؟ مِش كِفَايَة",
+					"english": "Just coffee? That's not enough!",
+					"transliteration": "'ahwa bass? mish kifaaya",
+					"wordAlignments": [
+						{
+							"arabic": "قهوة",
+							"english": "coffee",
+							"transliteration": "'ahwa"
+						},
+						{
+							"arabic": "بس؟",
+							"english": "only",
+							"transliteration": "bass?"
+						},
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "كفاية",
+							"english": "enough",
+							"transliteration": "kifaaya"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				}
+			],
+			"comprehension": {
+				"question": "When does the learner go to sleep?",
+				"options": [
+					"At seven",
+					"At ten",
+					"At eleven",
+					"At midnight"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "The workday",
+			"targetWords": [
+				"I go to work",
+				"I return home",
+				"I have lunch",
+				"I have dinner"
+			],
+			"lines": [
+				{
+					"arabic": "بتروح الشغل إمتى؟",
+					"arabicTashkeel": "بِتْرُوح الشُّغْل إِمْتَى؟",
+					"english": "When do you go to work?",
+					"transliteration": "bitrooh ish-shughl imta?",
+					"wordAlignments": [
+						{
+							"arabic": "بتروح",
+							"english": "you go",
+							"transliteration": "bitrooh"
+						},
+						{
+							"arabic": "الشغل",
+							"english": "work",
+							"transliteration": "ish-shughl"
+						},
+						{
+							"arabic": "إمتى؟",
+							"english": "when",
+							"transliteration": "imta?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "بروح الشغل الساعة تسعة وبرجع البيت الساعة خمسة",
+					"arabicTashkeel": "بَرُوح الشُّغْل السَّاعَة تِسْعَة وِبَرْجَع الْبِيت السَّاعَة خَمْسَة",
+					"english": "I go to work at nine and get home at five.",
+					"transliteration": "barooh ish-shughl is-saa'a tis'a w-barga' il-beet is-saa'a khamsa",
+					"wordAlignments": [
+						{
+							"arabic": "بروح",
+							"english": "I go",
+							"transliteration": "barooh"
+						},
+						{
+							"arabic": "الشغل",
+							"english": "work",
+							"transliteration": "ish-shughl"
+						},
+						{
+							"arabic": "الساعة",
+							"english": "at",
+							"transliteration": "is-saa'a"
+						},
+						{
+							"arabic": "تسعة",
+							"english": "nine",
+							"transliteration": "tis'a"
+						},
+						{
+							"arabic": "وبرجع",
+							"english": "and I return",
+							"transliteration": "w-barga'"
+						},
+						{
+							"arabic": "البيت",
+							"english": "home",
+							"transliteration": "il-beet"
+						},
+						{
+							"arabic": "الساعة",
+							"english": "at",
+							"transliteration": "is-saa'a"
+						},
+						{
+							"arabic": "خمسة",
+							"english": "five",
+							"transliteration": "khamsa"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I go to work",
+						"I return home"
+					]
+				},
+				{
+					"arabic": "بتتغدى فين؟",
+					"arabicTashkeel": "بِتِتْغَدَّى فِين؟",
+					"english": "Where do you have lunch?",
+					"transliteration": "bititghadda feen?",
+					"wordAlignments": [
+						{
+							"arabic": "بتتغدى",
+							"english": "you have lunch",
+							"transliteration": "bititghadda"
+						},
+						{
+							"arabic": "فين؟",
+							"english": "where",
+							"transliteration": "feen?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "بتغدى في الشغل وبتعشى في البيت",
+					"arabicTashkeel": "بَتْغَدَّى فِي الشُّغْل وِبَتْعَشَّى فِي الْبِيت",
+					"english": "I have lunch at work and dinner at home.",
+					"transliteration": "batghadda fi ish-shughl w-bat'ashsha fi il-beet",
+					"wordAlignments": [
+						{
+							"arabic": "بتغدى",
+							"english": "I have lunch",
+							"transliteration": "batghadda"
+						},
+						{
+							"arabic": "في",
+							"english": "at",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "الشغل",
+							"english": "work",
+							"transliteration": "ish-shughl"
+						},
+						{
+							"arabic": "وبتعشى",
+							"english": "and I have dinner",
+							"transliteration": "w-bat'ashsha"
+						},
+						{
+							"arabic": "في",
+							"english": "at",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "البيت",
+							"english": "home",
+							"transliteration": "il-beet"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I have lunch",
+						"I have dinner"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where does the learner have dinner?",
+				"options": [
+					"At work",
+					"At a restaurant",
+					"At home",
+					"At a friend's"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Evenings",
+			"targetWords": [
+				"I watch TV",
+				"I read a book",
+				"I work",
+				"I finish"
+			],
+			"lines": [
+				{
+					"arabic": "بتعمل إيه بالليل؟",
+					"arabicTashkeel": "بِتِعْمِل إِيه بِاللِّيل؟",
+					"english": "What do you do in the evening?",
+					"transliteration": "bit'imil eh bil-leel?",
+					"wordAlignments": [
+						{
+							"arabic": "بتعمل",
+							"english": "you do",
+							"transliteration": "bit'imil"
+						},
+						{
+							"arabic": "إيه",
+							"english": "what",
+							"transliteration": "eh"
+						},
+						{
+							"arabic": "بالليل؟",
+							"english": "at night",
+							"transliteration": "bil-leel?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "بشوف التلفزيون أو بقرا كتاب",
+					"arabicTashkeel": "بَشُوف التِّلِفِزْيُون أَوْ بَقْرَا كِتَاب",
+					"english": "I watch TV or read a book.",
+					"transliteration": "bashoof it-tilifizyoon aw ba'ra kitaab",
+					"wordAlignments": [
+						{
+							"arabic": "بشوف",
+							"english": "I watch",
+							"transliteration": "bashoof"
+						},
+						{
+							"arabic": "التلفزيون",
+							"english": "TV",
+							"transliteration": "it-tilifizyoon"
+						},
+						{
+							"arabic": "أو",
+							"english": "or",
+							"transliteration": "aw"
+						},
+						{
+							"arabic": "بقرا",
+							"english": "I read",
+							"transliteration": "ba'ra"
+						},
+						{
+							"arabic": "كتاب",
+							"english": "a book",
+							"transliteration": "kitaab"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I watch TV",
+						"I read a book"
+					]
+				},
+				{
+					"arabic": "كل ليلة؟",
+					"arabicTashkeel": "كُلّ لِيلَة؟",
+					"english": "Every evening?",
+					"transliteration": "kull leela?",
+					"wordAlignments": [
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kull"
+						},
+						{
+							"arabic": "ليلة؟",
+							"english": "night",
+							"transliteration": "leela?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "يوم الخميس بشتغل لحد متأخر بخلص الساعة تمانية",
+					"arabicTashkeel": "يُوم الْخَمِيس بَشْتَغَل لِحَدّ مِتْأَخَّر بَخْلَص السَّاعَة تَمَانْيَة",
+					"english": "On Thursday I work late; I finish at eight.",
+					"transliteration": "yoom il-khamees bashtaghal lihadd mit'akhkhar bakhlas is-saa'a tamanya",
+					"wordAlignments": [
+						{
+							"arabic": "يوم",
+							"english": "on",
+							"transliteration": "yoom"
+						},
+						{
+							"arabic": "الخميس",
+							"english": "Thursday",
+							"transliteration": "il-khamees"
+						},
+						{
+							"arabic": "بشتغل",
+							"english": "I work",
+							"transliteration": "bashtaghal"
+						},
+						{
+							"arabic": "لحد",
+							"english": "until",
+							"transliteration": "lihadd"
+						},
+						{
+							"arabic": "متأخر",
+							"english": "late",
+							"transliteration": "mit'akhkhar"
+						},
+						{
+							"arabic": "بخلص",
+							"english": "I finish",
+							"transliteration": "bakhlas"
+						},
+						{
+							"arabic": "الساعة",
+							"english": "at",
+							"transliteration": "is-saa'a"
+						},
+						{
+							"arabic": "تمانية",
+							"english": "eight",
+							"transliteration": "tamanya"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I work",
+						"I finish"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "When does the learner finish on Thursdays?",
+				"options": [
+					"At five",
+					"At eight",
+					"At nine",
+					"At eleven"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Coffee break",
+			"targetWords": [
+				"now",
+				"later",
+				"I work",
+				"every day"
+			],
+			"lines": [
+				{
+					"arabic": "إنت مشغول دلوقتي؟",
+					"arabicTashkeel": "إِنْتَ مَشْغُول دِلْوَقْتِي؟",
+					"english": "Are you busy now?",
+					"transliteration": "inta mashghool dilwa'ti?",
+					"wordAlignments": [
+						{
+							"arabic": "إنت",
+							"english": "you",
+							"transliteration": "inta"
+						},
+						{
+							"arabic": "مشغول",
+							"english": "busy",
+							"transliteration": "mashghool"
+						},
+						{
+							"arabic": "دلوقتي؟",
+							"english": "now",
+							"transliteration": "dilwa'ti?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"now"
+					]
+				},
+				{
+					"arabic": "أيوه دلوقتي بشتغل بعدين؟",
+					"arabicTashkeel": "أَيْوَه دِلْوَقْتِي بَشْتَغَل بَعْدِين؟",
+					"english": "Yes, I'm working now. Later?",
+					"transliteration": "aywa dilwa'ti bashtaghal ba'deen?",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "دلوقتي",
+							"english": "now",
+							"transliteration": "dilwa'ti"
+						},
+						{
+							"arabic": "بشتغل",
+							"english": "I'm working",
+							"transliteration": "bashtaghal"
+						},
+						{
+							"arabic": "بعدين؟",
+							"english": "later",
+							"transliteration": "ba'deen?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"now",
+						"later",
+						"I work"
+					]
+				},
+				{
+					"arabic": "ماشي بعدين إحنا بنشرب قهوة كل يوم الساعة أربعة",
+					"arabicTashkeel": "مَاشِي بَعْدِين إِحْنَا بِنِشْرَب قَهْوَة كُلّ يُوم السَّاعَة أَرْبَعَة",
+					"english": "OK, later. We have coffee every day at four.",
+					"transliteration": "maashi ba'deen ihna binishrab 'ahwa kull yoom is-saa'a arba'a",
+					"wordAlignments": [
+						{
+							"arabic": "ماشي",
+							"english": "OK",
+							"transliteration": "maashi"
+						},
+						{
+							"arabic": "بعدين",
+							"english": "later",
+							"transliteration": "ba'deen"
+						},
+						{
+							"arabic": "إحنا",
+							"english": "we",
+							"transliteration": "ihna"
+						},
+						{
+							"arabic": "بنشرب",
+							"english": "drink",
+							"transliteration": "binishrab"
+						},
+						{
+							"arabic": "قهوة",
+							"english": "coffee",
+							"transliteration": "'ahwa"
+						},
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kull"
+						},
+						{
+							"arabic": "يوم",
+							"english": "day",
+							"transliteration": "yoom"
+						},
+						{
+							"arabic": "الساعة",
+							"english": "at",
+							"transliteration": "is-saa'a"
+						},
+						{
+							"arabic": "أربعة",
+							"english": "four",
+							"transliteration": "arba'a"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"later",
+						"every day"
+					]
+				},
+				{
+					"arabic": "كل يوم؟ حلو نتقابل الساعة أربعة",
+					"arabicTashkeel": "كُلّ يُوم؟ حِلْو نِتْقَابِل السَّاعَة أَرْبَعَة",
+					"english": "Every day? Great, see you at four.",
+					"transliteration": "kull yoom? hilw nit'aabil is-saa'a arba'a",
+					"wordAlignments": [
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kull"
+						},
+						{
+							"arabic": "يوم؟",
+							"english": "day",
+							"transliteration": "yoom?"
+						},
+						{
+							"arabic": "حلو",
+							"english": "great",
+							"transliteration": "hilw"
+						},
+						{
+							"arabic": "نتقابل",
+							"english": "we meet",
+							"transliteration": "nit'aabil"
+						},
+						{
+							"arabic": "الساعة",
+							"english": "at",
+							"transliteration": "is-saa'a"
+						},
+						{
+							"arabic": "أربعة",
+							"english": "four",
+							"transliteration": "arba'a"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"every day"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "When is the coffee break?",
+				"options": [
+					"Every day at four",
+					"Only on Thursday",
+					"Now",
+					"At eight"
+				],
+				"correctIndex": 0
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"I wake up"
+			],
+			"targetWords": [
+				"I wake up"
+			],
+			"prompt": {
+				"arabic": "بتصحى إمتى؟",
+				"arabicTashkeel": "بِتِصْحَى إِمْتَى؟",
+				"english": "When do you wake up?",
+				"transliteration": "bitis-ha imta?",
+				"wordAlignments": [
+					{
+						"arabic": "بتصحى",
+						"english": "you wake up",
+						"transliteration": "bitis-ha"
+					},
+					{
+						"arabic": "إمتى؟",
+						"english": "when",
+						"transliteration": "imta?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بصحى الساعة ستة",
+				"arabicTashkeel": "بَصْحَى السَّاعَة سِتَّة",
+				"english": "I wake up at six.",
+				"transliteration": "bas-ha is-saa'a sitta",
+				"wordAlignments": [
+					{
+						"arabic": "بصحى",
+						"english": "I wake up",
+						"transliteration": "bas-ha"
+					},
+					{
+						"arabic": "الساعة",
+						"english": "at",
+						"transliteration": "is-saa'a"
+					},
+					{
+						"arabic": "ستة",
+						"english": "six",
+						"transliteration": "sitta"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I sleep"
+			],
+			"targetWords": [
+				"I sleep"
+			],
+			"prompt": {
+				"arabic": "بتنام إمتى؟",
+				"arabicTashkeel": "بِتْنَام إِمْتَى؟",
+				"english": "When do you go to sleep?",
+				"transliteration": "bitnaam imta?",
+				"wordAlignments": [
+					{
+						"arabic": "بتنام",
+						"english": "you sleep",
+						"transliteration": "bitnaam"
+					},
+					{
+						"arabic": "إمتى؟",
+						"english": "when",
+						"transliteration": "imta?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بنام الساعة اتناشر",
+				"arabicTashkeel": "بَنَام السَّاعَة اِتْنَاشَر",
+				"english": "I go to sleep at twelve.",
+				"transliteration": "banaam is-saa'a itnaashar",
+				"wordAlignments": [
+					{
+						"arabic": "بنام",
+						"english": "I sleep",
+						"transliteration": "banaam"
+					},
+					{
+						"arabic": "الساعة",
+						"english": "at",
+						"transliteration": "is-saa'a"
+					},
+					{
+						"arabic": "اتناشر",
+						"english": "twelve",
+						"transliteration": "itnaashar"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I go to work"
+			],
+			"targetWords": [
+				"I go to work"
+			],
+			"prompt": {
+				"arabic": "بتعمل إيه الصبح؟",
+				"arabicTashkeel": "بِتِعْمِل إِيه الصُّبْح؟",
+				"english": "What do you do in the morning?",
+				"transliteration": "bit'imil eh is-subh?",
+				"wordAlignments": [
+					{
+						"arabic": "بتعمل",
+						"english": "you do",
+						"transliteration": "bit'imil"
+					},
+					{
+						"arabic": "إيه",
+						"english": "what",
+						"transliteration": "eh"
+					},
+					{
+						"arabic": "الصبح؟",
+						"english": "in the morning",
+						"transliteration": "is-subh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بروح الشغل",
+				"arabicTashkeel": "بَرُوح الشُّغْل",
+				"english": "I go to work.",
+				"transliteration": "barooh ish-shughl",
+				"wordAlignments": [
+					{
+						"arabic": "بروح",
+						"english": "I go",
+						"transliteration": "barooh"
+					},
+					{
+						"arabic": "الشغل",
+						"english": "work",
+						"transliteration": "ish-shughl"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I return home"
+			],
+			"targetWords": [
+				"I return home"
+			],
+			"prompt": {
+				"arabic": "بترجع البيت إمتى؟",
+				"arabicTashkeel": "بِتِرْجَع الْبِيت إِمْتَى؟",
+				"english": "When do you get home?",
+				"transliteration": "bitirga' il-beet imta?",
+				"wordAlignments": [
+					{
+						"arabic": "بترجع",
+						"english": "you return",
+						"transliteration": "bitirga'"
+					},
+					{
+						"arabic": "البيت",
+						"english": "home",
+						"transliteration": "il-beet"
+					},
+					{
+						"arabic": "إمتى؟",
+						"english": "when",
+						"transliteration": "imta?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "برجع البيت الساعة ستة",
+				"arabicTashkeel": "بَرْجَع الْبِيت السَّاعَة سِتَّة",
+				"english": "I get home at six.",
+				"transliteration": "barga' il-beet is-saa'a sitta",
+				"wordAlignments": [
+					{
+						"arabic": "برجع",
+						"english": "I return",
+						"transliteration": "barga'"
+					},
+					{
+						"arabic": "البيت",
+						"english": "home",
+						"transliteration": "il-beet"
+					},
+					{
+						"arabic": "الساعة",
+						"english": "at",
+						"transliteration": "is-saa'a"
+					},
+					{
+						"arabic": "ستة",
+						"english": "six",
+						"transliteration": "sitta"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I have dinner"
+			],
+			"targetWords": [
+				"I have dinner"
+			],
+			"prompt": {
+				"arabic": "بتتعشى فين؟",
+				"arabicTashkeel": "بِتِتْعَشَّى فِين؟",
+				"english": "Where do you have dinner?",
+				"transliteration": "bitit'ashsha feen?",
+				"wordAlignments": [
+					{
+						"arabic": "بتتعشى",
+						"english": "you have dinner",
+						"transliteration": "bitit'ashsha"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بتعشى في البيت",
+				"arabicTashkeel": "بَتْعَشَّى فِي الْبِيت",
+				"english": "I have dinner at home.",
+				"transliteration": "bat'ashsha fi il-beet",
+				"wordAlignments": [
+					{
+						"arabic": "بتعشى",
+						"english": "I have dinner",
+						"transliteration": "bat'ashsha"
+					},
+					{
+						"arabic": "في",
+						"english": "at",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "البيت",
+						"english": "home",
+						"transliteration": "il-beet"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I read a book"
+			],
+			"targetWords": [
+				"I read a book"
+			],
+			"prompt": {
+				"arabic": "بتشوف تلفزيون؟",
+				"arabicTashkeel": "بِتْشُوف تِلِفِزْيُون؟",
+				"english": "Do you watch TV?",
+				"transliteration": "bitshoof tilifizyoon?",
+				"wordAlignments": [
+					{
+						"arabic": "بتشوف",
+						"english": "you watch",
+						"transliteration": "bitshoof"
+					},
+					{
+						"arabic": "تلفزيون؟",
+						"english": "TV",
+						"transliteration": "tilifizyoon?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ بقرا كتاب",
+				"arabicTashkeel": "لَأ بَقْرَا كِتَاب",
+				"english": "No, I read a book.",
+				"transliteration": "la' ba'ra kitaab",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "بقرا",
+						"english": "I read",
+						"transliteration": "ba'ra"
+					},
+					{
+						"arabic": "كتاب",
+						"english": "a book",
+						"transliteration": "kitaab"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"every day"
+			],
+			"targetWords": [
+				"every day"
+			],
+			"prompt": {
+				"arabic": "بتروح الجيم كل يوم؟",
+				"arabicTashkeel": "بِتْرُوح الْجِيم كُلّ يُوم؟",
+				"english": "Do you go to the gym every day?",
+				"transliteration": "bitrooh il-gym kull yoom?",
+				"wordAlignments": [
+					{
+						"arabic": "بتروح",
+						"english": "you go",
+						"transliteration": "bitrooh"
+					},
+					{
+						"arabic": "الجيم",
+						"english": "the gym",
+						"transliteration": "il-gym"
+					},
+					{
+						"arabic": "كل",
+						"english": "every",
+						"transliteration": "kull"
+					},
+					{
+						"arabic": "يوم؟",
+						"english": "day",
+						"transliteration": "yoom?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ مش كل يوم",
+				"arabicTashkeel": "لَأ مِش كُلّ يُوم",
+				"english": "No, not every day.",
+				"transliteration": "la' mish kull yoom",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "مش",
+						"english": "not",
+						"transliteration": "mish"
+					},
+					{
+						"arabic": "كل",
+						"english": "every",
+						"transliteration": "kull"
+					},
+					{
+						"arabic": "يوم",
+						"english": "day",
+						"transliteration": "yoom"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"now",
+				"later"
+			],
+			"targetWords": [
+				"now",
+				"later"
+			],
+			"prompt": {
+				"arabic": "ممكن نتكلم دلوقتي؟",
+				"arabicTashkeel": "مُمْكِن نِتْكَلِّم دِلْوَقْتِي؟",
+				"english": "Can we talk now?",
+				"transliteration": "mumkin nitkallim dilwa'ti?",
+				"wordAlignments": [
+					{
+						"arabic": "ممكن",
+						"english": "can",
+						"transliteration": "mumkin"
+					},
+					{
+						"arabic": "نتكلم",
+						"english": "we talk",
+						"transliteration": "nitkallim"
+					},
+					{
+						"arabic": "دلوقتي؟",
+						"english": "now",
+						"transliteration": "dilwa'ti?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "مش دلوقتي بعدين",
+				"arabicTashkeel": "مِش دِلْوَقْتِي بَعْدِين",
+				"english": "Not now, later.",
+				"transliteration": "mish dilwa'ti ba'deen",
+				"wordAlignments": [
+					{
+						"arabic": "مش",
+						"english": "not",
+						"transliteration": "mish"
+					},
+					{
+						"arabic": "دلوقتي",
+						"english": "now",
+						"transliteration": "dilwa'ti"
+					},
+					{
+						"arabic": "بعدين",
+						"english": "later",
+						"transliteration": "ba'deen"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "It's your first week at a new office in Cairo. During a break, your coworker Rania asks about your daily routine.",
+		"studentRole": "a new employee",
+		"otherRole": "Rania, a friendly coworker",
+		"goalEnglish": "Describe your typical day to Rania.",
+		"missions": [
+			"Describe your morning (waking up, going to work)",
+			"Say what you do in the evening"
+		],
+		"targetWords": [
+			"I wake up",
+			"I go to work",
+			"I return home",
+			"I watch TV",
+			"every day"
+		]
+	}
+}

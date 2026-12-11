@@ -1,0 +1,93 @@
+# eg-a1-u20 Describing Personal Appearance (A1)
+@roles a=Salma (a friend) ; b=You ; learner=b
+
+@conversation Tall and short
+a: Is your brother tall? = tall
+أَخُوك / akhook / your brother | طَوِيل؟ / taweel? / tall
+b: Yes, tall, and my sister is short. = tall; short
+أَيْوَه / aywa / yes | طَوِيل / taweel / tall | وِأُخْتِي / w-okhti / and my sister | قَصِيرَة / 'aseera / short (f)
+a: I'm short too. = short
+أَنَا / ana / I | كَمَان / kamaan / too | قَصِيرَة / 'aseera / short (f)
+b: No, you're tall! = tall
+لَأ / la' / no | إِنْتِي / inti / you (f) | طَوِيلَة / taweela / tall (f)
+?: Who is short? | The learner's brother | *The learner's sister | Nobody | The learner
+
+@conversation Thin or chubby?
+a: Is he thin? = thin
+هُوَّ / huwwa / he | رَفِيع؟ / rafee'? / thin
+b: No, he's a bit chubby. = fat/chubby
+لَأ / la' / no | تِخِين / tikheen / chubby | شُوَيَّة / shwayya / a bit
+a: And your sister, is she thin? = thin
+وِأُخْتَك / w-okhtak / and your sister | رَفِيعَة؟ / rafee'a? / thin (f)
+b: Yes, very thin. = thin
+أَيْوَه / aywa / yes | رَفِيعَة / rafee'a / thin (f) | جِدًّا / giddan / very
+?: What is the brother like? | Very thin | *A bit chubby | Short | Tall and thin
+
+@conversation Hair and eyes
+a: What colour is his hair? = hair
+شَعْرُه / sha'ru / his hair | لُونُه / loonu / its colour | إِيه؟ / eh? / what
+b: Black, and his eyes are brown. = eyes
+إِسْوِد / iswid / black | وِعِيُونُه / w-'iyoonu / and his eyes | بُنِّي / bunni / brown
+a: And his skin? = skin/complexion
+وِبَشَرْتُه؟ / w-bashartu? / and his skin
+b: Olive skin, and he has a small mark under his eye. = skin/complexion; eye
+بَشَرْتُه / bashartu / his skin | قَمْحِي / 'amhi / olive | وِعَنْدُه / w-'andu / and he has | عَلَامَة / 'alaama / a mark | تَحْت / taht / under | عِينُه / 'eenu / his eye
+?: What colour are his eyes? | Black | Green | *Brown | Blue
+
+@conversation What does he look like?
+a: What does he look like? = What does he look like?
+شَكْلُه / shaklu / his look | إِيه؟ / eh? / what
+b: Tall and handsome. = tall; beautiful/handsome
+طَوِيل / taweel / tall | وِجَمِيل / w-gameel / and handsome
+a: And his sister is beautiful too. = beautiful
+وِأُخْتُه / w-okhtu / and his sister | جَمِيلَة / gameela / beautiful (f) | كَمَان / kamaan / too
+
+@exchange
+>: Is he tall or short? = tall; short
+هُوَّ / huwwa / he | طَوِيل / taweel / tall | وَلَّا / walla / or | قَصِير؟ / 'aseer? / short
+<: He's tall. = tall
+طَوِيل / taweel / tall
+
+@exchange
+>: Is she short? = short
+هِيَّ / hiyya / she | قَصِيرَة؟ / 'aseera? / short (f)
+<: No, she's tall. = tall
+لَأ / la' / no | طَوِيلَة / taweela / tall (f)
+
+@exchange
+>: Is your friend thin? = thin
+صَاحْبَك / saahbak / your friend | رَفِيع؟ / rafee'? / thin
+<: No, he's chubby. = fat/chubby
+لَأ / la' / no | تِخِين / tikheen / chubby
+
+@exchange
+>: What's her hair like? = hair
+شَعْرَهَا / sha'raha / her hair | عَامِل / 'aamil / like | إِزَّاي؟ / izzaay? / how
+<: Her hair is long. = hair
+شَعْرَهَا / sha'raha / her hair | طَوِيل / taweel / long
+
+@exchange
+>: What colour are his eyes? = eyes
+عِيُونُه / 'iyoonu / his eyes | لُونْهَا / lonha / their colour | إِيه؟ / eh? / what
+<: His eyes are green. = eyes
+عِيُونُه / 'iyoonu / his eyes | خَضْرَا / khadra / green
+
+@exchange
+>: What does he look like? = What does he look like?
+شَكْلُه / shaklu / his look | إِيه؟ / eh? / what
+<: He's handsome. = beautiful/handsome
+هُوَّ / huwwa / he | جَمِيل / gameel / handsome
+
+@exchange
+>: What does the bride look like? =
+الْعَرُوسَة / il-'aroosa / the bride | شَكْلَهَا / shaklaha / her look | إِيه؟ / eh? / what
+<: She's beautiful. = beautiful
+جَمِيلَة / gameela / beautiful (f)
+
+@roleplay
+situation: You're at Cairo airport to pick up Salma's cousin, but you've never met him. You call Salma to ask what he looks like.
+studentRole: a friend doing a favour
+otherRole: Salma, your friend on the phone
+goalEnglish: Find out what her cousin looks like so you can spot him.
+missions: Ask what he looks like ; Describe someone you can see to check it's him
+targetWords: What does he look like? ; tall ; short ; hair

@@ -1,0 +1,93 @@
+# eg-a1-u19 The Past Tense (A1)
+@roles a=Dina (a friend) ; b=You ; learner=b
+
+@conversation Where did you go?
+a: Where did you go? = You (masc.) went
+إِنْتَ / inta / you | رُحْت / ruht / went | فِين؟ / feen? / where
+b: I went to the pyramids. And you, did you go? = I went; You (fem.) went
+أَنَا / ana / I | رُحْت / ruht / went | الْأَهْرَامَات / il-ahramaat / the pyramids | وِانْتِي / w-inti / and you (f) | رُحْتِي؟ / ruhti? / went (f)
+a: No, but my brother went. = He went
+لَأ / la' / no | بَسّ / bass / but | أَخُويَا / akhooya / my brother | رَاح / raah / went
+?: Who in Dina's family went? | Dina | *Her brother | Her sister | Her father
+
+@conversation Alexandria
+b: And your sister? =
+وِأُخْتِك؟ / w-okhtik? / and your sister
+a: She went to Alexandria. What did you eat there? = She went
+رَاحِت / raahit / she went | إِسْكِنْدِرِيَّة / iskindiriyya / Alexandria | أَكَلْت / akalt / you ate | إِيه / eh / what | هِنَاك؟ / hinaak? / there
+b: I ate koshary. = I ate
+أَكَلْت / akalt / I ate | كُشَرِي / koshari / koshary
+a: And you drank sugarcane juice? = You (masc.) drank
+وِشِرِبْت / w-shiribt / and you drank | قَصَب؟ / 'asab? / sugarcane juice
+b: Yes! And you, did you sleep well? = You (fem.) slept
+أَيْوَه / aywa / yes | وِانْتِي / w-inti / and you (f) | نِمْتِي / nimti / slept (f) | كُوَيِّس؟ / kuwayyis? / well
+?: What did the learner eat? | Fish | *Koshary | Sugarcane | Bread
+
+@conversation Late nights
+a: My father slept early yesterday. = He slept; Yesterday
+أَبُويَا / abooya / my father | نَام / naam / slept | بَدْرِي / badri / early | إِمْبَارِح / imbaarih / yesterday
+b: And your mother? =
+وِمَامْتِك؟ / w-mamtik? / and your mother
+a: She slept late, and the day before yesterday too. = She slept; The day before yesterday
+نَامِت / naamit / she slept | مِتْأَخَّر / mit'akhkhar / late | وِأَوِّل / w-awwil / and the day before | إِمْبَارِح / imbaarih / yesterday | كَمَان / kamaan / too
+b: Yesterday and the day before yesterday? = Yesterday; The day before yesterday
+إِمْبَارِح / imbaarih / yesterday | وِأَوِّل / w-awwil / and the day before | إِمْبَارِح؟ / imbaarih? / yesterday
+?: Who slept early? | Dina's mother | *Dina's father | Dina | The learner
+
+@conversation Done!
+a: Did you finish the work? = I finished
+خَلَصْت / khalast / you finished | الشُّغْل؟ / ish-shughl? / the work
+b: Yes, I finished yesterday. = I finished; Yesterday
+أَيْوَه / aywa / yes | خَلَصْت / khalast / I finished | إِمْبَارِح / imbaarih / yesterday
+a: Bravo! =
+بْرَافُو / bravo / bravo
+
+@exchange
+>: Where did you go? = You (masc.) went
+رُحْت / ruht / you went | فِين؟ / feen? / where
+<: I went to the market. = I went
+رُحْت / ruht / I went | السُّوق / is-soo' / the market
+
+@exchange
+>: Did your brother go? = He went
+أَخُوك / akhook / your brother | رَاح؟ / raah? / went
+<: Yes, he went. = He went
+أَيْوَه / aywa / yes | رَاح / raah / he went
+
+@exchange
+>: Did she go to work? = She went
+هِيَّ / hiyya / she | رَاحِت / raahit / went | الشُّغْل؟ / ish-shughl? / work
+<: No, she slept. = She slept
+لَأ / la' / no | نَامِت / naamit / she slept
+
+@exchange
+>: Did you eat? =
+أَكَلْت؟ / akalt? / you ate
+<: Yes, I ate. = I ate
+أَيْوَه / aywa / yes | أَكَلْت / akalt / I ate
+
+@exchange
+>: When did you arrive? =
+وِصِلْت / wisilt / you arrived | إِمْتَى؟ / imta? / when
+<: The day before yesterday. = The day before yesterday
+أَوِّل / awwil / the day before | إِمْبَارِح / imbaarih / yesterday
+
+@exchange
+>: Did you finish? = I finished
+خَلَصْت؟ / khalast? / you finished
+<: Yes, I finished. = I finished
+أَيْوَه / aywa / yes | خَلَصْت / khalast / I finished
+
+@exchange
+>: Where's your father? =
+أَبُوك / aboog / your father | فِين؟ / feen? / where
+<: He went to sleep. = He slept
+نَام / naam / he slept
+
+@roleplay
+situation: It's Sunday morning at work. Your coworker Dina asks how your weekend was.
+studentRole: a coworker back from the weekend
+otherRole: Dina, a friendly coworker
+goalEnglish: Tell Dina what you did over the weekend.
+missions: Say where you went ; Say what you ate or drank
+targetWords: I went ; I ate ; Yesterday ; He went ; She went
