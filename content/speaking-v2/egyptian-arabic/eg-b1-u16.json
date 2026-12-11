@@ -1,0 +1,1167 @@
+{
+	"roles": {
+		"a": "Rana (a colleague)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Home or office?",
+			"targetWords": [
+				"I think that",
+				"In my opinion",
+				"I see that (female)",
+				"I see that (male)"
+			],
+			"lines": [
+				{
+					"arabic": "أعتقد إن الشغل من البيت أحسن",
+					"arabicTashkeel": "أَعْتَقِد إِنّ الشُّغْل مِن الْبِيت أَحْسَن",
+					"english": "I think working from home is better.",
+					"transliteration": "a'taqid inn ish-shughl min il-beet ahsan",
+					"wordAlignments": [
+						{
+							"arabic": "أعتقد",
+							"english": "I think",
+							"transliteration": "a'taqid"
+						},
+						{
+							"arabic": "إن",
+							"english": "that",
+							"transliteration": "inn"
+						},
+						{
+							"arabic": "الشغل",
+							"english": "working",
+							"transliteration": "ish-shughl"
+						},
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "البيت",
+							"english": "home",
+							"transliteration": "il-beet"
+						},
+						{
+							"arabic": "أحسن",
+							"english": "is better",
+							"transliteration": "ahsan"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I think that"
+					]
+				},
+				{
+					"arabic": "في رأيي المكتب أحسن للشغل الجماعي",
+					"arabicTashkeel": "فِي رَأْيِي الْمَكْتَب أَحْسَن لِلشُّغْل الْجَمَاعِي",
+					"english": "In my opinion, the office is better for teamwork.",
+					"transliteration": "fi ra'yi il-maktab ahsan lish-shughl ig-gamaa'i",
+					"wordAlignments": [
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "رأيي",
+							"english": "my opinion",
+							"transliteration": "ra'yi"
+						},
+						{
+							"arabic": "المكتب",
+							"english": "the office",
+							"transliteration": "il-maktab"
+						},
+						{
+							"arabic": "أحسن",
+							"english": "is better",
+							"transliteration": "ahsan"
+						},
+						{
+							"arabic": "للشغل",
+							"english": "for work",
+							"transliteration": "lish-shughl"
+						},
+						{
+							"arabic": "الجماعي",
+							"english": "team",
+							"transliteration": "ig-gamaa'i"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"In my opinion"
+					]
+				},
+				{
+					"arabic": "أنا شايفة إن الناس مبسوطين أكتر في البيت",
+					"arabicTashkeel": "أَنَا شَايْفَة إِنّ النَّاس مَبْسُوطِين أَكْتَر فِي الْبِيت",
+					"english": "I see that people are happier at home.",
+					"transliteration": "ana shayfa inn in-naas mabsuteen aktar fi il-beet",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "شايفة",
+							"english": "see (f)",
+							"transliteration": "shayfa"
+						},
+						{
+							"arabic": "إن",
+							"english": "that",
+							"transliteration": "inn"
+						},
+						{
+							"arabic": "الناس",
+							"english": "people",
+							"transliteration": "in-naas"
+						},
+						{
+							"arabic": "مبسوطين",
+							"english": "happy",
+							"transliteration": "mabsuteen"
+						},
+						{
+							"arabic": "أكتر",
+							"english": "more",
+							"transliteration": "aktar"
+						},
+						{
+							"arabic": "في",
+							"english": "at",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "البيت",
+							"english": "home",
+							"transliteration": "il-beet"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I see that (female)"
+					]
+				},
+				{
+					"arabic": "أنا شايف إن ناس بتحس بالوحدة",
+					"arabicTashkeel": "أَنَا شَايِف إِنّ نَاس بِتِحِسّ بِالْوِحْدَة",
+					"english": "I see that some people feel lonely.",
+					"transliteration": "ana shaayif inn naas bitihiss bil-wihda",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "شايف",
+							"english": "see",
+							"transliteration": "shaayif"
+						},
+						{
+							"arabic": "إن",
+							"english": "that",
+							"transliteration": "inn"
+						},
+						{
+							"arabic": "ناس",
+							"english": "some people",
+							"transliteration": "naas"
+						},
+						{
+							"arabic": "بتحس",
+							"english": "feel",
+							"transliteration": "bitihiss"
+						},
+						{
+							"arabic": "بالوحدة",
+							"english": "lonely",
+							"transliteration": "bil-wihda"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I see that (male)"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does the learner think is better for teamwork?",
+				"options": [
+					"Home",
+					"The office",
+					"A café",
+					"Both"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Maybe",
+			"targetWords": [
+				"It might be",
+				"That's true",
+				"I'm not sure (female)",
+				"I'm not sure (male)"
+			],
+			"lines": [
+				{
+					"arabic": "ممكن يكون صح لبعض الناس",
+					"arabicTashkeel": "مُمْكِن يِكُون صَحّ لِبَعْض النَّاس",
+					"english": "That might be true for some people.",
+					"transliteration": "mumkin yikoon sahh li-ba'd in-naas",
+					"wordAlignments": [
+						{
+							"arabic": "ممكن",
+							"english": "it might",
+							"transliteration": "mumkin"
+						},
+						{
+							"arabic": "يكون",
+							"english": "be",
+							"transliteration": "yikoon"
+						},
+						{
+							"arabic": "صح",
+							"english": "true",
+							"transliteration": "sahh"
+						},
+						{
+							"arabic": "لبعض",
+							"english": "for some",
+							"transliteration": "li-ba'd"
+						},
+						{
+							"arabic": "الناس",
+							"english": "people",
+							"transliteration": "in-naas"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"It might be"
+					]
+				},
+				{
+					"arabic": "ده حقيقي كل واحد مختلف",
+					"arabicTashkeel": "دَه حَقِيقِي كُلّ وَاحِد مُخْتَلِف",
+					"english": "That's true, everyone is different.",
+					"transliteration": "da haqee'i kull waahid mukhtalif",
+					"wordAlignments": [
+						{
+							"arabic": "ده",
+							"english": "that's",
+							"transliteration": "da"
+						},
+						{
+							"arabic": "حقيقي",
+							"english": "true",
+							"transliteration": "haqee'i"
+						},
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kull"
+						},
+						{
+							"arabic": "واحد",
+							"english": "one",
+							"transliteration": "waahid"
+						},
+						{
+							"arabic": "مختلف",
+							"english": "is different",
+							"transliteration": "mukhtalif"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"That's true"
+					]
+				},
+				{
+					"arabic": "الشركة هتغير القواعد؟ أنا مش متأكدة",
+					"arabicTashkeel": "الشِّرْكَة هَتْغَيَّر الْقَوَاعِد؟ أَنَا مِش مِتْأَكِّدَة",
+					"english": "Will the company change the rules? I'm not sure.",
+					"transliteration": "ish-shirka hatghayyar il-qawaa'id? ana mish mit'akkida",
+					"wordAlignments": [
+						{
+							"arabic": "الشركة",
+							"english": "the company",
+							"transliteration": "ish-shirka"
+						},
+						{
+							"arabic": "هتغير",
+							"english": "will change",
+							"transliteration": "hatghayyar"
+						},
+						{
+							"arabic": "القواعد؟",
+							"english": "the rules",
+							"transliteration": "il-qawaa'id?"
+						},
+						{
+							"arabic": "أنا",
+							"english": "I'm",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "متأكدة",
+							"english": "sure (f)",
+							"transliteration": "mit'akkida"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I'm not sure (female)"
+					]
+				},
+				{
+					"arabic": "وأنا كمان مش متأكد",
+					"arabicTashkeel": "وَأَنَا كَمَان مِش مِتْأَكِّد",
+					"english": "I'm not sure either.",
+					"transliteration": "w-ana kamaan mish mit'akkid",
+					"wordAlignments": [
+						{
+							"arabic": "وأنا",
+							"english": "and I'm",
+							"transliteration": "w-ana"
+						},
+						{
+							"arabic": "كمان",
+							"english": "also",
+							"transliteration": "kamaan"
+						},
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "متأكد",
+							"english": "sure",
+							"transliteration": "mit'akkid"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I'm not sure (male)"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Do they know if the company will change the rules?",
+				"options": [
+					"Yes",
+					"No, neither is sure",
+					"Only Rana knows",
+					"Only the learner knows"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "For and against",
+			"targetWords": [
+				"I am with / I agree with",
+				"I am against",
+				"That's good",
+				"That's not good"
+			],
+			"lines": [
+				{
+					"arabic": "أنا مع يومين في البيت",
+					"arabicTashkeel": "أَنَا مَعَ يُومِين فِي الْبِيت",
+					"english": "I'm for two days at home.",
+					"transliteration": "ana ma'a yoomeen fi il-beet",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I'm",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "مع",
+							"english": "for",
+							"transliteration": "ma'a"
+						},
+						{
+							"arabic": "يومين",
+							"english": "two days",
+							"transliteration": "yoomeen"
+						},
+						{
+							"arabic": "في",
+							"english": "at",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "البيت",
+							"english": "home",
+							"transliteration": "il-beet"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I am with / I agree with"
+					]
+				},
+				{
+					"arabic": "أنا ضد الشغل من البيت كل يوم",
+					"arabicTashkeel": "أَنَا ضِدّ الشُّغْل مِن الْبِيت كُلّ يُوم",
+					"english": "I'm against working from home every day.",
+					"transliteration": "ana didd ish-shughl min il-beet kull yoom",
+					"wordAlignments": [
+						{
+							"arabic": "أنا",
+							"english": "I'm",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "ضد",
+							"english": "against",
+							"transliteration": "didd"
+						},
+						{
+							"arabic": "الشغل",
+							"english": "working",
+							"transliteration": "ish-shughl"
+						},
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "البيت",
+							"english": "home",
+							"transliteration": "il-beet"
+						},
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kull"
+						},
+						{
+							"arabic": "يوم",
+							"english": "day",
+							"transliteration": "yoom"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I am against"
+					]
+				},
+				{
+					"arabic": "يومين ده كويس",
+					"arabicTashkeel": "يُومِين دَه كُوَيِّس",
+					"english": "Two days is good.",
+					"transliteration": "yoomeen da kuwayyis",
+					"wordAlignments": [
+						{
+							"arabic": "يومين",
+							"english": "two days",
+							"transliteration": "yoomeen"
+						},
+						{
+							"arabic": "ده",
+							"english": "that's",
+							"transliteration": "da"
+						},
+						{
+							"arabic": "كويس",
+							"english": "good",
+							"transliteration": "kuwayyis"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"That's good"
+					]
+				},
+				{
+					"arabic": "أيوه بس كل يوم ده مش كويس",
+					"arabicTashkeel": "أَيْوَه بَسّ كُلّ يُوم دَه مِش كُوَيِّس",
+					"english": "Yes, but every day is not good.",
+					"transliteration": "aywa bass kull yoom da mish kuwayyis",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kull"
+						},
+						{
+							"arabic": "يوم",
+							"english": "day",
+							"transliteration": "yoom"
+						},
+						{
+							"arabic": "ده",
+							"english": "that's",
+							"transliteration": "da"
+						},
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "كويس",
+							"english": "good",
+							"transliteration": "kuwayyis"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"That's not good"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What do they agree on?",
+				"options": [
+					"Every day at home",
+					"No days at home",
+					"Two days at home",
+					"Only the office"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Tell the manager",
+			"targetWords": [
+				"This topic is important"
+			],
+			"lines": [
+				{
+					"arabic": "الموضوع ده مهم يلا نقول للمدير",
+					"arabicTashkeel": "الْمَوْضُوع دَه مُهِمّ يَلَّا نِقُول لِلْمُدِير",
+					"english": "This topic is important; let's tell the manager.",
+					"transliteration": "il-mawdoo' da muhimm yalla ni'ool lil-mudeer",
+					"wordAlignments": [
+						{
+							"arabic": "الموضوع",
+							"english": "the topic",
+							"transliteration": "il-mawdoo'"
+						},
+						{
+							"arabic": "ده",
+							"english": "this",
+							"transliteration": "da"
+						},
+						{
+							"arabic": "مهم",
+							"english": "is important",
+							"transliteration": "muhimm"
+						},
+						{
+							"arabic": "يلا",
+							"english": "let's",
+							"transliteration": "yalla"
+						},
+						{
+							"arabic": "نقول",
+							"english": "tell",
+							"transliteration": "ni'ool"
+						},
+						{
+							"arabic": "للمدير",
+							"english": "the manager",
+							"transliteration": "lil-mudeer"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"This topic is important"
+					]
+				},
+				{
+					"arabic": "أيوه الموضوع ده مهم للكل",
+					"arabicTashkeel": "أَيْوَه الْمَوْضُوع دَه مُهِمّ لِلْكُلّ",
+					"english": "Yes, this topic is important for everyone.",
+					"transliteration": "aywa il-mawdoo' da muhimm lil-kull",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "الموضوع",
+							"english": "the topic",
+							"transliteration": "il-mawdoo'"
+						},
+						{
+							"arabic": "ده",
+							"english": "this",
+							"transliteration": "da"
+						},
+						{
+							"arabic": "مهم",
+							"english": "is important",
+							"transliteration": "muhimm"
+						},
+						{
+							"arabic": "للكل",
+							"english": "for everyone",
+							"transliteration": "lil-kull"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"This topic is important"
+					]
+				}
+			]
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"In my opinion"
+			],
+			"targetWords": [
+				"In my opinion"
+			],
+			"prompt": {
+				"arabic": "إيه رأيك في الكافيه الجديد؟",
+				"arabicTashkeel": "إِيه رَأْيَك فِي الْكَافِيه الْجِدِيد؟",
+				"english": "What do you think of the new café?",
+				"transliteration": "eh ra'yak fi il-kafeeh ig-gideed?",
+				"wordAlignments": [
+					{
+						"arabic": "إيه",
+						"english": "what",
+						"transliteration": "eh"
+					},
+					{
+						"arabic": "رأيك",
+						"english": "your opinion",
+						"transliteration": "ra'yak"
+					},
+					{
+						"arabic": "في",
+						"english": "about",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "الكافيه",
+						"english": "the café",
+						"transliteration": "il-kafeeh"
+					},
+					{
+						"arabic": "الجديد؟",
+						"english": "new",
+						"transliteration": "ig-gideed?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "في رأيي غالي",
+				"arabicTashkeel": "فِي رَأْيِي غَالِي",
+				"english": "In my opinion, it's expensive.",
+				"transliteration": "fi ra'yi ghaali",
+				"wordAlignments": [
+					{
+						"arabic": "في",
+						"english": "in",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "رأيي",
+						"english": "my opinion",
+						"transliteration": "ra'yi"
+					},
+					{
+						"arabic": "غالي",
+						"english": "expensive",
+						"transliteration": "ghaali"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I think that"
+			],
+			"targetWords": [
+				"I think that"
+			],
+			"prompt": {
+				"arabic": "المترو أسرع؟",
+				"arabicTashkeel": "الْمِتْرُو أَسْرَع؟",
+				"english": "Is the metro faster?",
+				"transliteration": "il-metro asra'?",
+				"wordAlignments": [
+					{
+						"arabic": "المترو",
+						"english": "the metro",
+						"transliteration": "il-metro"
+					},
+					{
+						"arabic": "أسرع؟",
+						"english": "faster",
+						"transliteration": "asra'?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أعتقد إن المترو أسرع",
+				"arabicTashkeel": "أَعْتَقِد إِنّ الْمِتْرُو أَسْرَع",
+				"english": "I think the metro is faster.",
+				"transliteration": "a'taqid inn il-metro asra'",
+				"wordAlignments": [
+					{
+						"arabic": "أعتقد",
+						"english": "I think",
+						"transliteration": "a'taqid"
+					},
+					{
+						"arabic": "إن",
+						"english": "that",
+						"transliteration": "inn"
+					},
+					{
+						"arabic": "المترو",
+						"english": "the metro",
+						"transliteration": "il-metro"
+					},
+					{
+						"arabic": "أسرع",
+						"english": "is faster",
+						"transliteration": "asra'"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I'm not sure (male)"
+			],
+			"targetWords": [
+				"I'm not sure (male)"
+			],
+			"prompt": {
+				"arabic": "هتمطر بكره؟",
+				"arabicTashkeel": "هَتْمَطَّر بُكْرَه؟",
+				"english": "Will it rain tomorrow?",
+				"transliteration": "hatmattar bukra?",
+				"wordAlignments": [
+					{
+						"arabic": "هتمطر",
+						"english": "will it rain",
+						"transliteration": "hatmattar"
+					},
+					{
+						"arabic": "بكره؟",
+						"english": "tomorrow",
+						"transliteration": "bukra?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "مش متأكد",
+				"arabicTashkeel": "مِش مِتْأَكِّد",
+				"english": "I'm not sure.",
+				"transliteration": "mish mit'akkid",
+				"wordAlignments": [
+					{
+						"arabic": "مش",
+						"english": "not",
+						"transliteration": "mish"
+					},
+					{
+						"arabic": "متأكد",
+						"english": "sure",
+						"transliteration": "mit'akkid"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"That's true"
+			],
+			"targetWords": [
+				"That's true"
+			],
+			"prompt": {
+				"arabic": "القاهرة زحمة أوي",
+				"arabicTashkeel": "الْقَاهِرَة زَحْمَة أَوِي",
+				"english": "Cairo is so crowded.",
+				"transliteration": "il-qaahira zahma awi",
+				"wordAlignments": [
+					{
+						"arabic": "القاهرة",
+						"english": "Cairo",
+						"transliteration": "il-qaahira"
+					},
+					{
+						"arabic": "زحمة",
+						"english": "crowded",
+						"transliteration": "zahma"
+					},
+					{
+						"arabic": "أوي",
+						"english": "very",
+						"transliteration": "awi"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ده حقيقي",
+				"arabicTashkeel": "دَه حَقِيقِي",
+				"english": "That's true.",
+				"transliteration": "da haqee'i",
+				"wordAlignments": [
+					{
+						"arabic": "ده",
+						"english": "that's",
+						"transliteration": "da"
+					},
+					{
+						"arabic": "حقيقي",
+						"english": "true",
+						"transliteration": "haqee'i"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"It might be"
+			],
+			"targetWords": [
+				"It might be"
+			],
+			"prompt": {
+				"arabic": "المحل فاتح؟",
+				"arabicTashkeel": "الْمَحَلّ فَاتِح؟",
+				"english": "Is the shop open?",
+				"transliteration": "il-mahall faatih?",
+				"wordAlignments": [
+					{
+						"arabic": "المحل",
+						"english": "the shop",
+						"transliteration": "il-mahall"
+					},
+					{
+						"arabic": "فاتح؟",
+						"english": "open",
+						"transliteration": "faatih?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ممكن يكون فاتح",
+				"arabicTashkeel": "مُمْكِن يِكُون فَاتِح",
+				"english": "It might be open.",
+				"transliteration": "mumkin yikoon faatih",
+				"wordAlignments": [
+					{
+						"arabic": "ممكن",
+						"english": "it might",
+						"transliteration": "mumkin"
+					},
+					{
+						"arabic": "يكون",
+						"english": "be",
+						"transliteration": "yikoon"
+					},
+					{
+						"arabic": "فاتح",
+						"english": "open",
+						"transliteration": "faatih"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I am against"
+			],
+			"targetWords": [
+				"I am against"
+			],
+			"prompt": {
+				"arabic": "إنت مع أحمد؟",
+				"arabicTashkeel": "إِنْتَ مَعَ أَحْمَد؟",
+				"english": "Do you agree with Ahmed?",
+				"transliteration": "inta ma'a ahmad?",
+				"wordAlignments": [
+					{
+						"arabic": "إنت",
+						"english": "are you",
+						"transliteration": "inta"
+					},
+					{
+						"arabic": "مع",
+						"english": "with",
+						"transliteration": "ma'a"
+					},
+					{
+						"arabic": "أحمد؟",
+						"english": "Ahmed",
+						"transliteration": "ahmad?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ أنا ضد فكرته",
+				"arabicTashkeel": "لَأ أَنَا ضِدّ فِكْرْتُه",
+				"english": "No, I'm against his idea.",
+				"transliteration": "la' ana didd fikritu",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "أنا",
+						"english": "I'm",
+						"transliteration": "ana"
+					},
+					{
+						"arabic": "ضد",
+						"english": "against",
+						"transliteration": "didd"
+					},
+					{
+						"arabic": "فكرته",
+						"english": "his idea",
+						"transliteration": "fikritu"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"That's good"
+			],
+			"targetWords": [
+				"That's good"
+			],
+			"prompt": {
+				"arabic": "هذاكر كل يوم",
+				"arabicTashkeel": "هَذَاكِر كُلّ يُوم",
+				"english": "I'll study every day.",
+				"transliteration": "hazaakir kull yoom",
+				"wordAlignments": [
+					{
+						"arabic": "هذاكر",
+						"english": "I'll study",
+						"transliteration": "hazaakir"
+					},
+					{
+						"arabic": "كل",
+						"english": "every",
+						"transliteration": "kull"
+					},
+					{
+						"arabic": "يوم",
+						"english": "day",
+						"transliteration": "yoom"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ده كويس",
+				"arabicTashkeel": "دَه كُوَيِّس",
+				"english": "That's good!",
+				"transliteration": "da kuwayyis",
+				"wordAlignments": [
+					{
+						"arabic": "ده",
+						"english": "that's",
+						"transliteration": "da"
+					},
+					{
+						"arabic": "كويس",
+						"english": "good",
+						"transliteration": "kuwayyis"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"That's not good"
+			],
+			"targetWords": [
+				"That's not good"
+			],
+			"prompt": {
+				"arabic": "بنام الساعة أربعة كل ليلة",
+				"arabicTashkeel": "بَنَام السَّاعَة أَرْبَعَة كُلّ لِيلَة",
+				"english": "I go to bed at four every night.",
+				"transliteration": "banaam is-saa'a arba'a kull leela",
+				"wordAlignments": [
+					{
+						"arabic": "بنام",
+						"english": "I sleep",
+						"transliteration": "banaam"
+					},
+					{
+						"arabic": "الساعة",
+						"english": "at",
+						"transliteration": "is-saa'a"
+					},
+					{
+						"arabic": "أربعة",
+						"english": "four",
+						"transliteration": "arba'a"
+					},
+					{
+						"arabic": "كل",
+						"english": "every",
+						"transliteration": "kull"
+					},
+					{
+						"arabic": "ليلة",
+						"english": "night",
+						"transliteration": "leela"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ده مش كويس",
+				"arabicTashkeel": "دَه مِش كُوَيِّس",
+				"english": "That's not good.",
+				"transliteration": "da mish kuwayyis",
+				"wordAlignments": [
+					{
+						"arabic": "ده",
+						"english": "that's",
+						"transliteration": "da"
+					},
+					{
+						"arabic": "مش",
+						"english": "not",
+						"transliteration": "mish"
+					},
+					{
+						"arabic": "كويس",
+						"english": "good",
+						"transliteration": "kuwayyis"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"This topic is important"
+			],
+			"targetWords": [
+				"This topic is important"
+			],
+			"prompt": {
+				"arabic": "يلا نتكلم عن البيئة",
+				"arabicTashkeel": "يَلَّا نِتْكَلِّم عَن الْبِيئَة",
+				"english": "Let's talk about the environment.",
+				"transliteration": "yalla nitkallim 'an il-bee'a",
+				"wordAlignments": [
+					{
+						"arabic": "يلا",
+						"english": "let's",
+						"transliteration": "yalla"
+					},
+					{
+						"arabic": "نتكلم",
+						"english": "talk",
+						"transliteration": "nitkallim"
+					},
+					{
+						"arabic": "عن",
+						"english": "about",
+						"transliteration": "'an"
+					},
+					{
+						"arabic": "البيئة",
+						"english": "the environment",
+						"transliteration": "il-bee'a"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه الموضوع ده مهم",
+				"arabicTashkeel": "أَيْوَه الْمَوْضُوع دَه مُهِمّ",
+				"english": "Yes, this topic is important.",
+				"transliteration": "aywa il-mawdoo' da muhimm",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "الموضوع",
+						"english": "the topic",
+						"transliteration": "il-mawdoo'"
+					},
+					{
+						"arabic": "ده",
+						"english": "this",
+						"transliteration": "da"
+					},
+					{
+						"arabic": "مهم",
+						"english": "is important",
+						"transliteration": "muhimm"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "At lunch, your colleague Rana starts a friendly debate: should the company let everyone work from home?",
+		"studentRole": "a colleague with an opinion",
+		"otherRole": "Rana, a colleague who loves a good debate",
+		"goalEnglish": "Share your opinion and respond to Rana's.",
+		"missions": [
+			"Give your opinion (I think that / In my opinion)",
+			"Agree or disagree with Rana"
+		],
+		"targetWords": [
+			"I think that",
+			"In my opinion",
+			"I am with / I agree with",
+			"I am against",
+			"That's true"
+		]
+	}
+}

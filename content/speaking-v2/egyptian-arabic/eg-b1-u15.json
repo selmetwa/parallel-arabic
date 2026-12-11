@@ -1,0 +1,1065 @@
+{
+	"roles": {
+		"a": "Mona (a friend)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "An invitation",
+			"targetWords": [
+				"invitation",
+				"occasion",
+				"wedding",
+				"party"
+			],
+			"lines": [
+				{
+					"arabic": "عندي لك عزومة",
+					"arabicTashkeel": "عَنْدِي لَك عَزُومَة",
+					"english": "I've got an invitation for you!",
+					"transliteration": "'andi lak 'azooma",
+					"wordAlignments": [
+						{
+							"arabic": "عندي",
+							"english": "I have",
+							"transliteration": "'andi"
+						},
+						{
+							"arabic": "لك",
+							"english": "for you",
+							"transliteration": "lak"
+						},
+						{
+							"arabic": "عزومة",
+							"english": "an invitation",
+							"transliteration": "'azooma"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"invitation"
+					]
+				},
+				{
+					"arabic": "عزومة؟ إيه المناسبة؟",
+					"arabicTashkeel": "عَزُومَة؟ إِيه الْمُنَاسْبَة؟",
+					"english": "An invitation? What's the occasion?",
+					"transliteration": "'azooma? eh il-munasba?",
+					"wordAlignments": [
+						{
+							"arabic": "عزومة؟",
+							"english": "an invitation",
+							"transliteration": "'azooma?"
+						},
+						{
+							"arabic": "إيه",
+							"english": "what",
+							"transliteration": "eh"
+						},
+						{
+							"arabic": "المناسبة؟",
+							"english": "the occasion",
+							"transliteration": "il-munasba?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"invitation",
+						"occasion"
+					]
+				},
+				{
+					"arabic": "فرح أختي وبعده فيه حفلة",
+					"arabicTashkeel": "فَرَح أُخْتِي وِبَعْدُه فِيه حَفْلَة",
+					"english": "My sister's wedding, and there's a party after it.",
+					"transliteration": "farah okhti w-ba'du fih hafla",
+					"wordAlignments": [
+						{
+							"arabic": "فرح",
+							"english": "the wedding of",
+							"transliteration": "farah"
+						},
+						{
+							"arabic": "أختي",
+							"english": "my sister",
+							"transliteration": "okhti"
+						},
+						{
+							"arabic": "وبعده",
+							"english": "and after it",
+							"transliteration": "w-ba'du"
+						},
+						{
+							"arabic": "فيه",
+							"english": "there's",
+							"transliteration": "fih"
+						},
+						{
+							"arabic": "حفلة",
+							"english": "a party",
+							"transliteration": "hafla"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"wedding",
+						"party"
+					]
+				},
+				{
+					"arabic": "فرح وحفلة حلو أوي",
+					"arabicTashkeel": "فَرَح وِحَفْلَة حِلْو أَوِي",
+					"english": "A wedding and a party, lovely!",
+					"transliteration": "farah w-hafla hilw awi",
+					"wordAlignments": [
+						{
+							"arabic": "فرح",
+							"english": "a wedding",
+							"transliteration": "farah"
+						},
+						{
+							"arabic": "وحفلة",
+							"english": "and a party",
+							"transliteration": "w-hafla"
+						},
+						{
+							"arabic": "حلو",
+							"english": "lovely",
+							"transliteration": "hilw"
+						},
+						{
+							"arabic": "أوي",
+							"english": "very",
+							"transliteration": "awi"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"wedding",
+						"party"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What is the occasion?",
+				"options": [
+					"A birthday",
+					"Her sister's wedding",
+					"A graduation",
+					"Eid"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "My birthday",
+			"targetWords": [
+				"birthday",
+				"Will you come? (f.) / Do you come? (f.)",
+				"I will come",
+				"I won't come"
+			],
+			"lines": [
+				{
+					"arabic": "وعيد ميلادي يوم الجمعة تيجي؟",
+					"arabicTashkeel": "وِعِيد مِيلَادِي يُوم الْجُمْعَة تِيجِي؟",
+					"english": "And my birthday is on Friday. Will you come?",
+					"transliteration": "w-'eed milaadi yoom il-gum'a teegi?",
+					"wordAlignments": [
+						{
+							"arabic": "وعيد",
+							"english": "and the day of",
+							"transliteration": "w-'eed"
+						},
+						{
+							"arabic": "ميلادي",
+							"english": "my birth",
+							"transliteration": "milaadi"
+						},
+						{
+							"arabic": "يوم",
+							"english": "on",
+							"transliteration": "yoom"
+						},
+						{
+							"arabic": "الجمعة",
+							"english": "Friday",
+							"transliteration": "il-gum'a"
+						},
+						{
+							"arabic": "تيجي؟",
+							"english": "will you come (f)",
+							"transliteration": "teegi?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"birthday",
+						"Will you come? (f.) / Do you come? (f.)"
+					]
+				},
+				{
+					"arabic": "هاجي طبعا",
+					"arabicTashkeel": "هَاجِي طَبْعًا",
+					"english": "I'll come, of course!",
+					"transliteration": "haagi tab'an",
+					"wordAlignments": [
+						{
+							"arabic": "هاجي",
+							"english": "I'll come",
+							"transliteration": "haagi"
+						},
+						{
+							"arabic": "طبعا",
+							"english": "of course",
+							"transliteration": "tab'an"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I will come"
+					]
+				},
+				{
+					"arabic": "وأخويا بيقول مش هاجي أنا مسافر",
+					"arabicTashkeel": "وِأَخُويَا بِيْقُول مِش هَاجِي أَنَا مِسَافِر",
+					"english": "My brother says: \"I won't come, I'm travelling.\"",
+					"transliteration": "w-akhooya biy'ool mish haagi ana misaafir",
+					"wordAlignments": [
+						{
+							"arabic": "وأخويا",
+							"english": "and my brother",
+							"transliteration": "w-akhooya"
+						},
+						{
+							"arabic": "بيقول",
+							"english": "says",
+							"transliteration": "biy'ool"
+						},
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "هاجي",
+							"english": "I'll come",
+							"transliteration": "haagi"
+						},
+						{
+							"arabic": "أنا",
+							"english": "I'm",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "مسافر",
+							"english": "travelling",
+							"transliteration": "misaafir"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I won't come"
+					]
+				},
+				{
+					"arabic": "ماشي المرة الجاية",
+					"arabicTashkeel": "مَاشِي الْمَرَّة الْجَايَّة",
+					"english": "OK, next time.",
+					"transliteration": "maashi il-marra il-gayya",
+					"wordAlignments": [
+						{
+							"arabic": "ماشي",
+							"english": "OK",
+							"transliteration": "maashi"
+						},
+						{
+							"arabic": "المرة",
+							"english": "the time",
+							"transliteration": "il-marra"
+						},
+						{
+							"arabic": "الجاية",
+							"english": "next",
+							"transliteration": "il-gayya"
+						}
+					],
+					"speaker": "b",
+					"keyWords": []
+				}
+			],
+			"comprehension": {
+				"question": "Why can't Mona's brother come?",
+				"options": [
+					"He's sick",
+					"He's working",
+					"He's travelling",
+					"He forgot"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "The wedding",
+			"targetWords": [
+				"definitely / for sure",
+				"sorry (m.)",
+				"sorry (f.)",
+				"I wish / If only"
+			],
+			"lines": [
+				{
+					"arabic": "يبقى جاي الفرح؟",
+					"arabicTashkeel": "يِبْقَى جَايّ الْفَرَح؟",
+					"english": "So, you're coming to the wedding?",
+					"transliteration": "yib'a gayy il-farah?",
+					"wordAlignments": [
+						{
+							"arabic": "يبقى",
+							"english": "so",
+							"transliteration": "yib'a"
+						},
+						{
+							"arabic": "جاي",
+							"english": "you're coming",
+							"transliteration": "gayy"
+						},
+						{
+							"arabic": "الفرح؟",
+							"english": "to the wedding",
+							"transliteration": "il-farah?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "أكيد بس آسف هتأخر شوية",
+					"arabicTashkeel": "أَكِيد بَسّ آسِف هَتْأَخَّر شُوَيَّة",
+					"english": "Definitely! But sorry, I'll be a bit late.",
+					"transliteration": "akeed bass aasif hat'akhkhar shwayya",
+					"wordAlignments": [
+						{
+							"arabic": "أكيد",
+							"english": "definitely",
+							"transliteration": "akeed"
+						},
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "آسف",
+							"english": "sorry",
+							"transliteration": "aasif"
+						},
+						{
+							"arabic": "هتأخر",
+							"english": "I'll be late",
+							"transliteration": "hat'akhkhar"
+						},
+						{
+							"arabic": "شوية",
+							"english": "a bit",
+							"transliteration": "shwayya"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"definitely / for sure",
+						"sorry (m.)"
+					]
+				},
+				{
+					"arabic": "آسفة مقلتلكش بدري",
+					"arabicTashkeel": "آسْفَة مَقُلْتِلَكْش بَدْرِي",
+					"english": "Sorry I didn't tell you earlier.",
+					"transliteration": "asfa ma'ultilaksh badri",
+					"wordAlignments": [
+						{
+							"arabic": "آسفة",
+							"english": "sorry (f)",
+							"transliteration": "asfa"
+						},
+						{
+							"arabic": "مقلتلكش",
+							"english": "I didn't tell you",
+							"transliteration": "ma'ultilaksh"
+						},
+						{
+							"arabic": "بدري",
+							"english": "earlier",
+							"transliteration": "badri"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"sorry (f.)"
+					]
+				},
+				{
+					"arabic": "يا ريت كنت عرفت كنت أخدت إجازة",
+					"arabicTashkeel": "يَا رِيت كُنْت عِرِفْت كُنْت أَخَدْت إِجَازَة",
+					"english": "If only I'd known, I'd have taken the day off!",
+					"transliteration": "ya reet kunt 'irift kunt akhadt igaaza",
+					"wordAlignments": [
+						{
+							"arabic": "يا",
+							"english": "oh",
+							"transliteration": "ya"
+						},
+						{
+							"arabic": "ريت",
+							"english": "if only",
+							"transliteration": "reet"
+						},
+						{
+							"arabic": "كنت",
+							"english": "I had",
+							"transliteration": "kunt"
+						},
+						{
+							"arabic": "عرفت",
+							"english": "known",
+							"transliteration": "'irift"
+						},
+						{
+							"arabic": "كنت",
+							"english": "I would have",
+							"transliteration": "kunt"
+						},
+						{
+							"arabic": "أخدت",
+							"english": "taken",
+							"transliteration": "akhadt"
+						},
+						{
+							"arabic": "إجازة",
+							"english": "a day off",
+							"transliteration": "igaaza"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I wish / If only"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What problem does the learner have?",
+				"options": [
+					"He can't come",
+					"He'll be a bit late",
+					"He has no clothes",
+					"He's sick"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Change of plans",
+			"targetWords": [
+				"I wish I could",
+				"It won't work / I can't make it",
+				"never mind / it's okay"
+			],
+			"lines": [
+				{
+					"arabic": "يا منى يا ريت أقدر آجي بس مش هينفع أنا تعبان",
+					"arabicTashkeel": "يَا مُنَى يَا رِيت أَقْدَر آجِي بَسّ مِش هَيِنْفَع أَنَا تَعْبَان",
+					"english": "Mona, I wish I could come, but I can't make it; I'm ill.",
+					"transliteration": "ya mona ya reet a'dar aagi bass mish hayinfa' ana ta'baan",
+					"wordAlignments": [
+						{
+							"arabic": "يا",
+							"english": "(calling)",
+							"transliteration": "ya"
+						},
+						{
+							"arabic": "منى",
+							"english": "Mona",
+							"transliteration": "mona"
+						},
+						{
+							"arabic": "يا",
+							"english": "oh",
+							"transliteration": "ya"
+						},
+						{
+							"arabic": "ريت",
+							"english": "I wish",
+							"transliteration": "reet"
+						},
+						{
+							"arabic": "أقدر",
+							"english": "I could",
+							"transliteration": "a'dar"
+						},
+						{
+							"arabic": "آجي",
+							"english": "come",
+							"transliteration": "aagi"
+						},
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "هينفع",
+							"english": "it won't work",
+							"transliteration": "hayinfa'"
+						},
+						{
+							"arabic": "أنا",
+							"english": "I'm",
+							"transliteration": "ana"
+						},
+						{
+							"arabic": "تعبان",
+							"english": "ill",
+							"transliteration": "ta'baan"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I wish I could",
+						"It won't work / I can't make it"
+					]
+				},
+				{
+					"arabic": "معلش ألف سلامة",
+					"arabicTashkeel": "مَعْلِش أَلْف سَلَامَة",
+					"english": "Never mind, get well soon!",
+					"transliteration": "ma'lish alf salaama",
+					"wordAlignments": [
+						{
+							"arabic": "معلش",
+							"english": "never mind",
+							"transliteration": "ma'lish"
+						},
+						{
+							"arabic": "ألف",
+							"english": "a thousand",
+							"transliteration": "alf"
+						},
+						{
+							"arabic": "سلامة",
+							"english": "safety",
+							"transliteration": "salaama"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"never mind / it's okay"
+					]
+				},
+				{
+					"arabic": "مرسي ألف مبروك لأختك",
+					"arabicTashkeel": "مِرْسِي أَلْف مَبْرُوك لِأُخْتِك",
+					"english": "Thanks, and congratulations to your sister.",
+					"transliteration": "mersi alf mabrook li-okhtik",
+					"wordAlignments": [
+						{
+							"arabic": "مرسي",
+							"english": "thanks",
+							"transliteration": "mersi"
+						},
+						{
+							"arabic": "ألف",
+							"english": "a thousand",
+							"transliteration": "alf"
+						},
+						{
+							"arabic": "مبروك",
+							"english": "congratulations",
+							"transliteration": "mabrook"
+						},
+						{
+							"arabic": "لأختك",
+							"english": "to your sister",
+							"transliteration": "li-okhtik"
+						}
+					],
+					"speaker": "b",
+					"keyWords": []
+				}
+			],
+			"comprehension": {
+				"question": "Why can't the learner go in the end?",
+				"options": [
+					"He's travelling",
+					"He's ill",
+					"He's working",
+					"He forgot"
+				],
+				"correctIndex": 1
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"occasion"
+			],
+			"targetWords": [
+				"party",
+				"occasion"
+			],
+			"prompt": {
+				"arabic": "فيه حفلة يوم الخميس",
+				"arabicTashkeel": "فِيه حَفْلَة يُوم الْخَمِيس",
+				"english": "There's a party on Thursday.",
+				"transliteration": "fih hafla yoom il-khamees",
+				"wordAlignments": [
+					{
+						"arabic": "فيه",
+						"english": "there's",
+						"transliteration": "fih"
+					},
+					{
+						"arabic": "حفلة",
+						"english": "a party",
+						"transliteration": "hafla"
+					},
+					{
+						"arabic": "يوم",
+						"english": "on",
+						"transliteration": "yoom"
+					},
+					{
+						"arabic": "الخميس",
+						"english": "Thursday",
+						"transliteration": "il-khamees"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "إيه المناسبة؟",
+				"arabicTashkeel": "إِيه الْمُنَاسْبَة؟",
+				"english": "What's the occasion?",
+				"transliteration": "eh il-munasba?",
+				"wordAlignments": [
+					{
+						"arabic": "إيه",
+						"english": "what",
+						"transliteration": "eh"
+					},
+					{
+						"arabic": "المناسبة؟",
+						"english": "the occasion",
+						"transliteration": "il-munasba?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I will come"
+			],
+			"targetWords": [
+				"birthday",
+				"I will come"
+			],
+			"prompt": {
+				"arabic": "عيد ميلادي",
+				"arabicTashkeel": "عِيد مِيلَادِي",
+				"english": "It's my birthday!",
+				"transliteration": "'eed milaadi",
+				"wordAlignments": [
+					{
+						"arabic": "عيد",
+						"english": "the day of",
+						"transliteration": "'eed"
+					},
+					{
+						"arabic": "ميلادي",
+						"english": "my birth",
+						"transliteration": "milaadi"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "كل سنة وانتي طيبة هاجي",
+				"arabicTashkeel": "كُلّ سَنَة وِانْتِي طَيِّبَة هَاجِي",
+				"english": "Happy birthday! I'll come.",
+				"transliteration": "kull sana w-inti tayyiba haagi",
+				"wordAlignments": [
+					{
+						"arabic": "كل",
+						"english": "every",
+						"transliteration": "kull"
+					},
+					{
+						"arabic": "سنة",
+						"english": "year",
+						"transliteration": "sana"
+					},
+					{
+						"arabic": "وانتي",
+						"english": "and you",
+						"transliteration": "w-inti"
+					},
+					{
+						"arabic": "طيبة",
+						"english": "well",
+						"transliteration": "tayyiba"
+					},
+					{
+						"arabic": "هاجي",
+						"english": "I'll come",
+						"transliteration": "haagi"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"definitely / for sure"
+			],
+			"targetWords": [
+				"wedding",
+				"definitely / for sure"
+			],
+			"prompt": {
+				"arabic": "جاي الفرح؟",
+				"arabicTashkeel": "جَايّ الْفَرَح؟",
+				"english": "Are you coming to the wedding?",
+				"transliteration": "gayy il-farah?",
+				"wordAlignments": [
+					{
+						"arabic": "جاي",
+						"english": "coming",
+						"transliteration": "gayy"
+					},
+					{
+						"arabic": "الفرح؟",
+						"english": "to the wedding",
+						"transliteration": "il-farah?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أكيد",
+				"arabicTashkeel": "أَكِيد",
+				"english": "Definitely!",
+				"transliteration": "akeed",
+				"wordAlignments": [
+					{
+						"arabic": "أكيد",
+						"english": "definitely",
+						"transliteration": "akeed"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"sorry (m.)",
+				"I won't come"
+			],
+			"targetWords": [
+				"sorry (m.)",
+				"I won't come"
+			],
+			"prompt": {
+				"arabic": "تقدر تيجي بكره؟",
+				"arabicTashkeel": "تِقْدَر تِيجِي بُكْرَه؟",
+				"english": "Can you come tomorrow?",
+				"transliteration": "ti'dar teegi bukra?",
+				"wordAlignments": [
+					{
+						"arabic": "تقدر",
+						"english": "can you",
+						"transliteration": "ti'dar"
+					},
+					{
+						"arabic": "تيجي",
+						"english": "come",
+						"transliteration": "teegi"
+					},
+					{
+						"arabic": "بكره؟",
+						"english": "tomorrow",
+						"transliteration": "bukra?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "آسف مش هاجي",
+				"arabicTashkeel": "آسِف مِش هَاجِي",
+				"english": "Sorry, I won't come.",
+				"transliteration": "aasif mish haagi",
+				"wordAlignments": [
+					{
+						"arabic": "آسف",
+						"english": "sorry",
+						"transliteration": "aasif"
+					},
+					{
+						"arabic": "مش",
+						"english": "not",
+						"transliteration": "mish"
+					},
+					{
+						"arabic": "هاجي",
+						"english": "I'll come",
+						"transliteration": "haagi"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"never mind / it's okay"
+			],
+			"targetWords": [
+				"sorry (f.)",
+				"never mind / it's okay"
+			],
+			"prompt": {
+				"arabic": "آسفة اتأخرت",
+				"arabicTashkeel": "آسْفَة اِتْأَخَّرْت",
+				"english": "Sorry I'm late.",
+				"transliteration": "asfa it'akhkhart",
+				"wordAlignments": [
+					{
+						"arabic": "آسفة",
+						"english": "sorry (f)",
+						"transliteration": "asfa"
+					},
+					{
+						"arabic": "اتأخرت",
+						"english": "I'm late",
+						"transliteration": "it'akhkhart"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "معلش",
+				"arabicTashkeel": "مَعْلِش",
+				"english": "Never mind.",
+				"transliteration": "ma'lish",
+				"wordAlignments": [
+					{
+						"arabic": "معلش",
+						"english": "never mind",
+						"transliteration": "ma'lish"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Will you come? (f.) / Do you come? (f.)"
+			],
+			"targetWords": [
+				"Will you come? (f.) / Do you come? (f.)"
+			],
+			"prompt": {
+				"arabic": "أنا فاضية يوم الجمعة",
+				"arabicTashkeel": "أَنَا فَاضْيَة يُوم الْجُمْعَة",
+				"english": "I'm free on Friday.",
+				"transliteration": "ana fadya yoom il-gum'a",
+				"wordAlignments": [
+					{
+						"arabic": "أنا",
+						"english": "I'm",
+						"transliteration": "ana"
+					},
+					{
+						"arabic": "فاضية",
+						"english": "free (f)",
+						"transliteration": "fadya"
+					},
+					{
+						"arabic": "يوم",
+						"english": "on",
+						"transliteration": "yoom"
+					},
+					{
+						"arabic": "الجمعة",
+						"english": "Friday",
+						"transliteration": "il-gum'a"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "تيجي حفلتي؟",
+				"arabicTashkeel": "تِيجِي حَفْلِتِي؟",
+				"english": "Will you come to my party?",
+				"transliteration": "teegi hafliti?",
+				"wordAlignments": [
+					{
+						"arabic": "تيجي",
+						"english": "will you come (f)",
+						"transliteration": "teegi"
+					},
+					{
+						"arabic": "حفلتي؟",
+						"english": "to my party",
+						"transliteration": "hafliti?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I wish I could",
+				"It won't work / I can't make it"
+			],
+			"targetWords": [
+				"I wish I could",
+				"It won't work / I can't make it"
+			],
+			"prompt": {
+				"arabic": "تيجي العشا؟",
+				"arabicTashkeel": "تِيجِي الْعَشَا؟",
+				"english": "Can you come to dinner?",
+				"transliteration": "teegi il-'asha?",
+				"wordAlignments": [
+					{
+						"arabic": "تيجي",
+						"english": "will you come",
+						"transliteration": "teegi"
+					},
+					{
+						"arabic": "العشا؟",
+						"english": "to dinner",
+						"transliteration": "il-'asha?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "يا ريت أقدر بس مش هينفع",
+				"arabicTashkeel": "يَا رِيت أَقْدَر بَسّ مِش هَيِنْفَع",
+				"english": "I wish I could, but I can't make it.",
+				"transliteration": "ya reet a'dar bass mish hayinfa'",
+				"wordAlignments": [
+					{
+						"arabic": "يا",
+						"english": "oh",
+						"transliteration": "ya"
+					},
+					{
+						"arabic": "ريت",
+						"english": "I wish",
+						"transliteration": "reet"
+					},
+					{
+						"arabic": "أقدر",
+						"english": "I could",
+						"transliteration": "a'dar"
+					},
+					{
+						"arabic": "بس",
+						"english": "but",
+						"transliteration": "bass"
+					},
+					{
+						"arabic": "مش",
+						"english": "not",
+						"transliteration": "mish"
+					},
+					{
+						"arabic": "هينفع",
+						"english": "it won't work",
+						"transliteration": "hayinfa'"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I wish / If only"
+			],
+			"targetWords": [
+				"invitation",
+				"I wish / If only"
+			],
+			"prompt": {
+				"arabic": "عندي لك عزومة",
+				"arabicTashkeel": "عَنْدِي لَك عَزُومَة",
+				"english": "I've got an invitation for you.",
+				"transliteration": "'andi lak 'azooma",
+				"wordAlignments": [
+					{
+						"arabic": "عندي",
+						"english": "I have",
+						"transliteration": "'andi"
+					},
+					{
+						"arabic": "لك",
+						"english": "for you",
+						"transliteration": "lak"
+					},
+					{
+						"arabic": "عزومة",
+						"english": "an invitation",
+						"transliteration": "'azooma"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "يا ريت كنت فاضي",
+				"arabicTashkeel": "يَا رِيت كُنْت فَاضِي",
+				"english": "If only I were free!",
+				"transliteration": "ya reet kunt faadi",
+				"wordAlignments": [
+					{
+						"arabic": "يا",
+						"english": "oh",
+						"transliteration": "ya"
+					},
+					{
+						"arabic": "ريت",
+						"english": "if only",
+						"transliteration": "reet"
+					},
+					{
+						"arabic": "كنت",
+						"english": "I were",
+						"transliteration": "kunt"
+					},
+					{
+						"arabic": "فاضي",
+						"english": "free",
+						"transliteration": "faadi"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "Your friend Mona invites you to two things this week: her sister's engagement party on Thursday and a family dinner on Friday. You can only make one.",
+		"studentRole": "a friend with a busy week",
+		"otherRole": "Mona, a warm and persistent friend",
+		"goalEnglish": "Accept one invitation and politely decline the other.",
+		"missions": [
+			"Accept one invitation",
+			"Politely decline the other (sorry, I wish I could...)"
+		],
+		"targetWords": [
+			"I will come",
+			"I wish I could",
+			"It won't work / I can't make it",
+			"sorry (m.)",
+			"definitely / for sure"
+		]
+	}
+}

@@ -1,0 +1,1142 @@
+{
+	"roles": {
+		"a": "Uncle Mahmoud (your host father)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Turn on the TV",
+			"targetWords": [
+				"news bulletin",
+				"latest news",
+				"news anchor",
+				"breaking news"
+			],
+			"lines": [
+				{
+					"arabic": "شغل التلفزيون دي نشرة الأخبار",
+					"arabicTashkeel": "شَغَّل التِّلِفِزْيُون دِي نَشْرِة الْأَخْبَار",
+					"english": "Turn on the TV, the news is on.",
+					"transliteration": "shaghghal it-tilifizyoon di nashrit il-akhbaar",
+					"wordAlignments": [
+						{
+							"arabic": "شغل",
+							"english": "turn on",
+							"transliteration": "shaghghal"
+						},
+						{
+							"arabic": "التلفزيون",
+							"english": "the TV",
+							"transliteration": "it-tilifizyoon"
+						},
+						{
+							"arabic": "دي",
+							"english": "it's",
+							"transliteration": "di"
+						},
+						{
+							"arabic": "نشرة",
+							"english": "the bulletin of",
+							"transliteration": "nashrit"
+						},
+						{
+							"arabic": "الأخبار",
+							"english": "the news",
+							"transliteration": "il-akhbaar"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"news bulletin"
+					]
+				},
+				{
+					"arabic": "عايز آخر الأخبار عن الجو",
+					"arabicTashkeel": "عَايِز آخِر الْأَخْبَار عَن الْجَوّ",
+					"english": "I want the latest news about the weather.",
+					"transliteration": "'aayiz aakhir il-akhbaar 'an il-gaww",
+					"wordAlignments": [
+						{
+							"arabic": "عايز",
+							"english": "I want",
+							"transliteration": "'aayiz"
+						},
+						{
+							"arabic": "آخر",
+							"english": "the latest",
+							"transliteration": "aakhir"
+						},
+						{
+							"arabic": "الأخبار",
+							"english": "news",
+							"transliteration": "il-akhbaar"
+						},
+						{
+							"arabic": "عن",
+							"english": "about",
+							"transliteration": "'an"
+						},
+						{
+							"arabic": "الجو",
+							"english": "the weather",
+							"transliteration": "il-gaww"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"latest news"
+					]
+				},
+				{
+					"arabic": "بص مذيع الأخبار بيقرا خبر عاجل",
+					"arabicTashkeel": "بُصّ مُذِيع الْأَخْبَار بِيِقْرَا خَبَر عَاجِل",
+					"english": "Look, the news anchor is reading breaking news.",
+					"transliteration": "bus muzee' il-akhbaar biyi'ra khabar 'aagil",
+					"wordAlignments": [
+						{
+							"arabic": "بص",
+							"english": "look",
+							"transliteration": "bus"
+						},
+						{
+							"arabic": "مذيع",
+							"english": "the anchor of",
+							"transliteration": "muzee'"
+						},
+						{
+							"arabic": "الأخبار",
+							"english": "the news",
+							"transliteration": "il-akhbaar"
+						},
+						{
+							"arabic": "بيقرا",
+							"english": "is reading",
+							"transliteration": "biyi'ra"
+						},
+						{
+							"arabic": "خبر",
+							"english": "news",
+							"transliteration": "khabar"
+						},
+						{
+							"arabic": "عاجل",
+							"english": "breaking",
+							"transliteration": "'aagil"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"news anchor",
+						"breaking news"
+					]
+				},
+				{
+					"arabic": "خبر عاجل؟ عن إيه؟",
+					"arabicTashkeel": "خَبَر عَاجِل؟ عَن إِيه؟",
+					"english": "Breaking news? About what?",
+					"transliteration": "khabar 'aagil? 'an eh?",
+					"wordAlignments": [
+						{
+							"arabic": "خبر",
+							"english": "news",
+							"transliteration": "khabar"
+						},
+						{
+							"arabic": "عاجل؟",
+							"english": "breaking",
+							"transliteration": "'aagil?"
+						},
+						{
+							"arabic": "عن",
+							"english": "about",
+							"transliteration": "'an"
+						},
+						{
+							"arabic": "إيه؟",
+							"english": "what",
+							"transliteration": "eh?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"breaking news"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What news does the learner want?",
+				"options": [
+					"Sports",
+					"The weather",
+					"Politics",
+					"Business"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The headlines",
+			"targetWords": [
+				"news headlines",
+				"today's events",
+				"report",
+				"live broadcast"
+			],
+			"lines": [
+				{
+					"arabic": "دي عناوين الأخبار",
+					"arabicTashkeel": "دِي عَنَاوِين الْأَخْبَار",
+					"english": "These are the headlines.",
+					"transliteration": "di 'anaween il-akhbaar",
+					"wordAlignments": [
+						{
+							"arabic": "دي",
+							"english": "these are",
+							"transliteration": "di"
+						},
+						{
+							"arabic": "عناوين",
+							"english": "the headlines of",
+							"transliteration": "'anaween"
+						},
+						{
+							"arabic": "الأخبار",
+							"english": "the news",
+							"transliteration": "il-akhbaar"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"news headlines"
+					]
+				},
+				{
+					"arabic": "وأحداث اليوم؟ الماتش؟",
+					"arabicTashkeel": "وِأَحْدَاث الْيُوم؟ الْمَاتْش؟",
+					"english": "And today's events? The football match?",
+					"transliteration": "w-ahdaas il-yoom? il-match?",
+					"wordAlignments": [
+						{
+							"arabic": "وأحداث",
+							"english": "and the events of",
+							"transliteration": "w-ahdaas"
+						},
+						{
+							"arabic": "اليوم؟",
+							"english": "today",
+							"transliteration": "il-yoom?"
+						},
+						{
+							"arabic": "الماتش؟",
+							"english": "the match",
+							"transliteration": "il-match?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"today's events"
+					]
+				},
+				{
+					"arabic": "فيه تقرير عن الماتش بعد النشرة",
+					"arabicTashkeel": "فِيه تَقْرِير عَن الْمَاتْش بَعْد النَّشْرَة",
+					"english": "There's a report about the match after the news.",
+					"transliteration": "fih taqreer 'an il-match ba'd in-nashra",
+					"wordAlignments": [
+						{
+							"arabic": "فيه",
+							"english": "there's",
+							"transliteration": "fih"
+						},
+						{
+							"arabic": "تقرير",
+							"english": "a report",
+							"transliteration": "taqreer"
+						},
+						{
+							"arabic": "عن",
+							"english": "about",
+							"transliteration": "'an"
+						},
+						{
+							"arabic": "الماتش",
+							"english": "the match",
+							"transliteration": "il-match"
+						},
+						{
+							"arabic": "بعد",
+							"english": "after",
+							"transliteration": "ba'd"
+						},
+						{
+							"arabic": "النشرة",
+							"english": "the bulletin",
+							"transliteration": "in-nashra"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"report"
+					]
+				},
+				{
+					"arabic": "الماتش بث مباشر؟",
+					"arabicTashkeel": "الْمَاتْش بَثّ مُبَاشِر؟",
+					"english": "Is the match being broadcast live?",
+					"transliteration": "il-match bass mubaashir?",
+					"wordAlignments": [
+						{
+							"arabic": "الماتش",
+							"english": "the match",
+							"transliteration": "il-match"
+						},
+						{
+							"arabic": "بث",
+							"english": "broadcast",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "مباشر؟",
+							"english": "live",
+							"transliteration": "mubaashir?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"live broadcast"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "When is the report about the match?",
+				"options": [
+					"Before the news",
+					"After the news",
+					"Tomorrow",
+					"There isn't one"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Something happened",
+			"targetWords": [
+				"he talks about",
+				"they broadcast",
+				"what happened?",
+				"this is important"
+			],
+			"lines": [
+				{
+					"arabic": "الوزير بيتكلم عن خط المترو الجديد",
+					"arabicTashkeel": "الْوَزِير بِيِتْكَلِّم عَن خَطّ الْمِتْرُو الْجِدِيد",
+					"english": "The minister is talking about the new metro line.",
+					"transliteration": "il-wazeer biyitkallim 'an khatt il-metro ig-gideed",
+					"wordAlignments": [
+						{
+							"arabic": "الوزير",
+							"english": "the minister",
+							"transliteration": "il-wazeer"
+						},
+						{
+							"arabic": "بيتكلم",
+							"english": "is talking",
+							"transliteration": "biyitkallim"
+						},
+						{
+							"arabic": "عن",
+							"english": "about",
+							"transliteration": "'an"
+						},
+						{
+							"arabic": "خط",
+							"english": "the line of",
+							"transliteration": "khatt"
+						},
+						{
+							"arabic": "المترو",
+							"english": "the metro",
+							"transliteration": "il-metro"
+						},
+						{
+							"arabic": "الجديد",
+							"english": "new",
+							"transliteration": "ig-gideed"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"he talks about"
+					]
+				},
+				{
+					"arabic": "بيذيعوه على كل القنوات",
+					"arabicTashkeel": "بِيذِيعُوه عَلَى كُلّ الْقَنَوَات",
+					"english": "They're broadcasting it on every channel!",
+					"transliteration": "biyzee'oo 'ala kull il-qanawaat",
+					"wordAlignments": [
+						{
+							"arabic": "بيذيعوه",
+							"english": "they broadcast it",
+							"transliteration": "biyzee'oo"
+						},
+						{
+							"arabic": "على",
+							"english": "on",
+							"transliteration": "'ala"
+						},
+						{
+							"arabic": "كل",
+							"english": "all",
+							"transliteration": "kull"
+						},
+						{
+							"arabic": "القنوات",
+							"english": "the channels",
+							"transliteration": "il-qanawaat"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"they broadcast"
+					]
+				},
+				{
+					"arabic": "استنى حصل إيه؟ فيه حريقة في وسط البلد",
+					"arabicTashkeel": "اِسْتَنَّى حَصَل إِيه؟ فِيه حَرِيقَة فِي وِسْط الْبَلَد",
+					"english": "Wait, what happened? There's a fire downtown.",
+					"transliteration": "istanna hasal eh? fih haree'a fi wust il-balad",
+					"wordAlignments": [
+						{
+							"arabic": "استنى",
+							"english": "wait",
+							"transliteration": "istanna"
+						},
+						{
+							"arabic": "حصل",
+							"english": "happened",
+							"transliteration": "hasal"
+						},
+						{
+							"arabic": "إيه؟",
+							"english": "what",
+							"transliteration": "eh?"
+						},
+						{
+							"arabic": "فيه",
+							"english": "there's",
+							"transliteration": "fih"
+						},
+						{
+							"arabic": "حريقة",
+							"english": "a fire",
+							"transliteration": "haree'a"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "وسط",
+							"english": "the centre of",
+							"transliteration": "wust"
+						},
+						{
+							"arabic": "البلد",
+							"english": "town",
+							"transliteration": "il-balad"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"what happened?"
+					]
+				},
+				{
+					"arabic": "ده مهم علي الصوت",
+					"arabicTashkeel": "دَه مُهِمّ عَلِّي الصُّوت",
+					"english": "This is important, turn it up.",
+					"transliteration": "da muhimm 'alli is-soot",
+					"wordAlignments": [
+						{
+							"arabic": "ده",
+							"english": "this",
+							"transliteration": "da"
+						},
+						{
+							"arabic": "مهم",
+							"english": "is important",
+							"transliteration": "muhimm"
+						},
+						{
+							"arabic": "علي",
+							"english": "raise",
+							"transliteration": "'alli"
+						},
+						{
+							"arabic": "الصوت",
+							"english": "the volume",
+							"transliteration": "is-soot"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"this is important"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What is the minister talking about?",
+				"options": [
+					"A fire",
+					"The weather",
+					"The new metro line",
+					"A football match"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Opinions",
+			"targetWords": [
+				"my opinion is that",
+				"from my point of view"
+			],
+			"lines": [
+				{
+					"arabic": "إيه رأيك في المترو الجديد؟",
+					"arabicTashkeel": "إِيه رَأْيَك فِي الْمِتْرُو الْجِدِيد؟",
+					"english": "What do you think about the new metro?",
+					"transliteration": "eh ra'yak fi il-metro ig-gideed?",
+					"wordAlignments": [
+						{
+							"arabic": "إيه",
+							"english": "what",
+							"transliteration": "eh"
+						},
+						{
+							"arabic": "رأيك",
+							"english": "your opinion",
+							"transliteration": "ra'yak"
+						},
+						{
+							"arabic": "في",
+							"english": "about",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "المترو",
+							"english": "the metro",
+							"transliteration": "il-metro"
+						},
+						{
+							"arabic": "الجديد؟",
+							"english": "new",
+							"transliteration": "ig-gideed?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				},
+				{
+					"arabic": "رأيي إن هو هيساعد كتير",
+					"arabicTashkeel": "رَأْيِي إِنّ هُوَّ هَيْسَاعِد كْتِير",
+					"english": "My opinion is that it'll help a lot.",
+					"transliteration": "ra'yi inn huwwa haysaa'id kteer",
+					"wordAlignments": [
+						{
+							"arabic": "رأيي",
+							"english": "my opinion",
+							"transliteration": "ra'yi"
+						},
+						{
+							"arabic": "إن",
+							"english": "is that",
+							"transliteration": "inn"
+						},
+						{
+							"arabic": "هو",
+							"english": "it",
+							"transliteration": "huwwa"
+						},
+						{
+							"arabic": "هيساعد",
+							"english": "will help",
+							"transliteration": "haysaa'id"
+						},
+						{
+							"arabic": "كتير",
+							"english": "a lot",
+							"transliteration": "kteer"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"my opinion is that"
+					]
+				},
+				{
+					"arabic": "من وجهة نظري الزحمة لسه مشكلة",
+					"arabicTashkeel": "مِن وِجْهِة نَظَرِي الزَّحْمَة لِسَّه مُشْكِلَة",
+					"english": "From my point of view, the traffic is still a problem.",
+					"transliteration": "min wighit nazari iz-zahma lissa mushkila",
+					"wordAlignments": [
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "وجهة",
+							"english": "point of",
+							"transliteration": "wighit"
+						},
+						{
+							"arabic": "نظري",
+							"english": "my view",
+							"transliteration": "nazari"
+						},
+						{
+							"arabic": "الزحمة",
+							"english": "the traffic",
+							"transliteration": "iz-zahma"
+						},
+						{
+							"arabic": "لسه",
+							"english": "still",
+							"transliteration": "lissa"
+						},
+						{
+							"arabic": "مشكلة",
+							"english": "a problem",
+							"transliteration": "mushkila"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"from my point of view"
+					]
+				},
+				{
+					"arabic": "من وجهة نظري دي بداية كويسة",
+					"arabicTashkeel": "مِن وِجْهِة نَظَرِي دِي بِدَايَة كُوَيِّسَة",
+					"english": "From my point of view, it's a good start.",
+					"transliteration": "min wighit nazari di bidaaya kuwayyisa",
+					"wordAlignments": [
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "وجهة",
+							"english": "point of",
+							"transliteration": "wighit"
+						},
+						{
+							"arabic": "نظري",
+							"english": "my view",
+							"transliteration": "nazari"
+						},
+						{
+							"arabic": "دي",
+							"english": "it's",
+							"transliteration": "di"
+						},
+						{
+							"arabic": "بداية",
+							"english": "a start",
+							"transliteration": "bidaaya"
+						},
+						{
+							"arabic": "كويسة",
+							"english": "good",
+							"transliteration": "kuwayyisa"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"from my point of view"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does Uncle Mahmoud worry about?",
+				"options": [
+					"The price",
+					"The traffic",
+					"The fire",
+					"The weather"
+				],
+				"correctIndex": 1
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"news bulletin"
+			],
+			"targetWords": [
+				"news bulletin"
+			],
+			"prompt": {
+				"arabic": "الأخبار إمتى؟",
+				"arabicTashkeel": "الْأَخْبَار إِمْتَى؟",
+				"english": "When is the news?",
+				"transliteration": "il-akhbaar imta?",
+				"wordAlignments": [
+					{
+						"arabic": "الأخبار",
+						"english": "the news",
+						"transliteration": "il-akhbaar"
+					},
+					{
+						"arabic": "إمتى؟",
+						"english": "when",
+						"transliteration": "imta?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "نشرة الأخبار الساعة تسعة",
+				"arabicTashkeel": "نَشْرِة الْأَخْبَار السَّاعَة تِسْعَة",
+				"english": "The news bulletin is at nine.",
+				"transliteration": "nashrit il-akhbaar is-saa'a tis'a",
+				"wordAlignments": [
+					{
+						"arabic": "نشرة",
+						"english": "the bulletin of",
+						"transliteration": "nashrit"
+					},
+					{
+						"arabic": "الأخبار",
+						"english": "the news",
+						"transliteration": "il-akhbaar"
+					},
+					{
+						"arabic": "الساعة",
+						"english": "at",
+						"transliteration": "is-saa'a"
+					},
+					{
+						"arabic": "تسعة",
+						"english": "nine",
+						"transliteration": "tis'a"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"breaking news"
+			],
+			"targetWords": [
+				"breaking news"
+			],
+			"prompt": {
+				"arabic": "فيه جديد؟",
+				"arabicTashkeel": "فِيه جِدِيد؟",
+				"english": "Anything new?",
+				"transliteration": "fih gideed?",
+				"wordAlignments": [
+					{
+						"arabic": "فيه",
+						"english": "is there",
+						"transliteration": "fih"
+					},
+					{
+						"arabic": "جديد؟",
+						"english": "anything new",
+						"transliteration": "gideed?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "خبر عاجل في التلفزيون",
+				"arabicTashkeel": "خَبَر عَاجِل فِي التِّلِفِزْيُون",
+				"english": "Breaking news on TV!",
+				"transliteration": "khabar 'aagil fi it-tilifizyoon",
+				"wordAlignments": [
+					{
+						"arabic": "خبر",
+						"english": "news",
+						"transliteration": "khabar"
+					},
+					{
+						"arabic": "عاجل",
+						"english": "breaking",
+						"transliteration": "'aagil"
+					},
+					{
+						"arabic": "في",
+						"english": "on",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "التلفزيون",
+						"english": "TV",
+						"transliteration": "it-tilifizyoon"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"news anchor"
+			],
+			"targetWords": [
+				"news anchor"
+			],
+			"prompt": {
+				"arabic": "مين ده في التلفزيون؟",
+				"arabicTashkeel": "مِين دَه فِي التِّلِفِزْيُون؟",
+				"english": "Who's that on TV?",
+				"transliteration": "meen da fi it-tilifizyoon?",
+				"wordAlignments": [
+					{
+						"arabic": "مين",
+						"english": "who",
+						"transliteration": "meen"
+					},
+					{
+						"arabic": "ده",
+						"english": "that",
+						"transliteration": "da"
+					},
+					{
+						"arabic": "في",
+						"english": "on",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "التلفزيون؟",
+						"english": "TV",
+						"transliteration": "it-tilifizyoon?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "مذيع الأخبار",
+				"arabicTashkeel": "مُذِيع الْأَخْبَار",
+				"english": "The news anchor.",
+				"transliteration": "muzee' il-akhbaar",
+				"wordAlignments": [
+					{
+						"arabic": "مذيع",
+						"english": "the anchor of",
+						"transliteration": "muzee'"
+					},
+					{
+						"arabic": "الأخبار",
+						"english": "the news",
+						"transliteration": "il-akhbaar"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"live broadcast"
+			],
+			"targetWords": [
+				"live broadcast"
+			],
+			"prompt": {
+				"arabic": "الماتش متسجل؟",
+				"arabicTashkeel": "الْمَاتْش مِتْسَجِّل؟",
+				"english": "Is the match recorded?",
+				"transliteration": "il-match mitsaggil?",
+				"wordAlignments": [
+					{
+						"arabic": "الماتش",
+						"english": "the match",
+						"transliteration": "il-match"
+					},
+					{
+						"arabic": "متسجل؟",
+						"english": "recorded",
+						"transliteration": "mitsaggil?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ بث مباشر",
+				"arabicTashkeel": "لَأ بَثّ مُبَاشِر",
+				"english": "No, it's live.",
+				"transliteration": "la' bass mubaashir",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "بث",
+						"english": "broadcast",
+						"transliteration": "bass"
+					},
+					{
+						"arabic": "مباشر",
+						"english": "live",
+						"transliteration": "mubaashir"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"he talks about"
+			],
+			"targetWords": [
+				"he talks about"
+			],
+			"prompt": {
+				"arabic": "الدكتور بيقول إيه؟",
+				"arabicTashkeel": "الدُّكْتُور بِيْقُول إِيه؟",
+				"english": "What's the doctor saying?",
+				"transliteration": "id-doktoor biy'ool eh?",
+				"wordAlignments": [
+					{
+						"arabic": "الدكتور",
+						"english": "the doctor",
+						"transliteration": "id-doktoor"
+					},
+					{
+						"arabic": "بيقول",
+						"english": "is saying",
+						"transliteration": "biy'ool"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بيتكلم عن المستشفى الجديدة",
+				"arabicTashkeel": "بِيِتْكَلِّم عَن الْمُسْتَشْفَى الْجِدِيدَة",
+				"english": "He's talking about the new hospital.",
+				"transliteration": "biyitkallim 'an il-mustashfa ig-gideeda",
+				"wordAlignments": [
+					{
+						"arabic": "بيتكلم",
+						"english": "he's talking",
+						"transliteration": "biyitkallim"
+					},
+					{
+						"arabic": "عن",
+						"english": "about",
+						"transliteration": "'an"
+					},
+					{
+						"arabic": "المستشفى",
+						"english": "the hospital",
+						"transliteration": "il-mustashfa"
+					},
+					{
+						"arabic": "الجديدة",
+						"english": "new",
+						"transliteration": "ig-gideeda"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"what happened?"
+			],
+			"targetWords": [
+				"what happened?"
+			],
+			"prompt": {
+				"arabic": "فيه دخان بره",
+				"arabicTashkeel": "فِيه دُخَّان بَرَّه",
+				"english": "There's smoke outside!",
+				"transliteration": "fih dukhkhaan barra",
+				"wordAlignments": [
+					{
+						"arabic": "فيه",
+						"english": "there's",
+						"transliteration": "fih"
+					},
+					{
+						"arabic": "دخان",
+						"english": "smoke",
+						"transliteration": "dukhkhaan"
+					},
+					{
+						"arabic": "بره",
+						"english": "outside",
+						"transliteration": "barra"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "حصل إيه؟",
+				"arabicTashkeel": "حَصَل إِيه؟",
+				"english": "What happened?",
+				"transliteration": "hasal eh?",
+				"wordAlignments": [
+					{
+						"arabic": "حصل",
+						"english": "happened",
+						"transliteration": "hasal"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"this is important"
+			],
+			"targetWords": [
+				"report",
+				"this is important"
+			],
+			"prompt": {
+				"arabic": "اسمع التقرير ده",
+				"arabicTashkeel": "اِسْمَع التَّقْرِير دَه",
+				"english": "Listen to this report.",
+				"transliteration": "isma' it-taqreer da",
+				"wordAlignments": [
+					{
+						"arabic": "اسمع",
+						"english": "listen to",
+						"transliteration": "isma'"
+					},
+					{
+						"arabic": "التقرير",
+						"english": "the report",
+						"transliteration": "it-taqreer"
+					},
+					{
+						"arabic": "ده",
+						"english": "this",
+						"transliteration": "da"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه ده مهم",
+				"arabicTashkeel": "أَيْوَه دَه مُهِمّ",
+				"english": "Yes, this is important.",
+				"transliteration": "aywa da muhimm",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "ده",
+						"english": "this",
+						"transliteration": "da"
+					},
+					{
+						"arabic": "مهم",
+						"english": "is important",
+						"transliteration": "muhimm"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"my opinion is that"
+			],
+			"targetWords": [
+				"my opinion is that"
+			],
+			"prompt": {
+				"arabic": "المترو الجديد كويس؟",
+				"arabicTashkeel": "الْمِتْرُو الْجِدِيد كُوَيِّس؟",
+				"english": "Is the new metro good?",
+				"transliteration": "il-metro ig-gideed kuwayyis?",
+				"wordAlignments": [
+					{
+						"arabic": "المترو",
+						"english": "the metro",
+						"transliteration": "il-metro"
+					},
+					{
+						"arabic": "الجديد",
+						"english": "new",
+						"transliteration": "ig-gideed"
+					},
+					{
+						"arabic": "كويس؟",
+						"english": "good",
+						"transliteration": "kuwayyis?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "رأيي إن هو كويس جدا",
+				"arabicTashkeel": "رَأْيِي إِنّ هُوَّ كُوَيِّس جِدًّا",
+				"english": "My opinion is that it's very good.",
+				"transliteration": "ra'yi inn huwwa kuwayyis giddan",
+				"wordAlignments": [
+					{
+						"arabic": "رأيي",
+						"english": "my opinion",
+						"transliteration": "ra'yi"
+					},
+					{
+						"arabic": "إن",
+						"english": "is that",
+						"transliteration": "inn"
+					},
+					{
+						"arabic": "هو",
+						"english": "it",
+						"transliteration": "huwwa"
+					},
+					{
+						"arabic": "كويس",
+						"english": "good",
+						"transliteration": "kuwayyis"
+					},
+					{
+						"arabic": "جدا",
+						"english": "very",
+						"transliteration": "giddan"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're watching the evening news with your host father, Uncle Mahmoud. A big story comes on, and he wants to know what you think.",
+		"studentRole": "a guest living with an Egyptian family",
+		"otherRole": "Uncle Mahmoud, a host father who loves discussing the news",
+		"goalEnglish": "Talk about a news story and share your opinion.",
+		"missions": [
+			"Ask what happened in a news story",
+			"Give your opinion about it"
+		],
+		"targetWords": [
+			"what happened?",
+			"my opinion is that",
+			"from my point of view",
+			"this is important",
+			"breaking news"
+		]
+	}
+}
