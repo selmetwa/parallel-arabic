@@ -1,0 +1,100 @@
+# eg-b1-u18 Eating Habits (B1)
+@roles a=Dr. Hala (a nutritionist) ; b=You ; learner=b
+
+@conversation Your meals
+a: What do you have for breakfast? = breakfast
+بِتَاكُل / bitaakul / you eat | إِيه / eh / what | فِي / fi / for | الْفِطَار؟ / il-fitaar? / breakfast
+b: Just coffee. I skip breakfast and have a big lunch. = breakfast; lunch
+قَهْوَة / 'ahwa / coffee | بَسّ / bass / only | بَسِيب / baseeb / I skip | الْفِطَار / il-fitaar / breakfast | وِبَاكُل / w-baakul / and I eat | غَدَا / ghada / a lunch | كْبِير / kbeer / big
+a: And dinner? = dinner
+وِالْعَشَا؟ / wil-'asha? / and dinner
+b: A late dinner, and a snack at night. = dinner; snack
+عَشَا / 'asha / dinner | مِتْأَخَّر / mit'akhkhar / late | وِوَجْبَة / w-wagba / and a meal | خَفِيفَة / khafeefa / light | بِاللِّيل / bil-leel / at night
+?: What does the learner have for breakfast? | Bread and cheese | *Just coffee | Eggs | Fruit
+
+@conversation The family
+a: And your brother? Does he eat fast food? = he eats
+وِأَخُوك / w-akhook / and your brother | بْيَاكُل / byaakul / does he eat | أَكْل / akl / food | سَرِيع؟ / saree'? / fast
+b: Yes, he eats burgers every day, and my sister drinks lots of fizzy drinks. = he eats; she drinks
+أَيْوَه / aywa / yes | بْيَاكُل / byaakul / he eats | بِرْجَر / burger / burgers | كُلّ / kull / every | يُوم / yoom / day | وِأُخْتِي / w-okhti / and my sister | بِتِشْرَب / bitishrab / drinks | حَاجَة / haaga / something | سَاقْعَة / sa'a / cold | كْتِير / kteer / a lot
+a: That's not healthy. = unhealthy
+دَه / da / that's | مِش / mish / not | صِحِّي / sihhi / healthy
+b: I know. I want something healthy. = healthy
+عَارِف / 'aarif / I know | أَنَا / ana / I | عَايِز / 'aayiz / want | حَاجَة / haaga / something | صِحِّي / sihhi / healthy
+?: What does the learner's sister drink a lot of? | Water | Juice | *Fizzy drinks | Coffee
+
+@conversation A plan
+a: You need a diet with fixed mealtimes. = diet; eating times
+مِحْتَاج / mihtaag / you need | نِظَام / nizaam / a system | غِذَائِي / ghizaa'i / of food | وِمَوَاعِيد / w-mawa'eed / and times | أَكْل / akl / of eating | ثَابْتَة / sabta / fixed
+b: But I get hungry at work. = I'm hungry
+بَسّ / bass / but | بَجُوع / bagoo' / I get hungry | فِي / fi / at | الشُّغْل / ish-shughl / work
+a: Eat slowly and you'll feel full. = I'm full
+كُل / kul / eat | بِالرَّاحَة / bir-raaha / slowly | هَتِحِسّ / hatihiss / you'll feel | إِنَّك / innak / that you | شِبِعْت / shibi't / are full
+b: OK, when I feel full, I'll stop. = I'm full
+مَاشِي / maashi / OK | لَمَّا / lamma / when | أَحِسّ / ahiss / I feel | إِنِّي / inni / that I | شِبِعْت / shibi't / am full | هَبَطَّل / habattal / I'll stop
+?: When does the learner get hungry? | At night | *At work | In the morning | Never
+
+@conversation Favourites
+a: What do you like to eat? = What do you like to eat?
+بِتْحِبّ / bithibb / you like | تَاكُل / taakul / to eat | إِيه؟ / eh? / what
+b: I like fish and salad. And how many times a day should I eat? = How many times a day?
+بَحِبّ / bahibb / I like | السَّمَك / is-samak / fish | وِالسَّلَطَة / wis-salata / and salad | وِآكُل / w-aakul / and should I eat | كَام / kaam / how many | مَرَّة / marra / times | فِي / fi / in | الْيُوم؟ / il-yoom? / the day
+a: Three meals and two snacks. = snack
+تَلَات / talat / three | وَجَبَات / wagabaat / meals | وِوَجْبِتِين / w-wagbiteen / and two meals | خَفِيفِين / khafeefeen / light
+?: How many snacks does Dr. Hala recommend? | None | One | *Two | Three
+
+@exchange
+>: Did you have breakfast? =
+فِطِرْت؟ / fitirt? / you had breakfast
+<: Yes, a small breakfast. = breakfast
+أَيْوَه / aywa / yes | فِطَار / fitaar / breakfast | صُغَيَّر / sughayyar / small
+
+@exchange
+>: When is lunch? = lunch
+الْغَدَا / il-ghada / lunch | إِمْتَى؟ / imta? / when
+<: Lunch is at three. = lunch
+الْغَدَا / il-ghada / lunch | السَّاعَة / is-saa'a / at | تَلَاتَة / talaata / three
+
+@exchange
+>: What does your son eat? =
+اِبْنَك / ibnak / your son | بْيَاكُل / byaakul / eats | إِيه؟ / eh? / what
+<: He eats everything! = he eats
+بْيَاكُل / byaakul / he eats | كُلّ / kull / every | حَاجَة / haaga / thing
+
+@exchange
+>: Is fast food good? =
+الْأَكْل / il-akl / food | السَّرِيع / is-saree' / fast | كُوَيِّس؟ / kuwayyis? / good
+<: No, it's unhealthy. = unhealthy
+لَأ / la' / no | مِش / mish / not | صِحِّي / sihhi / healthy
+
+@exchange
+>: Do you want more? =
+عَايِز / 'aayiz / you want | تَانِي؟ / taani? / more
+<: No thanks, I'm full. = I'm full
+لَأ / la' / no | شُكْرًا / shukran / thanks | شِبِعْت / shibi't / I'm full
+
+@exchange
+>: Shall we eat? =
+نَاكُل؟ / naakul? / shall we eat
+<: Yes, I'm hungry. = I'm hungry
+أَيْوَه / aywa / yes | أَنَا / ana / I | بَجُوع / bagoo' / am hungry
+
+@exchange
+>: I want to lose weight. =
+عَايِز / 'aayiz / I want | أَخِسّ / akhiss / to lose weight
+<: You need a healthy diet. = diet; healthy
+مِحْتَاج / mihtaag / you need | نِظَام / nizaam / a system | غِذَائِي / ghizaa'i / of food | صِحِّي / sihhi / healthy
+
+@exchange
+>: Here are the vitamins. =
+دِي / di / these are | الْفِيتَامِينَات / il-vitameenaat / the vitamins
+<: How many times a day? = How many times a day?
+كَام / kaam / how many | مَرَّة / marra / times | فِي / fi / in | الْيُوم؟ / il-yoom? / the day
+
+@roleplay
+situation: You've booked an appointment with Dr. Hala, a nutritionist in Heliopolis, to talk about your eating habits.
+studentRole: a patient who wants to eat better
+otherRole: Dr. Hala, a friendly nutritionist
+goalEnglish: Explain your eating habits and get advice.
+missions: Describe what you usually eat in a day ; Ask what's healthy, or how often you should eat
+targetWords: breakfast ; healthy ; unhealthy ; I'm hungry ; How many times a day?

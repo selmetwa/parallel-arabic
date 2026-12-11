@@ -1,0 +1,1120 @@
+{
+	"roles": {
+		"a": "Mai (a friend from Mansoura)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Where are you from?",
+			"targetWords": [
+				"governorate",
+				"capital",
+				"Nile Delta",
+				"Upper Egypt"
+			],
+			"lines": [
+				{
+					"arabic": "إنتي من أنهي محافظة؟",
+					"arabicTashkeel": "إِنْتِي مِن أَنْهِي مُحَافْظَة؟",
+					"english": "Which governorate are you from?",
+					"transliteration": "inti min anhi muhafza?",
+					"wordAlignments": [
+						{
+							"arabic": "إنتي",
+							"english": "you (f)",
+							"transliteration": "inti"
+						},
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "أنهي",
+							"english": "which",
+							"transliteration": "anhi"
+						},
+						{
+							"arabic": "محافظة؟",
+							"english": "governorate",
+							"transliteration": "muhafza?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"governorate"
+					]
+				},
+				{
+					"arabic": "من الدقهلية وعاصمتها المنصورة في دلتا النيل",
+					"arabicTashkeel": "مِن الدَّقَهْلِيَّة وِعَاصِمِتْهَا الْمَنْصُورَة فِي دِلْتَا النِّيل",
+					"english": "From Dakahlia. Its capital is Mansoura, in the Nile Delta.",
+					"transliteration": "min id-da'ahliyya w-'asimitha il-mansoora fi delta in-neel",
+					"wordAlignments": [
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "الدقهلية",
+							"english": "Dakahlia",
+							"transliteration": "id-da'ahliyya"
+						},
+						{
+							"arabic": "وعاصمتها",
+							"english": "and its capital",
+							"transliteration": "w-'asimitha"
+						},
+						{
+							"arabic": "المنصورة",
+							"english": "Mansoura",
+							"transliteration": "il-mansoora"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "دلتا",
+							"english": "the Delta of",
+							"transliteration": "delta"
+						},
+						{
+							"arabic": "النيل",
+							"english": "the Nile",
+							"transliteration": "in-neel"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"capital",
+						"Nile Delta"
+					]
+				},
+				{
+					"arabic": "وجوزك من الصعيد؟",
+					"arabicTashkeel": "وِجُوزِك مِن الصَّعِيد؟",
+					"english": "And your husband is from Upper Egypt?",
+					"transliteration": "w-goozik min is-sa'eed?",
+					"wordAlignments": [
+						{
+							"arabic": "وجوزك",
+							"english": "and your husband",
+							"transliteration": "w-goozik"
+						},
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "الصعيد؟",
+							"english": "Upper Egypt",
+							"transliteration": "is-sa'eed?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Upper Egypt"
+					]
+				},
+				{
+					"arabic": "أيوه من سوهاج في الصعيد",
+					"arabicTashkeel": "أَيْوَه مِن سُوهَاج فِي الصَّعِيد",
+					"english": "Yes, from Sohag in Upper Egypt.",
+					"transliteration": "aywa min sohaag fi is-sa'eed",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "سوهاج",
+							"english": "Sohag",
+							"transliteration": "sohaag"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "الصعيد",
+							"english": "Upper Egypt",
+							"transliteration": "is-sa'eed"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Upper Egypt"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where is Mansoura?",
+				"options": [
+					"In Upper Egypt",
+					"In the Nile Delta",
+					"On the Red Sea",
+					"In the desert"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Deserts and coasts",
+			"targetWords": [
+				"oases",
+				"Western Desert",
+				"Red Sea coast",
+				"climate"
+			],
+			"lines": [
+				{
+					"arabic": "عايز أزور الواحات في الصحرا الغربية",
+					"arabicTashkeel": "عَايِز أَزُور الْوَاحَات فِي الصَّحْرَا الْغَرْبِيَّة",
+					"english": "I want to visit the oases in the Western Desert.",
+					"transliteration": "'aayiz azoor il-wahaat fi is-sahra il-gharbiyya",
+					"wordAlignments": [
+						{
+							"arabic": "عايز",
+							"english": "I want",
+							"transliteration": "'aayiz"
+						},
+						{
+							"arabic": "أزور",
+							"english": "to visit",
+							"transliteration": "azoor"
+						},
+						{
+							"arabic": "الواحات",
+							"english": "the oases",
+							"transliteration": "il-wahaat"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "الصحرا",
+							"english": "the desert",
+							"transliteration": "is-sahra"
+						},
+						{
+							"arabic": "الغربية",
+							"english": "Western",
+							"transliteration": "il-gharbiyya"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"oases",
+						"Western Desert"
+					]
+				},
+				{
+					"arabic": "ولا ساحل البحر الأحمر عشان الغطس",
+					"arabicTashkeel": "وَلَّا سَاحِل الْبَحْر الْأَحْمَر عَشَان الْغَطْس",
+					"english": "Or the Red Sea coast, for diving.",
+					"transliteration": "walla saahil il-bahr il-ahmar 'ashaan il-ghats",
+					"wordAlignments": [
+						{
+							"arabic": "ولا",
+							"english": "or",
+							"transliteration": "walla"
+						},
+						{
+							"arabic": "ساحل",
+							"english": "the coast of",
+							"transliteration": "saahil"
+						},
+						{
+							"arabic": "البحر",
+							"english": "the sea",
+							"transliteration": "il-bahr"
+						},
+						{
+							"arabic": "الأحمر",
+							"english": "Red",
+							"transliteration": "il-ahmar"
+						},
+						{
+							"arabic": "عشان",
+							"english": "for",
+							"transliteration": "'ashaan"
+						},
+						{
+							"arabic": "الغطس",
+							"english": "diving",
+							"transliteration": "il-ghats"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Red Sea coast"
+					]
+				},
+				{
+					"arabic": "المناخ عامل إيه في الواحات؟",
+					"arabicTashkeel": "الْمُنَاخ عَامِل إِيه فِي الْوَاحَات؟",
+					"english": "What's the climate like in the oases?",
+					"transliteration": "il-munaakh 'aamil eh fi il-wahaat?",
+					"wordAlignments": [
+						{
+							"arabic": "المناخ",
+							"english": "the climate",
+							"transliteration": "il-munaakh"
+						},
+						{
+							"arabic": "عامل",
+							"english": "like",
+							"transliteration": "'aamil"
+						},
+						{
+							"arabic": "إيه",
+							"english": "what",
+							"transliteration": "eh"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "الواحات؟",
+							"english": "the oases",
+							"transliteration": "il-wahaat?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"climate",
+						"oases"
+					]
+				},
+				{
+					"arabic": "حر بالنهار وبرد بالليل",
+					"arabicTashkeel": "حَرّ بِالنَّهَار وِبَرْد بِاللِّيل",
+					"english": "Hot in the day and cold at night.",
+					"transliteration": "harr bin-nahaar w-bard bil-leel",
+					"wordAlignments": [
+						{
+							"arabic": "حر",
+							"english": "hot",
+							"transliteration": "harr"
+						},
+						{
+							"arabic": "بالنهار",
+							"english": "in the day",
+							"transliteration": "bin-nahaar"
+						},
+						{
+							"arabic": "وبرد",
+							"english": "and cold",
+							"transliteration": "w-bard"
+						},
+						{
+							"arabic": "بالليل",
+							"english": "at night",
+							"transliteration": "bil-leel"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				}
+			],
+			"comprehension": {
+				"question": "What is the Red Sea good for, according to Mai?",
+				"options": [
+					"Farming",
+					"Diving",
+					"Skiing",
+					"Fishing only"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The land",
+			"targetWords": [
+				"fertile",
+				"dry",
+				"overlooks",
+				"is characterized by"
+			],
+			"lines": [
+				{
+					"arabic": "أرض الدلتا خصبة بس الصحرا جافة",
+					"arabicTashkeel": "أَرْض الدِّلْتَا خِصْبَة بَسّ الصَّحْرَا جَافَّة",
+					"english": "The Delta's land is fertile, but the desert is dry.",
+					"transliteration": "ard id-delta khisba bass is-sahra gaaffa",
+					"wordAlignments": [
+						{
+							"arabic": "أرض",
+							"english": "the land of",
+							"transliteration": "ard"
+						},
+						{
+							"arabic": "الدلتا",
+							"english": "the Delta",
+							"transliteration": "id-delta"
+						},
+						{
+							"arabic": "خصبة",
+							"english": "fertile",
+							"transliteration": "khisba"
+						},
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "الصحرا",
+							"english": "the desert",
+							"transliteration": "is-sahra"
+						},
+						{
+							"arabic": "جافة",
+							"english": "dry",
+							"transliteration": "gaaffa"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"fertile",
+						"dry"
+					]
+				},
+				{
+					"arabic": "وإسكندرية بتطل على البحر الأبيض",
+					"arabicTashkeel": "وِإِسْكِنْدِرِيَّة بِتْطِلّ عَلَى الْبَحْر الْأَبْيَض",
+					"english": "And Alexandria overlooks the Mediterranean.",
+					"transliteration": "w-iskindiriyya bititill 'ala il-bahr il-abyad",
+					"wordAlignments": [
+						{
+							"arabic": "وإسكندرية",
+							"english": "and Alexandria",
+							"transliteration": "w-iskindiriyya"
+						},
+						{
+							"arabic": "بتطل",
+							"english": "overlooks",
+							"transliteration": "bititill"
+						},
+						{
+							"arabic": "على",
+							"english": "onto",
+							"transliteration": "'ala"
+						},
+						{
+							"arabic": "البحر",
+							"english": "the sea",
+							"transliteration": "il-bahr"
+						},
+						{
+							"arabic": "الأبيض",
+							"english": "White (Mediterranean)",
+							"transliteration": "il-abyad"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"overlooks"
+					]
+				},
+				{
+					"arabic": "أيوه وبتتميز بجو لطيف",
+					"arabicTashkeel": "أَيْوَه وِبِتِتْمَيِّز بِجَوّ لَطِيف",
+					"english": "Yes, and it's known for its mild weather.",
+					"transliteration": "aywa w-bititmayyiz bi-gaww lateef",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "وبتتميز",
+							"english": "and it's characterised",
+							"transliteration": "w-bititmayyiz"
+						},
+						{
+							"arabic": "بجو",
+							"english": "by weather",
+							"transliteration": "bi-gaww"
+						},
+						{
+							"arabic": "لطيف",
+							"english": "mild",
+							"transliteration": "lateef"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"is characterized by"
+					]
+				},
+				{
+					"arabic": "والدلتا بتتميز بالزراعة",
+					"arabicTashkeel": "وِالدِّلْتَا بِتِتْمَيِّز بِالزِّرَاعَة",
+					"english": "And the Delta is known for farming.",
+					"transliteration": "wid-delta bititmayyiz biz-ziraa'a",
+					"wordAlignments": [
+						{
+							"arabic": "والدلتا",
+							"english": "and the Delta",
+							"transliteration": "wid-delta"
+						},
+						{
+							"arabic": "بتتميز",
+							"english": "is characterised",
+							"transliteration": "bititmayyiz"
+						},
+						{
+							"arabic": "بالزراعة",
+							"english": "by farming",
+							"transliteration": "biz-ziraa'a"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"is characterized by"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What is the desert like?",
+				"options": [
+					"Fertile",
+					"Wet",
+					"Dry",
+					"Cold all year"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Cairo",
+			"targetWords": [
+				"population density",
+				"economy"
+			],
+			"lines": [
+				{
+					"arabic": "القاهرة فيها كثافة سكانية عالية جدا",
+					"arabicTashkeel": "الْقَاهِرَة فِيهَا كَثَافَة سُكَّانِيَّة عَالْيَة جِدًّا",
+					"english": "Cairo has a very high population density.",
+					"transliteration": "il-qaahira feeha kasaafa sukkaniyya 'alya giddan",
+					"wordAlignments": [
+						{
+							"arabic": "القاهرة",
+							"english": "Cairo",
+							"transliteration": "il-qaahira"
+						},
+						{
+							"arabic": "فيها",
+							"english": "has",
+							"transliteration": "feeha"
+						},
+						{
+							"arabic": "كثافة",
+							"english": "density",
+							"transliteration": "kasaafa"
+						},
+						{
+							"arabic": "سكانية",
+							"english": "population",
+							"transliteration": "sukkaniyya"
+						},
+						{
+							"arabic": "عالية",
+							"english": "high",
+							"transliteration": "'alya"
+						},
+						{
+							"arabic": "جدا",
+							"english": "very",
+							"transliteration": "giddan"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"population density"
+					]
+				},
+				{
+					"arabic": "أيوه والاقتصاد معتمد على القاهرة كتير",
+					"arabicTashkeel": "أَيْوَه وِالِاقْتِصَاد مِعْتِمِد عَلَى الْقَاهِرَة كْتِير",
+					"english": "Yes, and the economy depends a lot on Cairo.",
+					"transliteration": "aywa wil-iqtisaad mi'timid 'ala il-qaahira kteer",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "والاقتصاد",
+							"english": "and the economy",
+							"transliteration": "wil-iqtisaad"
+						},
+						{
+							"arabic": "معتمد",
+							"english": "depends",
+							"transliteration": "mi'timid"
+						},
+						{
+							"arabic": "على",
+							"english": "on",
+							"transliteration": "'ala"
+						},
+						{
+							"arabic": "القاهرة",
+							"english": "Cairo",
+							"transliteration": "il-qaahira"
+						},
+						{
+							"arabic": "كتير",
+							"english": "a lot",
+							"transliteration": "kteer"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"economy"
+					]
+				},
+				{
+					"arabic": "وعلى السياحة وقناة السويس",
+					"arabicTashkeel": "وِعَلَى السِّيَاحَة وِقَنَاة السُّوِيس",
+					"english": "And on tourism and the Suez Canal.",
+					"transliteration": "w-'ala is-siyaaha w-qanaat is-suwees",
+					"wordAlignments": [
+						{
+							"arabic": "وعلى",
+							"english": "and on",
+							"transliteration": "w-'ala"
+						},
+						{
+							"arabic": "السياحة",
+							"english": "tourism",
+							"transliteration": "is-siyaaha"
+						},
+						{
+							"arabic": "وقناة",
+							"english": "and the Canal of",
+							"transliteration": "w-qanaat"
+						},
+						{
+							"arabic": "السويس",
+							"english": "Suez",
+							"transliteration": "is-suwees"
+						}
+					],
+					"speaker": "a",
+					"keyWords": []
+				}
+			]
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"Upper Egypt"
+			],
+			"targetWords": [
+				"Upper Egypt"
+			],
+			"prompt": {
+				"arabic": "الأقصر فين؟",
+				"arabicTashkeel": "الْأُقْصُر فِين؟",
+				"english": "Where's Luxor?",
+				"transliteration": "il-u'sur feen?",
+				"wordAlignments": [
+					{
+						"arabic": "الأقصر",
+						"english": "Luxor",
+						"transliteration": "il-u'sur"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "في الصعيد",
+				"arabicTashkeel": "فِي الصَّعِيد",
+				"english": "In Upper Egypt.",
+				"transliteration": "fi is-sa'eed",
+				"wordAlignments": [
+					{
+						"arabic": "في",
+						"english": "in",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "الصعيد",
+						"english": "Upper Egypt",
+						"transliteration": "is-sa'eed"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"capital"
+			],
+			"targetWords": [
+				"capital"
+			],
+			"prompt": {
+				"arabic": "إيه عاصمة مصر؟",
+				"arabicTashkeel": "إِيه عَاصِمِة مَصْر؟",
+				"english": "What's the capital of Egypt?",
+				"transliteration": "eh 'aasimit masr?",
+				"wordAlignments": [
+					{
+						"arabic": "إيه",
+						"english": "what",
+						"transliteration": "eh"
+					},
+					{
+						"arabic": "عاصمة",
+						"english": "the capital of",
+						"transliteration": "'aasimit"
+					},
+					{
+						"arabic": "مصر؟",
+						"english": "Egypt",
+						"transliteration": "masr?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "العاصمة القاهرة",
+				"arabicTashkeel": "الْعَاصِمَة الْقَاهِرَة",
+				"english": "The capital is Cairo.",
+				"transliteration": "il-'aasima il-qaahira",
+				"wordAlignments": [
+					{
+						"arabic": "العاصمة",
+						"english": "the capital",
+						"transliteration": "il-'aasima"
+					},
+					{
+						"arabic": "القاهرة",
+						"english": "Cairo",
+						"transliteration": "il-qaahira"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Nile Delta"
+			],
+			"targetWords": [
+				"Nile Delta"
+			],
+			"prompt": {
+				"arabic": "طنطا فين؟",
+				"arabicTashkeel": "طَنْطَا فِين؟",
+				"english": "Where's Tanta?",
+				"transliteration": "tanta feen?",
+				"wordAlignments": [
+					{
+						"arabic": "طنطا",
+						"english": "Tanta",
+						"transliteration": "tanta"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "في دلتا النيل",
+				"arabicTashkeel": "فِي دِلْتَا النِّيل",
+				"english": "In the Nile Delta.",
+				"transliteration": "fi delta in-neel",
+				"wordAlignments": [
+					{
+						"arabic": "في",
+						"english": "in",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "دلتا",
+						"english": "the Delta of",
+						"transliteration": "delta"
+					},
+					{
+						"arabic": "النيل",
+						"english": "the Nile",
+						"transliteration": "in-neel"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Western Desert"
+			],
+			"targetWords": [
+				"Western Desert"
+			],
+			"prompt": {
+				"arabic": "سيوة فين؟",
+				"arabicTashkeel": "سِيوَة فِين؟",
+				"english": "Where's Siwa?",
+				"transliteration": "seewa feen?",
+				"wordAlignments": [
+					{
+						"arabic": "سيوة",
+						"english": "Siwa",
+						"transliteration": "seewa"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "في الصحرا الغربية",
+				"arabicTashkeel": "فِي الصَّحْرَا الْغَرْبِيَّة",
+				"english": "In the Western Desert.",
+				"transliteration": "fi is-sahra il-gharbiyya",
+				"wordAlignments": [
+					{
+						"arabic": "في",
+						"english": "in",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "الصحرا",
+						"english": "the desert",
+						"transliteration": "is-sahra"
+					},
+					{
+						"arabic": "الغربية",
+						"english": "Western",
+						"transliteration": "il-gharbiyya"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"Red Sea coast"
+			],
+			"targetWords": [
+				"Red Sea coast"
+			],
+			"prompt": {
+				"arabic": "الغردقة فين؟",
+				"arabicTashkeel": "الْغَرْدَقَة فِين؟",
+				"english": "Where's Hurghada?",
+				"transliteration": "il-ghardaqa feen?",
+				"wordAlignments": [
+					{
+						"arabic": "الغردقة",
+						"english": "Hurghada",
+						"transliteration": "il-ghardaqa"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "على ساحل البحر الأحمر",
+				"arabicTashkeel": "عَلَى سَاحِل الْبَحْر الْأَحْمَر",
+				"english": "On the Red Sea coast.",
+				"transliteration": "'ala saahil il-bahr il-ahmar",
+				"wordAlignments": [
+					{
+						"arabic": "على",
+						"english": "on",
+						"transliteration": "'ala"
+					},
+					{
+						"arabic": "ساحل",
+						"english": "the coast of",
+						"transliteration": "saahil"
+					},
+					{
+						"arabic": "البحر",
+						"english": "the sea",
+						"transliteration": "il-bahr"
+					},
+					{
+						"arabic": "الأحمر",
+						"english": "Red",
+						"transliteration": "il-ahmar"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"fertile"
+			],
+			"targetWords": [
+				"fertile"
+			],
+			"prompt": {
+				"arabic": "الأرض في الدلتا عاملة إزاي؟",
+				"arabicTashkeel": "الْأَرْض فِي الدِّلْتَا عَامْلَة إِزَّاي؟",
+				"english": "What's the land like in the Delta?",
+				"transliteration": "il-ard fi id-delta 'amla izzaay?",
+				"wordAlignments": [
+					{
+						"arabic": "الأرض",
+						"english": "the land",
+						"transliteration": "il-ard"
+					},
+					{
+						"arabic": "في",
+						"english": "in",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "الدلتا",
+						"english": "the Delta",
+						"transliteration": "id-delta"
+					},
+					{
+						"arabic": "عاملة",
+						"english": "like",
+						"transliteration": "'amla"
+					},
+					{
+						"arabic": "إزاي؟",
+						"english": "how",
+						"transliteration": "izzaay?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أرض خصبة",
+				"arabicTashkeel": "أَرْض خِصْبَة",
+				"english": "Fertile land.",
+				"transliteration": "ard khisba",
+				"wordAlignments": [
+					{
+						"arabic": "أرض",
+						"english": "land",
+						"transliteration": "ard"
+					},
+					{
+						"arabic": "خصبة",
+						"english": "fertile",
+						"transliteration": "khisba"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"dry"
+			],
+			"targetWords": [
+				"dry"
+			],
+			"prompt": {
+				"arabic": "والصحرا؟",
+				"arabicTashkeel": "وِالصَّحْرَا؟",
+				"english": "And the desert?",
+				"transliteration": "wis-sahra?",
+				"wordAlignments": [
+					{
+						"arabic": "والصحرا؟",
+						"english": "and the desert",
+						"transliteration": "wis-sahra?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "الصحرا جافة",
+				"arabicTashkeel": "الصَّحْرَا جَافَّة",
+				"english": "The desert is dry.",
+				"transliteration": "is-sahra gaaffa",
+				"wordAlignments": [
+					{
+						"arabic": "الصحرا",
+						"english": "the desert",
+						"transliteration": "is-sahra"
+					},
+					{
+						"arabic": "جافة",
+						"english": "dry",
+						"transliteration": "gaaffa"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"population density"
+			],
+			"targetWords": [
+				"population density"
+			],
+			"prompt": {
+				"arabic": "القاهرة زحمة؟",
+				"arabicTashkeel": "الْقَاهِرَة زَحْمَة؟",
+				"english": "Is Cairo crowded?",
+				"transliteration": "il-qaahira zahma?",
+				"wordAlignments": [
+					{
+						"arabic": "القاهرة",
+						"english": "Cairo",
+						"transliteration": "il-qaahira"
+					},
+					{
+						"arabic": "زحمة؟",
+						"english": "crowded",
+						"transliteration": "zahma?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه كثافة سكانية عالية",
+				"arabicTashkeel": "أَيْوَه كَثَافَة سُكَّانِيَّة عَالْيَة",
+				"english": "Yes, a high population density.",
+				"transliteration": "aywa kasaafa sukkaniyya 'alya",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "كثافة",
+						"english": "density",
+						"transliteration": "kasaafa"
+					},
+					{
+						"arabic": "سكانية",
+						"english": "population",
+						"transliteration": "sukkaniyya"
+					},
+					{
+						"arabic": "عالية",
+						"english": "high",
+						"transliteration": "'alya"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"economy"
+			],
+			"targetWords": [
+				"economy"
+			],
+			"prompt": {
+				"arabic": "الاقتصاد معتمد على إيه؟",
+				"arabicTashkeel": "الِاقْتِصَاد مِعْتِمِد عَلَى إِيه؟",
+				"english": "What does the economy depend on?",
+				"transliteration": "il-iqtisaad mi'timid 'ala eh?",
+				"wordAlignments": [
+					{
+						"arabic": "الاقتصاد",
+						"english": "the economy",
+						"transliteration": "il-iqtisaad"
+					},
+					{
+						"arabic": "معتمد",
+						"english": "depends",
+						"transliteration": "mi'timid"
+					},
+					{
+						"arabic": "على",
+						"english": "on",
+						"transliteration": "'ala"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "الاقتصاد معتمد على السياحة",
+				"arabicTashkeel": "الِاقْتِصَاد مِعْتِمِد عَلَى السِّيَاحَة",
+				"english": "The economy depends on tourism.",
+				"transliteration": "il-iqtisaad mi'timid 'ala is-siyaaha",
+				"wordAlignments": [
+					{
+						"arabic": "الاقتصاد",
+						"english": "the economy",
+						"transliteration": "il-iqtisaad"
+					},
+					{
+						"arabic": "معتمد",
+						"english": "depends",
+						"transliteration": "mi'timid"
+					},
+					{
+						"arabic": "على",
+						"english": "on",
+						"transliteration": "'ala"
+					},
+					{
+						"arabic": "السياحة",
+						"english": "tourism",
+						"transliteration": "is-siyaaha"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're planning a two-week trip around Egypt with your friend Mai, who's from Mansoura. You have a map spread out on the table.",
+		"studentRole": "a traveller planning a route",
+		"otherRole": "Mai, a friend who knows Egypt well",
+		"goalEnglish": "Decide which regions of Egypt to visit.",
+		"missions": [
+			"Ask about a region (its climate, what it's like)",
+			"Choose where you want to go and say why"
+		],
+		"targetWords": [
+			"climate",
+			"Upper Egypt",
+			"Red Sea coast",
+			"oases",
+			"is characterized by"
+		]
+	}
+}
