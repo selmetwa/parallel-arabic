@@ -1,0 +1,99 @@
+# eg-c1-u16 Diplomacy (C1)
+@roles a=Ambassador Hesham (a retired diplomat) ; b=You ; learner=b
+
+@conversation A career
+b: How did you join the diplomatic corps? = diplomatic corps
+دَخَلْت / dakhalt / you joined | السِّلْك / is-silk / the corps | الدِّبْلُومَاسِي / id-diblomaasi / diplomatic | إِزَّاي؟ / izzaay? / how
+a: After an exam. Then my first diplomatic mission was in Rome. = diplomatic mission
+بَعْد / ba'd / after | اِمْتِحَان / imtihaan / an exam | وِأَوِّل / w-awwil / and the first | بَعْثَة / ba'sa / mission | دِبْلُومَاسِيَّة / diblomasiyya / diplomatic | كَانِت / kaanit / was | فِي / fi / in | رُومَا / rooma / Rome
+b: And then you became ambassador plenipotentiary? = ambassador plenipotentiary
+وِبَعْدِين / w-ba'deen / and then | بَقِيت / ba'eet / you became | سَفِير / safeer / an ambassador | مُفَوَّض؟ / mufawwad? / plenipotentiary
+a: Yes, after twenty years at the Ministry of Foreign Affairs. = Ministry of Foreign Affairs
+أَيْوَه / aywa / yes | بَعْد / ba'd / after | عِشْرِين / 'ishreen / twenty | سَنَة / sana / years | فِي / fi / at | وِزَارِة / wizaarit / the Ministry of | الْخَارْجِيَّة / il-kharigiyya / Foreign Affairs
+?: Where was his first mission? | Paris | London | *Rome | Washington
+
+@conversation The work
+b: Is diplomatic immunity real? = diplomatic immunity
+الْحَصَانَة / il-hasaana / immunity | الدِّبْلُومَاسِيَّة / id-diblomasiyya / diplomatic | حَقِيقِيَّة؟ / haqee'iyya? / real
+a: Yes, but it's not for abuse. Most of my work was negotiations. = negotiations
+أَيْوَه / aywa / yes | بَسّ / bass / but | مِش / mish / not | لِلِاسْتِغْلَال / lil-istighlaal / for abuse | وَأَغْلَب / w-aghlab / and most of | شُغْلِي / shughli / my work | كَان / kaan / was | مُفَاوَضَات / mufawadaat / negotiations
+b: Did you ever sign a treaty? = treaty
+مَضِيت / madeet / you signed | مُعَاهْدَة؟ / mu'ahda? / a treaty
+a: No, but I helped open a consulate in Milan. = consulate
+لَأ / la' / no | بَسّ / bass / but | سَاعِدْت / saa'idt / I helped | فِي / fi / in | فَتْح / fath / opening | قُنْصُلِيَّة / qunsuliyya / a consulate | فِي / fi / in | مِيلَانُو / milaano / Milan
+?: What did the ambassador help open? | An embassy | *A consulate | A school | A ministry
+
+@conversation Solving conflicts
+a: A good agreement means both sides win. = agreement
+الِاتِّفَاقِيَّة / il-ittifaqiyya / the agreement | الْكُوَيِّسَة / il-kuwayyisa / good | لَازِم / laazim / must | الطَّرَفِين / it-tarafeen / both sides | يِكْسَبُوا / yiksabu / win
+b: That's the heart of international relations. = international relations
+دَه / da / that's | قَلْب / 'alb / the heart of | الْعَلَاقَات / il-'ala'aat / relations | الدُّوَلِيَّة / id-duwaliyya / international
+a: And mediation needs patience. = mediation
+وِالْوَسَاطَة / wil-wasaata / and mediation | مِحْتَاجَة / mihtaaga / needs | صَبْر / sabr / patience
+b: A diplomatic solution is always better than war. = diplomatic solution
+الْحَلّ / il-hall / the solution | الدِّبْلُومَاسِي / id-diblomaasi / diplomatic | دَايْمًا / daayman / always | أَحْسَن / ahsan / better | مِن / min / than | الْحَرْب / il-harb / war
+?: What does mediation need, according to the ambassador? | Money | *Patience | Power | Speed
+
+@conversation A crisis
+a: Once I was a special envoy during a crisis. = special envoy
+مَرَّة / marra / once | كُنْت / kunt / I was | مَبْعُوث / mab'oos / an envoy | خَاصّ / khaass / special | فِي / fi / in | أَزْمَة / azma / a crisis
+b: A special envoy? That sounds exciting. = special envoy
+مَبْعُوث / mab'oos / an envoy | خَاصّ؟ / khaass? / special | دَه / da / that | شَكْلُه / shaklu / looks | مُثِير / museer / exciting
+a: Exciting, and exhausting! =
+مُثِير / museer / exciting | وِمُرْهِق / w-murhiq / and exhausting
+
+@exchange
+>: What field do you want to work in? =
+عَايِز / 'aayiz / you want | تِشْتَغَل / tishtaghal / to work | فِي / fi / in | إِيه؟ / eh? / what
+<: The diplomatic corps. = diplomatic corps
+السِّلْك / is-silk / the corps | الدِّبْلُومَاسِي / id-diblomaasi / diplomatic
+
+@exchange
+>: Where's the embassy staff? =
+فِين / feen / where | مُوَظَّفِين / muwazzafeen / the staff of | السِّفَارَة؟ / is-sifaara? / the embassy
+<: On a diplomatic mission. = diplomatic mission
+فِي / fi / on | بَعْثَة / ba'sa / a mission | دِبْلُومَاسِيَّة / diblomasiyya / diplomatic
+
+@exchange
+>: Who represents Egypt abroad? =
+مِين / meen / who | بِيْمَثِّل / biymassil / represents | مَصْر / masr / Egypt | بَرَّه؟ / barra? / abroad
+<: An ambassador plenipotentiary. = ambassador plenipotentiary
+سَفِير / safeer / an ambassador | مُفَوَّض / mufawwad / plenipotentiary
+
+@exchange
+>: Where do diplomats work in Cairo? =
+الدِّبْلُومَاسِيِّين / id-diblomasiyyeen / diplomats | بِيِشْتَغَلُوا / biyishtaghalu / work | فِين / feen / where | فِي / fi / in | الْقَاهِرَة؟ / il-qaahira? / Cairo
+<: At the Ministry of Foreign Affairs. = Ministry of Foreign Affairs
+فِي / fi / at | وِزَارِة / wizaarit / the Ministry of | الْخَارْجِيَّة / il-kharigiyya / Foreign Affairs
+
+@exchange
+>: Can the police arrest a diplomat? =
+الْبُولِيس / il-boolees / the police | يِقْدَر / yi'dar / can | يِقْبِض / yi'bid / arrest | عَلَى / 'ala / on | دِبْلُومَاسِي؟ / diblomaasi? / a diplomat
+<: No, he has diplomatic immunity. = diplomatic immunity
+لَأ / la' / no | عَنْدُه / 'andu / he has | حَصَانَة / hasaana / immunity | دِبْلُومَاسِيَّة / diblomasiyya / diplomatic
+
+@exchange
+>: Where do I renew my passport abroad? =
+أَجَدِّد / agaddid / I renew | الْبَاسْبُور / il-basbor / the passport | بَرَّه / barra / abroad | فِين؟ / feen? / where
+<: At the consulate. = consulate
+فِي / fi / at | الْقُنْصُلِيَّة / il-qunsuliyya / the consulate
+
+@exchange
+>: Who can help the two sides talk? =
+مِين / meen / who | يِقْدَر / yi'dar / can | يِسَاعِد / yisaa'id / help | الطَّرَفِين / it-tarafeen / the two sides | يِتْكَلِّمُوا؟ / yitkallimu? / talk
+<: Mediation by a neutral country. = mediation
+وَسَاطَة / wasaata / mediation | مِن / min / from | دَوْلَة / dawla / a country | مُحَايْدَة / muhayda / neutral
+
+@exchange
+>: What ended the crisis? =
+إِيه / eh / what | اللِّي / illi / that | نَهَى / naha / ended | الْأَزْمَة؟ / il-azma? / the crisis
+<: A diplomatic solution. = diplomatic solution
+حَلّ / hall / a solution | دِبْلُومَاسِي / diblomaasi / diplomatic
+
+@roleplay
+situation: You're interviewing Ambassador Hesham, a retired Egyptian diplomat, for a podcast about careers in international affairs.
+studentRole: a podcast host
+otherRole: Ambassador Hesham, a retired diplomat with many stories
+goalEnglish: Learn about his career and his view of diplomacy.
+missions: Ask about his career path ; Ask his view on how to solve conflicts
+targetWords: diplomatic corps ; negotiations ; mediation ; diplomatic solution ; Ministry of Foreign Affairs
