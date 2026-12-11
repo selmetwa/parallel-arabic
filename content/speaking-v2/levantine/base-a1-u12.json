@@ -1,0 +1,878 @@
+{
+	"roles": {
+		"a": "Abu Samer (a landlord)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "The flat",
+			"targetWords": [
+				"house/home",
+				"room",
+				"bedroom",
+				"living room"
+			],
+			"lines": [
+				{
+					"arabic": "أهلا بالبيت فيه تلات غرف",
+					"arabicTashkeel": "أَهْلاً بِالْبَيْت فيه تْلات غُرَف",
+					"english": "Welcome to the house! It has three rooms.",
+					"transliteration": "ahlan bil-beit fi tlat ghuraf",
+					"wordAlignments": [
+						{
+							"arabic": "أهلا",
+							"english": "welcome",
+							"transliteration": "ahlan"
+						},
+						{
+							"arabic": "بالبيت",
+							"english": "to the house",
+							"transliteration": "bil-beit"
+						},
+						{
+							"arabic": "فيه",
+							"english": "it has",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "تلات",
+							"english": "three",
+							"transliteration": "tlat"
+						},
+						{
+							"arabic": "غرف",
+							"english": "rooms",
+							"transliteration": "ghuraf"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"house/home",
+						"room"
+					]
+				},
+				{
+					"arabic": "وين غرفة النوم؟",
+					"arabicTashkeel": "وين غُرْفِة النّوم؟",
+					"english": "Where's the bedroom?",
+					"transliteration": "wen ghurfit in-nom?",
+					"wordAlignments": [
+						{
+							"arabic": "وين",
+							"english": "where",
+							"transliteration": "wen"
+						},
+						{
+							"arabic": "غرفة النوم؟",
+							"english": "the bedroom",
+							"transliteration": "ghurfit in-nom?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"bedroom"
+					]
+				},
+				{
+					"arabic": "غرفة النوم كبيرة وهاي غرفة القعدة",
+					"arabicTashkeel": "غُرْفِة النّوم كْبيرِة وْهاي غُرْفِة الْقَعْدِة",
+					"english": "The bedroom is big. And this is the living room.",
+					"transliteration": "ghurfit in-nom kbire w-hay ghurfit il-a'de",
+					"wordAlignments": [
+						{
+							"arabic": "غرفة النوم",
+							"english": "the bedroom",
+							"transliteration": "ghurfit in-nom"
+						},
+						{
+							"arabic": "كبيرة",
+							"english": "big",
+							"transliteration": "kbire"
+						},
+						{
+							"arabic": "وهاي",
+							"english": "and this",
+							"transliteration": "w-hay"
+						},
+						{
+							"arabic": "غرفة القعدة",
+							"english": "the living room",
+							"transliteration": "ghurfit il-a'de"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"bedroom",
+						"living room"
+					]
+				},
+				{
+					"arabic": "غرفة القعدة حلوة",
+					"arabicTashkeel": "غُرْفِة الْقَعْدِة حِلْوِة",
+					"english": "Nice living room!",
+					"transliteration": "ghurfit il-a'de hilwe",
+					"wordAlignments": [
+						{
+							"arabic": "غرفة القعدة",
+							"english": "the living room",
+							"transliteration": "ghurfit il-a'de"
+						},
+						{
+							"arabic": "حلوة",
+							"english": "nice",
+							"transliteration": "hilwe"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"living room"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "How many rooms does the house have?",
+				"options": [
+					"Two",
+					"Three",
+					"Four",
+					"Five"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Kitchen and bathroom",
+			"targetWords": [
+				"kitchen",
+				"bathroom",
+				"table",
+				"chair"
+			],
+			"lines": [
+				{
+					"arabic": "والمطبخ؟",
+					"arabicTashkeel": "وِالْمَطْبَخ؟",
+					"english": "And the kitchen?",
+					"transliteration": "wil-matbakh?",
+					"wordAlignments": [
+						{
+							"arabic": "والمطبخ؟",
+							"english": "and the kitchen",
+							"transliteration": "wil-matbakh?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"kitchen"
+					]
+				},
+				{
+					"arabic": "المطبخ جديد والحمام كمان",
+					"arabicTashkeel": "الْمَطْبَخ جْديد وِالْحَمّام كَمان",
+					"english": "The kitchen is new, and the bathroom too.",
+					"transliteration": "il-matbakh jdid wil-hammam kaman",
+					"wordAlignments": [
+						{
+							"arabic": "المطبخ",
+							"english": "the kitchen",
+							"transliteration": "il-matbakh"
+						},
+						{
+							"arabic": "جديد",
+							"english": "new",
+							"transliteration": "jdid"
+						},
+						{
+							"arabic": "والحمام",
+							"english": "and the bathroom",
+							"transliteration": "wil-hammam"
+						},
+						{
+							"arabic": "كمان",
+							"english": "too",
+							"transliteration": "kaman"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"kitchen",
+						"bathroom"
+					]
+				},
+				{
+					"arabic": "في طاولة بالمطبخ؟",
+					"arabicTashkeel": "في طاوْلِة بِالْمَطْبَخ؟",
+					"english": "Is there a table in the kitchen?",
+					"transliteration": "fi tawle bil-matbakh?",
+					"wordAlignments": [
+						{
+							"arabic": "في",
+							"english": "is there",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "طاولة",
+							"english": "a table",
+							"transliteration": "tawle"
+						},
+						{
+							"arabic": "بالمطبخ؟",
+							"english": "in the kitchen",
+							"transliteration": "bil-matbakh?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"table"
+					]
+				},
+				{
+					"arabic": "إي طاولة وأربع كراسي",
+					"arabicTashkeel": "إي طاوْلِة وْأَرْبَع كَراسي",
+					"english": "Yes, a table and four chairs.",
+					"transliteration": "ee tawle w-arba' karasi",
+					"wordAlignments": [
+						{
+							"arabic": "إي",
+							"english": "yes",
+							"transliteration": "ee"
+						},
+						{
+							"arabic": "طاولة",
+							"english": "a table",
+							"transliteration": "tawle"
+						},
+						{
+							"arabic": "وأربع",
+							"english": "and four",
+							"transliteration": "w-arba'"
+						},
+						{
+							"arabic": "كراسي",
+							"english": "chairs",
+							"transliteration": "karasi"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"table",
+						"chair"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "How many chairs are in the kitchen?",
+				"options": [
+					"Two",
+					"Three",
+					"Four",
+					"Six"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "The furniture",
+			"targetWords": [
+				"bed",
+				"wardrobe/cupboard",
+				"sofa",
+				"window"
+			],
+			"lines": [
+				{
+					"arabic": "في تخت بغرفة النوم؟",
+					"arabicTashkeel": "في تَخْت بِغُرْفِة النّوم؟",
+					"english": "Is there a bed in the bedroom?",
+					"transliteration": "fi takht bi-ghurfit in-nom?",
+					"wordAlignments": [
+						{
+							"arabic": "في",
+							"english": "is there",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "تخت",
+							"english": "a bed",
+							"transliteration": "takht"
+						},
+						{
+							"arabic": "بغرفة النوم؟",
+							"english": "in the bedroom",
+							"transliteration": "bi-ghurfit in-nom?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"bed"
+					]
+				},
+				{
+					"arabic": "تخت وخزانة وكنباية",
+					"arabicTashkeel": "تَخْت وْخْزانِة وْكَنَبايِة",
+					"english": "A bed and a wardrobe. And a sofa in the living room.",
+					"transliteration": "takht w-khzane w-kanabaye",
+					"wordAlignments": [
+						{
+							"arabic": "تخت",
+							"english": "a bed",
+							"transliteration": "takht"
+						},
+						{
+							"arabic": "وخزانة",
+							"english": "and a wardrobe",
+							"transliteration": "w-khzane"
+						},
+						{
+							"arabic": "وكنباية",
+							"english": "and a sofa",
+							"transliteration": "w-kanabaye"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"bed",
+						"wardrobe/cupboard",
+						"sofa"
+					]
+				},
+				{
+					"arabic": "الكنباية مريحة والشباك كبير",
+					"arabicTashkeel": "الْكَنَبايِة مْريحَة وِالشِّبّاك كْبير",
+					"english": "The sofa is comfortable! And the window is big.",
+					"transliteration": "il-kanabaye mriha wish-shibbak kbir",
+					"wordAlignments": [
+						{
+							"arabic": "الكنباية",
+							"english": "the sofa",
+							"transliteration": "il-kanabaye"
+						},
+						{
+							"arabic": "مريحة",
+							"english": "comfortable",
+							"transliteration": "mriha"
+						},
+						{
+							"arabic": "والشباك",
+							"english": "and the window",
+							"transliteration": "wish-shibbak"
+						},
+						{
+							"arabic": "كبير",
+							"english": "big",
+							"transliteration": "kbir"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"sofa",
+						"window"
+					]
+				},
+				{
+					"arabic": "الشباك عالبحر",
+					"arabicTashkeel": "الشِّبّاك عالْبَحِر",
+					"english": "The window looks over the sea.",
+					"transliteration": "ish-shibbak 'al-bahir",
+					"wordAlignments": [
+						{
+							"arabic": "الشباك",
+							"english": "the window",
+							"transliteration": "ish-shibbak"
+						},
+						{
+							"arabic": "عالبحر",
+							"english": "over the sea",
+							"transliteration": "'al-bahir"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"window"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does the window look over?",
+				"options": [
+					"The street",
+					"A garden",
+					"The sea",
+					"The mountains"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "The key",
+			"targetWords": [
+				"where",
+				"here",
+				"door"
+			],
+			"lines": [
+				{
+					"arabic": "وين المفتاح؟",
+					"arabicTashkeel": "وين الْمِفْتاح؟",
+					"english": "Where's the key?",
+					"transliteration": "wen il-miftah?",
+					"wordAlignments": [
+						{
+							"arabic": "وين",
+							"english": "where",
+							"transliteration": "wen"
+						},
+						{
+							"arabic": "المفتاح؟",
+							"english": "the key",
+							"transliteration": "il-miftah?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"where"
+					]
+				},
+				{
+					"arabic": "هون جنب الباب",
+					"arabicTashkeel": "هون جَنْب الْباب",
+					"english": "Here, next to the door.",
+					"transliteration": "hon janb il-bab",
+					"wordAlignments": [
+						{
+							"arabic": "هون",
+							"english": "here",
+							"transliteration": "hon"
+						},
+						{
+							"arabic": "جنب",
+							"english": "next to",
+							"transliteration": "janb"
+						},
+						{
+							"arabic": "الباب",
+							"english": "the door",
+							"transliteration": "il-bab"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"here",
+						"door"
+					]
+				},
+				{
+					"arabic": "هون؟ شايفو وين باب البيت؟",
+					"arabicTashkeel": "هون؟ شايْفو وين باب الْبَيْت؟",
+					"english": "Here? I see it. Where's the front door?",
+					"transliteration": "hon? shayfo wen bab il-beit?",
+					"wordAlignments": [
+						{
+							"arabic": "هون؟",
+							"english": "here",
+							"transliteration": "hon?"
+						},
+						{
+							"arabic": "شايفو",
+							"english": "I see it",
+							"transliteration": "shayfo"
+						},
+						{
+							"arabic": "وين",
+							"english": "where",
+							"transliteration": "wen"
+						},
+						{
+							"arabic": "باب",
+							"english": "the door",
+							"transliteration": "bab"
+						},
+						{
+							"arabic": "البيت؟",
+							"english": "of the house",
+							"transliteration": "il-beit?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"here",
+						"where",
+						"door"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where is the key?",
+				"options": [
+					"Next to the door",
+					"On the table",
+					"In the kitchen",
+					"Under the bed"
+				],
+				"correctIndex": 0
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"house/home"
+			],
+			"targetWords": [
+				"house/home"
+			],
+			"prompt": {
+				"arabic": "وين ساكن؟",
+				"arabicTashkeel": "وين ساكِن؟",
+				"english": "Where do you live?",
+				"transliteration": "wen sakin?",
+				"wordAlignments": [
+					{
+						"arabic": "وين",
+						"english": "where",
+						"transliteration": "wen"
+					},
+					{
+						"arabic": "ساكن؟",
+						"english": "do you live",
+						"transliteration": "sakin?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "ببيت صغير",
+				"arabicTashkeel": "بْبَيْت صْغير",
+				"english": "In a small house.",
+				"transliteration": "b-beit zghir",
+				"wordAlignments": [
+					{
+						"arabic": "ببيت",
+						"english": "in a house",
+						"transliteration": "b-beit"
+					},
+					{
+						"arabic": "صغير",
+						"english": "small",
+						"transliteration": "zghir"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"bedroom"
+			],
+			"targetWords": [
+				"bedroom"
+			],
+			"prompt": {
+				"arabic": "وين نايم؟",
+				"arabicTashkeel": "وين نايِم؟",
+				"english": "Where are you sleeping?",
+				"transliteration": "wen nayim?",
+				"wordAlignments": [
+					{
+						"arabic": "وين",
+						"english": "where",
+						"transliteration": "wen"
+					},
+					{
+						"arabic": "نايم؟",
+						"english": "sleeping",
+						"transliteration": "nayim?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بغرفة النوم",
+				"arabicTashkeel": "بِغُرْفِة النّوم",
+				"english": "In the bedroom.",
+				"transliteration": "bi-ghurfit in-nom",
+				"wordAlignments": [
+					{
+						"arabic": "بغرفة النوم",
+						"english": "in the bedroom",
+						"transliteration": "bi-ghurfit in-nom"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"living room"
+			],
+			"targetWords": [
+				"living room"
+			],
+			"prompt": {
+				"arabic": "وين التلفزيون؟",
+				"arabicTashkeel": "وين التِّلْفِزْيون؟",
+				"english": "Where's the TV?",
+				"transliteration": "wen it-tilifizyon?",
+				"wordAlignments": [
+					{
+						"arabic": "وين",
+						"english": "where",
+						"transliteration": "wen"
+					},
+					{
+						"arabic": "التلفزيون؟",
+						"english": "the TV",
+						"transliteration": "it-tilifizyon?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بغرفة القعدة",
+				"arabicTashkeel": "بِغُرْفِة الْقَعْدِة",
+				"english": "In the living room.",
+				"transliteration": "bi-ghurfit il-a'de",
+				"wordAlignments": [
+					{
+						"arabic": "بغرفة القعدة",
+						"english": "in the living room",
+						"transliteration": "bi-ghurfit il-a'de"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"kitchen"
+			],
+			"targetWords": [
+				"kitchen"
+			],
+			"prompt": {
+				"arabic": "وين ماما؟",
+				"arabicTashkeel": "وين ماما؟",
+				"english": "Where's Mum?",
+				"transliteration": "wen mama?",
+				"wordAlignments": [
+					{
+						"arabic": "وين",
+						"english": "where",
+						"transliteration": "wen"
+					},
+					{
+						"arabic": "ماما؟",
+						"english": "Mum",
+						"transliteration": "mama?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بالمطبخ",
+				"arabicTashkeel": "بِالْمَطْبَخ",
+				"english": "In the kitchen.",
+				"transliteration": "bil-matbakh",
+				"wordAlignments": [
+					{
+						"arabic": "بالمطبخ",
+						"english": "in the kitchen",
+						"transliteration": "bil-matbakh"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"bathroom"
+			],
+			"targetWords": [
+				"bathroom"
+			],
+			"prompt": {
+				"arabic": "وين بغسل إيدي؟",
+				"arabicTashkeel": "وين بَغْسِل إيدَيّ؟",
+				"english": "Where can I wash my hands?",
+				"transliteration": "wen baghsil idayy?",
+				"wordAlignments": [
+					{
+						"arabic": "وين",
+						"english": "where",
+						"transliteration": "wen"
+					},
+					{
+						"arabic": "بغسل",
+						"english": "I wash",
+						"transliteration": "baghsil"
+					},
+					{
+						"arabic": "إيدي؟",
+						"english": "my hands",
+						"transliteration": "idayy?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بالحمام",
+				"arabicTashkeel": "بِالْحَمّام",
+				"english": "In the bathroom.",
+				"transliteration": "bil-hammam",
+				"wordAlignments": [
+					{
+						"arabic": "بالحمام",
+						"english": "in the bathroom",
+						"transliteration": "bil-hammam"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"sofa",
+				"chair"
+			],
+			"targetWords": [
+				"sofa",
+				"chair"
+			],
+			"prompt": {
+				"arabic": "وين بقعد؟",
+				"arabicTashkeel": "وين بْقْعُد؟",
+				"english": "Where should I sit?",
+				"transliteration": "wen b'ud?",
+				"wordAlignments": [
+					{
+						"arabic": "وين",
+						"english": "where",
+						"transliteration": "wen"
+					},
+					{
+						"arabic": "بقعد؟",
+						"english": "should I sit",
+						"transliteration": "b'ud?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "عالكنباية أو عالكرسي",
+				"arabicTashkeel": "عالْكَنَبايِة أَوْ عالْكُرْسي",
+				"english": "On the sofa or the chair.",
+				"transliteration": "'al-kanabaye aw 'al-kursi",
+				"wordAlignments": [
+					{
+						"arabic": "عالكنباية",
+						"english": "on the sofa",
+						"transliteration": "'al-kanabaye"
+					},
+					{
+						"arabic": "أو",
+						"english": "or",
+						"transliteration": "aw"
+					},
+					{
+						"arabic": "عالكرسي",
+						"english": "on the chair",
+						"transliteration": "'al-kursi"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"wardrobe/cupboard"
+			],
+			"targetWords": [
+				"wardrobe/cupboard"
+			],
+			"prompt": {
+				"arabic": "وين تيابي؟",
+				"arabicTashkeel": "وين تْيابي؟",
+				"english": "Where are my clothes?",
+				"transliteration": "wen tyabi?",
+				"wordAlignments": [
+					{
+						"arabic": "وين",
+						"english": "where",
+						"transliteration": "wen"
+					},
+					{
+						"arabic": "تيابي؟",
+						"english": "my clothes",
+						"transliteration": "tyabi?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بالخزانة",
+				"arabicTashkeel": "بِالْخِزانِة",
+				"english": "In the wardrobe.",
+				"transliteration": "bil-khizane",
+				"wordAlignments": [
+					{
+						"arabic": "بالخزانة",
+						"english": "in the wardrobe",
+						"transliteration": "bil-khizane"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"window"
+			],
+			"targetWords": [
+				"window"
+			],
+			"prompt": {
+				"arabic": "شوب",
+				"arabicTashkeel": "شوب",
+				"english": "It's hot!",
+				"transliteration": "shob",
+				"wordAlignments": [
+					{
+						"arabic": "شوب",
+						"english": "it's hot",
+						"transliteration": "shob"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "افتح الشباك",
+				"arabicTashkeel": "اِفْتَح الشِّبّاك",
+				"english": "Open the window.",
+				"transliteration": "iftah ish-shibbak",
+				"wordAlignments": [
+					{
+						"arabic": "افتح",
+						"english": "open",
+						"transliteration": "iftah"
+					},
+					{
+						"arabic": "الشباك",
+						"english": "the window",
+						"transliteration": "ish-shibbak"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're viewing a flat to rent in Beirut. The landlord, Abu Samer, is showing you around.",
+		"studentRole": "someone looking for a flat",
+		"otherRole": "Abu Samer, a talkative landlord",
+		"goalEnglish": "Ask about the rooms and furniture in the flat.",
+		"missions": [
+			"Ask where a room is",
+			"Ask what furniture there is"
+		],
+		"targetWords": [
+			"room",
+			"bedroom",
+			"kitchen",
+			"bed",
+			"window"
+		]
+	}
+}
