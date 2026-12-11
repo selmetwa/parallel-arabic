@@ -1,0 +1,1050 @@
+{
+	"roles": {
+		"a": "Tarek (a banker friend)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Where to put money",
+			"targetWords": [
+				"stock exchange",
+				"shares (stocks)",
+				"bonds",
+				"gold"
+			],
+			"lines": [
+				{
+					"arabic": "إنت بتستثمر في البورصة؟",
+					"arabicTashkeel": "إِنْتَ بِتِسْتَثْمِر فِي الْبُورْصَة؟",
+					"english": "Do you invest on the stock exchange?",
+					"transliteration": "inta bitistasmir fi il-borsa?",
+					"wordAlignments": [
+						{
+							"arabic": "إنت",
+							"english": "you",
+							"transliteration": "inta"
+						},
+						{
+							"arabic": "بتستثمر",
+							"english": "invest",
+							"transliteration": "bitistasmir"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "البورصة؟",
+							"english": "the stock exchange",
+							"transliteration": "il-borsa?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"stock exchange"
+					]
+				},
+				{
+					"arabic": "شوية في الأسهم بس أغلب فلوسي في السندات",
+					"arabicTashkeel": "شُوَيَّة فِي الْأَسْهُم بَسّ أَغْلَب فُلُوسِي فِي السَّنَدَات",
+					"english": "A little in shares, but mostly in bonds.",
+					"transliteration": "shwayya fi il-ashum bass aghlab filoosi fi is-sanadaat",
+					"wordAlignments": [
+						{
+							"arabic": "شوية",
+							"english": "a little",
+							"transliteration": "shwayya"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "الأسهم",
+							"english": "shares",
+							"transliteration": "il-ashum"
+						},
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "أغلب",
+							"english": "most of",
+							"transliteration": "aghlab"
+						},
+						{
+							"arabic": "فلوسي",
+							"english": "my money",
+							"transliteration": "filoosi"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "السندات",
+							"english": "bonds",
+							"transliteration": "is-sanadaat"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"shares (stocks)",
+						"bonds"
+					]
+				},
+				{
+					"arabic": "أمي مش بتثق غير في الدهب",
+					"arabicTashkeel": "أُمِّي مِش بِتِثِق غِير فِي الدَّهَب",
+					"english": "My mother only trusts gold.",
+					"transliteration": "ommi mish bitisi' gheer fi id-dahab",
+					"wordAlignments": [
+						{
+							"arabic": "أمي",
+							"english": "my mother",
+							"transliteration": "ommi"
+						},
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "بتثق",
+							"english": "trusts",
+							"transliteration": "bitisi'"
+						},
+						{
+							"arabic": "غير",
+							"english": "except",
+							"transliteration": "gheer"
+						},
+						{
+							"arabic": "في",
+							"english": "in",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "الدهب",
+							"english": "gold",
+							"transliteration": "id-dahab"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"gold"
+					]
+				},
+				{
+					"arabic": "الدهب أمان والمصريين بيحبوه",
+					"arabicTashkeel": "الدَّهَب أَمَان وِالْمَصْرِيِّين بِيْحِبُّوه",
+					"english": "Gold is safe, and Egyptians love it.",
+					"transliteration": "id-dahab amaan wil-masriyyeen biyhibbu",
+					"wordAlignments": [
+						{
+							"arabic": "الدهب",
+							"english": "gold",
+							"transliteration": "id-dahab"
+						},
+						{
+							"arabic": "أمان",
+							"english": "safe",
+							"transliteration": "amaan"
+						},
+						{
+							"arabic": "والمصريين",
+							"english": "and Egyptians",
+							"transliteration": "wil-masriyyeen"
+						},
+						{
+							"arabic": "بيحبوه",
+							"english": "love it",
+							"transliteration": "biyhibbu"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"gold"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where does Tarek put most of his money?",
+				"options": [
+					"Shares",
+					"Bonds",
+					"Gold",
+					"Property"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Prices",
+			"targetWords": [
+				"exchange rate",
+				"inflation",
+				"economic recession",
+				"general budget"
+			],
+			"lines": [
+				{
+					"arabic": "الأسعار غليت كده ليه؟",
+					"arabicTashkeel": "الْأَسْعَار غِلْيِت كِدَه لِيه؟",
+					"english": "Why have prices gone up so much?",
+					"transliteration": "il-as'aar ghilyit kida leh?",
+					"wordAlignments": [
+						{
+							"arabic": "الأسعار",
+							"english": "prices",
+							"transliteration": "il-as'aar"
+						},
+						{
+							"arabic": "غليت",
+							"english": "went up",
+							"transliteration": "ghilyit"
+						},
+						{
+							"arabic": "كده",
+							"english": "like this",
+							"transliteration": "kida"
+						},
+						{
+							"arabic": "ليه؟",
+							"english": "why",
+							"transliteration": "leh?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": []
+				},
+				{
+					"arabic": "سعر الصرف اتغير والتضخم عالي",
+					"arabicTashkeel": "سِعْر الصَّرْف اِتْغَيَّر وِالتَّضَخُّم عَالِي",
+					"english": "The exchange rate changed, and inflation is high.",
+					"transliteration": "si'r is-sarf itghayyar wit-tadakhkhum 'aali",
+					"wordAlignments": [
+						{
+							"arabic": "سعر",
+							"english": "the rate of",
+							"transliteration": "si'r"
+						},
+						{
+							"arabic": "الصرف",
+							"english": "exchange",
+							"transliteration": "is-sarf"
+						},
+						{
+							"arabic": "اتغير",
+							"english": "changed",
+							"transliteration": "itghayyar"
+						},
+						{
+							"arabic": "والتضخم",
+							"english": "and inflation",
+							"transliteration": "wit-tadakhkhum"
+						},
+						{
+							"arabic": "عالي",
+							"english": "is high",
+							"transliteration": "'aali"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"exchange rate",
+						"inflation"
+					]
+				},
+				{
+					"arabic": "فيه ركود اقتصادي؟",
+					"arabicTashkeel": "فِيه رُكُود اِقْتِصَادِي؟",
+					"english": "Is there an economic recession?",
+					"transliteration": "fih rukood iqtisaadi?",
+					"wordAlignments": [
+						{
+							"arabic": "فيه",
+							"english": "is there",
+							"transliteration": "fih"
+						},
+						{
+							"arabic": "ركود",
+							"english": "a recession",
+							"transliteration": "rukood"
+						},
+						{
+							"arabic": "اقتصادي؟",
+							"english": "economic",
+							"transliteration": "iqtisaadi?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"economic recession"
+					]
+				},
+				{
+					"arabic": "شوية والموازنة العامة تحت ضغط",
+					"arabicTashkeel": "شُوَيَّة وِالْمُوَازْنَة الْعَامَّة تَحْت ضَغْط",
+					"english": "A small one. The general budget is under pressure.",
+					"transliteration": "shwayya wil-muwazna il-'aamma taht daght",
+					"wordAlignments": [
+						{
+							"arabic": "شوية",
+							"english": "a little",
+							"transliteration": "shwayya"
+						},
+						{
+							"arabic": "والموازنة",
+							"english": "and the budget",
+							"transliteration": "wil-muwazna"
+						},
+						{
+							"arabic": "العامة",
+							"english": "general",
+							"transliteration": "il-'aamma"
+						},
+						{
+							"arabic": "تحت",
+							"english": "under",
+							"transliteration": "taht"
+						},
+						{
+							"arabic": "ضغط",
+							"english": "pressure",
+							"transliteration": "daght"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"general budget"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Why have prices gone up?",
+				"options": [
+					"Bad weather",
+					"The exchange rate and inflation",
+					"Taxes",
+					"Holidays"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The big picture",
+			"targetWords": [
+				"public debt",
+				"investment",
+				"interest (on money)",
+				"monetary policy"
+			],
+			"lines": [
+				{
+					"arabic": "الدين العام هو المشكلة الكبيرة",
+					"arabicTashkeel": "الدِّين الْعَام هُوَّ الْمُشْكِلَة الْكْبِيرَة",
+					"english": "Public debt is the big problem.",
+					"transliteration": "id-deen il-'aam huwwa il-mushkila il-kbeera",
+					"wordAlignments": [
+						{
+							"arabic": "الدين",
+							"english": "the debt",
+							"transliteration": "id-deen"
+						},
+						{
+							"arabic": "العام",
+							"english": "public",
+							"transliteration": "il-'aam"
+						},
+						{
+							"arabic": "هو",
+							"english": "is",
+							"transliteration": "huwwa"
+						},
+						{
+							"arabic": "المشكلة",
+							"english": "the problem",
+							"transliteration": "il-mushkila"
+						},
+						{
+							"arabic": "الكبيرة",
+							"english": "big",
+							"transliteration": "il-kbeera"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"public debt"
+					]
+				},
+				{
+					"arabic": "يبقى محتاجين استثمار أكتر",
+					"arabicTashkeel": "يِبْقَى مِحْتَاجِين اِسْتِثْمَار أَكْتَر",
+					"english": "So we need more investment.",
+					"transliteration": "yib'a mihtageen istismaar aktar",
+					"wordAlignments": [
+						{
+							"arabic": "يبقى",
+							"english": "so",
+							"transliteration": "yib'a"
+						},
+						{
+							"arabic": "محتاجين",
+							"english": "we need",
+							"transliteration": "mihtageen"
+						},
+						{
+							"arabic": "استثمار",
+							"english": "investment",
+							"transliteration": "istismaar"
+						},
+						{
+							"arabic": "أكتر",
+							"english": "more",
+							"transliteration": "aktar"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"investment"
+					]
+				},
+				{
+					"arabic": "أيوه بس الفايدة عالية دلوقتي",
+					"arabicTashkeel": "أَيْوَه بَسّ الْفَايْدَة عَالْيَة دِلْوَقْتِي",
+					"english": "Yes, but interest rates are high now.",
+					"transliteration": "aywa bass il-fayda 'alya dilwa'ti",
+					"wordAlignments": [
+						{
+							"arabic": "أيوه",
+							"english": "yes",
+							"transliteration": "aywa"
+						},
+						{
+							"arabic": "بس",
+							"english": "but",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "الفايدة",
+							"english": "interest",
+							"transliteration": "il-fayda"
+						},
+						{
+							"arabic": "عالية",
+							"english": "high",
+							"transliteration": "'alya"
+						},
+						{
+							"arabic": "دلوقتي",
+							"english": "now",
+							"transliteration": "dilwa'ti"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"interest (on money)"
+					]
+				},
+				{
+					"arabic": "بسبب السياسة النقدية؟",
+					"arabicTashkeel": "بِسَبَب السِّيَاسَة النَّقْدِيَّة؟",
+					"english": "Because of monetary policy?",
+					"transliteration": "bisabab is-siyaasa in-naqdiyya?",
+					"wordAlignments": [
+						{
+							"arabic": "بسبب",
+							"english": "because of",
+							"transliteration": "bisabab"
+						},
+						{
+							"arabic": "السياسة",
+							"english": "policy",
+							"transliteration": "is-siyaasa"
+						},
+						{
+							"arabic": "النقدية؟",
+							"english": "monetary",
+							"transliteration": "in-naqdiyya?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"monetary policy"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does Tarek call the big problem?",
+				"options": [
+					"Gold",
+					"Public debt",
+					"Tourism",
+					"Exports"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Growth",
+			"targetWords": [
+				"private sector",
+				"Gross Domestic Product (GDP)"
+			],
+			"lines": [
+				{
+					"arabic": "القطاع الخاص لازم يكبر",
+					"arabicTashkeel": "الْقِطَاع الْخَاصّ لَازِم يِكْبَر",
+					"english": "The private sector has to grow.",
+					"transliteration": "il-qitaa' il-khaass laazim yikbar",
+					"wordAlignments": [
+						{
+							"arabic": "القطاع",
+							"english": "the sector",
+							"transliteration": "il-qitaa'"
+						},
+						{
+							"arabic": "الخاص",
+							"english": "private",
+							"transliteration": "il-khaass"
+						},
+						{
+							"arabic": "لازم",
+							"english": "must",
+							"transliteration": "laazim"
+						},
+						{
+							"arabic": "يكبر",
+							"english": "grow",
+							"transliteration": "yikbar"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"private sector"
+					]
+				},
+				{
+					"arabic": "عشان الناتج المحلي الإجمالي يزيد؟",
+					"arabicTashkeel": "عَشَان النَّاتِج الْمَحَلِّي الْإِجْمَالِي يِزِيد؟",
+					"english": "To raise GDP?",
+					"transliteration": "'ashaan in-naatig il-mahalli il-igmaali yizeed?",
+					"wordAlignments": [
+						{
+							"arabic": "عشان",
+							"english": "so that",
+							"transliteration": "'ashaan"
+						},
+						{
+							"arabic": "الناتج",
+							"english": "the product",
+							"transliteration": "in-naatig"
+						},
+						{
+							"arabic": "المحلي",
+							"english": "domestic",
+							"transliteration": "il-mahalli"
+						},
+						{
+							"arabic": "الإجمالي",
+							"english": "gross",
+							"transliteration": "il-igmaali"
+						},
+						{
+							"arabic": "يزيد؟",
+							"english": "increases",
+							"transliteration": "yizeed?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"Gross Domestic Product (GDP)"
+					]
+				},
+				{
+					"arabic": "بالظبط زيادة الناتج المحلي الإجمالي معناها شغل",
+					"arabicTashkeel": "بِالظَّبْط زِيَادِة النَّاتِج الْمَحَلِّي الْإِجْمَالِي مَعْنَاهَا شُغْل",
+					"english": "Exactly. Growth in GDP means jobs.",
+					"transliteration": "biz-zabt ziyaadit in-naatig il-mahalli il-igmaali ma'naaha shughl",
+					"wordAlignments": [
+						{
+							"arabic": "بالظبط",
+							"english": "exactly",
+							"transliteration": "biz-zabt"
+						},
+						{
+							"arabic": "زيادة",
+							"english": "an increase in",
+							"transliteration": "ziyaadit"
+						},
+						{
+							"arabic": "الناتج",
+							"english": "the product",
+							"transliteration": "in-naatig"
+						},
+						{
+							"arabic": "المحلي",
+							"english": "domestic",
+							"transliteration": "il-mahalli"
+						},
+						{
+							"arabic": "الإجمالي",
+							"english": "gross",
+							"transliteration": "il-igmaali"
+						},
+						{
+							"arabic": "معناها",
+							"english": "means",
+							"transliteration": "ma'naaha"
+						},
+						{
+							"arabic": "شغل",
+							"english": "jobs",
+							"transliteration": "shughl"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"Gross Domestic Product (GDP)"
+					]
+				}
+			]
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"stock exchange"
+			],
+			"targetWords": [
+				"stock exchange"
+			],
+			"prompt": {
+				"arabic": "بتستثمر فين؟",
+				"arabicTashkeel": "بِتِسْتَثْمِر فِين؟",
+				"english": "Where do you invest?",
+				"transliteration": "bitistasmir feen?",
+				"wordAlignments": [
+					{
+						"arabic": "بتستثمر",
+						"english": "you invest",
+						"transliteration": "bitistasmir"
+					},
+					{
+						"arabic": "فين؟",
+						"english": "where",
+						"transliteration": "feen?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "في البورصة",
+				"arabicTashkeel": "فِي الْبُورْصَة",
+				"english": "On the stock exchange.",
+				"transliteration": "fi il-borsa",
+				"wordAlignments": [
+					{
+						"arabic": "في",
+						"english": "in",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "البورصة",
+						"english": "the stock exchange",
+						"transliteration": "il-borsa"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"shares (stocks)"
+			],
+			"targetWords": [
+				"shares (stocks)"
+			],
+			"prompt": {
+				"arabic": "اشتريت إيه؟",
+				"arabicTashkeel": "اِشْتَرِيت إِيه؟",
+				"english": "What did you buy?",
+				"transliteration": "ishtareet eh?",
+				"wordAlignments": [
+					{
+						"arabic": "اشتريت",
+						"english": "you bought",
+						"transliteration": "ishtareet"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أسهم في بنك",
+				"arabicTashkeel": "أَسْهُم فِي بَنْك",
+				"english": "Shares in a bank.",
+				"transliteration": "ashum fi bank",
+				"wordAlignments": [
+					{
+						"arabic": "أسهم",
+						"english": "shares",
+						"transliteration": "ashum"
+					},
+					{
+						"arabic": "في",
+						"english": "in",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "بنك",
+						"english": "a bank",
+						"transliteration": "bank"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"gold"
+			],
+			"targetWords": [
+				"gold"
+			],
+			"prompt": {
+				"arabic": "إيه أأمن حاجة؟",
+				"arabicTashkeel": "إِيه أَأْمَن حَاجَة؟",
+				"english": "What's the safest thing?",
+				"transliteration": "eh a'man haaga?",
+				"wordAlignments": [
+					{
+						"arabic": "إيه",
+						"english": "what",
+						"transliteration": "eh"
+					},
+					{
+						"arabic": "أأمن",
+						"english": "the safest",
+						"transliteration": "a'man"
+					},
+					{
+						"arabic": "حاجة؟",
+						"english": "thing",
+						"transliteration": "haaga?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "الدهب",
+				"arabicTashkeel": "الدَّهَب",
+				"english": "Gold.",
+				"transliteration": "id-dahab",
+				"wordAlignments": [
+					{
+						"arabic": "الدهب",
+						"english": "gold",
+						"transliteration": "id-dahab"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"exchange rate"
+			],
+			"targetWords": [
+				"exchange rate"
+			],
+			"prompt": {
+				"arabic": "الدولار بكام؟",
+				"arabicTashkeel": "الدُّولَار بِكَام؟",
+				"english": "How much is the dollar?",
+				"transliteration": "id-dolaar bikaam?",
+				"wordAlignments": [
+					{
+						"arabic": "الدولار",
+						"english": "the dollar",
+						"transliteration": "id-dolaar"
+					},
+					{
+						"arabic": "بكام؟",
+						"english": "how much",
+						"transliteration": "bikaam?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "سعر الصرف بيتغير كل يوم",
+				"arabicTashkeel": "سِعْر الصَّرْف بِيِتْغَيَّر كُلّ يُوم",
+				"english": "The exchange rate changes every day.",
+				"transliteration": "si'r is-sarf biyitghayyar kull yoom",
+				"wordAlignments": [
+					{
+						"arabic": "سعر",
+						"english": "the rate of",
+						"transliteration": "si'r"
+					},
+					{
+						"arabic": "الصرف",
+						"english": "exchange",
+						"transliteration": "is-sarf"
+					},
+					{
+						"arabic": "بيتغير",
+						"english": "changes",
+						"transliteration": "biyitghayyar"
+					},
+					{
+						"arabic": "كل",
+						"english": "every",
+						"transliteration": "kull"
+					},
+					{
+						"arabic": "يوم",
+						"english": "day",
+						"transliteration": "yoom"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"inflation"
+			],
+			"targetWords": [
+				"inflation"
+			],
+			"prompt": {
+				"arabic": "الأسعار عالية ليه؟",
+				"arabicTashkeel": "الْأَسْعَار عَالْيَة لِيه؟",
+				"english": "Why are prices high?",
+				"transliteration": "il-as'aar 'alya leh?",
+				"wordAlignments": [
+					{
+						"arabic": "الأسعار",
+						"english": "prices",
+						"transliteration": "il-as'aar"
+					},
+					{
+						"arabic": "عالية",
+						"english": "high",
+						"transliteration": "'alya"
+					},
+					{
+						"arabic": "ليه؟",
+						"english": "why",
+						"transliteration": "leh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "بسبب التضخم",
+				"arabicTashkeel": "بِسَبَب التَّضَخُّم",
+				"english": "Because of inflation.",
+				"transliteration": "bisabab it-tadakhkhum",
+				"wordAlignments": [
+					{
+						"arabic": "بسبب",
+						"english": "because of",
+						"transliteration": "bisabab"
+					},
+					{
+						"arabic": "التضخم",
+						"english": "inflation",
+						"transliteration": "it-tadakhkhum"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"investment"
+			],
+			"targetWords": [
+				"investment"
+			],
+			"prompt": {
+				"arabic": "البلد محتاجة إيه؟",
+				"arabicTashkeel": "الْبَلَد مِحْتَاجَة إِيه؟",
+				"english": "What does the country need?",
+				"transliteration": "il-balad mihtaaga eh?",
+				"wordAlignments": [
+					{
+						"arabic": "البلد",
+						"english": "the country",
+						"transliteration": "il-balad"
+					},
+					{
+						"arabic": "محتاجة",
+						"english": "needs",
+						"transliteration": "mihtaaga"
+					},
+					{
+						"arabic": "إيه؟",
+						"english": "what",
+						"transliteration": "eh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "استثمار أكتر",
+				"arabicTashkeel": "اِسْتِثْمَار أَكْتَر",
+				"english": "More investment.",
+				"transliteration": "istismaar aktar",
+				"wordAlignments": [
+					{
+						"arabic": "استثمار",
+						"english": "investment",
+						"transliteration": "istismaar"
+					},
+					{
+						"arabic": "أكتر",
+						"english": "more",
+						"transliteration": "aktar"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"interest (on money)"
+			],
+			"targetWords": [
+				"interest (on money)"
+			],
+			"prompt": {
+				"arabic": "أحوش في البنك؟",
+				"arabicTashkeel": "أَحَوِّش فِي الْبَنْك؟",
+				"english": "Should I save in the bank?",
+				"transliteration": "ahawwish fi il-bank?",
+				"wordAlignments": [
+					{
+						"arabic": "أحوش",
+						"english": "I save",
+						"transliteration": "ahawwish"
+					},
+					{
+						"arabic": "في",
+						"english": "in",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "البنك؟",
+						"english": "the bank",
+						"transliteration": "il-bank?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "أيوه الفايدة كويسة",
+				"arabicTashkeel": "أَيْوَه الْفَايْدَة كُوَيِّسَة",
+				"english": "Yes, the interest is good.",
+				"transliteration": "aywa il-fayda kuwayyisa",
+				"wordAlignments": [
+					{
+						"arabic": "أيوه",
+						"english": "yes",
+						"transliteration": "aywa"
+					},
+					{
+						"arabic": "الفايدة",
+						"english": "the interest",
+						"transliteration": "il-fayda"
+					},
+					{
+						"arabic": "كويسة",
+						"english": "good",
+						"transliteration": "kuwayyisa"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"private sector"
+			],
+			"targetWords": [
+				"private sector"
+			],
+			"prompt": {
+				"arabic": "مين بيعمل فرص شغل؟",
+				"arabicTashkeel": "مِين بِيْعْمِل فُرَص شُغْل؟",
+				"english": "Who creates jobs?",
+				"transliteration": "meen biy'mil furas shughl?",
+				"wordAlignments": [
+					{
+						"arabic": "مين",
+						"english": "who",
+						"transliteration": "meen"
+					},
+					{
+						"arabic": "بيعمل",
+						"english": "makes",
+						"transliteration": "biy'mil"
+					},
+					{
+						"arabic": "فرص",
+						"english": "opportunities",
+						"transliteration": "furas"
+					},
+					{
+						"arabic": "شغل؟",
+						"english": "of work",
+						"transliteration": "shughl?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "القطاع الخاص",
+				"arabicTashkeel": "الْقِطَاع الْخَاصّ",
+				"english": "The private sector.",
+				"transliteration": "il-qitaa' il-khaass",
+				"wordAlignments": [
+					{
+						"arabic": "القطاع",
+						"english": "the sector",
+						"transliteration": "il-qitaa'"
+					},
+					{
+						"arabic": "الخاص",
+						"english": "private",
+						"transliteration": "il-khaass"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You've saved some money and aren't sure what to do with it. You ask your friend Tarek, who works at a bank in Garden City, for advice.",
+		"studentRole": "someone with savings to protect",
+		"otherRole": "Tarek, a friendly banker",
+		"goalEnglish": "Understand your options and decide what to do with your savings.",
+		"missions": [
+			"Ask where to put your money (gold, shares, the bank...)",
+			"Ask why prices or the exchange rate have changed"
+		],
+		"targetWords": [
+			"gold",
+			"inflation",
+			"exchange rate",
+			"investment",
+			"interest (on money)"
+		]
+	}
+}
