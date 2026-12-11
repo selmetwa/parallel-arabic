@@ -1,0 +1,1177 @@
+{
+	"roles": {
+		"a": "Carla (a film-loving friend)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Film or series?",
+			"targetWords": [
+				"film / movie",
+				"TV series",
+				"cinema",
+				"actor"
+			],
+			"lines": [
+				{
+					"arabic": "منشوف فيلم الليلة؟",
+					"arabicTashkeel": "مْنْشوف فيلْم اللَّيْلِة؟",
+					"english": "Shall we watch a film tonight?",
+					"transliteration": "mnshuf film il-leile?",
+					"wordAlignments": [
+						{
+							"arabic": "منشوف",
+							"english": "shall we watch",
+							"transliteration": "mnshuf"
+						},
+						{
+							"arabic": "فيلم",
+							"english": "a film",
+							"transliteration": "film"
+						},
+						{
+							"arabic": "الليلة؟",
+							"english": "tonight",
+							"transliteration": "il-leile?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"film / movie"
+					]
+				},
+				{
+					"arabic": "فيلم ولا مسلسل؟ بفضل مسلسل",
+					"arabicTashkeel": "فيلْم وَلّا مُسَلْسَل؟ بْفَضِّل مُسَلْسَل",
+					"english": "A film, or a TV series? I prefer a series.",
+					"transliteration": "film walla musalsal? bfaddil musalsal",
+					"wordAlignments": [
+						{
+							"arabic": "فيلم",
+							"english": "a film",
+							"transliteration": "film"
+						},
+						{
+							"arabic": "ولا",
+							"english": "or",
+							"transliteration": "walla"
+						},
+						{
+							"arabic": "مسلسل؟",
+							"english": "a series",
+							"transliteration": "musalsal?"
+						},
+						{
+							"arabic": "بفضل",
+							"english": "I prefer",
+							"transliteration": "bfaddil"
+						},
+						{
+							"arabic": "مسلسل",
+							"english": "a series",
+							"transliteration": "musalsal"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"film / movie",
+						"TV series"
+					]
+				},
+				{
+					"arabic": "لأ خلينا نروح عالسينما في فيلم لبناني جديد",
+					"arabicTashkeel": "لأ خَلّينا نْروح عالسّينَما في فيلْم لُبْناني جْديد",
+					"english": "No, let's go to the cinema! There's a new Lebanese film.",
+					"transliteration": "la' khallina nruh 'as-sinama fi film lubnani jdid",
+					"wordAlignments": [
+						{
+							"arabic": "لأ",
+							"english": "no",
+							"transliteration": "la'"
+						},
+						{
+							"arabic": "خلينا",
+							"english": "let's",
+							"transliteration": "khallina"
+						},
+						{
+							"arabic": "نروح",
+							"english": "go",
+							"transliteration": "nruh"
+						},
+						{
+							"arabic": "عالسينما",
+							"english": "to the cinema",
+							"transliteration": "'as-sinama"
+						},
+						{
+							"arabic": "في",
+							"english": "there's",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "فيلم",
+							"english": "a film",
+							"transliteration": "film"
+						},
+						{
+							"arabic": "لبناني",
+							"english": "Lebanese",
+							"transliteration": "lubnani"
+						},
+						{
+							"arabic": "جديد",
+							"english": "new",
+							"transliteration": "jdid"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"cinema",
+						"film / movie"
+					]
+				},
+				{
+					"arabic": "مين الممثل؟",
+					"arabicTashkeel": "مين الْمُمَثِّل؟",
+					"english": "Who's the actor?",
+					"transliteration": "min il-mumassil?",
+					"wordAlignments": [
+						{
+							"arabic": "مين",
+							"english": "who's",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "الممثل؟",
+							"english": "the actor",
+							"transliteration": "il-mumassil?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"actor"
+					]
+				},
+				{
+					"arabic": "ممثل مشهور من بيروت",
+					"arabicTashkeel": "مُمَثِّل مَشْهور مِن بَيْروت",
+					"english": "A famous actor from Beirut.",
+					"transliteration": "mumassil mash-hur min beirut",
+					"wordAlignments": [
+						{
+							"arabic": "ممثل",
+							"english": "an actor",
+							"transliteration": "mumassil"
+						},
+						{
+							"arabic": "مشهور",
+							"english": "famous",
+							"transliteration": "mash-hur"
+						},
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "بيروت",
+							"english": "Beirut",
+							"transliteration": "beirut"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"actor"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where does Carla want to watch the film?",
+				"options": [
+					"At home",
+					"At the cinema",
+					"On her phone",
+					"At a friend's"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The film",
+			"targetWords": [
+				"actress",
+				"director",
+				"story",
+				"episode"
+			],
+			"lines": [
+				{
+					"arabic": "والممثلة؟",
+					"arabicTashkeel": "وِالْمُمَثِّلِة؟",
+					"english": "And the actress?",
+					"transliteration": "wil-mumassile?",
+					"wordAlignments": [
+						{
+							"arabic": "والممثلة؟",
+							"english": "and the actress",
+							"transliteration": "wil-mumassile?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"actress"
+					]
+				},
+				{
+					"arabic": "نادين لبكي هي الممثلة والمخرج",
+					"arabicTashkeel": "نادين لَبَكي هِيِّ الْمُمَثِّلِة وِالْمُخْرِج",
+					"english": "Nadine Labaki is the actress and the director!",
+					"transliteration": "nadin labaki hiyye il-mumassile wil-mukhrij",
+					"wordAlignments": [
+						{
+							"arabic": "نادين لبكي",
+							"english": "Nadine Labaki",
+							"transliteration": "nadin labaki"
+						},
+						{
+							"arabic": "هي",
+							"english": "is",
+							"transliteration": "hiyye"
+						},
+						{
+							"arabic": "الممثلة",
+							"english": "the actress",
+							"transliteration": "il-mumassile"
+						},
+						{
+							"arabic": "والمخرج",
+							"english": "and the director",
+							"transliteration": "wil-mukhrij"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"actress",
+						"director"
+					]
+				},
+				{
+					"arabic": "واو ممثلة ومخرج شو القصة؟",
+					"arabicTashkeel": "واو مُمَثِّلِة وْمُخْرِج شو الْقِصّة؟",
+					"english": "Wow, actress and director! What's the story?",
+					"transliteration": "wow mumassile w-mukhrij shu il-'issa?",
+					"wordAlignments": [
+						{
+							"arabic": "واو",
+							"english": "wow",
+							"transliteration": "wow"
+						},
+						{
+							"arabic": "ممثلة",
+							"english": "actress",
+							"transliteration": "mumassile"
+						},
+						{
+							"arabic": "ومخرج",
+							"english": "and director",
+							"transliteration": "w-mukhrij"
+						},
+						{
+							"arabic": "شو",
+							"english": "what's",
+							"transliteration": "shu"
+						},
+						{
+							"arabic": "القصة؟",
+							"english": "the story",
+							"transliteration": "il-'issa?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"actress",
+						"director",
+						"story"
+					]
+				},
+				{
+					"arabic": "قصة عن عيلة ببيروت",
+					"arabicTashkeel": "قِصّة عَن عَيْلِة بِبَيْروت",
+					"english": "A story about a family in Beirut.",
+					"transliteration": "'issa 'an 'eile bi-beirut",
+					"wordAlignments": [
+						{
+							"arabic": "قصة",
+							"english": "a story",
+							"transliteration": "'issa"
+						},
+						{
+							"arabic": "عن",
+							"english": "about",
+							"transliteration": "'an"
+						},
+						{
+							"arabic": "عيلة",
+							"english": "a family",
+							"transliteration": "'eile"
+						},
+						{
+							"arabic": "ببيروت",
+							"english": "in Beirut",
+							"transliteration": "bi-beirut"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"story"
+					]
+				},
+				{
+					"arabic": "هو فيلم ولا مسلسل بحلقات؟",
+					"arabicTashkeel": "هُوِّ فيلْم وَلّا مُسَلْسَل بِحَلْقات؟",
+					"english": "Is it a film or a series in episodes?",
+					"transliteration": "huwwe film walla musalsal bi-hal'at?",
+					"wordAlignments": [
+						{
+							"arabic": "هو",
+							"english": "is it",
+							"transliteration": "huwwe"
+						},
+						{
+							"arabic": "فيلم",
+							"english": "a film",
+							"transliteration": "film"
+						},
+						{
+							"arabic": "ولا",
+							"english": "or",
+							"transliteration": "walla"
+						},
+						{
+							"arabic": "مسلسل",
+							"english": "a series",
+							"transliteration": "musalsal"
+						},
+						{
+							"arabic": "بحلقات؟",
+							"english": "in episodes",
+							"transliteration": "bi-hal'at?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"episode"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Who is the director?",
+				"options": [
+					"A famous actor",
+					"Nadine Labaki",
+					"Carla",
+					"Nobody knows"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Opinions",
+			"targetWords": [
+				"I watch",
+				"I liked it",
+				"I didn't like it",
+				"enjoyable / entertaining"
+			],
+			"lines": [
+				{
+					"arabic": "شو بتشوف عادة؟",
+					"arabicTashkeel": "شو بْتْشوف عادَةً؟",
+					"english": "What do you watch usually?",
+					"transliteration": "shu btshuf 'adatan?",
+					"wordAlignments": [
+						{
+							"arabic": "شو",
+							"english": "what",
+							"transliteration": "shu"
+						},
+						{
+							"arabic": "بتشوف",
+							"english": "do you watch",
+							"transliteration": "btshuf"
+						},
+						{
+							"arabic": "عادة؟",
+							"english": "usually",
+							"transliteration": "'adatan?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I watch"
+					]
+				},
+				{
+					"arabic": "بشوف مسلسلات سورية الجمعة الماضية شفت واحد عجبني كتير",
+					"arabicTashkeel": "بْشوف مُسَلْسَلات سورِيِّة الْجِمْعَة الْماضْيِة شِفِت واحَد عَجَبْني كْتير",
+					"english": "I watch Syrian series. Last week I watched one; I liked it a lot.",
+					"transliteration": "bshuf musalsalat suriyye ij-jim'a il-madye shifit wahad 'ajabni ktir",
+					"wordAlignments": [
+						{
+							"arabic": "بشوف",
+							"english": "I watch",
+							"transliteration": "bshuf"
+						},
+						{
+							"arabic": "مسلسلات",
+							"english": "series",
+							"transliteration": "musalsalat"
+						},
+						{
+							"arabic": "سورية",
+							"english": "Syrian",
+							"transliteration": "suriyye"
+						},
+						{
+							"arabic": "الجمعة",
+							"english": "week",
+							"transliteration": "ij-jim'a"
+						},
+						{
+							"arabic": "الماضية",
+							"english": "last",
+							"transliteration": "il-madye"
+						},
+						{
+							"arabic": "شفت",
+							"english": "I watched",
+							"transliteration": "shifit"
+						},
+						{
+							"arabic": "واحد",
+							"english": "one",
+							"transliteration": "wahad"
+						},
+						{
+							"arabic": "عجبني",
+							"english": "I liked it",
+							"transliteration": "'ajabni"
+						},
+						{
+							"arabic": "كتير",
+							"english": "a lot",
+							"transliteration": "ktir"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"I watch",
+						"I liked it"
+					]
+				},
+				{
+					"arabic": "شفت آخر فيلم لهالمخرج ما عجبني",
+					"arabicTashkeel": "شِفِت آخِر فيلْم لَهالْمُخْرِج ما عَجَبْني",
+					"english": "I watched the last film by that director; I didn't like it.",
+					"transliteration": "shifit akhir film la-hal-mukhrij ma 'ajabni",
+					"wordAlignments": [
+						{
+							"arabic": "شفت",
+							"english": "I watched",
+							"transliteration": "shifit"
+						},
+						{
+							"arabic": "آخر",
+							"english": "the last",
+							"transliteration": "akhir"
+						},
+						{
+							"arabic": "فيلم",
+							"english": "film",
+							"transliteration": "film"
+						},
+						{
+							"arabic": "لهالمخرج",
+							"english": "by that director",
+							"transliteration": "la-hal-mukhrij"
+						},
+						{
+							"arabic": "ما",
+							"english": "didn't",
+							"transliteration": "ma"
+						},
+						{
+							"arabic": "عجبني",
+							"english": "I like it",
+							"transliteration": "'ajabni"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"I didn't like it"
+					]
+				},
+				{
+					"arabic": "عنجد؟ كان ممتع إلي",
+					"arabicTashkeel": "عَنْجَدّ؟ كان مُمْتِع إِلي",
+					"english": "Really? It was enjoyable for me!",
+					"transliteration": "'anjadd? kan mumti' ili",
+					"wordAlignments": [
+						{
+							"arabic": "عنجد؟",
+							"english": "really",
+							"transliteration": "'anjadd?"
+						},
+						{
+							"arabic": "كان",
+							"english": "it was",
+							"transliteration": "kan"
+						},
+						{
+							"arabic": "ممتع",
+							"english": "enjoyable",
+							"transliteration": "mumti'"
+						},
+						{
+							"arabic": "إلي",
+							"english": "for me",
+							"transliteration": "ili"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"enjoyable / entertaining"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does the learner usually watch?",
+				"options": [
+					"Turkish series",
+					"American films",
+					"Syrian series",
+					"Cartoons"
+				],
+				"correctIndex": 2
+			}
+		},
+		{
+			"title": "Choosing",
+			"targetWords": [
+				"boring",
+				"drama",
+				"comedy"
+			],
+			"lines": [
+				{
+					"arabic": "إلي كان ممل دراما كتير",
+					"arabicTashkeel": "إِلي كان مُمِلّ دْراما كْتير",
+					"english": "For me it was boring. Too much drama!",
+					"transliteration": "ili kan mumill drama ktir",
+					"wordAlignments": [
+						{
+							"arabic": "إلي",
+							"english": "for me",
+							"transliteration": "ili"
+						},
+						{
+							"arabic": "كان",
+							"english": "it was",
+							"transliteration": "kan"
+						},
+						{
+							"arabic": "ممل",
+							"english": "boring",
+							"transliteration": "mumill"
+						},
+						{
+							"arabic": "دراما",
+							"english": "drama",
+							"transliteration": "drama"
+						},
+						{
+							"arabic": "كتير",
+							"english": "too much",
+							"transliteration": "ktir"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"boring",
+						"drama"
+					]
+				},
+				{
+					"arabic": "يعني الليلة كوميديا؟",
+					"arabicTashkeel": "يَعْني اللَّيْلِة كوميدْيا؟",
+					"english": "So tonight, a comedy?",
+					"transliteration": "ya'ni il-leile komedya?",
+					"wordAlignments": [
+						{
+							"arabic": "يعني",
+							"english": "so",
+							"transliteration": "ya'ni"
+						},
+						{
+							"arabic": "الليلة",
+							"english": "tonight",
+							"transliteration": "il-leile"
+						},
+						{
+							"arabic": "كوميديا؟",
+							"english": "a comedy",
+							"transliteration": "komedya?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"comedy"
+					]
+				},
+				{
+					"arabic": "إي كوميديا ما في دراما الليلة",
+					"arabicTashkeel": "إي كوميدْيا ما في دْراما اللَّيْلِة",
+					"english": "Yes, comedy! No drama tonight.",
+					"transliteration": "ee komedya ma fi drama il-leile",
+					"wordAlignments": [
+						{
+							"arabic": "إي",
+							"english": "yes",
+							"transliteration": "ee"
+						},
+						{
+							"arabic": "كوميديا",
+							"english": "comedy",
+							"transliteration": "komedya"
+						},
+						{
+							"arabic": "ما",
+							"english": "no",
+							"transliteration": "ma"
+						},
+						{
+							"arabic": "في",
+							"english": "there's",
+							"transliteration": "fi"
+						},
+						{
+							"arabic": "دراما",
+							"english": "drama",
+							"transliteration": "drama"
+						},
+						{
+							"arabic": "الليلة",
+							"english": "tonight",
+							"transliteration": "il-leile"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"comedy",
+						"drama"
+					]
+				},
+				{
+					"arabic": "الكوميديا عمرا ما بتكون مملة",
+					"arabicTashkeel": "الْكوميدْيا عُمْرا ما بِتْكون مُمِلِّة",
+					"english": "A comedy is never boring!",
+					"transliteration": "il-komedya 'umra ma bitkun mumille",
+					"wordAlignments": [
+						{
+							"arabic": "الكوميديا",
+							"english": "comedy",
+							"transliteration": "il-komedya"
+						},
+						{
+							"arabic": "عمرا",
+							"english": "never",
+							"transliteration": "'umra"
+						},
+						{
+							"arabic": "ما",
+							"english": "not",
+							"transliteration": "ma"
+						},
+						{
+							"arabic": "بتكون",
+							"english": "is",
+							"transliteration": "bitkun"
+						},
+						{
+							"arabic": "مملة",
+							"english": "boring",
+							"transliteration": "mumille"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"comedy",
+						"boring"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What do they choose for tonight?",
+				"options": [
+					"A drama",
+					"A horror film",
+					"A comedy",
+					"A series"
+				],
+				"correctIndex": 2
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"film / movie"
+			],
+			"targetWords": [
+				"film / movie"
+			],
+			"prompt": {
+				"arabic": "شو عملت مبارح؟",
+				"arabicTashkeel": "شو عْمِلْت مْبارِح؟",
+				"english": "What did you do yesterday?",
+				"transliteration": "shu 'milt mbarih?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "عملت",
+						"english": "did you do",
+						"transliteration": "'milt"
+					},
+					{
+						"arabic": "مبارح؟",
+						"english": "yesterday",
+						"transliteration": "mbarih?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "شفت فيلم",
+				"arabicTashkeel": "شِفِت فيلْم",
+				"english": "I watched a film.",
+				"transliteration": "shifit film",
+				"wordAlignments": [
+					{
+						"arabic": "شفت",
+						"english": "I watched",
+						"transliteration": "shifit"
+					},
+					{
+						"arabic": "فيلم",
+						"english": "a film",
+						"transliteration": "film"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"TV series"
+			],
+			"targetWords": [
+				"TV series"
+			],
+			"prompt": {
+				"arabic": "شو عم تشوف هالأيام؟",
+				"arabicTashkeel": "شو عَمْ تْشوف هالأَيّام؟",
+				"english": "What are you watching these days?",
+				"transliteration": "shu 'am tshuf hal-ayyam?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "عم",
+						"english": "are",
+						"transliteration": "'am"
+					},
+					{
+						"arabic": "تشوف",
+						"english": "you watching",
+						"transliteration": "tshuf"
+					},
+					{
+						"arabic": "هالأيام؟",
+						"english": "these days",
+						"transliteration": "hal-ayyam?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "مسلسل تركي",
+				"arabicTashkeel": "مُسَلْسَل تُرْكي",
+				"english": "A Turkish series.",
+				"transliteration": "musalsal turki",
+				"wordAlignments": [
+					{
+						"arabic": "مسلسل",
+						"english": "a series",
+						"transliteration": "musalsal"
+					},
+					{
+						"arabic": "تركي",
+						"english": "Turkish",
+						"transliteration": "turki"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"cinema"
+			],
+			"targetWords": [
+				"cinema"
+			],
+			"prompt": {
+				"arabic": "لوين رايح الليلة؟",
+				"arabicTashkeel": "لَوين رايِح اللَّيْلِة؟",
+				"english": "Where are you going tonight?",
+				"transliteration": "la-wen rayih il-leile?",
+				"wordAlignments": [
+					{
+						"arabic": "لوين",
+						"english": "where",
+						"transliteration": "la-wen"
+					},
+					{
+						"arabic": "رايح",
+						"english": "are you going",
+						"transliteration": "rayih"
+					},
+					{
+						"arabic": "الليلة؟",
+						"english": "tonight",
+						"transliteration": "il-leile?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "عالسينما",
+				"arabicTashkeel": "عالسّينَما",
+				"english": "To the cinema.",
+				"transliteration": "'as-sinama",
+				"wordAlignments": [
+					{
+						"arabic": "عالسينما",
+						"english": "to the cinema",
+						"transliteration": "'as-sinama"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"director"
+			],
+			"targetWords": [
+				"director"
+			],
+			"prompt": {
+				"arabic": "مين عمل هالفيلم؟",
+				"arabicTashkeel": "مين عِمِل هالْفيلْم؟",
+				"english": "Who made this film?",
+				"transliteration": "min 'imil hal-film?",
+				"wordAlignments": [
+					{
+						"arabic": "مين",
+						"english": "who",
+						"transliteration": "min"
+					},
+					{
+						"arabic": "عمل",
+						"english": "made",
+						"transliteration": "'imil"
+					},
+					{
+						"arabic": "هالفيلم؟",
+						"english": "this film",
+						"transliteration": "hal-film?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "مخرج شب",
+				"arabicTashkeel": "مُخْرِج شَبّ",
+				"english": "A young director.",
+				"transliteration": "mukhrij shabb",
+				"wordAlignments": [
+					{
+						"arabic": "مخرج",
+						"english": "a director",
+						"transliteration": "mukhrij"
+					},
+					{
+						"arabic": "شب",
+						"english": "young",
+						"transliteration": "shabb"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"story"
+			],
+			"targetWords": [
+				"story"
+			],
+			"prompt": {
+				"arabic": "عن شو الفيلم؟",
+				"arabicTashkeel": "عَن شو الْفيلْم؟",
+				"english": "What's the film about?",
+				"transliteration": "'an shu il-film?",
+				"wordAlignments": [
+					{
+						"arabic": "عن",
+						"english": "about",
+						"transliteration": "'an"
+					},
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "الفيلم؟",
+						"english": "the film",
+						"transliteration": "il-film?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "قصة حب",
+				"arabicTashkeel": "قِصّة حُبّ",
+				"english": "A love story.",
+				"transliteration": "'issa hubb",
+				"wordAlignments": [
+					{
+						"arabic": "قصة",
+						"english": "a story",
+						"transliteration": "'issa"
+					},
+					{
+						"arabic": "حب",
+						"english": "of love",
+						"transliteration": "hubb"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I liked it",
+				"enjoyable / entertaining"
+			],
+			"targetWords": [
+				"I liked it",
+				"enjoyable / entertaining"
+			],
+			"prompt": {
+				"arabic": "كيف كان الفيلم؟",
+				"arabicTashkeel": "كيف كان الْفيلْم؟",
+				"english": "How was the film?",
+				"transliteration": "kif kan il-film?",
+				"wordAlignments": [
+					{
+						"arabic": "كيف",
+						"english": "how",
+						"transliteration": "kif"
+					},
+					{
+						"arabic": "كان",
+						"english": "was",
+						"transliteration": "kan"
+					},
+					{
+						"arabic": "الفيلم؟",
+						"english": "the film",
+						"transliteration": "il-film?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "عجبني ممتع",
+				"arabicTashkeel": "عَجَبْني مُمْتِع",
+				"english": "I liked it, it's enjoyable.",
+				"transliteration": "'ajabni mumti'",
+				"wordAlignments": [
+					{
+						"arabic": "عجبني",
+						"english": "I liked it",
+						"transliteration": "'ajabni"
+					},
+					{
+						"arabic": "ممتع",
+						"english": "enjoyable",
+						"transliteration": "mumti'"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"I didn't like it",
+				"boring"
+			],
+			"targetWords": [
+				"I didn't like it",
+				"boring"
+			],
+			"prompt": {
+				"arabic": "عجبك المسلسل الجديد؟",
+				"arabicTashkeel": "عَجَبَك الْمُسَلْسَل الْجْديد؟",
+				"english": "Did you like the new series?",
+				"transliteration": "'ajabak il-musalsal ij-jdid?",
+				"wordAlignments": [
+					{
+						"arabic": "عجبك",
+						"english": "did you like",
+						"transliteration": "'ajabak"
+					},
+					{
+						"arabic": "المسلسل",
+						"english": "the series",
+						"transliteration": "il-musalsal"
+					},
+					{
+						"arabic": "الجديد؟",
+						"english": "new",
+						"transliteration": "ij-jdid?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "لأ ما عجبني ممل",
+				"arabicTashkeel": "لأ ما عَجَبْني مُمِلّ",
+				"english": "No, I didn't like it, it's boring.",
+				"transliteration": "la' ma 'ajabni mumill",
+				"wordAlignments": [
+					{
+						"arabic": "لأ",
+						"english": "no",
+						"transliteration": "la'"
+					},
+					{
+						"arabic": "ما",
+						"english": "didn't",
+						"transliteration": "ma"
+					},
+					{
+						"arabic": "عجبني",
+						"english": "I like it",
+						"transliteration": "'ajabni"
+					},
+					{
+						"arabic": "ممل",
+						"english": "boring",
+						"transliteration": "mumill"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"comedy",
+				"drama"
+			],
+			"targetWords": [
+				"comedy",
+				"drama"
+			],
+			"prompt": {
+				"arabic": "شو نوع الأفلام اللي بتحبا؟",
+				"arabicTashkeel": "شو نوع الأَفْلام اللي بِتْحِبّا؟",
+				"english": "What kind of films do you like?",
+				"transliteration": "shu no' il-aflam illi bithibba?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "نوع",
+						"english": "kind of",
+						"transliteration": "no'"
+					},
+					{
+						"arabic": "الأفلام",
+						"english": "films",
+						"transliteration": "il-aflam"
+					},
+					{
+						"arabic": "اللي",
+						"english": "that",
+						"transliteration": "illi"
+					},
+					{
+						"arabic": "بتحبا؟",
+						"english": "you like",
+						"transliteration": "bithibba?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "كوميديا مش دراما",
+				"arabicTashkeel": "كوميدْيا مِش دْراما",
+				"english": "Comedy, not drama.",
+				"transliteration": "komedya mish drama",
+				"wordAlignments": [
+					{
+						"arabic": "كوميديا",
+						"english": "comedy",
+						"transliteration": "komedya"
+					},
+					{
+						"arabic": "مش",
+						"english": "not",
+						"transliteration": "mish"
+					},
+					{
+						"arabic": "دراما",
+						"english": "drama",
+						"transliteration": "drama"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You and your friend Carla are deciding what to watch tonight in Beirut. You both have strong opinions about films and series.",
+		"studentRole": "a friend choosing a film",
+		"otherRole": "Carla, a film lover with strong opinions",
+		"goalEnglish": "Talk about films and series you've seen and agree on what to watch.",
+		"missions": [
+			"Say what you watch and whether you liked it",
+			"Agree on a type of film (comedy, drama…) for tonight"
+		],
+		"targetWords": [
+			"film / movie",
+			"TV series",
+			"story",
+			"I liked it",
+			"boring"
+		]
+	}
+}

@@ -1,0 +1,1211 @@
+{
+	"roles": {
+		"a": "Abu Karim (your host father)",
+		"b": "You"
+	},
+	"learnerRole": "b",
+	"conversations": [
+		{
+			"title": "Eight o'clock",
+			"targetWords": [
+				"news bulletin",
+				"main headlines",
+				"news summary",
+				"reporter"
+			],
+			"lines": [
+				{
+					"arabic": "سكوت صارت تمانية نشرة الأخبار بلشت",
+					"arabicTashkeel": "سْكوت صارِت تْمانْيِة نَشْرِة الأَخْبار بَلَّشِت",
+					"english": "Quiet! It's eight, the news bulletin is starting.",
+					"transliteration": "skut sarit tmanye nashrit il-akhbar ballashit",
+					"wordAlignments": [
+						{
+							"arabic": "سكوت",
+							"english": "quiet",
+							"transliteration": "skut"
+						},
+						{
+							"arabic": "صارت",
+							"english": "it's",
+							"transliteration": "sarit"
+						},
+						{
+							"arabic": "تمانية",
+							"english": "eight",
+							"transliteration": "tmanye"
+						},
+						{
+							"arabic": "نشرة الأخبار",
+							"english": "the news bulletin",
+							"transliteration": "nashrit il-akhbar"
+						},
+						{
+							"arabic": "بلشت",
+							"english": "is starting",
+							"transliteration": "ballashit"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"news bulletin"
+					]
+				},
+				{
+					"arabic": "شو العناوين الرئيسية اليوم؟",
+					"arabicTashkeel": "شو الْعَناوين الرَّئيسِيِّة الْيوم؟",
+					"english": "What are the main headlines today?",
+					"transliteration": "shu il-'anawin ir-ra'isiyye il-yom?",
+					"wordAlignments": [
+						{
+							"arabic": "شو",
+							"english": "what",
+							"transliteration": "shu"
+						},
+						{
+							"arabic": "العناوين الرئيسية",
+							"english": "the main headlines",
+							"transliteration": "il-'anawin ir-ra'isiyye"
+						},
+						{
+							"arabic": "اليوم؟",
+							"english": "today",
+							"transliteration": "il-yom?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"main headlines"
+					]
+				},
+				{
+					"arabic": "اسمع أول موجز للأخبار",
+					"arabicTashkeel": "اِسْمَع أَوَّل موجَز لِلأَخْبار",
+					"english": "Listen, first a news summary.",
+					"transliteration": "isma' awwal mujaz lil-akhbar",
+					"wordAlignments": [
+						{
+							"arabic": "اسمع",
+							"english": "listen",
+							"transliteration": "isma'"
+						},
+						{
+							"arabic": "أول",
+							"english": "first",
+							"transliteration": "awwal"
+						},
+						{
+							"arabic": "موجز",
+							"english": "a summary",
+							"transliteration": "mujaz"
+						},
+						{
+							"arabic": "للأخبار",
+							"english": "of the news",
+							"transliteration": "lil-akhbar"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"news summary"
+					]
+				},
+				{
+					"arabic": "مين هيدا المراسل؟",
+					"arabicTashkeel": "مين هَيْدا الْمُراسِل؟",
+					"english": "Who's that reporter?",
+					"transliteration": "min hayda il-murasil?",
+					"wordAlignments": [
+						{
+							"arabic": "مين",
+							"english": "who's",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "هيدا",
+							"english": "that",
+							"transliteration": "hayda"
+						},
+						{
+							"arabic": "المراسل؟",
+							"english": "reporter",
+							"transliteration": "il-murasil?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"reporter"
+					]
+				},
+				{
+					"arabic": "مراسل مشهور هو بالجنوب",
+					"arabicTashkeel": "مُراسِل مَشْهور هُوِّ بِالْجْنوب",
+					"english": "A famous reporter. He's in the south.",
+					"transliteration": "murasil mash-hur huwwe bij-jnub",
+					"wordAlignments": [
+						{
+							"arabic": "مراسل",
+							"english": "a reporter",
+							"transliteration": "murasil"
+						},
+						{
+							"arabic": "مشهور",
+							"english": "famous",
+							"transliteration": "mash-hur"
+						},
+						{
+							"arabic": "هو",
+							"english": "he's",
+							"transliteration": "huwwe"
+						},
+						{
+							"arabic": "بالجنوب",
+							"english": "in the south",
+							"transliteration": "bij-jnub"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"reporter"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What comes first in the bulletin?",
+				"options": [
+					"Sports",
+					"A news summary",
+					"Weather",
+					"An interview"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "The report",
+			"targetWords": [
+				"report",
+				"event",
+				"it happened / took place",
+				"it became / happened"
+			],
+			"lines": [
+				{
+					"arabic": "هلق تقريرو عن العاصفة",
+					"arabicTashkeel": "هَلَّق تَقْريرو عَن الْعاصْفِة",
+					"english": "Now his report about the storm.",
+					"transliteration": "halla' ta'riro 'an il-'asfe",
+					"wordAlignments": [
+						{
+							"arabic": "هلق",
+							"english": "now",
+							"transliteration": "halla'"
+						},
+						{
+							"arabic": "تقريرو",
+							"english": "his report",
+							"transliteration": "ta'riro"
+						},
+						{
+							"arabic": "عن",
+							"english": "about",
+							"transliteration": "'an"
+						},
+						{
+							"arabic": "العاصفة",
+							"english": "the storm",
+							"transliteration": "il-'asfe"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"report"
+					]
+				},
+				{
+					"arabic": "حدث كبير إيمتى وقع؟",
+					"arabicTashkeel": "حَدَث كْبير إيمْتى وَقَع؟",
+					"english": "A big event! When did it happen?",
+					"transliteration": "hadas kbir emta waqa'?",
+					"wordAlignments": [
+						{
+							"arabic": "حدث",
+							"english": "an event",
+							"transliteration": "hadas"
+						},
+						{
+							"arabic": "كبير",
+							"english": "big",
+							"transliteration": "kbir"
+						},
+						{
+							"arabic": "إيمتى",
+							"english": "when",
+							"transliteration": "emta"
+						},
+						{
+							"arabic": "وقع؟",
+							"english": "did it happen",
+							"transliteration": "waqa'?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"event",
+						"it happened / took place"
+					]
+				},
+				{
+					"arabic": "وقع مبارح بالليل قريب من صور",
+					"arabicTashkeel": "وَقَع مْبارِح بِاللَّيْل قْريب مِن صور",
+					"english": "It happened last night, near Tyre.",
+					"transliteration": "waqa' mbarih bil-leil 'rib min sur",
+					"wordAlignments": [
+						{
+							"arabic": "وقع",
+							"english": "it happened",
+							"transliteration": "waqa'"
+						},
+						{
+							"arabic": "مبارح",
+							"english": "last",
+							"transliteration": "mbarih"
+						},
+						{
+							"arabic": "بالليل",
+							"english": "night",
+							"transliteration": "bil-leil"
+						},
+						{
+							"arabic": "قريب",
+							"english": "near",
+							"transliteration": "'rib"
+						},
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "صور",
+							"english": "Tyre",
+							"transliteration": "sur"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"it happened / took place"
+					]
+				},
+				{
+					"arabic": "وشو صار بالناس؟",
+					"arabicTashkeel": "وْشو صار بِالنّاس؟",
+					"english": "And what happened to the people?",
+					"transliteration": "w-shu sar bin-nas?",
+					"wordAlignments": [
+						{
+							"arabic": "وشو",
+							"english": "and what",
+							"transliteration": "w-shu"
+						},
+						{
+							"arabic": "صار",
+							"english": "happened",
+							"transliteration": "sar"
+						},
+						{
+							"arabic": "بالناس؟",
+							"english": "to the people",
+							"transliteration": "bin-nas?"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"it became / happened"
+					]
+				},
+				{
+					"arabic": "ما صار فين شي الحمدلله",
+					"arabicTashkeel": "ما صار فيُن شي الْحَمْدِلله",
+					"english": "Nothing happened to them, thank God.",
+					"transliteration": "ma sar fiyun shi il-hamdilla",
+					"wordAlignments": [
+						{
+							"arabic": "ما",
+							"english": "nothing",
+							"transliteration": "ma"
+						},
+						{
+							"arabic": "صار",
+							"english": "happened",
+							"transliteration": "sar"
+						},
+						{
+							"arabic": "فين",
+							"english": "to them",
+							"transliteration": "fiyun"
+						},
+						{
+							"arabic": "شي",
+							"english": "thing",
+							"transliteration": "shi"
+						},
+						{
+							"arabic": "الحمدلله",
+							"english": "thank God",
+							"transliteration": "il-hamdilla"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"it became / happened"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where did the storm happen?",
+				"options": [
+					"Beirut",
+					"Near Tyre",
+					"Tripoli",
+					"Byblos"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "Breaking news",
+			"targetWords": [
+				"breaking news",
+				"reliable source",
+				"live broadcast",
+				"the most important thing"
+			],
+			"lines": [
+				{
+					"arabic": "شوف خبر عاجل",
+					"arabicTashkeel": "شوف خَبَر عاجِل",
+					"english": "Look, breaking news!",
+					"transliteration": "shuf khabar 'ajil",
+					"wordAlignments": [
+						{
+							"arabic": "شوف",
+							"english": "look",
+							"transliteration": "shuf"
+						},
+						{
+							"arabic": "خبر",
+							"english": "news",
+							"transliteration": "khabar"
+						},
+						{
+							"arabic": "عاجل",
+							"english": "breaking",
+							"transliteration": "'ajil"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"breaking news"
+					]
+				},
+				{
+					"arabic": "خبر عاجل؟ من مصدر موثوق؟",
+					"arabicTashkeel": "خَبَر عاجِل؟ مِن مَصْدَر مَوْثوق؟",
+					"english": "Breaking news? From a reliable source?",
+					"transliteration": "khabar 'ajil? min masdar mawsu'?",
+					"wordAlignments": [
+						{
+							"arabic": "خبر",
+							"english": "news",
+							"transliteration": "khabar"
+						},
+						{
+							"arabic": "عاجل؟",
+							"english": "breaking",
+							"transliteration": "'ajil?"
+						},
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "مصدر",
+							"english": "a source",
+							"transliteration": "masdar"
+						},
+						{
+							"arabic": "موثوق؟",
+							"english": "reliable",
+							"transliteration": "mawsu'?"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"breaking news",
+						"reliable source"
+					]
+				},
+				{
+					"arabic": "هيدا بث مباشر من البرلمان يعني مصدر موثوق",
+					"arabicTashkeel": "هَيْدا بَثّ مُباشِر مِن الْبَرْلَمان يَعْني مَصْدَر مَوْثوق",
+					"english": "It's a live broadcast from parliament, so it's a reliable source.",
+					"transliteration": "hayda bass mubashir min il-barlaman ya'ni masdar mawsu'",
+					"wordAlignments": [
+						{
+							"arabic": "هيدا",
+							"english": "it's",
+							"transliteration": "hayda"
+						},
+						{
+							"arabic": "بث",
+							"english": "a broadcast",
+							"transliteration": "bass"
+						},
+						{
+							"arabic": "مباشر",
+							"english": "live",
+							"transliteration": "mubashir"
+						},
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "البرلمان",
+							"english": "parliament",
+							"transliteration": "il-barlaman"
+						},
+						{
+							"arabic": "يعني",
+							"english": "so",
+							"transliteration": "ya'ni"
+						},
+						{
+							"arabic": "مصدر",
+							"english": "a source",
+							"transliteration": "masdar"
+						},
+						{
+							"arabic": "موثوق",
+							"english": "reliable",
+							"transliteration": "mawsu'"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"live broadcast",
+						"reliable source"
+					]
+				},
+				{
+					"arabic": "أهم شي الحقايق مش العجقة",
+					"arabicTashkeel": "أَهَمّ شي الْحَقايِق مِش الْعَجْقَة",
+					"english": "The most important thing is the facts, not the noise.",
+					"transliteration": "ahamm shi il-ha'ayi' mish il-'aj'a",
+					"wordAlignments": [
+						{
+							"arabic": "أهم",
+							"english": "the most important",
+							"transliteration": "ahamm"
+						},
+						{
+							"arabic": "شي",
+							"english": "thing",
+							"transliteration": "shi"
+						},
+						{
+							"arabic": "الحقايق",
+							"english": "the facts",
+							"transliteration": "il-ha'ayi'"
+						},
+						{
+							"arabic": "مش",
+							"english": "not",
+							"transliteration": "mish"
+						},
+						{
+							"arabic": "العجقة",
+							"english": "the noise",
+							"transliteration": "il-'aj'a"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"the most important thing"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "Where is the live broadcast from?",
+				"options": [
+					"The south",
+					"Parliament",
+					"A stadium",
+					"Tyre"
+				],
+				"correctIndex": 1
+			}
+		},
+		{
+			"title": "After the news",
+			"targetWords": [
+				"What happened?",
+				"breaking news",
+				"follow the news"
+			],
+			"lines": [
+				{
+					"arabic": "إمك إجت شو صار؟ عم تسأل",
+					"arabicTashkeel": "إِمَّك إِجِت شو صار؟ عَمْ تِسْأَل",
+					"english": "Your mum just came in. What happened? she asks.",
+					"transliteration": "immak ijit shu sar? 'am tis'al",
+					"wordAlignments": [
+						{
+							"arabic": "إمك",
+							"english": "your mum",
+							"transliteration": "immak"
+						},
+						{
+							"arabic": "إجت",
+							"english": "just came in",
+							"transliteration": "ijit"
+						},
+						{
+							"arabic": "شو صار؟",
+							"english": "what happened",
+							"transliteration": "shu sar?"
+						},
+						{
+							"arabic": "عم",
+							"english": "she's",
+							"transliteration": "'am"
+						},
+						{
+							"arabic": "تسأل",
+							"english": "asking",
+							"transliteration": "tis'al"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"What happened?"
+					]
+				},
+				{
+					"arabic": "شو صار؟ عاصفة وخبر عاجل من البرلمان",
+					"arabicTashkeel": "شو صار؟ عاصْفِة وْخَبَر عاجِل مِن الْبَرْلَمان",
+					"english": "What happened? A storm and breaking news from parliament!",
+					"transliteration": "shu sar? 'asfe w-khabar 'ajil min il-barlaman",
+					"wordAlignments": [
+						{
+							"arabic": "شو صار؟",
+							"english": "what happened",
+							"transliteration": "shu sar?"
+						},
+						{
+							"arabic": "عاصفة",
+							"english": "a storm",
+							"transliteration": "'asfe"
+						},
+						{
+							"arabic": "وخبر",
+							"english": "and news",
+							"transliteration": "w-khabar"
+						},
+						{
+							"arabic": "عاجل",
+							"english": "breaking",
+							"transliteration": "'ajil"
+						},
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "البرلمان",
+							"english": "parliament",
+							"transliteration": "il-barlaman"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"What happened?",
+						"breaking news"
+					]
+				},
+				{
+					"arabic": "شفت؟ مهم تتابع الأخبار",
+					"arabicTashkeel": "شِفِت؟ مُهِمّ تْتابِع الأَخْبار",
+					"english": "You see? It's important to follow the news.",
+					"transliteration": "shifit? muhimm ttabi' il-akhbar",
+					"wordAlignments": [
+						{
+							"arabic": "شفت؟",
+							"english": "you see",
+							"transliteration": "shifit?"
+						},
+						{
+							"arabic": "مهم",
+							"english": "it's important",
+							"transliteration": "muhimm"
+						},
+						{
+							"arabic": "تتابع",
+							"english": "to follow",
+							"transliteration": "ttabi'"
+						},
+						{
+							"arabic": "الأخبار",
+							"english": "the news",
+							"transliteration": "il-akhbar"
+						}
+					],
+					"speaker": "a",
+					"keyWords": [
+						"follow the news"
+					]
+				},
+				{
+					"arabic": "معك حق من هلق ورايح رح تابع الأخبار كل يوم",
+					"arabicTashkeel": "مَعَك حَقّ مِن هَلَّق وْرايِح رَح تابِع الأَخْبار كِلّ يوم",
+					"english": "You're right. From now on I'll follow the news every day.",
+					"transliteration": "ma'ak ha'' min halla' w-rayih rah tabi' il-akhbar kill yom",
+					"wordAlignments": [
+						{
+							"arabic": "معك",
+							"english": "you're",
+							"transliteration": "ma'ak"
+						},
+						{
+							"arabic": "حق",
+							"english": "right",
+							"transliteration": "ha''"
+						},
+						{
+							"arabic": "من",
+							"english": "from",
+							"transliteration": "min"
+						},
+						{
+							"arabic": "هلق",
+							"english": "now",
+							"transliteration": "halla'"
+						},
+						{
+							"arabic": "ورايح",
+							"english": "on",
+							"transliteration": "w-rayih"
+						},
+						{
+							"arabic": "رح",
+							"english": "I'll",
+							"transliteration": "rah"
+						},
+						{
+							"arabic": "تابع",
+							"english": "follow",
+							"transliteration": "tabi'"
+						},
+						{
+							"arabic": "الأخبار",
+							"english": "the news",
+							"transliteration": "il-akhbar"
+						},
+						{
+							"arabic": "كل",
+							"english": "every",
+							"transliteration": "kill"
+						},
+						{
+							"arabic": "يوم",
+							"english": "day",
+							"transliteration": "yom"
+						}
+					],
+					"speaker": "b",
+					"keyWords": [
+						"follow the news"
+					]
+				}
+			],
+			"comprehension": {
+				"question": "What does the learner promise to do?",
+				"options": [
+					"Watch more films",
+					"Follow the news every day",
+					"Go to parliament",
+					"Become a reporter"
+				],
+				"correctIndex": 1
+			}
+		}
+	],
+	"exchanges": [
+		{
+			"alternates": [],
+			"keyWords": [
+				"news bulletin"
+			],
+			"targetWords": [
+				"news bulletin"
+			],
+			"prompt": {
+				"arabic": "شو في عالتلفزيون الساعة تمانية؟",
+				"arabicTashkeel": "شو في عالتِّلِفِزْيون السّاعَة تْمانْيِة؟",
+				"english": "What's on TV at eight?",
+				"transliteration": "shu fi 'at-tilifizyon is-sa'a tmanye?",
+				"wordAlignments": [
+					{
+						"arabic": "شو",
+						"english": "what's",
+						"transliteration": "shu"
+					},
+					{
+						"arabic": "في",
+						"english": "on",
+						"transliteration": "fi"
+					},
+					{
+						"arabic": "عالتلفزيون",
+						"english": "TV",
+						"transliteration": "'at-tilifizyon"
+					},
+					{
+						"arabic": "الساعة",
+						"english": "at",
+						"transliteration": "is-sa'a"
+					},
+					{
+						"arabic": "تمانية؟",
+						"english": "eight",
+						"transliteration": "tmanye?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "نشرة الأخبار",
+				"arabicTashkeel": "نَشْرِة الأَخْبار",
+				"english": "The news bulletin.",
+				"transliteration": "nashrit il-akhbar",
+				"wordAlignments": [
+					{
+						"arabic": "نشرة الأخبار",
+						"english": "the news bulletin",
+						"transliteration": "nashrit il-akhbar"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"main headlines"
+			],
+			"targetWords": [
+				"main headlines"
+			],
+			"prompt": {
+				"arabic": "ما عندي وقت لكل الأخبار",
+				"arabicTashkeel": "ما عِنْدي وَقْت لَكِلّ الأَخْبار",
+				"english": "I don't have time for the whole news.",
+				"transliteration": "ma 'indi wa't la-kill il-akhbar",
+				"wordAlignments": [
+					{
+						"arabic": "ما",
+						"english": "no",
+						"transliteration": "ma"
+					},
+					{
+						"arabic": "عندي",
+						"english": "I have",
+						"transliteration": "'indi"
+					},
+					{
+						"arabic": "وقت",
+						"english": "time",
+						"transliteration": "wa't"
+					},
+					{
+						"arabic": "لكل",
+						"english": "for all",
+						"transliteration": "la-kill"
+					},
+					{
+						"arabic": "الأخبار",
+						"english": "the news",
+						"transliteration": "il-akhbar"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "اقرا بس العناوين الرئيسية",
+				"arabicTashkeel": "اِقْرا بَسّ الْعَناوين الرَّئيسِيِّة",
+				"english": "Just read the main headlines.",
+				"transliteration": "i'ra bass il-'anawin ir-ra'isiyye",
+				"wordAlignments": [
+					{
+						"arabic": "اقرا",
+						"english": "read",
+						"transliteration": "i'ra"
+					},
+					{
+						"arabic": "بس",
+						"english": "just",
+						"transliteration": "bass"
+					},
+					{
+						"arabic": "العناوين الرئيسية",
+						"english": "the main headlines",
+						"transliteration": "il-'anawin ir-ra'isiyye"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"reporter"
+			],
+			"targetWords": [
+				"reporter"
+			],
+			"prompt": {
+				"arabic": "مين عم يحكي من الشارع؟",
+				"arabicTashkeel": "مين عَمْ يِحْكي مِن الشّارِع؟",
+				"english": "Who's talking from the street?",
+				"transliteration": "min 'am yihki min ish-shari'?",
+				"wordAlignments": [
+					{
+						"arabic": "مين",
+						"english": "who",
+						"transliteration": "min"
+					},
+					{
+						"arabic": "عم",
+						"english": "is",
+						"transliteration": "'am"
+					},
+					{
+						"arabic": "يحكي",
+						"english": "talking",
+						"transliteration": "yihki"
+					},
+					{
+						"arabic": "من",
+						"english": "from",
+						"transliteration": "min"
+					},
+					{
+						"arabic": "الشارع؟",
+						"english": "the street",
+						"transliteration": "ish-shari'?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "المراسل",
+				"arabicTashkeel": "الْمُراسِل",
+				"english": "The reporter.",
+				"transliteration": "il-murasil",
+				"wordAlignments": [
+					{
+						"arabic": "المراسل",
+						"english": "the reporter",
+						"transliteration": "il-murasil"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"report"
+			],
+			"targetWords": [
+				"report"
+			],
+			"prompt": {
+				"arabic": "شفت البرنامج عن البحر؟",
+				"arabicTashkeel": "شِفِت الْبَرْنامِج عَن الْبَحِر؟",
+				"english": "Did you see the programme about the sea?",
+				"transliteration": "shifit il-barnamij 'an il-bahir?",
+				"wordAlignments": [
+					{
+						"arabic": "شفت",
+						"english": "did you see",
+						"transliteration": "shifit"
+					},
+					{
+						"arabic": "البرنامج",
+						"english": "the programme",
+						"transliteration": "il-barnamij"
+					},
+					{
+						"arabic": "عن",
+						"english": "about",
+						"transliteration": "'an"
+					},
+					{
+						"arabic": "البحر؟",
+						"english": "the sea",
+						"transliteration": "il-bahir?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "إي كان تقرير منيح",
+				"arabicTashkeel": "إي كان تَقْرير مْنيح",
+				"english": "Yes, it was a good report.",
+				"transliteration": "ee kan ta'rir mnih",
+				"wordAlignments": [
+					{
+						"arabic": "إي",
+						"english": "yes",
+						"transliteration": "ee"
+					},
+					{
+						"arabic": "كان",
+						"english": "it was",
+						"transliteration": "kan"
+					},
+					{
+						"arabic": "تقرير",
+						"english": "a report",
+						"transliteration": "ta'rir"
+					},
+					{
+						"arabic": "منيح",
+						"english": "good",
+						"transliteration": "mnih"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"it happened / took place"
+			],
+			"targetWords": [
+				"it happened / took place"
+			],
+			"prompt": {
+				"arabic": "وين وقع الحادث؟",
+				"arabicTashkeel": "وين وَقَع الْحادِث؟",
+				"english": "Where did the accident happen?",
+				"transliteration": "wen waqa' il-hadis?",
+				"wordAlignments": [
+					{
+						"arabic": "وين",
+						"english": "where",
+						"transliteration": "wen"
+					},
+					{
+						"arabic": "وقع",
+						"english": "did happen",
+						"transliteration": "waqa'"
+					},
+					{
+						"arabic": "الحادث؟",
+						"english": "the accident",
+						"transliteration": "il-hadis?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "وقع عالأوتوستراد",
+				"arabicTashkeel": "وَقَع عالأوتوسْتْراد",
+				"english": "It happened on the highway.",
+				"transliteration": "waqa' 'al-otostrad",
+				"wordAlignments": [
+					{
+						"arabic": "وقع",
+						"english": "it happened",
+						"transliteration": "waqa'"
+					},
+					{
+						"arabic": "عالأوتوستراد",
+						"english": "on the highway",
+						"transliteration": "'al-otostrad"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"breaking news"
+			],
+			"targetWords": [
+				"breaking news"
+			],
+			"prompt": {
+				"arabic": "ليش الكل عم يتطلع بتلفونو؟",
+				"arabicTashkeel": "لَيْش الْكِلّ عَمْ يِتْطَلَّع بِتِلِفونو؟",
+				"english": "Why is everyone looking at their phones?",
+				"transliteration": "lesh il-kill 'am yittalla' bi-telefono?",
+				"wordAlignments": [
+					{
+						"arabic": "ليش",
+						"english": "why",
+						"transliteration": "lesh"
+					},
+					{
+						"arabic": "الكل",
+						"english": "everyone",
+						"transliteration": "il-kill"
+					},
+					{
+						"arabic": "عم",
+						"english": "is",
+						"transliteration": "'am"
+					},
+					{
+						"arabic": "يتطلع",
+						"english": "looking",
+						"transliteration": "yittalla'"
+					},
+					{
+						"arabic": "بتلفونو؟",
+						"english": "at their phone",
+						"transliteration": "bi-telefono?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "خبر عاجل",
+				"arabicTashkeel": "خَبَر عاجِل",
+				"english": "Breaking news!",
+				"transliteration": "khabar 'ajil",
+				"wordAlignments": [
+					{
+						"arabic": "خبر",
+						"english": "news",
+						"transliteration": "khabar"
+					},
+					{
+						"arabic": "عاجل",
+						"english": "breaking",
+						"transliteration": "'ajil"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"reliable source"
+			],
+			"targetWords": [
+				"reliable source"
+			],
+			"prompt": {
+				"arabic": "هالمعلومة صح؟",
+				"arabicTashkeel": "هالْمَعْلومِة صَحّ؟",
+				"english": "Is this information true?",
+				"transliteration": "hal-ma'lume sahh?",
+				"wordAlignments": [
+					{
+						"arabic": "هالمعلومة",
+						"english": "this information",
+						"transliteration": "hal-ma'lume"
+					},
+					{
+						"arabic": "صح؟",
+						"english": "true",
+						"transliteration": "sahh?"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "إي من مصدر موثوق",
+				"arabicTashkeel": "إي مِن مَصْدَر مَوْثوق",
+				"english": "Yes, from a reliable source.",
+				"transliteration": "ee min masdar mawsu'",
+				"wordAlignments": [
+					{
+						"arabic": "إي",
+						"english": "yes",
+						"transliteration": "ee"
+					},
+					{
+						"arabic": "من",
+						"english": "from",
+						"transliteration": "min"
+					},
+					{
+						"arabic": "مصدر",
+						"english": "a source",
+						"transliteration": "masdar"
+					},
+					{
+						"arabic": "موثوق",
+						"english": "reliable",
+						"transliteration": "mawsu'"
+					}
+				]
+			}
+		},
+		{
+			"alternates": [],
+			"keyWords": [
+				"What happened?"
+			],
+			"targetWords": [
+				"What happened?"
+			],
+			"prompt": {
+				"arabic": "فاتتك الأخبار",
+				"arabicTashkeel": "فاتِتَك الأَخْبار",
+				"english": "You missed the news!",
+				"transliteration": "fatitak il-akhbar",
+				"wordAlignments": [
+					{
+						"arabic": "فاتتك",
+						"english": "you missed",
+						"transliteration": "fatitak"
+					},
+					{
+						"arabic": "الأخبار",
+						"english": "the news",
+						"transliteration": "il-akhbar"
+					}
+				]
+			},
+			"reply": {
+				"arabic": "شو صار؟",
+				"arabicTashkeel": "شو صار؟",
+				"english": "What happened?",
+				"transliteration": "shu sar?",
+				"wordAlignments": [
+					{
+						"arabic": "شو صار؟",
+						"english": "what happened",
+						"transliteration": "shu sar?"
+					}
+				]
+			}
+		}
+	],
+	"roleplay": {
+		"situation": "You're living with a host family in Beirut. Every evening at eight, Abu Karim watches the news and comments on everything.",
+		"studentRole": "a student living with a host family",
+		"otherRole": "Abu Karim, a host father who loves the news",
+		"goalEnglish": "Talk about the day's news: what happened and where it comes from.",
+		"missions": [
+			"Ask what happened or what the main headlines are",
+			"Say whether a source is reliable and why"
+		],
+		"targetWords": [
+			"news bulletin",
+			"main headlines",
+			"breaking news",
+			"reliable source",
+			"What happened?"
+		]
+	}
+}
