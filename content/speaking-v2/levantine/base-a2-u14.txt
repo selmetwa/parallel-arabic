@@ -1,0 +1,100 @@
+# base-a2-u14 Vegetables, Fruits, and Dishes (A2)
+@roles a=Abu Georges (a greengrocer) ; b=You ; learner=b
+
+@conversation Vegetables
+a: Good morning! Vegetables or fruits today? = vegetables; fruits
+صَباح الْخَيْر / sabah il-kheir / good morning | خُضْرَة / khudra / vegetables | وَلّا / walla / or | فَواكِه / fawakih / fruits | الْيوم؟ / il-yom? / today
+b: Vegetables first. Two kilos of tomatoes. = vegetables; tomato
+خُضْرَة / khudra / vegetables | أَوَّل / awwal / first | كيلوين / kiloyn / two kilos | بَنَدورَة / banadora / tomatoes
+a: Tomatoes, and cucumbers? They're fresh. = tomato; cucumber
+بَنَدورَة / banadora / tomatoes | وْخْيار؟ / w-khyar? / and cucumbers | طازَة / taza / fresh
+b: Yes, one kilo of cucumbers. = cucumber
+إي / ee / yes | كيلو / kilo / a kilo | خْيار / khyar / of cucumbers
+?: How many kilos of tomatoes does the learner buy? | One | *Two | Three | Four
+
+@conversation Fruit
+a: Potatoes? = potato
+بَطاطا؟ / batata? / potatoes
+b: No potatoes. Do you have apples? = potato; apple
+ما / ma / no | بِدّي / biddi / I want | بَطاطا / batata / potatoes | عِنْدَك / 'indak / do you have | تُفّاح؟ / tuffah? / apples
+a: Apples, oranges, and grapes from Zahle! = apple; orange; grapes
+تُفّاح / tuffah / apples | بُرْتْقان / burd'an / oranges | وْعِنَب / w-'inab / and grapes | مِن / min / from | زَحْلِة / zahle / Zahle
+b: Grapes and oranges, please. = grapes; orange
+عِنَب / 'inab / grapes | وْبُرْتْقان / w-burd'an / and oranges | مِن فَضْلَك / min fadlak / please
+?: Where are the grapes from? | Beirut | *Zahle | Tripoli | Damascus
+
+@conversation Dinner plans
+a: Are you making food for guests? = food
+عَمْ / 'am / are you | تِعْمِل / ti'mil / making | أَكِل / akil / food | لَضْيوف؟ / la-dyuf? / for guests
+b: Yes! I love cooking. I'm making mutabbal. = cooking; mutabbal (eggplant dip)
+إي / ee / yes | بْحِبّ / bhibb / I love | الطَّبِخ / it-tabikh / cooking | عَمْ / 'am / I'm | إِعْمِل / i'mil / making | مْتَبَّل / mtabbal / mutabbal
+a: Mutabbal and fattoush, the perfect food! = mutabbal (eggplant dip); fattoush (salad); food
+مْتَبَّل / mtabbal / mutabbal | وْفَتّوش / w-fattush / and fattoush | أَحْلى / ahla / the best | أَكِل / akil / food
+b: Fattoush, good idea! That's why I need the cucumbers. = fattoush (salad)
+فَتّوش / fattush / fattoush | فِكْرَة / fikra / an idea | حِلْوِة / hilwe / good | لَهَيْك / la-heik / that's why | بَدّي / baddi / I need | الْخْيار / il-khyar / the cucumbers
+?: What is the learner making? | Hummus | *Mutabbal | Kibbeh | Tabbouleh
+
+@conversation Breakfast
+a: And tomorrow morning, a man'ousheh with za'tar! = man'ousheh (flatbread)
+وْبُكْرا / w-bukra / and tomorrow | الصُّبُح / is-subuh / morning | مَنْقوشِة / man'ushe / a man'ousheh | زَعْتَر / za'tar / with za'tar
+b: A man'ousheh on a big plate! = man'ousheh (flatbread); plate
+مَنْقوشِة / man'ushe / a man'ousheh | عَصَحِن / 'a-sahin / on a plate | كْبير / kbir / big
+a: Ha! One plate for each guest. = plate
+ها / ha / ha | صَحِن / sahin / a plate | لَكِلّ / la-kill / for each | ضَيْف / deif / guest
+?: What does Abu Georges suggest for breakfast? | Fattoush | *Man'ousheh | Mutabbal | Fruit
+
+@exchange
+>: What do you need for the salad? =
+شو / shu / what | بَدَّك / baddak / do you need | لَلسَّلَطَة؟ / las-salata? / for the salad
+<: Vegetables. = vegetables
+خُضْرَة / khudra / vegetables
+
+@exchange
+>: What's for dessert? =
+شو / shu / what | في / fi / is there | حِلو؟ / hilu? / for dessert
+<: Fruits. = fruits
+فَواكِه / fawakih / fruits
+
+@exchange
+>: What's red in the salad? =
+شو / shu / what | الأَحْمَر / il-ahmar / is red | بِالسَّلَطَة؟ / bis-salata? / in the salad
+<: Tomato. = tomato
+بَنَدورَة / banadora / tomato
+
+@exchange
+>: What do you make fries from? =
+مِن / min / from | شو / shu / what | بْتِعْمِل / bti'mil / do you make | بَطاطا / batata / fries | مَقْلِيِّة؟ / ma'liyye? / fried
+<: From potatoes! = potato
+مِن / min / from | الْبَطاطا / il-batata / potatoes
+
+@exchange
+>: What fruit do you like? =
+أَيّ / ayy / which | فاكْهَة / fakha / fruit | بِتْحِبّ؟ / bithibb? / do you like
+<: Apples. = apple
+تُفّاح / tuffah / apples
+
+@exchange
+>: Do you want juice? =
+بَدَّك / baddak / do you want | عَصير؟ / 'asir? / juice
+<: Orange juice. = orange
+عَصير / 'asir / juice | بُرْتْقان / burd'an / orange
+
+@exchange
+>: What's your favourite Lebanese salad? =
+شو / shu / what | سَلَطْتَك / salattak / your salad | اللُّبْنانِيِّة / il-lubnaniyye / Lebanese | الْمُفَضَّلِة؟ / il-mufaddale? / favourite
+<: Fattoush! = fattoush (salad)
+فَتّوش / fattush / fattoush
+
+@exchange
+>: What do you eat for breakfast in Lebanon? =
+شو / shu / what | بْتاكُل / btakul / do you eat | عالْفْطور / 'al-ftur / for breakfast | بِلُبْنان؟ / bi-lubnan? / in Lebanon
+<: Man'ousheh! = man'ousheh (flatbread)
+مَنْقوشِة / man'ushe / man'ousheh
+
+@roleplay
+situation: You're buying fruit and vegetables at Abu Georges's shop in Mar Mikhael. You're having friends over for a Lebanese dinner.
+studentRole: a customer planning a dinner
+otherRole: Abu Georges, a friendly greengrocer with lots of advice
+goalEnglish: Buy what you need and talk about the dishes you're making.
+missions: Ask for some vegetables or fruits ; Say which Lebanese dish you're cooking
+targetWords: vegetables ; fruits ; tomato ; cooking ; fattoush (salad)
