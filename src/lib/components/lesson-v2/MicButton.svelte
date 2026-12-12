@@ -1,6 +1,11 @@
 <script lang="ts">
 	import { onDestroy } from 'svelte';
 	import { checkMediaRecorderSupport, describeRecordingError, transcribe } from '$lib/utils/pronunciation';
+	import { trackEvent } from '$lib/analytics';
+
+	// Only the speaking course uses this button (via LessonSayLine).
+	const trackError = (kind: 'unsupported' | 'mic' | 'too_short' | 'transcribe', dialect: string) =>
+		trackEvent('speaking_mic_error', { kind, dialect });
 
 	interface Props {
 		dialect: string;
@@ -22,12 +27,14 @@
 		error = '';
 		if (!checkMediaRecorderSupport()) {
 			error = 'This browser can’t record audio.';
+			trackError('unsupported', dialect);
 			return;
 		}
 		try {
 			stream = await navigator.mediaDevices.getUserMedia({ audio: true });
 		} catch (e) {
 			error = describeRecordingError(e);
+			trackError('mic', dialect);
 			return;
 		}
 		chunks = [];
@@ -52,6 +59,7 @@
 		if (blob.size < 1000) {
 			status = 'idle';
 			error = 'That was too short. Hold on a little longer.';
+			trackError('too_short', dialect);
 			return;
 		}
 		status = 'processing';
@@ -59,6 +67,7 @@
 			onHeard(await transcribe(blob, dialect));
 		} catch (e) {
 			error = e instanceof Error ? e.message : 'Could not hear that. Try again.';
+			trackError('transcribe', dialect);
 		} finally {
 			status = 'idle';
 		}
