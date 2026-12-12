@@ -11,6 +11,7 @@ import { PUBLIC_SUPABASE_URL } from '$env/static/public';
 import { SUPABASE_SERVICE_ROLE_KEY } from '$env/static/private';
 import { env } from '$env/dynamic/private';
 import { supabase } from '$lib/supabaseClient';
+import { deleteCached } from '$lib/server/redis';
 import { stripArabicDiacritics } from '$lib/utils/arabic-normalization';
 import { generateContentWithRetry } from '$lib/utils/gemini-api-retry';
 import { parseJsonFromGeminiResponse } from '$lib/utils/gemini-json-parser';
@@ -357,18 +358,32 @@ export async function dictionaryLinksFor(
 	return links;
 }
 
-/** An entry by its URL segment: the slug, or the word id for old links. */
-export async function getDictionaryEntry(dialect: string, slugOrId: string): Promise<DictionaryWord | null> {
-	if (isUuid(slugOrId)) return getDictionaryWord(dialect, slugOrId);
+/**
+ * An entry by its URL segment (the slug, or the word id for old links), with
+ * its details if they're already cached, in one query. Never generates
+ * details: the page load uses this so crawlers (which can't reach /api/) see
+ * them in the HTML, without every crawled page costing a model call.
+ */
+export async function getDictionaryEntry(
+	dialect: string,
+	slugOrId: string
+): Promise<{ word: DictionaryWord; details: DictionaryDetails | null } | null> {
 	const { data, error } = await supabase
 		.from('word')
-		.select(COLUMNS)
+		.select(`${COLUMNS}, word_details(${DETAIL_COLUMNS})`)
 		.eq('dialect', dialect)
-		.eq('slug', slugOrId)
+		.eq(isUuid(slugOrId) ? 'id' : 'slug', slugOrId)
 		.maybeSingle();
 	if (error) throw error;
-	return data ? toWord(data as WordRow) : null;
+	if (!data) return null;
+	const { word_details, ...row } = data as unknown as WordRow & { word_details: DetailsRow | DetailsRow[] | null };
+	const detailsRow = Array.isArray(word_details) ? (word_details[0] ?? null) : word_details;
+	const word = toWord(row);
+	return { word, details: detailsRow ? toDetails(dialect, word, detailsRow) : null };
 }
+
+/** Redis key for an entry page's data, by its slug. */
+export const dictionaryEntryCacheKey = (dialect: string, slug: string) => `dictionary:entry:${dialect}:${slug}`;
 
 export async function getDictionaryWord(dialect: string, id: string): Promise<DictionaryWord | null> {
 	const { data, error } = await supabase
@@ -466,26 +481,12 @@ Transliteration style: 3 for ع, 7 for ح, 2 for ء, gh, kh, sh, double vowels f
 	return parseJsonFromGeminiResponse(response.text, detailsSchema);
 }
 
-async function cachedDetailsRow(wordId: string): Promise<DetailsRow | null> {
-	const { data } = await supabase
-		.from('word_details')
-		.select('pos, gender, plural_arabic, plural_transliteration, root, present_arabic, present_transliteration, examples')
-		.eq('word_id', wordId)
-		.maybeSingle();
-	return data as DetailsRow | null;
-}
+const DETAIL_COLUMNS =
+	'pos, gender, plural_arabic, plural_transliteration, root, present_arabic, present_transliteration, examples';
 
-/**
- * A word's details only if they're already cached, never generating. The page
- * load uses this so crawlers (which can't reach /api/) see the details in the
- * HTML, without every crawled page costing a model call.
- */
-export async function getCachedDictionaryDetails(
-	dialect: string,
-	word: DictionaryWord
-): Promise<DictionaryDetails | null> {
-	const row = await cachedDetailsRow(word.id);
-	return row ? toDetails(dialect, word, row) : null;
+async function cachedDetailsRow(wordId: string): Promise<DetailsRow | null> {
+	const { data } = await supabase.from('word_details').select(DETAIL_COLUMNS).eq('word_id', wordId).maybeSingle();
+	return data as DetailsRow | null;
 }
 
 /** A word's grammar details, generating and caching them on first request. */
@@ -511,6 +512,8 @@ export async function getDictionaryDetails(dialect: string, word: DictionaryWord
 		};
 		const { error } = await admin.from('word_details').upsert({ word_id: word.id, ...row });
 		if (error) console.error('[dictionary] could not cache word_details:', error.message);
+		// The cached entry page was built without details; rebuild it on the next view.
+		else if (word.slug) await deleteCached(dictionaryEntryCacheKey(dialect, word.slug));
 	}
 
 	return toDetails(dialect, word, row);

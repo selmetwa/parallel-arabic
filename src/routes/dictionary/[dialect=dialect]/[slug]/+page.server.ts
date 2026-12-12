@@ -1,35 +1,53 @@
 import { error, redirect } from '@sveltejs/kit';
 import type { PageServerLoad } from './$types';
 import {
-	getCachedDictionaryDetails,
+	dictionaryEntryCacheKey,
 	getDictionaryEntry,
 	sameRootWords,
 	slugsForIds,
-	topicNeighbours
+	topicNeighbours,
+	type DictionaryDetails,
+	type DictionaryWord
 } from '$lib/server/dictionary';
+import { getCached, setCached } from '$lib/server/redis';
 import { dialectWordGroupForWord } from '$lib/server/dialect-words';
 import { categoryLabel, dictionaryHref, isUuid, topicSlug } from '$lib/data/dictionary';
 import { formatDialectName } from '$lib/utils/seo';
 
+// Entries are public and change rarely, and crawlers hit them hard: keep each
+// page's data in Redis so repeat visits make no database calls.
+const ENTRY_TTL = 24 * 60 * 60;
+
+type EntryPage = Awaited<ReturnType<typeof buildEntry>>;
+
 export const load: PageServerLoad = async ({ params }) => {
-	const word = await getDictionaryEntry(params.dialect, params.slug);
-	if (!word) throw error(404, 'Word not found');
+	const key = dictionaryEntryCacheKey(params.dialect, params.slug);
+	const cached = await getCached<EntryPage>(key);
+	if (cached) return cached;
+
+	const entry = await getDictionaryEntry(params.dialect, params.slug);
+	if (!entry) throw error(404, 'Word not found');
 	// Entries used to live at their word id.
-	if (isUuid(params.slug) && word.slug) redirect(301, dictionaryHref(params.dialect, word));
+	if (isUuid(params.slug) && entry.word.slug) redirect(301, dictionaryHref(params.dialect, entry.word));
 
-	const dialectName = formatDialectName(params.dialect);
-	const group = dialectWordGroupForWord(params.dialect, word.id);
-	const others = group ? group.entries.filter((e) => e.dialect !== params.dialect) : [];
+	const page = await buildEntry(params.dialect, entry.word, entry.details);
+	if (entry.word.slug === params.slug) await setCached(key, page, ENTRY_TTL);
+	return page;
+};
 
-	const [details, neighbours, slugs] = await Promise.all([
-		getCachedDictionaryDetails(params.dialect, word),
-		topicNeighbours(params.dialect, word),
-		slugsForIds(others.map((e) => e.id))
+async function buildEntry(dialect: string, word: DictionaryWord, details: DictionaryDetails | null) {
+	const dialectName = formatDialectName(dialect);
+	const group = dialectWordGroupForWord(dialect, word.id);
+	const others = group ? group.entries.filter((e) => e.dialect !== dialect) : [];
+
+	const [neighbours, slugs, sameRoot] = await Promise.all([
+		topicNeighbours(dialect, word),
+		slugsForIds(others.map((e) => e.id)),
+		details?.root ? sameRootWords(dialect, word, details.root) : []
 	]);
-	const sameRoot = details?.root ? await sameRootWords(params.dialect, word, details.root) : [];
 
 	return {
-		dialect: params.dialect,
+		dialect,
 		word,
 		details,
 		topic: word.category ? { slug: topicSlug(word.category), label: categoryLabel(word.category) } : null,
@@ -46,4 +64,4 @@ export const load: PageServerLoad = async ({ params }) => {
 			description: `How to say "${word.english}" in ${dialectName}: ${word.arabic} (${word.transliteration}), with audio, grammar and example sentences.`
 		}
 	};
-};
+}
