@@ -26,6 +26,7 @@
 	import SignatureWord from '$lib/components/SignatureWord.svelte';
 	import { hapticSuccess } from '$lib/helpers/haptics';
 	import TodayNext from '$lib/components/TodayNext.svelte';
+	import WelcomeBanner from '$lib/components/WelcomeBanner.svelte';
 
 	interface Props {
 		lesson: GeneratedLessonV2;
@@ -37,9 +38,22 @@
 		initialStep?: number;
 		/** Classroom grading: each graded step's first answer. `arabic` is the Arabic the step tests. */
 		onResult?: (r: { prompt: string; expected: string; arabic: string; given: string; correct: boolean }) => void;
+		/** One-time banner after starting a trial or subscribing (?welcome=). */
+		welcome?: { title: string; detail: string } | null;
+		onWelcomeDismiss?: () => void;
 	}
 
-	let { lesson, onClose, onLessonComplete, onProgress, user, initialStep, onResult }: Props = $props();
+	let {
+		lesson,
+		onClose,
+		onLessonComplete,
+		onProgress,
+		user,
+		initialStep,
+		onResult,
+		welcome = null,
+		onWelcomeDismiss
+	}: Props = $props();
 
 	/** Wraps a step's own result with what it asked, for onResult. */
 	const report = (prompt: string, expected: string, arabic: string) =>
@@ -307,6 +321,11 @@
 	</div>
 
 	<main class="body">
+		{#if welcome && !showCongratulations}
+			<div class="welcome-slot">
+				<WelcomeBanner title={welcome.title} detail={welcome.detail} onDismiss={() => onWelcomeDismiss?.()} />
+			</div>
+		{/if}
 		{#if showCongratulations}
 			<div class="done">
 				{#if signatureWord}
@@ -717,6 +736,11 @@
 	}
 	.step {
 		animation: stepIn 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+	}
+	/* Same width as the lesson cards below it. */
+	.welcome-slot {
+		max-width: 760px;
+		margin: 0 auto 1rem;
 	}
 	@keyframes stepIn {
 		from {

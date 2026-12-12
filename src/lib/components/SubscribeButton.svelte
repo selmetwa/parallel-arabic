@@ -19,6 +19,8 @@
     defaultPlan?: PlanId;
     /** Web only: start checkout in place (embedded Stripe form) instead of posting to ?/subscribe. */
     onCheckout?: (plan: PlanId) => void | Promise<void>;
+    /** iOS only: where to go after a new Apple purchase is saved, instead of reloading this page. */
+    afterPurchaseHref?: string;
   }
 
   let {
@@ -28,7 +30,8 @@
     planLayout = 'toggle',
     source,
     defaultPlan = 'annual',
-    onCheckout
+    onCheckout,
+    afterPurchaseHref
   }: Props = $props();
 
   function trackCheckout() {
@@ -77,7 +80,7 @@
    * Saves an active entitlement to our DB and reloads. Returns false, with
    * purchaseError set, when the save didn't go through.
    */
-  async function saveAppleEntitlement(customerInfo: unknown): Promise<boolean> {
+  async function saveAppleEntitlement(customerInfo: unknown, nextHref?: string): Promise<boolean> {
     const verifyRes = await fetch('/api/verify-apple-purchase', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
@@ -107,7 +110,8 @@
     // inside the Capacitor WebView where users cannot pull-to-refresh.
     await invalidateAll();
     setTimeout(() => {
-      window.location.reload();
+      if (nextHref) window.location.assign(nextHref);
+      else window.location.reload();
     }, 1200);
     return true;
   }
@@ -162,7 +166,7 @@
         return;
       }
 
-      await saveAppleEntitlement(customerInfo);
+      await saveAppleEntitlement(customerInfo, afterPurchaseHref);
     } catch (err: any) {
       const code = err?.code ?? err?.errorCode;
       const userCancelled =

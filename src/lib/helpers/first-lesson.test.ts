@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { firstLesson } from './first-lesson';
+import { firstLesson, welcomeLessonHref } from './first-lesson';
 import { getCurriculumV2 } from '$lib/data/curriculum-v2';
 import { onboardingLines, onboardingScenario } from '$lib/constants/tutor-scenarios';
 
@@ -58,5 +58,20 @@ describe('onboardingLines', () => {
 				expect(lines.at(-1)?.english).not.toMatch(/\?$/);
 			}
 		}
+	});
+});
+
+describe('welcomeLessonHref', () => {
+	it('opens the first lesson at their level, flagged for the welcome banner', () => {
+		const b1 = getCurriculumV2('egyptian-arabic')!.find((m) => m.level === 'B1')!;
+		expect(welcomeLessonHref('egyptian-arabic', 'B1', 'trial')).toBe(
+			`/lessons/structured/egyptian-arabic?lessonId=${b1.topics[0].id}&welcome=trial`
+		);
+	});
+
+	it('starts the query string for a dialect without v2 lessons', () => {
+		expect(welcomeLessonHref('darija', 'A1', 'subscribed')).toBe(
+			'/lessons/structured/darija?welcome=subscribed'
+		);
 	});
 });

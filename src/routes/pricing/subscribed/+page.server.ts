@@ -2,6 +2,8 @@
 import { StripeService } from '$lib/services/stripe.service';
 import { syncStripeSubscription } from '$lib/server/stripe-link';
 import { redirect } from '@sveltejs/kit';
+import { supabase } from '$lib/supabaseClient';
+import { welcomeLessonHref } from '$lib/helpers/first-lesson';
 
 // Types and variables
 import type { PageServerLoad } from './$types';
@@ -53,6 +55,24 @@ export const load: PageServerLoad = async ({ url, locals }) => {
 	if (!result.updated) {
 		console.log('❌ Could not link subscription to a user, redirecting to error page');
 		redirect(302, '/pricing/error');
+	}
+
+	// Straight into their first lesson, with a one-time welcome banner, rather than a
+	// success screen they have to find their way out of. The session carries our user id.
+	if (stripeSession?.client_reference_id) {
+		const { data: user } = await supabase
+			.from('user')
+			.select('target_dialect, proficiency_level')
+			.eq('id', stripeSession.client_reference_id)
+			.single();
+		redirect(
+			302,
+			welcomeLessonHref(
+				user?.target_dialect,
+				user?.proficiency_level,
+				result.isTrial ? 'trial' : 'subscribed'
+			)
+		);
 	}
 
 	return {

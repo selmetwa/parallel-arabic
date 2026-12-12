@@ -6,6 +6,7 @@
 	import SubscribeButton from '$lib/components/SubscribeButton.svelte';
 	import EmbeddedCheckout from '$lib/components/EmbeddedCheckout.svelte';
 	import type { PlanId } from '$lib/constants/pricing';
+	import { welcomeLessonHref } from '$lib/helpers/first-lesson';
 	import TestimonialWall from '$lib/components/TestimonialWall.svelte';
 	import IncludedFeatures from '$lib/components/IncludedFeatures.svelte';
 	import { EGYPTIAN_TESTIMONIAL, TESTIMONIALS } from '$lib/constants/testimonials';
@@ -122,6 +123,11 @@
 		isNative === false ? page.data.trialEligible === true : isNative === true && appleTrial
 	);
 
+	// iOS: after the Apple purchase, straight into their first lesson (web gets there via /pricing/subscribed).
+	let afterPurchaseHref = $derived(
+		welcomeLessonHref(page.data.targetDialect, page.data.proficiencyLevel, appleTrial ? 'trial' : 'subscribed')
+	);
+
 	onMount(() => {
 		isNative = isNativeApp();
 		const userId = page.data.purchasesUserId;
@@ -221,6 +227,7 @@
 						defaultPlan="monthly"
 						{source}
 						onCheckout={startCheckout}
+						{afterPurchaseHref}
 					/>
 				{/snippet}
 			</IncludedFeatures>
@@ -233,6 +240,7 @@
 			defaultPlan="monthly"
 			{source}
 			onCheckout={startCheckout}
+			{afterPurchaseHref}
 		/>
 		{#if checkoutError}
 			<p class="mt-2 text-center text-sm text-red-500">{checkoutError}</p>
