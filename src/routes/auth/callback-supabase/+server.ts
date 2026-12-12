@@ -7,6 +7,7 @@ import { syncSupabaseUserWithDB } from '$lib/helpers/supabase-auth-helpers'
 import { sendWelcomeEmail } from '$lib/server/email'
 import { ADMIN_ID } from '$env/static/private'
 import { safeNext, withNewSignup } from '$lib/helpers/safe-next'
+import { getPostHogClient } from '$lib/server/posthog'
 
 export const GET: RequestHandler = async ({ url }) => {
   const code = url.searchParams.get('code')
@@ -46,7 +47,18 @@ export const GET: RequestHandler = async ({ url }) => {
         
         // Sync user data with your existing database
         try {
-          await syncSupabaseUserWithDB(data.user)
+          const syncedUser = await syncSupabaseUserWithDB(data.user)
+
+          // Not authenticated on this request yet, so tag with the app user id.
+          const posthog = getPostHogClient()
+          if (isNewUser && posthog && syncedUser?.id) {
+            posthog.capture({
+              distinctId: String(syncedUser.id),
+              event: 'user_signed_up',
+              properties: { auth_method: 'oauth' }
+            })
+            await posthog.flush().catch(() => {})
+          }
           
           // Send welcome email to new users (non-blocking)
           if (isNewUser && data.user.email && data.user.id) {

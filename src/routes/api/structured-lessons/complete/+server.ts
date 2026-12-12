@@ -4,6 +4,7 @@ import { supabase } from '$lib/supabaseClient';
 import { v4 as uuidv4 } from 'uuid';
 import { trackActivitySimple } from '$lib/helpers/track-activity';
 import { awardXp } from '$lib/helpers/award-xp';
+import { getPostHogClient } from '$lib/server/posthog';
 
 export const POST: RequestHandler = async ({ request, locals }) => {
 	const { safeGetSession } = locals;
@@ -83,6 +84,16 @@ export const POST: RequestHandler = async ({ request, locals }) => {
 			});
 
 			xpResult = await awardXp(user.id, 'lesson_complete', supabase);
+
+			const posthog = getPostHogClient();
+			if (posthog) {
+				posthog.capture({
+					distinctId: String(user.id),
+					event: 'structured_lesson_completed',
+					properties: { topic_id: topicId, dialect }
+				});
+				await posthog.flush().catch(() => {});
+			}
 		}
 
 		return json({ success: true, xpResult });

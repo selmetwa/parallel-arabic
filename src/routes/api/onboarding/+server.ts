@@ -1,6 +1,7 @@
 import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { supabase } from '$lib/supabaseClient';
+import { getPostHogClient } from '$lib/server/posthog';
 import { CEFR_LEVELS, isCefrLevel } from '$lib/constants/cefr-levels';
 import { checkUserSubscription } from '$lib/helpers/subscription';
 import type { PaywallVariant } from '$lib/server/paywall-experiment';
@@ -137,6 +138,23 @@ export const POST: RequestHandler = async ({ request, locals }) => {
 		if (Object.keys(habits).length) {
 			const { error: habitsError } = await supabase.from('user').update(habits).eq('id', user.id);
 			if (habitsError) console.error('Error saving onboarding habits:', habitsError);
+		}
+
+		const posthog = getPostHogClient();
+		if (posthog) {
+			posthog.capture({
+				distinctId: String(user.id),
+				event: 'onboarding_completed',
+				properties: {
+					target_dialect,
+					proficiency_level,
+					goal_level: goal_level ?? null,
+					learning_reason,
+					platform: platform ?? null,
+					paywall_variant: variant
+				}
+			});
+			await posthog.flush().catch(() => {});
 		}
 
 		return json({ success: true, variant });

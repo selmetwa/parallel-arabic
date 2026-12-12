@@ -1,7 +1,8 @@
 import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { env } from '$env/dynamic/private';
-import { GoogleGenAI } from '@google/genai';
+import type { GoogleGenAI } from '@google/genai';
+import { createGeminiClient } from '$lib/server/gemini-client';
 import { generateContentWithRetry } from '$lib/utils/gemini-api-retry';
 
 const YOUTUBE_TRANSCRIPT_API_KEY = '68d0d002c95b838ec92e4efb';
@@ -186,7 +187,7 @@ export const GET: RequestHandler = async ({ url }) => {
 			return json(rawTranscript);
 		}
 
-		const ai = new GoogleGenAI({ apiKey });
+		const ai = createGeminiClient(apiKey);
 		const formattedTranscript = await formatTranscriptWithGemini(transcript, ai);
 
 		// Cache the result

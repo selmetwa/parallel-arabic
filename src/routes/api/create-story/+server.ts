@@ -1,7 +1,7 @@
 import { error, json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { env } from '$env/dynamic/private';
-import { GoogleGenAI } from '@google/genai';
+import { createGeminiClient } from '$lib/server/gemini-client';
 import { parseJsonFromGeminiResponse } from '$lib/utils/gemini-json-parser';
 import { createStorySchema } from '$lib/utils/gemini-schemas';
 import { v4 as uuidv4 } from 'uuid';
@@ -35,7 +35,7 @@ export const POST: RequestHandler = async ({ request, locals }) => {
 		return error(500, { message: 'GEMINI_API_KEY is not configured' });
 	}
 	
-	const ai = new GoogleGenAI({ apiKey });
+	const ai = createGeminiClient(apiKey);
 	
 	const {sessionId, user} = await locals?.auth?.validate() || {};
 

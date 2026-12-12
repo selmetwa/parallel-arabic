@@ -3,7 +3,7 @@ import type { RequestHandler } from './$types';
 import { supabase } from '$lib/supabaseClient';
 import { v4 as uuidv4 } from 'uuid';
 import { env } from '$env/dynamic/private';
-import { GoogleGenAI } from "@google/genai";
+import { createGeminiClient } from '$lib/server/gemini-client';
 import { normalizeArabicText } from '$lib/utils/arabic-normalization';
 import { completeWordWithGemini, normalizeDialect } from '../_helpers';
 
@@ -85,7 +85,7 @@ export const POST: RequestHandler = async ({ request, locals }) => {
       });
     }
 
-    const ai = new GoogleGenAI({ apiKey });
+    const ai = createGeminiClient(apiKey);
     const jobDialect = job.dialect;
 
     // Load existing saved words for this user to check duplicates

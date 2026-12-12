@@ -5,6 +5,8 @@ const cache = new Map<string, unknown>();
 
 vi.mock('$env/dynamic/private', () => ({ env: { GEMINI_API_KEY: 'test' } }));
 vi.mock('@google/genai', () => ({ GoogleGenAI: class {} }));
+// No PostHog in tests: the Gemini client stays unwrapped and nothing is sent.
+vi.mock('$lib/server/posthog', () => ({ getPostHogClient: () => null }));
 vi.mock('$lib/utils/gemini-api-retry', () => ({ generateContentWithRetry: (...args: unknown[]) => generate(...args) }));
 vi.mock('$lib/server/redis', () => ({
 	consumeRateLimit: async () => ({ allowed: true, remaining: 1 }),

@@ -1,7 +1,7 @@
 import { error, json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { env } from '$env/dynamic/private';
-import { GoogleGenAI } from '@google/genai';
+import { createGeminiClient } from '$lib/server/gemini-client';
 import { type Dialect } from '$lib/types/index';
 import { parseJsonFromGeminiResponse } from '$lib/utils/gemini-json-parser';
 import { textWithTranslationSchema } from '$lib/utils/gemini-schemas';
@@ -46,7 +46,7 @@ export const POST: RequestHandler = async ({ request, locals }) => {
       return error(400, { message: 'Invalid dialect' });
     }
 
-    const ai = new GoogleGenAI({ apiKey });
+    const ai = createGeminiClient(apiKey);
     const dialectName = dialectNames[dialect as Dialect];
     const history: ChatMessage[] = Array.isArray(conversation) ? conversation.slice(-8) : [];
     const level = (typeof proficiencyLevel === 'string' && proficiencyLevel.trim()) ? proficiencyLevel.trim() : 'A1';

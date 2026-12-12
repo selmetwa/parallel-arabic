@@ -1,5 +1,5 @@
 import { json } from '@sveltejs/kit';
-import { GoogleGenAI } from '@google/genai';
+import { createGeminiClient } from '$lib/server/gemini-client';
 import { env } from '$env/dynamic/private';
 import { curriculum } from '$lib/data/curriculum';
 import { createLessonSchema } from '$lib/schemas/curriculum-schema';
@@ -103,7 +103,7 @@ export const POST = async ({ request }) => {
         return json({ error: 'API key not configured' }, { status: 500 });
     }
     
-    const ai = new GoogleGenAI({ apiKey });
+    const ai = createGeminiClient(apiKey);
     console.log('[Lesson Generator] Gemini AI client initialized');
 
     // Create schema first so we can include it in the prompt

@@ -1,6 +1,6 @@
 import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
-import { GoogleGenAI } from '@google/genai';
+import { createGeminiClient } from '$lib/server/gemini-client';
 import { env } from '$env/dynamic/private';
 import { getCurriculumV2, hasV2Curriculum } from '$lib/data/curriculum-v2';
 import { getDialectName, getDialectSystemInstruction } from '$lib/data/dialect-rules-v2';
@@ -105,7 +105,7 @@ export const POST: RequestHandler = async ({ request }) => {
 	const apiKey = env.GEMINI_API_KEY;
 	if (apiKey) {
 		try {
-			const ai = new GoogleGenAI({ apiKey });
+			const ai = createGeminiClient(apiKey);
 			const { zodSchema, jsonSchema } = createScenarioBriefSchema();
 			const vocabList = sampled
 				.slice(0, 20)

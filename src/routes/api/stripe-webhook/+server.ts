@@ -5,6 +5,8 @@ import { PUBLIC_WEBHOOK_SECRET } from '$env/static/public';
 import { json } from '@sveltejs/kit';
 import { supabase } from '$lib/supabaseClient';
 import { syncStripeSubscription } from '$lib/server/stripe-link';
+import { getPostHogClient } from '$lib/server/posthog';
+import { appLogger } from '$lib/server/logger';
 
 // Initialize Stripe with your secret key
 const stripe = new Stripe(STRIPE_SECRET, {
@@ -57,6 +59,17 @@ export const POST: RequestHandler = async ({ request }) => {
         console.error('Error updating user after subscription deletion:', updateError);
       } else {
         console.log(`Subscription ended for user ${userToUpdate.id}, is_subscriber set to false`);
+        // Webhook has no browser session, so tag with the app user id.
+        const posthog = getPostHogClient();
+        if (posthog) {
+          posthog.capture({
+            distinctId: String(userToUpdate.id),
+            event: 'subscription_ended',
+            properties: { provider: 'stripe' }
+          });
+          appLogger.info('stripe subscription ended', { provider: 'stripe' });
+          await posthog.flush().catch(() => {});
+        }
       }
     }
   }
@@ -73,7 +86,22 @@ export const POST: RequestHandler = async ({ request }) => {
         typeof session.subscription === 'string'
           ? session.subscription
           : (session.subscription?.id ?? null);
-      await syncStripeSubscription(subscriptionId, session.client_reference_id);
+      const syncResult = await syncStripeSubscription(subscriptionId, session.client_reference_id);
+      const posthog = getPostHogClient();
+      if (posthog && syncResult.updated && session.client_reference_id) {
+        posthog.capture({
+          distinctId: session.client_reference_id,
+          event: 'subscription_checkout_completed',
+          properties: {
+            is_trial: syncResult.isTrial,
+            payment_status: session.payment_status,
+            currency: session.currency ?? null,
+            amount_total: session.amount_total ?? null
+          }
+        });
+        appLogger.info('stripe checkout completed', { is_trial: syncResult.isTrial });
+        await posthog.flush().catch(() => {});
+      }
       break;
     }
     case 'customer.subscription.created':

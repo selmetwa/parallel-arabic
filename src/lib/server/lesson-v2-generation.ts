@@ -6,7 +6,8 @@
  * Every call is flat and schema-constrained; the lesson itself is assembled in
  * code (assemble-lesson-v2.ts).
  */
-import { GoogleGenAI, type ContentListUnion } from '@google/genai';
+import type { GoogleGenAI, ContentListUnion } from '@google/genai';
+import { createGeminiClient } from '$lib/server/gemini-client';
 import { env } from '$env/dynamic/private';
 import {
 	createPracticePoolSchema,
@@ -26,7 +27,7 @@ export const LESSON_MODEL = 'gemini-2.5-flash';
 export function buildAi() {
 	const apiKey = env.GEMINI_API_KEY;
 	if (!apiKey) throw new Error('GEMINI_API_KEY is not configured');
-	return new GoogleGenAI({ apiKey });
+	return createGeminiClient(apiKey);
 }
 
 export async function callGemini<T>(
