@@ -19,6 +19,21 @@ export interface FirstLesson {
  * transliteration, and the alphabet page records no progress, so it left new
  * users stuck on the first-run card with nothing to come back to.
  */
+export type WelcomeKind = 'trial' | 'subscribed';
+
+/**
+ * Where someone goes right after starting a trial or subscribing: their first lesson,
+ * flagged so the lesson page shows a one-time welcome banner (`?welcome=`).
+ */
+export function welcomeLessonHref(
+	dialect: string | null | undefined,
+	level: string | null | undefined,
+	kind: WelcomeKind
+): string {
+	const { href } = firstLesson(dialect, level, true);
+	return `${href}${href.includes('?') ? '&' : '?'}welcome=${kind}`;
+}
+
 export function firstLesson(
 	dialect: string | null | undefined,
 	level: string | null | undefined,

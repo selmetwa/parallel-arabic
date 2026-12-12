@@ -9,7 +9,10 @@
     import LessonPlayerV2 from '$lib/components/LessonPlayerV2.svelte';
     import LessonPath from '$lib/components/LessonPath.svelte';
 	import { invalidateAll } from '$app/navigation';
-	import { onMount } from 'svelte';
+	import { page } from '$app/state';
+	import { onMount, untrack } from 'svelte';
+	import WelcomeBanner from '$lib/components/WelcomeBanner.svelte';
+	import { isNativeApp } from '$lib/helpers/is-native-app';
 	import { trackEvent } from '$lib/analytics';
 	import { grammarForLesson } from '$lib/data/grammar/lesson-notes';
 	import { SPEAK_PREFIX } from '$lib/constants/lesson-tracks';
@@ -20,6 +23,26 @@
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     let activeLesson = $state<any>(null);
 	let isAutoOpening = $state(false);
+
+	// ?welcome=trial|subscribed: they just started a trial or subscribed and were sent
+	// here (/pricing/subscribed on web, the Apple purchase in the app).
+	const welcomeKind = untrack(() => page.url.searchParams.get('welcome'));
+	let showWelcome = $state(welcomeKind === 'trial' || welcomeKind === 'subscribed');
+	let isNative = $state(false);
+
+	/** The trial end date, stored in seconds (or ms), as "Dec 19". */
+	function trialEndLabel(value: unknown): string | null {
+		const n = Number(value);
+		if (!value || !Number.isFinite(n)) return null;
+		return new Date(n < 1e12 ? n * 1000 : n).toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
+	}
+
+	let welcomeDetail = $derived.by(() => {
+		if (welcomeKind !== 'trial') return '';
+		const end = trialEndLabel(data.user?.subscription_end_date);
+		return `${end ? `Free until ${end} · ` : ''}cancel any time in ${isNative ? 'Settings' : 'your profile'}`;
+	});
+	let welcomeLead = $derived(welcomeKind === 'trial' ? 'Your free week has started.' : "You're subscribed.");
 
 	// Egyptian Arabic uses the new heavy-practice v2 lessons + player.
 	const useV2 = (data as { useV2?: boolean }).useV2 ?? false;
@@ -231,6 +254,7 @@
     }
 
 	onMount(async () => {
+		isNative = isNativeApp();
 		if (!data.autoOpenLessonId) return;
 		const targetLesson = lessonPositions.find(l => l.id === data.autoOpenLessonId);
 		if (!targetLesson) return;
@@ -255,7 +279,12 @@
             lesson={activeLesson}
             user={data.user}
             initialStep={initialStepValue}
+            welcome={showWelcome && activeLesson?.topicId === data.autoOpenLessonId
+                ? { title: `${welcomeLead} This is lesson 1 of your plan.`, detail: welcomeDetail }
+                : null}
+            onWelcomeDismiss={() => (showWelcome = false)}
             onClose={async () => {
+                showWelcome = false;
                 activeLesson = null;
                 await invalidateAll();
             }}
@@ -310,6 +339,17 @@
 			</svg>
 			Structured lessons
 		</a>
+
+		<!-- No lesson to open straight away (a dialect without v2 lessons): the banner goes here instead. -->
+		{#if showWelcome && !data.autoOpenLessonId}
+			<div class="welcome-wrap">
+				<WelcomeBanner
+					title={`${welcomeLead} Start with the first lesson below.`}
+					detail={welcomeDetail}
+					onDismiss={() => (showWelcome = false)}
+				/>
+			</div>
+		{/if}
 
 		<header class="hero rise">
 			<span class="glyph" dir="rtl" aria-hidden="true">{dialectGlyph}</span>
@@ -382,6 +422,10 @@
 	.back svg {
 		width: 1rem;
 		height: 1rem;
+	}
+
+	.welcome-wrap {
+		margin-top: 1rem;
 	}
 
 	/* Header */
