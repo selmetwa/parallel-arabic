@@ -28,9 +28,13 @@
 	let dialog = $derived(scenario?.dialogs[dialect]);
 	let lines = $derived(onboardingLines(scenario, dialect));
 
-	let phase = $state<'line' | 'finished'>('line');
-	/** For people who can't or don't want to speak yet: hear each line, then move on. */
-	let listenOnly = $state(false);
+	/** 'choose' asks how they want to do it before anything asks for the mic. */
+	let phase = $state<'choose' | 'line' | 'finished'>('choose');
+	/**
+	 * 'listen': can't or don't want to speak yet, so hear each line and move on.
+	 * 'read': no sound at all, so read each line and move on.
+	 */
+	let mode = $state<'speak' | 'listen' | 'read'>('speak');
 	let xpAwarded = $state(0);
 	let currentIndex = $state(0);
 	let attempts = $state(0);
@@ -164,13 +168,20 @@
 		}
 	}
 
-	function listenInstead() {
+	function chooseMode(next: 'speak' | 'listen' | 'read') {
+		mode = next;
+		phase = 'line';
+		trackEvent('onboarding_conversation_mode_chosen', { dialect, scenario: scenario?.id, mode: next });
+	}
+
+	/** Mid-conversation, e.g. when the mic fails. */
+	function switchMode(next: 'listen' | 'read') {
 		discardRecording = recording;
 		stopRecording();
-		listenOnly = true;
+		mode = next;
 		result = null;
 		recordingError = null;
-		trackEvent('onboarding_conversation_listen_mode', { dialect, scenario: scenario?.id, line_index: currentIndex });
+		trackEvent(`onboarding_conversation_${next}_mode`, { dialect, scenario: scenario?.id, line_index: currentIndex });
 	}
 
 	function skipPractice() {
@@ -181,7 +192,7 @@
 	}
 
 	function finish() {
-		trackEvent('onboarding_conversation_finished', { dialect, scenario: scenario?.id, mode: listenOnly ? 'listen' : 'speak' });
+		trackEvent('onboarding_conversation_finished', { dialect, scenario: scenario?.id, mode });
 		phase = 'finished';
 		hapticSuccess();
 		awardFirstWin();
@@ -211,12 +222,54 @@
 
 {#if dialog}
 	<div class="max-w-xl mx-auto" in:fly={{ y: 20, duration: 400, easing: cubicOut }}>
-		{#if phase === 'line' && currentLine}
+		{#if phase === 'choose'}
 			<div class="text-center mb-6">
 				<p class="font-arabic font-bold text-2xl sm:text-3xl text-text-300/80 mb-2" dir="rtl" lang="ar">يلّا نبدأ</p>
-				<h2 class="text-2xl sm:text-3xl font-bold text-text-300 mb-1.5 tracking-tight">Now say it</h2>
+				<h2 class="text-2xl sm:text-3xl font-bold text-text-300 mb-1.5 tracking-tight">Now try the conversation</h2>
+				<p class="text-text-200 text-sm sm:text-base">How do you want to do it?</p>
+			</div>
+			<div class="flex flex-col gap-3">
+				<button type="button" class="mode-option" onclick={() => chooseMode('speak')}>
+					<span class="mode-emoji" aria-hidden="true">🎤</span>
+					<span class="flex flex-col text-left">
+						<span class="mode-title">Say it out loud</span>
+						<span class="mode-sub">We'll listen and tell you how close you got</span>
+					</span>
+				</button>
+				<button type="button" class="mode-option" onclick={() => chooseMode('listen')}>
+					<span class="mode-emoji" aria-hidden="true">🎧</span>
+					<span class="flex flex-col text-left">
+						<span class="mode-title">Just listen</span>
+						<span class="mode-sub">Hear each line, no mic needed</span>
+					</span>
+				</button>
+				<button type="button" class="mode-option" onclick={() => chooseMode('read')}>
+					<span class="mode-emoji" aria-hidden="true">📖</span>
+					<span class="flex flex-col text-left">
+						<span class="mode-title">Read only</span>
+						<span class="mode-sub">No sound? Read along instead</span>
+					</span>
+				</button>
+			</div>
+			<div class="mt-6 text-center">
+				<button
+					type="button"
+					onclick={skipPractice}
+					class="text-xs text-text-200/80 hover:text-text-300 underline underline-offset-2"
+				>
+					Skip for now
+				</button>
+			</div>
+		{:else if phase === 'line' && currentLine}
+			<div class="text-center mb-6">
+				<p class="font-arabic font-bold text-2xl sm:text-3xl text-text-300/80 mb-2" dir="rtl" lang="ar">يلّا نبدأ</p>
+				<h2 class="text-2xl sm:text-3xl font-bold text-text-300 mb-1.5 tracking-tight">
+					{mode === 'speak' ? 'Now say it' : mode === 'listen' ? 'Now listen' : 'Now read it'}
+				</h2>
 				<p class="text-text-200 text-sm sm:text-base">
-					You just read the first line. Say it out loud, then keep the conversation going.
+					{mode === 'speak'
+						? 'Say it out loud, then keep the conversation going.'
+						: 'Follow the conversation one line at a time.'}
 				</p>
 			</div>
 
@@ -233,7 +286,11 @@
 			</div>
 
 			<div class="bg-tile-300 border-2 border-tile-500 rounded-2xl p-6 text-center">
-				{#if listenOnly}
+				{#if mode === 'read'}
+					<span class="text-xs font-bold px-2 py-0.5 rounded-full bg-sky-500/15 text-sky-700">
+						{currentLine.speaker === 'other' ? `The ${dialog.otherRoleEnglish} says` : 'Read it, then say it in your head'}
+					</span>
+				{:else if mode === 'listen'}
 					<span class="text-xs font-bold px-2 py-0.5 rounded-full bg-sky-500/15 text-sky-700">
 						Listen{currentLine.speaker === 'other' ? ` to the ${dialog.otherRoleEnglish}` : ', then say it in your head'}
 					</span>
@@ -249,13 +306,15 @@
 				<p class="font-bold text-text-300 text-3xl mt-4 mb-2" dir="rtl" lang="ar">{currentLine.arabic}</p>
 				<p class="text-lg text-text-200 mb-1">{currentLine.transliteration}</p>
 				<p class="text-sm text-text-200 mb-5">{currentLine.english}</p>
-				<div class="flex justify-center">
-					<AudioButton text={currentLine.arabic} {dialect} bypassPaywall>Hear Audio</AudioButton>
-				</div>
+				{#if mode !== 'read'}
+					<div class="flex justify-center">
+						<AudioButton text={currentLine.arabic} {dialect} bypassPaywall>Hear Audio</AudioButton>
+					</div>
+				{/if}
 			</div>
 
 			<div class="mt-6 flex flex-col items-center gap-4">
-				{#if listenOnly}
+				{#if mode !== 'speak'}
 					<button
 						type="button"
 						onclick={advanceLine}
@@ -312,13 +371,22 @@
 					{#if recordingError}
 						<p class="text-xs text-orange-500 text-center max-w-xs">{recordingError}</p>
 					{/if}
-					<button
-						type="button"
-						onclick={listenInstead}
-						class="text-sm font-semibold text-text-200 hover:text-text-300 underline underline-offset-2"
-					>
-						Can't talk right now? Listen instead
-					</button>
+					<div class="flex flex-wrap justify-center gap-x-4 gap-y-2">
+						<button
+							type="button"
+							onclick={() => switchMode('listen')}
+							class="text-sm font-semibold text-text-200 hover:text-text-300 underline underline-offset-2"
+						>
+							Listen instead
+						</button>
+						<button
+							type="button"
+							onclick={() => switchMode('read')}
+							class="text-sm font-semibold text-text-200 hover:text-text-300 underline underline-offset-2"
+						>
+							Read only
+						</button>
+					</div>
 				{/if}
 				<button
 					type="button"
@@ -332,12 +400,14 @@
 			<div class="flex flex-col items-center text-center" in:fade={{ duration: 300 }}>
 				<span class="text-5xl mb-4">🎉</span>
 				<h2 class="text-2xl sm:text-3xl font-bold text-text-300 mb-2 tracking-tight">
-					{listenOnly ? 'You just followed your first conversation in Arabic!' : 'You just had your first conversation in Arabic!'}
+					{mode === 'speak'
+						? 'You just had your first conversation in Arabic!'
+						: 'You just followed your first conversation in Arabic!'}
 				</h2>
 				<p class="text-text-200 text-sm sm:text-base mb-5 max-w-sm">
-					{listenOnly
-						? 'Next time, try saying it out loud. For now, let’s keep the momentum going.'
-						: 'That’s the hardest part done. Let’s keep the momentum going.'}
+					{mode === 'speak'
+						? 'That’s the hardest part done. Let’s keep the momentum going.'
+						: 'Next time, try saying it out loud. For now, let’s keep the momentum going.'}
 				</p>
 				<div class="mb-8 flex min-h-8 flex-wrap justify-center gap-2">
 					{#if xpAwarded}
@@ -358,6 +428,34 @@
 {/if}
 
 <style>
+	.mode-option {
+		display: flex;
+		align-items: center;
+		gap: 0.9rem;
+		width: 100%;
+		padding: 0.9rem 1.1rem;
+		border: 2px solid var(--tile6);
+		border-radius: 1rem;
+		background: var(--tile3);
+		transition:
+			border-color 0.2s,
+			transform 0.2s;
+	}
+	.mode-option:hover {
+		border-color: var(--text1);
+		transform: translateY(-1px);
+	}
+	.mode-emoji {
+		font-size: 1.6rem;
+	}
+	.mode-title {
+		font-weight: 700;
+		color: var(--text1);
+	}
+	.mode-sub {
+		font-size: 0.85rem;
+		color: var(--text2);
+	}
 	.win-pill {
 		border-radius: 100px;
 		border: 2px solid #f59e0b;

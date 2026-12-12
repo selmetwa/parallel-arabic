@@ -4,6 +4,8 @@
 	import { onMount } from 'svelte';
 	import { page } from '$app/state';
 	import SubscribeButton from '$lib/components/SubscribeButton.svelte';
+	import EmbeddedCheckout from '$lib/components/EmbeddedCheckout.svelte';
+	import type { PlanId } from '$lib/constants/pricing';
 	import TestimonialWall from '$lib/components/TestimonialWall.svelte';
 	import IncludedFeatures from '$lib/components/IncludedFeatures.svelte';
 	import { EGYPTIAN_TESTIMONIAL, TESTIMONIALS } from '$lib/constants/testimonials';
@@ -28,6 +30,8 @@
 		egyptianQuote?: boolean;
 		/** From onboarding: the benefit matching their first challenge goes first. */
 		challenges?: ChallengeId[];
+		/** Where the offer is shown; recorded when checkout starts. */
+		source?: string;
 	};
 
 	let {
@@ -38,8 +42,35 @@
 		proficiencyLevel = '',
 		goalLevel = '',
 		egyptianQuote = false,
-		challenges = []
+		challenges = [],
+		source = 'trial_offer'
 	}: Props = $props();
+
+	// Web: Stripe's form opens here, in place, instead of on /pricing/checkout.
+	let clientSecret = $state<string | null>(null);
+	let checkoutError = $state('');
+
+	async function startCheckout(plan: PlanId) {
+		checkoutError = '';
+		try {
+			const res = await fetch('/api/checkout-session', {
+				method: 'POST',
+				headers: { 'Content-Type': 'application/json' },
+				body: JSON.stringify({ plan })
+			});
+			const data = await res.json().catch(() => ({}));
+			// A paused subscription is resumed from the profile; a Stripe failure goes to /pricing/error.
+			if (data.redirect) {
+				window.location.assign(data.redirect);
+				return;
+			}
+			if (!res.ok || !data.clientSecret) throw new Error(data.error || 'Checkout failed');
+			clientSecret = data.clientSecret;
+		} catch (err) {
+			console.error('Could not start checkout:', err);
+			checkoutError = "Checkout couldn't start. Please try again.";
+		}
+	}
 
 	const quotes = $derived(egyptianQuote ? [EGYPTIAN_TESTIMONIAL, ...TESTIMONIALS] : TESTIMONIALS);
 
@@ -104,6 +135,18 @@
 
 <!-- Stacked on phones; from 1024px the offer sits left and what learners say sits right. -->
 <div class="offer" in:fly={{ y: 30, duration: 500, easing: cubicOut }}>
+	{#if clientSecret}
+	<div class="main">
+		<h2 class="screen-title">{trialEligible ? 'Start your free week' : 'Complete your subscription'}</h2>
+		{#if trialEligible}
+			<p class="price-line"><strong>$0 today</strong> · cancel any time before day 7</p>
+		{/if}
+		<div class="checkout-box">
+			<EmbeddedCheckout {clientSecret} />
+		</div>
+		<button class="skip-link mt-4" onclick={() => (clientSecret = null)}>← Back</button>
+	</div>
+	{:else}
 	<div class="main">
 		{#if hasRecap}
 			<ul class="recap">
@@ -138,6 +181,9 @@
 			<h2 class="screen-title">
 				{hasRecap ? 'Keep going, free for 7 days' : 'Unlock everything free for 7 days'}
 			</h2>
+			{#if isNative === false}
+				<p class="price-line"><strong>$0 today</strong> · cancel any time before day 7</p>
+			{/if}
 		{:else}
 			<h2 class="screen-title">
 				{hasRecap ? 'Keep going with full access' : 'Subscribe to unlock everything'}
@@ -154,7 +200,12 @@
 			<!-- On desktop, checkout stays in reach while they browse. -->
 			<IncludedFeatures>
 				{#snippet bar()}
-					<SubscribeButton className="!py-3 !text-lg w-full !rounded-2xl" />
+					<SubscribeButton
+						className="!py-3 !text-lg w-full !rounded-2xl"
+						defaultPlan="monthly"
+						{source}
+						onCheckout={startCheckout}
+					/>
 				{/snippet}
 			</IncludedFeatures>
 		</div>
@@ -167,7 +218,15 @@
 			</ol>
 		{/if}
 
-		<SubscribeButton className="!py-3 !text-lg w-full !rounded-2xl" />
+		<SubscribeButton
+			className="!py-3 !text-lg w-full !rounded-2xl"
+			defaultPlan="monthly"
+			{source}
+			onCheckout={startCheckout}
+		/>
+		{#if checkoutError}
+			<p class="mt-2 text-center text-sm text-red-500">{checkoutError}</p>
+		{/if}
 
 		{#if onSkip}
 			<button class="skip-link mt-4" onclick={onSkip}>Continue with the free plan</button>
@@ -180,6 +239,7 @@
 	<div class="proof">
 		<TestimonialWall {quotes} />
 	</div>
+	{/if}
 </div>
 
 <style>
@@ -187,6 +247,24 @@
 		max-width: 28rem;
 		margin: 0 auto;
 		text-align: center;
+	}
+
+	.price-line {
+		margin: -0.25rem 0 1rem;
+		font-size: 0.95rem;
+		color: var(--text2);
+	}
+	.price-line strong {
+		font-size: 1.15rem;
+		color: var(--text1);
+	}
+
+	.checkout-box {
+		margin-top: 0.5rem;
+		border-radius: 1rem;
+		background: #fff;
+		padding: 0.5rem;
+		text-align: left;
 	}
 
 	.included {
