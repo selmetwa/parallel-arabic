@@ -1,6 +1,6 @@
 import { json } from '@sveltejs/kit';
 import { env } from '$env/dynamic/private';
-import { GoogleGenAI } from '@google/genai';
+import { createGeminiClient } from '$lib/server/gemini-client';
 import { z } from 'zod';
 import { zodToJsonSchema } from 'zod-to-json-schema';
 import type { RequestHandler } from './$types';
@@ -87,7 +87,7 @@ export const POST: RequestHandler = async ({ request, getClientAddress }) => {
 		].join('\n');
 
 		try {
-			const ai = new GoogleGenAI({ apiKey });
+			const ai = createGeminiClient(apiKey);
 			const response = await generateContentWithRetry(ai, {
 				model: 'gemini-2.5-flash',
 				contents: prompt,

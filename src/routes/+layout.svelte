@@ -6,6 +6,8 @@
 	import Footer from '$lib/components/Footer.svelte';
 
 	import { onMount } from 'svelte';
+	import posthog from 'posthog-js';
+	import { env } from '$env/dynamic/public';
 	import { theme, sidebarCollapsed } from '$lib/store/store';
 	import { userXp, userLevel } from '$lib/store/xp-store';
 	import { goto, invalidate } from '$app/navigation';
@@ -83,6 +85,24 @@
 	// Sign-up can finish with a client-side redirect, so watch the URL rather than mount.
 	$effect(() => {
 		if (session) recordGameAccount($page.url);
+	});
+
+	// Identify with the app's own user id (public.user.id, exposed as purchasesUserId), never the
+	// email, which goes on the person instead. Reset when a known user signs out.
+	let identifiedUserId: string | null = null;
+	$effect(() => {
+		if (!browser || !env.PUBLIC_POSTHOG_PROJECT_TOKEN?.trim() || !posthog.__loaded) return;
+		const userId: string | null = data.purchasesUserId ?? null;
+		if (userId) {
+			if (identifiedUserId === userId) return;
+			// Switching straight between accounts starts from a clean identity.
+			if (identifiedUserId) posthog.reset();
+			identifiedUserId = userId;
+			posthog.identify(userId, data.user?.email ? { email: data.user.email } : undefined);
+		} else if (identifiedUserId && !data.user) {
+			identifiedUserId = null;
+			posthog.reset();
+		}
 	});
 
 	onMount(async () => {

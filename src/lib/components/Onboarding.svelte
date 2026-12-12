@@ -9,17 +9,13 @@
 	import YourPlan from '$lib/components/onboarding/YourPlan.svelte';
 	import BuildingPlan from '$lib/components/onboarding/BuildingPlan.svelte';
 	import ReadSentence from '$lib/components/onboarding/ReadSentence.svelte';
-	import TraceWord from '$lib/components/onboarding/TraceWord.svelte';
-	import TryScramble from '$lib/components/onboarding/TryScramble.svelte';
 	import HelpDemo from '$lib/components/onboarding/HelpDemo.svelte';
-	import { onboardingLines, onboardingScenario } from '$lib/constants/tutor-scenarios';
+	import { onboardingScenario } from '$lib/constants/tutor-scenarios';
 	import {
 		NOTHING_TRIED,
-		scrambleSentences,
 		tryContent,
 		type TryProgress
 	} from '$lib/constants/onboarding-try';
-	import type { GameDialect } from '$lib/games/themes';
 	import {
 		CHALLENGES,
 		CHALLENGE_FOCUS,
@@ -68,21 +64,19 @@
 		DAILY_TIME: 7,
 		REMINDER: 8,
 		STREAK: 9,
-		// "Try it": one dialog, read, said, traced and played (docs/onboarding-v4-plan.md).
+		// "Try it": one dialog, read then said (docs/plans/2026-12-12-onboarding-conversion.md).
 		READ: 10,
 		CONVERSATION: 11,
-		TRACE: 12,
-		PLAY: 13,
 		/** A short narrated pause between the Try-it steps and the plan. */
-		BUILDING: 14,
-		PLAN: 15,
-		TRIAL: 16
+		BUILDING: 12,
+		PLAN: 13,
+		TRIAL: 14
 	} as const;
 
 	/** The header stepper shows one group at a time: about you, your habit, then Try it. */
 	const STEPPER_STEPS = [STEP.DIALECT, STEP.REASON, STEP.CHALLENGES, STEP.LEVEL, STEP.GOAL];
 	const HABIT_STEPS = [STEP.DAILY_TIME, STEP.REMINDER, STEP.STREAK];
-	const TRY_STEPS = [STEP.READ, STEP.CONVERSATION, STEP.TRACE, STEP.PLAY];
+	const TRY_STEPS = [STEP.READ, STEP.CONVERSATION];
 
 	/** How far above their current level we pre-set someone's goal. */
 	const GOAL_OFFSET = 2;
@@ -213,8 +207,6 @@
 		{ title: 'Streak goal', subtitle: 'Make it a habit' },
 		{ title: 'Read', subtitle: 'Read it' },
 		{ title: 'Practice', subtitle: 'Say it' },
-		{ title: 'Trace', subtitle: 'Write it' },
-		{ title: 'Play', subtitle: 'Play with it' },
 		{ title: 'Building', subtitle: '' },
 		{ title: 'Plan', subtitle: '' },
 		{ title: 'Trial', subtitle: '' }
@@ -251,7 +243,7 @@
 	let focusStart = $derived(helps.find((h) => h.start)?.start ?? null);
 	/** On a Try-it step that tackles one of their challenges, which one. */
 	let tryFocus = $derived.by(() => {
-		const key = step === STEP.READ ? 'read' : step === STEP.CONVERSATION ? 'conversation' : step === STEP.PLAY ? 'play' : null;
+		const key = step === STEP.READ ? 'read' : step === STEP.CONVERSATION ? 'conversation' : null;
 		return key ? (helps.find((h) => h.tryStep === key) ?? null) : null;
 	});
 
@@ -274,8 +266,6 @@
 	let scenario = $derived(onboardingScenario(learningReason, targetDialect as Dialect));
 	let dialog = $derived(scenario?.dialogs[targetDialect as Dialect]);
 	let tryData = $derived(tryContent(scenario, targetDialect as Dialect));
-	// The scramble rebuilds the learner's own lines from the conversation.
-	let sentences = $derived(scrambleSentences(onboardingLines(scenario, targetDialect as Dialect)));
 
 	let inTry = $derived(TRY_STEPS.includes(step as (typeof TRY_STEPS)[number]));
 	let inHabit = $derived(HABIT_STEPS.includes(step as (typeof HABIT_STEPS)[number]));
@@ -286,17 +276,16 @@
 		inTry || inHabit || STEPPER_STEPS.includes(step as (typeof STEPPER_STEPS)[number])
 	);
 
-	/** Read and Trace need written content, Play needs the conversation; without them they're left out. */
+	/** Read needs written content; without it, it's left out. */
 	function nextTryStep(from: number): number {
 		for (const s of TRY_STEPS.slice(TRY_STEPS.indexOf(from as (typeof TRY_STEPS)[number]) + 1)) {
-			if (s === STEP.PLAY ? sentences.length > 0 : tryData || s === STEP.CONVERSATION)
-				return s;
+			if (tryData || s === STEP.CONVERSATION) return s;
 		}
 		return STEP.BUILDING;
 	}
 
 	/** Every Try-it step ends here, whether it was done or skipped. */
-	function finishTryStep(key: 'read' | 'spoke' | 'traced' | 'played' | null, done: boolean) {
+	function finishTryStep(key: 'read' | 'spoke' | null, done: boolean) {
 		if (key) tried[key] = done;
 		trackEvent(done ? 'onboarding_try_done' : 'onboarding_try_skipped', {
 			step: stepInfo[step].title.toLowerCase()
@@ -943,25 +932,6 @@
 						</div>
 					{/if}
 
-					<!-- Try it: trace a short word from it -->
-					{#if step === STEP.TRACE && tryData}
-						<TraceWord
-							word={tryData.trace}
-							onDone={() => finishTryStep('traced', true)}
-							onSkip={() => finishTryStep('traced', false)}
-						/>
-					{/if}
-
-					<!-- Try it: rebuild what they said, word by word -->
-					{#if step === STEP.PLAY && sentences.length > 0}
-						<TryScramble
-							{sentences}
-							dialect={targetDialect as GameDialect}
-							onDone={() => finishTryStep('played', true)}
-							onSkip={() => finishTryStep('played', false)}
-						/>
-					{/if}
-
 					<!-- Try it: a daily goal -->
 					<!-- Between the Try-it steps and the plan: "Building your plan" -->
 					{#if step === STEP.BUILDING}
@@ -992,6 +962,7 @@
 							{goalLevel}
 							egyptianQuote={targetDialect === 'egyptian-arabic'}
 							{challenges}
+							source="onboarding"
 						/>
 					{/if}
 

@@ -1,6 +1,6 @@
 <script lang="ts">
   import Button from '$lib/components/Button.svelte';
-  import { onMount } from 'svelte';
+  import { onMount, untrack } from 'svelte';
   import { invalidateAll } from '$app/navigation';
   import { page } from '$app/state';
   import { RevenueCatService, type StorePlans } from '$lib/services/revenuecat.service';
@@ -15,12 +15,31 @@
     planLayout?: 'toggle' | 'cards';
     /** Where the paywall opened from; recorded when checkout starts. */
     source?: string;
+    /** The plan selected when the button first renders. */
+    defaultPlan?: PlanId;
+    /** Web only: start checkout in place (embedded Stripe form) instead of posting to ?/subscribe. */
+    onCheckout?: (plan: PlanId) => void | Promise<void>;
   }
 
-  let { label = 'Subscribe Now', className = '', nativeClass = '', planLayout = 'toggle', source }: Props = $props();
+  let {
+    label = 'Subscribe Now',
+    className = '',
+    nativeClass = '',
+    planLayout = 'toggle',
+    source,
+    defaultPlan = 'annual',
+    onCheckout
+  }: Props = $props();
 
   function trackCheckout() {
     if (source) trackEvent('paywall_checkout_started', { source, plan, native: !!isNative });
+  }
+
+  function handleWebSubmit(event: SubmitEvent) {
+    trackCheckout();
+    if (!onCheckout) return;
+    event.preventDefault();
+    onCheckout(plan);
   }
 
   let isNative = $state<boolean | null>(null);
@@ -30,7 +49,7 @@
   // never flashes trial wording.
   const showTrial = $derived(isNative === false && page.data.trialEligible === true);
 
-  let plan = $state<PlanId>('annual');
+  let plan = $state<PlanId>(untrack(() => defaultPlan));
 
   // Native only: Apple's plans with StoreKit prices. Until they load, or if
   // they fail to, the native branch renders today's single button. Raw, so the
@@ -261,7 +280,7 @@
     {isRestoring ? 'Restoring…' : 'Restore purchases'}
   </button>
 {:else}
-  <form method="POST" action="/?/subscribe" onsubmit={trackCheckout}>
+  <form method="POST" action="/?/subscribe" onsubmit={handleWebSubmit}>
     {#if planLayout === 'cards'}
       {@render planCards({
         annual: { detail: `${PLANS.annual.price.replace('/year', '')} billed yearly`, price: PLANS.annual.perMonth, badge: PLANS.annual.savings },
@@ -276,7 +295,7 @@
       {showTrial ? 'Start 7-day free trial' : label}
     </Button>
     <p class="mt-2 text-xs text-text-200 text-center">
-      {showTrial ? `$0 today, then ${PLANS[plan].price}.` : `${PLANS[plan].price}.`} Cancel anytime.
+      {showTrial ? `$0 today, then ${PLANS[plan].price} after 7 days.` : `${PLANS[plan].price}.`} Cancel anytime.
     </p>
   </form>
 {/if}

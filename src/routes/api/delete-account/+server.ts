@@ -4,6 +4,8 @@ import { createClient } from '@supabase/supabase-js';
 import { PUBLIC_SUPABASE_URL } from '$env/static/public';
 import { env } from '$env/dynamic/private';
 import { StripeService } from '$lib/services/stripe.service';
+import { getPostHogClient } from '$lib/server/posthog';
+import { appLogger } from '$lib/server/logger';
 
 export const POST: RequestHandler = async ({ locals }) => {
   const { session } = await locals.safeGetSession();
@@ -62,6 +64,17 @@ export const POST: RequestHandler = async ({ locals }) => {
   if (authDeleteError) {
     console.error('[delete-account] Error deleting auth user:', authDeleteError);
     return json({ error: 'Failed to delete account' }, { status: 500 });
+  }
+
+  const posthog = getPostHogClient();
+  if (posthog && userData?.id) {
+    posthog.capture({
+      distinctId: String(userData.id),
+      event: 'account_deleted',
+      properties: { had_subscription: !!userData.subscriber_id }
+    });
+    appLogger.info('account deleted', { had_subscription: !!userData.subscriber_id });
+    await posthog.flush().catch(() => {});
   }
 
   return json({ success: true });

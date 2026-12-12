@@ -4,7 +4,7 @@
  * is opened and cached in `word_details` (docs/sql/2026-10-26-dictionary.sql).
  */
 import { createClient } from '@supabase/supabase-js';
-import { GoogleGenAI } from '@google/genai';
+import { createGeminiClient } from '$lib/server/gemini-client';
 import { z } from 'zod';
 import { zodToJsonSchema } from 'zod-to-json-schema';
 import { PUBLIC_SUPABASE_URL } from '$env/static/public';
@@ -432,7 +432,7 @@ function conjugationSlugFor(dialect: string, word: DictionaryWord): string | nul
 async function generateDetails(dialect: string, word: DictionaryWord, haveExamples: number) {
 	const apiKey = env['GEMINI_API_KEY'];
 	if (!apiKey) throw new Error('GEMINI_API_KEY is not configured');
-	const ai = new GoogleGenAI({ apiKey });
+	const ai = createGeminiClient(apiKey);
 	const dialectName = formatDialectName(dialect);
 	const wanted = Math.max(1, 2 - haveExamples);
 

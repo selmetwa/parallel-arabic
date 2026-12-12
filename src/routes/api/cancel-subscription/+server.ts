@@ -4,6 +4,7 @@ import { StripeService } from '$lib/services/stripe.service';
 import { ownStripeSubscription } from '$lib/server/own-stripe-subscription';
 import { DETAIL_MAX, cancelReason } from '$lib/subscription/cancel-flow';
 import { syncStripeSubscription } from '$lib/server/stripe-link';
+import { getPostHogClient } from '$lib/server/posthog';
 
 /**
  * Cancel at the end of the paid period, with the reason from the cancel flow
@@ -34,6 +35,19 @@ export const POST: RequestHandler = async ({ locals, request }) => {
 		// An immediate end (paused with no paid time left) also arrives by webhook;
 		// syncing here means the page reloads with the right state.
 		await syncStripeSubscription(subscription.id);
+
+		const posthog = getPostHogClient();
+		if (posthog) {
+			posthog.capture({
+				event: 'subscription_cancelled',
+				properties: {
+					reason: reason?.id ?? 'other',
+					was_paused: !!current?.pause_collection,
+					was_trialing: current?.status === 'trialing'
+				}
+			});
+			await posthog.flush().catch(() => {});
+		}
 
 		return json({
 			success: true,

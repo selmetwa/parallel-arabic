@@ -162,7 +162,7 @@
     async function handleLessonClick(lessonNode: any) {
         // Check authentication first
         if (!data.user || !data.session) {
-            trackEvent('lessons_auth_required', { lesson_id: lessonNode.id, dialect: lessonNode.dialect });
+            trackEvent('lessons_auth_required', { lesson_id: lessonNode.id, dialect: lessonNode.dialect, track });
             isAuthModalOpen = true;
             return;
         }
@@ -170,7 +170,7 @@
         if (lessonNode.status === 'locked') {
             // Check if it's paywalled
             if (lessonNode.isPaywalled) {
-                trackEvent('lessons_paywall_triggered', { lesson_id: lessonNode.id, dialect: lessonNode.dialect });
+                trackEvent('lessons_paywall_triggered', { lesson_id: lessonNode.id, dialect: lessonNode.dialect, track });
                 openLessonPaywall(lessonNode);
                 return;
             }
@@ -190,7 +190,8 @@
             trackEvent('lessons_lesson_opened', {
                 lesson_id: lessonNode.id,
                 dialect: lessonNode.dialect,
-                lesson_title: lessonNode.title
+                lesson_title: lessonNode.title,
+                track
             });
 
             // Mark lesson as started if user is logged in
@@ -261,7 +262,8 @@
             onLessonComplete={async () => {
                 trackEvent('lessons_lesson_completed', {
                     lesson_id: activeLesson?.topicId,
-                    dialect: activeLesson?.dialect
+                    dialect: activeLesson?.dialect,
+                    track
                 });
                 activeLesson = null;
                 await invalidateAll();

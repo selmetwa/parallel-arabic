@@ -5,6 +5,7 @@
 	import MicButton from './MicButton.svelte';
 	import { scoreBest, WORD_PASS_SCORE, type WordScore } from '$lib/utils/word-score';
 	import { playArabic } from '$lib/helpers/play-arabic';
+	import { trackEvent } from '$lib/analytics';
 
 	/**
 	 * Say one line out loud and get word-by-word feedback. Used for repeat
@@ -70,14 +71,30 @@
 		}));
 	});
 
+	let attempts = 0;
+
 	function onHeard(text: string) {
 		heard = text;
 		result = scoreBest([target.arabic, ...alternates], text, dialect);
 		if (result.score >= WORD_PASS_SCORE) passed = true;
+		attempts += 1;
+		trackEvent('speaking_line_attempt', {
+			dialect,
+			score: result.score,
+			passed: result.score >= WORD_PASS_SCORE,
+			attempt: attempts,
+			hint_level: reveal ? 'revealed' : hintLevel
+		});
 	}
 
 	function nextHint() {
 		hintLevel = hintWords.length && hintLevel === 0 ? 1 : 2;
+		trackEvent('speaking_line_hint', { dialect, level: hintLevel });
+	}
+
+	function done() {
+		trackEvent('speaking_line_done', { dialect, passed, attempts });
+		onDone(passed);
 	}
 
 	function statusOf(i: number) {
@@ -133,7 +150,7 @@
 			</button>
 		{/if}
 		{#if result}
-			<button class="primary" onclick={() => onDone(passed)}>{continueLabel}</button>
+			<button class="primary" onclick={done}>{continueLabel}</button>
 		{/if}
 	</div>
 </div>

@@ -4,7 +4,7 @@
  */
 import { json } from '@sveltejs/kit';
 import { env } from '$env/dynamic/private';
-import { GoogleGenAI } from '@google/genai';
+import { createGeminiClient } from '$lib/server/gemini-client';
 import type { z } from 'zod';
 import { generateContentWithRetry, GeminiApiError } from '$lib/utils/gemini-api-retry';
 import { parseJsonFromGeminiResponse } from '$lib/utils/gemini-json-parser';
@@ -65,7 +65,7 @@ export async function generateValidated<Parsed, Item>({
 }): Promise<Item[]> {
 	const apiKey = env['GEMINI_API_KEY'];
 	if (!apiKey) throw new Error('GEMINI_API_KEY is not configured');
-	const ai = new GoogleGenAI({ apiKey });
+	const ai = createGeminiClient(apiKey);
 
 	const kept: Item[] = [];
 

@@ -4,6 +4,7 @@ import { syncSupabaseUserWithDB } from '$lib/helpers/supabase-auth-helpers';
 import { supabase as supabaseAdmin } from '$lib/supabaseClient';
 import { sendWelcomeEmail } from '$lib/server/email';
 import { safeNext, withNewSignup } from '$lib/helpers/safe-next';
+import { getPostHogClient } from '$lib/server/posthog';
 
 export const load = async ({ locals: { safeGetSession }, url }) => {
 	const { session } = await safeGetSession();
@@ -49,7 +50,18 @@ export const actions: Actions = {
 				// PGRST116 = no rows returned, meaning it's a new user
 				isNewUser = !existingUser && selectError?.code === 'PGRST116';
 
-				await syncSupabaseUserWithDB(data.user);
+				const syncedUser = await syncSupabaseUserWithDB(data.user);
+
+				// The user isn't authenticated on this request yet, so tag with the app user id.
+				const posthog = getPostHogClient();
+				if (isNewUser && posthog && syncedUser?.id) {
+					posthog.capture({
+						distinctId: String(syncedUser.id),
+						event: 'user_signed_up',
+						properties: { auth_method: 'email_password' }
+					});
+					await posthog.flush().catch(() => {});
+				}
 
 				// Send welcome email to new users (non-blocking)
 				const newUserId = data.user?.id;

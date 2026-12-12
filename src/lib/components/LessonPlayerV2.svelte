@@ -17,6 +17,7 @@
 	import LessonRespondStep from '$lib/components/lesson-v2/LessonRespondStep.svelte';
 	import LessonConversationStep from '$lib/components/lesson-v2/LessonConversationStep.svelte';
 	import { SPEAK_PREFIX } from '$lib/constants/lesson-tracks';
+	import { trackEvent } from '$lib/analytics';
 	import LessonLetterStep from '$lib/components/lesson-v2/LessonLetterStep.svelte';
 	import { userXp, userLevel } from '$lib/store/xp-store';
 	import { showXpToast } from '$lib/helpers/toast-helpers';
@@ -91,6 +92,21 @@
 	// Speaking-track lessons: all listening and speaking, tracked as `speak:<topicId>`.
 	let isSpeaking = $derived(lesson.track === 'speaking');
 	let progressTopicId = $derived(isSpeaking ? `${SPEAK_PREFIX}${lesson.topicId}` : lesson.topicId);
+
+	/** Where in the lesson they are, for analytics. */
+	const stepProps = () => ({
+		lesson_id: lesson.topicId,
+		dialect: lesson.dialect,
+		track: isSpeaking ? 'speaking' : 'lessons',
+		step_index: currentStepIndex,
+		total_steps: totalSteps,
+		step_type: currentStep?.type ?? null
+	});
+
+	// Speaking course: one event per step, so drop-off shows step by step even when they close the tab.
+	$effect(() => {
+		if (isSpeaking && currentStep) untrack(() => trackEvent('speaking_step_viewed', stepProps()));
+	});
 
 	// Tutor-notes lessons are the learner's own; they have no curriculum level.
 	let isTutorLesson = $derived(lesson.topicId.startsWith('tutor-'));
@@ -246,7 +262,15 @@
 	use:fitVisualViewport
 >
 	<header class="bar">
-		<button class="icon-btn" onclick={() => { saveProgress(); onClose(); }} aria-label="Close lesson">
+		<button
+			class="icon-btn"
+			onclick={() => {
+				if (!showCongratulations) trackEvent('lessons_lesson_closed', stepProps());
+				saveProgress();
+				onClose();
+			}}
+			aria-label="Close lesson"
+		>
 			<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18" /></svg>
 		</button>
 		<div class="track"><div class="fill" style="width:{progress}%"></div></div>

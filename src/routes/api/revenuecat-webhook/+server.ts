@@ -4,6 +4,7 @@ import { env } from '$env/dynamic/private';
 import { createClient } from '@supabase/supabase-js';
 import { PUBLIC_SUPABASE_URL } from '$env/static/public';
 import { fetchRevenueCatEntitlement, resolveUserRowId } from '$lib/server/revenuecat-entitlement';
+import { getPostHogClient } from '$lib/server/posthog';
 
 export const POST: RequestHandler = async ({ request }) => {
   console.log('[RC webhook] ========== REQUEST RECEIVED ==========');
@@ -121,6 +122,22 @@ export const POST: RequestHandler = async ({ request }) => {
       // The purchase belongs to a RevenueCat customer we have no row for, so
       // this user keeps paying without access.
       else if (!data?.length) console.warn('[RC webhook] No user row for app_user_id:', app_user_id);
+      else if (type === 'INITIAL_PURCHASE') {
+        // Webhook has no browser session, so tag with the app user id.
+        const posthog = getPostHogClient();
+        if (posthog) {
+          posthog.capture({
+            distinctId: String(rowId),
+            event: 'apple_subscription_started',
+            properties: {
+              is_trial: period_type === 'TRIAL',
+              product_id: event.product_id ?? null,
+              store: event.store ?? null
+            }
+          });
+          await posthog.flush().catch(() => {});
+        }
+      }
       break;
     }
 
@@ -135,6 +152,20 @@ export const POST: RequestHandler = async ({ request }) => {
 
         console.log('[RC webhook] Cancellation update - data:', JSON.stringify(data));
         console.log('[RC webhook] Cancellation update - error:', JSON.stringify(error));
+      }
+      if (type === 'CANCELLATION') {
+        const posthog = getPostHogClient();
+        if (posthog) {
+          posthog.capture({
+            distinctId: String(rowId),
+            event: 'apple_subscription_cancelled',
+            properties: {
+              cancel_reason: event.cancel_reason ?? null,
+              product_id: event.product_id ?? null
+            }
+          });
+          await posthog.flush().catch(() => {});
+        }
       }
       break;
     }
@@ -176,6 +207,20 @@ export const POST: RequestHandler = async ({ request }) => {
 
       console.log('[RC webhook] Expiration update - data:', JSON.stringify(data));
       console.log('[RC webhook] Expiration update - error:', JSON.stringify(error));
+      if (!error) {
+        const posthog = getPostHogClient();
+        if (posthog) {
+          posthog.capture({
+            distinctId: String(rowId),
+            event: 'apple_subscription_expired',
+            properties: {
+              expiration_reason: event.expiration_reason ?? null,
+              product_id: event.product_id ?? null
+            }
+          });
+          await posthog.flush().catch(() => {});
+        }
+      }
       break;
     }
 

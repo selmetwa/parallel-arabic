@@ -1,8 +1,10 @@
+import posthog from 'posthog-js';
+
 /**
- * Thin chokepoint for semantic product events. Onboarding, trial-offer,
- * paywall, game and cancel-flow events are stored in `onboarding_event` so the funnel can be
- * measured (game events from signed-out visitors go to `anon_event`);
- * everything else is a no-op until an analytics provider is wired up again.
+ * Thin chokepoint for semantic product events. Every event goes to PostHog.
+ * Onboarding, trial-offer, paywall, game and cancel-flow events are also stored in
+ * `onboarding_event` so the funnel can be queried in SQL (game events from signed-out
+ * visitors go to `anon_event`).
  */
 const RECORDED_PREFIXES = ['onboarding_', 'trial_offer_', 'paywall_', 'game_', 'cancel_', 'today_', 'push_', 'quest'];
 
@@ -32,7 +34,15 @@ export function anonId(): string | null {
 }
 
 export function trackEvent(event: string, properties?: Record<string, unknown>) {
-	if (typeof window === 'undefined' || !isRecordedEvent(event)) return;
+	if (typeof window === 'undefined') return;
+
+	try {
+		if (posthog.__loaded) posthog.capture(event, properties);
+	} catch {
+		// Analytics never breaks the page.
+	}
+
+	if (!isRecordedEvent(event)) return;
 
 	try {
 		// keepalive so an event fired just before navigating away still lands.

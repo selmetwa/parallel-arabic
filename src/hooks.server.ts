@@ -1,13 +1,35 @@
 // import * as Sentry from '@sentry/sveltekit';
 import { createServerClient } from '@supabase/ssr';
-import { redirect, type Handle, type HandleServerError } from '@sveltejs/kit';
+import { redirect, type Handle, type HandleServerError, type RequestEvent } from '@sveltejs/kit';
 import { sequence } from '@sveltejs/kit/hooks';
 import { PUBLIC_SUPABASE_URL, PUBLIC_SUPABASE_PUBLISHABLE_KEY } from '$env/static/public';
 import { dev } from '$app/environment';
+import { getPostHogClient } from '$lib/server/posthog';
 import { ALL_DIALECTS } from '$lib/constants/dialects';
 import { supabase as supabaseAdmin } from '$lib/supabaseClient';
 
 const DIALECTS = ALL_DIALECTS;
+
+// Who made this request: the authenticated app user's id when known, else PostHog's
+// anonymous id and session id that posthog-js sends via tracing_headers.
+function getRequestIdentity(event: RequestEvent): { distinctId?: string; sessionId?: string } {
+	const userId = event.locals.user?.id;
+	const headerDistinctId = event.request.headers.get('x-posthog-distinct-id')?.trim();
+	const sessionId = event.request.headers.get('x-posthog-session-id')?.trim();
+	return {
+		distinctId: userId ? String(userId) : headerDistinctId || undefined,
+		sessionId: sessionId || undefined
+	};
+}
+
+// Bind identity to the whole request so every server-side capture and exception inherits it.
+const posthogIdentity: Handle = async ({ event, resolve }) => {
+	const posthog = getPostHogClient();
+	if (!posthog) return resolve(event);
+	const { distinctId, sessionId } = getRequestIdentity(event);
+	if (!distinctId) return resolve(event);
+	return posthog.withContext({ distinctId, sessionId }, () => resolve(event));
+};
 
 const redirects: Handle = async ({ event, resolve }) => {
 	const { pathname } = event.url;
@@ -52,7 +74,29 @@ const redirects: Handle = async ({ event, resolve }) => {
 // 	tracesSampleRate: 1.0
 // });
 
-export const handleError: HandleServerError = async ({ error, status, message }) => {
+export const handleError: HandleServerError = async ({ error, event, status, message }) => {
+	const posthog = getPostHogClient();
+	if (posthog) {
+		// Prefer the authenticated user's id (public.user.id, the same id the browser identifies
+		// with); the client-controlled header is only the fallback for anonymous visitors.
+		const { distinctId: knownDistinctId, sessionId } = getRequestIdentity(event);
+		// Never use a shared literal ID, which merges unrelated visitors into one profile.
+		const distinctId = knownDistinctId ? knownDistinctId : crypto.randomUUID();
+		const options = knownDistinctId ? undefined : { process_person_profile: false };
+
+		posthog.captureException(error, {
+			distinctId,
+			properties: {
+				$session_id: sessionId || undefined,
+				status,
+				message
+			},
+			options
+		});
+
+		// handleError runs per request, so flush and ignore delivery errors before returning.
+		await posthog.flush().catch(() => {});
+	}
 	console.error(error);
 	return { message, status };
 };
@@ -208,5 +252,5 @@ const auth: Handle = async ({ event, resolve }) => {
 	return resolve(event);
 };
 
-export const handle: Handle = sequence(redirects, supabase, authGuard, auth);
+export const handle: Handle = sequence(redirects, supabase, authGuard, auth, posthogIdentity);
 // export const handle: Handle = sequence(Sentry.sentryHandle(), redirects, supabase, authGuard, auth);

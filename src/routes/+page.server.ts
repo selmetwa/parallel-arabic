@@ -3,11 +3,9 @@ import { redirect, fail } from "@sveltejs/kit";
 import type { Actions } from "./$types";
 import { supabase } from "$lib/supabaseClient";
 import { dueFilter } from "$lib/server/srs-due";
-import { checkUserSubscription } from "$lib/helpers/subscription";
 import type { LeaderboardEntry } from './api/leaderboard/weekly/+server';
 import { getStoriesPaginated } from "$lib/helpers/story-helpers";
 import { BLOCKED_STORY_IDS } from "$lib/constants/stories/blocked";
-import { env } from "$env/dynamic/private";
 import { isPlanId } from "$lib/constants/pricing";
 import { firstLesson } from "$lib/helpers/first-lesson";
 import { loadToday, resolveInProgressLesson } from "$lib/server/today-path";
@@ -15,6 +13,7 @@ import { loadQuests } from "$lib/server/quests";
 import { listStudentAssignments } from "$lib/server/classroom/store";
 import { kindInfo } from "$lib/classroom/kinds";
 import { classroomEnabledFor } from "$lib/constants/feature-flags";
+import { createCheckoutSession } from "$lib/server/checkout";
 
 function proficiencyToDifficulty(level: string | null | undefined): string | null {
   if (!level) return 'a1';
@@ -355,64 +354,19 @@ export const actions = {
     if (plan !== null && !isPlanId(plan)) {
       return fail(400, { error: 'Unknown plan' });
     }
-    // Read at runtime so a missing var fails this request, not the build.
-    const priceId = plan === 'annual' ? env.STRIPE_ANNUAL_PRICE_ID : env.STRIPE_MONTHLY_PRICE_ID;
-    if (!priceId) {
-      console.error('❌ Missing Stripe price env var for plan:', plan ?? 'monthly');
-      return fail(500, { error: 'This plan is not available right now' });
-    }
-    
-    // A card is collected either way. The trial only decides whether the first
-    // charge happens today or in 7 days, and it is offered once per account.
-    const { data: dbUser } = await supabase
-      .from('user')
-      .select('id, email, is_subscriber, subscription_end_date, has_used_trial, subscriber_id')
-      .eq('supabase_auth_id', session.user.id)
-      .single();
 
-    if (!dbUser) {
-      return fail(400, { error: 'Could not find your account' });
+    const result = await createCheckoutSession(session.user.id, plan);
+    if (!result.ok) {
+      if ('redirect' in result) throw redirect(302, result.redirect);
+      return fail(result.status, { error: result.error });
     }
 
-    // A paused subscription is resumed from the profile, not replaced by a second one.
-    if (dbUser.subscriber_id?.startsWith('sub_')) {
-      const existing = await StripeService.getSubscription(dbUser.subscriber_id);
-      if (existing?.pause_collection && existing.status === 'active') {
-        throw redirect(302, '/profile#subscription');
-      }
-    }
-
-    const withTrial = !dbUser.has_used_trial && !checkUserSubscription(dbUser);
-
-    console.log('💳 Calling StripeService.subscribe with plan:', plan ?? 'monthly', 'trial:', withTrial);
-    
-    let stripeSession;
-    try {
-      stripeSession = await StripeService.subscribe(priceId, {
-        userId: dbUser.id,
-        email: dbUser.email,
-        withTrial
-      });
-    } catch (error) {
-      console.error('❌ Stripe subscription error:', error);
-      return fail(500, { error: 'Failed to create subscription' });
-    }
-    
-    console.log('🎯 Stripe session result:', stripeSession ? 'Success' : 'Failed', stripeSession?.client_secret ? 'Has client_secret' : 'No client_secret');
-    
-    if (stripeSession?.client_secret) {
-      cookies.set("client-secret", stripeSession.client_secret, {
-        path: "/",
-        httpOnly: true,
-        secure: true,
-      });
-      console.log('✅ Redirecting to /pricing/checkout');
-      throw redirect(302, withTrial ? "/pricing/checkout?trial=1" : "/pricing/checkout");
-    } else {
-      console.log('❌ No client secret received from Stripe');
-    }
-
-    throw redirect(302, "/pricing/error");
+    cookies.set("client-secret", result.clientSecret, {
+      path: "/",
+      httpOnly: true,
+      secure: true,
+    });
+    throw redirect(302, result.withTrial ? "/pricing/checkout?trial=1" : "/pricing/checkout");
   },
 
   /**

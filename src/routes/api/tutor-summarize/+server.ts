@@ -1,7 +1,7 @@
 import { error, json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { env } from '$env/dynamic/private';
-import { GoogleGenAI } from "@google/genai";
+import { createGeminiClient } from '$lib/server/gemini-client';
 import { generateContentWithRetry } from '$lib/utils/gemini-api-retry';
 import { 
   getConversationMessages,
@@ -72,7 +72,7 @@ export const POST: RequestHandler = async ({ request, locals }) => {
     const extractedVocabulary = Array.from(vocabularyMap.values());
     console.log(`[tutor-summarize] Extracted ${extractedVocabulary.length} vocabulary items from messages`);
 
-    const ai = new GoogleGenAI({ apiKey });
+    const ai = createGeminiClient(apiKey);
 
     // Build conversation text for AI analysis (summary, topics, insights only)
     const conversationText = messages.map(m => {

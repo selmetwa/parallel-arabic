@@ -2,7 +2,8 @@ import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { supabase } from '$lib/supabaseClient';
 import { env } from '$env/dynamic/private';
-import { GoogleGenAI } from '@google/genai';
+import type { GoogleGenAI } from '@google/genai';
+import { createGeminiClient } from '$lib/server/gemini-client';
 import { v4 as uuidv4 } from 'uuid';
 import { uploadVideoToStorage } from '$lib/helpers/storage-helpers';
 import { parseJsonFromGeminiResponse } from '$lib/utils/gemini-json-parser';
@@ -174,7 +175,7 @@ export const POST: RequestHandler = async ({ request, locals }) => {
 		return json({ error: 'GEMINI_API_KEY is not configured' }, { status: 500 });
 	}
 	
-	const ai = new GoogleGenAI({ apiKey });
+	const ai = createGeminiClient(apiKey);
 	const userId = session.user.id;
 	const videoDbId = uuidv4();
 
