@@ -73,6 +73,12 @@ export const TESTIMONIALS: TestimonialSegment[][] = [
 			t: 'This is such a fantastic way to bring people along in their studies of the Arabic language!',
 			b: true
 		}
+	],
+	[
+		{ t: 'This app is AMAZING.', b: true },
+		{
+			t: ' It allows you to compare words and sentences in the various dialects (ie, Moroccan Darija, Fusha, Levantine), has games, generates sentences…! I have explored it for a while now and continue to be amazed.'
+		}
 	]
 ];
 
