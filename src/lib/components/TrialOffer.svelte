@@ -133,49 +133,65 @@
 	});
 </script>
 
-<!-- Stacked on phones; from 1024px the offer sits left and what learners say sits right. -->
-<div class="offer" in:fly={{ y: 30, duration: 500, easing: cubicOut }}>
+{#snippet recapList()}
+	{#if hasRecap}
+		<ul class="recap">
+			{#if didSummary}
+				<li>
+					<span class="tick" aria-hidden="true"></span>
+					{didSummary}
+				</li>
+			{/if}
+			{#if goalLevel}
+				<li>
+					<span class="tick tick--goal" aria-hidden="true"></span>
+					Goal: {goalLevel}, "{CEFR_LEVEL_INFO[goalLevel].goal.replace(/^I want to /, '')}"
+				</li>
+			{/if}
+			{#if tried.goal}
+				<li>
+					<span class="tick tick--goal" aria-hidden="true"></span>
+					Every day: {describeGoal(tried.goal)}
+				</li>
+			{/if}
+			{#if streakStarted}
+				<li>
+					<span class="tick tick--streak" aria-hidden="true"></span>
+					Day 1 of your streak
+				</li>
+			{/if}
+		</ul>
+	{/if}
+{/snippet}
+
+{#snippet trialTimeline()}
+	{#if trialEligible}
+		<ol class="timeline" aria-label="How the free trial works">
+			<li><strong>Today</strong><span>Full access</span></li>
+			<li><strong>Day 7</strong><span>Your plan starts</span></li>
+			<li><strong>Any time</strong><span>Cancel, no charge before day 7</span></li>
+		</ol>
+	{/if}
+{/snippet}
+
+<!-- Stacked on phones; from 1024px the offer (or Stripe's form) sits left and what learners say sits right. -->
+<div class="offer" class:is-checkout={!!clientSecret} in:fly={{ y: 30, duration: 500, easing: cubicOut }}>
 	{#if clientSecret}
 	<div class="main">
+		<button class="back-link" onclick={() => (clientSecret = null)}>← Back</button>
+		{@render recapList()}
 		<h2 class="screen-title">{trialEligible ? 'Start your free week' : 'Complete your subscription'}</h2>
 		{#if trialEligible}
 			<p class="price-line"><strong>$0 today</strong> · cancel any time before day 7</p>
 		{/if}
+		{@render trialTimeline()}
 		<div class="checkout-box">
 			<EmbeddedCheckout {clientSecret} />
 		</div>
-		<button class="skip-link mt-4" onclick={() => (clientSecret = null)}>← Back</button>
 	</div>
 	{:else}
 	<div class="main">
-		{#if hasRecap}
-			<ul class="recap">
-				{#if didSummary}
-					<li>
-						<span class="tick" aria-hidden="true"></span>
-						{didSummary}
-					</li>
-				{/if}
-				{#if goalLevel}
-					<li>
-						<span class="tick tick--goal" aria-hidden="true"></span>
-						Goal: {goalLevel}, "{CEFR_LEVEL_INFO[goalLevel].goal.replace(/^I want to /, '')}"
-					</li>
-				{/if}
-				{#if tried.goal}
-					<li>
-						<span class="tick tick--goal" aria-hidden="true"></span>
-						Every day: {describeGoal(tried.goal)}
-					</li>
-				{/if}
-				{#if streakStarted}
-					<li>
-						<span class="tick tick--streak" aria-hidden="true"></span>
-						Day 1 of your streak
-					</li>
-				{/if}
-			</ul>
-		{/if}
+		{@render recapList()}
 
 		{#if trialEligible}
 			<h2 class="screen-title">
@@ -210,13 +226,7 @@
 			</IncludedFeatures>
 		</div>
 
-		{#if trialEligible}
-			<ol class="timeline" aria-label="How the free trial works">
-				<li><strong>Today</strong><span>Full access</span></li>
-				<li><strong>Day 7</strong><span>Your plan starts</span></li>
-				<li><strong>Any time</strong><span>Cancel, no charge before day 7</span></li>
-			</ol>
-		{/if}
+		{@render trialTimeline()}
 
 		<SubscribeButton
 			className="!py-3 !text-lg w-full !rounded-2xl"
@@ -235,11 +245,11 @@
 			<button class="skip-link mt-4" onclick={onLogout}>Log out</button>
 		{/if}
 	</div>
+	{/if}
 
 	<div class="proof">
 		<TestimonialWall {quotes} />
 	</div>
-	{/if}
 </div>
 
 <style>
@@ -259,12 +269,28 @@
 		color: var(--text1);
 	}
 
+	/* Stripe draws a white form, so the card is white too; the border and shadow tie it to the app. */
 	.checkout-box {
-		margin-top: 0.5rem;
-		border-radius: 1rem;
+		margin-top: 0.25rem;
+		border: 2px solid var(--tile5);
+		border-radius: 1.25rem;
 		background: #fff;
 		padding: 0.5rem;
 		text-align: left;
+		box-shadow: 0 18px 40px -24px rgb(0 0 0 / 0.45);
+	}
+
+	.back-link {
+		display: block;
+		margin-bottom: 1rem;
+		font-size: 0.85rem;
+		font-weight: 600;
+		color: var(--text2);
+		cursor: pointer;
+		transition: color 0.2s ease;
+	}
+	.back-link:hover {
+		color: var(--text1);
 	}
 
 	.included {
@@ -288,6 +314,22 @@
 
 		.proof {
 			margin-top: 0;
+		}
+
+		/* Stripe's form needs more room than the offer column. */
+		.offer.is-checkout {
+			grid-template-columns: minmax(0, 27rem) minmax(0, 1fr);
+		}
+	}
+
+	/* Phones and tablets: the form is centred, so the back link and recap are too. */
+	.is-checkout .back-link {
+		margin-left: auto;
+		margin-right: auto;
+	}
+	@media (min-width: 1024px) {
+		.is-checkout .back-link {
+			margin-left: 0;
 		}
 	}
 
