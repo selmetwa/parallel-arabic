@@ -224,7 +224,6 @@
 				{#snippet bar()}
 					<SubscribeButton
 						className="!py-3 !text-lg w-full !rounded-2xl"
-						defaultPlan="monthly"
 						{source}
 						onCheckout={startCheckout}
 						{afterPurchaseHref}
@@ -237,7 +236,6 @@
 
 		<SubscribeButton
 			className="!py-3 !text-lg w-full !rounded-2xl"
-			defaultPlan="monthly"
 			{source}
 			onCheckout={startCheckout}
 			{afterPurchaseHref}

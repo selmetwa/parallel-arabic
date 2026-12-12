@@ -45,8 +45,6 @@
 	let Onboarding: typeof import('$lib/components/Onboarding.svelte').default | null = $state(null);
 	let AppBanner: typeof import('$lib/components/AppBanner.svelte').default | null = $state(null);
 	let PushPrompt: typeof import('$lib/components/PushPrompt.svelte').default | null = $state(null);
-	let ScenariosAnnouncement: typeof import('$lib/components/ScenariosAnnouncement.svelte').default | null =
-		$state(null);
 	let lazyComponentsLoaded = $state(false);
 
 	// Helper to detect if running in Capacitor native app
@@ -119,8 +117,7 @@
 				chatMod,
 				toasterMod,
 				onboardingMod,
-				appBannerMod,
-				announcementMod
+				appBannerMod
 			] = await Promise.all([
 				import('$lib/components/Drawer.svelte'),
 				import('$lib/components/Button.svelte'),
@@ -128,8 +125,7 @@
 				import('$lib/components/ChatWidget.svelte'),
 				import('svelte-sonner'),
 				import('$lib/components/Onboarding.svelte'),
-				import('$lib/components/AppBanner.svelte'),
-				import('$lib/components/ScenariosAnnouncement.svelte')
+				import('$lib/components/AppBanner.svelte')
 			]);
 
 			Drawer = drawerMod.default;
@@ -139,7 +135,6 @@
 			Toaster = toasterMod.Toaster;
 			Onboarding = onboardingMod.default;
 			AppBanner = appBannerMod.default;
-			ScenariosAnnouncement = announcementMod.default;
 			lazyComponentsLoaded = true;
 		}
 
@@ -478,11 +473,6 @@
 		isOpen={showOnboarding}
 		handleCloseModal={handleCloseOnboarding}
 	/>
-{/if}
-
-<!-- "New: Scenarios" - a modal, once per user, never over onboarding -->
-{#if ScenariosAnnouncement && !showOnboarding}
-	<ScenariosAnnouncement signedIn={!!data.user} />
 {/if}
 
 <!-- iOS app banner - lazy loaded, decides for itself whether to show -->

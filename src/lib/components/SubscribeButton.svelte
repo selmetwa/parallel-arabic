@@ -1,6 +1,6 @@
 <script lang="ts">
   import Button from '$lib/components/Button.svelte';
-  import { onMount, untrack } from 'svelte';
+  import { onMount } from 'svelte';
   import { invalidateAll } from '$app/navigation';
   import { page } from '$app/state';
   import { RevenueCatService, type StorePlans } from '$lib/services/revenuecat.service';
@@ -15,8 +15,6 @@
     planLayout?: 'toggle' | 'cards';
     /** Where the paywall opened from; recorded when checkout starts. */
     source?: string;
-    /** The plan selected when the button first renders. */
-    defaultPlan?: PlanId;
     /** Web only: start checkout in place (embedded Stripe form) instead of posting to ?/subscribe. */
     onCheckout?: (plan: PlanId) => void | Promise<void>;
     /** iOS only: where to go after a new Apple purchase is saved, instead of reloading this page. */
@@ -29,7 +27,6 @@
     nativeClass = '',
     planLayout = 'toggle',
     source,
-    defaultPlan = 'annual',
     onCheckout,
     afterPurchaseHref
   }: Props = $props();
@@ -52,7 +49,7 @@
   // never flashes trial wording.
   const showTrial = $derived(isNative === false && page.data.trialEligible === true);
 
-  let plan = $state<PlanId>(untrack(() => defaultPlan));
+  let plan = $state<PlanId>('annual');
 
   // Native only: Apple's plans with StoreKit prices. Until they load, or if
   // they fail to, the native branch renders today's single button. Raw, so the
