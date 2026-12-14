@@ -176,14 +176,14 @@ function wordDescription(data: any, dialectName: string): string {
  */
 const DIALECT_META: Record<DialectSlug, { title: string; description: string }> = {
 	'egyptian-arabic': {
-		title: 'Learn Egyptian Arabic (Masri) Online: Lessons & Stories',
+		title: 'Egyptian Arabic: Learn to Speak Masri with Audio Lessons',
 		description:
-			'Learn Egyptian Arabic (Masri), the most widely understood Arabic dialect. Lessons, graded stories, vocabulary by topic, verb tables and speaking practice.'
+			'Egyptian Arabic (Masri) is the most widely understood Arabic dialect. Learn to speak it with daily lessons, stories with audio and speaking practice.'
 	},
 	levantine: {
-		title: 'Learn Levantine Arabic Online: Lebanese & Syrian Phrases',
+		title: 'Levantine Arabic: Learn to Speak Shami (Lebanese, Syrian)',
 		description:
-			'Learn Levantine Arabic (Shami), the dialect of Syria, Lebanon, Jordan and Palestine. Phrases with audio, graded stories, vocabulary and speaking practice.'
+			'Levantine Arabic (Shami) is spoken in Lebanon, Syria, Jordan and Palestine. Learn to speak it with daily lessons, phrases with audio and stories.'
 	},
 	darija: {
 		title: 'Darija: Learn the Moroccan Arabic Language Online',
@@ -201,9 +201,9 @@ const DIALECT_META: Record<DialectSlug, { title: string; description: string }> 
 			'Learn Iraqi Arabic, the Baghdadi dialect of Iraq. Structured lessons from A1 to B2, everyday phrases with audio, verb tables, games and speaking practice.'
 	},
 	khaleeji: {
-		title: 'Gulf Arabic Dialect (Khaleeji): Learn Online, Lessons & Phrases',
+		title: 'Gulf Arabic (Khaleeji): Learn to Speak It, Lessons & Phrases',
 		description:
-			'Learn Gulf Arabic (Khaleeji), spoken in the UAE, Kuwait, Qatar, Bahrain and Oman. Lessons from A1 to B2, everyday phrases with audio, verb tables and games.'
+			'Gulf Arabic (Khaleeji) is spoken in the UAE, Kuwait, Qatar, Bahrain and Oman. Learn to speak it with lessons from A1 to B2 and phrases with audio.'
 	},
 	saudi: {
 		title: 'Learn Saudi Arabic (Hijazi) Online: Lessons & Phrases',
