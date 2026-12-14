@@ -5,6 +5,7 @@
   import ReviewWordsStats from './components/ReviewWordsStats.svelte';
   import CancelFlow from './components/CancelFlow.svelte';
   import { trackEvent } from '$lib/analytics';
+  import { PLANS } from '$lib/constants/pricing';
   import { onMount, tick } from 'svelte';
   import Achievements from './components/Achievements.svelte';
   import type { PageData } from './$types';
@@ -279,6 +280,25 @@
       cancelError = error instanceof Error ? error.message : 'Failed to resume subscription';
     } finally {
       isResuming = false;
+    }
+  }
+
+  let isSwitching = $state(false);
+  async function switchToAnnual() {
+    isSwitching = true;
+    cancelError = null;
+    cancelSuccess = null;
+    try {
+      const response = await fetch('/api/subscription/switch-annual', { method: 'POST' });
+      const result = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(result.error || 'Could not switch to annual');
+      trackEvent('switched_to_annual');
+      cancelSuccess = "You're on the annual plan now. Thanks!";
+      await invalidateAll();
+    } catch (error) {
+      cancelError = error instanceof Error ? error.message : 'Could not switch to annual';
+    } finally {
+      isSwitching = false;
     }
   }
 
@@ -801,7 +821,18 @@
                       {/if}
                     </div>
                   {:else if !showCancelFlow}
-                    <button onclick={() => (showCancelFlow = true)} class="mt-3 text-sm font-medium text-red-600 hover:text-red-700 underline transition-colors">
+                    {#if data.subscriptionDetails?.interval === 'month' && !isTrialing}
+                      <div class="mt-3 rounded-lg border border-tile-600 bg-tile-300 p-3">
+                        <p class="text-sm font-semibold text-text-300">Switch to annual and save $24 a year</p>
+                        <p class="text-xs text-text-200 mt-0.5">
+                          {PLANS.annual.price}, charged today minus what's left of this month. Your year starts today.
+                        </p>
+                        <Button type="button" onClick={switchToAnnual} disabled={isSwitching} className="mt-2 text-sm">
+                          {isSwitching ? 'Switching…' : 'Switch to annual'}
+                        </Button>
+                      </div>
+                    {/if}
+                    <button onclick={() => (showCancelFlow = true)} class="mt-3 block text-sm font-medium text-red-600 hover:text-red-700 underline transition-colors">
                       Cancel subscription
                     </button>
                   {/if}

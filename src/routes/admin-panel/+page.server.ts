@@ -5,6 +5,7 @@ import { ADMIN_ID } from '$env/static/private';
 import { getRedisClient } from '$lib/server/redis';
 import { sendTutorApprovedEmail } from '$lib/server/classroom/waitlist';
 import { classroomEnabledFor } from '$lib/constants/feature-flags';
+import { checkUserSubscription } from '$lib/helpers/subscription';
 
 export const load: PageServerLoad = async ({ locals }) => {
 	const session = await locals.auth.validate();
@@ -102,7 +103,8 @@ export const load: PageServerLoad = async ({ locals }) => {
     tutorWaitlist: (tutorWaitlist ?? []).map((t) => ({ ...t, canApprove: classroomEnabledFor(t.email) })),
     savedWordsCount: (savedWords || []).length,
     userCount: users.length,
-    subscriberCount: users.filter(u => !!u.is_subscriber).length
+    // The flag alone stays true on some lapsed subscriptions; count only live ones.
+    subscriberCount: users.filter(u => checkUserSubscription(u)).length
 	};
 };
 

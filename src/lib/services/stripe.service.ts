@@ -230,7 +230,41 @@ const initializeStripe = async (): Promise<boolean> => {
 	}
 })();
 
+/**
+ * Move an active monthly subscription to the annual price. Stripe charges the
+ * year now, minus a credit for the unused part of the month, and restarts the
+ * billing cycle today. Fails rather than leaving the subscription unpaid.
+ */
+const switchToAnnual = async (
+	subscriptionId: string,
+	annualPriceId: string
+): Promise<Stripe.Subscription | { error: string }> => {
+	if (!stripe) return { error: 'Payments are unavailable right now' };
+	const current = await stripe.subscriptions.retrieve(subscriptionId);
+	const item = current.items.data[0];
+	if (
+		current.status !== 'active' ||
+		current.pause_collection ||
+		current.cancel_at_period_end ||
+		current.cancel_at ||
+		item?.price.recurring?.interval !== 'month'
+	) {
+		return { error: 'Only an active monthly plan can switch to annual' };
+	}
+	try {
+		return await stripe.subscriptions.update(subscriptionId, {
+			items: [{ id: item.id, price: annualPriceId }],
+			proration_behavior: 'always_invoice',
+			payment_behavior: 'error_if_incomplete'
+		});
+	} catch (error: any) {
+		console.error('[stripe-service] switchToAnnual failed:', error);
+		return { error: error?.raw?.message ?? 'Your card could not be charged' };
+	}
+};
+
 export const StripeService = {
+	switchToAnnual,
 	cancel,
 	cancelPaused,
 	pause,
