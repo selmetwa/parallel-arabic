@@ -2,7 +2,14 @@ import { redirect } from '@sveltejs/kit';
 import type { PageServerLoad, Actions } from './$types';
 import { supabase } from '$lib/supabaseClient';
 import { ADMIN_ID } from '$env/static/private';
-import { sendEmail, sendStreakReminderEmail } from '$lib/server/email';
+import { checkUserSubscription } from '$lib/helpers/subscription';
+import { sendBrandedEmail, sendEmail, sendStreakReminderEmail } from '$lib/server/email';
+import {
+  buildOfferEmail,
+  getOfferRecipients,
+  isExcludedEmail,
+  sendOfferEmails
+} from '$lib/server/campaigns/annual-offer';
 
 export const load: PageServerLoad = async ({ locals }) => {
 	// @ts-expect-error - auth property exists on locals at runtime
@@ -21,7 +28,7 @@ export const load: PageServerLoad = async ({ locals }) => {
   // Get all users with basic info
   const { data: users, error } = await supabase
     .from('user')
-    .select('id, email, is_subscriber');
+    .select('id, email, is_subscriber, subscription_end_date');
 
   if (error) {
     console.error('Error fetching users:', error);
@@ -30,7 +37,7 @@ export const load: PageServerLoad = async ({ locals }) => {
 
   const userList = users || [];
   const userCount = userList.length;
-  const subscriberCount = userList.filter(u => u.is_subscriber).length;
+  const subscriberCount = userList.filter(u => checkUserSubscription(u)).length;
 
 	return {
     users: userList,
@@ -82,13 +89,14 @@ export const actions: Actions = {
       } else if (recipientType === 'subscribers') {
         const { data: subscribers, error } = await supabase
           .from('user')
-          .select('email')
+          .select('email, is_subscriber, subscription_end_date')
           .eq('is_subscriber', true);
         if (error) {
           console.error('Error fetching subscribers for email:', error);
           throw new Error('Failed to fetch subscribers');
         }
-        recipients = (subscribers || []).map(u => u.email);
+        // The flag alone stays true on some lapsed subscriptions; require a live end date too.
+        recipients = (subscribers || []).filter(u => checkUserSubscription(u)).map(u => u.email);
       } else if (recipientType === 'custom') {
         if (!customEmail) {
           return {
@@ -104,6 +112,8 @@ export const actions: Actions = {
           return { success: false, error: 'No valid email addresses provided' };
         }
       }
+
+      recipients = recipients.filter(email => email && !isExcludedEmail(email));
 
       if (recipients.length === 0) {
         return {
@@ -131,6 +141,61 @@ export const actions: Actions = {
         success: false,
         error: 'Failed to send email. Please try again.'
       };
+    }
+  },
+
+  /**
+   * ANNUAL40 campaign. 'dry' only counts recipients, 'test' sends one email to
+   * the test address, 'send' emails every recipient (needs the typed count).
+   */
+  annualOffer: async ({ request, locals }) => {
+    // @ts-expect-error - auth property exists on locals at runtime
+    const session = await locals.auth.validate();
+    if (!session?.sessionId) throw redirect(302, '/login');
+    if (ADMIN_ID !== session.user.id) throw redirect(302, '/');
+
+    const data = await request.formData();
+    const mode = data.get('mode') as string;
+    const kind = data.get('kind') === 'reminder' ? 'reminder' : 'launch';
+
+    try {
+      if (mode === 'test') {
+        const testEmail = (data.get('testEmail') as string | null)?.trim();
+        if (!testEmail) return { success: false, error: 'Test email is required' };
+        if (isExcludedEmail(testEmail)) return { success: false, error: 'That address is excluded' };
+        await sendBrandedEmail(testEmail, buildOfferEmail(kind, 'egyptian-arabic'));
+        return { success: true, message: `Test ${kind} email sent to ${testEmail}` };
+      }
+
+      const recipients = await getOfferRecipients();
+      const excludedInList = recipients.filter((r) => isExcludedEmail(r.email)).length;
+
+      if (mode === 'send') {
+        const confirmCount = Number(data.get('confirmCount'));
+        if (confirmCount !== recipients.length) {
+          return {
+            success: false,
+            error: `Type the recipient count (${recipients.length}) to confirm the send.`
+          };
+        }
+        const { sent, failed } = await sendOfferEmails(kind, recipients);
+        console.log(`[annual-offer] ${kind}: sent ${sent}, failed ${failed.length}`, failed);
+        return {
+          success: failed.length === 0,
+          message: `Sent the ${kind} email to ${sent} of ${recipients.length} recipients.`,
+          ...(failed.length ? { error: `${failed.length} failed: ${failed.slice(0, 20).join(', ')}` } : {})
+        };
+      }
+
+      return {
+        success: true,
+        message: `Dry run (${kind}): ${recipients.length} recipients. Addresses matching "whalley": ${excludedInList}.`,
+        offerSample: recipients.slice(0, 10).map((r) => `${r.email} (${r.targetDialect ?? 'no dialect'})`),
+        offerCount: recipients.length
+      };
+    } catch (error) {
+      console.error('Annual offer email error:', error);
+      return { success: false, error: 'Annual offer email failed. Check the logs.' };
     }
   },
 

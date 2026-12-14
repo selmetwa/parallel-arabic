@@ -3,7 +3,7 @@ import { StripeService } from '$lib/services/stripe.service';
 import { supabase } from '$lib/supabaseClient';
 import { checkUserSubscription } from '$lib/helpers/subscription';
 import { getPostHogClient } from '$lib/server/posthog';
-import type { PlanId } from '$lib/constants/pricing';
+import type { OfferId, PlanId } from '$lib/constants/pricing';
 
 export type CheckoutSessionResult =
 	| { ok: true; clientSecret: string; withTrial: boolean }
@@ -21,8 +21,11 @@ export type CheckoutSessionResult =
  */
 export async function createCheckoutSession(
 	supabaseAuthId: string,
-	plan: PlanId | null
+	plan: PlanId | null,
+	/** A claimable offer (see activeOffer). It sets the plan and skips the trial. */
+	offer?: { id: OfferId; coupon: string; plan: PlanId }
 ): Promise<CheckoutSessionResult> {
+	if (offer) plan = offer.plan;
 	// Read at runtime so a missing var fails this request, not the build.
 	const priceId = plan === 'annual' ? env.STRIPE_ANNUAL_PRICE_ID : env.STRIPE_MONTHLY_PRICE_ID;
 	if (!priceId) {
@@ -50,14 +53,16 @@ export async function createCheckoutSession(
 		}
 	}
 
-	const withTrial = !dbUser.has_used_trial && !checkUserSubscription(dbUser);
+	// The discount replaces the trial: a trial would only delay the discounted charge.
+	const withTrial = !offer && !dbUser.has_used_trial && !checkUserSubscription(dbUser);
 
 	let stripeSession;
 	try {
 		stripeSession = await StripeService.subscribe(priceId, {
 			userId: dbUser.id,
 			email: dbUser.email,
-			withTrial
+			withTrial,
+			couponId: offer?.coupon
 		});
 	} catch (error) {
 		console.error('❌ Stripe subscription error:', error);
@@ -74,7 +79,7 @@ export async function createCheckoutSession(
 		posthog.capture({
 			distinctId: String(dbUser.id),
 			event: 'checkout_started',
-			properties: { plan: plan ?? 'monthly', with_trial: withTrial }
+			properties: { plan: plan ?? 'monthly', with_trial: withTrial, offer: offer?.id ?? null }
 		});
 		await posthog.flush().catch(() => {});
 	}

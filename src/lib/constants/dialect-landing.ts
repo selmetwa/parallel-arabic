@@ -90,6 +90,11 @@ export const DIALECT_LANDING: Record<string, DialectLandingContent> = {
 					'Largely yes. Decades of Egyptian cinema and music mean most Arabic speakers can follow Egyptian Arabic even when they do not speak it themselves. The reverse is not always true.'
 			},
 			{
+				question: 'How do I start learning Egyptian Arabic?',
+				answer:
+					'Start with the sounds and the most common phrases, then learn the 300 or so words you hear most, then practise short conversations out loud. The structured lessons here follow that order, from greetings at A1 to real conversations, with stories and a speaking tutor along the way.'
+			},
+			{
 				question: 'How different is Egyptian Arabic from Levantine?',
 				answer:
 					'Close enough that speakers understand each other with a little effort. The vocabulary overlaps heavily; the pronunciation of ج and ق, the question words, and some everyday verbs are the main differences.'
@@ -170,6 +175,11 @@ export const DIALECT_LANDING: Record<string, DialectLandingContent> = {
 				question: 'How do you say hello in Levantine Arabic?',
 				answer:
 					'marhaba (مرحبا) is the standard greeting and works in any situation. as-salamu 3alaykum is more formal or traditional, and ahlan or hay are casual.'
+			},
+			{
+				question: 'How do I start learning Levantine Arabic?',
+				answer:
+					'Pick one accent to copy (Lebanese, Syrian, Jordanian or Palestinian are all understood across the region), learn the everyday phrases with audio, then practise short conversations out loud. The structured lessons here go from greetings at A1 to holding a conversation at B2.'
 			},
 			{
 				question: 'Is Levantine harder than Egyptian Arabic?',
@@ -402,6 +412,11 @@ export const DIALECT_LANDING: Record<string, DialectLandingContent> = {
 				question: 'What is the Gulf Arabic dialect?',
 				answer:
 					'Gulf Arabic, or Khaleeji (خليجي, "of the Gulf"), is the spoken Arabic of the UAE, Kuwait, Qatar, Bahrain, eastern Saudi Arabia and parts of Oman. It is recognisable by the g for ق, the y that often replaces ج, and everyday words like abi (I want), waayid (a lot) and il-7een (now).'
+			},
+			{
+				question: 'How do I start learning Gulf Arabic?',
+				answer:
+					'Learn the greetings and everyday phrases with audio first, then the common verbs, then practise ordering, small talk and directions out loud. The structured lessons here go from A1 to B2 in Gulf Arabic, with a tutor that speaks Khaleeji and corrects you.'
 			},
 			{
 				question: 'Is Khaleeji the same in every Gulf country?',
