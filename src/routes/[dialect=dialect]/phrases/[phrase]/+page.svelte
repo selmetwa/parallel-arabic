@@ -2,6 +2,8 @@
   import GrammarLinks from '$lib/components/grammar/GrammarLinks.svelte';
   import InlineAudioButton from '$lib/components/InlineAudioButton.svelte';
   import ShortEmbed from '$lib/components/ShortEmbed.svelte';
+  import LearnDialectCta from '$lib/components/LearnDialectCta.svelte';
+  import { page } from '$app/state';
   import type { Short } from '$lib/data/shorts';
   import { formatDialectName } from '$lib/utils/seo';
   import type { PhraseEntry } from '$lib/types/phrases';
@@ -57,6 +59,8 @@
       </div>
     </dl>
   </section>
+
+  <LearnDialectCta dialect={data.dialect} source="phrase" slug={phrase.slug} />
 
   {#if data.short}
     <ShortEmbed short={data.short} />
@@ -164,7 +168,7 @@
     </p>
     <div class="flex flex-wrap gap-3">
       <a
-        href="/tutor"
+        href={page.data.user ? '/tutor' : '/signup'}
         class="rounded-lg bg-blue-600 px-5 py-2.5 font-semibold text-white transition-colors hover:bg-blue-700"
       >
         Practise with the tutor

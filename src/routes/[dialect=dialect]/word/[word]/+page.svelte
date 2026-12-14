@@ -2,6 +2,7 @@
 	import GrammarLinks from '$lib/components/grammar/GrammarLinks.svelte';
 	import { page } from '$app/state';
 	import InlineAudioButton from '$lib/components/InlineAudioButton.svelte';
+	import LearnDialectCta from '$lib/components/LearnDialectCta.svelte';
 	import VocabPractice from '$lib/components/dialect-shared/vocab/VocabPractice.svelte';
 	import { formatDialectName, wordRomanisation } from '$lib/utils/seo';
 	import type { PracticeWord, WordEntry, WordIndexEntry } from '$lib/types/words';
@@ -71,6 +72,8 @@
 			</div>
 		</dl>
 	</section>
+
+	<LearnDialectCta dialect={data.dialect} source="word" slug={word.slug} />
 
 	{#if word.conjugationSlug}
 		<a

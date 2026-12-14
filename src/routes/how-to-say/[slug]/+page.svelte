@@ -3,6 +3,7 @@
 	import type { Dialect } from '$lib/types/index';
 	import InlineAudioButton from '$lib/components/InlineAudioButton.svelte';
 	import ShortEmbed from '$lib/components/ShortEmbed.svelte';
+	import LearnDialectCta from '$lib/components/LearnDialectCta.svelte';
 	import { formatDialectName, DIALECT_SHORT } from '$lib/utils/seo';
 	import { categoryLabel } from '$lib/data/dictionary';
 	import { resolve } from '$app/paths';
@@ -75,6 +76,8 @@
 			</div>
 		{/each}
 	</section>
+
+	<LearnDialectCta source="how-to-say" slug={group.slug} />
 
 	{#if data.short}
 		<ShortEmbed short={data.short} label="Hear it in every dialect" />
