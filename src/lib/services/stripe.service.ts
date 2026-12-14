@@ -159,6 +159,8 @@ type SubscribeOptions = {
 	email?: string | null;
 	/** Card is always collected; this only decides whether day 1 is charged. */
 	withTrial: boolean;
+	/** Stripe coupon applied to the first invoice. */
+	couponId?: string;
 };
 
 const subscribe = async (
@@ -181,6 +183,7 @@ const subscribe = async (
 				mode: 'subscription',
 				client_reference_id: options.userId,
 				...(options.email ? { customer_email: options.email } : {}),
+				...(options.couponId ? { discounts: [{ coupon: options.couponId }] } : {}),
 				// Force card collection even when nothing is due today.
 				payment_method_collection: 'always',
 				subscription_data: {

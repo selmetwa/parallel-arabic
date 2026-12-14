@@ -12,6 +12,10 @@
 	let streakEmail = $state('');
 	let streakCount = $state(7);
 	let isStreakLoading = $state(false);
+	let offerKind = $state<'launch' | 'reminder'>('launch');
+	let offerTestEmail = $state('');
+	let offerConfirmCount = $state<number | null>(null);
+	let isOfferLoading = $state(false);
 
 	function getRecipientCount() {
 		if (recipientType === 'all') return data.userCount;
@@ -206,6 +210,84 @@
 					{:else}
 						Send Email
 					{/if}
+				</button>
+			</div>
+		</form>
+	</div>
+
+	<!-- ANNUAL40 offer campaign -->
+	<div class="bg-tile-300 border-2 border-tile-600 rounded-lg overflow-hidden">
+		<div class="p-6 border-b border-tile-600">
+			<h2 class="text-2xl font-bold text-text-300">ANNUAL40 offer email</h2>
+			<p class="text-text-200 mt-1">
+				Free accounts with email notifications on. Subscribers, whitelisted users, tutors and any
+				address containing "whalley" are excluded. Run a dry run first.
+			</p>
+		</div>
+		<form
+			method="POST"
+			action="?/annualOffer"
+			use:enhance={() => {
+				isOfferLoading = true;
+				return async ({ update }) => {
+					await update({ reset: false });
+					isOfferLoading = false;
+				};
+			}}
+			class="p-6 space-y-4"
+		>
+			<div class="flex gap-6 text-text-300">
+				<label class="flex items-center gap-2"><input type="radio" name="kind" value="launch" bind:group={offerKind} /> Launch email</label>
+				<label class="flex items-center gap-2"><input type="radio" name="kind" value="reminder" bind:group={offerKind} /> Reminder (before Jan 5)</label>
+			</div>
+			<div class="flex flex-col sm:flex-row gap-3 items-end">
+				<div class="flex-1 space-y-2">
+					<label for="offerTestEmail" class="block text-sm font-medium text-text-300">Test address</label>
+					<input
+						type="email"
+						id="offerTestEmail"
+						name="testEmail"
+						bind:value={offerTestEmail}
+						placeholder="you@example.com"
+						class="w-full px-3 py-2 bg-tile-400 border border-tile-600 rounded-md text-text-300 placeholder-text-200 focus:outline-none focus:ring-2 focus:ring-brand"
+					/>
+				</div>
+				<button type="submit" name="mode" value="dry" disabled={isOfferLoading} class="px-4 py-2 bg-tile-500 border border-tile-600 text-text-300 rounded-md disabled:opacity-50">
+					Dry run
+				</button>
+				<button type="submit" name="mode" value="test" disabled={isOfferLoading || !offerTestEmail.trim()} class="px-4 py-2 bg-tile-500 border border-tile-600 text-text-300 rounded-md disabled:opacity-50">
+					Send test
+				</button>
+			</div>
+			{#if form && 'offerSample' in form && form.offerSample}
+				<div class="text-sm text-text-200">
+					<p class="font-medium text-text-300">First {form.offerSample.length} recipients:</p>
+					<ul class="list-disc pl-5">
+						{#each form.offerSample as line (line)}<li>{line}</li>{/each}
+					</ul>
+				</div>
+			{/if}
+			<div class="flex flex-col sm:flex-row gap-3 items-end border-t border-tile-600 pt-4">
+				<div class="flex-1 space-y-2">
+					<label for="confirmCount" class="block text-sm font-medium text-text-300">
+						Type the recipient count from the dry run to send for real
+					</label>
+					<input
+						type="number"
+						id="confirmCount"
+						name="confirmCount"
+						bind:value={offerConfirmCount}
+						class="w-full px-3 py-2 bg-tile-400 border border-tile-600 rounded-md text-text-300 focus:outline-none focus:ring-2 focus:ring-brand"
+					/>
+				</div>
+				<button
+					type="submit"
+					name="mode"
+					value="send"
+					disabled={isOfferLoading || !offerConfirmCount}
+					class="px-6 py-2 bg-red-600 text-white font-medium rounded-md disabled:opacity-50"
+				>
+					{isOfferLoading ? 'Working…' : `Send ${offerKind} email to everyone`}
 				</button>
 			</div>
 		</form>
