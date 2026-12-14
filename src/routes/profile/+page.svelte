@@ -282,15 +282,6 @@
     }
   }
 
-  async function openCustomerCenter() {
-    try {
-      const { RevenueCatUI } = await import('@revenuecat/purchases-capacitor-ui');
-      await RevenueCatUI.presentCustomerCenter();
-    } catch (err) {
-      console.error('Failed to open Customer Center:', err);
-    }
-  }
-
   // Format date helper
   function formatDate(timestamp: number | null): string {
     if (!timestamp) return 'Unknown';
@@ -773,15 +764,7 @@
                   </div>
                 </div>
 
-                {#if data.subscriptionProvider === 'apple'}
-                  <p class="text-sm text-text-200 mt-2">
-                    Your subscription is managed through the App Store. To cancel, go to
-                    <strong class="text-text-300">Settings → Apple ID → Subscriptions</strong> on your iPhone.
-                  </p>
-                  <button onclick={openCustomerCenter} class="mt-3 text-sm font-medium text-brand underline transition-colors">
-                    Manage subscription
-                  </button>
-                {:else}
+                {#if data.subscriptionProvider !== 'apple'}
                   {#if cancelError}
                     <p class="status-err mb-3" transition:fade>{cancelError}</p>
                   {/if}
