@@ -41,6 +41,9 @@
 			{/if}
 			<span class="dot" aria-hidden="true"></span>
 			<span><strong>{SELECTABLE_DIALECTS.length}</strong> dialects</span>
+			<span class="dot" aria-hidden="true"></span>
+			<!-- Fixed: 74 countries among signed-in learners in PostHog, Dec 2026. -->
+			<span><strong>70+</strong> countries</span>
 		{/if}
 	</p>
 
