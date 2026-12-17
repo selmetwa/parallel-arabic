@@ -10,6 +10,7 @@
 	import ArabicMap from '$lib/components/ArabicMap.svelte';
 	import WeekStrip from '$lib/components/WeekStrip.svelte';
 	import TodayQuests from '$lib/components/TodayQuests.svelte';
+	import Landing from '$lib/components/landing/Landing.svelte';
 	import { parseGoal } from '$lib/constants/daily-goal';
 
 	let { data }: { data: PageData } = $props();
@@ -40,234 +41,229 @@
 	});
 </script>
 
-<section class="mx-auto max-w-6xl space-y-7 px-3 pb-12 pt-6 sm:px-8">
-	<!-- ── Snippets ──────────────────────────────────────────────────────────── -->
+<!-- Signed-out visitors get the marketing page; learners get their dashboard. -->
+{#if !data.user}
+	<Landing learners={data.learners} source="home" />
+{:else}
+	<section class="mx-auto max-w-6xl space-y-7 px-3 pb-12 pt-6 sm:px-8">
+		<!-- ── Snippets ──────────────────────────────────────────────────────────── -->
 
-	{#snippet sectionHead(emoji: string, label: string, sub: string)}
-		<div class="sec-head">
-			<span class="sec-emoji" aria-hidden="true">{emoji}</span>
-			<h2>{label}</h2>
-			<span class="sec-sub">{sub}</span>
-		</div>
-	{/snippet}
-
-	<!-- Learn tile: icon prominent at top -->
-	{#snippet tile(
-		href: string,
-		icon: string,
-		title: string,
-		desc: string,
-		accent: string,
-		deep: string
-	)}
-		<a href={resolve(href)} class="tile" style="--accent:{accent}; --deep:{deep};">
-			<span class="tile-icon" aria-hidden="true">{icon}</span>
-			<span class="min-w-0">
-				<span class="tile-title">{title}</span>
-				<span class="tile-desc">{desc}</span>
-			</span>
-		</a>
-	{/snippet}
-
-	<!-- Compact tile: horizontal, for the dense Practice grid -->
-	{#snippet compactTile(
-		href: string,
-		icon: string,
-		title: string,
-		desc: string,
-		accent: string,
-		deep: string
-	)}
-		<a href={resolve(href)} class="tile tile--compact" style="--accent:{accent}; --deep:{deep};">
-			<span class="tile-icon" aria-hidden="true">{icon}</span>
-			<span class="min-w-0">
-				<span class="tile-title truncate">{title}</span>
-				<span class="tile-desc line-clamp-1 hidden xl:block">{desc}</span>
-			</span>
-		</a>
-	{/snippet}
-
-	<!-- ── Today's quests: main quest (their goal, in order) + side quests ─── -->
-	{#if data.todayPath && data.quests}
-		<div class="reveal">
-			<TodayQuests
-				path={data.todayPath}
-				quests={data.quests}
-				goal={parseGoal(data.user?.daily_goal)}
-				streak={data.currentStreak ?? 0}
-			/>
-		</div>
-	{/if}
-
-	<!-- ── Classroom: work from the learner's tutor ───────────────────────── -->
-	{#if data.fromTutor?.length}
-		<div class="reveal" style="animation-delay: 30ms;">
-			{@render sectionHead('🧑‍🏫', 'From your tutor', '')}
-			<div class="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
-				{#each data.fromTutor as item (item.id)}
-					<ContinueCard
-						href={`/assignments/${item.id}`}
-						icon={item.icon}
-						title={item.title}
-						subtitle={item.subtitle}
-						variant="purple"
-						compact
-					/>
-				{/each}
-			</div>
-		</div>
-	{/if}
-
-	<!-- ── Pick up where you left off: a lesson or game left part-way ──────── -->
-	{#if data.resume?.length}
-		<div class="reveal" style="animation-delay: 40ms;">
-			{@render sectionHead('⏯️', 'Pick up where you left off', '')}
-			<div class="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
-				{#each data.resume as item (item.id)}
-					<ContinueCard
-						href={item.href}
-						icon={item.icon}
-						title={item.title}
-						subtitle={item.subtitle}
-						variant={item.variant}
-						compact
-					/>
-				{/each}
-			</div>
-		</div>
-	{/if}
-
-	<!-- ── Week strip ──────────────────────────────────────────────────────── -->
-	{#if data.user && data.weekActivityDates}
-		<div class="reveal" style="animation-delay: 60ms;">
-			<WeekStrip
-				weekActivityDates={data.weekActivityDates}
-				weekStartTimestamp={data.weekStartTimestamp}
-			/>
-		</div>
-	{/if}
-
-	<!-- ── First run: one clear next step ──────────────────────────────────── -->
-	{#if data.firstRun}
-		<div class="reveal jump-panel start-here" style="animation-delay: 120ms;">
+		{#snippet sectionHead(emoji: string, label: string, sub: string)}
 			<div class="sec-head">
-				<span class="sec-emoji" aria-hidden="true">🧭</span>
-				<h2>Start here</h2>
+				<span class="sec-emoji" aria-hidden="true">{emoji}</span>
+				<h2>{label}</h2>
+				<span class="sec-sub">{sub}</span>
 			</div>
-			<ol class="start-list">
-				{#each [{ label: 'Your first conversation', done: data.firstRun.conversationDone }, { label: data.firstRun.lesson.title, done: false }, { label: 'Today’s challenge', done: false }] as item, i (i)}
-					<li class="start-item {item.done ? 'is-done' : ''}">
-						<span class="start-dot" aria-hidden="true">{item.done ? '✓' : i + 1}</span>
-						<span>{item.label}</span>
-						{#if item.done}<span class="sr-only">(done)</span>{/if}
-					</li>
-				{/each}
-			</ol>
-			<a href={resolve(data.firstRun.lesson.href)} class="start-cta">
-				Start: {data.firstRun.lesson.title} <span aria-hidden="true">→</span>
+		{/snippet}
+
+		<!-- Learn tile: icon prominent at top -->
+		{#snippet tile(
+			href: string,
+			icon: string,
+			title: string,
+			desc: string,
+			accent: string,
+			deep: string
+		)}
+			<a href={resolve(href)} class="tile" style="--accent:{accent}; --deep:{deep};">
+				<span class="tile-icon" aria-hidden="true">{icon}</span>
+				<span class="min-w-0">
+					<span class="tile-title">{title}</span>
+					<span class="tile-desc">{desc}</span>
+				</span>
 			</a>
-			{#if data.firstRun.beginner}
-				<a href={resolve('/alphabet/learn')} class="start-alt">Or learn the alphabet first</a>
-			{/if}
-		</div>
-	{:else if !data.user}
-		<div class="reveal" style="animation-delay: 120ms;">
-			<ContinueCard
-				href="/login"
-				icon="🚀"
-				title="Start your Arabic journey"
-				subtitle="Sign in to track your progress and unlock personalized learning"
-				variant="purple"
-			/>
-		</div>
-	{/if}
+		{/snippet}
 
-	<!-- ── Learn ───────────────────────────────────────────────────────────── -->
-	<div class="reveal" style="animation-delay: 240ms;">
-		{@render sectionHead('🌱', 'Learn', 'build the foundation')}
-		<div class="grid grid-cols-1 gap-3 sm:grid-cols-3">
-			{@render tile(
-				'/alphabet',
-				'✍️',
-				'Alphabet',
-				'The 28 letters, their forms, and how they connect.',
-				'#0ea5e9',
-				'#0369a1'
-			)}
-			{@render tile(
-				lessonsHref,
-				'📚',
-				'Lessons',
-				'A structured path with exercises and pronunciation.',
-				'#8b5cf6',
-				'#6d28d9'
-			)}
-			{@render tile(
-				'/review',
-				'🧠',
-				'Review',
-				'Spaced repetition that schedules words to stick.',
-				'#10b981',
-				'#047857'
-			)}
-		</div>
-	</div>
+		<!-- Compact tile: horizontal, for the dense Practice grid -->
+		{#snippet compactTile(
+			href: string,
+			icon: string,
+			title: string,
+			desc: string,
+			accent: string,
+			deep: string
+		)}
+			<a href={resolve(href)} class="tile tile--compact" style="--accent:{accent}; --deep:{deep};">
+				<span class="tile-icon" aria-hidden="true">{icon}</span>
+				<span class="min-w-0">
+					<span class="tile-title truncate">{title}</span>
+					<span class="tile-desc line-clamp-1 hidden xl:block">{desc}</span>
+				</span>
+			</a>
+		{/snippet}
 
-	<!-- ── Practice ───────────────────────────────────────────────────────── -->
-	<div class="reveal pb-4" style="animation-delay: 300ms;">
-		{@render sectionHead('🎯', 'Practice', 'use what you know')}
-		<div class="grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:grid-cols-6">
-			{@render compactTile(
-				'/learn/game',
-				'🎮',
-				'Games',
-				'Word games and a vocabulary quiz.',
-				'#f59e0b',
-				'#b45309'
-			)}
-			{@render compactTile(
-				'/stories',
-				'📖',
-				'Stories',
-				'Graded reading with tap-to-define and native audio.',
-				'#8b5cf6',
-				'#6d28d9'
-			)}
-			{@render compactTile(
-				'/sentences',
-				'📝',
-				'Sentences',
-				'Build sentences; drill grammar in context.',
-				'#0ea5e9',
-				'#0369a1'
-			)}
-			{@render compactTile(
-				'/conjugations',
-				'🔄',
-				'Conjugations',
-				'Drill verb conjugations across dialects by typing or quiz.',
-				'#f43f5e',
-				'#9f1239'
-			)}
-			{@render compactTile(
-				'/speak',
-				'🎤',
-				'Speak',
-				'Say sentences aloud and get instant feedback.',
-				'#10b981',
-				'#047857'
-			)}
-			{@render compactTile(
-				'/tutor',
-				'💬',
-				'Tutor',
-				'Chat with an AI tutor in any dialect.',
-				'#6366f1',
-				'#4338ca'
-			)}
+		<!-- ── Today's quests: main quest (their goal, in order) + side quests ─── -->
+		{#if data.todayPath && data.quests}
+			<div class="reveal">
+				<TodayQuests
+					path={data.todayPath}
+					quests={data.quests}
+					goal={parseGoal(data.user?.daily_goal)}
+					streak={data.currentStreak ?? 0}
+				/>
+			</div>
+		{/if}
+
+		<!-- ── Classroom: work from the learner's tutor ───────────────────────── -->
+		{#if data.fromTutor?.length}
+			<div class="reveal" style="animation-delay: 30ms;">
+				{@render sectionHead('🧑‍🏫', 'From your tutor', '')}
+				<div class="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+					{#each data.fromTutor as item (item.id)}
+						<ContinueCard
+							href={`/assignments/${item.id}`}
+							icon={item.icon}
+							title={item.title}
+							subtitle={item.subtitle}
+							variant="purple"
+							compact
+						/>
+					{/each}
+				</div>
+			</div>
+		{/if}
+
+		<!-- ── Pick up where you left off: a lesson or game left part-way ──────── -->
+		{#if data.resume?.length}
+			<div class="reveal" style="animation-delay: 40ms;">
+				{@render sectionHead('⏯️', 'Pick up where you left off', '')}
+				<div class="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+					{#each data.resume as item (item.id)}
+						<ContinueCard
+							href={item.href}
+							icon={item.icon}
+							title={item.title}
+							subtitle={item.subtitle}
+							variant={item.variant}
+							compact
+						/>
+					{/each}
+				</div>
+			</div>
+		{/if}
+
+		<!-- ── Week strip ──────────────────────────────────────────────────────── -->
+		{#if data.user && data.weekActivityDates}
+			<div class="reveal" style="animation-delay: 60ms;">
+				<WeekStrip
+					weekActivityDates={data.weekActivityDates}
+					weekStartTimestamp={data.weekStartTimestamp}
+				/>
+			</div>
+		{/if}
+
+		<!-- ── First run: one clear next step ──────────────────────────────────── -->
+		{#if data.firstRun}
+			<div class="reveal jump-panel start-here" style="animation-delay: 120ms;">
+				<div class="sec-head">
+					<span class="sec-emoji" aria-hidden="true">🧭</span>
+					<h2>Start here</h2>
+				</div>
+				<ol class="start-list">
+					{#each [{ label: 'Your first conversation', done: data.firstRun.conversationDone }, { label: data.firstRun.lesson.title, done: false }, { label: 'Today’s challenge', done: false }] as item, i (i)}
+						<li class="start-item {item.done ? 'is-done' : ''}">
+							<span class="start-dot" aria-hidden="true">{item.done ? '✓' : i + 1}</span>
+							<span>{item.label}</span>
+							{#if item.done}<span class="sr-only">(done)</span>{/if}
+						</li>
+					{/each}
+				</ol>
+				<a href={resolve(data.firstRun.lesson.href)} class="start-cta">
+					Start: {data.firstRun.lesson.title} <span aria-hidden="true">→</span>
+				</a>
+				{#if data.firstRun.beginner}
+					<a href={resolve('/alphabet/learn')} class="start-alt">Or learn the alphabet first</a>
+				{/if}
+			</div>
+		{/if}
+
+		<!-- ── Learn ───────────────────────────────────────────────────────────── -->
+		<div class="reveal" style="animation-delay: 240ms;">
+			{@render sectionHead('🌱', 'Learn', 'build the foundation')}
+			<div class="grid grid-cols-1 gap-3 sm:grid-cols-3">
+				{@render tile(
+					'/alphabet',
+					'✍️',
+					'Alphabet',
+					'The 28 letters, their forms, and how they connect.',
+					'#0ea5e9',
+					'#0369a1'
+				)}
+				{@render tile(
+					lessonsHref,
+					'📚',
+					'Lessons',
+					'A structured path with exercises and pronunciation.',
+					'#8b5cf6',
+					'#6d28d9'
+				)}
+				{@render tile(
+					'/review',
+					'🧠',
+					'Review',
+					'Spaced repetition that schedules words to stick.',
+					'#10b981',
+					'#047857'
+				)}
+			</div>
 		</div>
-	</div>
-</section>
+
+		<!-- ── Practice ───────────────────────────────────────────────────────── -->
+		<div class="reveal pb-4" style="animation-delay: 300ms;">
+			{@render sectionHead('🎯', 'Practice', 'use what you know')}
+			<div class="grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:grid-cols-6">
+				{@render compactTile(
+					'/learn/game',
+					'🎮',
+					'Games',
+					'Word games and a vocabulary quiz.',
+					'#f59e0b',
+					'#b45309'
+				)}
+				{@render compactTile(
+					'/stories',
+					'📖',
+					'Stories',
+					'Graded reading with tap-to-define and native audio.',
+					'#8b5cf6',
+					'#6d28d9'
+				)}
+				{@render compactTile(
+					'/sentences',
+					'📝',
+					'Sentences',
+					'Build sentences; drill grammar in context.',
+					'#0ea5e9',
+					'#0369a1'
+				)}
+				{@render compactTile(
+					'/conjugations',
+					'🔄',
+					'Conjugations',
+					'Drill verb conjugations across dialects by typing or quiz.',
+					'#f43f5e',
+					'#9f1239'
+				)}
+				{@render compactTile(
+					'/speak',
+					'🎤',
+					'Speak',
+					'Say sentences aloud and get instant feedback.',
+					'#10b981',
+					'#047857'
+				)}
+				{@render compactTile(
+					'/tutor',
+					'💬',
+					'Tutor',
+					'Chat with an AI tutor in any dialect.',
+					'#6366f1',
+					'#4338ca'
+				)}
+			</div>
+		</div>
+	</section>
+{/if}
 
 <style>
 	/* Section headings */

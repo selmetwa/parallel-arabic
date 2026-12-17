@@ -1,82 +1,242 @@
-<script>
-  import Logo from './Logo.svelte';
-  import Tooltip from './Tooltip.svelte';
+<script lang="ts">
+	import { resolve } from '$app/paths';
+	import Tooltip from './Tooltip.svelte';
+	import AppStoreBadge from './AppStoreBadge.svelte';
+
+	// Internal links are resolved here, so the markup below can use them as-is.
+	type FooterLink = { label: string; href: string; external?: boolean };
+
+	const columns: { title: string; links: FooterLink[] }[] = [
+		{
+			title: 'Dialects',
+			links: [
+				{ label: 'Egyptian Arabic', href: resolve('/egyptian-arabic') },
+				{ label: 'Levantine Arabic', href: resolve('/levantine') },
+				{ label: 'Moroccan Darija', href: resolve('/darija') },
+				{ label: 'Iraqi Arabic', href: resolve('/iraqi') },
+				{ label: 'Gulf Arabic', href: resolve('/khaleeji') },
+				{ label: 'Saudi Arabic', href: resolve('/saudi') },
+				{ label: 'Modern Standard Arabic', href: resolve('/fusha') },
+				{ label: 'Egyptian vs Levantine', href: resolve('/egyptian-arabic-vs-levantine') },
+				{ label: 'All dialects', href: resolve('/arabic-dialects') }
+			]
+		},
+		{
+			title: 'Learn',
+			links: [
+				{ label: 'Arabic course', href: resolve('/lessons') },
+				{ label: 'AI Tutor', href: resolve('/tutor') },
+				{ label: 'Graded stories', href: resolve('/stories') },
+				{ label: 'Arabic games', href: resolve('/learn/game') },
+				{ label: 'Arabic alphabet', href: resolve('/alphabet') },
+				{ label: 'Arabic phrasebook', href: resolve('/how-to-say') },
+				{ label: 'Guides', href: resolve('/blog') },
+				{ label: 'All features', href: resolve('/features') },
+				{ label: 'Pricing', href: resolve('/pricing') }
+			]
+		},
+		{
+			title: 'Free tools',
+			links: [
+				{ label: 'Arabic keyboard', href: resolve('/keyboard') },
+				{ label: 'Arabic dictionary', href: resolve('/dictionary') },
+				{ label: 'Arabic grammar', href: resolve('/grammar') },
+				{ label: 'Verb conjugations', href: resolve('/conjugations') },
+				{ label: 'Anki decks', href: resolve('/anki-decks') },
+				{ label: 'Demo videos', href: resolve('/demo') },
+				{ label: 'Videos', href: resolve('/videos') }
+			]
+		},
+		{
+			title: 'Company',
+			links: [
+				{ label: 'About', href: resolve('/about') },
+				{ label: 'FAQ', href: resolve('/faq') },
+				{ label: 'Support', href: resolve('/support') },
+				{ label: 'Testimonials', href: resolve('/testimonials') },
+				{ label: 'For tutors', href: resolve('/for-tutors') },
+				{ label: 'Mobile app', href: resolve('/mobile-app') },
+				{
+					label: 'Source code',
+					href: 'https://github.com/selmetwa/parallel-arabic',
+					external: true
+				},
+				{ label: 'Privacy policy', href: resolve('/privacy') },
+				{
+					label: 'Terms of use',
+					href: 'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/',
+					external: true
+				}
+			]
+		}
+	];
+
+	const year = new Date().getFullYear();
 </script>
 
-<footer class="w-full bg-gradient-to-b from-tile-500 to-tile-400 border-t-2 border-tile-600 mt-auto relative z-0 shadow-2xl">
-  <div class="max-w-7xl mx-auto px-6 py-12">
-    <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
-      <div class="space-y-4">
-        <h2 class="text-text-100 font-semibold text-lg mb-3 tracking-wide">Parallel Arabic</h2>
-        <p class="text-text-300 text-sm leading-relaxed max-w-xs">
-          Open source language learning platform for Arabic and her dialects.
-        </p>
-        <div class="flex flex-wrap items-center gap-4">
-        <a href="https://www.instagram.com/parallel_arabic/" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-text-300 text-sm hover:text-text-100 transition-colors duration-200">
-          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <rect x="3" y="3" width="18" height="18" rx="5" />
-            <circle cx="12" cy="12" r="4" />
-            <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" />
-          </svg>
-          Instagram
-        </a>
-        <a href="https://www.youtube.com/@parallel_arabic" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-text-300 text-sm hover:text-text-100 transition-colors duration-200">
-          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <rect x="2" y="5" width="20" height="14" rx="4" />
-            <path d="M10 9l5 3-5 3z" fill="currentColor" />
-          </svg>
-          YouTube
-        </a>
-        </div>
-        <a href="https://startupfa.me/s/parallel-arabic?utm_source=www.parallel-arabic.com" target="_blank" rel="noopener" class="inline-block">
-          <img src="https://startupfa.me/badges/featured-badge-small.webp" alt="Parallel Arabic - Featured on Startup Fame" width="224" height="36" loading="lazy" />
-        </a>
-      </div>
+<footer class="site-footer relative z-0 mt-auto w-full">
+	<div class="mx-auto max-w-7xl px-6 pb-10 pt-16">
+		<div class="grid gap-12 lg:grid-cols-[1.3fr_repeat(4,1fr)] lg:gap-8">
+			<!-- Brand -->
+			<div class="max-w-sm">
+				<a href={resolve('/')} class="inline-flex items-center gap-3">
+					<img
+						src="/icons/icon-trans.png"
+						alt=""
+						width="40"
+						height="40"
+						loading="lazy"
+						class="h-10 w-10 object-contain"
+					/>
+					<span class="text-2xl font-semibold tracking-tight text-white">Parallel Arabic</span>
+				</a>
+				<p class="tagline mt-5 leading-relaxed">
+					Learn the Arabic people actually speak. Used by learners in 70+ countries.
+				</p>
 
-      <div class="space-y-4">
-        <h3 class="text-text-100 font-semibold text-base mb-3 tracking-wide">Navigation</h3>
-        <ul class="space-y-2 text-text-300 text-sm">
-          <li><a href="/" class="hover:text-text-100 transition-all duration-200 hover:translate-x-1 inline-block">Home</a></li>
-          <li><a href="/about" class="hover:text-text-100 transition-all duration-200 hover:translate-x-1 inline-block">About</a></li>
-          <li><a href="/features" class="hover:text-text-100 transition-all duration-200 hover:translate-x-1 inline-block">Features</a></li>
-          <li><a href="/blog" class="hover:text-text-100 transition-all duration-200 hover:translate-x-1 inline-block">Blog</a></li>
-          <li><a href="/pricing" class="hover:text-text-100 transition-all duration-200 hover:translate-x-1 inline-block">Pricing</a></li>
-          <li><a href="/mobile-app" class="hover:text-text-100 transition-all duration-200 hover:translate-x-1 inline-block">Mobile App</a></li>
-        </ul>
-      </div>
+				<div class="mt-6">
+					<AppStoreBadge
+						campaign="site-footer"
+						className="rounded-xl !bg-white px-4 py-2 !text-black hover:!bg-white/90"
+					/>
+				</div>
 
-      <div class="space-y-4">
-        <h3 class="text-text-100 font-semibold text-base mb-3 tracking-wide">Resources</h3>
-        <ul class="space-y-2 text-text-300 text-sm">
-<li><a href="/egyptian-arabic/vocabulary" class="hover:text-text-100 transition-all duration-200 hover:translate-x-1 inline-block">Egyptian Arabic Vocabulary</a></li>
-          <li><a href="/egyptian-arabic/pronunciation" class="hover:text-text-100 transition-all duration-200 hover:translate-x-1 inline-block">Egyptian Arabic Pronunciation</a></li>
-          <li><a href="/egyptian-arabic/beginners" class="hover:text-text-100 transition-all duration-200 hover:translate-x-1 inline-block">Egyptian Arabic for Beginners</a></li>
-          <li><a href="/anki-decks" class="hover:text-text-100 transition-all duration-200 hover:translate-x-1 inline-block">Anki Decks</a></li>
-          <li><a href="/support" class="hover:text-text-100 transition-all duration-200 hover:translate-x-1 inline-block">Support</a></li>
-          <li><a href="/faq" class="hover:text-text-100 transition-all duration-200 hover:translate-x-1 inline-block">FAQ</a></li>
-          <li><a href="https://github.com/selmetwa/parallel-arabic" target="_blank" class="hover:text-text-100 transition-all duration-200 hover:translate-x-1 inline-block">Source Code</a></li>
-          <li><a href="/keyboard" class="hover:text-text-100 transition-all duration-200 hover:translate-x-1 inline-block">Virtual Keyboard</a></li>
-          <li><a href="/sitemap.xml" class="hover:text-text-100 transition-all duration-200 hover:translate-x-1 inline-block">Sitemap</a></li>
-          <li><a href="/privacy" class="hover:text-text-100 transition-all duration-200 hover:translate-x-1 inline-block">Privacy Policy</a></li>
-          <li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" class="hover:text-text-100 transition-all duration-200 hover:translate-x-1 inline-block">Terms of Use</a></li>
-        </ul>
-      </div>
-      <div class="space-y-4">
-        <h3 class="text-text-100 font-semibold text-base mb-3 tracking-wide">Experimental</h3>
-        <ul class="space-y-2 text-text-300 text-sm">
-          <li><a href="/videos" class="hover:text-text-100 transition-all duration-200 hover:translate-x-1 inline-block">Videos</a></li>
-        </ul>
-      </div>
-    </div>
+				<div class="mt-6 flex items-center gap-3">
+					<a
+						href="https://www.instagram.com/parallel_arabic/"
+						target="_blank"
+						rel="noopener"
+						class="social"
+						aria-label="Instagram"
+					>
+						<svg
+							width="18"
+							height="18"
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="currentColor"
+							stroke-width="2"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+							aria-hidden="true"
+						>
+							<rect x="3" y="3" width="18" height="18" rx="5" />
+							<circle cx="12" cy="12" r="4" />
+							<circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" />
+						</svg>
+					</a>
+					<a
+						href="https://www.youtube.com/@parallel_arabic"
+						target="_blank"
+						rel="noopener"
+						class="social"
+						aria-label="YouTube"
+					>
+						<svg
+							width="18"
+							height="18"
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="currentColor"
+							stroke-width="2"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+							aria-hidden="true"
+						>
+							<rect x="2" y="5" width="20" height="14" rx="4" />
+							<path d="M10 9l5 3-5 3z" fill="currentColor" />
+						</svg>
+					</a>
+				</div>
+			</div>
 
-    <div class="pt-8 border-t-2 border-tile-600">
-      <div class="text-text-300 text-sm text-center">
-        Made with <Tooltip text="Love">
-          {#snippet children()}
-            <span class="cursor-help hover:scale-110 inline-block transition-transform duration-200">حُبّ</span>
-          {/snippet}
-        </Tooltip> by <a href="https://arabic-for-nerds.com/interviews/9273-roots/interview-sherif-elmetwally/" target="_blank" class="hover:text-text-100 font-medium transition-colors duration-200">Sherif Elmetwally</a>
-      </div>
-    </div>
-  </div>
+			<!-- Link columns: two across on phones, four on desktop -->
+			<div class="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-4 lg:contents">
+				{#each columns as column (column.title)}
+					<nav aria-label={column.title}>
+						<h2 class="col-title">{column.title}</h2>
+						<ul class="mt-5 space-y-3">
+							{#each column.links as link (link.href)}
+								<li>
+									<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- resolved in `columns` -->
+									<a
+										href={link.href}
+										class="col-link"
+										target={link.external ? '_blank' : undefined}
+										rel={link.external ? 'noopener' : undefined}>{link.label}</a
+									>
+								</li>
+							{/each}
+						</ul>
+					</nav>
+				{/each}
+			</div>
+		</div>
+
+		<div
+			class="bottom mt-14 flex flex-col items-center justify-between gap-3 pt-6 text-sm sm:flex-row"
+		>
+			<p>© {year} Parallel Arabic</p>
+			<p>
+				Made with <Tooltip text="Love">
+					<span class="inline-block cursor-help">حُبّ</span>
+				</Tooltip> by
+				<a
+					href="https://arabic-for-nerds.com/interviews/9273-roots/interview-sherif-elmetwally/"
+					target="_blank"
+					class="font-medium text-white hover:underline">Sherif Elmetwally</a
+				>
+				· <a href={resolve('/sitemap.xml')} class="hover:text-white">Sitemap</a>
+			</p>
+		</div>
+	</div>
 </footer>
+
+<style>
+	/* Dark in every theme, like the closing band on the landing page. */
+	.site-footer {
+		background: hsl(200 45% 11%);
+		color: rgb(255 255 255 / 0.72);
+	}
+	.tagline {
+		color: rgb(255 255 255 / 0.72);
+	}
+	.col-title {
+		font-size: 0.8125rem;
+		font-weight: 600;
+		letter-spacing: 0.14em;
+		text-transform: uppercase;
+		color: #fff;
+	}
+	.col-link {
+		color: rgb(255 255 255 / 0.68);
+		transition: color 0.15s ease;
+	}
+	.col-link:hover {
+		color: #fff;
+	}
+	.social {
+		display: grid;
+		place-items: center;
+		width: 2.25rem;
+		height: 2.25rem;
+		border-radius: 999px;
+		border: 1px solid rgb(255 255 255 / 0.2);
+		color: rgb(255 255 255 / 0.8);
+		transition:
+			background-color 0.15s ease,
+			color 0.15s ease;
+	}
+	.social:hover {
+		background: rgb(255 255 255 / 0.1);
+		color: #fff;
+	}
+	.bottom {
+		border-top: 1px solid rgb(255 255 255 / 0.12);
+		color: rgb(255 255 255 / 0.55);
+	}
+	a:focus-visible {
+		outline: 2px solid #fff;
+		outline-offset: 3px;
+	}
+</style>
