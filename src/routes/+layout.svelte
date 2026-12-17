@@ -40,7 +40,6 @@
 	let Button: typeof import('$lib/components/Button.svelte').default | null = $state(null);
 	let RadioButton: typeof import('$lib/components/RadioButton.svelte').default | null =
 		$state(null);
-	let ChatWidget: typeof import('$lib/components/ChatWidget.svelte').default | null = $state(null);
 	let Toaster: typeof import('svelte-sonner').Toaster | null = $state(null);
 	let Onboarding: typeof import('$lib/components/Onboarding.svelte').default | null = $state(null);
 	let AppBanner: typeof import('$lib/components/AppBanner.svelte').default | null = $state(null);
@@ -114,7 +113,6 @@
 				drawerMod,
 				buttonMod,
 				radioMod,
-				chatMod,
 				toasterMod,
 				onboardingMod,
 				appBannerMod
@@ -122,7 +120,6 @@
 				import('$lib/components/Drawer.svelte'),
 				import('$lib/components/Button.svelte'),
 				import('$lib/components/RadioButton.svelte'),
-				import('$lib/components/ChatWidget.svelte'),
 				import('svelte-sonner'),
 				import('$lib/components/Onboarding.svelte'),
 				import('$lib/components/AppBanner.svelte')
@@ -131,7 +128,6 @@
 			Drawer = drawerMod.default;
 			Button = buttonMod.default;
 			RadioButton = radioMod.default;
-			ChatWidget = chatMod.default;
 			Toaster = toasterMod.Toaster;
 			Onboarding = onboardingMod.default;
 			AppBanner = appBannerMod.default;
@@ -448,11 +444,6 @@
 	<!-- Footer -->
 	<Footer />
 </main>
-
-<!-- Chat Widget - lazy loaded, only shows on desktop -->
-{#if ChatWidget}
-	<svelte:component this={ChatWidget} />
-{/if}
 
 <!-- Toast notifications - lazy loaded -->
 {#if Toaster}

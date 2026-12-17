@@ -14,6 +14,7 @@ import { listStudentAssignments } from "$lib/server/classroom/store";
 import { kindInfo } from "$lib/classroom/kinds";
 import { classroomEnabledFor } from "$lib/constants/feature-flags";
 import { createCheckoutSession } from "$lib/server/checkout";
+import { getSocialProof } from "$lib/server/social-proof";
 
 function proficiencyToDifficulty(level: string | null | undefined): string | null {
   if (!level) return 'a1';
@@ -294,7 +295,11 @@ export const load: PageServerLoad = async ({ parent }) => {
         .map((a) => ({ id: a.id, icon: kindInfo(a.kind).icon, title: a.title, subtitle: kindInfo(a.kind).label }))
     : [];
 
+  // Signed-out visitors see the landing page, which shows the learner count.
+  const learners = user ? 0 : (await getSocialProof()).learners;
+
   return {
+    learners,
     fromTutor,
     session,
     isSubscribed,

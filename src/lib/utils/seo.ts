@@ -367,9 +367,9 @@ export function getPageMeta(page: string, data?: any): PageMeta {
 			type: 'website'
 		},
 		'mobile-app': {
-			title: 'Parallel Arabic for iPhone & iPad - Download on the App Store',
+			title: 'Arabic Learning App for iPhone & iPad - Parallel Arabic',
 			description:
-				'Get Parallel Arabic on your phone, free on the App Store. Lessons, stories, vocabulary review and the AI Arabic tutor, with progress that syncs with the web app. On Android, install the web app to your home screen.',
+				'An Arabic learning app for the dialects people really speak: Egyptian, Levantine, Moroccan, Iraqi, Gulf and Saudi Arabic, plus Fusha. Lessons, graded stories and an AI tutor. Free on the App Store; installs on Android from the web.',
 			url: `${baseUrl}/mobile-app`,
 			type: 'website'
 		},

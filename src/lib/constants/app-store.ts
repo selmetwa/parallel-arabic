@@ -37,7 +37,10 @@ export type AppStoreCampaign =
 	| 'mobile-app-hero'
 	| 'mobile-app-footer'
 	| 'about-hero'
-	| 'about-footer';
+	| 'about-footer'
+	| 'home-hero'
+	| 'home-footer'
+	| 'site-footer';
 
 /** The listing link, tagged so App Store Connect can attribute installs to a placement. */
 export function appStoreUrl(
