@@ -27,6 +27,22 @@
 		Levantine, Moroccan Darija, Gulf, Iraqi, Saudi and Modern Standard Arabic.
 	</p>
 
+	<section class="mb-10 scroll-mt-20" id="phrases">
+		<h2 class="mb-3 border-b border-tile-600 pb-1 text-xl font-bold text-text-300">Phrases</h2>
+		<ul class="flex flex-wrap gap-2">
+			{#each data.phrases as phrase (phrase.slug)}
+				<li>
+					<a
+						class="inline-block rounded-full border border-tile-600 bg-tile-300 px-3 py-1 text-sm text-text-300 hover:bg-tile-400"
+						href={resolve('/how-to-say/[slug]', { slug: phrase.slug })}
+					>
+						{phrase.english}
+					</a>
+				</li>
+			{/each}
+		</ul>
+	</section>
+
 	<nav class="mb-8 flex flex-wrap gap-1" aria-label="Jump to letter">
 		{#each sections as section (section.letter)}
 			<a

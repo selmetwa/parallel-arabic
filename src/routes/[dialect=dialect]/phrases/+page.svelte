@@ -37,6 +37,9 @@
 		How to say the everyday things in {dialectName}, with the Arabic script, the tashkeel, a
 		plain-ASCII transliteration, and the forms you need for a man, a woman, or a group.
 	</p>
+	<p class="mb-6 text-text-200">
+		<a class="underline hover:text-text-300" href="/how-to-say#phrases">Compare these phrases across every dialect</a>
+	</p>
 
 	<input
 		type="text"

@@ -4,7 +4,8 @@ import {
 	resolvePageKey,
 	isNoindexPath,
 	resolveStructuredData,
-	resolveBreadcrumbs
+	resolveBreadcrumbs,
+	phraseHubMeta
 } from './seo';
 
 const BASE = 'https://www.parallel-arabic.com';
@@ -259,5 +260,29 @@ describe('dialect landing meta fits search results', () => {
 		];
 		const crumbs = resolveBreadcrumbs('/lebanese-arabic', { breadcrumbTrail: trail });
 		expect(crumbs?.itemListElement.map((i: { name: string }) => i.name)).toEqual(trail.map((t) => t.name));
+	});
+});
+
+describe('phrase titles', () => {
+	const phrase = (dialect: string) => ({
+		phrase: { slug: 'thank-you', dialect, english: 'thank you', arabic: 'شكرا', arabicPlain: 'شكرا', transliteration: 'shukran', literal: 'thanks', usage: '', variants: [], responses: [] }
+	});
+
+	it('leaves plain "in Arabic" to the hub, not the Fusha page', () => {
+		const meta = resolvePageMeta('/fusha/phrases/thank-you', phrase('fusha'));
+		expect(meta.title).toContain('in Standard Arabic (Fusha)');
+	});
+
+	it('titles the hub for the generic search, within 60 characters', () => {
+		const entries = ['fusha', 'egyptian-arabic', 'levantine', 'darija', 'iraqi', 'khaleeji', 'saudi'].map((dialect) => ({
+			dialect,
+			arabicPlain: 'شكرا',
+			transliteration: 'shukran'
+		}));
+		const { title, description } = phraseHubMeta('thank you', entries);
+		expect(title).toBe('"Thank You" in Arabic: شكرا (shukran) + 6 Dialects');
+		expect(title.length).toBeLessThanOrEqual(60);
+		expect(description).toMatch(/^How to say "thank you" in Arabic: شكرا \(shukran\) in Standard Arabic/);
+		expect(description.length).toBeLessThanOrEqual(160);
 	});
 });

@@ -54,3 +54,11 @@ export function phraseIndexFor(dialect: string, order: string[]): PhraseIndexEnt
 			};
 		});
 }
+
+/** One phrase in every dialect that has it, in the order given. */
+export function phraseAcrossDialects(slug: string, dialects: readonly string[]): PhraseEntry[] {
+	return dialects.flatMap((dialect) => {
+		const entry = getPhrase(dialect, slug);
+		return entry ? [entry] : [];
+	});
+}

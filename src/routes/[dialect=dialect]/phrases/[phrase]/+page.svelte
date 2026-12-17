@@ -29,6 +29,8 @@
     <a class="underline hover:text-text-300" href="/{data.dialect}">{dialectName}</a>
     <span class="mx-2">›</span>
     <a class="underline hover:text-text-300" href="/{data.dialect}/phrases">Phrases</a>
+    <span class="mx-2">›</span>
+    <a class="underline hover:text-text-300" href="/how-to-say/{phrase.slug}">In every dialect</a>
   </nav>
 
   <h1 class="mb-6 text-3xl font-bold text-text-300">
@@ -135,6 +137,11 @@
       <h2 class="mb-4 text-2xl font-bold text-text-300">
         "{phrase.english}" in the other dialects
       </h2>
+      <p class="mb-4">
+        <a class="font-semibold text-text-300 underline hover:text-text-200" href="/how-to-say/{phrase.slug}">
+          See "{phrase.english}" in every dialect side by side →
+        </a>
+      </p>
       <div class="grid gap-3 sm:grid-cols-3">
         {#each data.otherDialects as other (other.dialect)}
           <a

@@ -117,7 +117,10 @@ const DESCRIPTION_LIMIT = 160;
  * there are to say it.
  */
 function phraseTitle(data: any, dialect: string): string {
-	const head = `"${capitaliseWords(data.english)}" in ${searchDialectName(dialect)}`;
+	// Plain "in Arabic" belongs to the all-dialect hub at /how-to-say/<slug>;
+	// the Fusha page competing for it split the ranking between the two.
+	const dialectLabel = dialect === 'fusha' ? 'Standard Arabic (Fusha)' : formatDialectName(dialect);
+	const head = `"${capitaliseWords(data.english)}" in ${dialectLabel}`;
 	const answer = `${head}: ${data.arabic} (${data.transliteration})`;
 	if (!data.moreWays) return answer;
 	const ways = `${head}: ${data.moreWays + 1} Ways to Say It`;
@@ -144,6 +147,38 @@ function phraseDescription(data: any, dialectName: string): string {
 			: `${answer}. ${rest}`,
 		`${answer}. ${rest}`
 	);
+}
+
+/** Dialect names as the phrase hub's title and description use them. */
+const HUB_DIALECT_NAME: Record<string, string> = { ...DIALECT_SHORT, fusha: 'Standard Arabic' };
+
+/**
+ * Title and description for /how-to-say/<phrase>, the page aimed at the generic
+ * "thank you in arabic" search. `entries` lead with the Standard Arabic one.
+ */
+export function phraseHubMeta(
+	english: string,
+	entries: { dialect: string; arabicPlain: string; transliteration: string }[]
+): { title: string; description: string } {
+	const head = `"${capitaliseWords(english)}" in Arabic`;
+	const [lead, ...rest] = entries;
+	const others = rest.length;
+	const title = firstThatFits(
+		TITLE_LIMIT,
+		`${head}: ${lead.arabicPlain} (${lead.transliteration}) + ${others} Dialects`,
+		`${head}: ${entries.length} Dialects, with Audio`,
+		`${head}: ${entries.length} Dialects`
+	);
+
+	const said = (entry: (typeof entries)[number]) =>
+		`${entry.arabicPlain} (${entry.transliteration}) in ${HUB_DIALECT_NAME[entry.dialect] ?? entry.dialect}`;
+	const candidates = [3, 2, 1].map((shown) => {
+		const listed = entries.slice(0, shown).map(said);
+		const remaining = entries.length - shown;
+		const tail = remaining > 0 ? ` and ${remaining} more dialects` : '';
+		return `How to say "${english}" in Arabic: ${listed.join(', ')}${tail}, with audio.`;
+	});
+	return { title, description: firstThatFits(DESCRIPTION_LIMIT, ...candidates) };
 }
 
 /**
