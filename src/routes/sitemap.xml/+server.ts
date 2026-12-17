@@ -255,6 +255,20 @@ export const GET: RequestHandler = async () => {
     <priority>0.7</priority>${short ? shortVideoSitemapTag(short) : ''}
   </url>`);
 	}
+	// One page per phrase across every dialect; coffee and family are already
+	// listed above as word groups, which the phrase hub replaces.
+	const wordSlugs = new Set(dialectWordSlugs());
+	for (const seed of PHRASE_SEEDS) {
+		if (wordSlugs.has(seed.slug)) continue;
+		if (!PHRASE_DIALECTS.some((dialect) => existsPhrase(dialect, seed.slug))) continue;
+		const short = shortForHowToSay(seed.slug);
+		urls.push(`
+  <url>
+    <loc>${BASE_URL}/how-to-say/${escapeXml(seed.slug)}</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>${short ? shortVideoSitemapTag(short) : ''}
+  </url>`);
+	}
 
 	// Dialect comparison pages
 	for (const slug of COMPARISON_SLUGS) {

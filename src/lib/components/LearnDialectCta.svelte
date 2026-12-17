@@ -21,7 +21,13 @@
 	function handleClick() {
 		// An empty variety makes onboarding pick the dialect's default one.
 		if (dialect) saveVarietyHint(dialect, '');
-		trackEvent('seo_cta_clicked', { source, slug, dialect: dialect ?? null });
+		trackEvent('seo_cta_clicked', { source, slug, dialect: dialect ?? null, target: 'signup' });
+	}
+
+	// Dialect landing pages convert far better than word pages; this measures
+	// whether sending visitors there beats sending them straight to signup.
+	function handleLandingClick() {
+		trackEvent('seo_cta_clicked', { source, slug, dialect: dialect ?? null, target: 'landing' });
 	}
 </script>
 
@@ -35,6 +41,15 @@
 			<p class="text-text-200">
 				Daily lessons, stories and speaking practice, built around the phrases people really use.
 			</p>
+			{#if dialect}
+				<a
+					href={resolve('/[dialect=dialect]', { dialect })}
+					onclick={handleLandingClick}
+					class="mt-1 inline-block text-sm text-text-200 underline hover:text-text-300"
+				>
+					See how the {dialectName} course works
+				</a>
+			{/if}
 		</div>
 		<a
 			href={resolve('/signup')}
