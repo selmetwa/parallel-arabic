@@ -79,6 +79,19 @@ export const TESTIMONIALS: TestimonialSegment[][] = [
 		{
 			t: ' It allows you to compare words and sentences in the various dialects (ie, Moroccan Darija, Fusha, Levantine), has games, generates sentences…! I have explored it for a while now and continue to be amazed.'
 		}
+	],
+	[
+		{ t: "It's my favorite Arabic app. " },
+		{ t: "It's better than Kalam by a long shot", b: true }
+	],
+	[
+		{
+			t: 'One of the hardest things about learning Arabic is finding suitable material and staying engaged given that the language is so different. I feel this app makes it easy since it gives you so many places to start. '
+		},
+		{ t: 'This app really has everything you could want.', b: true },
+		{
+			t: ' It has a dictionary, structured lessons, you can practice word lists, practice verb conjugations. It can also read sentences aloud. The app is fun to use.'
+		}
 	]
 ];
 
