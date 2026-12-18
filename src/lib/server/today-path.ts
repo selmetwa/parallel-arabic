@@ -11,6 +11,7 @@ import { getGame } from '$lib/constants/games';
 import { challengeDate, gameOfTheDay } from '$lib/games/today';
 import { puzzleNumber } from '$lib/games/daily-root';
 import { buildTodayPath, type TodayPath } from '$lib/helpers/today-path';
+import { courseProgress, type CourseProgress } from '$lib/helpers/course-progress';
 
 /** The user row fields this needs (the full row from safeGetSession has them). */
 export interface TodayUser {
@@ -70,26 +71,28 @@ export async function resolveInProgressLesson(user: TodayUser): Promise<InProgre
 }
 
 /**
- * The lesson to open next: the one in progress, else the first one not yet
- * completed from their level on. Free accounts can only open the first lesson,
- * so once that's done there's nothing to open and the path offers a story.
+ * Where they are in the course, plus the lesson to open next: the one in
+ * progress, else the first one not yet completed from their level on (see
+ * courseProgress). Free accounts can only open the first lesson, so once that's
+ * done there's nothing to open and the path offers a story. `course` is null for
+ * dialects without a v2 curriculum.
  */
 async function nextLesson(
 	user: TodayUser,
 	isSubscribed: boolean,
 	inProgress: InProgressLesson | null
-): Promise<{ href: string; title: string } | null> {
-	if (inProgress) {
-		return {
-			href: `/lessons/structured/${inProgress.dialect}?lessonId=${encodeURIComponent(inProgress.topicId)}&step=${inProgress.stepIndex}`,
-			title: inProgress.title
-		};
-	}
+): Promise<{ lesson: { href: string; title: string } | null; course: CourseProgress | null }> {
+	const resume = inProgress
+		? {
+				href: `/lessons/structured/${inProgress.dialect}?lessonId=${encodeURIComponent(inProgress.topicId)}&step=${inProgress.stepIndex}`,
+				title: inProgress.title
+			}
+		: null;
 
 	const dialect = user.target_dialect || 'egyptian-arabic';
 	const modules = getCurriculumV2(dialect);
 	if (!modules?.length) {
-		return { href: `/lessons/structured/${dialect}`, title: 'Your next lesson' };
+		return { lesson: resume ?? { href: `/lessons/structured/${dialect}`, title: 'Your next lesson' }, course: null };
 	}
 
 	const { data } = await supabase
@@ -103,24 +106,23 @@ async function nextLesson(
 	// People who picked "Speaking" in onboarding follow the speaking track, which
 	// skips units without a speaking version (the alphabet and the assessments).
 	const speaking = prefersSpeaking(user.learning_challenges, dialect);
-	const prefix = speaking ? SPEAK_PREFIX : '';
-	let topics = modules.flatMap((m) => m.topics);
+	let available: Set<string> | null = null;
 	if (speaking) {
-		const existing = await checkExistingLessonsV2(topics.map((t) => t.id), dialect, 'speaking');
-		topics = topics.filter((t) => existing[t.id]?.exists);
+		const ids = modules.flatMap((m) => m.topics.map((t) => t.id));
+		const existing = await checkExistingLessonsV2(ids, dialect, 'speaking');
+		available = new Set(ids.filter((id) => existing[id]?.exists));
 	}
 
-	const fromLevel = modules
-		.slice(Math.max(0, modules.findIndex((m) => m.level === user.proficiency_level)))
-		.flatMap((m) => m.topics.map((t) => t.id));
-	const candidates = isSubscribed ? topics.filter((t) => fromLevel.includes(t.id)) : topics.slice(0, 1);
-	const topic = candidates.find((t) => !completed.has(prefix + t.id));
-	if (!topic) return null;
-
-	return {
-		href: `/lessons/structured/${dialect}?lessonId=${encodeURIComponent(prefix + topic.id)}`,
-		title: topic.title
-	};
+	const course = courseProgress({
+		dialect,
+		modules,
+		completed,
+		isSubscribed,
+		proficiencyLevel: user.proficiency_level,
+		prefix: speaking ? SPEAK_PREFIX : '',
+		available
+	});
+	return { lesson: resume ?? (course.next ? { href: course.next.href, title: course.next.title } : null), course };
 }
 
 async function dueNowCapped(user: TodayUser): Promise<number> {
@@ -157,6 +159,8 @@ export interface TodayData {
 	counts: ActivityCounts;
 	dueNow: number;
 	lessonHref: string | null;
+	/** Where they are in their dialect's course; null without a v2 curriculum. */
+	course: CourseProgress | null;
 }
 
 /** The path plus the inputs it was built from, which quests reuse. */
@@ -171,7 +175,7 @@ export async function loadToday(
 			? known.inProgressLesson
 			: await resolveInProgressLesson(user);
 
-	const [counts, dueNow, lesson, challengeDone] = await Promise.all([
+	const [counts, dueNow, { lesson, course }, challengeDone] = await Promise.all([
 		countActivity(user.id, localDayStart(Date.now(), user.timezone)) as Promise<ActivityCounts>,
 		known.dueNow ?? dueNowCapped(user),
 		nextLesson(user, isSubscribed, inProgress),
@@ -184,5 +188,5 @@ export async function loadToday(
 		gameName: getGame(gameOfTheDay(number))?.name ?? null,
 		challengeDone
 	});
-	return { path, counts, dueNow, lessonHref: lesson?.href ?? null };
+	return { path, counts, dueNow, lessonHref: lesson?.href ?? null, course };
 }

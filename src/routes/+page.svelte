@@ -4,7 +4,9 @@
 	import { resolve } from '$app/paths';
 	import { currentDialect } from '$lib/store/store';
 	import type { PageData } from './$types';
+	import type { Pathname } from '$app/types';
 	import ContinueCard from '$lib/components/ContinueCard.svelte';
+	import CourseCard from '$lib/components/home/CourseCard.svelte';
 	import WordOfTheDay from '$lib/components/WordOfTheDay.svelte';
 	import Leaderboard from '$lib/components/Leaderboard.svelte';
 	import ArabicMap from '$lib/components/ArabicMap.svelte';
@@ -20,9 +22,6 @@
 	let greetingEn = $state('Welcome');
 	let greetingAr = $state('أهلاً');
 	let todayLabel = $state('');
-
-	// Same deep link as the sidebar: straight to the learner's dialect.
-	const lessonsHref = $derived(`/lessons/structured/${data.targetDialect || 'egyptian-arabic'}`);
 
 	onMount(() => {
 		currentDialect.set('');
@@ -45,7 +44,7 @@
 {#if !data.user}
 	<Landing learners={data.learners} source="home" />
 {:else}
-	<section class="mx-auto max-w-6xl space-y-7 px-3 pb-12 pt-6 sm:px-8">
+	<section class="mx-auto max-w-3xl space-y-6 px-3 pb-12 pt-6 sm:px-8">
 		<!-- ── Snippets ──────────────────────────────────────────────────────────── -->
 
 		{#snippet sectionHead(emoji: string, label: string, sub: string)}
@@ -56,57 +55,54 @@
 			</div>
 		{/snippet}
 
-		<!-- Learn tile: icon prominent at top -->
-		{#snippet tile(
-			href: string,
-			icon: string,
-			title: string,
-			desc: string,
-			accent: string,
-			deep: string
-		)}
-			<a href={resolve(href)} class="tile" style="--accent:{accent}; --deep:{deep};">
-				<span class="tile-icon" aria-hidden="true">{icon}</span>
-				<span class="min-w-0">
-					<span class="tile-title">{title}</span>
-					<span class="tile-desc">{desc}</span>
-				</span>
-			</a>
-		{/snippet}
-
-		<!-- Compact tile: horizontal, for the dense Practice grid -->
-		{#snippet compactTile(
-			href: string,
-			icon: string,
-			title: string,
-			desc: string,
-			accent: string,
-			deep: string
-		)}
-			<a href={resolve(href)} class="tile tile--compact" style="--accent:{accent}; --deep:{deep};">
-				<span class="tile-icon" aria-hidden="true">{icon}</span>
-				<span class="min-w-0">
-					<span class="tile-title truncate">{title}</span>
-					<span class="tile-desc line-clamp-1 hidden xl:block">{desc}</span>
-				</span>
-			</a>
-		{/snippet}
-
-		<!-- ── Today's quests: main quest (their goal, in order) + side quests ─── -->
-		{#if data.todayPath && data.quests}
+		<!-- ── The course: where they are and one button to keep going ──────── -->
+		{#if data.courseCta}
 			<div class="reveal">
+				<CourseCard
+					dialect={data.userDialect}
+					course={data.course}
+					cta={data.courseCta}
+					courseHref={data.courseHref}
+					showAlphabet={data.showAlphabet}
+				/>
+			</div>
+		{/if}
+
+		<!-- ── Today: their daily goal, in order ──────────────────────────────── -->
+		{#if data.todayPath && data.quests}
+			<div class="reveal" style="animation-delay: 40ms;">
 				<TodayQuests
 					path={data.todayPath}
 					quests={data.quests}
 					goal={parseGoal(data.user?.daily_goal)}
 					streak={data.currentStreak ?? 0}
 				/>
+				{#if data.resumeGame}
+					<a href={resolve(data.resumeGame.href as Pathname)} class="resume-game">
+						Continue your game ({data.resumeGame.progress}) <span aria-hidden="true">→</span>
+					</a>
+				{/if}
 			</div>
 		{/if}
 
+		<!-- ── The two habits beside the course ───────────────────────────────── -->
+		<div class="reveal grid grid-cols-1 gap-2.5 sm:grid-cols-2" style="animation-delay: 80ms;">
+			<ContinueCard
+				href="/review"
+				icon="🧠"
+				title="Review"
+				subtitle={data.cappedReviewCount > 0
+					? `${data.cappedReviewCount} ${data.cappedReviewCount === 1 ? 'word' : 'words'} due today`
+					: 'Nothing due – save words as you learn'}
+				variant="green"
+				compact
+			/>
+			<ContinueCard href="/tutor" icon="💬" title="Tutor" subtitle="Practise a conversation" variant="purple" compact />
+		</div>
+
 		<!-- ── Classroom: work from the learner's tutor ───────────────────────── -->
 		{#if data.fromTutor?.length}
-			<div class="reveal" style="animation-delay: 30ms;">
+			<div class="reveal" style="animation-delay: 120ms;">
 				{@render sectionHead('🧑‍🏫', 'From your tutor', '')}
 				<div class="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
 					{#each data.fromTutor as item (item.id)}
@@ -123,145 +119,15 @@
 			</div>
 		{/if}
 
-		<!-- ── Pick up where you left off: a lesson or game left part-way ──────── -->
-		{#if data.resume?.length}
-			<div class="reveal" style="animation-delay: 40ms;">
-				{@render sectionHead('⏯️', 'Pick up where you left off', '')}
-				<div class="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
-					{#each data.resume as item (item.id)}
-						<ContinueCard
-							href={item.href}
-							icon={item.icon}
-							title={item.title}
-							subtitle={item.subtitle}
-							variant={item.variant}
-							compact
-						/>
-					{/each}
-				</div>
-			</div>
-		{/if}
-
 		<!-- ── Week strip ──────────────────────────────────────────────────────── -->
-		{#if data.user && data.weekActivityDates}
-			<div class="reveal" style="animation-delay: 60ms;">
+		{#if data.weekActivityDates}
+			<div class="reveal pb-4" style="animation-delay: 160ms;">
 				<WeekStrip
 					weekActivityDates={data.weekActivityDates}
 					weekStartTimestamp={data.weekStartTimestamp}
 				/>
 			</div>
 		{/if}
-
-		<!-- ── First run: one clear next step ──────────────────────────────────── -->
-		{#if data.firstRun}
-			<div class="reveal jump-panel start-here" style="animation-delay: 120ms;">
-				<div class="sec-head">
-					<span class="sec-emoji" aria-hidden="true">🧭</span>
-					<h2>Start here</h2>
-				</div>
-				<ol class="start-list">
-					{#each [{ label: 'Your first conversation', done: data.firstRun.conversationDone }, { label: data.firstRun.lesson.title, done: false }, { label: 'Today’s challenge', done: false }] as item, i (i)}
-						<li class="start-item {item.done ? 'is-done' : ''}">
-							<span class="start-dot" aria-hidden="true">{item.done ? '✓' : i + 1}</span>
-							<span>{item.label}</span>
-							{#if item.done}<span class="sr-only">(done)</span>{/if}
-						</li>
-					{/each}
-				</ol>
-				<a href={resolve(data.firstRun.lesson.href)} class="start-cta">
-					Start: {data.firstRun.lesson.title} <span aria-hidden="true">→</span>
-				</a>
-				{#if data.firstRun.beginner}
-					<a href={resolve('/alphabet/learn')} class="start-alt">Or learn the alphabet first</a>
-				{/if}
-			</div>
-		{/if}
-
-		<!-- ── Learn ───────────────────────────────────────────────────────────── -->
-		<div class="reveal" style="animation-delay: 240ms;">
-			{@render sectionHead('🌱', 'Learn', 'build the foundation')}
-			<div class="grid grid-cols-1 gap-3 sm:grid-cols-3">
-				{@render tile(
-					'/alphabet',
-					'✍️',
-					'Alphabet',
-					'The 28 letters, their forms, and how they connect.',
-					'#0ea5e9',
-					'#0369a1'
-				)}
-				{@render tile(
-					lessonsHref,
-					'📚',
-					'Lessons',
-					'A structured path with exercises and pronunciation.',
-					'#8b5cf6',
-					'#6d28d9'
-				)}
-				{@render tile(
-					'/review',
-					'🧠',
-					'Review',
-					'Spaced repetition that schedules words to stick.',
-					'#10b981',
-					'#047857'
-				)}
-			</div>
-		</div>
-
-		<!-- ── Practice ───────────────────────────────────────────────────────── -->
-		<div class="reveal pb-4" style="animation-delay: 300ms;">
-			{@render sectionHead('🎯', 'Practice', 'use what you know')}
-			<div class="grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:grid-cols-6">
-				{@render compactTile(
-					'/learn/game',
-					'🎮',
-					'Games',
-					'Word games and a vocabulary quiz.',
-					'#f59e0b',
-					'#b45309'
-				)}
-				{@render compactTile(
-					'/stories',
-					'📖',
-					'Stories',
-					'Graded reading with tap-to-define and native audio.',
-					'#8b5cf6',
-					'#6d28d9'
-				)}
-				{@render compactTile(
-					'/sentences',
-					'📝',
-					'Sentences',
-					'Build sentences; drill grammar in context.',
-					'#0ea5e9',
-					'#0369a1'
-				)}
-				{@render compactTile(
-					'/conjugations',
-					'🔄',
-					'Conjugations',
-					'Drill verb conjugations across dialects by typing or quiz.',
-					'#f43f5e',
-					'#9f1239'
-				)}
-				{@render compactTile(
-					'/speak',
-					'🎤',
-					'Speak',
-					'Say sentences aloud and get instant feedback.',
-					'#10b981',
-					'#047857'
-				)}
-				{@render compactTile(
-					'/tutor',
-					'💬',
-					'Tutor',
-					'Chat with an AI tutor in any dialect.',
-					'#6366f1',
-					'#4338ca'
-				)}
-			</div>
-		</div>
 	</section>
 {/if}
 
@@ -296,145 +162,14 @@
 		padding: 0.2rem 0.65rem;
 	}
 
-	/* Tiles */
-	.tile {
-		display: flex;
-		flex-direction: column;
-		gap: 0.6rem;
-		border-radius: 1.1rem;
-		border: 2px solid var(--tile5);
-		background: var(--tile3);
-		padding: 1rem;
-		text-decoration: none;
-		box-shadow: 0 4px 0 var(--tile5);
-		transition:
-			transform 0.18s cubic-bezier(0.34, 1.56, 0.64, 1),
-			box-shadow 0.18s ease,
-			border-color 0.18s ease;
-	}
-
-	.tile:hover {
-		transform: translateY(-4px);
-		border-color: var(--accent);
-		box-shadow: 0 8px 0 var(--deep);
-	}
-	.tile:active {
-		transform: translateY(2px);
-		box-shadow: 0 1px 0 var(--deep);
-	}
-
-	.tile--compact {
-		flex-direction: row;
-		align-items: center;
-		gap: 0.65rem;
-		padding: 0.8rem;
-	}
-
-	.tile-icon {
-		font-size: 1.5rem;
-		line-height: 1;
-		flex-shrink: 0;
-		transition: transform 0.22s ease-out;
-	}
-
-	.tile:hover .tile-icon {
-		transform: rotate(-3deg) scale(1.05);
-	}
-
-	.tile-title {
-		display: block;
+	.resume-game {
+		display: inline-block;
+		margin-top: 0.6rem;
 		font-size: 0.88rem;
-		font-weight: 600;
-		color: var(--text1);
-	}
-
-	.tile-desc {
-		display: block;
-		margin-top: 0.15rem;
-		font-size: 0.75rem;
-		line-height: 1.4;
-		color: var(--text2);
-	}
-
-	/* Jump-back-in panel */
-	.start-here {
-		border-color: var(--brand);
-	}
-
-	.start-list {
-		display: flex;
-		flex-direction: column;
-		gap: 0.45rem;
-		margin-bottom: 1rem;
-	}
-
-	.start-item {
-		display: flex;
-		align-items: center;
-		gap: 0.7rem;
-		font-weight: 600;
-		color: var(--text1);
-	}
-
-	.start-item.is-done {
-		color: var(--text2);
-		text-decoration: line-through;
-	}
-
-	.start-dot {
-		display: grid;
-		place-items: center;
-		width: 1.6rem;
-		height: 1.6rem;
-		flex-shrink: 0;
-		border-radius: 50%;
-		border: 2px solid var(--tile5);
-		font-size: 0.78rem;
-		font-weight: 700;
-		color: var(--text2);
-		text-decoration: none;
-	}
-
-	.is-done .start-dot {
-		border-color: #15803d;
-		background: #22c55e;
-		color: #fff;
-	}
-
-	.start-cta {
-		display: inline-flex;
-		align-items: center;
-		gap: 0.4rem;
-		border-radius: 100px;
-		padding: 0.7rem 1.6rem;
-		font-weight: 600;
-		color: #fff;
-		background: #22c55e;
-		box-shadow: 0 4px 0 #15803d;
-		text-decoration: none;
-	}
-
-	.start-cta:active {
-		transform: translateY(4px);
-		box-shadow: 0 0 0 #15803d;
-	}
-
-	.start-alt {
-		display: block;
-		margin-top: 0.75rem;
-		font-size: 0.85rem;
 		font-weight: 600;
 		color: var(--text2);
 		text-decoration: underline;
 		text-underline-offset: 3px;
-	}
-
-	.jump-panel {
-		position: relative;
-		border-radius: 1.25rem;
-		border: 2px solid var(--tile5);
-		background: var(--tile3);
-		padding: 1rem 1.1rem 1.1rem;
 	}
 
 	@keyframes reveal {
@@ -454,16 +189,6 @@
 	@media (prefers-reduced-motion: reduce) {
 		.reveal {
 			animation: none;
-		}
-		.tile,
-		.tile-icon {
-			transition: none;
-		}
-		.tile:hover {
-			transform: none;
-		}
-		.tile:hover .tile-icon {
-			transform: none;
 		}
 	}
 </style>

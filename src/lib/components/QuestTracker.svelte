@@ -13,7 +13,7 @@
 	} from '$lib/stores/today-quests.svelte';
 
 	interface Props {
-		/** Called when a quest link is followed, so the mobile menu can close. */
+		/** Called when a step link is followed, so the mobile menu can close. */
 		onNavigate?: () => void;
 	}
 
@@ -29,8 +29,7 @@
 	const hidden = $derived(
 		page.url.pathname === '/' || HIDDEN.some((p) => page.url.pathname.startsWith(p))
 	);
-	const sideLeft = $derived(data ? data.quests.items.filter((q) => !q.complete).length : 0);
-	const allDone = $derived(!!data && data.path.allDone && data.quests.allDone);
+	const allDone = $derived(!!data && data.path.allDone);
 
 	onMount(() => {
 		try {
@@ -64,23 +63,20 @@
 </script>
 
 {#if data && !hidden && data.path.steps.length}
-	<section class="tracker" aria-label="Today’s quests">
+	<section class="tracker" aria-label="Today">
 		<button type="button" class="bar" aria-expanded={!collapsed} onclick={toggle}>
 			<span class="emblem" aria-hidden="true">⚔</span>
 			{#if allDone}
-				<span class="bar-text">All quests done ✓</span>
+				<span class="bar-text">Today done ✓</span>
 			{:else}
-				<span class="bar-text">
-					Quests · main {data.path.completed}/{data.path.steps.length}
-					{#if data.quests.items.length}· side {data.quests.completed}/{data.quests.items.length}{/if}
-				</span>
+				<span class="bar-text">Today · {data.path.completed}/{data.path.steps.length}</span>
 			{/if}
 			<span class="chev" aria-hidden="true">{collapsed ? '▴' : '▾'}</span>
 		</button>
 
 		{#if !collapsed}
 			<div class="body">
-				<p class="kicker">Main quest</p>
+				<p class="kicker">Next</p>
 				{#if data.path.next}
 					<a
 						href={resolve(data.path.next.href as Pathname)}
@@ -102,24 +98,6 @@
 					</p>
 				{/if}
 
-				{#if data.quests.items.length}
-					<p class="kicker">Side quests {sideLeft === 0 ? '✓' : ''}</p>
-					<ul>
-						{#each data.quests.items as q (q.id)}
-							<li class="line" class:is-complete={q.complete}>
-								<span class="mark" aria-hidden="true">{q.complete ? '✓' : '•'}</span>
-								{#if q.href && !q.complete}
-									<a href={resolve(q.href as Pathname)} class="text" onclick={onNavigate}>{q.label}</a>
-								{:else}
-									<span class="text">{q.label}</span>
-								{/if}
-								{#if q.target > 1}
-									<span class="num">{q.done}/{q.target}</span>
-								{/if}
-							</li>
-						{/each}
-					</ul>
-				{/if}
 			</div>
 		{/if}
 	</section>
@@ -196,8 +174,7 @@
 		text-decoration: none;
 	}
 
-	a.line:hover .text,
-	a.text:hover {
+	a.line:hover .text {
 		text-decoration: underline;
 		text-underline-offset: 3px;
 	}
