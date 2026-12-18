@@ -26,12 +26,12 @@
 	}
 </script>
 
-<div class="mx-auto max-w-3xl px-4 py-8">
+<div class="px-4 py-8 sm:px-6 lg:px-10">
 	<p class="mb-2 border-l-2 border-brand pl-2 text-[0.65rem] font-bold text-text-200">Dictionary</p>
 	<h1 class="text-3xl font-bold tracking-tight text-text-300">{dialectName} dictionary</h1>
 	<p class="mt-2 text-text-200">Search in English, Arabic or transliteration.</p>
 
-	<label class="mt-6 block">
+	<label class="mt-6 block max-w-3xl">
 		<span class="sr-only">Search the dictionary</span>
 		<input
 			type="search"
@@ -50,12 +50,12 @@
 		</p>
 
 		{#if data.results.length}
-			<ul class="mt-3 divide-y divide-tile-500 overflow-hidden rounded-xl border border-tile-500 bg-tile-300">
+			<ul class="mt-3 grid gap-2 lg:grid-cols-2">
 				{#each data.results as word (word.id)}
 					<li>
 						<a
 							href={dictionaryHref(data.dialect, word)}
-							class="flex items-center gap-4 px-4 py-3 transition-colors hover:bg-tile-400"
+							class="flex h-full items-center gap-4 rounded-xl border border-tile-500 bg-tile-300 px-4 py-3 transition-colors hover:bg-tile-400"
 						>
 							<div class="min-w-0 flex-1">
 								<p class="font-semibold text-text-300">{word.english}</p>
@@ -99,7 +99,7 @@
 		{#if data.common.length}
 			<section class="mt-8">
 				<h2 class="mb-3 text-sm font-bold uppercase tracking-[0.1em] text-text-200">Common {dialectName} words</h2>
-				<ul class="grid grid-cols-2 gap-2 sm:grid-cols-3">
+				<ul class="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6">
 					{#each data.common as word (word.id)}
 						<li>
 							<a

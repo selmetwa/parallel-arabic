@@ -376,7 +376,7 @@
 {/snippet}
 
 <div class="min-h-screen bg-tile-300">
-  <div class="max-w-2xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
+  <div class="px-4 sm:px-6 lg:px-10 py-10 sm:py-14">
     <header class="mb-8 flex items-end justify-between gap-4">
       <div>
         <p class="srs-label mb-1">Spaced repetition</p>
@@ -393,6 +393,8 @@
       </div>
     </header>
 
+    <!-- The flashcard session stays a readable column; the page around it is full width. -->
+    <div class="max-w-2xl mx-auto">
     {#if offline || pending > 0 || justSynced || syncFailed}
       <p class="sync-status" role="status" class:is-offline={offline}>
         {#if offline}
@@ -541,6 +543,7 @@
         <button type="button" class="hover:text-text-300" onclick={() => (showImport = true)}>Import</button>
       </footer>
     {/if}
+    </div>
 
     <Modal isOpen={showSchedulingModal} handleCloseModal={() => (showSchedulingModal = false)} width="480px">
       <div class="p-6 pt-10 space-y-5 text-sm text-text-200">

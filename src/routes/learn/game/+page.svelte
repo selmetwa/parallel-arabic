@@ -64,7 +64,7 @@
 	const groups = GAME_SKILL_GROUPS.map((group) => ({ ...group, games: group.games.map(card) }));
 </script>
 
-<section class="mx-auto max-w-4xl px-4 pb-24 pt-8 sm:px-5">
+<section class="px-4 pb-24 pt-8 sm:px-6 lg:px-10">
 	<header class="mb-6">
 		<h1 class="hero-title">Arabic Games</h1>
 		<p class="hero-sub">Short games for learning Arabic, in seven dialects. Your first three rounds are free.</p>

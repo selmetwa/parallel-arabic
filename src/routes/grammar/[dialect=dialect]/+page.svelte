@@ -8,7 +8,7 @@
 	const dialectName = $derived(formatDialectName(data.dialect));
 </script>
 
-<div class="mx-auto max-w-4xl px-4 py-8">
+<div class="px-4 py-8 sm:px-6 lg:px-10">
 	<p class="mb-2 border-l-2 border-brand pl-2 text-[0.65rem] font-bold text-text-200">Grammar</p>
 	<h1 class="text-3xl font-bold tracking-tight text-text-300">{dialectName} grammar</h1>
 
@@ -24,7 +24,7 @@
 				<h2 class="mb-3 text-sm font-bold uppercase tracking-[0.1em] text-text-200">
 					{group.level} · {group.label}
 				</h2>
-				<div class="grid gap-3 sm:grid-cols-2">
+				<div class="grid gap-3 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4">
 					{#each group.topics as topic (topic.slug)}
 						<a
 							href="/grammar/{data.dialect}/{topic.slug}"

@@ -22,16 +22,16 @@
 
 	const exampleVerbs = ['to write', 'to eat', 'to go', 'to drink', 'to study', 'to speak'];
 
-	// Only the learner's dialect shows until they ask for the others.
-	let showAllDialects = $state(false);
-	let visibleDialects = $derived(
-		showAllDialects ? dialectOptions : dialectOptions.filter((d) => d.value === selectedDialect)
-	);
-
 	// Generated exercise lives in global state so it survives navigating away
 	// A finished-generating exercise keeps its dialect; otherwise start from the learner's.
 	let selectedDialect = $state(
 		(session.exercise && session.dialect) || getDefaultDialect(data.user)
+	);
+
+	// Only the learner's dialect shows until they ask for the others.
+	let showAllDialects = $state(false);
+	let visibleDialects = $derived(
+		showAllDialects ? dialectOptions : dialectOptions.filter((d) => d.value === selectedDialect)
 	);
 	let verb = $state(session.verb);
 
@@ -134,7 +134,7 @@
 	</header>
 
 	<section class="py-6">
-		<div class="px-6 sm:px-12 max-w-3xl mx-auto">
+		<div class="px-6 sm:px-12">
 			{#if isError}
 				<div class="mb-4 flex flex-col items-center gap-3 border-2 border-red-200 bg-red-50/50 p-5 text-text-200 shadow-sm rounded-xl">
 					<p class="text-xl text-red-700 font-bold">Generation Failed</p>
@@ -149,7 +149,7 @@
 						<h3 class="text-xs font-bold text-text-200 border-l-2 border-brand pl-2">Dialect</h3>
 					</div>
 					<div class="p-4 pt-2">
-						<div class="grid grid-cols-2 gap-2">
+						<div class="grid grid-cols-2 gap-2 lg:grid-cols-4">
 							{#each visibleDialects as d (d.value)}
 								<button
 									type="button"

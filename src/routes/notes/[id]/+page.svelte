@@ -172,11 +172,11 @@
 	// The step to reopen at is saved on this lesson after every step. Closing waits for the
 	// latest save so the page reloads with the right resume point.
 	let lastSave: Promise<unknown> = Promise.resolve();
-	function saveStep(step: number) {
+	function saveStep(step: number, completed = false) {
 		lastSave = fetch(`/api/tutor-notes/${note.id}/progress`, {
 			method: 'POST',
 			headers: { 'Content-Type': 'application/json' },
-			body: JSON.stringify({ step }),
+			body: JSON.stringify(completed ? { step, completed } : { step }),
 			keepalive: true
 		}).catch(() => {});
 		return lastSave;
@@ -356,8 +356,8 @@
 		onLessonComplete={async () => {
 			trackEvent('tutor_notes_lesson_completed', { words: note.wordCount });
 			playing = false;
-			// Finished: the next visit starts from the top.
-			await saveStep(0);
+			// Finished: marked done, and the next visit starts from the top.
+			await saveStep(0, true);
 			if (nextPart) await goto(resolve(`/notes/${nextPart.id}`));
 			else await invalidateAll();
 		}}

@@ -458,7 +458,7 @@
 
 {#if !isLoading && session.sentences.length === 0 && !hasReachedLimit}
 	<!-- Setup -->
-	<div class="mx-auto max-w-3xl px-5 pb-36 pt-8">
+	<div class="setup pb-36 pt-8">
 		<header class="mb-9">
 			<h1 class="hero-title">Sentence Practice</h1>
 			<p class="hero-sub">
@@ -688,7 +688,7 @@
 
 			<!-- Launch bar -->
 			<div class="launch">
-				<div class="mx-auto flex max-w-3xl items-center gap-4 px-5 py-3">
+				<div class="launch-inner flex items-center gap-4 py-3">
 					<p class="launch-summary">{summaryLine}</p>
 					{#if !data.session}
 						<Tooltip text="An account is required to access this feature">
@@ -745,7 +745,7 @@
 {:else if session.sentences.length > 0 && session.index < session.sentences.length && !hasReachedLimit}
 	<div class="flex min-h-screen flex-col">
 		<header class="practice-bar">
-			<div class="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-2.5">
+			<div class="flex items-center justify-between gap-3 px-4 py-2.5 sm:px-6 lg:px-10">
 				<div class="w-24">
 					{#if session.index > 0}
 						<button onclick={previous} type="button" class="nav-btn">
@@ -1305,12 +1305,21 @@
 		box-shadow: 0 4px 0 var(--tile6);
 	}
 
+	/* Setup fills the page; the gutter is shared with the launch bar that bleeds to its edges. */
+	.setup {
+		--gutter: clamp(1.25rem, 3vw, 2.5rem);
+		padding-inline: var(--gutter);
+	}
+	.launch-inner {
+		padding-inline: var(--gutter);
+	}
+
 	/* Launch bar */
 	.launch {
 		position: sticky;
 		bottom: 0;
 		z-index: 20;
-		margin: 2rem -1.25rem 0;
+		margin: 2rem calc(-1 * var(--gutter)) 0;
 		border-top: 2px solid var(--tile5);
 		background: color-mix(in srgb, var(--tile2) 93%, transparent);
 		backdrop-filter: blur(8px);

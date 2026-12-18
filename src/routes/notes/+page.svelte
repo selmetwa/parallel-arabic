@@ -8,6 +8,7 @@
 	import { goto } from '$app/navigation';
 	import SessionUpload from '$lib/components/classroom/SessionUpload.svelte';
 	import type { PageData } from './$types';
+	import { groupNoteLessons, noteProgress } from '$lib/helpers/tutor-notes-list';
 
 	let { data }: { data: PageData } = $props();
 
@@ -45,7 +46,38 @@
 
 	// ~13 s per step, from the lesson player's typical pace.
 	const minutes = (steps: number | null) => (steps ? Math.max(5, Math.round((steps * 13) / 60)) : null);
+
+	const entries = $derived(groupNoteLessons(data.lessons));
+	type Lesson = (typeof data.lessons)[number];
 </script>
+
+{#snippet lessonRow(lesson: Lesson, part: number | null)}
+	{@const info = getDialectInfo(lesson.dialect)}
+	{@const progress = noteProgress(lesson)}
+	<a class="row" href={resolve('/notes/[id]', { id: lesson.id })}>
+		<div class="row-main">
+			<p class="row-title">{part ? `Part ${part}` : lesson.title}</p>
+			<p class="row-meta">
+				{#if !part}{info?.shortName ?? lesson.dialect} · {formatDate(lesson.created_at)}{/if}
+				{#if lesson.status === 'ready' && lesson.word_count}
+					{part ? '' : '·'} {lesson.word_count} words · ~{minutes(lesson.step_count)} min
+				{/if}
+			</p>
+			{#if progress?.kind === 'in_progress'}
+				<div class="bar" role="progressbar" aria-label="Lesson progress" aria-valuemin={0} aria-valuemax={progress.total} aria-valuenow={progress.step}>
+					<span style="width: {(progress.step / progress.total) * 100}%"></span>
+				</div>
+			{/if}
+		</div>
+		{#if progress?.kind === 'in_progress'}
+			<span class="status status-progress">In progress · step {progress.step} of {progress.total}</span>
+		{:else if progress?.kind === 'done'}
+			<span class="status status-done">✓ Done</span>
+		{:else}
+			<span class="status status-{lesson.status}">{lesson.status === 'extracted' && lesson.selection ? 'Builds when opened' : (statusLabel[lesson.status] ?? lesson.status)}</span>
+		{/if}
+	</a>
+{/snippet}
 
 <div class="page">
 	<header class="head">
@@ -140,22 +172,31 @@
 			<p>After your next session, paste your tutor's notes here. Tables, loose sentences and grammar notes all work.</p>
 		</section>
 	{:else}
-		<ul class="list">
-			{#each data.lessons as lesson (lesson.id)}
-				{@const info = getDialectInfo(lesson.dialect)}
+		<ul class="list list-grid">
+			{#each entries as entry (entry.kind === 'single' ? entry.lesson.id : entry.id)}
 				<li>
-					<a class="row" href={resolve('/notes/[id]', { id: lesson.id })}>
-						<div class="row-main">
-							<p class="row-title">{lesson.title}</p>
-							<p class="row-meta">
-								{info?.shortName ?? lesson.dialect} · {formatDate(lesson.created_at)}
-								{#if lesson.status === 'ready' && lesson.word_count}
-									· {lesson.word_count} words · ~{minutes(lesson.step_count)} min
-								{/if}
-							</p>
-						</div>
-						<span class="status status-{lesson.status}">{lesson.status === 'extracted' && lesson.selection ? 'Builds when opened' : (statusLabel[lesson.status] ?? lesson.status)}</span>
-					</a>
+					{#if entry.kind === 'single'}
+						{@render lessonRow(entry.lesson, null)}
+					{:else}
+						{@const first = entry.lessons[0]}
+						{@const states = entry.lessons.map(noteProgress)}
+						{@const doneCount = states.filter((x) => x?.kind === 'done').length}
+						{@const startedCount = states.filter((x) => x?.kind === 'in_progress').length}
+						<section class="group" aria-label={entry.title}>
+							<div class="group-head">
+								<p class="row-title">{entry.title}</p>
+								<p class="row-meta">
+									{getDialectInfo(first.dialect)?.shortName ?? first.dialect} · {formatDate(first.created_at)} ·
+									{entry.lessons.length} lessons from one set of notes{#if startedCount}&nbsp;· {startedCount} in progress{/if}{#if doneCount}&nbsp;· {doneCount} done{/if}
+								</p>
+							</div>
+							<ol class="list group-parts">
+								{#each entry.lessons as lesson, i (lesson.id)}
+									<li>{@render lessonRow(lesson, i + 1)}</li>
+								{/each}
+							</ol>
+						</section>
+					{/if}
 				</li>
 			{/each}
 		</ul>
@@ -164,9 +205,7 @@
 
 <style>
 	.page {
-		max-width: 46rem;
-		margin: 0 auto;
-		padding: 2.5rem 1rem 4rem;
+		padding: 2.5rem clamp(1rem, 3vw, 2.5rem) 4rem;
 		color: var(--text1);
 	}
 
@@ -292,6 +331,12 @@
 		flex-direction: column;
 		gap: 0.6rem;
 	}
+	/* Wide screens: lessons sit side by side instead of stretching across. */
+	.list-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(min(100%, 26rem), 1fr));
+		align-items: start;
+	}
 	.row {
 		display: flex;
 		align-items: center;
@@ -338,6 +383,41 @@
 	.status-extracted {
 		border-color: var(--text2);
 		color: var(--text1);
+	}
+	.status-progress {
+		border-color: #0ea5e9;
+		color: #0369a1;
+	}
+	.status-done {
+		border-color: #2e9e5b;
+		background: rgba(46, 158, 91, 0.12);
+		color: #2e9e5b;
+	}
+	.bar {
+		margin-top: 0.5rem;
+		height: 0.3rem;
+		max-width: 16rem;
+		overflow: hidden;
+		border-radius: 999px;
+		background: var(--tile5);
+	}
+	.bar span {
+		display: block;
+		height: 100%;
+		border-radius: 999px;
+		background: #0ea5e9;
+	}
+	.group {
+		padding: 1rem;
+		border-radius: 1.1rem;
+		border: 2px solid var(--tile5);
+		background: var(--tile2);
+	}
+	.group-head {
+		padding: 0 0.2rem 0.75rem;
+	}
+	.group-parts .row {
+		padding: 0.75rem 1rem;
 	}
 	.status-failed {
 		border-color: #d65745;
