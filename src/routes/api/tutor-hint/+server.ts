@@ -7,6 +7,7 @@ import { parseJsonFromGeminiResponse } from '$lib/utils/gemini-json-parser';
 import { textWithTranslationSchema } from '$lib/utils/gemini-schemas';
 import { generateContentWithRetry, GeminiApiError } from '$lib/utils/gemini-api-retry';
 import { zodToJsonSchema } from 'zod-to-json-schema';
+import { z } from 'zod';
 import { getDialectSystemInstruction } from '$lib/data/dialect-rules-v2';
 import { learnerVariety } from '$lib/server/learner-variety';
 
@@ -39,7 +40,8 @@ export const POST: RequestHandler = async ({ request, locals }) => {
       scenarioDescription,
       otherRole,
       proficiencyLevel,
-      variety
+      variety,
+      goals
     } = await request.json();
 
     if (!dialect || !dialectNames[dialect as Dialect]) {
@@ -48,13 +50,17 @@ export const POST: RequestHandler = async ({ request, locals }) => {
 
     const ai = createGeminiClient(apiKey);
     const dialectName = dialectNames[dialect as Dialect];
-    const history: ChatMessage[] = Array.isArray(conversation) ? conversation.slice(-8) : [];
+    const history: ChatMessage[] = Array.isArray(conversation) ? conversation.slice(-20) : [];
     const level = (typeof proficiencyLevel === 'string' && proficiencyLevel.trim()) ? proficiencyLevel.trim() : 'A1';
 
     const speakerLabel = otherRole && typeof otherRole === 'string' ? otherRole : 'Tutor';
     const conversationContext = history.length
       ? history.map((m) => `${m.role === 'user' ? 'Student' : speakerLabel}: ${m.content}`).join('\n')
       : '(no messages yet)';
+
+    const openGoals: string[] = Array.isArray(goals)
+      ? goals.filter((g: unknown): g is string => typeof g === 'string' && g.trim() !== '').slice(0, 5)
+      : [];
 
     const scenarioBlock = scenarioTitle
       ? `SCENARIO: "${scenarioTitle}"${scenarioDescription ? ` — ${scenarioDescription}` : ''}
@@ -71,9 +77,11 @@ Student's proficiency level: ${level} (CEFR). Calibrate vocabulary and sentence 
 Recent conversation so far:
 ${conversationContext}
 
-Generate the NEXT line the student could naturally say, based on what ${speakerLabel} just said. The MOST IMPORTANT goal: the line must KEEP THE CONVERSATION GOING and give ${speakerLabel} a clear reason to reply.
+${openGoals.length ? `Goals the student still has to complete in this scenario: ${openGoals.join('; ')}. At least one option should work toward one of these goals.
 
-To keep it going, the line should do at least one of these:
+` : ''}Generate THREE different options for the NEXT line the student could naturally say, based on what ${speakerLabel} just said. The MOST IMPORTANT goal: each line must KEEP THE CONVERSATION GOING and give ${speakerLabel} a clear reason to reply.
+
+Make the three options genuinely different: e.g. one simple direct answer, one that answers and asks ${speakerLabel} something back, one that shares a new detail. Each option should do at least one of these:
 - ask ${speakerLabel} a relevant question back,
 - share a new detail about the student that invites a follow-up, or
 - open a natural next sub-topic that fits the scenario.
@@ -88,12 +96,13 @@ Rules:
 
 Respond as JSON with this exact shape:
 {
-  "arabic": "...",
-  "transliteration": "...",
-  "english": "..."
+  "suggestions": [
+    { "arabic": "...", "transliteration": "...", "english": "..." }
+  ]
 }`;
 
-    const schemaJson = zodToJsonSchema(textWithTranslationSchema);
+    const hintSchema = z.object({ suggestions: z.array(textWithTranslationSchema) });
+    const schemaJson = zodToJsonSchema(hintSchema);
 
     const response = await generateContentWithRetry(ai, {
       model: 'gemini-2.5-flash',
@@ -101,7 +110,7 @@ Respond as JSON with this exact shape:
       config: {
         systemInstruction: getDialectSystemInstruction(dialect, learnerVariety(locals, dialect, variety)),
         temperature: 0.7,
-        maxOutputTokens: 1024,
+        maxOutputTokens: 2048,
         // Disable thinking — gemini-2.5-flash's thinking tokens count against
         // maxOutputTokens and can leave no room for the actual JSON output.
         thinkingConfig: { thinkingBudget: 0 },
@@ -115,12 +124,13 @@ Respond as JSON with this exact shape:
       throw new Error('No response from Gemini');
     }
 
-    const parsed = parseJsonFromGeminiResponse(responseContent, textWithTranslationSchema);
+    const parsed = parseJsonFromGeminiResponse(responseContent, hintSchema);
 
     return json({
-      arabic: parsed.arabic,
-      transliteration: parsed.transliteration,
-      english: parsed.english
+      suggestions: parsed.suggestions
+        .filter((s) => s.arabic)
+        .slice(0, 3)
+        .map((s) => ({ arabic: s.arabic, transliteration: s.transliteration, english: s.english }))
     });
   } catch (e) {
     console.error('Tutor hint error:', e);

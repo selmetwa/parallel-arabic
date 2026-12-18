@@ -204,30 +204,31 @@ export function createTranslationResponseSchema() {
 export type TranslationResponseSchema = z.infer<ReturnType<typeof createTranslationResponseSchema>['zodSchema']>;
 
 /**
- * Schema for tutor chat responses with word-level alignments for interlinear display
+ * Tutor chat reply. With `missions`, it also returns the role-play goals the
+ * student has completed so far (indexes into the goals list). With
+ * `analyzeUser`, it also returns the student's message checked and translated,
+ * so one call does what /api/translate-user-message did.
  */
-export function createTranslationWithAlignmentsSchema() {
-	const schema = textWithTranslationSchema.extend({
+export function createTutorReplySchema(opts: { missions: boolean; analyzeUser: boolean }) {
+	const shape: z.ZodRawShape = {
+		...textWithTranslationSchema.shape,
 		wordAlignments: z.array(wordAlignmentSchema)
-	});
-
-	return {
-		zodSchema: schema,
-		jsonSchema: zodToJsonSchema(schema)
 	};
-}
-
-export type TranslationWithAlignmentsSchema = z.infer<ReturnType<typeof createTranslationWithAlignmentsSchema>['zodSchema']>;
-
-/**
- * Tutor reply in a speaking-track role-play: the usual reply plus the goals the
- * student has completed so far (indexes into the goals list). One flat array.
- */
-export function createRoleplayReplySchema() {
-	const schema = textWithTranslationSchema.extend({
-		wordAlignments: z.array(wordAlignmentSchema),
-		missionsDone: z.array(z.number())
-	});
+	if (opts.missions) shape.missionsDone = z.array(z.number());
+	if (opts.analyzeUser) {
+		shape.userMessage = z.object({
+			arabic: z.string(),
+			english: z.string(),
+			transliteration: z.string(),
+			feedback: z.string(),
+			wordAlignments: z.array(wordAlignmentSchema),
+			suggestedSentence: z.object({
+				arabic: z.string(),
+				transliteration: z.string()
+			}).optional()
+		});
+	}
+	const schema = z.object(shape);
 
 	return {
 		zodSchema: schema,

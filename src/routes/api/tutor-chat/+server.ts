@@ -4,7 +4,7 @@ import { env } from '$env/dynamic/private';
 import { createGeminiClient } from '$lib/server/gemini-client';
 import { type Dialect } from '$lib/types/index';
 import { parseJsonFromGeminiResponse } from '$lib/utils/gemini-json-parser';
-import { createTranslationWithAlignmentsSchema, createRoleplayReplySchema } from '$lib/utils/gemini-schemas';
+import { createTutorReplySchema } from '$lib/utils/gemini-schemas';
 import { generateContentWithRetry, GeminiApiError } from '$lib/utils/gemini-api-retry';
 import {
   buildLearnerContext,
@@ -54,8 +54,8 @@ function normalizeCefrLevel(input?: string | null): CefrLevel {
 // tutor output: responses must match the learner's level — short/simple for A1,
 // progressively longer/richer toward C2.
 const LEVEL_GUIDANCE: Record<CefrLevel, string> = {
-  A1: 'Reply with ONE very short sentence (about 4–8 words). Use only the most common, basic everyday words and simple present tense. No idioms, no subordinate clauses. Be as simple as possible.',
-  A2: 'Reply with 1–2 short, simple sentences. Use common everyday vocabulary and basic past/present tense. Keep grammar simple and avoid idioms.',
+  A1: 'Reply with at most TWO very short sentences (about 4–8 words each): a short reaction, then ONE very easy question the student can answer in 1–3 words (yes/no, this-or-that, or "and you?"). Use only the most common, basic everyday words and simple present tense. No idioms, no subordinate clauses. Be as simple as possible.',
+  A2: 'Reply with 1–2 short, simple sentences, and end with ONE simple question the student can answer in a short sentence. Use common everyday vocabulary and basic past/present tense. Keep grammar simple and avoid idioms.',
   B1: 'Reply with 2–3 sentences. You may introduce some new vocabulary when context makes it clear. Use common connectors and a mix of tenses.',
   B2: 'Reply with 3–4 sentences. Use richer, more varied vocabulary, a range of tenses, and the occasional idiom. You can touch on more abstract topics.',
   C1: 'Reply with 4–5 sentences of natural, near-native speech. Use nuanced vocabulary, idioms, and cultural references freely.',
@@ -70,7 +70,9 @@ export const POST: RequestHandler = async ({ request, locals }) => {
     }
     
     const ai = createGeminiClient(apiKey);
-    const { message, dialect, conversation, conversationId: clientConversationId, proficiencyLevel: clientProficiencyLevel, variety: requestedVariety, sessionId, missions: rawMissions } = await request.json();
+    const { message, dialect, conversation, conversationId: clientConversationId, proficiencyLevel: clientProficiencyLevel, variety: requestedVariety, sessionId, missions: rawMissions, analyzeUserMessage } = await request.json();
+    // /tutor: also check and translate the student's message in this same call.
+    const analyzeUser = analyzeUserMessage === true;
     // Speaking-track role-plays: goals the student should complete, tracked per reply.
     const missions: string[] = Array.isArray(rawMissions)
       ? rawMissions.filter((m: unknown): m is string => typeof m === 'string' && m.trim() !== '').slice(0, 5)
@@ -183,7 +185,7 @@ IMPORTANT GUIDELINES:
 - Match response length and complexity to the RESPONSE LEVEL rule above — this is the authority on how long/complex your reply should be
 - Use vocabulary appropriate for the student's level based on the conversation and their profile
 - If the student makes mistakes, gently correct them in a helpful way
-- Ask follow-up questions to keep the conversation going
+- Keep the conversation going: end most replies with a question that gives the student something to answer. At A1 and A2, EVERY reply must end with an easy question.
 - Respond as if you're having a real conversation, not as a formal teacher
 - Remember: you're building a relationship with this student over time
 
@@ -214,7 +216,15 @@ Format your response as JSON with this exact structure:
   ]
 }
 
-IMPORTANT: wordAlignments must have one entry per Arabic word in your response, in the same order they appear. Provide the literal/gloss English meaning for each word (not the full sentence translation).${missions.length ? `
+IMPORTANT: wordAlignments must have one entry per Arabic word in your response, in the same order they appear. Provide the literal/gloss English meaning for each word (not the full sentence translation).${analyzeUser ? `
+
+=== THE STUDENT'S MESSAGE: CHECK IT, THEN RECAST ===
+Also return "userMessage", your check of the student's latest message (the "User:" line at the end):
+- If they wrote or spoke Arabic: "arabic" is their sentence with only objective errors fixed (spelling, conjugation, agreement, wrong word form). "english" is its translation, "transliteration" its transliteration. "feedback" briefly explains each error and its fix, always showing the Arabic with its transliteration, or is "" when there are no errors. Include "suggestedSentence" (the corrected sentence and its transliteration) ONLY when there is an objective grammar error, never for style alone.
+- If they wrote English: "arabic" is a natural ${dialectName} translation of it, "english" is their text, "transliteration" is of the Arabic. "feedback" is "" (English input is not an error, so never comment on it being English). Leave out "suggestedSentence".
+- userMessage.wordAlignments has one entry per word of userMessage.arabic, in order.
+In YOUR reply ("arabic"), when the student made an error, recast it the way a friendly native speaker would: use the correct form naturally in your reply (e.g. the student says "I go to the market yesterday" and you answer "Oh, you went to the market yesterday? What did you buy?"). Don't lecture or explain grammar in the reply; the explanation belongs in userMessage.feedback.
+=== END CHECK ===` : ''}${missions.length ? `
 
 === ROLE-PLAY GOALS ===
 This is a role-play. Stay in character, and steer the scene so the student gets a chance at each goal. The student's goals:
@@ -229,8 +239,9 @@ Also return "missionsDone": the numbers of EVERY goal the student has completed 
     
     const fullPrompt = `${systemPrompt}\n\n${conversationContext ? `Previous conversation:\n${conversationContext}\n\n` : ''}User: ${message}\n\nAssistant:`;
 
-    const translationSchema = missions.length ? createRoleplayReplySchema() : createTranslationWithAlignmentsSchema();
-    type TutorReply = { arabic: string; english: string; transliteration: string; wordAlignments?: unknown[]; missionsDone?: number[] };
+    const translationSchema = createTutorReplySchema({ missions: missions.length > 0, analyzeUser });
+    type UserCheck = { arabic: string; english: string; transliteration: string; feedback: string; wordAlignments?: unknown[]; suggestedSentence?: { arabic: string; transliteration: string } };
+    type TutorReply = { arabic: string; english: string; transliteration: string; wordAlignments?: unknown[]; missionsDone?: number[]; userMessage?: UserCheck };
     const ask = async (contents: string): Promise<TutorReply> => {
     const response = await generateContentWithRetry(ai, {
       model: "gemini-2.5-flash",
@@ -260,7 +271,7 @@ Also return "missionsDone": the numbers of EVERY goal the student has completed 
     // Parse the JSON response
     let parsedResponse: TutorReply;
     try {
-      parsedResponse = parseJsonFromGeminiResponse(responseContent, translationSchema.zodSchema);
+      parsedResponse = parseJsonFromGeminiResponse(responseContent, translationSchema.zodSchema) as TutorReply;
     } catch (parseError) {
       // Fallback: try raw JSON.parse without schema validation to salvage fields
       try {
@@ -318,6 +329,7 @@ Also return "missionsDone": the numbers of EVERY goal the student has completed 
       ...(missions.length
         ? { missionsDone: [...new Set((parsedResponse.missionsDone ?? []).filter((i) => Number.isInteger(i) && i >= 0 && i < missions.length))] }
         : {}),
+      ...(analyzeUser && parsedResponse.userMessage?.arabic ? { userMessage: parsedResponse.userMessage } : {}),
       timestamp: new Date().toISOString()
     });
 
