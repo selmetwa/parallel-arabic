@@ -104,12 +104,7 @@
 <style>
 	.page {
 		min-height: 100vh;
-		padding: 1.5rem 1.25rem 5rem;
-	}
-
-	.inner {
-		max-width: 860px;
-		margin: 0 auto;
+		padding: 1.5rem clamp(1rem, 3vw, 2.5rem) 5rem;
 	}
 
 	/* Hero */

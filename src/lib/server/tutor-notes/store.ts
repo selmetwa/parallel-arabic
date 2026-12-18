@@ -19,17 +19,22 @@ export interface TutorLessonRow {
 	build_started_at: number | null;
 	/** 0-based step to reopen the lesson at. */
 	last_step: number;
+	/** When the learner last finished the lesson (ms), or null. */
+	completed_at: number | null;
 	created_at: number;
 }
 
 /** What the list page needs; leaves out the notes and extraction. */
 export type TutorLessonSummary = Pick<
 	TutorLessonRow,
-	'id' | 'title' | 'dialect' | 'status' | 'selection' | 'word_count' | 'step_count' | 'created_at'
->;
+	'id' | 'title' | 'dialect' | 'status' | 'selection' | 'word_count' | 'step_count' | 'last_step' | 'completed_at' | 'created_at'
+> & {
+	/** Every lesson's id when the note was split into several, in order. */
+	parts: string[] | null;
+};
 
 export async function insertTutorLesson(
-	row: Omit<TutorLessonRow, 'selection' | 'error' | 'storage_path' | 'word_count' | 'step_count' | 'build_started_at' | 'last_step'> &
+	row: Omit<TutorLessonRow, 'selection' | 'error' | 'storage_path' | 'word_count' | 'step_count' | 'build_started_at' | 'last_step' | 'completed_at'> &
 		Partial<Pick<TutorLessonRow, 'build_started_at'>>
 ) {
 	const { error } = await supabase.from('tutor_lesson').insert(row);
@@ -44,7 +49,7 @@ export async function getTutorLesson(id: string, userId: string): Promise<TutorL
 export async function listTutorLessons(userId: string): Promise<TutorLessonSummary[]> {
 	const { data, error } = await supabase
 		.from('tutor_lesson')
-		.select('id, title, dialect, status, selection, word_count, step_count, created_at')
+		.select('id, title, dialect, status, selection, word_count, step_count, last_step, completed_at, created_at, parts:extraction->parts')
 		.eq('user_id', userId)
 		// Class sessions are listed under "My classes" instead.
 		.is('classroom_student_id', null)
