@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { resolve } from '$app/paths';
 	import { TUTOR_FAQS } from '$lib/constants/tutor-faqs';
 
 	const steps = [
@@ -26,6 +27,9 @@
 		<p class="mb-8 text-lg leading-relaxed text-text-200">
 			Speak Arabic with a tutor that listens, answers out loud and corrects you as you go, at any
 			hour and with no lesson to book.
+		</p>
+		<p class="-mt-5 mb-8 text-text-200">
+			Prefer a person? <a class="font-semibold text-text-300 underline" href={resolve('/tutors')}>Book one-to-one lessons with a real Arabic teacher</a>.
 		</p>
 		<ol class="mb-12 grid gap-4 sm:grid-cols-3">
 			{#each steps as step, i (step.title)}

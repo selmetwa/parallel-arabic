@@ -16,6 +16,7 @@
 	import { NUR_ENABLED } from '$lib/constants/feature-flags';
 	import { EGYPTIAN_TESTIMONIAL, TESTIMONIALS, type TestimonialSegment } from '$lib/constants/testimonials';
 	import { getGrammarTopic, hasGrammar } from '$lib/data/grammar/topics';
+	import { tutorsForDialect } from '$lib/constants/tutors';
 	import { trackEvent } from '$lib/analytics';
 	import type { Dialect } from '$lib/types/index';
 	import type { PracticeWord } from '$lib/types/words';
@@ -58,6 +59,8 @@
 
 	const extra = (suffix: string) => content.extraLinks?.find((l) => l.href.endsWith(suffix));
 	const startHere = $derived(content.extraLinks?.find((l) => l.title === 'Start Here'));
+	// Real teachers for this dialect, from the /tutors directory.
+	const tutors = $derived(tutorsForDialect(dialect));
 	const pronunciation = $derived(extra('/pronunciation'));
 	const vocabByTopic = $derived(extra(`/${dialect}/vocabulary`));
 
@@ -361,6 +364,29 @@
 						</span>
 					</a>
 				{/each}
+			</div>
+		</div>
+	{/if}
+
+	<!-- ── Tutors ─────────────────────────────────────────────────────────── -->
+	{#if tutors.length}
+		<div>
+			{@render sectionHead('🧑‍🏫', `Learn ${short} with a tutor`, 'one-to-one lessons')}
+			<div class="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
+				{#each tutors as t (t.slug)}
+					<a href={resolve('/tutors/[slug]', { slug: t.slug })} class="tile tile--compact" style="--accent:#0ea5e9; --deep:#0369a1;">
+						<span class="min-w-0">
+							<span class="tile-title">{t.name}</span>
+							<span class="tile-desc">{t.headline}</span>
+						</span>
+					</a>
+				{/each}
+				<a href={resolve('/tutors/[dialect=dialect]', { dialect })} class="tile tile--compact" style="--accent:#0ea5e9; --deep:#0369a1;">
+					<span class="min-w-0">
+						<span class="tile-title">All {short} tutors</span>
+						<span class="tile-desc">See every teacher and message them directly</span>
+					</span>
+				</a>
 			</div>
 		</div>
 	{/if}

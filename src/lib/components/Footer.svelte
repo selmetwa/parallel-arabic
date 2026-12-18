@@ -54,6 +54,7 @@
 				{ label: 'FAQ', href: resolve('/faq') },
 				{ label: 'Support', href: resolve('/support') },
 				{ label: 'Testimonials', href: resolve('/testimonials') },
+				{ label: 'Find a tutor', href: resolve('/tutors') },
 				{ label: 'For tutors', href: resolve('/for-tutors') },
 				{ label: 'Mobile app', href: resolve('/mobile-app') },
 				{
