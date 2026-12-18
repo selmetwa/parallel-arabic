@@ -2,6 +2,10 @@ import { supabase } from '$lib/supabaseClient';
 import { downloadLessonFromStorage } from './storage-helpers';
 import { getCached, setCached, CACHE_KEYS, CACHE_TTL } from '$lib/server/redis';
 
+/** What a lesson list shows. lesson_body is left out: it's only a storage key. */
+const LIST_COLUMNS =
+	'id, user_id, title, title_arabic, description, level, dialect, sub_lesson_count, estimated_duration, created_at, is_private';
+
 /**
  * Get a lesson by ID with full JSON content from storage
  * Uses Redis caching for improved performance
@@ -51,14 +55,15 @@ export async function getLessonById(lessonId: string): Promise<{ success: boolea
 }
 
 /**
- * Get lessons by user ID with full JSON content from storage
+ * Get lessons by user ID: metadata only, for listing. The lesson body stays in
+ * storage until the lesson is opened (getLessonById).
  */
 export async function getLessonsByUser(userId: string, options?: { privateOnly?: boolean }): Promise<{ success: boolean; lessons?: object[]; error?: string }> {
 	try {
 		// Get all lesson metadata for the user
 		let query = supabase
 			.from('generated_lesson')
-			.select('*')
+			.select(LIST_COLUMNS)
 			.eq('user_id', userId)
 			.order('created_at', { ascending: false });
 
@@ -73,41 +78,15 @@ export async function getLessonsByUser(userId: string, options?: { privateOnly?:
 			return { success: false, error: 'Failed to fetch lessons' };
 		}
 
-		if (!lessonsMetadata || lessonsMetadata.length === 0) {
-			return { success: true, lessons: [] };
-		}
-
-		// Download lesson content for each lesson in parallel
-		const lessonsWithContent = await Promise.all(
-			lessonsMetadata.map(async (lessonMeta) => {
-				// Download lesson content
-				const storageResult = await downloadLessonFromStorage(lessonMeta.lesson_body);
-				
-				if (!storageResult.success) {
-					console.warn(`Failed to load content for lesson ${lessonMeta.id}:`, storageResult.error);
-					// Return lesson without content rather than failing entirely
-					return {
-						...lessonMeta,
-						lesson_body: null, // Indicate content failed to load
-						content_error: storageResult.error
-					};
-				}
-
-				return {
-					...lessonMeta,
-					lesson_body: storageResult.data
-				};
-			})
-		);
-
-		return { success: true, lessons: lessonsWithContent };
+		return { success: true, lessons: lessonsMetadata ?? [] };
 	} catch (error) {
 		return { success: false, error: (error as Error).message };
 	}
 }
 
 /**
- * Get all lessons from all dialects with full JSON content from storage
+ * Get all public lessons from all dialects: metadata only, for listing. The
+ * lesson body stays in storage until the lesson is opened (getLessonById).
  * Uses Redis caching for improved performance
  */
 export async function getAllLessons(limit?: number): Promise<{ success: boolean; lessons?: object[]; error?: string }> {
@@ -124,7 +103,7 @@ export async function getAllLessons(limit?: number): Promise<{ success: boolean;
 
 		let query = supabase
 			.from('generated_lesson')
-			.select('*')
+			.select(LIST_COLUMNS)
 			.eq('is_private', false)
 			.order('created_at', { ascending: false });
 
@@ -144,38 +123,14 @@ export async function getAllLessons(limit?: number): Promise<{ success: boolean;
 			return { success: false, error: 'Failed to fetch lessons' };
 		}
 
-		if (!lessonsMetadata || lessonsMetadata.length === 0) {
-			return { success: true, lessons: [] };
-		}
-
-		// Download lesson content for each lesson in parallel
-		const lessonsWithContent = await Promise.all(
-			lessonsMetadata.map(async (lessonMeta) => {
-				// Download lesson content
-				const storageResult = await downloadLessonFromStorage(lessonMeta.lesson_body);
-				
-				if (!storageResult.success) {
-					console.warn(`Failed to load content for lesson ${lessonMeta.id}:`, storageResult.error);
-					return {
-						...lessonMeta,
-						lesson_body: null,
-						content_error: storageResult.error
-					};
-				}
-
-				return {
-					...lessonMeta,
-					lesson_body: storageResult.data
-				};
-			})
-		);
+		const lessons = lessonsMetadata ?? [];
 
 		// Cache the result (only if no limit)
 		if (cacheKey) {
-			await setCached(cacheKey, lessonsWithContent, CACHE_TTL.LESSONS_ALL);
+			await setCached(cacheKey, lessons, CACHE_TTL.LESSONS_ALL);
 		}
 
-		return { success: true, lessons: lessonsWithContent };
+		return { success: true, lessons };
 	} catch (error) {
 		return { success: false, error: (error as Error).message };
 	}

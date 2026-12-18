@@ -4,6 +4,7 @@
  * is opened and cached in `word_details` (docs/sql/2026-10-26-dictionary.sql).
  */
 import { createClient } from '@supabase/supabase-js';
+import { getCache } from '@vercel/functions';
 import { createGeminiClient } from '$lib/server/gemini-client';
 import { z } from 'zod';
 import { zodToJsonSchema } from 'zod-to-json-schema';
@@ -11,7 +12,6 @@ import { PUBLIC_SUPABASE_URL } from '$env/static/public';
 import { SUPABASE_SERVICE_ROLE_KEY } from '$env/static/private';
 import { env } from '$env/dynamic/private';
 import { supabase } from '$lib/supabaseClient';
-import { deleteCached } from '$lib/server/redis';
 import { stripArabicDiacritics } from '$lib/utils/arabic-normalization';
 import { generateContentWithRetry } from '$lib/utils/gemini-api-retry';
 import { parseJsonFromGeminiResponse } from '$lib/utils/gemini-json-parser';
@@ -171,18 +171,35 @@ export function dialectWordList(dialect: string): Promise<ListedWord[]> {
 
 type ListedRow = WordRow & { word_details: unknown };
 
+// Server instances come and go, so the in-memory cache above misses often and
+// each miss re-downloads every page of the dialect (megabytes of egress).
+// Pages are also kept in Vercel's Runtime Cache, which every instance in a
+// region shares. One page each, because an item can be at most 2 MB.
+const pageCache = getCache({ namespace: 'dictionary-list' });
+const PAGE_TTL = 6 * 60 * 60;
+
+async function loadPage(dialect: string, from: number): Promise<ListedRow[]> {
+	const key = `${dialect}:${from}`;
+	const cached = (await pageCache.get(key).catch(() => null)) as ListedRow[] | null;
+	if (cached) return cached;
+	const { data, error } = await supabase
+		.from('word')
+		.select(`${COLUMNS}, word_details(word_id)`)
+		.eq('dialect', dialect)
+		.order('id')
+		.range(from, from + 999);
+	if (error) throw error;
+	const rows = (data ?? []) as unknown as ListedRow[];
+	await pageCache.set(key, rows, { ttl: PAGE_TTL, name: 'dictionary-list-page' }).catch(() => {});
+	return rows;
+}
+
 async function loadWordList(dialect: string): Promise<ListedWord[]> {
 	const rows: ListedRow[] = [];
 	for (let from = 0; ; from += 1000) {
-		const { data, error } = await supabase
-			.from('word')
-			.select(`${COLUMNS}, word_details(word_id)`)
-			.eq('dialect', dialect)
-			.order('id')
-			.range(from, from + 999);
-		if (error) throw error;
-		if (!data?.length) break;
-		rows.push(...(data as unknown as ListedRow[]));
+		const data = await loadPage(dialect, from);
+		if (!data.length) break;
+		rows.push(...data);
 		if (data.length < 1000) break;
 	}
 
@@ -382,8 +399,15 @@ export async function getDictionaryEntry(
 	return { word, details: detailsRow ? toDetails(dialect, word, detailsRow) : null };
 }
 
-/** Redis key for an entry page's data, by its slug. */
+/** Cache key for an entry page's data, by its slug. */
 export const dictionaryEntryCacheKey = (dialect: string, slug: string) => `dictionary:entry:${dialect}:${slug}`;
+
+/**
+ * Cached entry pages. Vercel's Runtime Cache, not Redis: there are thousands of
+ * entries (crawlers visit them all) and they filled the 30 MB Redis, which
+ * then refused every write. The Runtime Cache evicts the oldest when full.
+ */
+export const dictionaryEntryCache = getCache({ namespace: 'dictionary-entry' });
 
 export async function getDictionaryWord(dialect: string, id: string): Promise<DictionaryWord | null> {
 	const { data, error } = await supabase
@@ -513,7 +537,7 @@ export async function getDictionaryDetails(dialect: string, word: DictionaryWord
 		const { error } = await admin.from('word_details').upsert({ word_id: word.id, ...row });
 		if (error) console.error('[dictionary] could not cache word_details:', error.message);
 		// The cached entry page was built without details; rebuild it on the next view.
-		else if (word.slug) await deleteCached(dictionaryEntryCacheKey(dialect, word.slug));
+		else if (word.slug) await dictionaryEntryCache.delete(dictionaryEntryCacheKey(dialect, word.slug)).catch(() => {});
 	}
 
 	return toDetails(dialect, word, row);
