@@ -228,8 +228,7 @@ export const load: PageServerLoad = async ({ parent }) => {
   // Calculate capped count based on daily review limit
   const cappedReviewCount = Math.min(wordsDueForReviewCount, dailyReviewLimit);
 
-  // Brand-new learners get one "start here" card instead of a page of zeros and
-  // equal-weight options (docs/onboarding-v3-plan.md).
+  // Brand-new learners see "Start" on the course card instead of "Continue".
   const hasStarted =
     (user?.total_lessons_viewed ?? 0) > 0 ||
     totalStoriesViewed > 0 ||
@@ -238,54 +237,52 @@ export const load: PageServerLoad = async ({ parent }) => {
     totalSavedWordsCount > 0 ||
     !!inProgressLesson ||
     !!inProgressGame;
-  const firstRun =
-    user?.id && user.onboarding_completed && !hasStarted
-      ? {
-          lesson: firstLesson(userDialect, user.proficiency_level, isSubscribed),
-          beginner: !user.proficiency_level || user.proficiency_level === 'A1',
-          conversationDone: currentStreak > 0 || (user.total_xp ?? 0) > 0
-        }
-      : null;
+  const isNew = !!(user?.id && user.onboarding_completed && !hasStarted);
 
-  // Today's path and quests lead the page once the first-run card has done its job.
-  const today =
-    user?.id && !firstRun
-      ? await loadToday(user, isSubscribed, { dueNow: cappedReviewCount, inProgressLesson })
-      : null;
+  const today = user?.id
+    ? await loadToday(user, isSubscribed, { dueNow: cappedReviewCount, inProgressLesson })
+    : null;
   const todayPath = today?.path ?? null;
-  const quests = user?.id && today ? await loadQuests(user, today) : null;
+  const quests = user?.id ? await loadQuests(user) : null;
+  const course = today?.course ?? null;
 
-  // Pick up where they left off: a lesson the main quest doesn't already resume, and a game.
-  const resume: { id: string; href: string; icon: string; title: string; subtitle: string; variant: 'teal' | 'rose' }[] = [];
-  if (todayPath && inProgressLesson) {
-    const lessonHref = `/lessons/structured/${inProgressLesson.dialect}?lessonId=${encodeURIComponent(inProgressLesson.topicId)}&step=${inProgressLesson.stepIndex}`;
-    if (!todayPath.steps.some((s) => s.href === lessonHref)) {
-      resume.push({
-        id: 'lesson',
-        href: lessonHref,
-        icon: '📖',
-        title: `Continue: ${inProgressLesson.title}`,
-        subtitle: `Step ${inProgressLesson.stepIndex + 1} – pick up where you left off`,
-        variant: 'teal'
-      });
+  // The course card's one button (docs/plans/2026-12-17-course-first-ui.md).
+  const courseHref = `/lessons/structured/${userDialect}`;
+  let courseCta: { label: string; href: string; state: 'start' | 'resume' | 'next' | 'paywall' | 'course' } | null = null;
+  if (user?.id) {
+    if (inProgressLesson) {
+      courseCta = {
+        label: `Resume: ${inProgressLesson.title}`,
+        href: `/lessons/structured/${inProgressLesson.dialect}?lessonId=${encodeURIComponent(inProgressLesson.topicId)}&step=${inProgressLesson.stepIndex}`,
+        state: 'resume'
+      };
+    } else if (course?.next) {
+      courseCta = { label: `${isNew ? 'Start' : 'Continue'}: ${course.next.title}`, href: course.next.href, state: isNew ? 'start' : 'next' };
+    } else if (course?.locked) {
+      courseCta = { label: 'Start your free trial to keep going', href: '/paywall', state: 'paywall' };
+    } else if (course) {
+      courseCta = { label: 'See your course', href: courseHref, state: 'course' };
+    } else if (isNew) {
+      const first = firstLesson(userDialect, user.proficiency_level, isSubscribed);
+      courseCta = { label: `Start: ${first.title}`, href: first.href, state: 'start' };
+    } else {
+      courseCta = { label: 'Continue your course', href: courseHref, state: 'course' };
     }
   }
-  if (todayPath && inProgressGame) {
-    const params = new URLSearchParams({
-      dialect: inProgressGame.dialect,
-      mode: inProgressGame.game_mode,
-      category: inProgressGame.category,
-      resumeId: inProgressGame.id
-    });
-    resume.push({
-      id: 'game',
-      href: `/learn/game/play?${params}`,
-      icon: '🎮',
-      title: 'Continue your game',
-      subtitle: `${inProgressGame.current_index}/${inProgressGame.total_questions} complete – score: ${inProgressGame.score}`,
-      variant: 'rose'
-    });
-  }
+  const showAlphabet = isNew && (!user?.proficiency_level || user.proficiency_level === 'A1');
+
+  // A game left part-way through, shown under today's path.
+  const resumeGame = inProgressGame
+    ? {
+        href: `/learn/game/play?${new URLSearchParams({
+          dialect: inProgressGame.dialect,
+          mode: inProgressGame.game_mode,
+          category: inProgressGame.category,
+          resumeId: inProgressGame.id
+        })}`,
+        progress: `${inProgressGame.current_index}/${inProgressGame.total_questions}`
+      }
+    : null;
 
   // Classroom: open work from the learner's tutor.
   const fromTutor = user?.id && classroomEnabledFor(user.email)
@@ -322,10 +319,13 @@ export const load: PageServerLoad = async ({ parent }) => {
     featuredStory,
     weekActivityDates,
     weekStartTimestamp,
-    firstRun,
     todayPath,
     quests,
-    resume,
+    course,
+    courseCta,
+    courseHref,
+    showAlphabet,
+    resumeGame,
   };
 };
 

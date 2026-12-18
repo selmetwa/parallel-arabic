@@ -149,6 +149,28 @@
 		return nodes;
 	});
 
+	// The lesson after the open one, for its completion screen: the next one they
+	// haven't finished, skipping lessons not written yet.
+	let nextAfterActive = $derived.by(() => {
+		if (!activeLesson) return null;
+		const i = lessonPositions.findIndex((l) => l.id === activeLesson.topicId);
+		if (i < 0) return null;
+		return (
+			lessonPositions
+				.slice(i + 1)
+				.find((l) => l.status === 'active' || (l.status === 'locked' && l.isPaywalled)) ?? null
+		);
+	});
+
+	async function openNextLesson() {
+		const next = nextAfterActive;
+		trackEvent('lessons_lesson_completed', { lesson_id: activeLesson?.topicId, dialect: activeLesson?.dialect, track });
+		activeLesson = null;
+		await invalidateAll();
+		const fresh = next && lessonPositions.find((l) => l.id === next.id);
+		if (fresh) await handleLessonClick(fresh);
+	}
+
 	// Progress summary for the header meter
 	let completedCount = $derived(lessonPositions.filter((l) => l.status === 'completed').length);
 	let totalCount = $derived(lessonPositions.length);
@@ -283,6 +305,9 @@
                 ? { title: `${welcomeLead} This is lesson 1 of your plan.`, detail: welcomeDetail }
                 : null}
             onWelcomeDismiss={() => (showWelcome = false)}
+            nextLesson={nextAfterActive?.status === 'active' ? { title: nextAfterActive.title } : null}
+            nextLocked={nextAfterActive?.status === 'locked'}
+            onNext={openNextLesson}
             onClose={async () => {
                 showWelcome = false;
                 activeLesson = null;

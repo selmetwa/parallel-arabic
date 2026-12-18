@@ -26,6 +26,9 @@
 	import SignatureWord from '$lib/components/SignatureWord.svelte';
 	import { hapticSuccess } from '$lib/helpers/haptics';
 	import TodayNext from '$lib/components/TodayNext.svelte';
+	import { inTodayFlow } from '$lib/helpers/today-flow';
+	import { goto } from '$app/navigation';
+	import { resolve } from '$app/paths';
 	import WelcomeBanner from '$lib/components/WelcomeBanner.svelte';
 
 	interface Props {
@@ -41,6 +44,11 @@
 		/** One-time banner after starting a trial or subscribing (?welcome=). */
 		welcome?: { title: string; detail: string } | null;
 		onWelcomeDismiss?: () => void;
+		/** The course's next lesson: the completion screen offers it instead of going back. */
+		nextLesson?: { title: string } | null;
+		onNext?: () => Promise<void>;
+		/** The next lesson needs a subscription: the completion screen offers the trial. */
+		nextLocked?: boolean;
 	}
 
 	let {
@@ -52,7 +60,10 @@
 		initialStep,
 		onResult,
 		welcome = null,
-		onWelcomeDismiss
+		onWelcomeDismiss,
+		nextLesson = null,
+		onNext,
+		nextLocked = false
 	}: Props = $props();
 
 	/** Wraps a step's own result with what it asked, for onResult. */
@@ -69,6 +80,9 @@
 	let totalSteps = $derived(lesson.steps.length);
 	let progress = $derived(Math.round(((currentStepIndex + 1) / totalSteps) * 100));
 	let showCongratulations = $state(false);
+	/** Today's path leads on from here (TodayNext), so the course's own next lesson stays out of the way. */
+	let inFlow = $state(false);
+	let leaving = $state(false);
 
 	// The word that writes itself out on the completion screen: the lesson's first new word.
 	let signatureWord = $derived.by(() => {
@@ -207,6 +221,7 @@
 			saveProgress();
 		} else {
 			showCongratulations = true;
+			inFlow = inTodayFlow();
 			hapticSuccess();
 		}
 	}
@@ -243,6 +258,25 @@
 		} catch (e) {
 			console.error('Failed to mark v2 lesson complete:', e);
 		}
+	}
+
+	async function handleNext() {
+		if (leaving || !onNext) return;
+		leaving = true;
+		trackEvent('lesson_next_clicked', { lesson_id: lesson.topicId, dialect: lesson.dialect });
+		try {
+			await markComplete();
+			await onNext();
+		} finally {
+			leaving = false;
+		}
+	}
+
+	async function handleTrial() {
+		if (leaving) return;
+		leaving = true;
+		await markComplete();
+		await goto(resolve('/paywall'));
 	}
 
 	async function handleFinish() {
@@ -348,7 +382,15 @@
 							: "You practiced every new word many times over — across reading, speaking, building and translating. That's how it sticks."}
 					</p>
 				{/if}
-				<button class="primary" onclick={handleFinish}>Finish &amp; continue</button>
+				{#if !inFlow && nextLesson && onNext}
+					<button class="primary" disabled={leaving} onclick={handleNext}>Next: {nextLesson.title} →</button>
+					<button class="ghost back-to-course" disabled={leaving} onclick={handleFinish}>Back to course</button>
+				{:else if !inFlow && nextLocked}
+					<button class="primary" disabled={leaving} onclick={handleTrial}>Start your free trial to keep going</button>
+					<button class="ghost back-to-course" disabled={leaving} onclick={handleFinish}>Back to course</button>
+				{:else}
+					<button class="primary" onclick={handleFinish}>Finish &amp; continue</button>
+				{/if}
 				<TodayNext justFinished="lesson" beforeGo={markComplete} />
 			</div>
 		{:else}
@@ -952,6 +994,12 @@
 		align-self: center;
 		margin-top: 0.6rem;
 		padding-inline: 2rem;
+	}
+	.done .back-to-course {
+		align-self: center;
+		min-height: 44px;
+		padding-inline: 1.2rem;
+		font-size: 0.88rem;
 	}
 
 	@media (max-width: 560px) {

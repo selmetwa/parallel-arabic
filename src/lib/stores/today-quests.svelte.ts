@@ -1,10 +1,10 @@
 /**
- * Today's quests on the client: the main quest (today's path) and the side
- * quests, shared by the home card and the quest tracker on every other page.
+ * Today on the client: today's path and its daily reward, shared by the home
+ * card and the tracker on every other page.
  *
- * It refreshes after any request that can move a quest (see WATCHED), so the
+ * It refreshes after any request that can move a step (see WATCHED), so the
  * tracker keeps up while the learner goes through the app, and it claims the
- * side-quest reward the moment the last one is done, wherever that happens.
+ * reward the moment the path is done, wherever that happens.
  */
 import { toast } from 'svelte-sonner';
 import type { TodayPath } from '$lib/helpers/today-path';
@@ -53,34 +53,20 @@ let watching = false;
 export function applyTodayQuests(next: TodayQuestsData): void {
 	const prev = todayQuests.data;
 
-	for (const q of next.quests.items) {
-		if (!q.complete) continue;
-		if (firstTimeToday(`quest:${q.id}`)) trackEvent('quest_completed', { id: q.id });
-		const was = prev?.quests.items.find((p) => p.id === q.id);
-		if (was && !was.complete) {
-			hapticSuccess();
-			toast.success(`Side quest done: ${q.label}`, { duration: 2500 });
-		}
-	}
-
 	for (const step of next.path.steps) {
 		const was = prev?.path.steps.find((p) => p.kind === step.kind);
 		if (step.complete && was && !was.complete && !next.path.allDone) {
-			toast.success(`Main quest: ${step.label} ✓`, { duration: 2500 });
+			toast.success(`Today: ${step.label} ✓`, { duration: 2500 });
 		}
 	}
 
-	if (next.path.allDone) {
-		if (firstTimeToday('todayPathDone')) trackEvent('today_path_done', { steps: next.path.steps.length });
-		if (prev && !prev.path.allDone) {
-			hapticSuccess();
-			toast.success('Main quest complete 🎉', { description: 'Your goal for today is done.' });
-		}
+	if (next.path.allDone && firstTimeToday('todayPathDone')) {
+		trackEvent('today_path_done', { steps: next.path.steps.length });
 	}
 
 	todayQuests.data = next;
 	if (next.streak) todayQuests.streak = next.streak;
-	if (next.quests.allDone && !next.quests.claimed && todayQuests.claim === 'idle') claimReward();
+	if (next.path.allDone && !next.quests.claimed && todayQuests.claim === 'idle') claimReward();
 }
 
 export async function refreshTodayQuests(): Promise<void> {
@@ -111,10 +97,10 @@ export async function claimReward(): Promise<void> {
 		}
 		if (!body.alreadyClaimed) {
 			hapticSuccess();
-			toast.success(`Side quests complete: +${XP_AWARDS.quests_bonus} XP`, {
+			toast.success(`Today done 🎉 +${XP_AWARDS.quests_bonus} XP`, {
 				description: body.freezeEarned ? 'And a streak freeze for this week.' : undefined
 			});
-			trackEvent('quests_claimed', { freezeEarned: !!body.freezeEarned });
+			trackEvent('today_reward_claimed', { freezeEarned: !!body.freezeEarned });
 		}
 	} catch {
 		todayQuests.claim = 'failed';
