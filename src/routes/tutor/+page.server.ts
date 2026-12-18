@@ -6,6 +6,8 @@ import type { ConversationMessage } from '$lib/types/index';
 import { TUTOR_FAQS } from '$lib/constants/tutor-faqs';
 import { sessionForChat } from '$lib/server/classroom/chat';
 import { classroomUser } from '$lib/server/classroom/access';
+import { findV2Topic } from '$lib/data/curriculum-v2';
+import { SPEAK_PREFIX } from '$lib/constants/lesson-tracks';
 
 interface PracticeSentence {
   id: string;
@@ -86,11 +88,13 @@ export const load: PageServerLoad = async ({ parent, url, locals }) => {
   // Fetch learning insights and recent conversations if user is logged in
   let learningInsights: LearningInsight[] = [];
   let recentConversations: RecentConversation[] = [];
+  // Course lessons they finished lately: conversation topics they have the words for.
+  let recentLessons: { dialect: string; title: string }[] = [];
 
   if (user?.id) {
     try {
       // Fetch in parallel for speed
-      const [insightsResult, conversationsResult] = await Promise.all([
+      const [insightsResult, conversationsResult, lessonsResult] = await Promise.all([
         supabase
           .from('tutor_learning_insight')
           .select('insight_type, content, occurrences')
@@ -103,7 +107,14 @@ export const load: PageServerLoad = async ({ parent, url, locals }) => {
           .eq('user_id', user.id)
           .not('summary', 'is', null)
           .order('created_at', { ascending: false })
-          .limit(5)
+          .limit(5),
+        supabase
+          .from('structured_lesson_progress')
+          .select('topic_id, dialect')
+          .eq('user_id', user.id)
+          .eq('status', 'completed')
+          .order('completed_at', { ascending: false })
+          .limit(12)
       ]);
       
       if (!insightsResult.error && insightsResult.data) {
@@ -112,6 +123,11 @@ export const load: PageServerLoad = async ({ parent, url, locals }) => {
       
       if (!conversationsResult.error && conversationsResult.data) {
         recentConversations = conversationsResult.data;
+      }
+
+      for (const row of lessonsResult.data ?? []) {
+        const title = findV2Topic(row.dialect, row.topic_id.replace(SPEAK_PREFIX, ''))?.topic.title;
+        if (title) recentLessons.push({ dialect: row.dialect, title });
       }
     } catch (e) {
       console.error('Error fetching tutor memory:', e);
@@ -187,6 +203,7 @@ export const load: PageServerLoad = async ({ parent, url, locals }) => {
     practiceSentences,
     learningInsights,
     recentConversations,
+    recentLessons,
     resumeConversation,
     resumeConversationId,
     resumeDialect,

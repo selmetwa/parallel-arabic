@@ -18,6 +18,8 @@ export interface TutorScenario {
   emoji: string;
   description: string;
   level: 'beginner';
+  /** Goals the student completes in the role-play, checked off by /api/tutor-chat. */
+  missions?: string[];
   dialogs: Partial<Record<Dialect, ScenarioDialog>>;
 }
 
@@ -27,6 +29,7 @@ export const TUTOR_SCENARIOS: TutorScenario[] = [
     title: 'Introducing Yourself',
     emoji: '👋',
     description: 'Share your name and where you are from.',
+    missions: ['Say your name', 'Say where you are from', 'Ask where they are from'],
     level: 'beginner',
     dialogs: {
       'iraqi': {
@@ -106,6 +109,7 @@ export const TUTOR_SCENARIOS: TutorScenario[] = [
     title: 'Greetings & Goodbyes',
     emoji: '🤝',
     description: 'Say hello, ask how someone is, and say goodbye.',
+    missions: ['Say hello', 'Ask how they are', 'Say goodbye'],
     level: 'beginner',
     dialogs: {
       'iraqi': {
@@ -169,6 +173,7 @@ export const TUTOR_SCENARIOS: TutorScenario[] = [
     title: 'Ordering at a Café',
     emoji: '☕',
     description: 'Order coffee or tea and pay the bill.',
+    missions: ['Order a drink', 'Ask how much it costs', 'Say thank you'],
     level: 'beginner',
     dialogs: {
       'iraqi': {
@@ -256,6 +261,7 @@ export const TUTOR_SCENARIOS: TutorScenario[] = [
     title: 'Asking for Directions',
     emoji: '🗺️',
     description: 'Ask how to get somewhere on the street.',
+    missions: ['Ask where a place is', 'Ask if it is near or far', 'Thank them for the help'],
     level: 'beginner',
     dialogs: {
       'iraqi': {
@@ -319,6 +325,7 @@ export const TUTOR_SCENARIOS: TutorScenario[] = [
     title: 'Ordering a Taxi',
     emoji: '🚖',
     description: 'Tell the driver where to go and ask the price.',
+    missions: ['Say where you want to go', 'Ask how much the ride costs', 'Agree on a price or ask for a lower one'],
     level: 'beginner',
     dialogs: {
       'iraqi': {
@@ -382,6 +389,7 @@ export const TUTOR_SCENARIOS: TutorScenario[] = [
     title: 'Asking About Prices',
     emoji: '💰',
     description: 'Ask how much something costs at a shop.',
+    missions: ['Ask how much something costs', 'Say if it is too expensive', 'Say you will take it'],
     level: 'beginner',
     dialogs: {
       'iraqi': {
@@ -445,6 +453,7 @@ export const TUTOR_SCENARIOS: TutorScenario[] = [
     title: 'Asking for Help',
     emoji: '🆘',
     description: "Say you don't understand and ask for help.",
+    missions: ["Say you don't understand", 'Ask them to repeat or speak slowly', 'Ask for help with something'],
     level: 'beginner',
     dialogs: {
       'iraqi': {
@@ -508,6 +517,7 @@ export const TUTOR_SCENARIOS: TutorScenario[] = [
     title: 'Talking About Family',
     emoji: '👨‍👩‍👧',
     description: 'Talk about your family — brothers, sisters, parents.',
+    missions: ['Say how many brothers or sisters you have', 'Say something about your parents', 'Ask about their family'],
     level: 'beginner',
     dialogs: {
       'iraqi': {
@@ -595,6 +605,7 @@ export const TUTOR_SCENARIOS: TutorScenario[] = [
     title: 'At the Restaurant',
     emoji: '🍽️',
     description: 'Order food and ask for the bill.',
+    missions: ['Order a dish', 'Ask what they recommend', 'Ask for the bill'],
     level: 'beginner',
     dialogs: {
       'iraqi': {
@@ -658,6 +669,7 @@ export const TUTOR_SCENARIOS: TutorScenario[] = [
     title: 'Asking the Time',
     emoji: '🕒',
     description: 'Ask what time it is and answer about your day.',
+    missions: ['Ask what time it is', 'Say the time', 'Say what you do at a time of day'],
     level: 'beginner',
     dialogs: {
       'iraqi': {

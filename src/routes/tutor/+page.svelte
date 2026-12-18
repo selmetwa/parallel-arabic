@@ -239,7 +239,8 @@
 	}
 	let activeScenarioContext = $state<TutorScenario | null>(null);
 	let hintsVisible = $state(true);
-	let currentHint = $state<HintData | null>(null);
+	// Up to three tap-to-say replies shown under the tutor's latest message.
+	let currentHints = $state<HintData[]>([]);
 	let isLoadingHint = $state(false);
 
 	// Global transcript display toggles. These are the defaults each message follows
@@ -299,6 +300,15 @@
 	let currentVocabItem = $derived(scenarioVocab[currentVocabIndex] ?? null);
 	let canSkipVocab = $derived(vocabAttempts >= MAX_ATTEMPTS_BEFORE_SKIP);
 
+	// Role-play goals the student has completed (indexes into the scenario's missions).
+	let missionsDone = $state<number[]>([]);
+	let scenarioMissions = $derived(
+		scenarioPhase === 'practice' ? (activeScenarioContext?.missions ?? []) : []
+	);
+	let missionsComplete = $derived(
+		scenarioMissions.length > 0 && scenarioMissions.every((_, i) => missionsDone.includes(i))
+	);
+
 	// ── Free trial ─────────────────────────────────────────────────────────────
 	// Someone landing on /tutor without a subscription gets a few Learn steps of
 	// the preloaded beginner scenario before the paywall, so a first visit is a
@@ -328,6 +338,37 @@
 			return false;
 		}
 		return true;
+	}
+
+	// Free-conversation starters: course lessons they finished lately (they have the
+	// words for those), topped up with everyday topics, so the chat never starts blank.
+	const EVERYDAY_TOPICS = ['Your day', 'Food you like', 'Your family', 'Your weekend', 'Your city', 'Work or studies'];
+	let topicStarters = $derived.by(() => {
+		const fromCourse = (data.recentLessons ?? [])
+			.filter((l: { dialect: string; title: string }) => l.dialect === selectedDialect)
+			.map((l: { dialect: string; title: string }) => ({ label: l.title, fromCourse: true }));
+		const everyday = EVERYDAY_TOPICS.map((label) => ({ label, fromCourse: false }));
+		const seen = new Set<string>();
+		return [...fromCourse, ...everyday]
+			.filter((t) => !seen.has(t.label) && !!seen.add(t.label))
+			.slice(0, 6);
+	});
+
+	async function startTopic(topic: { label: string; fromCourse: boolean }) {
+		if (!hasActiveSubscription) {
+			openPaywallModal();
+			return;
+		}
+		if (isProcessing) return;
+		trackEvent('tutor_topic_started', { dialect: selectedDialect, from_course: topic.fromCourse });
+		chatMinimized = false;
+		isProcessing = true;
+		try {
+			const label = topic.label.charAt(0).toLowerCase() + topic.label.slice(1);
+			await sendUserMessage(`Let's talk about ${label}.`, 'en');
+		} finally {
+			isProcessing = false;
+		}
 	}
 
 	// Custom scenario: the learner describes what they want to talk about and we
@@ -368,7 +409,8 @@
 		vocabAttempts = 0;
 		vocabResult = null;
 		scenarioVocab = [];
-		currentHint = null;
+		currentHints = [];
+		missionsDone = [];
 		fetchScenarioVocab();
 	}
 
@@ -461,7 +503,8 @@
 	function beginPracticePhase() {
 		scenarioPhase = 'practice';
 		hintsVisible = true;
-		currentHint = null;
+		currentHints = [];
+		missionsDone = [];
 		trackEvent('scenario_practice_started', {
 			scenario_id: activeScenarioContext?.id,
 			dialect: selectedDialect
@@ -475,11 +518,13 @@
 		// hints are generated dynamically based on the AI's response.
 		const firstStudentLine = dialog.lines.find((l) => l.speaker === 'student');
 		if (firstStudentLine) {
-			currentHint = {
-				arabic: firstStudentLine.arabic,
-				transliteration: firstStudentLine.transliteration,
-				english: firstStudentLine.english
-			};
+			currentHints = [
+				{
+					arabic: firstStudentLine.arabic,
+					transliteration: firstStudentLine.transliteration,
+					english: firstStudentLine.english
+				}
+			];
 		}
 
 		// If the scenario opens with the other party speaking, seed the conversation
@@ -516,7 +561,8 @@
 		vocabResult = null;
 		isLoadingVocab = false;
 		vocabError = null;
-		currentHint = null;
+		currentHints = [];
+		missionsDone = [];
 		isLoadingHint = false;
 	}
 
@@ -526,7 +572,7 @@
 		// Hints aren't fetched while hidden, so catch up when they're shown again.
 		if (
 			hintsVisible &&
-			!currentHint &&
+			currentHints.length === 0 &&
 			!isLoadingHint &&
 			conversation.some((m) => m.type === 'tutor')
 		) {
@@ -558,7 +604,7 @@
 					role: m.type === 'user' ? ('user' as const) : ('assistant' as const),
 					content: m.arabic || m.english || ''
 				}))
-				.slice(-8);
+				.slice(-20);
 
 			const body: Record<string, unknown> = {
 				dialect: selectedDialect,
@@ -569,6 +615,7 @@
 				body.scenarioTitle = activeScenarioContext.title;
 				body.scenarioDescription = activeScenarioContext.description;
 				body.otherRole = activeScenarioDialog.otherRoleEnglish;
+				body.goals = scenarioMissions.filter((_, i) => !missionsDone.includes(i));
 			}
 
 			const res = await fetch('/api/tutor-hint', {
@@ -578,14 +625,10 @@
 			});
 			if (!res.ok) throw new Error('Failed to fetch hint');
 			const json = await res.json();
-			currentHint = {
-				arabic: json.arabic,
-				transliteration: json.transliteration,
-				english: json.english
-			};
+			currentHints = Array.isArray(json.suggestions) ? json.suggestions : [];
 		} catch (e) {
 			console.error('Failed to load hint:', e);
-			currentHint = null;
+			currentHints = [];
 		} finally {
 			isLoadingHint = false;
 		}
@@ -1071,9 +1114,11 @@
 	// and generates the next hint.
 	async function requestTutorReply(
 		userMessage: string,
-		conversationHistory: { role: 'user' | 'assistant'; content: string }[]
+		conversationHistory: { role: 'user' | 'assistant'; content: string }[],
+		userMessageId: string
 	) {
 		isGettingResponse = true;
+		currentHints = [];
 		try {
 			const r = await fetch('/api/tutor-chat', {
 				method: 'POST',
@@ -1084,11 +1129,41 @@
 					conversation: conversationHistory,
 					conversationId: conversationId,
 					proficiencyLevel: data.user?.proficiency_level || 'A1',
-					sessionId: data.classSession?.id
+					sessionId: data.classSession?.id,
+					// One call checks the student's message and replies (recasting any mistake).
+					analyzeUserMessage: true,
+					...(scenarioMissions.length ? { missions: scenarioMissions } : {})
 				})
 			});
 			if (!r.ok) throw new Error('Failed to get tutor response');
 			const tutorData = await r.json();
+
+			const checked = tutorData.userMessage;
+			if (checked?.arabic) {
+				conversation = conversation.map((msg) =>
+					msg.id === userMessageId
+						? {
+								...msg,
+								arabic: checked.arabic,
+								english: checked.english,
+								transliteration: checked.transliteration,
+								wordAlignments: checked.wordAlignments || [],
+								feedback: checked.feedback || '',
+								suggestedSentence: checked.suggestedSentence || null
+							}
+						: msg
+				);
+			}
+			if (Array.isArray(tutorData.missionsDone)) {
+				const wasComplete = missionsComplete;
+				missionsDone = [...new Set([...missionsDone, ...tutorData.missionsDone])];
+				if (!wasComplete && missionsComplete) {
+					trackEvent('tutor_scenario_missions_completed', {
+						scenario_id: activeScenarioContext?.id,
+						dialect: selectedDialect
+					});
+				}
+			}
 
 			if (tutorData.conversationId && !conversationId) {
 				conversationId = tutorData.conversationId;
@@ -1121,7 +1196,7 @@
 				message: "The tutor couldn't respond.",
 				retry: () => {
 					chatError = null;
-					requestTutorReply(userMessage, conversationHistory);
+					requestTutorReply(userMessage, conversationHistory, userMessageId);
 				}
 			};
 		}
@@ -1146,7 +1221,7 @@
 					};
 				}
 			})
-			.slice(-6);
+			.slice(-20);
 		// Prepend a roleplay primer if the user is in a guided scenario so the AI
 		// stays in character. The primer is never displayed in the UI.
 		const conversationHistory = [...buildScenarioPrimer(), ...recentHistory];
@@ -1170,45 +1245,9 @@
 		conversation = [...conversation, optimisticMsg];
 		scrollToBottom();
 
-		// Fire both requests immediately — don't wait for both before showing anything.
-		// Update optimistic user message when translation arrives (silently, no spinner).
-		const translatePromise = fetch('/api/translate-user-message', {
-			method: 'POST',
-			headers: { 'Content-Type': 'application/json' },
-			body: JSON.stringify({ variety: selectedVariety, 
-				message: userMessage,
-				dialect: selectedDialect,
-				inputLanguage: language
-			})
-		})
-			.then((r) => {
-				if (!r.ok) throw new Error('Failed to translate message');
-				return r.json();
-			})
-			.then((translateData) => {
-				conversation = conversation.map((msg) =>
-					msg.id === optimisticId
-						? {
-								...msg,
-								arabic: translateData.arabic,
-								english: translateData.english,
-								transliteration: translateData.transliteration,
-								wordAlignments: translateData.wordAlignments || [],
-								feedback: translateData.feedback || '',
-								suggestedSentence: translateData.suggestedSentence || null
-							}
-						: msg
-				);
-			})
-			.catch((e) => {
-				console.error('Translation error:', e);
-				// Keep optimistic message as-is
-			});
-
-		await Promise.allSettled([
-			translatePromise,
-			requestTutorReply(userMessage, conversationHistory)
-		]);
+		// The reply also carries the checked/translated version of this message,
+		// which replaces the optimistic bubble's raw text when it arrives.
+		await requestTutorReply(userMessage, conversationHistory, optimisticId);
 	}
 
 	// ── Composer input (voice or text, shared language toggle) ────────────────
@@ -1281,14 +1320,34 @@
 		}
 	}
 
-	// Pre-fill the composer with the current hint so the user can send or tweak it.
-	function useHintInComposer() {
-		if (!currentHint) return;
+	// Pre-fill the composer with a suggestion so the user can tweak it before sending.
+	function useHintInComposer(hint: HintData) {
 		trackEvent('tutor_hint_used', { dialect: selectedDialect });
 		inputMode = 'text';
 		keyboard = 'physical';
 		inputLanguage = 'ar';
-		typedValue = currentHint.arabic;
+		typedValue = hint.arabic;
+	}
+
+	// Tap-to-say: send a suggestion as the student's reply.
+	async function sendHint(hint: HintData) {
+		if (!hasActiveSubscription) {
+			openPaywallModal();
+			return;
+		}
+		if (isProcessing || isGettingResponse) return;
+		// A suggestion with a blank ("My name is ___") needs filling in first.
+		if (hint.arabic.includes('___')) {
+			useHintInComposer(hint);
+			return;
+		}
+		trackEvent('tutor_hint_sent', { dialect: selectedDialect });
+		isProcessing = true;
+		try {
+			await sendUserMessage(hint.arabic, 'ar');
+		} finally {
+			isProcessing = false;
+		}
 	}
 
 	// scrollIntoView scrolls the nearest scrollable ancestor: the transcript in fullscreen,
@@ -1432,7 +1491,7 @@
 		showSummaryModal = false;
 		summaryData = { summary: '', topics: [], vocabulary: [], insights: [] };
 		exitScenario();
-		currentHint = null;
+		currentHints = [];
 	}
 
 	function closeSummaryModal() {
@@ -2102,6 +2161,42 @@
 								</button>
 							</div>
 						</div>
+						{#if scenarioMissions.length}
+							<div class="px-4 pb-3 {chatFullscreen ? 'mx-auto w-full max-w-3xl' : ''}">
+								<div
+									class="mb-1.5 flex items-center justify-between text-[11px] font-semibold text-text-300"
+								>
+									<span>{missionsComplete ? '🎉 All goals done! Keep chatting or exit.' : '🎯 Your goals'}</span>
+									<span>{missionsDone.length}/{scenarioMissions.length}</span>
+								</div>
+								<div
+									class="h-1.5 overflow-hidden rounded-full bg-tile-500"
+									role="progressbar"
+									aria-label="Goals completed"
+									aria-valuemin={0}
+									aria-valuemax={scenarioMissions.length}
+									aria-valuenow={missionsDone.length}
+								>
+									<div
+										class="h-full rounded-full bg-emerald-500 transition-all duration-500"
+										style="width: {(missionsDone.length / scenarioMissions.length) * 100}%"
+									></div>
+								</div>
+								<ul class="mt-2 flex flex-wrap gap-1.5">
+									{#each scenarioMissions as mission, mi (mi)}
+										<li
+											class="rounded-full px-2 py-0.5 text-[11px] font-medium {missionsDone.includes(mi)
+												? 'bg-emerald-500/15 text-emerald-700'
+												: 'bg-tile-500 text-text-300'}"
+										>
+											{missionsDone.includes(mi) ? '✓' : '○'}
+											{mission}
+											{#if missionsDone.includes(mi)}<span class="sr-only">(done)</span>{/if}
+										</li>
+									{/each}
+								</ul>
+							</div>
+						{/if}
 					{/if}
 				</div>
 
@@ -2288,6 +2383,26 @@
 								free conversation with your AI tutor.
 							</p>
 
+							{#if !data.classSession}
+								<div class="mt-6 w-full max-w-4xl text-left">
+									<h4 class="mb-3 flex items-center gap-2 px-1 text-sm font-bold text-text-300">
+										<span>💬</span> Just chat about…
+									</h4>
+									<div class="flex flex-wrap gap-2 px-1">
+										{#each topicStarters as topic (topic.label)}
+											<button
+												type="button"
+												onclick={() => startTopic(topic)}
+												disabled={isProcessing}
+												class="rounded-full border border-tile-600 bg-tile-400 px-3 py-1.5 text-sm font-medium text-text-300 transition-colors hover:bg-tile-500 disabled:opacity-60"
+											>
+												{topic.fromCourse ? '📘 ' : ''}{topic.label}
+											</button>
+										{/each}
+									</div>
+								</div>
+							{/if}
+
 							{#if scenariosForDialect.length > 0 && !activeScenarioContext}
 								<div class="mt-8 w-full max-w-4xl">
 									<div class="mb-3 flex items-center justify-between px-1">
@@ -2347,47 +2462,57 @@
 								/>
 							{/each}
 
-							<!-- Reply hint: appears below the latest tutor message -->
-							{#if hintsVisible && (currentHint || isLoadingHint)}
-								<div class="flex">
-									<div
-										class="ml-1 max-w-[90%] rounded-xl border border-dashed border-sky-500/40 bg-sky-500/10 p-3 sm:max-w-[80%] sm:p-4"
-									>
-										<div class="mb-1 flex items-center justify-between gap-3">
-											<span class="text-xs font-bold text-sky-700"> 💡 Hint — try saying </span>
-											{#if currentHint && !isLoadingHint}
-												<div class="flex items-center gap-1.5">
-													<AudioButton variety={selectedVariety}
-														text={currentHint.arabic}
-														dialect={selectedDialect}
-														className="!p-1.5 !rounded-md bg-tile-500 hover:bg-tile-600"
-													/>
+							<!-- Reply suggestions: appear below the latest tutor message -->
+							{#if hintsVisible && (currentHints.length > 0 || isLoadingHint)}
+								<div class="ml-1 max-w-[90%] sm:max-w-[80%]">
+									<p class="mb-1.5 text-xs font-bold text-sky-700">💡 You could say</p>
+									{#if isLoadingHint}
+										<p class="text-xs italic text-text-200">Thinking of replies…</p>
+									{:else}
+										<div class="flex flex-col gap-2">
+											{#each currentHints as hint, hi (hi)}
+												<div
+													class="flex items-start gap-2 rounded-xl border border-dashed border-sky-500/40 bg-sky-500/10 p-2.5 sm:p-3"
+												>
 													<button
 														type="button"
-														onclick={useHintInComposer}
-														title="Put this hint in the message box"
-														class="rounded-md bg-tile-500 px-2 py-1 text-[11px] font-medium text-text-300 transition-colors hover:bg-tile-600"
+														onclick={() => sendHint(hint)}
+														disabled={isProcessing || isGettingResponse}
+														title="Send this reply"
+														class="min-w-0 flex-1 text-left disabled:opacity-60"
 													>
-														✏️ Use
+														<p
+															class="text-base font-semibold leading-snug text-text-300 sm:text-lg"
+															dir="rtl"
+														>
+															{hint.arabic}
+														</p>
+														<p class="mt-0.5 text-xs italic text-text-200 sm:text-sm">
+															{hint.transliteration}
+														</p>
+														<p class="mt-0.5 text-xs text-text-300 sm:text-sm">{hint.english}</p>
 													</button>
+													<div class="flex shrink-0 items-center gap-1.5">
+														<AudioButton
+															variety={selectedVariety}
+															text={hint.arabic}
+															dialect={selectedDialect}
+															className="!p-1.5 !rounded-md bg-tile-500 hover:bg-tile-600"
+														/>
+														<button
+															type="button"
+															onclick={() => useHintInComposer(hint)}
+															title="Edit before sending"
+															aria-label="Edit before sending"
+															class="rounded-md bg-tile-500 px-2 py-1 text-[11px] font-medium text-text-300 transition-colors hover:bg-tile-600"
+														>
+															✏️
+														</button>
+													</div>
 												</div>
-											{/if}
+											{/each}
 										</div>
-										{#if isLoadingHint}
-											<p class="text-xs italic text-text-200">Thinking of a hint…</p>
-										{:else if currentHint}
-											<p
-												class="text-base font-semibold leading-snug text-text-300 sm:text-lg"
-												dir="rtl"
-											>
-												{currentHint.arabic}
-											</p>
-											<p class="mt-0.5 text-xs italic text-text-200 sm:text-sm">
-												{currentHint.transliteration}
-											</p>
-											<p class="mt-0.5 text-xs text-text-300 sm:text-sm">{currentHint.english}</p>
-										{/if}
-									</div>
+									{/if}
 								</div>
 							{/if}
 
