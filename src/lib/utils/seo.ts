@@ -366,6 +366,13 @@ export function getPageMeta(page: string, data?: any): PageMeta {
 			url: `${baseUrl}/for-tutors`,
 			type: 'website'
 		},
+		tutors: {
+			title: 'Online Arabic Tutors: Fusha & Egyptian Arabic Teachers | Parallel Arabic',
+			description:
+				'One-to-one Arabic lessons online with qualified teachers of Modern Standard Arabic (Fusha) and Egyptian Arabic. Read how each tutor teaches and their qualifications, then message them directly.',
+			url: `${baseUrl}/tutors`,
+			type: 'website'
+		},
 		'mobile-app': {
 			title: 'Arabic Learning App for iPhone & iPad - Parallel Arabic',
 			description:
@@ -906,6 +913,7 @@ export function resolvePageKey(
 		'/keyboard': 'keyboard',
 		'/mobile-app': 'mobile-app',
 		'/for-tutors': 'for-tutors',
+		'/tutors': 'tutors',
 		'/vocabulary': 'vocabulary',
 		'/sentences': 'sentences',
 		'/speak': 'speak',

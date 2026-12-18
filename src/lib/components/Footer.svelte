@@ -54,6 +54,7 @@
 				{ label: 'FAQ', href: resolve('/faq') },
 				{ label: 'Support', href: resolve('/support') },
 				{ label: 'Testimonials', href: resolve('/testimonials') },
+				{ label: 'Find a tutor', href: resolve('/tutors') },
 				{ label: 'For tutors', href: resolve('/for-tutors') },
 				{ label: 'Mobile app', href: resolve('/mobile-app') },
 				{
@@ -177,7 +178,8 @@
 			class="bottom mt-14 flex flex-col items-center justify-between gap-3 pt-6 text-sm sm:flex-row"
 		>
 			<p>© {year} Parallel Arabic</p>
-			<p>
+			<!-- A div, not a p: Tooltip renders a div, which a p can't hold, so the browser split the line apart. -->
+			<div>
 				Made with <Tooltip text="Love">
 					<span class="inline-block cursor-help">حُبّ</span>
 				</Tooltip> by
@@ -187,7 +189,7 @@
 					class="font-medium text-white hover:underline">Sherif Elmetwally</a
 				>
 				· <a href={resolve('/sitemap.xml')} class="hover:text-white">Sitemap</a>
-			</p>
+			</div>
 		</div>
 	</div>
 </footer>

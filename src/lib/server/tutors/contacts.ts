@@ -1,0 +1,56 @@
+/**
+ * Tutors' private contact details, from the tutor_contact table. RLS is on with
+ * no policies, so only the server (service role) can read it, and the details
+ * never reach a page: the repo is public and the table keeps them out of it.
+ * Adding a tutor's contact is one row: (slug, email, whatsapp), where whatsapp
+ * is the full international number, digits only.
+ *
+ * For local testing, TUTOR_CONTACTS overrides the table so messages don't go to
+ * the real tutor:
+ *   TUTOR_CONTACTS={"maryam":{"email":"you@example.com","whatsapp":"20…"}}
+ */
+import { env } from '$env/dynamic/private';
+import { supabase } from '$lib/supabaseClient';
+
+export interface TutorContact {
+	email?: string;
+	whatsapp?: string;
+}
+
+function clean(c: { email?: unknown; whatsapp?: unknown }): TutorContact {
+	const email = typeof c.email === 'string' && c.email.includes('@') ? c.email.trim() : undefined;
+	const whatsapp = typeof c.whatsapp === 'string' ? c.whatsapp.replace(/\D/g, '') || undefined : undefined;
+	return { email, whatsapp };
+}
+
+export function parseTutorContacts(raw: string | undefined): Record<string, TutorContact> {
+	if (!raw) return {};
+	try {
+		const parsed = JSON.parse(raw) as Record<string, { email?: unknown; whatsapp?: unknown }>;
+		const out: Record<string, TutorContact> = {};
+		for (const [slug, c] of Object.entries(parsed ?? {})) {
+			if (c && typeof c === 'object') out[slug] = clean(c);
+		}
+		return out;
+	} catch {
+		console.error('[tutors] TUTOR_CONTACTS is not valid JSON');
+		return {};
+	}
+}
+
+/** Contact details for these tutors, keyed by slug. A tutor with no row is missing from the result. */
+export async function tutorContacts(slugs: string[]): Promise<Record<string, TutorContact>> {
+	if (env.TUTOR_CONTACTS) return parseTutorContacts(env.TUTOR_CONTACTS);
+	if (!slugs.length) return {};
+
+	const { data, error } = await supabase.from('tutor_contact').select('slug, email, whatsapp').in('slug', slugs);
+	if (error) {
+		console.error('[tutors] contact lookup failed:', error);
+		return {};
+	}
+	return Object.fromEntries((data ?? []).map((row) => [row.slug as string, clean(row)]));
+}
+
+export async function tutorContact(slug: string): Promise<TutorContact> {
+	return (await tutorContacts([slug]))[slug] ?? {};
+}

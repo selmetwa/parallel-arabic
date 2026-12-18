@@ -66,7 +66,8 @@ export function getNavSections(session: unknown, dialect: string): NavSection[] 
 						{ label: 'Scenarios', href: '/scenarios', icon: '🗣️' },
 						{ label: 'Speak', href: '/speak', icon: '🎤' },
 						{ label: 'Watch', href: '/watch', icon: '▶️' },
-						{ label: 'Conjugation Drill', href: '/conjugations', icon: '🔄' }
+						{ label: 'Conjugation Drill', href: '/conjugations', icon: '🔄' },
+						{ label: 'Find a Tutor', href: '/tutors', icon: '🧑‍🏫' }
 					]
 				},
 				{ title: 'Reference', items: reference },

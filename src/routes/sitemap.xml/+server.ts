@@ -14,6 +14,7 @@ import { existsPhrase } from '$lib/data/phrases/manifest';
 import { GAMES, gameHref } from '$lib/constants/games';
 import { FEATURES } from '$lib/constants/features';
 import { DEMOS } from '$lib/constants/demos';
+import { TUTORS, tutorCountsByDialect } from '$lib/constants/tutors';
 import { GRAMMAR_DIALECTS, GRAMMAR_TOPICS } from '$lib/data/grammar/topics';
 import { dialectWordSlugs } from '$lib/server/dialect-words';
 import { shortForHowToSay, shortForPhrase, shortVideoSitemapTag } from '$lib/data/shorts';
@@ -108,6 +109,10 @@ const staticPages = [
 	{ path: '/keyboard', priority: '0.8', changefreq: 'monthly' },
 	{ path: '/mobile-app', priority: '0.7', changefreq: 'monthly' },
 	{ path: '/for-tutors', priority: '0.7', changefreq: 'monthly' },
+	{ path: '/tutors', priority: '0.7', changefreq: 'weekly' },
+	// Dialect pages only once a tutor is listed (empty ones are noindex), and every profile.
+	...Object.keys(tutorCountsByDialect()).map((d) => ({ path: `/tutors/${d}`, priority: '0.6', changefreq: 'weekly' })),
+	...TUTORS.map((t) => ({ path: `/tutors/${t.slug}`, priority: '0.6', changefreq: 'monthly' })),
 
 	// Info pages
 	{ path: '/faq', priority: '0.5', changefreq: 'monthly' },

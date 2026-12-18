@@ -466,3 +466,39 @@ export const sendBrandedEmail = async (to: string, email: BrandedEmail) => {
 	const mg = getMailgunClient();
 	return mg.messages.create(MAILGUN_DOMAIN, { from: FROM_EMAIL, to: [to], subject: email.subject, text, html });
 };
+
+/**
+ * A student's enquiry from /tutors, sent to the tutor. Reply-To is the student,
+ * so the tutor answers them straight from their inbox; the tutor's address is
+ * never shown to the student.
+ */
+export const sendTutorEnquiryEmail = async (
+	to: string,
+	enquiry: { tutorFirstName: string; name: string; email: string; message: string }
+) => {
+	const mg = getMailgunClient();
+	const text = [
+		`Hi ${enquiry.tutorFirstName},`,
+		'',
+		`${enquiry.name} found you on the Parallel Arabic tutor directory and sent this message:`,
+		'',
+		enquiry.message,
+		'',
+		`Reply to this email to answer ${enquiry.name} directly (${enquiry.email}).`
+	].join('\n');
+	const html = [
+		`<p>Hi ${escapeHtml(enquiry.tutorFirstName)},</p>`,
+		`<p>${escapeHtml(enquiry.name)} found you on the Parallel Arabic tutor directory and sent this message:</p>`,
+		`<blockquote style="margin: 0 0 16px 0; padding: 12px 16px; border-left: 3px solid #8898a8; background: #f3f5f7; white-space: pre-wrap;">${escapeHtml(enquiry.message)}</blockquote>`,
+		`<p>Reply to this email to answer ${escapeHtml(enquiry.name)} directly (${escapeHtml(enquiry.email)}).</p>`
+	].join('\n');
+
+	return mg.messages.create(MAILGUN_DOMAIN, {
+		from: FROM_EMAIL,
+		to: [to],
+		subject: `New student enquiry from ${enquiry.name}`,
+		text,
+		html,
+		'h:Reply-To': enquiry.email
+	});
+};
