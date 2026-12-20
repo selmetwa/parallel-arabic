@@ -38,17 +38,37 @@ export function parseTutorContacts(raw: string | undefined): Record<string, Tuto
 	}
 }
 
-/** Contact details for these tutors, keyed by slug. A tutor with no row is missing from the result. */
+/**
+ * Contact details for these tutors, keyed by slug. A tutor with no row is missing from the result.
+ * TUTOR_CONTACTS, when set, replaces the details of the tutors it names (local testing).
+ */
 export async function tutorContacts(slugs: string[]): Promise<Record<string, TutorContact>> {
-	if (env.TUTOR_CONTACTS) return parseTutorContacts(env.TUTOR_CONTACTS);
-	if (!slugs.length) return {};
-
-	const { data, error } = await supabase.from('tutor_contact').select('slug, email, whatsapp').in('slug', slugs);
-	if (error) {
-		console.error('[tutors] contact lookup failed:', error);
-		return {};
+	const overrides = parseTutorContacts(env.TUTOR_CONTACTS);
+	const fromTable = slugs.filter((s) => !overrides[s]);
+	let rows: Record<string, TutorContact> = {};
+	if (fromTable.length) {
+		const { data, error } = await supabase.from('tutor_contact').select('slug, email, whatsapp').in('slug', fromTable);
+		if (error) console.error('[tutors] contact lookup failed:', error);
+		rows = Object.fromEntries((data ?? []).map((row) => [row.slug as string, clean(row)]));
 	}
-	return Object.fromEntries((data ?? []).map((row) => [row.slug as string, clean(row)]));
+	const picked = Object.fromEntries(slugs.filter((s) => overrides[s]).map((s) => [s, overrides[s]]));
+	return { ...rows, ...picked };
+}
+
+/** Saves a tutor's contact details (a new application, or an approved WhatsApp change). */
+export async function saveTutorContact(slug: string, contact: { email?: string; whatsapp?: string | null }) {
+	const { error } = await supabase.from('tutor_contact').upsert({ slug, ...contact }, { onConflict: 'slug' });
+	if (error) throw new Error(`Failed to save tutor contact: ${error.message}`);
+}
+
+/** The slugs whose contact email is this one, for "send me a new edit link". */
+export async function slugsForEmail(email: string): Promise<string[]> {
+	const { data } = await supabase.from('tutor_contact').select('slug').eq('email', email.trim().toLowerCase());
+	return (data ?? []).map((r: { slug: string }) => r.slug);
+}
+
+export async function deleteTutorContact(slug: string) {
+	await supabase.from('tutor_contact').delete().eq('slug', slug);
 }
 
 export async function tutorContact(slug: string): Promise<TutorContact> {

@@ -2,6 +2,7 @@
 	import { resolve } from '$app/paths';
 	import type { Pathname } from '$app/types';
 	import { getDialectInfo } from '$lib/constants/dialects';
+	import { formatLessonPrice } from '$lib/constants/tutors';
 	import TutorAvatar from '$lib/components/tutors/TutorAvatar.svelte';
 	import TutorContact from '$lib/components/tutors/TutorContact.svelte';
 	import type { PageData } from './$types';
@@ -16,7 +17,7 @@
 	<div class="profile">
 		<article class="main">
 			<header class="who">
-				<TutorAvatar name={tutor.name} size="lg" />
+				<TutorAvatar name={tutor.name} photoUrl={tutor.photoUrl} size="lg" />
 				<div class="min-w-0">
 					<h1>{tutor.name}</h1>
 					<p class="headline">{tutor.headline}</p>
@@ -39,11 +40,16 @@
 
 			<section>
 				<h2>Qualifications and experience</h2>
-				<ul class="creds">
-					{#each tutor.credentials as c (c)}
-						<li>{c}</li>
-					{/each}
-				</ul>
+				{#if tutor.credentials.length}
+					<ul class="creds">
+						{#each tutor.credentials as c (c)}
+							<li>{c}</li>
+						{/each}
+					</ul>
+					<p class="note">Qualifications are provided by the tutor.</p>
+				{:else}
+					<p class="note">{tutor.firstName} hasn't listed qualifications yet.</p>
+				{/if}
 			</section>
 
 			<section>
@@ -52,7 +58,11 @@
 					<li>
 						Teaches {tutor.dialects.map((d) => getDialectInfo(d)?.name ?? d).join(' and ')}.
 					</li>
-					<li>Times, lesson length and price are agreed with {tutor.firstName} directly.</li>
+					{#if tutor.price}
+						<li>Price: {formatLessonPrice(tutor.price)}. Times, length and the final price are agreed with {tutor.firstName} directly.</li>
+					{:else}
+						<li>Times, lesson length and price are agreed with {tutor.firstName} directly.</li>
+					{/if}
 				</ul>
 			</section>
 		</article>
@@ -144,6 +154,11 @@
 	}
 	.about + .about {
 		margin-top: 0.75rem;
+	}
+	.note {
+		margin-top: 0.5rem;
+		font-size: 0.85rem;
+		color: var(--text2);
 	}
 	.creds {
 		padding-left: 1.1rem;

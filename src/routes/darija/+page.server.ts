@@ -1,4 +1,5 @@
 import type { PageServerLoad } from './$types';
+import { tutorLinksForDialect } from '$lib/server/tutors/store';
 import { phraseIndexFor, phraseSlugsFor } from '$lib/data/phrases/manifest';
 import { PHRASE_SEEDS } from '$lib/constants/phrase-seeds';
 import { wordSlugsFor } from '$lib/data/words/manifest';
@@ -8,6 +9,8 @@ import { getSocialProof } from '$lib/server/social-proof';
 export const load: PageServerLoad = async () => ({
 	// Real, rounded learner count for the hero's social proof (cached for an hour).
 	learners: (await getSocialProof()).learners,
+	// Approved tutors for this dialect, for the "Learn with a tutor" section.
+	tutors: await tutorLinksForDialect('darija'),
 	hasPhrases: phraseSlugsFor('darija').length > 0,
 	hasWords: wordSlugsFor('darija').length > 0,
 	// Surfaced so the layout can emit FAQPage structured data.

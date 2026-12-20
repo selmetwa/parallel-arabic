@@ -6,6 +6,10 @@ import { getRedisClient } from '$lib/server/redis';
 import { sendTutorApprovedEmail } from '$lib/server/classroom/waitlist';
 import { classroomEnabledFor } from '$lib/constants/feature-flags';
 import { checkUserSubscription } from '$lib/helpers/subscription';
+import { approveProfile, getById, listForReview, rejectProfile, setEditToken, setHidden, toTutor, photoUrl } from '$lib/server/tutors/store';
+import { saveTutorContact, tutorContacts } from '$lib/server/tutors/contacts';
+import { hashToken, newToken } from '$lib/server/tutors/tokens';
+import { sendEditApproved, sendNotApproved, sendProfileApproved } from '$lib/server/tutors/emails';
 
 export const load: PageServerLoad = async ({ locals }) => {
 	const session = await locals.auth.validate();
@@ -92,6 +96,43 @@ export const load: PageServerLoad = async ({ locals }) => {
     throw redirect(302, '/')
   }
 
+  // Tutor directory: new applications and edits waiting for review.
+  const reviewRows = await listForReview();
+  const reviewContacts = await tutorContacts(reviewRows.map((r) => r.slug));
+  const tutorApplications = reviewRows.map((r) => ({
+    id: r.id,
+    slug: r.slug,
+    status: r.status,
+    kind: r.status === 'pending' ? ('new' as const) : ('edit' as const),
+    submitted: r.updated_at,
+    email: reviewContacts[r.slug]?.email ?? '',
+    whatsapp: reviewContacts[r.slug]?.whatsapp ?? '',
+    current: toTutor(r),
+    // An edit: what the profile would become, photo included.
+    proposed: r.pending_changes
+      ? {
+          ...toTutor({
+            ...r,
+            name: r.pending_changes.name,
+            first_name: r.pending_changes.firstName,
+            country: r.pending_changes.country,
+            dialects: r.pending_changes.dialects,
+            headline: r.pending_changes.headline,
+            about: r.pending_changes.about,
+            credentials: r.pending_changes.credentials,
+            price_amount: r.pending_changes.price?.amount ?? null,
+            price_currency: r.pending_changes.price?.currency ?? null,
+            photo_path: r.pending_changes.photoPath !== undefined ? r.pending_changes.photoPath : r.photo_path
+          }),
+          photoUrl: photoUrl(r.pending_changes.photoPath !== undefined ? r.pending_changes.photoPath : r.photo_path),
+          whatsapp: r.pending_changes.whatsapp
+        }
+      : null,
+    jobTitle: r.job_title ?? '',
+    alumniOf: r.alumni_of ?? '',
+    worksFor: r.works_for ?? ''
+  }));
+
   const { data: tutorWaitlist } = await supabase
     .from('tutor_waitlist')
     .select('id, email, name, dialects, students_count, platform, source, created_at, approved_at')
@@ -101,12 +142,21 @@ export const load: PageServerLoad = async ({ locals }) => {
 		user,
     users,
     tutorWaitlist: (tutorWaitlist ?? []).map((t) => ({ ...t, canApprove: classroomEnabledFor(t.email) })),
+    tutorApplications,
     savedWordsCount: (savedWords || []).length,
     userCount: users.length,
     // The flag alone stays true on some lapsed subscriptions; count only live ones.
     subscriberCount: users.filter(u => checkUserSubscription(u)).length
 	};
 };
+
+// The project has no App.Locals declaration, so `locals.auth` is untyped; narrowed here rather
+// than adding more "Property 'auth' does not exist" errors.
+type AdminLocals = { auth: { validate(): Promise<{ sessionId?: string; user?: { id?: string } } | null> } };
+async function isAdmin(locals: App.Locals): Promise<boolean> {
+	const session = await (locals as unknown as AdminLocals).auth.validate();
+	return !!session?.sessionId && ADMIN_ID === session?.user?.id;
+}
 
 export const actions: Actions = {
 	approveTutor: async ({ locals, request }) => {
@@ -136,6 +186,61 @@ export const actions: Actions = {
 		}
 		return { approved: true };
 	},
+	/** Approves a new tutor profile (and emails them their edit link), or an edit to a live one. */
+	approveTutorProfile: async ({ locals, request }) => {
+		if (!(await isAdmin(locals))) return fail(403, { error: 'Unauthorized' });
+		const form = await request.formData();
+		const id = String(form.get('id') ?? '');
+		const before = await getById(id);
+		if (!before) return fail(404, { error: 'Not found' });
+		const field = (k: string) => String(form.get(k) ?? '').trim().slice(0, 160);
+		const result = await approveProfile(id, { jobTitle: field('jobTitle'), alumniOf: field('alumniOf'), worksFor: field('worksFor') });
+		if (!result) return fail(409, { error: 'Nothing waiting for review, or it changed meanwhile. Reload the page.' });
+
+		const { row, kind } = result;
+		// An approved edit can change the WhatsApp number too.
+		if (kind === 'edit' && before.pending_changes && before.pending_changes.whatsapp !== undefined) {
+			await saveTutorContact(row.slug, { whatsapp: before.pending_changes.whatsapp });
+		}
+		const email = (await tutorContacts([row.slug]))[row.slug]?.email;
+		if (!email) return { tutorApproved: row.slug, emailFailed: true };
+		try {
+			if (kind === 'new') {
+				const token = newToken();
+				await setEditToken(row.id, hashToken(token));
+				await sendProfileApproved(email, row.first_name, row.slug, token);
+			} else {
+				await sendEditApproved(email, row.first_name, row.slug);
+			}
+		} catch (e) {
+			console.error('[tutors] approval email failed:', e);
+			return { tutorApproved: row.slug, emailFailed: true };
+		}
+		return { tutorApproved: row.slug };
+	},
+
+	/** Rejects a new profile, or discards an edit (the live profile stays), with an optional note. */
+	rejectTutorProfile: async ({ locals, request }) => {
+		if (!(await isAdmin(locals))) return fail(403, { error: 'Unauthorized' });
+		const form = await request.formData();
+		const note = String(form.get('note') ?? '').trim().slice(0, 500);
+		const result = await rejectProfile(String(form.get('id') ?? ''), note);
+		if (!result) return fail(409, { error: 'Nothing waiting for review, or it changed meanwhile. Reload the page.' });
+		const email = (await tutorContacts([result.row.slug]))[result.row.slug]?.email;
+		if (email) {
+			await sendNotApproved(email, result.row.first_name, result.kind, note).catch((e) => console.error('[tutors] rejection email failed:', e));
+		}
+		return { tutorRejected: result.row.slug };
+	},
+
+	/** Takes a live profile out of the directory (the tutor can show it again from their edit link). */
+	hideTutorProfile: async ({ locals, request }) => {
+		if (!(await isAdmin(locals))) return fail(403, { error: 'Unauthorized' });
+		const row = await getById(String((await request.formData()).get('id') ?? ''));
+		if (!row || !(await setHidden(row, true))) return fail(409, { error: 'That profile is not live.' });
+		return { tutorHidden: row.slug };
+	},
+
 	flushCache: async ({ locals }) => {
 		const session = await locals.auth.validate();
 		if (!session?.sessionId || ADMIN_ID !== session?.user?.id) {

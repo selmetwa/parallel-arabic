@@ -15,8 +15,9 @@ export function tutorPerson(tutor: Tutor) {
 		'@id': `${tutorUrl(tutor.slug)}#person`,
 		name: tutor.name,
 		url: tutorUrl(tutor.slug),
-		jobTitle: tutor.jobTitle,
+		...(tutor.jobTitle ? { jobTitle: tutor.jobTitle } : {}),
 		description: tutor.headline,
+		...(tutor.photoUrl ? { image: tutor.photoUrl } : {}),
 		knowsAbout: tutor.dialects.map((d) => getDialectInfo(d)?.name ?? d),
 		...(tutor.alumniOf ? { alumniOf: { '@type': 'CollegeOrUniversity', name: tutor.alumniOf } } : {}),
 		...(tutor.worksFor ? { worksFor: { '@type': 'EducationalOrganization', name: tutor.worksFor } } : {})

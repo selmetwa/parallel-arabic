@@ -2,7 +2,7 @@
 	// A tutor on /tutors and /tutors/<dialect>: enough to choose, with the full profile one click away.
 	import { resolve } from '$app/paths';
 	import { getDialectInfo } from '$lib/constants/dialects';
-	import type { ListedTutor } from '$lib/constants/tutors';
+	import { formatLessonPrice, type ListedTutor } from '$lib/constants/tutors';
 	import TutorAvatar from './TutorAvatar.svelte';
 	import TutorContact from './TutorContact.svelte';
 
@@ -11,12 +11,13 @@
 
 <article class="card">
 	<div class="who">
-		<TutorAvatar name={tutor.name} />
+		<TutorAvatar name={tutor.name} photoUrl={tutor.photoUrl} />
 		<div class="min-w-0">
 			<h2 class="name"><a href={resolve('/tutors/[slug]', { slug: tutor.slug })}>{tutor.name}</a></h2>
 			<p class="headline">{tutor.headline}</p>
 			<p class="badges">
 				<span class="badge badge--plain">From {tutor.from}</span>
+				{#if tutor.price}<span class="badge badge--price">{formatLessonPrice(tutor.price)}</span>{/if}
 				{#each tutor.dialects as d (d)}
 					{@const info = getDialectInfo(d)}
 					<a class="badge" href={resolve('/tutors/[dialect=dialect]', { dialect: d })}>{info?.flag} {info?.name ?? d}</a>
@@ -73,6 +74,10 @@
 	}
 	a.badge:hover {
 		background: var(--tile6);
+	}
+	.badge--price {
+		background: rgba(46, 158, 91, 0.15);
+		color: #2e9e5b;
 	}
 	.badge--plain {
 		background: transparent;

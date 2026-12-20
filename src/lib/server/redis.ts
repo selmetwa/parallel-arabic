@@ -78,6 +78,7 @@ export const CACHE_TTL = {
   LESSONS_ALL: 3600,      // 1 hour - all lessons list
   LESSONS_DIALECT: 3600,  // 1 hour - lessons by dialect
   LESSON_SINGLE: 7200,    // 2 hours - individual lesson
+  TUTORS_APPROVED: 600,   // 10 minutes - the /tutors directory (cleared on approve/edit/hide)
 } as const;
 
 // Cache key prefixes
@@ -88,6 +89,7 @@ export const CACHE_KEYS = {
   LESSONS_ALL: 'lessons:all',
   LESSONS_DIALECT: (dialect: string) => `lessons:dialect:${dialect}`,
   LESSON_SINGLE: (id: string) => `lessons:id:${id}`,
+  TUTORS_APPROVED: 'tutors:approved',
 } as const;
 
 /**

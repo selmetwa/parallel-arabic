@@ -1,8 +1,19 @@
 import { describe, expect, it } from 'vitest';
-import { TUTORS } from '$lib/constants/tutors';
+import type { Tutor } from '$lib/constants/tutors';
 import { tutorListJsonLd, tutorProfileJsonLd } from './tutor-seo';
 
-const maryam = TUTORS[0];
+const maryam: Tutor = {
+	slug: 'maryam',
+	name: 'Maryam Muhammad Mustafa',
+	firstName: 'Maryam',
+	from: 'Egypt',
+	dialects: ['fusha', 'egyptian-arabic'],
+	headline: 'Fusha and Egyptian Arabic teacher, Al-Azhar University graduate',
+	about: ['I use a simple, structured, and interactive teaching method.'],
+	credentials: ["Bachelor's Degree in Arabic Language, Al-Azhar University"],
+	jobTitle: 'Arabic language teacher',
+	alumniOf: 'Al-Azhar University'
+};
 
 describe('tutorProfileJsonLd', () => {
 	it('describes the tutor from their own profile', () => {
@@ -15,6 +26,11 @@ describe('tutorProfileJsonLd', () => {
 			alumniOf: { name: 'Al-Azhar University' },
 			knowsAbout: ['Modern Standard Arabic', 'Egyptian Arabic']
 		});
+	});
+
+	it('adds the photo when the tutor has one, and leaves it out otherwise', () => {
+		expect(tutorProfileJsonLd({ ...maryam, photoUrl: 'https://x/p.webp' }).mainEntity).toMatchObject({ image: 'https://x/p.webp' });
+		expect(tutorProfileJsonLd(maryam).mainEntity).not.toHaveProperty('image');
 	});
 
 	it('never claims ratings or reviews', () => {

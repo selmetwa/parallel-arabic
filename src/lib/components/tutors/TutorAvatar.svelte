@@ -1,5 +1,6 @@
 <script lang="ts">
-	let { name, size = 'md' }: { name: string; size?: 'md' | 'lg' } = $props();
+	// The tutor's photo, or their initials when they haven't added one.
+	let { name, photoUrl, size = 'md' }: { name: string; photoUrl?: string; size?: 'md' | 'lg' } = $props();
 
 	const initials = $derived(
 		name
@@ -10,7 +11,11 @@
 	);
 </script>
 
-<span class="avatar avatar--{size}" aria-hidden="true">{initials}</span>
+{#if photoUrl}
+	<img class="avatar avatar--{size}" src={photoUrl} alt="" loading="lazy" decoding="async" />
+{:else}
+	<span class="avatar avatar--{size}" aria-hidden="true">{initials}</span>
+{/if}
 
 <style>
 	.avatar {
@@ -21,6 +26,7 @@
 		background: #0ea5e9;
 		color: #fff;
 		font-weight: 700;
+		object-fit: cover;
 	}
 	.avatar--md {
 		width: 3.75rem;

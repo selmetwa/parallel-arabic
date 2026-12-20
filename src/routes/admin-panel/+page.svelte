@@ -4,6 +4,7 @@
 	import { ACHIEVEMENT_DEFINITIONS, TIER_META } from '$lib/config/achievements';
 	import type { AchievementCategory } from '$lib/config/achievements';
 	import { enhance } from '$app/forms';
+	import TutorReviewQueue from './TutorReviewQueue.svelte';
 
 	const CATEGORIES: AchievementCategory[] = ['sentences', 'stories', 'lessons', 'reviews', 'games', 'streak'];
 	const TIERS = ['bronze', 'silver', 'gold', 'diamond'] as const;
@@ -107,6 +108,8 @@
 		<h1 class="text-4xl font-bold text-text-300">Admin Dashboard</h1>
 		<p class="text-text-200 text-lg">User analytics and engagement metrics</p>
 	</div>
+
+	<TutorReviewQueue items={data.tutorApplications} />
 
 	<!-- Tutor waitlist (Classroom beta) -->
 	<div class="bg-tile-300 border-2 border-tile-600 p-6 rounded-lg">

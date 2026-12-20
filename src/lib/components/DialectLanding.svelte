@@ -16,13 +16,15 @@
 	import { NUR_ENABLED } from '$lib/constants/feature-flags';
 	import { EGYPTIAN_TESTIMONIAL, TESTIMONIALS, type TestimonialSegment } from '$lib/constants/testimonials';
 	import { getGrammarTopic, hasGrammar } from '$lib/data/grammar/topics';
-	import { tutorsForDialect } from '$lib/constants/tutors';
+	import type { TutorLink } from '$lib/constants/tutors';
 	import { trackEvent } from '$lib/analytics';
 	import type { Dialect } from '$lib/types/index';
 	import type { PracticeWord } from '$lib/types/words';
 
 	interface Props {
 		dialect: Dialect;
+		/** Approved tutors who teach this dialect, from the page's server load. */
+		tutors?: TutorLink[];
 		/** Whether the phrasebook has been generated for this dialect. */
 		hasPhrases?: boolean;
 		/** Whether word pages have been built for this dialect. */
@@ -33,7 +35,7 @@
 		learners?: number;
 	}
 
-	let { dialect, hasPhrases = false, hasWords = false, practiceWords = [], learners = 0 }: Props = $props();
+	let { dialect, hasPhrases = false, hasWords = false, practiceWords = [], learners = 0, tutors = [] }: Props = $props();
 
 	const content = $derived(DIALECT_LANDING[dialect]);
 	const info = $derived(getDialectInfo(dialect));
@@ -59,8 +61,6 @@
 
 	const extra = (suffix: string) => content.extraLinks?.find((l) => l.href.endsWith(suffix));
 	const startHere = $derived(content.extraLinks?.find((l) => l.title === 'Start Here'));
-	// Real teachers for this dialect, from the /tutors directory.
-	const tutors = $derived(tutorsForDialect(dialect));
 	const pronunciation = $derived(extra('/pronunciation'));
 	const vocabByTopic = $derived(extra(`/${dialect}/vocabulary`));
 

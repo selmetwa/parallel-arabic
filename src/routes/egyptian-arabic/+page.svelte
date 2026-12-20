@@ -2,11 +2,12 @@
 	import DialectLanding from '$lib/components/DialectLanding.svelte';
 
 	import type { PracticeWord } from '$lib/types/words';
+	import type { TutorLink } from '$lib/constants/tutors';
 
 	let {
 		data
 	}: {
-		data: { hasPhrases: boolean; hasWords: boolean; practiceWords: (PracticeWord & { slug: string })[]; learners: number };
+		data: { hasPhrases: boolean; hasWords: boolean; practiceWords: (PracticeWord & { slug: string })[]; learners: number; tutors: TutorLink[] };
 	} = $props();
 </script>
 
@@ -16,4 +17,5 @@
 	hasWords={data.hasWords}
 	practiceWords={data.practiceWords}
 	learners={data.learners}
+	tutors={data.tutors}
 />

@@ -3,12 +3,8 @@
 	import type { PageData } from './$types';
 	import { formatDialectName } from '$lib/utils/seo';
 	import { getDialectInfo } from '$lib/constants/dialects';
-	import { tutorsForDialect } from '$lib/constants/tutors';
-	import type { Dialect } from '$lib/types';
 
 	let { data }: { data: PageData } = $props();
-
-	const hasTutors = $derived(tutorsForDialect(data.dialect as Dialect).length > 0);
 
 	const dialectName = $derived(formatDialectName(data.dialect));
 </script>
@@ -46,7 +42,7 @@
 		<p class="mt-10 text-sm text-text-200">
 			Looking for full verb tables? See the <a class="font-semibold text-text-300 underline" href="/{data.dialect}/conjugations">{dialectName} verb tables</a>.
 		</p>
-		{#if hasTutors}
+		{#if data.hasTutors}
 			<p class="mt-2 text-sm text-text-200">
 				Want a teacher to walk you through it? <a class="font-semibold text-text-300 underline" href={resolve('/tutors/[dialect=dialect]', { dialect: data.dialect })}>Find a {dialectName} tutor</a>.
 			</p>

@@ -1,12 +1,12 @@
 import { error } from '@sveltejs/kit';
 import type { PageServerLoad } from './$types';
 import { getDialectInfo } from '$lib/constants/dialects';
-import { findTutor } from '$lib/constants/tutors';
+import { findApprovedTutor } from '$lib/server/tutors/store';
 import { contactPrefill, withContactFlags } from '$lib/server/tutors/listing';
 import { tutorProfileJsonLd, tutorUrl } from '$lib/helpers/tutor-seo';
 
 export const load: PageServerLoad = async ({ params, parent }) => {
-	const found = findTutor(params.slug);
+	const found = await findApprovedTutor(params.slug);
 	if (!found) throw error(404, 'Tutor not found');
 	const [tutor] = await withContactFlags([found]);
 	const { user } = await parent();
