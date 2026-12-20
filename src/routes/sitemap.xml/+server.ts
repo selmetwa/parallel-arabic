@@ -14,7 +14,7 @@ import { existsPhrase } from '$lib/data/phrases/manifest';
 import { GAMES, gameHref } from '$lib/constants/games';
 import { FEATURES } from '$lib/constants/features';
 import { DEMOS } from '$lib/constants/demos';
-import { TUTORS, tutorCountsByDialect } from '$lib/constants/tutors';
+import { countByDialect, listApprovedTutors } from '$lib/server/tutors/store';
 import { GRAMMAR_DIALECTS, GRAMMAR_TOPICS } from '$lib/data/grammar/topics';
 import { dialectWordSlugs } from '$lib/server/dialect-words';
 import { shortForHowToSay, shortForPhrase, shortVideoSitemapTag } from '$lib/data/shorts';
@@ -110,9 +110,7 @@ const staticPages = [
 	{ path: '/mobile-app', priority: '0.7', changefreq: 'monthly' },
 	{ path: '/for-tutors', priority: '0.7', changefreq: 'monthly' },
 	{ path: '/tutors', priority: '0.7', changefreq: 'weekly' },
-	// Dialect pages only once a tutor is listed (empty ones are noindex), and every profile.
-	...Object.keys(tutorCountsByDialect()).map((d) => ({ path: `/tutors/${d}`, priority: '0.6', changefreq: 'weekly' })),
-	...TUTORS.map((t) => ({ path: `/tutors/${t.slug}`, priority: '0.6', changefreq: 'monthly' })),
+	// Tutor dialect pages and profiles come from the database: see tutorPages() below.
 
 	// Info pages
 	{ path: '/faq', priority: '0.5', changefreq: 'monthly' },
@@ -140,13 +138,22 @@ function formatDate(date: string | Date): string {
 	return d.toISOString().split('T')[0];
 }
 
+/** Approved tutors' profiles, and the dialect pages that have a tutor (empty ones are noindex). */
+async function tutorPages() {
+	const tutors = await listApprovedTutors();
+	return [
+		...Object.keys(countByDialect(tutors)).map((d) => ({ path: `/tutors/${d}`, priority: '0.6', changefreq: 'weekly' })),
+		...tutors.map((t) => ({ path: `/tutors/${t.slug}`, priority: '0.6', changefreq: 'monthly' }))
+	];
+}
+
 export const GET: RequestHandler = async () => {
 	const urls: string[] = [];
 
 	const today = formatDate(new Date());
 
 	// Add static pages
-	for (const page of staticPages) {
+	for (const page of [...staticPages, ...(await tutorPages())]) {
 		urls.push(`
   <url>
     <loc>${BASE_URL}${page.path}</loc>

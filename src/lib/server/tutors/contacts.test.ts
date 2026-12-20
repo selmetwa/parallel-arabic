@@ -39,6 +39,15 @@ describe('tutorContacts', () => {
 		expect(rows).not.toHaveBeenCalled();
 	});
 
+	it('overrides only the tutors TUTOR_CONTACTS names, reading the rest from the table', async () => {
+		env.TUTOR_CONTACTS = '{"maryam":{"email":"me@x.com"}}';
+		rows.mockResolvedValue({ data: [{ slug: 'sara', email: 's@x.com', whatsapp: null }], error: null });
+		expect(await tutorContacts(['maryam', 'sara'])).toEqual({
+			maryam: { email: 'me@x.com', whatsapp: undefined },
+			sara: { email: 's@x.com', whatsapp: undefined }
+		});
+	});
+
 	it('returns nothing when the lookup fails', async () => {
 		rows.mockResolvedValue({ data: null, error: { message: 'down' } });
 		expect(await tutorContacts(['maryam'])).toEqual({});

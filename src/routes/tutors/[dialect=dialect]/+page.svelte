@@ -25,7 +25,7 @@
 			<ul class="empty-links">
 				<li><a href={resolve('/tutors')}>See all tutors</a></li>
 				<li><a href={resolve('/tutor')}>Practise speaking {data.shortName} with the conversation tutor</a></li>
-				<li><a href={resolve('/for-tutors')}>Teach {data.shortName}? Get listed</a></li>
+				<li><a href={resolve('/tutors/apply')}>Teach {data.shortName}? Get listed</a></li>
 			</ul>
 		</section>
 	{:else}
@@ -48,6 +48,6 @@
 	</section>
 
 	<p class="teach">
-		Teach {data.shortName}? <a href={resolve('/for-tutors')}>Get listed here and use Classroom with your students.</a>
+		Teach {data.shortName}? <a href={resolve('/tutors/apply')}>Get listed in the directory, free.</a>
 	</p>
 </div>

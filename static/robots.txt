@@ -4,6 +4,8 @@ Allow: /
 # Private, per-user, and transactional pages
 Disallow: /api/
 Disallow: /tutors/*/whatsapp
+Disallow: /tutors/confirm/
+Disallow: /tutors/edit/
 Disallow: /profile
 Disallow: /review
 Disallow: /history

@@ -1,7 +1,8 @@
 import { fail, redirect } from '@sveltejs/kit';
 import type { Actions, PageServerLoad } from './$types';
 import { isSelectableDialect } from '$lib/constants/dialects';
-import { TUTORS, TUTOR_DIRECTORY_FAQS, findTutor, tutorCountsByDialect } from '$lib/constants/tutors';
+import { TUTOR_DIRECTORY_FAQS } from '$lib/constants/tutors';
+import { countByDialect, findApprovedTutor, listApprovedTutors } from '$lib/server/tutors/store';
 import { tutorContact } from '$lib/server/tutors/contacts';
 import { contactPrefill, withContactFlags } from '$lib/server/tutors/listing';
 import { parseEnquiryForm } from '$lib/server/tutors/contact-form';
@@ -14,14 +15,14 @@ export const load: PageServerLoad = async ({ url, parent }) => {
 	const legacy = url.searchParams.get('dialect');
 	if (isSelectableDialect(legacy)) throw redirect(301, `/tutors/${legacy}`);
 
-	const { user } = await parent();
+	const [{ user }, all] = await Promise.all([parent(), listApprovedTutors()]);
 	return {
-		tutors: await withContactFlags(TUTORS),
-		dialectCounts: tutorCountsByDialect(),
-		total: TUTORS.length,
+		tutors: await withContactFlags(all),
+		dialectCounts: countByDialect(all),
+		total: all.length,
 		prefill: contactPrefill(user),
 		faqs: TUTOR_DIRECTORY_FAQS,
-		structuredData: tutorListJsonLd(`${SITE}/tutors`, 'Online Arabic tutors', TUTORS, TUTOR_DIRECTORY_FAQS)
+		structuredData: tutorListJsonLd(`${SITE}/tutors`, 'Online Arabic tutors', all, TUTOR_DIRECTORY_FAQS)
 	};
 };
 
@@ -36,7 +37,7 @@ export const actions: Actions = {
 		if (!parsed.ok) return fail(400, { tutor: tutorSlug, error: parsed.error });
 
 		const { enquiry } = parsed;
-		const tutor = findTutor(enquiry.slug);
+		const tutor = await findApprovedTutor(enquiry.slug);
 		const to = tutor ? (await tutorContact(tutor.slug)).email : undefined;
 		if (!tutor || !to) {
 			return fail(404, { tutor: tutorSlug, error: "This tutor can't take messages here right now." });

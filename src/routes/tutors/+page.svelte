@@ -83,6 +83,6 @@
 	</section>
 
 	<p class="teach">
-		Teach Arabic? <a href={resolve('/for-tutors')}>Get listed here and use Classroom with your students.</a>
+		Teach Arabic? <a href={resolve('/tutors/apply')}>Get listed in the directory, free.</a>
 	</p>
 </div>

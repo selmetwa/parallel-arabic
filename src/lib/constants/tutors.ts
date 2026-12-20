@@ -1,10 +1,9 @@
 import type { Dialect } from '$lib/types';
-import { isDialect } from '$lib/constants/dialects';
 
 /**
- * Tutors listed on /tutors. Only what the tutor agreed to publish goes here: the
- * repo is public, so their email and WhatsApp number live in the private
- * tutor_contact table (see src/lib/server/tutors/contacts.ts) and never reach the page.
+ * Shared shapes and copy for /tutors. Tutor profiles live in the tutor_profile table
+ * (see src/lib/server/tutors/store.ts); their email and WhatsApp number in the private
+ * tutor_contact table, which never reaches a page.
  */
 export interface Tutor {
 	/** URL-safe id: the profile is /tutors/<slug>, and the key in tutor_contact. Never a dialect key. */
@@ -19,8 +18,12 @@ export interface Tutor {
 	/** How they teach, one paragraph each. The directory card shows the first. */
 	about: string[];
 	credentials: string[];
-	/** For the profile's structured data: only facts from the credentials above. */
-	jobTitle: string;
+	/** Public URL of their photo, if they added one. */
+	photoUrl?: string;
+	/** Their per-lesson price, if they gave one. */
+	price?: { amount: number; currency: TutorCurrency };
+	/** For the profile's structured data, set when the profile is approved. */
+	jobTitle?: string;
 	alumniOf?: string;
 	worksFor?: string;
 }
@@ -28,53 +31,71 @@ export interface Tutor {
 /** A tutor as sent to the page: which ways of reaching them work, never the details. */
 export type ListedTutor = Tutor & { canMessage: boolean; hasWhatsapp: boolean };
 
-export const TUTORS: Tutor[] = [
-	{
-		slug: 'maryam',
-		name: 'Maryam Muhammad Mustafa',
-		firstName: 'Maryam',
-		from: 'Egypt',
-		dialects: ['fusha', 'egyptian-arabic'],
-		headline: 'Fusha and Egyptian Arabic teacher, Al-Azhar University graduate',
-		about: [
-			"I use a simple, structured, and interactive teaching method. I start by assessing each student's Arabic level and learning goals. Then, I teach step by step, starting with Arabic letters and pronunciation for beginners, followed by vocabulary, grammar, reading, writing, speaking, and sentence formation.",
-			'I use practical examples, visual materials, repetition, and interactive activities to help students understand and use Modern Standard Arabic confidently. Lessons are adapted to each student’s level and learning needs.'
-		],
-		credentials: [
-			"Bachelor's Degree in Arabic Language, Faculty of Islamic and Arabic Studies, Al-Azhar University",
-			'General Educational Diploma',
-			'Currently enrolled in the International Program for Preparing Teachers of Arabic for Non-Native Speakers at Al-Azhar',
-			'Arabic language teacher at the Al-Azhar Institute for Teaching Arabic to Non-Native Speakers'
-		],
-		jobTitle: 'Arabic language teacher',
-		alumniOf: 'Al-Azhar University',
-		worksFor: 'Al-Azhar Institute for Teaching Arabic to Non-Native Speakers'
-	}
-];
-
-// A dialect key as a tutor slug would make /tutors/<slug> ambiguous.
-for (const t of TUTORS) {
-	if (isDialect(t.slug)) throw new Error(`Tutor slug "${t.slug}" clashes with a dialect page`);
-}
+/** What the dialect landing and grammar pages need to link to a tutor. */
+export type TutorLink = Pick<Tutor, 'slug' | 'name' | 'headline'>;
 
 /** Length limits for a message sent from the contact form. */
 export const MESSAGE_MIN = 20;
 export const MESSAGE_MAX = 2000;
 
-export function findTutor(slug: string): Tutor | undefined {
-	return TUTORS.find((t) => t.slug === slug);
+export const TUTOR_CURRENCIES = ['USD', 'EUR', 'GBP', 'EGP'] as const;
+export type TutorCurrency = (typeof TUTOR_CURRENCIES)[number];
+
+/** "$15 / lesson". */
+export function formatLessonPrice(price: { amount: number; currency: TutorCurrency }): string {
+	const amount = new Intl.NumberFormat('en', {
+		style: 'currency',
+		currency: price.currency,
+		maximumFractionDigits: Number.isInteger(price.amount) ? 0 : 2
+	}).format(price.amount);
+	return `${amount} / lesson`;
 }
 
-export function tutorsForDialect(dialect: Dialect | null): Tutor[] {
-	return dialect ? TUTORS.filter((t) => t.dialects.includes(dialect)) : TUTORS;
+/** Limits for the application form, shared by the form and the server check. */
+export const PROFILE_LIMITS = {
+	nameMax: 120,
+	headlineMin: 10,
+	headlineMax: 120,
+	aboutMin: 100,
+	aboutMax: 1200,
+	credentialsMax: 8,
+	credentialMax: 200,
+	priceMax: 1000,
+	photoMaxBytes: 2 * 1024 * 1024
+} as const;
+
+/** What the application/edit form shows in its fields (text, as typed). */
+export interface ProfileFormValues {
+	name: string;
+	country: string;
+	dialects: string[];
+	headline: string;
+	about: string;
+	credentials: string;
+	priceAmount: string;
+	priceCurrency: string;
+	whatsapp: string;
+	photoUrl?: string;
 }
 
-/** How many tutors teach each dialect, for the filter chips. */
-export function tutorCountsByDialect(): Record<string, number> {
-	const counts: Record<string, number> = {};
-	for (const t of TUTORS) for (const d of t.dialects) counts[d] = (counts[d] ?? 0) + 1;
-	return counts;
-}
+export const EMPTY_PROFILE: ProfileFormValues = {
+	name: '',
+	country: '',
+	dialects: [],
+	headline: '',
+	about: '',
+	credentials: '',
+	priceAmount: '',
+	priceCurrency: 'USD',
+	whatsapp: ''
+};
+
+/** Where tutors can say they're from. */
+export const TUTOR_COUNTRIES = [
+	'Egypt', 'Lebanon', 'Syria', 'Jordan', 'Palestine', 'Iraq', 'Saudi Arabia', 'United Arab Emirates',
+	'Kuwait', 'Qatar', 'Bahrain', 'Oman', 'Yemen', 'Morocco', 'Algeria', 'Tunisia', 'Libya', 'Sudan',
+	'Mauritania', 'Other'
+] as const;
 
 /** The copy for each /tutors/<dialect> page. */
 export const DIALECT_TUTOR_PAGES: Record<Dialect, { title: string; heading: string; intro: string }> = {
@@ -151,6 +172,7 @@ export const TUTOR_DIRECTORY_FAQS = [
 	},
 	{
 		question: 'I teach Arabic. How do I get listed?',
-		answer: 'Join from the For Tutors page and we will be in touch about adding your profile.'
+		answer:
+			'Apply from the Get listed page: tell us how you teach, your qualifications and your dialects. We review every profile before it goes live.'
 	}
 ];

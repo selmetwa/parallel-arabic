@@ -1,6 +1,6 @@
 import { error } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
-import { findTutor } from '$lib/constants/tutors';
+import { findApprovedTutor } from '$lib/server/tutors/store';
 import { tutorContact } from '$lib/server/tutors/contacts';
 
 /**
@@ -8,7 +8,7 @@ import { tutorContact } from '$lib/server/tutors/contacts';
  * tutor's number is never in the page for scrapers to collect.
  */
 export const GET: RequestHandler = async ({ params }) => {
-	const tutor = findTutor(params.slug);
+	const tutor = await findApprovedTutor(params.slug);
 	const number = tutor ? (await tutorContact(tutor.slug)).whatsapp : undefined;
 	if (!tutor || !number) throw error(404, 'Not found');
 

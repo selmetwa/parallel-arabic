@@ -1,6 +1,8 @@
 import type { PageServerLoad } from './$types';
 import { GRAMMAR_DIALECTS, GRAMMAR_LEVELS, GRAMMAR_TOPICS, hasGrammar } from '$lib/data/grammar/topics';
 import { formatDialectName } from '$lib/utils/seo';
+import { isSelectableDialect } from '$lib/constants/dialects';
+import { tutorLinksForDialect } from '$lib/server/tutors/store';
 
 export const load: PageServerLoad = async ({ params }) => {
 	const dialectName = formatDialectName(params.dialect);
@@ -9,6 +11,8 @@ export const load: PageServerLoad = async ({ params }) => {
 	return {
 		dialect: params.dialect,
 		available,
+		// Whether to point to this dialect's tutors.
+		hasTutors: isSelectableDialect(params.dialect) ? (await tutorLinksForDialect(params.dialect)).length > 0 : false,
 		levels: GRAMMAR_LEVELS.map((l) => ({
 			...l,
 			topics: GRAMMAR_TOPICS.filter((t) => t.level === l.level)
