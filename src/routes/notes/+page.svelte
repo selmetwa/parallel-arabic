@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { preloadCode } from '$app/navigation';
+	import { invalidateAll, preloadCode } from '$app/navigation';
 	import { resolve } from '$app/paths';
 	import SubscribeButton from '$lib/components/SubscribeButton.svelte';
 	import { getDialectInfo } from '$lib/constants/dialects';
@@ -9,6 +9,7 @@
 	import SessionUpload from '$lib/components/classroom/SessionUpload.svelte';
 	import type { PageData } from './$types';
 	import { groupNoteLessons, noteProgress } from '$lib/helpers/tutor-notes-list';
+	import { flushNoteProgress, pendingProgress, withPending, type PendingProgress } from '$lib/helpers/tutor-notes-progress';
 
 	let { data }: { data: PageData } = $props();
 
@@ -47,7 +48,23 @@
 	// ~13 s per step, from the lesson player's typical pace.
 	const minutes = (steps: number | null) => (steps ? Math.max(5, Math.round((steps * 13) / 60)) : null);
 
-	const entries = $derived(groupNoteLessons(data.lessons));
+	// Steps taken offline sit on the device until sent; show them meanwhile, and once they're
+	// sent, reload so the list shows what the server has.
+	let pending = $state<Record<string, PendingProgress>>({});
+	$effect(() => {
+		const userId = data.user?.id;
+		if (!userId) return;
+		const flush = async () => {
+			if (await flushNoteProgress(userId)) await invalidateAll();
+			pending = pendingProgress(userId);
+		};
+		pending = pendingProgress(userId);
+		flush();
+		window.addEventListener('online', flush);
+		return () => window.removeEventListener('online', flush);
+	});
+
+	const entries = $derived(groupNoteLessons(data.lessons.map((l) => withPending(l, pending[l.id]))));
 	type Lesson = (typeof data.lessons)[number];
 </script>
 
