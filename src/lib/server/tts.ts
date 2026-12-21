@@ -15,6 +15,8 @@ interface SpeechOptions {
 	variety?: VarietyInfo;
 	/** Short game clips use ElevenLabs' small format; EESI has one mp3 format. */
 	small?: boolean;
+	/** An ElevenLabs voice by name, for a character who must not sound like the default voice. */
+	voice?: string;
 }
 
 export type SpeechProvider = 'nur' | 'elevenlabs';
@@ -28,8 +30,10 @@ export async function synthesizeSpeech({
 	text,
 	dialect,
 	variety,
-	small
+	small,
+	voice
 }: SpeechOptions): Promise<{ audio: Buffer; provider: SpeechProvider }> {
+	if (voice) return { audio: await elevenLabsSpeech(text, dialect, small, voice), provider: 'elevenlabs' };
 	if (NUR_ENABLED) {
 		if (env.EESI_API_KEY) {
 			try {
@@ -55,12 +59,12 @@ async function nurSpeech(text: string, dialect: string, variety?: VarietyInfo): 
 	return Buffer.from(await res.arrayBuffer());
 }
 
-async function elevenLabsSpeech(text: string, dialect: string, small?: boolean): Promise<Buffer> {
+async function elevenLabsSpeech(text: string, dialect: string, small?: boolean, voiceName?: string): Promise<Buffer> {
 	if (!env.ELEVENLABS_API_KEY) throw new Error('Missing ELEVENLABS_API_KEY');
 	elevenlabs ??= new ElevenLabsClient({ apiKey: env.ELEVENLABS_API_KEY });
 	const voice = getVoiceConfig(dialect);
 	const stream = await elevenlabs.generate({
-		voice: voice.voice,
+		voice: voiceName ?? voice.voice,
 		model_id: 'eleven_turbo_v2_5',
 		text,
 		...(small && { output_format: 'mp3_22050_32' as const }),

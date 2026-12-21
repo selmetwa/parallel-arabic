@@ -101,11 +101,11 @@ export function createScenarioState(): ScenarioState {
 	return { turn: 0, misses: 0, outcomes: {}, pending: [], given: [], said: [] };
 }
 
-export function currentTurn(scenario: Scenario, state: ScenarioState): Turn | undefined {
+export function currentTurn(scenario: Pick<Scenario, 'turns'>, state: ScenarioState): Turn | undefined {
 	return scenario.turns[state.turn];
 }
 
-export function scenarioDone(scenario: Scenario, state: ScenarioState): boolean {
+export function scenarioDone(scenario: Pick<Scenario, 'turns'>, state: ScenarioState): boolean {
 	return state.turn >= scenario.turns.length;
 }
 
@@ -121,7 +121,7 @@ export interface ReplyResult {
 }
 
 /** The player answers with one of the current turn's lines. Mutates `state`. */
-export function reply(scenario: Scenario, state: ScenarioState, line: string): ReplyResult {
+export function reply(scenario: Pick<Scenario, 'turns'>, state: ScenarioState, line: string): ReplyResult {
 	const turn = currentTurn(scenario, state);
 	if (!turn) throw new Error('The conversation is over');
 	const choice = turn.choices.find((c) => c.line === line);
@@ -150,7 +150,7 @@ export function reply(scenario: Scenario, state: ScenarioState, line: string): R
 }
 
 /** After HINT_AFTER misses, the first right answer is marked. */
-export function hintedLine(scenario: Scenario, state: ScenarioState): string | undefined {
+export function hintedLine(scenario: Pick<Scenario, 'turns'>, state: ScenarioState): string | undefined {
 	if (state.misses < HINT_AFTER) return undefined;
 	return currentTurn(scenario, state)?.choices.find((c) => c.ok)?.line;
 }
