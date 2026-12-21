@@ -84,6 +84,14 @@
 		if (session) recordGameAccount($page.url);
 	});
 
+	// Tell the Google tag about a new account; Tag Manager fires the Google Ads conversion on it.
+	let adsSignupSent = false;
+	$effect(() => {
+		if (!session || adsSignupSent || $page.url.searchParams.get('newSignup') !== 'true') return;
+		adsSignupSent = true;
+		(window as unknown as { dataLayer?: unknown[] }).dataLayer?.push({ event: 'sign_up' });
+	});
+
 	// Identify with the app's own user id (public.user.id, exposed as purchasesUserId), never the
 	// email, which goes on the person instead. Reset when a known user signs out.
 	let identifiedUserId: string | null = null;
