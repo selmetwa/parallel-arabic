@@ -6,6 +6,7 @@
 	import LessonPlayerV2 from '$lib/components/LessonPlayerV2.svelte';
 	import { getDialectInfo } from '$lib/constants/dialects';
 	import { trackEvent } from '$lib/analytics';
+	import { flushNoteProgress, mergePending, pendingProgress, saveNoteProgress, type PendingProgress } from '$lib/helpers/tutor-notes-progress';
 	import type { PageData } from './$types';
 
 	let { data }: { data: PageData } = $props();
@@ -169,18 +170,31 @@
 		if (!res?.ok) requestError = "Couldn't start reading your notes again. Try again in a minute.";
 	}
 
-	// The step to reopen at is saved on this lesson after every step. Closing waits for the
-	// latest save so the page reloads with the right resume point.
+	// The step to reopen at is saved on this lesson after every step, on the device first so
+	// steps taken offline are sent once back online. Closing waits for the latest save so the
+	// page reloads with the right resume point.
+	let pending = $state<Record<string, PendingProgress>>({});
+	const resumeStep = $derived(
+		data.lesson ? Math.min(pending[note.id]?.step ?? data.resumeStep, data.lesson.steps.length - 1) : 0
+	);
 	let lastSave: Promise<unknown> = Promise.resolve();
 	function saveStep(step: number, completed = false) {
-		lastSave = fetch(`/api/tutor-notes/${note.id}/progress`, {
-			method: 'POST',
-			headers: { 'Content-Type': 'application/json' },
-			body: JSON.stringify(completed ? { step, completed } : { step }),
-			keepalive: true
-		}).catch(() => {});
+		if (!data.user?.id) return Promise.resolve();
+		const userId = data.user.id;
+		pending = { ...pending, [note.id]: mergePending(pending[note.id], step, completed, Date.now()) };
+		lastSave = saveNoteProgress(userId, note.id, step, completed).then(() => (pending = pendingProgress(userId)));
 		return lastSave;
 	}
+
+	$effect(() => {
+		const userId = data.user?.id;
+		if (!userId) return;
+		const flush = () => flushNoteProgress(userId).then(() => (pending = pendingProgress(userId)));
+		pending = pendingProgress(userId);
+		flush();
+		window.addEventListener('online', flush);
+		return () => window.removeEventListener('online', flush);
+	});
 
 	async function remove() {
 		if (!confirm('Delete these notes and their lesson? Words already in your review deck stay there.')) return;
@@ -246,8 +260,8 @@
 		<section class="card ready">
 			{#if partIndex >= 0}<p class="part">Lesson {partIndex + 1} of {data.parts.length}</p>{/if}
 			<p class="ready-meta">{note.wordCount} words · {note.stepCount} steps · about {minutes} min</p>
-			<button type="button" class="primary" onclick={() => { playing = true; prebuildNext(); trackEvent('tutor_notes_lesson_opened', { resumed: data.resumeStep > 0 }); }}>
-				{data.resumeStep > 0 ? `Resume at step ${data.resumeStep + 1}` : 'Start lesson'}
+			<button type="button" class="primary" onclick={() => { playing = true; prebuildNext(); trackEvent('tutor_notes_lesson_opened', { resumed: resumeStep > 0 }); }}>
+				{resumeStep > 0 ? `Resume at step ${resumeStep + 1}` : 'Start lesson'}
 			</button>
 			<p class="hint">Every word is also in your <a href={resolve('/review')}>review deck</a>.</p>
 			{#if nextPart}
@@ -346,7 +360,7 @@
 	<LessonPlayerV2
 		lesson={data.lesson}
 		user={data.user}
-		initialStep={data.resumeStep}
+		initialStep={resumeStep}
 		onProgress={saveStep}
 		onClose={async () => {
 			playing = false;
