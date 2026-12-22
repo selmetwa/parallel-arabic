@@ -41,6 +41,7 @@
       className
     )}
     type={type}
+    data-haptic={variant === 'primary' || variant === 'success' ? 'tap' : undefined}
     onclick={onClick}
     disabled={disabled}
   >

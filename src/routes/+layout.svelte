@@ -44,6 +44,7 @@
 	let Onboarding: typeof import('$lib/components/Onboarding.svelte').default | null = $state(null);
 	let AppBanner: typeof import('$lib/components/AppBanner.svelte').default | null = $state(null);
 	let PushPrompt: typeof import('$lib/components/PushPrompt.svelte').default | null = $state(null);
+	let WidgetPrompt: typeof import('$lib/components/WidgetPrompt.svelte').default | null = $state(null);
 	let lazyComponentsLoaded = $state(false);
 
 	// Helper to detect if running in Capacitor native app
@@ -217,6 +218,13 @@
 				refreshWidget();
 				App.addListener('appStateChange', () => refreshWidget());
 			});
+			// The card that explains how to add the widget; it decides itself whether to show.
+			import('$lib/components/WidgetPrompt.svelte').then((m) => (WidgetPrompt = m.default));
+		}
+
+		// A light tap on every main button (native app only).
+		if (isNativeApp()) {
+			import('$lib/helpers/haptics').then(({ installButtonHaptics }) => installButtonHaptics());
 		}
 
 		// Push notifications (native app, signed in): refresh the device token if
@@ -491,6 +499,11 @@
 <!-- Asks app users to turn on reminders - never over onboarding -->
 {#if PushPrompt && !showOnboarding}
 	<PushPrompt />
+{/if}
+
+<!-- Explains the home-screen widget once they've studied today - never over onboarding or the reminder card -->
+{#if WidgetPrompt && !PushPrompt && !showOnboarding}
+	<WidgetPrompt studiedToday={!!data.streak?.activeToday} />
 {/if}
 
 {/if}

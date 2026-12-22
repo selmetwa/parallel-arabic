@@ -3,6 +3,10 @@
 `ios/` is gitignored, so Swift that has to live in the Xcode project is kept here and
 copied in. After changing a file here, copy it over the one in `ios/App/`.
 
+Changes after 4.0 (1): `WidgetDataPlugin.swift` gained `installed()`, which the widget card
+uses to stop suggesting the widget once one is on the home screen. Copy it over
+`ios/App/App/WidgetDataPlugin.swift` before the next build.
+
 | File | Goes in | Target |
 |---|---|---|
 | `App/WidgetDataPlugin.swift` | `ios/App/App/` | App |

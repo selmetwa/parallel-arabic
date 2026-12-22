@@ -8,7 +8,8 @@ public class WidgetDataPlugin: CAPPlugin, CAPBridgedPlugin {
     public let identifier = "WidgetDataPlugin"
     public let jsName = "WidgetData"
     public let pluginMethods: [CAPPluginMethod] = [
-        CAPPluginMethod(name: "set", returnType: CAPPluginReturnPromise)
+        CAPPluginMethod(name: "set", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "installed", returnType: CAPPluginReturnPromise)
     ]
 
     /// Must match the App Group on both the App and the widget target, and WidgetStore in the widget.
@@ -27,5 +28,17 @@ public class WidgetDataPlugin: CAPPlugin, CAPBridgedPlugin {
         defaults.set(json, forKey: Self.key)
         WidgetCenter.shared.reloadAllTimelines()
         call.resolve()
+    }
+
+    /// Whether the learner has the widget on a home screen, so the app stops suggesting it.
+    @objc func installed(_ call: CAPPluginCall) {
+        WidgetCenter.shared.getCurrentConfigurations { result in
+            switch result {
+            case .success(let widgets):
+                call.resolve(["installed": !widgets.isEmpty])
+            case .failure(let error):
+                call.reject(error.localizedDescription)
+            }
+        }
     }
 }
