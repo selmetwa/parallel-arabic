@@ -3,6 +3,7 @@
   import Button from '$lib/components/Button.svelte';
   import ContributionGraph from '$lib/components/ContributionGraph.svelte';
   import PushSettingRow from '$lib/components/PushSettingRow.svelte';
+  import AppLegalLinks from '$lib/components/AppLegalLinks.svelte';
   import ReviewWordsStats from './components/ReviewWordsStats.svelte';
   import CancelFlow from './components/CancelFlow.svelte';
   import { trackEvent } from '$lib/analytics';
@@ -658,6 +659,7 @@
                 Sign Out
               </Button>
             </div>
+            <AppLegalLinks />
 
             {#if data.canAddEmailLogin}
               <div class="mt-6 pt-6 border-t border-tile-600">

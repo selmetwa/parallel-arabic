@@ -56,6 +56,8 @@
 	};
 
 	let { data, children } = $props();
+	// Inside the iOS app; set on mount, since the server can't tell.
+	let inApp = $state(false);
 	$inspect(data);
 	let isOpen = $state(false);
 
@@ -114,6 +116,7 @@
 	onMount(async () => {
 		root = document.documentElement;
 		doc = document.firstElementChild || null;
+		inApp = isNativeApp();
 
 		// Lazy load non-critical components after initial paint
 		// This improves FCP/LCP by ~230KB off the critical path
@@ -466,8 +469,10 @@
 		{@render children()}
 	</div>
 
-	<!-- Footer -->
-	<Footer />
+	<!-- Footer: the website's, so not in the iOS app (Privacy · Terms · Support live in Profile there) -->
+	{#if !inApp}
+		<Footer />
+	{/if}
 </main>
 
 <!-- Toast notifications - lazy loaded -->
