@@ -242,17 +242,22 @@ export const actions: Actions = {
 		return { tutorHidden: row.slug };
 	},
 
-	/** Sends a push to the admin's own phones and shows what Apple answered, to check push after a build. */
-	testPush: async ({ locals }) => {
+	/**
+	 * Sends a test push and shows what Apple answered, to check push after a build. Goes to
+	 * the admin's own phones, or to the phones of the user id typed in (e.g. a test account).
+	 */
+	testPush: async ({ locals, request }) => {
 		if (!(await isAdmin(locals))) return fail(403, { error: 'Unauthorized' });
 		if (!apnsConfigured()) return { push: { error: 'APNS_KEY / APNS_KEY_ID are not set here.', results: [] } };
+		const target = String((await request.formData()).get('userId') ?? '').trim() || ADMIN_ID;
 		const [{ data: devices }, { count }] = await Promise.all([
-			supabase.from('push_device').select('token').eq('user_id', ADMIN_ID),
+			supabase.from('push_device').select('token').eq('user_id', target),
 			supabase.from('push_device').select('token', { count: 'exact', head: true })
 		]);
 		const total = count ?? 0;
 		if (!devices?.length) {
-			return { push: { error: `No phone registered for your account (${total} registered in all). Allow notifications in the app first.`, results: [] } };
+			const whose = target === ADMIN_ID ? 'your account' : `user ${target}`;
+			return { push: { error: `No phone registered for ${whose} (${total} registered in all). Allow notifications in the app first.`, results: [] } };
 		}
 		const results = await sendPushes(
 			devices.map((d) => ({ token: d.token, title: 'Test notification', body: 'Push works on this phone.', url: '/' }))

@@ -182,11 +182,12 @@
 		<div class="flex items-center justify-between gap-4">
 			<div>
 				<h2 class="text-lg font-bold text-text-300">Push notifications</h2>
-				<p class="text-text-200 text-sm mt-1">Send a test notification to the phones signed in to your account.</p>
+				<p class="text-text-200 text-sm mt-1">Send a test notification to the phones signed in to your account, or to a user id's phones.</p>
 			</div>
 			<form
 				method="POST"
 				action="?/testPush"
+				class="flex items-center gap-2"
 				use:enhance={() => {
 					pushTest = { sending: true, data: null };
 					return async ({ result }) => {
@@ -197,6 +198,12 @@
 					};
 				}}
 			>
+				<input
+					name="userId"
+					placeholder="User id (blank = you)"
+					aria-label="User id to send the test to"
+					class="w-44 rounded-lg border-2 border-tile-600 bg-tile-400 px-3 py-2 text-sm text-text-300"
+				/>
 				<button
 					type="submit"
 					disabled={pushTest.sending}

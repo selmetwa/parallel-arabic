@@ -40,7 +40,8 @@ uses to stop suggesting the widget once one is on the home screen. Copy it over
 
 ## Checking it
 
-- Run the app, sign in, close it, and add the widget (long-press the home screen → +).
+- Run the app, sign in, close it, and add the widget (long-press the home screen → Edit,
+  top left → Add Widget).
   It should show your streak and a word. "Open the app to get your word of the day" means
   the data never reached it: check steps 4 and 5.
 - Admin panel → **Push notifications → Send test**. "✗ 400 BadDeviceToken" from a build run
