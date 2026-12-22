@@ -30,6 +30,10 @@ export interface PushResult {
 	ok: boolean;
 	/** The token is dead (app deleted, or notifications revoked): stop using it. */
 	gone: boolean;
+	/** APNs' HTTP status (0 when the request never got an answer). */
+	status: number;
+	/** APNs' reason on a rejection, e.g. BadDeviceToken, TopicDisallowed. */
+	reason?: string;
 }
 
 export function apnsConfigured(): boolean {
@@ -76,13 +80,19 @@ export async function sendPushes(messages: PushMessage[]): Promise<PushResult[]>
 			request.on('data', (chunk) => (responseBody += chunk));
 			request.on('error', (err) => {
 				console.error('APNs request failed:', err);
-				resolve({ token: message.token, ok: false, gone: false });
+				resolve({ token: message.token, ok: false, gone: false, status: 0, reason: String(err?.message ?? err) });
 			});
 			request.on('end', () => {
-				if (status === 200) return resolve({ token: message.token, ok: true, gone: false });
+				if (status === 200) return resolve({ token: message.token, ok: true, gone: false, status });
 				console.error(`APNs rejected a push (${status}):`, responseBody);
 				const gone = status === 410 || responseBody.includes('BadDeviceToken');
-				resolve({ token: message.token, ok: false, gone });
+				let reason: string | undefined;
+				try {
+					reason = JSON.parse(responseBody).reason;
+				} catch {
+					reason = responseBody || undefined;
+				}
+				resolve({ token: message.token, ok: false, gone, status, reason });
 			});
 
 			request.end(

@@ -19,6 +19,10 @@ const config: CapacitorConfig = {
       splashFullScreen: true,
       splashImmersive: true
     },
+    // Without this iOS hides a notification that arrives while the app is open.
+    PushNotifications: {
+      presentationOptions: ['badge', 'sound', 'alert']
+    },
     Keyboard: {
       resize: 'body',
       resizeOnFullScreen: true

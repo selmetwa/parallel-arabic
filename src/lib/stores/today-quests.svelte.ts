@@ -11,7 +11,7 @@ import type { TodayPath } from '$lib/helpers/today-path';
 import type { QuestsState } from '$lib/constants/quests';
 import type { LiveStreak } from '$lib/helpers/streak';
 import { firstTimeToday } from '$lib/helpers/today-flow';
-import { hapticSuccess } from '$lib/helpers/haptics';
+import { hapticCelebrate } from '$lib/helpers/haptics';
 import { XP_AWARDS } from '$lib/helpers/xp-levels';
 import { trackEvent } from '$lib/analytics';
 
@@ -96,7 +96,7 @@ export async function claimReward(): Promise<void> {
 			todayQuests.data.quests.weekClaims = body.weekClaims ?? todayQuests.data.quests.weekClaims;
 		}
 		if (!body.alreadyClaimed) {
-			hapticSuccess();
+			hapticCelebrate();
 			toast.success(`Today done 🎉 +${XP_AWARDS.quests_bonus} XP`, {
 				description: body.freezeEarned ? 'And a streak freeze for this week.' : undefined
 			});

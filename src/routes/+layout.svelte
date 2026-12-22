@@ -210,6 +210,15 @@
 			});
 		}
 
+		// Home-screen widget (native app, signed in): streak and word of the day, sent on
+		// launch and each time the app opens or closes, so the widget shows today's study.
+		if (isNativeApp() && data.user?.id) {
+			Promise.all([import('@capacitor/app'), import('$lib/helpers/widget')]).then(([{ App }, { refreshWidget }]) => {
+				refreshWidget();
+				App.addListener('appStateChange', () => refreshWidget());
+			});
+		}
+
 		// Push notifications (native app, signed in): refresh the device token if
 		// they're already allowed, otherwise load the card that asks.
 		if (isNativeApp() && data.user?.id) {

@@ -3,6 +3,7 @@ import type { PageServerLoad, Actions } from './$types';
 import { supabase } from '$lib/supabaseClient';
 import { ADMIN_ID } from '$env/static/private';
 import { getRedisClient } from '$lib/server/redis';
+import { apnsConfigured, sendPushes } from '$lib/server/apns';
 import { sendTutorApprovedEmail } from '$lib/server/classroom/waitlist';
 import { classroomEnabledFor } from '$lib/constants/feature-flags';
 import { checkUserSubscription } from '$lib/helpers/subscription';
@@ -239,6 +240,29 @@ export const actions: Actions = {
 		const row = await getById(String((await request.formData()).get('id') ?? ''));
 		if (!row || !(await setHidden(row, true))) return fail(409, { error: 'That profile is not live.' });
 		return { tutorHidden: row.slug };
+	},
+
+	/** Sends a push to the admin's own phones and shows what Apple answered, to check push after a build. */
+	testPush: async ({ locals }) => {
+		if (!(await isAdmin(locals))) return fail(403, { error: 'Unauthorized' });
+		if (!apnsConfigured()) return { push: { error: 'APNS_KEY / APNS_KEY_ID are not set here.', results: [] } };
+		const [{ data: devices }, { count }] = await Promise.all([
+			supabase.from('push_device').select('token').eq('user_id', ADMIN_ID),
+			supabase.from('push_device').select('token', { count: 'exact', head: true })
+		]);
+		const total = count ?? 0;
+		if (!devices?.length) {
+			return { push: { error: `No phone registered for your account (${total} registered in all). Allow notifications in the app first.`, results: [] } };
+		}
+		const results = await sendPushes(
+			devices.map((d) => ({ token: d.token, title: 'Test notification', body: 'Push works on this phone.', url: '/' }))
+		);
+		return {
+			push: {
+				total,
+				results: results.map((r) => ({ token: `…${r.token.slice(-8)}`, ok: r.ok, status: r.status, reason: r.reason ?? null }))
+			}
+		};
 	},
 
 	flushCache: async ({ locals }) => {

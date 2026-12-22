@@ -6,6 +6,7 @@
 	import { showXpToast } from '$lib/helpers/toast-helpers';
 	import { LEVEL_TIERS } from '$lib/helpers/xp-levels';
 	import { trackEvent } from '$lib/analytics';
+	import { hapticSelect, hapticTap } from '$lib/helpers/haptics';
 
 	interface Props {
 		sentence: {
@@ -51,6 +52,7 @@
 
 	function place(tile: Tile) {
 		if (checked) return;
+		hapticSelect();
 		pool = pool.filter((t) => t.id !== tile.id);
 		placed = [...placed, tile];
 	}
@@ -71,7 +73,10 @@
 			onResult?.({ correct, given: placed.map((t) => t.word).join(' ') });
 		}
 		trackEvent('sentences_reorder_submitted', { correct, dialect });
-		if (correct) awardXp();
+		if (correct) {
+			hapticTap();
+			awardXp();
+		}
 	}
 
 	function tryAgain() {
