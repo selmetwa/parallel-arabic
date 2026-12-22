@@ -10,22 +10,55 @@ import { isNativeApp } from '$lib/helpers/is-native-app';
 
 interface WidgetDataPlugin {
 	set(options: { json: string }): Promise<void>;
+	/** Added after 4.0 (1): rejects on that build. */
+	installed(): Promise<{ installed: boolean }>;
 }
 
-let plugin: Promise<WidgetDataPlugin> | null = null;
-let inFlight = false;
+/**
+ * Wrapped in an object: Capacitor plugins are proxies that treat every property as a
+ * native method, so a promise resolving to the plugin itself calls `WidgetData.then()`
+ * on iOS ("not implemented") and never settles.
+ */
+let plugin: Promise<{ widget: WidgetDataPlugin }> | null = null;
+let inFlight: Promise<void> | null = null;
+/** The plugin took data at least once, so this build has the widget. */
+let hasWidget = false;
 
-export async function refreshWidget(): Promise<void> {
-	if (!isNativeApp() || inFlight) return;
-	inFlight = true;
+/** Take `.widget` after awaiting; never return the plugin from an async function. */
+function getPlugin(): Promise<{ widget: WidgetDataPlugin }> {
+	plugin ??= import('@capacitor/core').then(({ registerPlugin }) => ({
+		widget: registerPlugin<WidgetDataPlugin>('WidgetData')
+	}));
+	return plugin;
+}
+
+/** Sends the widget fresh data. Calls made while one is running share it. */
+export function refreshWidget(): Promise<void> {
+	if (!isNativeApp()) return Promise.resolve();
+	inFlight ??= (async () => {
+		try {
+			const res = await fetch('/api/widget');
+			if (!res.ok) return;
+			await (await getPlugin()).widget.set({ json: await res.text() });
+			hasWidget = true;
+		} catch {
+			// Offline, signed out, or a build without the plugin.
+		}
+	})().finally(() => (inFlight = null));
+	return inFlight;
+}
+
+/**
+ * 'none': this build has no widget. 'added' / 'not-added': whether one is on the
+ * home screen. 'unknown': the build has the widget but can't say (4.0 (1)).
+ */
+export async function widgetStatus(): Promise<'none' | 'added' | 'not-added' | 'unknown'> {
+	if (!isNativeApp()) return 'none';
 	try {
-		plugin ??= import('@capacitor/core').then(({ registerPlugin }) => registerPlugin<WidgetDataPlugin>('WidgetData'));
-		const res = await fetch('/api/widget');
-		if (!res.ok) return;
-		await (await plugin).set({ json: await res.text() });
+		const { installed } = await (await getPlugin()).widget.installed();
+		return installed ? 'added' : 'not-added';
 	} catch {
-		// Offline, signed out, or a build without the plugin.
-	} finally {
-		inFlight = false;
+		if (!hasWidget) await refreshWidget();
+		return hasWidget ? 'unknown' : 'none';
 	}
 }
