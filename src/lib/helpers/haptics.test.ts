@@ -10,7 +10,11 @@ vi.mock('@capacitor/haptics', () => ({
 	NotificationType: { Success: 'SUCCESS' }
 }));
 
-const flush = () => new Promise((resolve) => setTimeout(resolve, 0));
+// The haptics plugin is imported on demand: wait for that import, then for the call after it.
+const flush = async () => {
+	await vi.dynamicImportSettled();
+	await new Promise((resolve) => setTimeout(resolve, 0));
+};
 
 describe('haptics', () => {
 	beforeEach(() => {
