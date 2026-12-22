@@ -54,7 +54,8 @@
 				<p class="font-bold leading-tight text-text-300">Put your streak on your home screen</p>
 				<p class="mt-1 text-sm text-text-200">
 					See your streak and a new word in your dialect every day. Long-press your home screen, tap
-					<strong>+</strong>, and search <strong>Parallel Arabic</strong>.
+					<strong>Edit</strong> in the top-left corner, then <strong>Add Widget</strong>, and search
+					<strong>Parallel Arabic</strong>.
 				</p>
 				<div class="mt-3 flex gap-2">
 					<button
