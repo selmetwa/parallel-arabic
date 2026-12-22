@@ -14,13 +14,21 @@ interface WidgetDataPlugin {
 	installed(): Promise<{ installed: boolean }>;
 }
 
-let plugin: Promise<WidgetDataPlugin> | null = null;
+/**
+ * Wrapped in an object: Capacitor plugins are proxies that treat every property as a
+ * native method, so a promise resolving to the plugin itself calls `WidgetData.then()`
+ * on iOS ("not implemented") and never settles.
+ */
+let plugin: Promise<{ widget: WidgetDataPlugin }> | null = null;
 let inFlight: Promise<void> | null = null;
 /** The plugin took data at least once, so this build has the widget. */
 let hasWidget = false;
 
-function getPlugin(): Promise<WidgetDataPlugin> {
-	plugin ??= import('@capacitor/core').then(({ registerPlugin }) => registerPlugin<WidgetDataPlugin>('WidgetData'));
+/** Take `.widget` after awaiting; never return the plugin from an async function. */
+function getPlugin(): Promise<{ widget: WidgetDataPlugin }> {
+	plugin ??= import('@capacitor/core').then(({ registerPlugin }) => ({
+		widget: registerPlugin<WidgetDataPlugin>('WidgetData')
+	}));
 	return plugin;
 }
 
@@ -31,7 +39,7 @@ export function refreshWidget(): Promise<void> {
 		try {
 			const res = await fetch('/api/widget');
 			if (!res.ok) return;
-			await (await getPlugin()).set({ json: await res.text() });
+			await (await getPlugin()).widget.set({ json: await res.text() });
 			hasWidget = true;
 		} catch {
 			// Offline, signed out, or a build without the plugin.
@@ -47,7 +55,7 @@ export function refreshWidget(): Promise<void> {
 export async function widgetStatus(): Promise<'none' | 'added' | 'not-added' | 'unknown'> {
 	if (!isNativeApp()) return 'none';
 	try {
-		const { installed } = await (await getPlugin()).installed();
+		const { installed } = await (await getPlugin()).widget.installed();
 		return installed ? 'added' : 'not-added';
 	} catch {
 		if (!hasWidget) await refreshWidget();

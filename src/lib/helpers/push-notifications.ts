@@ -16,8 +16,13 @@ let listening = false;
 // Diagnostics: no app user has ever registered a device, so record each step.
 const errorText = (err: unknown) => String((err as Error)?.message ?? err).slice(0, 300);
 
-async function plugin() {
-	return (await import('@capacitor/push-notifications')).PushNotifications;
+/**
+ * Resolves to the module, never to the plugin itself: Capacitor plugins are proxies
+ * that treat every property as a native method, so a promise resolving to one calls
+ * `PushNotifications.then()` on iOS ("not implemented") and never settles.
+ */
+function pushModule() {
+	return import('@capacitor/push-notifications');
 }
 
 /** localStorage key holding when the "turn on reminders" banner may ask again. */
@@ -36,7 +41,8 @@ export async function pushPermission(): Promise<PushPermission> {
 	if (!isNativeApp()) return 'unavailable';
 
 	try {
-		const { receive } = await (await plugin()).checkPermissions();
+		const { PushNotifications } = await pushModule();
+		const { receive } = await PushNotifications.checkPermissions();
 		trackEvent('push_permission_checked', { receive });
 		if (receive === 'granted' || receive === 'denied') return receive;
 		return 'prompt';
@@ -51,7 +57,7 @@ export async function pushPermission(): Promise<PushPermission> {
  * user. Call on every launch once permission is granted: tokens change.
  */
 export async function registerForPush(): Promise<void> {
-	const PushNotifications = await plugin();
+	const { PushNotifications } = await pushModule();
 
 	if (!listening) {
 		listening = true;
@@ -87,7 +93,8 @@ export async function registerForPush(): Promise<void> {
 export async function enablePush(): Promise<boolean> {
 	let receive: string;
 	try {
-		({ receive } = await (await plugin()).requestPermissions());
+		const { PushNotifications } = await pushModule();
+		({ receive } = await PushNotifications.requestPermissions());
 	} catch (err) {
 		trackEvent('push_permission_answered', { receive: 'error', error: errorText(err) });
 		throw err;
