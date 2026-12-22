@@ -4,6 +4,7 @@
 	import AudioButton from '$lib/components/AudioButton.svelte';
 	import { onMount } from 'svelte';
 	import { playArabic, stopArabic } from '$lib/helpers/play-arabic';
+	import { hapticSelect, hapticTap } from '$lib/helpers/haptics';
 
 	type McqOption = SentenceItem & { isCorrect: boolean };
 
@@ -43,11 +44,13 @@
 
 	function pickOption(i: number) {
 		if (isChecked) return;
+		if (selectedIndex !== i) hapticSelect();
 		selectedIndex = i;
 	}
 	function checkAnswer() {
 		if (selectedIndex === null) return;
 		isChecked = true;
+		if (selectedIndex === correctIndex) hapticTap();
 		if (!reported) {
 			reported = true;
 			const picked = options[selectedIndex];

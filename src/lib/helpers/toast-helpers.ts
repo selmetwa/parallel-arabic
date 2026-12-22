@@ -1,5 +1,6 @@
 import { toast } from 'svelte-sonner';
 import { goto } from '$app/navigation';
+import { hapticCelebrate } from '$lib/helpers/haptics';
 
 // Global toast tracking for better cleanup
 let currentVideoProcessingToastId: string | number | null = null;
@@ -390,6 +391,7 @@ export function showWordImportErrorToast(toastId: string | number, error: string
  */
 export function showXpToast(xpAwarded: number, leveledUp: boolean, newLevel?: number, newLevelTitle?: string) {
 	if (leveledUp && newLevel && newLevelTitle) {
+		hapticCelebrate();
 		toast.success(`Level Up! Lv.${newLevel}: ${newLevelTitle}`, {
 			description: `+${xpAwarded} XP earned`,
 			duration: 4000

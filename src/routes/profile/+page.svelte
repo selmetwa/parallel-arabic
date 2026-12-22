@@ -2,6 +2,7 @@
   import { enhance } from '$app/forms';
   import Button from '$lib/components/Button.svelte';
   import ContributionGraph from '$lib/components/ContributionGraph.svelte';
+  import PushSettingRow from '$lib/components/PushSettingRow.svelte';
   import ReviewWordsStats from './components/ReviewWordsStats.svelte';
   import CancelFlow from './components/CancelFlow.svelte';
   import { trackEvent } from '$lib/analytics';
@@ -553,6 +554,8 @@
                   </button>
                 </form>
               </div>
+
+              <PushSettingRow />
 
               <!-- Leaderboard Privacy -->
               <div class="flex items-start justify-between gap-4 pt-2 border-t border-tile-600">

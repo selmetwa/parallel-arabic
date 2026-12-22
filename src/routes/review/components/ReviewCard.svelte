@@ -8,6 +8,7 @@
   import type { DialectComparisonSchema } from '$lib/utils/gemini-schemas';
   import { filterArabicCharacters } from '$lib/utils/arabic-normalization';
   import { trackEvent } from '$lib/analytics';
+  import { hapticSelect, hapticTap } from '$lib/helpers/haptics';
   import { arabicFor } from '$lib/stores/tashkeel.svelte';
   import DiacriticsToggle from '$lib/components/DiacriticsToggle.svelte';
   import { formatInterval, retrievability, State, wordToCard, type Rating, type ReviewWord } from '$lib/srs/fsrs';
@@ -80,7 +81,14 @@
 
   function reveal() {
     trackEvent('review_card_flipped', { word_id: word.id, revealed: true });
+    hapticSelect();
     onReveal();
+  }
+
+  // A tap for every word remembered (Hard, Good, Easy); nothing for Again.
+  function rate(rating: Rating) {
+    if (rating > 1) hapticTap();
+    onRate(rating);
   }
 
   async function compareDialects() {
@@ -428,7 +436,7 @@
 
       <div class="rise grid grid-cols-4 gap-2 mt-6" style="animation-delay: 120ms" role="group" aria-label="How well did you remember it?">
         {#each ratings as r (r.value)}
-          <button type="button" class="rate" style="--accent: {r.color}" onclick={() => onRate(r.value)}>
+          <button type="button" class="rate" style="--accent: {r.color}" onclick={() => rate(r.value)}>
             <span class="font-semibold text-sm sm:text-base">{r.label}</span>
             <span class="text-xs tabular-nums text-text-200">
               {#if isPractice}{r.value === 1 ? 'soon' : 'done'}{:else}{formatInterval(previews[r.value])}{/if}

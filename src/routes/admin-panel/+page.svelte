@@ -20,6 +20,13 @@
 
 	let { data }: { data: PageData } = $props();
 
+	type PushTest = {
+		error?: string;
+		total?: number;
+		results: { token: string; ok: boolean; status: number; reason: string | null }[];
+	};
+	let pushTest = $state<{ sending: boolean; data: PushTest | null }>({ sending: false, data: null });
+
 	// Type for user object based on server structure
 	type AdminUser = {
 		id: string;
@@ -166,6 +173,48 @@
 						{/each}
 					</tbody>
 				</table>
+			</div>
+		{/if}
+	</div>
+
+	<!-- Push check: sends to the admin's own phones and shows what Apple answered -->
+	<div class="bg-tile-300 border-2 border-tile-600 p-6 rounded-lg">
+		<div class="flex items-center justify-between gap-4">
+			<div>
+				<h2 class="text-lg font-bold text-text-300">Push notifications</h2>
+				<p class="text-text-200 text-sm mt-1">Send a test notification to the phones signed in to your account.</p>
+			</div>
+			<form
+				method="POST"
+				action="?/testPush"
+				use:enhance={() => {
+					pushTest = { sending: true, data: null };
+					return async ({ result }) => {
+						pushTest = {
+							sending: false,
+							data: result.type === 'success' ? (result.data?.push as PushTest) : { error: 'Request failed', results: [] }
+						};
+					};
+				}}
+			>
+				<button
+					type="submit"
+					disabled={pushTest.sending}
+					class="px-4 py-2 rounded-lg font-semibold text-sm bg-tile-600 text-text-300 hover:bg-tile-500 disabled:opacity-50"
+				>
+					{pushTest.sending ? 'Sending…' : 'Send test'}
+				</button>
+			</form>
+		</div>
+		{#if pushTest.data}
+			<div class="mt-3 text-sm text-text-200">
+				{#if pushTest.data.error}<p class="text-red-500">{pushTest.data.error}</p>{/if}
+				{#each pushTest.data.results as r (r.token)}
+					<p>
+						{r.token}: {r.ok ? '✓ delivered to Apple' : `✗ ${r.status || 'no answer'}${r.reason ? ` ${r.reason}` : ''}`}
+					</p>
+				{/each}
+				{#if pushTest.data.total !== undefined}<p class="opacity-70">{pushTest.data.total} phones registered in all.</p>{/if}
 			</div>
 		{/if}
 	</div>

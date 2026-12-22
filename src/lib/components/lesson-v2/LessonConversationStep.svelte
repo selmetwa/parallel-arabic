@@ -5,6 +5,7 @@
 	import AudioButton from '$lib/components/AudioButton.svelte';
 	import LessonSayLine from './LessonSayLine.svelte';
 	import { playArabic, stopArabic } from '$lib/helpers/play-arabic';
+	import { hapticTap } from '$lib/helpers/haptics';
 
 	/**
 	 * A short scripted conversation: hear it through, answer a question about it,
@@ -146,7 +147,10 @@
 					class:correct={picked !== null && i === comprehension.correctIndex}
 					class:wrong={picked === i && i !== comprehension.correctIndex}
 					disabled={picked !== null}
-					onclick={() => (picked = i)}>{opt}</button
+					onclick={() => {
+						picked = i;
+						if (i === comprehension.correctIndex) hapticTap();
+					}}>{opt}</button
 				>
 			{/each}
 		</div>

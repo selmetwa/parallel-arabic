@@ -4,6 +4,7 @@
 	import type { LessonStepV2 } from '$lib/schemas/lesson-v2-schema';
 	import AudioButton from '$lib/components/AudioButton.svelte';
 	import { getDialectInfo } from '$lib/constants/dialects';
+	import { hapticSelect, hapticTap } from '$lib/helpers/haptics';
 
 	type LetterStep = Extract<LessonStepV2, { type: 'letter-intro' | 'letter-quiz' }>;
 
@@ -35,6 +36,7 @@
 	function check() {
 		if (selected === null || step.type !== 'letter-quiz') return;
 		checked = true;
+		if (selected === step.correctIndex) hapticTap();
 		// Hearing the right letter again after answering helps it stick.
 		play(step.key);
 	}
@@ -99,7 +101,10 @@
 					class:correct={checked && i === step.correctIndex}
 					class:wrong={checked && selected === i && i !== step.correctIndex}
 					disabled={checked}
-					onclick={() => (selected = i)}
+					onclick={() => {
+						if (selected !== i) hapticSelect();
+						selected = i;
+					}}
 				>
 					{o.glyph}
 				</button>

@@ -9,6 +9,7 @@
 	import { showXpToast } from '$lib/helpers/toast-helpers';
 	import { LEVEL_TIERS } from '$lib/helpers/xp-levels';
 	import { trackEvent } from '$lib/analytics';
+	import { hapticTap } from '$lib/helpers/haptics';
 
 	interface Props {
 		sentence: {
@@ -100,7 +101,10 @@
 			onResult?.({ correct, given: typed });
 		}
 		trackEvent('lesson_write_submitted', { correct, dialect, keyboard, trace });
-		if (correct) awardXp();
+		if (correct) {
+			hapticTap();
+			awardXp();
+		}
 	}
 
 	function tryAgain() {
