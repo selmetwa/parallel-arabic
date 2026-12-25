@@ -5,6 +5,7 @@ import { createClient } from '@supabase/supabase-js';
 import { PUBLIC_SUPABASE_URL } from '$env/static/public';
 import { fetchRevenueCatEntitlement, resolveUserRowId } from '$lib/server/revenuecat-entitlement';
 import { getPostHogClient } from '$lib/server/posthog';
+import { appleTrialColumns } from '$lib/server/trial';
 
 export const POST: RequestHandler = async ({ request }) => {
   console.log('[RC webhook] ========== REQUEST RECEIVED ==========');
@@ -110,6 +111,7 @@ export const POST: RequestHandler = async ({ request }) => {
           is_subscriber: true,
           subscriber_id: original_transaction_id ?? null,
           subscription_end_date: subscriptionEndDate,
+          ...appleTrialColumns(event),
           // An Apple trial uses up the web trial too (see user-context trialEligible).
           ...(period_type === 'TRIAL' && { has_used_trial: true })
         })
@@ -134,6 +136,16 @@ export const POST: RequestHandler = async ({ request }) => {
               product_id: event.product_id ?? null,
               store: event.store ?? null
             }
+          });
+          await posthog.flush().catch(() => {});
+        }
+      } else if (type === 'RENEWAL' && event.is_trial_conversion) {
+        const posthog = getPostHogClient();
+        if (posthog) {
+          posthog.capture({
+            distinctId: String(rowId),
+            event: 'trial_converted',
+            properties: { provider: 'apple', product_id: event.product_id ?? null }
           });
           await posthog.flush().catch(() => {});
         }
@@ -200,7 +212,8 @@ export const POST: RequestHandler = async ({ request }) => {
         .update({
           is_subscriber: false,
           subscriber_id: null,
-          subscription_end_date: null
+          subscription_end_date: null,
+          trial_ends_at: null
         })
         .eq('id', rowId)
         .select();
