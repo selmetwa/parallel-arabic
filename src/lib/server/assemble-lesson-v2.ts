@@ -25,7 +25,7 @@ import type {
 	VocabItem
 } from '$lib/schemas/lesson-v2-schema';
 
-const MIN_RECURRENCE = 8; // hard floor per word (the headline requirement)
+const MIN_RECURRENCE = 5; // hard floor per word (the headline requirement)
 export const CHUNK_SIZE = 4; // new words introduced per vocab-intro step
 const MAX_PRACTICE_STEPS = 600; // safety cap
 
@@ -40,12 +40,12 @@ type CycleType = 'reorder' | 'typing' | 'translate' | 'speaking' | 'multiple-cho
 const LEVEL_MIX: Record<string, { typeCycle: CycleType[]; target: number }> = {
 	// NOTE: recognition MCQs are emitted per vocab chunk and in the final
 	// assessment, so the production cycle stays purely productive.
-	A1: { typeCycle: ['reorder', 'speaking', 'translate'], target: 10 },
-	A2: { typeCycle: ['reorder', 'speaking', 'translate', 'typing'], target: 10 },
-	B1: { typeCycle: ['reorder', 'typing', 'translate', 'speaking'], target: 11 },
-	B2: { typeCycle: ['typing', 'translate', 'reorder', 'speaking'], target: 11 },
-	C1: { typeCycle: ['typing', 'translate', 'speaking', 'reorder'], target: 12 },
-	C2: { typeCycle: ['typing', 'translate', 'speaking', 'reorder'], target: 12 }
+	A1: { typeCycle: ['reorder', 'speaking', 'translate'], target: 5 },
+	A2: { typeCycle: ['reorder', 'speaking', 'translate', 'typing'], target: 5 },
+	B1: { typeCycle: ['reorder', 'typing', 'translate', 'speaking'], target: 5 },
+	B2: { typeCycle: ['typing', 'translate', 'reorder', 'speaking'], target: 5 },
+	C1: { typeCycle: ['typing', 'translate', 'speaking', 'reorder'], target: 5 },
+	C2: { typeCycle: ['typing', 'translate', 'speaking', 'reorder'], target: 5 }
 };
 
 export interface AssembleParams {
