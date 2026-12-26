@@ -9,10 +9,11 @@ import {
 	splitTutorLesson
 } from '$lib/server/tutor-notes/build';
 import { learnerVariety } from '$lib/server/learner-variety';
+import { DEFAULT_TUTOR_LESSON_MODE, isTutorLessonMode } from '$lib/constants/tutor-lesson-modes';
 
 /**
- * Builds the lesson from the kept items: `{ selection: number[] }` (indexes into
- * extraction.items). Without a selection it uses the stored one, which is how a
+ * Builds the lesson from the kept items: `{ selection: number[], mode?: 'quick' | 'comprehensive' }`
+ * (selection indexes into extraction.items). Without a selection it uses the stored one, which is how a
  * lesson split off from a bigger selection builds when it's opened.
  */
 export const POST: RequestHandler = async ({ params, request, locals }) => {
@@ -34,11 +35,15 @@ export const POST: RequestHandler = async ({ params, request, locals }) => {
 		return json({ error: `Pick at most ${MAX_TOTAL_WORDS} words.` }, { status: 400 });
 	}
 
-	await updateTutorLesson(row.id, auth.userId, { status: 'building', selection, error: null, build_started_at: Date.now() });
+	// A part split off an earlier build sends no mode and keeps that build's.
+	const mode = isTutorLessonMode(body.mode) ? body.mode : (row.extraction.mode ?? DEFAULT_TUTOR_LESSON_MODE);
+	const extraction = { ...row.extraction, mode };
+
+	await updateTutorLesson(row.id, auth.userId, { status: 'building', selection, extraction, error: null, build_started_at: Date.now() });
 
 	try {
-		// Over 80 words: this row becomes lesson 1 and the rest wait as their own rows.
-		const part = await splitTutorLesson({ ...row, selection }, selection);
+		// More words than one lesson of this mode holds: this row becomes lesson 1 and the rest wait as their own rows.
+		const part = await splitTutorLesson({ ...row, extraction, selection }, selection);
 		const { storagePath, wordCount, stepCount } = await buildTutorLesson(part, part.selection ?? selection, learnerVariety(locals, row.dialect));
 		await updateTutorLesson(row.id, auth.userId, {
 			status: 'ready',

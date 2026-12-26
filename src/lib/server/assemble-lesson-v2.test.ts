@@ -83,3 +83,20 @@ describe('assembleLessonV2 tutor-notes options', () => {
 		expect(conceptAt).toBeLessThan(secondIntroAt);
 	});
 });
+
+describe('assembleLessonV2 quick refresh (tutor notes)', () => {
+	const lesson = generatedLessonV2Schema.parse(
+		assembleLessonV2({ ...base, passages: [], scenario: null, exercises: ['reorder', 'translate'], minRecurrence: 2, targetRecurrence: 3 })
+	);
+
+	it('has no speaking or typing steps, and is much shorter than the full lesson', () => {
+		expect(lesson.steps.some((s) => s.type === 'speaking' || s.type === 'typing')).toBe(false);
+		expect(lesson.steps.length).toBeLessThan(assembleLessonV2(base).steps.length * 0.75);
+	});
+
+	it('still brings every word back at least twice', () => {
+		const histogram = recurrenceHistogram(lesson);
+		expect(Object.keys(histogram)).toHaveLength(base.vocab.length);
+		expect(Math.min(...Object.values(histogram))).toBeGreaterThanOrEqual(2);
+	});
+});

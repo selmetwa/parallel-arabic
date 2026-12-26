@@ -31,6 +31,8 @@ export type TutorLessonSummary = Pick<
 > & {
 	/** Every lesson's id when the note was split into several, in order. */
 	parts: string[] | null;
+	/** Null is comprehensive. */
+	mode: TutorExtraction['mode'] | null;
 };
 
 export async function insertTutorLesson(
@@ -49,7 +51,7 @@ export async function getTutorLesson(id: string, userId: string): Promise<TutorL
 export async function listTutorLessons(userId: string): Promise<TutorLessonSummary[]> {
 	const { data, error } = await supabase
 		.from('tutor_lesson')
-		.select('id, title, dialect, status, selection, word_count, step_count, last_step, completed_at, created_at, parts:extraction->parts')
+		.select('id, title, dialect, status, selection, word_count, step_count, last_step, completed_at, created_at, parts:extraction->parts, mode:extraction->>mode')
 		.eq('user_id', userId)
 		// Class sessions are listed under "My classes" instead.
 		.is('classroom_student_id', null)

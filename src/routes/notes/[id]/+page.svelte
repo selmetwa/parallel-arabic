@@ -7,15 +7,21 @@
 	import { getDialectInfo } from '$lib/constants/dialects';
 	import { trackEvent } from '$lib/analytics';
 	import { flushNoteProgress, mergePending, pendingProgress, saveNoteProgress, type PendingProgress } from '$lib/helpers/tutor-notes-progress';
+	import {
+		DEFAULT_TUTOR_LESSON_MODE,
+		TUTOR_LESSON_MODES,
+		lessonMinutes,
+		type TutorLessonMode
+	} from '$lib/constants/tutor-lesson-modes';
 	import type { PageData } from './$types';
 
 	let { data }: { data: PageData } = $props();
 
 	const BUILD_TIMEOUT_MS = 6 * 60 * 1000;
 	const MIN_WORDS = 4;
-	// Same limits as src/lib/server/tutor-notes/build.ts: more than MAX_WORDS become several lessons.
-	const MAX_WORDS = 80;
+	// Same limit as src/lib/server/tutor-notes/build.ts. Each mode splits at its own wordsPerLesson.
 	const MAX_TOTAL_WORDS = 500;
+	const MODES: TutorLessonMode[] = ['quick', 'comprehensive'];
 
 	const note = $derived(data.note);
 	const dialectInfo = $derived(getDialectInfo(note.dialect));
@@ -37,6 +43,7 @@
 	let now = $state(Date.now());
 	let startedAt = $state<number | null>(null);
 	let playing = $state(false);
+	let mode = $state<TutorLessonMode>(DEFAULT_TUTOR_LESSON_MODE);
 
 	const groups = $derived.by(() => {
 		const map = new Map<string, number[]>();
@@ -53,7 +60,8 @@
 	const selectedWords = $derived(wordIdx.filter((i) => !deselected.has(i)).length);
 	const selectedConcepts = $derived(conceptIdx.filter((i) => !deselected.has(i)).length);
 	const canBuild = $derived(selectedWords >= MIN_WORDS && selectedWords <= MAX_TOTAL_WORDS);
-	const lessonCount = $derived(Math.max(1, Math.ceil(selectedWords / MAX_WORDS)));
+	const lessonCountFor = (m: TutorLessonMode) => Math.max(1, Math.ceil(selectedWords / TUTOR_LESSON_MODES[m].wordsPerLesson));
+	const lessonCount = $derived(lessonCountFor(mode));
 
 	// Notes split into several lessons: where this one sits, and the one after it.
 	const partIndex = $derived(data.parts.findIndex((p) => p.id === note.id));
@@ -82,7 +90,7 @@
 			? 'Writing practice sentences with your words'
 			: elapsed < 60
 				? 'Writing more, so every word comes back a few times'
-				: elapsed < 90
+				: elapsed < 90 && note.mode !== 'quick'
 					? 'Writing a short reading and a roleplay'
 					: 'Putting your lesson together'
 	);
@@ -131,12 +139,13 @@
 		now = startedAt;
 		// A queued lesson builds from the words stored when the notes were split.
 		const selection = queued ? undefined : note.items.map((_, i) => i).filter((i) => !deselected.has(i));
-		trackEvent('tutor_notes_build_started', { words: selectedWords, concepts: selectedConcepts, lessons: lessonCount });
+		trackEvent('tutor_notes_build_started', { words: selectedWords, concepts: selectedConcepts, lessons: lessonCount, mode: queued ? note.mode : mode });
 		try {
 			const res = await fetch(`/api/tutor-notes/${note.id}/build`, {
 				method: 'POST',
 				headers: { 'Content-Type': 'application/json' },
-				body: JSON.stringify({ selection })
+				// A queued lesson keeps the mode it was split with.
+				body: JSON.stringify(queued ? {} : { selection, mode })
 			});
 			const result = await res.json().catch(() => ({}));
 			if (!res.ok) requestError = result.error || 'Building the lesson failed. Try again.';
@@ -288,7 +297,7 @@
 		<p class="lede">
 			We found <strong>{wordIdx.length} words</strong>{#if conceptIdx.length} and <strong>{conceptIdx.length} grammar points</strong>{/if}.
 			Untick anything you don't want to practise. The words you keep go into your review deck and a lesson, or a few
-			lessons of up to {MAX_WORDS} words if you keep more.
+			lessons if you keep more.
 		</p>
 
 		<div class="list-head">
@@ -344,6 +353,28 @@
 			</p>
 		{/if}
 
+		<section class="group">
+			<div class="group-head">
+				<h2>What kind of lesson?</h2>
+			</div>
+			<div class="modes" role="radiogroup" aria-label="Kind of lesson">
+				{#each MODES as m (m)}
+					{@const count = lessonCountFor(m)}
+					<button type="button" class="mode" class:on={mode === m} role="radio" aria-checked={mode === m} onclick={() => (mode = m)}>
+						<span class="mode-title">
+							{TUTOR_LESSON_MODES[m].label}
+							<span class="mode-time">~{lessonMinutes(m, Math.ceil(selectedWords / count))} min{count > 1 ? ` each, ${count} lessons` : ''}</span>
+						</span>
+						<span class="mode-desc">
+							{m === 'quick'
+								? 'Spot each word, then use it in a sentence. Fast, nothing to type or say.'
+								: 'Really learn them: writing, speaking, sentence practice, a short reading and a roleplay.'}
+						</span>
+					</button>
+				{/each}
+			</div>
+		</section>
+
 		<button type="button" class="link danger" onclick={remove}>Delete these notes</button>
 
 		<div class="footer">
@@ -351,7 +382,7 @@
 				{selectedWords} words{#if selectedConcepts} · {selectedConcepts} grammar{/if}
 				{#if selectedWords < MIN_WORDS}<span class="footer-hint">Pick at least {MIN_WORDS} words</span>{:else if selectedWords > MAX_TOTAL_WORDS}<span class="footer-hint">Pick at most {MAX_TOTAL_WORDS} words</span>{:else if lessonCount > 1}<span class="footer-hint">{lessonCount} lessons of about {Math.ceil(selectedWords / lessonCount)} words; each builds when you open it</span>{/if}
 			</p>
-			<button type="button" class="primary" disabled={!canBuild} onclick={build}>{lessonCount > 1 ? `Build ${lessonCount} lessons` : 'Build lesson'}</button>
+			<button type="button" class="primary" disabled={!canBuild} onclick={build}>{lessonCount > 1 ? `Build ${lessonCount} lessons` : mode === 'quick' ? 'Build quick refresh' : 'Build lesson'}</button>
 		</div>
 	{/if}
 </div>
@@ -626,6 +657,42 @@
 	}
 	.link.danger:hover {
 		color: #d65745;
+	}
+
+	.modes {
+		display: grid;
+		gap: 0.6rem;
+	}
+	.mode {
+		display: flex;
+		flex-direction: column;
+		gap: 0.25rem;
+		padding: 0.85rem 1rem;
+		border: 2px solid var(--tile5);
+		border-radius: 1rem;
+		text-align: left;
+		color: var(--text1);
+		transition: border-color 0.15s ease, background 0.15s ease;
+	}
+	.mode.on {
+		border-color: var(--text1);
+		background: var(--tile3);
+	}
+	.mode-title {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: baseline;
+		gap: 0.5rem;
+		font-weight: 700;
+	}
+	.mode-time {
+		font-size: 0.8rem;
+		font-weight: 600;
+		color: var(--text2);
+	}
+	.mode-desc {
+		font-size: 0.85rem;
+		color: var(--text2);
 	}
 
 	.footer {

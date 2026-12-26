@@ -30,7 +30,7 @@ export const CHUNK_SIZE = 4; // new words introduced per vocab-intro step
 const MAX_PRACTICE_STEPS = 600; // safety cap
 
 // Production exercise types the quota-fill phase rotates through.
-type CycleType = 'reorder' | 'typing' | 'translate' | 'speaking' | 'multiple-choice';
+export type CycleType = 'reorder' | 'typing' | 'translate' | 'speaking' | 'multiple-choice';
 
 /**
  * Per-CEFR-level exercise mix. Lower levels lean on recognition, reordering and
@@ -68,6 +68,8 @@ export interface AssembleParams {
 	minRecurrence?: number;
 	/** Per-word soft target; defaults to the level mix target. */
 	targetRecurrence?: number;
+	/** Production exercises to rotate through, instead of the level's mix (and instead of `writing`'s). */
+	exercises?: CycleType[];
 	/**
 	 * Writing practice: every new word gets a "write it in Arabic" typing step right
 	 * after its recognition MCQ, and typing joins the production cycle at every level.
@@ -94,7 +96,8 @@ export function assembleLessonV2(params: AssembleParams): GeneratedLessonV2 {
 	const { vocab, pool } = params;
 	const levelMix = LEVEL_MIX[params.level] ?? LEVEL_MIX.A1;
 	const mix = {
-		typeCycle: params.writing ? (['reorder', 'typing', 'translate', 'speaking'] as CycleType[]) : levelMix.typeCycle,
+		typeCycle:
+			params.exercises ?? (params.writing ? (['reorder', 'typing', 'translate', 'speaking'] as CycleType[]) : levelMix.typeCycle),
 		target: params.targetRecurrence ?? levelMix.target
 	};
 	const minRecurrence = params.minRecurrence ?? MIN_RECURRENCE;
