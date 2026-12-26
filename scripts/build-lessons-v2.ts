@@ -24,6 +24,7 @@ import { readdirSync, readFileSync, existsSync } from 'fs';
 import { join } from 'path';
 import dotenv from 'dotenv';
 import { createClient } from '@supabase/supabase-js';
+import { createClient as createRedis } from 'redis';
 import { baseCurriculumV2A1B2 } from '../src/lib/data/curriculum-base-v2';
 import { checkAlignments, checkGlosses, checkLetters } from './lib/lesson-source-checks';
 import { assembleLessonV2, recurrenceHistogram } from '../src/lib/server/assemble-lesson-v2';
@@ -163,6 +164,10 @@ async function main() {
 	const supabase = UPLOAD
 		? createClient(process.env.PUBLIC_SUPABASE_URL!, process.env.SUPABASE_SERVICE_ROLE_KEY!)
 		: null;
+	// Uploads back up the published file first and clear its cache entry (see loadLessonV2).
+	const redis = UPLOAD && process.env.REDIS_URL ? createRedis({ url: process.env.REDIS_URL }) : null;
+	if (redis) await redis.connect();
+	const backupFolder = `backup-${new Date().toISOString().slice(0, 10)}/${DIALECT}-v2`;
 
 	const built = new Map<string, Lesson>();
 	let failed = 0;
@@ -181,6 +186,11 @@ async function main() {
 			console.log(`✓ ${topicId} ${found.topic.title}: ${lesson.vocab.length} words, ${lesson.steps.length} steps, min recurrence ${min}`);
 
 			if (supabase) {
+				const { error: copyError } = await supabase.storage
+					.from('structured_lesson')
+					.copy(`${DIALECT}-v2/${topicId}.json`, `${backupFolder}/${topicId}.json`);
+				// Not found is a new lesson; exists is a second run the same day, which already holds the original.
+				if (copyError && !/exists|not found/i.test(copyError.message)) throw new Error(`backup failed: ${copyError.message}`);
 				const { error } = await supabase.storage
 					.from('structured_lesson')
 					.upload(`${DIALECT}-v2/${topicId}.json`, JSON.stringify(lesson, null, 2), {
@@ -188,6 +198,7 @@ async function main() {
 						upsert: true
 					});
 				if (error) throw new Error(`upload failed: ${error.message}`);
+				await redis?.del(`structured_lesson_v2:${DIALECT}:${topicId}`);
 				console.log(`  ↑ uploaded ${DIALECT}-v2/${topicId}.json`);
 			}
 		} catch (e) {
@@ -198,6 +209,7 @@ async function main() {
 		}
 	}
 	console.log(`\n${reported - failed}/${reported} lessons OK`);
+	await redis?.quit();
 	if (failed) process.exit(1);
 }
 

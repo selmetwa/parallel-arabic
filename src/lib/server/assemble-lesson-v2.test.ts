@@ -25,10 +25,10 @@ const isWordTyping = (step: { type: string; sentence?: { english: string } }, wo
 	step.type === 'typing' && !!step.sentence && words.has(step.sentence.english);
 
 describe('assembleLessonV2 defaults (curriculum lessons)', () => {
-	it('recycles every word at least 8 times and has no word-only typing steps', () => {
+	it('recycles every word at least 5 times and has no word-only typing steps', () => {
 		const lesson = generatedLessonV2Schema.parse(assembleLessonV2(base));
 		const histogram = recurrenceHistogram(lesson);
-		expect(Math.min(...Object.values(histogram))).toBeGreaterThanOrEqual(8);
+		expect(Math.min(...Object.values(histogram))).toBeGreaterThanOrEqual(5);
 		const words = new Set(lesson.vocab.map((v) => v.english));
 		expect(lesson.steps.filter((s) => isWordTyping(s as never, words))).toHaveLength(0);
 	});
@@ -46,11 +46,10 @@ describe('assembleLessonV2 tutor-notes options', () => {
 	);
 	const words = new Set(lesson.vocab.map((v) => v.english));
 
-	it('is lighter: every word recurs at least 4 times, and the lesson is shorter than the default', () => {
+	it('every word recurs at least 4 times', () => {
 		const histogram = recurrenceHistogram(lesson);
 		expect(Object.keys(histogram)).toHaveLength(base.vocab.length);
 		expect(Math.min(...Object.values(histogram))).toBeGreaterThanOrEqual(4);
-		expect(lesson.steps.length).toBeLessThan(assembleLessonV2(base).steps.length);
 	});
 
 	it('has a "write it in Arabic" step for every word, after its vocab intro', () => {

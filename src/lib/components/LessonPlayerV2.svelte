@@ -75,7 +75,8 @@
 	let accent = $derived(dialectAccent(lesson.dialect));
 
 	// Seed the step index from the prop once; subsequent navigation is local.
-	let currentStepIndex = $state(untrack(() => initialStep ?? 0));
+	// Clamped: a saved position can point past the end after a lesson is rebuilt shorter.
+	let currentStepIndex = $state(untrack(() => Math.max(0, Math.min(initialStep ?? 0, lesson.steps.length - 1))));
 	let currentStep = $derived(lesson.steps[currentStepIndex]);
 	let totalSteps = $derived(lesson.steps.length);
 	let progress = $derived(Math.round(((currentStepIndex + 1) / totalSteps) * 100));
