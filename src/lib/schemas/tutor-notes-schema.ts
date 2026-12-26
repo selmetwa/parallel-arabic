@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import type { TutorLessonMode } from '$lib/constants/tutor-lesson-modes';
 import { zodToJsonSchema } from 'zod-to-json-schema';
 import { sentenceItemSchema, type SentenceItem } from './lesson-v2-schema';
 
@@ -42,6 +43,8 @@ export interface TutorExtraction {
 	uncovered: string[];
 	/** When the kept words didn't fit one lesson: the ids of every lesson they were split into, in order. Same on each part. */
 	parts?: string[];
+	/** Which kind of lesson the learner chose; absent is comprehensive (class sessions, older notes). Same on each part. */
+	mode?: TutorLessonMode;
 }
 
 export type TutorLessonStatus = 'extracting' | 'extracted' | 'building' | 'ready' | 'failed';

@@ -31,6 +31,7 @@ export const load: PageServerLoad = async ({ params, parent }) => {
 			error: row.error,
 			items: row.extraction.items,
 			uncovered: row.extraction.uncovered,
+			mode: row.extraction.mode ?? null,
 			selection: row.selection,
 			wordCount: row.word_count,
 			stepCount: row.step_count,

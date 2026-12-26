@@ -75,7 +75,7 @@
 		<div class="row-main">
 			<p class="row-title">{part ? `Part ${part}` : lesson.title}</p>
 			<p class="row-meta">
-				{#if !part}{info?.shortName ?? lesson.dialect} · {formatDate(lesson.created_at)}{/if}
+				{#if !part}{info?.shortName ?? lesson.dialect} · {formatDate(lesson.created_at)}{#if lesson.mode === 'quick'} · Quick refresh{/if}{/if}
 				{#if lesson.status === 'ready' && lesson.word_count}
 					{part ? '' : '·'} {lesson.word_count} words · ~{minutes(lesson.step_count)} min
 				{/if}

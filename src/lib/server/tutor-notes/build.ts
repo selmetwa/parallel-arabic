@@ -17,17 +17,49 @@ import {
 } from '$lib/server/lesson-v2-generation';
 import { saveTutorLesson } from '$lib/helpers/lesson-file-helper';
 import { trackActivitySimple } from '$lib/helpers/track-activity';
+import { TUTOR_LESSON_MODES, type TutorLessonMode } from '$lib/constants/tutor-lesson-modes';
 import { generateConceptExamples } from './extract';
 import { orderedVocabIndexes, selectedConcepts, selectedVocab, splitSelection, tutorSentences, wordsUsedIn } from './prepare';
 import { insertTutorLesson, updateTutorLesson, type TutorLessonRow } from './store';
 
 export const MIN_WORDS = 4;
 // Keeps the build under the 300 s function limit (~3 s of generation per word) and the lesson under an hour.
+// Class sessions use it as their cap; a learner's own notes split at their mode's wordsPerLesson.
 export const MAX_WORDS = 80;
-// More than MAX_WORDS are split into several lessons; this caps how many one note makes (~7).
+// More kept words than one lesson holds are split into several lessons; this caps the total.
 export const MAX_TOTAL_WORDS = 500;
-const MIN_RECURRENCE = 4;
-const TARGET_RECURRENCE = 5;
+
+/**
+ * How each kind of lesson is built. Notes without a mode (class sessions, and
+ * notes built before there was a choice) are comprehensive.
+ */
+const BUILD: Record<
+	TutorLessonMode,
+	{ minRecurrence: number; targetRecurrence: number; writing: boolean; exercises?: ('reorder' | 'translate')[]; poolPerWord: number; extras: boolean; introText: string }
+> = {
+	quick: {
+		minRecurrence: 2,
+		targetRecurrence: 3,
+		writing: false,
+		// Build a sentence or pick its meaning: nothing to type or say out loud.
+		exercises: ['reorder', 'translate'],
+		poolPerWord: 2,
+		extras: false,
+		introText: 'A quick refresh of the words from your tutor notes: spot each one, then use it in a sentence.'
+	},
+	comprehensive: {
+		minRecurrence: 4,
+		targetRecurrence: 5,
+		writing: true,
+		poolPerWord: 3,
+		extras: true,
+		introText:
+			'These are the words from your tutor notes. Each one comes back about five times: ' +
+			'recognising it, writing it, and using it in sentences.'
+	}
+};
+
+export const lessonMode = (row: Pick<TutorLessonRow, 'extraction'>): TutorLessonMode => row.extraction.mode ?? 'comprehensive';
 
 /** Adds the kept words to the learner's review deck as new cards, skipping ones already saved. */
 export async function saveWords(userId: string, dialect: string, vocab: VocabItem[]) {
@@ -64,6 +96,8 @@ export async function generateTutorLesson(row: LessonSource, selection: number[]
 	if (vocab.length < MIN_WORDS) throw new Error(`Pick at least ${MIN_WORDS} words to build a lesson.`);
 	if (vocab.length > MAX_WORDS) throw new Error(`Pick at most ${MAX_WORDS} words for one lesson.`);
 	const concepts = selectedConcepts(items, selection);
+	const mode = lessonMode(row);
+	const plan = BUILD[mode];
 
 	const ai = buildAi();
 	const ctx: GenerationContext = {
@@ -81,7 +115,7 @@ export async function generateTutorLesson(row: LessonSource, selection: number[]
 	// The pool is sequential (each batch targets the words still short); the rest runs alongside it.
 	const [pool, examples, passages, scenario] = await Promise.all([
 		generatePool(ctx, {
-			targetPerWord: 3,
+			targetPerWord: plan.poolPerWord,
 			batchSize: 15,
 			maxBatches: Math.ceil(vocab.length / 7) + 1,
 			extraInstructions: [
@@ -95,8 +129,9 @@ export async function generateTutorLesson(row: LessonSource, selection: number[]
 			console.warn('[tutor-notes] concept examples failed, using the patterns only:', e);
 			return [];
 		}),
-		generatePassages(ctx, 1, '5 to 7 short, simple sentences'),
-		generateScenario(ctx)
+		// A quick refresh has no reading passage or roleplay.
+		plan.extras ? generatePassages(ctx, 1, '5 to 7 short, simple sentences') : Promise.resolve([]),
+		plan.extras ? generateScenario(ctx) : Promise.resolve(null)
 	]);
 	if (pool.length < 5) throw new Error('Could not write enough practice sentences. Try again.');
 
@@ -111,23 +146,23 @@ export async function generateTutorLesson(row: LessonSource, selection: number[]
 			pool,
 			passages,
 			scenario,
-			writing: true,
-			minRecurrence: MIN_RECURRENCE,
-			targetRecurrence: TARGET_RECURRENCE,
-			introText:
-				'These are the words from your tutor notes. Each one comes back about five times: ' +
-				'recognising it, writing it, and using it in sentences.',
+			writing: plan.writing,
+			exercises: plan.exercises,
+			minRecurrence: plan.minRecurrence,
+			targetRecurrence: plan.targetRecurrence,
+			introText: plan.introText,
 			concepts: concepts.map((c, i) => {
 				const own = examples.filter((e) => e.concept.replace(/\D/g, '') === String(i + 1));
 				// The extracted pattern's "english" is the concept label, so it's only a fallback example.
-				const shown = own.length ? own : [c];
+				// A quick refresh keeps each grammar card to one example.
+				const shown = own.length ? (mode === 'quick' ? own.slice(0, 1) : own) : [c];
 				return { title: c.english, text: c.explanation, examples: shown, words: wordsUsedIn(vocab, shown) };
 			})
 		})
 	);
 
 	const histogram = recurrenceHistogram(lesson);
-	const short = vocab.filter((v) => (histogram[v.english] ?? 0) < MIN_RECURRENCE).map((v) => v.english);
+	const short = vocab.filter((v) => (histogram[v.english] ?? 0) < plan.minRecurrence).map((v) => v.english);
 	if (short.length) throw new Error(`Lesson check failed: not enough practice for ${short.join(', ')}`);
 
 	return { lesson, vocab };
@@ -158,7 +193,7 @@ export async function splitTutorLesson(row: TutorLessonRow, selection: number[])
 	const userId = row.user_id;
 	// Class sessions aren't split: their lesson assignment keeps at most MAX_WORDS words.
 	if (row.extraction.parts || !userId) return row;
-	const parts = splitSelection(items, selection, MAX_WORDS);
+	const parts = splitSelection(items, selection, TUTOR_LESSON_MODES[lessonMode(row)].wordsPerLesson);
 	if (parts.length === 1) return row;
 
 	await saveWords(userId, row.dialect, selectedVocab(items, selection));
