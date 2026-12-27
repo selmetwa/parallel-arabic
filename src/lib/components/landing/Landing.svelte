@@ -7,6 +7,7 @@
 	import { EGYPTIAN_TESTIMONIAL, TESTIMONIALS } from '$lib/constants/testimonials';
 	import { trackEvent } from '$lib/analytics';
 	import { saveVarietyHint } from '$lib/helpers/variety-hint';
+	import { POPULAR_PHRASES } from '$lib/constants/phrase-seeds';
 
 	/**
 	 * The marketing page: /about, and the home page for signed-out visitors.
@@ -1278,6 +1279,15 @@
 					{/each}
 				</ul>
 			</nav>
+
+			<nav class="explore" aria-label="Common phrases in every dialect">
+				<span>Or see a common phrase in every dialect:</span>
+				<ul>
+					{#each POPULAR_PHRASES as p (p.slug)}
+						<li><a href={resolve('/how-to-say/[slug]', { slug: p.slug })}>{p.english}</a></li>
+					{/each}
+				</ul>
+			</nav>
 		</div>
 	</section>
 
@@ -2462,6 +2472,9 @@
 		gap: 0.6rem 1rem;
 		font-size: 0.9375rem;
 		color: rgb(255 255 255 / 0.75);
+	}
+	.explore + .explore {
+		margin-top: 1.25rem;
 	}
 	.explore ul {
 		display: flex;

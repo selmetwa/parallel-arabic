@@ -24,7 +24,11 @@
     </a>
   {/if}
 
-  <ConjugationExercise verb={data.verb} />
+  <h1 class="mt-6 mb-4 text-3xl font-bold text-text-300">
+    How to conjugate "{data.verb.english}" ({data.verb.transliteration}) in {formatDialectName(data.dialect)}
+  </h1>
+
+  <ConjugationExercise verb={data.verb} initialView="table" />
 
   <GrammarLinks
     dialect={data.dialect}

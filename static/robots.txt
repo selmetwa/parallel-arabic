@@ -1,7 +1,10 @@
 User-agent: *
 Allow: /
 
-# Private, per-user, and transactional pages
+# Private, per-user, and transactional pages.
+# /login, /signup and /paywall are left crawlable on purpose: they send
+# "noindex" (see NOINDEX_PREFIXES in src/lib/utils/seo.ts), and Google can only
+# drop them from search if it is allowed to fetch them and see that tag.
 Disallow: /api/
 Disallow: /tutors/*/whatsapp
 Disallow: /tutors/confirm/
@@ -15,14 +18,11 @@ Disallow: /self-study
 Disallow: /challenge
 Disallow: /admin-panel
 Disallow: /auth/
-Disallow: /login
-Disallow: /signup
 Disallow: /password-reset
 Disallow: /pricing/checkout
 Disallow: /pricing/canceled
 Disallow: /pricing/error
 Disallow: /pricing/subscribed
-Disallow: /paywall
 
 Sitemap: https://www.parallel-arabic.com/sitemap.xml
 Sitemap: https://www.parallel-arabic.com/sitemap-dictionary.xml

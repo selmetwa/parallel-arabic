@@ -2,6 +2,7 @@
 	import { resolve } from '$app/paths';
 	import Tooltip from './Tooltip.svelte';
 	import AppStoreBadge from './AppStoreBadge.svelte';
+	import { POPULAR_PHRASES } from '$lib/constants/phrase-seeds';
 
 	// Internal links are resolved here, so the markup below can use them as-is.
 	type FooterLink = { label: string; href: string; external?: boolean };
@@ -33,6 +34,16 @@
 				{ label: 'Guides', href: resolve('/blog') },
 				{ label: 'All features', href: resolve('/features') },
 				{ label: 'Pricing', href: resolve('/pricing') }
+			]
+		},
+		{
+			title: 'Phrases',
+			links: [
+				...POPULAR_PHRASES.slice(0, 6).map((p) => ({
+					label: `"${p.english[0].toUpperCase()}${p.english.slice(1)}" in Arabic`,
+					href: resolve('/how-to-say/[slug]', { slug: p.slug })
+				})),
+				{ label: 'All phrases', href: resolve('/how-to-say') }
 			]
 		},
 		{
@@ -77,7 +88,7 @@
 
 <footer class="site-footer relative z-0 mt-auto w-full">
 	<div class="mx-auto max-w-7xl px-6 pb-10 pt-16">
-		<div class="grid gap-12 lg:grid-cols-[1.3fr_repeat(4,1fr)] lg:gap-8">
+		<div class="grid gap-12 lg:grid-cols-[1.3fr_repeat(5,1fr)] lg:gap-8">
 			<!-- Brand -->
 			<div class="max-w-sm">
 				<a href={resolve('/')} class="inline-flex items-center gap-3">
@@ -151,8 +162,8 @@
 				</div>
 			</div>
 
-			<!-- Link columns: two across on phones, four on desktop -->
-			<div class="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-4 lg:contents">
+			<!-- Link columns: two across on phones, three on tablets, five on desktop -->
+			<div class="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-3 lg:contents">
 				{#each columns as column (column.title)}
 					<nav aria-label={column.title}>
 						<h2 class="col-title">{column.title}</h2>

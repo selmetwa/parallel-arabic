@@ -4,6 +4,7 @@
   import ShortEmbed from '$lib/components/ShortEmbed.svelte';
   import LearnDialectCta from '$lib/components/LearnDialectCta.svelte';
   import { page } from '$app/state';
+  import { resolve } from '$app/paths';
   import type { Short } from '$lib/data/shorts';
   import { formatDialectName } from '$lib/utils/seo';
   import type { PhraseEntry } from '$lib/types/phrases';
@@ -61,6 +62,27 @@
       </div>
     </dl>
   </section>
+
+  {#if data.otherDialects.length}
+    <!-- Points general "in Arabic" searches at the all-dialect page, so the dialect pages don't compete for them. -->
+    <a
+      href={resolve('/how-to-say/[slug]', { slug: phrase.slug })}
+      class="mb-8 flex items-center justify-between gap-4 rounded-xl border border-tile-500 bg-tile-300 p-4 transition-all hover:border-tile-600 hover:bg-tile-400"
+    >
+      <span>
+        <span class="block font-semibold text-text-300">
+          "{phrase.english}" in all {data.otherDialects.length + 1} dialects
+        </span>
+        <span class="block text-sm text-text-200">
+          Compare {dialectName} with {data.otherDialects
+            .slice(0, 3)
+            .map((o) => formatDialectName(o.dialect))
+            .join(', ')} and more, side by side
+        </span>
+      </span>
+      <span class="text-xl text-text-300" aria-hidden="true">→</span>
+    </a>
+  {/if}
 
   <LearnDialectCta dialect={data.dialect} source="phrase" slug={phrase.slug} />
 
