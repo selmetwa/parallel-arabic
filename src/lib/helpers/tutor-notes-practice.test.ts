@@ -11,8 +11,10 @@ import {
 	mergeNoteWords,
 	noteWords,
 	practiceResult,
-	storyCandidates
+	storyCandidates,
+	toReaderStory
 } from './tutor-notes-practice';
+import { createStorySchema } from '$lib/utils/gemini-schemas';
 
 function item(arabic: string, english: string, group = 'G', kind: 'vocab' | 'concept' = 'vocab', partOfSpeech = 'noun'): ExtractedItem {
 	return {
@@ -160,5 +162,32 @@ describe('mergeNoteWords', () => {
 
 	it('has no main dialect without notes', () => {
 		expect(mainDialect([])).toBeNull();
+	});
+});
+
+describe('toReaderStory', () => {
+	it('gives the story reader a story it accepts', () => {
+		const sentence = (arabic: string, english: string) => ({
+			arabic,
+			arabicTashkeel: arabic,
+			english,
+			transliteration: english,
+			wordAlignments: [{ arabic, english, transliteration: english }]
+		});
+		const reader = toReaderStory(
+			{
+				title: 'At the pharmacy',
+				titleArabic: 'في الصيدلية',
+				sentences: [sentence('أنا عيان', 'I am sick'), sentence('راح الصيدلية', 'He went to the pharmacy')],
+				questions: [{ question: 'Where did he go?', options: ['Home', 'The pharmacy'], correctIndex: 1 }],
+				wordsUsed: ['عيان']
+			},
+			'Class 4',
+			[item('عيان', 'sick'), item('زرافة', 'giraffe')]
+		);
+		expect(createStorySchema(false).zodSchema.safeParse(reader).success).toBe(true);
+		expect(reader.quiz.questions[0].correctAnswerId).toBe('opt2');
+		expect(reader.keyVocab.map((w) => w.english)).toEqual(['sick']);
+		expect(reader.title).toEqual({ arabic: 'في الصيدلية', english: 'At the pharmacy' });
 	});
 });

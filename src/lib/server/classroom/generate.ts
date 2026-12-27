@@ -57,7 +57,7 @@ Return JSON: { "sentences": [ ... ] }`,
 	return result.sentences.slice(0, count);
 }
 
-export type SessionStory = Omit<GeneratedStory, 'wordsUsed'>;
+export type SessionStory = Omit<GeneratedStory, 'wordsUsed' | 'titleArabic'>;
 
 /** A short story using the session's words that fit it, with 4 English comprehension questions. See story.ts. */
 export async function generateSessionStory(m: SessionMaterial): Promise<SessionStory> {

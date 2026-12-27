@@ -4,10 +4,14 @@ import { supabase } from '$lib/supabaseClient';
 import { requireSubscriber } from '$lib/server/tutor-notes/auth';
 import { getTutorLesson, updateTutorPractice } from '$lib/server/tutor-notes/store';
 import { generateClassStory } from '$lib/server/classroom/story';
+import { saveNoteStory } from '$lib/server/tutor-notes/story';
 import { missedOften, wordKey, wordStats } from '$lib/classroom/metrics';
 import { noteWords, type NoteStory } from '$lib/helpers/tutor-notes-practice';
 
-/** Writes a new short story from these notes and keeps it on the note (replacing the last one). */
+/**
+ * Writes a new short story from these notes, saves it as a generated story (so it
+ * opens in the story reader) and keeps its id on the note. Returns `{ storyId }`.
+ */
 export const POST: RequestHandler = async ({ params, locals }) => {
 	const auth = await requireSubscriber(locals);
 	if ('error' in auth) return auth.error;
@@ -24,23 +28,14 @@ export const POST: RequestHandler = async ({ params, locals }) => {
 	const stats = wordStats([{ ...row, session_date: null }], row.extraction.practice?.results ?? []);
 	const missed = new Set(stats.filter(missedOften).map((s) => wordKey(s.item.arabic)));
 	const { data: profile } = await supabase.from('user').select('proficiency_level').eq('id', auth.userId).maybeSingle();
+	const level = (profile?.proficiency_level as string | null) ?? null;
 
 	try {
-		const generated = await generateClassStory({
-			dialect: row.dialect,
-			words,
-			concepts,
-			level: profile?.proficiency_level ?? null,
-			missed
-		});
-		const story: NoteStory = {
-			title: generated.title,
-			sentences: generated.sentences,
-			questions: generated.questions,
-			createdAt: Date.now()
-		};
+		const generated = await generateClassStory({ dialect: row.dialect, words, concepts, level, missed });
+		const storyId = await saveNoteStory(auth.userId, row.dialect, level, row.title, generated, words);
+		const story: NoteStory = { id: storyId, title: generated.title, createdAt: Date.now() };
 		await updateTutorPractice(row.id, auth.userId, (p) => ({ ...p, story }));
-		return json({ story, wordsUsed: generated.wordsUsed });
+		return json({ storyId });
 	} catch (e) {
 		console.error('[tutor-notes] story failed:', e);
 		return json({ error: e instanceof Error ? e.message : 'Writing the story failed. Try again.' }, { status: 500 });

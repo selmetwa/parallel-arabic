@@ -20,7 +20,7 @@
 	{#if data.toGoOver.length}
 		<section class="go-over">
 			<h2>Words to go over with your tutor</h2>
-			<p class="sub">Ones you've missed in quizzes and stories, or forgotten in review.</p>
+			<p class="sub">Ones you've missed in quizzes, or forgotten in review.</p>
 			<ul>
 				{#each data.toGoOver as w (w.arabic)}
 					<li>

@@ -9,7 +9,7 @@ export const load: PageServerLoad = async ({ params, parent }) => {
 	const { row, userId } = await soloNoteForPage(parent, params.id);
 	const words = noteWords(row.extraction.items, row.selection);
 
-	// Missed in this note's quizzes and stories, or forgotten in review.
+	// Missed in this note's quizzes, or forgotten in review.
 	const stats = wordStats([{ ...row, session_date: null }], row.extraction.practice?.results ?? []);
 	const missed = new Map(stats.filter((s) => s.wrong > 0).map((s) => [wordKey(s.item.arabic), s]));
 	const lapsed = new Set((await reviewStatus(userId, words.map((w) => w.arabic))).lapsed.map(wordKey));

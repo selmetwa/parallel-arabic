@@ -42,6 +42,7 @@ const draftSchema = z.object({
 	}),
 	wordsChosen: z.array(z.string()),
 	title: z.string(),
+	titleArabic: z.string(),
 	sentences: z.array(sentenceItemSchema),
 	questions: z.array(questionSchema)
 });
@@ -53,6 +54,8 @@ const reviewSchema = z.object({
 
 export interface GeneratedStory {
 	title: string;
+	/** The title in the dialect, for the story reader. */
+	titleArabic: string;
 	sentences: z.infer<typeof sentenceItemSchema>[];
 	questions: z.infer<typeof questionSchema>[];
 	/** The class words the story actually uses. */
@@ -92,7 +95,7 @@ THE STORY MUST MAKE SENSE. This matters more than anything else.
 - Level: ${levelRule(m.level)}
 - Write it the way people really speak ${dialectName}, not translated English.
 - "english" is a natural translation of the sentence.
-- "title": a short English title.
+- "title": a short English title. "titleArabic": the same title in .
 - "questions": 4 multiple-choice questions in English about what happens in the story (not about single words). Each has 4 short English "options"; "correctIndex" is the 0-based index of the right one. Each answer must be clear from the story. Vary which index is correct.
 ${
 	feedback.length
@@ -103,7 +106,7 @@ Class words to choose from:
 ${candidates.map((w) => `- ${w.arabic} — ${w.english}`).join('\n')}
 ${m.concepts.length ? `\nGrammar from the class (use where it fits naturally; it's fine to skip):\n${m.concepts.map((c) => `- ${c.english}`).join('\n')}` : ''}
 
-Return JSON: { "plan": { "setting", "characters", "whatHappens" }, "wordsChosen": [...], "title": "...", "sentences": [ ... ], "questions": [ ... ] }`;
+Return JSON: { "plan": { "setting", "characters", "whatHappens" }, "wordsChosen": [...], "title": "...", "titleArabic": "...", "sentences": [ ... ], "questions": [ ... ] }`;
 }
 
 function reviewPrompt(dialect: string, story: z.infer<typeof draftSchema>, candidates: ExtractedItem[]) {
@@ -181,7 +184,13 @@ export async function generateClassStory(m: StoryMaterial): Promise<GeneratedSto
 				return { makesSense: true, problems: [] };
 			});
 			if (review.makesSense) {
-				return { title: draft.title, sentences: draft.sentences, questions: draft.questions, wordsUsed };
+				return {
+					title: draft.title,
+					titleArabic: draft.titleArabic,
+					sentences: draft.sentences,
+					questions: draft.questions,
+					wordsUsed
+				};
 			}
 			problems.push(...review.problems.slice(0, 8));
 		}

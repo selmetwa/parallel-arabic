@@ -33,7 +33,7 @@ export const load: PageServerLoad = async ({ params, parent }) => {
 		practice: {
 			wordCount: words.length,
 			review: await reviewStatus(user.id, words.map((w) => w.arabic)),
-			hasStory: !!practice?.story,
+			hasStory: !!practice?.story?.id,
 			lastQuiz: lastQuiz ? { score: lastQuiz.score, total: lastQuiz.total, at: lastQuiz.at } : null
 		},
 		note: {

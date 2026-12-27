@@ -1,48 +1,26 @@
 <script lang="ts">
-	import { untrack } from 'svelte';
+	import { goto } from '$app/navigation';
 	import { resolve } from '$app/paths';
-	import StoryPlay from '$lib/components/classroom/play/StoryPlay.svelte';
-	import { wordsIn, type ResultItem } from '$lib/classroom/metrics';
-	import type { NoteStory } from '$lib/helpers/tutor-notes-practice';
-	import type { Dialect } from '$lib/types/index';
 	import { trackEvent } from '$lib/analytics';
 	import type { PageData } from './$types';
 
 	let { data }: { data: PageData } = $props();
 
-	let story = $state<NoteStory | null>(untrack(() => data.story));
 	let writing = $state(false);
 	let writeError = $state<string | null>(null);
-	let result = $state<{ score: number; total: number } | null>(null);
-	// Bumped for a new story, so the reader starts over.
-	let round = $state(0);
-
-	const used = $derived(story ? wordsIn(story.sentences.map((s) => s.arabic).join(' '), data.words) : []);
 
 	async function write() {
 		writing = true;
 		writeError = null;
-		trackEvent('tutor_notes_story_requested', { words: data.words.length, again: !!story });
+		trackEvent('tutor_notes_story_requested', { words: data.wordCount, again: !!data.story });
 		const res = await fetch(`/api/tutor-notes/${data.note.id}/story`, { method: 'POST' }).catch(() => null);
 		const body = await res?.json().catch(() => null);
-		if (res?.ok && body?.story) {
-			story = body.story;
-			result = null;
-			round++;
-		} else {
-			writeError = body?.error ?? 'Writing the story failed. Try again.';
+		if (res?.ok && body?.storyId) {
+			await goto(resolve('/generated_story/[id]', { id: body.storyId }));
+			return;
 		}
+		writeError = body?.error ?? 'Writing the story failed. Try again.';
 		writing = false;
-	}
-
-	function done(items: ResultItem[]) {
-		result = { score: items.filter((i) => i.correct).length, total: items.length };
-		trackEvent('tutor_notes_story_finished', result);
-		fetch(`/api/tutor-notes/${data.note.id}/practice`, {
-			method: 'POST',
-			headers: { 'Content-Type': 'application/json' },
-			body: JSON.stringify({ kind: 'story', items })
-		}).catch(() => {});
 	}
 </script>
 
@@ -52,41 +30,31 @@
 	<a class="back" href={resolve('/notes/[id]', { id: data.note.id })}>← {data.note.title}</a>
 	<h1>A story from your notes</h1>
 
-	{#if writing}
-		<section class="card center" aria-live="polite">
+	<section class="card" aria-live="polite">
+		{#if writing}
 			<div class="spinner" aria-hidden="true"></div>
 			<p class="stage">Writing a story with the words that fit, then reading it over to check it makes sense…</p>
-			<p class="hint">This takes up to a minute.</p>
-		</section>
-	{:else if !story}
-		<section class="card center">
+			<p class="hint">This takes up to a minute. It opens as soon as it's ready.</p>
+		{:else}
 			<p class="lede">
-				A short story in your dialect that uses the words from these notes that fit one scene. Words that don't fit are left
-				out, so it reads like a real story. Tap any word to see what it means, then answer 4 questions.
+				A short story in your dialect that uses the words from these notes that fit one scene. Words that don't fit are
+				left out, so it reads like a real story. It opens in the story reader: tap any word to see what it means, listen
+				to it, and take the quiz at the end.
 			</p>
 			{#if writeError}<p class="error" role="alert">{writeError}</p>{/if}
-			<button type="button" class="primary" onclick={write}>Write my story</button>
-		</section>
-	{:else}
-		{#if used.length}
-			<p class="used">
-				Uses {used.length} of your words: <span lang="ar" dir="rtl">{used.join('، ')}</span>
-			</p>
+			{#if data.story}
+				<a class="primary" href={resolve('/generated_story/[id]', { id: data.story.id })}>Read “{data.story.title}”</a>
+				<button type="button" class="link" onclick={write}>Write a new story</button>
+			{:else}
+				<button type="button" class="primary" onclick={write}>Write my story</button>
+			{/if}
 		{/if}
-		{#key round}
-			<StoryPlay {story} words={data.words} dialect={data.note.dialect as Dialect} onDone={done} />
-		{/key}
-		{#if result}
-			<p class="score" role="status">{result.score} of {result.total} right.</p>
-		{/if}
-		{#if writeError}<p class="error" role="alert">{writeError}</p>{/if}
-		<button type="button" class="link" onclick={write}>Write a new story</button>
-	{/if}
+	</section>
 </div>
 
 <style>
 	.page {
-		max-width: 44rem;
+		max-width: 40rem;
 		margin: 0 auto;
 		padding: 2.5rem 1rem 6rem;
 		color: var(--text1);
@@ -101,39 +69,26 @@
 		font-weight: 800;
 	}
 	.card {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		gap: 1rem;
 		padding: 1.5rem 1.25rem;
 		border-radius: 1.25rem;
 		border: 2px solid var(--tile5);
 		border-bottom-width: 4px;
 		background: var(--tile3);
-	}
-	.center {
 		text-align: center;
 	}
 	.lede {
 		color: var(--text2);
 		line-height: 1.55;
-		margin-bottom: 1.1rem;
-	}
-	.used {
-		margin-bottom: 0.75rem;
-		font-size: 0.9rem;
-		color: var(--text2);
-	}
-	.score {
-		margin-top: 1rem;
-		font-weight: 700;
-	}
-	.stage {
-		margin-top: 1rem;
 	}
 	.hint {
-		margin-top: 0.4rem;
 		font-size: 0.85rem;
 		color: var(--text2);
 	}
 	.error {
-		margin: 0.75rem 0;
 		color: #d65745;
 	}
 	.primary {
@@ -145,8 +100,6 @@
 		box-shadow: 0 4px 0 #15803d;
 	}
 	.link {
-		display: inline-block;
-		margin-top: 1.25rem;
 		font-size: 0.9rem;
 		font-weight: 600;
 		color: var(--text2);
@@ -156,7 +109,6 @@
 	.spinner {
 		width: 2.5rem;
 		height: 2.5rem;
-		margin: 0 auto;
 		border-radius: 50%;
 		border: 3px solid var(--tile5);
 		border-top-color: #22c55e;

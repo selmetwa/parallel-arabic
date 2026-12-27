@@ -54,7 +54,7 @@
 			<a class="card" href={resolve('/notes/[id]/story', { id: notesId })} onclick={track('story')}>
 				<span class="icon" aria-hidden="true">📖</span>
 				<span class="name">{hasStory ? 'Read your story' : 'A short story'}</span>
-				<span class="desc">A few lines that use the words that fit, with questions after.</span>
+				<span class="desc">A few lines that use the words that fit, in the story reader.</span>
 			</a>
 			<a class="card" href="{resolve('/tutor')}?session={notesId}" onclick={track('tutor')}>
 				<span class="icon" aria-hidden="true">💬</span>

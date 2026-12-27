@@ -4,8 +4,8 @@
  * note lives on tutor_lesson.extraction.practice.
  */
 import type { ExtractedItem } from '$lib/schemas/tutor-notes-schema';
-import type { SentenceItem } from '$lib/schemas/lesson-v2-schema';
 import type { GameWord } from '$lib/games/word-pool';
+import type { GeneratedStory } from '$lib/server/classroom/story';
 import type { AssignmentResult, ResultItem } from '$lib/classroom/metrics';
 import { isSentence, keptItems } from '$lib/classroom/sheet';
 import { wordKey } from '$lib/classroom/metrics';
@@ -19,10 +19,10 @@ export interface PracticeResult extends AssignmentResult {
 	at: number;
 }
 
+/** The latest story made from a note: a generated_story row, read in the app's story reader. */
 export interface NoteStory {
+	id: string;
 	title: string;
-	sentences: SentenceItem[];
-	questions: { question: string; options: string[]; correctIndex: number }[];
 	createdAt: number;
 }
 
@@ -197,4 +197,37 @@ export function storyCandidates(words: ExtractedItem[], missed: Set<string> = ne
 		.sort((a, b) => b.length - a.length)
 		.flatMap((g) => [...g].sort((a, b) => Number(missed.has(wordKey(b.arabic))) - Number(missed.has(wordKey(a.arabic)))));
 	return ordered.slice(0, STORY_CANDIDATES);
+}
+
+// ── Story ─────────────────────────────────────────────────────────────────
+
+/** The generated story in the shape the story reader reads (createStorySchema). */
+export function toReaderStory(story: GeneratedStory, noteTitle: string, words: ExtractedItem[]) {
+	const used = new Set(story.wordsUsed.map(wordKey));
+	return {
+		title: { arabic: story.titleArabic || story.title, english: story.title },
+		description: { arabic: '', english: `A story from your notes: ${noteTitle}` },
+		sentences: story.sentences.map((s) => ({
+			arabic: { text: s.arabic },
+			arabicTashkeel: { text: s.arabicTashkeel || s.arabic },
+			english: { text: s.english },
+			transliteration: { text: s.transliteration },
+			wordAlignments: s.wordAlignments
+		})),
+		keyVocab: words
+			.filter((w) => used.has(wordKey(w.arabic)))
+			.map((w) => ({ arabic: w.arabic, english: w.english, transliteration: w.transliteration })),
+		quiz: {
+			questions: story.questions.map((q) => {
+				const options = q.options.map((text, i) => ({ id: `opt${i + 1}`, text, isCorrect: i === q.correctIndex }));
+				return {
+					question: q.question,
+					options,
+					correctAnswerId: options[q.correctIndex].id,
+					optionLanguage: 'english' as const,
+					hint: {}
+				};
+			})
+		}
+	};
 }
