@@ -100,3 +100,19 @@ export function courseProgress(input: CourseInput): CourseProgress {
 		locked: !isSubscribed && !nextTopic && totalLessons > 1
 	};
 }
+
+/**
+ * Whether a lesson they left part-way through can be reopened. Subscribers open
+ * any; a free account only the lesson the course offers it next (its free one),
+ * so one started before a subscription ended isn't offered: the lessons page
+ * would refuse to open it. `topicId` may carry the speaking-track prefix.
+ */
+export function canOpenLesson(
+	topicId: string,
+	isSubscribed: boolean,
+	course: Pick<CourseProgress, 'next'> | null
+): boolean {
+	if (isSubscribed || !course) return true;
+	const bare = (id: string) => id.replace(/^speak:/, '');
+	return !!course.next && bare(course.next.id) === bare(topicId);
+}

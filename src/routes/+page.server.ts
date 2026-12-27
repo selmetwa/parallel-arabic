@@ -9,6 +9,7 @@ import { BLOCKED_STORY_IDS } from "$lib/constants/stories/blocked";
 import { isPlanId } from "$lib/constants/pricing";
 import { firstLesson } from "$lib/helpers/first-lesson";
 import { loadToday, resolveInProgressLesson } from "$lib/server/today-path";
+import { canOpenLesson } from "$lib/helpers/course-progress";
 import { loadQuests } from "$lib/server/quests";
 import { listStudentAssignments } from "$lib/server/classroom/store";
 import { kindInfo } from "$lib/classroom/kinds";
@@ -250,7 +251,7 @@ export const load: PageServerLoad = async ({ parent }) => {
   const courseHref = `/lessons/structured/${userDialect}`;
   let courseCta: { label: string; href: string; state: 'start' | 'resume' | 'next' | 'paywall' | 'course' } | null = null;
   if (user?.id) {
-    if (inProgressLesson) {
+    if (inProgressLesson && canOpenLesson(inProgressLesson.topicId, isSubscribed, course)) {
       courseCta = {
         label: `Resume: ${inProgressLesson.title}`,
         href: `/lessons/structured/${inProgressLesson.dialect}?lessonId=${encodeURIComponent(inProgressLesson.topicId)}&step=${inProgressLesson.stepIndex}`,

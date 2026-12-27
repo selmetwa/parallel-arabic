@@ -90,4 +90,19 @@ describe('buildTodayPath', () => {
 		expect(path.next).toBeNull();
 		expect(path.completed).toBe(3);
 	});
+
+	it('puts the first lesson first for a learner who has not finished one, even if the goal leaves it out', () => {
+		const path = buildTodayPath([{ kind: 'review', target: 20 }], NO_ACTIVITY, {
+			...ctx,
+			firstLessonPending: true
+		});
+		expect(path.steps.map((s) => s.kind)).toEqual(['lesson', 'review']);
+		expect(path.next?.kind).toBe('lesson');
+		expect(path.usingDefault).toBe(false);
+	});
+
+	it('keeps the usual order once a lesson is done', () => {
+		const path = buildTodayPath(null, NO_ACTIVITY, { ...ctx, firstLessonPending: false });
+		expect(path.steps.map((s) => s.kind)).toEqual(['review', 'lesson', 'game']);
+	});
 });
