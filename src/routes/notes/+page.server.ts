@@ -6,7 +6,8 @@ import { listClassesOfStudent, listSessions, listStudentAssignments } from '$lib
 
 export const load: PageServerLoad = async ({ parent, locals }) => {
 	const { session, user, isSubscribed } = await parent();
-	if (!session || !user) throw redirect(302, '/login');
+	// Signed out: the page that explains Tutor Notes, with a way to sign up.
+	if (!session || !user) throw redirect(302, '/features/tutor-notes');
 
 	// Classroom: classes this learner joined, their sessions and the work their tutor assigned.
 	const dbUserId = classroomUser(locals)?.id;
