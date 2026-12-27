@@ -49,6 +49,73 @@
 		{/each}
 	</section>
 
+	{#if data.phrases.some((item) => item.responses.length)}
+		<section class="mb-10">
+			<h2 class="mb-4 text-xl font-bold text-text-300">How people reply</h2>
+			<div class="overflow-hidden rounded-xl border border-tile-500">
+				{#each data.phrases.filter((item) => item.responses.length) as item (item.dialect)}
+					<div class="border-b border-tile-500 bg-tile-300 p-4 last:border-b-0">
+						<h3 class="mb-2 text-xs font-bold uppercase tracking-[0.1em] text-text-200">
+							{formatDialectName(item.dialect)}
+						</h3>
+						<ul class="space-y-2">
+							{#each item.responses as reply (reply.arabic)}
+								<li class="flex flex-wrap items-center gap-x-3 gap-y-1">
+									<span class="text-lg font-semibold text-text-300" dir="rtl" lang="ar">{reply.arabic}</span>
+									<InlineAudioButton text={reply.arabic} dialect={item.dialect as Dialect} />
+									<span class="italic text-text-200">{reply.transliteration}</span>
+									<span class="text-text-300">{reply.english}</span>
+								</li>
+							{/each}
+						</ul>
+					</div>
+				{/each}
+			</div>
+		</section>
+	{/if}
+
+	{#if data.guide}
+		{#each data.guide.sections as section (section.heading)}
+			<section class="mb-10">
+				<h2 class="mb-3 text-xl font-bold text-text-300">{section.heading}</h2>
+				{#each section.body as paragraph, i (i)}
+					<p class="mb-3 text-text-200">{paragraph}</p>
+				{/each}
+				{#if section.expressions}
+					<div class="grid gap-3 sm:grid-cols-2">
+						{#each section.expressions as expression (expression.arabic + expression.transliteration)}
+							<div class="rounded-xl border border-tile-500 bg-tile-300 p-4">
+								<div class="flex items-center gap-2">
+									<p class="text-2xl font-bold text-text-300" dir="rtl" lang="ar">{expression.arabic}</p>
+									<InlineAudioButton text={expression.arabic} dialect={expression.dialect} />
+								</div>
+								<p class="italic text-text-200">{expression.transliteration}</p>
+								<p class="font-semibold text-text-300">{expression.english}</p>
+								<p class="mt-1 text-xs text-text-200">{expression.where}</p>
+								{#if expression.note}
+									<p class="mt-2 text-sm text-text-200">{expression.note}</p>
+								{/if}
+							</div>
+						{/each}
+					</div>
+				{/if}
+			</section>
+		{/each}
+
+		<section class="mb-10">
+			<h2 class="mb-4 text-xl font-bold text-text-300">Questions people ask</h2>
+			<!-- Native <details> keeps every answer in the server-rendered HTML. -->
+			<div class="space-y-2">
+				{#each data.guide.faqs as faq (faq.question)}
+					<details class="rounded-lg border border-tile-500 bg-tile-300 p-4">
+						<summary class="cursor-pointer font-semibold text-text-300">{faq.question}</summary>
+						<p class="mt-2 text-text-200">{faq.answer}</p>
+					</details>
+				{/each}
+			</div>
+		</section>
+	{/if}
+
 	<LearnDialectCta source="how-to-say" slug={data.slug} />
 
 	{#if data.short}

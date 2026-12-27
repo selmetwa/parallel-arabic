@@ -94,6 +94,46 @@
 		</li>
 	</ul>
 
+	<h2>How to answer wallah</h2>
+	<p>It depends on how it was said:</p>
+	<ul>
+		<li>
+			<strong>To "wallah?" (really?)</strong>: answer <strong>wallah!</strong> if it's true, or
+			<span class="ar-text" lang="ar">آه والله</span> <strong>ah wallah</strong>, "yes, really". If you
+			were joking, <strong>la, bamza7</strong> (Levantine) or <strong>la, bahazzar</strong> (Egyptian),
+			"no, I'm kidding".
+		</li>
+		<li>
+			<strong>To a host insisting "wallahi lazem"</strong>: you either give in with
+			<span class="ar-text" lang="ar">ماشي</span> <strong>mashi</strong>, "OK", or insist back with
+			<strong>wallahi shab3aan</strong>, "honestly, I'm full". Saying no once is polite; saying no
+			three times usually means you really mean it.
+		</li>
+		<li>
+			<strong>To praise like "wallah 7ilw"</strong>: a thank you works. In Egypt,
+			<strong>teslam</strong> or <strong>rabbena ykhalleek</strong>; in the Levant,
+			<strong>teslam</strong> or <strong>mamnoon</strong>.
+		</li>
+	</ul>
+
+	<h2>Wallah, inshallah and mashallah</h2>
+	<p>These three get mixed up, but they do different jobs:</p>
+	<ul>
+		<li>
+			<span class="ar-text" lang="ar">والله</span> <strong>wallah</strong>, "by God": insists something
+			is true. "Wallah I didn't eat it."
+		</li>
+		<li>
+			<span class="ar-text" lang="ar">إن شاء الله</span> <strong>inshallah</strong>, "if God wills":
+			about the future. "See you tomorrow, inshallah." It can also be a polite way of not committing.
+		</li>
+		<li>
+			<span class="ar-text" lang="ar">ما شاء الله</span> <strong>mashallah</strong>, "what God has
+			willed": admiring something good, like a new baby, a new house or good grades, without sounding
+			envious.
+		</li>
+	</ul>
+
 	<h2>Is it okay for learners to say it?</h2>
 	<p>
 		Yes. Nobody will be surprised to hear wallah from a foreigner, and it often gets a smile,

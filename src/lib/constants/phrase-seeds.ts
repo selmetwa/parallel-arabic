@@ -30,6 +30,7 @@ export const PHRASE_SEEDS: PhraseSeed[] = [
 	{ slug: 'my-name-is', english: 'my name is...' },
 	{ slug: 'whats-your-name', english: "what's your name?" },
 	{ slug: 'where-are-you-from', english: 'where are you from?' },
+	{ slug: 'where-are-you', english: 'where are you?', context: 'asking where someone is right now, e.g. on the phone' },
 	{ slug: 'i-dont-understand', english: "I don't understand" },
 	{ slug: 'do-you-speak-english', english: 'do you speak English?' },
 	{ slug: 'how-much-is-this', english: 'how much is this?' },
