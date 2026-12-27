@@ -4,6 +4,8 @@
 	import { goto, invalidateAll } from '$app/navigation';
 	import { resolve } from '$app/paths';
 	import LessonPlayerV2 from '$lib/components/LessonPlayerV2.svelte';
+	import PracticeMenu from '$lib/components/tutor-notes/PracticeMenu.svelte';
+	import { TITLE_MAX } from '$lib/helpers/tutor-notes-practice';
 	import { getDialectInfo } from '$lib/constants/dialects';
 	import { trackEvent } from '$lib/analytics';
 	import { flushNoteProgress, mergePending, pendingProgress, saveNoteProgress, type PendingProgress } from '$lib/helpers/tutor-notes-progress';
@@ -205,6 +207,53 @@
 		return () => window.removeEventListener('online', flush);
 	});
 
+	// Renaming: the title in place becomes a text field.
+	let renaming = $state(false);
+	let titleDraft = $state('');
+	let renameError = $state<string | null>(null);
+	function startRename() {
+		titleDraft = note.title;
+		renameError = null;
+		renaming = true;
+	}
+	async function saveTitle(e: SubmitEvent) {
+		e.preventDefault();
+		const res = await fetch(`/api/tutor-notes/${note.id}`, {
+			method: 'PATCH',
+			headers: { 'Content-Type': 'application/json' },
+			body: JSON.stringify({ title: titleDraft })
+		}).catch(() => null);
+		if (!res?.ok) {
+			renameError = (await res?.json().catch(() => null))?.error ?? "Couldn't rename. Try again.";
+			return;
+		}
+		trackEvent('tutor_notes_renamed');
+		renaming = false;
+		await invalidateAll();
+	}
+
+	// "Just add to review": the ticked words go to the deck with no lesson built.
+	let savingWords = $state(false);
+	let savedWords = $state<number | null>(null);
+	async function addToReview() {
+		if (savingWords || !selectedWords) return;
+		savingWords = true;
+		requestError = null;
+		const selection = note.items.map((_, i) => i).filter((i) => !deselected.has(i));
+		const res = await fetch(`/api/tutor-notes/${note.id}/save-words`, {
+			method: 'POST',
+			headers: { 'Content-Type': 'application/json' },
+			body: JSON.stringify({ selection })
+		}).catch(() => null);
+		const result = await res?.json().catch(() => ({}));
+		if (res?.ok) {
+			savedWords = result.saved;
+			trackEvent('tutor_notes_words_saved', { words: result.saved });
+			await invalidateAll();
+		} else requestError = result?.error ?? "Couldn't add the words. Try again.";
+		savingWords = false;
+	}
+
 	async function remove() {
 		if (!confirm('Delete these notes and their lesson? Words already in your review deck stay there.')) return;
 		await fetch(`/api/tutor-notes/${note.id}`, { method: 'DELETE' });
@@ -240,7 +289,20 @@
 
 	<header class="head">
 		<p class="eyebrow">{dialectInfo?.flag} {dialectInfo?.name ?? note.dialect}</p>
-		<h1>{note.title}</h1>
+		{#if renaming}
+			<form class="rename" onsubmit={saveTitle}>
+				<label class="sr-only" for="note-title">Name</label>
+				<input id="note-title" bind:value={titleDraft} maxlength={TITLE_MAX} required />
+				<button type="submit" class="primary-sm">Save</button>
+				<button type="button" class="link" onclick={() => (renaming = false)}>Cancel</button>
+			</form>
+			{#if renameError}<p class="error" role="alert">{renameError}</p>{/if}
+		{:else}
+			<div class="title-row">
+				<h1>{note.title}</h1>
+				{#if !isExtracting}<button type="button" class="link" onclick={startRename}>Rename</button>{/if}
+			</div>
+		{/if}
 	</header>
 
 	{#if isExtracting}
@@ -272,11 +334,20 @@
 			<button type="button" class="primary" onclick={() => { playing = true; prebuildNext(); trackEvent('tutor_notes_lesson_opened', { resumed: resumeStep > 0 }); }}>
 				{resumeStep > 0 ? `Resume at step ${resumeStep + 1}` : 'Start lesson'}
 			</button>
-			<p class="hint">Every word is also in your <a href={resolve('/review')}>review deck</a>.</p>
 			{#if nextPart}
 				<a class="next" href={resolve(`/notes/${nextPart.id}`)}>Next: lesson {partIndex + 2} of {data.parts.length} →</a>
 			{/if}
 		</section>
+
+		{#if data.practice.wordCount >= 3}
+			<PracticeMenu
+				notesId={note.id}
+				wordCount={data.practice.wordCount}
+				review={data.practice.review}
+				hasStory={data.practice.hasStory}
+				lastQuiz={data.practice.lastQuiz}
+			/>
+		{/if}
 
 		<div class="list-head">
 			<h2>Words in this lesson</h2>
@@ -299,6 +370,17 @@
 			Untick anything you don't want to practise. The words you keep go into your review deck and a lesson, or a few
 			lessons if you keep more.
 		</p>
+
+		{#if note.selection && data.practice.review.inDeck > 0 && data.practice.wordCount >= 3}
+			<PracticeMenu
+				notesId={note.id}
+				wordCount={data.practice.wordCount}
+				review={data.practice.review}
+				hasStory={data.practice.hasStory}
+				lastQuiz={data.practice.lastQuiz}
+			/>
+			<h2 class="build-title">Or build a lesson</h2>
+		{/if}
 
 		<div class="list-head">
 			<div class="bulk">
@@ -382,7 +464,12 @@
 				{selectedWords} words{#if selectedConcepts} · {selectedConcepts} grammar{/if}
 				{#if selectedWords < MIN_WORDS}<span class="footer-hint">Pick at least {MIN_WORDS} words</span>{:else if selectedWords > MAX_TOTAL_WORDS}<span class="footer-hint">Pick at most {MAX_TOTAL_WORDS} words</span>{:else if lessonCount > 1}<span class="footer-hint">{lessonCount} lessons of about {Math.ceil(selectedWords / lessonCount)} words; each builds when you open it</span>{/if}
 			</p>
-			<button type="button" class="primary" disabled={!canBuild} onclick={build}>{lessonCount > 1 ? `Build ${lessonCount} lessons` : mode === 'quick' ? 'Build quick refresh' : 'Build lesson'}</button>
+			<div class="footer-actions">
+				<button type="button" class="secondary" disabled={!selectedWords || savingWords} onclick={addToReview}>
+					{savingWords ? 'Adding…' : savedWords !== null ? `Added ${savedWords} to review` : 'Just add to review'}
+				</button>
+				<button type="button" class="primary" disabled={!canBuild} onclick={build}>{lessonCount > 1 ? `Build ${lessonCount} lessons` : mode === 'quick' ? 'Build quick refresh' : 'Build lesson'}</button>
+			</div>
 		</div>
 	{/if}
 </div>
@@ -463,10 +550,6 @@
 		margin-top: 0.75rem;
 		font-size: 0.85rem;
 		color: var(--text2);
-	}
-	.hint a {
-		text-decoration: underline;
-		text-underline-offset: 3px;
 	}
 
 	.building h2 {
@@ -735,6 +818,60 @@
 		box-shadow: 0 0 0 #15803d;
 	}
 	.primary:disabled {
+		opacity: 0.5;
+		cursor: not-allowed;
+	}
+
+	.title-row {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: baseline;
+		gap: 0.25rem 0.85rem;
+	}
+	.rename {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.5rem;
+		margin-top: 0.35rem;
+	}
+	.rename input {
+		flex: 1 1 14rem;
+		min-width: 0;
+		padding: 0.55rem 0.8rem;
+		border-radius: 0.8rem;
+		border: 2px solid var(--tile5);
+		background: var(--tile2);
+		font-size: 1.1rem;
+		font-weight: 700;
+		color: var(--text1);
+	}
+	.primary-sm {
+		padding: 0.55rem 1rem;
+		border-radius: 0.8rem;
+		font-weight: 700;
+		color: #fff;
+		background: #22c55e;
+	}
+	.build-title {
+		margin: 0.5rem 0 0.75rem;
+	}
+	.footer-actions {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: flex-end;
+		gap: 0.6rem;
+	}
+	.secondary {
+		padding: 0.85rem 1.1rem;
+		border-radius: 1rem;
+		border: 2px solid var(--tile5);
+		font-size: 0.95rem;
+		font-weight: 600;
+		color: var(--text1);
+		background: var(--tile3);
+	}
+	.secondary:disabled {
 		opacity: 0.5;
 		cursor: not-allowed;
 	}

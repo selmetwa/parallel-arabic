@@ -45,13 +45,17 @@ export function describeFailure(e: unknown, stage: Stage, isFile = false): { err
 	return { error: `Something went wrong ${stage} your notes. Try again.`, status: 500 };
 }
 
-/** Extracts words and concepts from saved notes and records the result on the row. Never throws. */
+/**
+ * Extracts words and concepts from saved notes and records the result on the row. Never throws.
+ * `keepTitle`: the learner named the notes, so the title made from the words isn't used.
+ */
 export async function runExtraction(
 	id: string,
 	userId: string,
 	notes: string,
 	dialect: string,
-	variety?: VarietyInfo
+	variety?: VarietyInfo,
+	keepTitle = false
 ): Promise<void> {
 	let stage: Stage = 'extracting';
 	try {
@@ -65,7 +69,7 @@ export async function runExtraction(
 			return;
 		}
 		await updateTutorLesson(id, userId, {
-			title: lessonTitle(extraction.items),
+			...(keepTitle ? {} : { title: lessonTitle(extraction.items) }),
 			extraction,
 			status: 'extracted',
 			error: null

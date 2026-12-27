@@ -5,6 +5,7 @@
 	import { resolve } from '$app/paths';
 	import { DIALECTS } from '$lib/constants/dialects';
 	import { trackEvent } from '$lib/analytics';
+	import { TITLE_MAX } from '$lib/helpers/tutor-notes-practice';
 	import type { PageData } from './$types';
 
 	let { data }: { data: PageData } = $props();
@@ -15,6 +16,7 @@
 	let text = $state('');
 	let file = $state<File | null>(null);
 	let dialect = $state(untrack(() => data.defaultDialect));
+	let title = $state('');
 	let dragging = $state(false);
 	let submitting = $state(false);
 	let error = $state<string | null>(null);
@@ -39,12 +41,13 @@
 				res = await fetch('/api/tutor-notes', {
 					method: 'POST',
 					headers: { 'Content-Type': 'application/json' },
-					body: JSON.stringify({ text, dialect })
+					body: JSON.stringify({ text, dialect, title })
 				});
 			} else {
 				const form = new FormData();
 				form.append('file', file!);
 				form.append('dialect', dialect);
+				form.append('title', title);
 				res = await fetch('/api/tutor-notes', { method: 'POST', body: form });
 			}
 			const result = await res.json().catch(() => ({}));
@@ -103,6 +106,11 @@
 			{/if}
 		</label>
 	{/if}
+
+	<label class="field">
+		<span>Name <span class="optional">(optional)</span></span>
+		<input type="text" bind:value={title} maxlength={TITLE_MAX} placeholder="e.g. Class 4: at the doctor's" />
+	</label>
 
 	<label class="field">
 		<span>Dialect of these notes</span>
@@ -231,6 +239,17 @@
 		font-size: 0.85rem;
 		font-weight: 600;
 		color: var(--text2);
+	}
+	.optional {
+		font-weight: 400;
+	}
+	.field input {
+		padding: 0.7rem 0.9rem;
+		border-radius: 0.8rem;
+		border: 2px solid var(--tile5);
+		background: var(--tile2);
+		color: var(--text1);
+		font-size: 1rem;
 	}
 	select {
 		padding: 0.7rem 0.9rem;

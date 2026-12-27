@@ -207,7 +207,8 @@ export async function splitTutorLesson(row: TutorLessonRow, selection: number[])
 			title: title(i),
 			dialect: row.dialect,
 			source_text: row.source_text,
-			extraction,
+			// Scores and the story belong to the note they were made from.
+			extraction: { ...extraction, practice: undefined },
 			status: 'extracted',
 			// The list is newest first: a millisecond older each keeps them in order under part 1.
 			created_at: row.created_at - i

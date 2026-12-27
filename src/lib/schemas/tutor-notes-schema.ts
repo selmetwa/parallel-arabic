@@ -1,5 +1,6 @@
 import { z } from 'zod';
 import type { TutorLessonMode } from '$lib/constants/tutor-lesson-modes';
+import type { NotePractice } from '$lib/helpers/tutor-notes-practice';
 import { zodToJsonSchema } from 'zod-to-json-schema';
 import { sentenceItemSchema, type SentenceItem } from './lesson-v2-schema';
 
@@ -45,6 +46,8 @@ export interface TutorExtraction {
 	parts?: string[];
 	/** Which kind of lesson the learner chose; absent is comprehensive (class sessions, older notes). Same on each part. */
 	mode?: TutorLessonMode;
+	/** Solo notes: the story, and the scores of quizzes, stories and games played from them. */
+	practice?: NotePractice;
 }
 
 export type TutorLessonStatus = 'extracting' | 'extracted' | 'building' | 'ready' | 'failed';

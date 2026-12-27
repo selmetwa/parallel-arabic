@@ -1,6 +1,7 @@
 /** tutor_lesson table access. Every read is scoped to the owner. */
 import { supabase } from '$lib/supabaseClient';
 import type { TutorExtraction, TutorLessonStatus } from '$lib/schemas/tutor-notes-schema';
+import type { NotePractice } from '$lib/helpers/tutor-notes-practice';
 
 export interface TutorLessonRow {
 	id: string;
@@ -22,6 +23,8 @@ export interface TutorLessonRow {
 	/** When the learner last finished the lesson (ms), or null. */
 	completed_at: number | null;
 	created_at: number;
+	/** Set on class sessions from Classroom; solo notes have none. */
+	classroom_student_id?: string | null;
 }
 
 /** What the list page needs; leaves out the notes and extraction. */
@@ -78,3 +81,34 @@ export async function deleteTutorLessonRow(id: string, userId: string) {
 
 /** A build or extraction that hasn't finished in this long has died (functions stop at 300 s). */
 export const BUILD_TIMEOUT_MS = 6 * 60 * 1000;
+
+/** A solo note's words and practice, for the all-words page and games over every note. */
+export type TutorNoteWords = Pick<TutorLessonRow, 'id' | 'title' | 'dialect' | 'selection' | 'extraction' | 'created_at'>;
+
+export async function listTutorNoteWords(userId: string): Promise<TutorNoteWords[]> {
+	const { data, error } = await supabase
+		.from('tutor_lesson')
+		.select('id, title, dialect, selection, extraction, created_at')
+		.eq('user_id', userId)
+		.is('classroom_student_id', null)
+		.neq('status', 'extracting')
+		.order('created_at', { ascending: false });
+	if (error) console.error('[tutor-notes] words list failed:', error);
+	return (data as TutorNoteWords[] | null) ?? [];
+}
+
+/**
+ * Changes a note's practice (story, scores) from the latest row, so a build
+ * that wrote the extraction meanwhile isn't undone.
+ */
+export async function updateTutorPractice(
+	id: string,
+	userId: string,
+	change: (practice: NotePractice | undefined) => NotePractice
+): Promise<NotePractice | null> {
+	const row = await getTutorLesson(id, userId);
+	if (!row) return null;
+	const practice = change(row.extraction.practice);
+	await updateTutorLesson(id, userId, { extraction: { ...row.extraction, practice } });
+	return practice;
+}

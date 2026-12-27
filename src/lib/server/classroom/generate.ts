@@ -1,6 +1,6 @@
 /**
  * Practice generated from one class session: new sentences that use its words
- * and grammar, and a short story with questions. One flat-schema call each.
+ * and grammar, and a short story with questions (written in story.ts).
  */
 import { z } from 'zod';
 import { zodToJsonSchema } from 'zod-to-json-schema';
@@ -8,6 +8,7 @@ import { getDialectName, getDialectSystemInstruction, getLessonFormatRules } fro
 import { buildAi, callGemini } from '$lib/server/lesson-v2-generation';
 import { sentenceItemSchema, type SentenceItem } from '$lib/schemas/lesson-v2-schema';
 import type { ExtractedItem } from '$lib/schemas/tutor-notes-schema';
+import { generateClassStory, type GeneratedStory } from './story';
 
 const TRANSLITERATION_RULE =
 	'"transliteration": chat-style Latin letters: 3 = ع, 7 = ح, 2 = ء, gh = غ, kh = خ, sh = ش, doubled vowels for long vowels (aa, ee, oo), no accent marks.';
@@ -56,45 +57,10 @@ Return JSON: { "sentences": [ ... ] }`,
 	return result.sentences.slice(0, count);
 }
 
-const storySchema = z.object({
-	title: z.string(),
-	sentences: z.array(sentenceItemSchema),
-	questions: z.array(
-		z.object({
-			question: z.string(),
-			options: z.array(z.string()),
-			correctIndex: z.number()
-		})
-	)
-});
+export type SessionStory = Omit<GeneratedStory, 'wordsUsed'>;
 
-export type SessionStory = z.infer<typeof storySchema>;
-
-/** A short story using the session's words, with 4 English comprehension questions. */
+/** A short story using the session's words that fit it, with 4 English comprehension questions. See story.ts. */
 export async function generateSessionStory(m: SessionMaterial): Promise<SessionStory> {
-	const dialectName = getDialectName(m.dialect);
-	const story = await callGemini(
-		buildAi(),
-		getDialectSystemInstruction(m.dialect),
-		`${getLessonFormatRules()}
-- ${TRANSLITERATION_RULE}
-
-A learner of ${dialectName} had a class with their tutor. Write a short story in ${dialectName} for them to read, 8 to 12 sentences, one sentence per item in "sentences".
-- Use as many of the class's words as fit naturally, and the class's grammar points where they fit.
-- Besides those, use only common everyday words. Match the difficulty of the class material.
-- "title": a short English title.
-- "questions": 4 multiple-choice comprehension questions in English about what happens in the story. Each has 4 short English "options"; "correctIndex" is the 0-based index of the right one. Vary which index is correct.
-
-${materialText(m)}
-
-Return JSON: { "title": "...", "sentences": [ ... ], "questions": [ ... ] }`,
-		storySchema,
-		zodToJsonSchema(storySchema),
-		12288
-	);
-	const questions = story.questions.filter(
-		(q) => q.options.length >= 2 && Number.isInteger(q.correctIndex) && q.correctIndex >= 0 && q.correctIndex < q.options.length
-	);
-	if (story.sentences.length < 3 || questions.length < 2) throw new Error('The story came back incomplete. Try again.');
-	return { ...story, questions };
+	const { title, sentences, questions } = await generateClassStory({ dialect: m.dialect, words: m.words, concepts: m.concepts });
+	return { title, sentences, questions };
 }
