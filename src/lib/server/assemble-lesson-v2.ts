@@ -17,6 +17,7 @@
  * testable and the guarantees above are verifiable.
  */
 
+import { fixQafTransliterations } from '$lib/utils/qaf-transliteration'; 
 import type {
 	GeneratedLessonV2,
 	LessonStepV2,
@@ -346,17 +347,21 @@ export function assembleLessonV2(params: AssembleParams): GeneratedLessonV2 {
 		steps.push({ ...step, prompt: `Final check — which one means “${v.english}”?` });
 	}
 
-	return {
-		schemaVersion: 2,
-		topicId: params.topicId,
-		title: params.title,
-		dialect: params.dialect,
-		level: params.level,
-		objectives: params.objectives,
-		vocab,
-		steps,
-		writing: params.writing || undefined
-	};
+	// Egyptian and Levantine say ق as a glottal stop: every transliteration writes it 2, not q.
+	return fixQafTransliterations(
+		{
+			schemaVersion: 2,
+			topicId: params.topicId,
+			title: params.title,
+			dialect: params.dialect,
+			level: params.level,
+			objectives: params.objectives,
+			vocab,
+			steps,
+			writing: params.writing || undefined
+		},
+		params.dialect
+	);
 }
 
 /** Diagnostic: per-word recurrence histogram across the assembled steps. */

@@ -1,3 +1,4 @@
+import { fixQafTransliterations } from '$lib/utils/qaf-transliteration';
 import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { createGeminiClient } from '$lib/server/gemini-client';
@@ -173,7 +174,7 @@ ${schemaString}`;
 
         let sessionData;
         try {
-            sessionData = schema.zodSchema.parse(JSON.parse(cleanText));
+            sessionData = fixQafTransliterations(schema.zodSchema.parse(JSON.parse(cleanText)), dialect);
         } catch (parseError) {
             console.error('[generate-self-study] Parse/validation error:', parseError);
             console.error('[generate-self-study] Raw response preview:', rawText.substring(0, 500));

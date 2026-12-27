@@ -1,3 +1,4 @@
+import { fixQafTransliterations } from '$lib/utils/qaf-transliteration';
 import { json } from '@sveltejs/kit';
 import { env } from '$env/dynamic/private';
 import { createGeminiClient } from '$lib/server/gemini-client';
@@ -87,7 +88,7 @@ export const POST: RequestHandler = async ({ request, locals, cookies, getClient
 					responseJsonSchema: resultJsonSchema
 				}
 			});
-			result = parseJsonFromGeminiResponse(response.text || '{}', resultSchema);
+			result = fixQafTransliterations(parseJsonFromGeminiResponse(response.text || '{}', resultSchema), input.dialect);
 		} catch (e) {
 			console.error('Error translating:', e);
 			return json({ error: 'Translation failed. Please try again.' }, { status: 500 });

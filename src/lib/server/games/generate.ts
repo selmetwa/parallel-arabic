@@ -2,6 +2,7 @@
  * The shared Gemini call behind the Premium puzzle games: ask for a batch, parse
  * it, keep only the items that pass the game's own validator.
  */
+import { fixQafTransliterations } from '$lib/utils/qaf-transliteration'; 
 import { json } from '@sveltejs/kit';
 import { env } from '$env/dynamic/private';
 import { createGeminiClient } from '$lib/server/gemini-client';
@@ -95,7 +96,7 @@ export async function generateValidated<Parsed, Item>({
 	}
 
 	if (kept.length < MIN_ITEMS) throw new NotEnoughItemsError();
-	return kept;
+	return fixQafTransliterations(kept, dialect);
 }
 
 /** Map a failure to a response. User-facing copy never mentions the model. */

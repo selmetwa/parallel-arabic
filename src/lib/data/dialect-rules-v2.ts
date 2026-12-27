@@ -35,13 +35,15 @@ const FORMAT_RULES = `
 const DIALECT_PHONOLOGY: Record<string, string> = {
 	'egyptian-arabic': `Write in authentic EGYPTIAN COLLOQUIAL ARABIC (Masri) as actually spoken — NOT Modern Standard Arabic.
 - No case inflection (iʿrab); word endings do not change for case.
-- qaf is usually a glottal stop (ʔ): قلم→ ʔalam. Use everyday colloquial words: now = دلوقتي, what = إيه, went = راح.
+- qaf is a glottal stop: keep ق in the Arabic, and write it 2 in transliteration (قلم = 2alam, واقف = waa2ef, قهوة = 2ahwa), never q. Only the Quran keeps q (el-qur2aan).
+- Use everyday colloquial words: now = دلوقتي, what = إيه, went = راح.
 - Present-tense verbs start with b- (بيروح/بتروح); future starts with ha- (هيروح).
 - Flexible, conversational word order.`,
 
 	levantine: `Write in authentic LEVANTINE ARABIC (Shami — Syrian/Lebanese/Palestinian/Jordanian) as actually spoken — NOT Modern Standard Arabic.
 - No case inflection; word endings do not change for case.
-- qaf is usually a glottal stop (ʔ) in urban speech: قلب→ ʔalb. Everyday words: now = هلّق, what = شو, like this = هيك.
+- qaf is a glottal stop in the cities: keep ق in the Arabic, and write it 2 in transliteration (قلب = 2alb, قهوة = 2ahwe), never q. (Where a variety below says g, write g.) Only the Quran keeps q.
+- Everyday words: now = هلّق, what = شو, like this = هيك.
 - Present-tense verbs take the b- prefix (بروح/بتروح); future uses رح (رح روح).
 - Negation with ما (ما بعرف); flexible, conversational word order.`,
 

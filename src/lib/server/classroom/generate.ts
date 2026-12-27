@@ -2,6 +2,7 @@
  * Practice generated from one class session: new sentences that use its words
  * and grammar, and a short story with questions. One flat-schema call each.
  */
+import { fixQafTransliterations } from '$lib/utils/qaf-transliteration';
 import { z } from 'zod';
 import { zodToJsonSchema } from 'zod-to-json-schema';
 import { getDialectName, getDialectSystemInstruction, getLessonFormatRules } from '$lib/data/dialect-rules-v2';
@@ -53,7 +54,7 @@ Return JSON: { "sentences": [ ... ] }`,
 		zodToJsonSchema(sentencesSchema),
 		8192
 	);
-	return result.sentences.slice(0, count);
+	return fixQafTransliterations(result.sentences.slice(0, count), m.dialect);
 }
 
 const storySchema = z.object({
@@ -96,5 +97,5 @@ Return JSON: { "title": "...", "sentences": [ ... ], "questions": [ ... ] }`,
 		(q) => q.options.length >= 2 && Number.isInteger(q.correctIndex) && q.correctIndex >= 0 && q.correctIndex < q.options.length
 	);
 	if (story.sentences.length < 3 || questions.length < 2) throw new Error('The story came back incomplete. Try again.');
-	return { ...story, questions };
+	return fixQafTransliterations({ ...story, questions }, m.dialect);
 }

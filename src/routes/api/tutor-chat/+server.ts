@@ -1,3 +1,4 @@
+import { fixQafTransliterations } from '$lib/utils/qaf-transliteration';
 import { error, json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { env } from '$env/dynamic/private';
@@ -271,7 +272,7 @@ Also return "missionsDone": the numbers of EVERY goal the student has completed 
     // Parse the JSON response
     let parsedResponse: TutorReply;
     try {
-      parsedResponse = parseJsonFromGeminiResponse(responseContent, translationSchema.zodSchema) as TutorReply;
+      parsedResponse = fixQafTransliterations(parseJsonFromGeminiResponse(responseContent, translationSchema.zodSchema), dialect) as TutorReply;
     } catch (parseError) {
       // Fallback: try raw JSON.parse without schema validation to salvage fields
       try {
