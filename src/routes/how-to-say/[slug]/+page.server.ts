@@ -7,6 +7,7 @@ import { DIALECT_SHORT, phraseHubMeta, resolveStructuredData } from '$lib/utils/
 import { shortForHowToSay, withShortVideo } from '$lib/data/shorts';
 import { PHRASE_DIALECTS, PHRASE_SEEDS } from '$lib/constants/phrase-seeds';
 import { phraseAcrossDialects } from '$lib/data/phrases/manifest';
+import { HUB_GUIDES } from '$lib/data/phrases/hub-guides';
 
 // Rendered on first request and cached until the next deploy, instead of
 // prerendering 1,600+ pages into the build output.
@@ -45,8 +46,11 @@ export const load: PageServerLoad = async ({ params, url }) => {
 				transliteration: p.transliteration,
 				literal: p.literal,
 				// The first sentence is enough here; the dialect page has the rest.
-				usage: p.usage.split(/(?<=[.!?])\s/)[0]
+				usage: p.usage.split(/(?<=[.!?])\s/)[0],
+				// "How do I reply?" is the next thing people search, so the hub compares the replies too.
+				responses: p.responses.slice(0, 2)
 			})),
+			guide: HUB_GUIDES[seed.slug] ?? null,
 			wordGroup: found ? await withDictionarySlugs(found) : null,
 			otherPhrases: PHRASE_SEEDS.filter((s) => s.slug !== seed.slug).map((s) => ({
 				slug: s.slug,
