@@ -47,5 +47,21 @@ export const PHRASE_SEEDS: PhraseSeed[] = [
 	{ slug: 'see-you-later', english: 'see you later' }
 ];
 
-export const PHRASE_DIALECTS = ['egyptian-arabic', 'levantine', 'darija', 'fusha', 'iraqi', 'khaleeji', 'saudi'] as const;
+/**
+ * The phrases with the most searches ("thank you in arabic" alone is 18k a month),
+ * most searched first. Linked from the home page and footer so Google treats their
+ * /how-to-say page as the main one for the "in Arabic" search, ahead of any one dialect.
+ */
+export const POPULAR_PHRASES: PhraseSeed[] = [
+	'thank-you',
+	'i-love-you',
+	'hello',
+	'goodbye',
+	'welcome',
+	'happy-birthday',
+	'please',
+	'good-morning'
+].map((slug) => PHRASE_SEEDS.find((s) => s.slug === slug)!);
+
+export const PHRASE_DIALECTS =['egyptian-arabic', 'levantine', 'darija', 'fusha', 'iraqi', 'khaleeji', 'saudi'] as const;
 export type PhraseDialect = (typeof PHRASE_DIALECTS)[number];

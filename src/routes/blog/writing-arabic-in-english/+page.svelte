@@ -117,6 +117,12 @@
 				This makes it easier for beginners or casual users to engage with the language without the
 				learning curve of mastering an entirely different keyboard layout.
 			</p>
+			<p>
+				You can try it now on the
+				<a href={resolve('/keyboard')} class="text-text-300 underline underline-offset-2"
+					>free online Arabic keyboard</a
+				>: type Arabic sounds with English letters and it writes the Arabic script for you.
+			</p>
 			<p>However there are a few problems we have to overcome when creating a phonetic Arabic keyboard.</p>
 
 			<ul class="list-disc space-y-1 pl-5 [&_a]:text-text-300 [&_a]:underline [&_a]:underline-offset-2">
@@ -703,12 +709,25 @@
 					>
 				</p>
 				<p>
-					The keyboard is used throughout Parallel Arabic, a language learning platform for Egyptian
-					Arabic.
+					The keyboard is used throughout Parallel Arabic, a language learning platform for spoken
+					Arabic dialects.
 					<a
 						href={resolve('/about')}
 						class="text-text-300 underline underline-offset-2">Check it out here</a
 					>
+				</p>
+				<p>
+					To see everyday Arabic written in English letters, every phrase page shows the English
+					spelling next to the Arabic script, for example
+					<a
+						href={resolve('/how-to-say/[slug]', { slug: 'thank-you' })}
+						class="text-text-300 underline underline-offset-2">"thank you" in every dialect</a
+					>
+					or
+					<a
+						href={resolve('/how-to-say/[slug]', { slug: 'i-love-you' })}
+						class="text-text-300 underline underline-offset-2">"I love you"</a
+					>.
 				</p>
 			</section>
 		</div>

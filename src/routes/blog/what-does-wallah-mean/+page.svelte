@@ -124,4 +124,11 @@
 		question. For hearing them in context, the
 		<a href={resolve('/stories')}>graded stories</a> let you tap any word to see what it means.
 	</p>
+	<p>
+		Wallah usually turns up next to the basics, so it's worth knowing those in your dialect too:
+		<a href={resolve('/how-to-say/[slug]', { slug: 'thank-you' })}>thank you</a>,
+		<a href={resolve('/how-to-say/[slug]', { slug: 'welcome' })}>welcome</a> and
+		<a href={resolve('/how-to-say/[slug]', { slug: 'hello' })}>hello</a>, each with audio and side by
+		side in every dialect.
+	</p>
 </BlogArticle>

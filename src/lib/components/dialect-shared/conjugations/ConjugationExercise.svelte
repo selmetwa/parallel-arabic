@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { untrack } from 'svelte';
 	import type { VerbConjugationData, VerbTense, VerbForm, ConjugationEntry } from '$lib/types/index';
 	import { userXp, userLevel } from '$lib/store/xp-store';
 	import { showXpToast } from '$lib/helpers/toast-helpers';
@@ -9,12 +10,14 @@
 
 	interface Props {
 		verb: VerbConjugationData;
+		/** Which view opens first. The public verb pages open on the table, so it's in the server-rendered HTML. */
+		initialView?: 'practice' | 'table';
 	}
 
-	let { verb }: Props = $props();
+	let { verb, initialView = 'practice' }: Props = $props();
 
 	// ── View / filter state ────────────────────────────────────────────────────
-	let viewMode = $state<'practice' | 'table'>('practice');
+	let viewMode = $state<'practice' | 'table'>(untrack(() => initialView));
 	let selectedTense = $state<'past' | 'present' | 'future' | 'all'>('all');
 	let selectedForm = $state<'affirmative' | 'negative' | 'both'>('both');
 

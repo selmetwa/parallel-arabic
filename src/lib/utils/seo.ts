@@ -551,13 +551,13 @@ export function getPageMeta(page: string, data?: any): PageMeta {
 		conjugations: {
 			title: 'Arabic Verb Conjugation Practice - All Tenses | Parallel Arabic',
 			description:
-				'Practise Arabic verb conjugation across past, present, future and imperative. Drill any verb in Egyptian, Levantine, Moroccan Darija, Iraqi, Gulf, Saudi or Modern Standard Arabic.',
+				'Practise Arabic verb conjugation across past, present and future. Drill any verb in Egyptian, Levantine, Moroccan Darija, Iraqi, Gulf, Saudi or Modern Standard Arabic.',
 			url: `${baseUrl}/conjugations`,
 			type: 'website'
 		},
 		'dialect-conjugations': {
 			title: `${dialectName} Verb Conjugation Tables - Every Tense`,
-			description: `Full ${dialectName} conjugation tables for the most common verbs. Past, present, future and imperative, affirmative and negative, with transliteration and English for every form.`,
+			description: `Full ${dialectName} conjugation tables for the most common verbs. Past, present and future, affirmative and negative, with transliteration and English for every form.`,
 			url: `${baseUrl}/${dialectSlug}/conjugations`,
 			type: 'website'
 		},
@@ -566,7 +566,7 @@ export function getPageMeta(page: string, data?: any): PageMeta {
 				? `${data.arabic} (${data.transliteration}) - "${data.english}" in ${dialectName} | Conjugation Table`
 				: `${dialectName} Verb Conjugation | Parallel Arabic`,
 			description: data?.arabic
-				? `How to conjugate ${data.arabic} (${data.transliteration}), "${data.english}", in ${dialectName}. Complete past, present, future and imperative tables, affirmative and negative, with transliteration and audio.`
+				? `How to conjugate ${data.arabic} (${data.transliteration}), "${data.english}", in ${dialectName}. Complete past, present and future tables, affirmative and negative, with transliteration and English for every form.`
 				: `Complete ${dialectName} conjugation tables with transliteration and English for every form.`,
 			url: data?.slug
 				? `${baseUrl}/${dialectSlug}/conjugations/${data.slug}`
