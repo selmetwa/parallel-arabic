@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { CurriculumV2Module } from '$lib/data/curriculum-v2';
-import { courseProgress, type CourseInput } from './course-progress';
+import { canOpenLesson, courseProgress, type CourseInput } from './course-progress';
 
 const topic = (id: string) => ({ id, title: `T ${id}`, description: '' });
 const modules: CurriculumV2Module[] = [
@@ -69,5 +69,17 @@ describe('courseProgress', () => {
 
 		const after = courseProgress({ ...base, isSubscribed: false, completed: new Set(['a1-u01']) });
 		expect(after).toMatchObject({ next: null, finished: false, locked: true, completedLessons: 1 });
+	});
+});
+
+describe('canOpenLesson', () => {
+	const next = { id: 'eg-a1-u02', title: 'Greetings', href: '/x' };
+	it('lets subscribers reopen any lesson', () => {
+		expect(canOpenLesson('eg-a1-u03', true, { next: null })).toBe(true);
+	});
+	it('lets a free account reopen only its free lesson', () => {
+		expect(canOpenLesson('eg-a1-u02', false, { next })).toBe(true);
+		expect(canOpenLesson('speak:eg-a1-u02', false, { next })).toBe(true);
+		expect(canOpenLesson('eg-a1-u03', false, { next: null })).toBe(false);
 	});
 });

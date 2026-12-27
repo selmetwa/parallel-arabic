@@ -11,7 +11,7 @@ import { getGame } from '$lib/constants/games';
 import { challengeDate, gameOfTheDay } from '$lib/games/today';
 import { puzzleNumber } from '$lib/games/daily-root';
 import { buildTodayPath, type TodayPath } from '$lib/helpers/today-path';
-import { courseProgress, type CourseProgress } from '$lib/helpers/course-progress';
+import { canOpenLesson, courseProgress, type CourseProgress } from '$lib/helpers/course-progress';
 
 /** The user row fields this needs (the full row from safeGetSession has them). */
 export interface TodayUser {
@@ -122,7 +122,13 @@ async function nextLesson(
 		prefix: speaking ? SPEAK_PREFIX : '',
 		available
 	});
-	return { lesson: resume ?? (course.next ? { href: course.next.href, title: course.next.title } : null), course };
+	// A free account can't reopen a lesson it started before its subscription ended
+	// (or a locked one): the lessons page would just refuse to open it.
+	const canResume = !!inProgress && canOpenLesson(inProgress.topicId, isSubscribed, course);
+	return {
+		lesson: (canResume ? resume : null) ?? (course.next ? { href: course.next.href, title: course.next.title } : null),
+		course
+	};
 }
 
 async function dueNowCapped(user: TodayUser): Promise<number> {
