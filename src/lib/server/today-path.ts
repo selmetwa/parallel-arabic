@@ -186,7 +186,8 @@ export async function loadToday(
 		dueNow,
 		lesson,
 		gameName: getGame(gameOfTheDay(number))?.name ?? null,
-		challengeDone
+		challengeDone,
+		firstLessonPending: !!course && course.completedLessons === 0
 	});
 	return { path, counts, dueNow, lessonHref: lesson?.href ?? null, course };
 }

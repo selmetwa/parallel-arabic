@@ -49,6 +49,12 @@ export interface TodayContext {
 	gameName: string | null;
 	/** Today's challenge is already claimed. */
 	challengeDone: boolean;
+	/**
+	 * They haven't finished a lesson of their course yet. Their first lesson then
+	 * leads today's plan, even when their goal leaves lessons out: most new
+	 * learners who never start a lesson never come back.
+	 */
+	firstLessonPending?: boolean;
 }
 
 function stepFor(kind: GoalKind, target: number, ctx: TodayContext) {
@@ -70,10 +76,17 @@ export function buildTodayPath(
 	counts: ActivityCounts,
 	ctx: TodayContext
 ): TodayPath {
-	const items = goal ?? DEFAULT_GOAL;
+	const firstLesson = !!(ctx.firstLessonPending && ctx.lesson);
+	const items =
+		firstLesson && !(goal ?? DEFAULT_GOAL).some((i) => i.kind === 'lesson')
+			? [...(goal ?? DEFAULT_GOAL), { kind: 'lesson' as const, target: 1 }]
+			: (goal ?? DEFAULT_GOAL);
+	const order: GoalKind[] = firstLesson
+		? ['lesson', ...STEP_ORDER.filter((k) => k !== 'lesson')]
+		: STEP_ORDER;
 	const steps: TodayStep[] = [];
 
-	for (const kind of STEP_ORDER) {
+	for (const kind of order) {
 		const item = items.find((i) => i.kind === kind);
 		if (!item) continue;
 

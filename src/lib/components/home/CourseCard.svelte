@@ -14,9 +14,14 @@
 		cta: { label: string; href: string; state: string };
 		courseHref: string;
 		showAlphabet: boolean;
+		/**
+		 * Today's plan already has the lesson and its button: show just where they
+		 * are in the course, as one slim row, so there aren't two big buttons.
+		 */
+		compact?: boolean;
 	}
 
-	let { dialect, course, cta, courseHref, showAlphabet }: Props = $props();
+	let { dialect, course, cta, courseHref, showAlphabet, compact = false }: Props = $props();
 
 	const info = $derived(getDialectInfo(dialect));
 	const colors = $derived(dialectAccent(dialect));
@@ -24,6 +29,29 @@
 	const nextIndex = $derived(level ? level.lessons.findIndex((l) => l.state === 'next') : -1);
 </script>
 
+{#if compact}
+<section class="slim" style="--accent:{colors.accent}; --deep:{colors.deep};" aria-labelledby="course-title">
+	<span class="flag" aria-hidden="true">{info?.flag ?? '🌍'}</span>
+	<div class="slim-body">
+		<h2 id="course-title" class="slim-title">{info?.name ?? 'Arabic'} course</h2>
+		{#if level}
+			<p class="slim-sub">
+				{level.title}{#if nextIndex >= 0}&nbsp;· lesson {nextIndex + 1} of {level.total}{/if}
+			</p>
+		{/if}
+		<!-- No empty bar before the first lesson: 0% reads as "a long way to go". -->
+		{#if course && course.completedLessons > 0}
+			<div class="track slim-track" aria-label="{course.completedLessons} of {course.totalLessons} lessons done">
+				<div class="fill" style="width: {course.pct}%"></div>
+			</div>
+		{/if}
+		{#if showAlphabet}
+			<a href={resolve('/alphabet/learn')} class="slim-alt">Or learn the alphabet first</a>
+		{/if}
+	</div>
+	<a href={resolve(courseHref as Pathname)} class="see">See full course</a>
+</section>
+{:else}
 <section class="course" style="--accent:{colors.accent}; --deep:{colors.deep};" aria-labelledby="course-title">
 	<div class="head">
 		<span class="flag" aria-hidden="true">{info?.flag ?? '🌍'}</span>
@@ -71,8 +99,55 @@
 		</div>
 	{/if}
 </section>
+{/if}
 
 <style>
+	.slim {
+		display: flex;
+		align-items: center;
+		gap: 0.85rem;
+		border-radius: 1.1rem;
+		background: var(--tile3);
+		border: 1px solid var(--tile5);
+		padding: 0.85rem 1.1rem;
+	}
+	.slim .flag {
+		font-size: 1.75rem;
+	}
+	.slim-body {
+		min-width: 0;
+		flex: 1;
+	}
+	.slim-title {
+		font-size: 1rem;
+		font-weight: 800;
+		color: var(--text1);
+	}
+	.slim-sub {
+		font-size: 0.85rem;
+		color: var(--text2);
+	}
+	.slim-track {
+		height: 0.4rem;
+		margin-top: 0.4rem;
+	}
+	.slim-alt {
+		display: inline-block;
+		margin-top: 0.3rem;
+		font-size: 0.82rem;
+		font-weight: 600;
+		color: var(--text2);
+		text-decoration: underline;
+		text-underline-offset: 3px;
+	}
+	.slim-alt:focus-visible {
+		outline: 2px solid var(--text1);
+		outline-offset: 3px;
+	}
+	.slim .see {
+		flex-shrink: 0;
+		padding: 0.5rem 0;
+	}
 	.course {
 		border-radius: 1.25rem;
 		border: 2px solid var(--accent);

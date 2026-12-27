@@ -14,8 +14,13 @@
 	import TodayQuests from '$lib/components/TodayQuests.svelte';
 	import Landing from '$lib/components/landing/Landing.svelte';
 	import { parseGoal } from '$lib/constants/daily-goal';
+	import { trackEvent } from '$lib/analytics';
 
 	let { data }: { data: PageData } = $props();
+
+	// Today's plan owns the lesson button when it has a lesson step; the course card then goes slim.
+	const hasLessonStep = $derived(!!data.todayPath?.steps.some((s) => s.kind === 'lesson'));
+	const hasReviewStep = $derived(!!data.todayPath?.steps.some((s) => s.kind === 'review'));
 
 	// Masthead greeting — neutral defaults render identically on server & client to
 	// avoid a hydration mismatch; the time-of-day variant is filled in onMount.
@@ -55,9 +60,25 @@
 			</div>
 		{/snippet}
 
-		<!-- ── The course: where they are and one button to keep going ──────── -->
-		{#if data.courseCta}
-			<div class="reveal">
+		<!-- ── Greeting, streak and the week ──────────────────────────────────── -->
+		<div class="reveal space-y-3">
+			<div class="flex items-center justify-between gap-3">
+				<h1 class="greeting">{greetingEn}</h1>
+				{#if (data.currentStreak ?? 0) > 0}
+					<span class="streak-chip">
+						<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3 0-3-1-5.5 1-8.5z"></path></svg>
+						{data.currentStreak}-day streak
+					</span>
+				{/if}
+			</div>
+			{#if data.weekActivityDates}
+				<WeekStrip weekActivityDates={data.weekActivityDates} weekStartTimestamp={data.weekStartTimestamp} />
+			{/if}
+		</div>
+
+		<!-- ── The course in full, when today's plan has no lesson to start ──── -->
+		{#if data.courseCta && !hasLessonStep}
+			<div class="reveal" style="animation-delay: 40ms;">
 				<CourseCard
 					dialect={data.userDialect}
 					course={data.course}
@@ -68,14 +89,15 @@
 			</div>
 		{/if}
 
-		<!-- ── Today: their daily goal, in order ──────────────────────────────── -->
+		<!-- ── Today: their daily goal, in order, with the one big button ──────── -->
 		{#if data.todayPath && data.quests}
-			<div class="reveal" style="animation-delay: 40ms;">
+			<div class="reveal" style="animation-delay: 60ms;">
 				<TodayQuests
 					path={data.todayPath}
 					quests={data.quests}
 					goal={parseGoal(data.user?.daily_goal)}
 					streak={data.currentStreak ?? 0}
+					lessonResume={data.courseCta?.state === 'resume'}
 				/>
 				{#if data.resumeGame}
 					<a href={resolve(data.resumeGame.href as Pathname)} class="resume-game">
@@ -85,19 +107,54 @@
 			</div>
 		{/if}
 
-		<!-- ── The two habits beside the course ───────────────────────────────── -->
-		<div class="reveal grid grid-cols-1 gap-2.5 sm:grid-cols-2" style="animation-delay: 80ms;">
-			<ContinueCard
-				href="/review"
-				icon="🧠"
-				title="Review"
-				subtitle={data.cappedReviewCount > 0
-					? `${data.cappedReviewCount} ${data.cappedReviewCount === 1 ? 'word' : 'words'} due today`
-					: 'Nothing due – save words as you learn'}
-				variant="green"
-				compact
-			/>
-			<ContinueCard href="/tutor" icon="💬" title="Tutor" subtitle="Practise a conversation" variant="purple" compact />
+		<!-- ── Where they are in the course, slim: the plan above has the lesson ─ -->
+		{#if data.courseCta && hasLessonStep}
+			<div class="reveal" style="animation-delay: 80ms;">
+				<CourseCard
+					dialect={data.userDialect}
+					course={data.course}
+					cta={data.courseCta}
+					courseHref={data.courseHref}
+					showAlphabet={data.showAlphabet}
+					compact
+				/>
+			</div>
+		{/if}
+
+		<!-- ── Review, when today's plan doesn't already include it ───────────── -->
+		{#if !hasReviewStep && data.cappedReviewCount > 0}
+			<div class="reveal" style="animation-delay: 100ms;">
+				<ContinueCard
+					href="/review"
+					icon="🧠"
+					title="Review"
+					subtitle={`${data.cappedReviewCount} ${data.cappedReviewCount === 1 ? 'word' : 'words'} due today`}
+					variant="green"
+					compact
+				/>
+			</div>
+		{/if}
+
+		<!-- ── For a learner not ready for a full lesson ─────────────────────── -->
+		<div class="reveal" style="animation-delay: 120ms;">
+			<h2 class="quick-title">Short on time? Try one of these</h2>
+			<div class="grid grid-cols-1 gap-2.5 sm:grid-cols-3">
+				<a href={resolve('/stories')} class="quick" onclick={() => trackEvent('home_quick_clicked', { kind: 'story' })}>
+					<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"></path><path d="M4 21V5"></path><path d="M8 7h6"></path></svg>
+					<span class="quick-name">Read a short story</span>
+					<span class="quick-sub">Tap any word to see what it means</span>
+				</a>
+				<a href={resolve('/how-to-say/[slug]', { slug: 'thank-you' })} class="quick" onclick={() => trackEvent('home_quick_clicked', { kind: 'phrase' })}>
+					<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v10H9l-5 4z"></path><path d="M8 9h8"></path><path d="M8 12h5"></path></svg>
+					<span class="quick-name">Hear a phrase</span>
+					<span class="quick-sub">"Thank you" in every dialect</span>
+				</a>
+				<a href={resolve('/learn/game')} class="quick" onclick={() => trackEvent('home_quick_clicked', { kind: 'game' })}>
+					<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="11" rx="4"></rect><path d="M8 11v3"></path><path d="M6.5 12.5h3"></path><circle cx="15.5" cy="12" r="1"></circle><circle cx="17.5" cy="14" r="1"></circle></svg>
+					<span class="quick-name">Play a word game</span>
+					<span class="quick-sub">A quick round in your dialect</span>
+				</a>
+			</div>
 		</div>
 
 		<!-- ── Classroom: work from the learner's tutor ───────────────────────── -->
@@ -119,15 +176,6 @@
 			</div>
 		{/if}
 
-		<!-- ── Week strip ──────────────────────────────────────────────────────── -->
-		{#if data.weekActivityDates}
-			<div class="reveal pb-4" style="animation-delay: 160ms;">
-				<WeekStrip
-					weekActivityDates={data.weekActivityDates}
-					weekStartTimestamp={data.weekStartTimestamp}
-				/>
-			</div>
-		{/if}
 	</section>
 {/if}
 
@@ -160,6 +208,71 @@
 		background: var(--tile3);
 		border-radius: 100px;
 		padding: 0.2rem 0.65rem;
+	}
+
+	.greeting {
+		font-size: 1.6rem;
+		font-weight: 800;
+		letter-spacing: -0.02em;
+		color: var(--text1);
+	}
+
+	.streak-chip {
+		display: inline-flex;
+		flex-shrink: 0;
+		align-items: center;
+		gap: 0.4rem;
+		border-radius: 999px;
+		background: var(--tile3);
+		padding: 0.45rem 0.85rem;
+		font-size: 0.9rem;
+		font-weight: 800;
+		color: var(--text1);
+	}
+
+	.streak-chip svg {
+		color: #c2410c;
+	}
+
+	.quick-title {
+		margin-bottom: 0.6rem;
+		font-size: 1.05rem;
+		font-weight: 700;
+		color: var(--text1);
+	}
+
+	.quick {
+		display: flex;
+		flex-direction: column;
+		gap: 0.3rem;
+		border-radius: 1rem;
+		background: var(--tile3);
+		padding: 0.9rem 1rem;
+		color: var(--text1);
+		text-decoration: none;
+		transition: background 0.18s ease;
+	}
+
+	.quick:hover {
+		background: var(--tile4);
+	}
+
+	.quick:focus-visible {
+		outline: 2px solid var(--text1);
+		outline-offset: 3px;
+	}
+
+	.quick svg {
+		color: #2f7a57;
+	}
+
+	.quick-name {
+		font-weight: 800;
+	}
+
+	.quick-sub {
+		font-size: 0.85rem;
+		color: var(--text2);
 	}
 
 	.resume-game {
