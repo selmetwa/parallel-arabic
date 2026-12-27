@@ -11,6 +11,46 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 	{
+		slug: 'which-countries-speak-arabic',
+		title: 'Which countries speak Arabic? All 22, and the dialect each one speaks',
+		description:
+			'Arabic is official in 22 countries, from Morocco to Iraq. The full list, the dialect spoken in each region, whether Arabs from different countries understand each other, and which Arabic to learn.',
+		date: '2026-12-26',
+		readingTime: '4 min read'
+	},
+	{
+		slug: 'what-language-is-spoken-in-iraq',
+		title: 'What language is spoken in Iraq?',
+		description:
+			'Iraq has two official languages, Arabic and Kurdish. What Iraqi Arabic sounds like, the dialects of Baghdad, Basra and Mosul, Kurdish in the Kurdistan Region, and how to learn Iraqi Arabic.',
+		date: '2026-12-26',
+		readingTime: '4 min read'
+	},
+	{
+		slug: 'what-language-is-spoken-in-saudi-arabia',
+		title: 'What language is spoken in Saudi Arabia?',
+		description:
+			'Arabic is the only official language of Saudi Arabia, but Saudis speak it four ways: Najdi, Hijazi, Gulf and southern. How they differ, and which one to learn.',
+		date: '2026-12-26',
+		readingTime: '4 min read'
+	},
+	{
+		slug: 'what-language-is-spoken-in-lebanon',
+		title: 'What language is spoken in Lebanon?',
+		description:
+			'Lebanon speaks Arabic, plus a lot of French and English. What Lebanese Arabic sounds like, why "hi, kifak, ça va?" is a real greeting, and how it compares with Syrian and Jordanian.',
+		date: '2026-12-26',
+		readingTime: '3 min read'
+	},
+	{
+		slug: 'what-language-is-spoken-in-syria',
+		title: 'What language is spoken in Syria?',
+		description:
+			'Syria speaks Arabic, in the Damascus, Aleppo and eastern dialects, alongside Kurdish, Armenian and the Aramaic of Maaloula. What Syrian Arabic sounds like and how to learn it.',
+		date: '2026-12-26',
+		readingTime: '3 min read'
+	},
+	{
 		slug: 'arabic-numbers',
 		title: 'Arabic numbers 1–100, and how each dialect says them',
 		description:
