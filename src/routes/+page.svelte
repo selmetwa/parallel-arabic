@@ -144,10 +144,10 @@
 					<span class="quick-name">Read a short story</span>
 					<span class="quick-sub">Tap any word to see what it means</span>
 				</a>
-				<a href={resolve('/how-to-say/[slug]', { slug: 'thank-you' })} class="quick" onclick={() => trackEvent('home_quick_clicked', { kind: 'phrase' })}>
+				<a href={resolve('/how-to-say/[slug]', { slug: 'how-are-you' })} class="quick" onclick={() => trackEvent('home_quick_clicked', { kind: 'phrase' })}>
 					<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v10H9l-5 4z"></path><path d="M8 9h8"></path><path d="M8 12h5"></path></svg>
 					<span class="quick-name">Hear a phrase</span>
-					<span class="quick-sub">"Thank you" in every dialect</span>
+					<span class="quick-sub">"How are you?" in every dialect</span>
 				</a>
 				<a href={resolve('/learn/game')} class="quick" onclick={() => trackEvent('home_quick_clicked', { kind: 'game' })}>
 					<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="11" rx="4"></rect><path d="M8 11v3"></path><path d="M6.5 12.5h3"></path><circle cx="15.5" cy="12" r="1"></circle><circle cx="17.5" cy="14" r="1"></circle></svg>
