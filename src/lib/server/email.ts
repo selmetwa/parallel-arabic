@@ -2,20 +2,44 @@ import FormData from 'form-data';
 import Mailgun from 'mailgun.js';
 import { env } from '$env/dynamic/private';
 import { ADMIN_ID } from '$env/static/private';
+import { withoutSuppressed } from './email-suppression';
+
+type MailgunClient = ReturnType<InstanceType<typeof Mailgun>['client']>;
 
 // Centralized Mailgun client - only accessible by admin
-let mailgunClient: ReturnType<InstanceType<typeof Mailgun>['client']> | null = null;
+let rawClient: MailgunClient | null = null;
+let mailgunClient: MailgunClient | null = null;
+
+export { isSuppressedEmail } from './email-suppression';
+
+function unguardedClient(): MailgunClient {
+	if (!rawClient) {
+		const mailgun = new Mailgun(FormData);
+		rawClient = mailgun.client({
+			username: 'api',
+			key: env.MAILGUN_KEY || '',
+			url: env.MAILGUN_BASE_URL || 'https://api.mailgun.net'
+		});
+	}
+	return rawClient;
+}
 
 export function getMailgunClient() {
-  if (!mailgunClient) {
-    const mailgun = new Mailgun(FormData);
-    mailgunClient = mailgun.client({
-      username: 'api',
-      key: env.MAILGUN_KEY || '',
-      url: env.MAILGUN_BASE_URL || 'https://api.mailgun.net',
-    });
-  }
-  return mailgunClient;
+	if (!mailgunClient) {
+		const client = unguardedClient();
+		const create = client.messages.create.bind(client.messages);
+		const guardedMessages = Object.create(client.messages) as MailgunClient['messages'];
+		guardedMessages.create = (async (domain: string, data: Parameters<typeof create>[1]) => {
+			const to = withoutSuppressed(data.to ?? []);
+			if (!to.length) {
+				console.log('[email] skipped: recipient is suppressed');
+				return { status: 200, message: 'Suppressed recipient: not sent' };
+			}
+			return create(domain, { ...data, to });
+		}) as typeof create;
+		mailgunClient = Object.assign(Object.create(client), { messages: guardedMessages }) as MailgunClient;
+	}
+	return mailgunClient;
 }
 
 export const MAILGUN_DOMAIN = 'parallel-arabic.com';
@@ -30,7 +54,8 @@ export async function verifyAdmin(userId: string | null | undefined): Promise<bo
 }
 
 async function sendPasswordResetEmail(resetUrl: string, email: string) {
-  const mg = getMailgunClient();
+  // The one email that ignores suppression: they asked for it, and need it to get back in.
+  const mg = unguardedClient();
   const data = await mg.messages.create(MAILGUN_DOMAIN, {
     from: FROM_EMAIL,
     to: [email],
@@ -376,6 +401,8 @@ export interface BrandedEmail {
 	/** Short lines shown as a list after the first paragraph, e.g. "23 words reviewed". */
 	stats?: string[];
 	cta: { label: string; path: string };
+	/** A banner under the heading: a PNG or JPG under static/ (email clients block SVG), e.g. /images/email/x.png. */
+	image?: { path: string; alt: string; width: number; height: number };
 }
 
 const escapeHtml = (value: string) =>
@@ -389,6 +416,11 @@ export const sendBrandedEmail = async (to: string, email: BrandedEmail) => {
 	const p = (text: string) =>
 		`<p style="font-size: 16px; color: #001a33; margin: 0 0 16px 0; line-height: 1.6;">${escapeHtml(text)}</p>`;
 	const [first, ...rest] = email.paragraphs;
+	// At most 540px wide (the 600px card less its padding), scaled down on phones. Served from www
+	// directly: some mail clients' image proxies don't follow the apex redirect.
+	const image = email.image
+		? `<a href="${ctaUrl}" style="display: block; margin: 0 0 24px 0;"><img src="https://www.parallel-arabic.com${email.image.path}" alt="${escapeHtml(email.image.alt)}" width="540" height="${Math.round((540 * email.image.height) / email.image.width)}" style="display: block; width: 100%; max-width: 540px; height: auto; border: 0; border-radius: 8px;"></a>`
+		: '';
 	const stats = email.stats?.length
 		? `<ul style="margin: 0 0 16px 0; padding-left: 20px; font-size: 16px; color: #001a33; line-height: 1.8;">${email.stats
 				.map((s) => `<li><strong>${escapeHtml(s)}</strong></li>`)
@@ -415,6 +447,7 @@ export const sendBrandedEmail = async (to: string, email: BrandedEmail) => {
 							</tr>
 							<tr>
 								<td style="padding: 30px; background-color: #a8b8c8;">
+									${image}
 									${first ? p(first) : ''}
 									${stats}
 									${rest.map(p).join('')}

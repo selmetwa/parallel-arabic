@@ -792,7 +792,7 @@ export const FEATURES: FeatureInfo[] = [
 				'Paste or upload your Arabic tutor’s notes and get flashcards, a lesson, a quiz, games and a short story with those exact words. In 7 dialects, including Egyptian.'
 		},
 		hero: {
-			src: '/images/feature-pages/tutor-notes.svg',
+			src: '/images/feature-pages/tutor-notes.webp',
 			w: 2200,
 			h: 1520,
 			alt: 'Messy notes from a tutor lesson turned into a clean word list with transliteration, ready for a lesson, quiz, games, a story and the AI Tutor'
