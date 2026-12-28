@@ -14,9 +14,10 @@ const GATED_VARIANTS: (string | null | undefined)[] = ['hard', 'hard_ios'];
 
 /**
  * Paths a gated user can still reach: the paywall itself, checkout, auth and
- * help, plus /profile, where account deletion lives (App Store 5.1.1(v)).
+ * help, plus /profile, where account deletion lives (App Store 5.1.1(v)),
+ * and /songs, which stays free as a taster.
  */
-const EXEMPT_PREFIXES = ['/paywall', '/pricing', '/auth', '/password-reset', '/profile'];
+const EXEMPT_PREFIXES = ['/paywall', '/pricing', '/auth', '/password-reset', '/profile', '/songs'];
 const EXEMPT_PATHS = ['/login', '/signup', '/support', '/privacy'];
 
 export function isPaywallExempt(pathname: string): boolean {
