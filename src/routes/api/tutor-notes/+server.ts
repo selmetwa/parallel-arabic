@@ -9,6 +9,7 @@ import { readSource, SourceError } from '$lib/server/tutor-notes/read-source';
 import { learnerVariety } from '$lib/server/learner-variety';
 import { insertTutorLesson, listTutorLessons } from '$lib/server/tutor-notes/store';
 import { describeFailure, runExtraction, type Stage } from '$lib/server/tutor-notes/run-extraction';
+import { cleanTitle } from '$lib/helpers/tutor-notes-practice';
 
 /** The learner's tutor lessons, newest first. */
 export const GET: RequestHandler = async ({ locals }) => {
@@ -27,16 +28,19 @@ export const POST: RequestHandler = async ({ request, locals }) => {
 	if ('error' in auth) return auth.error;
 
 	let dialect: string;
+	let title: string | null;
 	let input: Parameters<typeof readSource>[1];
 	if (request.headers.get('content-type')?.includes('multipart/form-data')) {
 		const form = await request.formData();
 		const file = form.get('file');
 		dialect = String(form.get('dialect') ?? '');
+		title = cleanTitle(form.get('title'));
 		if (!(file instanceof File)) return json({ error: 'Attach a .docx or .pdf file.' }, { status: 400 });
 		input = { name: file.name, type: file.type, bytes: new Uint8Array(await file.arrayBuffer()) };
 	} else {
 		const body = await request.json().catch(() => ({}));
 		dialect = String(body.dialect ?? '');
+		title = cleanTitle(body.title);
 		input = { text: String(body.text ?? '') };
 	}
 	if (!isSelectableDialect(dialect)) return json({ error: 'Pick a dialect.' }, { status: 400 });
@@ -51,7 +55,7 @@ export const POST: RequestHandler = async ({ request, locals }) => {
 		await insertTutorLesson({
 			id,
 			user_id: auth.userId,
-			title: 'New notes',
+			title: title ?? 'New notes',
 			dialect,
 			source_text: notes,
 			extraction: { items: [], uncovered: [] },
@@ -59,7 +63,7 @@ export const POST: RequestHandler = async ({ request, locals }) => {
 			build_started_at: now,
 			created_at: now
 		});
-		waitUntil(runExtraction(id, auth.userId, notes, dialect, learnerVariety(locals, dialect)));
+		waitUntil(runExtraction(id, auth.userId, notes, dialect, learnerVariety(locals, dialect), !!title));
 		return json({ id });
 	} catch (e) {
 		if (e instanceof SourceError) return json({ error: e.message }, { status: 400 });

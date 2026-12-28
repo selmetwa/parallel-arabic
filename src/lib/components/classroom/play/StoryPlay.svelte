@@ -22,6 +22,15 @@
 	let showTransliteration = $state(false);
 	let showEnglish = $state(false);
 	let answers: (number | null)[] = $state([]);
+	// Tap a word to see what it means: which line and word is open.
+	let open: { line: number; word: number } | null = $state(null);
+
+	/** The words of a line paired with their glosses, when the two line up one to one. */
+	function tokens(s: SentenceItem) {
+		const shown = (s.arabicTashkeel || s.arabic).split(/\s+/).filter(Boolean);
+		const glosses = s.wordAlignments ?? [];
+		return shown.length === glosses.length ? shown.map((text, i) => ({ text, gloss: glosses[i] })) : null;
+	}
 	let checked = $state(false);
 
 	const storyWords = $derived(wordsIn(story.sentences.map((s) => s.arabic).join(' '), words));
@@ -52,11 +61,31 @@
 		</div>
 		<ol class="lines">
 			{#each story.sentences as s, i (i)}
+				{@const words = tokens(s)}
 				<li>
 					<div class="ar-row">
-						<span class="ar" lang="ar" dir="rtl">{s.arabicTashkeel || s.arabic}</span>
+						{#if words}
+							<span class="ar" lang="ar" dir="rtl">
+								{#each words as w, wi (wi)}
+									<button
+										type="button"
+										class={['word', { open: open?.line === i && open?.word === wi }]}
+										aria-expanded={open?.line === i && open?.word === wi}
+										onclick={() => (open = open?.line === i && open?.word === wi ? null : { line: i, word: wi })}
+									>{w.text}</button>{' '}
+								{/each}
+							</span>
+						{:else}
+							<span class="ar" lang="ar" dir="rtl">{s.arabicTashkeel || s.arabic}</span>
+						{/if}
 						<AudioButton text={s.arabic} {dialect} />
 					</div>
+					{#if open?.line === i && words?.[open.word]}
+						{@const g = words[open.word].gloss}
+						<p class="gloss" role="status">
+							<span lang="ar" dir="rtl">{g.arabic}</span> · {g.english}{#if g.transliteration} · <span class="gloss-tr">{g.transliteration}</span>{/if}
+						</p>
+					{/if}
 					{#if showTransliteration}<p class="tr">{s.transliteration}</p>{/if}
 					{#if showEnglish}<p class="en">{s.english}</p>{/if}
 				</li>
@@ -93,6 +122,27 @@
 {/if}
 
 <style>
+	.word {
+		padding: 0 0.1rem;
+		border-radius: 0.35rem;
+		font: inherit;
+		color: inherit;
+		cursor: pointer;
+	}
+	.word:hover,
+	.word.open {
+		background: color-mix(in srgb, #f59e0b 22%, transparent);
+	}
+	.gloss {
+		margin-top: 0.25rem;
+		font-size: 0.9rem;
+		font-weight: 600;
+		color: var(--text1);
+	}
+	.gloss-tr {
+		font-weight: 400;
+		color: var(--text2);
+	}
 	.card {
 		border-radius: 1.25rem;
 		border: 2px solid var(--tile5);

@@ -10,6 +10,11 @@ import {
   isExcludedEmail,
   sendOfferEmails
 } from '$lib/server/campaigns/annual-offer';
+import {
+  buildTutorNotesEmail,
+  getTutorNotesRecipients,
+  sendTutorNotesEmails
+} from '$lib/server/campaigns/tutor-notes';
 
 export const load: PageServerLoad = async ({ locals }) => {
 	// @ts-expect-error - auth property exists on locals at runtime
@@ -196,6 +201,58 @@ export const actions: Actions = {
     } catch (error) {
       console.error('Annual offer email error:', error);
       return { success: false, error: 'Annual offer email failed. Check the logs.' };
+    }
+  },
+
+  /**
+   * Tutor Notes launch email. 'dry' counts recipients, 'test' sends the free or
+   * subscriber version to the test address, 'send' emails everyone (needs the typed count).
+   */
+  tutorNotesLaunch: async ({ request, locals }) => {
+    // @ts-expect-error - auth property exists on locals at runtime
+    const session = await locals.auth.validate();
+    if (!session?.sessionId) throw redirect(302, '/login');
+    if (ADMIN_ID !== session.user.id) throw redirect(302, '/');
+
+    const data = await request.formData();
+    const mode = data.get('mode') as string;
+
+    try {
+      if (mode === 'test') {
+        const testEmail = (data.get('testEmail') as string | null)?.trim();
+        if (!testEmail) return { success: false, error: 'Test email is required' };
+        if (isExcludedEmail(testEmail)) return { success: false, error: 'That address is excluded' };
+        const subscribed = data.get('version') === 'subscriber';
+        await sendBrandedEmail(testEmail, buildTutorNotesEmail(subscribed));
+        return { success: true, message: `Test ${subscribed ? 'subscriber' : 'free'} email sent to ${testEmail}` };
+      }
+
+      const recipients = await getTutorNotesRecipients();
+      const subscribers = recipients.filter((r) => r.subscribed).length;
+
+      if (mode === 'send') {
+        const confirmCount = Number(data.get('confirmCount'));
+        if (confirmCount !== recipients.length) {
+          return { success: false, error: `Type the recipient count (${recipients.length}) to confirm the send.` };
+        }
+        const { sent, failed } = await sendTutorNotesEmails(recipients);
+        console.log(`[tutor-notes-launch] sent ${sent}, failed ${failed.length}`, failed);
+        return {
+          success: failed.length === 0,
+          message: `Sent the Tutor Notes email to ${sent} of ${recipients.length} recipients.`,
+          ...(failed.length ? { error: `${failed.length} failed: ${failed.slice(0, 20).join(', ')}` } : {})
+        };
+      }
+
+      return {
+        success: true,
+        message: `Dry run: ${recipients.length} recipients (${subscribers} subscribers, ${recipients.length - subscribers} free).`,
+        tutorNotesSample: recipients.slice(0, 10).map((r) => `${r.email} (${r.subscribed ? 'subscriber' : 'free'})`),
+        tutorNotesCount: recipients.length
+      };
+    } catch (error) {
+      console.error('Tutor Notes email error:', error);
+      return { success: false, error: 'Tutor Notes email failed. Check the logs.' };
     }
   },
 

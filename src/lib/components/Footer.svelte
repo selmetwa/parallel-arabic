@@ -29,6 +29,7 @@
 				{ label: 'AI Tutor', href: resolve('/tutor') },
 				{ label: 'Graded stories', href: resolve('/stories') },
 				{ label: 'Arabic games', href: resolve('/learn/game') },
+				{ label: 'Practice your tutor notes', href: resolve('/features/tutor-notes') },
 				{ label: 'Arabic alphabet', href: resolve('/alphabet') },
 				{ label: 'Arabic phrasebook', href: resolve('/how-to-say') },
 				{ label: 'Guides', href: resolve('/blog') },
