@@ -3,6 +3,7 @@
 	import type { Dialect } from '$lib/types/index';
 	import AudioButton from '$lib/components/AudioButton.svelte';
 	import SaveButton from '$lib/components/SaveButton.svelte';
+	import AdUnit from '$lib/components/AdUnit.svelte';
 	import { formatDialectName } from '$lib/utils/seo';
 	import { dictionaryHref, type DictionaryDetails } from '$lib/data/dictionary';
 
@@ -167,6 +168,8 @@
 			{/if}
 		{/if}
 	</section>
+
+	<AdUnit />
 
 	{#if data.otherDialects?.entries.length}
 		<section class="mt-10">
