@@ -2,20 +2,45 @@ import FormData from 'form-data';
 import Mailgun from 'mailgun.js';
 import { env } from '$env/dynamic/private';
 import { ADMIN_ID } from '$env/static/private';
+import { withoutSuppressed } from './email-suppression';
+
+type MailgunClient = ReturnType<InstanceType<typeof Mailgun>['client']>;
 
 // Centralized Mailgun client - only accessible by admin
-let mailgunClient: ReturnType<InstanceType<typeof Mailgun>['client']> | null = null;
+let rawClient: MailgunClient | null = null;
+let mailgunClient: MailgunClient | null = null;
 
+export { isSuppressedEmail } from './email-suppression';
+
+function unguardedClient(): MailgunClient {
+	if (!rawClient) {
+		const mailgun = new Mailgun(FormData);
+		rawClient = mailgun.client({
+			username: 'api',
+			key: env.MAILGUN_KEY || '',
+			url: env.MAILGUN_BASE_URL || 'https://api.mailgun.net'
+		});
+	}
+	return rawClient;
+}
+
+/** The Mailgun client every email goes through: it drops suppressed recipients (email-suppression.ts). */
 export function getMailgunClient() {
-  if (!mailgunClient) {
-    const mailgun = new Mailgun(FormData);
-    mailgunClient = mailgun.client({
-      username: 'api',
-      key: env.MAILGUN_KEY || '',
-      url: env.MAILGUN_BASE_URL || 'https://api.mailgun.net',
-    });
-  }
-  return mailgunClient;
+	if (!mailgunClient) {
+		const client = unguardedClient();
+		const create = client.messages.create.bind(client.messages);
+		const guardedMessages = Object.create(client.messages) as MailgunClient['messages'];
+		guardedMessages.create = (async (domain: string, data: Parameters<typeof create>[1]) => {
+			const to = withoutSuppressed(data.to ?? []);
+			if (!to.length) {
+				console.log('[email] skipped: recipient is suppressed');
+				return { status: 200, message: 'Suppressed recipient: not sent' };
+			}
+			return create(domain, { ...data, to });
+		}) as typeof create;
+		mailgunClient = Object.assign(Object.create(client), { messages: guardedMessages }) as MailgunClient;
+	}
+	return mailgunClient;
 }
 
 export const MAILGUN_DOMAIN = 'parallel-arabic.com';
@@ -30,7 +55,8 @@ export async function verifyAdmin(userId: string | null | undefined): Promise<bo
 }
 
 async function sendPasswordResetEmail(resetUrl: string, email: string) {
-  const mg = getMailgunClient();
+  // The one email that ignores suppression: they asked for it, and need it to get back in.
+  const mg = unguardedClient();
   const data = await mg.messages.create(MAILGUN_DOMAIN, {
     from: FROM_EMAIL,
     to: [email],
