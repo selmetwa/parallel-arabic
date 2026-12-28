@@ -1,5 +1,6 @@
 /**
- * The Tutor Notes launch email, to every learner who gets emails. Subscribers
+ * The Tutor Notes launch email, to learners who get emails and have used the
+ * app recently (AUDIENCES; subscribers always). Subscribers
  * already have it, so theirs goes straight to adding notes; everyone else gets
  * the landing page, which explains it and has the sign-up.
  */
@@ -14,20 +15,44 @@ export interface TutorNotesRecipient {
 }
 
 const PAGE = 1000;
+const DAY_MS = 24 * 60 * 60 * 1000;
 
-/** Notifications on, a valid address, not a tutor account (Classroom is theirs), not excluded. */
-export async function getTutorNotesRecipients(): Promise<TutorNotesRecipient[]> {
+/** Who gets the email, by when they last used the app. Subscribers are always included. */
+export const AUDIENCES = {
+	'90d': { label: 'Active in the last 90 days', days: 90 },
+	'180d': { label: 'Active in the last 6 months', days: 180 },
+	'365d': { label: 'Active in the last year', days: 365 },
+	ever: { label: 'Active at any point', days: Infinity },
+	all: { label: 'Everyone, including people who never used the app', days: null }
+} as const;
+
+export type Audience = keyof typeof AUDIENCES;
+export const DEFAULT_AUDIENCE: Audience = '365d';
+
+export const isAudience = (v: unknown): v is Audience => typeof v === 'string' && v in AUDIENCES;
+
+/** Whether someone last active at `lastActivity` (ms, or null if never) is in the audience. */
+export function inAudience(audience: Audience, lastActivity: number | null, subscribed: boolean, now = Date.now()): boolean {
+	const { days } = AUDIENCES[audience];
+	if (subscribed || days === null) return true;
+	if (!lastActivity) return false;
+	return days === Infinity || lastActivity > now - days * DAY_MS;
+}
+
+/** Notifications on, a valid address, not a tutor account (Classroom is theirs), not excluded, in the audience. */
+export async function getTutorNotesRecipients(audience: Audience = DEFAULT_AUDIENCE): Promise<TutorNotesRecipient[]> {
 	const rows: {
 		email: string | null;
 		is_subscriber: boolean | null;
 		subscription_end_date: number | null;
 		account_type: string | null;
+		last_activity_date: number | null;
 	}[] = [];
 
 	for (let from = 0; ; from += PAGE) {
 		const { data, error } = await supabase
 			.from('user')
-			.select('email, is_subscriber, subscription_end_date, account_type')
+			.select('email, is_subscriber, subscription_end_date, account_type, last_activity_date')
 			.eq('email_notifications_enabled', true)
 			.order('id')
 			.range(from, from + PAGE - 1);
@@ -36,16 +61,19 @@ export async function getTutorNotesRecipients(): Promise<TutorNotesRecipient[]> 
 		if (!data || data.length < PAGE) break;
 	}
 
+	const now = Date.now();
 	const seen = new Set<string>();
 	const recipients: TutorNotesRecipient[] = [];
 	for (const row of rows) {
 		const email = row.email?.trim();
 		if (!email || !isValidEmail(email) || isExcludedEmail(email)) continue;
 		if (row.account_type === 'tutor') continue;
+		const subscribed = checkUserSubscription({ ...row, email });
+		if (!inAudience(audience, row.last_activity_date, subscribed, now)) continue;
 		const key = email.toLowerCase();
 		if (seen.has(key)) continue;
 		seen.add(key);
-		recipients.push({ email, subscribed: checkUserSubscription({ ...row, email }) });
+		recipients.push({ email, subscribed });
 	}
 	return recipients;
 }
