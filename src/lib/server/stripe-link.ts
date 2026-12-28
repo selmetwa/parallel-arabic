@@ -2,6 +2,7 @@ import { supabase } from '$lib/supabaseClient';
 import { StripeService } from '$lib/services/stripe.service';
 import { checkUserSubscription } from '$lib/helpers/subscription';
 import { stripeAccessEnd } from '$lib/subscription/cancel-flow';
+import { stripeTrialColumns } from '$lib/server/trial';
 
 /**
  * Stripe subscription -> user row sync
@@ -20,6 +21,8 @@ type SyncResult = {
 	updated: boolean;
 	isTrial: boolean;
 	endDate: number | null;
+	/** user.id of the row that was updated. */
+	userId?: string;
 };
 
 const NO_CHANGE: SyncResult = { updated: false, isTrial: false, endDate: null };
@@ -99,6 +102,7 @@ export async function syncStripeSubscription(
 				is_subscriber: true,
 				subscriber_id: subscriptionId,
 				subscription_end_date: endDate,
+				...stripeTrialColumns(subscription),
 				// A trial only ever gets offered once per account.
 				...(hasTrialed && { has_used_trial: true })
 			})
@@ -109,7 +113,7 @@ export async function syncStripeSubscription(
 			return NO_CHANGE;
 		}
 
-		return { updated: true, isTrial, endDate };
+		return { updated: true, isTrial, endDate, userId: String(user.id) };
 	}
 
 	// past_due / unpaid / canceled / incomplete_expired. Only revoke when this
@@ -125,6 +129,7 @@ export async function syncStripeSubscription(
 		.from('user')
 		.update({
 			is_subscriber: false,
+			trial_ends_at: null,
 			...(hasTrialed && { has_used_trial: true })
 		})
 		.eq('id', user.id);
@@ -134,5 +139,5 @@ export async function syncStripeSubscription(
 		return NO_CHANGE;
 	}
 
-	return { updated: true, isTrial, endDate: null };
+	return { updated: true, isTrial, endDate: null, userId: String(user.id) };
 }

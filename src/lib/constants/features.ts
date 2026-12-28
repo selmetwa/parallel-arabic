@@ -779,6 +779,88 @@ export const FEATURES: FeatureInfo[] = [
 		]
 	},
 	{
+		// Has its own page (src/routes/features/tutor-notes) with a before/after of the notes.
+		slug: 'tutor-notes',
+		name: 'Tutor Notes',
+		emoji: '📝',
+		heading: 'Turn your Arabic tutor’s notes into practice',
+		lede: 'Paste the notes from your lesson, or upload the doc or a photo. Every word and grammar point is pulled out, sorted, and turned into a lesson, a quiz, games, a short story and a conversation with the AI Tutor, so you practice what your tutor taught you between classes.',
+		blurb: 'Paste your class notes and practice exactly what your tutor taught.',
+		seo: {
+			title: 'Practice Arabic Between Tutor Lessons: Turn Notes into Practice',
+			description:
+				'Paste or upload your Arabic tutor’s notes and get flashcards, a lesson, a quiz, games and a short story with those exact words. In 7 dialects, including Egyptian.'
+		},
+		hero: {
+			src: '/images/feature-pages/tutor-notes.webp',
+			w: 2200,
+			h: 1520,
+			alt: 'Messy notes from a tutor lesson turned into a clean word list with transliteration, ready for a lesson, quiz, games, a story and the AI Tutor'
+		},
+		sections: [
+			{
+				title: 'A lesson',
+				body: 'A quick refresh to recognise each word again, or a full lesson with writing, speaking, a short reading and a roleplay. Long notes are split into a few lessons.'
+			},
+			{
+				title: 'Your review deck',
+				body: 'Every word you keep goes into spaced-repetition review, so it comes back the day you are about to forget it.'
+			},
+			{
+				title: 'A 5-minute quiz',
+				body: 'Ten questions on the words from your notes: what it means, how to say it, and which word you hear. The ones you miss go into review.'
+			},
+			{
+				title: 'Games with your words',
+				body: 'Memory Pairs, Speed Round, Listen & Spell and Word Scramble, played with the words from your class instead of a set list.'
+			},
+			{
+				title: 'A short story',
+				body: 'A few lines in your dialect that use the words from your notes that fit one scene, read in the story reader with audio, word meanings and a quiz.'
+			},
+			{
+				title: 'A conversation that sticks to your class',
+				body: 'Talk with the AI Tutor using only the words and grammar from your notes, so you practice using them, not just recognising them.'
+			},
+			{
+				title: 'A sheet for your next class',
+				body: 'Everything from the notes on one page, with the words you keep missing at the top. Print it or bring it up in your next lesson.'
+			},
+			{
+				title: 'All your class words in one place',
+				body: 'Every word from every set of notes, listed once and tagged with the class it came from, with a quiz and games over all of them.'
+			}
+		],
+		app: { href: '/notes/new', label: 'Try it with your notes' },
+		faqs: [
+			{
+				question: 'What kind of notes can I use?',
+				answer:
+					'Anything your tutor gave you or you wrote down: tables, word lists, slashes, half sentences, Arabic with or without English. Paste the text, or upload a .docx, a .pdf or a photo of the page.'
+			},
+			{
+				question: 'Does my tutor need to sign up?',
+				answer:
+					'No. You add the notes yourself. It works with notes from italki, Preply, a teacher at home or a class at school.'
+			},
+			{
+				question: 'Which dialects does it work with?',
+				answer:
+					'Egyptian, Levantine, Moroccan Darija, Iraqi, Gulf, Saudi and Modern Standard Arabic. Pick the dialect of your notes when you add them.'
+			},
+			{
+				question: 'Can I choose which words to practice?',
+				answer:
+					'Yes. You see every word and grammar point that was found, and untick anything you already know before anything is built.'
+			},
+			{
+				question: 'Is it free?',
+				answer:
+					'Tutor Notes is part of Parallel Arabic Pro, which is $10 a month. You can create a free account and try the rest of the app first.'
+			}
+		]
+	},
+	{
 		// /learn/game ranks for "Arabic games"; this page stays off those words.
 		slug: 'learn-arabic-by-playing',
 		group: 'games',

@@ -98,13 +98,13 @@ export const POST: RequestHandler = async ({ request, locals }) => {
     // Effective level: client-provided wins, then the stored profile, then A1.
     let level: CefrLevel = normalizeCefrLevel(clientProficiencyLevel);
 
-    // Classroom: a chat about one class session uses only that session's material.
+    // A chat about one class session (or solo tutor notes) uses only that material.
     const session =
-      typeof sessionId === 'string' && sessionId && userId && classroomEnabledFor(user?.email)
-        ? await sessionForChat(userId, sessionId)
+      typeof sessionId === 'string' && sessionId && userId
+        ? await sessionForChat(userId, sessionId, classroomEnabledFor(user?.email))
         : null;
     if (sessionId && !session) {
-      return error(403, { message: 'This chat is only for students of the class.' });
+      return error(403, { message: 'This chat is only for the student of the class, or the owner of the notes.' });
     }
 
     if (userId && session) {

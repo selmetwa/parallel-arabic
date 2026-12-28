@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2200 1520" width="2200" height="1520" role="img" aria-label="Messy notes from a tutor lesson turned into a clean word list, with a quiz, games, a story and the AI Tutor">
+  <defs>
+    <filter id="lift" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#1f2a33" flood-opacity="0.16"/>
+    </filter>
+    <style>
+      .ui { font-family: -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .ar { font-family: 'Geeza Pro', 'Noto Naskh Arabic', 'Noto Sans Arabic', 'Arial', sans-serif; }
+      .hand { font-family: 'Bradley Hand', 'Segoe Print', 'Comic Sans MS', cursive; }
+    </style>
+  </defs>
+
+  <rect width="2200" height="1520" fill="#dfe6ea"/>
+
+  <!-- Before: the notes as they come from class -->
+  <g filter="url(#lift)">
+    <rect x="120" y="170" width="820" height="1100" rx="40" fill="#fffdf6"/>
+  </g>
+  <g stroke="#cfe0ee" stroke-width="3">
+    <line x1="170" y1="360" x2="890" y2="360"/>
+    <line x1="170" y1="470" x2="890" y2="470"/>
+    <line x1="170" y1="580" x2="890" y2="580"/>
+    <line x1="170" y1="690" x2="890" y2="690"/>
+    <line x1="170" y1="800" x2="890" y2="800"/>
+    <line x1="170" y1="910" x2="890" y2="910"/>
+    <line x1="170" y1="1020" x2="890" y2="1020"/>
+    <line x1="170" y1="1130" x2="890" y2="1130"/>
+  </g>
+  <line x1="250" y1="200" x2="250" y2="1240" stroke="#f3b4b4" stroke-width="3"/>
+  <text x="170" y="270" class="ui" font-size="40" font-weight="700" fill="#5b6770">Your notes from class</text>
+  <g class="hand" font-size="50" fill="#33475b">
+    <text x="290" y="345">Team | <tspan class="ar">فريق</tspan></text>
+    <text x="290" y="455">embassy - <tspan class="ar">سفارة</tspan> (fem)</text>
+    <text x="290" y="565"><tspan class="ar">بعت</tspan> to send / <tspan class="ar">إتبعت</tspan> ??</text>
+    <text x="290" y="675">doctor = <tspan class="ar">دكتور</tspan></text>
+    <text x="290" y="785"><tspan class="ar">بطني بتوجعني</tspan> my stomach..</text>
+    <text x="290" y="895">past: <tspan class="ar">كنت</tspan> + verb</text>
+    <text x="290" y="1005"><tspan class="ar">واقف</tspan> standing (m)</text>
+    <text x="290" y="1115">ask about <tspan class="ar">روشتة</tspan>!!</text>
+  </g>
+
+  <!-- Arrow -->
+  <g fill="none" stroke="#2f7a57" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M990 720 H1150"/>
+    <path d="M1100 660 L1160 720 L1100 780"/>
+  </g>
+
+  <!-- After: the words, sorted and ready to practise -->
+  <g filter="url(#lift)">
+    <rect x="1210" y="120" width="870" height="1280" rx="40" fill="#f6f9fb"/>
+  </g>
+  <text x="1270" y="220" class="ui" font-size="40" font-weight="700" fill="#5b6770">Ready to practice</text>
+  <text x="1270" y="275" class="ui" font-size="32" fill="#7b8790">8 words · 1 grammar point</text>
+
+  <g class="ui">
+    <rect x="1270" y="320" width="750" height="150" rx="26" fill="#ffffff" stroke="#d6dee4" stroke-width="3"/>
+    <text x="1990" y="390" class="ar" font-size="58" font-weight="700" fill="#1f2a33" text-anchor="end">دكتور</text>
+    <text x="1310" y="385" font-size="36" font-weight="700" fill="#1f2a33">doktoor</text>
+    <text x="1310" y="440" font-size="32" fill="#6b7780">doctor</text>
+
+    <rect x="1270" y="495" width="750" height="150" rx="26" fill="#ffffff" stroke="#d6dee4" stroke-width="3"/>
+    <text x="1990" y="565" class="ar" font-size="58" font-weight="700" fill="#1f2a33" text-anchor="end">واقِف</text>
+    <text x="1310" y="560" font-size="36" font-weight="700" fill="#1f2a33">waa2ef</text>
+    <text x="1310" y="615" font-size="32" fill="#6b7780">standing (masculine)</text>
+
+    <rect x="1270" y="670" width="750" height="150" rx="26" fill="#ffffff" stroke="#d6dee4" stroke-width="3"/>
+    <text x="1990" y="740" class="ar" font-size="58" font-weight="700" fill="#1f2a33" text-anchor="end">سِفارة</text>
+    <text x="1310" y="735" font-size="36" font-weight="700" fill="#1f2a33">sefaara</text>
+    <text x="1310" y="790" font-size="32" fill="#6b7780">embassy</text>
+
+    <rect x="1270" y="845" width="750" height="150" rx="26" fill="#fff7e8" stroke="#f2c77a" stroke-width="3"/>
+    <text x="1990" y="915" class="ar" font-size="54" font-weight="700" fill="#1f2a33" text-anchor="end">كُنت + فعل</text>
+    <text x="1310" y="910" font-size="36" font-weight="700" fill="#1f2a33">Grammar</text>
+    <text x="1310" y="965" font-size="32" fill="#6b7780">kont + verb: what you used to do</text>
+  </g>
+
+  <!-- What one set of notes becomes -->
+  <g class="ui" font-size="34" font-weight="700">
+    <rect x="1270" y="1050" width="230" height="84" rx="42" fill="#22c55e"/>
+    <text x="1385" y="1104" fill="#ffffff" text-anchor="middle">Lesson</text>
+    <rect x="1520" y="1050" width="230" height="84" rx="42" fill="#1f2a33"/>
+    <text x="1635" y="1104" fill="#ffffff" text-anchor="middle">Quiz</text>
+    <rect x="1770" y="1050" width="250" height="84" rx="42" fill="#1f2a33"/>
+    <text x="1895" y="1104" fill="#ffffff" text-anchor="middle">Games</text>
+    <rect x="1270" y="1160" width="230" height="84" rx="42" fill="#1f2a33"/>
+    <text x="1385" y="1214" fill="#ffffff" text-anchor="middle">Story</text>
+    <rect x="1520" y="1160" width="300" height="84" rx="42" fill="#1f2a33"/>
+    <text x="1670" y="1214" fill="#ffffff" text-anchor="middle">AI Tutor</text>
+    <rect x="1840" y="1160" width="180" height="84" rx="42" fill="#f59e0b"/>
+    <text x="1930" y="1214" fill="#1f2a33" text-anchor="middle">Review</text>
+  </g>
+  <text x="1270" y="1320" class="ui" font-size="30" fill="#7b8790">Egyptian · Levantine · Darija · Iraqi · Gulf · Saudi · MSA</text>
+</svg>

@@ -319,8 +319,9 @@ function featurePageMeta(slug: string | undefined): PageMeta {
 	return {
 		title: feature.seo.title,
 		description: feature.seo.description,
-		// The hero screenshot previews the feature better than the site banner.
-		image: `${baseUrl}${feature.hero.src}`,
+		// The hero screenshot previews the feature better than the site banner
+		// (social previews can't show an SVG, so those keep the banner).
+		...(!feature.hero.src.endsWith('.svg') && { image: `${baseUrl}${feature.hero.src}` }),
 		url: `${baseUrl}/features/${feature.slug}`,
 		type: 'website'
 	};

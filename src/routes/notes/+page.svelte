@@ -105,7 +105,12 @@
 			keep, and get a practice lesson built from them. Every word also joins your review deck.
 		</p>
 		{#if data.isSubscribed}
-			<a class="primary" href={resolve('/notes/new')}>New from notes</a>
+			<div class="head-actions">
+				<a class="primary" href={resolve('/notes/new')}>New from notes</a>
+				{#if data.lessons.length}
+					<a class="all-words" href={resolve('/notes/words')}>All your class words →</a>
+				{/if}
+			</div>
 		{/if}
 	</header>
 
@@ -221,6 +226,17 @@
 </div>
 
 <style>
+	.head-actions {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.75rem 1.25rem;
+	}
+	.all-words {
+		font-weight: 600;
+		text-decoration: underline;
+		text-underline-offset: 3px;
+	}
 	.page {
 		padding: 2.5rem clamp(1rem, 3vw, 2.5rem) 4rem;
 		color: var(--text1);

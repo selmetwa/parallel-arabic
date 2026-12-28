@@ -7,6 +7,7 @@ import { supabase } from '$lib/supabaseClient';
 import { syncStripeSubscription } from '$lib/server/stripe-link';
 import { getPostHogClient } from '$lib/server/posthog';
 import { appLogger } from '$lib/server/logger';
+import { isStripeTrialConversion } from '$lib/server/trial';
 
 // Initialize Stripe with your secret key
 const stripe = new Stripe(STRIPE_SECRET, {
@@ -51,7 +52,8 @@ export const POST: RequestHandler = async ({ request }) => {
         .update({
           is_subscriber: false,
           subscriber_id: null,
-          subscription_end_date: null
+          subscription_end_date: null,
+          trial_ends_at: null
         })
         .eq('subscriber_id', subscriptionId);
 
@@ -105,10 +107,24 @@ export const POST: RequestHandler = async ({ request }) => {
       break;
     }
     case 'customer.subscription.created':
-		case 'customer.subscription.updated':
+		case 'customer.subscription.updated': {
       // Status-aware: grants on trialing/active, revokes on past_due/unpaid.
-      await syncStripeSubscription(event.data.object.id);
+      const syncResult = await syncStripeSubscription(event.data.object.id);
+      const previous =
+        event.type === 'customer.subscription.updated' ? event.data.previous_attributes : undefined;
+      const posthog = getPostHogClient();
+      if (posthog && syncResult.userId && isStripeTrialConversion(event.data.object, previous)) {
+        // The first paid invoice after the trial went through.
+        posthog.capture({
+          distinctId: syncResult.userId,
+          event: 'trial_converted',
+          properties: { provider: 'stripe' }
+        });
+        appLogger.info('stripe trial converted', { provider: 'stripe' });
+        await posthog.flush().catch(() => {});
+      }
 			break;
+    }
     case 'customer.subscription.deleted':
       // Fires when the subscription period ends (after cancel_at_period_end was set)
       await handleSubscriptionDeleted(event.data.object.id);

@@ -5,7 +5,8 @@ import { getConversationMessages } from '$lib/utils/tutor-memory';
 import type { ConversationMessage } from '$lib/types/index';
 import { TUTOR_FAQS } from '$lib/constants/tutor-faqs';
 import { sessionForChat } from '$lib/server/classroom/chat';
-import { classroomUser } from '$lib/server/classroom/access';
+import { localsUser } from '$lib/server/classroom/access';
+import { classroomEnabledFor } from '$lib/constants/feature-flags';
 import { findV2Topic } from '$lib/data/curriculum-v2';
 import { SPEAK_PREFIX } from '$lib/constants/lesson-tracks';
 
@@ -39,14 +40,17 @@ export const load: PageServerLoad = async ({ parent, url, locals }) => {
 
   // Classroom: ?session=<id> practises one class's material, free for the class's student.
   const sessionParam = url.searchParams.get('session');
-  const dbUserId = classroomUser(locals)?.id;
-  const classRow = sessionParam && dbUserId ? await sessionForChat(dbUserId, sessionParam) : null;
+  // Solo tutor notes use the same chat: ?session=<note id>, for subscribers.
+  const dbUser = localsUser(locals);
+  const classRow =
+    sessionParam && dbUser ? await sessionForChat(dbUser.id, sessionParam, classroomEnabledFor(dbUser.email)) : null;
   const classSession = classRow
     ? {
         id: classRow.id,
         title: classRow.title,
         dialect: classRow.dialect,
-        assignmentId: url.searchParams.get('assignment')
+        assignmentId: url.searchParams.get('assignment'),
+        solo: !classRow.classroom_student_id
       }
     : null;
 
