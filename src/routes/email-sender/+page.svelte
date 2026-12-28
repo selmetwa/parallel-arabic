@@ -266,6 +266,9 @@
 			</div>
 			{#if form && 'tutorNotesSample' in form && form.tutorNotesSample}
 				<div class="text-sm text-text-200">
+					<p class="mb-2 text-base font-semibold text-text-300">
+						{form.message} Type <strong>{form.tutorNotesCount}</strong> below to send.
+					</p>
 					<p class="font-medium text-text-300">First {form.tutorNotesSample.length} recipients:</p>
 					<ul class="list-disc pl-5">
 						{#each form.tutorNotesSample as line (line)}<li>{line}</li>{/each}
