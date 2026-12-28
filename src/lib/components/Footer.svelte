@@ -56,7 +56,8 @@
 				{ label: 'Verb conjugations', href: resolve('/conjugations') },
 				{ label: 'Anki decks', href: resolve('/anki-decks') },
 				{ label: 'Demo videos', href: resolve('/demo') },
-				{ label: 'Videos', href: resolve('/videos') }
+				{ label: 'Videos', href: resolve('/videos') },
+				{ label: 'Learn Arabic with songs', href: resolve('/songs') }
 			]
 		},
 		{
