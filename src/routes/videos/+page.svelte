@@ -74,6 +74,10 @@
 					Click any word for instant definitions.
 				</p>
 				<VideoUploadModal {data} />
+				<p class="mt-4 text-text-200">
+					New: <a href="/songs" class="underline font-semibold text-text-300">learn Arabic through songs</a>
+					with synced lyrics and translations.
+				</p>
 			</div>
 		</div>
 	</header>

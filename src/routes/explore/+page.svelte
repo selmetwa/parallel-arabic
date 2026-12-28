@@ -29,6 +29,13 @@
     />
 
     <Card
+      href="/songs"
+      icon="🎵"
+      title="Songs"
+      description="Sing along with Arabic hits. Synced lyrics, transliteration and English, line by line."
+    />
+
+    <Card
       href="/tutor"
       icon="💬"
       title="Tutor"

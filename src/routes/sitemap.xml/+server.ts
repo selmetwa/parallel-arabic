@@ -14,6 +14,7 @@ import { existsPhrase } from '$lib/data/phrases/manifest';
 import { GAMES, gameHref } from '$lib/constants/games';
 import { FEATURES } from '$lib/constants/features';
 import { DEMOS } from '$lib/constants/demos';
+import { SONGS, songHref } from '$lib/data/songs';
 import { countByDialect, listApprovedTutors } from '$lib/server/tutors/store';
 import { GRAMMAR_DIALECTS, GRAMMAR_TOPICS } from '$lib/data/grammar/topics';
 import { dialectWordSlugs } from '$lib/server/dialect-words';
@@ -83,6 +84,8 @@ const staticPages = [
 
 	// Explore section
 	{ path: '/videos', priority: '0.8', changefreq: 'weekly' },
+	{ path: '/songs', priority: '0.8', changefreq: 'weekly' },
+	...SONGS.map((s) => ({ path: songHref(s), priority: '0.7', changefreq: 'monthly' })),
 	{ path: '/tutor', priority: '0.9', changefreq: 'weekly' },
 	{ path: '/conjugations', priority: '0.7', changefreq: 'monthly' },
 
