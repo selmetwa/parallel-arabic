@@ -20,6 +20,8 @@ export const POST: RequestHandler = async ({ params, locals }) => {
 	}
 
 	await updateTutorLesson(row.id, auth.userId, { status: 'extracting', error: null, build_started_at: Date.now() });
-	waitUntil(runExtraction(row.id, auth.userId, row.source_text, row.dialect, learnerVariety(locals, row.dialect)));
+	waitUntil(
+		runExtraction(row.id, auth.userId, row.source_text, row.dialect, learnerVariety(locals, row.dialect), row.title !== 'New notes')
+	);
 	return json({ status: 'extracting' });
 };

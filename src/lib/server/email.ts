@@ -24,7 +24,6 @@ function unguardedClient(): MailgunClient {
 	return rawClient;
 }
 
-/** The Mailgun client every email goes through: it drops suppressed recipients (email-suppression.ts). */
 export function getMailgunClient() {
 	if (!mailgunClient) {
 		const client = unguardedClient();
@@ -402,6 +401,8 @@ export interface BrandedEmail {
 	/** Short lines shown as a list after the first paragraph, e.g. "23 words reviewed". */
 	stats?: string[];
 	cta: { label: string; path: string };
+	/** A banner under the heading: a PNG or JPG under static/ (email clients block SVG), e.g. /images/email/x.png. */
+	image?: { path: string; alt: string; width: number; height: number };
 }
 
 const escapeHtml = (value: string) =>
@@ -415,6 +416,11 @@ export const sendBrandedEmail = async (to: string, email: BrandedEmail) => {
 	const p = (text: string) =>
 		`<p style="font-size: 16px; color: #001a33; margin: 0 0 16px 0; line-height: 1.6;">${escapeHtml(text)}</p>`;
 	const [first, ...rest] = email.paragraphs;
+	// At most 540px wide (the 600px card less its padding), scaled down on phones. Served from www
+	// directly: some mail clients' image proxies don't follow the apex redirect.
+	const image = email.image
+		? `<a href="${ctaUrl}" style="display: block; margin: 0 0 24px 0;"><img src="https://www.parallel-arabic.com${email.image.path}" alt="${escapeHtml(email.image.alt)}" width="540" height="${Math.round((540 * email.image.height) / email.image.width)}" style="display: block; width: 100%; max-width: 540px; height: auto; border: 0; border-radius: 8px;"></a>`
+		: '';
 	const stats = email.stats?.length
 		? `<ul style="margin: 0 0 16px 0; padding-left: 20px; font-size: 16px; color: #001a33; line-height: 1.8;">${email.stats
 				.map((s) => `<li><strong>${escapeHtml(s)}</strong></li>`)
@@ -441,6 +447,7 @@ export const sendBrandedEmail = async (to: string, email: BrandedEmail) => {
 							</tr>
 							<tr>
 								<td style="padding: 30px; background-color: #a8b8c8;">
+									${image}
 									${first ? p(first) : ''}
 									${stats}
 									${rest.map(p).join('')}

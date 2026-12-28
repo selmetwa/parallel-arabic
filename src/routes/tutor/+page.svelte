@@ -1673,14 +1673,16 @@
 					<h1 class="text-xl font-bold leading-tight text-text-300 sm:text-2xl">AI Arabic Tutor</h1>
 					{#if data.classSession}
 						<p class="text-xs text-text-200 sm:text-sm">
-							Practising your class: <strong class="text-text-300">{data.classSession.title}</strong> ·
+							Practising {data.classSession.solo ? 'your notes' : 'your class'}: <strong class="text-text-300">{data.classSession.title}</strong> ·
 							<a
 								class="underline"
 								href={data.classSession.assignmentId
 									? resolve('/assignments/[id]', { id: data.classSession.assignmentId })
-									: resolve('/notes/class/[id]', { id: data.classSession.id })}
+									: data.classSession.solo
+										? resolve('/notes/[id]', { id: data.classSession.id })
+										: resolve('/notes/class/[id]', { id: data.classSession.id })}
 							>
-								{data.classSession.assignmentId ? 'Back to the assignment' : 'Back to the lesson sheet'}
+								{data.classSession.assignmentId ? 'Back to the assignment' : data.classSession.solo ? 'Back to your notes' : 'Back to the lesson sheet'}
 							</a>
 						</p>
 					{:else}

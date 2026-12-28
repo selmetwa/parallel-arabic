@@ -13,13 +13,15 @@ import { getClassroomAccess } from './access';
 import { getSession, type SessionRow } from './store';
 
 /**
- * The session, when this user may chat about it: the student of an active class,
- * or the owner of a solo Tutor Notes upload who is a subscriber.
+ * The session, when this user may chat about it: the student of an active class
+ * (while Classroom is on for them), or the owner of a solo Tutor Notes upload who
+ * is a subscriber.
  */
-export async function sessionForChat(userId: string, sessionId: string): Promise<SessionRow | null> {
+export async function sessionForChat(userId: string, sessionId: string, classroomOn: boolean): Promise<SessionRow | null> {
 	const session = await getSession(sessionId);
 	if (!session) return null;
 	if (session.classroom_student_id) {
+		if (!classroomOn) return null;
 		const access = await getClassroomAccess(userId, session.classroom_student_id);
 		return access?.role === 'student' ? session : null;
 	}
