@@ -46,8 +46,8 @@ export const load: PageServerLoad = async ({ params }) => {
 		video,
 		others,
 		seo: {
-			title: `${song.title.english} Lyrics (${song.title.arabic}) - ${song.artist.english} | English Translation`,
-			description: `${song.title.english} (${song.title.arabic}) by ${song.artist.english}: synced ${dialectName} lyrics with transliteration and English translation, line by line. Tap any word for its meaning.`,
+			title: `${song.title.english} Lyrics, Meaning & English Translation (${song.title.arabic}) - ${song.artist.english}`,
+			description: `${song.title.english} by ${song.artist.english}: the Arabic title ${song.title.arabic} means “${song.title.meaning}”. Synced ${dialectName} lyrics with transliteration and English translation, line by line.`,
 			image: `https://img.youtube.com/vi/${song.youtubeId}/maxresdefault.jpg`,
 			url
 		},

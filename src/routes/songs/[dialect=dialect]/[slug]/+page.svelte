@@ -22,6 +22,19 @@
 					<p class="text-text-200 leading-relaxed">{data.song.about}</p>
 				</section>
 
+				<!-- Answers "<song> meaning" searches directly. -->
+				<section class="bg-tile-400 border-2 border-tile-600 rounded-lg shadow-lg p-6">
+					<h2 class="text-xl font-bold text-text-300 mb-2">
+						{data.song.title.english} meaning and translation
+					</h2>
+					<p class="text-text-200 leading-relaxed">
+						The Arabic title <span dir="rtl" lang="ar" class="font-semibold text-text-300"
+							>{data.song.title.arabic}</span
+						>
+						({data.song.title.transliteration}) means “{data.song.title.meaning}”. The full English translation
+						is in the lyrics above, line by line.
+					</p>
+				</section>
 
 				{#if data.others.length}
 					<section class="bg-tile-400 border-2 border-tile-600 rounded-lg shadow-lg p-6">

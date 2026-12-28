@@ -23,7 +23,7 @@
 		<div class="max-w-7xl mx-auto px-3 sm:px-8">
 			<div class="text-left max-w-3xl">
 				<h1 class="text-3xl sm:text-4xl text-text-300 font-bold mb-2 tracking-tight">
-					Learn Arabic Through Songs
+					Arabic Songs with Lyrics & English Translation
 				</h1>
 				<p class="text-text-200 text-lg sm:text-xl leading-snug">
 					Sing along with the Arabic, follow the transliteration and read the English, line by line as

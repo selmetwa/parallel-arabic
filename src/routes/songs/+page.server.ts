@@ -25,9 +25,9 @@ export const load: PageServerLoad = async () => {
 	return {
 		dialects,
 		seo: {
-			title: 'Learn Arabic Through Songs - Synced Lyrics & Translations | Parallel Arabic',
+			title: 'Arabic Songs with Lyrics & English Translation | Parallel Arabic',
 			description:
-				'Learn Egyptian Arabic, Levantine and Darija with songs by Amr Diab, Saint Levant, Rachid Taha and more. Synced Arabic lyrics, transliteration and English translation, line by line. Tap any word for its meaning.',
+				'Arabic songs with synced lyrics, transliteration and English translation, karaoke style. Egyptian, Levantine and Darija hits by Amr Diab, Saint Levant, Rachid Taha and more. Tap any word for its meaning.',
 			url: `${BASE_URL}/songs`
 		},
 		structuredData: {
