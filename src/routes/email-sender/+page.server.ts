@@ -11,8 +11,11 @@ import {
   sendOfferEmails
 } from '$lib/server/campaigns/annual-offer';
 import {
+  AUDIENCES,
+  DEFAULT_AUDIENCE,
   buildTutorNotesEmail,
   getTutorNotesRecipients,
+  isAudience,
   sendTutorNotesEmails
 } from '$lib/server/campaigns/tutor-notes';
 
@@ -227,7 +230,9 @@ export const actions: Actions = {
         return { success: true, message: `Test ${subscribed ? 'subscriber' : 'free'} email sent to ${testEmail}` };
       }
 
-      const recipients = await getTutorNotesRecipients();
+      const audienceValue = data.get('audience');
+      const audience = isAudience(audienceValue) ? audienceValue : DEFAULT_AUDIENCE;
+      const recipients = await getTutorNotesRecipients(audience);
       const subscribers = recipients.filter((r) => r.subscribed).length;
 
       if (mode === 'send') {
@@ -246,7 +251,7 @@ export const actions: Actions = {
 
       return {
         success: true,
-        message: `Dry run: ${recipients.length} recipients (${subscribers} subscribers, ${recipients.length - subscribers} free).`,
+        message: `Dry run (${AUDIENCES[audience].label.toLowerCase()}): ${recipients.length} recipients (${subscribers} subscribers, ${recipients.length - subscribers} free).`,
         tutorNotesSample: recipients.slice(0, 10).map((r) => `${r.email} (${r.subscribed ? 'subscriber' : 'free'})`),
         tutorNotesCount: recipients.length
       };

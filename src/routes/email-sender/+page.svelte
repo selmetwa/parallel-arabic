@@ -17,6 +17,7 @@
 	let offerConfirmCount = $state<number | null>(null);
 	let isOfferLoading = $state(false);
 	let notesVersion = $state<'free' | 'subscriber'>('free');
+	let notesAudience = $state('365d');
 	let notesTestEmail = $state('');
 	let notesConfirmCount = $state<number | null>(null);
 	let isNotesLoading = $state(false);
@@ -224,8 +225,8 @@
 		<div class="p-6 border-b border-tile-600">
 			<h2 class="text-2xl font-bold text-text-300">Tutor Notes launch email</h2>
 			<p class="text-text-200 mt-1">
-				Everyone with email notifications on, free and subscribed. Tutor accounts, addresses containing "whalley" and
-				suppressed addresses are left out. Subscribers get "Add your notes"; free accounts get the landing page. The
+				People with email notifications on who used the app in the window you pick, plus every subscriber. Tutor
+				accounts, addresses containing "whalley" and suppressed addresses are left out. Subscribers get "Add your notes"; free accounts get the landing page. The
 				banner only shows once /images/email/tutor-notes-banner.png is live on the site. Run a dry run first.
 			</p>
 		</div>
@@ -241,6 +242,22 @@
 			}}
 			class="p-6 space-y-4"
 		>
+			<div class="space-y-2">
+				<label for="notesAudience" class="block text-sm font-medium text-text-300">Who gets it (subscribers are always included)</label>
+				<select
+					id="notesAudience"
+					name="audience"
+					bind:value={notesAudience}
+					onchange={() => (notesConfirmCount = null)}
+					class="w-full px-3 py-2 bg-tile-400 border border-tile-600 rounded-md text-text-300 focus:outline-none focus:ring-2 focus:ring-brand"
+				>
+					<option value="90d">Active in the last 90 days</option>
+					<option value="180d">Active in the last 6 months</option>
+					<option value="365d">Active in the last year</option>
+					<option value="ever">Active at any point</option>
+					<option value="all">Everyone, including people who never used the app</option>
+				</select>
+			</div>
 			<div class="flex gap-6 text-text-300">
 				<label class="flex items-center gap-2"><input type="radio" name="version" value="free" bind:group={notesVersion} /> Test the free version</label>
 				<label class="flex items-center gap-2"><input type="radio" name="version" value="subscriber" bind:group={notesVersion} /> Test the subscriber version</label>
@@ -266,6 +283,9 @@
 			</div>
 			{#if form && 'tutorNotesSample' in form && form.tutorNotesSample}
 				<div class="text-sm text-text-200">
+					<p class="mb-2 text-base font-semibold text-text-300">
+						{form.message} Type <strong>{form.tutorNotesCount}</strong> below to send.
+					</p>
 					<p class="font-medium text-text-300">First {form.tutorNotesSample.length} recipients:</p>
 					<ul class="list-disc pl-5">
 						{#each form.tutorNotesSample as line (line)}<li>{line}</li>{/each}
