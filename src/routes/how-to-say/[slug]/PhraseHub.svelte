@@ -5,7 +5,6 @@
 	import ShortEmbed from '$lib/components/ShortEmbed.svelte';
 	import LearnDialectCta from '$lib/components/LearnDialectCta.svelte';
 	import DialectWordCards from './DialectWordCards.svelte';
-	import AdUnit from '$lib/components/AdUnit.svelte';
 	import { formatDialectName, DIALECT_SHORT } from '$lib/utils/seo';
 	import { resolve } from '$app/paths';
 
@@ -127,8 +126,6 @@
 		<h2 class="mb-4 text-xl font-bold text-text-300">The word "{data.wordGroup.english}" in each dialect</h2>
 		<DialectWordCards entries={data.wordGroup.entries} />
 	{/if}
-
-	<AdUnit />
 
 	<section class="mb-10">
 		<h2 class="mb-4 text-xl font-bold text-text-300">More phrases in every dialect</h2>

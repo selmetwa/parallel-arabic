@@ -2,7 +2,6 @@
 	import type { PageData } from './$types';
 	import ShortEmbed from '$lib/components/ShortEmbed.svelte';
 	import LearnDialectCta from '$lib/components/LearnDialectCta.svelte';
-	import AdUnit from '$lib/components/AdUnit.svelte';
 	import DialectWordCards from './DialectWordCards.svelte';
 	import { DIALECT_SHORT } from '$lib/utils/seo';
 	import { categoryLabel } from '$lib/data/dictionary';
@@ -44,8 +43,6 @@
 	{#if data.short}
 		<ShortEmbed short={data.short} label="Hear it in every dialect" />
 	{/if}
-
-	<AdUnit />
 
 	{#if data.related.length}
 		<section class="mb-10">
