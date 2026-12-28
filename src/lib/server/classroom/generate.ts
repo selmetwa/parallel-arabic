@@ -2,6 +2,7 @@
  * Practice generated from one class session: new sentences that use its words
  * and grammar, and a short story with questions (written in story.ts).
  */
+import { fixQafTransliterations } from '$lib/utils/qaf-transliteration';
 import { z } from 'zod';
 import { zodToJsonSchema } from 'zod-to-json-schema';
 import { getDialectName, getDialectSystemInstruction, getLessonFormatRules } from '$lib/data/dialect-rules-v2';
@@ -54,7 +55,7 @@ Return JSON: { "sentences": [ ... ] }`,
 		zodToJsonSchema(sentencesSchema),
 		8192
 	);
-	return result.sentences.slice(0, count);
+	return fixQafTransliterations(result.sentences.slice(0, count), m.dialect);
 }
 
 export type SessionStory = Omit<GeneratedStory, 'wordsUsed' | 'titleArabic'>;

@@ -1,3 +1,4 @@
+import { fixQafTransliterations } from '$lib/utils/qaf-transliteration';
 import { error, json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { env } from '$env/dynamic/private';
@@ -660,7 +661,7 @@ Dialect flavor words: وش، زين، هيه، عيل، وايد، كذا، لي
 			console.log('Raw Gemini response (first 2000 chars):', story.substring(0, 2000));
 			
 			// Validate that the story can be parsed as JSON (handles markdown code blocks if present)
-			const parsedStory = parseJsonFromGeminiResponse(story, storySchema.zodSchema);
+			const parsedStory = fixQafTransliterations(parseJsonFromGeminiResponse(story, storySchema.zodSchema), dialect);
 			if (!parsedStory || !parsedStory.sentences) {
 				throw new Error('Invalid story structure');
 			}

@@ -1,3 +1,4 @@
+import { fixQafTransliterations } from '$lib/utils/qaf-transliteration';
 import { error, json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { env } from '$env/dynamic/private';
@@ -199,7 +200,7 @@ MAKE SURE THAT THE RESPONSE IS JSON FORMAT USING THE FOLOWING STRUCTURE
     };
 
     try {
-      const parsed = JSON.parse(responseText);
+      const parsed = fixQafTransliterations(JSON.parse(responseText), typeof data.dialect === 'string' ? data.dialect : null);
       normalizedObject = {
         arabic: typeof parsed.arabic === 'string' ? parsed.arabic : '',
         transliteration: typeof parsed.transliteration === 'string' ? parsed.transliteration : '',

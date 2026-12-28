@@ -1,3 +1,4 @@
+import { fixQafTransliterations } from '$lib/utils/qaf-transliteration';
 import { error, json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { env } from '$env/dynamic/private';
@@ -61,7 +62,7 @@ Return PURE JSON only. No markdown code blocks. No explanations.`;
 			}
 		});
 
-		const parsed = parseJsonFromGeminiResponse(response.text || '{}', textWithTranslationSchema);
+		const parsed = fixQafTransliterations(parseJsonFromGeminiResponse(response.text || '{}', textWithTranslationSchema), dialect);
 		return json(parsed);
 	} catch (e) {
 		if (e instanceof GeminiApiError && e.is503) {

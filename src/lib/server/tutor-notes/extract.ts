@@ -2,6 +2,7 @@
  * Pulls every vocab word and grammar concept out of a learner's tutor notes,
  * then checks coverage in code and makes one follow-up pass for anything missed.
  */
+import { fixQafTransliterations } from '$lib/utils/qaf-transliteration'; 
 import type { GoogleGenAI } from '@google/genai';
 import { getDialectName, getDialectSystemInstruction, getLessonFormatRules } from '$lib/data/dialect-rules-v2';
 import type { VarietyInfo } from '$lib/constants/varieties';
@@ -176,7 +177,7 @@ export async function extractNotes(
 	add(extra, 'vocab');
 	add(concepts, 'concept');
 
-	return { items, uncovered: findUncovered(notes, coveredText()) };
+	return { items: fixQafTransliterations(items, dialect), uncovered: findUncovered(notes, coveredText()) };
 }
 
 /** 3–4 example sentences per concept, built from the lesson's own words where possible. */
@@ -210,5 +211,5 @@ Return JSON: { "examples": [ ... ] }`,
 		schema.jsonSchema,
 		12288
 	);
-	return result.examples;
+	return fixQafTransliterations(result.examples, dialect);
 }

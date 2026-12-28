@@ -14,6 +14,7 @@ import { sentenceItemSchema } from '$lib/schemas/lesson-v2-schema';
 import type { ExtractedItem } from '$lib/schemas/tutor-notes-schema';
 import { wordsIn } from '$lib/classroom/metrics';
 import { storyCandidates } from '$lib/helpers/tutor-notes-practice';
+import { fixQafTransliterations } from '$lib/utils/qaf-transliteration';
 
 const TRANSLITERATION_RULE =
 	'"transliteration": chat-style Latin letters: 3 = ع, 7 = ح, 2 = ء, gh = غ, kh = خ, sh = ش, doubled vowels for long vowels (aa, ee, oo), no accent marks.';
@@ -187,7 +188,8 @@ export async function generateClassStory(m: StoryMaterial): Promise<GeneratedSto
 				return {
 					title: draft.title,
 					titleArabic: draft.titleArabic,
-					sentences: draft.sentences,
+					// Egyptian and Levantine say ق as a glottal stop: write it 2, not q.
+					sentences: fixQafTransliterations(draft.sentences, m.dialect),
 					questions: draft.questions,
 					wordsUsed
 				};

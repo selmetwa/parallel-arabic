@@ -1,3 +1,4 @@
+import { fixQafTransliterations } from '$lib/utils/qaf-transliteration';
 import { error, json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { env } from '$env/dynamic/private';
@@ -311,7 +312,7 @@ export const POST: RequestHandler = async ({ request }) => {
       console.log('Last 500 chars of response:', content.substring(Math.max(0, content.length - 500)));
       
       try {
-        const parsedContent = parseJsonFromGeminiResponse(content, sentencesSchema.zodSchema);
+        const parsedContent = fixQafTransliterations(parseJsonFromGeminiResponse(content, sentencesSchema.zodSchema), dialect);
         if (parsedContent.sentences && Array.isArray(parsedContent.sentences)) {
           console.log('Gemini generated', parsedContent.sentences.length, 'sentences');
           

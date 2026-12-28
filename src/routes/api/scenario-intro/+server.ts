@@ -1,3 +1,4 @@
+import { fixQafTransliterations } from '$lib/utils/qaf-transliteration';
 import { error, json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { env } from '$env/dynamic/private';
@@ -107,7 +108,7 @@ Respond as JSON with this exact shape:
       throw new Error('No response from Gemini');
     }
 
-    const parsed = parseJsonFromGeminiResponse(responseContent, zodSchema);
+    const parsed = fixQafTransliterations(parseJsonFromGeminiResponse(responseContent, zodSchema), dialect);
 
     return json({ vocab: parsed.vocab, sentences: parsed.sentences });
   } catch (e) {

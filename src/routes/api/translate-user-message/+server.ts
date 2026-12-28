@@ -1,3 +1,4 @@
+import { fixQafTransliterations } from '$lib/utils/qaf-transliteration';
 import { error, json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { env } from '$env/dynamic/private';
@@ -136,7 +137,7 @@ Do not include a suggestedSentence field for English input — the arabic field 
     // Parse the JSON response
     let parsedResponse;
     try {
-      parsedResponse = parseJsonFromGeminiResponse(responseContent, translationWithFeedbackSchema.zodSchema);
+      parsedResponse = fixQafTransliterations(parseJsonFromGeminiResponse(responseContent, translationWithFeedbackSchema.zodSchema), dialect);
     } catch (parseError) {
       // Fallback: try raw JSON.parse without schema validation to salvage fields
       try {

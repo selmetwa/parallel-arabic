@@ -1,3 +1,4 @@
+import { fixQafTransliterations } from '$lib/utils/qaf-transliteration';
 import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { createGeminiClient } from '$lib/server/gemini-client';
@@ -126,7 +127,7 @@ Return JSON: { "situation", "studentRole", "otherRole", "goalEnglish", "targetWo
 				}
 			});
 			if (resp.text) {
-				scenario = parseJsonFromGeminiResponse(resp.text, zodSchema);
+				scenario = fixQafTransliterations(parseJsonFromGeminiResponse(resp.text, zodSchema), dialect);
 				scenario = {
 					...scenario,
 					targetWords: scenario.targetWords

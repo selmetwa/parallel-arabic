@@ -1,3 +1,4 @@
+import { fixQafTransliterations } from '$lib/utils/qaf-transliteration';
 import { error, json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { env } from '$env/dynamic/private';
@@ -304,7 +305,7 @@ export const POST: RequestHandler = async ({ request, locals }) => {
 
     let parsed;
     try {
-      parsed = parseJsonFromGeminiResponse(content, sentencesSchema.zodSchema);
+      parsed = fixQafTransliterations(parseJsonFromGeminiResponse(content, sentencesSchema.zodSchema), dialect);
     } catch (parseError) {
       throw new Error('Failed to parse JSON response');
     }
