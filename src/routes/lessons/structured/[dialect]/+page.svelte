@@ -16,6 +16,7 @@
 	import { isNativeApp } from '$lib/helpers/is-native-app';
 	import { trackEvent } from '$lib/analytics';
 	import { grammarForLesson } from '$lib/data/grammar/lesson-notes';
+	import { saveTrack } from '$lib/helpers/save-track';
 	import { SPEAK_PREFIX } from '$lib/constants/lesson-tracks';
 
 	let { data } = $props();
@@ -55,17 +56,6 @@
 	const progressId = (topicId: string) => (track === 'speaking' ? `${SPEAK_PREFIX}${topicId}` : topicId);
 	const trackQuery = () => (track === 'speaking' ? '&track=speaking' : '');
 	const guidedQuery = () => (track === 'speaking' && guidedEnabledFor(data.user?.email) ? '&guided=1' : '');
-
-	/** Remember the tab, so the course and Home open on it next time. */
-	function saveTrack(choice: 'lessons' | 'speaking') {
-		if (!data.user) return;
-		fetch('/api/user-preferences', {
-			method: 'POST',
-			headers: { 'Content-Type': 'application/json' },
-			body: JSON.stringify({ preferred_track: choice }),
-			keepalive: true
-		}).catch(() => {});
-	}
 
 	// Dialect display names
 	const dialectNames: Record<string, string> = {
@@ -397,8 +387,8 @@
 			<p>{track === 'speaking' ? 'Speaking path' : 'Learning path'}</p>
 			{#if hasSpeaking}
 				<nav class="tracks" aria-label="Choose a path">
-					<a href="?track=lessons" onclick={() => saveTrack('lessons')} class="track-link" class:on={track === 'lessons'} aria-current={track === 'lessons' ? 'page' : undefined} data-sveltekit-noscroll>Lessons</a>
-					<a href="?track=speaking" onclick={() => saveTrack('speaking')} class="track-link" class:on={track === 'speaking'} aria-current={track === 'speaking' ? 'page' : undefined} data-sveltekit-noscroll>Speaking</a>
+					<a href="?track=lessons" onclick={() => data.user && saveTrack('lessons')} class="track-link" class:on={track === 'lessons'} aria-current={track === 'lessons' ? 'page' : undefined} data-sveltekit-noscroll>Lessons</a>
+					<a href="?track=speaking" onclick={() => data.user && saveTrack('speaking')} class="track-link" class:on={track === 'speaking'} aria-current={track === 'speaking' ? 'page' : undefined} data-sveltekit-noscroll>Speaking</a>
 				</nav>
 			{/if}
 			{#if totalCount > 0}

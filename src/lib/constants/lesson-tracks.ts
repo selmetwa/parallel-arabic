@@ -19,7 +19,7 @@ export const prefersSpeaking = (challenges: unknown, dialect: string | null | un
 
 export type Track = 'lessons' | 'speaking';
 
-interface TrackUser {
+export interface TrackUser {
 	email?: string | null;
 	learning_challenges?: unknown;
 	preferred_track?: string | null;

@@ -1,4 +1,5 @@
 import { SPEAK_PREFIX, defaultTrack, leftTrack } from '$lib/constants/lesson-tracks';
+import { guidedOffer } from '$lib/server/guided-lessons';
 import { checkExistingLessonsV2 } from '$lib/helpers/lesson-file-helper';
 import { supabase } from '$lib/supabaseClient';
 import { dueFilter } from '$lib/server/srs-due';
@@ -86,7 +87,11 @@ async function nextLesson(
 	user: TodayUser,
 	isSubscribed: boolean,
 	inProgress: InProgressLesson | null
-): Promise<{ lesson: { href: string; title: string } | null; course: CourseProgress | null }> {
+): Promise<{
+	lesson: { href: string; title: string } | null;
+	course: CourseProgress | null;
+	speakingOffer?: TodayData['speakingOffer'];
+}> {
 	const resume = inProgress
 		? {
 				href: `/lessons/structured/${inProgress.dialect}?lessonId=${encodeURIComponent(inProgress.topicId)}&step=${inProgress.stepIndex}`,
@@ -132,7 +137,8 @@ async function nextLesson(
 	const canResume = !!inProgress && canOpenLesson(inProgress.topicId, isSubscribed, course);
 	return {
 		lesson: (canResume ? resume : null) ?? (course.next ? { href: course.next.href, title: course.next.title } : null),
-		course
+		course,
+		speakingOffer: speaking ? null : guidedOffer(user, dialect, modules, completed, isSubscribed)
 	};
 }
 
@@ -172,6 +178,8 @@ export interface TodayData {
 	lessonHref: string | null;
 	/** Where they are in their dialect's course; null without a v2 curriculum. */
 	course: CourseProgress | null;
+	/** A voice-led lesson to suggest to someone taking the regular lessons. */
+	speakingOffer: { title: string; href: string } | null;
 }
 
 /** The path plus the inputs it was built from, which quests reuse. */
@@ -186,7 +194,7 @@ export async function loadToday(
 			? known.inProgressLesson
 			: await resolveInProgressLesson(user);
 
-	const [counts, dueNow, { lesson, course }, challengeDone] = await Promise.all([
+	const [counts, dueNow, { lesson, course, speakingOffer = null }, challengeDone] = await Promise.all([
 		countActivity(user.id, localDayStart(Date.now(), user.timezone)) as Promise<ActivityCounts>,
 		known.dueNow ?? dueNowCapped(user),
 		nextLesson(user, isSubscribed, inProgress),
@@ -200,5 +208,5 @@ export async function loadToday(
 		challengeDone,
 		firstLessonPending: !!course && course.completedLessons === 0
 	});
-	return { path, counts, dueNow, lessonHref: lesson?.href ?? null, course };
+	return { path, counts, dueNow, lessonHref: lesson?.href ?? null, course, speakingOffer };
 }
