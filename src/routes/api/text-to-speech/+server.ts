@@ -1,5 +1,6 @@
 import type { RequestHandler } from './$types';
 import { synthesizeSpeech } from '$lib/server/tts';
+import { PARTNER_VOICE } from '$lib/guided/voices';
 import { learnerVariety } from '$lib/server/learner-variety';
 import { spellForSpeech } from '$lib/utils/speech-spelling';
 import { getUserHasActiveSubscription } from '$lib/helpers/get-user-has-active-subscription';
@@ -44,7 +45,7 @@ export const POST: RequestHandler = async ({ request, locals, cookies }) => {
 	const userId = sessionId && user ? user.id : null;
 
 	const data = await request.json();
-	const { text, dialect, context, variety: requestedVariety } = data;
+	const { text, dialect, context, variety: requestedVariety, role } = data;
 
 	if (!text) {
 		return new Response(JSON.stringify({ error: 'Missing required field: text' }), {
@@ -123,7 +124,9 @@ export const POST: RequestHandler = async ({ request, locals, cookies }) => {
 		const { audio: content } = await synthesizeSpeech({
 			text: textForTTS,
 			dialect,
-			variety: learnerVariety(locals, dialect, requestedVariety)
+			variety: learnerVariety(locals, dialect, requestedVariety),
+			// Guided lessons: the scene partner has their own voice, the same one as in their recorded lines.
+			voice: role === 'partner-f' || role === 'partner-m' ? PARTNER_VOICE[dialect]?.[role === 'partner-m' ? 'm' : 'f'] : undefined
 		});
 
 		// Increment counter for free users after successful generation (skipped

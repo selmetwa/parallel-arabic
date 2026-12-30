@@ -1,0 +1,1724 @@
+{
+	"topicId": "eg-a2-u17",
+	"dialect": "egyptian-arabic",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Sitting down",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "a8c8249267b4cb98",
+							"text": "You've practiced in cafés and in kitchens. Tonight you're going out for dinner. A restaurant.",
+							"lang": "en"
+						},
+						{
+							"clip": "f5df9c9ce4601bdf",
+							"text": "مَطْعَم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مطعم",
+						"arabicTashkeel": "مَطْعَم",
+						"transliteration": "mat'am",
+						"english": "a restaurant"
+					},
+					"note": {
+						"letter": "ط",
+						"text": "A heavy t, right before a squeeze in the throat"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مطعم",
+							"arabicTashkeel": "مَطْعَم",
+							"transliteration": "mat'am",
+							"english": "a restaurant"
+						},
+						"accept": [
+							"مطعم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f5df9c9ce4601bdf",
+							"text": "مَطْعَم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ddf891db4b11e7b3",
+							"text": "مَطْعَم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e4f1b0e3512559ad",
+							"text": "It means: a restaurant.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "70a7255fb645d19c",
+								"text": "A heavy T, then a squeeze.",
+								"lang": "en"
+							},
+							{
+								"clip": "ddf891db4b11e7b3",
+								"text": "مَطْعَم",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2e99d4cf4f3aedea",
+							"text": "The menu.",
+							"lang": "en"
+						},
+						{
+							"clip": "511da430151e6a04",
+							"text": "الْمِنْيُو",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "المنيو",
+						"arabicTashkeel": "الْمِنْيُو",
+						"transliteration": "il-minyu",
+						"english": "the menu"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المنيو",
+							"arabicTashkeel": "الْمِنْيُو",
+							"transliteration": "il-minyu",
+							"english": "the menu"
+						},
+						"accept": [
+							"المنيو",
+							"منيو",
+							"المنيو",
+							"المينيو",
+							"مينيو"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "511da430151e6a04",
+							"text": "الْمِنْيُو",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "92a8eec8cf1b5894",
+							"text": "الْمِنْيُو",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "25ea49f589d6c801",
+							"text": "It means: the menu.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "91bc0f2e70a561db",
+							"text": "Ask the waiter for it, and say please.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "المنيو لو سمحت",
+						"arabicTashkeel": "الْمِنْيُو لَوْ سَمَحْت",
+						"transliteration": "il-minyu, law samaht",
+						"english": "the menu, please (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المنيو لو سمحت",
+							"arabicTashkeel": "الْمِنْيُو لَوْ سَمَحْت",
+							"transliteration": "il-minyu, law samaht",
+							"english": "the menu, please (to a man)"
+						},
+						"accept": [
+							"المنيو لو سمحت",
+							"لو سمحت المنيو",
+							"عايز المنيو لو سمحت",
+							"عايزة المنيو لو سمحت",
+							"المينيو لو سمحت",
+							"المنيو من فضلك",
+							"ممكن المنيو لو سمحت",
+							"لو سمحت عايز المنيو",
+							"لو سمحت عايزة المنيو"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "6ba3234e2834963d",
+							"text": "الْمِنْيُو لَوْ سَمَحْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3544329d7d55ba89",
+							"text": "الْمِنْيُو لَوْ سَمَحْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6140d048c012886c",
+							"text": "It means: the menu, please, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "511da430151e6a04",
+								"text": "الْمِنْيُو",
+								"lang": "ar"
+							},
+							{
+								"clip": "70b823b5ec75cb8c",
+								"text": "لَوْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "ce2e34061adb8ce8",
+								"text": "سَمَحْت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "21174804514d2a49",
+								"text": "The menu, and then please, to a man.",
+								"lang": "en"
+							},
+							{
+								"clip": "3544329d7d55ba89",
+								"text": "الْمِنْيُو لَوْ سَمَحْت",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b2d70f9d4c9362e9",
+							"text": "There's another way to say please, a little more formal. Literally, from your kindness.",
+							"lang": "en"
+						},
+						{
+							"clip": "44412f380e5749c4",
+							"text": "مِن فَضْلَك",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "من فضلك",
+						"arabicTashkeel": "مِن فَضْلَك",
+						"transliteration": "min fadlak",
+						"english": "please (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "من فضلك",
+							"arabicTashkeel": "مِن فَضْلَك",
+							"transliteration": "min fadlak",
+							"english": "please (to a man)"
+						},
+						"accept": [
+							"من فضلك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "44412f380e5749c4",
+							"text": "مِن فَضْلَك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a3e29f378a83376f",
+							"text": "مِن فَضْلَك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8653fa7cd57d3e6d",
+							"text": "It means: please, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "dae2ff247320bf77",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "8d2d91d8202d7ba8",
+								"text": "فَضْلَك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b8487df74ccfdb71",
+								"text": "A heavy D in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "a3e29f378a83376f",
+								"text": "مِن فَضْلَك",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "What's this?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "0362a0bc0a973091",
+							"text": "Egyptian menus are full of surprises, so you'll want this one. What's this?",
+							"lang": "en"
+						},
+						{
+							"clip": "5719679150c6296d",
+							"text": "إِيه دَه؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إيه ده؟",
+						"arabicTashkeel": "إِيه دَه؟",
+						"transliteration": "eh da?",
+						"english": "what's this?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إيه ده؟",
+							"arabicTashkeel": "إِيه دَه؟",
+							"transliteration": "eh da?",
+							"english": "what's this?"
+						},
+						"accept": [
+							"إيه ده؟",
+							"ايه ده",
+							"إيه دا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5719679150c6296d",
+							"text": "إِيه دَه؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e38d0bc098709ab2",
+							"text": "إِيه دَه؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "769e2c37d522c1e3",
+							"text": "It means: what's this?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f14336fa651b0b4b",
+								"text": "إِيه",
+								"lang": "ar"
+							},
+							{
+								"clip": "7059fa31ba2ed698",
+								"text": "دَه؟",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b3ee460c518380aa",
+							"text": "There is.",
+							"lang": "en"
+						},
+						{
+							"clip": "e5fe83644524e2cc",
+							"text": "فِيه",
+							"lang": "ar"
+						},
+						{
+							"clip": "bda0236059a48aa2",
+							"text": "And there isn't.",
+							"lang": "en"
+						},
+						{
+							"clip": "110777f9d47396d1",
+							"text": "مَفِيش",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مفيش",
+						"arabicTashkeel": "مَفِيش",
+						"transliteration": "mafeesh",
+						"english": "there isn't, there aren't"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مفيش",
+							"arabicTashkeel": "مَفِيش",
+							"transliteration": "mafeesh",
+							"english": "there isn't, there aren't"
+						},
+						"accept": [
+							"مفيش",
+							"ما فيش",
+							"مافيش"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "110777f9d47396d1",
+							"text": "مَفِيش",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7c41c29ef3aa41e3",
+							"text": "مَفِيش",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "51a906e7870fe945",
+							"text": "It means: there isn't, there aren't.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7f99e3715d811d7c",
+							"text": "See the pattern? An M in front, and S H at the end, just like with, I don't like.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "155300d5301c6dcd",
+							"text": "Ask if there's fish.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "فيه سمك؟",
+						"arabicTashkeel": "فِيه سَمَك؟",
+						"transliteration": "feeh samak?",
+						"english": "is there fish?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فيه سمك؟",
+							"arabicTashkeel": "فِيه سَمَك؟",
+							"transliteration": "feeh samak?",
+							"english": "is there fish?"
+						},
+						"accept": [
+							"فيه سمك؟",
+							"في سمك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "4bf2fd22a417dcbb",
+							"text": "فِيه سَمَك؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2999ef1ac5004f0d",
+							"text": "فِيه سَمَك؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ad8895778c5ff927",
+							"text": "It means: is there fish?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e5fe83644524e2cc",
+								"text": "فِيه",
+								"lang": "ar"
+							},
+							{
+								"clip": "5546c1cbfa88d857",
+								"text": "سَمَك؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "3407143a8ebce633",
+								"text": "Is there, fish.",
+								"lang": "en"
+							},
+							{
+								"clip": "2999ef1ac5004f0d",
+								"text": "فِيه سَمَك؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "891eff65a39e1875",
+							"text": "Kofta. Minced meat, grilled over charcoal.",
+							"lang": "en"
+						},
+						{
+							"clip": "c2b9d033ec66c0ef",
+							"text": "كُفْتَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كفتة",
+						"arabicTashkeel": "كُفْتَة",
+						"transliteration": "kufta",
+						"english": "kofta, grilled minced meat"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كفتة",
+							"arabicTashkeel": "كُفْتَة",
+							"transliteration": "kufta",
+							"english": "kofta, grilled minced meat"
+						},
+						"accept": [
+							"كفتة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c2b9d033ec66c0ef",
+							"text": "كُفْتَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e5dfcabf286a8238",
+							"text": "كُفْتَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "413e71215af7e998",
+							"text": "It means: kofta, grilled minced meat.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "722f7d8b9ac2e425",
+							"text": "Now ask if there's kofta.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "فيه كفتة؟",
+						"arabicTashkeel": "فِيه كُفْتَة؟",
+						"transliteration": "feeh kufta?",
+						"english": "is there kofta?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فيه كفتة؟",
+							"arabicTashkeel": "فِيه كُفْتَة؟",
+							"transliteration": "feeh kufta?",
+							"english": "is there kofta?"
+						},
+						"accept": [
+							"فيه كفتة؟",
+							"في كفتة",
+							"عندكو كفتة",
+							"عندك كفتة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "ec7fe04dccd551b0",
+							"text": "فِيه كُفْتَة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e868b861b521aa8b",
+							"text": "فِيه كُفْتَة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7bfced870bd60e90",
+							"text": "It means: is there kofta?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e5fe83644524e2cc",
+								"text": "فِيه",
+								"lang": "ar"
+							},
+							{
+								"clip": "d35cc932ff532c63",
+								"text": "كُفْتَة؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "3f139057d8a318af",
+								"text": "Is there, kofta.",
+								"lang": "en"
+							},
+							{
+								"clip": "e868b861b521aa8b",
+								"text": "فِيه كُفْتَة؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "08743240e62ecb31",
+							"text": "Listen, and tell me in English. Is there any kofta tonight?",
+							"lang": "en"
+						},
+						{
+							"clip": "39489801496e50e7",
+							"text": "آسِف مَفِيش كُفْتَة النَّهَارْدَه",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "آسف مفيش كفتة النهارده",
+						"arabicTashkeel": "آسِف مَفِيش كُفْتَة النَّهَارْدَه",
+						"transliteration": "aasif, mafeesh kufta n-naharda",
+						"english": "sorry, there's no kofta today"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "آسف مفيش كفتة النهارده",
+							"arabicTashkeel": "آسِف مَفِيش كُفْتَة النَّهَارْدَه",
+							"transliteration": "aasif, mafeesh kufta n-naharda",
+							"english": "sorry, there's no kofta today"
+						},
+						"accept": [
+							"no",
+							"no there isn't",
+							"there isn't",
+							"there's no kofta",
+							"no kofta",
+							"no there's no kofta",
+							"sorry there's no kofta today",
+							"no kofta today"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "39489801496e50e7",
+							"text": "آسِف مَفِيش كُفْتَة النَّهَارْدَه",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "62b349e87e2e6a2d",
+							"text": "آسِف مَفِيش كُفْتَة النَّهَارْدَه",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0c3d100261ce9866",
+							"text": "It means: sorry, there's no kofta today.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "One of each",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "a9e0149630f152b4",
+							"text": "One, for a he word.",
+							"lang": "en"
+						},
+						{
+							"clip": "481f7aef28b9ac1f",
+							"text": "وَاحِد",
+							"lang": "ar"
+						},
+						{
+							"clip": "69a52dc4369de219",
+							"text": "And one, for a she word.",
+							"lang": "en"
+						},
+						{
+							"clip": "9aae8e6491d4f9a2",
+							"text": "وَاحْدَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "واحدة",
+						"arabicTashkeel": "وَاحْدَة",
+						"transliteration": "wahda",
+						"english": "one (for a \"she\" word)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7aa66dfa80062963",
+							"text": "Shawarma ends in A, and it's a she.",
+							"lang": "en"
+						},
+						{
+							"clip": "0e77bcdb599f1c88",
+							"text": "شَاوِرْمَا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شاورما",
+						"arabicTashkeel": "شَاوِرْمَا",
+						"transliteration": "shawirma",
+						"english": "shawarma"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شاورما",
+							"arabicTashkeel": "شَاوِرْمَا",
+							"transliteration": "shawirma",
+							"english": "shawarma"
+						},
+						"accept": [
+							"شاورما",
+							"شاورمة",
+							"شاورما"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0e77bcdb599f1c88",
+							"text": "شَاوِرْمَا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "667ec0ce143b9e46",
+							"text": "شَاوِرْمَا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "33556b8b21489b1e",
+							"text": "It means: shawarma.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ee1868a7e88f2047",
+							"text": "Now ask for one. Can I have one shawarma? Begin with the word for possible, and put one after the food.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ممكن شاورما واحدة؟",
+						"arabicTashkeel": "مُمْكِن شَاوِرْمَا وَاحْدَة؟",
+						"transliteration": "mumkin shawirma wahda?",
+						"english": "can I have one shawarma?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ممكن شاورما واحدة؟",
+							"arabicTashkeel": "مُمْكِن شَاوِرْمَا وَاحْدَة؟",
+							"transliteration": "mumkin shawirma wahda?",
+							"english": "can I have one shawarma?"
+						},
+						"accept": [
+							"ممكن شاورما واحدة؟",
+							"شاورما واحدة",
+							"ممكن شاورمة واحدة",
+							"ممكن واحد شاورما",
+							"ممكن واحدة شاورما",
+							"عايز شاورما واحدة",
+							"عايزة شاورما واحدة",
+							"ممكن 1 شاورما"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "98fd1e5157f08d44",
+							"text": "مُمْكِن شَاوِرْمَا وَاحْدَة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1b98cc38a6ec1173",
+							"text": "مُمْكِن شَاوِرْمَا وَاحْدَة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "54451e44055add37",
+							"text": "It means: can I have one shawarma?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "de752f2aa8f10200",
+								"text": "مُمْكِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "0e77bcdb599f1c88",
+								"text": "شَاوِرْمَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "d725d5caf56ca371",
+								"text": "وَاحْدَة؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8ca62a5fca22935e",
+								"text": "Possible, shawarma, one.",
+								"lang": "en"
+							},
+							{
+								"clip": "1b98cc38a6ec1173",
+								"text": "مُمْكِن شَاوِرْمَا وَاحْدَة؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "63b53721055b9523",
+							"text": "Juice is a he. So, one juice?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عصير واحد",
+						"arabicTashkeel": "عَصِير وَاحِد",
+						"transliteration": "'aseer waahid",
+						"english": "one juice"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عصير واحد",
+							"arabicTashkeel": "عَصِير وَاحِد",
+							"transliteration": "'aseer waahid",
+							"english": "one juice"
+						},
+						"accept": [
+							"عصير واحد",
+							"واحد عصير",
+							"عصير 1",
+							"1 عصير"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "425eebfdef6949ff",
+							"text": "عَصِير وَاحِد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f672372654de32d9",
+							"text": "عَصِير وَاحِد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cfd06fbda395e37d",
+							"text": "It means: one juice.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3bf6c5746f47feb0",
+								"text": "عَصِير",
+								"lang": "ar"
+							},
+							{
+								"clip": "481f7aef28b9ac1f",
+								"text": "وَاحِد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "aa044abcc03f909b",
+								"text": "Juice, and then one, for a he word.",
+								"lang": "en"
+							},
+							{
+								"clip": "f672372654de32d9",
+								"text": "عَصِير وَاحِد",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0703713c3f7fdf18",
+							"text": "One is special that way. It comes after the noun, to make a point of it. The other numbers come first.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Paying",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "42913d6c507e7ca2",
+							"text": "The bill. It also means a sum in arithmetic.",
+							"lang": "en"
+						},
+						{
+							"clip": "986ae0a3ca43aa6f",
+							"text": "الْحِسَاب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الحساب",
+						"arabicTashkeel": "الْحِسَاب",
+						"transliteration": "il-hisaab",
+						"english": "the bill"
+					},
+					"note": {
+						"letter": "ح",
+						"text": "A breathy h from deep in the throat"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الحساب",
+							"arabicTashkeel": "الْحِسَاب",
+							"transliteration": "il-hisaab",
+							"english": "the bill"
+						},
+						"accept": [
+							"الحساب",
+							"حساب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "986ae0a3ca43aa6f",
+							"text": "الْحِسَاب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "01a7eb2f15e2f230",
+							"text": "الْحِسَاب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a0abf608836d3849",
+							"text": "It means: the bill.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "5facc3f0de59da87",
+								"text": "Breathe out the H after the word for the.",
+								"lang": "en"
+							},
+							{
+								"clip": "01a7eb2f15e2f230",
+								"text": "الْحِسَاب",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "abcba2d11d00022b",
+							"text": "The waiter won't bring it until you ask, because that would look like he wants you to leave. So ask, politely.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الحساب لو سمحت",
+						"arabicTashkeel": "الْحِسَاب لَوْ سَمَحْت",
+						"transliteration": "il-hisaab, law samaht",
+						"english": "the bill, please (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الحساب لو سمحت",
+							"arabicTashkeel": "الْحِسَاب لَوْ سَمَحْت",
+							"transliteration": "il-hisaab, law samaht",
+							"english": "the bill, please (to a man)"
+						},
+						"accept": [
+							"الحساب لو سمحت",
+							"لو سمحت الحساب",
+							"الحساب من فضلك",
+							"ممكن الحساب لو سمحت",
+							"ممكن الحساب"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "c3275356caf1cd5b",
+							"text": "الْحِسَاب لَوْ سَمَحْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9a593c6df76e64e6",
+							"text": "الْحِسَاب لَوْ سَمَحْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c1b748f4d6607788",
+							"text": "It means: the bill, please, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "986ae0a3ca43aa6f",
+								"text": "الْحِسَاب",
+								"lang": "ar"
+							},
+							{
+								"clip": "70b823b5ec75cb8c",
+								"text": "لَوْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "ce2e34061adb8ce8",
+								"text": "سَمَحْت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "4cdd821f78a0c9da",
+								"text": "The bill, please.",
+								"lang": "en"
+							},
+							{
+								"clip": "9a593c6df76e64e6",
+								"text": "الْحِسَاب لَوْ سَمَحْت",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "619f9e206e7fd6b3",
+							"text": "And if someone at the table grabs it before you do, put up a fight. It's expected.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Dinner downtown",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "9659fa7e82cfe516",
+							"text": "You're at a busy grill downtown. Hany, the waiter, is very fast.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "c03c166864faa49c",
+							"text": "أَهْلًا وَسَهْلًا اِتْفَضَّل",
+							"lang": "ar"
+						}
+					],
+					"who": "Hany",
+					"phrase": {
+						"arabic": "أهلا وسهلا اتفضل",
+						"arabicTashkeel": "أَهْلًا وَسَهْلًا اِتْفَضَّل",
+						"transliteration": "ahlan wa sahlan, itfaddal",
+						"english": "welcome, come in (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c2d6d4066325084f",
+							"text": "Ask him for the menu.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "المنيو لو سمحت",
+						"arabicTashkeel": "الْمِنْيُو لَوْ سَمَحْت",
+						"transliteration": "il-minyu, law samaht",
+						"english": "the menu, please (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المنيو لو سمحت",
+							"arabicTashkeel": "الْمِنْيُو لَوْ سَمَحْت",
+							"transliteration": "il-minyu, law samaht",
+							"english": "the menu, please (to a man)"
+						},
+						"accept": [
+							"المنيو لو سمحت",
+							"لو سمحت المنيو",
+							"عايز المنيو لو سمحت",
+							"عايزة المنيو لو سمحت",
+							"المينيو لو سمحت",
+							"المنيو من فضلك",
+							"ممكن المنيو لو سمحت",
+							"لو سمحت عايز المنيو",
+							"لو سمحت عايزة المنيو"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "6ba3234e2834963d",
+							"text": "الْمِنْيُو لَوْ سَمَحْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3544329d7d55ba89",
+							"text": "الْمِنْيُو لَوْ سَمَحْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6140d048c012886c",
+							"text": "It means: the menu, please, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "511da430151e6a04",
+								"text": "الْمِنْيُو",
+								"lang": "ar"
+							},
+							{
+								"clip": "70b823b5ec75cb8c",
+								"text": "لَوْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "ce2e34061adb8ce8",
+								"text": "سَمَحْت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8ed4cc12aad2dde2",
+								"text": "The menu, please.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "588325985e44f306",
+							"text": "Someone at the next table has a bowl of something bright green. Point at it, and ask what it is.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "إيه ده؟",
+						"arabicTashkeel": "إِيه دَه؟",
+						"transliteration": "eh da?",
+						"english": "what's this?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إيه ده؟",
+							"arabicTashkeel": "إِيه دَه؟",
+							"transliteration": "eh da?",
+							"english": "what's this?"
+						},
+						"accept": [
+							"إيه ده؟",
+							"ايه ده",
+							"إيه دا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "5719679150c6296d",
+							"text": "إِيه دَه؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e38d0bc098709ab2",
+							"text": "إِيه دَه؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "769e2c37d522c1e3",
+							"text": "It means: what's this?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f14336fa651b0b4b",
+								"text": "إِيه",
+								"lang": "ar"
+							},
+							{
+								"clip": "7059fa31ba2ed698",
+								"text": "دَه؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "cc50000df9038acc",
+								"text": "What, this.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "752087db1500dab7",
+							"text": "دِي مُلُوخِيَّة",
+							"lang": "ar"
+						}
+					],
+					"who": "Hany",
+					"phrase": {
+						"arabic": "دي ملوخية",
+						"arabicTashkeel": "دِي مُلُوخِيَّة",
+						"transliteration": "di mulukhiyya",
+						"english": "this is molokhia"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d70019df024d5e86",
+							"text": "Molokhia. A soup made from green leaves and a lot of garlic. Try it one day, over rice.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "1d00b238f57c3788",
+							"text": "تِحِبّ تَاكُل إِيه؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Hany",
+					"phrase": {
+						"arabic": "تحب تاكل إيه؟",
+						"arabicTashkeel": "تِحِبّ تَاكُل إِيه؟",
+						"transliteration": "tihibb taakul eh?",
+						"english": "what would you like to eat? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2a17cbd7787d76ff",
+							"text": "What does he want to know, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "تحب تاكل إيه؟",
+						"arabicTashkeel": "تِحِبّ تَاكُل إِيه؟",
+						"transliteration": "tihibb taakul eh?",
+						"english": "what would you like to eat? (to a man)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "تحب تاكل إيه؟",
+							"arabicTashkeel": "تِحِبّ تَاكُل إِيه؟",
+							"transliteration": "tihibb taakul eh?",
+							"english": "what would you like to eat? (to a man)"
+						},
+						"accept": [
+							"what would you like to eat",
+							"what do you want to eat",
+							"what I want to eat",
+							"what would I like to eat",
+							"what I'd like to eat",
+							"what to eat",
+							"what do you like to eat"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "47ea18d5c3e51ab1",
+							"text": "تِحِبّ تَاكُل إِيه؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2e7742325295eb4e",
+							"text": "تِحِبّ تَاكُل إِيه؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fe316689c57ffe04",
+							"text": "It means: what would you like to eat, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b5b5e40bb98450e1",
+							"text": "Order one shawarma, and one juice. You don't need, can I have, this time.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شاورما واحدة وعصير واحد",
+						"arabicTashkeel": "شَاوِرْمَا وَاحْدَة وِعَصِير وَاحِد",
+						"transliteration": "shawirma wahda w-'aseer waahid",
+						"english": "one shawarma and one juice"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شاورما واحدة وعصير واحد",
+							"arabicTashkeel": "شَاوِرْمَا وَاحْدَة وِعَصِير وَاحِد",
+							"transliteration": "shawirma wahda w-'aseer waahid",
+							"english": "one shawarma and one juice"
+						},
+						"accept": [
+							"شاورما واحدة وعصير واحد",
+							"شاورمة واحدة وعصير واحد",
+							"واحد شاورما وواحد عصير",
+							"شاورما واحدة وعصير",
+							"ممكن شاورما واحدة وعصير واحد"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "8911f814b60ad1a8",
+							"text": "شَاوِرْمَا وَاحْدَة وِعَصِير وَاحِد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1fc8fa60da87fabd",
+							"text": "شَاوِرْمَا وَاحْدَة وِعَصِير وَاحِد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4f03a32ba2864f6b",
+							"text": "It means: one shawarma and one juice.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0e77bcdb599f1c88",
+								"text": "شَاوِرْمَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "9aae8e6491d4f9a2",
+								"text": "وَاحْدَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "cd52b4d54dbb2951",
+								"text": "وِعَصِير",
+								"lang": "ar"
+							},
+							{
+								"clip": "481f7aef28b9ac1f",
+								"text": "وَاحِد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "4431f258dfa67a22",
+								"text": "Shawarma, one, and juice, one.",
+								"lang": "en"
+							},
+							{
+								"clip": "1fc8fa60da87fabd",
+								"text": "شَاوِرْمَا وَاحْدَة وِعَصِير وَاحِد",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bcc4f30a99a0bff2",
+							"text": "حَاجَة تَانْيَة؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Hany",
+					"phrase": {
+						"arabic": "حاجة تانية؟",
+						"arabicTashkeel": "حَاجَة تَانْيَة؟",
+						"transliteration": "haaga tanya?",
+						"english": "anything else?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "edb283310fb5d7bf",
+							"text": "He asked if you want anything else. Say no, thank you.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "لأ شكرا",
+						"arabicTashkeel": "لَأ شُكْرًا",
+						"transliteration": "la', shukran",
+						"english": "no, thank you"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لأ شكرا",
+							"arabicTashkeel": "لَأ شُكْرًا",
+							"transliteration": "la', shukran",
+							"english": "no, thank you"
+						},
+						"accept": [
+							"لأ شكرا",
+							"لا شكرا",
+							"شكرا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "ba1f9b4be7e978f1",
+							"text": "لَأ شُكْرًا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7f265b9f58bee189",
+							"text": "لَأ شُكْرًا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "29b8d127d93572ac",
+							"text": "It means: no, thank you.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "4403ce313f0f0b1d",
+								"text": "لَأ",
+								"lang": "ar"
+							},
+							{
+								"clip": "60fb6d356f39f81d",
+								"text": "شُكْرًا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "38309b5f88f97fad",
+								"text": "No, thanks.",
+								"lang": "en"
+							},
+							{
+								"clip": "7f265b9f58bee189",
+								"text": "لَأ شُكْرًا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3355c423334c514d",
+							"text": "الْمَطْعَم عَاجِبَك؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Hany",
+					"phrase": {
+						"arabic": "المطعم عاجبك؟",
+						"arabicTashkeel": "الْمَطْعَم عَاجِبَك؟",
+						"transliteration": "il-mat'am 'agbak?",
+						"english": "do you like the restaurant? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d2d6981e51af5e28",
+							"text": "He's asking if you like the restaurant. Tell him it's really nice.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "المطعم حلو أوي",
+						"arabicTashkeel": "الْمَطْعَم حِلْو أَوِي",
+						"transliteration": "il-mat'am hilw awi",
+						"english": "the restaurant is really nice"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المطعم حلو أوي",
+							"arabicTashkeel": "الْمَطْعَم حِلْو أَوِي",
+							"transliteration": "il-mat'am hilw awi",
+							"english": "the restaurant is really nice"
+						},
+						"accept": [
+							"المطعم حلو أوي",
+							"المطعم جميل أوي",
+							"المطعم حلو قوي",
+							"أيوه المطعم حلو أوي",
+							"المطعم حلو"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "0b782b8867bbe019",
+							"text": "الْمَطْعَم حِلْو أَوِي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7147a11d67450374",
+							"text": "الْمَطْعَم حِلْو أَوِي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1b60cefead8d43b0",
+							"text": "It means: the restaurant is really nice.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e988ef75b8fd3537",
+								"text": "الْمَطْعَم",
+								"lang": "ar"
+							},
+							{
+								"clip": "aae219a81c34864a",
+								"text": "حِلْو",
+								"lang": "ar"
+							},
+							{
+								"clip": "9aa99bda87149113",
+								"text": "أَوِي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "556b47fad565fb34",
+								"text": "The restaurant, nice, very.",
+								"lang": "en"
+							},
+							{
+								"clip": "7147a11d67450374",
+								"text": "الْمَطْعَم حِلْو أَوِي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "acc3d33628ec699b",
+							"text": "And now, the bill.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الحساب لو سمحت",
+						"arabicTashkeel": "الْحِسَاب لَوْ سَمَحْت",
+						"transliteration": "il-hisaab, law samaht",
+						"english": "the bill, please (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الحساب لو سمحت",
+							"arabicTashkeel": "الْحِسَاب لَوْ سَمَحْت",
+							"transliteration": "il-hisaab, law samaht",
+							"english": "the bill, please (to a man)"
+						},
+						"accept": [
+							"الحساب لو سمحت",
+							"لو سمحت الحساب",
+							"الحساب من فضلك",
+							"ممكن الحساب لو سمحت",
+							"ممكن الحساب"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "c3275356caf1cd5b",
+							"text": "الْحِسَاب لَوْ سَمَحْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9a593c6df76e64e6",
+							"text": "الْحِسَاب لَوْ سَمَحْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c1b748f4d6607788",
+							"text": "It means: the bill, please, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "986ae0a3ca43aa6f",
+								"text": "الْحِسَاب",
+								"lang": "ar"
+							},
+							{
+								"clip": "70b823b5ec75cb8c",
+								"text": "لَوْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "ce2e34061adb8ce8",
+								"text": "سَمَحْت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "4cdd821f78a0c9da",
+								"text": "The bill, please.",
+								"lang": "en"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your table",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "d6e9b03f48d0be09",
+							"text": "Now have dinner without me. Hany is already walking over.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "610406eddc213a3a",
+							"text": "You have two goals. Ask for something to eat, and ask for the bill at the end. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're having dinner at a busy grill restaurant downtown. Hany, the waiter, comes to your table.",
+				"studentRole": "a customer",
+				"otherRole": "Hany, a quick and cheerful waiter",
+				"partner": "Hany",
+				"partnerGender": "m",
+				"goalEnglish": "Order your dinner and pay at the end.",
+				"missions": [
+					{
+						"text": "Order something to eat",
+						"phrase": {
+							"arabic": "ممكن شاورما واحدة؟",
+							"arabicTashkeel": "مُمْكِن شَاوِرْمَا وَاحْدَة؟",
+							"transliteration": "mumkin shawirma wahda?",
+							"english": "can I have one shawarma?"
+						},
+						"hint": {
+							"clip": "98fd1e5157f08d44",
+							"text": "مُمْكِن شَاوِرْمَا وَاحْدَة؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask for the bill",
+						"phrase": {
+							"arabic": "الحساب لو سمحت",
+							"arabicTashkeel": "الْحِسَاب لَوْ سَمَحْت",
+							"transliteration": "il-hisaab, law samaht",
+							"english": "the bill, please (to a man)"
+						},
+						"hint": {
+							"clip": "c3275356caf1cd5b",
+							"text": "الْحِسَاب لَوْ سَمَحْت",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

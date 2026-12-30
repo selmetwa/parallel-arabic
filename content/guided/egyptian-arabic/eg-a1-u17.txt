@@ -1,0 +1,122 @@
+# eg-a1-u17 Time and the Clock (A1), guided.
+@partner Karim | m
+
+@phrase time-q | السَّاعَة كَام؟ | is-saa'a kaam? | what time is it? | الساعة كام دلوقتي
+@phrase saa | سَاعَة | saa'a | an hour, a clock
+@phrase one-oclock | السَّاعَة وَاحْدَة | is-saa'a wahda | it's one o'clock | واحدة
+@phrase two-oclock | السَّاعَة اِتْنِين | is-saa'a itneen | it's two o'clock | اتنين
+@phrase seven-oclock | السَّاعَة سَبْعَة | is-saa'a sab'a | it's seven o'clock; at seven | سبعة
+@phrase half | نُصّ | nuss | half | نصف ; 0.5
+@phrase quarter | رُبْع | rub' | a quarter
+@phrase seven-half | سَبْعَة وِنُصّ | sab'a w-nuss | half past seven | الساعة سبعة ونص ; 7.5 ; الساعة 7.5 ; 7:30 ; الساعة 7:30
+@phrase eight-half | تَمَانْيَة وِنُصّ | tamanya w-nuss | half past eight | الساعة تمانية ونص ; 8.5 ; الساعة 8.5 ; 8:30 ; الساعة 8:30
+@phrase eight-quarter | تَمَانْيَة وِرُبْع | tamanya w-rub' | quarter past eight | الساعة تمانية وربع ; 8:15 ; الساعة 8:15
+@phrase two-less | اِتْنِين إِلَّا رُبْع | itneen illa rub' | quarter to two | الساعة اتنين إلا ربع ; 1:45 ; الساعة 1:45
+@phrase eight-less | تَمَانْيَة إِلَّا رُبْع | tamanya illa rub' | quarter to eight | الساعة تمانية إلا ربع ; 7:45 ; الساعة 7:45 ; 8:45 ; الساعة 8:45
+@phrase illa | إِلَّا | illa | except, minus
+@phrase morning | الصُّبْح | is-subh | in the morning
+@phrase noon | الضُّهْر | id-duhr | noon | الظهر
+@phrase afternoon | بَعْد الضُّهْر | ba'd id-duhr | in the afternoon | بعد الظهر
+@phrase night | بِاللِّيل | bil-leel | at night, in the evening | بليل
+@phrase dawn | الْفَجْر | il-fagr | dawn
+@phrase sunset | الْمَغْرِب | il-maghrib | sunset
+@phrase minute | دَقِيقَة | da'ee'a | a minute
+@phrase one-minute | دَقِيقَة وَاحْدَة | da'ee'a wahda | one minute | دقيقة
+@phrase ready-q | إِنْتَ جَاهِز؟ | inta gaahiz? | are you ready? (to a man)
+@phrase seven-night | السَّاعَة سَبْعَة بِاللِّيل | is-saa'a sab'a bil-leel | at seven in the evening | سبعة بالليل
+@phrase ten-morning | السَّاعَة عَشَرَة الصُّبْح | is-saa'a 'ashara s-subh | at ten in the morning | عشرة الصبح
+@phrase dinner-seven-q | نِتْقَابِل السَّاعَة سَبْعَة؟ | nit'aabil is-saa'a sab'a? | shall we meet at seven?
+@phrase no-eight-half | لَأ تَمَانْيَة وِنُصّ | la', tamanya w-nuss | no, half past eight | تمانية ونص ; لا 8.5 ; لا 8:30 ; 8.5 ; الساعة 8.5 ; 8:30 ; الساعة 8:30
+@phrase meet-when | نِتْقَابِل إِمْتَى؟ | nit'aabil imta? | when shall we meet? | نتقابل الساعة كام
+@phrase deal-eight-half | مَاشِي تَمَانْيَة وِنُصّ | maashi, tamanya w-nuss | OK, half past eight | ماشي 8.5 ; ماشي 8:30
+
+@section What time is it?
+T: You know your numbers, so telling the time is mostly good news. Let's start with the question. Literally, the hour is how many? {time-q}
+YOU: time-q
+HELP: There's a squeeze in the throat before the last A of the first word. {time-q:slow}
+T: The same word means an hour, a clock, and a watch. {saa}
+YOU: saa
+T: To answer, say the hour, and then the number. Two o'clock. {two-oclock}
+YOU: two-oclock
+T: One o'clock is special. Hour is a she word, so one takes its she form. {one-oclock}
+YOU: one-oclock
+T: Now, seven o'clock. You know all the pieces.
+YOU: seven-oclock recall
+HELP: The hour, and then seven. {seven-oclock:slow}
+
+@section Half and quarter
+T: Half. {half}
+NOTE: ص | A heavy s, held at the end
+YOU: half
+T: Half past seven is, seven and a half. {seven-half}
+YOU: seven-half
+T: A quarter. {quarter}
+YOU: quarter
+HELP: It ends in a squeeze, not a vowel. {quarter:slow}
+T: So how would you say, quarter past eight? That's, eight and a quarter.
+YOU: eight-quarter recall
+HELP: Eight, and, a quarter. {eight-quarter:slow}
+T: To go backwards, Arabic says, except. {illa}
+T: Quarter to two is, two except a quarter. {two-less}
+YOU: two-less
+HELP: Two, except, a quarter. {two-less:slow}
+T: Tell me in English, what time is this? {eight-less}
+ENG: eight-less | quarter to eight ; seven forty five ; 7:45 ; a quarter to eight ; 745
+
+@section Parts of the day
+T: Morning. {morning}
+YOU: morning
+HELP: Say the B and the breathy H together at the end. {morning:slow}
+T: Noon. {noon}
+YOU: noon
+T: Afternoon is just, after noon. {afternoon}
+YOU: afternoon
+T: And at night. Egyptians use this for the evening too. {night}
+YOU: night
+T: Put it after the time. At ten in the morning. {ten-morning}
+YOU: ten-morning
+T: Which part of the day is this, in English? {night}
+ENG: night | night ; at night ; evening ; in the evening
+T: Now say, at seven in the evening.
+YOU: seven-night recall
+HELP: The hour, seven, at night. {seven-night:slow}
+
+@section Dawn, sunset, and one minute
+T: In Egypt, the call to prayer divides the day, so people use the prayer names as times. Dawn. {dawn}
+YOU: dawn
+T: And sunset. {sunset}
+NOTE: غ | Like a soft gargle, similar to a French r
+YOU: sunset
+HELP: The middle is a soft gargle. {sunset:slow}
+T: In Ramadan, everyone is waiting for that one, because that's when the fast ends.
+T: A minute. {minute}
+YOU: minute
+HELP: Two small stops in the throat. {minute:slow}
+T: Karim is at your door, and you're still looking for your shoes. Tell him, one minute.
+M: {ready-q}
+YOU: one-minute recall
+HELP: The minute comes first, then one. {one-minute:slow}
+T: Be warned, an Egyptian minute can last quite a while.
+
+@section Dinner with Karim
+T: You and Karim are planning dinner. First, ask him what time it is.
+YOU: time-q recall
+HELP: The hour, and then how many.
+M: {two-oclock}
+T: In English, what time is it?
+ENG: two-oclock | two ; 2 ; two o'clock ; 2 o'clock ; 2:00
+T: Now ask him when you'll meet. Here's how. {meet-when}
+YOU: meet-when
+HELP: We meet, and then when. {meet-when:slow}
+M: {dinner-seven-q}
+T: That's too early for you. Say no, half past eight.
+YOU: no-eight-half recall
+HELP: No, eight, and a half. {no-eight-half:slow}
+M: {deal-eight-half}
+T: Half past eight it is. For dinner in Cairo, that's still early.
+
+@section Your dinner plan
+T: Now settle it yourself. You and Karim want to have dinner this evening, and you need a time.
+T: You have two goals. Ask what time it is, or what time works for him. Then agree on a time that uses a half or a quarter. Say "help" if you get stuck.
+@mission meet-when | Ask what time it is, or when to meet
+@mission eight-half | Agree on a time with a half or a quarter

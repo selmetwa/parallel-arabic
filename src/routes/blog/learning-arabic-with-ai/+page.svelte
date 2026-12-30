@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { GUIDED_OPEN } from '$lib/constants/feature-flags';
 	import { resolve } from '$app/paths';
 	import { blogPosts } from '$lib/constants/blog-posts';
 
@@ -411,6 +412,17 @@
 						The tutor
 					</a> — pick Egyptian, Levantine or MSA, start with a scenario or just say hello.
 				</li>
+				{#if GUIDED_OPEN}
+					<li>
+						<a
+							class="text-text-300 underline underline-offset-2 hover:text-text-200"
+							href={resolve('/speak-arabic-with-ai')}
+						>
+							Speak Arabic with AI
+						</a> — lessons where the voice leads and you only answer, in Egyptian and Levantine. There's a
+						short demo of each.
+					</li>
+				{/if}
 				<li>
 					<a
 						class="text-text-300 underline underline-offset-2 hover:text-text-200"

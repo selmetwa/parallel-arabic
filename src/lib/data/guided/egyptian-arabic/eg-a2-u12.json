@@ -1,0 +1,1966 @@
+{
+	"topicId": "eg-a2-u12",
+	"dialect": "egyptian-arabic",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "The big cats",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "6e6eaec2b7a194da",
+							"text": "You're taking a child to the zoo today, so be ready for a lot of questions. The king first. A lion.",
+							"lang": "en"
+						},
+						{
+							"clip": "78106130cd2fc275",
+							"text": "أَسَد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أسد",
+						"arabicTashkeel": "أَسَد",
+						"transliteration": "asad",
+						"english": "a lion"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أسد",
+							"arabicTashkeel": "أَسَد",
+							"transliteration": "asad",
+							"english": "a lion"
+						},
+						"accept": [
+							"أسد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "78106130cd2fc275",
+							"text": "أَسَد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "df6279d7432ffb88",
+							"text": "أَسَد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4966bd6c028eb94b",
+							"text": "It means: a lion.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d669021448af31b9",
+							"text": "A tiger.",
+							"lang": "en"
+						},
+						{
+							"clip": "1fa86dfadbedae99",
+							"text": "نِمْر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "نمر",
+						"arabicTashkeel": "نِمْر",
+						"transliteration": "nimr",
+						"english": "a tiger"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "نمر",
+							"arabicTashkeel": "نِمْر",
+							"transliteration": "nimr",
+							"english": "a tiger"
+						},
+						"accept": [
+							"نمر"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1fa86dfadbedae99",
+							"text": "نِمْر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bb938cda969e6a54",
+							"text": "نِمْر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "093dd2e99684747e",
+							"text": "It means: a tiger.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "2d262ce9a8ef8783",
+								"text": "Put the M and the R together at the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "bb938cda969e6a54",
+								"text": "نِمْر",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "438603fdd15dcb9a",
+							"text": "A cheetah.",
+							"lang": "en"
+						},
+						{
+							"clip": "4982af8dfdb2ba3a",
+							"text": "فَهْد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "فهد",
+						"arabicTashkeel": "فَهْد",
+						"transliteration": "fahd",
+						"english": "a cheetah"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فهد",
+							"arabicTashkeel": "فَهْد",
+							"transliteration": "fahd",
+							"english": "a cheetah"
+						},
+						"accept": [
+							"فهد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4982af8dfdb2ba3a",
+							"text": "فَهْد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "07a7b70b43857db1",
+							"text": "فَهْد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "12819937cc3b000c",
+							"text": "It means: a cheetah.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "cb056b7c0d3c1a71",
+								"text": "Say the H clearly, even before the D.",
+								"lang": "en"
+							},
+							{
+								"clip": "07a7b70b43857db1",
+								"text": "فَهْد",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fa91bfdea80b0052",
+							"text": "Those first and last ones are also boys' names, because they sound brave.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "ad1d8b7642ef396c",
+							"text": "Now point to one. That's a lion.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ده أسد",
+						"arabicTashkeel": "دَه أَسَد",
+						"transliteration": "da asad",
+						"english": "that's a lion"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ده أسد",
+							"arabicTashkeel": "دَه أَسَد",
+							"transliteration": "da asad",
+							"english": "that's a lion"
+						},
+						"accept": [
+							"ده أسد",
+							"أسد"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "6d687a301d7fc146",
+							"text": "دَه أَسَد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "38bacd0443bd2347",
+							"text": "دَه أَسَد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4023dd6d50c0f04f",
+							"text": "It means: that's a lion.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d9d1c8bb906d28a3",
+								"text": "دَه",
+								"lang": "ar"
+							},
+							{
+								"clip": "78106130cd2fc275",
+								"text": "أَسَد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "92befd1cd5516d6a",
+								"text": "That, a lion.",
+								"lang": "en"
+							},
+							{
+								"clip": "38bacd0443bd2347",
+								"text": "دَه أَسَد",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Bears, wolves, monkeys",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "283be5ea55133a70",
+							"text": "A bear.",
+							"lang": "en"
+						},
+						{
+							"clip": "493839ac135024b1",
+							"text": "دِبّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "دب",
+						"arabicTashkeel": "دِبّ",
+						"transliteration": "dibb",
+						"english": "a bear"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "دب",
+							"arabicTashkeel": "دِبّ",
+							"transliteration": "dibb",
+							"english": "a bear"
+						},
+						"accept": [
+							"دب",
+							"ديب",
+							"دوب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "493839ac135024b1",
+							"text": "دِبّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "caf3cb5e2e19f3be",
+							"text": "دِبّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1bfbacc03b3b60be",
+							"text": "It means: a bear.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7a9f7ebcb6ed27de",
+							"text": "A wolf.",
+							"lang": "en"
+						},
+						{
+							"clip": "94295ea0755772d8",
+							"text": "دِيب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ديب",
+						"arabicTashkeel": "دِيب",
+						"transliteration": "deeb",
+						"english": "a wolf"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ديب",
+							"arabicTashkeel": "دِيب",
+							"transliteration": "deeb",
+							"english": "a wolf"
+						},
+						"accept": [
+							"ديب",
+							"ذئب",
+							"ديب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "94295ea0755772d8",
+							"text": "دِيب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4426e1339a119ce4",
+							"text": "دِيب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "303cdc9cf8e4317a",
+							"text": "It means: a wolf.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e782df67b756cb19",
+							"text": "Those two are easy to mix up. The bear is short, the wolf is long.",
+							"lang": "en"
+						},
+						{
+							"clip": "493839ac135024b1",
+							"text": "دِبّ",
+							"lang": "ar"
+						},
+						{
+							"clip": "94295ea0755772d8",
+							"text": "دِيب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ديب",
+						"arabicTashkeel": "دِيب",
+						"transliteration": "deeb",
+						"english": "a wolf"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c2cad8ef895341ea",
+							"text": "A monkey.",
+							"lang": "en"
+						},
+						{
+							"clip": "014a0abf5c69b494",
+							"text": "قِرْد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قرد",
+						"arabicTashkeel": "قِرْد",
+						"transliteration": "'ird",
+						"english": "a monkey"
+					},
+					"note": {
+						"letter": "ق",
+						"text": "In Egypt, usually just a catch in the throat"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قرد",
+							"arabicTashkeel": "قِرْد",
+							"transliteration": "'ird",
+							"english": "a monkey"
+						},
+						"accept": [
+							"قرد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "014a0abf5c69b494",
+							"text": "قِرْد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "90b627b0f2f70a2c",
+							"text": "قِرْد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "745a6a1531d266ed",
+							"text": "It means: a monkey.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "b864706a970b4737",
+								"text": "A catch, a short vowel, and then R and D together.",
+								"lang": "en"
+							},
+							{
+								"clip": "90b627b0f2f70a2c",
+								"text": "قِرْد",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "82927e218c15b5bc",
+							"text": "Ask where the monkey is. Egyptians often put where at the end.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "القرد فين؟",
+						"arabicTashkeel": "الْقِرْد فِين؟",
+						"transliteration": "il-'ird feen?",
+						"english": "where's the monkey?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "القرد فين؟",
+							"arabicTashkeel": "الْقِرْد فِين؟",
+							"transliteration": "il-'ird feen?",
+							"english": "where's the monkey?"
+						},
+						"accept": [
+							"القرد فين؟",
+							"فين القرد"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "4a9a921b0c6909f9",
+							"text": "الْقِرْد فِين؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a116115e880fc5f4",
+							"text": "الْقِرْد فِين؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "67697bc405033a13",
+							"text": "It means: where's the monkey?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "05b6ec378381f715",
+								"text": "الْقِرْد",
+								"lang": "ar"
+							},
+							{
+								"clip": "1ce1344ba6eeef6a",
+								"text": "فِين؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "49c530d8300b436c",
+								"text": "The monkey, where.",
+								"lang": "en"
+							},
+							{
+								"clip": "a116115e880fc5f4",
+								"text": "الْقِرْد فِين؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Cold blood",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "2914be668ee6d591",
+							"text": "A crocodile.",
+							"lang": "en"
+						},
+						{
+							"clip": "9ff96fcbe3cac334",
+							"text": "تِمْسَاح",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تمساح",
+						"arabicTashkeel": "تِمْسَاح",
+						"transliteration": "timsaah",
+						"english": "a crocodile"
+					},
+					"note": {
+						"letter": "ح",
+						"text": "A breathy h, at the very end"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تمساح",
+							"arabicTashkeel": "تِمْسَاح",
+							"transliteration": "timsaah",
+							"english": "a crocodile"
+						},
+						"accept": [
+							"تمساح"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9ff96fcbe3cac334",
+							"text": "تِمْسَاح",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "63f98589ec251ac3",
+							"text": "تِمْسَاح",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e4a1c4798dd51706",
+							"text": "It means: a crocodile.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "a9cb2418e11d6715",
+								"text": "Keep breathing out at the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "63f98589ec251ac3",
+								"text": "تِمْسَاح",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fd0917dd561eb84c",
+							"text": "The ancient Egyptians had a crocodile god, called Sobek. Crocodiles still live in the south, in the lake behind the High Dam.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "0a84058d52373ff2",
+							"text": "A snake.",
+							"lang": "en"
+						},
+						{
+							"clip": "718d6d4deef711b4",
+							"text": "تِعْبَان",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تعبان",
+						"arabicTashkeel": "تِعْبَان",
+						"transliteration": "ti'baan",
+						"english": "a snake"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تعبان",
+							"arabicTashkeel": "تِعْبَان",
+							"transliteration": "ti'baan",
+							"english": "a snake"
+						},
+						"accept": [
+							"تعبان",
+							"ثعبان"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "718d6d4deef711b4",
+							"text": "تِعْبَان",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c0e240db27105308",
+							"text": "تِعْبَان",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "07cf1e8c304ed070",
+							"text": "It means: a snake.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "5f7bd29f503fe49d",
+								"text": "There's a squeeze in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "c0e240db27105308",
+								"text": "تِعْبَان",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3a1836d7909ca466",
+							"text": "Careful. It's one small sound away from the word for tired.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "0fc4bbc734ac50f7",
+							"text": "What is this one, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "9ff96fcbe3cac334",
+							"text": "تِمْسَاح",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تمساح",
+						"arabicTashkeel": "تِمْسَاح",
+						"transliteration": "timsaah",
+						"english": "a crocodile"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "تمساح",
+							"arabicTashkeel": "تِمْسَاح",
+							"transliteration": "timsaah",
+							"english": "a crocodile"
+						},
+						"accept": [
+							"crocodile",
+							"a crocodile",
+							"the crocodile",
+							"alligator",
+							"crocodiles"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9ff96fcbe3cac334",
+							"text": "تِمْسَاح",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "63f98589ec251ac3",
+							"text": "تِمْسَاح",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e4a1c4798dd51706",
+							"text": "It means: a crocodile.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Hunters",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "692b0f955e8c4f17",
+							"text": "An animal.",
+							"lang": "en"
+						},
+						{
+							"clip": "99f8a01cba8bfb9d",
+							"text": "حَيَوَان",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "حيوان",
+						"arabicTashkeel": "حَيَوَان",
+						"transliteration": "hayawaan",
+						"english": "an animal"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "حيوان",
+							"arabicTashkeel": "حَيَوَان",
+							"transliteration": "hayawaan",
+							"english": "an animal"
+						},
+						"accept": [
+							"حيوان"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "99f8a01cba8bfb9d",
+							"text": "حَيَوَان",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "762cfd5442746ae4",
+							"text": "حَيَوَان",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a8399bdf060fc013",
+							"text": "It means: an animal.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5a89908659be34d5",
+							"text": "A jungle, or a forest.",
+							"lang": "en"
+						},
+						{
+							"clip": "75c602ff09879011",
+							"text": "غَابَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "غابة",
+						"arabicTashkeel": "غَابَة",
+						"transliteration": "ghaaba",
+						"english": "a jungle, a forest"
+					},
+					"note": {
+						"letter": "غ",
+						"text": "Like a soft gargle, similar to a French r"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "غابة",
+							"arabicTashkeel": "غَابَة",
+							"transliteration": "ghaaba",
+							"english": "a jungle, a forest"
+						},
+						"accept": [
+							"غابة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "75c602ff09879011",
+							"text": "غَابَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f2220fd10ba2180d",
+							"text": "غَابَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "85cd6d8243763245",
+							"text": "It means: a jungle, a forest.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7c7d79dc334b28b1",
+							"text": "And, in the jungle?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "في الغابة",
+						"arabicTashkeel": "فِي الْغَابَة",
+						"transliteration": "fil-ghaaba",
+						"english": "in the jungle"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "في الغابة",
+							"arabicTashkeel": "فِي الْغَابَة",
+							"transliteration": "fil-ghaaba",
+							"english": "in the jungle"
+						},
+						"accept": [
+							"في الغابة",
+							"عايش في الغابة",
+							"بيعيش في الغابة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "188113d472e22d54",
+							"text": "فِي الْغَابَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ba8dc77ca9acbd31",
+							"text": "فِي الْغَابَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6b78161a527dc5a1",
+							"text": "It means: in the jungle.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c881763597c286f3",
+								"text": "فِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "aeffab3c1b728c07",
+								"text": "الْغَابَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "47b89069d874d048",
+								"text": "In, the jungle.",
+								"lang": "en"
+							},
+							{
+								"clip": "ba8dc77ca9acbd31",
+								"text": "فِي الْغَابَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5670ac3bb9db4588",
+							"text": "It hunts.",
+							"lang": "en"
+						},
+						{
+							"clip": "8da9e7c711b1d747",
+							"text": "بِيِصْطَاد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بيصطاد",
+						"arabicTashkeel": "بِيِصْطَاد",
+						"transliteration": "biyistaad",
+						"english": "it hunts"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بيصطاد",
+							"arabicTashkeel": "بِيِصْطَاد",
+							"transliteration": "biyistaad",
+							"english": "it hunts"
+						},
+						"accept": [
+							"بيصطاد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "8da9e7c711b1d747",
+							"text": "بِيِصْطَاد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d8a34c512370dd26",
+							"text": "بِيِصْطَاد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5e9fbf891725ea4b",
+							"text": "It means: it hunts.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "4f7c3321cbb065a5",
+								"text": "A heavy S and a heavy T, side by side.",
+								"lang": "en"
+							},
+							{
+								"clip": "d8a34c512370dd26",
+								"text": "بِيِصْطَاد",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "054540b729ff654a",
+							"text": "You know, he eats, and Arabic uses he for a lion as well. Meat is.",
+							"lang": "en"
+						},
+						{
+							"clip": "c83ed5b9818ad3b2",
+							"text": "لَحْمَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "لحمة",
+						"arabicTashkeel": "لَحْمَة",
+						"transliteration": "lahma",
+						"english": "meat"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لحمة",
+							"arabicTashkeel": "لَحْمَة",
+							"transliteration": "lahma",
+							"english": "meat"
+						},
+						"accept": [
+							"لحمة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c83ed5b9818ad3b2",
+							"text": "لَحْمَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7fc112f8c0845abe",
+							"text": "لَحْمَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "89070548000df6c7",
+							"text": "It means: meat.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ff5ae724eca078fa",
+							"text": "So, it eats meat.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بياكل لحمة",
+						"arabicTashkeel": "بِيَاكُل لَحْمَة",
+						"transliteration": "biyaakul lahma",
+						"english": "it eats meat"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بياكل لحمة",
+							"arabicTashkeel": "بِيَاكُل لَحْمَة",
+							"transliteration": "biyaakul lahma",
+							"english": "it eats meat"
+						},
+						"accept": [
+							"بياكل لحمة",
+							"هو بياكل لحمة",
+							"بياكل لحم",
+							"الأسد بياكل لحمة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "9f0d1b36c34e8b3f",
+							"text": "بِيَاكُل لَحْمَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "abe280d72bbdefdb",
+							"text": "بِيَاكُل لَحْمَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "16e8310bede13dda",
+							"text": "It means: it eats meat.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ca5d9d83098955ed",
+								"text": "بِيَاكُل",
+								"lang": "ar"
+							},
+							{
+								"clip": "c83ed5b9818ad3b2",
+								"text": "لَحْمَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e0d7fc9fe10c6f3c",
+								"text": "He eats, meat.",
+								"lang": "en"
+							},
+							{
+								"clip": "abe280d72bbdefdb",
+								"text": "بِيَاكُل لَحْمَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "79231fb6f2f3f0c2",
+							"text": "And the word for a predator.",
+							"lang": "en"
+						},
+						{
+							"clip": "afefe378a853923f",
+							"text": "حَيَوَان مُفْتَرِس",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "حيوان مفترس",
+						"arabicTashkeel": "حَيَوَان مُفْتَرِس",
+						"transliteration": "hayawaan muftaris",
+						"english": "a predator, a wild animal"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "حيوان مفترس",
+							"arabicTashkeel": "حَيَوَان مُفْتَرِس",
+							"transliteration": "hayawaan muftaris",
+							"english": "a predator, a wild animal"
+						},
+						"accept": [
+							"حيوان مفترس"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "afefe378a853923f",
+							"text": "حَيَوَان مُفْتَرِس",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f567af268b85c2c7",
+							"text": "حَيَوَان مُفْتَرِس",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5e96512b34d69bfe",
+							"text": "It means: a predator, a wild animal.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "99f8a01cba8bfb9d",
+								"text": "حَيَوَان",
+								"lang": "ar"
+							},
+							{
+								"clip": "40286dc662ede487",
+								"text": "مُفْتَرِس",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Dangerous and strong",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "b14f7234e98c642e",
+							"text": "Dangerous.",
+							"lang": "en"
+						},
+						{
+							"clip": "06e9bf0b913da47c",
+							"text": "خَطِير",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خطير",
+						"arabicTashkeel": "خَطِير",
+						"transliteration": "khateer",
+						"english": "dangerous"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خطير",
+							"arabicTashkeel": "خَطِير",
+							"transliteration": "khateer",
+							"english": "dangerous"
+						},
+						"accept": [
+							"خطير"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "06e9bf0b913da47c",
+							"text": "خَطِير",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e05013aecf01ef4b",
+							"text": "خَطِير",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b69c3a05e26e93f8",
+							"text": "It means: dangerous.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "1801350abe5583f7",
+								"text": "A rasp, then a heavy T.",
+								"lang": "en"
+							},
+							{
+								"clip": "e05013aecf01ef4b",
+								"text": "خَطِير",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "610fdf85a163af1c",
+							"text": "Very dangerous. This is another way to say very, and it also comes second.",
+							"lang": "en"
+						},
+						{
+							"clip": "d483adbbda18a813",
+							"text": "خَطِير جِدًّا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خطير جدا",
+						"arabicTashkeel": "خَطِير جِدًّا",
+						"transliteration": "khateer giddan",
+						"english": "very dangerous"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خطير جدا",
+							"arabicTashkeel": "خَطِير جِدًّا",
+							"transliteration": "khateer giddan",
+							"english": "very dangerous"
+						},
+						"accept": [
+							"خطير جدا",
+							"أيوه خطير جدا",
+							"خطير أوي",
+							"خطير قوي",
+							"هو خطير جدا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d483adbbda18a813",
+							"text": "خَطِير جِدًّا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a13665234281a250",
+							"text": "خَطِير جِدًّا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "af7f85dd8f6b8b58",
+							"text": "It means: very dangerous.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "06e9bf0b913da47c",
+								"text": "خَطِير",
+								"lang": "ar"
+							},
+							{
+								"clip": "0321c3b11c3273df",
+								"text": "جِدًّا",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "894435f1a4e0f029",
+							"text": "Strong.",
+							"lang": "en"
+						},
+						{
+							"clip": "9aa99bda87149113",
+							"text": "قَوِي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قوي",
+						"arabicTashkeel": "قَوِي",
+						"transliteration": "'awi",
+						"english": "strong"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قوي",
+							"arabicTashkeel": "قَوِي",
+							"transliteration": "'awi",
+							"english": "strong"
+						},
+						"accept": [
+							"قوي",
+							"أوي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9aa99bda87149113",
+							"text": "قَوِي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ba0681ebabd8dce0",
+							"text": "قَوِي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1507da9e189d92e5",
+							"text": "It means: strong.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2761377388a1c6d7",
+							"text": "It sounds just like the first word you learned for very. Same root, different job.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "9469661a56da5965",
+							"text": "Now say, the lion is strong.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الأسد قوي",
+						"arabicTashkeel": "الْأَسَد قَوِي",
+						"transliteration": "il-asad 'awi",
+						"english": "the lion is strong"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الأسد قوي",
+							"arabicTashkeel": "الْأَسَد قَوِي",
+							"transliteration": "il-asad 'awi",
+							"english": "the lion is strong"
+						},
+						"accept": [
+							"الأسد قوي",
+							"الأسد قوي جدا",
+							"الأسد أوي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "71a29cf205284559",
+							"text": "الْأَسَد قَوِي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4919dd2d4b999d62",
+							"text": "الْأَسَد قَوِي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2c57aa68e527d0e0",
+							"text": "It means: the lion is strong.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f87cc265fd5291b5",
+								"text": "الْأَسَد",
+								"lang": "ar"
+							},
+							{
+								"clip": "9aa99bda87149113",
+								"text": "قَوِي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1f090a546ea7d304",
+								"text": "The lion, strong.",
+								"lang": "en"
+							},
+							{
+								"clip": "4919dd2d4b999d62",
+								"text": "الْأَسَد قَوِي",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "At the zoo with Youssef",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "faa0516451d68dbd",
+							"text": "Youssef is eight, and he's pulling your sleeve.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "f89768fa4523feb9",
+							"text": "بُصّ",
+							"lang": "ar"
+						}
+					],
+					"who": "Youssef",
+					"phrase": {
+						"arabic": "بص",
+						"arabicTashkeel": "بُصّ",
+						"transliteration": "buss",
+						"english": "look! (to a boy or man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5198f1aa27bf06b8",
+							"text": "الْحَيَوَان دَه إِيه؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Youssef",
+					"phrase": {
+						"arabic": "الحيوان ده إيه؟",
+						"arabicTashkeel": "الْحَيَوَان دَه إِيه؟",
+						"transliteration": "il-hayawaan da eh?",
+						"english": "what's this animal?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "06fe20495f5df5d5",
+							"text": "It's big, with a lot of hair around its face. Tell him what it is.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ده أسد",
+						"arabicTashkeel": "دَه أَسَد",
+						"transliteration": "da asad",
+						"english": "that's a lion"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ده أسد",
+							"arabicTashkeel": "دَه أَسَد",
+							"transliteration": "da asad",
+							"english": "that's a lion"
+						},
+						"accept": [
+							"ده أسد",
+							"أسد"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "6d687a301d7fc146",
+							"text": "دَه أَسَد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "38bacd0443bd2347",
+							"text": "دَه أَسَد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4023dd6d50c0f04f",
+							"text": "It means: that's a lion.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d9d1c8bb906d28a3",
+								"text": "دَه",
+								"lang": "ar"
+							},
+							{
+								"clip": "78106130cd2fc275",
+								"text": "أَسَد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "92befd1cd5516d6a",
+								"text": "That, a lion.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c26aad824ef08818",
+							"text": "الْأَسَد عَايِش فِين؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Youssef",
+					"phrase": {
+						"arabic": "الأسد عايش فين؟",
+						"arabicTashkeel": "الْأَسَد عَايِش فِين؟",
+						"transliteration": "il-asad 'aayish feen?",
+						"english": "where does the lion live?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a7f4d2de7aa9e993",
+							"text": "He wants to know where lions live. Tell him, in the jungle.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "في الغابة",
+						"arabicTashkeel": "فِي الْغَابَة",
+						"transliteration": "fil-ghaaba",
+						"english": "in the jungle"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "في الغابة",
+							"arabicTashkeel": "فِي الْغَابَة",
+							"transliteration": "fil-ghaaba",
+							"english": "in the jungle"
+						},
+						"accept": [
+							"في الغابة",
+							"عايش في الغابة",
+							"بيعيش في الغابة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "188113d472e22d54",
+							"text": "فِي الْغَابَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ba8dc77ca9acbd31",
+							"text": "فِي الْغَابَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6b78161a527dc5a1",
+							"text": "It means: in the jungle.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c881763597c286f3",
+								"text": "فِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "aeffab3c1b728c07",
+								"text": "الْغَابَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "47b89069d874d048",
+								"text": "In, the jungle.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "eac4918b961bc37e",
+							"text": "وِبِيَاكُل إِيه؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Youssef",
+					"phrase": {
+						"arabic": "وبياكل إيه؟",
+						"arabicTashkeel": "وِبِيَاكُل إِيه؟",
+						"transliteration": "w-biyaakul eh?",
+						"english": "and what does it eat?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b3370970d19175ba",
+							"text": "Tell him it eats meat.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بياكل لحمة",
+						"arabicTashkeel": "بِيَاكُل لَحْمَة",
+						"transliteration": "biyaakul lahma",
+						"english": "it eats meat"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بياكل لحمة",
+							"arabicTashkeel": "بِيَاكُل لَحْمَة",
+							"transliteration": "biyaakul lahma",
+							"english": "it eats meat"
+						},
+						"accept": [
+							"بياكل لحمة",
+							"هو بياكل لحمة",
+							"بياكل لحم",
+							"الأسد بياكل لحمة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "9f0d1b36c34e8b3f",
+							"text": "بِيَاكُل لَحْمَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "abe280d72bbdefdb",
+							"text": "بِيَاكُل لَحْمَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "16e8310bede13dda",
+							"text": "It means: it eats meat.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ca5d9d83098955ed",
+								"text": "بِيَاكُل",
+								"lang": "ar"
+							},
+							{
+								"clip": "c83ed5b9818ad3b2",
+								"text": "لَحْمَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e0d7fc9fe10c6f3c",
+								"text": "He eats, meat.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b538227a85a02d68",
+							"text": "التِّمْسَاح خَطِير؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Youssef",
+					"phrase": {
+						"arabic": "التمساح خطير؟",
+						"arabicTashkeel": "التِّمْسَاح خَطِير؟",
+						"transliteration": "it-timsaah khateer?",
+						"english": "is the crocodile dangerous?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c6a7303af6505af6",
+							"text": "What's his question, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "التمساح خطير؟",
+						"arabicTashkeel": "التِّمْسَاح خَطِير؟",
+						"transliteration": "it-timsaah khateer?",
+						"english": "is the crocodile dangerous?"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "التمساح خطير؟",
+							"arabicTashkeel": "التِّمْسَاح خَطِير؟",
+							"transliteration": "it-timsaah khateer?",
+							"english": "is the crocodile dangerous?"
+						},
+						"accept": [
+							"is the crocodile dangerous",
+							"is a crocodile dangerous",
+							"are crocodiles dangerous",
+							"if the crocodile is dangerous",
+							"is it dangerous",
+							"crocodile dangerous"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "dfa29201defef596",
+							"text": "التِّمْسَاح خَطِير؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5222ee43e4d22226",
+							"text": "التِّمْسَاح خَطِير؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "272ec283230b5cc2",
+							"text": "It means: is the crocodile dangerous?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "68402f289f37059a",
+							"text": "His hand is on the fence. Tell him it's very dangerous.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "خطير جدا",
+						"arabicTashkeel": "خَطِير جِدًّا",
+						"transliteration": "khateer giddan",
+						"english": "very dangerous"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خطير جدا",
+							"arabicTashkeel": "خَطِير جِدًّا",
+							"transliteration": "khateer giddan",
+							"english": "very dangerous"
+						},
+						"accept": [
+							"خطير جدا",
+							"أيوه خطير جدا",
+							"خطير أوي",
+							"خطير قوي",
+							"هو خطير جدا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "d483adbbda18a813",
+							"text": "خَطِير جِدًّا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a13665234281a250",
+							"text": "خَطِير جِدًّا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "af7f85dd8f6b8b58",
+							"text": "It means: very dangerous.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "06e9bf0b913da47c",
+								"text": "خَطِير",
+								"lang": "ar"
+							},
+							{
+								"clip": "0321c3b11c3273df",
+								"text": "جِدًّا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "93ee5a23992a4896",
+								"text": "Dangerous, very.",
+								"lang": "en"
+							},
+							{
+								"clip": "a13665234281a250",
+								"text": "خَطِير جِدًّا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e496eb227576792e",
+							"text": "أَنَا خَايِف مِن التِّعْبَان",
+							"lang": "ar"
+						}
+					],
+					"who": "Youssef",
+					"phrase": {
+						"arabic": "أنا خايف من التعبان",
+						"arabicTashkeel": "أَنَا خَايِف مِن التِّعْبَان",
+						"transliteration": "ana khaayif min it-ti'baan",
+						"english": "I'm scared of the snake (a boy or man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "12b1dc4f303d232e",
+							"text": "He's scared of the snake. Here's, don't be scared. It's that same M and S H, wrapped around the verb.",
+							"lang": "en"
+						},
+						{
+							"clip": "8f54a12552f2494d",
+							"text": "مَتْخَافْش",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "متخافش",
+						"arabicTashkeel": "مَتْخَافْش",
+						"transliteration": "matkhafsh",
+						"english": "don't be scared (to a boy or man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "متخافش",
+							"arabicTashkeel": "مَتْخَافْش",
+							"transliteration": "matkhafsh",
+							"english": "don't be scared (to a boy or man)"
+						},
+						"accept": [
+							"متخافش",
+							"ما تخافش",
+							"متخافش",
+							"ما تخفش"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "8f54a12552f2494d",
+							"text": "مَتْخَافْش",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7e6f3b2fd1ba8a12",
+							"text": "مَتْخَافْش",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "72349da4b2326221",
+							"text": "It means: don't be scared, to a boy or man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "2d4f9c7af0f9ca2a",
+								"text": "M at the front, S H at the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "7e6f3b2fd1ba8a12",
+								"text": "مَتْخَافْش",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "One more animal",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "5b66805ded2b6efc",
+							"text": "Now walk around with him by yourself. Youssef has a question about every single animal.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "1fb93c4d3f0d4fa5",
+							"text": "You have two goals. Tell him the name of an animal, and say something about it, like what it eats, or if it's dangerous. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You've taken your neighbor's son Youssef to Giza Zoo. He's curious about every animal.",
+				"studentRole": "a grown-up visiting the zoo",
+				"otherRole": "Youssef, a curious eight-year-old",
+				"partner": "Youssef",
+				"partnerGender": "m",
+				"goalEnglish": "Talk with Youssef about the animals you see.",
+				"missions": [
+					{
+						"text": "Name an animal",
+						"phrase": {
+							"arabic": "ده أسد",
+							"arabicTashkeel": "دَه أَسَد",
+							"transliteration": "da asad",
+							"english": "that's a lion"
+						},
+						"hint": {
+							"clip": "6d687a301d7fc146",
+							"text": "دَه أَسَد",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say something about an animal",
+						"phrase": {
+							"arabic": "التمساح خطير",
+							"arabicTashkeel": "التِّمْسَاح خَطِير",
+							"transliteration": "it-timsaah khateer",
+							"english": "the crocodile is dangerous"
+						},
+						"hint": {
+							"clip": "e758c0c80b8f6365",
+							"text": "التِّمْسَاح خَطِير",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

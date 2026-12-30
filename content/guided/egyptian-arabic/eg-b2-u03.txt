@@ -1,0 +1,139 @@
+# eg-b2-u03 The Month of Ramadan (B2), guided.
+@partner Hagga Nabila | f
+
+@phrase ramadan | شَهْر رَمَضَان | shahr Ramadaan | the month of Ramadan | رمضان
+@phrase starts-tomorrow | رَمَضَان بِيِبْدَأ بُكْرَه | Ramadaan biyibda' bukra | Ramadan starts tomorrow | شهر رمضان بيبدأ بكرة ; رمضان هيبدأ بكرة ; رمضان بكرة
+@phrase fasting | الصِّيَام | is-siyaam | fasting | صيام ; الصوم
+@phrase will-try | هَجَرَّب أَصُوم | hagarrab asoom | I'll try to fast | حجرب أصوم ; هحاول أصوم ; أنا هجرب أصوم ; هجرب اصوم
+@phrase hard-q | الصِّيَام صَعْب؟ | is-siyaam sa'b? | is fasting hard? | هو الصيام صعب ; الصوم صعب ; الصيام صعب في الصيف
+@phrase break-fast | بِنِفْطَر | biniftar | we break the fast | إحنا بنفطر
+@phrase break-when | بِنِفْطَر إِمْتَى؟ | biniftar imta? | when do we break the fast? | هنفطر إمتى ; إمتى بنفطر ; وبنفطر إمتى
+@phrase sunset | الْمَغْرِب | il-maghrib | sunset | مغرب
+@phrase iftar | الْفِطَار | il-fitaar | iftar, the sunset meal | فطار ; الإفطار
+@phrase suhoor | السُّحُور | is-suhoor | suhoor, the meal before dawn | سحور
+@phrase suhoor-q | بِتَاكْلُوا إِيه فِي السُّحُور؟ | bitaklu eh fis-suhoor? | what do you all eat for suhoor? | بتاكلوا إيه في السحور ; في السحور بتاكلوا إيه ; بتاكلي إيه في السحور ; بتاكلوا ايه في السحور
+@phrase cannon | مَدْفَع الْإِفْطَار | madfa' il-iftaar | the iftar cannon | مدفع الفطار
+@phrase lantern | فَانُوس | fanoos | a Ramadan lantern | فانوس رمضان ; الفانوس
+@phrase bought-lantern | اِشْتَرِيت فَانُوس لِلْبَلَكُونَة | ishtareet fanoos lil-balakoona | I bought a lantern for the balcony | أنا اشتريت فانوس للبلكونة ; اشتريت فانوس رمضان للبلكونة ; اشتريت فانوس
+@phrase drummer | الْمِسَحَّرَاتِي | il-misahharaati | the Ramadan drummer | مسحراتي
+@phrase kunafa | كُنَافَة | kunaafa | kunafa (crispy pastry) | الكنافة
+@phrase qatayef | قَطَايِف | 'ataayif | qatayef (filled pancakes) | القطايف ; أطايف
+@phrase will-bring | هَجِيب كُنَافَة مَعَايَا | hageeb kunaafa ma'aaya | I'll bring kunafa with me | هجيب كنافة ; حجيب كنافة ; أنا هجيب كنافة ; هجيب معايا كنافة ; حجيب كنافة معايا
+@phrase tarawih | صَلَاة التَّرَاوِيح | salaat it-taraweeh | the Tarawih prayer | التراويح ; صلاة تراويح
+@phrase generous | رَمَضَان كَرِيم | Ramadaan kareem | happy Ramadan (generous Ramadan)
+@phrase allah-akram | الله أَكْرَم | allaahu akram | God is more generous (the reply) | الله أكرم
+@phrase accept | قَابِل الْعُزُومَة طَبْعًا | 'aabil il-'uzooma tab'an | of course I accept the invitation (a man) | قابلة العزومة طبعا ; طبعا قابل العزومة ; طبعا قابلة العزومة ; أنا قابل العزومة طبعا ; أنا قابلة العزومة طبعا ; هاجي طبعا ; طبعا هاجي
+@phrase fast-q | هَتْصُوم مَعَانَا؟ | hatsoom ma'aana? | will you fast with us? (to a man)
+@phrase first-days | أَوِّل يُومِين بَسّ وِبَعْدِين تِتْعَوِّد | awwil yomeen bass, w-ba'deen tit'awwid | only the first two days, and then you get used to it (to a man)
+@phrase at-sunset | الْمَغْرِب لَمَّا تِسْمَع الْأَدَان | il-maghrib, lamma tisma' il-adaan | at sunset, when you hear the call to prayer (to a man)
+@phrase ful-yogurt | فُول وِزَبَادِي عَشَان مَنِعْطَشْش | fool w-zabaadi, 'ashaan mani'tashsh | fava beans and yogurt, so we don't get thirsty
+@phrase invite | تَعَالَى اِفْطَر عَنْدِنَا بُكْرَه | ta'aala iftar 'andina bukra | come and break the fast at ours tomorrow (to a man)
+@phrase nothing-bring | وَلَا تِجِيب حَاجَة نَوَّرْتِنَا | wala tigeeb haaga, nawwartina | don't bring a thing, you light up our home (to a man)
+
+@section The moon is out
+T: Everything changes tonight. The streets are hung with lights, and nobody will sleep at a normal time for a month. The month of Ramadan. {ramadan}
+NOTE: ض | A heavy d
+YOU: ramadan
+T: Tell somebody, Ramadan starts tomorrow. Starts, you know from work hours.
+YOU: starts-tomorrow recall
+HELP: Ramadan, starts, tomorrow. {starts-tomorrow:slow}
+T: The greeting for the whole month. It means, Ramadan is generous. {generous}
+YOU: generous
+T: And the answer. God is more generous. {allah-akram}
+YOU: allah-akram
+
+@section Fasting
+T: Fasting. You had one word for it before. This one is just as common, and a little longer. {fasting}
+YOU: fasting
+T: Ask if it's hard.
+YOU: hard-q recall
+HELP: The fasting, hard. {hard-q:slow}
+T: I'll try to fast. {will-try}
+YOU: will-try
+HELP: I'll try, I fast. {will-try:slow}
+T: Many visitors try it for a day. People find it touching, and nobody minds if you can't manage.
+
+@section Sunset
+T: Sunset. {sunset}
+NOTE: غ | Like a soft gargle, similar to a French r
+YOU: sunset
+T: The sunset meal has the same name as breakfast. Same idea: you're breaking a fast. {iftar}
+YOU: iftar
+T: We break the fast. {break-fast}
+YOU: break-fast
+T: Ask when.
+YOU: break-when recall
+HELP: We break the fast, when. {break-when:slow}
+T: In Cairo, a cannon is fired at that exact moment, and you'll hear it on TV everywhere. {cannon}
+YOU: cannon
+HELP: Cannon, of the breaking of the fast. {cannon:slow}
+
+@section Before dawn
+T: The meal before dawn. {suhoor}
+NOTE: ح | A breathy h between two long vowels
+YOU: suhoor
+T: Ask a family what they eat for it. The verb ends in an oo sound, for all of you. {suhoor-q}
+YOU: suhoor-q
+HELP: You all eat, what, in the suhoor. {suhoor-q:slow}
+T: And how do you wake up for it? In older streets, a man walks past with a drum, calling people by name. {drummer}
+YOU: drummer
+HELP: Hold the breathy H in the middle. {drummer:slow}
+T: What does he do, in English? {drummer} Does he cook, or wake people up?
+ENG: drummer | wake people up ; wakes people up ; he wakes people up ; wake up ; wakes people ; he wakes people ; wake people ; wakes them up ; wake them up ; waking people up ; he wakes them up
+
+@section Lights and sugar
+T: A Ramadan lantern. {lantern}
+YOU: lantern
+T: I bought a lantern for the balcony.
+YOU: bought-lantern recall
+HELP: I bought, a lantern, for the balcony. {bought-lantern:slow}
+T: Now, dessert. Crispy threads of pastry with syrup. {kunafa}
+YOU: kunafa
+T: And little pancakes, stuffed with nuts, and fried. {qatayef}
+YOU: qatayef
+HELP: It starts with a catch in the throat. {qatayef:slow}
+T: Never arrive with empty hands. Say, I'll bring kunafa with me.
+YOU: will-bring recall
+HELP: I'll bring, kunafa, with me. {will-bring:slow}
+T: After the meal, many people go to a long evening prayer. {tarawih}
+YOU: tarawih
+
+@section A knock at the door
+T: You live in Sayeda Zeinab, one of the best places in Cairo to be in Ramadan. Hagga Nabila, from next door, is holding a covered plate.
+M: {generous}
+T: Answer her.
+YOU: allah-akram recall
+HELP: God, more generous. {allah-akram:slow}
+M: {fast-q}
+T: Will you fast with them? Say you'll try.
+YOU: will-try recall
+HELP: I'll try, I fast.
+T: You're a bit nervous, though. Ask if it's hard.
+YOU: hard-q recall
+HELP: The fasting, hard.
+M: {first-days}
+T: Which part is difficult, in English?
+ENG: first-days | the first two days ; first two days ; only the first two days ; the first two ; just the first two days ; the first days ; first 2 days ; the first 2 days ; the beginning ; two days
+T: Ask her when you break the fast.
+YOU: break-when recall
+HELP: We break the fast, when.
+M: {at-sunset}
+T: And ask what they eat for suhoor.
+YOU: suhoor-q recall
+HELP: You all eat, what, in the suhoor.
+M: {ful-yogurt}
+M: {invite}
+T: She's inviting you for tomorrow. Say, of course I accept the invitation. A woman adds an A to the first word. {accept}
+YOU: accept
+HELP: Accepting, the invitation, of course. {accept:slow}
+T: And offer to bring kunafa.
+YOU: will-bring recall
+HELP: I'll bring, kunafa, with me.
+M: {nothing-bring}
+T: She says to bring nothing. Bring the kunafa anyway.
+
+@section Your first iftar
+T: Now it's tomorrow, five minutes before sunset, and the whole family is at the table, staring at the dates.
+T: You have two goals. Ask her about a tradition, and tell her how your day of fasting went, or what you've brought. Say "help" if you need it.
+@mission suhoor-q | Ask about a tradition
+@mission will-bring | Say what you've brought or done

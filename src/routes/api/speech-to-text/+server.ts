@@ -8,17 +8,20 @@ import { logActivity } from '$lib/server/activity';
  * prerendered vocabulary pages that we actively ask Google to index, so it is
  * open to anyone who finds the URL.
  *
- * Two limits, doing different jobs:
+ * Three limits, doing different jobs:
  * - the cookie is the UX allowance, mirroring ANON_TTS_LIMIT in
  *   /api/text-to-speech: a signed-out visitor gets a full practice round before
  *   being asked to sign up.
  * - the IP window is the actual cost ceiling, since a cookie stops nobody with
  *   a script.
+ * - signed-in learners get their own, larger window: one guided speaking lesson
+ *   is 40 or more answers, and a shared Wi-Fi shouldn't share one allowance.
  */
 const ANON_SPEECH_LIMIT = 8;
 const ANON_SPEECH_COOKIE = 'anon_speech_attempts';
 const IP_SPEECH_LIMIT = 60;
-const IP_SPEECH_WINDOW_SECONDS = 3600;
+const USER_SPEECH_LIMIT = 300;
+const SPEECH_WINDOW_SECONDS = 3600;
 
 const dialectToLanguageCode: Record<string, string> = {
   'egyptian-arabic': 'ar-EG',
@@ -76,6 +79,23 @@ async function getAccessToken(): Promise<string> {
   return tokenResponse.token;
 }
 
+const MAX_PHRASES = 100;
+const MAX_PHRASE_LENGTH = 100;
+
+/** What the learner is likely to say, as a JSON list. Helps most with one-word answers, which have no context. */
+function parsePhrases(field: FormDataEntryValue | null): string[] {
+  if (typeof field !== 'string') return [];
+  try {
+    const phrases: unknown = JSON.parse(field);
+    if (!Array.isArray(phrases)) return [];
+    return phrases
+      .filter((p): p is string => typeof p === 'string' && p.trim().length > 0 && p.length <= MAX_PHRASE_LENGTH)
+      .slice(0, MAX_PHRASES);
+  } catch {
+    return [];
+  }
+}
+
 export async function POST({ request, locals, cookies, getClientAddress }) {
   // The project has no App.Locals declaration, so `locals` is untyped here and
   // in every other endpoint that reads it. Narrowed locally rather than adding
@@ -85,9 +105,9 @@ export async function POST({ request, locals, cookies, getClientAddress }) {
 
   const ip = getClientAddress();
   const { allowed } = await consumeRateLimit(
-    `speech-to-text:ip:${ip}`,
-    IP_SPEECH_LIMIT,
-    IP_SPEECH_WINDOW_SECONDS
+    user ? `speech-to-text:user:${user.id}` : `speech-to-text:ip:${ip}`,
+    user ? USER_SPEECH_LIMIT : IP_SPEECH_LIMIT,
+    SPEECH_WINDOW_SECONDS
   );
 
   if (!allowed) {
@@ -111,6 +131,7 @@ export async function POST({ request, locals, cookies, getClientAddress }) {
   const file = formData.get("audio") as File;
   const language = formData.get("language") as string | null;
   const dialect = formData.get("dialect") as string | null;
+  const phrases = parsePhrases(formData.get("phrases"));
 
   if (!file) {
     return json({ error: "No file uploaded" }, { status: 400 });
@@ -143,6 +164,9 @@ export async function POST({ request, locals, cookies, getClientAddress }) {
         autoDecodingConfig: {},
         languageCodes: [languageCode],
         model: 'chirp_3',
+        ...(phrases.length && {
+          adaptation: { phraseSets: [{ inlinePhraseSet: { phrases: phrases.map((value) => ({ value })) } }] }
+        }),
       },
       content: audioContent,
     };

@@ -1,0 +1,1899 @@
+{
+	"topicId": "base-b1-u02",
+	"dialect": "levantine",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "If you go",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "e2d5199a0ecc3cda",
+							"text": "Your friend Tarek has a job offer abroad, and he can't sleep. You're going to help him think. For that, you need, if.",
+							"lang": "en"
+						},
+						{
+							"clip": "40f102abd43ce408",
+							"text": "إِذا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إذا",
+						"arabicTashkeel": "إِذا",
+						"transliteration": "iza",
+						"english": "if"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إذا",
+							"arabicTashkeel": "إِذا",
+							"transliteration": "iza",
+							"english": "if"
+						},
+						"accept": [
+							"إذا",
+							"اذا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "40f102abd43ce408",
+							"text": "إِذا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "35971eb7e6aa551d",
+							"text": "إِذا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f5baa741793ae4c9",
+							"text": "It means: if.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c8b779edd0a5c32e",
+							"text": "If you go. The verb looks like the past, but it's about the future.",
+							"lang": "en"
+						},
+						{
+							"clip": "911571153fb672aa",
+							"text": "إِذا رِحِت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إذا رحت",
+						"arabicTashkeel": "إِذا رِحِت",
+						"transliteration": "iza rihit",
+						"english": "if you go (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إذا رحت",
+							"arabicTashkeel": "إِذا رِحِت",
+							"transliteration": "iza rihit",
+							"english": "if you go (to a man)"
+						},
+						"accept": [
+							"إذا رحت",
+							"إذا رحت",
+							"اذا رحت",
+							"إذا بتروح"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "911571153fb672aa",
+							"text": "إِذا رِحِت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9dc72e4f75eaf1b9",
+							"text": "إِذا رِحِت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "54bac45ea74b3d89",
+							"text": "It means: if you go, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "40f102abd43ce408",
+								"text": "إِذا",
+								"lang": "ar"
+							},
+							{
+								"clip": "842b9a476e6895dd",
+								"text": "رِحِت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "9ce19fa51c09eac4",
+								"text": "If, you went.",
+								"lang": "en"
+							},
+							{
+								"clip": "9dc72e4f75eaf1b9",
+								"text": "إِذا رِحِت",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e66687217265d97e",
+							"text": "If you go, I'll visit you.",
+							"lang": "en"
+						},
+						{
+							"clip": "0d81090a815d9ea6",
+							"text": "إِذا رِحِت بْزورَك",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إذا رحت بزورك",
+						"arabicTashkeel": "إِذا رِحِت بْزورَك",
+						"transliteration": "iza rihit bzurak",
+						"english": "if you go, I'll visit you (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إذا رحت بزورك",
+							"arabicTashkeel": "إِذا رِحِت بْزورَك",
+							"transliteration": "iza rihit bzurak",
+							"english": "if you go, I'll visit you (to a man)"
+						},
+						"accept": [
+							"إذا رحت بزورك",
+							"إذا رحت بزورك",
+							"إذا رحت رح زورك",
+							"اذا رحت بزورك",
+							"إذا بتروح بزورك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0d81090a815d9ea6",
+							"text": "إِذا رِحِت بْزورَك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e232fc48ab4ed384",
+							"text": "إِذا رِحِت بْزورَك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fe2530285fb878d4",
+							"text": "It means: if you go, I'll visit you, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "40f102abd43ce408",
+								"text": "إِذا",
+								"lang": "ar"
+							},
+							{
+								"clip": "842b9a476e6895dd",
+								"text": "رِحِت",
+								"lang": "ar"
+							},
+							{
+								"clip": "94a261a31f0a6d18",
+								"text": "بْزورَك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "0fb9c3570a08d899",
+								"text": "If you go, and then, I visit you.",
+								"lang": "en"
+							},
+							{
+								"clip": "e232fc48ab4ed384",
+								"text": "إِذا رِحِت بْزورَك",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7b95373c7af4fe9e",
+							"text": "Once more, from memory.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "إذا رحت بزورك",
+						"arabicTashkeel": "إِذا رِحِت بْزورَك",
+						"transliteration": "iza rihit bzurak",
+						"english": "if you go, I'll visit you (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إذا رحت بزورك",
+							"arabicTashkeel": "إِذا رِحِت بْزورَك",
+							"transliteration": "iza rihit bzurak",
+							"english": "if you go, I'll visit you (to a man)"
+						},
+						"accept": [
+							"إذا رحت بزورك",
+							"إذا رحت بزورك",
+							"إذا رحت رح زورك",
+							"اذا رحت بزورك",
+							"إذا بتروح بزورك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "0d81090a815d9ea6",
+							"text": "إِذا رِحِت بْزورَك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e232fc48ab4ed384",
+							"text": "إِذا رِحِت بْزورَك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fe2530285fb878d4",
+							"text": "It means: if you go, I'll visit you, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "40f102abd43ce408",
+								"text": "إِذا",
+								"lang": "ar"
+							},
+							{
+								"clip": "842b9a476e6895dd",
+								"text": "رِحِت",
+								"lang": "ar"
+							},
+							{
+								"clip": "94a261a31f0a6d18",
+								"text": "بْزورَك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d59f8eb366f1eea0",
+								"text": "If you go.",
+								"lang": "en"
+							},
+							{
+								"clip": "911571153fb672aa",
+								"text": "إِذا رِحِت",
+								"lang": "ar"
+							},
+							{
+								"clip": "74042aa9dac364e0",
+								"text": "I visit you.",
+								"lang": "en"
+							},
+							{
+								"clip": "e232fc48ab4ed384",
+								"text": "إِذا رِحِت بْزورَك",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "If you stay",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "d52baa3ccab612f0",
+							"text": "If you stay.",
+							"lang": "en"
+						},
+						{
+							"clip": "3f099df1cb3bf2e9",
+							"text": "إِذا بْقيت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إذا بقيت",
+						"arabicTashkeel": "إِذا بْقيت",
+						"transliteration": "iza b'it",
+						"english": "if you stay (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إذا بقيت",
+							"arabicTashkeel": "إِذا بْقيت",
+							"transliteration": "iza b'it",
+							"english": "if you stay (to a man)"
+						},
+						"accept": [
+							"إذا بقيت",
+							"إذا بقيت",
+							"إذا ضليت",
+							"اذا بقيت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3f099df1cb3bf2e9",
+							"text": "إِذا بْقيت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e26c96f104d74ad6",
+							"text": "إِذا بْقيت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a02b8dfbc2b86816",
+							"text": "It means: if you stay, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "40f102abd43ce408",
+								"text": "إِذا",
+								"lang": "ar"
+							},
+							{
+								"clip": "bf67e2e4e3f2c56c",
+								"text": "بْقيت",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4411295f8932724c",
+							"text": "Nothing will change.",
+							"lang": "en"
+						},
+						{
+							"clip": "6d3cd1b599614796",
+							"text": "ما رَح يِتْغَيَّر شي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما رح يتغير شي",
+						"arabicTashkeel": "ما رَح يِتْغَيَّر شي",
+						"transliteration": "ma rah yitghayyar shi",
+						"english": "nothing will change"
+					},
+					"note": {
+						"letter": "غ",
+						"text": "A raspy sound, like a light gargle"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما رح يتغير شي",
+							"arabicTashkeel": "ما رَح يِتْغَيَّر شي",
+							"transliteration": "ma rah yitghayyar shi",
+							"english": "nothing will change"
+						},
+						"accept": [
+							"ما رح يتغير شي",
+							"ما رح يتغير شي",
+							"ما رح يتغير شيء"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6d3cd1b599614796",
+							"text": "ما رَح يِتْغَيَّر شي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "377ffe3c18ebd48b",
+							"text": "ما رَح يِتْغَيَّر شي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1afc0e12731309ac",
+							"text": "It means: nothing will change.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2babe9dbe0e49f82",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "38729d7c2a34c54a",
+								"text": "رَح",
+								"lang": "ar"
+							},
+							{
+								"clip": "800efd638b46ace7",
+								"text": "يِتْغَيَّر",
+								"lang": "ar"
+							},
+							{
+								"clip": "448190b1a4fa8e7d",
+								"text": "شي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "91ab3ce47964fee5",
+								"text": "Not, will, it change, a thing.",
+								"lang": "en"
+							},
+							{
+								"clip": "377ffe3c18ebd48b",
+								"text": "ما رَح يِتْغَيَّر شي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "080631eeca8e7371",
+							"text": "Join them. If you stay, nothing will change.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "إذا بقيت ما رح يتغير شي",
+						"arabicTashkeel": "إِذا بْقيت ما رَح يِتْغَيَّر شي",
+						"transliteration": "iza b'it ma rah yitghayyar shi",
+						"english": "if you stay, nothing will change (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إذا بقيت ما رح يتغير شي",
+							"arabicTashkeel": "إِذا بْقيت ما رَح يِتْغَيَّر شي",
+							"transliteration": "iza b'it ma rah yitghayyar shi",
+							"english": "if you stay, nothing will change (to a man)"
+						},
+						"accept": [
+							"إذا بقيت ما رح يتغير شي",
+							"إذا بقيت ما رح يتغير شيء",
+							"اذا بقيت ما رح يتغير شي",
+							"إذا ضليت ما رح يتغير شي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "5dfad99e98253a36",
+							"text": "إِذا بْقيت ما رَح يِتْغَيَّر شي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3641cb590c8cd43a",
+							"text": "إِذا بْقيت ما رَح يِتْغَيَّر شي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4e38eada48db5a33",
+							"text": "It means: if you stay, nothing will change, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "40f102abd43ce408",
+								"text": "إِذا",
+								"lang": "ar"
+							},
+							{
+								"clip": "bf67e2e4e3f2c56c",
+								"text": "بْقيت",
+								"lang": "ar"
+							},
+							{
+								"clip": "2babe9dbe0e49f82",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "38729d7c2a34c54a",
+								"text": "رَح",
+								"lang": "ar"
+							},
+							{
+								"clip": "800efd638b46ace7",
+								"text": "يِتْغَيَّر",
+								"lang": "ar"
+							},
+							{
+								"clip": "448190b1a4fa8e7d",
+								"text": "شي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "3cb8a10af9710fd5",
+								"text": "If you stay, and then, nothing will change.",
+								"lang": "en"
+							},
+							{
+								"clip": "3641cb590c8cd43a",
+								"text": "إِذا بْقيت ما رَح يِتْغَيَّر شي",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "If I were you",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "ab4e174e44adad18",
+							"text": "There's a second word for if. You use it for things that aren't true.",
+							"lang": "en"
+						},
+						{
+							"clip": "aba86089b6cfd8f3",
+							"text": "لَوْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "لو",
+						"arabicTashkeel": "لَوْ",
+						"transliteration": "law",
+						"english": "if, for something that isn't true"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لو",
+							"arabicTashkeel": "لَوْ",
+							"transliteration": "law",
+							"english": "if, for something that isn't true"
+						},
+						"accept": [
+							"لو",
+							"لو",
+							"لا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "aba86089b6cfd8f3",
+							"text": "لَوْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6ee34483d88e7fca",
+							"text": "لَوْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e98a616c4357609a",
+							"text": "It means: if, for something that isn't true.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3f17d04d9c67f676",
+							"text": "You're not Tarek, so this one fits. If I were you. Literally, if I were in your place.",
+							"lang": "en"
+						},
+						{
+							"clip": "df6d376f9781de16",
+							"text": "لَوْ كِنْت مَطْرَحَك",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "لو كنت مطرحك",
+						"arabicTashkeel": "لَوْ كِنْت مَطْرَحَك",
+						"transliteration": "law kint matrahak",
+						"english": "if I were you (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لو كنت مطرحك",
+							"arabicTashkeel": "لَوْ كِنْت مَطْرَحَك",
+							"transliteration": "law kint matrahak",
+							"english": "if I were you (to a man)"
+						},
+						"accept": [
+							"لو كنت مطرحك",
+							"لو كنت مطرحك",
+							"لو كنت مكانك",
+							"لو أنا مطرحك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "df6d376f9781de16",
+							"text": "لَوْ كِنْت مَطْرَحَك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "477ac552f98066a1",
+							"text": "لَوْ كِنْت مَطْرَحَك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cf3c030aad02f7ab",
+							"text": "It means: if I were you, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "aba86089b6cfd8f3",
+								"text": "لَوْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "ba930d625f72afa2",
+								"text": "كِنْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "2294a95b10844796",
+								"text": "مَطْرَحَك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "2ae08935538754e5",
+								"text": "If, I was, your place.",
+								"lang": "en"
+							},
+							{
+								"clip": "477ac552f98066a1",
+								"text": "لَوْ كِنْت مَطْرَحَك",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a2cd4d0df7a060d8",
+							"text": "And the other half. I would go.",
+							"lang": "en"
+						},
+						{
+							"clip": "2d10ab49bda9c621",
+							"text": "كِنْت رِحْت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كنت رحت",
+						"arabicTashkeel": "كِنْت رِحْت",
+						"transliteration": "kint riht",
+						"english": "I would go"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كنت رحت",
+							"arabicTashkeel": "كِنْت رِحْت",
+							"transliteration": "kint riht",
+							"english": "I would go"
+						},
+						"accept": [
+							"كنت رحت",
+							"كنت رحت",
+							"كنت بروح"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2d10ab49bda9c621",
+							"text": "كِنْت رِحْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a7dbd33c164c0350",
+							"text": "كِنْت رِحْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1c293047eba6f7ef",
+							"text": "It means: I would go.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ba930d625f72afa2",
+								"text": "كِنْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "b3004f249fd10d59",
+								"text": "رِحْت",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4d7847cfac035d72",
+							"text": "Now the best piece of advice in this lesson. If I were you, I'd go.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "لو كنت مطرحك كنت رحت",
+						"arabicTashkeel": "لَوْ كِنْت مَطْرَحَك كِنْت رِحْت",
+						"transliteration": "law kint matrahak kint riht",
+						"english": "if I were you, I'd go (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لو كنت مطرحك كنت رحت",
+							"arabicTashkeel": "لَوْ كِنْت مَطْرَحَك كِنْت رِحْت",
+							"transliteration": "law kint matrahak kint riht",
+							"english": "if I were you, I'd go (to a man)"
+						},
+						"accept": [
+							"لو كنت مطرحك كنت رحت",
+							"لو كنت مطرحك كنت بروح",
+							"لو كنت مكانك كنت رحت",
+							"لو كنت مطرحك بروح"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "9db3514d1af86216",
+							"text": "لَوْ كِنْت مَطْرَحَك كِنْت رِحْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d139b055880b3617",
+							"text": "لَوْ كِنْت مَطْرَحَك كِنْت رِحْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5ecf6f0f36f6a519",
+							"text": "It means: if I were you, I'd go, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "aba86089b6cfd8f3",
+								"text": "لَوْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "ba930d625f72afa2",
+								"text": "كِنْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "2294a95b10844796",
+								"text": "مَطْرَحَك",
+								"lang": "ar"
+							},
+							{
+								"clip": "ba930d625f72afa2",
+								"text": "كِنْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "b3004f249fd10d59",
+								"text": "رِحْت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "91e3959400f64923",
+								"text": "If I were in your place, I would go.",
+								"lang": "en"
+							},
+							{
+								"clip": "d139b055880b3617",
+								"text": "لَوْ كِنْت مَطْرَحَك كِنْت رِحْت",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Whatever happens",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "3f8a72c717dc02b8",
+							"text": "Take a question word, add one short sound, and it becomes ever. So, what, turns into whatever. Whatever happens.",
+							"lang": "en"
+						},
+						{
+							"clip": "1f9cafcd213d1eec",
+							"text": "شو ما صار",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شو ما صار",
+						"arabicTashkeel": "شو ما صار",
+						"transliteration": "shu ma sar",
+						"english": "whatever happens"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شو ما صار",
+							"arabicTashkeel": "شو ما صار",
+							"transliteration": "shu ma sar",
+							"english": "whatever happens"
+						},
+						"accept": [
+							"شو ما صار",
+							"شو ما صار"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1f9cafcd213d1eec",
+							"text": "شو ما صار",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "205677d7831035cc",
+							"text": "شو ما صار",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "da898a1bb87a9499",
+							"text": "It means: whatever happens.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1c13b3dc73753700",
+								"text": "شو",
+								"lang": "ar"
+							},
+							{
+								"clip": "2babe9dbe0e49f82",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "443ba431dc487f8d",
+								"text": "صار",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7efe9180b53fff12",
+							"text": "And where, turns into wherever. Wherever you go.",
+							"lang": "en"
+						},
+						{
+							"clip": "b1614d4b5519d383",
+							"text": "وَين ما رِحِت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "وين ما رحت",
+						"arabicTashkeel": "وَين ما رِحِت",
+						"transliteration": "wen ma rihit",
+						"english": "wherever you go (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "وين ما رحت",
+							"arabicTashkeel": "وَين ما رِحِت",
+							"transliteration": "wen ma rihit",
+							"english": "wherever you go (to a man)"
+						},
+						"accept": [
+							"وين ما رحت",
+							"وين ما رحت",
+							"وين ما بتروح"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b1614d4b5519d383",
+							"text": "وَين ما رِحِت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4e3b62a9c4bccad1",
+							"text": "وَين ما رِحِت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "13570687533b8e64",
+							"text": "It means: wherever you go, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a1e5ad80bde224a1",
+								"text": "وَين",
+								"lang": "ar"
+							},
+							{
+								"clip": "2babe9dbe0e49f82",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "842b9a476e6895dd",
+								"text": "رِحِت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5e4e0f179d850257",
+								"text": "Where, that short sound, you went.",
+								"lang": "en"
+							},
+							{
+								"clip": "4e3b62a9c4bccad1",
+								"text": "وَين ما رِحِت",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "31854d20385bc33c",
+							"text": "Wherever you go, you'll find friends.",
+							"lang": "en"
+						},
+						{
+							"clip": "1fb29c318964e814",
+							"text": "وَين ما رِحِت بِتْلاقي رْفْقات",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "وين ما رحت بتلاقي رفقات",
+						"arabicTashkeel": "وَين ما رِحِت بِتْلاقي رْفْقات",
+						"transliteration": "wen ma rihit bitla'i rf'at",
+						"english": "wherever you go, you'll find friends (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "وين ما رحت بتلاقي رفقات",
+							"arabicTashkeel": "وَين ما رِحِت بِتْلاقي رْفْقات",
+							"transliteration": "wen ma rihit bitla'i rf'at",
+							"english": "wherever you go, you'll find friends (to a man)"
+						},
+						"accept": [
+							"وين ما رحت بتلاقي رفقات",
+							"وين ما رحت رح تلاقي رفقات",
+							"وين ما رحت بتلاقي أصحاب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1fb29c318964e814",
+							"text": "وَين ما رِحِت بِتْلاقي رْفْقات",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "80bb44a51b593edd",
+							"text": "وَين ما رِحِت بِتْلاقي رْفْقات",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2fe3de799f7ed3b2",
+							"text": "It means: wherever you go, you'll find friends, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a1e5ad80bde224a1",
+								"text": "وَين",
+								"lang": "ar"
+							},
+							{
+								"clip": "2babe9dbe0e49f82",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "842b9a476e6895dd",
+								"text": "رِحِت",
+								"lang": "ar"
+							},
+							{
+								"clip": "cbc2c0bd09365339",
+								"text": "بِتْلاقي",
+								"lang": "ar"
+							},
+							{
+								"clip": "229af6805c24658b",
+								"text": "رْفْقات",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "062f773a07228227",
+								"text": "Wherever you go, and then, you find, friends.",
+								"lang": "en"
+							},
+							{
+								"clip": "80bb44a51b593edd",
+								"text": "وَين ما رِحِت بِتْلاقي رْفْقات",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ad416d994c56d1b4",
+							"text": "Almost every Lebanese family has someone living abroad. More Lebanese people live outside the country than in it, so this talk happens at a lot of kitchen tables.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Small words that help",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "1349c2eb33993619",
+							"text": "Unless. It's made of except, and if.",
+							"lang": "en"
+						},
+						{
+							"clip": "83a2f66624efd905",
+							"text": "إِلّا إِذا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إلا إذا",
+						"arabicTashkeel": "إِلّا إِذا",
+						"transliteration": "illa iza",
+						"english": "unless"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إلا إذا",
+							"arabicTashkeel": "إِلّا إِذا",
+							"transliteration": "illa iza",
+							"english": "unless"
+						},
+						"accept": [
+							"إلا إذا",
+							"إلا إذا",
+							"الا اذا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "83a2f66624efd905",
+							"text": "إِلّا إِذا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "49d39fc0a1e179c9",
+							"text": "إِلّا إِذا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "728e9203e5654d3f",
+							"text": "It means: unless.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b1f18e11231bddcd",
+								"text": "إِلّا",
+								"lang": "ar"
+							},
+							{
+								"clip": "40f102abd43ce408",
+								"text": "إِذا",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a9d2267a2c899f46",
+							"text": "A great chance.",
+							"lang": "en"
+						},
+						{
+							"clip": "1c77ad95b7e952ad",
+							"text": "فُرْصَة حِلْوِة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "فرصة حلوة",
+						"arabicTashkeel": "فُرْصَة حِلْوِة",
+						"transliteration": "fursa hilwe",
+						"english": "a great chance"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فرصة حلوة",
+							"arabicTashkeel": "فُرْصَة حِلْوِة",
+							"transliteration": "fursa hilwe",
+							"english": "a great chance"
+						},
+						"accept": [
+							"فرصة حلوة",
+							"فرصة حلوة",
+							"هي فرصة حلوة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1c77ad95b7e952ad",
+							"text": "فُرْصَة حِلْوِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b9e03a2ec0cafad4",
+							"text": "فُرْصَة حِلْوِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ac4104a4e2af6c3c",
+							"text": "It means: a great chance.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "60d4ce3089e67c11",
+								"text": "فُرْصَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "cde2d2bcd4efcd23",
+								"text": "حِلْوِة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f36ad348da438b40",
+								"text": "The S is heavy.",
+								"lang": "en"
+							},
+							{
+								"clip": "b9e03a2ec0cafad4",
+								"text": "فُرْصَة حِلْوِة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4d95aa98afc8f58d",
+							"text": "You're right. Literally, the right is with you.",
+							"lang": "en"
+						},
+						{
+							"clip": "6223b4fdbf34a900",
+							"text": "مَعَك حَقّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "معك حق",
+						"arabicTashkeel": "مَعَك حَقّ",
+						"transliteration": "ma'ak ha''",
+						"english": "you're right (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "معك حق",
+							"arabicTashkeel": "مَعَك حَقّ",
+							"transliteration": "ma'ak ha''",
+							"english": "you're right (to a man)"
+						},
+						"accept": [
+							"معك حق",
+							"معك حق"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6223b4fdbf34a900",
+							"text": "مَعَك حَقّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e513b4dc7e3fe30b",
+							"text": "مَعَك حَقّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "73a5f3d37704cdff",
+							"text": "It means: you're right, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a8ee866559c5639e",
+								"text": "مَعَك",
+								"lang": "ar"
+							},
+							{
+								"clip": "e2951a2b5adcce7a",
+								"text": "حَقّ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d46b2581398c0b65",
+								"text": "Breathe out, then stop in your throat.",
+								"lang": "en"
+							},
+							{
+								"clip": "e513b4dc7e3fe30b",
+								"text": "مَعَك حَقّ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Coffee with Tarek",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "f323b4e3c2d13deb",
+							"text": "He hasn't touched his coffee.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "41c023219f4962be",
+							"text": "إِجاني شِغِل بِدُبَي",
+							"lang": "ar"
+						}
+					],
+					"who": "Tarek",
+					"phrase": {
+						"arabic": "إجاني شغل بدبي",
+						"arabicTashkeel": "إِجاني شِغِل بِدُبَي",
+						"transliteration": "ijani shighil bi-dubai",
+						"english": "I got a job in Dubai"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "33041e496d27b554",
+							"text": "Tell him it's a great chance.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "فرصة حلوة",
+						"arabicTashkeel": "فُرْصَة حِلْوِة",
+						"transliteration": "fursa hilwe",
+						"english": "a great chance"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فرصة حلوة",
+							"arabicTashkeel": "فُرْصَة حِلْوِة",
+							"transliteration": "fursa hilwe",
+							"english": "a great chance"
+						},
+						"accept": [
+							"فرصة حلوة",
+							"فرصة حلوة",
+							"هي فرصة حلوة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "1c77ad95b7e952ad",
+							"text": "فُرْصَة حِلْوِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b9e03a2ec0cafad4",
+							"text": "فُرْصَة حِلْوِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ac4104a4e2af6c3c",
+							"text": "It means: a great chance.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "60d4ce3089e67c11",
+								"text": "فُرْصَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "cde2d2bcd4efcd23",
+								"text": "حِلْوِة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "25bdc51aa5e85faf",
+								"text": "A chance, nice.",
+								"lang": "en"
+							},
+							{
+								"clip": "b9e03a2ec0cafad4",
+								"text": "فُرْصَة حِلْوِة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "efb617c5a5053877",
+							"text": "إِذا رِحِت رَح إِشْتاق لِبَيْروت",
+							"lang": "ar"
+						}
+					],
+					"who": "Tarek",
+					"phrase": {
+						"arabic": "إذا رحت رح إشتاق لبيروت",
+						"arabicTashkeel": "إِذا رِحِت رَح إِشْتاق لِبَيْروت",
+						"transliteration": "iza rihit rah ishta' la-beirut",
+						"english": "if I go, I'll miss Beirut"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3169d409d0da4a24",
+							"text": "What will he miss, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "إذا رحت رح إشتاق لبيروت",
+						"arabicTashkeel": "إِذا رِحِت رَح إِشْتاق لِبَيْروت",
+						"transliteration": "iza rihit rah ishta' la-beirut",
+						"english": "if I go, I'll miss Beirut"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "إذا رحت رح إشتاق لبيروت",
+							"arabicTashkeel": "إِذا رِحِت رَح إِشْتاق لِبَيْروت",
+							"transliteration": "iza rihit rah ishta' la-beirut",
+							"english": "if I go, I'll miss Beirut"
+						},
+						"accept": [
+							"beirut",
+							"he'll miss beirut",
+							"he will miss beirut"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2fb15ae46182cb7a",
+							"text": "إِذا رِحِت رَح إِشْتاق لِبَيْروت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "99cc4f5910600c16",
+							"text": "إِذا رِحِت رَح إِشْتاق لِبَيْروت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d13b47dbe462241a",
+							"text": "It means: if I go, I'll miss Beirut.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9e4577554b112126",
+							"text": "Promise him something. If you go, I'll visit you.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "إذا رحت بزورك",
+						"arabicTashkeel": "إِذا رِحِت بْزورَك",
+						"transliteration": "iza rihit bzurak",
+						"english": "if you go, I'll visit you (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إذا رحت بزورك",
+							"arabicTashkeel": "إِذا رِحِت بْزورَك",
+							"transliteration": "iza rihit bzurak",
+							"english": "if you go, I'll visit you (to a man)"
+						},
+						"accept": [
+							"إذا رحت بزورك",
+							"إذا رحت بزورك",
+							"إذا رحت رح زورك",
+							"اذا رحت بزورك",
+							"إذا بتروح بزورك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "0d81090a815d9ea6",
+							"text": "إِذا رِحِت بْزورَك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e232fc48ab4ed384",
+							"text": "إِذا رِحِت بْزورَك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fe2530285fb878d4",
+							"text": "It means: if you go, I'll visit you, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "40f102abd43ce408",
+								"text": "إِذا",
+								"lang": "ar"
+							},
+							{
+								"clip": "842b9a476e6895dd",
+								"text": "رِحِت",
+								"lang": "ar"
+							},
+							{
+								"clip": "94a261a31f0a6d18",
+								"text": "بْزورَك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "40f2e9d74bdd59dd",
+								"text": "If you go, I visit you.",
+								"lang": "en"
+							},
+							{
+								"clip": "911571153fb672aa",
+								"text": "إِذا رِحِت",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a440790ad960dc60",
+							"text": "بَسّ رَح كون لَحالي",
+							"lang": "ar"
+						}
+					],
+					"who": "Tarek",
+					"phrase": {
+						"arabic": "بس رح كون لحالي",
+						"arabicTashkeel": "بَسّ رَح كون لَحالي",
+						"transliteration": "bass rah kun la-hali",
+						"english": "but I'll be alone"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fc4a2e775b55b665",
+							"text": "He's afraid of being alone. Tell him, wherever he goes, he'll find friends.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "وين ما رحت بتلاقي رفقات",
+						"arabicTashkeel": "وَين ما رِحِت بِتْلاقي رْفْقات",
+						"transliteration": "wen ma rihit bitla'i rf'at",
+						"english": "wherever you go, you'll find friends (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "وين ما رحت بتلاقي رفقات",
+							"arabicTashkeel": "وَين ما رِحِت بِتْلاقي رْفْقات",
+							"transliteration": "wen ma rihit bitla'i rf'at",
+							"english": "wherever you go, you'll find friends (to a man)"
+						},
+						"accept": [
+							"وين ما رحت بتلاقي رفقات",
+							"وين ما رحت رح تلاقي رفقات",
+							"وين ما رحت بتلاقي أصحاب"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "1fb29c318964e814",
+							"text": "وَين ما رِحِت بِتْلاقي رْفْقات",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "80bb44a51b593edd",
+							"text": "وَين ما رِحِت بِتْلاقي رْفْقات",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2fe3de799f7ed3b2",
+							"text": "It means: wherever you go, you'll find friends, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a1e5ad80bde224a1",
+								"text": "وَين",
+								"lang": "ar"
+							},
+							{
+								"clip": "2babe9dbe0e49f82",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "842b9a476e6895dd",
+								"text": "رِحِت",
+								"lang": "ar"
+							},
+							{
+								"clip": "cbc2c0bd09365339",
+								"text": "بِتْلاقي",
+								"lang": "ar"
+							},
+							{
+								"clip": "229af6805c24658b",
+								"text": "رْفْقات",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "561cbbe227883f86",
+								"text": "Wherever you go.",
+								"lang": "en"
+							},
+							{
+								"clip": "b1614d4b5519d383",
+								"text": "وَين ما رِحِت",
+								"lang": "ar"
+							},
+							{
+								"clip": "292e47d9142013d1",
+								"text": "You find friends.",
+								"lang": "en"
+							},
+							{
+								"clip": "61b1f3da8d8c5789",
+								"text": "بِتْلاقي رْفْقات",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f5857e1c0ed8052d",
+							"text": "شو كِنِت بْتَعْمِل لَوْ كِنِت مَطْرَحي؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Tarek",
+					"phrase": {
+						"arabic": "شو كنت بتعمل لو كنت مطرحي؟",
+						"arabicTashkeel": "شو كِنِت بْتَعْمِل لَوْ كِنِت مَطْرَحي؟",
+						"transliteration": "shu kinit bta'mil law kinit matrahi?",
+						"english": "what would you do if you were me? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6a14a7970d59bb26",
+							"text": "He's asking what you would do in his place. Tell him.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "لو كنت مطرحك كنت رحت",
+						"arabicTashkeel": "لَوْ كِنْت مَطْرَحَك كِنْت رِحْت",
+						"transliteration": "law kint matrahak kint riht",
+						"english": "if I were you, I'd go (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لو كنت مطرحك كنت رحت",
+							"arabicTashkeel": "لَوْ كِنْت مَطْرَحَك كِنْت رِحْت",
+							"transliteration": "law kint matrahak kint riht",
+							"english": "if I were you, I'd go (to a man)"
+						},
+						"accept": [
+							"لو كنت مطرحك كنت رحت",
+							"لو كنت مطرحك كنت بروح",
+							"لو كنت مكانك كنت رحت",
+							"لو كنت مطرحك بروح"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "9db3514d1af86216",
+							"text": "لَوْ كِنْت مَطْرَحَك كِنْت رِحْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d139b055880b3617",
+							"text": "لَوْ كِنْت مَطْرَحَك كِنْت رِحْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5ecf6f0f36f6a519",
+							"text": "It means: if I were you, I'd go, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "aba86089b6cfd8f3",
+								"text": "لَوْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "ba930d625f72afa2",
+								"text": "كِنْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "2294a95b10844796",
+								"text": "مَطْرَحَك",
+								"lang": "ar"
+							},
+							{
+								"clip": "ba930d625f72afa2",
+								"text": "كِنْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "b3004f249fd10d59",
+								"text": "رِحْت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "91e3959400f64923",
+								"text": "If I were in your place, I would go.",
+								"lang": "en"
+							},
+							{
+								"clip": "df6d376f9781de16",
+								"text": "لَوْ كِنْت مَطْرَحَك",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "12b3ffb9b50c9abb",
+							"text": "خَلَص أَنا رايِح",
+							"lang": "ar"
+						}
+					],
+					"who": "Tarek",
+					"phrase": {
+						"arabic": "خلص أنا رايح",
+						"arabicTashkeel": "خَلَص أَنا رايِح",
+						"transliteration": "khalas ana rayih",
+						"english": "that's it, I'm going"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "33b9e6e035b51f5a",
+							"text": "What did he decide, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "خلص أنا رايح",
+						"arabicTashkeel": "خَلَص أَنا رايِح",
+						"transliteration": "khalas ana rayih",
+						"english": "that's it, I'm going"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "خلص أنا رايح",
+							"arabicTashkeel": "خَلَص أَنا رايِح",
+							"transliteration": "khalas ana rayih",
+							"english": "that's it, I'm going"
+						},
+						"accept": [
+							"he's going",
+							"to go",
+							"he is going",
+							"going",
+							"he'll go",
+							"he will go",
+							"i'm going",
+							"go"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1f5f8b9737fc66b6",
+							"text": "خَلَص أَنا رايِح",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "534ead955753c9ff",
+							"text": "خَلَص أَنا رايِح",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a0086cca7fd23e5c",
+							"text": "It means: that's it, I'm going.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Second thoughts",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "ddc73bed90faac2a",
+							"text": "Two days later, he's sitting across from you again. He's changed his mind, twice.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "f83b0e63c2098d69",
+							"text": "You have two goals. Tell him what will happen if he goes, or if he stays. Then give him your advice. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "Your friend Tarek has a job offer abroad and can't decide whether to take it. You talk it through over coffee.",
+				"studentRole": "a supportive friend",
+				"otherRole": "Tarek, an indecisive friend",
+				"partner": "Tarek",
+				"partnerGender": "m",
+				"goalEnglish": "Help him think through the options using \"if\" sentences.",
+				"missions": [
+					{
+						"text": "Say what happens if he goes",
+						"phrase": {
+							"arabic": "إذا رحت بزورك",
+							"arabicTashkeel": "إِذا رِحِت بْزورَك",
+							"transliteration": "iza rihit bzurak",
+							"english": "if you go, I'll visit you (to a man)"
+						},
+						"hint": {
+							"clip": "0d81090a815d9ea6",
+							"text": "إِذا رِحِت بْزورَك",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say what happens if he stays",
+						"phrase": {
+							"arabic": "إذا بقيت ما رح يتغير شي",
+							"arabicTashkeel": "إِذا بْقيت ما رَح يِتْغَيَّر شي",
+							"transliteration": "iza b'it ma rah yitghayyar shi",
+							"english": "if you stay, nothing will change (to a man)"
+						},
+						"hint": {
+							"clip": "5dfad99e98253a36",
+							"text": "إِذا بْقيت ما رَح يِتْغَيَّر شي",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Give your advice",
+						"phrase": {
+							"arabic": "لو كنت مطرحك كنت رحت",
+							"arabicTashkeel": "لَوْ كِنْت مَطْرَحَك كِنْت رِحْت",
+							"transliteration": "law kint matrahak kint riht",
+							"english": "if I were you, I'd go (to a man)"
+						},
+						"hint": {
+							"clip": "9db3514d1af86216",
+							"text": "لَوْ كِنْت مَطْرَحَك كِنْت رِحْت",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

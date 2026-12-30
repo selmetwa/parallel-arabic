@@ -1,0 +1,127 @@
+# base-a2-u17 At the Restaurant (A2), guided.
+@partner Fadi | m
+
+@phrase table | طاوْلِة | tawle | a table | طاولة
+@phrase table-two | طاوْلِة لَتْنين | tawle la-tnein | a table for two | طاولة لاتنين ; طاولة لتنين ; طاولة لشخصين ; بدي طاولة لتنين
+@phrase menu | الْمينيو | il-minyo | the menu | منيو ; المنيو ; قائمة الطعام ; المينو
+@phrase menu-please | الْمينيو مِن فَضْلَك | il-minyo min fadlak | the menu, please (to a man) | المنيو من فضلك ; المينيو لو سمحت ; المنيو لو سمحت ; قائمة الطعام من فضلك ; المينو من فضلك
+@phrase hummus | حُمُّص | hummus | hummus | حمص
+@phrase want-hummus | بَدّي حُمُّص | baddi hummus | I want hummus | بدي حمص ; بدي فلافل ; بدي تبولة ; بدي حمص وفلافل
+@phrase hummus-please | بَدّي حُمُّص مِن فَضْلَك | baddi hummus min fadlak | I want hummus, please (to a man) | بدي حمص من فضلك ; بدي حمص لو سمحت ; بدي فلافل من فضلك
+@phrase drinks | مَشْروبات | mashrubat | drinks | المشروبات
+@phrase drinks-q | شو عِنْدْكُن مَشْروبات؟ | shu 'indkun mashrubat? | what drinks do you have? | شو عندكم مشروبات ; شو في مشروبات ; شو عندكن مشروبات
+@phrase lemonade | لَيْموناضَة | lemonada | lemonade | ليمونادة ; ليموناضة ; ليمونادا
+@phrase want-lemonade | بَدّي لَيْموناضَة | baddi lemonada | I want a lemonade | بدي ليمونادة ; بدي ليموناضة ; بدي ليمونادا ; بدي عصير ; بدي مي ; بدي قهوة
+@phrase delicious | طَيِّب | tayyib | delicious, tasty | طيب ; لذيذ ; زاكي
+@phrase very-del | كْتير طَيِّب | ktir tayyib | really delicious | كتير طيب ; كتير لذيذ ; طيب كتير ; لذيذ كتير ; الأكل كتير طيب ; كتير زاكي
+@phrase bill | الْحْساب | il-hsab | the bill | الحساب ; الفاتورة ; حساب
+@phrase bill-please | الْحْساب مِن فَضْلَك | il-hsab min fadlak | the bill, please (to a man) | الحساب من فضلك ; الحساب لو سمحت ; الفاتورة من فضلك ; الفاتورة لو سمحت ; ممكن الحساب
+@phrase without-meat | بَلا لَحْمِة | bala lahme | without meat | بلا لحمة ; بدون لحمة ; بلا لحم
+@phrase another | كَمان واحَد | kaman wahad | another one | كمان واحد
+@phrase on-me | عَلَيّ | 'alayyi | it's on me | علي ; الحساب علي ; عليي
+@phrase welcome | أَهْلا وْسَهْلا | ahla w-sahla | welcome
+@phrase order-q | شو بِتْحِبّ تُطْلُب؟ | shu bithibb tutlub? | what would you like to order? (to a man)
+@phrase drink-q | وْشو بِتْحِبّ تِشْرَب؟ | w-shu bithibb tishrab? | and what would you like to drink? (to a man)
+@phrase drinks-list | عِنّا عَصير وْلَيْموناضَة وْشاي | 'inna 'asir w-lemonada w-shai | we have juice, lemonade, and tea
+@phrase food-q | كيف الأَكِل؟ | kif il-akil? | how's the food?
+@phrase anything-q | شي تاني؟ | shi tani? | anything else?
+@phrase sahtein | صَحْتين | sahtein | two healths
+
+@section A table for two
+T: You're taking your friend Lina to dinner in Beirut, and you're doing the talking. A table. {table}
+NOTE: ط | A heavy t. The tongue is wide, and the vowel sounds darker
+YOU: table
+T: A table for two. {table-two}
+YOU: table-two
+HELP: A table, and then, for two. {table-two:slow}
+T: The menu. It's French, and everybody uses it. {menu}
+YOU: menu
+T: Now ask the waiter for it. The menu, please.
+YOU: menu-please recall
+HELP: The menu, and then, please, to a man. {menu-please:slow}
+
+@section I'd like the hummus
+T: You know this dish, but listen to how it's really said. {hummus}
+NOTE: ح | A strong, breathy h, not a k
+YOU: hummus
+HELP: Breathe out, hold the M, and end with a heavy S. {hummus:slow}
+T: And it means chickpeas, nothing more. How would you say, I want hummus?
+YOU: want-hummus recall
+HELP: I want, and then, the chickpeas. {want-hummus:slow}
+T: Polite version. I want hummus, please.
+YOU: hummus-please recall
+HELP: Add please at the end. {hummus-please:slow}
+T: Without meat. This is useful, because hummus sometimes comes with lamb on top. {without-meat}
+YOU: without-meat
+HELP: Without, and then, meat. {without-meat:slow}
+
+@section Something to drink
+T: Drinks. {drinks}
+YOU: drinks
+T: What drinks do you have? {drinks-q}
+YOU: drinks-q
+HELP: What, you have, drinks. {drinks-q:slow}
+T: Lemonade. In Lebanon it's fresh, very sour, and sometimes full of mint. {lemonade}
+YOU: lemonade
+T: I want a lemonade.
+YOU: want-lemonade recall
+HELP: I want, and then, lemonade. {want-lemonade:slow}
+
+@section How is it?
+T: Delicious. It's the same word people use for okay, and for a kind person. {delicious}
+YOU: delicious
+T: Really delicious.
+YOU: very-del recall
+HELP: Very, and then, delicious. {very-del:slow}
+T: Another one. For when the plate is suddenly empty. {another}
+YOU: another
+T: What does this mean, in English? {without-meat}
+ENG: without-meat | without meat ; no meat ; meatless
+
+@section Paying
+T: The bill. {bill}
+YOU: bill
+HELP: A breathy H, straight into an S. {bill:slow}
+T: The bill, please.
+YOU: bill-please recall
+HELP: The bill, and then, please. {bill-please:slow}
+T: Now, a warning. When the bill arrives, there may be a small fight. Everyone wants to pay, and nobody splits. If you want to win, say, it's on me. {on-me}
+YOU: on-me
+HELP: A squeeze, and hold the Y. {on-me:slow}
+
+@section Dinner with Lina
+T: The place is full, and it smells of garlic and charcoal. Fadi is your waiter.
+M: {welcome}
+T: Ask for a table for two.
+YOU: table-two recall
+HELP: A table, for two. {table}
+M: {order-q}
+T: Order hummus. Be polite.
+YOU: hummus-please recall
+HELP: I want, hummus, please. {hummus}
+M: {drink-q}
+T: Ask what drinks they have.
+YOU: drinks-q recall
+HELP: What, you have, drinks. {drinks}
+M: {drinks-list}
+T: Name one of them, in English.
+ENG: drinks-list | juice ; lemonade ; tea ; juice and lemonade and tea ; juice lemonade and tea ; juice lemonade tea
+T: Have the lemonade.
+YOU: want-lemonade recall
+HELP: I want, lemonade. {lemonade}
+M: {food-q}
+T: Tell him it's really delicious.
+YOU: very-del recall
+HELP: Very, delicious. {delicious}
+M: {sahtein}
+M: {anything-q}
+T: No, you're full. Ask for the bill.
+YOU: bill-please recall
+HELP: The bill, please. {bill}
+
+@section Back for more
+T: A week later you're back at the same table. Fadi remembers you, and he's already smiling.
+T: You have two goals. Order something to eat and something to drink. Then ask for the bill. Say "help" if you need it.
+@mission hummus-please | Order a dish politely
+@mission want-lemonade | Order a drink
+@mission bill-please | Ask for the bill

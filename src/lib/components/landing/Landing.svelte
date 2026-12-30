@@ -1,7 +1,10 @@
 <script>
 	import { resolve } from '$app/paths';
+	import { page } from '$app/state';
 	import { fly } from 'svelte/transition';
 	import TutorsCta from '$lib/components/classroom/TutorsCta.svelte';
+	import { guidedEnabledFor } from '$lib/constants/feature-flags';
+	import GuidedDemo from '$lib/components/GuidedDemo.svelte';
 	import AppStoreBadge from '$lib/components/AppStoreBadge.svelte';
 	import { PLANS } from '$lib/constants/pricing';
 	import { EGYPTIAN_TESTIMONIAL, TESTIMONIALS } from '$lib/constants/testimonials';
@@ -834,6 +837,32 @@
 			{/each}
 		</dl>
 	</section>
+
+	{#if guidedEnabledFor(page.data.user?.email)}
+		<!-- ── Voice-led lessons ───────────────────────────────────────────────── -->
+		<section class="section">
+			<div class="try mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+				<div class="rise">
+					{@render heading('New: voice-led speaking lessons', 'A tutor that leads. You just talk.')}
+					<p class="body mt-5">
+						A voice walks you through each lesson in English, explains the tricky sounds, and waits
+						while you say it. Tap once to start, then put your phone down.
+					</p>
+					<p class="body mt-4">Press play and answer out loud.</p>
+					<div class="links mt-6">
+						<a
+							href={resolve('/speak-arabic-with-ai')}
+							class="link"
+							onclick={() => trackEvent('landing_cta_clicked', { source, where: 'voice-led', dialect: null })}
+						>
+							Speak Arabic with AI: how it works
+						</a>
+					</div>
+				</div>
+				<div class="rise"><GuidedDemo {source} /></div>
+			</div>
+		</section>
+	{/if}
 
 	<!-- ── Testimonials ────────────────────────────────────────────────────── -->
 	<section class="section section--tight">

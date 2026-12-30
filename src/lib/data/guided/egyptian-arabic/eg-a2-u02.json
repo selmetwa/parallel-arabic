@@ -1,0 +1,1969 @@
+{
+	"topicId": "eg-a2-u02",
+	"dialect": "egyptian-arabic",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Shirt and trousers",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "550654c2753c3212",
+							"text": "You're going shopping today, at a mall in Cairo. By the end, you'll be able to say what you want, what your size is, and that it doesn't fit.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "84efe1223bb1e735",
+							"text": "Clothes.",
+							"lang": "en"
+						},
+						{
+							"clip": "528c2757c6d0e04d",
+							"text": "هُدُوم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هدوم",
+						"arabicTashkeel": "هُدُوم",
+						"transliteration": "hudoom",
+						"english": "clothes"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هدوم",
+							"arabicTashkeel": "هُدُوم",
+							"transliteration": "hudoom",
+							"english": "clothes"
+						},
+						"accept": [
+							"هدوم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "528c2757c6d0e04d",
+							"text": "هُدُوم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "709d6d1635c5cdb4",
+							"text": "هُدُوم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "bb2b6874b374abe5",
+							"text": "It means: clothes.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "43668ca41120d140",
+							"text": "A shirt.",
+							"lang": "en"
+						},
+						{
+							"clip": "c57e13472cb15cc3",
+							"text": "قَمِيص",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قميص",
+						"arabicTashkeel": "قَمِيص",
+						"transliteration": "'amees",
+						"english": "a shirt"
+					},
+					"note": {
+						"letter": "ق",
+						"text": "In Egypt, usually just a catch in the throat"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قميص",
+							"arabicTashkeel": "قَمِيص",
+							"transliteration": "'amees",
+							"english": "a shirt"
+						},
+						"accept": [
+							"قميص"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c57e13472cb15cc3",
+							"text": "قَمِيص",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4cb4a71d94896431",
+							"text": "قَمِيص",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fb0468e0bc26cd78",
+							"text": "It means: a shirt.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "0ecaf8b98bd9b88c",
+								"text": "It starts with a small stop in the throat, and ends with a heavy S.",
+								"lang": "en"
+							},
+							{
+								"clip": "4cb4a71d94896431",
+								"text": "قَمِيص",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0d70dec2d28a8ff6",
+							"text": "Trousers. Think of pantaloons, but Arabic has no P, so it's a B.",
+							"lang": "en"
+						},
+						{
+							"clip": "821176944b9abc5f",
+							"text": "بَنْطَلُون",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بنطلون",
+						"arabicTashkeel": "بَنْطَلُون",
+						"transliteration": "bantaloon",
+						"english": "trousers"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بنطلون",
+							"arabicTashkeel": "بَنْطَلُون",
+							"transliteration": "bantaloon",
+							"english": "trousers"
+						},
+						"accept": [
+							"بنطلون"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "821176944b9abc5f",
+							"text": "بَنْطَلُون",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9b24f665ddc2838a",
+							"text": "بَنْطَلُون",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "286aad36a7cbfacf",
+							"text": "It means: trousers.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5c766df37d440628",
+							"text": "Now ask for both. A shirt and trousers.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "قميص وبنطلون",
+						"arabicTashkeel": "قَمِيص وِبَنْطَلُون",
+						"transliteration": "'amees w-bantaloon",
+						"english": "a shirt and trousers"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قميص وبنطلون",
+							"arabicTashkeel": "قَمِيص وِبَنْطَلُون",
+							"transliteration": "'amees w-bantaloon",
+							"english": "a shirt and trousers"
+						},
+						"accept": [
+							"قميص وبنطلون",
+							"عايز قميص وبنطلون",
+							"عايزة قميص وبنطلون"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "0616e2769e6155af",
+							"text": "قَمِيص وِبَنْطَلُون",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3721ff90ef349224",
+							"text": "قَمِيص وِبَنْطَلُون",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7ad4941d45080dbe",
+							"text": "It means: a shirt and trousers.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c57e13472cb15cc3",
+								"text": "قَمِيص",
+								"lang": "ar"
+							},
+							{
+								"clip": "9d6079187b5fcb32",
+								"text": "وِبَنْطَلُون",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "21d16aeb02e6f47c",
+								"text": "The shirt first, then the trousers, with a short and between them.",
+								"lang": "en"
+							},
+							{
+								"clip": "3721ff90ef349224",
+								"text": "قَمِيص وِبَنْطَلُون",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c7826a1865cc2997",
+							"text": "A dress.",
+							"lang": "en"
+						},
+						{
+							"clip": "8b8581156fa2f633",
+							"text": "فُسْتَان",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "فستان",
+						"arabicTashkeel": "فُسْتَان",
+						"transliteration": "fustaan",
+						"english": "a dress"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فستان",
+							"arabicTashkeel": "فُسْتَان",
+							"transliteration": "fustaan",
+							"english": "a dress"
+						},
+						"accept": [
+							"فستان"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "8b8581156fa2f633",
+							"text": "فُسْتَان",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e3097e520742f893",
+							"text": "فُسْتَان",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2c35068867cc756a",
+							"text": "It means: a dress.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Borrowed words",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "3b4372c059c25618",
+							"text": "Here's the good news. Egyptians borrowed a lot of their clothes from other languages. What's this?",
+							"lang": "en"
+						},
+						{
+							"clip": "646c57219ce3ceff",
+							"text": "تِي شِيرْت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تي شيرت",
+						"arabicTashkeel": "تِي شِيرْت",
+						"transliteration": "tee-shirt",
+						"english": "a t-shirt"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "تي شيرت",
+							"arabicTashkeel": "تِي شِيرْت",
+							"transliteration": "tee-shirt",
+							"english": "a t-shirt"
+						},
+						"accept": [
+							"t-shirt",
+							"tshirt",
+							"t shirt",
+							"a t-shirt",
+							"tee shirt",
+							"a t shirt"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "646c57219ce3ceff",
+							"text": "تِي شِيرْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "975870b5dc8359e4",
+							"text": "تِي شِيرْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "de5701470de595d6",
+							"text": "It means: a t-shirt.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [],
+					"phrase": {
+						"arabic": "تي شيرت",
+						"arabicTashkeel": "تِي شِيرْت",
+						"transliteration": "tee-shirt",
+						"english": "a t-shirt"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تي شيرت",
+							"arabicTashkeel": "تِي شِيرْت",
+							"transliteration": "tee-shirt",
+							"english": "a t-shirt"
+						},
+						"accept": [
+							"تي شيرت",
+							"تيشيرت",
+							"تي شرت",
+							"تيشرت",
+							"t-shirt"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "646c57219ce3ceff",
+							"text": "تِي شِيرْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "975870b5dc8359e4",
+							"text": "تِي شِيرْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "de5701470de595d6",
+							"text": "It means: a t-shirt.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "671f83fc848c150f",
+								"text": "تِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "1a0bc887435209b3",
+								"text": "شِيرْت",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b5de112c1ff35132",
+							"text": "A jacket.",
+							"lang": "en"
+						},
+						{
+							"clip": "8c292b007673d93d",
+							"text": "جَاكِيت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "جاكيت",
+						"arabicTashkeel": "جَاكِيت",
+						"transliteration": "jaakit",
+						"english": "a jacket"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "جاكيت",
+							"arabicTashkeel": "جَاكِيت",
+							"transliteration": "jaakit",
+							"english": "a jacket"
+						},
+						"accept": [
+							"جاكيت",
+							"جاكت",
+							"چاكيت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "8c292b007673d93d",
+							"text": "جَاكِيت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8d858d760501527b",
+							"text": "جَاكِيت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "889811115ee0a5b0",
+							"text": "It means: a jacket.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0f481b9848fc89b8",
+							"text": "A skirt. This one came from French.",
+							"lang": "en"
+						},
+						{
+							"clip": "c34dc9904a32c1b1",
+							"text": "جِيبَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "جيبة",
+						"arabicTashkeel": "جِيبَة",
+						"transliteration": "jeeba",
+						"english": "a skirt"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "جيبة",
+							"arabicTashkeel": "جِيبَة",
+							"transliteration": "jeeba",
+							"english": "a skirt"
+						},
+						"accept": [
+							"جيبة",
+							"چيبة",
+							"جيبه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c34dc9904a32c1b1",
+							"text": "جِيبَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "17f691f3d4e9482a",
+							"text": "جِيبَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f0256f1177e5a092",
+							"text": "It means: a skirt.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8381e4e1b5a61c8a",
+							"text": "You already know that Egyptians say a hard G. These borrowed words are the exception, and keep the soft J.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "1c4699917ededf31",
+							"text": "Shoes.",
+							"lang": "en"
+						},
+						{
+							"clip": "b163fa3ae88ba94d",
+							"text": "شُوز",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شوز",
+						"arabicTashkeel": "شُوز",
+						"transliteration": "shooz",
+						"english": "shoes"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شوز",
+							"arabicTashkeel": "شُوز",
+							"transliteration": "shooz",
+							"english": "shoes"
+						},
+						"accept": [
+							"شوز",
+							"shoes"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b163fa3ae88ba94d",
+							"text": "شُوز",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ee35b05869c6d5dc",
+							"text": "شُوز",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "08b9031d43ae7067",
+							"text": "It means: shoes.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "501e8d5a05ac6667",
+							"text": "A cap.",
+							"lang": "en"
+						},
+						{
+							"clip": "7d2c9ce2303f72bc",
+							"text": "كَاب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كاب",
+						"arabicTashkeel": "كَاب",
+						"transliteration": "kaab",
+						"english": "a cap"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كاب",
+							"arabicTashkeel": "كَاب",
+							"transliteration": "kaab",
+							"english": "a cap"
+						},
+						"accept": [
+							"كاب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7d2c9ce2303f72bc",
+							"text": "كَاب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3466bd66ef0e1d11",
+							"text": "كَاب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6c14aecb9eb5e8c2",
+							"text": "It means: a cap.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The tricky ones",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "490c834a22c447b4",
+							"text": "Flip-flops. It sounds like walking in them.",
+							"lang": "en"
+						},
+						{
+							"clip": "d5f766dd2440948f",
+							"text": "شِبْشِب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شبشب",
+						"arabicTashkeel": "شِبْشِب",
+						"transliteration": "shibshib",
+						"english": "flip-flops, slippers"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شبشب",
+							"arabicTashkeel": "شِبْشِب",
+							"transliteration": "shibshib",
+							"english": "flip-flops, slippers"
+						},
+						"accept": [
+							"شبشب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d5f766dd2440948f",
+							"text": "شِبْشِب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6f335b098fc5f4f1",
+							"text": "شِبْشِب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cda63c0e006aa040",
+							"text": "It means: flip-flops, slippers.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9d12bd24f5323029",
+							"text": "Socks.",
+							"lang": "en"
+						},
+						{
+							"clip": "930c1fe1b2d8ad5d",
+							"text": "شَرَاب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شراب",
+						"arabicTashkeel": "شَرَاب",
+						"transliteration": "sharaab",
+						"english": "socks"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شراب",
+							"arabicTashkeel": "شَرَاب",
+							"transliteration": "sharaab",
+							"english": "socks"
+						},
+						"accept": [
+							"شراب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "930c1fe1b2d8ad5d",
+							"text": "شَرَاب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2ad3a182acd71006",
+							"text": "شَرَاب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "14e73c7c8c5eca92",
+							"text": "It means: socks.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "02d72450753e7c4d",
+							"text": "Careful, it looks a lot like the word for a drink, so context matters.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "9ab918d95f2b1597",
+							"text": "A warm hat, or a beanie.",
+							"lang": "en"
+						},
+						{
+							"clip": "e50ea90cda460bc3",
+							"text": "طَاقِيَّة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "طاقية",
+						"arabicTashkeel": "طَاقِيَّة",
+						"transliteration": "ta'iyya",
+						"english": "a hat, a beanie"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "طاقية",
+							"arabicTashkeel": "طَاقِيَّة",
+							"transliteration": "ta'iyya",
+							"english": "a hat, a beanie"
+						},
+						"accept": [
+							"طاقية"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e50ea90cda460bc3",
+							"text": "طَاقِيَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4ee91a53cf37b903",
+							"text": "طَاقِيَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "937e4144d5238684",
+							"text": "It means: a hat, a beanie.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "dd5fe29818ca48a3",
+								"text": "A heavy T, then a catch in the throat.",
+								"lang": "en"
+							},
+							{
+								"clip": "4ee91a53cf37b903",
+								"text": "طَاقِيَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "I'm looking for",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "aba56b7a6e981818",
+							"text": "I'm looking for clothes.",
+							"lang": "en"
+						},
+						{
+							"clip": "f63bc53ed7e145a3",
+							"text": "بَدَوَّر عَلَى هُدُوم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بدور على هدوم",
+						"arabicTashkeel": "بَدَوَّر عَلَى هُدُوم",
+						"transliteration": "badawwar 'ala hudoom",
+						"english": "I'm looking for clothes"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بدور على هدوم",
+							"arabicTashkeel": "بَدَوَّر عَلَى هُدُوم",
+							"transliteration": "badawwar 'ala hudoom",
+							"english": "I'm looking for clothes"
+						},
+						"accept": [
+							"بدور على هدوم",
+							"أنا بدور على هدوم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f63bc53ed7e145a3",
+							"text": "بَدَوَّر عَلَى هُدُوم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3ea8c3b6bf505c55",
+							"text": "بَدَوَّر عَلَى هُدُوم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "016cf98ec2f6a6b1",
+							"text": "It means: I'm looking for clothes.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "65d8e2b95db28743",
+								"text": "بَدَوَّر",
+								"lang": "ar"
+							},
+							{
+								"clip": "28a7e30111a575ca",
+								"text": "عَلَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "528c2757c6d0e04d",
+								"text": "هُدُوم",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "51c05550e0623aff",
+								"text": "I look, for, clothes.",
+								"lang": "en"
+							},
+							{
+								"clip": "3ea8c3b6bf505c55",
+								"text": "بَدَوَّر عَلَى هُدُوم",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "400dd94ee2fad811",
+							"text": "It's getting cold. Say you're looking for a jacket.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بدور على جاكيت",
+						"arabicTashkeel": "بَدَوَّر عَلَى جَاكِيت",
+						"transliteration": "badawwar 'ala jaakit",
+						"english": "I'm looking for a jacket"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بدور على جاكيت",
+							"arabicTashkeel": "بَدَوَّر عَلَى جَاكِيت",
+							"transliteration": "badawwar 'ala jaakit",
+							"english": "I'm looking for a jacket"
+						},
+						"accept": [
+							"بدور على جاكيت",
+							"أنا بدور على جاكيت",
+							"بدور على جاكت",
+							"أنا بدور على جاكت"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "5845fb3a4d29f890",
+							"text": "بَدَوَّر عَلَى جَاكِيت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "641df14de4db86ad",
+							"text": "بَدَوَّر عَلَى جَاكِيت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "919173c05dc46e30",
+							"text": "It means: I'm looking for a jacket.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "65d8e2b95db28743",
+								"text": "بَدَوَّر",
+								"lang": "ar"
+							},
+							{
+								"clip": "28a7e30111a575ca",
+								"text": "عَلَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "8c292b007673d93d",
+								"text": "جَاكِيت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "4b1bf0d93ff0b04a",
+								"text": "Start with, I'm looking for.",
+								"lang": "en"
+							},
+							{
+								"clip": "641df14de4db86ad",
+								"text": "بَدَوَّر عَلَى جَاكِيت",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "What you're wearing",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "326f070dce6007be",
+							"text": "Wearing, for a man.",
+							"lang": "en"
+						},
+						{
+							"clip": "dbc069e6595ca720",
+							"text": "لَابِس",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "لابس",
+						"arabicTashkeel": "لَابِس",
+						"transliteration": "laabis",
+						"english": "wearing (a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bbbe54df1c10f3a4",
+							"text": "And for a woman.",
+							"lang": "en"
+						},
+						{
+							"clip": "eaf486f28531fb40",
+							"text": "لَابْسَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "لابسة",
+						"arabicTashkeel": "لَابْسَة",
+						"transliteration": "labsa",
+						"english": "wearing (a woman)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "27ea8a9bfc8ce712",
+							"text": "Use the one that fits you. I'm wearing flip-flops. A man says it like this.",
+							"lang": "en"
+						},
+						{
+							"clip": "1139b10cb6876895",
+							"text": "أَنَا لَابِس شِبْشِب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أنا لابس شبشب",
+						"arabicTashkeel": "أَنَا لَابِس شِبْشِب",
+						"transliteration": "ana laabis shibshib",
+						"english": "I'm wearing flip-flops (a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أنا لابس شبشب",
+							"arabicTashkeel": "أَنَا لَابِس شِبْشِب",
+							"transliteration": "ana laabis shibshib",
+							"english": "I'm wearing flip-flops (a man)"
+						},
+						"accept": [
+							"أنا لابس شبشب",
+							"لابس شبشب",
+							"أنا لابسة شبشب",
+							"لابسة شبشب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1139b10cb6876895",
+							"text": "أَنَا لَابِس شِبْشِب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0b87098c6a94968c",
+							"text": "أَنَا لَابِس شِبْشِب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1c89a0526262c42a",
+							"text": "It means: I'm wearing flip-flops, a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bb58a4055322054f",
+								"text": "أَنَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "dbc069e6595ca720",
+								"text": "لَابِس",
+								"lang": "ar"
+							},
+							{
+								"clip": "d5f766dd2440948f",
+								"text": "شِبْشِب",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c9c1ba77107b87d0",
+								"text": "I, wearing, flip-flops.",
+								"lang": "en"
+							},
+							{
+								"clip": "0b87098c6a94968c",
+								"text": "أَنَا لَابِس شِبْشِب",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Does it fit?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "61d252c3180ee728",
+							"text": "My size.",
+							"lang": "en"
+						},
+						{
+							"clip": "9587edf4fe010684",
+							"text": "مَقَاسِي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مقاسي",
+						"arabicTashkeel": "مَقَاسِي",
+						"transliteration": "ma'aasi",
+						"english": "my size"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مقاسي",
+							"arabicTashkeel": "مَقَاسِي",
+							"transliteration": "ma'aasi",
+							"english": "my size"
+						},
+						"accept": [
+							"مقاسي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9587edf4fe010684",
+							"text": "مَقَاسِي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c75c1110fbc4ae82",
+							"text": "مَقَاسِي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4e218830a8b0bb37",
+							"text": "It means: my size.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "9f4f8a1edbcf7422",
+								"text": "There's a catch in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "c75c1110fbc4ae82",
+								"text": "مَقَاسِي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8f048c8e9074bc6e",
+							"text": "The sizes themselves are in English. My size is large.",
+							"lang": "en"
+						},
+						{
+							"clip": "a4495c9573148def",
+							"text": "مَقَاسِي لَارْج",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مقاسي لارج",
+						"arabicTashkeel": "مَقَاسِي لَارْج",
+						"transliteration": "ma'aasi laarj",
+						"english": "my size is large"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مقاسي لارج",
+							"arabicTashkeel": "مَقَاسِي لَارْج",
+							"transliteration": "ma'aasi laarj",
+							"english": "my size is large"
+						},
+						"accept": [
+							"مقاسي لارج",
+							"مقاسي لارچ",
+							"لارج",
+							"مقاسي large",
+							"large"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a4495c9573148def",
+							"text": "مَقَاسِي لَارْج",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "913efc4513117572",
+							"text": "مَقَاسِي لَارْج",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4d4e3617c3405c52",
+							"text": "It means: my size is large.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "9587edf4fe010684",
+								"text": "مَقَاسِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "819a2c36c0b66e7d",
+								"text": "لَارْج",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "cfc87954812bf1f9",
+							"text": "Small.",
+							"lang": "en"
+						},
+						{
+							"clip": "f554759e2a61c787",
+							"text": "صُغَيَّر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "صغير",
+						"arabicTashkeel": "صُغَيَّر",
+						"transliteration": "sughayyar",
+						"english": "small (for a \"he\" word)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "صغير",
+							"arabicTashkeel": "صُغَيَّر",
+							"transliteration": "sughayyar",
+							"english": "small (for a \"he\" word)"
+						},
+						"accept": [
+							"صغير"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f554759e2a61c787",
+							"text": "صُغَيَّر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "653aed3050d139fa",
+							"text": "صُغَيَّر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "74de41902d0804ff",
+							"text": "It means: small, for a \"he\" word.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "19863d87232e05a6",
+							"text": "And for a she word, like skirt.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "صغيرة",
+						"arabicTashkeel": "صُغَيَّرَة",
+						"transliteration": "sughayyara",
+						"english": "small (for a \"she\" word)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "صغيرة",
+							"arabicTashkeel": "صُغَيَّرَة",
+							"transliteration": "sughayyara",
+							"english": "small (for a \"she\" word)"
+						},
+						"accept": [
+							"صغيرة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "cf3b3225393192b0",
+							"text": "صُغَيَّرَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "91840e05666cd17c",
+							"text": "صُغَيَّرَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fcc75c37e14aee9c",
+							"text": "It means: small, for a \"she\" word.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "66e7d419817bc28f",
+								"text": "Add an A at the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "91840e05666cd17c",
+								"text": "صُغَيَّرَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "93ee99ea17eeb90d",
+							"text": "This shirt is small.",
+							"lang": "en"
+						},
+						{
+							"clip": "6dd3de0791209c45",
+							"text": "الْقَمِيص دَه صُغَيَّر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "القميص ده صغير",
+						"arabicTashkeel": "الْقَمِيص دَه صُغَيَّر",
+						"transliteration": "il-'amees da sughayyar",
+						"english": "this shirt is small"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "القميص ده صغير",
+							"arabicTashkeel": "الْقَمِيص دَه صُغَيَّر",
+							"transliteration": "il-'amees da sughayyar",
+							"english": "this shirt is small"
+						},
+						"accept": [
+							"القميص ده صغير",
+							"القميص صغير",
+							"ده صغير"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6dd3de0791209c45",
+							"text": "الْقَمِيص دَه صُغَيَّر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1008789d36b9653f",
+							"text": "الْقَمِيص دَه صُغَيَّر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e6c0a8b096d1ba02",
+							"text": "It means: this shirt is small.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7b93df49d0d653a2",
+								"text": "الْقَمِيص",
+								"lang": "ar"
+							},
+							{
+								"clip": "d9d1c8bb906d28a3",
+								"text": "دَه",
+								"lang": "ar"
+							},
+							{
+								"clip": "f554759e2a61c787",
+								"text": "صُغَيَّر",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "20c08e3bbfe7637e",
+							"text": "Now the skirt. This skirt is small. Everything changes to she.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الجيبة دي صغيرة",
+						"arabicTashkeel": "الْجِيبَة دِي صُغَيَّرَة",
+						"transliteration": "ij-jeeba di sughayyara",
+						"english": "this skirt is small"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الجيبة دي صغيرة",
+							"arabicTashkeel": "الْجِيبَة دِي صُغَيَّرَة",
+							"transliteration": "ij-jeeba di sughayyara",
+							"english": "this skirt is small"
+						},
+						"accept": [
+							"الجيبة دي صغيرة",
+							"الجيبة صغيرة",
+							"دي صغيرة",
+							"الچيبة دي صغيرة",
+							"الجيبه دي صغيرة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "7f7eaf3628c2401a",
+							"text": "الْجِيبَة دِي صُغَيَّرَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "643ebc6c2300996c",
+							"text": "الْجِيبَة دِي صُغَيَّرَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a1ccac7c61f83a51",
+							"text": "It means: this skirt is small.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "895fdb91fae58805",
+								"text": "الْجِيبَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "909cae86be76e2f5",
+								"text": "دِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "cf3b3225393192b0",
+								"text": "صُغَيَّرَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "61e3e3b46607f340",
+								"text": "The skirt, this, small, all in the she form.",
+								"lang": "en"
+							},
+							{
+								"clip": "643ebc6c2300996c",
+								"text": "الْجِيبَة دِي صُغَيَّرَة",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "In the shop with Nadia",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "6ff0ee367348be3b",
+							"text": "A shop assistant comes over. This is how nearly every shop conversation starts.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "9ef700b365725633",
+							"text": "أَيّ خِدْمَة؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Nadia",
+					"phrase": {
+						"arabic": "أي خدمة؟",
+						"arabicTashkeel": "أَيّ خِدْمَة؟",
+						"transliteration": "ayy khidma?",
+						"english": "can I help you?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "930e0ed3d7685106",
+							"text": "She's offering to help. Say you're looking for a jacket.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بدور على جاكيت",
+						"arabicTashkeel": "بَدَوَّر عَلَى جَاكِيت",
+						"transliteration": "badawwar 'ala jaakit",
+						"english": "I'm looking for a jacket"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بدور على جاكيت",
+							"arabicTashkeel": "بَدَوَّر عَلَى جَاكِيت",
+							"transliteration": "badawwar 'ala jaakit",
+							"english": "I'm looking for a jacket"
+						},
+						"accept": [
+							"بدور على جاكيت",
+							"أنا بدور على جاكيت",
+							"بدور على جاكت",
+							"أنا بدور على جاكت"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "5845fb3a4d29f890",
+							"text": "بَدَوَّر عَلَى جَاكِيت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "641df14de4db86ad",
+							"text": "بَدَوَّر عَلَى جَاكِيت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "919173c05dc46e30",
+							"text": "It means: I'm looking for a jacket.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "65d8e2b95db28743",
+								"text": "بَدَوَّر",
+								"lang": "ar"
+							},
+							{
+								"clip": "28a7e30111a575ca",
+								"text": "عَلَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "8c292b007673d93d",
+								"text": "جَاكِيت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "36d87f06ad29110e",
+								"text": "I'm looking for, a jacket.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "264390b99e080de9",
+							"text": "مَقَاسَك كَام؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Nadia",
+					"phrase": {
+						"arabic": "مقاسك كام؟",
+						"arabicTashkeel": "مَقَاسَك كَام؟",
+						"transliteration": "ma'aasak kaam?",
+						"english": "what's your size? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "847711abfa168851",
+							"text": "What did she ask you, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "مقاسك كام؟",
+						"arabicTashkeel": "مَقَاسَك كَام؟",
+						"transliteration": "ma'aasak kaam?",
+						"english": "what's your size? (to a man)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "مقاسك كام؟",
+							"arabicTashkeel": "مَقَاسَك كَام؟",
+							"transliteration": "ma'aasak kaam?",
+							"english": "what's your size? (to a man)"
+						},
+						"accept": [
+							"what's your size",
+							"what is your size",
+							"my size",
+							"size",
+							"what size are you",
+							"what size"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d81fd71ad4e8697d",
+							"text": "مَقَاسَك كَام؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "27f5f9c8a7349f4e",
+							"text": "مَقَاسَك كَام؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9d22dd73b00e4320",
+							"text": "It means: what's your size, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ad5449b5bab27c6b",
+							"text": "Tell her your size is large.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "مقاسي لارج",
+						"arabicTashkeel": "مَقَاسِي لَارْج",
+						"transliteration": "ma'aasi laarj",
+						"english": "my size is large"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مقاسي لارج",
+							"arabicTashkeel": "مَقَاسِي لَارْج",
+							"transliteration": "ma'aasi laarj",
+							"english": "my size is large"
+						},
+						"accept": [
+							"مقاسي لارج",
+							"مقاسي لارچ",
+							"لارج",
+							"مقاسي large",
+							"large"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "a4495c9573148def",
+							"text": "مَقَاسِي لَارْج",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "913efc4513117572",
+							"text": "مَقَاسِي لَارْج",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4d4e3617c3405c52",
+							"text": "It means: my size is large.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "9587edf4fe010684",
+								"text": "مَقَاسِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "819a2c36c0b66e7d",
+								"text": "لَارْج",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c97a88b737322bcc",
+								"text": "My size, large.",
+								"lang": "en"
+							},
+							{
+								"clip": "913efc4513117572",
+								"text": "مَقَاسِي لَارْج",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a2e7357cae5d5358",
+							"text": "You try on a shirt as well, and the buttons are suffering. Tell her this shirt is small.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "القميص ده صغير",
+						"arabicTashkeel": "الْقَمِيص دَه صُغَيَّر",
+						"transliteration": "il-'amees da sughayyar",
+						"english": "this shirt is small"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "القميص ده صغير",
+							"arabicTashkeel": "الْقَمِيص دَه صُغَيَّر",
+							"transliteration": "il-'amees da sughayyar",
+							"english": "this shirt is small"
+						},
+						"accept": [
+							"القميص ده صغير",
+							"القميص صغير",
+							"ده صغير"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "6dd3de0791209c45",
+							"text": "الْقَمِيص دَه صُغَيَّر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1008789d36b9653f",
+							"text": "الْقَمِيص دَه صُغَيَّر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e6c0a8b096d1ba02",
+							"text": "It means: this shirt is small.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7b93df49d0d653a2",
+								"text": "الْقَمِيص",
+								"lang": "ar"
+							},
+							{
+								"clip": "d9d1c8bb906d28a3",
+								"text": "دَه",
+								"lang": "ar"
+							},
+							{
+								"clip": "f554759e2a61c787",
+								"text": "صُغَيَّر",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f3fffc4232b98dbb",
+								"text": "The shirt, this, small.",
+								"lang": "en"
+							},
+							{
+								"clip": "1008789d36b9653f",
+								"text": "الْقَمِيص دَه صُغَيَّر",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a44c7e4ffcb5a80a",
+							"text": "أَجِيبْلَك أَكْبَر؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Nadia",
+					"phrase": {
+						"arabic": "أجيبلك أكبر؟",
+						"arabicTashkeel": "أَجِيبْلَك أَكْبَر؟",
+						"transliteration": "ageeb-lak akbar?",
+						"english": "shall I bring you a bigger one? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e2fccaca14887f61",
+							"text": "She's going to bring you a bigger one. And then she adds one more thing.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "1f7ef4c218fd15d8",
+							"text": "عَايِز كَاب وَلَّا طَاقِيَّة؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Nadia",
+					"phrase": {
+						"arabic": "عايز كاب ولا طاقية؟",
+						"arabicTashkeel": "عَايِز كَاب وَلَّا طَاقِيَّة؟",
+						"transliteration": "'aayiz kaab walla ta'iyya?",
+						"english": "do you want a cap or a beanie? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "df1e3ac660ab5a1e",
+							"text": "A cap, or a beanie? It's August. Ask for a cap, please.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كاب لو سمحتي",
+						"arabicTashkeel": "كَاب لَوْ سَمَحْتِي",
+						"transliteration": "kaab, law samahti",
+						"english": "a cap, please (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كاب لو سمحتي",
+							"arabicTashkeel": "كَاب لَوْ سَمَحْتِي",
+							"transliteration": "kaab, law samahti",
+							"english": "a cap, please (to a woman)"
+						},
+						"accept": [
+							"كاب لو سمحتي",
+							"كاب",
+							"عايز كاب",
+							"عايزة كاب",
+							"كاب من فضلك",
+							"عايز كاب لو سمحتي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "a11fbc28aa7dcef4",
+							"text": "كَاب لَوْ سَمَحْتِي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d1f942fd60d09549",
+							"text": "كَاب لَوْ سَمَحْتِي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "42746a648b90bc48",
+							"text": "It means: a cap, please, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7d2c9ce2303f72bc",
+								"text": "كَاب",
+								"lang": "ar"
+							},
+							{
+								"clip": "70b823b5ec75cb8c",
+								"text": "لَوْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "6789d598dcd4c14a",
+								"text": "سَمَحْتِي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1e8d570b52448153",
+								"text": "The cap, and then please, to a woman.",
+								"lang": "en"
+							},
+							{
+								"clip": "d1f942fd60d09549",
+								"text": "كَاب لَوْ سَمَحْتِي",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your shopping trip",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "032c400e205633ac",
+							"text": "Now you're on your own in the shop, and Nadia is ready to help.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "9d11ca5486f37dd8",
+							"text": "You have two goals. Tell her what you're looking for, and tell her your size. Say \"help\" if you get stuck.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're shopping for a trip at a clothing store in City Stars mall. A shop assistant comes to help.",
+				"studentRole": "a shopper getting ready for a trip",
+				"otherRole": "Nadia, a shop assistant",
+				"partner": "Nadia",
+				"partnerGender": "f",
+				"goalEnglish": "Buy the clothes you need for your trip.",
+				"missions": [
+					{
+						"text": "Say what you're looking for",
+						"phrase": {
+							"arabic": "بدور على جاكيت",
+							"arabicTashkeel": "بَدَوَّر عَلَى جَاكِيت",
+							"transliteration": "badawwar 'ala jaakit",
+							"english": "I'm looking for a jacket"
+						},
+						"hint": {
+							"clip": "5845fb3a4d29f890",
+							"text": "بَدَوَّر عَلَى جَاكِيت",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Tell her your size",
+						"phrase": {
+							"arabic": "مقاسي لارج",
+							"arabicTashkeel": "مَقَاسِي لَارْج",
+							"transliteration": "ma'aasi laarj",
+							"english": "my size is large"
+						},
+						"hint": {
+							"clip": "a4495c9573148def",
+							"text": "مَقَاسِي لَارْج",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

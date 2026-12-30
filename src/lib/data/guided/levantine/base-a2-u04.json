@@ -1,0 +1,1798 @@
+{
+	"topicId": "base-a2-u04",
+	"dialect": "levantine",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Go!",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c70632fe45086ca0",
+							"text": "You're helping Miss Hiba take a class to the museum. Twenty children, two adults. You're going to need orders. Let's begin with, go. To a boy.",
+							"lang": "en"
+						},
+						{
+							"clip": "c08ab4a8ceca6d07",
+							"text": "روح",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "روح",
+						"arabicTashkeel": "روح",
+						"transliteration": "ruh",
+						"english": "go (to a boy)"
+					},
+					"note": {
+						"letter": "ح",
+						"text": "A strong, breathy h at the end"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "روح",
+							"arabicTashkeel": "روح",
+							"transliteration": "ruh",
+							"english": "go (to a boy)"
+						},
+						"accept": [
+							"روح",
+							"روح"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c08ab4a8ceca6d07",
+							"text": "روح",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a531df0da8c482e1",
+							"text": "روح",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a7228f3d1b58c931",
+							"text": "It means: go, to a boy.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "2a69861d616a6bbe",
+								"text": "A long O, then breathe out.",
+								"lang": "en"
+							},
+							{
+								"clip": "a531df0da8c482e1",
+								"text": "روح",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a1ecf15837bb32df",
+							"text": "To a girl, add a long E sound.",
+							"lang": "en"
+						},
+						{
+							"clip": "53ce99cf037a2fec",
+							"text": "روحي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "روحي",
+						"arabicTashkeel": "روحي",
+						"transliteration": "ruhi",
+						"english": "go (to a girl)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "روحي",
+							"arabicTashkeel": "روحي",
+							"transliteration": "ruhi",
+							"english": "go (to a girl)"
+						},
+						"accept": [
+							"روحي",
+							"روحي",
+							"روح"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "53ce99cf037a2fec",
+							"text": "روحي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "48f40c7c82d563fc",
+							"text": "روحي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1386bfa38e3e8c2d",
+							"text": "It means: go, to a girl.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d8b54c5d678f4dac",
+							"text": "And to a group, add an O sound.",
+							"lang": "en"
+						},
+						{
+							"clip": "388aba1d64bb466b",
+							"text": "روحوا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "روحوا",
+						"arabicTashkeel": "روحوا",
+						"transliteration": "ruhu",
+						"english": "go (to a group)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "روحوا",
+							"arabicTashkeel": "روحوا",
+							"transliteration": "ruhu",
+							"english": "go (to a group)"
+						},
+						"accept": [
+							"روحوا",
+							"روحو",
+							"روحوا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "388aba1d64bb466b",
+							"text": "روحوا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "83efe4b58e1fa14b",
+							"text": "روحوا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ffad9c031f438065",
+							"text": "It means: go, to a group.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "979a0339f0f573c2",
+							"text": "That's the whole system. A plain form for a boy, an E for a girl, and an O for a group.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "ecefc8c7bf1f324d",
+							"text": "How would you tell a boy, go to the bus?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "روح عالباص",
+						"arabicTashkeel": "روح عَالْباص",
+						"transliteration": "ruh 'al-bas",
+						"english": "go to the bus (to a boy)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "روح عالباص",
+							"arabicTashkeel": "روح عَالْباص",
+							"transliteration": "ruh 'al-bas",
+							"english": "go to the bus (to a boy)"
+						},
+						"accept": [
+							"روح عالباص",
+							"روح على الباص",
+							"روحي عالباص"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "f2d3f055d5e11d82",
+							"text": "روح عَالْباص",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bbde5059541a0bc9",
+							"text": "روح عَالْباص",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e49a0e36f61902e7",
+							"text": "It means: go to the bus, to a boy.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c08ab4a8ceca6d07",
+								"text": "روح",
+								"lang": "ar"
+							},
+							{
+								"clip": "575df2898a8694bd",
+								"text": "عَالْباص",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ad6eeff946751e28",
+								"text": "Go, and then, to the bus.",
+								"lang": "en"
+							},
+							{
+								"clip": "bbde5059541a0bc9",
+								"text": "روح عَالْباص",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Come here",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "9a3ff28e6437abd0",
+							"text": "Come, to a boy.",
+							"lang": "en"
+						},
+						{
+							"clip": "e5c066c95420df63",
+							"text": "تَعا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تعا",
+						"arabicTashkeel": "تَعا",
+						"transliteration": "ta'a",
+						"english": "come (to a boy)"
+					},
+					"note": {
+						"letter": "ع",
+						"text": "Squeeze low in your throat, in the middle"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تعا",
+							"arabicTashkeel": "تَعا",
+							"transliteration": "ta'a",
+							"english": "come (to a boy)"
+						},
+						"accept": [
+							"تعا",
+							"تعال",
+							"تعا",
+							"تعى"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e5c066c95420df63",
+							"text": "تَعا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2605d48bfcf9aefc",
+							"text": "تَعا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "781e6b30763bb74c",
+							"text": "It means: come, to a boy.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "2553b4cc8dce9dd6",
+								"text": "A short T, a squeeze, then open your mouth.",
+								"lang": "en"
+							},
+							{
+								"clip": "2605d48bfcf9aefc",
+								"text": "تَعا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3244d8d15b145a08",
+							"text": "Now the same word, to a girl. Listen to the end.",
+							"lang": "en"
+						},
+						{
+							"clip": "5cce42bc96a87f61",
+							"text": "تَعي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تعي",
+						"arabicTashkeel": "تَعي",
+						"transliteration": "ta'i",
+						"english": "come (to a girl)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تعي",
+							"arabicTashkeel": "تَعي",
+							"transliteration": "ta'i",
+							"english": "come (to a girl)"
+						},
+						"accept": [
+							"تعي",
+							"تعي",
+							"تعالي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5cce42bc96a87f61",
+							"text": "تَعي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "92048e98149086f8",
+							"text": "تَعي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3b596c9ae6fcd4a0",
+							"text": "It means: come, to a girl.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c2c6bd3c2e27d145",
+							"text": "And to a group.",
+							"lang": "en"
+						},
+						{
+							"clip": "9eb22b0efe93edcd",
+							"text": "تَعوا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تعوا",
+						"arabicTashkeel": "تَعوا",
+						"transliteration": "ta'u",
+						"english": "come (to a group)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تعوا",
+							"arabicTashkeel": "تَعوا",
+							"transliteration": "ta'u",
+							"english": "come (to a group)"
+						},
+						"accept": [
+							"تعوا",
+							"تعو",
+							"تعوا",
+							"تعالوا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9eb22b0efe93edcd",
+							"text": "تَعوا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "aea9d3c55bdada09",
+							"text": "تَعوا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "54cf5e87096484f0",
+							"text": "It means: come, to a group.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "aecd258b384a6a9f",
+								"text": "Finish with rounded lips.",
+								"lang": "en"
+							},
+							{
+								"clip": "aea9d3c55bdada09",
+								"text": "تَعوا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b426d412e924dcca",
+							"text": "Come here.",
+							"lang": "en"
+						},
+						{
+							"clip": "e8b543558b4244d4",
+							"text": "تَعا لَهون",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تعا لهون",
+						"arabicTashkeel": "تَعا لَهون",
+						"transliteration": "ta'a la-hon",
+						"english": "come here (to a boy)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تعا لهون",
+							"arabicTashkeel": "تَعا لَهون",
+							"transliteration": "ta'a la-hon",
+							"english": "come here (to a boy)"
+						},
+						"accept": [
+							"تعا لهون",
+							"تعال لهون",
+							"تعا هون",
+							"تعال هون",
+							"تعا لهون"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e8b543558b4244d4",
+							"text": "تَعا لَهون",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1669f28c4fc83315",
+							"text": "تَعا لَهون",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "20a0f848f53120cd",
+							"text": "It means: come here, to a boy.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e5c066c95420df63",
+								"text": "تَعا",
+								"lang": "ar"
+							},
+							{
+								"clip": "d57e58d150af016a",
+								"text": "لَهون",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7307cf9d86bb0796",
+							"text": "Who am I calling now, a boy, a girl, or a group?",
+							"lang": "en"
+						},
+						{
+							"clip": "9eb22b0efe93edcd",
+							"text": "تَعوا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تعوا",
+						"arabicTashkeel": "تَعوا",
+						"transliteration": "ta'u",
+						"english": "come (to a group)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "تعوا",
+							"arabicTashkeel": "تَعوا",
+							"transliteration": "ta'u",
+							"english": "come (to a group)"
+						},
+						"accept": [
+							"a group",
+							"group",
+							"the group",
+							"kids",
+							"the kids",
+							"everyone"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9eb22b0efe93edcd",
+							"text": "تَعوا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "aea9d3c55bdada09",
+							"text": "تَعوا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "54cf5e87096484f0",
+							"text": "It means: come, to a group.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Calling the kids",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "f9f1a8eaa6d6c998",
+							"text": "When you call someone in Arabic, you put a little word before their name. For a whole group of children, it sounds like this.",
+							"lang": "en"
+						},
+						{
+							"clip": "8508a6cb7b0e56bd",
+							"text": "يا وْلاد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "يا ولاد",
+						"arabicTashkeel": "يا وْلاد",
+						"transliteration": "ya wlad",
+						"english": "kids, when you call them"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يا ولاد",
+							"arabicTashkeel": "يا وْلاد",
+							"transliteration": "ya wlad",
+							"english": "kids, when you call them"
+						},
+						"accept": [
+							"يا ولاد",
+							"يا ولاد",
+							"ولاد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "8508a6cb7b0e56bd",
+							"text": "يا وْلاد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "880950bbb76ed820",
+							"text": "يا وْلاد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2b84d20aa6fd36e9",
+							"text": "It means: kids, when you call them.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "43b4d62f7c24c506",
+								"text": "يا",
+								"lang": "ar"
+							},
+							{
+								"clip": "798c5ef66cda7a87",
+								"text": "وْلاد",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6af961796a9a2323",
+							"text": "Now call them over. Kids, come.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "يا ولاد تعوا",
+						"arabicTashkeel": "يا وْلاد تَعوا",
+						"transliteration": "ya wlad ta'u",
+						"english": "kids, come"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يا ولاد تعوا",
+							"arabicTashkeel": "يا وْلاد تَعوا",
+							"transliteration": "ya wlad ta'u",
+							"english": "kids, come"
+						},
+						"accept": [
+							"يا ولاد تعوا",
+							"يا ولاد تعوا",
+							"يا ولاد تعالوا",
+							"يا ولاد تعو",
+							"تعوا يا ولاد"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "1a33b5466df4d909",
+							"text": "يا وْلاد تَعوا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b3fc7e3ba97c3f18",
+							"text": "يا وْلاد تَعوا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7e3255a4dd687182",
+							"text": "It means: kids, come.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "43b4d62f7c24c506",
+								"text": "يا",
+								"lang": "ar"
+							},
+							{
+								"clip": "798c5ef66cda7a87",
+								"text": "وْلاد",
+								"lang": "ar"
+							},
+							{
+								"clip": "9eb22b0efe93edcd",
+								"text": "تَعوا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "59b9ea3692827b2f",
+								"text": "Kids, and then come, to a group.",
+								"lang": "en"
+							},
+							{
+								"clip": "b3fc7e3ba97c3f18",
+								"text": "يا وْلاد تَعوا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4c94dc22d608b51e",
+							"text": "Quickly.",
+							"lang": "en"
+						},
+						{
+							"clip": "4cf99538fd852974",
+							"text": "بْسُرْعَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بسرعة",
+						"arabicTashkeel": "بْسُرْعَة",
+						"transliteration": "b-sur'a",
+						"english": "quickly"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بسرعة",
+							"arabicTashkeel": "بْسُرْعَة",
+							"transliteration": "b-sur'a",
+							"english": "quickly"
+						},
+						"accept": [
+							"بسرعة",
+							"بسرعة",
+							"بسرعه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4cf99538fd852974",
+							"text": "بْسُرْعَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "70873b5fb753baeb",
+							"text": "بْسُرْعَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "85aa7175d7a5f68d",
+							"text": "It means: quickly.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "e8751f1463e4dac9",
+								"text": "There's a squeeze just before the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "70873b5fb753baeb",
+								"text": "بْسُرْعَة",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Wait here",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "49f677c4333a4a12",
+							"text": "Wait.",
+							"lang": "en"
+						},
+						{
+							"clip": "57965caaa869536c",
+							"text": "اِسْتَنّى",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "استنى",
+						"arabicTashkeel": "اِسْتَنّى",
+						"transliteration": "istanna",
+						"english": "wait (to a boy)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "استنى",
+							"arabicTashkeel": "اِسْتَنّى",
+							"transliteration": "istanna",
+							"english": "wait (to a boy)"
+						},
+						"accept": [
+							"استنى",
+							"استنى",
+							"استنا",
+							"ستنى"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "57965caaa869536c",
+							"text": "اِسْتَنّى",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b9ecf02dfa40084e",
+							"text": "اِسْتَنّى",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "71cc5e7f321dfd0c",
+							"text": "It means: wait, to a boy.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "a5ec7797222848a1",
+								"text": "Hold the N for a moment.",
+								"lang": "en"
+							},
+							{
+								"clip": "b9ecf02dfa40084e",
+								"text": "اِسْتَنّى",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6f7da2dbfddf6df7",
+							"text": "Wait here.",
+							"lang": "en"
+						},
+						{
+							"clip": "604dff5fa3a7be24",
+							"text": "اِسْتَنّى هون",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "استنى هون",
+						"arabicTashkeel": "اِسْتَنّى هون",
+						"transliteration": "istanna hon",
+						"english": "wait here (to a boy)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "استنى هون",
+							"arabicTashkeel": "اِسْتَنّى هون",
+							"transliteration": "istanna hon",
+							"english": "wait here (to a boy)"
+						},
+						"accept": [
+							"استنى هون",
+							"استنى هون",
+							"استنا هون",
+							"استني هون"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "604dff5fa3a7be24",
+							"text": "اِسْتَنّى هون",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7c3707d8441ad98a",
+							"text": "اِسْتَنّى هون",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "450c11836172ea5a",
+							"text": "It means: wait here, to a boy.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "57965caaa869536c",
+								"text": "اِسْتَنّى",
+								"lang": "ar"
+							},
+							{
+								"clip": "20fd82db12408fd3",
+								"text": "هون",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "044586baa3e03ab6",
+							"text": "To a group, you know what happens. Wait here, everyone.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "استنوا هون",
+						"arabicTashkeel": "اِسْتَنّوا هون",
+						"transliteration": "istannu hon",
+						"english": "wait here (to a group)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "استنوا هون",
+							"arabicTashkeel": "اِسْتَنّوا هون",
+							"transliteration": "istannu hon",
+							"english": "wait here (to a group)"
+						},
+						"accept": [
+							"استنوا هون",
+							"استنوا هون",
+							"استنو هون"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "5bfb9d5032a74318",
+							"text": "اِسْتَنّوا هون",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7c016235f448abe4",
+							"text": "اِسْتَنّوا هون",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "39b0910f65a7d71c",
+							"text": "It means: wait here, to a group.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "93e5f57f43543a18",
+								"text": "اِسْتَنّوا",
+								"lang": "ar"
+							},
+							{
+								"clip": "20fd82db12408fd3",
+								"text": "هون",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b9fec28cd2b16fcb",
+								"text": "End the first word with an O sound.",
+								"lang": "en"
+							},
+							{
+								"clip": "7c016235f448abe4",
+								"text": "اِسْتَنّوا هون",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Sit down, and finish",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "22b4e20fef1fdd65",
+							"text": "Sit down.",
+							"lang": "en"
+						},
+						{
+							"clip": "77c680cafc3b7a02",
+							"text": "اُقْعُد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "اقعد",
+						"arabicTashkeel": "اُقْعُد",
+						"transliteration": "u'ud",
+						"english": "sit down (to a boy)"
+					},
+					"note": {
+						"letter": "ق",
+						"text": "A clean stop in the throat, and then a squeeze"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "اقعد",
+							"arabicTashkeel": "اُقْعُد",
+							"transliteration": "u'ud",
+							"english": "sit down (to a boy)"
+						},
+						"accept": [
+							"اقعد",
+							"اقعد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "77c680cafc3b7a02",
+							"text": "اُقْعُد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "54f69e8a567fac06",
+							"text": "اُقْعُد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e21697d1e1d5f7fa",
+							"text": "It means: sit down, to a boy.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "9e5d01564e46a440",
+								"text": "It's a small word with two throat sounds.",
+								"lang": "en"
+							},
+							{
+								"clip": "54f69e8a567fac06",
+								"text": "اُقْعُد",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ac19a73f5cda2fe9",
+							"text": "To a girl.",
+							"lang": "en"
+						},
+						{
+							"clip": "74dee810290d87ab",
+							"text": "اُقْعُدي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "اقعدي",
+						"arabicTashkeel": "اُقْعُدي",
+						"transliteration": "u'udi",
+						"english": "sit down (to a girl)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "اقعدي",
+							"arabicTashkeel": "اُقْعُدي",
+							"transliteration": "u'udi",
+							"english": "sit down (to a girl)"
+						},
+						"accept": [
+							"اقعدي",
+							"اقعدي",
+							"اقعد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "74dee810290d87ab",
+							"text": "اُقْعُدي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8e2ff9557fbb6bb8",
+							"text": "اُقْعُدي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "af98679933687e13",
+							"text": "It means: sit down, to a girl.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c12c1390a881effc",
+							"text": "And to everyone?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "اقعدوا",
+						"arabicTashkeel": "اُقْعُدوا",
+						"transliteration": "u'udu",
+						"english": "sit down (to a group)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "اقعدوا",
+							"arabicTashkeel": "اُقْعُدوا",
+							"transliteration": "u'udu",
+							"english": "sit down (to a group)"
+						},
+						"accept": [
+							"اقعدوا",
+							"اقعدوا",
+							"اقعدو"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b00ed03a63d3bce2",
+							"text": "اُقْعُدوا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e46551b3d99c1e22",
+							"text": "اُقْعُدوا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d1931d755a8d5f3f",
+							"text": "It means: sit down, to a group.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "10bfa7f0d1aedf95",
+								"text": "The same word, with an O sound at the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "e46551b3d99c1e22",
+								"text": "اُقْعُدوا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "25ae79cf7d1dc87a",
+							"text": "Finish. It also means, that's enough.",
+							"lang": "en"
+						},
+						{
+							"clip": "172be59caf1cc20d",
+							"text": "خَلِّص",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خلص",
+						"arabicTashkeel": "خَلِّص",
+						"transliteration": "khallis",
+						"english": "finish (to a boy)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خلص",
+							"arabicTashkeel": "خَلِّص",
+							"transliteration": "khallis",
+							"english": "finish (to a boy)"
+						},
+						"accept": [
+							"خلص",
+							"خلص"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "172be59caf1cc20d",
+							"text": "خَلِّص",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0480ae1e611f8722",
+							"text": "خَلِّص",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d2f61bb8d71ea656",
+							"text": "It means: finish, to a boy.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e22cf4a6d8c3e8b4",
+							"text": "What am I telling the group to do, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "b56bfb5f63e0e1d3",
+							"text": "خَلّصوا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خلصوا",
+						"arabicTashkeel": "خَلّصوا",
+						"transliteration": "khallsu",
+						"english": "finish (to a group)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "خلصوا",
+							"arabicTashkeel": "خَلّصوا",
+							"transliteration": "khallsu",
+							"english": "finish (to a group)"
+						},
+						"accept": [
+							"finish",
+							"finish up",
+							"that's enough",
+							"enough",
+							"stop"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b56bfb5f63e0e1d3",
+							"text": "خَلّصوا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c1e3d7213b7d5a1b",
+							"text": "خَلّصوا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9b27835cbc5f318c",
+							"text": "It means: finish, to a group.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Lost kids",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "d93a006e2f56da90",
+							"text": "You've been in the museum for ten minutes, and it's already going wrong.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "a89e85549d1d3c35",
+							"text": "سامي بْعيد",
+							"lang": "ar"
+						}
+					],
+					"who": "Miss Hiba",
+					"phrase": {
+						"arabic": "سامي بعيد",
+						"arabicTashkeel": "سامي بْعيد",
+						"transliteration": "sami b'id",
+						"english": "Sami is far away"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c3430065ae78028b",
+							"text": "Sami is far away. Tell him, come here.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "تعا لهون",
+						"arabicTashkeel": "تَعا لَهون",
+						"transliteration": "ta'a la-hon",
+						"english": "come here (to a boy)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تعا لهون",
+							"arabicTashkeel": "تَعا لَهون",
+							"transliteration": "ta'a la-hon",
+							"english": "come here (to a boy)"
+						},
+						"accept": [
+							"تعا لهون",
+							"تعال لهون",
+							"تعا هون",
+							"تعال هون",
+							"تعا لهون"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "e8b543558b4244d4",
+							"text": "تَعا لَهون",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1669f28c4fc83315",
+							"text": "تَعا لَهون",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "20a0f848f53120cd",
+							"text": "It means: come here, to a boy.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e5c066c95420df63",
+								"text": "تَعا",
+								"lang": "ar"
+							},
+							{
+								"clip": "d57e58d150af016a",
+								"text": "لَهون",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "519194de321be046",
+								"text": "Come, and then, to here.",
+								"lang": "en"
+							},
+							{
+								"clip": "1669f28c4fc83315",
+								"text": "تَعا لَهون",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "581a966f9e64c47f",
+							"text": "الْوْلاد بَرّا",
+							"lang": "ar"
+						}
+					],
+					"who": "Miss Hiba",
+					"phrase": {
+						"arabic": "الولاد برا",
+						"arabicTashkeel": "الْوْلاد بَرّا",
+						"transliteration": "il-wlad barra",
+						"english": "the kids are outside"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c7f1ff58ef8be4a9",
+							"text": "Where are the kids, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الولاد برا",
+						"arabicTashkeel": "الْوْلاد بَرّا",
+						"transliteration": "il-wlad barra",
+						"english": "the kids are outside"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "الولاد برا",
+							"arabicTashkeel": "الْوْلاد بَرّا",
+							"transliteration": "il-wlad barra",
+							"english": "the kids are outside"
+						},
+						"accept": [
+							"outside",
+							"they're outside",
+							"the kids are outside",
+							"they are outside"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "48f5c85897884240",
+							"text": "الْوْلاد بَرّا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "da2d400b57860c26",
+							"text": "الْوْلاد بَرّا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "44dedfefa8cd035f",
+							"text": "It means: the kids are outside.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "31a01c1fe63f3766",
+							"text": "Call them. Kids, come.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "يا ولاد تعوا",
+						"arabicTashkeel": "يا وْلاد تَعوا",
+						"transliteration": "ya wlad ta'u",
+						"english": "kids, come"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يا ولاد تعوا",
+							"arabicTashkeel": "يا وْلاد تَعوا",
+							"transliteration": "ya wlad ta'u",
+							"english": "kids, come"
+						},
+						"accept": [
+							"يا ولاد تعوا",
+							"يا ولاد تعوا",
+							"يا ولاد تعالوا",
+							"يا ولاد تعو",
+							"تعوا يا ولاد"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "1a33b5466df4d909",
+							"text": "يا وْلاد تَعوا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b3fc7e3ba97c3f18",
+							"text": "يا وْلاد تَعوا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7e3255a4dd687182",
+							"text": "It means: kids, come.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "43b4d62f7c24c506",
+								"text": "يا",
+								"lang": "ar"
+							},
+							{
+								"clip": "798c5ef66cda7a87",
+								"text": "وْلاد",
+								"lang": "ar"
+							},
+							{
+								"clip": "9eb22b0efe93edcd",
+								"text": "تَعوا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "714acf945f51e722",
+								"text": "Kids.",
+								"lang": "en"
+							},
+							{
+								"clip": "8508a6cb7b0e56bd",
+								"text": "يا وْلاد",
+								"lang": "ar"
+							},
+							{
+								"clip": "72ecd822678fc0f9",
+								"text": "Come.",
+								"lang": "en"
+							},
+							{
+								"clip": "9eb22b0efe93edcd",
+								"text": "تَعوا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d8a54242bf371528",
+							"text": "الْوْلاد تَعْبانين",
+							"lang": "ar"
+						}
+					],
+					"who": "Miss Hiba",
+					"phrase": {
+						"arabic": "الولاد تعبانين",
+						"arabicTashkeel": "الْوْلاد تَعْبانين",
+						"transliteration": "il-wlad ta'banin",
+						"english": "the kids are tired"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ffa03c24a276b7b1",
+							"text": "They're tired. Tell them to sit down.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "يا ولاد اقعدوا",
+						"arabicTashkeel": "يا وْلاد اُقْعُدوا",
+						"transliteration": "ya wlad u'udu",
+						"english": "kids, sit down"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يا ولاد اقعدوا",
+							"arabicTashkeel": "يا وْلاد اُقْعُدوا",
+							"transliteration": "ya wlad u'udu",
+							"english": "kids, sit down"
+						},
+						"accept": [
+							"يا ولاد اقعدوا",
+							"يا ولاد اقعدوا",
+							"يا ولاد اقعدو",
+							"اقعدوا يا ولاد"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "7ce90d93d1b4dce7",
+							"text": "يا وْلاد اُقْعُدوا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b61f43746cac00d2",
+							"text": "يا وْلاد اُقْعُدوا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "27dc25758c824997",
+							"text": "It means: kids, sit down.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "43b4d62f7c24c506",
+								"text": "يا",
+								"lang": "ar"
+							},
+							{
+								"clip": "798c5ef66cda7a87",
+								"text": "وْلاد",
+								"lang": "ar"
+							},
+							{
+								"clip": "b00ed03a63d3bce2",
+								"text": "اُقْعُدوا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a4704879b5df6e52",
+								"text": "Kids, and then sit, to a group.",
+								"lang": "en"
+							},
+							{
+								"clip": "b61f43746cac00d2",
+								"text": "يا وْلاد اُقْعُدوا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4155109ee854538e",
+							"text": "الْباص إِجا",
+							"lang": "ar"
+						}
+					],
+					"who": "Miss Hiba",
+					"phrase": {
+						"arabic": "الباص إجا",
+						"arabicTashkeel": "الْباص إِجا",
+						"transliteration": "il-bas ija",
+						"english": "the bus is here"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c6e99be105ef5362",
+							"text": "The bus is here. Send them all to the bus.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "روحوا عالباص",
+						"arabicTashkeel": "روحوا عَالْباص",
+						"transliteration": "ruhu 'al-bas",
+						"english": "go to the bus (to a group)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "روحوا عالباص",
+							"arabicTashkeel": "روحوا عَالْباص",
+							"transliteration": "ruhu 'al-bas",
+							"english": "go to the bus (to a group)"
+						},
+						"accept": [
+							"روحوا عالباص",
+							"روحوا على الباص",
+							"روحو عالباص",
+							"روح عالباص"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "a7acc8958d17f63a",
+							"text": "روحوا عَالْباص",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "292edcfc09c7631b",
+							"text": "روحوا عَالْباص",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f79c7c9f635a9f25",
+							"text": "It means: go to the bus, to a group.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "388aba1d64bb466b",
+								"text": "روحوا",
+								"lang": "ar"
+							},
+							{
+								"clip": "575df2898a8694bd",
+								"text": "عَالْباص",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d540f3bab0730488",
+								"text": "Go, to a group. Then, to the bus.",
+								"lang": "en"
+							},
+							{
+								"clip": "292edcfc09c7631b",
+								"text": "روحوا عَالْباص",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ec5b8c2b241453ef",
+							"text": "يَعْطيك الْعافْيِة",
+							"lang": "ar"
+						}
+					],
+					"who": "Miss Hiba",
+					"phrase": {
+						"arabic": "يعطيك العافية",
+						"arabicTashkeel": "يَعْطيك الْعافْيِة",
+						"transliteration": "ya'tik il-'afye",
+						"english": "may you be given strength"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e748b001357e8ddc",
+							"text": "That's what people say to someone who has been working hard. You've earned it.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Back at the museum",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "8ed26788888fd460",
+							"text": "After lunch, there's one more room to see, and the kids are full of sugar. Miss Hiba needs you.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "288dfe9cd467937c",
+							"text": "You have two goals. Tell a child, or the whole group, to come or to wait. Then get them to sit down, or to finish. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're helping Miss Hiba supervise a class trip to the National Museum in Beirut. The kids keep wandering off.",
+				"studentRole": "a helper on the school trip",
+				"otherRole": "Miss Hiba, an experienced but tired teacher",
+				"partner": "Miss Hiba",
+				"partnerGender": "f",
+				"goalEnglish": "Give the kids clear instructions to keep the group together.",
+				"missions": [
+					{
+						"text": "Tell the kids to come",
+						"phrase": {
+							"arabic": "يا ولاد تعوا",
+							"arabicTashkeel": "يا وْلاد تَعوا",
+							"transliteration": "ya wlad ta'u",
+							"english": "kids, come"
+						},
+						"hint": {
+							"clip": "1a33b5466df4d909",
+							"text": "يا وْلاد تَعوا",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Tell a child to wait",
+						"phrase": {
+							"arabic": "استنى هون",
+							"arabicTashkeel": "اِسْتَنّى هون",
+							"transliteration": "istanna hon",
+							"english": "wait here (to a boy)"
+						},
+						"hint": {
+							"clip": "604dff5fa3a7be24",
+							"text": "اِسْتَنّى هون",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Tell the kids to sit down or finish",
+						"phrase": {
+							"arabic": "يا ولاد اقعدوا",
+							"arabicTashkeel": "يا وْلاد اُقْعُدوا",
+							"transliteration": "ya wlad u'udu",
+							"english": "kids, sit down"
+						},
+						"hint": {
+							"clip": "7ce90d93d1b4dce7",
+							"text": "يا وْلاد اُقْعُدوا",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

@@ -1,0 +1,2042 @@
+{
+	"topicId": "base-a1-u18",
+	"dialect": "levantine",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "I speak",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "237d096551de0136",
+							"text": "You're at a language exchange night in a café in Beirut. Everyone is mixing three languages at once, and today you'll join in.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "321627fc090b3e7b",
+							"text": "I speak.",
+							"lang": "en"
+						},
+						{
+							"clip": "b34c77094e35f147",
+							"text": "بَحْكي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بحكي",
+						"arabicTashkeel": "بَحْكي",
+						"transliteration": "bahki",
+						"english": "I speak"
+					},
+					"note": {
+						"letter": "ح",
+						"text": "A strong, breathy h, in the middle of the word"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بحكي",
+							"arabicTashkeel": "بَحْكي",
+							"transliteration": "bahki",
+							"english": "I speak"
+						},
+						"accept": [
+							"بحكي",
+							"بحكي أنا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b34c77094e35f147",
+							"text": "بَحْكي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "96538632ffa2e21e",
+							"text": "بَحْكي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "167bd9f67b929840",
+							"text": "It means: I speak.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "9cc4e52fb1350b60",
+								"text": "Breathe out before the K.",
+								"lang": "en"
+							},
+							{
+								"clip": "96538632ffa2e21e",
+								"text": "بَحْكي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "46a7ca59c8d3ad26",
+							"text": "Arabic.",
+							"lang": "en"
+						},
+						{
+							"clip": "310ebc41251750b6",
+							"text": "عَرَبي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عربي",
+						"arabicTashkeel": "عَرَبي",
+						"transliteration": "'arabi",
+						"english": "Arabic"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عربي",
+							"arabicTashkeel": "عَرَبي",
+							"transliteration": "'arabi",
+							"english": "Arabic"
+						},
+						"accept": [
+							"عربي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "310ebc41251750b6",
+							"text": "عَرَبي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "29059d9069f0c72d",
+							"text": "عَرَبي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1c97d4a12bb4a895",
+							"text": "It means: Arabic.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6a2557b62cdc16c2",
+							"text": "English.",
+							"lang": "en"
+						},
+						{
+							"clip": "9a62580c46dd8755",
+							"text": "إِنْجْليزي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إنجليزي",
+						"arabicTashkeel": "إِنْجْليزي",
+						"transliteration": "inglizi",
+						"english": "English"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إنجليزي",
+							"arabicTashkeel": "إِنْجْليزي",
+							"transliteration": "inglizi",
+							"english": "English"
+						},
+						"accept": [
+							"إنجليزي",
+							"انجليزي",
+							"انكليزي",
+							"إنكليزي",
+							"إنغليزي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9a62580c46dd8755",
+							"text": "إِنْجْليزي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "689f15c654116bc5",
+							"text": "إِنْجْليزي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "72dd10b2ecab1afc",
+							"text": "It means: English.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6ee2cee29fd1019e",
+							"text": "And French.",
+							"lang": "en"
+						},
+						{
+							"clip": "6e72560f51b99a13",
+							"text": "فْرَنْساوي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "فرنساوي",
+						"arabicTashkeel": "فْرَنْساوي",
+						"transliteration": "fransawi",
+						"english": "French"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فرنساوي",
+							"arabicTashkeel": "فْرَنْساوي",
+							"transliteration": "fransawi",
+							"english": "French"
+						},
+						"accept": [
+							"فرنساوي",
+							"فرنسي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6e72560f51b99a13",
+							"text": "فْرَنْساوي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2e4903c91fbed807",
+							"text": "فْرَنْساوي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "986c869d0a524088",
+							"text": "It means: French.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "450d4011795e2cdf",
+							"text": "I speak English. You have the pieces now.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بحكي إنجليزي",
+						"arabicTashkeel": "بَحْكي إِنْجْليزي",
+						"transliteration": "bahki inglizi",
+						"english": "I speak English"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بحكي إنجليزي",
+							"arabicTashkeel": "بَحْكي إِنْجْليزي",
+							"transliteration": "bahki inglizi",
+							"english": "I speak English"
+						},
+						"accept": [
+							"بحكي إنجليزي",
+							"أنا بحكي إنجليزي",
+							"بحكي انكليزي",
+							"أنا بحكي انكليزي",
+							"بحكي انجليزي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "2d3fe03cf6e41f5e",
+							"text": "بَحْكي إِنْجْليزي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ba42f4edfffb13ce",
+							"text": "بَحْكي إِنْجْليزي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5cf3d841a48dad3a",
+							"text": "It means: I speak English.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b34c77094e35f147",
+								"text": "بَحْكي",
+								"lang": "ar"
+							},
+							{
+								"clip": "9a62580c46dd8755",
+								"text": "إِنْجْليزي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5399c570b03d6c15",
+								"text": "I speak, and then English.",
+								"lang": "en"
+							},
+							{
+								"clip": "b34c77094e35f147",
+								"text": "بَحْكي",
+								"lang": "ar"
+							},
+							{
+								"clip": "9a62580c46dd8755",
+								"text": "إِنْجْليزي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "121e3d26457ba7e0",
+							"text": "A little.",
+							"lang": "en"
+						},
+						{
+							"clip": "c4b3f56f5e18317b",
+							"text": "شْوَيّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شوي",
+						"arabicTashkeel": "شْوَيّ",
+						"transliteration": "shwayy",
+						"english": "a little"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شوي",
+							"arabicTashkeel": "شْوَيّ",
+							"transliteration": "shwayy",
+							"english": "a little"
+						},
+						"accept": [
+							"شوي",
+							"شوية",
+							"شوي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c4b3f56f5e18317b",
+							"text": "شْوَيّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "dc5f10b3c6462f5f",
+							"text": "شْوَيّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ec37b86b40de1959",
+							"text": "It means: a little.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "c74428d7a2f95788",
+								"text": "It starts with an SH and a W together.",
+								"lang": "en"
+							},
+							{
+								"clip": "dc5f10b3c6462f5f",
+								"text": "شْوَيّ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "596359d9259eb638",
+							"text": "I speak a little Arabic. The little goes at the end.",
+							"lang": "en"
+						},
+						{
+							"clip": "9c27d4865488c7ec",
+							"text": "بَحْكي عَرَبي شْوَيّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بحكي عربي شوي",
+						"arabicTashkeel": "بَحْكي عَرَبي شْوَيّ",
+						"transliteration": "bahki 'arabi shwayy",
+						"english": "I speak a little Arabic"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بحكي عربي شوي",
+							"arabicTashkeel": "بَحْكي عَرَبي شْوَيّ",
+							"transliteration": "bahki 'arabi shwayy",
+							"english": "I speak a little Arabic"
+						},
+						"accept": [
+							"بحكي عربي شوي",
+							"بحكي شوي عربي",
+							"أنا بحكي عربي شوي",
+							"أنا بحكي شوي عربي",
+							"شوي",
+							"اي شوي",
+							"بحكي شوي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9c27d4865488c7ec",
+							"text": "بَحْكي عَرَبي شْوَيّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "636cfbb713eab5f9",
+							"text": "بَحْكي عَرَبي شْوَيّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "283aed7d9cbf9c3e",
+							"text": "It means: I speak a little Arabic.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b34c77094e35f147",
+								"text": "بَحْكي",
+								"lang": "ar"
+							},
+							{
+								"clip": "310ebc41251750b6",
+								"text": "عَرَبي",
+								"lang": "ar"
+							},
+							{
+								"clip": "c4b3f56f5e18317b",
+								"text": "شْوَيّ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "02262c80c3a66672",
+								"text": "I speak, Arabic, a little.",
+								"lang": "en"
+							},
+							{
+								"clip": "636cfbb713eab5f9",
+								"text": "بَحْكي عَرَبي شْوَيّ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Do you speak English?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "40658f5dfb32e5f3",
+							"text": "You speak. A T slips in after the B.",
+							"lang": "en"
+						},
+						{
+							"clip": "86d74b7d249341c8",
+							"text": "بْتِحْكي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بتحكي",
+						"arabicTashkeel": "بْتِحْكي",
+						"transliteration": "btihki",
+						"english": "you speak"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بتحكي",
+							"arabicTashkeel": "بْتِحْكي",
+							"transliteration": "btihki",
+							"english": "you speak"
+						},
+						"accept": [
+							"بتحكي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "86d74b7d249341c8",
+							"text": "بْتِحْكي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "54b224709e1cffe2",
+							"text": "بْتِحْكي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e05df512d7daeed3",
+							"text": "It means: you speak.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "25198a14a23b38e7",
+							"text": "With this verb, it sounds the same for a man and for a woman, because it already ends in an E sound.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "f7d623a987c9a2e3",
+							"text": "Do you speak English?",
+							"lang": "en"
+						},
+						{
+							"clip": "d4f21a86a0594991",
+							"text": "بْتِحْكي إِنْجْليزي؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بتحكي إنجليزي؟",
+						"arabicTashkeel": "بْتِحْكي إِنْجْليزي؟",
+						"transliteration": "btihki inglizi?",
+						"english": "do you speak English?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بتحكي إنجليزي؟",
+							"arabicTashkeel": "بْتِحْكي إِنْجْليزي؟",
+							"transliteration": "btihki inglizi?",
+							"english": "do you speak English?"
+						},
+						"accept": [
+							"بتحكي إنجليزي؟",
+							"انت بتحكي إنجليزي",
+							"بتحكي انكليزي",
+							"انتي بتحكي انكليزي",
+							"بتحكي انجليزي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d4f21a86a0594991",
+							"text": "بْتِحْكي إِنْجْليزي؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0e8b847a425a19c6",
+							"text": "بْتِحْكي إِنْجْليزي؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c630b0ce5ba69bbd",
+							"text": "It means: do you speak English?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "86d74b7d249341c8",
+								"text": "بْتِحْكي",
+								"lang": "ar"
+							},
+							{
+								"clip": "96d9a1ba8f563040",
+								"text": "إِنْجْليزي؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7c411bb280cbff23",
+								"text": "You speak, and then English.",
+								"lang": "en"
+							},
+							{
+								"clip": "0e8b847a425a19c6",
+								"text": "بْتِحْكي إِنْجْليزي؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7b92b4899c0aee30",
+							"text": "This is Rana. She has a question for you. Say, I speak a little Arabic.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "26e3be5422bca81f",
+							"text": "بْتِحْكي عَرَبي؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Rana",
+					"phrase": {
+						"arabic": "بتحكي عربي؟",
+						"arabicTashkeel": "بْتِحْكي عَرَبي؟",
+						"transliteration": "btihki 'arabi?",
+						"english": "do you speak Arabic?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بحكي عربي شوي",
+							"arabicTashkeel": "بَحْكي عَرَبي شْوَيّ",
+							"transliteration": "bahki 'arabi shwayy",
+							"english": "I speak a little Arabic"
+						},
+						"accept": [
+							"بحكي عربي شوي",
+							"بحكي شوي عربي",
+							"أنا بحكي عربي شوي",
+							"أنا بحكي شوي عربي",
+							"شوي",
+							"اي شوي",
+							"بحكي شوي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "9c27d4865488c7ec",
+							"text": "بَحْكي عَرَبي شْوَيّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "636cfbb713eab5f9",
+							"text": "بَحْكي عَرَبي شْوَيّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "283aed7d9cbf9c3e",
+							"text": "It means: I speak a little Arabic.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b34c77094e35f147",
+								"text": "بَحْكي",
+								"lang": "ar"
+							},
+							{
+								"clip": "310ebc41251750b6",
+								"text": "عَرَبي",
+								"lang": "ar"
+							},
+							{
+								"clip": "c4b3f56f5e18317b",
+								"text": "شْوَيّ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "02262c80c3a66672",
+								"text": "I speak, Arabic, a little.",
+								"lang": "en"
+							},
+							{
+								"clip": "c4b3f56f5e18317b",
+								"text": "شْوَيّ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "db44b2a9d9144af7",
+							"text": "أَنا بَحْكي عَرَبي وْفْرَنْساوي",
+							"lang": "ar"
+						}
+					],
+					"who": "Rana",
+					"phrase": {
+						"arabic": "أنا بحكي عربي وفرنساوي",
+						"arabicTashkeel": "أَنا بَحْكي عَرَبي وْفْرَنْساوي",
+						"transliteration": "ana bahki 'arabi w-fransawi",
+						"english": "I speak Arabic and French"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7507347a59a7c837",
+							"text": "Which languages does Rana speak, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أنا بحكي عربي وفرنساوي",
+						"arabicTashkeel": "أَنا بَحْكي عَرَبي وْفْرَنْساوي",
+						"transliteration": "ana bahki 'arabi w-fransawi",
+						"english": "I speak Arabic and French"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "أنا بحكي عربي وفرنساوي",
+							"arabicTashkeel": "أَنا بَحْكي عَرَبي وْفْرَنْساوي",
+							"transliteration": "ana bahki 'arabi w-fransawi",
+							"english": "I speak Arabic and French"
+						},
+						"accept": [
+							"arabic and french",
+							"french and arabic",
+							"arabic french",
+							"french"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2c300bd0ab98422c",
+							"text": "أَنا بَحْكي عَرَبي وْفْرَنْساوي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a649160b35afb7a4",
+							"text": "أَنا بَحْكي عَرَبي وْفْرَنْساوي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3e4dcad2e441ee01",
+							"text": "It means: I speak Arabic and French.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "He and she",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "72060d3f76c3f6ae",
+							"text": "He speaks. Now it's a Y after the B.",
+							"lang": "en"
+						},
+						{
+							"clip": "7235d63efa6aa3d6",
+							"text": "بْيِحْكي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بيحكي",
+						"arabicTashkeel": "بْيِحْكي",
+						"transliteration": "byihki",
+						"english": "he speaks"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بيحكي",
+							"arabicTashkeel": "بْيِحْكي",
+							"transliteration": "byihki",
+							"english": "he speaks"
+						},
+						"accept": [
+							"بيحكي",
+							"هو بيحكي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7235d63efa6aa3d6",
+							"text": "بْيِحْكي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d94ee4a97b117dec",
+							"text": "بْيِحْكي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c0c697d0a30bad7b",
+							"text": "It means: he speaks.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "7f6df055953f6986",
+								"text": "B and Y together, then the breathy H.",
+								"lang": "en"
+							},
+							{
+								"clip": "d94ee4a97b117dec",
+								"text": "بْيِحْكي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "669b2d7c10dc4957",
+							"text": "She speaks. It's the same as you speak, so people often add she.",
+							"lang": "en"
+						},
+						{
+							"clip": "164a350761b8b80b",
+							"text": "هِيِّ بْتِحْكي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هي بتحكي",
+						"arabicTashkeel": "هِيِّ بْتِحْكي",
+						"transliteration": "hiyye btihki",
+						"english": "she speaks"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هي بتحكي",
+							"arabicTashkeel": "هِيِّ بْتِحْكي",
+							"transliteration": "hiyye btihki",
+							"english": "she speaks"
+						},
+						"accept": [
+							"هي بتحكي",
+							"بتحكي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "164a350761b8b80b",
+							"text": "هِيِّ بْتِحْكي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c597e8e01573a55f",
+							"text": "هِيِّ بْتِحْكي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fe59cbbf67da6a46",
+							"text": "It means: she speaks.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "50aea1cea6f9315e",
+								"text": "هِيِّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "86d74b7d249341c8",
+								"text": "بْتِحْكي",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8cf0b7cc3cbc8bcd",
+							"text": "So the start of the word tells you who.",
+							"lang": "en"
+						},
+						{
+							"clip": "b34c77094e35f147",
+							"text": "بَحْكي",
+							"lang": "ar"
+						},
+						{
+							"clip": "86d74b7d249341c8",
+							"text": "بْتِحْكي",
+							"lang": "ar"
+						},
+						{
+							"clip": "7235d63efa6aa3d6",
+							"text": "بْيِحْكي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بيحكي",
+						"arabicTashkeel": "بْيِحْكي",
+						"transliteration": "byihki",
+						"english": "he speaks"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "091aec84680f72dc",
+							"text": "Was this about me, you, or him?",
+							"lang": "en"
+						},
+						{
+							"clip": "7235d63efa6aa3d6",
+							"text": "بْيِحْكي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بيحكي",
+						"arabicTashkeel": "بْيِحْكي",
+						"transliteration": "byihki",
+						"english": "he speaks"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "بيحكي",
+							"arabicTashkeel": "بْيِحْكي",
+							"transliteration": "byihki",
+							"english": "he speaks"
+						},
+						"accept": [
+							"him",
+							"he",
+							"he speaks"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7235d63efa6aa3d6",
+							"text": "بْيِحْكي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d94ee4a97b117dec",
+							"text": "بْيِحْكي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c0c697d0a30bad7b",
+							"text": "It means: he speaks.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1b26132994aa6f70",
+							"text": "Rana wants to know about your friend Karim. He speaks English.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "d4bc993a61ce49e2",
+							"text": "شو بْيِحْكي كَريم؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Rana",
+					"phrase": {
+						"arabic": "شو بيحكي كريم؟",
+						"arabicTashkeel": "شو بْيِحْكي كَريم؟",
+						"transliteration": "shu byihki karim?",
+						"english": "what does Karim speak?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كريم بيحكي إنجليزي",
+							"arabicTashkeel": "كَريم بْيِحْكي إِنْجْليزي",
+							"transliteration": "karim byihki inglizi",
+							"english": "Karim speaks English"
+						},
+						"accept": [
+							"كريم بيحكي إنجليزي",
+							"بيحكي إنجليزي",
+							"هو بيحكي إنجليزي",
+							"كريم بيحكي انكليزي",
+							"بيحكي انكليزي",
+							"كريم بيحكي انجليزي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "2a760c736418199e",
+							"text": "كَريم بْيِحْكي إِنْجْليزي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c71f40a7c3ef4087",
+							"text": "كَريم بْيِحْكي إِنْجْليزي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "73fa1013f32c5b35",
+							"text": "It means: Karim speaks English.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a40c01183e35fb56",
+								"text": "كَريم",
+								"lang": "ar"
+							},
+							{
+								"clip": "7235d63efa6aa3d6",
+								"text": "بْيِحْكي",
+								"lang": "ar"
+							},
+							{
+								"clip": "9a62580c46dd8755",
+								"text": "إِنْجْليزي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "535f20f500f67324",
+								"text": "Karim, he speaks, English.",
+								"lang": "en"
+							},
+							{
+								"clip": "7235d63efa6aa3d6",
+								"text": "بْيِحْكي",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "I understand",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "f2672bd61eaa1eaf",
+							"text": "I understand.",
+							"lang": "en"
+						},
+						{
+							"clip": "42a810f73005a3fe",
+							"text": "بِفْهَم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بفهم",
+						"arabicTashkeel": "بِفْهَم",
+						"transliteration": "bifham",
+						"english": "I understand"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بفهم",
+							"arabicTashkeel": "بِفْهَم",
+							"transliteration": "bifham",
+							"english": "I understand"
+						},
+						"accept": [
+							"بفهم",
+							"بفهم",
+							"أنا بفهم",
+							"اي بفهم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "42a810f73005a3fe",
+							"text": "بِفْهَم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b9242e7b6221c0ec",
+							"text": "بِفْهَم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "94a1b004ad4d8479",
+							"text": "It means: I understand.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "14d4cf0bfe93d13a",
+								"text": "There's a clear H in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "b9242e7b6221c0ec",
+								"text": "بِفْهَم",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5b333d71864667ba",
+							"text": "And I don't understand. You know how to make things negative.",
+							"lang": "en"
+						},
+						{
+							"clip": "16c53938233d0432",
+							"text": "ما بِفْهَم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما بفهم",
+						"arabicTashkeel": "ما بِفْهَم",
+						"transliteration": "ma bifham",
+						"english": "I don't understand"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما بفهم",
+							"arabicTashkeel": "ما بِفْهَم",
+							"transliteration": "ma bifham",
+							"english": "I don't understand"
+						},
+						"accept": [
+							"ما بفهم",
+							"ما بفهم",
+							"أنا ما بفهم",
+							"مو فاهم",
+							"مش فاهم",
+							"ما فهمت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "16c53938233d0432",
+							"text": "ما بِفْهَم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "45228a54614c5c6a",
+							"text": "ما بِفْهَم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2c50b5039d9d3350",
+							"text": "It means: I don't understand.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2babe9dbe0e49f82",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "42a810f73005a3fe",
+								"text": "بِفْهَم",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d8aa562c15a1167f",
+							"text": "The most useful sentence in this lesson may be the next one. Slowly, take your time.",
+							"lang": "en"
+						},
+						{
+							"clip": "41b1d8a81e5c0b15",
+							"text": "عَلى مَهْلِك",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "على مهلك",
+						"arabicTashkeel": "عَلى مَهْلِك",
+						"transliteration": "'ala mahlik",
+						"english": "slowly, take your time (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "على مهلك",
+							"arabicTashkeel": "عَلى مَهْلِك",
+							"transliteration": "'ala mahlik",
+							"english": "slowly, take your time (to a woman)"
+						},
+						"accept": [
+							"على مهلك",
+							"على مهلك",
+							"عمهلك",
+							"شوي شوي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "41b1d8a81e5c0b15",
+							"text": "عَلى مَهْلِك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f49108a6cfecc1f8",
+							"text": "عَلى مَهْلِك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e700d85c7cf0d599",
+							"text": "It means: slowly, take your time, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ce1745584d763f87",
+								"text": "عَلى",
+								"lang": "ar"
+							},
+							{
+								"clip": "20fceac96abf9000",
+								"text": "مَهْلِك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "06b43398cffd51fb",
+								"text": "On, and then, your ease.",
+								"lang": "en"
+							},
+							{
+								"clip": "f49108a6cfecc1f8",
+								"text": "عَلى مَهْلِك",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "57c289c91ee4356a",
+							"text": "What does this mean, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "16c53938233d0432",
+							"text": "ما بِفْهَم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما بفهم",
+						"arabicTashkeel": "ما بِفْهَم",
+						"transliteration": "ma bifham",
+						"english": "I don't understand"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "ما بفهم",
+							"arabicTashkeel": "ما بِفْهَم",
+							"transliteration": "ma bifham",
+							"english": "I don't understand"
+						},
+						"accept": [
+							"i don't understand",
+							"don't understand",
+							"i do not understand",
+							"not understand"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "16c53938233d0432",
+							"text": "ما بِفْهَم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "45228a54614c5c6a",
+							"text": "ما بِفْهَم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2c50b5039d9d3350",
+							"text": "It means: I don't understand.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "15680e00625db8f7",
+							"text": "Rana checks if you're following. Say, I understand a little.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "7d705dccb1f7feab",
+							"text": "بْتِفْهَم عَلَيّ؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Rana",
+					"phrase": {
+						"arabic": "بتفهم علي؟",
+						"arabicTashkeel": "بْتِفْهَم عَلَيّ؟",
+						"transliteration": "btifham 'alayy?",
+						"english": "do you understand me? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بفهم شوي",
+							"arabicTashkeel": "بِفْهَم شْوَيّ",
+							"transliteration": "bifham shwayy",
+							"english": "I understand a little"
+						},
+						"accept": [
+							"بفهم شوي",
+							"أنا بفهم شوي",
+							"شوي",
+							"اي شوي",
+							"اي بفهم شوي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "f117f67120c6a692",
+							"text": "بِفْهَم شْوَيّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8d69e3f9d06e3b62",
+							"text": "بِفْهَم شْوَيّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "23fb2a9ec26661db",
+							"text": "It means: I understand a little.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "42a810f73005a3fe",
+								"text": "بِفْهَم",
+								"lang": "ar"
+							},
+							{
+								"clip": "c4b3f56f5e18317b",
+								"text": "شْوَيّ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a4b5bcc9e249b196",
+								"text": "I understand, and then, a little.",
+								"lang": "en"
+							},
+							{
+								"clip": "42a810f73005a3fe",
+								"text": "بِفْهَم",
+								"lang": "ar"
+							},
+							{
+								"clip": "c4b3f56f5e18317b",
+								"text": "شْوَيّ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "I want to learn",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "8b7b73f98e4f87a1",
+							"text": "You know, I want.",
+							"lang": "en"
+						},
+						{
+							"clip": "97fc64dc2caa2f83",
+							"text": "بَدّي",
+							"lang": "ar"
+						},
+						{
+							"clip": "4cdf24ec24add18d",
+							"text": "He wants.",
+							"lang": "en"
+						},
+						{
+							"clip": "6936f75d2b72796d",
+							"text": "بَدّو",
+							"lang": "ar"
+						},
+						{
+							"clip": "da3d0ad13d285be4",
+							"text": "She wants.",
+							"lang": "en"
+						},
+						{
+							"clip": "7cc2085e47997cfa",
+							"text": "بَدّا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بدا",
+						"arabicTashkeel": "بَدّا",
+						"transliteration": "badda",
+						"english": "she wants"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بدا",
+							"arabicTashkeel": "بَدّا",
+							"transliteration": "badda",
+							"english": "she wants"
+						},
+						"accept": [
+							"بدا",
+							"بدها",
+							"بدا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7cc2085e47997cfa",
+							"text": "بَدّا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b5d4db11df238841",
+							"text": "بَدّا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "16a185e899c10c79",
+							"text": "It means: she wants.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "54f31abea42c2258",
+								"text": "Only the last vowel changes.",
+								"lang": "en"
+							},
+							{
+								"clip": "b5d4db11df238841",
+								"text": "بَدّا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "36aa4e5b170a7d77",
+							"text": "I want to learn Arabic. There's no word for to. The two verbs just stand next to each other.",
+							"lang": "en"
+						},
+						{
+							"clip": "1164e2b1eb233988",
+							"text": "بَدّي إِتْعَلَّم عَرَبي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بدي إتعلم عربي",
+						"arabicTashkeel": "بَدّي إِتْعَلَّم عَرَبي",
+						"transliteration": "baddi it'allam 'arabi",
+						"english": "I want to learn Arabic"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بدي إتعلم عربي",
+							"arabicTashkeel": "بَدّي إِتْعَلَّم عَرَبي",
+							"transliteration": "baddi it'allam 'arabi",
+							"english": "I want to learn Arabic"
+						},
+						"accept": [
+							"بدي إتعلم عربي",
+							"أنا بدي أتعلم عربي",
+							"بدي أتعلم عربي",
+							"بدي أتعلم",
+							"بدي أحكي عربي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1164e2b1eb233988",
+							"text": "بَدّي إِتْعَلَّم عَرَبي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5f3b312945284b7e",
+							"text": "بَدّي إِتْعَلَّم عَرَبي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7ffe62f00e37af8c",
+							"text": "It means: I want to learn Arabic.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "97fc64dc2caa2f83",
+								"text": "بَدّي",
+								"lang": "ar"
+							},
+							{
+								"clip": "20c35d7eb781beb2",
+								"text": "إِتْعَلَّم",
+								"lang": "ar"
+							},
+							{
+								"clip": "310ebc41251750b6",
+								"text": "عَرَبي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "fd266aa04b929a86",
+								"text": "I want, I learn, Arabic.",
+								"lang": "en"
+							},
+							{
+								"clip": "5f3b312945284b7e",
+								"text": "بَدّي إِتْعَلَّم عَرَبي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e4bd4ae2ed5b6900",
+							"text": "أُخْتي بَدّا تِتْعَلَّم إِنْجْليزي",
+							"lang": "ar"
+						}
+					],
+					"who": "Rana",
+					"phrase": {
+						"arabic": "أختي بدا تتعلم إنجليزي",
+						"arabicTashkeel": "أُخْتي بَدّا تِتْعَلَّم إِنْجْليزي",
+						"transliteration": "ukhti badda tit'allam inglizi",
+						"english": "my sister wants to learn English"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1bdda1595f8c3929",
+							"text": "What does Rana's sister want to learn, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أختي بدا تتعلم إنجليزي",
+						"arabicTashkeel": "أُخْتي بَدّا تِتْعَلَّم إِنْجْليزي",
+						"transliteration": "ukhti badda tit'allam inglizi",
+						"english": "my sister wants to learn English"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "أختي بدا تتعلم إنجليزي",
+							"arabicTashkeel": "أُخْتي بَدّا تِتْعَلَّم إِنْجْليزي",
+							"transliteration": "ukhti badda tit'allam inglizi",
+							"english": "my sister wants to learn English"
+						},
+						"accept": [
+							"english",
+							"to learn english",
+							"learn english"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6b54e0c9f11259d8",
+							"text": "أُخْتي بَدّا تِتْعَلَّم إِنْجْليزي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5fe52a1c9c4db936",
+							"text": "أُخْتي بَدّا تِتْعَلَّم إِنْجْليزي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "96426bf597102929",
+							"text": "It means: my sister wants to learn English.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1db5568fc73b83c5",
+							"text": "Now she asks you.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "880a488f5b8036b5",
+							"text": "شو بَدَّك تِتْعَلَّم؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Rana",
+					"phrase": {
+						"arabic": "شو بدك تتعلم؟",
+						"arabicTashkeel": "شو بَدَّك تِتْعَلَّم؟",
+						"transliteration": "shu baddak tit'allam?",
+						"english": "what do you want to learn? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بدي إتعلم عربي",
+							"arabicTashkeel": "بَدّي إِتْعَلَّم عَرَبي",
+							"transliteration": "baddi it'allam 'arabi",
+							"english": "I want to learn Arabic"
+						},
+						"accept": [
+							"بدي إتعلم عربي",
+							"أنا بدي أتعلم عربي",
+							"بدي أتعلم عربي",
+							"بدي أتعلم",
+							"بدي أحكي عربي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "1164e2b1eb233988",
+							"text": "بَدّي إِتْعَلَّم عَرَبي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5f3b312945284b7e",
+							"text": "بَدّي إِتْعَلَّم عَرَبي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7ffe62f00e37af8c",
+							"text": "It means: I want to learn Arabic.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "97fc64dc2caa2f83",
+								"text": "بَدّي",
+								"lang": "ar"
+							},
+							{
+								"clip": "20c35d7eb781beb2",
+								"text": "إِتْعَلَّم",
+								"lang": "ar"
+							},
+							{
+								"clip": "310ebc41251750b6",
+								"text": "عَرَبي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "fd266aa04b929a86",
+								"text": "I want, I learn, Arabic.",
+								"lang": "en"
+							},
+							{
+								"clip": "20c35d7eb781beb2",
+								"text": "إِتْعَلَّم",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "At the café with Rana",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "2225c230468abf71",
+							"text": "The café gets louder, and Rana gets faster. Ask her if she speaks English.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بتحكي إنجليزي؟",
+						"arabicTashkeel": "بْتِحْكي إِنْجْليزي؟",
+						"transliteration": "btihki inglizi?",
+						"english": "do you speak English?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بتحكي إنجليزي؟",
+							"arabicTashkeel": "بْتِحْكي إِنْجْليزي؟",
+							"transliteration": "btihki inglizi?",
+							"english": "do you speak English?"
+						},
+						"accept": [
+							"بتحكي إنجليزي؟",
+							"انت بتحكي إنجليزي",
+							"بتحكي انكليزي",
+							"انتي بتحكي انكليزي",
+							"بتحكي انجليزي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "d4f21a86a0594991",
+							"text": "بْتِحْكي إِنْجْليزي؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0e8b847a425a19c6",
+							"text": "بْتِحْكي إِنْجْليزي؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c630b0ce5ba69bbd",
+							"text": "It means: do you speak English?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "86d74b7d249341c8",
+								"text": "بْتِحْكي",
+								"lang": "ar"
+							},
+							{
+								"clip": "96d9a1ba8f563040",
+								"text": "إِنْجْليزي؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d6546deef6c7cdbe",
+								"text": "You speak, English.",
+								"lang": "en"
+							},
+							{
+								"clip": "86d74b7d249341c8",
+								"text": "بْتِحْكي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c19753ab75d9d5fb",
+							"text": "الأَخْبار كْتير سَريعَة",
+							"lang": "ar"
+						}
+					],
+					"who": "Rana",
+					"phrase": {
+						"arabic": "الأخبار كتير سريعة",
+						"arabicTashkeel": "الأَخْبار كْتير سَريعَة",
+						"transliteration": "il-akhbar ktir sari'a",
+						"english": "the news is very fast"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "eb3f8f034ef872a7",
+							"text": "That was quick, and you missed all of it. Tell her you don't understand.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ما بفهم",
+						"arabicTashkeel": "ما بِفْهَم",
+						"transliteration": "ma bifham",
+						"english": "I don't understand"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما بفهم",
+							"arabicTashkeel": "ما بِفْهَم",
+							"transliteration": "ma bifham",
+							"english": "I don't understand"
+						},
+						"accept": [
+							"ما بفهم",
+							"ما بفهم",
+							"أنا ما بفهم",
+							"مو فاهم",
+							"مش فاهم",
+							"ما فهمت"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "16c53938233d0432",
+							"text": "ما بِفْهَم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "45228a54614c5c6a",
+							"text": "ما بِفْهَم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2c50b5039d9d3350",
+							"text": "It means: I don't understand.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2babe9dbe0e49f82",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "42a810f73005a3fe",
+								"text": "بِفْهَم",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8d967ac7465309b5",
+								"text": "Not, and then, I understand.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1155e5bc5f5441bc",
+							"text": "And ask her to take it slowly.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "على مهلك",
+						"arabicTashkeel": "عَلى مَهْلِك",
+						"transliteration": "'ala mahlik",
+						"english": "slowly, take your time (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "على مهلك",
+							"arabicTashkeel": "عَلى مَهْلِك",
+							"transliteration": "'ala mahlik",
+							"english": "slowly, take your time (to a woman)"
+						},
+						"accept": [
+							"على مهلك",
+							"على مهلك",
+							"عمهلك",
+							"شوي شوي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "41b1d8a81e5c0b15",
+							"text": "عَلى مَهْلِك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f49108a6cfecc1f8",
+							"text": "عَلى مَهْلِك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e700d85c7cf0d599",
+							"text": "It means: slowly, take your time, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ce1745584d763f87",
+								"text": "عَلى",
+								"lang": "ar"
+							},
+							{
+								"clip": "20fceac96abf9000",
+								"text": "مَهْلِك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "cb66ee6c1017d1e2",
+								"text": "On, your ease.",
+								"lang": "en"
+							},
+							{
+								"clip": "f49108a6cfecc1f8",
+								"text": "عَلى مَهْلِك",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3cf4ee31d76d315e",
+							"text": "بْتِحْكي مْنيح كْتير",
+							"lang": "ar"
+						}
+					],
+					"who": "Rana",
+					"phrase": {
+						"arabic": "بتحكي منيح كتير",
+						"arabicTashkeel": "بْتِحْكي مْنيح كْتير",
+						"transliteration": "btihki mnih ktir",
+						"english": "you speak very well"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a1b7a67aadc0c864",
+							"text": "That was, you speak very well. And you do.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your language exchange",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "f224b3edbbbc8e3a",
+							"text": "Now it's a real exchange. Rana wants to hear all about your languages.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "21074e20ddb07fc3",
+							"text": "You have two goals. Tell her which languages you speak, and what you want to learn. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're at a language exchange evening in a café in Beirut. Rana wants to practise English, and you want to practise Arabic.",
+				"studentRole": "a language learner",
+				"otherRole": "Rana, a friendly language exchange partner",
+				"partner": "Rana",
+				"partnerGender": "f",
+				"goalEnglish": "Talk about the languages people speak and what they want.",
+				"missions": [
+					{
+						"text": "Say which languages you speak",
+						"phrase": {
+							"arabic": "بحكي عربي شوي",
+							"arabicTashkeel": "بَحْكي عَرَبي شْوَيّ",
+							"transliteration": "bahki 'arabi shwayy",
+							"english": "I speak a little Arabic"
+						},
+						"hint": {
+							"clip": "9c27d4865488c7ec",
+							"text": "بَحْكي عَرَبي شْوَيّ",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say what you want to learn or practise",
+						"phrase": {
+							"arabic": "بدي إتعلم عربي",
+							"arabicTashkeel": "بَدّي إِتْعَلَّم عَرَبي",
+							"transliteration": "baddi it'allam 'arabi",
+							"english": "I want to learn Arabic"
+						},
+						"hint": {
+							"clip": "1164e2b1eb233988",
+							"text": "بَدّي إِتْعَلَّم عَرَبي",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

@@ -353,6 +353,13 @@ export function getPageMeta(page: string, data?: any): PageMeta {
 			url: `${baseUrl}/tutor`,
 			type: 'website'
 		},
+		'speak-arabic-with-ai': {
+			title: 'Speak Arabic with AI: Voice-Led Egyptian & Levantine Lessons',
+			description:
+				'Speak Arabic with AI that leads the lesson. A voice explains each phrase in English, waits while you say it and checks what it heard. Try the Egyptian and Levantine demos.',
+			url: `${baseUrl}/speak-arabic-with-ai`,
+			type: 'website'
+		},
 		keyboard: {
 			title: 'Arabic Keyboard Online: Type with Diacritics (Harakat), Free',
 			description:
@@ -911,6 +918,7 @@ export function resolvePageKey(
 
 	const simple: Record<string, string> = {
 		'/tutor': 'tutor',
+		'/speak-arabic-with-ai': 'speak-arabic-with-ai',
 		'/keyboard': 'keyboard',
 		'/mobile-app': 'mobile-app',
 		'/for-tutors': 'for-tutors',

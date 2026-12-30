@@ -1,0 +1,140 @@
+# eg-b2-u16 Law, Order, and Rights (B2), guided.
+@partner Ustaz Hisham | m
+
+@phrase court | الْمَحْكَمَة | il-mahkama | the court | محكمة
+@phrase law | الْقَانُون | il-qanoon | the law | قانون
+@phrase against-law | دَه ضِدّ الْقَانُون | da didd il-qanoon | that's against the law | ضد القانون
+@phrase case-about-q | الْقَضِيَّة عَن إِيه؟ | il-qadiyya 'an eh? | what's the case about? | قضية عن إيه ; القضية دي عن إيه ; قضية إيه
+@phrase case | قَضِيَّة | qadiyya | a case, a cause | القضية
+@phrase accused | الْمُتَّهَم | il-muttaham | the accused | متهم
+@phrase who-accused | مِين الْمُتَّهَم؟ | meen il-muttaham? | who's the accused? | المتهم مين
+@phrase crime | جَرِيمَة | gareema | a crime | الجريمة
+@phrase theft | سِرْقَة | sir'a | theft | السرقة
+@phrase witness | شَاهِد | shaahid | a witness | الشاهد ; شاهد
+@phrase was-witness-q | كَان فِيه شَاهِد؟ | kaan feeh shaahid? | was there a witness? | كان في شاهد ; هو كان فيه شاهد
+@phrase verdict | الْحُكْم | il-hukm | the verdict | حكم
+@phrase verdict-when | الْحُكْم إِمْتَى؟ | il-hukm imta? | when is the verdict? | إمتى الحكم
+@phrase police | الشُّرْطَة | ish-shurta | the police | شرطة ; البوليس ; بوليس
+@phrase violation | مُخَالْفَة | mukhalfa | a violation, a fine | مخالفة ; المخالفة
+@phrase traffic-fine | خَدْت مُخَالْفَة | khadt mukhalfa | I got a fine | أخدت مخالفة ; أنا خدت مخالفة ; أنا أخدت مخالفة
+@phrase right | حَقّ | ha'' | a right | الحق
+@phrase your-right | دَه حَقَّك | da ha''ak | it's your right (to a man) | ده من حقك
+@phrase everyone-right | كُلّ وَاحِد لِيه حَقّ فِي مُحَامِي | kull waahid leeh ha'' fi muhaami | everyone has a right to a lawyer | كل واحد له حق في محامي ; كل واحد ليه الحق في محامي ; كل واحد من حقه محامي ; كل واحد له الحق في محامي
+@phrase human-rights | حُقُوق الْإِنْسَان | huqooq il-insaan | human rights
+@phrase big-resp | دِي مَسْؤُولِيَّة كِبِيرَة | di mas'uliyya kbeera | that's a big responsibility | مسؤولية كبيرة ; دي مسئولية كبيرة ; مسئولية كبيرة
+@phrase hope-justice | أَتْمَنَّى يِكُون فِيه عَدَالَة | atmanna yikoon feeh 'adaala | I hope there will be justice | بتمنى يكون فيه عدالة ; أتمنى يكون في عدالة ; اتمنى يكون فيه عدالة ; أتمنى يكون فيه عدل
+@phrase all-day | قَضِّيت الْيُوم كُلُّه فِي الْمَحْكَمَة | 'addeet il-yoom kullu fil-mahkama | I spent the whole day at the court
+@phrase young-man | شَابّ وِالْقَضِيَّة سِرْقَة مُوبَايِل | shaabb, wil-qadiyya sir'it mubayl | a young man, and the case is a stolen phone
+@phrase says-innocent | هُوَّ بِيْقُول إِنُّه بَرِيء | huwwa biy'ool innu baree' | he says he's innocent
+@phrase one-saw | أَيْوَه سِتّ كْبِيرَة شَافِتُه فِي حِتَّة تَانْيَة | aywa, sitt kibeera shafitu f-hitta tanya | yes, an old woman saw him somewhere else
+@phrase why-defend-q | نَاس بِتِسْأَلْنِي بِدَافِع عَنُّه لِيه؟ | naas bitis'alni badaafi' 'annu leh? | people ask me why I defend him
+@phrase next-month | الشَّهْر الْجَايّ اِدْعِيلْنَا | ish-shahr ig-gayy, id'eelna | next month, pray for us
+
+@section In court
+T: Your friend Hisham is a lawyer. People call him Ustaz, a polite title for lawyers and teachers. He'll be here in a few minutes, so let's prepare. The court. {court}
+NOTE: ح | A breathy h from deep in the throat
+YOU: court
+T: The law. {law}
+NOTE: ق | A deep k, because the word is formal
+YOU: law
+T: You've been against an idea. So say, that's against the law.
+YOU: against-law recall
+HELP: That, against, the law. {against-law:slow}
+T: A case. {case}
+YOU: case
+HELP: A deep K, then a heavy D. {case:slow}
+T: Ask what it's about.
+YOU: case-about-q recall
+HELP: The case, about, what. {case-about-q:slow}
+
+@section Who did it?
+T: The accused. {accused}
+YOU: accused
+HELP: Hold the T. {accused:slow}
+T: Ask who that is.
+YOU: who-accused recall
+HELP: Who, the accused. {who-accused:slow}
+T: A crime. {crime}
+YOU: crime
+T: Theft. {theft}
+YOU: theft
+T: A witness. {witness}
+YOU: witness
+T: You know, there was. Ask, was there a witness?
+YOU: was-witness-q recall
+HELP: Was, there, a witness. {was-witness-q:slow}
+
+@section Police and fines
+T: The police. {police}
+NOTE: ط | A heavy t
+YOU: police
+T: A violation. It's what you'll call a parking or speeding fine, too. {violation}
+YOU: violation
+T: I got a fine. Literally, I took a violation. {traffic-fine}
+YOU: traffic-fine
+HELP: I took, a violation. {traffic-fine:slow}
+T: What happened to this person, in English? {traffic-fine}
+ENG: traffic-fine | they got a fine ; a fine ; got a fine ; he got a fine ; she got a fine ; they got a ticket ; a ticket ; got a ticket ; I got a fine ; fined ; they were fined ; he was fined
+
+@section Rights
+T: A right. It's also the word for truth. {right}
+YOU: right
+HELP: A breathy H, and then a catch that you hold. {right:slow}
+T: It's your right. You're speaking to a man.
+YOU: your-right recall
+HELP: That, your right. {your-right:slow}
+T: Everyone has a right to a lawyer. {everyone-right}
+YOU: everyone-right
+HELP: Every, one, he has, a right, in, a lawyer. {everyone-right:slow}
+T: Human rights. This one is formal, so the deep K comes back, twice. {human-rights}
+YOU: human-rights
+HELP: Rights, of the human. {human-rights:slow}
+
+@section Waiting for justice
+T: The verdict. {verdict}
+YOU: verdict
+T: Ask when it is.
+YOU: verdict-when recall
+HELP: The verdict, when. {verdict-when:slow}
+T: I hope there will be justice. {hope-justice}
+YOU: hope-justice
+HELP: I hope, it will be, there, justice. {hope-justice:slow}
+T: And, that's a big responsibility.
+YOU: big-resp recall
+HELP: That, a responsibility, big. {big-resp:slow}
+
+@section Coffee with Hisham
+T: He drops his heavy black bag on the floor, and orders a double.
+M: {all-day}
+T: Where did he spend his day, in English?
+ENG: all-day | in court ; court ; at court ; at the court ; in the court ; the court ; the whole day in court ; all day in court ; the courthouse ; at the courthouse
+T: Ask him what the case is about. Then listen.
+YOU: case-about-q recall
+HELP: The case, about, what.
+M: {young-man}
+M: {says-innocent}
+T: He says he's innocent. Ask if there was a witness.
+YOU: was-witness-q recall
+HELP: Was, there, a witness.
+M: {one-saw}
+T: An old woman saw him somewhere else. That's good news.
+M: {why-defend-q}
+T: People ask him why he defends someone like that. Give him the answer. Everyone has a right to a lawyer.
+YOU: everyone-right recall
+HELP: Every, one, he has, a right, in, a lawyer.
+T: And say, that's a big responsibility.
+YOU: big-resp recall
+HELP: That, a responsibility, big.
+T: Ask when the verdict is.
+YOU: verdict-when recall
+HELP: The verdict, when.
+M: {next-month}
+T: Pray for us, he says. Tell him you hope there will be justice.
+YOU: hope-justice recall
+HELP: I hope, it will be, there, justice.
+
+@section The rest of the case
+T: Now talk it over with him yourself. His phone's been ringing, and there's news from the court.
+T: You have two goals. Ask him about the case, and tell him what you think about rights or justice. Say "help" if you need it.
+@mission case-about-q | Ask about the case
+@mission everyone-right | Share your view

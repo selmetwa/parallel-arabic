@@ -1,0 +1,113 @@
+# base-b1-u19 Certainty, Probability, and Doubt (B1), guided.
+@partner Tony | m
+
+@phrase sure-q | أَكيد؟ | akid? | is it certain? | أكيد ; اكيد
+@phrase not-certain | مِش أَكيد | mish akid | not certain | مش أكيد ; مش اكيد ; مو أكيد
+@phrase maybe-snow | يِمْكِن تْتَلِّج | yimkin ttallij | maybe it'll snow | يمكن تتلج ; يمكن تثلج ; ممكن تتلج
+@phrase usually | غالِباً | ghaliban | most likely, usually | غالبا
+@phrase likely-snow | غالِباً رَح تْتَلِّج | ghaliban rah ttallij | most likely it will snow | غالبا رح تتلج ; غالبا رح تثلج ; على الأغلب رح تتلج
+@phrase will-snow | رَح تْتَلِّج | rah ttallij | it will snow | رح تتلج ; رح تثلج
+@phrase dont-know | ما بَعْرِف | ma ba'rif | I don't know | ما بعرف ; أنا ما بعرف
+@phrase dont-know-if | ما بَعْرِف إِذا الطَّريق مَفْتوح | ma ba'rif iza it-tari' maftuh | I don't know if the road is open | ما بعرف إذا الطريق مفتوح ; ما بعرف اذا الطريق مفتوح ; ما بعرف إذا الطريق مفتوحة ; ما بعرف اذا الطريق مفتوحة
+@phrase road | الطَّريق | it-tari' | the road | الطريق ; طريق
+@phrase road-closed | الطَّريق مْسَكَّر | it-tari' msakkar | the road is closed | الطريق مسكر ; الطريق مسكرة ; الطريق مغلق
+@phrase think-closed | بْظُنّ إِنّو الطَّريق مْسَكَّر | bzunn inno it-tari' msakkar | I think the road is closed | بظن إنو الطريق مسكر ; بظن إنه الطريق مسكر ; بظن الطريق مسكر ; بظن انو الطريق مسكر ; بظن إنو الطريق مسكرة
+@phrase no-doubt | بَلا شَكّ | bala shakk | no doubt | بلا شك ; من دون شك ; بدون شك
+@phrase impossible | مُسْتَحيل | mustahil | impossible | مستحيل
+@phrase depends | حَسَب الطَّقِس | hasab it-ta'is | it depends on the weather | حسب الطقس ; بحسب الطقس
+@phrase see-tomorrow | مِنْشوف بُكْرا | minshuf bukra | we'll see tomorrow | منشوف بكرا ; منشوف بكرة ; بنشوف بكرا
+@phrase t-snow | رَح تْتَلِّج بُكْرا؟ بَدّي إِتْزَلَّج! | rah ttallij bukra? baddi itzallaj! | will it snow tomorrow? I want to ski!
+@phrase t-app | التِّلِفون بيقول تَلْج | it-telefon bi'ul talj | the phone says snow
+@phrase t-road | وْالطَّريق؟ | wit-tari'? | and the road?
+@phrase t-nothing | إِنْتَ مِش أَكيد مِن شي! | inta mish akid min shi! | you're not certain about anything! (to a man)
+@phrase t-leave | مْنِطْلَع السّاعَة خَمْسِة | mnitla' is-sa'a khamse | we leave at five
+@phrase t-mum | إِمّي قالِت الطَّريق مْسَكَّر | immi alit it-tari' msakkar | my mum said the road is closed
+@phrase t-cards | طَيِّب مْنِلْعَب وَرَق بِالْبَيْت | tayyib mnil'ab wara' bil-beit | all right, we'll play cards at home
+
+@section Is it certain?
+T: Your friend Tony wants to go skiing tomorrow, and he wants a guarantee. You can't give him one, but you can say exactly how unsure you are. Certain. {sure-q}
+YOU: sure-q
+T: Not certain.
+YOU: not-certain recall
+HELP: Not, and then, certain. {not-certain:slow}
+T: No doubt. {no-doubt}
+YOU: no-doubt
+T: And right at the other end, impossible. {impossible}
+YOU: impossible
+HELP: The breathy H comes before the last long E. {impossible:slow}
+
+@section Maybe snow
+T: It will snow. The word for snow turns into a verb. {will-snow}
+YOU: will-snow
+T: Maybe it'll snow. {maybe-snow}
+YOU: maybe-snow
+HELP: Maybe, and then, it snows. {maybe-snow:slow}
+T: Most likely. {usually}
+NOTE: غ | A raspy sound, like a light gargle
+YOU: usually
+T: So how do you say, most likely it will snow?
+YOU: likely-snow recall
+HELP: Most likely, will, it snows. {likely-snow:slow}
+T: In Lebanon there's an old boast. You can ski in the morning and swim in the afternoon. In March, with a fast car, it's almost true.
+
+@section The road
+T: The road. {road}
+NOTE: ط | A heavy t
+YOU: road
+T: The road is closed. {road-closed}
+YOU: road-closed
+HELP: The road, closed. {road-closed:slow}
+T: You already know, I think that. So say, I think the road is closed.
+YOU: think-closed recall
+HELP: I think, that, the road, closed. {think-closed:slow}
+
+@section I don't know if
+T: I don't know. {dont-know}
+YOU: dont-know
+T: I don't know if the road is open. The word for if is the one you used with Tarek. {dont-know-if}
+YOU: dont-know-if
+HELP: I don't know, if, the road, open. {dont-know-if:slow}
+T: It depends on the weather. {depends}
+YOU: depends
+HELP: According to, the weather. {depends:slow}
+T: And the sentence that ends every plan. We'll see tomorrow. {see-tomorrow}
+YOU: see-tomorrow
+
+@section Tony wants an answer
+T: He's calling you from a ski shop. That's how confident he is.
+M: {t-snow}
+T: Most likely it will snow.
+YOU: likely-snow recall
+HELP: Most likely, will, it snows. {usually}
+M: {t-app}
+T: What does his phone say, in English?
+ENG: t-app | snow ; it says snow ; it will snow ; snowing ; there will be snow
+M: {t-road}
+T: You don't know if the road is open.
+YOU: dont-know-if recall
+HELP: I don't know, if, the road, open. {dont-know}
+M: {t-nothing}
+T: He's right. Tell him it depends on the weather.
+YOU: depends recall
+HELP: According to, the weather. {depends:slow}
+M: {t-leave}
+T: When does he want to leave, in English?
+ENG: t-leave | five ; at five ; 5 ; five o'clock ; at 5 ; 5 o'clock
+T: In the morning. Of course. You can hear his mother shouting something behind him.
+M: {t-mum}
+T: What's the problem, in English?
+ENG: t-mum | the road is closed ; road is closed ; closed road ; closed ; the road's closed ; road closed
+T: Well then. Going up there now is impossible.
+YOU: impossible recall
+HELP: Impossible, with a breathy H. {impossible:slow}
+T: Cheer him up. We'll see tomorrow.
+YOU: see-tomorrow recall
+HELP: We see, tomorrow. {see-tomorrow:slow}
+M: {t-cards}
+
+@section Next weekend
+T: The sky is grey again, and Tony has bought new gloves.
+T: You have two goals. Say how sure you are about the snow, or about the road. Then decide together what to do. Say "help" if you need it.
+@mission likely-snow | Say what will probably happen
+@mission dont-know-if | Say what you don't know
+@mission depends | Say what it depends on

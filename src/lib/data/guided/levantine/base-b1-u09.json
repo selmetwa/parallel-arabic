@@ -1,0 +1,2181 @@
+{
+	"topicId": "base-b1-u09",
+	"dialect": "levantine",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "A room for the night",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "253083522851960b",
+							"text": "It's eleven at night, you've just reached Byblos, and there's one light on by the harbour. It's a small hotel. A room.",
+							"lang": "en"
+						},
+						{
+							"clip": "f38e261562e1e3db",
+							"text": "غُرْفِة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "غرفة",
+						"arabicTashkeel": "غُرْفِة",
+						"transliteration": "ghurfe",
+						"english": "a room"
+					},
+					"note": {
+						"letter": "غ",
+						"text": "A raspy sound, like a light gargle"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "غرفة",
+							"arabicTashkeel": "غُرْفِة",
+							"transliteration": "ghurfe",
+							"english": "a room"
+						},
+						"accept": [
+							"غرفة",
+							"غرفة",
+							"أوضة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f38e261562e1e3db",
+							"text": "غُرْفِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "816cce50e9e7044e",
+							"text": "غُرْفِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7ff11ab3a46e8a91",
+							"text": "It means: a room.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "59eef9670d147319",
+							"text": "You booked a ticket and a tent already. So how do you say, I want to book a room?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بدي إحجز غرفة",
+						"arabicTashkeel": "بَدّي إِحْجُز غُرْفِة",
+						"transliteration": "baddi ihjuz ghurfe",
+						"english": "I want to book a room"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بدي إحجز غرفة",
+							"arabicTashkeel": "بَدّي إِحْجُز غُرْفِة",
+							"transliteration": "baddi ihjuz ghurfe",
+							"english": "I want to book a room"
+						},
+						"accept": [
+							"بدي إحجز غرفة",
+							"بدي احجز غرفة",
+							"بدي أحجز غرفة",
+							"بدي غرفة",
+							"بدي احجز أوضة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "74067ad3210c3e12",
+							"text": "بَدّي إِحْجُز غُرْفِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6af0fb7e3f10ad7b",
+							"text": "بَدّي إِحْجُز غُرْفِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "984bcbb429dd3b30",
+							"text": "It means: I want to book a room.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "97fc64dc2caa2f83",
+								"text": "بَدّي",
+								"lang": "ar"
+							},
+							{
+								"clip": "090753ed8a7bcf69",
+								"text": "إِحْجُز",
+								"lang": "ar"
+							},
+							{
+								"clip": "f38e261562e1e3db",
+								"text": "غُرْفِة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "097f9f6858027bdd",
+								"text": "I want, I book, a room.",
+								"lang": "en"
+							},
+							{
+								"clip": "6af0fb7e3f10ad7b",
+								"text": "بَدّي إِحْجُز غُرْفِة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4de9d6762e87c622",
+							"text": "A room for two people.",
+							"lang": "en"
+						},
+						{
+							"clip": "b694786522990f87",
+							"text": "غُرْفِة لَشَخْصين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "غرفة لشخصين",
+						"arabicTashkeel": "غُرْفِة لَشَخْصين",
+						"transliteration": "ghurfe la-shakhsein",
+						"english": "a room for two people"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "غرفة لشخصين",
+							"arabicTashkeel": "غُرْفِة لَشَخْصين",
+							"transliteration": "ghurfe la-shakhsein",
+							"english": "a room for two people"
+						},
+						"accept": [
+							"غرفة لشخصين",
+							"غرفة لشخصين",
+							"غرفة مزدوجة",
+							"غرفة لتنين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b694786522990f87",
+							"text": "غُرْفِة لَشَخْصين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bbff073b399e6ea1",
+							"text": "غُرْفِة لَشَخْصين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2a57b5126c39579d",
+							"text": "It means: a room for two people.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f38e261562e1e3db",
+								"text": "غُرْفِة",
+								"lang": "ar"
+							},
+							{
+								"clip": "dcaef979330f984d",
+								"text": "لَشَخْصين",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c379fa889f17fea3",
+								"text": "A room, for two persons.",
+								"lang": "en"
+							},
+							{
+								"clip": "bbff073b399e6ea1",
+								"text": "غُرْفِة لَشَخْصين",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a5c4775174f94a2c",
+							"text": "Two nights. The number is hidden in the ending, just like with the tickets.",
+							"lang": "en"
+						},
+						{
+							"clip": "16d6147ea59bc439",
+							"text": "لَيْلْتين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ليلتين",
+						"arabicTashkeel": "لَيْلْتين",
+						"transliteration": "leiltein",
+						"english": "two nights"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ليلتين",
+							"arabicTashkeel": "لَيْلْتين",
+							"transliteration": "leiltein",
+							"english": "two nights"
+						},
+						"accept": [
+							"ليلتين",
+							"ليلتين",
+							"لليلتين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "16d6147ea59bc439",
+							"text": "لَيْلْتين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "91f3888420a3e4bc",
+							"text": "لَيْلْتين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "128d1a3211194422",
+							"text": "It means: two nights.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3d62d9aa512d46ba",
+							"text": "Now the whole order. A room for two people, for two nights.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "غرفة لشخصين ليلتين",
+						"arabicTashkeel": "غُرْفِة لَشَخْصين لَيْلْتين",
+						"transliteration": "ghurfe la-shakhsein leiltein",
+						"english": "a room for two people, for two nights"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "غرفة لشخصين ليلتين",
+							"arabicTashkeel": "غُرْفِة لَشَخْصين لَيْلْتين",
+							"transliteration": "ghurfe la-shakhsein leiltein",
+							"english": "a room for two people, for two nights"
+						},
+						"accept": [
+							"غرفة لشخصين ليلتين",
+							"غرفة لشخصين لليلتين",
+							"غرفة لشخصين ليلتين",
+							"غرفة لتنين ليلتين"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "7cb7cb2d854abd09",
+							"text": "غُرْفِة لَشَخْصين لَيْلْتين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8a9a9067e836d329",
+							"text": "غُرْفِة لَشَخْصين لَيْلْتين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5cd1d42b3d15124a",
+							"text": "It means: a room for two people, for two nights.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f38e261562e1e3db",
+								"text": "غُرْفِة",
+								"lang": "ar"
+							},
+							{
+								"clip": "dcaef979330f984d",
+								"text": "لَشَخْصين",
+								"lang": "ar"
+							},
+							{
+								"clip": "16d6147ea59bc439",
+								"text": "لَيْلْتين",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "4de9d6762e87c622",
+								"text": "A room for two people.",
+								"lang": "en"
+							},
+							{
+								"clip": "b694786522990f87",
+								"text": "غُرْفِة لَشَخْصين",
+								"lang": "ar"
+							},
+							{
+								"clip": "623a8b6f1235f15c",
+								"text": "Two nights.",
+								"lang": "en"
+							},
+							{
+								"clip": "16d6147ea59bc439",
+								"text": "لَيْلْتين",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Before you say yes",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "b91834efb0347294",
+							"text": "With breakfast?",
+							"lang": "en"
+						},
+						{
+							"clip": "023a5e00aacb3dd7",
+							"text": "مَعَ الْفْطور؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مع الفطور؟",
+						"arabicTashkeel": "مَعَ الْفْطور؟",
+						"transliteration": "ma' il-ftur?",
+						"english": "with breakfast?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مع الفطور؟",
+							"arabicTashkeel": "مَعَ الْفْطور؟",
+							"transliteration": "ma' il-ftur?",
+							"english": "with breakfast?"
+						},
+						"accept": [
+							"مع الفطور؟",
+							"مع فطور",
+							"مع الفطور",
+							"مع الترويقة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "023a5e00aacb3dd7",
+							"text": "مَعَ الْفْطور؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f3afaec047c77537",
+							"text": "مَعَ الْفْطور؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "96a4e23ca3cecd2b",
+							"text": "It means: with breakfast?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "6ff801bdaeb83f6d",
+								"text": "مَعَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "5f780e8eb135bac3",
+								"text": "الْفْطور؟",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "786a101406f3eaef",
+							"text": "Can I see the room?",
+							"lang": "en"
+						},
+						{
+							"clip": "bb0850ef5cea6105",
+							"text": "مُمْكِن شوف الْغُرْفِة؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ممكن شوف الغرفة؟",
+						"arabicTashkeel": "مُمْكِن شوف الْغُرْفِة؟",
+						"transliteration": "mumkin shuf il-ghurfe?",
+						"english": "can I see the room?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ممكن شوف الغرفة؟",
+							"arabicTashkeel": "مُمْكِن شوف الْغُرْفِة؟",
+							"transliteration": "mumkin shuf il-ghurfe?",
+							"english": "can I see the room?"
+						},
+						"accept": [
+							"ممكن شوف الغرفة؟",
+							"ممكن شوف الغرفة",
+							"ممكن أشوف الغرفة",
+							"فيني شوف الغرفة",
+							"بدي شوف الغرفة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "bb0850ef5cea6105",
+							"text": "مُمْكِن شوف الْغُرْفِة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c10a9f7a3082eae4",
+							"text": "مُمْكِن شوف الْغُرْفِة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "200370e6b693efc5",
+							"text": "It means: can I see the room?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d10ac33f23d00dc2",
+								"text": "مُمْكِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "3ea0808a9f9afba1",
+								"text": "شوف",
+								"lang": "ar"
+							},
+							{
+								"clip": "55eba2fdcf2ec9fb",
+								"text": "الْغُرْفِة؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "26d631ef2cc13e16",
+								"text": "Possible, I see, the room.",
+								"lang": "en"
+							},
+							{
+								"clip": "c10a9f7a3082eae4",
+								"text": "مُمْكِن شوف الْغُرْفِة؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "39ab527e82612cf9",
+							"text": "And Wi-Fi is just Wi-Fi. Is there Wi-Fi?",
+							"lang": "en"
+						},
+						{
+							"clip": "8ae9fef52400ccea",
+							"text": "في واي فاي؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "في واي فاي؟",
+						"arabicTashkeel": "في واي فاي؟",
+						"transliteration": "fi wai fai?",
+						"english": "is there Wi-Fi?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "في واي فاي؟",
+							"arabicTashkeel": "في واي فاي؟",
+							"transliteration": "fi wai fai?",
+							"english": "is there Wi-Fi?"
+						},
+						"accept": [
+							"في واي فاي؟",
+							"في واي فاي",
+							"عندكن واي فاي",
+							"في انترنت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "8ae9fef52400ccea",
+							"text": "في واي فاي؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "dfce80266b93777a",
+							"text": "في واي فاي؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "89f159c81392941b",
+							"text": "It means: is there Wi-Fi?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3279144a34a83f11",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "39a5f5f7bbaf28ca",
+								"text": "واي",
+								"lang": "ar"
+							},
+							{
+								"clip": "faa8098d264498ee",
+								"text": "فاي؟",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Something's wrong",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "2584852d19dda669",
+							"text": "There's a problem.",
+							"lang": "en"
+						},
+						{
+							"clip": "db828026b14ea70e",
+							"text": "في مُشْكْلِة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "في مشكلة",
+						"arabicTashkeel": "في مُشْكْلِة",
+						"transliteration": "fi mushkle",
+						"english": "there's a problem"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "في مشكلة",
+							"arabicTashkeel": "في مُشْكْلِة",
+							"transliteration": "fi mushkle",
+							"english": "there's a problem"
+						},
+						"accept": [
+							"في مشكلة",
+							"في مشكلة",
+							"عندي مشكلة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "db828026b14ea70e",
+							"text": "في مُشْكْلِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "92a36b2c191d230b",
+							"text": "في مُشْكْلِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "03baadfa63b57fec",
+							"text": "It means: there's a problem.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3279144a34a83f11",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "ab633a333f28fa9b",
+								"text": "مُشْكْلِة",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7ff4886358510754",
+							"text": "There's a problem in the room.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "في مشكلة بالغرفة",
+						"arabicTashkeel": "في مُشْكْلِة بِالْغُرْفِة",
+						"transliteration": "fi mushkle bil-ghurfe",
+						"english": "there's a problem in the room"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "في مشكلة بالغرفة",
+							"arabicTashkeel": "في مُشْكْلِة بِالْغُرْفِة",
+							"transliteration": "fi mushkle bil-ghurfe",
+							"english": "there's a problem in the room"
+						},
+						"accept": [
+							"في مشكلة بالغرفة",
+							"في مشكلة بالغرفة",
+							"عندي مشكلة بالغرفة",
+							"في مشكلة في الغرفة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "e08c58becf2605bd",
+							"text": "في مُشْكْلِة بِالْغُرْفِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "39ea7e899aa44467",
+							"text": "في مُشْكْلِة بِالْغُرْفِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5000287a1c552f77",
+							"text": "It means: there's a problem in the room.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3279144a34a83f11",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "ab633a333f28fa9b",
+								"text": "مُشْكْلِة",
+								"lang": "ar"
+							},
+							{
+								"clip": "a5e77d74215cf24b",
+								"text": "بِالْغُرْفِة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "2ea1819e3c4cf5cc",
+								"text": "There is, a problem, in the room.",
+								"lang": "en"
+							},
+							{
+								"clip": "39ea7e899aa44467",
+								"text": "في مُشْكْلِة بِالْغُرْفِة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "42e1a48eaf956a38",
+							"text": "It's not working.",
+							"lang": "en"
+						},
+						{
+							"clip": "7c98750d04cdc6e1",
+							"text": "ما عَمْ يِشْتِغِل",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما عم يشتغل",
+						"arabicTashkeel": "ما عَمْ يِشْتِغِل",
+						"transliteration": "ma 'am yishtighil",
+						"english": "it's not working"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما عم يشتغل",
+							"arabicTashkeel": "ما عَمْ يِشْتِغِل",
+							"transliteration": "ma 'am yishtighil",
+							"english": "it's not working"
+						},
+						"accept": [
+							"ما عم يشتغل",
+							"ما عم يشتغل",
+							"ما بيشتغل",
+							"مش عم يشتغل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7c98750d04cdc6e1",
+							"text": "ما عَمْ يِشْتِغِل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "01e3759392fb1b7c",
+							"text": "ما عَمْ يِشْتِغِل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "869d835c0bf94e34",
+							"text": "It means: it's not working.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2babe9dbe0e49f82",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "633ef3a582505ddb",
+								"text": "عَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "daa57bf41427a54d",
+								"text": "يِشْتِغِل",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "0a3c9349d5d2fa1f",
+								"text": "Not, now, it works.",
+								"lang": "en"
+							},
+							{
+								"clip": "01e3759392fb1b7c",
+								"text": "ما عَمْ يِشْتِغِل",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e6d891498f9168e2",
+							"text": "The air conditioner.",
+							"lang": "en"
+						},
+						{
+							"clip": "07b108a01702b2bf",
+							"text": "الْمُكَيِّف",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "المكيف",
+						"arabicTashkeel": "الْمُكَيِّف",
+						"transliteration": "il-mukayyif",
+						"english": "the air conditioner"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المكيف",
+							"arabicTashkeel": "الْمُكَيِّف",
+							"transliteration": "il-mukayyif",
+							"english": "the air conditioner"
+						},
+						"accept": [
+							"المكيف",
+							"المكيف",
+							"مكيف"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "07b108a01702b2bf",
+							"text": "الْمُكَيِّف",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2794c3468c2e56f4",
+							"text": "الْمُكَيِّف",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8196264b78f086e0",
+							"text": "It means: the air conditioner.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "65bc5ceca677f75e",
+							"text": "The air conditioner isn't working.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "المكيف ما عم يشتغل",
+						"arabicTashkeel": "الْمُكَيِّف ما عَمْ يِشْتِغِل",
+						"transliteration": "il-mukayyif ma 'am yishtighil",
+						"english": "the air conditioner isn't working"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المكيف ما عم يشتغل",
+							"arabicTashkeel": "الْمُكَيِّف ما عَمْ يِشْتِغِل",
+							"transliteration": "il-mukayyif ma 'am yishtighil",
+							"english": "the air conditioner isn't working"
+						},
+						"accept": [
+							"المكيف ما عم يشتغل",
+							"المكيف ما عم يشتغل",
+							"المكيف ما بيشتغل",
+							"المكيف مش عم يشتغل"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "9edd1846b9ae55e8",
+							"text": "الْمُكَيِّف ما عَمْ يِشْتِغِل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2c5de38051e2f785",
+							"text": "الْمُكَيِّف ما عَمْ يِشْتِغِل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "365f1a22ad28018d",
+							"text": "It means: the air conditioner isn't working.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "07b108a01702b2bf",
+								"text": "الْمُكَيِّف",
+								"lang": "ar"
+							},
+							{
+								"clip": "2babe9dbe0e49f82",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "633ef3a582505ddb",
+								"text": "عَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "daa57bf41427a54d",
+								"text": "يِشْتِغِل",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ae0f07036617b734",
+								"text": "The air conditioner, and then, it's not working.",
+								"lang": "en"
+							},
+							{
+								"clip": "2c5de38051e2f785",
+								"text": "الْمُكَيِّف ما عَمْ يِشْتِغِل",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d1095342f7dd0f1c",
+							"text": "The bathroom isn't clean.",
+							"lang": "en"
+						},
+						{
+							"clip": "4c9082032c0da662",
+							"text": "الْحَمّام مِش نْضيف",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الحمام مش نضيف",
+						"arabicTashkeel": "الْحَمّام مِش نْضيف",
+						"transliteration": "il-hammam mish ndif",
+						"english": "the bathroom isn't clean"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الحمام مش نضيف",
+							"arabicTashkeel": "الْحَمّام مِش نْضيف",
+							"transliteration": "il-hammam mish ndif",
+							"english": "the bathroom isn't clean"
+						},
+						"accept": [
+							"الحمام مش نضيف",
+							"الحمام مش نضيف",
+							"الحمام مش نظيف",
+							"الحمام مو نضيف"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4c9082032c0da662",
+							"text": "الْحَمّام مِش نْضيف",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "45c55dd0a352e40d",
+							"text": "الْحَمّام مِش نْضيف",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "91582b4c4f160ccd",
+							"text": "It means: the bathroom isn't clean.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8d15578607d55130",
+								"text": "الْحَمّام",
+								"lang": "ar"
+							},
+							{
+								"clip": "40fbe0aa25005057",
+								"text": "مِش",
+								"lang": "ar"
+							},
+							{
+								"clip": "c609c12d15d344a8",
+								"text": "نْضيف",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7f316e51eb91caeb",
+								"text": "The bathroom, not, clean.",
+								"lang": "en"
+							},
+							{
+								"clip": "45c55dd0a352e40d",
+								"text": "الْحَمّام مِش نْضيف",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Fixing it",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "690f9c6cd0e553c7",
+							"text": "Can I change the room?",
+							"lang": "en"
+						},
+						{
+							"clip": "e951867c43c18ee6",
+							"text": "فيني غَيِّر الْغُرْفِة؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "فيني غير الغرفة؟",
+						"arabicTashkeel": "فيني غَيِّر الْغُرْفِة؟",
+						"transliteration": "fini ghayyir il-ghurfe?",
+						"english": "can I change the room?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فيني غير الغرفة؟",
+							"arabicTashkeel": "فيني غَيِّر الْغُرْفِة؟",
+							"transliteration": "fini ghayyir il-ghurfe?",
+							"english": "can I change the room?"
+						},
+						"accept": [
+							"فيني غير الغرفة؟",
+							"فيني غير الغرفة",
+							"فيني أغير الغرفة",
+							"ممكن غير الغرفة",
+							"ممكن أغير الغرفة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e951867c43c18ee6",
+							"text": "فيني غَيِّر الْغُرْفِة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c476e501ca474cbf",
+							"text": "فيني غَيِّر الْغُرْفِة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "86e2232aa8cc16bc",
+							"text": "It means: can I change the room?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bc8f376ee907560a",
+								"text": "فيني",
+								"lang": "ar"
+							},
+							{
+								"clip": "09c9048dbdf12f8e",
+								"text": "غَيِّر",
+								"lang": "ar"
+							},
+							{
+								"clip": "55eba2fdcf2ec9fb",
+								"text": "الْغُرْفِة؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "9b1406e4a5a6ec5f",
+								"text": "I can, I change, the room.",
+								"lang": "en"
+							},
+							{
+								"clip": "c476e501ca474cbf",
+								"text": "فيني غَيِّر الْغُرْفِة؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0dc97a12a1f5858e",
+							"text": "The key.",
+							"lang": "en"
+						},
+						{
+							"clip": "ed58fcc0d52a87ad",
+							"text": "الْمِفْتاح",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "المفتاح",
+						"arabicTashkeel": "الْمِفْتاح",
+						"transliteration": "il-miftah",
+						"english": "the key"
+					},
+					"note": {
+						"letter": "ح",
+						"text": "A strong, breathy h at the end"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المفتاح",
+							"arabicTashkeel": "الْمِفْتاح",
+							"transliteration": "il-miftah",
+							"english": "the key"
+						},
+						"accept": [
+							"المفتاح",
+							"المفتاح",
+							"مفتاح"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ed58fcc0d52a87ad",
+							"text": "الْمِفْتاح",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c28fe0163765710f",
+							"text": "الْمِفْتاح",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f9b1345644e1f3a3",
+							"text": "It means: the key.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "06bd123b348bbe44",
+							"text": "Hand it over, to a man. Here's the key.",
+							"lang": "en"
+						},
+						{
+							"clip": "40b548bb35f5fc67",
+							"text": "تْفَضَّل الْمِفْتاح",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تفضل المفتاح",
+						"arabicTashkeel": "تْفَضَّل الْمِفْتاح",
+						"transliteration": "tfaddal il-miftah",
+						"english": "here's the key (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تفضل المفتاح",
+							"arabicTashkeel": "تْفَضَّل الْمِفْتاح",
+							"transliteration": "tfaddal il-miftah",
+							"english": "here's the key (to a man)"
+						},
+						"accept": [
+							"تفضل المفتاح",
+							"تفضل المفتاح",
+							"تفضل مفتاح الغرفة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "40b548bb35f5fc67",
+							"text": "تْفَضَّل الْمِفْتاح",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "84cb9cb5160c4368",
+							"text": "تْفَضَّل الْمِفْتاح",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "50b2757abd3af101",
+							"text": "It means: here's the key, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0f24e21a5d087720",
+								"text": "تْفَضَّل",
+								"lang": "ar"
+							},
+							{
+								"clip": "ed58fcc0d52a87ad",
+								"text": "الْمِفْتاح",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The front desk",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "111fdc148d4b8f0e",
+							"text": "A man with reading glasses looks up from his crossword. That's Elie.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "a49b45f76ed6fd7d",
+							"text": "مَسا الْخَيْر أَهْلا بِالْأوتيل",
+							"lang": "ar"
+						}
+					],
+					"who": "Elie",
+					"phrase": {
+						"arabic": "مسا الخير أهلا بالأوتيل",
+						"arabicTashkeel": "مَسا الْخَيْر أَهْلا بِالْأوتيل",
+						"transliteration": "masa il-kheir ahla bil-oteil",
+						"english": "good evening, welcome to the hotel"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "379c5716cf429007",
+							"text": "Say you want to book a room.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بدي إحجز غرفة",
+						"arabicTashkeel": "بَدّي إِحْجُز غُرْفِة",
+						"transliteration": "baddi ihjuz ghurfe",
+						"english": "I want to book a room"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بدي إحجز غرفة",
+							"arabicTashkeel": "بَدّي إِحْجُز غُرْفِة",
+							"transliteration": "baddi ihjuz ghurfe",
+							"english": "I want to book a room"
+						},
+						"accept": [
+							"بدي إحجز غرفة",
+							"بدي احجز غرفة",
+							"بدي أحجز غرفة",
+							"بدي غرفة",
+							"بدي احجز أوضة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "74067ad3210c3e12",
+							"text": "بَدّي إِحْجُز غُرْفِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6af0fb7e3f10ad7b",
+							"text": "بَدّي إِحْجُز غُرْفِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "984bcbb429dd3b30",
+							"text": "It means: I want to book a room.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "97fc64dc2caa2f83",
+								"text": "بَدّي",
+								"lang": "ar"
+							},
+							{
+								"clip": "090753ed8a7bcf69",
+								"text": "إِحْجُز",
+								"lang": "ar"
+							},
+							{
+								"clip": "f38e261562e1e3db",
+								"text": "غُرْفِة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "097f9f6858027bdd",
+								"text": "I want, I book, a room.",
+								"lang": "en"
+							},
+							{
+								"clip": "f38e261562e1e3db",
+								"text": "غُرْفِة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e8d734ffb4e72eb9",
+							"text": "لَكَم لَيْلِة؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Elie",
+					"phrase": {
+						"arabic": "لكم ليلة؟",
+						"arabicTashkeel": "لَكَم لَيْلِة؟",
+						"transliteration": "la-kam leile?",
+						"english": "for how many nights?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "637278e022cf13f8",
+							"text": "For how many nights. A room for two people, for two nights.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "غرفة لشخصين ليلتين",
+						"arabicTashkeel": "غُرْفِة لَشَخْصين لَيْلْتين",
+						"transliteration": "ghurfe la-shakhsein leiltein",
+						"english": "a room for two people, for two nights"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "غرفة لشخصين ليلتين",
+							"arabicTashkeel": "غُرْفِة لَشَخْصين لَيْلْتين",
+							"transliteration": "ghurfe la-shakhsein leiltein",
+							"english": "a room for two people, for two nights"
+						},
+						"accept": [
+							"غرفة لشخصين ليلتين",
+							"غرفة لشخصين لليلتين",
+							"غرفة لشخصين ليلتين",
+							"غرفة لتنين ليلتين"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "7cb7cb2d854abd09",
+							"text": "غُرْفِة لَشَخْصين لَيْلْتين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8a9a9067e836d329",
+							"text": "غُرْفِة لَشَخْصين لَيْلْتين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5cd1d42b3d15124a",
+							"text": "It means: a room for two people, for two nights.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f38e261562e1e3db",
+								"text": "غُرْفِة",
+								"lang": "ar"
+							},
+							{
+								"clip": "dcaef979330f984d",
+								"text": "لَشَخْصين",
+								"lang": "ar"
+							},
+							{
+								"clip": "16d6147ea59bc439",
+								"text": "لَيْلْتين",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "4de9d6762e87c622",
+								"text": "A room for two people.",
+								"lang": "en"
+							},
+							{
+								"clip": "b694786522990f87",
+								"text": "غُرْفِة لَشَخْصين",
+								"lang": "ar"
+							},
+							{
+								"clip": "623a8b6f1235f15c",
+								"text": "Two nights.",
+								"lang": "en"
+							},
+							{
+								"clip": "16d6147ea59bc439",
+								"text": "لَيْلْتين",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a07488cafa5601c4",
+							"text": "مِيِّة وْخَمْسين دولار بِاللَّيْلِة",
+							"lang": "ar"
+						}
+					],
+					"who": "Elie",
+					"phrase": {
+						"arabic": "مية وخمسين دولار بالليلة",
+						"arabicTashkeel": "مِيِّة وْخَمْسين دولار بِاللَّيْلِة",
+						"transliteration": "miyye w-khamsin dolar bil-leile",
+						"english": "a hundred and fifty dollars a night"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "709fbafc60cfe523",
+							"text": "How much is it for one night, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "مية وخمسين دولار بالليلة",
+						"arabicTashkeel": "مِيِّة وْخَمْسين دولار بِاللَّيْلِة",
+						"transliteration": "miyye w-khamsin dolar bil-leile",
+						"english": "a hundred and fifty dollars a night"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "مية وخمسين دولار بالليلة",
+							"arabicTashkeel": "مِيِّة وْخَمْسين دولار بِاللَّيْلِة",
+							"transliteration": "miyye w-khamsin dolar bil-leile",
+							"english": "a hundred and fifty dollars a night"
+						},
+						"accept": [
+							"150",
+							"a hundred and fifty",
+							"150 dollars",
+							"one hundred and fifty",
+							"a hundred and fifty dollars",
+							"one fifty",
+							"one hundred and fifty dollars",
+							"$150"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7ab7347e133296a9",
+							"text": "مِيِّة وْخَمْسين دولار بِاللَّيْلِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4678d57ef3152768",
+							"text": "مِيِّة وْخَمْسين دولار بِاللَّيْلِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "89796df4cd44ff2d",
+							"text": "It means: a hundred and fifty dollars a night.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1fa1888ec8da409a",
+							"text": "For that money, ask if breakfast is included.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "مع الفطور؟",
+						"arabicTashkeel": "مَعَ الْفْطور؟",
+						"transliteration": "ma' il-ftur?",
+						"english": "with breakfast?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مع الفطور؟",
+							"arabicTashkeel": "مَعَ الْفْطور؟",
+							"transliteration": "ma' il-ftur?",
+							"english": "with breakfast?"
+						},
+						"accept": [
+							"مع الفطور؟",
+							"مع فطور",
+							"مع الفطور",
+							"مع الترويقة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "023a5e00aacb3dd7",
+							"text": "مَعَ الْفْطور؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f3afaec047c77537",
+							"text": "مَعَ الْفْطور؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "96a4e23ca3cecd2b",
+							"text": "It means: with breakfast?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "6ff801bdaeb83f6d",
+								"text": "مَعَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "5f780e8eb135bac3",
+								"text": "الْفْطور؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7f3a6840b5166bc9",
+								"text": "With, the breakfast.",
+								"lang": "en"
+							},
+							{
+								"clip": "f3afaec047c77537",
+								"text": "مَعَ الْفْطور؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8eaa5498fa3a0d8c",
+							"text": "إِي الْفْطور مِن السّاعَة سَبْعَة لَعَشْرَة",
+							"lang": "ar"
+						}
+					],
+					"who": "Elie",
+					"phrase": {
+						"arabic": "إي الفطور من الساعة سبعة لعشرة",
+						"arabicTashkeel": "إِي الْفْطور مِن السّاعَة سَبْعَة لَعَشْرَة",
+						"transliteration": "ee il-ftur min is-sa'a sab'a la-'ashra",
+						"english": "yes, breakfast is from seven to ten"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "88f4f81181b994da",
+							"text": "Now ask about the Wi-Fi.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "في واي فاي؟",
+						"arabicTashkeel": "في واي فاي؟",
+						"transliteration": "fi wai fai?",
+						"english": "is there Wi-Fi?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "في واي فاي؟",
+							"arabicTashkeel": "في واي فاي؟",
+							"transliteration": "fi wai fai?",
+							"english": "is there Wi-Fi?"
+						},
+						"accept": [
+							"في واي فاي؟",
+							"في واي فاي",
+							"عندكن واي فاي",
+							"في انترنت"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "8ae9fef52400ccea",
+							"text": "في واي فاي؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "dfce80266b93777a",
+							"text": "في واي فاي؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "89f159c81392941b",
+							"text": "It means: is there Wi-Fi?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3279144a34a83f11",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "39a5f5f7bbaf28ca",
+								"text": "واي",
+								"lang": "ar"
+							},
+							{
+								"clip": "faa8098d264498ee",
+								"text": "فاي؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "efd25b898a6c776c",
+								"text": "There is, Wi-Fi.",
+								"lang": "en"
+							},
+							{
+								"clip": "dfce80266b93777a",
+								"text": "في واي فاي؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "87d51964ad292630",
+							"text": "في بَسّ هون مِش بِالْغُرَف",
+							"lang": "ar"
+						}
+					],
+					"who": "Elie",
+					"phrase": {
+						"arabic": "في بس هون مش بالغرف",
+						"arabicTashkeel": "في بَسّ هون مِش بِالْغُرَف",
+						"transliteration": "fi bass hon mish bil-ghuraf",
+						"english": "there is, but only here, not in the rooms"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "31881bc9d286ebae",
+							"text": "Is there Wi-Fi in the rooms? Tell me in English, yes or no.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "في بس هون مش بالغرف",
+						"arabicTashkeel": "في بَسّ هون مِش بِالْغُرَف",
+						"transliteration": "fi bass hon mish bil-ghuraf",
+						"english": "there is, but only here, not in the rooms"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "في بس هون مش بالغرف",
+							"arabicTashkeel": "في بَسّ هون مِش بِالْغُرَف",
+							"transliteration": "fi bass hon mish bil-ghuraf",
+							"english": "there is, but only here, not in the rooms"
+						},
+						"accept": [
+							"no",
+							"no there isn't",
+							"not in the rooms",
+							"no only here"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f8725117d6388fda",
+							"text": "في بَسّ هون مِش بِالْغُرَف",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1181c309bf22cd40",
+							"text": "في بَسّ هون مِش بِالْغُرَف",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ecdc7f4ef461cda1",
+							"text": "It means: there is, but only here, not in the rooms.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Ten minutes later",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "0c10ff27fbbc3686",
+							"text": "You're back at the desk. It's thirty degrees upstairs. Tell him there's a problem in the room.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "في مشكلة بالغرفة",
+						"arabicTashkeel": "في مُشْكْلِة بِالْغُرْفِة",
+						"transliteration": "fi mushkle bil-ghurfe",
+						"english": "there's a problem in the room"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "في مشكلة بالغرفة",
+							"arabicTashkeel": "في مُشْكْلِة بِالْغُرْفِة",
+							"transliteration": "fi mushkle bil-ghurfe",
+							"english": "there's a problem in the room"
+						},
+						"accept": [
+							"في مشكلة بالغرفة",
+							"في مشكلة بالغرفة",
+							"عندي مشكلة بالغرفة",
+							"في مشكلة في الغرفة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "e08c58becf2605bd",
+							"text": "في مُشْكْلِة بِالْغُرْفِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "39ea7e899aa44467",
+							"text": "في مُشْكْلِة بِالْغُرْفِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5000287a1c552f77",
+							"text": "It means: there's a problem in the room.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3279144a34a83f11",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "ab633a333f28fa9b",
+								"text": "مُشْكْلِة",
+								"lang": "ar"
+							},
+							{
+								"clip": "a5e77d74215cf24b",
+								"text": "بِالْغُرْفِة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "2ea1819e3c4cf5cc",
+								"text": "There is, a problem, in the room.",
+								"lang": "en"
+							},
+							{
+								"clip": "db828026b14ea70e",
+								"text": "في مُشْكْلِة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "65bc5ceca677f75e",
+							"text": "The air conditioner isn't working.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "المكيف ما عم يشتغل",
+						"arabicTashkeel": "الْمُكَيِّف ما عَمْ يِشْتِغِل",
+						"transliteration": "il-mukayyif ma 'am yishtighil",
+						"english": "the air conditioner isn't working"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المكيف ما عم يشتغل",
+							"arabicTashkeel": "الْمُكَيِّف ما عَمْ يِشْتِغِل",
+							"transliteration": "il-mukayyif ma 'am yishtighil",
+							"english": "the air conditioner isn't working"
+						},
+						"accept": [
+							"المكيف ما عم يشتغل",
+							"المكيف ما عم يشتغل",
+							"المكيف ما بيشتغل",
+							"المكيف مش عم يشتغل"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "9edd1846b9ae55e8",
+							"text": "الْمُكَيِّف ما عَمْ يِشْتِغِل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2c5de38051e2f785",
+							"text": "الْمُكَيِّف ما عَمْ يِشْتِغِل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "365f1a22ad28018d",
+							"text": "It means: the air conditioner isn't working.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "07b108a01702b2bf",
+								"text": "الْمُكَيِّف",
+								"lang": "ar"
+							},
+							{
+								"clip": "2babe9dbe0e49f82",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "633ef3a582505ddb",
+								"text": "عَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "daa57bf41427a54d",
+								"text": "يِشْتِغِل",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "17ea9a8322471368",
+								"text": "The air conditioner, not, now, it works.",
+								"lang": "en"
+							},
+							{
+								"clip": "07b108a01702b2bf",
+								"text": "الْمُكَيِّف",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e0e2d47d94f331b2",
+							"text": "Ask if you can change the room.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "فيني غير الغرفة؟",
+						"arabicTashkeel": "فيني غَيِّر الْغُرْفِة؟",
+						"transliteration": "fini ghayyir il-ghurfe?",
+						"english": "can I change the room?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فيني غير الغرفة؟",
+							"arabicTashkeel": "فيني غَيِّر الْغُرْفِة؟",
+							"transliteration": "fini ghayyir il-ghurfe?",
+							"english": "can I change the room?"
+						},
+						"accept": [
+							"فيني غير الغرفة؟",
+							"فيني غير الغرفة",
+							"فيني أغير الغرفة",
+							"ممكن غير الغرفة",
+							"ممكن أغير الغرفة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "e951867c43c18ee6",
+							"text": "فيني غَيِّر الْغُرْفِة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c476e501ca474cbf",
+							"text": "فيني غَيِّر الْغُرْفِة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "86e2232aa8cc16bc",
+							"text": "It means: can I change the room?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bc8f376ee907560a",
+								"text": "فيني",
+								"lang": "ar"
+							},
+							{
+								"clip": "09c9048dbdf12f8e",
+								"text": "غَيِّر",
+								"lang": "ar"
+							},
+							{
+								"clip": "55eba2fdcf2ec9fb",
+								"text": "الْغُرْفِة؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "9b1406e4a5a6ec5f",
+								"text": "I can, I change, the room.",
+								"lang": "en"
+							},
+							{
+								"clip": "c476e501ca474cbf",
+								"text": "فيني غَيِّر الْغُرْفِة؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "cf42d870be4d5213",
+							"text": "بِعْتِذِر رَح أَعْطيك غُرْفِة تانْيِة عَالْبَحِر",
+							"lang": "ar"
+						}
+					],
+					"who": "Elie",
+					"phrase": {
+						"arabic": "بعتذر رح أعطيك غرفة تانية عالبحر",
+						"arabicTashkeel": "بِعْتِذِر رَح أَعْطيك غُرْفِة تانْيِة عَالْبَحِر",
+						"transliteration": "bi'tizir rah a'tik ghurfe tanye 'al-bahir",
+						"english": "I apologise, I'll give you another room, facing the sea (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1ae15262e5e2433f",
+							"text": "What will you see from the new room, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بعتذر رح أعطيك غرفة تانية عالبحر",
+						"arabicTashkeel": "بِعْتِذِر رَح أَعْطيك غُرْفِة تانْيِة عَالْبَحِر",
+						"transliteration": "bi'tizir rah a'tik ghurfe tanye 'al-bahir",
+						"english": "I apologise, I'll give you another room, facing the sea (to a man)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "بعتذر رح أعطيك غرفة تانية عالبحر",
+							"arabicTashkeel": "بِعْتِذِر رَح أَعْطيك غُرْفِة تانْيِة عَالْبَحِر",
+							"transliteration": "bi'tizir rah a'tik ghurfe tanye 'al-bahir",
+							"english": "I apologise, I'll give you another room, facing the sea (to a man)"
+						},
+						"accept": [
+							"the sea",
+							"sea",
+							"the ocean",
+							"the beach"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d8aaaa2cd3577044",
+							"text": "بِعْتِذِر رَح أَعْطيك غُرْفِة تانْيِة عَالْبَحِر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1d34f7beb59fd86d",
+							"text": "بِعْتِذِر رَح أَعْطيك غُرْفِة تانْيِة عَالْبَحِر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "dba7c62162aa504b",
+							"text": "It means: I apologise, I'll give you another room, facing the sea, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "39e8b82261d9c72d",
+							"text": "Two days later, you're checking out. Give him the key.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "تفضل المفتاح",
+						"arabicTashkeel": "تْفَضَّل الْمِفْتاح",
+						"transliteration": "tfaddal il-miftah",
+						"english": "here's the key (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تفضل المفتاح",
+							"arabicTashkeel": "تْفَضَّل الْمِفْتاح",
+							"transliteration": "tfaddal il-miftah",
+							"english": "here's the key (to a man)"
+						},
+						"accept": [
+							"تفضل المفتاح",
+							"تفضل المفتاح",
+							"تفضل مفتاح الغرفة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "40b548bb35f5fc67",
+							"text": "تْفَضَّل الْمِفْتاح",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "84cb9cb5160c4368",
+							"text": "تْفَضَّل الْمِفْتاح",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "50b2757abd3af101",
+							"text": "It means: here's the key, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0f24e21a5d087720",
+								"text": "تْفَضَّل",
+								"lang": "ar"
+							},
+							{
+								"clip": "ed58fcc0d52a87ad",
+								"text": "الْمِفْتاح",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "015b7d1b4a207a0c",
+								"text": "Here you go, the key.",
+								"lang": "en"
+							},
+							{
+								"clip": "ed58fcc0d52a87ad",
+								"text": "الْمِفْتاح",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b7de41d6d5357b54",
+							"text": "نَوَّرْتونا إِرْجَعوا لَعِنّا",
+							"lang": "ar"
+						}
+					],
+					"who": "Elie",
+					"phrase": {
+						"arabic": "نورتونا إرجعوا لعنا",
+						"arabicTashkeel": "نَوَّرْتونا إِرْجَعوا لَعِنّا",
+						"transliteration": "nawwartuna irja'u la-'inna",
+						"english": "it was a pleasure to have you, come back to us (to a group)"
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Another hotel",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "1897660ad85a46e7",
+							"text": "Next stop, a different town and a different hotel. Funny, the man at the desk looks just like Elie.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "e0f1539faecb2553",
+							"text": "You have two goals. Book a room, and ask about the price or the breakfast. Then report a problem politely, and ask for help. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You arrive late at night at a hotel in Byblos. You need a room, and then there are a few problems.",
+				"studentRole": "a hotel guest",
+				"otherRole": "Elie, a polite night receptionist",
+				"partner": "Elie",
+				"partnerGender": "m",
+				"goalEnglish": "Book a room, ask about services, and solve a problem.",
+				"missions": [
+					{
+						"text": "Book a room",
+						"phrase": {
+							"arabic": "بدي إحجز غرفة",
+							"arabicTashkeel": "بَدّي إِحْجُز غُرْفِة",
+							"transliteration": "baddi ihjuz ghurfe",
+							"english": "I want to book a room"
+						},
+						"hint": {
+							"clip": "74067ad3210c3e12",
+							"text": "بَدّي إِحْجُز غُرْفِة",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask about breakfast",
+						"phrase": {
+							"arabic": "مع الفطور؟",
+							"arabicTashkeel": "مَعَ الْفْطور؟",
+							"transliteration": "ma' il-ftur?",
+							"english": "with breakfast?"
+						},
+						"hint": {
+							"clip": "023a5e00aacb3dd7",
+							"text": "مَعَ الْفْطور؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Report a problem",
+						"phrase": {
+							"arabic": "المكيف ما عم يشتغل",
+							"arabicTashkeel": "الْمُكَيِّف ما عَمْ يِشْتِغِل",
+							"transliteration": "il-mukayyif ma 'am yishtighil",
+							"english": "the air conditioner isn't working"
+						},
+						"hint": {
+							"clip": "9edd1846b9ae55e8",
+							"text": "الْمُكَيِّف ما عَمْ يِشْتِغِل",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

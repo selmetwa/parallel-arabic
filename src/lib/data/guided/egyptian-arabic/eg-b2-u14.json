@@ -1,0 +1,2082 @@
+{
+	"topicId": "eg-b2-u14",
+	"dialect": "egyptian-arabic",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "A scientist's words",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "a0ee450ba8e9fe43",
+							"text": "You're interviewing a scientist for your university magazine. You'll be asking the questions this time, so you're in charge. Science.",
+							"lang": "en"
+						},
+						{
+							"clip": "7ff9506d32920478",
+							"text": "الْعِلْم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "العلم",
+						"arabicTashkeel": "الْعِلْم",
+						"transliteration": "il-'ilm",
+						"english": "science"
+					},
+					"note": {
+						"letter": "ع",
+						"text": "A squeeze right at the start"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "العلم",
+							"arabicTashkeel": "الْعِلْم",
+							"transliteration": "il-'ilm",
+							"english": "science"
+						},
+						"accept": [
+							"العلم",
+							"علم",
+							"العلوم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7ff9506d32920478",
+							"text": "الْعِلْم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1230a0345d239acb",
+							"text": "الْعِلْم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d1afae172e1c04de",
+							"text": "It means: science.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ed9949f2743149d4",
+							"text": "Scientific research.",
+							"lang": "en"
+						},
+						{
+							"clip": "7d4a00cdfd4ddf97",
+							"text": "الْبَحْث الْعِلْمِي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "البحث العلمي",
+						"arabicTashkeel": "الْبَحْث الْعِلْمِي",
+						"transliteration": "il-bahs il-'ilmi",
+						"english": "scientific research"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "البحث العلمي",
+							"arabicTashkeel": "الْبَحْث الْعِلْمِي",
+							"transliteration": "il-bahs il-'ilmi",
+							"english": "scientific research"
+						},
+						"accept": [
+							"البحث العلمي",
+							"بحث علمي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7d4a00cdfd4ddf97",
+							"text": "الْبَحْث الْعِلْمِي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cbea0e644afd83a0",
+							"text": "الْبَحْث الْعِلْمِي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4d6f29e03e6ac761",
+							"text": "It means: scientific research.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b8c3439cfdf300ce",
+								"text": "الْبَحْث",
+								"lang": "ar"
+							},
+							{
+								"clip": "8896d5ccc15df2fe",
+								"text": "الْعِلْمِي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ea177c45fc8ba3c7",
+								"text": "The research, the scientific. The first word has a breathy H, then an S.",
+								"lang": "en"
+							},
+							{
+								"clip": "cbea0e644afd83a0",
+								"text": "الْبَحْث الْعِلْمِي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e4b1588a026a4c58",
+							"text": "Innovation.",
+							"lang": "en"
+						},
+						{
+							"clip": "622292d4a113380d",
+							"text": "الِابْتِكَار",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الابتكار",
+						"arabicTashkeel": "الِابْتِكَار",
+						"transliteration": "il-ibtikaar",
+						"english": "innovation"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الابتكار",
+							"arabicTashkeel": "الِابْتِكَار",
+							"transliteration": "il-ibtikaar",
+							"english": "innovation"
+						},
+						"accept": [
+							"الابتكار",
+							"ابتكار"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "622292d4a113380d",
+							"text": "الِابْتِكَار",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fc8125e49b110f86",
+							"text": "الِابْتِكَار",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7683fe4abadd18b4",
+							"text": "It means: innovation.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4d732984e5ea36b2",
+							"text": "An invention.",
+							"lang": "en"
+						},
+						{
+							"clip": "413c41b39347bfac",
+							"text": "اِخْتِرَاع",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "اختراع",
+						"arabicTashkeel": "اِخْتِرَاع",
+						"transliteration": "ikhtiraa'",
+						"english": "an invention"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "اختراع",
+							"arabicTashkeel": "اِخْتِرَاع",
+							"transliteration": "ikhtiraa'",
+							"english": "an invention"
+						},
+						"accept": [
+							"اختراع",
+							"الاختراع"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "413c41b39347bfac",
+							"text": "اِخْتِرَاع",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ab4145b83eaf2456",
+							"text": "اِخْتِرَاع",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fea45dfe5c1b3678",
+							"text": "It means: an invention.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "1cded7c4dc622fcd",
+								"text": "A rasp near the start, and a squeeze at the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "ab4145b83eaf2456",
+								"text": "اِخْتِرَاع",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "63936e9b136015e7",
+							"text": "Development, you know from careers. And progress is close to it.",
+							"lang": "en"
+						},
+						{
+							"clip": "1b801dfa0cd5259f",
+							"text": "تَقَدُّم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تقدم",
+						"arabicTashkeel": "تَقَدُّم",
+						"transliteration": "ta'addum",
+						"english": "progress"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تقدم",
+							"arabicTashkeel": "تَقَدُّم",
+							"transliteration": "ta'addum",
+							"english": "progress"
+						},
+						"accept": [
+							"تقدم",
+							"التقدم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1b801dfa0cd5259f",
+							"text": "تَقَدُّم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "632eb1b6136981fe",
+							"text": "تَقَدُّم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a06258bbadfc292a",
+							"text": "It means: progress.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Opening questions",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "3e0c03bcc6cb3cff",
+							"text": "I chose. You chose. For a man, they sound the same. Ask, why did you choose science?",
+							"lang": "en"
+						},
+						{
+							"clip": "9062ca706457263b",
+							"text": "اِخْتَرْت الْعِلْم لِيه؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "اخترت العلم ليه؟",
+						"arabicTashkeel": "اِخْتَرْت الْعِلْم لِيه؟",
+						"transliteration": "ikhtart il-'ilm leh?",
+						"english": "why did you choose science? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "اخترت العلم ليه؟",
+							"arabicTashkeel": "اِخْتَرْت الْعِلْم لِيه؟",
+							"transliteration": "ikhtart il-'ilm leh?",
+							"english": "why did you choose science? (to a man)"
+						},
+						"accept": [
+							"اخترت العلم ليه؟",
+							"حضرتك اخترت العلم ليه",
+							"ليه اخترت العلم",
+							"إنت اخترت العلم ليه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9062ca706457263b",
+							"text": "اِخْتَرْت الْعِلْم لِيه؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8cfe5161d6a2dbd5",
+							"text": "اِخْتَرْت الْعِلْم لِيه؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "76e47ba48d90db78",
+							"text": "It means: why did you choose science, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "4dbd47905ed8fbb7",
+								"text": "اِخْتَرْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "7ff9506d32920478",
+								"text": "الْعِلْم",
+								"lang": "ar"
+							},
+							{
+								"clip": "d6b7d713b794e41c",
+								"text": "لِيه؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "181c1c91fa3b776f",
+								"text": "You chose, the science, why.",
+								"lang": "en"
+							},
+							{
+								"clip": "8cfe5161d6a2dbd5",
+								"text": "اِخْتَرْت الْعِلْم لِيه؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0e5f0ce539d20e77",
+							"text": "The most important, is one short word. What's the most important invention, in your opinion?",
+							"lang": "en"
+						},
+						{
+							"clip": "7b7d1c058b2189d9",
+							"text": "إِيه أَهَمّ اِخْتِرَاع فِي رَأْيَك؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إيه أهم اختراع في رأيك؟",
+						"arabicTashkeel": "إِيه أَهَمّ اِخْتِرَاع فِي رَأْيَك؟",
+						"transliteration": "eh ahamm ikhtiraa' fi ra'yak?",
+						"english": "what's the most important invention, in your opinion? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إيه أهم اختراع في رأيك؟",
+							"arabicTashkeel": "إِيه أَهَمّ اِخْتِرَاع فِي رَأْيَك؟",
+							"transliteration": "eh ahamm ikhtiraa' fi ra'yak?",
+							"english": "what's the most important invention, in your opinion? (to a man)"
+						},
+						"accept": [
+							"إيه أهم اختراع في رأيك؟",
+							"إيه أهم اختراع",
+							"في رأيك إيه أهم اختراع",
+							"إيه أهم اختراع بالنسبالك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7b7d1c058b2189d9",
+							"text": "إِيه أَهَمّ اِخْتِرَاع فِي رَأْيَك؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b3630d2ee8df84e4",
+							"text": "إِيه أَهَمّ اِخْتِرَاع فِي رَأْيَك؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2cd7dcb601dea603",
+							"text": "It means: what's the most important invention, in your opinion, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f14336fa651b0b4b",
+								"text": "إِيه",
+								"lang": "ar"
+							},
+							{
+								"clip": "aa8d61b10a86c6a1",
+								"text": "أَهَمّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "413c41b39347bfac",
+								"text": "اِخْتِرَاع",
+								"lang": "ar"
+							},
+							{
+								"clip": "c881763597c286f3",
+								"text": "فِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "d5dbfc342dfb080d",
+								"text": "رَأْيَك؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "edddc5fbb7b63c7c",
+								"text": "What, most important, invention, in, your opinion.",
+								"lang": "en"
+							},
+							{
+								"clip": "b3630d2ee8df84e4",
+								"text": "إِيه أَهَمّ اِخْتِرَاع فِي رَأْيَك؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e49bfc30540d20d3",
+							"text": "Good interviewers open with an easy question, and keep the difficult one for later.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Impact",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "f5e466fec99f2d89",
+							"text": "An impact, or an effect.",
+							"lang": "en"
+						},
+						{
+							"clip": "868b7a86846f5114",
+							"text": "تَأْثِير",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تأثير",
+						"arabicTashkeel": "تَأْثِير",
+						"transliteration": "ta'seer",
+						"english": "an impact, an effect"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تأثير",
+							"arabicTashkeel": "تَأْثِير",
+							"transliteration": "ta'seer",
+							"english": "an impact, an effect"
+						},
+						"accept": [
+							"تأثير",
+							"التأثير"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "868b7a86846f5114",
+							"text": "تَأْثِير",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2873d5d0342b5fd1",
+							"text": "تَأْثِير",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e05bc0fb95b966de",
+							"text": "It means: an impact, an effect.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "909f9c1f7a6a0f47",
+							"text": "Society.",
+							"lang": "en"
+						},
+						{
+							"clip": "e19cb8371a26ef0d",
+							"text": "الْمُجْتَمَع",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "المجتمع",
+						"arabicTashkeel": "الْمُجْتَمَع",
+						"transliteration": "il-mugtama'",
+						"english": "society"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المجتمع",
+							"arabicTashkeel": "الْمُجْتَمَع",
+							"transliteration": "il-mugtama'",
+							"english": "society"
+						},
+						"accept": [
+							"المجتمع",
+							"مجتمع"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e19cb8371a26ef0d",
+							"text": "الْمُجْتَمَع",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4e6233e10e435760",
+							"text": "الْمُجْتَمَع",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "874fa5266b439109",
+							"text": "It means: society.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "23ba93d86a13b591",
+								"text": "It ends with a squeeze.",
+								"lang": "en"
+							},
+							{
+								"clip": "4e6233e10e435760",
+								"text": "الْمُجْتَمَع",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "abb201c9ab52cda4",
+							"text": "It helps society.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بيساعد المجتمع",
+						"arabicTashkeel": "بِيْسَاعِد الْمُجْتَمَع",
+						"transliteration": "biysaa'id il-mugtama'",
+						"english": "it helps society"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بيساعد المجتمع",
+							"arabicTashkeel": "بِيْسَاعِد الْمُجْتَمَع",
+							"transliteration": "biysaa'id il-mugtama'",
+							"english": "it helps society"
+						},
+						"accept": [
+							"بيساعد المجتمع",
+							"ده بيساعد المجتمع"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "8a4e7b35b9b3a898",
+							"text": "بِيْسَاعِد الْمُجْتَمَع",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9de98cd3fc2eaf4b",
+							"text": "بِيْسَاعِد الْمُجْتَمَع",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8b738febd62c5ffd",
+							"text": "It means: it helps society.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b0f7096ac4936d8b",
+								"text": "بِيْسَاعِد",
+								"lang": "ar"
+							},
+							{
+								"clip": "e19cb8371a26ef0d",
+								"text": "الْمُجْتَمَع",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b63605854435811f",
+								"text": "It helps, the society.",
+								"lang": "en"
+							},
+							{
+								"clip": "9de98cd3fc2eaf4b",
+								"text": "بِيْسَاعِد الْمُجْتَمَع",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3ff74b0d7503106e",
+							"text": "What's the impact of your research?",
+							"lang": "en"
+						},
+						{
+							"clip": "776aabd25437bfff",
+							"text": "إِيه تَأْثِير أَبْحَاثَك؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إيه تأثير أبحاثك؟",
+						"arabicTashkeel": "إِيه تَأْثِير أَبْحَاثَك؟",
+						"transliteration": "eh ta'seer abhaasak?",
+						"english": "what's the impact of your research? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إيه تأثير أبحاثك؟",
+							"arabicTashkeel": "إِيه تَأْثِير أَبْحَاثَك؟",
+							"transliteration": "eh ta'seer abhaasak?",
+							"english": "what's the impact of your research? (to a man)"
+						},
+						"accept": [
+							"إيه تأثير أبحاثك؟",
+							"إيه تأثير البحث بتاعك",
+							"إيه تأثير بحثك",
+							"تأثير أبحاثك إيه",
+							"إيه تأثير أبحاث حضرتك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "776aabd25437bfff",
+							"text": "إِيه تَأْثِير أَبْحَاثَك؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1bfc53e6b8fd5761",
+							"text": "إِيه تَأْثِير أَبْحَاثَك؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7fd50d21a96aea3e",
+							"text": "It means: what's the impact of your research, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f14336fa651b0b4b",
+								"text": "إِيه",
+								"lang": "ar"
+							},
+							{
+								"clip": "868b7a86846f5114",
+								"text": "تَأْثِير",
+								"lang": "ar"
+							},
+							{
+								"clip": "72e9acc04890a1d5",
+								"text": "أَبْحَاثَك؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "46723afa089378f5",
+								"text": "What, impact, of your research.",
+								"lang": "en"
+							},
+							{
+								"clip": "1bfc53e6b8fd5761",
+								"text": "إِيه تَأْثِير أَبْحَاثَك؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Digging deeper",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "7370e7127838c0f3",
+							"text": "Experts forget that the rest of us aren't experts. So, stop them, nicely. What does that mean exactly?",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "2cc403dc2ebc708b",
+							"text": "Here's how it sounds.",
+							"lang": "en"
+						},
+						{
+							"clip": "a11f7bbdb7c6f7e2",
+							"text": "يَعْنِي إِيه بِالظَّبْط؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "يعني إيه بالظبط؟",
+						"arabicTashkeel": "يَعْنِي إِيه بِالظَّبْط؟",
+						"transliteration": "ya'ni eh biz-zabt?",
+						"english": "what does that mean exactly?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يعني إيه بالظبط؟",
+							"arabicTashkeel": "يَعْنِي إِيه بِالظَّبْط؟",
+							"transliteration": "ya'ni eh biz-zabt?",
+							"english": "what does that mean exactly?"
+						},
+						"accept": [
+							"يعني إيه بالظبط؟",
+							"يعني إيه",
+							"بالظبط يعني إيه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a11f7bbdb7c6f7e2",
+							"text": "يَعْنِي إِيه بِالظَّبْط؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "38e2ab4a34aaa73c",
+							"text": "يَعْنِي إِيه بِالظَّبْط؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "379268f7d9299669",
+							"text": "It means: what does that mean exactly?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "52d41d953befeeb4",
+								"text": "يَعْنِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "f14336fa651b0b4b",
+								"text": "إِيه",
+								"lang": "ar"
+							},
+							{
+								"clip": "38373d7a4403f541",
+								"text": "بِالظَّبْط؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "4ab3dd2b759077be",
+								"text": "It means, what, exactly.",
+								"lang": "en"
+							},
+							{
+								"clip": "38e2ab4a34aaa73c",
+								"text": "يَعْنِي إِيه بِالظَّبْط؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "375f02304c1f1b63",
+							"text": "Could you explain more?",
+							"lang": "en"
+						},
+						{
+							"clip": "07877a2231a70d93",
+							"text": "مُمْكِن تِشْرَح أَكْتَر؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ممكن تشرح أكتر؟",
+						"arabicTashkeel": "مُمْكِن تِشْرَح أَكْتَر؟",
+						"transliteration": "mumkin tishrah aktar?",
+						"english": "could you explain more? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ممكن تشرح أكتر؟",
+							"arabicTashkeel": "مُمْكِن تِشْرَح أَكْتَر؟",
+							"transliteration": "mumkin tishrah aktar?",
+							"english": "could you explain more? (to a man)"
+						},
+						"accept": [
+							"ممكن تشرح أكتر؟",
+							"ممكن حضرتك تشرح أكتر",
+							"ممكن تشرحلي أكتر",
+							"ممكن تشرح أكثر"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "07877a2231a70d93",
+							"text": "مُمْكِن تِشْرَح أَكْتَر؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0c32f6b04ec7afc0",
+							"text": "مُمْكِن تِشْرَح أَكْتَر؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b255fd92c7fb0f61",
+							"text": "It means: could you explain more, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "de752f2aa8f10200",
+								"text": "مُمْكِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "28a35e79b7b7fd16",
+								"text": "تِشْرَح",
+								"lang": "ar"
+							},
+							{
+								"clip": "98b90d501b0c426c",
+								"text": "أَكْتَر؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b662b407db4e5e05",
+								"text": "Possible, you explain, more.",
+								"lang": "en"
+							},
+							{
+								"clip": "0c32f6b04ec7afc0",
+								"text": "مُمْكِن تِشْرَح أَكْتَر؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4344d23a1c76ea4e",
+							"text": "Which one asks for more detail? This.",
+							"lang": "en"
+						},
+						{
+							"clip": "07877a2231a70d93",
+							"text": "مُمْكِن تِشْرَح أَكْتَر؟",
+							"lang": "ar"
+						},
+						{
+							"clip": "37a7e3034cfce467",
+							"text": "Or this.",
+							"lang": "en"
+						},
+						{
+							"clip": "e7381bcb1392090b",
+							"text": "شُكْرًا عَلَى وَقْتَك",
+							"lang": "ar"
+						},
+						{
+							"clip": "28cbc67aeb657726",
+							"text": "The first, or the second?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ممكن تشرح أكتر؟",
+						"arabicTashkeel": "مُمْكِن تِشْرَح أَكْتَر؟",
+						"transliteration": "mumkin tishrah aktar?",
+						"english": "could you explain more? (to a man)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "ممكن تشرح أكتر؟",
+							"arabicTashkeel": "مُمْكِن تِشْرَح أَكْتَر؟",
+							"transliteration": "mumkin tishrah aktar?",
+							"english": "could you explain more? (to a man)"
+						},
+						"accept": [
+							"the first",
+							"first",
+							"the first one",
+							"first one",
+							"one",
+							"number one",
+							"1"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "07877a2231a70d93",
+							"text": "مُمْكِن تِشْرَح أَكْتَر؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0c32f6b04ec7afc0",
+							"text": "مُمْكِن تِشْرَح أَكْتَر؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b255fd92c7fb0f61",
+							"text": "It means: could you explain more, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The hard question",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "5cf0ad8530ebfd74",
+							"text": "What's the biggest challenge? You know bigger, and biggest is the same word, placed in front.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "إيه أكبر تحدي؟",
+						"arabicTashkeel": "إِيه أَكْبَر تَحَدِّي؟",
+						"transliteration": "eh akbar tahaddi?",
+						"english": "what's the biggest challenge?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إيه أكبر تحدي؟",
+							"arabicTashkeel": "إِيه أَكْبَر تَحَدِّي؟",
+							"transliteration": "eh akbar tahaddi?",
+							"english": "what's the biggest challenge?"
+						},
+						"accept": [
+							"إيه أكبر تحدي؟",
+							"أكبر تحدي إيه",
+							"إيه أكبر تحدي بيواجهك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "820a95f141e139ae",
+							"text": "إِيه أَكْبَر تَحَدِّي؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6953dc545b474b28",
+							"text": "إِيه أَكْبَر تَحَدِّي؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0a1346a74f69c4a1",
+							"text": "It means: what's the biggest challenge?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f14336fa651b0b4b",
+								"text": "إِيه",
+								"lang": "ar"
+							},
+							{
+								"clip": "e38a2467014fa029",
+								"text": "أَكْبَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "7bcb708c672cd4b3",
+								"text": "تَحَدِّي؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6875185f543e3e4f",
+								"text": "What, biggest, challenge.",
+								"lang": "en"
+							},
+							{
+								"clip": "6953dc545b474b28",
+								"text": "إِيه أَكْبَر تَحَدِّي؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4c17a12c06eb2dde",
+							"text": "Solutions.",
+							"lang": "en"
+						},
+						{
+							"clip": "37194fb3f762e982",
+							"text": "حُلُول",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "حلول",
+						"arabicTashkeel": "حُلُول",
+						"transliteration": "hulool",
+						"english": "solutions"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "حلول",
+							"arabicTashkeel": "حُلُول",
+							"transliteration": "hulool",
+							"english": "solutions"
+						},
+						"accept": [
+							"حلول",
+							"الحلول"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "37194fb3f762e982",
+							"text": "حُلُول",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f14292d1469a9d36",
+							"text": "حُلُول",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "269e43fb8c7d25ca",
+							"text": "It means: solutions.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "183ada6bf71dc90f",
+							"text": "Ask if there are any.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "فيه حلول؟",
+						"arabicTashkeel": "فِيه حُلُول؟",
+						"transliteration": "feeh hulool?",
+						"english": "are there solutions?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فيه حلول؟",
+							"arabicTashkeel": "فِيه حُلُول؟",
+							"transliteration": "feeh hulool?",
+							"english": "are there solutions?"
+						},
+						"accept": [
+							"فيه حلول؟",
+							"في حلول",
+							"طب فيه حلول",
+							"هل فيه حلول"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "4b30be8ec91adaf7",
+							"text": "فِيه حُلُول؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "72c9fc470d365282",
+							"text": "فِيه حُلُول؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "858c7dc947f96660",
+							"text": "It means: are there solutions?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e5fe83644524e2cc",
+								"text": "فِيه",
+								"lang": "ar"
+							},
+							{
+								"clip": "a2ec917eac12307d",
+								"text": "حُلُول؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "51c9584345135a45",
+								"text": "Are there, solutions.",
+								"lang": "en"
+							},
+							{
+								"clip": "72c9fc470d365282",
+								"text": "فِيه حُلُول؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9eb8ee243435c330",
+							"text": "Fields, as in areas of work.",
+							"lang": "en"
+						},
+						{
+							"clip": "7ed5e4a77f71fad9",
+							"text": "مَجَالَات",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مجالات",
+						"arabicTashkeel": "مَجَالَات",
+						"transliteration": "magalaat",
+						"english": "fields, areas"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مجالات",
+							"arabicTashkeel": "مَجَالَات",
+							"transliteration": "magalaat",
+							"english": "fields, areas"
+						},
+						"accept": [
+							"مجالات",
+							"المجالات",
+							"مجال"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7ed5e4a77f71fad9",
+							"text": "مَجَالَات",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bd193cf0f5923153",
+							"text": "مَجَالَات",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4f0edab505d109cb",
+							"text": "It means: fields, areas.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "870ca82cbf07313c",
+							"text": "And the classic final question. How do you see the future of science?",
+							"lang": "en"
+						},
+						{
+							"clip": "46e367e361a6f08f",
+							"text": "شَايِف مُسْتَقْبَل الْعِلْم إِزَّاي؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شايف مستقبل العلم إزاي؟",
+						"arabicTashkeel": "شَايِف مُسْتَقْبَل الْعِلْم إِزَّاي؟",
+						"transliteration": "shaayif mustaqbal il-'ilm izzaay?",
+						"english": "how do you see the future of science? (to a man)"
+					},
+					"note": {
+						"letter": "ق",
+						"text": "A deep k in the word for future"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شايف مستقبل العلم إزاي؟",
+							"arabicTashkeel": "شَايِف مُسْتَقْبَل الْعِلْم إِزَّاي؟",
+							"transliteration": "shaayif mustaqbal il-'ilm izzaay?",
+							"english": "how do you see the future of science? (to a man)"
+						},
+						"accept": [
+							"شايف مستقبل العلم إزاي؟",
+							"شايف مستقبل العلم في مصر إزاي",
+							"حضرتك شايف مستقبل العلم إزاي",
+							"إزاي شايف مستقبل العلم",
+							"إنت شايف مستقبل العلم إزاي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "46e367e361a6f08f",
+							"text": "شَايِف مُسْتَقْبَل الْعِلْم إِزَّاي؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "efa02f6c82222625",
+							"text": "شَايِف مُسْتَقْبَل الْعِلْم إِزَّاي؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cb7fc9f169876b8b",
+							"text": "It means: how do you see the future of science, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d6ac1fefa249f4da",
+								"text": "شَايِف",
+								"lang": "ar"
+							},
+							{
+								"clip": "bc6ef5409a57d912",
+								"text": "مُسْتَقْبَل",
+								"lang": "ar"
+							},
+							{
+								"clip": "7ff9506d32920478",
+								"text": "الْعِلْم",
+								"lang": "ar"
+							},
+							{
+								"clip": "6e3de57d121017b3",
+								"text": "إِزَّاي؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5dfa23ccd3558e21",
+								"text": "Seeing, future, of the science, how.",
+								"lang": "en"
+							},
+							{
+								"clip": "efa02f6c82222625",
+								"text": "شَايِف مُسْتَقْبَل الْعِلْم إِزَّاي؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "In the lab",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "6c01b1f18de44b43",
+							"text": "Dr. Rami's lab smells of coffee and something you'd rather not ask about. You press record.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "09b5fa1ca7edb6a3",
+							"text": "أَهْلًا بِيك فِي الْمَعْمَل اِسْأَل بَرَاحْتَك",
+							"lang": "ar"
+						}
+					],
+					"who": "Dr. Rami",
+					"phrase": {
+						"arabic": "أهلا بيك في المعمل اسأل براحتك",
+						"arabicTashkeel": "أَهْلًا بِيك فِي الْمَعْمَل اِسْأَل بَرَاحْتَك",
+						"transliteration": "ahlan beek fil-ma'mal, is'al bi-rahtak",
+						"english": "welcome to the lab, ask whatever you like (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "733e0fadb961516b",
+							"text": "Open with the easy one. Why did he choose science?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "اخترت العلم ليه؟",
+						"arabicTashkeel": "اِخْتَرْت الْعِلْم لِيه؟",
+						"transliteration": "ikhtart il-'ilm leh?",
+						"english": "why did you choose science? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "اخترت العلم ليه؟",
+							"arabicTashkeel": "اِخْتَرْت الْعِلْم لِيه؟",
+							"transliteration": "ikhtart il-'ilm leh?",
+							"english": "why did you choose science? (to a man)"
+						},
+						"accept": [
+							"اخترت العلم ليه؟",
+							"حضرتك اخترت العلم ليه",
+							"ليه اخترت العلم",
+							"إنت اخترت العلم ليه"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "9062ca706457263b",
+							"text": "اِخْتَرْت الْعِلْم لِيه؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8cfe5161d6a2dbd5",
+							"text": "اِخْتَرْت الْعِلْم لِيه؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "76e47ba48d90db78",
+							"text": "It means: why did you choose science, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "4dbd47905ed8fbb7",
+								"text": "اِخْتَرْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "7ff9506d32920478",
+								"text": "الْعِلْم",
+								"lang": "ar"
+							},
+							{
+								"clip": "d6b7d713b794e41c",
+								"text": "لِيه؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "181c1c91fa3b776f",
+								"text": "You chose, the science, why.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3bc5a4f5a8214598",
+							"text": "كُنْت طِفْل بِيِسْأَل كْتِير",
+							"lang": "ar"
+						}
+					],
+					"who": "Dr. Rami",
+					"phrase": {
+						"arabic": "كنت طفل بيسأل كتير",
+						"arabicTashkeel": "كُنْت طِفْل بِيِسْأَل كْتِير",
+						"transliteration": "kunt tifl biyis'al kteer",
+						"english": "I was a child who asked a lot of questions"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "86a1748d69840ce1",
+							"text": "What kind of child was he, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كنت طفل بيسأل كتير",
+						"arabicTashkeel": "كُنْت طِفْل بِيِسْأَل كْتِير",
+						"transliteration": "kunt tifl biyis'al kteer",
+						"english": "I was a child who asked a lot of questions"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "كنت طفل بيسأل كتير",
+							"arabicTashkeel": "كُنْت طِفْل بِيِسْأَل كْتِير",
+							"transliteration": "kunt tifl biyis'al kteer",
+							"english": "I was a child who asked a lot of questions"
+						},
+						"accept": [
+							"curious",
+							"he asked a lot of questions",
+							"one who asked a lot of questions",
+							"a curious child",
+							"he asked a lot",
+							"asked a lot of questions",
+							"a child who asked a lot of questions",
+							"a curious one",
+							"he was curious",
+							"one who asks a lot",
+							"he asked many questions",
+							"a child who asked a lot",
+							"inquisitive"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f70aaeb4976a8b9c",
+							"text": "كُنْت طِفْل بِيِسْأَل كْتِير",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cfd480182827549a",
+							"text": "كُنْت طِفْل بِيِسْأَل كْتِير",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ce238695b64a1d13",
+							"text": "It means: I was a child who asked a lot of questions.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "dd9fde62f4e7a35a",
+							"text": "Now ask about the impact of his research.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "إيه تأثير أبحاثك؟",
+						"arabicTashkeel": "إِيه تَأْثِير أَبْحَاثَك؟",
+						"transliteration": "eh ta'seer abhaasak?",
+						"english": "what's the impact of your research? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إيه تأثير أبحاثك؟",
+							"arabicTashkeel": "إِيه تَأْثِير أَبْحَاثَك؟",
+							"transliteration": "eh ta'seer abhaasak?",
+							"english": "what's the impact of your research? (to a man)"
+						},
+						"accept": [
+							"إيه تأثير أبحاثك؟",
+							"إيه تأثير البحث بتاعك",
+							"إيه تأثير بحثك",
+							"تأثير أبحاثك إيه",
+							"إيه تأثير أبحاث حضرتك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "776aabd25437bfff",
+							"text": "إِيه تَأْثِير أَبْحَاثَك؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1bfc53e6b8fd5761",
+							"text": "إِيه تَأْثِير أَبْحَاثَك؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7fd50d21a96aea3e",
+							"text": "It means: what's the impact of your research, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f14336fa651b0b4b",
+								"text": "إِيه",
+								"lang": "ar"
+							},
+							{
+								"clip": "868b7a86846f5114",
+								"text": "تَأْثِير",
+								"lang": "ar"
+							},
+							{
+								"clip": "72e9acc04890a1d5",
+								"text": "أَبْحَاثَك؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "46723afa089378f5",
+								"text": "What, impact, of your research.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ca39918bdcdf4599",
+							"text": "بِنِعْمِل دَوَا أَرْخَص لِلنَّاس",
+							"lang": "ar"
+						}
+					],
+					"who": "Dr. Rami",
+					"phrase": {
+						"arabic": "بنعمل دوا أرخص للناس",
+						"arabicTashkeel": "بِنِعْمِل دَوَا أَرْخَص لِلنَّاس",
+						"transliteration": "bini'mil dawa arkhas lin-naas",
+						"english": "we make cheaper medicine for people"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "536c7c4258c930b9",
+							"text": "Interesting. Get him to explain more.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ممكن تشرح أكتر؟",
+						"arabicTashkeel": "مُمْكِن تِشْرَح أَكْتَر؟",
+						"transliteration": "mumkin tishrah aktar?",
+						"english": "could you explain more? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ممكن تشرح أكتر؟",
+							"arabicTashkeel": "مُمْكِن تِشْرَح أَكْتَر؟",
+							"transliteration": "mumkin tishrah aktar?",
+							"english": "could you explain more? (to a man)"
+						},
+						"accept": [
+							"ممكن تشرح أكتر؟",
+							"ممكن حضرتك تشرح أكتر",
+							"ممكن تشرحلي أكتر",
+							"ممكن تشرح أكثر"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "07877a2231a70d93",
+							"text": "مُمْكِن تِشْرَح أَكْتَر؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0c32f6b04ec7afc0",
+							"text": "مُمْكِن تِشْرَح أَكْتَر؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b255fd92c7fb0f61",
+							"text": "It means: could you explain more, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "de752f2aa8f10200",
+								"text": "مُمْكِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "28a35e79b7b7fd16",
+								"text": "تِشْرَح",
+								"lang": "ar"
+							},
+							{
+								"clip": "98b90d501b0c426c",
+								"text": "أَكْتَر؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b662b407db4e5e05",
+								"text": "Possible, you explain, more.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bbb00a195db602f7",
+							"text": "نَفْس الدَّوَا بَسّ بِرُبْع التَّمَن",
+							"lang": "ar"
+						}
+					],
+					"who": "Dr. Rami",
+					"phrase": {
+						"arabic": "نفس الدوا بس بربع التمن",
+						"arabicTashkeel": "نَفْس الدَّوَا بَسّ بِرُبْع التَّمَن",
+						"transliteration": "nafs id-dawa, bass bi-rub' it-taman",
+						"english": "the same medicine, but at a quarter of the price"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a7ac49272d14bf10",
+							"text": "The same medicine, at a quarter of the price! Now the hard one. What's the biggest challenge?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "إيه أكبر تحدي؟",
+						"arabicTashkeel": "إِيه أَكْبَر تَحَدِّي؟",
+						"transliteration": "eh akbar tahaddi?",
+						"english": "what's the biggest challenge?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إيه أكبر تحدي؟",
+							"arabicTashkeel": "إِيه أَكْبَر تَحَدِّي؟",
+							"transliteration": "eh akbar tahaddi?",
+							"english": "what's the biggest challenge?"
+						},
+						"accept": [
+							"إيه أكبر تحدي؟",
+							"أكبر تحدي إيه",
+							"إيه أكبر تحدي بيواجهك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "820a95f141e139ae",
+							"text": "إِيه أَكْبَر تَحَدِّي؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6953dc545b474b28",
+							"text": "إِيه أَكْبَر تَحَدِّي؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0a1346a74f69c4a1",
+							"text": "It means: what's the biggest challenge?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f14336fa651b0b4b",
+								"text": "إِيه",
+								"lang": "ar"
+							},
+							{
+								"clip": "e38a2467014fa029",
+								"text": "أَكْبَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "7bcb708c672cd4b3",
+								"text": "تَحَدِّي؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6875185f543e3e4f",
+								"text": "What, biggest, challenge.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "78aca11b56e90b93",
+							"text": "الْفُلُوس طَبْعًا!",
+							"lang": "ar"
+						}
+					],
+					"who": "Dr. Rami",
+					"phrase": {
+						"arabic": "الفلوس طبعا!",
+						"arabicTashkeel": "الْفُلُوس طَبْعًا!",
+						"transliteration": "il-filoos tab'an!",
+						"english": "money, of course!"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "da6e5de751d8116e",
+							"text": "Money, of course. Are there solutions?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "فيه حلول؟",
+						"arabicTashkeel": "فِيه حُلُول؟",
+						"transliteration": "feeh hulool?",
+						"english": "are there solutions?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فيه حلول؟",
+							"arabicTashkeel": "فِيه حُلُول؟",
+							"transliteration": "feeh hulool?",
+							"english": "are there solutions?"
+						},
+						"accept": [
+							"فيه حلول؟",
+							"في حلول",
+							"طب فيه حلول",
+							"هل فيه حلول"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "4b30be8ec91adaf7",
+							"text": "فِيه حُلُول؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "72c9fc470d365282",
+							"text": "فِيه حُلُول؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "858c7dc947f96660",
+							"text": "It means: are there solutions?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e5fe83644524e2cc",
+								"text": "فِيه",
+								"lang": "ar"
+							},
+							{
+								"clip": "a2ec917eac12307d",
+								"text": "حُلُول؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "51c9584345135a45",
+								"text": "Are there, solutions.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3af7ee7a443ba3d5",
+							"text": "أَيْوَه لَوْ الشِّرِكَات سَاعْدِتْنَا",
+							"lang": "ar"
+						}
+					],
+					"who": "Dr. Rami",
+					"phrase": {
+						"arabic": "أيوه لو الشركات ساعدتنا",
+						"arabicTashkeel": "أَيْوَه لَوْ الشِّرِكَات سَاعْدِتْنَا",
+						"transliteration": "aywa, law ish-sharikaat sa'ditna",
+						"english": "yes, if companies help us"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e9252b12acb8f06c",
+							"text": "And to close, how does he see the future of science?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شايف مستقبل العلم إزاي؟",
+						"arabicTashkeel": "شَايِف مُسْتَقْبَل الْعِلْم إِزَّاي؟",
+						"transliteration": "shaayif mustaqbal il-'ilm izzaay?",
+						"english": "how do you see the future of science? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شايف مستقبل العلم إزاي؟",
+							"arabicTashkeel": "شَايِف مُسْتَقْبَل الْعِلْم إِزَّاي؟",
+							"transliteration": "shaayif mustaqbal il-'ilm izzaay?",
+							"english": "how do you see the future of science? (to a man)"
+						},
+						"accept": [
+							"شايف مستقبل العلم إزاي؟",
+							"شايف مستقبل العلم في مصر إزاي",
+							"حضرتك شايف مستقبل العلم إزاي",
+							"إزاي شايف مستقبل العلم",
+							"إنت شايف مستقبل العلم إزاي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "46e367e361a6f08f",
+							"text": "شَايِف مُسْتَقْبَل الْعِلْم إِزَّاي؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "efa02f6c82222625",
+							"text": "شَايِف مُسْتَقْبَل الْعِلْم إِزَّاي؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cb7fc9f169876b8b",
+							"text": "It means: how do you see the future of science, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d6ac1fefa249f4da",
+								"text": "شَايِف",
+								"lang": "ar"
+							},
+							{
+								"clip": "bc6ef5409a57d912",
+								"text": "مُسْتَقْبَل",
+								"lang": "ar"
+							},
+							{
+								"clip": "7ff9506d32920478",
+								"text": "الْعِلْم",
+								"lang": "ar"
+							},
+							{
+								"clip": "6e3de57d121017b3",
+								"text": "إِزَّاي؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5dfa23ccd3558e21",
+								"text": "Seeing, future, of the science, how.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "70c168b81df8cd48",
+							"text": "أَنَا مِتْفَائِل الشَّبَاب شَاطِر أَوِي",
+							"lang": "ar"
+						}
+					],
+					"who": "Dr. Rami",
+					"phrase": {
+						"arabic": "أنا متفائل الشباب شاطر أوي",
+						"arabicTashkeel": "أَنَا مِتْفَائِل الشَّبَاب شَاطِر أَوِي",
+						"transliteration": "ana mitfaa'il, ish-shabaab shaatir awi",
+						"english": "I'm optimistic, young people are very clever"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bf9fb9e1aa130697",
+							"text": "He's optimistic. Thank him for his time.",
+							"lang": "en"
+						},
+						{
+							"clip": "e7381bcb1392090b",
+							"text": "شُكْرًا عَلَى وَقْتَك",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شكرا على وقتك",
+						"arabicTashkeel": "شُكْرًا عَلَى وَقْتَك",
+						"transliteration": "shukran 'ala wa'tak",
+						"english": "thank you for your time (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شكرا على وقتك",
+							"arabicTashkeel": "شُكْرًا عَلَى وَقْتَك",
+							"transliteration": "shukran 'ala wa'tak",
+							"english": "thank you for your time (to a man)"
+						},
+						"accept": [
+							"شكرا على وقتك",
+							"شكرا على وقت حضرتك",
+							"شكرا علي وقتك",
+							"شكرا جدا على وقتك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e7381bcb1392090b",
+							"text": "شُكْرًا عَلَى وَقْتَك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b70c29d83af14fd0",
+							"text": "شُكْرًا عَلَى وَقْتَك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5b89a36c69c0a054",
+							"text": "It means: thank you for your time, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "60fb6d356f39f81d",
+								"text": "شُكْرًا",
+								"lang": "ar"
+							},
+							{
+								"clip": "28a7e30111a575ca",
+								"text": "عَلَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "57ea0f4493c0683e",
+								"text": "وَقْتَك",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your interview",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c89139c28c49deb0",
+							"text": "Now run the interview yourself. Your editor liked it so much that you've been sent back for part two.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "7f8fdab28ee13df6",
+							"text": "You have two goals. Ask about his work, and ask a follow-up question. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're interviewing Dr. Rami, a young Egyptian scientist, for your university magazine.",
+				"studentRole": "a student journalist",
+				"otherRole": "Dr. Rami, a scientist working on new medicines",
+				"partner": "Dr. Rami",
+				"partnerGender": "m",
+				"goalEnglish": "Find out about his research and his view of the future.",
+				"missions": [
+					{
+						"text": "Ask about his work",
+						"phrase": {
+							"arabic": "إيه تأثير أبحاثك؟",
+							"arabicTashkeel": "إِيه تَأْثِير أَبْحَاثَك؟",
+							"transliteration": "eh ta'seer abhaasak?",
+							"english": "what's the impact of your research? (to a man)"
+						},
+						"hint": {
+							"clip": "776aabd25437bfff",
+							"text": "إِيه تَأْثِير أَبْحَاثَك؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask a follow-up question",
+						"phrase": {
+							"arabic": "ممكن تشرح أكتر؟",
+							"arabicTashkeel": "مُمْكِن تِشْرَح أَكْتَر؟",
+							"transliteration": "mumkin tishrah aktar?",
+							"english": "could you explain more? (to a man)"
+						},
+						"hint": {
+							"clip": "07877a2231a70d93",
+							"text": "مُمْكِن تِشْرَح أَكْتَر؟",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

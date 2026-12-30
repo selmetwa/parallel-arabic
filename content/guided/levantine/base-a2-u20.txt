@@ -1,0 +1,130 @@
+# base-a2-u20 Directions and Transport in the City (A2), guided.
+@partner Khalil | m
+
+@phrase walking | مَشي | mashi | walking, on foot | مشي ; المشي
+@phrase go-walking | بِجي مَشي | biji mashi | I'll come on foot | بجي مشي ; بيجي مشي ; أنا بجي مشي ; بروح مشي
+@phrase by-taxi | بِالتّاكْسي | bit-taksi | by taxi | بالتكسي ; في التاكسي
+@phrase how-go | كيف بْروح عَالْمَطْعَم؟ | kif bruh 'al-mat'am? | how do I go to the restaurant? | كيف بروح على المطعم ; كيف بدي روح عالمطعم ; كيف بوصل عالمطعم ; كيف بروح عالمطعم
+@phrase restaurant | الْمَطْعَم | il-mat'am | the restaurant | مطعم
+@phrase end-street | آخِر الشّارِع | akhir ish-shari' | the end of the street | آخر الشارع ; لآخر الشارع ; اخر الشارع
+@phrase turn | لِفّ | liff | turn (to a man) | لف
+@phrase turn-left | لِفّ عَالشِّمال | liff 'ash-shmal | turn left (to a man) | لف على الشمال ; لف شمال
+@phrase i-turn | بْلِفّ عَالْيَمين | bliff 'al-yamin | I turn right | بلف على اليمين ; بلف يمين
+@phrase i-turn-left | بْلِفّ عَالشِّمال | bliff 'ash-shmal | I turn left | بلف على الشمال ; بلف شمال
+@phrase straight | دُغْري | dughri | straight ahead | دغري ; ضغري
+@phrase light | الإِشارَة | il-ishara | the traffic light | إشارة ; اشارة ; الاشارة
+@phrase at-light | عِنْد الإِشارَة | 'ind il-ishara | at the traffic light | عند الاشارة ; عند الإشارة ; جنب الإشارة
+@phrase turn-light | بْلِفّ عَالْيَمين عِنْد الإِشارَة؟ | bliff 'al-yamin 'ind il-ishara? | do I turn right at the traffic light? | بلف على اليمين عند الإشارة ; بلف يمين عند الإشارة ; بلف عاليمين عند الاشارة ; عند الإشارة بلف عاليمين
+@phrase near-mosque | قْريب مِن الْجامِع | arib min ij-jami' | near the mosque | قريب من الجامع ; جنب الجامع
+@phrase far | بْعيد | b'id | far | بعيد ; بعيدة ; بيعي
+@phrase far-q | بْعيد مِن هون؟ | b'id min hon? | is it far from here? | بعيد من هون ; بعيد عن هون ; المطعم بعيد ; بعيد
+@phrase lost | ضِعِت | di'it | I got lost | ضعت ; أنا ضعت ; أنا ضايع
+@phrase see-light | بْشوف الإِشارَة | bshuf il-ishara | I see the traffic light | شايف الإشارة ; بشوف إشارة ; أنا بشوف الإشارة ; شايفة الإشارة
+@phrase understood | فْهِمِت | fhimit | I got it, I understood | فهمت
+@phrase walk-end | اِمْشي لَآخِر الشّارِع | imshi la-akhir ish-shari' | walk to the end of the street
+@phrase not-far | لأ عَشِر دْقايِق مَشي | la' 'ashir d'ayi' mashi | no, ten minutes on foot
+@phrase turn-right-light | لِفّ عَالْيَمين عِنْد الإِشارَة | liff 'al-yamin 'ind il-ishara | turn right at the traffic light (to a man)
+@phrase what-see-q | شو بِتْشوف؟ | shu bitshuf? | what do you see? (to a man)
+@phrase next-light | الْمَطْعَم جَنْب الإِشارَة | il-mat'am jamb il-ishara | the restaurant is next to the traffic light
+@phrase wslt | وْصِلِت! | wsilit! | you've arrived! (to a man)
+
+@section On foot
+T: Khalil has booked a table at his favourite restaurant in Amman, and you have to get there on your own. The restaurant. {restaurant}
+NOTE: ط | A heavy t, and then a squeeze in the throat
+YOU: restaurant
+HELP: A heavy T, then a squeeze. {restaurant:slow}
+T: On foot. {walking}
+YOU: walking
+T: I'll come on foot. {go-walking}
+YOU: go-walking
+T: Amman is built on hills, so ask about the stairs before you promise anything. If you change your mind, by taxi. {by-taxi}
+YOU: by-taxi
+
+@section How do I go?
+T: How do I go to the restaurant? {how-go}
+YOU: how-go
+HELP: How, I go, to the restaurant. {how-go:slow}
+T: Far. {far}
+YOU: far
+T: Is it far from here? {far-q}
+YOU: far-q
+HELP: Far, from, here. {far-q:slow}
+T: Now ask the first question again, from memory.
+YOU: how-go recall
+HELP: How, I go, to the restaurant. {restaurant}
+
+@section Turn left, turn right
+T: Turn. It's short, and you hold the F. {turn}
+YOU: turn
+T: Which way should you turn, in English? {turn-left}
+ENG: turn-left | left ; turn left ; to the left
+T: That was Khalil's side. On your side, you say, I turn. I turn right. {i-turn}
+YOU: i-turn
+HELP: I turn, and then, to the right. {i-turn:slow}
+T: And, I turn left?
+YOU: i-turn-left recall
+HELP: I turn, and then, to the left. {i-turn-left:slow}
+T: You learned this one already. Straight ahead.
+YOU: straight recall
+HELP: It came from Turkish, and there's a light gargle inside. {straight:slow}
+
+@section Traffic lights and mosques
+T: The traffic light. It really means the signal. {light}
+YOU: light
+T: At the traffic light. {at-light}
+NOTE: ع | Squeeze low in your throat, at the start
+YOU: at-light
+HELP: At, and then, the traffic light. {at-light:slow}
+T: The end of the street. {end-street}
+YOU: end-street
+HELP: A raspy sound in the middle of the first word. {end-street:slow}
+T: Near the mosque. {near-mosque}
+YOU: near-mosque
+HELP: Near, to, the mosque. {near-mosque:slow}
+T: Where is this, in English? {end-street}
+ENG: end-street | the end of the street ; end of the street ; at the end of the street ; the end of the road ; end of the road
+
+@section Checking the way
+T: The best trick is to repeat what you heard, as a question. Do I turn right at the traffic light? {turn-light}
+YOU: turn-light
+HELP: I turn right. {i-turn} At the traffic light. {at-light}
+T: I got it. {understood}
+YOU: understood
+T: I got lost. Hopefully you won't need it. {lost}
+YOU: lost
+HELP: A heavy D, a squeeze, and a T. {lost:slow}
+
+@section Khalil on the phone
+T: You've left the hotel. Call Khalil, and ask how to go to the restaurant.
+YOU: how-go recall
+HELP: How, I go, to the restaurant. {how-go:slow}
+M: {walk-end}
+T: Walk to the end of the street, he says. Ask if it's far from here.
+YOU: far-q recall
+HELP: Far, from, here. {far}
+M: {not-far}
+T: How many minutes is it, in English?
+ENG: not-far | ten ; 10 ; ten minutes ; 10 minutes ; ten minutes on foot ; ten minutes walking
+M: {turn-right-light}
+T: Check it with him. Do I turn right at the traffic light?
+YOU: turn-light recall
+HELP: I turn right, at the traffic light. {turn-light:slow}
+T: You turned. Nothing looks right. Tell him you got lost.
+YOU: lost recall
+HELP: A heavy D, a squeeze, and a T. {lost:slow}
+M: {what-see-q}
+T: Say you see the traffic light. {see-light}
+YOU: see-light
+HELP: I see, and then, the traffic light. {see-light:slow}
+M: {next-light}
+T: Where's the restaurant, in English?
+ENG: next-light | next to the traffic light ; next to the light ; beside the traffic light ; by the traffic light ; near the traffic light ; at the traffic light ; next to the traffic lights ; traffic light
+M: {wslt}
+T: You made it, and all of A2 is behind you. Order something good.
+
+@section Meeting Khalil again
+T: Next week, Khalil wants to show you another restaurant, on another hill. Of course he does.
+T: You have two goals. Ask him how to get there. Then repeat a direction, to check that you understood. Say "help" if you need it.
+@mission how-go | Ask how to get there
+@mission far-q | Ask if it's far
+@mission turn-light | Repeat a direction to check

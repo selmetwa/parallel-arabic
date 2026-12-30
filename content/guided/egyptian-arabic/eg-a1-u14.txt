@@ -1,0 +1,129 @@
+# eg-a1-u14 At School (A1), guided.
+@partner Mariam | f
+
+@phrase school | الْمَدْرَسَة | il-madrasa | the school | مدرسة
+@phrase class | الْفَصْل | il-fasl | the classroom | فصل
+@phrase book | كِتَاب | kitaab | a book
+@phrase notebook | كُرَّاسَة | kurraasa | a notebook | كشكول
+@phrase pen | قَلَم | 'alam | a pen
+@phrase teacher-m | مُدَرِّس | mudarris | a teacher (a man) | المدرس
+@phrase teacher-f | مُدَرِّسَة | mudarrisa | a teacher (a woman) | المدرسة
+@phrase student-m | طَالِب | taalib | a student (a man)
+@phrase student-f | طَالْبَة | taalba | a student (a woman)
+@phrase im-student | أَنَا طَالِب | ana taalib | I'm a student | أنا طالبة ; طالب ; طالبة
+@phrase class-where | الْفَصْل فِين؟ | il-fasl feen? | where's the classroom? | فين الفصل
+@phrase teacher-where | الْمُدَرِّسَة فِين؟ | il-mudarrisa feen? | where's the teacher? (a woman) | فين المدرسة ; المدرس فين ; فين المدرس
+@phrase with-me | مَعَايَا | ma'aaya | I have (with me)
+@phrase with-you-pen | مَعَاك قَلَم؟ | ma'aak 'alam? | do you have a pen? (to a man)
+@phrase have-pen | مَعَايَا قَلَم | ma'aaya 'alam | I have a pen | قلم
+@phrase have-book-pen | مَعَايَا كِتَاب وِقَلَم | ma'aaya kitaab w-'alam | I have a book and a pen | كتاب وقلم
+@phrase in-bag | فِي الشَّنْطَة | fish-shanta | in the bag | في شنطتي
+@phrase notebook-where | الْكُرَّاسَة فِين؟ | il-kurraasa feen? | where's the notebook?
+@phrase what-with-you | مَعَاك إِيه فِي الشَّنْطَة؟ | ma'aak eh fish-shanta? | what do you have in the bag? (to a man)
+@phrase he-reads | بِيِقْرَا | biyi'ra | he reads
+@phrase she-reads | بِتِقْرَا | biti'ra | she reads
+@phrase he-writes | بِيِكْتِب | biyiktib | he writes
+@phrase she-writes | بِتِكْتِب | bitiktib | she writes
+@phrase layla-writes | لَيْلَى بِتِكْتِب قِصَص | layla bitiktib qisas | Laila writes stories
+@phrase class-here | الْفَصْل هِنَا | il-fasl hina | the classroom is here
+@phrase tomorrow | جَايَّة بُكْرَه | gayya bukra | she's coming tomorrow
+@phrase you-student-q | إِنْتَ طَالِب؟ | inta taalib? | are you a student? (to a man)
+
+@section Around the school
+T: It's your first day at an Arabic school in Cairo. Today you'll learn to find your classroom, and say what's in your bag.
+T: The school. {school}
+YOU: school
+T: The classroom. {class}
+NOTE: ص | A heavy s. It makes the vowel before it sound darker
+YOU: class
+HELP: It's one short beat, with a heavy S. {class:slow}
+T: You know how to ask where things are. So, where's the classroom?
+YOU: class-where recall
+HELP: The classroom, and then where. {class}
+M: {class-here}
+T: That's Mariam, one of your classmates. In English, where's the classroom?
+ENG: class-here | here ; it's here
+
+@section Books and pens
+T: Let's unpack your bag. A book. {book}
+YOU: book
+T: A pen. {pen}
+YOU: pen
+T: And a notebook. {notebook}
+YOU: notebook
+HELP: Roll the R a little. {notebook:slow}
+T: Here's something beautiful about Arabic. Words that share three letters often share a meaning. Listen to a book. {book}
+T: And now, he writes. {he-writes}
+T: K, T and B are in both. Those three letters are all about writing. {he-writes:slow}
+
+@section I have it with me
+T: To say you have something on you, right now, use this. It literally means, with me. {with-me}
+NOTE: ع | A squeeze low in the throat, in the middle of the word
+YOU: with-me
+HELP: Three beats. {with-me:slow}
+T: I have a pen. {have-pen}
+YOU: have-pen
+T: For family, or for things you own, you use the other word you learned. This one is for what you're carrying.
+T: Mariam forgot her pen. Listen, and tell her you have one.
+M: {with-you-pen}
+YOU: have-pen recall
+HELP: With me, and then a pen. {with-me} {pen}
+T: Now say you have a book and a pen. {have-book-pen}
+YOU: have-book-pen
+T: And, in the bag. {in-bag}
+YOU: in-bag
+
+@section Teachers and students
+T: A teacher, if he's a man. {teacher-m}
+YOU: teacher-m
+T: You know what's coming. For a woman, add an A. {teacher-f}
+YOU: teacher-f
+T: Now, be careful. The word for a school is very close. {school} {teacher-f}
+T: The teacher has a long R in the middle, and an extra beat at the front.
+T: A student, a man. {student-m} And a woman. {student-f}
+NOTE: ط | A heavy t. It makes the vowel after it sound darker
+T: Say, I'm a student. Use the one that fits you. {im-student}
+YOU: im-student
+T: Mariam wants to know if you're a student. Tell her you are.
+M: {you-student-q}
+YOU: im-student recall
+HELP: I, and then student. {im-student:slow}
+
+@section Reading and writing
+T: Let's talk about what people do. He reads. {he-reads}
+YOU: he-reads
+HELP: There's a tiny stop in the middle. {he-reads:slow}
+T: To switch to she, change one sound near the start. {she-reads}
+YOU: she-reads
+T: He gets a Y, she gets a T. Now, he writes. {he-writes}
+YOU: he-writes
+T: So how do you say, she writes?
+YOU: she-writes recall
+HELP: Same word, but with a T near the start. {she-reads}
+T: Mariam is talking about her friend Laila.
+M: {layla-writes}
+T: In English, what does Laila write?
+ENG: layla-writes | stories ; story
+T: Right. That last word kept its deep K sound. A few bookish words do, even in Cairo.
+
+@section In class with Mariam
+T: The lesson is about to start. Your teacher is a woman. Ask Mariam where she is.
+YOU: teacher-where recall
+HELP: The teacher, and then where. {teacher-where:slow}
+M: {tomorrow}
+T: When is she coming, in English?
+ENG: tomorrow | tomorrow
+T: Mariam can't see your notebook. Tell her it's in the bag.
+M: {notebook-where}
+YOU: in-bag recall
+HELP: In, and then the bag. {in-bag:slow}
+T: And what else is in there? Say you have a book and a pen.
+M: {what-with-you}
+YOU: have-book-pen recall
+HELP: With me, a book, and a pen. {have-book-pen:slow}
+
+@section Your first day
+T: Now live it for real. It's your first day, and Mariam is helping you find your way.
+T: You have two goals. Ask where something or someone is, and say what you have in your bag. Say "help" if you get stuck.
+@mission class-where | Ask where the classroom or the teacher is
+@mission have-book-pen | Say what you have in your bag

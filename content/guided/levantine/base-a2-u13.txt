@@ -1,0 +1,131 @@
+# base-a2-u13 The Farm (A2), guided.
+@partner Abu Elias | m
+
+@phrase farm | مَزْرَعَة | mazra'a | a farm | المزرعة
+@phrase the-farm | الْمَزْرَعَة | il-mazra'a | the farm | مزرعة
+@phrase farm-nice | الْمَزْرَعَة كْتير حِلْوِة | il-mazra'a ktir hilwe | the farm is really beautiful | المزرعة حلوة كتير ; المزرعة حلوة ; كتير حلوة المزرعة
+@phrase cow | بَقَرَة | ba'ara | a cow | بقرة
+@phrase cows | بَقَر | ba'ar | cows | بقر ; البقر
+@phrase sheep | خاروف | kharuf | a sheep | خروف ; الخاروف
+@phrase goat | عَنْزِة | 'anze | a goat | عنزة ; معزاية ; العنزة
+@phrase horse | حْصان | hsan | a horse | حصان ; الحصان
+@phrase chicken | دَجاج | dajaj | chickens | دجاج ; الدجاج ; جاج
+@phrase duck | بَطَّة | batta | a duck | بطة
+@phrase birds | طْيور | tyur | birds | طيور ; عصافير
+@phrase see-horse | بْشوف حْصَان | bshuf hsan | I see a horse | بشوف حصان ; أنا بشوف حصان ; شايف حصان ; بشوف الحصان
+@phrase see-duck | بْشوف بَطَّة | bshuf batta | I see a duck | بشوف بطة ; أنا بشوف بطة ; شايف بطة
+@phrase small-f | زْغيرِة | zghire | small (for a feminine thing) | صغيرة ; زغيرة
+@phrase horse-big | الْحْصان كْبير | il-hsan kbir | the horse is big | الحصان كبير ; الحصان كتير كبير ; الحصان كبير كتير
+@phrase goat-small | الْعَنْزِة كْتير زْغيرِة | il-'anze ktir zghire | the goat is very small | العنزة صغيرة ; العنزة كتير صغيرة ; العنزة صغيرة كتير ; العنزة زغيرة
+@phrase eggs | بَيْض | beid | eggs | بيض ; البيض
+@phrase milk | حَليب | halib | milk | حليب ; الحليب
+@phrase eat-eggs | باكُل بَيْض | bakul beid | I eat eggs | أنا باكل بيض ; بآكل بيض
+@phrase drink-milk | بِشْرَب حَليب | bishrab halib | I drink milk | أنا بشرب حليب
+@phrase have-cows-q | عِنْدَك بَقَر؟ | 'indak ba'ar? | do you have cows? (to a man) | عندك بقر ; في بقر ; عندك بقرة
+@phrase what-eat-q | شو بْتاكُل مِن الْمَزْرَعَة؟ | shu btakul min il-mazra'a? | what do you eat from the farm? (to a man) | شو بتاكل من المزرعة ; شو بتاكل بالمزرعة ; شو بتاكل
+@phrase welcome-farm | أَهْلا بِمَزْرَعْتي | ahla bi-mazra'ti | welcome to my farm
+@phrase five-cows | عِنْدي خَمْس بَقَرات | 'indi khams ba'arat | I have five cows
+@phrase eggs-milk | باكُل بَيْض وْبِشْرَب حَليب كِلّ يوم | bakul beid w-bishrab halib kill yom | I eat eggs and drink milk every day
+@phrase see-what-q | شو بِتْشوف هْنيك؟ | shu bitshuf hnik? | what do you see over there? (to a man)
+@phrase take-eggs | خود بَيْض مَعَك | khod beid ma'ak | take some eggs with you (to a man)
+
+@section A day in the valley
+T: The Bekaa is a wide green valley between two mountain ranges in Lebanon. A farmer there has invited you for the day. A farm. {farm}
+NOTE: ع | A squeeze in the throat, just before the end
+YOU: farm
+HELP: Three beats. Squeeze on the last one. {farm:slow}
+T: The farm is really beautiful. {farm-nice}
+YOU: farm-nice
+HELP: The farm, very, beautiful. {farm-nice:slow}
+T: Say that early, and say it often. The farmer will love you for it.
+
+@section Cows, sheep, and goats
+T: A cow. {cow}
+NOTE: ق | A clean stop in the throat, in the middle
+YOU: cow
+HELP: Stop your breath after the first beat. {cow:slow}
+T: Cows, as a group. Just drop the last sound. {cows}
+YOU: cows
+T: A sheep. {sheep}
+YOU: sheep
+HELP: Start with a raspy sound. {sheep:slow}
+T: A goat. {goat}
+YOU: goat
+T: Which animal is this, in English? {sheep}
+ENG: sheep | sheep ; a sheep ; lamb ; a lamb
+
+@section Horses and birds
+T: A horse. {horse}
+NOTE: ص | A heavy s, further back in the mouth
+YOU: horse
+HELP: A breathy H, straight into a heavy S. {horse:slow}
+T: Chickens. {chicken}
+YOU: chicken
+T: A duck. {duck}
+YOU: duck
+T: Birds. {birds}
+YOU: birds
+HELP: A heavy T with a Y right after it. {birds:slow}
+T: Which animal is this, in English? {duck}
+ENG: duck | duck ; a duck
+
+@section I see a horse
+T: You know, I see. So, I see a horse?
+YOU: see-horse recall
+HELP: I see, and then, a horse. {see-horse:slow}
+T: The horse is big. {horse-big}
+YOU: horse-big
+HELP: The horse, big. {horse-big:slow}
+T: Small, for a feminine word like goat. {small-f}
+YOU: small-f
+T: So how would you say, the goat is very small?
+YOU: goat-small recall
+HELP: The goat, very, small. {goat-small:slow}
+
+@section Fresh from the farm
+T: Eggs. {eggs}
+NOTE: ض | A heavy d at the end
+YOU: eggs
+T: Milk. {milk}
+YOU: milk
+T: I eat eggs.
+YOU: eat-eggs recall
+HELP: I eat, and then, eggs. {eat-eggs:slow}
+T: And, I drink milk?
+YOU: drink-milk recall
+HELP: I drink, and then, milk. {drink-milk:slow}
+T: What do you eat from the farm? {what-eat-q}
+YOU: what-eat-q
+HELP: What, you eat, from the farm. {what-eat-q:slow}
+
+@section Meeting Abu Elias
+T: Here he is, in his boots, with a big smile.
+M: {welcome-farm}
+T: Give him a compliment. The farm is really beautiful.
+YOU: farm-nice recall
+HELP: The farm, very, beautiful. {the-farm}
+T: Do you have cows? {have-cows-q}
+YOU: have-cows-q
+HELP: You have, and then, cows. {have-cows-q:slow}
+M: {five-cows}
+T: How many cows, in English?
+ENG: five-cows | five ; 5 ; five cows ; 5 cows ; he has five cows
+M: {see-what-q}
+T: He's pointing at the water. Tell him you see a duck.
+YOU: see-duck recall
+HELP: I see, and then, a duck. {duck}
+T: Now ask what he eats from the farm.
+YOU: what-eat-q recall
+HELP: What, you eat, from the farm. {what-eat-q:slow}
+M: {eggs-milk}
+T: Name one thing he has every day, in English.
+ENG: eggs-milk | eggs ; milk ; eggs and milk ; an egg ; egg ; he eats eggs ; he drinks milk
+M: {take-eggs}
+T: He wants you to take eggs home. You won't leave a farm here with empty hands.
+
+@section A walk around the farm
+T: Abu Elias wants to show you the rest, and he's proud of every animal. Keep the conversation going.
+T: You have two goals. Tell him which animals you see. And ask him what he eats or drinks from the farm. Say "help" if you need it.
+@mission see-horse | Say which animals you see
+@mission horse-big | Say something about an animal
+@mission what-eat-q | Ask what he eats from the farm

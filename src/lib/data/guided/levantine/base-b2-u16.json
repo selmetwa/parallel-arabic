@@ -1,0 +1,1991 @@
+{
+	"topicId": "base-b2-u16",
+	"dialect": "levantine",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "What you saw",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "66534283d4e1ca13",
+							"text": "Yesterday, on a busy street in Hamra, you saw something you can't forget. Today you're having coffee with a friend who's a lawyer. First, the facts. I saw everything.",
+							"lang": "en"
+						},
+						{
+							"clip": "9d5b877ece725585",
+							"text": "شِفْت كِلّ شي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شفت كل شي",
+						"arabicTashkeel": "شِفْت كِلّ شي",
+						"transliteration": "shift kill shi",
+						"english": "I saw everything"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شفت كل شي",
+							"arabicTashkeel": "شِفْت كِلّ شي",
+							"transliteration": "shift kill shi",
+							"english": "I saw everything"
+						},
+						"accept": [
+							"شفت كل شي",
+							"شفت كل شي",
+							"أنا شفت كل شي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9d5b877ece725585",
+							"text": "شِفْت كِلّ شي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fc57dab08b4a10e5",
+							"text": "شِفْت كِلّ شي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c9711ce2e0b72db1",
+							"text": "It means: I saw everything.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0a38f05339734746",
+								"text": "شِفْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "d3064568429407e5",
+								"text": "كِلّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "448190b1a4fa8e7d",
+								"text": "شي",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f70f1bd7e7f27e8d",
+							"text": "He stole a bag.",
+							"lang": "en"
+						},
+						{
+							"clip": "b3727c77f39eaba5",
+							"text": "سَرَق شَنْطَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "سرق شنطة",
+						"arabicTashkeel": "سَرَق شَنْطَة",
+						"transliteration": "sara' shanta",
+						"english": "he stole a bag"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "سرق شنطة",
+							"arabicTashkeel": "سَرَق شَنْطَة",
+							"transliteration": "sara' shanta",
+							"english": "he stole a bag"
+						},
+						"accept": [
+							"سرق شنطة",
+							"سرق شنطة",
+							"سرق الشنطة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b3727c77f39eaba5",
+							"text": "سَرَق شَنْطَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "da80f0a83a2139b1",
+							"text": "سَرَق شَنْطَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e5df904656dc5ffc",
+							"text": "It means: he stole a bag.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c54387ae4198458d",
+								"text": "سَرَق",
+								"lang": "ar"
+							},
+							{
+								"clip": "7447b788c82fc05c",
+								"text": "شَنْطَة",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2a98ec7c7e764185",
+							"text": "I saw someone steal a bag. In Arabic, you saw someone, he stole.",
+							"lang": "en"
+						},
+						{
+							"clip": "6cacc3fcdccee402",
+							"text": "شِفْت واحَد سَرَق شَنْطَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شفت واحد سرق شنطة",
+						"arabicTashkeel": "شِفْت واحَد سَرَق شَنْطَة",
+						"transliteration": "shift wahad sara' shanta",
+						"english": "I saw someone steal a bag"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شفت واحد سرق شنطة",
+							"arabicTashkeel": "شِفْت واحَد سَرَق شَنْطَة",
+							"transliteration": "shift wahad sara' shanta",
+							"english": "I saw someone steal a bag"
+						},
+						"accept": [
+							"شفت واحد سرق شنطة",
+							"شفت واحد سرق شنطة",
+							"شفت واحد عم يسرق شنطة",
+							"شفت حدا سرق شنطة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6cacc3fcdccee402",
+							"text": "شِفْت واحَد سَرَق شَنْطَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "053528231d7f2149",
+							"text": "شِفْت واحَد سَرَق شَنْطَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5868af98fc69b8e5",
+							"text": "It means: I saw someone steal a bag.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0a38f05339734746",
+								"text": "شِفْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "93562e9d61601900",
+								"text": "واحَد",
+								"lang": "ar"
+							},
+							{
+								"clip": "c54387ae4198458d",
+								"text": "سَرَق",
+								"lang": "ar"
+							},
+							{
+								"clip": "7447b788c82fc05c",
+								"text": "شَنْطَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "98613bba0d693b8c",
+								"text": "I saw, someone, he stole, a bag.",
+								"lang": "en"
+							},
+							{
+								"clip": "053528231d7f2149",
+								"text": "شِفْت واحَد سَرَق شَنْطَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "174e39217fd7704e",
+							"text": "The thief.",
+							"lang": "en"
+						},
+						{
+							"clip": "60f99ee680992472",
+							"text": "الْحَرامي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الحرامي",
+						"arabicTashkeel": "الْحَرامي",
+						"transliteration": "il-harami",
+						"english": "the thief"
+					},
+					"note": {
+						"letter": "ح",
+						"text": "A strong, breathy h"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الحرامي",
+							"arabicTashkeel": "الْحَرامي",
+							"transliteration": "il-harami",
+							"english": "the thief"
+						},
+						"accept": [
+							"الحرامي",
+							"الحرامي",
+							"حرامي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "60f99ee680992472",
+							"text": "الْحَرامي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ea5e434dfea90582",
+							"text": "الْحَرامي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d06573934777a67b",
+							"text": "It means: the thief.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The wrong man",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "41a3abd0d3c6f3b5",
+							"text": "The police.",
+							"lang": "en"
+						},
+						{
+							"clip": "9d3545b2f23588dd",
+							"text": "الشُّرْطَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الشرطة",
+						"arabicTashkeel": "الشُّرْطَة",
+						"transliteration": "ish-shurta",
+						"english": "the police"
+					},
+					"note": {
+						"letter": "ط",
+						"text": "A heavy t"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الشرطة",
+							"arabicTashkeel": "الشُّرْطَة",
+							"transliteration": "ish-shurta",
+							"english": "the police"
+						},
+						"accept": [
+							"الشرطة",
+							"الشرطة",
+							"شرطة",
+							"البوليس"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9d3545b2f23588dd",
+							"text": "الشُّرْطَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b83086f56540ba5d",
+							"text": "الشُّرْطَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "92626e101617c58e",
+							"text": "It means: the police.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "160a0d683afccb95",
+							"text": "The police caught someone else.",
+							"lang": "en"
+						},
+						{
+							"clip": "3199dd2a2450cbab",
+							"text": "الشُّرْطَة مَسَكوا واحَد غَيْرو",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الشرطة مسكوا واحد غيرو",
+						"arabicTashkeel": "الشُّرْطَة مَسَكوا واحَد غَيْرو",
+						"transliteration": "ish-shurta masaku wahad ghero",
+						"english": "the police caught someone else"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الشرطة مسكوا واحد غيرو",
+							"arabicTashkeel": "الشُّرْطَة مَسَكوا واحَد غَيْرو",
+							"transliteration": "ish-shurta masaku wahad ghero",
+							"english": "the police caught someone else"
+						},
+						"accept": [
+							"الشرطة مسكوا واحد غيرو",
+							"الشرطة مسكوا واحد غيره",
+							"الشرطة مسكو واحد غيرو",
+							"الشرطة مسكوا واحد غيرو",
+							"الشرطة مسكت واحد غيره"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3199dd2a2450cbab",
+							"text": "الشُّرْطَة مَسَكوا واحَد غَيْرو",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "05e39b3deee24aef",
+							"text": "الشُّرْطَة مَسَكوا واحَد غَيْرو",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9bc92dd3e6f89446",
+							"text": "It means: the police caught someone else.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "9d3545b2f23588dd",
+								"text": "الشُّرْطَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "d679f4dc0b3a7714",
+								"text": "مَسَكوا",
+								"lang": "ar"
+							},
+							{
+								"clip": "93562e9d61601900",
+								"text": "واحَد",
+								"lang": "ar"
+							},
+							{
+								"clip": "60750bdc83b7daf5",
+								"text": "غَيْرو",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ecaf61fc3bd63e24",
+								"text": "The police, they caught, someone, other than him.",
+								"lang": "en"
+							},
+							{
+								"clip": "05e39b3deee24aef",
+								"text": "الشُّرْطَة مَسَكوا واحَد غَيْرو",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "eece978d97d6c693",
+							"text": "Innocent. It ends with a small stop.",
+							"lang": "en"
+						},
+						{
+							"clip": "fa396af8d90cecab",
+							"text": "بَريء",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بريء",
+						"arabicTashkeel": "بَريء",
+						"transliteration": "bari'",
+						"english": "innocent"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بريء",
+							"arabicTashkeel": "بَريء",
+							"transliteration": "bari'",
+							"english": "innocent"
+						},
+						"accept": [
+							"بريء",
+							"بريء",
+							"بريئ",
+							"بري"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "fa396af8d90cecab",
+							"text": "بَريء",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6dc3e92932a27748",
+							"text": "بَريء",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9092444010dce085",
+							"text": "It means: innocent.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1600c6ab3188265f",
+							"text": "I'm sure he's innocent. A woman adds an A to the word for sure.",
+							"lang": "en"
+						},
+						{
+							"clip": "8b2b60317fe599ae",
+							"text": "أَنا مِتْأَكِّد إِنّو بَريء",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أنا متأكد إنو بريء",
+						"arabicTashkeel": "أَنا مِتْأَكِّد إِنّو بَريء",
+						"transliteration": "ana mit'akkid inno bari'",
+						"english": "I'm sure he's innocent (said by a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أنا متأكد إنو بريء",
+							"arabicTashkeel": "أَنا مِتْأَكِّد إِنّو بَريء",
+							"transliteration": "ana mit'akkid inno bari'",
+							"english": "I'm sure he's innocent (said by a man)"
+						},
+						"accept": [
+							"أنا متأكد إنو بريء",
+							"أنا متأكد إنو بريء",
+							"أنا متأكد إنه بريء",
+							"أنا متأكدة إنه بريء",
+							"أنا متأكدة إنو بريء",
+							"متأكد إنه بريء",
+							"أنا متأكد انو بريء"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "8b2b60317fe599ae",
+							"text": "أَنا مِتْأَكِّد إِنّو بَريء",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "481ef295dccb277f",
+							"text": "أَنا مِتْأَكِّد إِنّو بَريء",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e5e1d26c5f6eee3c",
+							"text": "It means: I'm sure he's innocent, said by a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "642e996f02d751dc",
+								"text": "أَنا",
+								"lang": "ar"
+							},
+							{
+								"clip": "f7803ed18920be56",
+								"text": "مِتْأَكِّد",
+								"lang": "ar"
+							},
+							{
+								"clip": "b87b1d279326cf00",
+								"text": "إِنّو",
+								"lang": "ar"
+							},
+							{
+								"clip": "fa396af8d90cecab",
+								"text": "بَريء",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "27657d656d0e83a4",
+								"text": "I, sure, that he, innocent.",
+								"lang": "en"
+							},
+							{
+								"clip": "481ef295dccb277f",
+								"text": "أَنا مِتْأَكِّد إِنّو بَريء",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "How do you know?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "10b610bcaa561a9a",
+							"text": "He was wearing.",
+							"lang": "en"
+						},
+						{
+							"clip": "e12bf07655f36199",
+							"text": "كان لابِس",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كان لابس",
+						"arabicTashkeel": "كان لابِس",
+						"transliteration": "kan labis",
+						"english": "he was wearing"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كان لابس",
+							"arabicTashkeel": "كان لابِس",
+							"transliteration": "kan labis",
+							"english": "he was wearing"
+						},
+						"accept": [
+							"كان لابس",
+							"كان لابس"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e12bf07655f36199",
+							"text": "كان لابِس",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "25ae3dfdf398960d",
+							"text": "كان لابِس",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c7183defa6b02849",
+							"text": "It means: he was wearing.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "5186e8e15b08a4b8",
+								"text": "كان",
+								"lang": "ar"
+							},
+							{
+								"clip": "fe7d9a913acc87df",
+								"text": "لابِس",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "09e18ff86af759e5",
+							"text": "The thief was wearing a red cap.",
+							"lang": "en"
+						},
+						{
+							"clip": "e7065ff6ab533bc0",
+							"text": "الْحَرامي كان لابِس طاقِيِّة حَمْرا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الحرامي كان لابس طاقية حمرا",
+						"arabicTashkeel": "الْحَرامي كان لابِس طاقِيِّة حَمْرا",
+						"transliteration": "il-harami kan labis ta'iyye hamra",
+						"english": "the thief was wearing a red cap"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الحرامي كان لابس طاقية حمرا",
+							"arabicTashkeel": "الْحَرامي كان لابِس طاقِيِّة حَمْرا",
+							"transliteration": "il-harami kan labis ta'iyye hamra",
+							"english": "the thief was wearing a red cap"
+						},
+						"accept": [
+							"الحرامي كان لابس طاقية حمرا",
+							"الحرامي كان لابس طاقية حمرا",
+							"الحرامي كان لابس طاقية حمراء"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e7065ff6ab533bc0",
+							"text": "الْحَرامي كان لابِس طاقِيِّة حَمْرا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "aaeed232b59b6661",
+							"text": "الْحَرامي كان لابِس طاقِيِّة حَمْرا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "de4ade0501e87e23",
+							"text": "It means: the thief was wearing a red cap.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "60f99ee680992472",
+								"text": "الْحَرامي",
+								"lang": "ar"
+							},
+							{
+								"clip": "5186e8e15b08a4b8",
+								"text": "كان",
+								"lang": "ar"
+							},
+							{
+								"clip": "fe7d9a913acc87df",
+								"text": "لابِس",
+								"lang": "ar"
+							},
+							{
+								"clip": "3e466001324d17a1",
+								"text": "طاقِيِّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "69b1a8d94db45eaa",
+								"text": "حَمْرا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b91ab76c88f835e7",
+								"text": "The thief, was, wearing, a cap, red.",
+								"lang": "en"
+							},
+							{
+								"clip": "aaeed232b59b6661",
+								"text": "الْحَرامي كان لابِس طاقِيِّة حَمْرا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "229427a11a1f1347",
+							"text": "Say it like a witness, from memory.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الحرامي كان لابس طاقية حمرا",
+						"arabicTashkeel": "الْحَرامي كان لابِس طاقِيِّة حَمْرا",
+						"transliteration": "il-harami kan labis ta'iyye hamra",
+						"english": "the thief was wearing a red cap"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الحرامي كان لابس طاقية حمرا",
+							"arabicTashkeel": "الْحَرامي كان لابِس طاقِيِّة حَمْرا",
+							"transliteration": "il-harami kan labis ta'iyye hamra",
+							"english": "the thief was wearing a red cap"
+						},
+						"accept": [
+							"الحرامي كان لابس طاقية حمرا",
+							"الحرامي كان لابس طاقية حمرا",
+							"الحرامي كان لابس طاقية حمراء"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "e7065ff6ab533bc0",
+							"text": "الْحَرامي كان لابِس طاقِيِّة حَمْرا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "aaeed232b59b6661",
+							"text": "الْحَرامي كان لابِس طاقِيِّة حَمْرا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "de4ade0501e87e23",
+							"text": "It means: the thief was wearing a red cap.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "60f99ee680992472",
+								"text": "الْحَرامي",
+								"lang": "ar"
+							},
+							{
+								"clip": "5186e8e15b08a4b8",
+								"text": "كان",
+								"lang": "ar"
+							},
+							{
+								"clip": "fe7d9a913acc87df",
+								"text": "لابِس",
+								"lang": "ar"
+							},
+							{
+								"clip": "3e466001324d17a1",
+								"text": "طاقِيِّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "69b1a8d94db45eaa",
+								"text": "حَمْرا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "3cef862690235245",
+								"text": "The thief, he was wearing.",
+								"lang": "en"
+							},
+							{
+								"clip": "e12bf07655f36199",
+								"text": "كان لابِس",
+								"lang": "ar"
+							},
+							{
+								"clip": "4fa49840e4967ec5",
+								"text": "A cap, red.",
+								"lang": "en"
+							},
+							{
+								"clip": "aaeed232b59b6661",
+								"text": "الْحَرامي كان لابِس طاقِيِّة حَمْرا",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your rights",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "2e2804b3313effef",
+							"text": "What should I do?",
+							"lang": "en"
+						},
+						{
+							"clip": "647d2fb381957220",
+							"text": "شو لازِم أَعْمِل؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شو لازم أعمل؟",
+						"arabicTashkeel": "شو لازِم أَعْمِل؟",
+						"transliteration": "shu lazim a'mil?",
+						"english": "what should I do?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شو لازم أعمل؟",
+							"arabicTashkeel": "شو لازِم أَعْمِل؟",
+							"transliteration": "shu lazim a'mil?",
+							"english": "what should I do?"
+						},
+						"accept": [
+							"شو لازم أعمل؟",
+							"شو لازم أعمل",
+							"شو لازم اعمل",
+							"شو بعمل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "647d2fb381957220",
+							"text": "شو لازِم أَعْمِل؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "053b81e39e9a985d",
+							"text": "شو لازِم أَعْمِل؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2fad2fb6d2efd255",
+							"text": "It means: what should I do?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1c13b3dc73753700",
+								"text": "شو",
+								"lang": "ar"
+							},
+							{
+								"clip": "ffd916f7b02fca5f",
+								"text": "لازِم",
+								"lang": "ar"
+							},
+							{
+								"clip": "72300e05e81b20f0",
+								"text": "أَعْمِل؟",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b00bd74efe20eb9e",
+							"text": "It's my right. Literally, from my right.",
+							"lang": "en"
+						},
+						{
+							"clip": "843d93a10ee9b5b2",
+							"text": "مِن حَقّي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "من حقي",
+						"arabicTashkeel": "مِن حَقّي",
+						"transliteration": "min ha''i",
+						"english": "it's my right"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "من حقي",
+							"arabicTashkeel": "مِن حَقّي",
+							"transliteration": "min ha''i",
+							"english": "it's my right"
+						},
+						"accept": [
+							"من حقي",
+							"من حقي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "843d93a10ee9b5b2",
+							"text": "مِن حَقّي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d41110238dd1f42b",
+							"text": "مِن حَقّي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6e13d357adabf420",
+							"text": "It means: it's my right.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c3ef687623ead6c5",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "acfc7914afac6b6b",
+								"text": "حَقّي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "86b6a641649d15e1",
+								"text": "Breathe out, and stop in your throat.",
+								"lang": "en"
+							},
+							{
+								"clip": "d41110238dd1f42b",
+								"text": "مِن حَقّي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d81caa0aa576f348",
+							"text": "Is it my right to ask for a translator?",
+							"lang": "en"
+						},
+						{
+							"clip": "9851684ecc3c60e4",
+							"text": "مِن حَقّي أُطْلُب مْتَرْجِم؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "من حقي أطلب مترجم؟",
+						"arabicTashkeel": "مِن حَقّي أُطْلُب مْتَرْجِم؟",
+						"transliteration": "min ha''i utlub mtarjim?",
+						"english": "is it my right to ask for a translator?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "من حقي أطلب مترجم؟",
+							"arabicTashkeel": "مِن حَقّي أُطْلُب مْتَرْجِم؟",
+							"transliteration": "min ha''i utlub mtarjim?",
+							"english": "is it my right to ask for a translator?"
+						},
+						"accept": [
+							"من حقي أطلب مترجم؟",
+							"من حقي أطلب مترجم",
+							"من حقي اطلب مترجم",
+							"من حقي أطلب مترجمة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9851684ecc3c60e4",
+							"text": "مِن حَقّي أُطْلُب مْتَرْجِم؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f43324c222b715c5",
+							"text": "مِن حَقّي أُطْلُب مْتَرْجِم؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9c5feb386e12d802",
+							"text": "It means: is it my right to ask for a translator?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c3ef687623ead6c5",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "acfc7914afac6b6b",
+								"text": "حَقّي",
+								"lang": "ar"
+							},
+							{
+								"clip": "be227701e545e9fe",
+								"text": "أُطْلُب",
+								"lang": "ar"
+							},
+							{
+								"clip": "36124f68ba979cf0",
+								"text": "مْتَرْجِم؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "690b4cafd592a25f",
+								"text": "From my right, I ask for, a translator.",
+								"lang": "en"
+							},
+							{
+								"clip": "f43324c222b715c5",
+								"text": "مِن حَقّي أُطْلُب مْتَرْجِم؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c67fce077f473dd9",
+							"text": "Even if your Arabic is good, ask for one at a police station. The papers are in formal Arabic, and you'll be asked to sign.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "bcc60caf61db80cb",
+							"text": "And finally, I can't stay silent.",
+							"lang": "en"
+						},
+						{
+							"clip": "10865864d04dae80",
+							"text": "ما فيني إِسْكُت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما فيني إسكت",
+						"arabicTashkeel": "ما فيني إِسْكُت",
+						"transliteration": "ma fini iskut",
+						"english": "I can't stay silent"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما فيني إسكت",
+							"arabicTashkeel": "ما فيني إِسْكُت",
+							"transliteration": "ma fini iskut",
+							"english": "I can't stay silent"
+						},
+						"accept": [
+							"ما فيني إسكت",
+							"ما فيني اسكت",
+							"ما فيني أسكت",
+							"ما بقدر اسكت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "10865864d04dae80",
+							"text": "ما فيني إِسْكُت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c88b29a637f915b0",
+							"text": "ما فيني إِسْكُت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fcfcd38b49116f38",
+							"text": "It means: I can't stay silent.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2babe9dbe0e49f82",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "bc8f376ee907560a",
+								"text": "فيني",
+								"lang": "ar"
+							},
+							{
+								"clip": "9ca22ec9b4b5cb3a",
+								"text": "إِسْكُت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "fbcb431110ad6a97",
+								"text": "I can't, I'm silent.",
+								"lang": "en"
+							},
+							{
+								"clip": "c88b29a637f915b0",
+								"text": "ما فيني إِسْكُت",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Coffee with a lawyer",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "77b2f625c26bd8dc",
+							"text": "Nadim puts his phone away as soon as he sees your face.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "1debe269bfdad2a5",
+							"text": "شَكْلَك تَعْبان شو صار؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Nadim",
+					"phrase": {
+						"arabic": "شكلك تعبان شو صار؟",
+						"arabicTashkeel": "شَكْلَك تَعْبان شو صار؟",
+						"transliteration": "shaklak ta'ban shu sar?",
+						"english": "you look tired, what happened? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f440737e7c632b18",
+							"text": "You saw someone steal a bag.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شفت واحد سرق شنطة",
+						"arabicTashkeel": "شِفْت واحَد سَرَق شَنْطَة",
+						"transliteration": "shift wahad sara' shanta",
+						"english": "I saw someone steal a bag"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شفت واحد سرق شنطة",
+							"arabicTashkeel": "شِفْت واحَد سَرَق شَنْطَة",
+							"transliteration": "shift wahad sara' shanta",
+							"english": "I saw someone steal a bag"
+						},
+						"accept": [
+							"شفت واحد سرق شنطة",
+							"شفت واحد سرق شنطة",
+							"شفت واحد عم يسرق شنطة",
+							"شفت حدا سرق شنطة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "6cacc3fcdccee402",
+							"text": "شِفْت واحَد سَرَق شَنْطَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "053528231d7f2149",
+							"text": "شِفْت واحَد سَرَق شَنْطَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5868af98fc69b8e5",
+							"text": "It means: I saw someone steal a bag.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0a38f05339734746",
+								"text": "شِفْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "93562e9d61601900",
+								"text": "واحَد",
+								"lang": "ar"
+							},
+							{
+								"clip": "c54387ae4198458d",
+								"text": "سَرَق",
+								"lang": "ar"
+							},
+							{
+								"clip": "7447b788c82fc05c",
+								"text": "شَنْطَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "98613bba0d693b8c",
+								"text": "I saw, someone, he stole, a bag.",
+								"lang": "en"
+							},
+							{
+								"clip": "b3727c77f39eaba5",
+								"text": "سَرَق شَنْطَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d3e9c58af494bbae",
+							"text": "And the police caught someone else.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الشرطة مسكوا واحد غيرو",
+						"arabicTashkeel": "الشُّرْطَة مَسَكوا واحَد غَيْرو",
+						"transliteration": "ish-shurta masaku wahad ghero",
+						"english": "the police caught someone else"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الشرطة مسكوا واحد غيرو",
+							"arabicTashkeel": "الشُّرْطَة مَسَكوا واحَد غَيْرو",
+							"transliteration": "ish-shurta masaku wahad ghero",
+							"english": "the police caught someone else"
+						},
+						"accept": [
+							"الشرطة مسكوا واحد غيرو",
+							"الشرطة مسكوا واحد غيره",
+							"الشرطة مسكو واحد غيرو",
+							"الشرطة مسكوا واحد غيرو",
+							"الشرطة مسكت واحد غيره"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "3199dd2a2450cbab",
+							"text": "الشُّرْطَة مَسَكوا واحَد غَيْرو",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "05e39b3deee24aef",
+							"text": "الشُّرْطَة مَسَكوا واحَد غَيْرو",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9bc92dd3e6f89446",
+							"text": "It means: the police caught someone else.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "9d3545b2f23588dd",
+								"text": "الشُّرْطَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "d679f4dc0b3a7714",
+								"text": "مَسَكوا",
+								"lang": "ar"
+							},
+							{
+								"clip": "93562e9d61601900",
+								"text": "واحَد",
+								"lang": "ar"
+							},
+							{
+								"clip": "60750bdc83b7daf5",
+								"text": "غَيْرو",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ecaf61fc3bd63e24",
+								"text": "The police, they caught, someone, other than him.",
+								"lang": "en"
+							},
+							{
+								"clip": "9d3545b2f23588dd",
+								"text": "الشُّرْطَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "25a9e0469c0302db",
+							"text": "وْكيف عْرِفِت إِنّو مِش هُوِّ؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Nadim",
+					"phrase": {
+						"arabic": "وكيف عرفت إنو مش هو؟",
+						"arabicTashkeel": "وْكيف عْرِفِت إِنّو مِش هُوِّ؟",
+						"transliteration": "w-kif 'rifit inno mish huwwe?",
+						"english": "and how do you know it's not him? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "df578f3c13ad5ef7",
+							"text": "He asks how you know. The thief was wearing a red cap.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الحرامي كان لابس طاقية حمرا",
+						"arabicTashkeel": "الْحَرامي كان لابِس طاقِيِّة حَمْرا",
+						"transliteration": "il-harami kan labis ta'iyye hamra",
+						"english": "the thief was wearing a red cap"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الحرامي كان لابس طاقية حمرا",
+							"arabicTashkeel": "الْحَرامي كان لابِس طاقِيِّة حَمْرا",
+							"transliteration": "il-harami kan labis ta'iyye hamra",
+							"english": "the thief was wearing a red cap"
+						},
+						"accept": [
+							"الحرامي كان لابس طاقية حمرا",
+							"الحرامي كان لابس طاقية حمرا",
+							"الحرامي كان لابس طاقية حمراء"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "e7065ff6ab533bc0",
+							"text": "الْحَرامي كان لابِس طاقِيِّة حَمْرا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "aaeed232b59b6661",
+							"text": "الْحَرامي كان لابِس طاقِيِّة حَمْرا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "de4ade0501e87e23",
+							"text": "It means: the thief was wearing a red cap.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "60f99ee680992472",
+								"text": "الْحَرامي",
+								"lang": "ar"
+							},
+							{
+								"clip": "5186e8e15b08a4b8",
+								"text": "كان",
+								"lang": "ar"
+							},
+							{
+								"clip": "fe7d9a913acc87df",
+								"text": "لابِس",
+								"lang": "ar"
+							},
+							{
+								"clip": "3e466001324d17a1",
+								"text": "طاقِيِّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "69b1a8d94db45eaa",
+								"text": "حَمْرا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b91ab76c88f835e7",
+								"text": "The thief, was, wearing, a cap, red.",
+								"lang": "en"
+							},
+							{
+								"clip": "aaeed232b59b6661",
+								"text": "الْحَرامي كان لابِس طاقِيِّة حَمْرا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "79b79122c24e603e",
+							"text": "The man they took had no cap at all. Say you're sure he's innocent.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أنا متأكد إنو بريء",
+						"arabicTashkeel": "أَنا مِتْأَكِّد إِنّو بَريء",
+						"transliteration": "ana mit'akkid inno bari'",
+						"english": "I'm sure he's innocent (said by a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أنا متأكد إنو بريء",
+							"arabicTashkeel": "أَنا مِتْأَكِّد إِنّو بَريء",
+							"transliteration": "ana mit'akkid inno bari'",
+							"english": "I'm sure he's innocent (said by a man)"
+						},
+						"accept": [
+							"أنا متأكد إنو بريء",
+							"أنا متأكد إنو بريء",
+							"أنا متأكد إنه بريء",
+							"أنا متأكدة إنه بريء",
+							"أنا متأكدة إنو بريء",
+							"متأكد إنه بريء",
+							"أنا متأكد انو بريء"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "8b2b60317fe599ae",
+							"text": "أَنا مِتْأَكِّد إِنّو بَريء",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "481ef295dccb277f",
+							"text": "أَنا مِتْأَكِّد إِنّو بَريء",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e5e1d26c5f6eee3c",
+							"text": "It means: I'm sure he's innocent, said by a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "642e996f02d751dc",
+								"text": "أَنا",
+								"lang": "ar"
+							},
+							{
+								"clip": "f7803ed18920be56",
+								"text": "مِتْأَكِّد",
+								"lang": "ar"
+							},
+							{
+								"clip": "b87b1d279326cf00",
+								"text": "إِنّو",
+								"lang": "ar"
+							},
+							{
+								"clip": "fa396af8d90cecab",
+								"text": "بَريء",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "27657d656d0e83a4",
+								"text": "I, sure, that he, innocent.",
+								"lang": "en"
+							},
+							{
+								"clip": "fa396af8d90cecab",
+								"text": "بَريء",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e9d9f8881b166eee",
+							"text": "Ask Nadim what you should do.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شو لازم أعمل؟",
+						"arabicTashkeel": "شو لازِم أَعْمِل؟",
+						"transliteration": "shu lazim a'mil?",
+						"english": "what should I do?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شو لازم أعمل؟",
+							"arabicTashkeel": "شو لازِم أَعْمِل؟",
+							"transliteration": "shu lazim a'mil?",
+							"english": "what should I do?"
+						},
+						"accept": [
+							"شو لازم أعمل؟",
+							"شو لازم أعمل",
+							"شو لازم اعمل",
+							"شو بعمل"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "647d2fb381957220",
+							"text": "شو لازِم أَعْمِل؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "053b81e39e9a985d",
+							"text": "شو لازِم أَعْمِل؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2fad2fb6d2efd255",
+							"text": "It means: what should I do?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1c13b3dc73753700",
+								"text": "شو",
+								"lang": "ar"
+							},
+							{
+								"clip": "ffd916f7b02fca5f",
+								"text": "لازِم",
+								"lang": "ar"
+							},
+							{
+								"clip": "72300e05e81b20f0",
+								"text": "أَعْمِل؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5843ee857d262b2f",
+								"text": "What, must, I do.",
+								"lang": "en"
+							},
+							{
+								"clip": "053b81e39e9a985d",
+								"text": "شو لازِم أَعْمِل؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a7185817b4eabe50",
+							"text": "لازِم تْروح عَالشُّرْطَة وْتَحْكي شو شِفْت",
+							"lang": "ar"
+						}
+					],
+					"who": "Nadim",
+					"phrase": {
+						"arabic": "لازم تروح عالشرطة وتحكي شو شفت",
+						"arabicTashkeel": "لازِم تْروح عَالشُّرْطَة وْتَحْكي شو شِفْت",
+						"transliteration": "lazim truh 'ash-shurta w-tihki shu shift",
+						"english": "you have to go to the police and say what you saw (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "739b23f8cc926529",
+							"text": "Where does he want you to go, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "لازم تروح عالشرطة وتحكي شو شفت",
+						"arabicTashkeel": "لازِم تْروح عَالشُّرْطَة وْتَحْكي شو شِفْت",
+						"transliteration": "lazim truh 'ash-shurta w-tihki shu shift",
+						"english": "you have to go to the police and say what you saw (to a man)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "لازم تروح عالشرطة وتحكي شو شفت",
+							"arabicTashkeel": "لازِم تْروح عَالشُّرْطَة وْتَحْكي شو شِفْت",
+							"transliteration": "lazim truh 'ash-shurta w-tihki shu shift",
+							"english": "you have to go to the police and say what you saw (to a man)"
+						},
+						"accept": [
+							"the police",
+							"to the police",
+							"police",
+							"the police station",
+							"police station",
+							"to the police station"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e49c3bbe379cfc40",
+							"text": "لازِم تْروح عَالشُّرْطَة وْتَحْكي شو شِفْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f913e966b62afc7e",
+							"text": "لازِم تْروح عَالشُّرْطَة وْتَحْكي شو شِفْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e40fdd3e5b0794f0",
+							"text": "It means: you have to go to the police and say what you saw, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6ce8987497ec2b9d",
+							"text": "كْتير ناس بِتْشوف وْما بْتِحْكي",
+							"lang": "ar"
+						}
+					],
+					"who": "Nadim",
+					"phrase": {
+						"arabic": "كتير ناس بتشوف وما بتحكي",
+						"arabicTashkeel": "كْتير ناس بِتْشوف وْما بْتِحْكي",
+						"transliteration": "ktir nas bitshuf w-ma btihki",
+						"english": "many people see, and don't speak"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "36d1d1d34db09d38",
+							"text": "You can't stay silent. Tell him.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ما فيني إسكت",
+						"arabicTashkeel": "ما فيني إِسْكُت",
+						"transliteration": "ma fini iskut",
+						"english": "I can't stay silent"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما فيني إسكت",
+							"arabicTashkeel": "ما فيني إِسْكُت",
+							"transliteration": "ma fini iskut",
+							"english": "I can't stay silent"
+						},
+						"accept": [
+							"ما فيني إسكت",
+							"ما فيني اسكت",
+							"ما فيني أسكت",
+							"ما بقدر اسكت"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "10865864d04dae80",
+							"text": "ما فيني إِسْكُت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c88b29a637f915b0",
+							"text": "ما فيني إِسْكُت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fcfcd38b49116f38",
+							"text": "It means: I can't stay silent.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2babe9dbe0e49f82",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "bc8f376ee907560a",
+								"text": "فيني",
+								"lang": "ar"
+							},
+							{
+								"clip": "9ca22ec9b4b5cb3a",
+								"text": "إِسْكُت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "fbcb431110ad6a97",
+								"text": "I can't, I'm silent.",
+								"lang": "en"
+							},
+							{
+								"clip": "c88b29a637f915b0",
+								"text": "ما فيني إِسْكُت",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "86c8228668d21511",
+							"text": "Then ask about the translator.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "من حقي أطلب مترجم؟",
+						"arabicTashkeel": "مِن حَقّي أُطْلُب مْتَرْجِم؟",
+						"transliteration": "min ha''i utlub mtarjim?",
+						"english": "is it my right to ask for a translator?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "من حقي أطلب مترجم؟",
+							"arabicTashkeel": "مِن حَقّي أُطْلُب مْتَرْجِم؟",
+							"transliteration": "min ha''i utlub mtarjim?",
+							"english": "is it my right to ask for a translator?"
+						},
+						"accept": [
+							"من حقي أطلب مترجم؟",
+							"من حقي أطلب مترجم",
+							"من حقي اطلب مترجم",
+							"من حقي أطلب مترجمة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "9851684ecc3c60e4",
+							"text": "مِن حَقّي أُطْلُب مْتَرْجِم؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f43324c222b715c5",
+							"text": "مِن حَقّي أُطْلُب مْتَرْجِم؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9c5feb386e12d802",
+							"text": "It means: is it my right to ask for a translator?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c3ef687623ead6c5",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "acfc7914afac6b6b",
+								"text": "حَقّي",
+								"lang": "ar"
+							},
+							{
+								"clip": "be227701e545e9fe",
+								"text": "أُطْلُب",
+								"lang": "ar"
+							},
+							{
+								"clip": "36124f68ba979cf0",
+								"text": "مْتَرْجِم؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "690b4cafd592a25f",
+								"text": "From my right, I ask for, a translator.",
+								"lang": "en"
+							},
+							{
+								"clip": "843d93a10ee9b5b2",
+								"text": "مِن حَقّي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "941ce2a2205287e6",
+							"text": "أَكيد مِن حَقَّك وْأَنا بِجي مَعَك",
+							"lang": "ar"
+						}
+					],
+					"who": "Nadim",
+					"phrase": {
+						"arabic": "أكيد من حقك وأنا بجي معك",
+						"arabicTashkeel": "أَكيد مِن حَقَّك وْأَنا بِجي مَعَك",
+						"transliteration": "akid min ha''ak w-ana biji ma'ak",
+						"english": "of course it's your right, and I'll come with you (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "92672fa0670e59e2",
+							"text": "بُكْرا السّاعَة تِسْعَة جيب الْباسْبور",
+							"lang": "ar"
+						}
+					],
+					"who": "Nadim",
+					"phrase": {
+						"arabic": "بكرا الساعة تسعة جيب الباسبور",
+						"arabicTashkeel": "بُكْرا السّاعَة تِسْعَة جيب الْباسْبور",
+						"transliteration": "bukra is-sa'a tis'a jib il-basbor",
+						"english": "tomorrow at nine, bring your passport (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c1c498e376ff6160",
+							"text": "What do you have to bring, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بكرا الساعة تسعة جيب الباسبور",
+						"arabicTashkeel": "بُكْرا السّاعَة تِسْعَة جيب الْباسْبور",
+						"transliteration": "bukra is-sa'a tis'a jib il-basbor",
+						"english": "tomorrow at nine, bring your passport (to a man)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "بكرا الساعة تسعة جيب الباسبور",
+							"arabicTashkeel": "بُكْرا السّاعَة تِسْعَة جيب الْباسْبور",
+							"transliteration": "bukra is-sa'a tis'a jib il-basbor",
+							"english": "tomorrow at nine, bring your passport (to a man)"
+						},
+						"accept": [
+							"passport",
+							"my passport",
+							"the passport",
+							"a passport",
+							"your passport"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "29511baf46470e07",
+							"text": "بُكْرا السّاعَة تِسْعَة جيب الْباسْبور",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "dee40e36b9d6467a",
+							"text": "بُكْرا السّاعَة تِسْعَة جيب الْباسْبور",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8946e3b2e4ba9867",
+							"text": "It means: tomorrow at nine, bring your passport, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Before nine",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "9066ae270b47e000",
+							"text": "It's morning, outside the station. Nadim wants to go through it once more, before you walk in.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "690c3730079e439e",
+							"text": "You have two goals. Describe what happened, and why you think the man is innocent. Then ask about your rights, or what you should do. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "Yesterday you witnessed a theft in Hamra, Beirut, and you think the police arrested the wrong man. You ask your lawyer friend Nadim for advice.",
+				"studentRole": "a witness",
+				"otherRole": "Nadim, a lawyer friend who believes in justice",
+				"partner": "Nadim",
+				"partnerGender": "m",
+				"goalEnglish": "Explain what you saw and decide what to do.",
+				"missions": [
+					{
+						"text": "Say what you saw",
+						"phrase": {
+							"arabic": "شفت واحد سرق شنطة",
+							"arabicTashkeel": "شِفْت واحَد سَرَق شَنْطَة",
+							"transliteration": "shift wahad sara' shanta",
+							"english": "I saw someone steal a bag"
+						},
+						"hint": {
+							"clip": "6cacc3fcdccee402",
+							"text": "شِفْت واحَد سَرَق شَنْطَة",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say what you're sure of",
+						"phrase": {
+							"arabic": "أنا متأكد إنو بريء",
+							"arabicTashkeel": "أَنا مِتْأَكِّد إِنّو بَريء",
+							"transliteration": "ana mit'akkid inno bari'",
+							"english": "I'm sure he's innocent (said by a man)"
+						},
+						"hint": {
+							"clip": "8b2b60317fe599ae",
+							"text": "أَنا مِتْأَكِّد إِنّو بَريء",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask about your rights",
+						"phrase": {
+							"arabic": "من حقي أطلب مترجم؟",
+							"arabicTashkeel": "مِن حَقّي أُطْلُب مْتَرْجِم؟",
+							"transliteration": "min ha''i utlub mtarjim?",
+							"english": "is it my right to ask for a translator?"
+						},
+						"hint": {
+							"clip": "9851684ecc3c60e4",
+							"text": "مِن حَقّي أُطْلُب مْتَرْجِم؟",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

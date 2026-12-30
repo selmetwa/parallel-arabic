@@ -1,0 +1,1794 @@
+{
+	"topicId": "base-b1-u16",
+	"dialect": "levantine",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "In my opinion",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "b7e9a9973b6b1104",
+							"text": "Your colleague Omar needs advice, and he'll ask what you think. You have three ways to begin. In my opinion.",
+							"lang": "en"
+						},
+						{
+							"clip": "9985fdc8bf0b2148",
+							"text": "بِرَأْيي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "برأيي",
+						"arabicTashkeel": "بِرَأْيي",
+						"transliteration": "bi-ra'yi",
+						"english": "in my opinion"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "برأيي",
+							"arabicTashkeel": "بِرَأْيي",
+							"transliteration": "bi-ra'yi",
+							"english": "in my opinion"
+						},
+						"accept": [
+							"برأيي",
+							"برأيي",
+							"براي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9985fdc8bf0b2148",
+							"text": "بِرَأْيي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "dffe26929721a09c",
+							"text": "بِرَأْيي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c280c18d220143e3",
+							"text": "It means: in my opinion.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "dd66822bc66674ee",
+								"text": "There's a tiny stop in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "dffe26929721a09c",
+								"text": "بِرَأْيي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "898b256eb8221d83",
+							"text": "In my opinion, it's much too early.",
+							"lang": "en"
+						},
+						{
+							"clip": "269702df2e0cff67",
+							"text": "بِرَأْيي بَكّير كْتير",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "برأيي بكير كتير",
+						"arabicTashkeel": "بِرَأْيي بَكّير كْتير",
+						"transliteration": "bi-ra'yi bakkir ktir",
+						"english": "in my opinion, it's much too early"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "برأيي بكير كتير",
+							"arabicTashkeel": "بِرَأْيي بَكّير كْتير",
+							"transliteration": "bi-ra'yi bakkir ktir",
+							"english": "in my opinion, it's much too early"
+						},
+						"accept": [
+							"برأيي بكير كتير",
+							"برأيي بكير كتير",
+							"برأيي كتير بكير",
+							"برأيي بكير"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "269702df2e0cff67",
+							"text": "بِرَأْيي بَكّير كْتير",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ff466535f917ce97",
+							"text": "بِرَأْيي بَكّير كْتير",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2214eaa470a22b6a",
+							"text": "It means: in my opinion, it's much too early.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "9985fdc8bf0b2148",
+								"text": "بِرَأْيي",
+								"lang": "ar"
+							},
+							{
+								"clip": "0664ac1fa2741248",
+								"text": "بَكّير",
+								"lang": "ar"
+							},
+							{
+								"clip": "d356cefa5da044ac",
+								"text": "كْتير",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c85ea0a62a33f06d",
+								"text": "In my opinion, early, very.",
+								"lang": "en"
+							},
+							{
+								"clip": "ff466535f917ce97",
+								"text": "بِرَأْيي بَكّير كْتير",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "97c16196eaaba3ff",
+							"text": "The second way is, I think, or, I suppose.",
+							"lang": "en"
+						},
+						{
+							"clip": "bd6996fdb4cd2540",
+							"text": "بْظُنّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بظن",
+						"arabicTashkeel": "بْظُنّ",
+						"transliteration": "bzunn",
+						"english": "I think, I suppose"
+					},
+					"note": {
+						"letter": "ظ",
+						"text": "A heavy z, further back in the mouth"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بظن",
+							"arabicTashkeel": "بْظُنّ",
+							"transliteration": "bzunn",
+							"english": "I think, I suppose"
+						},
+						"accept": [
+							"بظن",
+							"بظن",
+							"أنا بظن"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "bd6996fdb4cd2540",
+							"text": "بْظُنّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a1ebd75f03db7565",
+							"text": "بْظُنّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a700d44ca606e38f",
+							"text": "It means: I think, I suppose.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f0b261c19f043279",
+							"text": "Useful.",
+							"lang": "en"
+						},
+						{
+							"clip": "aa435f9e6d193176",
+							"text": "مُفيد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مفيد",
+						"arabicTashkeel": "مُفيد",
+						"transliteration": "mufid",
+						"english": "useful"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مفيد",
+							"arabicTashkeel": "مُفيد",
+							"transliteration": "mufid",
+							"english": "useful"
+						},
+						"accept": [
+							"مفيد",
+							"مفيد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "aa435f9e6d193176",
+							"text": "مُفيد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ff254e001f5d86c6",
+							"text": "مُفيد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e70f8dc205c31a0f",
+							"text": "It means: useful.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "313ab87ccdbf3f0a",
+							"text": "Now add the word that means that. I think it's useful.",
+							"lang": "en"
+						},
+						{
+							"clip": "e0da896ef5460e82",
+							"text": "بْظُنّ إِنّو مُفيد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بظن إنو مفيد",
+						"arabicTashkeel": "بْظُنّ إِنّو مُفيد",
+						"transliteration": "bzunn inno mufid",
+						"english": "I think it's useful"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بظن إنو مفيد",
+							"arabicTashkeel": "بْظُنّ إِنّو مُفيد",
+							"transliteration": "bzunn inno mufid",
+							"english": "I think it's useful"
+						},
+						"accept": [
+							"بظن إنو مفيد",
+							"بظن إنو مفيد",
+							"بظن إنه مفيد",
+							"بظن انو مفيد",
+							"بظن مفيد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e0da896ef5460e82",
+							"text": "بْظُنّ إِنّو مُفيد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b43f88a1e6c7b66f",
+							"text": "بْظُنّ إِنّو مُفيد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "09ab5e6f7c7d477c",
+							"text": "It means: I think it's useful.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bd6996fdb4cd2540",
+								"text": "بْظُنّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "b87b1d279326cf00",
+								"text": "إِنّو",
+								"lang": "ar"
+							},
+							{
+								"clip": "aa435f9e6d193176",
+								"text": "مُفيد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d2f20cce8694725d",
+								"text": "I think, that it, useful.",
+								"lang": "en"
+							},
+							{
+								"clip": "b43f88a1e6c7b66f",
+								"text": "بْظُنّ إِنّو مُفيد",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Good or bad?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "53a067efefe29b9e",
+							"text": "Wrong.",
+							"lang": "en"
+						},
+						{
+							"clip": "1905eceeee944e7d",
+							"text": "غَلَط",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "غلط",
+						"arabicTashkeel": "غَلَط",
+						"transliteration": "ghalat",
+						"english": "wrong, a mistake"
+					},
+					"note": {
+						"letter": "غ",
+						"text": "A raspy sound, like a light gargle"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "غلط",
+							"arabicTashkeel": "غَلَط",
+							"transliteration": "ghalat",
+							"english": "wrong, a mistake"
+						},
+						"accept": [
+							"غلط",
+							"غلط"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1905eceeee944e7d",
+							"text": "غَلَط",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1b540ff411798ba2",
+							"text": "غَلَط",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c4d8c1c29a6ac75b",
+							"text": "It means: wrong, a mistake.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "df1fc7da4961ff12",
+							"text": "It's better that way.",
+							"lang": "en"
+						},
+						{
+							"clip": "1c33472cf6a1c3aa",
+							"text": "هَيْك أَحْسَن",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هيك أحسن",
+						"arabicTashkeel": "هَيْك أَحْسَن",
+						"transliteration": "heik ahsan",
+						"english": "it's better that way"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هيك أحسن",
+							"arabicTashkeel": "هَيْك أَحْسَن",
+							"transliteration": "heik ahsan",
+							"english": "it's better that way"
+						},
+						"accept": [
+							"هيك أحسن",
+							"هيك أحسن",
+							"هيك احسن"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1c33472cf6a1c3aa",
+							"text": "هَيْك أَحْسَن",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9d32f75ea021f1de",
+							"text": "هَيْك أَحْسَن",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "976840414462a9d5",
+							"text": "It means: it's better that way.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d7008a182219e070",
+								"text": "هَيْك",
+								"lang": "ar"
+							},
+							{
+								"clip": "6d5483899918c01f",
+								"text": "أَحْسَن",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4e8c6c3db5626ebd",
+							"text": "And when somebody makes a good point, you know this one. You're right.",
+							"lang": "en"
+						},
+						{
+							"clip": "6223b4fdbf34a900",
+							"text": "مَعَك حَقّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "معك حق",
+						"arabicTashkeel": "مَعَك حَقّ",
+						"transliteration": "ma'ak ha''",
+						"english": "you're right (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "معك حق",
+							"arabicTashkeel": "مَعَك حَقّ",
+							"transliteration": "ma'ak ha''",
+							"english": "you're right (to a man)"
+						},
+						"accept": [
+							"معك حق",
+							"معك حق"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6223b4fdbf34a900",
+							"text": "مَعَك حَقّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e513b4dc7e3fe30b",
+							"text": "مَعَك حَقّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "73a5f3d37704cdff",
+							"text": "It means: you're right, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a8ee866559c5639e",
+								"text": "مَعَك",
+								"lang": "ar"
+							},
+							{
+								"clip": "e2951a2b5adcce7a",
+								"text": "حَقّ",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "How sure are you?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "09a8b3b76f35d7c0",
+							"text": "Sure. A woman adds an A at the end.",
+							"lang": "en"
+						},
+						{
+							"clip": "f7803ed18920be56",
+							"text": "مِتْأَكِّد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "متأكد",
+						"arabicTashkeel": "مِتْأَكِّد",
+						"transliteration": "mit'akkid",
+						"english": "sure (said by a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "متأكد",
+							"arabicTashkeel": "مِتْأَكِّد",
+							"transliteration": "mit'akkid",
+							"english": "sure (said by a man)"
+						},
+						"accept": [
+							"متأكد",
+							"متأكد",
+							"متأكدة",
+							"أنا متأكد",
+							"أنا متأكدة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f7803ed18920be56",
+							"text": "مِتْأَكِّد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "af98390a24aff6ea",
+							"text": "مِتْأَكِّد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a434c8fc5e310d5e",
+							"text": "It means: sure, said by a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "61577f828065d848",
+								"text": "There's a small stop after the T.",
+								"lang": "en"
+							},
+							{
+								"clip": "af98390a24aff6ea",
+								"text": "مِتْأَكِّد",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f889f3148d66fd90",
+							"text": "Not sure.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "مش متأكد",
+						"arabicTashkeel": "مِش مِتْأَكِّد",
+						"transliteration": "mish mit'akkid",
+						"english": "not sure (said by a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مش متأكد",
+							"arabicTashkeel": "مِش مِتْأَكِّد",
+							"transliteration": "mish mit'akkid",
+							"english": "not sure (said by a man)"
+						},
+						"accept": [
+							"مش متأكد",
+							"مش متأكد",
+							"مش متأكدة",
+							"أنا مش متأكد",
+							"مو متأكد"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "38c691426b982d50",
+							"text": "مِش مِتْأَكِّد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "78e9624a392d699a",
+							"text": "مِش مِتْأَكِّد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "40038e69bdda71b0",
+							"text": "It means: not sure, said by a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "40fbe0aa25005057",
+								"text": "مِش",
+								"lang": "ar"
+							},
+							{
+								"clip": "f7803ed18920be56",
+								"text": "مِتْأَكِّد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "2f2336361e1085f3",
+								"text": "Not, and then, sure.",
+								"lang": "en"
+							},
+							{
+								"clip": "78e9624a392d699a",
+								"text": "مِش مِتْأَكِّد",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ded4a4d3f9ff43b8",
+							"text": "And to disagree softly, I don't think so.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ما بظن",
+						"arabicTashkeel": "ما بْظُنّ",
+						"transliteration": "ma bzunn",
+						"english": "I don't think so"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما بظن",
+							"arabicTashkeel": "ما بْظُنّ",
+							"transliteration": "ma bzunn",
+							"english": "I don't think so"
+						},
+						"accept": [
+							"ما بظن",
+							"ما بظن",
+							"أنا ما بظن"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b8c6bf37d67d3c6b",
+							"text": "ما بْظُنّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "308e615a722350c2",
+							"text": "ما بْظُنّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ecec941e0f5da06b",
+							"text": "It means: I don't think so.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2babe9dbe0e49f82",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "bd6996fdb4cd2540",
+								"text": "بْظُنّ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "bf252222a43b84e5",
+								"text": "Not, and then, I think.",
+								"lang": "en"
+							},
+							{
+								"clip": "308e615a722350c2",
+								"text": "ما بْظُنّ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "A better idea",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "5aed747a46904845",
+							"text": "A simple phone.",
+							"lang": "en"
+						},
+						{
+							"clip": "043c3cd40660ca80",
+							"text": "تِلِفون بَسيط",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تلفون بسيط",
+						"arabicTashkeel": "تِلِفون بَسيط",
+						"transliteration": "telefon basit",
+						"english": "a simple phone"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تلفون بسيط",
+							"arabicTashkeel": "تِلِفون بَسيط",
+							"transliteration": "telefon basit",
+							"english": "a simple phone"
+						},
+						"accept": [
+							"تلفون بسيط",
+							"تلفون بسيط",
+							"تليفون بسيط"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "043c3cd40660ca80",
+							"text": "تِلِفون بَسيط",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "da9f34b42f1604fb",
+							"text": "تِلِفون بَسيط",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0d142dc19ae7e0d0",
+							"text": "It means: a simple phone.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "9c516a640ce9c50d",
+								"text": "تِلِفون",
+								"lang": "ar"
+							},
+							{
+								"clip": "6b142406f0215231",
+								"text": "بَسيط",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0482b1469a0a9da2",
+							"text": "Without internet.",
+							"lang": "en"
+						},
+						{
+							"clip": "a3ae9e3c2ca10c98",
+							"text": "بَلا إِنْتَرْنِت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بلا إنترنت",
+						"arabicTashkeel": "بَلا إِنْتَرْنِت",
+						"transliteration": "bala internet",
+						"english": "without internet"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بلا إنترنت",
+							"arabicTashkeel": "بَلا إِنْتَرْنِت",
+							"transliteration": "bala internet",
+							"english": "without internet"
+						},
+						"accept": [
+							"بلا إنترنت",
+							"بلا انترنت",
+							"بلا إنترنت",
+							"بدون انترنت",
+							"من دون انترنت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a3ae9e3c2ca10c98",
+							"text": "بَلا إِنْتَرْنِت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d24f5f9ebf53b16b",
+							"text": "بَلا إِنْتَرْنِت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4f99faa34014a74e",
+							"text": "It means: without internet.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "097738446ab741f5",
+								"text": "بَلا",
+								"lang": "ar"
+							},
+							{
+								"clip": "a9d9c66212a1ff63",
+								"text": "إِنْتَرْنِت",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c3384399994b91ce",
+							"text": "Now give your whole idea. A simple phone without internet is better.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "تلفون بسيط بلا إنترنت أحسن",
+						"arabicTashkeel": "تِلِفون بَسيط بَلا إِنْتَرْنِت أَحْسَن",
+						"transliteration": "telefon basit bala internet ahsan",
+						"english": "a simple phone without internet is better"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تلفون بسيط بلا إنترنت أحسن",
+							"arabicTashkeel": "تِلِفون بَسيط بَلا إِنْتَرْنِت أَحْسَن",
+							"transliteration": "telefon basit bala internet ahsan",
+							"english": "a simple phone without internet is better"
+						},
+						"accept": [
+							"تلفون بسيط بلا إنترنت أحسن",
+							"تلفون بسيط بلا إنترنت أحسن",
+							"تلفون بسيط بلا انترنت احسن",
+							"تليفون بسيط بلا إنترنت أحسن",
+							"تلفون بسيط بدون انترنت أحسن"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "84bb58cac85ef0d7",
+							"text": "تِلِفون بَسيط بَلا إِنْتَرْنِت أَحْسَن",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d8d466d4f0fe2c5d",
+							"text": "تِلِفون بَسيط بَلا إِنْتَرْنِت أَحْسَن",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "052662ee77a10bf2",
+							"text": "It means: a simple phone without internet is better.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "9c516a640ce9c50d",
+								"text": "تِلِفون",
+								"lang": "ar"
+							},
+							{
+								"clip": "6b142406f0215231",
+								"text": "بَسيط",
+								"lang": "ar"
+							},
+							{
+								"clip": "097738446ab741f5",
+								"text": "بَلا",
+								"lang": "ar"
+							},
+							{
+								"clip": "a9d9c66212a1ff63",
+								"text": "إِنْتَرْنِت",
+								"lang": "ar"
+							},
+							{
+								"clip": "6d5483899918c01f",
+								"text": "أَحْسَن",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5aed747a46904845",
+								"text": "A simple phone.",
+								"lang": "en"
+							},
+							{
+								"clip": "043c3cd40660ca80",
+								"text": "تِلِفون بَسيط",
+								"lang": "ar"
+							},
+							{
+								"clip": "9e4600c91a1d6f55",
+								"text": "Without internet, better.",
+								"lang": "en"
+							},
+							{
+								"clip": "d8d466d4f0fe2c5d",
+								"text": "تِلِفون بَسيط بَلا إِنْتَرْنِت أَحْسَن",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0846262822cae46a",
+							"text": "He'll understand.",
+							"lang": "en"
+						},
+						{
+							"clip": "ca80ff3b19451596",
+							"text": "رَح يِفْهَم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "رح يفهم",
+						"arabicTashkeel": "رَح يِفْهَم",
+						"transliteration": "rah yifham",
+						"english": "he'll understand"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "رح يفهم",
+							"arabicTashkeel": "رَح يِفْهَم",
+							"transliteration": "rah yifham",
+							"english": "he'll understand"
+						},
+						"accept": [
+							"رح يفهم",
+							"رح يفهم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ca80ff3b19451596",
+							"text": "رَح يِفْهَم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bc9c90b82a9c5cb1",
+							"text": "رَح يِفْهَم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "50732b8df07fd1b5",
+							"text": "It means: he'll understand.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "38729d7c2a34c54a",
+								"text": "رَح",
+								"lang": "ar"
+							},
+							{
+								"clip": "a87215bec9476a68",
+								"text": "يِفْهَم",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "51d62ba0ccbf52a1",
+							"text": "How would you say, I think he'll understand?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بظن إنو رح يفهم",
+						"arabicTashkeel": "بْظُنّ إِنّو رَح يِفْهَم",
+						"transliteration": "bzunn inno rah yifham",
+						"english": "I think he'll understand"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بظن إنو رح يفهم",
+							"arabicTashkeel": "بْظُنّ إِنّو رَح يِفْهَم",
+							"transliteration": "bzunn inno rah yifham",
+							"english": "I think he'll understand"
+						},
+						"accept": [
+							"بظن إنو رح يفهم",
+							"بظن إنه رح يفهم",
+							"بظن إنو رح يفهم",
+							"بظن انو رح يفهم",
+							"بظن رح يفهم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "26a62019f3fdfbb4",
+							"text": "بْظُنّ إِنّو رَح يِفْهَم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7178132ff10dbd23",
+							"text": "بْظُنّ إِنّو رَح يِفْهَم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c18aea739c568fef",
+							"text": "It means: I think he'll understand.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bd6996fdb4cd2540",
+								"text": "بْظُنّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "b87b1d279326cf00",
+								"text": "إِنّو",
+								"lang": "ar"
+							},
+							{
+								"clip": "38729d7c2a34c54a",
+								"text": "رَح",
+								"lang": "ar"
+							},
+							{
+								"clip": "a87215bec9476a68",
+								"text": "يِفْهَم",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8116ddc099185bc1",
+								"text": "I think, that he, will understand.",
+								"lang": "en"
+							},
+							{
+								"clip": "7178132ff10dbd23",
+								"text": "بْظُنّ إِنّو رَح يِفْهَم",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Two coffees with Omar",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "e1be6390809908db",
+							"text": "He turns his phone face down on the table. This is serious.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "913b96aee2f0e0c2",
+							"text": "إِبْني عُمْرو تِسِع سْنين وْبَدّو تِلِفون",
+							"lang": "ar"
+						}
+					],
+					"who": "Omar",
+					"phrase": {
+						"arabic": "إبني عمرو تسع سنين وبدو تلفون",
+						"arabicTashkeel": "إِبْني عُمْرو تِسِع سْنين وْبَدّو تِلِفون",
+						"transliteration": "ibni 'umro tisi' snin w-baddo telefon",
+						"english": "my son is nine, and he wants a phone"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e2e29ac8866f8bed",
+							"text": "How old is his son, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "إبني عمرو تسع سنين وبدو تلفون",
+						"arabicTashkeel": "إِبْني عُمْرو تِسِع سْنين وْبَدّو تِلِفون",
+						"transliteration": "ibni 'umro tisi' snin w-baddo telefon",
+						"english": "my son is nine, and he wants a phone"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "إبني عمرو تسع سنين وبدو تلفون",
+							"arabicTashkeel": "إِبْني عُمْرو تِسِع سْنين وْبَدّو تِلِفون",
+							"transliteration": "ibni 'umro tisi' snin w-baddo telefon",
+							"english": "my son is nine, and he wants a phone"
+						},
+						"accept": [
+							"nine",
+							"9",
+							"nine years old",
+							"he's nine",
+							"9 years old"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "8298f0271ae65deb",
+							"text": "إِبْني عُمْرو تِسِع سْنين وْبَدّو تِلِفون",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1ba9080b54138eb9",
+							"text": "إِبْني عُمْرو تِسِع سْنين وْبَدّو تِلِفون",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a822bfd3f2971ae5",
+							"text": "It means: my son is nine, and he wants a phone.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8492bb920d38a8e9",
+							"text": "Give your opinion. It's much too early.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "برأيي بكير كتير",
+						"arabicTashkeel": "بِرَأْيي بَكّير كْتير",
+						"transliteration": "bi-ra'yi bakkir ktir",
+						"english": "in my opinion, it's much too early"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "برأيي بكير كتير",
+							"arabicTashkeel": "بِرَأْيي بَكّير كْتير",
+							"transliteration": "bi-ra'yi bakkir ktir",
+							"english": "in my opinion, it's much too early"
+						},
+						"accept": [
+							"برأيي بكير كتير",
+							"برأيي بكير كتير",
+							"برأيي كتير بكير",
+							"برأيي بكير"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "269702df2e0cff67",
+							"text": "بِرَأْيي بَكّير كْتير",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ff466535f917ce97",
+							"text": "بِرَأْيي بَكّير كْتير",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2214eaa470a22b6a",
+							"text": "It means: in my opinion, it's much too early.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "9985fdc8bf0b2148",
+								"text": "بِرَأْيي",
+								"lang": "ar"
+							},
+							{
+								"clip": "0664ac1fa2741248",
+								"text": "بَكّير",
+								"lang": "ar"
+							},
+							{
+								"clip": "d356cefa5da044ac",
+								"text": "كْتير",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c85ea0a62a33f06d",
+								"text": "In my opinion, early, very.",
+								"lang": "en"
+							},
+							{
+								"clip": "9985fdc8bf0b2148",
+								"text": "بِرَأْيي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e7db5279dd0d4aa2",
+							"text": "بَسّ كِلّ رْفْقاتو مَعُن تِلِفون",
+							"lang": "ar"
+						}
+					],
+					"who": "Omar",
+					"phrase": {
+						"arabic": "بس كل رفقاتو معن تلفون",
+						"arabicTashkeel": "بَسّ كِلّ رْفْقاتو مَعُن تِلِفون",
+						"transliteration": "bass kill rf'ato ma'un telefon",
+						"english": "but all his friends have a phone"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "36c827d83fc96d83",
+							"text": "All his friends have one. That's what every child says. But he has another question.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "d81d36b31c91f699",
+							"text": "وْإِذا صار شي بِالْمَدْرَسِة؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Omar",
+					"phrase": {
+						"arabic": "وإذا صار شي بالمدرسة؟",
+						"arabicTashkeel": "وْإِذا صار شي بِالْمَدْرَسِة؟",
+						"transliteration": "w-iza sar shi bil-madrase?",
+						"english": "and what if something happens at school?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c31fcae249645177",
+							"text": "What if something happens at school? Offer your idea. A simple phone without internet is better.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "تلفون بسيط بلا إنترنت أحسن",
+						"arabicTashkeel": "تِلِفون بَسيط بَلا إِنْتَرْنِت أَحْسَن",
+						"transliteration": "telefon basit bala internet ahsan",
+						"english": "a simple phone without internet is better"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تلفون بسيط بلا إنترنت أحسن",
+							"arabicTashkeel": "تِلِفون بَسيط بَلا إِنْتَرْنِت أَحْسَن",
+							"transliteration": "telefon basit bala internet ahsan",
+							"english": "a simple phone without internet is better"
+						},
+						"accept": [
+							"تلفون بسيط بلا إنترنت أحسن",
+							"تلفون بسيط بلا إنترنت أحسن",
+							"تلفون بسيط بلا انترنت احسن",
+							"تليفون بسيط بلا إنترنت أحسن",
+							"تلفون بسيط بدون انترنت أحسن"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "84bb58cac85ef0d7",
+							"text": "تِلِفون بَسيط بَلا إِنْتَرْنِت أَحْسَن",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d8d466d4f0fe2c5d",
+							"text": "تِلِفون بَسيط بَلا إِنْتَرْنِت أَحْسَن",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "052662ee77a10bf2",
+							"text": "It means: a simple phone without internet is better.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "9c516a640ce9c50d",
+								"text": "تِلِفون",
+								"lang": "ar"
+							},
+							{
+								"clip": "6b142406f0215231",
+								"text": "بَسيط",
+								"lang": "ar"
+							},
+							{
+								"clip": "097738446ab741f5",
+								"text": "بَلا",
+								"lang": "ar"
+							},
+							{
+								"clip": "a9d9c66212a1ff63",
+								"text": "إِنْتَرْنِت",
+								"lang": "ar"
+							},
+							{
+								"clip": "6d5483899918c01f",
+								"text": "أَحْسَن",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8a4a50c31da2cecc",
+								"text": "A simple phone, without internet, better.",
+								"lang": "en"
+							},
+							{
+								"clip": "d8d466d4f0fe2c5d",
+								"text": "تِلِفون بَسيط بَلا إِنْتَرْنِت أَحْسَن",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "68640201acda60ab",
+							"text": "مِتْأَكِّد؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Omar",
+					"phrase": {
+						"arabic": "متأكد؟",
+						"arabicTashkeel": "مِتْأَكِّد؟",
+						"transliteration": "mit'akkid?",
+						"english": "are you sure? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7561ef71219b43e1",
+							"text": "He asked if you're sure. Say you are.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "متأكد",
+						"arabicTashkeel": "مِتْأَكِّد",
+						"transliteration": "mit'akkid",
+						"english": "sure (said by a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "متأكد",
+							"arabicTashkeel": "مِتْأَكِّد",
+							"transliteration": "mit'akkid",
+							"english": "sure (said by a man)"
+						},
+						"accept": [
+							"متأكد",
+							"متأكد",
+							"متأكدة",
+							"أنا متأكد",
+							"أنا متأكدة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "f7803ed18920be56",
+							"text": "مِتْأَكِّد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "af98390a24aff6ea",
+							"text": "مِتْأَكِّد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a434c8fc5e310d5e",
+							"text": "It means: sure, said by a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "6661ddd929b901c2",
+								"text": "Sure, with a small stop inside.",
+								"lang": "en"
+							},
+							{
+								"clip": "af98390a24aff6ea",
+								"text": "مِتْأَكِّد",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a9db28062b9b005a",
+							"text": "بَسّ رَح يِزْعَل مِنّي",
+							"lang": "ar"
+						}
+					],
+					"who": "Omar",
+					"phrase": {
+						"arabic": "بس رح يزعل مني",
+						"arabicTashkeel": "بَسّ رَح يِزْعَل مِنّي",
+						"transliteration": "bass rah yiz'al minni",
+						"english": "but he'll be upset with me"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f7a29554c3ec69b7",
+							"text": "Is he afraid his son will be happy, or upset? Tell me in English.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بس رح يزعل مني",
+						"arabicTashkeel": "بَسّ رَح يِزْعَل مِنّي",
+						"transliteration": "bass rah yiz'al minni",
+						"english": "but he'll be upset with me"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "بس رح يزعل مني",
+							"arabicTashkeel": "بَسّ رَح يِزْعَل مِنّي",
+							"transliteration": "bass rah yiz'al minni",
+							"english": "but he'll be upset with me"
+						},
+						"accept": [
+							"upset",
+							"angry",
+							"sad",
+							"he'll be upset",
+							"mad"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7211a6c784cf72c4",
+							"text": "بَسّ رَح يِزْعَل مِنّي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "294656ef322a875f",
+							"text": "بَسّ رَح يِزْعَل مِنّي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "27f66a621e07ca73",
+							"text": "It means: but he'll be upset with me.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c730ddfd19fd8ab4",
+							"text": "Reassure him. You think he'll understand.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بظن إنو رح يفهم",
+						"arabicTashkeel": "بْظُنّ إِنّو رَح يِفْهَم",
+						"transliteration": "bzunn inno rah yifham",
+						"english": "I think he'll understand"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بظن إنو رح يفهم",
+							"arabicTashkeel": "بْظُنّ إِنّو رَح يِفْهَم",
+							"transliteration": "bzunn inno rah yifham",
+							"english": "I think he'll understand"
+						},
+						"accept": [
+							"بظن إنو رح يفهم",
+							"بظن إنه رح يفهم",
+							"بظن إنو رح يفهم",
+							"بظن انو رح يفهم",
+							"بظن رح يفهم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "26a62019f3fdfbb4",
+							"text": "بْظُنّ إِنّو رَح يِفْهَم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7178132ff10dbd23",
+							"text": "بْظُنّ إِنّو رَح يِفْهَم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c18aea739c568fef",
+							"text": "It means: I think he'll understand.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bd6996fdb4cd2540",
+								"text": "بْظُنّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "b87b1d279326cf00",
+								"text": "إِنّو",
+								"lang": "ar"
+							},
+							{
+								"clip": "38729d7c2a34c54a",
+								"text": "رَح",
+								"lang": "ar"
+							},
+							{
+								"clip": "a87215bec9476a68",
+								"text": "يِفْهَم",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8116ddc099185bc1",
+								"text": "I think, that he, will understand.",
+								"lang": "en"
+							},
+							{
+								"clip": "ca80ff3b19451596",
+								"text": "رَح يِفْهَم",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a2cae93a2d3234b2",
+							"text": "مَرْتي كَمان قالِت هَيْك",
+							"lang": "ar"
+						}
+					],
+					"who": "Omar",
+					"phrase": {
+						"arabic": "مرتي كمان قالت هيك",
+						"arabicTashkeel": "مَرْتي كَمان قالِت هَيْك",
+						"transliteration": "marti kaman alit heik",
+						"english": "my wife said that too"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "96633b76518a8104",
+							"text": "His wife said the same thing. Of course she did. Tell him it's better that way.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "هيك أحسن",
+						"arabicTashkeel": "هَيْك أَحْسَن",
+						"transliteration": "heik ahsan",
+						"english": "it's better that way"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هيك أحسن",
+							"arabicTashkeel": "هَيْك أَحْسَن",
+							"transliteration": "heik ahsan",
+							"english": "it's better that way"
+						},
+						"accept": [
+							"هيك أحسن",
+							"هيك أحسن",
+							"هيك احسن"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "1c33472cf6a1c3aa",
+							"text": "هَيْك أَحْسَن",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9d32f75ea021f1de",
+							"text": "هَيْك أَحْسَن",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "976840414462a9d5",
+							"text": "It means: it's better that way.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d7008a182219e070",
+								"text": "هَيْك",
+								"lang": "ar"
+							},
+							{
+								"clip": "6d5483899918c01f",
+								"text": "أَحْسَن",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8a34620b6f9a6c7b",
+								"text": "Like this, better.",
+								"lang": "en"
+							},
+							{
+								"clip": "9d32f75ea021f1de",
+								"text": "هَيْك أَحْسَن",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8936833600d86527",
+							"text": "هُوِّ بيعْرِف يِسْتَعْمِل تِلِفوني أَحْسَن مِنّي",
+							"lang": "ar"
+						}
+					],
+					"who": "Omar",
+					"phrase": {
+						"arabic": "هو بيعرف يستعمل تلفوني أحسن مني",
+						"arabicTashkeel": "هُوِّ بيعْرِف يِسْتَعْمِل تِلِفوني أَحْسَن مِنّي",
+						"transliteration": "huwwe bya'rif yista'mil telefoni ahsan minni",
+						"english": "he knows how to use my phone better than me"
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "One more question",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "95f16d222278a60b",
+							"text": "The next morning, Omar is at your desk again. Now his son wants a computer.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "c49de8a62d236baa",
+							"text": "You have two goals. Give your opinion, and say if it's a good thing or not. Then say how sure you are. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "Your colleague Omar asks for your opinion: should he give his nine-year-old son a phone? You discuss it over coffee in Beirut.",
+				"studentRole": "a colleague giving advice",
+				"otherRole": "Omar, a worried father",
+				"partner": "Omar",
+				"partnerGender": "m",
+				"goalEnglish": "Give your opinion and explain whether you're sure or not.",
+				"missions": [
+					{
+						"text": "Give your opinion",
+						"phrase": {
+							"arabic": "برأيي بكير كتير",
+							"arabicTashkeel": "بِرَأْيي بَكّير كْتير",
+							"transliteration": "bi-ra'yi bakkir ktir",
+							"english": "in my opinion, it's much too early"
+						},
+						"hint": {
+							"clip": "269702df2e0cff67",
+							"text": "بِرَأْيي بَكّير كْتير",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say what you think of it",
+						"phrase": {
+							"arabic": "بظن إنو مفيد",
+							"arabicTashkeel": "بْظُنّ إِنّو مُفيد",
+							"transliteration": "bzunn inno mufid",
+							"english": "I think it's useful"
+						},
+						"hint": {
+							"clip": "e0da896ef5460e82",
+							"text": "بْظُنّ إِنّو مُفيد",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say how sure you are",
+						"phrase": {
+							"arabic": "ما بظن",
+							"arabicTashkeel": "ما بْظُنّ",
+							"transliteration": "ma bzunn",
+							"english": "I don't think so"
+						},
+						"hint": {
+							"clip": "b8c6bf37d67d3c6b",
+							"text": "ما بْظُنّ",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

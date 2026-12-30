@@ -1,0 +1,2191 @@
+{
+	"topicId": "eg-b2-u02",
+	"dialect": "egyptian-arabic",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Where are you from?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "3e83f2e61f24580e",
+							"text": "Spread out the map. You're planning two weeks around Egypt today, and you'll need more than place names. Egypt is divided into governorates.",
+							"lang": "en"
+						},
+						{
+							"clip": "69ca0f454857b626",
+							"text": "مُحَافْظَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "محافظة",
+						"arabicTashkeel": "مُحَافْظَة",
+						"transliteration": "muhafza",
+						"english": "a governorate, a province"
+					},
+					"note": {
+						"letter": "ظ",
+						"text": "A heavy z, but in this word many people say it closer to a plain z"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "محافظة",
+							"arabicTashkeel": "مُحَافْظَة",
+							"transliteration": "muhafza",
+							"english": "a governorate, a province"
+						},
+						"accept": [
+							"محافظة",
+							"محافظة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "69ca0f454857b626",
+							"text": "مُحَافْظَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a2ae95907342be9c",
+							"text": "مُحَافْظَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "55f61338a985df7c",
+							"text": "It means: a governorate, a province.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0ad1547b4d4e8b50",
+							"text": "Which governorate are you from? Which, in Egyptian, is this fun word in the middle.",
+							"lang": "en"
+						},
+						{
+							"clip": "95ef738a3d9144af",
+							"text": "إِنْتِي مِن أَنْهِي مُحَافْظَة؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إنتي من أنهي محافظة؟",
+						"arabicTashkeel": "إِنْتِي مِن أَنْهِي مُحَافْظَة؟",
+						"transliteration": "inti min anhi muhafza?",
+						"english": "which governorate are you from? (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إنتي من أنهي محافظة؟",
+							"arabicTashkeel": "إِنْتِي مِن أَنْهِي مُحَافْظَة؟",
+							"transliteration": "inti min anhi muhafza?",
+							"english": "which governorate are you from? (to a woman)"
+						},
+						"accept": [
+							"إنتي من أنهي محافظة؟",
+							"انتي من أنهي محافظة",
+							"من أنهي محافظة",
+							"إنتي من أي محافظة",
+							"أنتي من أنهي محافظة",
+							"إنت من أنهي محافظة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "95ef738a3d9144af",
+							"text": "إِنْتِي مِن أَنْهِي مُحَافْظَة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "07e248793052b5b2",
+							"text": "إِنْتِي مِن أَنْهِي مُحَافْظَة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d61d4d0f38d72088",
+							"text": "It means: which governorate are you from, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "df1a13a2b411b5c1",
+								"text": "إِنْتِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "dae2ff247320bf77",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "f10005aff4bd0ed6",
+								"text": "أَنْهِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "b13d9e45849c36f9",
+								"text": "مُحَافْظَة؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "096979774c14355a",
+								"text": "You, from, which, governorate.",
+								"lang": "en"
+							},
+							{
+								"clip": "07e248793052b5b2",
+								"text": "إِنْتِي مِن أَنْهِي مُحَافْظَة؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c74bc2cded825dad",
+							"text": "People are proud of theirs, and there are jokes about every single one.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "103859061519a009",
+							"text": "The capital.",
+							"lang": "en"
+						},
+						{
+							"clip": "884893406b77553a",
+							"text": "الْعَاصِمَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "العاصمة",
+						"arabicTashkeel": "الْعَاصِمَة",
+						"transliteration": "il-'aasima",
+						"english": "the capital"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "العاصمة",
+							"arabicTashkeel": "الْعَاصِمَة",
+							"transliteration": "il-'aasima",
+							"english": "the capital"
+						},
+						"accept": [
+							"العاصمة",
+							"عاصمة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "884893406b77553a",
+							"text": "الْعَاصِمَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "79c4ac0d233880d7",
+							"text": "الْعَاصِمَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "103c944d29e8fa01",
+							"text": "It means: the capital.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "56b8729cd6d8f0f9",
+								"text": "A squeeze to begin, and then a heavy S.",
+								"lang": "en"
+							},
+							{
+								"clip": "79c4ac0d233880d7",
+								"text": "الْعَاصِمَة",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "North and south",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "d4575e740d397139",
+							"text": "The Delta, where the Nile fans out to the sea.",
+							"lang": "en"
+						},
+						{
+							"clip": "1e59e24dc63f3f74",
+							"text": "الدِّلْتَا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الدلتا",
+						"arabicTashkeel": "الدِّلْتَا",
+						"transliteration": "id-dilta",
+						"english": "the Delta"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الدلتا",
+							"arabicTashkeel": "الدِّلْتَا",
+							"transliteration": "id-dilta",
+							"english": "the Delta"
+						},
+						"accept": [
+							"الدلتا",
+							"دلتا النيل",
+							"دلتا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1e59e24dc63f3f74",
+							"text": "الدِّلْتَا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e6b110d47061116f",
+							"text": "الدِّلْتَا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0b1ecdf932649d8c",
+							"text": "It means: the Delta.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "dfb554e0567ab668",
+							"text": "And the south. It's called Upper Egypt, because the river flows north, so the south is higher up. In Arabic, too, the name means the high ground.",
+							"lang": "en"
+						},
+						{
+							"clip": "fce5c15ac571c046",
+							"text": "الصَّعِيد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الصعيد",
+						"arabicTashkeel": "الصَّعِيد",
+						"transliteration": "is-sa'eed",
+						"english": "Upper Egypt, the south"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الصعيد",
+							"arabicTashkeel": "الصَّعِيد",
+							"transliteration": "is-sa'eed",
+							"english": "Upper Egypt, the south"
+						},
+						"accept": [
+							"الصعيد",
+							"صعيد",
+							"في الصعيد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "fce5c15ac571c046",
+							"text": "الصَّعِيد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9fd2a7653d96faad",
+							"text": "الصَّعِيد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3a4e6ed86a8e1576",
+							"text": "It means: Upper Egypt, the south.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "374fca04b8c7e32e",
+								"text": "A heavy S, then a squeeze before the long E.",
+								"lang": "en"
+							},
+							{
+								"clip": "9fd2a7653d96faad",
+								"text": "الصَّعِيد",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4ba5bc6ae910fa58",
+							"text": "The Western Desert.",
+							"lang": "en"
+						},
+						{
+							"clip": "0af228cec27b5ced",
+							"text": "الصَّحْرَا الْغَرْبِيَّة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الصحرا الغربية",
+						"arabicTashkeel": "الصَّحْرَا الْغَرْبِيَّة",
+						"transliteration": "is-sahra l-gharbiyya",
+						"english": "the Western Desert"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الصحرا الغربية",
+							"arabicTashkeel": "الصَّحْرَا الْغَرْبِيَّة",
+							"transliteration": "is-sahra l-gharbiyya",
+							"english": "the Western Desert"
+						},
+						"accept": [
+							"الصحرا الغربية",
+							"الصحراء الغربية"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0af228cec27b5ced",
+							"text": "الصَّحْرَا الْغَرْبِيَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8e0b28da4f04216d",
+							"text": "الصَّحْرَا الْغَرْبِيَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d5e9ff47a61deb4c",
+							"text": "It means: the Western Desert.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b78f68245e987032",
+								"text": "الصَّحْرَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "60762353d4f1eea9",
+								"text": "الْغَرْبِيَّة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d87ab2af371cbb1b",
+								"text": "The desert, the western.",
+								"lang": "en"
+							},
+							{
+								"clip": "8e0b28da4f04216d",
+								"text": "الصَّحْرَا الْغَرْبِيَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c7761d6655916783",
+							"text": "One oasis, many oases.",
+							"lang": "en"
+						},
+						{
+							"clip": "0d58b095ac7f3c75",
+							"text": "الْوَاحَات",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الواحات",
+						"arabicTashkeel": "الْوَاحَات",
+						"transliteration": "il-waahaat",
+						"english": "the oases"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الواحات",
+							"arabicTashkeel": "الْوَاحَات",
+							"transliteration": "il-waahaat",
+							"english": "the oases"
+						},
+						"accept": [
+							"الواحات",
+							"واحات"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0d58b095ac7f3c75",
+							"text": "الْوَاحَات",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "876dc08246d8dcc0",
+							"text": "الْوَاحَات",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7d20415b144d1808",
+							"text": "It means: the oases.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a342d9dd9bc20ce4",
+							"text": "Say you'd love to visit the oases. Remember, my soul.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "نفسي أزور الواحات",
+						"arabicTashkeel": "نِفْسِي أَزُور الْوَاحَات",
+						"transliteration": "nifsi azoor il-waahaat",
+						"english": "I'd love to visit the oases"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "نفسي أزور الواحات",
+							"arabicTashkeel": "نِفْسِي أَزُور الْوَاحَات",
+							"transliteration": "nifsi azoor il-waahaat",
+							"english": "I'd love to visit the oases"
+						},
+						"accept": [
+							"نفسي أزور الواحات",
+							"أنا نفسي أزور الواحات",
+							"عايز أزور الواحات",
+							"عايزة أزور الواحات",
+							"نفسي أزور الواحات في الصحرا الغربية"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "f8581abf27177685",
+							"text": "نِفْسِي أَزُور الْوَاحَات",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "774c6d5eca4239ce",
+							"text": "نِفْسِي أَزُور الْوَاحَات",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f0ea912693c9784b",
+							"text": "It means: I'd love to visit the oases.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "484a274a7df4357e",
+								"text": "نِفْسِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "451429d8aeb5f860",
+								"text": "أَزُور",
+								"lang": "ar"
+							},
+							{
+								"clip": "0d58b095ac7f3c75",
+								"text": "الْوَاحَات",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e43ab1d30b74a351",
+								"text": "My soul, I visit, the oases.",
+								"lang": "en"
+							},
+							{
+								"clip": "774c6d5eca4239ce",
+								"text": "نِفْسِي أَزُور الْوَاحَات",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Land and climate",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "36b69bc61b8dbf8b",
+							"text": "The climate.",
+							"lang": "en"
+						},
+						{
+							"clip": "a794eb4941b9ac19",
+							"text": "الْمُنَاخ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "المناخ",
+						"arabicTashkeel": "الْمُنَاخ",
+						"transliteration": "il-munaakh",
+						"english": "the climate"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المناخ",
+							"arabicTashkeel": "الْمُنَاخ",
+							"transliteration": "il-munaakh",
+							"english": "the climate"
+						},
+						"accept": [
+							"المناخ",
+							"مناخ"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a794eb4941b9ac19",
+							"text": "الْمُنَاخ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9b906a6cf11a7c9a",
+							"text": "الْمُنَاخ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "67fa6d2b93c839b2",
+							"text": "It means: the climate.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a65cb483abd0907d",
+							"text": "Ask what the climate is like there. It follows the same pattern as, how was the weather.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "المناخ هناك عامل إيه؟",
+						"arabicTashkeel": "الْمُنَاخ هِنَاك عَامِل إِيه؟",
+						"transliteration": "il-munaakh hinaak 'aamil eh?",
+						"english": "what's the climate like there?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المناخ هناك عامل إيه؟",
+							"arabicTashkeel": "الْمُنَاخ هِنَاك عَامِل إِيه؟",
+							"transliteration": "il-munaakh hinaak 'aamil eh?",
+							"english": "what's the climate like there?"
+						},
+						"accept": [
+							"المناخ هناك عامل إيه؟",
+							"المناخ عامل إيه هناك",
+							"المناخ عامل إيه",
+							"الجو هناك عامل إيه",
+							"المناخ إيه هناك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "3953396ce3abd9de",
+							"text": "الْمُنَاخ هِنَاك عَامِل إِيه؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "09b95b54c49c7f50",
+							"text": "الْمُنَاخ هِنَاك عَامِل إِيه؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0cbfcad1c1efb3d4",
+							"text": "It means: what's the climate like there?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a794eb4941b9ac19",
+								"text": "الْمُنَاخ",
+								"lang": "ar"
+							},
+							{
+								"clip": "f39f675667da2477",
+								"text": "هِنَاك",
+								"lang": "ar"
+							},
+							{
+								"clip": "7444124668037b41",
+								"text": "عَامِل",
+								"lang": "ar"
+							},
+							{
+								"clip": "cffc3077a7ce0967",
+								"text": "إِيه؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f714a3a0bf04afda",
+								"text": "The climate, there, doing, what.",
+								"lang": "en"
+							},
+							{
+								"clip": "09b95b54c49c7f50",
+								"text": "الْمُنَاخ هِنَاك عَامِل إِيه؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c349cfce98946273",
+							"text": "Fertile land.",
+							"lang": "en"
+						},
+						{
+							"clip": "19ab11b3a9e59b96",
+							"text": "أَرْض خِصْبَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أرض خصبة",
+						"arabicTashkeel": "أَرْض خِصْبَة",
+						"transliteration": "ard khisba",
+						"english": "fertile land"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أرض خصبة",
+							"arabicTashkeel": "أَرْض خِصْبَة",
+							"transliteration": "ard khisba",
+							"english": "fertile land"
+						},
+						"accept": [
+							"أرض خصبة",
+							"الأرض خصبة",
+							"خصبة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "19ab11b3a9e59b96",
+							"text": "أَرْض خِصْبَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "582d0d71f00673b4",
+							"text": "أَرْض خِصْبَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d8be5a502277c6c3",
+							"text": "It means: fertile land.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c49c6d19c0d61fd4",
+								"text": "أَرْض",
+								"lang": "ar"
+							},
+							{
+								"clip": "131a3597e07706af",
+								"text": "خِصْبَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "3af176875a776fa7",
+								"text": "A rasp, then a heavy S, then a B.",
+								"lang": "en"
+							},
+							{
+								"clip": "582d0d71f00673b4",
+								"text": "أَرْض خِصْبَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "295b5cb753514958",
+							"text": "Dry.",
+							"lang": "en"
+						},
+						{
+							"clip": "00808515c0a7eb28",
+							"text": "جَافَّة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "جافة",
+						"arabicTashkeel": "جَافَّة",
+						"transliteration": "gaffa",
+						"english": "dry (for a \"she\" word)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "جافة",
+							"arabicTashkeel": "جَافَّة",
+							"transliteration": "gaffa",
+							"english": "dry (for a \"she\" word)"
+						},
+						"accept": [
+							"جافة",
+							"جاف",
+							"ناشفة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "00808515c0a7eb28",
+							"text": "جَافَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "73969dbc1de741bd",
+							"text": "جَافَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "423348578985f33f",
+							"text": "It means: dry, for a \"she\" word.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a0e9e184061ee980",
+							"text": "Now make a contrast. The Delta is fertile, but the desert is dry.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الدلتا خصبة بس الصحرا جافة",
+						"arabicTashkeel": "الدِّلْتَا خِصْبَة بَسّ الصَّحْرَا جَافَّة",
+						"transliteration": "id-dilta khisba bass is-sahra gaffa",
+						"english": "the Delta is fertile, but the desert is dry"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الدلتا خصبة بس الصحرا جافة",
+							"arabicTashkeel": "الدِّلْتَا خِصْبَة بَسّ الصَّحْرَا جَافَّة",
+							"transliteration": "id-dilta khisba bass is-sahra gaffa",
+							"english": "the Delta is fertile, but the desert is dry"
+						},
+						"accept": [
+							"الدلتا خصبة بس الصحرا جافة",
+							"الدلتا خصبة لكن الصحرا جافة",
+							"الدلتا خصبة بس الصحراء جافة",
+							"الدلتا خصبة والصحرا جافة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "a7a2f1419bf55e19",
+							"text": "الدِّلْتَا خِصْبَة بَسّ الصَّحْرَا جَافَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7ff9994684447ed7",
+							"text": "الدِّلْتَا خِصْبَة بَسّ الصَّحْرَا جَافَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "33847e78caae6d5d",
+							"text": "It means: the Delta is fertile, but the desert is dry.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1e59e24dc63f3f74",
+								"text": "الدِّلْتَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "131a3597e07706af",
+								"text": "خِصْبَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "1ff71e92ab1e0438",
+								"text": "بَسّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "b78f68245e987032",
+								"text": "الصَّحْرَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "00808515c0a7eb28",
+								"text": "جَافَّة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5599e303be0a1c98",
+								"text": "The Delta, fertile, but, the desert, dry.",
+								"lang": "en"
+							},
+							{
+								"clip": "7ff9994684447ed7",
+								"text": "الدِّلْتَا خِصْبَة بَسّ الصَّحْرَا جَافَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Known for",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "73aa71a46f8b2cf6",
+							"text": "Overlooks. For a flat with a view, or a whole city.",
+							"lang": "en"
+						},
+						{
+							"clip": "814d9952e748a0f6",
+							"text": "بِتْطُلّ عَلَى",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بتطل على",
+						"arabicTashkeel": "بِتْطُلّ عَلَى",
+						"transliteration": "bittull 'ala",
+						"english": "overlooks (for a \"she\" word)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بتطل على",
+							"arabicTashkeel": "بِتْطُلّ عَلَى",
+							"transliteration": "bittull 'ala",
+							"english": "overlooks (for a \"she\" word)"
+						},
+						"accept": [
+							"بتطل على",
+							"بتطل علي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "814d9952e748a0f6",
+							"text": "بِتْطُلّ عَلَى",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b8d94f1ac891bd1b",
+							"text": "بِتْطُلّ عَلَى",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "25f3b59c6cc630f1",
+							"text": "It means: overlooks, for a \"she\" word.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3a6b48a627f43af9",
+								"text": "بِتْطُلّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "28a7e30111a575ca",
+								"text": "عَلَى",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7d41d41a30f64632",
+							"text": "Say, Alexandria overlooks the sea.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "إسكندرية بتطل على البحر",
+						"arabicTashkeel": "إِسْكِنْدِرِيَّة بِتْطُلّ عَلَى الْبَحْر",
+						"transliteration": "Iskindiriyya bittull 'ala l-bahr",
+						"english": "Alexandria overlooks the sea"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إسكندرية بتطل على البحر",
+							"arabicTashkeel": "إِسْكِنْدِرِيَّة بِتْطُلّ عَلَى الْبَحْر",
+							"transliteration": "Iskindiriyya bittull 'ala l-bahr",
+							"english": "Alexandria overlooks the sea"
+						},
+						"accept": [
+							"إسكندرية بتطل على البحر",
+							"اسكندرية بتطل على البحر",
+							"إسكندرية بتطل علي البحر",
+							"الإسكندرية بتطل على البحر",
+							"إسكندرية بتطل على البحر الأبيض",
+							"اسكندرية بتطل على البحر الأبيض"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "07e6b1857107151a",
+							"text": "إِسْكِنْدِرِيَّة بِتْطُلّ عَلَى الْبَحْر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7b14ca91331b8539",
+							"text": "إِسْكِنْدِرِيَّة بِتْطُلّ عَلَى الْبَحْر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ac490ee1cefa9d6f",
+							"text": "It means: Alexandria overlooks the sea.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "041fc1561f261a0b",
+								"text": "إِسْكِنْدِرِيَّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "3a6b48a627f43af9",
+								"text": "بِتْطُلّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "28a7e30111a575ca",
+								"text": "عَلَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "dd763fab5ea9890e",
+								"text": "الْبَحْر",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "0790da3321817aec",
+								"text": "Alexandria, overlooks, on, the sea.",
+								"lang": "en"
+							},
+							{
+								"clip": "7b14ca91331b8539",
+								"text": "إِسْكِنْدِرِيَّة بِتْطُلّ عَلَى الْبَحْر",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c00a8d93c3f0da2f",
+							"text": "The red sea.",
+							"lang": "en"
+						},
+						{
+							"clip": "f43258a1eb1494d2",
+							"text": "الْبَحْر الْأَحْمَر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "البحر الأحمر",
+						"arabicTashkeel": "الْبَحْر الْأَحْمَر",
+						"transliteration": "il-bahr il-ahmar",
+						"english": "the Red Sea"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6dc73fa686b14b92",
+							"text": "And put coast in front. The Red Sea coast.",
+							"lang": "en"
+						},
+						{
+							"clip": "216adf1c13cf5717",
+							"text": "سَاحِل الْبَحْر الْأَحْمَر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ساحل البحر الأحمر",
+						"arabicTashkeel": "سَاحِل الْبَحْر الْأَحْمَر",
+						"transliteration": "saahil il-bahr il-ahmar",
+						"english": "the Red Sea coast"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ساحل البحر الأحمر",
+							"arabicTashkeel": "سَاحِل الْبَحْر الْأَحْمَر",
+							"transliteration": "saahil il-bahr il-ahmar",
+							"english": "the Red Sea coast"
+						},
+						"accept": [
+							"ساحل البحر الأحمر",
+							"ساحل البحر الاحمر"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "216adf1c13cf5717",
+							"text": "سَاحِل الْبَحْر الْأَحْمَر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9ac080fbd8e1b2f1",
+							"text": "سَاحِل الْبَحْر الْأَحْمَر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "90b2363ba90976ca",
+							"text": "It means: the Red Sea coast.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "787539af1acec94d",
+								"text": "سَاحِل",
+								"lang": "ar"
+							},
+							{
+								"clip": "dd763fab5ea9890e",
+								"text": "الْبَحْر",
+								"lang": "ar"
+							},
+							{
+								"clip": "04abb1ee7cbd0254",
+								"text": "الْأَحْمَر",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "0aca7d78d85095e9",
+								"text": "Coast, of the sea, the red.",
+								"lang": "en"
+							},
+							{
+								"clip": "9ac080fbd8e1b2f1",
+								"text": "سَاحِل الْبَحْر الْأَحْمَر",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "667eac2e865607a6",
+							"text": "The Delta is known for farming. This verb is worth stealing: it makes a place sound special.",
+							"lang": "en"
+						},
+						{
+							"clip": "a73138085754fac3",
+							"text": "الدِّلْتَا بِتِتْمَيِّز بِالزِّرَاعَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الدلتا بتتميز بالزراعة",
+						"arabicTashkeel": "الدِّلْتَا بِتِتْمَيِّز بِالزِّرَاعَة",
+						"transliteration": "id-dilta bititmayyiz biz-ziraa'a",
+						"english": "the Delta is known for farming"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الدلتا بتتميز بالزراعة",
+							"arabicTashkeel": "الدِّلْتَا بِتِتْمَيِّز بِالزِّرَاعَة",
+							"transliteration": "id-dilta bititmayyiz biz-ziraa'a",
+							"english": "the Delta is known for farming"
+						},
+						"accept": [
+							"الدلتا بتتميز بالزراعة",
+							"الدلتا مشهورة بالزراعة",
+							"دلتا النيل بتتميز بالزراعة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a73138085754fac3",
+							"text": "الدِّلْتَا بِتِتْمَيِّز بِالزِّرَاعَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0f6cc19416cd77e3",
+							"text": "الدِّلْتَا بِتِتْمَيِّز بِالزِّرَاعَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "24e93f30c5972156",
+							"text": "It means: the Delta is known for farming.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1e59e24dc63f3f74",
+								"text": "الدِّلْتَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "5aaed36574f64d0e",
+								"text": "بِتِتْمَيِّز",
+								"lang": "ar"
+							},
+							{
+								"clip": "742a2f5ed33eac78",
+								"text": "بِالزِّرَاعَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "3a4f990003c17d17",
+								"text": "The Delta, stands out, with farming.",
+								"lang": "en"
+							},
+							{
+								"clip": "0f6cc19416cd77e3",
+								"text": "الدِّلْتَا بِتِتْمَيِّز بِالزِّرَاعَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ee744c1db8859b7f",
+							"text": "What is the Delta known for, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "a73138085754fac3",
+							"text": "الدِّلْتَا بِتِتْمَيِّز بِالزِّرَاعَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الدلتا بتتميز بالزراعة",
+						"arabicTashkeel": "الدِّلْتَا بِتِتْمَيِّز بِالزِّرَاعَة",
+						"transliteration": "id-dilta bititmayyiz biz-ziraa'a",
+						"english": "the Delta is known for farming"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "الدلتا بتتميز بالزراعة",
+							"arabicTashkeel": "الدِّلْتَا بِتِتْمَيِّز بِالزِّرَاعَة",
+							"transliteration": "id-dilta bititmayyiz biz-ziraa'a",
+							"english": "the Delta is known for farming"
+						},
+						"accept": [
+							"farming",
+							"agriculture",
+							"for farming",
+							"farms",
+							"it's known for farming",
+							"for agriculture"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a73138085754fac3",
+							"text": "الدِّلْتَا بِتِتْمَيِّز بِالزِّرَاعَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0f6cc19416cd77e3",
+							"text": "الدِّلْتَا بِتِتْمَيِّز بِالزِّرَاعَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "24e93f30c5972156",
+							"text": "It means: the Delta is known for farming.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "People and money",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c2e7b4e238f485ca",
+							"text": "Population density.",
+							"lang": "en"
+						},
+						{
+							"clip": "ba8b24831f13ecc6",
+							"text": "كَثَافَة سُكَّانِيَّة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كثافة سكانية",
+						"arabicTashkeel": "كَثَافَة سُكَّانِيَّة",
+						"transliteration": "kasaafa sukkaniyya",
+						"english": "population density"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كثافة سكانية",
+							"arabicTashkeel": "كَثَافَة سُكَّانِيَّة",
+							"transliteration": "kasaafa sukkaniyya",
+							"english": "population density"
+						},
+						"accept": [
+							"كثافة سكانية",
+							"الكثافة السكانية"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ba8b24831f13ecc6",
+							"text": "كَثَافَة سُكَّانِيَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "eb2756b2158e27b2",
+							"text": "كَثَافَة سُكَّانِيَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "75f0266668c67753",
+							"text": "It means: population density.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "88ec371b674040c4",
+								"text": "كَثَافَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "27e7dd5c82215693",
+								"text": "سُكَّانِيَّة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "799d1ff0b62f03c7",
+								"text": "Density, of residents.",
+								"lang": "en"
+							},
+							{
+								"clip": "eb2756b2158e27b2",
+								"text": "كَثَافَة سُكَّانِيَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "da174dafb48b1ae7",
+							"text": "Cairo's population density is high.",
+							"lang": "en"
+						},
+						{
+							"clip": "61a25e2c041f7e80",
+							"text": "الْقَاهِرَة كَثَافِتْهَا السُّكَّانِيَّة عَالْيَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "القاهرة كثافتها السكانية عالية",
+						"arabicTashkeel": "الْقَاهِرَة كَثَافِتْهَا السُّكَّانِيَّة عَالْيَة",
+						"transliteration": "il-Qaahira kasafit-ha s-sukkaniyya 'alya",
+						"english": "Cairo's population density is high"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "القاهرة كثافتها السكانية عالية",
+							"arabicTashkeel": "الْقَاهِرَة كَثَافِتْهَا السُّكَّانِيَّة عَالْيَة",
+							"transliteration": "il-Qaahira kasafit-ha s-sukkaniyya 'alya",
+							"english": "Cairo's population density is high"
+						},
+						"accept": [
+							"القاهرة كثافتها السكانية عالية",
+							"القاهرة فيها كثافة سكانية عالية",
+							"القاهرة كثافتها عالية",
+							"القاهرة الكثافة السكانية فيها عالية"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "61a25e2c041f7e80",
+							"text": "الْقَاهِرَة كَثَافِتْهَا السُّكَّانِيَّة عَالْيَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "11a38674102900c0",
+							"text": "الْقَاهِرَة كَثَافِتْهَا السُّكَّانِيَّة عَالْيَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c50401bf283eb234",
+							"text": "It means: Cairo's population density is high.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8bb6b4332b8ed71e",
+								"text": "الْقَاهِرَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "deab3f1183ad0501",
+								"text": "كَثَافِتْهَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "19fb6fd3966c7c9a",
+								"text": "السُّكَّانِيَّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "eb8a85e8a535dae5",
+								"text": "عَالْيَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e311d4c7963ac3ca",
+								"text": "Cairo, her density, the population one, high.",
+								"lang": "en"
+							},
+							{
+								"clip": "11a38674102900c0",
+								"text": "الْقَاهِرَة كَثَافِتْهَا السُّكَّانِيَّة عَالْيَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "eb330cc0a5bfb3ce",
+							"text": "The economy depends on tourism.",
+							"lang": "en"
+						},
+						{
+							"clip": "e696181818985769",
+							"text": "الِاقْتِصَاد مِعْتِمِد عَلَى السِّيَاحَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الاقتصاد معتمد على السياحة",
+						"arabicTashkeel": "الِاقْتِصَاد مِعْتِمِد عَلَى السِّيَاحَة",
+						"transliteration": "il-iqtisaad mi'timid 'ala s-siyaaha",
+						"english": "the economy depends on tourism"
+					},
+					"note": {
+						"letter": "ق",
+						"text": "A deep k, because the word is formal"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الاقتصاد معتمد على السياحة",
+							"arabicTashkeel": "الِاقْتِصَاد مِعْتِمِد عَلَى السِّيَاحَة",
+							"transliteration": "il-iqtisaad mi'timid 'ala s-siyaaha",
+							"english": "the economy depends on tourism"
+						},
+						"accept": [
+							"الاقتصاد معتمد على السياحة",
+							"الاقتصاد معتمد علي السياحة",
+							"الاقتصاد بيعتمد على السياحة",
+							"اقتصاد مصر معتمد على السياحة",
+							"الاقتصاد بيعتمد علي السياحة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e696181818985769",
+							"text": "الِاقْتِصَاد مِعْتِمِد عَلَى السِّيَاحَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3d8107ad6f855792",
+							"text": "الِاقْتِصَاد مِعْتِمِد عَلَى السِّيَاحَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "32cef86e0b3301a4",
+							"text": "It means: the economy depends on tourism.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2535d2a6e380f606",
+								"text": "الِاقْتِصَاد",
+								"lang": "ar"
+							},
+							{
+								"clip": "cd4099c3c091a29d",
+								"text": "مِعْتِمِد",
+								"lang": "ar"
+							},
+							{
+								"clip": "28a7e30111a575ca",
+								"text": "عَلَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "bd994eb6a20a9598",
+								"text": "السِّيَاحَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "addccf4a21983a04",
+								"text": "The economy, depending, on, tourism.",
+								"lang": "en"
+							},
+							{
+								"clip": "3d8107ad6f855792",
+								"text": "الِاقْتِصَاد مِعْتِمِد عَلَى السِّيَاحَة",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Planning with Mai",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "abe973db4901b7c7",
+							"text": "Mai has brought colored pens. This is serious. Break the ice, and ask which governorate she's from.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "إنتي من أنهي محافظة؟",
+						"arabicTashkeel": "إِنْتِي مِن أَنْهِي مُحَافْظَة؟",
+						"transliteration": "inti min anhi muhafza?",
+						"english": "which governorate are you from? (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إنتي من أنهي محافظة؟",
+							"arabicTashkeel": "إِنْتِي مِن أَنْهِي مُحَافْظَة؟",
+							"transliteration": "inti min anhi muhafza?",
+							"english": "which governorate are you from? (to a woman)"
+						},
+						"accept": [
+							"إنتي من أنهي محافظة؟",
+							"انتي من أنهي محافظة",
+							"من أنهي محافظة",
+							"إنتي من أي محافظة",
+							"أنتي من أنهي محافظة",
+							"إنت من أنهي محافظة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "95ef738a3d9144af",
+							"text": "إِنْتِي مِن أَنْهِي مُحَافْظَة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "07e248793052b5b2",
+							"text": "إِنْتِي مِن أَنْهِي مُحَافْظَة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d61d4d0f38d72088",
+							"text": "It means: which governorate are you from, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "df1a13a2b411b5c1",
+								"text": "إِنْتِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "dae2ff247320bf77",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "f10005aff4bd0ed6",
+								"text": "أَنْهِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "b13d9e45849c36f9",
+								"text": "مُحَافْظَة؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "096979774c14355a",
+								"text": "You, from, which, governorate.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "416ca88e47f879e0",
+							"text": "مِن الدَّقَهْلِيَّة فِي الدِّلْتَا",
+							"lang": "ar"
+						}
+					],
+					"who": "Mai",
+					"phrase": {
+						"arabic": "من الدقهلية في الدلتا",
+						"arabicTashkeel": "مِن الدَّقَهْلِيَّة فِي الدِّلْتَا",
+						"transliteration": "min id-Da'ahliyya, fid-dilta",
+						"english": "from Dakahlia, in the Delta"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b79ef625b0aa614c",
+							"text": "وِانْتَ عَايِز تِبْدَأ مِنِين؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Mai",
+					"phrase": {
+						"arabic": "وانت عايز تبدأ منين؟",
+						"arabicTashkeel": "وِانْتَ عَايِز تِبْدَأ مِنِين؟",
+						"transliteration": "w-inta 'aayiz tibda' mineen?",
+						"english": "and where do you want to start? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7e699f5cd3808c1f",
+							"text": "Where do you want to start? Tell her you'd love to visit the oases.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "نفسي أزور الواحات",
+						"arabicTashkeel": "نِفْسِي أَزُور الْوَاحَات",
+						"transliteration": "nifsi azoor il-waahaat",
+						"english": "I'd love to visit the oases"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "نفسي أزور الواحات",
+							"arabicTashkeel": "نِفْسِي أَزُور الْوَاحَات",
+							"transliteration": "nifsi azoor il-waahaat",
+							"english": "I'd love to visit the oases"
+						},
+						"accept": [
+							"نفسي أزور الواحات",
+							"أنا نفسي أزور الواحات",
+							"عايز أزور الواحات",
+							"عايزة أزور الواحات",
+							"نفسي أزور الواحات في الصحرا الغربية"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "f8581abf27177685",
+							"text": "نِفْسِي أَزُور الْوَاحَات",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "774c6d5eca4239ce",
+							"text": "نِفْسِي أَزُور الْوَاحَات",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f0ea912693c9784b",
+							"text": "It means: I'd love to visit the oases.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "484a274a7df4357e",
+								"text": "نِفْسِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "451429d8aeb5f860",
+								"text": "أَزُور",
+								"lang": "ar"
+							},
+							{
+								"clip": "0d58b095ac7f3c75",
+								"text": "الْوَاحَات",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e43ab1d30b74a351",
+								"text": "My soul, I visit, the oases.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "901f648697170744",
+							"text": "But check first. What's the climate like there?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "المناخ هناك عامل إيه؟",
+						"arabicTashkeel": "الْمُنَاخ هِنَاك عَامِل إِيه؟",
+						"transliteration": "il-munaakh hinaak 'aamil eh?",
+						"english": "what's the climate like there?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المناخ هناك عامل إيه؟",
+							"arabicTashkeel": "الْمُنَاخ هِنَاك عَامِل إِيه؟",
+							"transliteration": "il-munaakh hinaak 'aamil eh?",
+							"english": "what's the climate like there?"
+						},
+						"accept": [
+							"المناخ هناك عامل إيه؟",
+							"المناخ عامل إيه هناك",
+							"المناخ عامل إيه",
+							"الجو هناك عامل إيه",
+							"المناخ إيه هناك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "3953396ce3abd9de",
+							"text": "الْمُنَاخ هِنَاك عَامِل إِيه؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "09b95b54c49c7f50",
+							"text": "الْمُنَاخ هِنَاك عَامِل إِيه؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0cbfcad1c1efb3d4",
+							"text": "It means: what's the climate like there?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a794eb4941b9ac19",
+								"text": "الْمُنَاخ",
+								"lang": "ar"
+							},
+							{
+								"clip": "f39f675667da2477",
+								"text": "هِنَاك",
+								"lang": "ar"
+							},
+							{
+								"clip": "7444124668037b41",
+								"text": "عَامِل",
+								"lang": "ar"
+							},
+							{
+								"clip": "cffc3077a7ce0967",
+								"text": "إِيه؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f714a3a0bf04afda",
+								"text": "The climate, there, doing, what.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3b21c9743f5d921a",
+							"text": "حَرّ بِالنَّهَار وِبَرْد بِاللِّيل",
+							"lang": "ar"
+						}
+					],
+					"who": "Mai",
+					"phrase": {
+						"arabic": "حر بالنهار وبرد بالليل",
+						"arabicTashkeel": "حَرّ بِالنَّهَار وِبَرْد بِاللِّيل",
+						"transliteration": "harr bin-nahaar w-bard bil-leel",
+						"english": "hot in the day and cold at night"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "339eed4933c7deff",
+							"text": "When is it cold there, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "حر بالنهار وبرد بالليل",
+						"arabicTashkeel": "حَرّ بِالنَّهَار وِبَرْد بِاللِّيل",
+						"transliteration": "harr bin-nahaar w-bard bil-leel",
+						"english": "hot in the day and cold at night"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "حر بالنهار وبرد بالليل",
+							"arabicTashkeel": "حَرّ بِالنَّهَار وِبَرْد بِاللِّيل",
+							"transliteration": "harr bin-nahaar w-bard bil-leel",
+							"english": "hot in the day and cold at night"
+						},
+						"accept": [
+							"at night",
+							"night",
+							"in the night",
+							"the night",
+							"nights",
+							"at nighttime"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "46e09035d9f27883",
+							"text": "حَرّ بِالنَّهَار وِبَرْد بِاللِّيل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cdc0b1c1d654a7e3",
+							"text": "حَرّ بِالنَّهَار وِبَرْد بِاللِّيل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "008b7e2c1fe50566",
+							"text": "It means: hot in the day and cold at night.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9af611d53ad6a475",
+							"text": "وِبَعْد الصَّحْرَا؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Mai",
+					"phrase": {
+						"arabic": "وبعد الصحرا؟",
+						"arabicTashkeel": "وِبَعْد الصَّحْرَا؟",
+						"transliteration": "w-ba'd is-sahra?",
+						"english": "and after the desert?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c14aeea7c3cc4d85",
+							"text": "After all that sand, somewhere with water. The Red Sea coast.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ساحل البحر الأحمر",
+						"arabicTashkeel": "سَاحِل الْبَحْر الْأَحْمَر",
+						"transliteration": "saahil il-bahr il-ahmar",
+						"english": "the Red Sea coast"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ساحل البحر الأحمر",
+							"arabicTashkeel": "سَاحِل الْبَحْر الْأَحْمَر",
+							"transliteration": "saahil il-bahr il-ahmar",
+							"english": "the Red Sea coast"
+						},
+						"accept": [
+							"ساحل البحر الأحمر",
+							"ساحل البحر الاحمر"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "216adf1c13cf5717",
+							"text": "سَاحِل الْبَحْر الْأَحْمَر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9ac080fbd8e1b2f1",
+							"text": "سَاحِل الْبَحْر الْأَحْمَر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "90b2363ba90976ca",
+							"text": "It means: the Red Sea coast.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "787539af1acec94d",
+								"text": "سَاحِل",
+								"lang": "ar"
+							},
+							{
+								"clip": "dd763fab5ea9890e",
+								"text": "الْبَحْر",
+								"lang": "ar"
+							},
+							{
+								"clip": "04abb1ee7cbd0254",
+								"text": "الْأَحْمَر",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "0aca7d78d85095e9",
+								"text": "Coast, of the sea, the red.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d7ab45d00253edfa",
+							"text": "فِكْرَة حِلْوَة هِنَاك أَحْسَن غَطْس",
+							"lang": "ar"
+						}
+					],
+					"who": "Mai",
+					"phrase": {
+						"arabic": "فكرة حلوة هناك أحسن غطس",
+						"arabicTashkeel": "فِكْرَة حِلْوَة هِنَاك أَحْسَن غَطْس",
+						"transliteration": "fikra hilwa, hinaak ahsan ghats",
+						"english": "good idea, the best diving is there"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3704bb460fc3dcba",
+							"text": "طَب وِالْقَاهِرَة هَنِقْعُد فِيهَا كَام يُوم؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Mai",
+					"phrase": {
+						"arabic": "طب والقاهرة هنقعد فيها كام يوم؟",
+						"arabicTashkeel": "طَب وِالْقَاهِرَة هَنِقْعُد فِيهَا كَام يُوم؟",
+						"transliteration": "tab wil-Qaahira, hanu''ud feeha kaam yoom?",
+						"english": "and Cairo, how many days will we stay there?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8c2134f66c11287e",
+							"text": "She asks how many days in Cairo. You love it, but tell her why you'd rather move on. Its population density is high.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "القاهرة كثافتها السكانية عالية",
+						"arabicTashkeel": "الْقَاهِرَة كَثَافِتْهَا السُّكَّانِيَّة عَالْيَة",
+						"transliteration": "il-Qaahira kasafit-ha s-sukkaniyya 'alya",
+						"english": "Cairo's population density is high"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "القاهرة كثافتها السكانية عالية",
+							"arabicTashkeel": "الْقَاهِرَة كَثَافِتْهَا السُّكَّانِيَّة عَالْيَة",
+							"transliteration": "il-Qaahira kasafit-ha s-sukkaniyya 'alya",
+							"english": "Cairo's population density is high"
+						},
+						"accept": [
+							"القاهرة كثافتها السكانية عالية",
+							"القاهرة فيها كثافة سكانية عالية",
+							"القاهرة كثافتها عالية",
+							"القاهرة الكثافة السكانية فيها عالية"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "61a25e2c041f7e80",
+							"text": "الْقَاهِرَة كَثَافِتْهَا السُّكَّانِيَّة عَالْيَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "11a38674102900c0",
+							"text": "الْقَاهِرَة كَثَافِتْهَا السُّكَّانِيَّة عَالْيَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c50401bf283eb234",
+							"text": "It means: Cairo's population density is high.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8bb6b4332b8ed71e",
+								"text": "الْقَاهِرَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "deab3f1183ad0501",
+								"text": "كَثَافِتْهَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "19fb6fd3966c7c9a",
+								"text": "السُّكَّانِيَّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "eb8a85e8a535dae5",
+								"text": "عَالْيَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e311d4c7963ac3ca",
+								"text": "Cairo, her density, the population one, high.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "84b1c01e50542295",
+							"text": "And say, two days is enough.",
+							"lang": "en"
+						},
+						{
+							"clip": "7088f5ddc0c4e02d",
+							"text": "يُومِين كِفَايَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "يومين كفاية",
+						"arabicTashkeel": "يُومِين كِفَايَة",
+						"transliteration": "yomeen kifaaya",
+						"english": "two days is enough"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يومين كفاية",
+							"arabicTashkeel": "يُومِين كِفَايَة",
+							"transliteration": "yomeen kifaaya",
+							"english": "two days is enough"
+						},
+						"accept": [
+							"يومين كفاية",
+							"كفاية يومين",
+							"يومين بس كفاية"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7088f5ddc0c4e02d",
+							"text": "يُومِين كِفَايَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d87574da054a842d",
+							"text": "يُومِين كِفَايَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3a4f4da575361b49",
+							"text": "It means: two days is enough.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ae8841f221687d28",
+								"text": "يُومِين",
+								"lang": "ar"
+							},
+							{
+								"clip": "a113644e68b95f6f",
+								"text": "كِفَايَة",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f6b9b8c889393758",
+							"text": "يِبْقَى اِتَّفَقْنَا",
+							"lang": "ar"
+						}
+					],
+					"who": "Mai",
+					"phrase": {
+						"arabic": "يبقى اتفقنا",
+						"arabicTashkeel": "يِبْقَى اِتَّفَقْنَا",
+						"transliteration": "yib'a ttafa'na",
+						"english": "then we're agreed"
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your route",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "432f681288532b92",
+							"text": "Now plan it with her yourself. She's crossed out half the map, and she wants reasons.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "811acf9e8e525f31",
+							"text": "You have two goals. Say where you'd like to go, and describe a place, or say why it matters. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're planning a two-week trip around Egypt with your friend Mai, who's from Mansoura. You have a map spread out on the table.",
+				"studentRole": "a traveller planning a route",
+				"otherRole": "Mai, a friend who knows Egypt well",
+				"partner": "Mai",
+				"partnerGender": "f",
+				"goalEnglish": "Decide which regions of Egypt to visit.",
+				"missions": [
+					{
+						"text": "Say where you'd like to go",
+						"phrase": {
+							"arabic": "نفسي أزور الواحات",
+							"arabicTashkeel": "نِفْسِي أَزُور الْوَاحَات",
+							"transliteration": "nifsi azoor il-waahaat",
+							"english": "I'd love to visit the oases"
+						},
+						"hint": {
+							"clip": "f8581abf27177685",
+							"text": "نِفْسِي أَزُور الْوَاحَات",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Describe a place",
+						"phrase": {
+							"arabic": "إسكندرية بتطل على البحر",
+							"arabicTashkeel": "إِسْكِنْدِرِيَّة بِتْطُلّ عَلَى الْبَحْر",
+							"transliteration": "Iskindiriyya bittull 'ala l-bahr",
+							"english": "Alexandria overlooks the sea"
+						},
+						"hint": {
+							"clip": "07e6b1857107151a",
+							"text": "إِسْكِنْدِرِيَّة بِتْطُلّ عَلَى الْبَحْر",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

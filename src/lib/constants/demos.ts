@@ -48,6 +48,8 @@ export interface DemoInfo {
 	/** The /features page this demo plays on, and the link back to it. */
 	feature: { slug: string; label: string };
 	app: { href: Pathname; label: string };
+	/** Another page worth sending viewers of this demo to. */
+	related?: { href: Pathname; label: string };
 	faqs: Faq[];
 }
 
@@ -237,6 +239,7 @@ export const DEMOS: DemoInfo[] = [
 		),
 		feature: { slug: 'arabic-conversation-practice', label: 'More about Arabic conversation practice' },
 		app: { href: '/tutor', label: 'Start a conversation' },
+		related: { href: '/speak-arabic-with-ai', label: 'Prefer the tutor to lead? Speak Arabic with AI, step by step' },
 		faqs: [
 			{
 				question: 'What can I talk to the tutor about?',

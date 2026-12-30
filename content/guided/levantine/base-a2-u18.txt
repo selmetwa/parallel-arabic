@@ -1,0 +1,123 @@
+# base-a2-u18 Preferences (A2), guided.
+@partner Lara | f
+
+@phrase better | أَحْسَن | ahsan | better | أحسن
+@phrase cheaper | أَرْخَص | arkhas | cheaper | أرخص
+@phrase pricier | أَغْلى | aghla | more expensive | أغلى
+@phrase nicer | أَحْلى | ahla | nicer, prettier | أحلى
+@phrase bigger | أَكْبَر | akbar | bigger | أكبر
+@phrase smaller | أَزْغَر | azghar | smaller | أصغر ; أزغر
+@phrase this-cheaper | هاد أَرْخَص | had arkhas | this one is cheaper | هاد أرخص ; هيدا أرخص ; هذا أرخص
+@phrase this-pricier | هاد أَغْلى | had aghla | this one is more expensive | هاد أغلى ; هيدا أغلى ; هذا أغلى
+@phrase than-that | مِن هَداك | min hadak | than that one | من هداك
+@phrase better-than | هاد أَحْسَن مِن هَداك | had ahsan min hadak | this one is better than that one | هاد أحسن من هداك ; هيدا أحسن من هيداك ; هاد أحسن
+@phrase cheaper-than | هاد أَرْخَص مِن هَداك | had arkhas min hadak | this one is cheaper than that one | هاد أرخص من هداك ; هيدا أرخص من هيداك ; هاد أرخص
+@phrase prefer | بْفَضِّل | bfaddil | I prefer | أنا بفضل
+@phrase prefer-tea | بْفَضِّل الشّاي | bfaddil ish-shai | I prefer tea | أنا بفضل الشاي ; بفضل القهوة ; بفضل شاي
+@phrase blue | الأَزْرَق | il-azra' | the blue one | أزرق ; الأزرق
+@phrase prefer-blue | بْفَضِّل الأَزْرَق | bfaddil il-azra' | I prefer the blue one | أنا بفضل الأزرق ; بفضل أزرق ; بفضل الأحمر ; بفضل الأسود ; بحب الأزرق
+@phrase dont-like | ما بْحِبّو | ma bhibbo | I don't like it | ما بحبه ; ما بحبو ; أنا ما بحبه ; لا ما بحبه
+@phrase which | أَيّ واحَد | ayy wahad | which one | أي واحد
+@phrase which-f | أَيّ واحَد بِتْفَضّلي؟ | ayy wahad bitfaddli? | which one do you prefer? (to a woman) | أي واحد بتفضلي ; أي واحد بتفضل ; أي واحد بتحبي ; أيا واحد بتفضلي
+@phrase because | لَأَنّو | la'anno | because | لأنه ; لأنو
+@phrase because-cheap | لَأَنّو أَرْخَص | la'anno arkhas | because it's cheaper | لأنه أرخص ; لأنو أرخص ; لأنه أحسن ; لأنه أحلى
+@phrase camera | الْكاميرا أَحْسَن | il-kamera ahsan | the camera is better
+@phrase which-m-q | أَيّ واحَد بِتْفَضِّل؟ | ayy wahad bitfaddil? | which one do you prefer? (to a man)
+@phrase why | لَيْش؟ | lesh? | why?
+@phrase lara-red | أَنا بْفَضِّل الأَحْمَر | ana bfaddil il-ahmar | I prefer the red one
+@phrase zo | زَوْقَك حِلو | zo'ak hilu | you have good taste (to a man)
+
+@section Better and cheaper
+T: You need a new phone, and you've brought your friend Lara along. She has strong opinions. Better. {better}
+NOTE: ح | A strong, breathy h
+YOU: better
+T: Cheaper. {cheaper}
+YOU: cheaper
+HELP: A raspy sound in the middle, then a heavy S. {cheaper:slow}
+T: More expensive. {pricier}
+YOU: pricier
+T: Listen to the three of them. {better} {cheaper} {pricier} They all open with the same short A, and that's the pattern for more, in Arabic.
+T: Which one is this, in English? {cheaper}
+ENG: cheaper | cheaper ; more cheap ; it's cheaper ; less expensive
+
+@section Bigger, smaller, nicer
+T: You know the word for big. Now bigger. {bigger}
+YOU: bigger
+T: And smaller. {smaller}
+YOU: smaller
+HELP: There's a light gargle in the middle. {smaller:slow}
+T: Nicer. It also means sweeter. {nicer}
+YOU: nicer
+T: What does this one mean, in English? {bigger}
+ENG: bigger | bigger ; larger ; it's bigger
+
+@section This one or that one
+T: This one is cheaper. {this-cheaper}
+YOU: this-cheaper
+T: And, this one is more expensive?
+YOU: this-pricier recall
+HELP: This, and then, more expensive. {this-pricier:slow}
+T: To compare two things, use the word for from. Than that one. {than-that}
+YOU: than-that
+T: This one is better than that one. {better-than}
+YOU: better-than
+HELP: This, better, than that. {better-than:slow}
+T: Now change one word. This one is cheaper than that one.
+YOU: cheaper-than recall
+HELP: This, cheaper, than that. {cheaper-than:slow}
+
+@section I prefer
+T: I prefer. {prefer}
+NOTE: ض | A heavy d, held for a moment
+YOU: prefer
+HELP: Stay on the heavy D. {prefer:slow}
+T: Tea or coffee? For now, let's say, I prefer tea.
+YOU: prefer-tea recall
+HELP: I prefer, and then, the tea. {prefer-tea:slow}
+T: I prefer the blue one. The colour is enough, you don't need a word for one. {prefer-blue}
+YOU: prefer-blue
+HELP: I prefer, the blue. {prefer-blue:slow}
+T: I don't like it. {dont-like}
+YOU: dont-like
+
+@section Which one, and why?
+T: Which one do you prefer? To a woman. {which-f}
+YOU: which-f
+HELP: Which, one, you prefer. {which-f:slow}
+T: Because. {because}
+YOU: because
+HELP: There's a tiny stop after the first beat. {because:slow}
+T: Because it's cheaper.
+YOU: because-cheap recall
+HELP: Because, and then, cheaper. {because-cheap:slow}
+
+@section In the phone shop
+T: There are two phones on the counter, a red one and a blue one. Ask Lara which one she prefers.
+YOU: which-f recall
+HELP: Which one, you prefer. {which}
+M: {lara-red}
+T: Which one does she want, in English?
+ENG: lara-red | the red one ; red ; the red ; red one ; the red phone
+M: {which-m-q}
+T: You disagree, of course. Say you prefer the blue one.
+YOU: prefer-blue recall
+HELP: I prefer, the blue. {blue}
+M: {why}
+T: Because it's cheaper.
+YOU: because-cheap recall
+HELP: Because, cheaper. {cheaper}
+M: {camera}
+T: What's better on hers, in English?
+ENG: camera | the camera ; camera ; the camera is better ; a camera
+T: Stand your ground. This one is better than that one.
+YOU: better-than recall
+HELP: This, better, than that. {than-that}
+M: {zo}
+T: You have good taste, she says. That's as close to losing as Lara gets.
+
+@section Still deciding
+T: The salesman has just put two more phones on the counter. Here we go again.
+T: You have two goals. Compare two of the phones. Then say which one you prefer, and why. Say "help" if you need it.
+@mission cheaper-than | Compare two phones
+@mission prefer-blue | Say which one you prefer
+@mission because-cheap | Say why

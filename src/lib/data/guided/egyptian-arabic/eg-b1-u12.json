@@ -1,0 +1,1942 @@
+{
+	"topicId": "eg-b1-u12",
+	"dialect": "egyptian-arabic",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Machines that do things",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "b0137a93a372a2d1",
+							"text": "Today you're renting a flat in Cairo, and something will definitely break. First, the good news. Arabic has a shape for machines. To wash, becomes a washer.",
+							"lang": "en"
+						},
+						{
+							"clip": "a37c908e9e9473e2",
+							"text": "غَسَّالَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "غسالة",
+						"arabicTashkeel": "غَسَّالَة",
+						"transliteration": "ghassaala",
+						"english": "a washing machine"
+					},
+					"note": {
+						"letter": "غ",
+						"text": "Like a soft gargle, similar to a French r"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "غسالة",
+							"arabicTashkeel": "غَسَّالَة",
+							"transliteration": "ghassaala",
+							"english": "a washing machine"
+						},
+						"accept": [
+							"غسالة",
+							"الغسالة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a37c908e9e9473e2",
+							"text": "غَسَّالَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8ee3b3e0adbb707c",
+							"text": "غَسَّالَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d0353a821692510e",
+							"text": "It means: a washing machine.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "492013e183879024",
+								"text": "Double the S, and make the next A long.",
+								"lang": "en"
+							},
+							{
+								"clip": "8ee3b3e0adbb707c",
+								"text": "غَسَّالَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "11147b15dcfced47",
+							"text": "To mix, becomes a mixer. A blender.",
+							"lang": "en"
+						},
+						{
+							"clip": "7029937c6439e193",
+							"text": "خَلَّاط",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خلاط",
+						"arabicTashkeel": "خَلَّاط",
+						"transliteration": "khallaat",
+						"english": "a blender"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خلاط",
+							"arabicTashkeel": "خَلَّاط",
+							"transliteration": "khallaat",
+							"english": "a blender"
+						},
+						"accept": [
+							"خلاط",
+							"الخلاط"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7029937c6439e193",
+							"text": "خَلَّاط",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1b501bc965f63c5f",
+							"text": "خَلَّاط",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "530d2ef0184624bf",
+							"text": "It means: a blender.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "1cc17a6bead45a1e",
+								"text": "A rasp, then double the L.",
+								"lang": "en"
+							},
+							{
+								"clip": "1b501bc965f63c5f",
+								"text": "خَلَّاط",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4cf691f881d9de07",
+							"text": "To make warm, becomes a warmer. A heater.",
+							"lang": "en"
+						},
+						{
+							"clip": "f52c43bab89f38e0",
+							"text": "دَفَّايَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "دفاية",
+						"arabicTashkeel": "دَفَّايَة",
+						"transliteration": "daffaaya",
+						"english": "a heater"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "دفاية",
+							"arabicTashkeel": "دَفَّايَة",
+							"transliteration": "daffaaya",
+							"english": "a heater"
+						},
+						"accept": [
+							"دفاية",
+							"الدفاية"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f52c43bab89f38e0",
+							"text": "دَفَّايَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c29cb46736cdd1e9",
+							"text": "دَفَّايَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3758a25ff5f415ba",
+							"text": "It means: a heater.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "104b325f890e4e12",
+							"text": "And from the word for hot water, the water heater.",
+							"lang": "en"
+						},
+						{
+							"clip": "d37c928564f8411d",
+							"text": "السَّخَّان",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "السخان",
+						"arabicTashkeel": "السَّخَّان",
+						"transliteration": "is-sakhkhaan",
+						"english": "the water heater"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "السخان",
+							"arabicTashkeel": "السَّخَّان",
+							"transliteration": "is-sakhkhaan",
+							"english": "the water heater"
+						},
+						"accept": [
+							"السخان",
+							"سخان"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d37c928564f8411d",
+							"text": "السَّخَّان",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "db8659577fcc69a6",
+							"text": "السَّخَّان",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "80d06447c7d8fcdc",
+							"text": "It means: the water heater.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d95abadbc1b8d475",
+							"text": "A doubled middle, and then a long A. When you hear that shape, think of a thing, or a person, that does something all day.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Around the flat",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "3c1905fbd37458f7",
+							"text": "Air conditioning.",
+							"lang": "en"
+						},
+						{
+							"clip": "954958be5a3ec36c",
+							"text": "التَّكْيِيف",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "التكييف",
+						"arabicTashkeel": "التَّكْيِيف",
+						"transliteration": "it-takyeef",
+						"english": "the air conditioning"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "التكييف",
+							"arabicTashkeel": "التَّكْيِيف",
+							"transliteration": "it-takyeef",
+							"english": "the air conditioning"
+						},
+						"accept": [
+							"التكييف",
+							"تكييف"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "954958be5a3ec36c",
+							"text": "التَّكْيِيف",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d08c0d4576b154d1",
+							"text": "التَّكْيِيف",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e9888c5c32f20bbd",
+							"text": "It means: the air conditioning.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1650f3114f433bd9",
+							"text": "An iron, for clothes.",
+							"lang": "en"
+						},
+						{
+							"clip": "c9861e5391f1774f",
+							"text": "مَكْوَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مكوة",
+						"arabicTashkeel": "مَكْوَة",
+						"transliteration": "makwa",
+						"english": "an iron"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مكوة",
+							"arabicTashkeel": "مَكْوَة",
+							"transliteration": "makwa",
+							"english": "an iron"
+						},
+						"accept": [
+							"مكوة",
+							"مكواة",
+							"المكوة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c9861e5391f1774f",
+							"text": "مَكْوَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "802d57b1944c5480",
+							"text": "مَكْوَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5a2854cb098ce9cc",
+							"text": "It means: an iron.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "24ad9db88c348d7e",
+							"text": "A vacuum cleaner. Literally, an electric broom.",
+							"lang": "en"
+						},
+						{
+							"clip": "04595faa47b509c7",
+							"text": "مَكْنَسَة كَهْرَبَا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مكنسة كهربا",
+						"arabicTashkeel": "مَكْنَسَة كَهْرَبَا",
+						"transliteration": "maknasa kahraba",
+						"english": "a vacuum cleaner"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مكنسة كهربا",
+							"arabicTashkeel": "مَكْنَسَة كَهْرَبَا",
+							"transliteration": "maknasa kahraba",
+							"english": "a vacuum cleaner"
+						},
+						"accept": [
+							"مكنسة كهربا",
+							"مكنسة كهربائية",
+							"مكنسة",
+							"مكنسة كهرباء"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "04595faa47b509c7",
+							"text": "مَكْنَسَة كَهْرَبَا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b2abbf0d5b68e924",
+							"text": "مَكْنَسَة كَهْرَبَا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "07f2a41b5a13173b",
+							"text": "It means: a vacuum cleaner.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "72d255e72c223882",
+								"text": "مَكْنَسَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "dda6adb989ae7c5b",
+								"text": "كَهْرَبَا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7853b796ff860df3",
+								"text": "A broom, of electricity.",
+								"lang": "en"
+							},
+							{
+								"clip": "b2abbf0d5b68e924",
+								"text": "مَكْنَسَة كَهْرَبَا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a95f2766844fc4b2",
+							"text": "A screen. People say it for the TV itself.",
+							"lang": "en"
+						},
+						{
+							"clip": "a6a68eaa63106673",
+							"text": "شَاشَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شاشة",
+						"arabicTashkeel": "شَاشَة",
+						"transliteration": "shaasha",
+						"english": "a screen, a TV"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شاشة",
+							"arabicTashkeel": "شَاشَة",
+							"transliteration": "shaasha",
+							"english": "a screen, a TV"
+						},
+						"accept": [
+							"شاشة",
+							"الشاشة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a6a68eaa63106673",
+							"text": "شَاشَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6a7ec42d1372474b",
+							"text": "شَاشَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "22294a82b8942cbb",
+							"text": "It means: a screen, a TV.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e3bdf29a9ca9b17f",
+							"text": "You're looking at the flat. Ask if there's a washing machine.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "فيه غسالة؟",
+						"arabicTashkeel": "فِيه غَسَّالَة؟",
+						"transliteration": "feeh ghassaala?",
+						"english": "is there a washing machine?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فيه غسالة؟",
+							"arabicTashkeel": "فِيه غَسَّالَة؟",
+							"transliteration": "feeh ghassaala?",
+							"english": "is there a washing machine?"
+						},
+						"accept": [
+							"فيه غسالة؟",
+							"في غسالة",
+							"فيه غسالة في الشقة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "641600b5b22bd4c8",
+							"text": "فِيه غَسَّالَة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "55acc6abd8da6049",
+							"text": "فِيه غَسَّالَة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4e48ba757a04eeed",
+							"text": "It means: is there a washing machine?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e5fe83644524e2cc",
+								"text": "فِيه",
+								"lang": "ar"
+							},
+							{
+								"clip": "8b6e9ac226b1bf92",
+								"text": "غَسَّالَة؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1584e5f0878f22f1",
+								"text": "Is there, a washing machine.",
+								"lang": "en"
+							},
+							{
+								"clip": "55acc6abd8da6049",
+								"text": "فِيه غَسَّالَة؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6714b3166ec34796",
+							"text": "And ask if there's air conditioning. It's July.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "فيه تكييف؟",
+						"arabicTashkeel": "فِيه تَكْيِيف؟",
+						"transliteration": "feeh takyeef?",
+						"english": "is there air conditioning?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فيه تكييف؟",
+							"arabicTashkeel": "فِيه تَكْيِيف؟",
+							"transliteration": "feeh takyeef?",
+							"english": "is there air conditioning?"
+						},
+						"accept": [
+							"فيه تكييف؟",
+							"في تكييف",
+							"فيه تكييف في الشقة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "8e97c1f2c59212ca",
+							"text": "فِيه تَكْيِيف؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4ae3eb66f6899418",
+							"text": "فِيه تَكْيِيف؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "aa9f61b120622bfd",
+							"text": "It means: is there air conditioning?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e5fe83644524e2cc",
+								"text": "فِيه",
+								"lang": "ar"
+							},
+							{
+								"clip": "fc787dde73c286c4",
+								"text": "تَكْيِيف؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6112cf3e5f90c391",
+								"text": "Is there, air conditioning.",
+								"lang": "en"
+							},
+							{
+								"clip": "4ae3eb66f6899418",
+								"text": "فِيه تَكْيِيف؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "On and off",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "43842248793e31df",
+							"text": "Working, or switched on. The same shape again, from the word for work.",
+							"lang": "en"
+						},
+						{
+							"clip": "ed629a57f6428be0",
+							"text": "شَغَّال",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شغال",
+						"arabicTashkeel": "شَغَّال",
+						"transliteration": "shaghghaal",
+						"english": "working, on (for a \"he\" word)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شغال",
+							"arabicTashkeel": "شَغَّال",
+							"transliteration": "shaghghaal",
+							"english": "working, on (for a \"he\" word)"
+						},
+						"accept": [
+							"شغال"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ed629a57f6428be0",
+							"text": "شَغَّال",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cdca5812bb38292f",
+							"text": "شَغَّال",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "787793732bc1df6b",
+							"text": "It means: working, on, for a \"he\" word.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f668afa2059d58d3",
+							"text": "Turn on the air conditioning.",
+							"lang": "en"
+						},
+						{
+							"clip": "94244d91ae4798c3",
+							"text": "شَغَّل التَّكْيِيف",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شغل التكييف",
+						"arabicTashkeel": "شَغَّل التَّكْيِيف",
+						"transliteration": "shaghghal it-takyeef",
+						"english": "turn on the air conditioning (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شغل التكييف",
+							"arabicTashkeel": "شَغَّل التَّكْيِيف",
+							"transliteration": "shaghghal it-takyeef",
+							"english": "turn on the air conditioning (to a man)"
+						},
+						"accept": [
+							"شغل التكييف",
+							"شغل التكييف لو سمحت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "94244d91ae4798c3",
+							"text": "شَغَّل التَّكْيِيف",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5d2ac95f86db40e1",
+							"text": "شَغَّل التَّكْيِيف",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "58dccf9f3626e489",
+							"text": "It means: turn on the air conditioning, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "02e8e4bc047b65ce",
+								"text": "شَغَّل",
+								"lang": "ar"
+							},
+							{
+								"clip": "954958be5a3ec36c",
+								"text": "التَّكْيِيف",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "38b90d18210fb755",
+								"text": "Make it work, the air conditioning.",
+								"lang": "en"
+							},
+							{
+								"clip": "5d2ac95f86db40e1",
+								"text": "شَغَّل التَّكْيِيف",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bd5175974cbac728",
+							"text": "Turn off the TV. It's the verb for putting out a fire.",
+							"lang": "en"
+						},
+						{
+							"clip": "c0ecec78cbc65abf",
+							"text": "اِطْفِي التِّلِفِزْيُون",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "اطفي التلفزيون",
+						"arabicTashkeel": "اِطْفِي التِّلِفِزْيُون",
+						"transliteration": "itfi t-tilifizyoon",
+						"english": "turn off the TV"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "اطفي التلفزيون",
+							"arabicTashkeel": "اِطْفِي التِّلِفِزْيُون",
+							"transliteration": "itfi t-tilifizyoon",
+							"english": "turn off the TV"
+						},
+						"accept": [
+							"اطفي التلفزيون",
+							"إطفي التلفزيون",
+							"أطفي التلفزيون",
+							"اقفل التلفزيون"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c0ecec78cbc65abf",
+							"text": "اِطْفِي التِّلِفِزْيُون",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "652564c694cb370f",
+							"text": "اِطْفِي التِّلِفِزْيُون",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a649c1dcde6825de",
+							"text": "It means: turn off the TV.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "9287c43dd69e7444",
+								"text": "اِطْفِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "de18f382831c2f2b",
+								"text": "التِّلِفِزْيُون",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "54bf4fc6e12705f1",
+								"text": "A heavy T, right at the start.",
+								"lang": "en"
+							},
+							{
+								"clip": "652564c694cb370f",
+								"text": "اِطْفِي التِّلِفِزْيُون",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "It's not working",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "5c2c460abbc5d88b",
+							"text": "Not working.",
+							"lang": "en"
+						},
+						{
+							"clip": "6aef74bc98b9b5a4",
+							"text": "مِش شَغَّال",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مش شغال",
+						"arabicTashkeel": "مِش شَغَّال",
+						"transliteration": "mish shaghghaal",
+						"english": "not working (for a \"he\" word)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مش شغال",
+							"arabicTashkeel": "مِش شَغَّال",
+							"transliteration": "mish shaghghaal",
+							"english": "not working (for a \"he\" word)"
+						},
+						"accept": [
+							"مش شغال"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6aef74bc98b9b5a4",
+							"text": "مِش شَغَّال",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4f183f7e24735806",
+							"text": "مِش شَغَّال",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1b5237fc1b72e626",
+							"text": "It means: not working, for a \"he\" word.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0d1a360557ca7b0b",
+								"text": "مِش",
+								"lang": "ar"
+							},
+							{
+								"clip": "ed629a57f6428be0",
+								"text": "شَغَّال",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "92a5a220dd878d18",
+							"text": "So, the water heater isn't working.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "السخان مش شغال",
+						"arabicTashkeel": "السَّخَّان مِش شَغَّال",
+						"transliteration": "is-sakhkhaan mish shaghghaal",
+						"english": "the water heater isn't working"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "السخان مش شغال",
+							"arabicTashkeel": "السَّخَّان مِش شَغَّال",
+							"transliteration": "is-sakhkhaan mish shaghghaal",
+							"english": "the water heater isn't working"
+						},
+						"accept": [
+							"السخان مش شغال",
+							"سخان المية مش شغال",
+							"السخان بايظ"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "323aec7f3e7e8b11",
+							"text": "السَّخَّان مِش شَغَّال",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e24f7f7a3e9cec54",
+							"text": "السَّخَّان مِش شَغَّال",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b89329efb85a0b29",
+							"text": "It means: the water heater isn't working.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d37c928564f8411d",
+								"text": "السَّخَّان",
+								"lang": "ar"
+							},
+							{
+								"clip": "0d1a360557ca7b0b",
+								"text": "مِش",
+								"lang": "ar"
+							},
+							{
+								"clip": "ed629a57f6428be0",
+								"text": "شَغَّال",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b72d54113ee9cb3a",
+								"text": "The water heater, not, working.",
+								"lang": "en"
+							},
+							{
+								"clip": "e24f7f7a3e9cec54",
+								"text": "السَّخَّان مِش شَغَّال",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "112324d86ca62198",
+							"text": "A fridge is a she, so working gets an A. Say, the fridge isn't working.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "التلاجة مش شغالة",
+						"arabicTashkeel": "التَّلَّاجَة مِش شَغَّالَة",
+						"transliteration": "it-tallaaga mish shaghghaala",
+						"english": "the fridge isn't working"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "التلاجة مش شغالة",
+							"arabicTashkeel": "التَّلَّاجَة مِش شَغَّالَة",
+							"transliteration": "it-tallaaga mish shaghghaala",
+							"english": "the fridge isn't working"
+						},
+						"accept": [
+							"التلاجة مش شغالة",
+							"التلاجة بايظة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "7e368823cdbc86e2",
+							"text": "التَّلَّاجَة مِش شَغَّالَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d39569b066c0fedb",
+							"text": "التَّلَّاجَة مِش شَغَّالَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8f69a47e60b78532",
+							"text": "It means: the fridge isn't working.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "867744ddb1703f42",
+								"text": "التَّلَّاجَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "0d1a360557ca7b0b",
+								"text": "مِش",
+								"lang": "ar"
+							},
+							{
+								"clip": "7603536305922c09",
+								"text": "شَغَّالَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a9d1418a47990082",
+								"text": "The fridge, not, working, in its she form.",
+								"lang": "en"
+							},
+							{
+								"clip": "d39569b066c0fedb",
+								"text": "التَّلَّاجَة مِش شَغَّالَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b70b618570f32095",
+							"text": "Now a wonderful word. It means broken, ruined, or gone off. The plug is broken.",
+							"lang": "en"
+						},
+						{
+							"clip": "edc31b8d3efaadcc",
+							"text": "الْفِيشَة بَايْظَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الفيشة بايظة",
+						"arabicTashkeel": "الْفِيشَة بَايْظَة",
+						"transliteration": "il-feesha bayza",
+						"english": "the plug is broken"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الفيشة بايظة",
+							"arabicTashkeel": "الْفِيشَة بَايْظَة",
+							"transliteration": "il-feesha bayza",
+							"english": "the plug is broken"
+						},
+						"accept": [
+							"الفيشة بايظة",
+							"الفيشة بايظه",
+							"الفيشة خربانة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "edc31b8d3efaadcc",
+							"text": "الْفِيشَة بَايْظَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "dae3ad513dc3a2e7",
+							"text": "الْفِيشَة بَايْظَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "48c42ac9e08f8533",
+							"text": "It means: the plug is broken.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c21a498cf6c9e5fa",
+								"text": "الْفِيشَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "aae5229f76170356",
+								"text": "بَايْظَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "942318d4ec30db71",
+								"text": "The plug, ruined.",
+								"lang": "en"
+							},
+							{
+								"clip": "dae3ad513dc3a2e7",
+								"text": "الْفِيشَة بَايْظَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "408c51569649797d",
+							"text": "What's the problem here, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "b658da59a88dfbf0",
+							"text": "التَّكْيِيف مِش شَغَّال",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "التكييف مش شغال",
+						"arabicTashkeel": "التَّكْيِيف مِش شَغَّال",
+						"transliteration": "it-takyeef mish shaghghaal",
+						"english": "the air conditioning isn't working"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "التكييف مش شغال",
+							"arabicTashkeel": "التَّكْيِيف مِش شَغَّال",
+							"transliteration": "it-takyeef mish shaghghaal",
+							"english": "the air conditioning isn't working"
+						},
+						"accept": [
+							"the air conditioning isn't working",
+							"air conditioning",
+							"the ac isn't working",
+							"the air conditioner isn't working",
+							"ac",
+							"the ac is broken",
+							"the air conditioning is broken",
+							"the air conditioning",
+							"the air conditioner",
+							"the ac is not working",
+							"the air conditioning is not working",
+							"air conditioner isn't working"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b658da59a88dfbf0",
+							"text": "التَّكْيِيف مِش شَغَّال",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7439cfb65cc4c046",
+							"text": "التَّكْيِيف مِش شَغَّال",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5c41452b70cec7df",
+							"text": "It means: the air conditioning isn't working.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "When everything goes dark",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "d0e4b7d8e937d00a",
+							"text": "Electricity.",
+							"lang": "en"
+						},
+						{
+							"clip": "b797510f551e1cab",
+							"text": "الْكَهْرَبَا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الكهربا",
+						"arabicTashkeel": "الْكَهْرَبَا",
+						"transliteration": "ik-kahraba",
+						"english": "electricity"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الكهربا",
+							"arabicTashkeel": "الْكَهْرَبَا",
+							"transliteration": "ik-kahraba",
+							"english": "electricity"
+						},
+						"accept": [
+							"الكهربا",
+							"الكهرباء",
+							"كهربا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b797510f551e1cab",
+							"text": "الْكَهْرَبَا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "87cc60d8a2b3be24",
+							"text": "الْكَهْرَبَا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d91ca7ea29e3be31",
+							"text": "It means: electricity.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c26fa2c9e727fd7c",
+							"text": "The electricity is off. Literally, it's cut.",
+							"lang": "en"
+						},
+						{
+							"clip": "66ca9a582d994b46",
+							"text": "الْكَهْرَبَا قَاطْعَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الكهربا قاطعة",
+						"arabicTashkeel": "الْكَهْرَبَا قَاطْعَة",
+						"transliteration": "ik-kahraba 'at'a",
+						"english": "the electricity is off"
+					},
+					"note": {
+						"letter": "ق",
+						"text": "In Egypt, usually just a catch in the throat"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الكهربا قاطعة",
+							"arabicTashkeel": "الْكَهْرَبَا قَاطْعَة",
+							"transliteration": "ik-kahraba 'at'a",
+							"english": "the electricity is off"
+						},
+						"accept": [
+							"الكهربا قاطعة",
+							"الكهرباء قاطعة",
+							"النور قاطع",
+							"الكهربا مقطوعة",
+							"الكهرباء مقطوعة",
+							"النور قطع",
+							"الكهربا قطعت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "66ca9a582d994b46",
+							"text": "الْكَهْرَبَا قَاطْعَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5e84c2fad94242ab",
+							"text": "الْكَهْرَبَا قَاطْعَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "00e0b740e674744d",
+							"text": "It means: the electricity is off.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b797510f551e1cab",
+								"text": "الْكَهْرَبَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "89cb75b3bdd14479",
+								"text": "قَاطْعَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8ad252f255aa79b9",
+								"text": "The electricity, cutting out.",
+								"lang": "en"
+							},
+							{
+								"clip": "5e84c2fad94242ab",
+								"text": "الْكَهْرَبَا قَاطْعَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "23d865721afd5d4f",
+							"text": "And the charger, which is suddenly the most important thing you own.",
+							"lang": "en"
+						},
+						{
+							"clip": "aadd3cb8a05b1095",
+							"text": "الشَّاحِن",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الشاحن",
+						"arabicTashkeel": "الشَّاحِن",
+						"transliteration": "ish-shaahin",
+						"english": "the charger"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الشاحن",
+							"arabicTashkeel": "الشَّاحِن",
+							"transliteration": "ish-shaahin",
+							"english": "the charger"
+						},
+						"accept": [
+							"الشاحن",
+							"شاحن"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "aadd3cb8a05b1095",
+							"text": "الشَّاحِن",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2ff5a4036d439c0c",
+							"text": "الشَّاحِن",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8f9245bf4b355b3b",
+							"text": "It means: the charger.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1029cc95485d8d1c",
+							"text": "Can you fix it?",
+							"lang": "en"
+						},
+						{
+							"clip": "06b011c3b1ca503a",
+							"text": "مُمْكِن تِصَلَّحُه؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ممكن تصلحه؟",
+						"arabicTashkeel": "مُمْكِن تِصَلَّحُه؟",
+						"transliteration": "mumkin tisallahu?",
+						"english": "can you fix it? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ممكن تصلحه؟",
+							"arabicTashkeel": "مُمْكِن تِصَلَّحُه؟",
+							"transliteration": "mumkin tisallahu?",
+							"english": "can you fix it? (to a man)"
+						},
+						"accept": [
+							"ممكن تصلحه؟",
+							"ممكن تصلحه لو سمحت",
+							"ممكن تصلح السخان",
+							"ممكن حد يصلحه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "06b011c3b1ca503a",
+							"text": "مُمْكِن تِصَلَّحُه؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1ddd702564ad844d",
+							"text": "مُمْكِن تِصَلَّحُه؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9f5fe656ed90753c",
+							"text": "It means: can you fix it, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "de752f2aa8f10200",
+								"text": "مُمْكِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "e757de481e1492aa",
+								"text": "تِصَلَّحُه؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1aac0ce908d3aa3f",
+								"text": "Possible, you fix it.",
+								"lang": "en"
+							},
+							{
+								"clip": "1ddd702564ad844d",
+								"text": "مُمْكِن تِصَلَّحُه؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Calling Mr. Adel",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "6f3cb65b2452ebd7",
+							"text": "It's a cold January morning, and there's no hot water. You call Mr. Adel, your landlord.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "53ba6883c3666ae4",
+							"text": "أَلُو أَيْوَه خِير؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Mr. Adel",
+					"phrase": {
+						"arabic": "ألو أيوه خير؟",
+						"arabicTashkeel": "أَلُو أَيْوَه خِير؟",
+						"transliteration": "aloo, aywa, kheer?",
+						"english": "hello, yes, is everything OK?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2ec41541591dc048",
+							"text": "He asks if everything's OK. It isn't. Tell him the water heater isn't working.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "السخان مش شغال",
+						"arabicTashkeel": "السَّخَّان مِش شَغَّال",
+						"transliteration": "is-sakhkhaan mish shaghghaal",
+						"english": "the water heater isn't working"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "السخان مش شغال",
+							"arabicTashkeel": "السَّخَّان مِش شَغَّال",
+							"transliteration": "is-sakhkhaan mish shaghghaal",
+							"english": "the water heater isn't working"
+						},
+						"accept": [
+							"السخان مش شغال",
+							"سخان المية مش شغال",
+							"السخان بايظ"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "323aec7f3e7e8b11",
+							"text": "السَّخَّان مِش شَغَّال",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e24f7f7a3e9cec54",
+							"text": "السَّخَّان مِش شَغَّال",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b89329efb85a0b29",
+							"text": "It means: the water heater isn't working.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d37c928564f8411d",
+								"text": "السَّخَّان",
+								"lang": "ar"
+							},
+							{
+								"clip": "0d1a360557ca7b0b",
+								"text": "مِش",
+								"lang": "ar"
+							},
+							{
+								"clip": "ed629a57f6428be0",
+								"text": "شَغَّال",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b72d54113ee9cb3a",
+								"text": "The water heater, not, working.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "60ac28f503cf57b5",
+							"text": "وِالْكَهْرَبَا شَغَّالَة؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Mr. Adel",
+					"phrase": {
+						"arabic": "والكهربا شغالة؟",
+						"arabicTashkeel": "وِالْكَهْرَبَا شَغَّالَة؟",
+						"transliteration": "wik-kahraba shaghghaala?",
+						"english": "and is the electricity on?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3d91dc4561110fd1",
+							"text": "What is he asking about, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "والكهربا شغالة؟",
+						"arabicTashkeel": "وِالْكَهْرَبَا شَغَّالَة؟",
+						"transliteration": "wik-kahraba shaghghaala?",
+						"english": "and is the electricity on?"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "والكهربا شغالة؟",
+							"arabicTashkeel": "وِالْكَهْرَبَا شَغَّالَة؟",
+							"transliteration": "wik-kahraba shaghghaala?",
+							"english": "and is the electricity on?"
+						},
+						"accept": [
+							"electricity",
+							"the electricity",
+							"is the electricity on",
+							"if the electricity is on",
+							"if the electricity is working",
+							"is the electricity working",
+							"power",
+							"the power",
+							"is the power on",
+							"if the power is on"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "98d57b8c5661302f",
+							"text": "وِالْكَهْرَبَا شَغَّالَة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "86ec9759c5710125",
+							"text": "وِالْكَهْرَبَا شَغَّالَة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6454956b3755ae77",
+							"text": "It means: and is the electricity on?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1ea4717c9cdb07a6",
+							"text": "You try the lights. Nothing. Tell him the electricity is off.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الكهربا قاطعة",
+						"arabicTashkeel": "الْكَهْرَبَا قَاطْعَة",
+						"transliteration": "ik-kahraba 'at'a",
+						"english": "the electricity is off"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الكهربا قاطعة",
+							"arabicTashkeel": "الْكَهْرَبَا قَاطْعَة",
+							"transliteration": "ik-kahraba 'at'a",
+							"english": "the electricity is off"
+						},
+						"accept": [
+							"الكهربا قاطعة",
+							"الكهرباء قاطعة",
+							"النور قاطع",
+							"الكهربا مقطوعة",
+							"الكهرباء مقطوعة",
+							"النور قطع",
+							"الكهربا قطعت"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "66ca9a582d994b46",
+							"text": "الْكَهْرَبَا قَاطْعَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5e84c2fad94242ab",
+							"text": "الْكَهْرَبَا قَاطْعَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "00e0b740e674744d",
+							"text": "It means: the electricity is off.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b797510f551e1cab",
+								"text": "الْكَهْرَبَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "89cb75b3bdd14479",
+								"text": "قَاطْعَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8ad252f255aa79b9",
+								"text": "The electricity, cutting out.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "346d657ffcfa5558",
+							"text": "هَتِرْجَع كَمَان سَاعَة",
+							"lang": "ar"
+						}
+					],
+					"who": "Mr. Adel",
+					"phrase": {
+						"arabic": "هترجع كمان ساعة",
+						"arabicTashkeel": "هَتِرْجَع كَمَان سَاعَة",
+						"transliteration": "hatirga' kamaan saa'a",
+						"english": "it'll be back in an hour"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "43da36a1bd2499f6",
+							"text": "An hour later, the lights are back, but the water's still cold. You call again, and ask if he can fix it.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ممكن تصلحه؟",
+						"arabicTashkeel": "مُمْكِن تِصَلَّحُه؟",
+						"transliteration": "mumkin tisallahu?",
+						"english": "can you fix it? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ممكن تصلحه؟",
+							"arabicTashkeel": "مُمْكِن تِصَلَّحُه؟",
+							"transliteration": "mumkin tisallahu?",
+							"english": "can you fix it? (to a man)"
+						},
+						"accept": [
+							"ممكن تصلحه؟",
+							"ممكن تصلحه لو سمحت",
+							"ممكن تصلح السخان",
+							"ممكن حد يصلحه"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "06b011c3b1ca503a",
+							"text": "مُمْكِن تِصَلَّحُه؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1ddd702564ad844d",
+							"text": "مُمْكِن تِصَلَّحُه؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9f5fe656ed90753c",
+							"text": "It means: can you fix it, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "de752f2aa8f10200",
+								"text": "مُمْكِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "e757de481e1492aa",
+								"text": "تِصَلَّحُه؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1aac0ce908d3aa3f",
+								"text": "Possible, you fix it.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6a39c2e559a22666",
+							"text": "هَبْعَتْلَك حَدّ بُكْرَه الصُّبْح",
+							"lang": "ar"
+						}
+					],
+					"who": "Mr. Adel",
+					"phrase": {
+						"arabic": "هبعتلك حد بكره الصبح",
+						"arabicTashkeel": "هَبْعَتْلَك حَدّ بُكْرَه الصُّبْح",
+						"transliteration": "hab'atlak hadd bukra s-subh",
+						"english": "I'll send you someone tomorrow morning (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3054b5bfda00a569",
+							"text": "He'll send somebody tomorrow morning.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "8103b68a37bdaf3d",
+							"text": "فِيه مُشْكِلَة تَانْيَة؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Mr. Adel",
+					"phrase": {
+						"arabic": "فيه مشكلة تانية؟",
+						"arabicTashkeel": "فِيه مُشْكِلَة تَانْيَة؟",
+						"transliteration": "feeh mushkila tanya?",
+						"english": "is there another problem?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "455013a71f1269aa",
+							"text": "Well, since he asked. Tell him the fridge isn't working, either.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "التلاجة مش شغالة",
+						"arabicTashkeel": "التَّلَّاجَة مِش شَغَّالَة",
+						"transliteration": "it-tallaaga mish shaghghaala",
+						"english": "the fridge isn't working"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "التلاجة مش شغالة",
+							"arabicTashkeel": "التَّلَّاجَة مِش شَغَّالَة",
+							"transliteration": "it-tallaaga mish shaghghaala",
+							"english": "the fridge isn't working"
+						},
+						"accept": [
+							"التلاجة مش شغالة",
+							"التلاجة بايظة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "7e368823cdbc86e2",
+							"text": "التَّلَّاجَة مِش شَغَّالَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d39569b066c0fedb",
+							"text": "التَّلَّاجَة مِش شَغَّالَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8f69a47e60b78532",
+							"text": "It means: the fridge isn't working.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "867744ddb1703f42",
+								"text": "التَّلَّاجَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "0d1a360557ca7b0b",
+								"text": "مِش",
+								"lang": "ar"
+							},
+							{
+								"clip": "7603536305922c09",
+								"text": "شَغَّالَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a9d1418a47990082",
+								"text": "The fridge, not, working, in its she form.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f27a1241c1528317",
+							"text": "There's a long silence, and then he says he'll come himself.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your flat",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "4a27139cc1188855",
+							"text": "Now make the call on your own. Something else has stopped working, and Mr. Adel has just picked up.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "520a8590dffbc1f9",
+							"text": "You have two goals. Tell him what isn't working, and ask him to fix it. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You've been renting a furnished flat in Mohandessin for a month. Something has stopped working, so you call your landlord, Mr. Adel.",
+				"studentRole": "a tenant",
+				"otherRole": "Mr. Adel, the landlord",
+				"partner": "Mr. Adel",
+				"partnerGender": "m",
+				"goalEnglish": "Get your landlord to sort out the problem.",
+				"missions": [
+					{
+						"text": "Say what isn't working",
+						"phrase": {
+							"arabic": "السخان مش شغال",
+							"arabicTashkeel": "السَّخَّان مِش شَغَّال",
+							"transliteration": "is-sakhkhaan mish shaghghaal",
+							"english": "the water heater isn't working"
+						},
+						"hint": {
+							"clip": "323aec7f3e7e8b11",
+							"text": "السَّخَّان مِش شَغَّال",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask him to fix it",
+						"phrase": {
+							"arabic": "ممكن تصلحه؟",
+							"arabicTashkeel": "مُمْكِن تِصَلَّحُه؟",
+							"transliteration": "mumkin tisallahu?",
+							"english": "can you fix it? (to a man)"
+						},
+						"hint": {
+							"clip": "06b011c3b1ca503a",
+							"text": "مُمْكِن تِصَلَّحُه؟",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

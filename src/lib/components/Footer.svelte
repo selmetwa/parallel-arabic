@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { GUIDED_OPEN } from '$lib/constants/feature-flags';
 	import { resolve } from '$app/paths';
 	import Tooltip from './Tooltip.svelte';
 	import AppStoreBadge from './AppStoreBadge.svelte';
@@ -27,6 +28,7 @@
 			links: [
 				{ label: 'Arabic course', href: resolve('/lessons') },
 				{ label: 'AI Tutor', href: resolve('/tutor') },
+				...(GUIDED_OPEN ? [{ label: 'Speak Arabic with AI', href: resolve('/speak-arabic-with-ai') }] : []),
 				{ label: 'Graded stories', href: resolve('/stories') },
 				{ label: 'Arabic games', href: resolve('/learn/game') },
 				{ label: 'Practice your tutor notes', href: resolve('/features/tutor-notes') },

@@ -1,0 +1,1866 @@
+{
+	"topicId": "base-b2-u03",
+	"dialect": "levantine",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Hard, but nice",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "0cc3d593f52f99f3",
+							"text": "You're in Tripoli, in the north of Lebanon, and it's the middle of Ramadan. You had a first look at this month in B1. Now you're living it. Fasting.",
+							"lang": "en"
+						},
+						{
+							"clip": "2226809b6b4ad794",
+							"text": "الصِّيام",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الصيام",
+						"arabicTashkeel": "الصِّيام",
+						"transliteration": "is-siyam",
+						"english": "fasting"
+					},
+					"note": {
+						"letter": "ص",
+						"text": "A heavy s, further back in the mouth"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الصيام",
+							"arabicTashkeel": "الصِّيام",
+							"transliteration": "is-siyam",
+							"english": "fasting"
+						},
+						"accept": [
+							"الصيام",
+							"الصيام",
+							"الصوم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2226809b6b4ad794",
+							"text": "الصِّيام",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "62dc9d6eea41da95",
+							"text": "الصِّيام",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1747c14ac828ccaa",
+							"text": "It means: fasting.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c2c22ef4cf79c5d9",
+							"text": "Fasting is hard, but it's nice.",
+							"lang": "en"
+						},
+						{
+							"clip": "6ec57b1e26588d6f",
+							"text": "الصِّيام صَعِب بَسّ حِلو",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الصيام صعب بس حلو",
+						"arabicTashkeel": "الصِّيام صَعِب بَسّ حِلو",
+						"transliteration": "is-siyam sa'ib bass hilu",
+						"english": "fasting is hard, but it's nice"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الصيام صعب بس حلو",
+							"arabicTashkeel": "الصِّيام صَعِب بَسّ حِلو",
+							"transliteration": "is-siyam sa'ib bass hilu",
+							"english": "fasting is hard, but it's nice"
+						},
+						"accept": [
+							"الصيام صعب بس حلو",
+							"الصيام صعب بس حلو",
+							"الصوم صعب بس حلو"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6ec57b1e26588d6f",
+							"text": "الصِّيام صَعِب بَسّ حِلو",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3785a54c92db0939",
+							"text": "الصِّيام صَعِب بَسّ حِلو",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1be9c79ac37c1f28",
+							"text": "It means: fasting is hard, but it's nice.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2226809b6b4ad794",
+								"text": "الصِّيام",
+								"lang": "ar"
+							},
+							{
+								"clip": "a82294a847a5d936",
+								"text": "صَعِب",
+								"lang": "ar"
+							},
+							{
+								"clip": "e51ffc6665422d5a",
+								"text": "بَسّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "223f3936ff0f5ae1",
+								"text": "حِلو",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "db190efc3c69384e",
+								"text": "Fasting, hard, but, nice.",
+								"lang": "en"
+							},
+							{
+								"clip": "3785a54c92db0939",
+								"text": "الصِّيام صَعِب بَسّ حِلو",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "21e4eca96908c60b",
+							"text": "I tried to fast for one day.",
+							"lang": "en"
+						},
+						{
+							"clip": "828773cfa21fc042",
+							"text": "جَرَّبِت صوم يوم واحَد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "جربت صوم يوم واحد",
+						"arabicTashkeel": "جَرَّبِت صوم يوم واحَد",
+						"transliteration": "jarrabit sum yom wahad",
+						"english": "I tried to fast for one day"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "جربت صوم يوم واحد",
+							"arabicTashkeel": "جَرَّبِت صوم يوم واحَد",
+							"transliteration": "jarrabit sum yom wahad",
+							"english": "I tried to fast for one day"
+						},
+						"accept": [
+							"جربت صوم يوم واحد",
+							"جربت صوم يوم واحد",
+							"جربت أصوم يوم واحد",
+							"جربت اصوم يوم واحد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "828773cfa21fc042",
+							"text": "جَرَّبِت صوم يوم واحَد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "982c86a96ec249ff",
+							"text": "جَرَّبِت صوم يوم واحَد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fb5f4121cb29c125",
+							"text": "It means: I tried to fast for one day.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c9bc5e94dc2f1d1b",
+								"text": "جَرَّبِت",
+								"lang": "ar"
+							},
+							{
+								"clip": "c97cf969542d346f",
+								"text": "صوم",
+								"lang": "ar"
+							},
+							{
+								"clip": "e5214b3c0e160e46",
+								"text": "يوم",
+								"lang": "ar"
+							},
+							{
+								"clip": "93562e9d61601900",
+								"text": "واحَد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8136b84ed60457ea",
+								"text": "I tried, I fast, day, one.",
+								"lang": "en"
+							},
+							{
+								"clip": "982c86a96ec249ff",
+								"text": "جَرَّبِت صوم يوم واحَد",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "As soon as",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "ae58f7cb31947acb",
+							"text": "Sunset is measured to the minute, and here's how to talk about it. As soon as.",
+							"lang": "en"
+						},
+						{
+							"clip": "efb2bb64cb4ffa5e",
+							"text": "أَوَّل ما",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أول ما",
+						"arabicTashkeel": "أَوَّل ما",
+						"transliteration": "awwal ma",
+						"english": "as soon as"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أول ما",
+							"arabicTashkeel": "أَوَّل ما",
+							"transliteration": "awwal ma",
+							"english": "as soon as"
+						},
+						"accept": [
+							"أول ما",
+							"أول ما",
+							"اول ما"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "efb2bb64cb4ffa5e",
+							"text": "أَوَّل ما",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c50f3f37428524b4",
+							"text": "أَوَّل ما",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "84a05bdebbf8f87c",
+							"text": "It means: as soon as.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b211df71c4727879",
+								"text": "أَوَّل",
+								"lang": "ar"
+							},
+							{
+								"clip": "2babe9dbe0e49f82",
+								"text": "ما",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "61e39b23cd5d6c4b",
+								"text": "Literally, first, that.",
+								"lang": "en"
+							},
+							{
+								"clip": "c50f3f37428524b4",
+								"text": "أَوَّل ما",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6cbc7b268404918d",
+							"text": "As soon as the call to prayer sounds, we eat dates.",
+							"lang": "en"
+						},
+						{
+							"clip": "d50f184d66cb7200",
+							"text": "أَوَّل ما يْأَذِّن مْناكُل تَمِر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أول ما يأذن مناكل تمر",
+						"arabicTashkeel": "أَوَّل ما يْأَذِّن مْناكُل تَمِر",
+						"transliteration": "awwal ma y'azzin mnakul tamir",
+						"english": "as soon as the call to prayer sounds, we eat dates"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أول ما يأذن مناكل تمر",
+							"arabicTashkeel": "أَوَّل ما يْأَذِّن مْناكُل تَمِر",
+							"transliteration": "awwal ma y'azzin mnakul tamir",
+							"english": "as soon as the call to prayer sounds, we eat dates"
+						},
+						"accept": [
+							"أول ما يأذن مناكل تمر",
+							"أول ما يأذن مناكل تمر",
+							"اول ما يأذن مناكل تمر",
+							"أول ما يأذن بناكل تمر"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d50f184d66cb7200",
+							"text": "أَوَّل ما يْأَذِّن مْناكُل تَمِر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8e9371202c6aa8a9",
+							"text": "أَوَّل ما يْأَذِّن مْناكُل تَمِر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b56edf548657a6bd",
+							"text": "It means: as soon as the call to prayer sounds, we eat dates.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b211df71c4727879",
+								"text": "أَوَّل",
+								"lang": "ar"
+							},
+							{
+								"clip": "2babe9dbe0e49f82",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "9e629d64a87794c4",
+								"text": "يْأَذِّن",
+								"lang": "ar"
+							},
+							{
+								"clip": "567f0037fbdd7101",
+								"text": "مْناكُل",
+								"lang": "ar"
+							},
+							{
+								"clip": "92aacf140967ccc8",
+								"text": "تَمِر",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1856d96f953ce1f4",
+								"text": "As soon as, he calls to prayer, we eat, dates.",
+								"lang": "en"
+							},
+							{
+								"clip": "8e9371202c6aa8a9",
+								"text": "أَوَّل ما يْأَذِّن مْناكُل تَمِر",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e4dcbd18026fdf9c",
+							"text": "In Tripoli, a cannon used to announce it. In some towns, it still does, and visitors still jump.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Before dawn",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "0cf7aae381115d1b",
+							"text": "The meal before dawn.",
+							"lang": "en"
+						},
+						{
+							"clip": "3872fba28c1fb7c9",
+							"text": "السَّحور",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "السحور",
+						"arabicTashkeel": "السَّحور",
+						"transliteration": "is-suhur",
+						"english": "the meal before dawn"
+					},
+					"note": {
+						"letter": "ح",
+						"text": "A strong, breathy h in the middle"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "السحور",
+							"arabicTashkeel": "السَّحور",
+							"transliteration": "is-suhur",
+							"english": "the meal before dawn"
+						},
+						"accept": [
+							"السحور",
+							"السحور",
+							"سحور"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3872fba28c1fb7c9",
+							"text": "السَّحور",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1bc5e3fa44135a8a",
+							"text": "السَّحور",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e4da0699b35455f4",
+							"text": "It means: the meal before dawn.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c61c15b3c0245e06",
+							"text": "Ask a family what they eat for it.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شو بتاكلوا عالسحور؟",
+						"arabicTashkeel": "شو بْتاكْلوا عَالسَّحور؟",
+						"transliteration": "shu btaklu 'as-suhur?",
+						"english": "what do you eat before dawn? (to a group)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شو بتاكلوا عالسحور؟",
+							"arabicTashkeel": "شو بْتاكْلوا عَالسَّحور؟",
+							"transliteration": "shu btaklu 'as-suhur?",
+							"english": "what do you eat before dawn? (to a group)"
+						},
+						"accept": [
+							"شو بتاكلوا عالسحور؟",
+							"شو بتاكلوا عالسحور",
+							"شو بتاكلوا على السحور",
+							"شو بتاكلو عالسحور"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "6d5e28c4efa79de2",
+							"text": "شو بْتاكْلوا عَالسَّحور؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "555d1f09fc29ff27",
+							"text": "شو بْتاكْلوا عَالسَّحور؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c86cb189e98b6a8f",
+							"text": "It means: what do you eat before dawn, to a group.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1c13b3dc73753700",
+								"text": "شو",
+								"lang": "ar"
+							},
+							{
+								"clip": "a4c5c11eadc8ae8a",
+								"text": "بْتاكْلوا",
+								"lang": "ar"
+							},
+							{
+								"clip": "7d8610c9498b9350",
+								"text": "عَالسَّحور؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "312dfe8178a45bdd",
+								"text": "What, you all eat, for the meal before dawn.",
+								"lang": "en"
+							},
+							{
+								"clip": "555d1f09fc29ff27",
+								"text": "شو بْتاكْلوا عَالسَّحور؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "edda41012df2b5b4",
+							"text": "The atmosphere.",
+							"lang": "en"
+						},
+						{
+							"clip": "9d6730825bbd9af3",
+							"text": "الأَجْواء",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الأجواء",
+						"arabicTashkeel": "الأَجْواء",
+						"transliteration": "il-ajwa'",
+						"english": "the atmosphere"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الأجواء",
+							"arabicTashkeel": "الأَجْواء",
+							"transliteration": "il-ajwa'",
+							"english": "the atmosphere"
+						},
+						"accept": [
+							"الأجواء",
+							"الأجواء",
+							"الاجواء",
+							"أجواء"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9d6730825bbd9af3",
+							"text": "الأَجْواء",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "85e47f595007dd82",
+							"text": "الأَجْواء",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "07afe51b1e155fda",
+							"text": "It means: the atmosphere.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b7fe770e22c5484f",
+							"text": "The atmosphere at night is amazing. You know that last word from your camping trip.",
+							"lang": "en"
+						},
+						{
+							"clip": "78731fc846219682",
+							"text": "الأَجْواء بِاللَّيْل بِتْجَنِّن",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الأجواء بالليل بتجنن",
+						"arabicTashkeel": "الأَجْواء بِاللَّيْل بِتْجَنِّن",
+						"transliteration": "il-ajwa' bil-leil bitjannin",
+						"english": "the atmosphere at night is amazing"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الأجواء بالليل بتجنن",
+							"arabicTashkeel": "الأَجْواء بِاللَّيْل بِتْجَنِّن",
+							"transliteration": "il-ajwa' bil-leil bitjannin",
+							"english": "the atmosphere at night is amazing"
+						},
+						"accept": [
+							"الأجواء بالليل بتجنن",
+							"الأجواء بالليل بتجنن",
+							"الاجواء بالليل بتجنن",
+							"الأجواء في الليل بتجنن"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "78731fc846219682",
+							"text": "الأَجْواء بِاللَّيْل بِتْجَنِّن",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b4ae6af3711c99c0",
+							"text": "الأَجْواء بِاللَّيْل بِتْجَنِّن",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2be6abfb37aedb38",
+							"text": "It means: the atmosphere at night is amazing.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "9d6730825bbd9af3",
+								"text": "الأَجْواء",
+								"lang": "ar"
+							},
+							{
+								"clip": "2edb2eef9b3f7172",
+								"text": "بِاللَّيْل",
+								"lang": "ar"
+							},
+							{
+								"clip": "7774daeba9ebca29",
+								"text": "بِتْجَنِّن",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c1f87546bd3e0428",
+								"text": "The atmosphere, in the night, it drives you crazy.",
+								"lang": "en"
+							},
+							{
+								"clip": "b4ae6af3711c99c0",
+								"text": "الأَجْواء بِاللَّيْل بِتْجَنِّن",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e580f8a89f146b1f",
+							"text": "The streets are full of light.",
+							"lang": "en"
+						},
+						{
+							"clip": "e5ae6d9977e73afa",
+							"text": "الشَّوارِع كِلّا ضَو",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الشوارع كلا ضو",
+						"arabicTashkeel": "الشَّوارِع كِلّا ضَو",
+						"transliteration": "ish-shawari' killa daw",
+						"english": "the streets are full of light"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الشوارع كلا ضو",
+							"arabicTashkeel": "الشَّوارِع كِلّا ضَو",
+							"transliteration": "ish-shawari' killa daw",
+							"english": "the streets are full of light"
+						},
+						"accept": [
+							"الشوارع كلا ضو",
+							"الشوارع كلها ضو",
+							"الشوارع كلا ضو",
+							"الشوارع كلها ضوء"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e5ae6d9977e73afa",
+							"text": "الشَّوارِع كِلّا ضَو",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2ca09a5c97acb81a",
+							"text": "الشَّوارِع كِلّا ضَو",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f5c76581258f81e5",
+							"text": "It means: the streets are full of light.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "055a7dc0e6a110ad",
+								"text": "الشَّوارِع",
+								"lang": "ar"
+							},
+							{
+								"clip": "0309b028654f4b27",
+								"text": "كِلّا",
+								"lang": "ar"
+							},
+							{
+								"clip": "a7f85b485b6728ce",
+								"text": "ضَو",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Getting ready for the feast",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "55f9a8dfda03ec02",
+							"text": "How do you prepare for the feast? To a whole family.",
+							"lang": "en"
+						},
+						{
+							"clip": "ef0818f9d521805d",
+							"text": "كيف بِتْحَضّْروا لَلْعيد؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كيف بتحضروا للعيد؟",
+						"arabicTashkeel": "كيف بِتْحَضّْروا لَلْعيد؟",
+						"transliteration": "kif bithaddru lal-'id?",
+						"english": "how do you prepare for the feast? (to a group)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كيف بتحضروا للعيد؟",
+							"arabicTashkeel": "كيف بِتْحَضّْروا لَلْعيد؟",
+							"transliteration": "kif bithaddru lal-'id?",
+							"english": "how do you prepare for the feast? (to a group)"
+						},
+						"accept": [
+							"كيف بتحضروا للعيد؟",
+							"كيف بتحضروا للعيد",
+							"كيف بتحضرو للعيد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ef0818f9d521805d",
+							"text": "كيف بِتْحَضّْروا لَلْعيد؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c8535a2782a6acce",
+							"text": "كيف بِتْحَضّْروا لَلْعيد؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b2b7d7ff1cddd15e",
+							"text": "It means: how do you prepare for the feast, to a group.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8ce59849f1cf7d10",
+								"text": "كيف",
+								"lang": "ar"
+							},
+							{
+								"clip": "6674fd255797f7f4",
+								"text": "بِتْحَضّْروا",
+								"lang": "ar"
+							},
+							{
+								"clip": "5ffd187aa9728772",
+								"text": "لَلْعيد؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d97ed1d2cbf5ff3e",
+								"text": "How, you all prepare, for the feast.",
+								"lang": "en"
+							},
+							{
+								"clip": "c8535a2782a6acce",
+								"text": "كيف بِتْحَضّْروا لَلْعيد؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "792b955eaa2bdc36",
+							"text": "The children wear new clothes.",
+							"lang": "en"
+						},
+						{
+							"clip": "dd1180e6bad08fbc",
+							"text": "الْوْلاد بيلْبُسوا تْياب جْديدِة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الولاد بيلبسوا تياب جديدة",
+						"arabicTashkeel": "الْوْلاد بيلْبُسوا تْياب جْديدِة",
+						"transliteration": "il-wlad bilbsu tyab jdide",
+						"english": "the children wear new clothes"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الولاد بيلبسوا تياب جديدة",
+							"arabicTashkeel": "الْوْلاد بيلْبُسوا تْياب جْديدِة",
+							"transliteration": "il-wlad bilbsu tyab jdide",
+							"english": "the children wear new clothes"
+						},
+						"accept": [
+							"الولاد بيلبسوا تياب جديدة",
+							"الولاد بيلبسوا تياب جديدة",
+							"الولاد بيلبسو تياب جديدة",
+							"الأولاد بيلبسوا تياب جديدة",
+							"الولاد بلبسوا تياب جديدة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "dd1180e6bad08fbc",
+							"text": "الْوْلاد بيلْبُسوا تْياب جْديدِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0727dbabbbfab29d",
+							"text": "الْوْلاد بيلْبُسوا تْياب جْديدِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6bcca2d835548e77",
+							"text": "It means: the children wear new clothes.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c77ebd105570f857",
+								"text": "الْوْلاد",
+								"lang": "ar"
+							},
+							{
+								"clip": "f9d8f53d63a02077",
+								"text": "بيلْبُسوا",
+								"lang": "ar"
+							},
+							{
+								"clip": "73392a4c1e7e5d91",
+								"text": "تْياب",
+								"lang": "ar"
+							},
+							{
+								"clip": "347523a500ec86e7",
+								"text": "جْديدِة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "fccd9cb77ce19adc",
+								"text": "The children, they wear, clothes, new.",
+								"lang": "en"
+							},
+							{
+								"clip": "0727dbabbbfab29d",
+								"text": "الْوْلاد بيلْبُسوا تْياب جْديدِة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9e03a5c8c9a87b7b",
+							"text": "And they visit every relative they have, because each one will give them a little money. It's a very well-organised business.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "90119e158d914bfe",
+							"text": "The greeting you know already. This time, say it to a man. May you be well every year.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كل عام وإنت بخير",
+						"arabicTashkeel": "كِلّ عام وْإِنْتَ بْخَيْر",
+						"transliteration": "kill 'am w-inta b-kheir",
+						"english": "may you be well every year (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كل عام وإنت بخير",
+							"arabicTashkeel": "كِلّ عام وْإِنْتَ بْخَيْر",
+							"transliteration": "kill 'am w-inta b-kheir",
+							"english": "may you be well every year (to a man)"
+						},
+						"accept": [
+							"كل عام وإنت بخير",
+							"كل عام وانت بخير",
+							"كل عام وأنت بخير",
+							"كل عام وإنت بخير",
+							"كل سنة وإنت سالم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "e67d773a2afd68d5",
+							"text": "كِلّ عام وْإِنْتَ بْخَيْر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3f5295d330efb51a",
+							"text": "كِلّ عام وْإِنْتَ بْخَيْر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6e995b6ebef3638d",
+							"text": "It means: may you be well every year, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d3064568429407e5",
+								"text": "كِلّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "d9e3ed8ee2bfaf0b",
+								"text": "عام",
+								"lang": "ar"
+							},
+							{
+								"clip": "76a352502062c720",
+								"text": "وْإِنْتَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "94aa9ad670ee55cb",
+								"text": "بْخَيْر",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b1c1db08dad23b32",
+								"text": "Every, year, and you, in goodness.",
+								"lang": "en"
+							},
+							{
+								"clip": "3f5295d330efb51a",
+								"text": "كِلّ عام وْإِنْتَ بْخَيْر",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "I won't forget",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "989c5086fc34cdb6",
+							"text": "I won't forget this atmosphere.",
+							"lang": "en"
+						},
+						{
+							"clip": "5f16ff74ed86f24c",
+							"text": "ما رَح إِنْسى هَالأَجْواء",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما رح إنسى هالأجواء",
+						"arabicTashkeel": "ما رَح إِنْسى هَالأَجْواء",
+						"transliteration": "ma rah insa hal-ajwa'",
+						"english": "I won't forget this atmosphere"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما رح إنسى هالأجواء",
+							"arabicTashkeel": "ما رَح إِنْسى هَالأَجْواء",
+							"transliteration": "ma rah insa hal-ajwa'",
+							"english": "I won't forget this atmosphere"
+						},
+						"accept": [
+							"ما رح إنسى هالأجواء",
+							"ما رح انسى هالأجواء",
+							"ما رح أنسى هالأجواء",
+							"ما رح إنسى هالاجواء"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5f16ff74ed86f24c",
+							"text": "ما رَح إِنْسى هَالأَجْواء",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2be291f038da818a",
+							"text": "ما رَح إِنْسى هَالأَجْواء",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ce2c0b5837d47888",
+							"text": "It means: I won't forget this atmosphere.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2babe9dbe0e49f82",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "38729d7c2a34c54a",
+								"text": "رَح",
+								"lang": "ar"
+							},
+							{
+								"clip": "9ed78e204a639e96",
+								"text": "إِنْسى",
+								"lang": "ar"
+							},
+							{
+								"clip": "d06e005c2cdecc6a",
+								"text": "هَالأَجْواء",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7a5abe3f193418ab",
+								"text": "Not, will, I forget, this atmosphere.",
+								"lang": "en"
+							},
+							{
+								"clip": "2be291f038da818a",
+								"text": "ما رَح إِنْسى هَالأَجْواء",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Abu Omar's sweet shop",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "10d4c43da1533f35",
+							"text": "It's four in the afternoon. The trays are full, the shop is packed, and nobody has eaten since dawn.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "59f920a52bf9530e",
+							"text": "فوت فوت إِنْتَ صايِم؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Omar",
+					"phrase": {
+						"arabic": "فوت فوت إنت صايم؟",
+						"arabicTashkeel": "فوت فوت إِنْتَ صايِم؟",
+						"transliteration": "fut fut inta sayim?",
+						"english": "come in, come in, are you fasting? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a5fee1a7e45e530a",
+							"text": "He asked if you're fasting. Tell him you tried to fast for one day.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "جربت صوم يوم واحد",
+						"arabicTashkeel": "جَرَّبِت صوم يوم واحَد",
+						"transliteration": "jarrabit sum yom wahad",
+						"english": "I tried to fast for one day"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "جربت صوم يوم واحد",
+							"arabicTashkeel": "جَرَّبِت صوم يوم واحَد",
+							"transliteration": "jarrabit sum yom wahad",
+							"english": "I tried to fast for one day"
+						},
+						"accept": [
+							"جربت صوم يوم واحد",
+							"جربت صوم يوم واحد",
+							"جربت أصوم يوم واحد",
+							"جربت اصوم يوم واحد"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "828773cfa21fc042",
+							"text": "جَرَّبِت صوم يوم واحَد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "982c86a96ec249ff",
+							"text": "جَرَّبِت صوم يوم واحَد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fb5f4121cb29c125",
+							"text": "It means: I tried to fast for one day.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c9bc5e94dc2f1d1b",
+								"text": "جَرَّبِت",
+								"lang": "ar"
+							},
+							{
+								"clip": "c97cf969542d346f",
+								"text": "صوم",
+								"lang": "ar"
+							},
+							{
+								"clip": "e5214b3c0e160e46",
+								"text": "يوم",
+								"lang": "ar"
+							},
+							{
+								"clip": "93562e9d61601900",
+								"text": "واحَد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8136b84ed60457ea",
+								"text": "I tried, I fast, day, one.",
+								"lang": "en"
+							},
+							{
+								"clip": "72dc6ec924f7ad7b",
+								"text": "جَرَّبِت صوم",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d44bbb9b304d2e1a",
+							"text": "And say it was hard, but nice.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الصيام صعب بس حلو",
+						"arabicTashkeel": "الصِّيام صَعِب بَسّ حِلو",
+						"transliteration": "is-siyam sa'ib bass hilu",
+						"english": "fasting is hard, but it's nice"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الصيام صعب بس حلو",
+							"arabicTashkeel": "الصِّيام صَعِب بَسّ حِلو",
+							"transliteration": "is-siyam sa'ib bass hilu",
+							"english": "fasting is hard, but it's nice"
+						},
+						"accept": [
+							"الصيام صعب بس حلو",
+							"الصيام صعب بس حلو",
+							"الصوم صعب بس حلو"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "6ec57b1e26588d6f",
+							"text": "الصِّيام صَعِب بَسّ حِلو",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3785a54c92db0939",
+							"text": "الصِّيام صَعِب بَسّ حِلو",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1be9c79ac37c1f28",
+							"text": "It means: fasting is hard, but it's nice.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2226809b6b4ad794",
+								"text": "الصِّيام",
+								"lang": "ar"
+							},
+							{
+								"clip": "a82294a847a5d936",
+								"text": "صَعِب",
+								"lang": "ar"
+							},
+							{
+								"clip": "e51ffc6665422d5a",
+								"text": "بَسّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "223f3936ff0f5ae1",
+								"text": "حِلو",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "db190efc3c69384e",
+								"text": "Fasting, hard, but, nice.",
+								"lang": "en"
+							},
+							{
+								"clip": "3785a54c92db0939",
+								"text": "الصِّيام صَعِب بَسّ حِلو",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "def788d243347a7f",
+							"text": "بَرافو تَعا إِفْطَر مَعْنا اللَّيْلِة",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Omar",
+					"phrase": {
+						"arabic": "برافو تعا إفطر معنا الليلة",
+						"arabicTashkeel": "بَرافو تَعا إِفْطَر مَعْنا اللَّيْلِة",
+						"transliteration": "bravo ta'a iftar ma'na il-leile",
+						"english": "well done, come and break the fast with us tonight (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "63df8288f0fe1958",
+							"text": "What did he invite you to do tonight, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "برافو تعا إفطر معنا الليلة",
+						"arabicTashkeel": "بَرافو تَعا إِفْطَر مَعْنا اللَّيْلِة",
+						"transliteration": "bravo ta'a iftar ma'na il-leile",
+						"english": "well done, come and break the fast with us tonight (to a man)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "برافو تعا إفطر معنا الليلة",
+							"arabicTashkeel": "بَرافو تَعا إِفْطَر مَعْنا اللَّيْلِة",
+							"transliteration": "bravo ta'a iftar ma'na il-leile",
+							"english": "well done, come and break the fast with us tonight (to a man)"
+						},
+						"accept": [
+							"break the fast",
+							"eat",
+							"to eat",
+							"eat with them",
+							"break the fast with them",
+							"iftar",
+							"dinner",
+							"have dinner",
+							"to break the fast",
+							"have iftar"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "37b4b4fce1d7b163",
+							"text": "بَرافو تَعا إِفْطَر مَعْنا اللَّيْلِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "02840784c644efd4",
+							"text": "بَرافو تَعا إِفْطَر مَعْنا اللَّيْلِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "48651b97ee2c3506",
+							"text": "It means: well done, come and break the fast with us tonight, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "31c126e80a0d1ffb",
+							"text": "You'll be there. Now ask what they eat before dawn.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شو بتاكلوا عالسحور؟",
+						"arabicTashkeel": "شو بْتاكْلوا عَالسَّحور؟",
+						"transliteration": "shu btaklu 'as-suhur?",
+						"english": "what do you eat before dawn? (to a group)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شو بتاكلوا عالسحور؟",
+							"arabicTashkeel": "شو بْتاكْلوا عَالسَّحور؟",
+							"transliteration": "shu btaklu 'as-suhur?",
+							"english": "what do you eat before dawn? (to a group)"
+						},
+						"accept": [
+							"شو بتاكلوا عالسحور؟",
+							"شو بتاكلوا عالسحور",
+							"شو بتاكلوا على السحور",
+							"شو بتاكلو عالسحور"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "6d5e28c4efa79de2",
+							"text": "شو بْتاكْلوا عَالسَّحور؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "555d1f09fc29ff27",
+							"text": "شو بْتاكْلوا عَالسَّحور؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c86cb189e98b6a8f",
+							"text": "It means: what do you eat before dawn, to a group.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1c13b3dc73753700",
+								"text": "شو",
+								"lang": "ar"
+							},
+							{
+								"clip": "a4c5c11eadc8ae8a",
+								"text": "بْتاكْلوا",
+								"lang": "ar"
+							},
+							{
+								"clip": "7d8610c9498b9350",
+								"text": "عَالسَّحور؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "312dfe8178a45bdd",
+								"text": "What, you all eat, for the meal before dawn.",
+								"lang": "en"
+							},
+							{
+								"clip": "3872fba28c1fb7c9",
+								"text": "السَّحور",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a6555ab0e2b4eb4c",
+							"text": "لَبْنِة وْبَيْض وْشاي وْنُصّ كيلو حِلو",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Omar",
+					"phrase": {
+						"arabic": "لبنة وبيض وشاي ونص كيلو حلو",
+						"arabicTashkeel": "لَبْنِة وْبَيْض وْشاي وْنُصّ كيلو حِلو",
+						"transliteration": "labne w-bayd w-shay w-nuss kilo hilu",
+						"english": "labneh, eggs, tea, and half a kilo of sweets"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ff3402c01b8617a4",
+							"text": "Half a kilo of sweets. That explains the shop. Ask how they prepare for the feast.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كيف بتحضروا للعيد؟",
+						"arabicTashkeel": "كيف بِتْحَضّْروا لَلْعيد؟",
+						"transliteration": "kif bithaddru lal-'id?",
+						"english": "how do you prepare for the feast? (to a group)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كيف بتحضروا للعيد؟",
+							"arabicTashkeel": "كيف بِتْحَضّْروا لَلْعيد؟",
+							"transliteration": "kif bithaddru lal-'id?",
+							"english": "how do you prepare for the feast? (to a group)"
+						},
+						"accept": [
+							"كيف بتحضروا للعيد؟",
+							"كيف بتحضروا للعيد",
+							"كيف بتحضرو للعيد"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "ef0818f9d521805d",
+							"text": "كيف بِتْحَضّْروا لَلْعيد؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c8535a2782a6acce",
+							"text": "كيف بِتْحَضّْروا لَلْعيد؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b2b7d7ff1cddd15e",
+							"text": "It means: how do you prepare for the feast, to a group.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8ce59849f1cf7d10",
+								"text": "كيف",
+								"lang": "ar"
+							},
+							{
+								"clip": "6674fd255797f7f4",
+								"text": "بِتْحَضّْروا",
+								"lang": "ar"
+							},
+							{
+								"clip": "5ffd187aa9728772",
+								"text": "لَلْعيد؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d97ed1d2cbf5ff3e",
+								"text": "How, you all prepare, for the feast.",
+								"lang": "en"
+							},
+							{
+								"clip": "c8535a2782a6acce",
+								"text": "كيف بِتْحَضّْروا لَلْعيد؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f95541398bc7d559",
+							"text": "مْنِعْجُن مَعْمول لَنُصّ اللَّيْل",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Omar",
+					"phrase": {
+						"arabic": "منعجن معمول لنص الليل",
+						"arabicTashkeel": "مْنِعْجُن مَعْمول لَنُصّ اللَّيْل",
+						"transliteration": "mni'jun ma'mul la-nuss il-leil",
+						"english": "we make holiday cookies until midnight"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ba978c0055337c68",
+							"text": "Until when do they bake, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "منعجن معمول لنص الليل",
+						"arabicTashkeel": "مْنِعْجُن مَعْمول لَنُصّ اللَّيْل",
+						"transliteration": "mni'jun ma'mul la-nuss il-leil",
+						"english": "we make holiday cookies until midnight"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "منعجن معمول لنص الليل",
+							"arabicTashkeel": "مْنِعْجُن مَعْمول لَنُصّ اللَّيْل",
+							"transliteration": "mni'jun ma'mul la-nuss il-leil",
+							"english": "we make holiday cookies until midnight"
+						},
+						"accept": [
+							"midnight",
+							"until midnight"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "8a68204cfda3d3a3",
+							"text": "مْنِعْجُن مَعْمول لَنُصّ اللَّيْل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9a6cc777bbd0e95c",
+							"text": "مْنِعْجُن مَعْمول لَنُصّ اللَّيْل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "96e4c197aeeef5de",
+							"text": "It means: we make holiday cookies until midnight.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2fece9e93a0a51b9",
+							"text": "وْالْوْلاد بيدوروا عَالْجيران",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Omar",
+					"phrase": {
+						"arabic": "والولاد بيدوروا عالجيران",
+						"arabicTashkeel": "وْالْوْلاد بيدوروا عَالْجيران",
+						"transliteration": "wil-wlad biduru 'aj-jiran",
+						"english": "and the children go round to the neighbours"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "826adee22a6c86b0",
+							"text": "Outside, someone turns on the lanterns. Tell him the atmosphere at night is amazing.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الأجواء بالليل بتجنن",
+						"arabicTashkeel": "الأَجْواء بِاللَّيْل بِتْجَنِّن",
+						"transliteration": "il-ajwa' bil-leil bitjannin",
+						"english": "the atmosphere at night is amazing"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الأجواء بالليل بتجنن",
+							"arabicTashkeel": "الأَجْواء بِاللَّيْل بِتْجَنِّن",
+							"transliteration": "il-ajwa' bil-leil bitjannin",
+							"english": "the atmosphere at night is amazing"
+						},
+						"accept": [
+							"الأجواء بالليل بتجنن",
+							"الأجواء بالليل بتجنن",
+							"الاجواء بالليل بتجنن",
+							"الأجواء في الليل بتجنن"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "78731fc846219682",
+							"text": "الأَجْواء بِاللَّيْل بِتْجَنِّن",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b4ae6af3711c99c0",
+							"text": "الأَجْواء بِاللَّيْل بِتْجَنِّن",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2be6abfb37aedb38",
+							"text": "It means: the atmosphere at night is amazing.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "9d6730825bbd9af3",
+								"text": "الأَجْواء",
+								"lang": "ar"
+							},
+							{
+								"clip": "2edb2eef9b3f7172",
+								"text": "بِاللَّيْل",
+								"lang": "ar"
+							},
+							{
+								"clip": "7774daeba9ebca29",
+								"text": "بِتْجَنِّن",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c1f87546bd3e0428",
+								"text": "The atmosphere, in the night, it drives you crazy.",
+								"lang": "en"
+							},
+							{
+								"clip": "9d6730825bbd9af3",
+								"text": "الأَجْواء",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "96b0c34fb1f51773",
+							"text": "دوق هَيْدي لازِم تْدوق",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Omar",
+					"phrase": {
+						"arabic": "دوق هيدي لازم تدوق",
+						"arabicTashkeel": "دوق هَيْدي لازِم تْدوق",
+						"transliteration": "du' haydi lazim tdu'",
+						"english": "taste this one, you have to taste it (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "189552c2bc67157c",
+							"text": "After sunset, Abu Omar. After sunset.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "770c8f6026ab674b",
+							"text": "Before you go, say you won't forget this atmosphere.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ما رح إنسى هالأجواء",
+						"arabicTashkeel": "ما رَح إِنْسى هَالأَجْواء",
+						"transliteration": "ma rah insa hal-ajwa'",
+						"english": "I won't forget this atmosphere"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما رح إنسى هالأجواء",
+							"arabicTashkeel": "ما رَح إِنْسى هَالأَجْواء",
+							"transliteration": "ma rah insa hal-ajwa'",
+							"english": "I won't forget this atmosphere"
+						},
+						"accept": [
+							"ما رح إنسى هالأجواء",
+							"ما رح انسى هالأجواء",
+							"ما رح أنسى هالأجواء",
+							"ما رح إنسى هالاجواء"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "5f16ff74ed86f24c",
+							"text": "ما رَح إِنْسى هَالأَجْواء",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2be291f038da818a",
+							"text": "ما رَح إِنْسى هَالأَجْواء",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ce2c0b5837d47888",
+							"text": "It means: I won't forget this atmosphere.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2babe9dbe0e49f82",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "38729d7c2a34c54a",
+								"text": "رَح",
+								"lang": "ar"
+							},
+							{
+								"clip": "9ed78e204a639e96",
+								"text": "إِنْسى",
+								"lang": "ar"
+							},
+							{
+								"clip": "d06e005c2cdecc6a",
+								"text": "هَالأَجْواء",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7a5abe3f193418ab",
+								"text": "Not, will, I forget, this atmosphere.",
+								"lang": "en"
+							},
+							{
+								"clip": "2be291f038da818a",
+								"text": "ما رَح إِنْسى هَالأَجْواء",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The last night",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "a5e1a97d5ff353ad",
+							"text": "They've just announced it. The month is over, and tomorrow is the feast. Go and find Abu Omar.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "a6e255db9d92186c",
+							"text": "You have two goals. Ask him about a tradition, or how they prepare. And give him the right greeting for the day. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're visiting Tripoli, in northern Lebanon, during Ramadan. Abu Omar, a sweets-shop owner, explains the traditions of the month.",
+				"studentRole": "a visitor discovering Ramadan",
+				"otherRole": "Abu Omar, a generous sweets-shop owner",
+				"partner": "Abu Omar",
+				"partnerGender": "m",
+				"goalEnglish": "Learn about Ramadan and Eid traditions and share your own experience.",
+				"missions": [
+					{
+						"text": "Ask about a tradition",
+						"phrase": {
+							"arabic": "كيف بتحضروا للعيد؟",
+							"arabicTashkeel": "كيف بِتْحَضّْروا لَلْعيد؟",
+							"transliteration": "kif bithaddru lal-'id?",
+							"english": "how do you prepare for the feast? (to a group)"
+						},
+						"hint": {
+							"clip": "ef0818f9d521805d",
+							"text": "كيف بِتْحَضّْروا لَلْعيد؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say how the month was for you",
+						"phrase": {
+							"arabic": "الصيام صعب بس حلو",
+							"arabicTashkeel": "الصِّيام صَعِب بَسّ حِلو",
+							"transliteration": "is-siyam sa'ib bass hilu",
+							"english": "fasting is hard, but it's nice"
+						},
+						"hint": {
+							"clip": "6ec57b1e26588d6f",
+							"text": "الصِّيام صَعِب بَسّ حِلو",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Greet him for the feast",
+						"phrase": {
+							"arabic": "كل عام وإنت بخير",
+							"arabicTashkeel": "كِلّ عام وْإِنْتَ بْخَيْر",
+							"transliteration": "kill 'am w-inta b-kheir",
+							"english": "may you be well every year (to a man)"
+						},
+						"hint": {
+							"clip": "e67d773a2afd68d5",
+							"text": "كِلّ عام وْإِنْتَ بْخَيْر",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

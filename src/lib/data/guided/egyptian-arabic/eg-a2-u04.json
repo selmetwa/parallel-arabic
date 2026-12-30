@@ -1,0 +1,1690 @@
+{
+	"topicId": "eg-a2-u04",
+	"dialect": "egyptian-arabic",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Run!",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "3624eaf22320fdd2",
+							"text": "Today you're the one giving orders. You're helping coach a kids' football team, and they don't listen to English.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "de356c1cf01df4e3",
+							"text": "Run!",
+							"lang": "en"
+						},
+						{
+							"clip": "0724535ed7a54a7a",
+							"text": "اِجْرِي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "اجري",
+						"arabicTashkeel": "اِجْرِي",
+						"transliteration": "igri",
+						"english": "run! (to one person)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "اجري",
+							"arabicTashkeel": "اِجْرِي",
+							"transliteration": "igri",
+							"english": "run! (to one person)"
+						},
+						"accept": [
+							"اجري",
+							"إجري",
+							"أجري"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0724535ed7a54a7a",
+							"text": "اِجْرِي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c88477f20c36efcd",
+							"text": "اِجْرِي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2ccfbe4c0d6590d7",
+							"text": "It means: run!, to one person.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "cdea7ed466c1fd39",
+							"text": "That works for a boy and for a girl, because it already ends in an E sound. For a group, change that ending to an oo sound, as in moon.",
+							"lang": "en"
+						},
+						{
+							"clip": "5c688e7ec04b374c",
+							"text": "اِجْرُوا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "اجروا",
+						"arabicTashkeel": "اِجْرُوا",
+						"transliteration": "igru",
+						"english": "run! (to a group)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "اجروا",
+							"arabicTashkeel": "اِجْرُوا",
+							"transliteration": "igru",
+							"english": "run! (to a group)"
+						},
+						"accept": [
+							"اجروا",
+							"إجروا",
+							"أجروا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5c688e7ec04b374c",
+							"text": "اِجْرُوا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f54242a42715d962",
+							"text": "اِجْرُوا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6f955d9928b7e762",
+							"text": "It means: run!, to a group.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3ef439add3809065",
+							"text": "That's the whole pattern. That oo at the end means you're talking to more than one person.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "475b335a42cbd04a",
+							"text": "To call someone first, use the little word you know from calling a waiter. Omar, run!",
+							"lang": "en"
+						},
+						{
+							"clip": "1b36e045f0fd85a8",
+							"text": "يَا عُمَر اِجْرِي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "يا عمر اجري",
+						"arabicTashkeel": "يَا عُمَر اِجْرِي",
+						"transliteration": "ya 'Umar, igri!",
+						"english": "Omar, run!"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يا عمر اجري",
+							"arabicTashkeel": "يَا عُمَر اِجْرِي",
+							"transliteration": "ya 'Umar, igri!",
+							"english": "Omar, run!"
+						},
+						"accept": [
+							"يا عمر اجري",
+							"يا عمر إجري",
+							"يا عمر أجري",
+							"اجري يا عمر",
+							"عمر اجري"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1b36e045f0fd85a8",
+							"text": "يَا عُمَر اِجْرِي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3590122fe87ba4f4",
+							"text": "يَا عُمَر اِجْرِي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "29b0fcabdede0bad",
+							"text": "It means: Omar, run!.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "efa4365cc3344f90",
+								"text": "يَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "6be2fb9ce1c0ff12",
+								"text": "عُمَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "0724535ed7a54a7a",
+								"text": "اِجْرِي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "72539f71efad52a4",
+								"text": "Call his name, then give the order.",
+								"lang": "en"
+							},
+							{
+								"clip": "3590122fe87ba4f4",
+								"text": "يَا عُمَر اِجْرِي",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Play!",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "e0f3f6aecba209ff",
+							"text": "Play!",
+							"lang": "en"
+						},
+						{
+							"clip": "438494c11fcd0f0a",
+							"text": "اِلْعَب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "العب",
+						"arabicTashkeel": "اِلْعَب",
+						"transliteration": "il'ab",
+						"english": "play! (to a man or boy)"
+					},
+					"note": {
+						"letter": "ع",
+						"text": "A squeeze low in the throat, in the middle"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "العب",
+							"arabicTashkeel": "اِلْعَب",
+							"transliteration": "il'ab",
+							"english": "play! (to a man or boy)"
+						},
+						"accept": [
+							"العب",
+							"إلعب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "438494c11fcd0f0a",
+							"text": "اِلْعَب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d219261f7d13d25b",
+							"text": "اِلْعَب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d136442fb82ab547",
+							"text": "It means: play!, to a man or boy.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "ef68dc135c5dca94",
+								"text": "Close on the L, then squeeze.",
+								"lang": "en"
+							},
+							{
+								"clip": "d219261f7d13d25b",
+								"text": "اِلْعَب",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d754689da0b99118",
+							"text": "Now tell the whole group to play.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "العبوا",
+						"arabicTashkeel": "اِلْعَبُوا",
+						"transliteration": "il'abu",
+						"english": "play! (to a group)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "العبوا",
+							"arabicTashkeel": "اِلْعَبُوا",
+							"transliteration": "il'abu",
+							"english": "play! (to a group)"
+						},
+						"accept": [
+							"العبوا",
+							"إلعبوا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "f4318465a8880f6b",
+							"text": "اِلْعَبُوا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "678a733952a9d955",
+							"text": "اِلْعَبُوا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f6a6bf1ba11eb9f6",
+							"text": "It means: play!, to a group.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "ef76adb62d562dc9",
+								"text": "Add an oo sound at the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "678a733952a9d955",
+								"text": "اِلْعَبُوا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "20889759290163ed",
+							"text": "Hey, kids.",
+							"lang": "en"
+						},
+						{
+							"clip": "f759bcf56431122c",
+							"text": "يَا وِلَاد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "يا ولاد",
+						"arabicTashkeel": "يَا وِلَاد",
+						"transliteration": "ya wilaad",
+						"english": "hey, kids"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يا ولاد",
+							"arabicTashkeel": "يَا وِلَاد",
+							"transliteration": "ya wilaad",
+							"english": "hey, kids"
+						},
+						"accept": [
+							"يا ولاد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f759bcf56431122c",
+							"text": "يَا وِلَاد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "981a8190eb34f3e6",
+							"text": "يَا وِلَاد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2ff8e33f82358928",
+							"text": "It means: hey, kids.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "efa4365cc3344f90",
+								"text": "يَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "626f92cde242c3c0",
+								"text": "وِلَاد",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0994c98dd40c946a",
+							"text": "You'll hear adults say that to other adults, too. It's friendly, a bit like, hey guys.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "c16e036e015fdc2f",
+							"text": "Now put it together. Kids, play!",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "يا ولاد العبوا",
+						"arabicTashkeel": "يَا وِلَاد اِلْعَبُوا",
+						"transliteration": "ya wilaad, il'abu!",
+						"english": "kids, play!"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يا ولاد العبوا",
+							"arabicTashkeel": "يَا وِلَاد اِلْعَبُوا",
+							"transliteration": "ya wilaad, il'abu!",
+							"english": "kids, play!"
+						},
+						"accept": [
+							"يا ولاد العبوا",
+							"يا ولاد إلعبوا",
+							"يا أولاد العبوا",
+							"العبوا يا ولاد",
+							"يلا العبوا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "a494b1875447cdae",
+							"text": "يَا وِلَاد اِلْعَبُوا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c4033df642e1087a",
+							"text": "يَا وِلَاد اِلْعَبُوا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4fa29f4c0a9d1c18",
+							"text": "It means: kids, play!.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "efa4365cc3344f90",
+								"text": "يَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "626f92cde242c3c0",
+								"text": "وِلَاد",
+								"lang": "ar"
+							},
+							{
+								"clip": "f4318465a8880f6b",
+								"text": "اِلْعَبُوا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "102ccff312c86204",
+								"text": "Hey kids, and then play, to a group.",
+								"lang": "en"
+							},
+							{
+								"clip": "c4033df642e1087a",
+								"text": "يَا وِلَاد اِلْعَبُوا",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Stand here!",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "6e2490cf60e8d9c7",
+							"text": "Stand! It also means stop, so it's a good one to know in a taxi.",
+							"lang": "en"
+						},
+						{
+							"clip": "59538a9afc58e723",
+							"text": "اُقَف",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "اقف",
+						"arabicTashkeel": "اُقَف",
+						"transliteration": "u'af",
+						"english": "stand! stop! (to a man or boy)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "اقف",
+							"arabicTashkeel": "اُقَف",
+							"transliteration": "u'af",
+							"english": "stand! stop! (to a man or boy)"
+						},
+						"accept": [
+							"اقف",
+							"أقف",
+							"اوقف",
+							"أوقف",
+							"إقف"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "59538a9afc58e723",
+							"text": "اُقَف",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "74736a2aaeb6703a",
+							"text": "اُقَف",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "48794fa7528e1e29",
+							"text": "It means: stand! stop!, to a man or boy.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "59121bd296695451",
+								"text": "A short vowel, a catch in the throat, and an F at the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "74736a2aaeb6703a",
+								"text": "اُقَف",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "25e5250c213ec212",
+							"text": "Stand here! To a boy.",
+							"lang": "en"
+						},
+						{
+							"clip": "0cfd85850f04f9f8",
+							"text": "اُقَف هِنَا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "اقف هنا",
+						"arabicTashkeel": "اُقَف هِنَا",
+						"transliteration": "u'af hina",
+						"english": "stand here! (to a man or boy)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "اقف هنا",
+							"arabicTashkeel": "اُقَف هِنَا",
+							"transliteration": "u'af hina",
+							"english": "stand here! (to a man or boy)"
+						},
+						"accept": [
+							"اقف هنا",
+							"أقف هنا",
+							"اوقف هنا",
+							"أوقف هنا",
+							"إقف هنا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0cfd85850f04f9f8",
+							"text": "اُقَف هِنَا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "73a7de2e1d3fea8b",
+							"text": "اُقَف هِنَا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7b6497c84a61d68d",
+							"text": "It means: stand here!, to a man or boy.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "59538a9afc58e723",
+								"text": "اُقَف",
+								"lang": "ar"
+							},
+							{
+								"clip": "70575fe7d0ee109c",
+								"text": "هِنَا",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a9c8dd353c2c3126",
+							"text": "To a girl, this one does change. Listen for the E sound.",
+							"lang": "en"
+						},
+						{
+							"clip": "e6422bd086730f30",
+							"text": "اُقَفِي هِنَا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "اقفي هنا",
+						"arabicTashkeel": "اُقَفِي هِنَا",
+						"transliteration": "u'afi hina",
+						"english": "stand here! (to a woman or girl)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "اقفي هنا",
+							"arabicTashkeel": "اُقَفِي هِنَا",
+							"transliteration": "u'afi hina",
+							"english": "stand here! (to a woman or girl)"
+						},
+						"accept": [
+							"اقفي هنا",
+							"أقفي هنا",
+							"اوقفي هنا",
+							"أوقفي هنا",
+							"إقفي هنا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e6422bd086730f30",
+							"text": "اُقَفِي هِنَا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b25078dcf93aabd2",
+							"text": "اُقَفِي هِنَا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4f06cfee01e88797",
+							"text": "It means: stand here!, to a woman or girl.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "cc1ff4e0fe82a02d",
+								"text": "اُقَفِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "70575fe7d0ee109c",
+								"text": "هِنَا",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "64f41c8693abf873",
+							"text": "And to a group?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "اقفوا هنا",
+						"arabicTashkeel": "اُقَفُوا هِنَا",
+						"transliteration": "u'afu hina",
+						"english": "stand here! (to a group)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "اقفوا هنا",
+							"arabicTashkeel": "اُقَفُوا هِنَا",
+							"transliteration": "u'afu hina",
+							"english": "stand here! (to a group)"
+						},
+						"accept": [
+							"اقفوا هنا",
+							"أقفوا هنا",
+							"اوقفوا هنا",
+							"أوقفوا هنا",
+							"إقفوا هنا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "c7a562ca42e7a8f6",
+							"text": "اُقَفُوا هِنَا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "961e5b88156e8ced",
+							"text": "اُقَفُوا هِنَا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2f5fb9e0122dff28",
+							"text": "It means: stand here!, to a group.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "6c669b9e3d44802a",
+								"text": "اُقَفُوا",
+								"lang": "ar"
+							},
+							{
+								"clip": "70575fe7d0ee109c",
+								"text": "هِنَا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "12f6cc7bc3687755",
+								"text": "Swap that E sound for an oo.",
+								"lang": "en"
+							},
+							{
+								"clip": "961e5b88156e8ced",
+								"text": "اُقَفُوا هِنَا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "47cf2ca51246dbef",
+							"text": "Who am I talking to here? A boy, a girl, or a group?",
+							"lang": "en"
+						},
+						{
+							"clip": "e6422bd086730f30",
+							"text": "اُقَفِي هِنَا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "اقفي هنا",
+						"arabicTashkeel": "اُقَفِي هِنَا",
+						"transliteration": "u'afi hina",
+						"english": "stand here! (to a woman or girl)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "اقفي هنا",
+							"arabicTashkeel": "اُقَفِي هِنَا",
+							"transliteration": "u'afi hina",
+							"english": "stand here! (to a woman or girl)"
+						},
+						"accept": [
+							"a girl",
+							"girl",
+							"a woman",
+							"woman",
+							"to a girl",
+							"female"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e6422bd086730f30",
+							"text": "اُقَفِي هِنَا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b25078dcf93aabd2",
+							"text": "اُقَفِي هِنَا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4f06cfee01e88797",
+							"text": "It means: stand here!, to a woman or girl.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Off you go!",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c046e805138bb8b9",
+							"text": "Walk! It also means, go, or leave.",
+							"lang": "en"
+						},
+						{
+							"clip": "545b19633a686fac",
+							"text": "اِمْشِي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "امشي",
+						"arabicTashkeel": "اِمْشِي",
+						"transliteration": "imshi",
+						"english": "walk! go! (to one person)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "امشي",
+							"arabicTashkeel": "اِمْشِي",
+							"transliteration": "imshi",
+							"english": "walk! go! (to one person)"
+						},
+						"accept": [
+							"امشي",
+							"إمشي",
+							"أمشي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "545b19633a686fac",
+							"text": "اِمْشِي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "daf3b6476cfa8a8b",
+							"text": "اِمْشِي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "215ea0907ebe6032",
+							"text": "It means: walk! go!, to one person.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "55bbe704fb09fc2a",
+							"text": "Be a little careful with that one. Said sharply, it means, get out of here.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "4702330d9161026f",
+							"text": "Now tell a group to go.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "امشوا",
+						"arabicTashkeel": "اِمْشُوا",
+						"transliteration": "imshu",
+						"english": "walk! go! (to a group)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "امشوا",
+							"arabicTashkeel": "اِمْشُوا",
+							"transliteration": "imshu",
+							"english": "walk! go! (to a group)"
+						},
+						"accept": [
+							"امشوا",
+							"إمشوا",
+							"أمشوا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "2983b68200b6d5e7",
+							"text": "اِمْشُوا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b8aec9979e677b94",
+							"text": "اِمْشُوا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e674d265b5bd08cb",
+							"text": "It means: walk! go!, to a group.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "88ed0bd75f6926df",
+								"text": "An oo sound at the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "b8aec9979e677b94",
+								"text": "اِمْشُوا",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Watch out!",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "691137cdb1cff39b",
+							"text": "This is the one that might save your toes in Cairo traffic. Watch out!",
+							"lang": "en"
+						},
+						{
+							"clip": "cbb0ffea107bad6e",
+							"text": "خَلِّي بَالَك",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خلي بالك",
+						"arabicTashkeel": "خَلِّي بَالَك",
+						"transliteration": "khalli baalak",
+						"english": "watch out! (to a man or boy)"
+					},
+					"note": {
+						"letter": "خ",
+						"text": "A raspy sound at the back of the mouth"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خلي بالك",
+							"arabicTashkeel": "خَلِّي بَالَك",
+							"transliteration": "khalli baalak",
+							"english": "watch out! (to a man or boy)"
+						},
+						"accept": [
+							"خلي بالك",
+							"خلي بالك",
+							"خلى بالك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "cbb0ffea107bad6e",
+							"text": "خَلِّي بَالَك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8acd044dca782047",
+							"text": "خَلِّي بَالَك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "98e8ea21312f50e6",
+							"text": "It means: watch out!, to a man or boy.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "dcf5c640f504d34c",
+								"text": "خَلِّي",
+								"lang": "ar"
+							},
+							{
+								"clip": "5efa83cb0b456877",
+								"text": "بَالَك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e4db72157385e16f",
+								"text": "Two words. Keep, your mind.",
+								"lang": "en"
+							},
+							{
+								"clip": "8acd044dca782047",
+								"text": "خَلِّي بَالَك",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1c5fa064f52085d6",
+							"text": "Literally, keep your mind on it. And to a group.",
+							"lang": "en"
+						},
+						{
+							"clip": "99348cd22a81e81f",
+							"text": "خَلُّوا بَالْكُو",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خلوا بالكو",
+						"arabicTashkeel": "خَلُّوا بَالْكُو",
+						"transliteration": "khallu balku",
+						"english": "watch out! (to a group)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خلوا بالكو",
+							"arabicTashkeel": "خَلُّوا بَالْكُو",
+							"transliteration": "khallu balku",
+							"english": "watch out! (to a group)"
+						},
+						"accept": [
+							"خلوا بالكو",
+							"خلي بالكو",
+							"خلي بالكوا",
+							"خلوا بالكم",
+							"خلوا بالكوا",
+							"خلي بالكم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "99348cd22a81e81f",
+							"text": "خَلُّوا بَالْكُو",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "71043d15fd89b630",
+							"text": "خَلُّوا بَالْكُو",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "dba40d53dd1a8971",
+							"text": "It means: watch out!, to a group.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "4e42cd53d47f37f2",
+								"text": "خَلُّوا",
+								"lang": "ar"
+							},
+							{
+								"clip": "8b9d1204cecaff29",
+								"text": "بَالْكُو",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "db06d395150f6f62",
+								"text": "Both words change.",
+								"lang": "en"
+							},
+							{
+								"clip": "71043d15fd89b630",
+								"text": "خَلُّوا بَالْكُو",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Football practice",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "ef6871268829b39a",
+							"text": "Practice has started. Coach Tarek tells you what's happening, and you shout the orders.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "f596bc496b016254",
+							"text": "عُمَر بَطِيء",
+							"lang": "ar"
+						}
+					],
+					"who": "Coach Tarek",
+					"phrase": {
+						"arabic": "عمر بطيء",
+						"arabicTashkeel": "عُمَر بَطِيء",
+						"transliteration": "'Umar batee'",
+						"english": "Omar is slow"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c35184e53acc2b63",
+							"text": "He says Omar is slow. Tell Omar to run.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "يا عمر اجري",
+						"arabicTashkeel": "يَا عُمَر اِجْرِي",
+						"transliteration": "ya 'Umar, igri!",
+						"english": "Omar, run!"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يا عمر اجري",
+							"arabicTashkeel": "يَا عُمَر اِجْرِي",
+							"transliteration": "ya 'Umar, igri!",
+							"english": "Omar, run!"
+						},
+						"accept": [
+							"يا عمر اجري",
+							"يا عمر إجري",
+							"يا عمر أجري",
+							"اجري يا عمر",
+							"عمر اجري"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "1b36e045f0fd85a8",
+							"text": "يَا عُمَر اِجْرِي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3590122fe87ba4f4",
+							"text": "يَا عُمَر اِجْرِي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "29b0fcabdede0bad",
+							"text": "It means: Omar, run!.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "efa4365cc3344f90",
+								"text": "يَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "6be2fb9ce1c0ff12",
+								"text": "عُمَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "0724535ed7a54a7a",
+								"text": "اِجْرِي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c44130ffa095d39c",
+								"text": "Call Omar, then, run.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d1b5c83ba9f43b51",
+							"text": "الْوِلَاد عَايْزِين الْكُورَة",
+							"lang": "ar"
+						}
+					],
+					"who": "Coach Tarek",
+					"phrase": {
+						"arabic": "الولاد عايزين الكورة",
+						"arabicTashkeel": "الْوِلَاد عَايْزِين الْكُورَة",
+						"transliteration": "il-wilaad 'ayzeen il-koora",
+						"english": "the kids want the ball"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "db1ebf26445ad5e5",
+							"text": "Who wants the ball, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الولاد عايزين الكورة",
+						"arabicTashkeel": "الْوِلَاد عَايْزِين الْكُورَة",
+						"transliteration": "il-wilaad 'ayzeen il-koora",
+						"english": "the kids want the ball"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "الولاد عايزين الكورة",
+							"arabicTashkeel": "الْوِلَاد عَايْزِين الْكُورَة",
+							"transliteration": "il-wilaad 'ayzeen il-koora",
+							"english": "the kids want the ball"
+						},
+						"accept": [
+							"the kids",
+							"kids",
+							"the kids want the ball",
+							"the boys",
+							"boys",
+							"the children",
+							"children"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7e72bb59a1d8d1b9",
+							"text": "الْوِلَاد عَايْزِين الْكُورَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b931bf6177c2cdc1",
+							"text": "الْوِلَاد عَايْزِين الْكُورَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cf4e6bfa3fb32efc",
+							"text": "It means: the kids want the ball.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c325a5c93aa5a6d0",
+							"text": "So let them. Kids, play!",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "يا ولاد العبوا",
+						"arabicTashkeel": "يَا وِلَاد اِلْعَبُوا",
+						"transliteration": "ya wilaad, il'abu!",
+						"english": "kids, play!"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يا ولاد العبوا",
+							"arabicTashkeel": "يَا وِلَاد اِلْعَبُوا",
+							"transliteration": "ya wilaad, il'abu!",
+							"english": "kids, play!"
+						},
+						"accept": [
+							"يا ولاد العبوا",
+							"يا ولاد إلعبوا",
+							"يا أولاد العبوا",
+							"العبوا يا ولاد",
+							"يلا العبوا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "a494b1875447cdae",
+							"text": "يَا وِلَاد اِلْعَبُوا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c4033df642e1087a",
+							"text": "يَا وِلَاد اِلْعَبُوا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4fa29f4c0a9d1c18",
+							"text": "It means: kids, play!.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "efa4365cc3344f90",
+								"text": "يَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "626f92cde242c3c0",
+								"text": "وِلَاد",
+								"lang": "ar"
+							},
+							{
+								"clip": "f4318465a8880f6b",
+								"text": "اِلْعَبُوا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "03766105482a8c14",
+								"text": "Hey kids, then play, to a group.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "189aadcde242bd1e",
+							"text": "لَيْلَى تُقَف فِين؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Coach Tarek",
+					"phrase": {
+						"arabic": "ليلى تقف فين؟",
+						"arabicTashkeel": "لَيْلَى تُقَف فِين؟",
+						"transliteration": "Layla tu'af feen?",
+						"english": "where should Laila stand?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4f483063b81429f0",
+							"text": "He's asking where Laila should stand. Tell her, Laila, stand here!",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "يا ليلى اقفي هنا",
+						"arabicTashkeel": "يَا لَيْلَى اُقَفِي هِنَا",
+						"transliteration": "ya Layla, u'afi hina!",
+						"english": "Laila, stand here!"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يا ليلى اقفي هنا",
+							"arabicTashkeel": "يَا لَيْلَى اُقَفِي هِنَا",
+							"transliteration": "ya Layla, u'afi hina!",
+							"english": "Laila, stand here!"
+						},
+						"accept": [
+							"يا ليلى اقفي هنا",
+							"يا ليلى أقفي هنا",
+							"يا ليلى اوقفي هنا",
+							"يا ليلى أوقفي هنا",
+							"اقفي هنا يا ليلى",
+							"يا ليلي اقفي هنا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "6d8364c2ab2e224d",
+							"text": "يَا لَيْلَى اُقَفِي هِنَا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9989dd396318fdea",
+							"text": "يَا لَيْلَى اُقَفِي هِنَا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cd8fb3fa31de9854",
+							"text": "It means: Laila, stand here!.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "efa4365cc3344f90",
+								"text": "يَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "bb5f2bfcb5f3d938",
+								"text": "لَيْلَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "cc1ff4e0fe82a02d",
+								"text": "اُقَفِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "70575fe7d0ee109c",
+								"text": "هِنَا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "52c0395098260048",
+								"text": "Call Laila, then use the girl's form.",
+								"lang": "en"
+							},
+							{
+								"clip": "9989dd396318fdea",
+								"text": "يَا لَيْلَى اُقَفِي هِنَا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b6c8d73d31b480eb",
+							"text": "فِيه عَرَبِيَّة جَايَّة",
+							"lang": "ar"
+						}
+					],
+					"who": "Coach Tarek",
+					"phrase": {
+						"arabic": "فيه عربية جاية",
+						"arabicTashkeel": "فِيه عَرَبِيَّة جَايَّة",
+						"transliteration": "feeh 'arabiyya gayya!",
+						"english": "there's a car coming!"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2f91917ce3672c64",
+							"text": "There's a car coming! Warn the kids.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "يا ولاد خلوا بالكو",
+						"arabicTashkeel": "يَا وِلَاد خَلُّوا بَالْكُو",
+						"transliteration": "ya wilaad, khallu balku!",
+						"english": "kids, watch out!"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يا ولاد خلوا بالكو",
+							"arabicTashkeel": "يَا وِلَاد خَلُّوا بَالْكُو",
+							"transliteration": "ya wilaad, khallu balku!",
+							"english": "kids, watch out!"
+						},
+						"accept": [
+							"يا ولاد خلوا بالكو",
+							"يا ولاد خلي بالكو",
+							"يا ولاد خلي بالكوا",
+							"يا ولاد خلوا بالكم",
+							"يا ولاد خلوا بالكوا",
+							"خلوا بالكو يا ولاد",
+							"يا أولاد خلوا بالكم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "1d3b977e4230df97",
+							"text": "يَا وِلَاد خَلُّوا بَالْكُو",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fec1326c0ec26de0",
+							"text": "يَا وِلَاد خَلُّوا بَالْكُو",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3c5ed1061da9d595",
+							"text": "It means: kids, watch out!.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "efa4365cc3344f90",
+								"text": "يَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "626f92cde242c3c0",
+								"text": "وِلَاد",
+								"lang": "ar"
+							},
+							{
+								"clip": "4e42cd53d47f37f2",
+								"text": "خَلُّوا",
+								"lang": "ar"
+							},
+							{
+								"clip": "8b9d1204cecaff29",
+								"text": "بَالْكُو",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "bdf5f1fa0e24d21b",
+								"text": "Hey kids, then, watch out, to a group.",
+								"lang": "en"
+							},
+							{
+								"clip": "fec1326c0ec26de0",
+								"text": "يَا وِلَاد خَلُّوا بَالْكُو",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5662370d9d2e1066",
+							"text": "خَلَّصْنَا التَّمْرِين",
+							"lang": "ar"
+						}
+					],
+					"who": "Coach Tarek",
+					"phrase": {
+						"arabic": "خلصنا التمرين",
+						"arabicTashkeel": "خَلَّصْنَا التَّمْرِين",
+						"transliteration": "khallasna t-tamreen",
+						"english": "we've finished practice"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fc7bf78b127380b2",
+							"text": "Everyone's safe, and practice is over. Tell the group, come on, off you go.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "يلا امشوا",
+						"arabicTashkeel": "يَلَّا اِمْشُوا",
+						"transliteration": "yalla, imshu!",
+						"english": "come on, off you go! (to a group)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يلا امشوا",
+							"arabicTashkeel": "يَلَّا اِمْشُوا",
+							"transliteration": "yalla, imshu!",
+							"english": "come on, off you go! (to a group)"
+						},
+						"accept": [
+							"يلا امشوا",
+							"يلا إمشوا",
+							"امشوا",
+							"يلا أمشوا",
+							"يا ولاد امشوا",
+							"يلا يا ولاد امشوا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "454bfae76100a189",
+							"text": "يَلَّا اِمْشُوا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "72765b2b33526d1f",
+							"text": "يَلَّا اِمْشُوا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5821cd650117672a",
+							"text": "It means: come on, off you go!, to a group.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2606e1a32e2f926b",
+								"text": "يَلَّا",
+								"lang": "ar"
+							},
+							{
+								"clip": "2983b68200b6d5e7",
+								"text": "اِمْشُوا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "57bf0f1c4901df25",
+								"text": "Come on, then walk, to a group.",
+								"lang": "en"
+							},
+							{
+								"clip": "72765b2b33526d1f",
+								"text": "يَلَّا اِمْشُوا",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "You're in charge",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "0adc12001f8307f3",
+							"text": "Now it's your practice. Coach Tarek will tell you what he sees on the pitch, and you decide what to shout.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "eb97f25ad72443c8",
+							"text": "You have two goals. Give an order to one child, and give an order to the whole group. Say \"help\" if you go blank.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're helping Coach Tarek run a kids' football practice at a club in Heliopolis. He wants you to direct the kids.",
+				"studentRole": "an assistant coach",
+				"otherRole": "Coach Tarek, who tells you what's happening on the pitch",
+				"partner": "Coach Tarek",
+				"partnerGender": "m",
+				"goalEnglish": "Give the kids clear instructions during practice.",
+				"missions": [
+					{
+						"text": "Give one child an order",
+						"phrase": {
+							"arabic": "يا عمر اجري",
+							"arabicTashkeel": "يَا عُمَر اِجْرِي",
+							"transliteration": "ya 'Umar, igri!",
+							"english": "Omar, run!"
+						},
+						"hint": {
+							"clip": "1b36e045f0fd85a8",
+							"text": "يَا عُمَر اِجْرِي",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Give the whole group an order",
+						"phrase": {
+							"arabic": "يا ولاد خلوا بالكو",
+							"arabicTashkeel": "يَا وِلَاد خَلُّوا بَالْكُو",
+							"transliteration": "ya wilaad, khallu balku!",
+							"english": "kids, watch out!"
+						},
+						"hint": {
+							"clip": "1d3b977e4230df97",
+							"text": "يَا وِلَاد خَلُّوا بَالْكُو",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

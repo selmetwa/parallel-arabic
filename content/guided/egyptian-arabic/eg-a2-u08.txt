@@ -1,0 +1,134 @@
+# eg-a2-u08 Means of Transportation (A2), guided.
+@partner Ahmed | m
+
+@phrase car | عَرَبِيَّة | 'arabiyya | a car
+@phrase by-car | بِالْعَرَبِيَّة | bil-'arabiyya | by car | بالعربية ; بعربية
+@phrase bus | أُتُوبِيس | utubees | a bus | أوتوبيس ; اتوبيس
+@phrase by-bus | بِالْأُتُوبِيس | bil-utubees | by bus | بالأوتوبيس ; بالاتوبيس ; بالاوتوبيس
+@phrase metro | الْمِتْرُو | il-mitru | the metro | مترو
+@phrase by-metro | بِالْمِتْرُو | bil-mitru | by metro | بالمترو
+@phrase taxi | تَاكْسِي | taksi | a taxi
+@phrase motorcycle | مُوتُوسِيكْل | mutusikl | a motorcycle | موتسيكل ; موتوسيكل ; متوسيكل
+@phrase train | قَطْر | 'atr | a train | قطار
+@phrase flight | طَيَرَان | tayaraan | flying, a flight
+@phrase ride | بَرْكَب | barkab | I ride, I take | أنا بركب
+@phrase ride-metro | بَرْكَب الْمِتْرُو | barkab il-mitru | I take the metro | أنا بركب المترو ; بركب مترو
+@phrase walk | بَمْشِي | bamshi | I walk | أنا بمشي ; بامشي
+@phrase no-walk | لَأ بَمْشِي | la', bamshi | no, I walk | لا بمشي ; لأ أنا بمشي ; بمشي
+@phrase get-off | بَنْزِل | banzil | I get off, I go down | أنا بنزل
+@phrase change | بَغَيَّر | baghayyar | I change | أنا بغير
+@phrase station | مَحَطَّة | mahatta | a station
+@phrase off-station | بَنْزِل فِي الْمَحَطَّة | banzil fil-mahatta | I get off at the station | أنا بنزل في المحطة
+@phrase want-go | عَايِز أَرُوح | 'aayiz arooh | I want to go (a man) | عايزة أروح ; أنا عايز أروح ; أنا عايزة أروح
+@phrase want-go-f | عَايْزَة أَرُوح | 'ayza arooh | I want to go (a woman)
+@phrase want-airport | عَايِز أَرُوح الْمَطَار | 'aayiz arooh il-mataar | I want to go to the airport (a man) | عايزة أروح المطار ; أنا عايز أروح المطار ; أنا عايزة أروح المطار
+@phrase airport | الْمَطَار | il-mataar | the airport | مطار
+@phrase how-go | إِزَّاي أَرُوح الْمَحَطَّة؟ | izzaay arooh il-mahatta? | how do I get to the station? | أروح المحطة إزاي ; ازاي اروح المحطة
+@phrase how-go-tahrir | إِزَّاي أَرُوح التَّحْرِير؟ | izzaay arooh it-Tahreer? | how do I get to Tahrir? | أروح التحرير إزاي ; إزاي أروح ميدان التحرير ; أروح ميدان التحرير إزاي
+@phrase work-how-q | بِتْرُوح الشُّغْل إِزَّاي؟ | bitrooh ish-shughl izzaay? | how do you go to work? (to a man)
+@phrase have-car-q | عَنْدَك عَرَبِيَّة؟ | 'andak 'arabiyya? | do you have a car? (to a man)
+@phrase where-go-q | عَايِز تِرُوح فِين؟ | 'aayiz tirooh feen? | where do you want to go? (to a man)
+@phrase take-taxi | الْمَسَافَة كْبِيرَة خُد تَاكْسِي | il-masaafa kbeera, khud taksi | it's a long way, take a taxi (to a man)
+@phrase take-sadat | اِرْكَب الْمِتْرُو وِانْزِل فِي السَّادَات | irkab il-mitru w-inzil fis-Saadaat | take the metro and get off at Sadat (to a man)
+
+@section On the road
+T: More than twenty million people live in greater Cairo, and most of them seem to be on the road. Let's get you moving too. A car. {car}
+NOTE: ع | A squeeze low in the throat, right at the start
+YOU: car
+HELP: Squeeze, then roll the R lightly. {car:slow}
+T: A bus. It came from French. {bus}
+YOU: bus
+T: The metro. {metro}
+YOU: metro
+T: It was the first metro in Africa, and it's still the fastest way across the city.
+T: A taxi. {taxi}
+YOU: taxi
+T: A motorcycle. {motorcycle}
+YOU: motorcycle
+HELP: Go through it slowly, and join the K and the L at the end. {motorcycle:slow}
+
+@section Going further
+T: A train. {train}
+NOTE: ق | In Egypt, usually just a catch in the throat
+YOU: train
+HELP: A catch, a short A, and a heavy T. {train:slow}
+T: Flying, or a flight. {flight}
+YOU: flight
+T: The airport is from the same family. {airport}
+YOU: airport
+T: How is this person travelling, in English? {train}
+ENG: train | train ; by train ; a train ; the train
+
+@section By car, by metro
+T: To say by, Arabic puts a B sound right on the front of the word. By car. {by-car}
+YOU: by-car
+T: So how do you say, by metro?
+YOU: by-metro recall
+HELP: The metro, with the B on the front. {by-metro:slow}
+T: And by bus?
+YOU: by-bus recall
+HELP: The bus, with the B on the front. {by-bus:slow}
+
+@section Ride, change, get off
+T: I ride, or I take. You use it for anything you get into. {ride}
+YOU: ride
+T: Now say, I take the metro.
+YOU: ride-metro recall
+HELP: I ride, the metro. {ride-metro:slow}
+T: I walk. {walk}
+YOU: walk
+T: I get off. It really means, I go down. {get-off}
+YOU: get-off
+T: I change, like changing lines. {change}
+NOTE: غ | Like a soft gargle, similar to a French r
+YOU: change
+T: A station. A bus stop is the same word. {station}
+YOU: station
+HELP: A breathy H, then a strong, heavy T. {station:slow}
+T: Now say, I get off at the station. At is just the word for in.
+YOU: off-station recall
+HELP: I get off, in the station. {off-station:slow}
+
+@section I want to go
+T: I want to go. A man says it like this. {want-go}
+T: And a woman. {want-go-f}
+T: Use yours, and say, I want to go to the airport.
+YOU: want-airport recall
+HELP: I want, I go, the airport. There's no word for to. {want-airport:slow}
+T: And this is how you ask for directions. How do I get to the station? {how-go}
+YOU: how-go
+HELP: How, I go, the station. {how-go:slow}
+T: Now ask how to get to Tahrir Square. You only need its name, Tahrir.
+YOU: how-go-tahrir recall
+HELP: How, I go, and then the place. {how-go-tahrir:slow}
+
+@section Ahmed knows the way
+T: Ahmed works with you, and he has an opinion about every road in Cairo.
+M: {work-how-q}
+T: He's asking how you go to work. Tell him, by metro.
+YOU: by-metro recall
+HELP: The metro, with the B on the front.
+M: {have-car-q}
+T: You don't. Say no, I walk.
+YOU: no-walk recall
+HELP: No, and then, I walk. {no-walk:slow}
+M: {where-go-q}
+T: What does he want to know, in English?
+ENG: where-go-q | where do you want to go ; where I want to go ; where do I want to go ; where are you going ; where ; where you want to go
+T: Tell him you want to go to the airport.
+YOU: want-airport recall
+HELP: I want, I go, the airport.
+M: {take-taxi}
+T: He says it's a long distance. What should you take?
+ENG: take-taxi | taxi ; a taxi ; take a taxi ; the taxi
+T: And before you go, ask him how to get to Tahrir.
+YOU: how-go-tahrir recall
+HELP: How, I go, and then the place.
+M: {take-sadat}
+T: Take the metro, and get off at a station called Sadat. That's exactly right, it's under the square.
+
+@section Finding your way
+T: Now get yourself across the city. You have a meeting in Heliopolis, and you've never been there. Ahmed has.
+T: You have two goals. Ask how to get there, and tell him how you like to travel. Say "help" if you need it.
+@mission how-go | Ask how to get there
+@mission ride-metro | Say how you'll travel

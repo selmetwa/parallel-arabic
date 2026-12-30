@@ -1,0 +1,2207 @@
+{
+	"topicId": "eg-b2-u16",
+	"dialect": "egyptian-arabic",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "In court",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "103178ecc13462a1",
+							"text": "Your friend Hisham is a lawyer. People call him Ustaz, a polite title for lawyers and teachers. He'll be here in a few minutes, so let's prepare. The court.",
+							"lang": "en"
+						},
+						{
+							"clip": "237504b0fcbf5b3b",
+							"text": "الْمَحْكَمَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "المحكمة",
+						"arabicTashkeel": "الْمَحْكَمَة",
+						"transliteration": "il-mahkama",
+						"english": "the court"
+					},
+					"note": {
+						"letter": "ح",
+						"text": "A breathy h from deep in the throat"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المحكمة",
+							"arabicTashkeel": "الْمَحْكَمَة",
+							"transliteration": "il-mahkama",
+							"english": "the court"
+						},
+						"accept": [
+							"المحكمة",
+							"محكمة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "237504b0fcbf5b3b",
+							"text": "الْمَحْكَمَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f407e5065992e223",
+							"text": "الْمَحْكَمَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e35e5a2411e3b701",
+							"text": "It means: the court.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ca85ade4d0bd8a20",
+							"text": "The law.",
+							"lang": "en"
+						},
+						{
+							"clip": "f8b5e51b087f66b9",
+							"text": "الْقَانُون",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "القانون",
+						"arabicTashkeel": "الْقَانُون",
+						"transliteration": "il-qanoon",
+						"english": "the law"
+					},
+					"note": {
+						"letter": "ق",
+						"text": "A deep k, because the word is formal"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "القانون",
+							"arabicTashkeel": "الْقَانُون",
+							"transliteration": "il-qanoon",
+							"english": "the law"
+						},
+						"accept": [
+							"القانون",
+							"قانون"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f8b5e51b087f66b9",
+							"text": "الْقَانُون",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0a2a5d00d5d5fee4",
+							"text": "الْقَانُون",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ddffc20d59cc2c99",
+							"text": "It means: the law.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "14fc912371420978",
+							"text": "You've been against an idea. So say, that's against the law.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ده ضد القانون",
+						"arabicTashkeel": "دَه ضِدّ الْقَانُون",
+						"transliteration": "da didd il-qanoon",
+						"english": "that's against the law"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ده ضد القانون",
+							"arabicTashkeel": "دَه ضِدّ الْقَانُون",
+							"transliteration": "da didd il-qanoon",
+							"english": "that's against the law"
+						},
+						"accept": [
+							"ده ضد القانون",
+							"ضد القانون"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b00949cdee420242",
+							"text": "دَه ضِدّ الْقَانُون",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "28e08096d8efb6b7",
+							"text": "دَه ضِدّ الْقَانُون",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b6911676b2686ab3",
+							"text": "It means: that's against the law.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d9d1c8bb906d28a3",
+								"text": "دَه",
+								"lang": "ar"
+							},
+							{
+								"clip": "49ed12d2d5c90765",
+								"text": "ضِدّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "f8b5e51b087f66b9",
+								"text": "الْقَانُون",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "26bc68d3399bced0",
+								"text": "That, against, the law.",
+								"lang": "en"
+							},
+							{
+								"clip": "28e08096d8efb6b7",
+								"text": "دَه ضِدّ الْقَانُون",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "df7a513ee92b4315",
+							"text": "A case.",
+							"lang": "en"
+						},
+						{
+							"clip": "37fe9b5813568d3d",
+							"text": "قَضِيَّة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قضية",
+						"arabicTashkeel": "قَضِيَّة",
+						"transliteration": "qadiyya",
+						"english": "a case, a cause"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قضية",
+							"arabicTashkeel": "قَضِيَّة",
+							"transliteration": "qadiyya",
+							"english": "a case, a cause"
+						},
+						"accept": [
+							"قضية",
+							"القضية"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "37fe9b5813568d3d",
+							"text": "قَضِيَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "14655803a541a812",
+							"text": "قَضِيَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8909cb07ddb97a3b",
+							"text": "It means: a case, a cause.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "f4a4c830980f39ce",
+								"text": "A deep K, then a heavy D.",
+								"lang": "en"
+							},
+							{
+								"clip": "14655803a541a812",
+								"text": "قَضِيَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "71b6817683ebca96",
+							"text": "Ask what it's about.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "القضية عن إيه؟",
+						"arabicTashkeel": "الْقَضِيَّة عَن إِيه؟",
+						"transliteration": "il-qadiyya 'an eh?",
+						"english": "what's the case about?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "القضية عن إيه؟",
+							"arabicTashkeel": "الْقَضِيَّة عَن إِيه؟",
+							"transliteration": "il-qadiyya 'an eh?",
+							"english": "what's the case about?"
+						},
+						"accept": [
+							"القضية عن إيه؟",
+							"قضية عن إيه",
+							"القضية دي عن إيه",
+							"قضية إيه"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "3ca2e4f1d3687c83",
+							"text": "الْقَضِيَّة عَن إِيه؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1758310d520521d2",
+							"text": "الْقَضِيَّة عَن إِيه؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "25f0eb4ac224aa9a",
+							"text": "It means: what's the case about?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a4330119f2ae0683",
+								"text": "الْقَضِيَّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "2adf3c4027e95c0f",
+								"text": "عَن",
+								"lang": "ar"
+							},
+							{
+								"clip": "cffc3077a7ce0967",
+								"text": "إِيه؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "dee25fcf3e781a5a",
+								"text": "The case, about, what.",
+								"lang": "en"
+							},
+							{
+								"clip": "1758310d520521d2",
+								"text": "الْقَضِيَّة عَن إِيه؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Who did it?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "ad0a1b3efba6f4f8",
+							"text": "The accused.",
+							"lang": "en"
+						},
+						{
+							"clip": "0c30cfb40bdfa18f",
+							"text": "الْمُتَّهَم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "المتهم",
+						"arabicTashkeel": "الْمُتَّهَم",
+						"transliteration": "il-muttaham",
+						"english": "the accused"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المتهم",
+							"arabicTashkeel": "الْمُتَّهَم",
+							"transliteration": "il-muttaham",
+							"english": "the accused"
+						},
+						"accept": [
+							"المتهم",
+							"متهم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0c30cfb40bdfa18f",
+							"text": "الْمُتَّهَم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b0bb69ae123dd60d",
+							"text": "الْمُتَّهَم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "29870bf5752400f6",
+							"text": "It means: the accused.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "c88a545fc42cfdfd",
+								"text": "Hold the T.",
+								"lang": "en"
+							},
+							{
+								"clip": "b0bb69ae123dd60d",
+								"text": "الْمُتَّهَم",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "93563a17a7e1ae0e",
+							"text": "Ask who that is.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "مين المتهم؟",
+						"arabicTashkeel": "مِين الْمُتَّهَم؟",
+						"transliteration": "meen il-muttaham?",
+						"english": "who's the accused?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مين المتهم؟",
+							"arabicTashkeel": "مِين الْمُتَّهَم؟",
+							"transliteration": "meen il-muttaham?",
+							"english": "who's the accused?"
+						},
+						"accept": [
+							"مين المتهم؟",
+							"المتهم مين"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "569fd2e914aa48e1",
+							"text": "مِين الْمُتَّهَم؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "358df01d41d75cdf",
+							"text": "مِين الْمُتَّهَم؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cded8fba5ec80ea0",
+							"text": "It means: who's the accused?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a357919608a394f4",
+								"text": "مِين",
+								"lang": "ar"
+							},
+							{
+								"clip": "675ec7060152f9ce",
+								"text": "الْمُتَّهَم؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a2b9c32becb09804",
+								"text": "Who, the accused.",
+								"lang": "en"
+							},
+							{
+								"clip": "358df01d41d75cdf",
+								"text": "مِين الْمُتَّهَم؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "174afef8ef2f1dc7",
+							"text": "A crime.",
+							"lang": "en"
+						},
+						{
+							"clip": "b57a0a0d31ccf024",
+							"text": "جَرِيمَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "جريمة",
+						"arabicTashkeel": "جَرِيمَة",
+						"transliteration": "gareema",
+						"english": "a crime"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "جريمة",
+							"arabicTashkeel": "جَرِيمَة",
+							"transliteration": "gareema",
+							"english": "a crime"
+						},
+						"accept": [
+							"جريمة",
+							"الجريمة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b57a0a0d31ccf024",
+							"text": "جَرِيمَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8fa91dc0901a24d6",
+							"text": "جَرِيمَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a9eccc88f70a5b22",
+							"text": "It means: a crime.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e6c68a4ed44ef3bb",
+							"text": "Theft.",
+							"lang": "en"
+						},
+						{
+							"clip": "14a74246ee5c68d3",
+							"text": "سِرْقَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "سرقة",
+						"arabicTashkeel": "سِرْقَة",
+						"transliteration": "sir'a",
+						"english": "theft"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "سرقة",
+							"arabicTashkeel": "سِرْقَة",
+							"transliteration": "sir'a",
+							"english": "theft"
+						},
+						"accept": [
+							"سرقة",
+							"السرقة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "14a74246ee5c68d3",
+							"text": "سِرْقَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a0e7ebf6332e4246",
+							"text": "سِرْقَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "97599c7137f7fefa",
+							"text": "It means: theft.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f33c3cae204e2817",
+							"text": "A witness.",
+							"lang": "en"
+						},
+						{
+							"clip": "dcc786e94a1e1bf3",
+							"text": "شَاهِد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شاهد",
+						"arabicTashkeel": "شَاهِد",
+						"transliteration": "shaahid",
+						"english": "a witness"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شاهد",
+							"arabicTashkeel": "شَاهِد",
+							"transliteration": "shaahid",
+							"english": "a witness"
+						},
+						"accept": [
+							"شاهد",
+							"الشاهد",
+							"شاهد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "dcc786e94a1e1bf3",
+							"text": "شَاهِد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "15bc2dc66f10e152",
+							"text": "شَاهِد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "96768a71fd2c25bf",
+							"text": "It means: a witness.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b54e020e8daf55d4",
+							"text": "You know, there was. Ask, was there a witness?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كان فيه شاهد؟",
+						"arabicTashkeel": "كَان فِيه شَاهِد؟",
+						"transliteration": "kaan feeh shaahid?",
+						"english": "was there a witness?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كان فيه شاهد؟",
+							"arabicTashkeel": "كَان فِيه شَاهِد؟",
+							"transliteration": "kaan feeh shaahid?",
+							"english": "was there a witness?"
+						},
+						"accept": [
+							"كان فيه شاهد؟",
+							"كان في شاهد",
+							"هو كان فيه شاهد"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "69440a415d3c755c",
+							"text": "كَان فِيه شَاهِد؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bdef6b14426d2f7f",
+							"text": "كَان فِيه شَاهِد؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "051712f38002681d",
+							"text": "It means: was there a witness?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0e6e2e210d5730dc",
+								"text": "كَان",
+								"lang": "ar"
+							},
+							{
+								"clip": "e5fe83644524e2cc",
+								"text": "فِيه",
+								"lang": "ar"
+							},
+							{
+								"clip": "4b4bef456b413de0",
+								"text": "شَاهِد؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ec697cdae09c87ba",
+								"text": "Was, there, a witness.",
+								"lang": "en"
+							},
+							{
+								"clip": "bdef6b14426d2f7f",
+								"text": "كَان فِيه شَاهِد؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Police and fines",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "41a3abd0d3c6f3b5",
+							"text": "The police.",
+							"lang": "en"
+						},
+						{
+							"clip": "c6ca2f80d73211eb",
+							"text": "الشُّرْطَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الشرطة",
+						"arabicTashkeel": "الشُّرْطَة",
+						"transliteration": "ish-shurta",
+						"english": "the police"
+					},
+					"note": {
+						"letter": "ط",
+						"text": "A heavy t"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الشرطة",
+							"arabicTashkeel": "الشُّرْطَة",
+							"transliteration": "ish-shurta",
+							"english": "the police"
+						},
+						"accept": [
+							"الشرطة",
+							"شرطة",
+							"البوليس",
+							"بوليس"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c6ca2f80d73211eb",
+							"text": "الشُّرْطَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c84c00a0dff9db1b",
+							"text": "الشُّرْطَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "92626e101617c58e",
+							"text": "It means: the police.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c5e6c6d1e68dbfac",
+							"text": "A violation. It's what you'll call a parking or speeding fine, too.",
+							"lang": "en"
+						},
+						{
+							"clip": "d1d2a49f2668a0c6",
+							"text": "مُخَالْفَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مخالفة",
+						"arabicTashkeel": "مُخَالْفَة",
+						"transliteration": "mukhalfa",
+						"english": "a violation, a fine"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مخالفة",
+							"arabicTashkeel": "مُخَالْفَة",
+							"transliteration": "mukhalfa",
+							"english": "a violation, a fine"
+						},
+						"accept": [
+							"مخالفة",
+							"مخالفة",
+							"المخالفة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d1d2a49f2668a0c6",
+							"text": "مُخَالْفَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "90ba6530be4b6b73",
+							"text": "مُخَالْفَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4dad8d98d22c614a",
+							"text": "It means: a violation, a fine.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6cb1e0b58856a8a2",
+							"text": "I got a fine. Literally, I took a violation.",
+							"lang": "en"
+						},
+						{
+							"clip": "e5fefc34c19bb182",
+							"text": "خَدْت مُخَالْفَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خدت مخالفة",
+						"arabicTashkeel": "خَدْت مُخَالْفَة",
+						"transliteration": "khadt mukhalfa",
+						"english": "I got a fine"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خدت مخالفة",
+							"arabicTashkeel": "خَدْت مُخَالْفَة",
+							"transliteration": "khadt mukhalfa",
+							"english": "I got a fine"
+						},
+						"accept": [
+							"خدت مخالفة",
+							"أخدت مخالفة",
+							"أنا خدت مخالفة",
+							"أنا أخدت مخالفة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e5fefc34c19bb182",
+							"text": "خَدْت مُخَالْفَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ac2400b458a7d85e",
+							"text": "خَدْت مُخَالْفَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cfde080bc03b80f0",
+							"text": "It means: I got a fine.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "54cc3d9a4f1bb76e",
+								"text": "خَدْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "d1d2a49f2668a0c6",
+								"text": "مُخَالْفَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "2cdc048fb7b7260a",
+								"text": "I took, a violation.",
+								"lang": "en"
+							},
+							{
+								"clip": "ac2400b458a7d85e",
+								"text": "خَدْت مُخَالْفَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "29bef996e0ea2102",
+							"text": "What happened to this person, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "e5fefc34c19bb182",
+							"text": "خَدْت مُخَالْفَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خدت مخالفة",
+						"arabicTashkeel": "خَدْت مُخَالْفَة",
+						"transliteration": "khadt mukhalfa",
+						"english": "I got a fine"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "خدت مخالفة",
+							"arabicTashkeel": "خَدْت مُخَالْفَة",
+							"transliteration": "khadt mukhalfa",
+							"english": "I got a fine"
+						},
+						"accept": [
+							"they got a fine",
+							"a fine",
+							"got a fine",
+							"he got a fine",
+							"she got a fine",
+							"they got a ticket",
+							"a ticket",
+							"got a ticket",
+							"I got a fine",
+							"fined",
+							"they were fined",
+							"he was fined"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e5fefc34c19bb182",
+							"text": "خَدْت مُخَالْفَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ac2400b458a7d85e",
+							"text": "خَدْت مُخَالْفَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cfde080bc03b80f0",
+							"text": "It means: I got a fine.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Rights",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "e44f216b04eb6fa8",
+							"text": "A right. It's also the word for truth.",
+							"lang": "en"
+						},
+						{
+							"clip": "27c0c6595a4df95d",
+							"text": "حَقّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "حق",
+						"arabicTashkeel": "حَقّ",
+						"transliteration": "ha''",
+						"english": "a right"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "حق",
+							"arabicTashkeel": "حَقّ",
+							"transliteration": "ha''",
+							"english": "a right"
+						},
+						"accept": [
+							"حق",
+							"الحق"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "27c0c6595a4df95d",
+							"text": "حَقّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "70df92fdffbd24d1",
+							"text": "حَقّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "720bcf8b6e29585f",
+							"text": "It means: a right.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "49fbe424fb72a68c",
+								"text": "A breathy H, and then a catch that you hold.",
+								"lang": "en"
+							},
+							{
+								"clip": "70df92fdffbd24d1",
+								"text": "حَقّ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4c179466a8d33b31",
+							"text": "It's your right. You're speaking to a man.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ده حقك",
+						"arabicTashkeel": "دَه حَقَّك",
+						"transliteration": "da ha''ak",
+						"english": "it's your right (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ده حقك",
+							"arabicTashkeel": "دَه حَقَّك",
+							"transliteration": "da ha''ak",
+							"english": "it's your right (to a man)"
+						},
+						"accept": [
+							"ده حقك",
+							"ده من حقك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "3425d357e94bf52f",
+							"text": "دَه حَقَّك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "514d1f238c45bb04",
+							"text": "دَه حَقَّك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9d5878ee9c1fbfab",
+							"text": "It means: it's your right, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d9d1c8bb906d28a3",
+								"text": "دَه",
+								"lang": "ar"
+							},
+							{
+								"clip": "e1404a434a3da0b0",
+								"text": "حَقَّك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "343208a9a32d9174",
+								"text": "That, your right.",
+								"lang": "en"
+							},
+							{
+								"clip": "514d1f238c45bb04",
+								"text": "دَه حَقَّك",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "04ca7dccfd4e4a8e",
+							"text": "Everyone has a right to a lawyer.",
+							"lang": "en"
+						},
+						{
+							"clip": "c4793c75ea89c6eb",
+							"text": "كُلّ وَاحِد لِيه حَقّ فِي مُحَامِي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كل واحد ليه حق في محامي",
+						"arabicTashkeel": "كُلّ وَاحِد لِيه حَقّ فِي مُحَامِي",
+						"transliteration": "kull waahid leeh ha'' fi muhaami",
+						"english": "everyone has a right to a lawyer"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كل واحد ليه حق في محامي",
+							"arabicTashkeel": "كُلّ وَاحِد لِيه حَقّ فِي مُحَامِي",
+							"transliteration": "kull waahid leeh ha'' fi muhaami",
+							"english": "everyone has a right to a lawyer"
+						},
+						"accept": [
+							"كل واحد ليه حق في محامي",
+							"كل واحد له حق في محامي",
+							"كل واحد ليه الحق في محامي",
+							"كل واحد من حقه محامي",
+							"كل واحد له الحق في محامي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c4793c75ea89c6eb",
+							"text": "كُلّ وَاحِد لِيه حَقّ فِي مُحَامِي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "49ef9c2a6e1842b5",
+							"text": "كُلّ وَاحِد لِيه حَقّ فِي مُحَامِي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "29d2b81b04ad68f2",
+							"text": "It means: everyone has a right to a lawyer.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2092e554ae974edd",
+								"text": "كُلّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "481f7aef28b9ac1f",
+								"text": "وَاحِد",
+								"lang": "ar"
+							},
+							{
+								"clip": "697ad9763c064719",
+								"text": "لِيه",
+								"lang": "ar"
+							},
+							{
+								"clip": "27c0c6595a4df95d",
+								"text": "حَقّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "c881763597c286f3",
+								"text": "فِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "a734ad639625f643",
+								"text": "مُحَامِي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b00b1f950bd69e05",
+								"text": "Every, one, he has, a right, in, a lawyer.",
+								"lang": "en"
+							},
+							{
+								"clip": "49ef9c2a6e1842b5",
+								"text": "كُلّ وَاحِد لِيه حَقّ فِي مُحَامِي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f5d5fdef07d07f48",
+							"text": "Human rights. This one is formal, so the deep K comes back, twice.",
+							"lang": "en"
+						},
+						{
+							"clip": "294d6e90d8388a94",
+							"text": "حُقُوق الْإِنْسَان",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "حقوق الإنسان",
+						"arabicTashkeel": "حُقُوق الْإِنْسَان",
+						"transliteration": "huqooq il-insaan",
+						"english": "human rights"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "حقوق الإنسان",
+							"arabicTashkeel": "حُقُوق الْإِنْسَان",
+							"transliteration": "huqooq il-insaan",
+							"english": "human rights"
+						},
+						"accept": [
+							"حقوق الإنسان"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "294d6e90d8388a94",
+							"text": "حُقُوق الْإِنْسَان",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9199a1057c65919a",
+							"text": "حُقُوق الْإِنْسَان",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a4940dc6abb5643d",
+							"text": "It means: human rights.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a32b02f213b1c72a",
+								"text": "حُقُوق",
+								"lang": "ar"
+							},
+							{
+								"clip": "6523dd06850135b5",
+								"text": "الْإِنْسَان",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "88370097d083d44a",
+								"text": "Rights, of the human.",
+								"lang": "en"
+							},
+							{
+								"clip": "9199a1057c65919a",
+								"text": "حُقُوق الْإِنْسَان",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Waiting for justice",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "f6254538872e0c50",
+							"text": "The verdict.",
+							"lang": "en"
+						},
+						{
+							"clip": "14f4c8d7b53590fc",
+							"text": "الْحُكْم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الحكم",
+						"arabicTashkeel": "الْحُكْم",
+						"transliteration": "il-hukm",
+						"english": "the verdict"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الحكم",
+							"arabicTashkeel": "الْحُكْم",
+							"transliteration": "il-hukm",
+							"english": "the verdict"
+						},
+						"accept": [
+							"الحكم",
+							"حكم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "14f4c8d7b53590fc",
+							"text": "الْحُكْم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8878e2f24f1247cc",
+							"text": "الْحُكْم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5d6a7730fd78a0d7",
+							"text": "It means: the verdict.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a01c77c05fb9f535",
+							"text": "Ask when it is.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الحكم إمتى؟",
+						"arabicTashkeel": "الْحُكْم إِمْتَى؟",
+						"transliteration": "il-hukm imta?",
+						"english": "when is the verdict?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الحكم إمتى؟",
+							"arabicTashkeel": "الْحُكْم إِمْتَى؟",
+							"transliteration": "il-hukm imta?",
+							"english": "when is the verdict?"
+						},
+						"accept": [
+							"الحكم إمتى؟",
+							"إمتى الحكم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "c6fefb54461667ac",
+							"text": "الْحُكْم إِمْتَى؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "260b5921688a0805",
+							"text": "الْحُكْم إِمْتَى؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e9f5e21c43fd01c9",
+							"text": "It means: when is the verdict?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "14f4c8d7b53590fc",
+								"text": "الْحُكْم",
+								"lang": "ar"
+							},
+							{
+								"clip": "3f2f90fe211ce572",
+								"text": "إِمْتَى؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f6bf03afee9a60ad",
+								"text": "The verdict, when.",
+								"lang": "en"
+							},
+							{
+								"clip": "260b5921688a0805",
+								"text": "الْحُكْم إِمْتَى؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7a4cd18cec1342c9",
+							"text": "I hope there will be justice.",
+							"lang": "en"
+						},
+						{
+							"clip": "0334f1ae659261e4",
+							"text": "أَتْمَنَّى يِكُون فِيه عَدَالَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أتمنى يكون فيه عدالة",
+						"arabicTashkeel": "أَتْمَنَّى يِكُون فِيه عَدَالَة",
+						"transliteration": "atmanna yikoon feeh 'adaala",
+						"english": "I hope there will be justice"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أتمنى يكون فيه عدالة",
+							"arabicTashkeel": "أَتْمَنَّى يِكُون فِيه عَدَالَة",
+							"transliteration": "atmanna yikoon feeh 'adaala",
+							"english": "I hope there will be justice"
+						},
+						"accept": [
+							"أتمنى يكون فيه عدالة",
+							"بتمنى يكون فيه عدالة",
+							"أتمنى يكون في عدالة",
+							"اتمنى يكون فيه عدالة",
+							"أتمنى يكون فيه عدل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0334f1ae659261e4",
+							"text": "أَتْمَنَّى يِكُون فِيه عَدَالَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2e9e0524efb4157c",
+							"text": "أَتْمَنَّى يِكُون فِيه عَدَالَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "35a364662db89e9e",
+							"text": "It means: I hope there will be justice.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "312e10dd169ca6db",
+								"text": "أَتْمَنَّى",
+								"lang": "ar"
+							},
+							{
+								"clip": "5c5885f096fe7a0a",
+								"text": "يِكُون",
+								"lang": "ar"
+							},
+							{
+								"clip": "e5fe83644524e2cc",
+								"text": "فِيه",
+								"lang": "ar"
+							},
+							{
+								"clip": "58b50c7e08eb8c5e",
+								"text": "عَدَالَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6a19624dddfed8e7",
+								"text": "I hope, it will be, there, justice.",
+								"lang": "en"
+							},
+							{
+								"clip": "2e9e0524efb4157c",
+								"text": "أَتْمَنَّى يِكُون فِيه عَدَالَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "392c10027248a29a",
+							"text": "And, that's a big responsibility.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "دي مسؤولية كبيرة",
+						"arabicTashkeel": "دِي مَسْؤُولِيَّة كِبِيرَة",
+						"transliteration": "di mas'uliyya kbeera",
+						"english": "that's a big responsibility"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "دي مسؤولية كبيرة",
+							"arabicTashkeel": "دِي مَسْؤُولِيَّة كِبِيرَة",
+							"transliteration": "di mas'uliyya kbeera",
+							"english": "that's a big responsibility"
+						},
+						"accept": [
+							"دي مسؤولية كبيرة",
+							"مسؤولية كبيرة",
+							"دي مسئولية كبيرة",
+							"مسئولية كبيرة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "827c0e5cb6da61d0",
+							"text": "دِي مَسْؤُولِيَّة كِبِيرَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "44bf16a065af3ea6",
+							"text": "دِي مَسْؤُولِيَّة كِبِيرَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5c619428729e6648",
+							"text": "It means: that's a big responsibility.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "909cae86be76e2f5",
+								"text": "دِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "436453cf7e342779",
+								"text": "مَسْؤُولِيَّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "9e081c2169411115",
+								"text": "كِبِيرَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "aa36cdd02b5ec737",
+								"text": "That, a responsibility, big.",
+								"lang": "en"
+							},
+							{
+								"clip": "44bf16a065af3ea6",
+								"text": "دِي مَسْؤُولِيَّة كِبِيرَة",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Coffee with Hisham",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "18fd72873ad7b8b0",
+							"text": "He drops his heavy black bag on the floor, and orders a double.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "3d1341cd2d0a2633",
+							"text": "قَضِّيت الْيُوم كُلُّه فِي الْمَحْكَمَة",
+							"lang": "ar"
+						}
+					],
+					"who": "Ustaz Hisham",
+					"phrase": {
+						"arabic": "قضيت اليوم كله في المحكمة",
+						"arabicTashkeel": "قَضِّيت الْيُوم كُلُّه فِي الْمَحْكَمَة",
+						"transliteration": "'addeet il-yoom kullu fil-mahkama",
+						"english": "I spent the whole day at the court"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4a8c4a199675d17d",
+							"text": "Where did he spend his day, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "قضيت اليوم كله في المحكمة",
+						"arabicTashkeel": "قَضِّيت الْيُوم كُلُّه فِي الْمَحْكَمَة",
+						"transliteration": "'addeet il-yoom kullu fil-mahkama",
+						"english": "I spent the whole day at the court"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "قضيت اليوم كله في المحكمة",
+							"arabicTashkeel": "قَضِّيت الْيُوم كُلُّه فِي الْمَحْكَمَة",
+							"transliteration": "'addeet il-yoom kullu fil-mahkama",
+							"english": "I spent the whole day at the court"
+						},
+						"accept": [
+							"in court",
+							"court",
+							"at court",
+							"at the court",
+							"in the court",
+							"the court",
+							"the whole day in court",
+							"all day in court",
+							"the courthouse",
+							"at the courthouse"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "af25836a6d951b1f",
+							"text": "قَضِّيت الْيُوم كُلُّه فِي الْمَحْكَمَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4559d7c2d0c51513",
+							"text": "قَضِّيت الْيُوم كُلُّه فِي الْمَحْكَمَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "edc516e79178fcee",
+							"text": "It means: I spent the whole day at the court.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6434d57907f4bb50",
+							"text": "Ask him what the case is about. Then listen.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "القضية عن إيه؟",
+						"arabicTashkeel": "الْقَضِيَّة عَن إِيه؟",
+						"transliteration": "il-qadiyya 'an eh?",
+						"english": "what's the case about?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "القضية عن إيه؟",
+							"arabicTashkeel": "الْقَضِيَّة عَن إِيه؟",
+							"transliteration": "il-qadiyya 'an eh?",
+							"english": "what's the case about?"
+						},
+						"accept": [
+							"القضية عن إيه؟",
+							"قضية عن إيه",
+							"القضية دي عن إيه",
+							"قضية إيه"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "3ca2e4f1d3687c83",
+							"text": "الْقَضِيَّة عَن إِيه؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1758310d520521d2",
+							"text": "الْقَضِيَّة عَن إِيه؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "25f0eb4ac224aa9a",
+							"text": "It means: what's the case about?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a4330119f2ae0683",
+								"text": "الْقَضِيَّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "2adf3c4027e95c0f",
+								"text": "عَن",
+								"lang": "ar"
+							},
+							{
+								"clip": "cffc3077a7ce0967",
+								"text": "إِيه؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "dee25fcf3e781a5a",
+								"text": "The case, about, what.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ee0165c9a8e1250d",
+							"text": "شَابّ وِالْقَضِيَّة سِرْقَة مُوبَايِل",
+							"lang": "ar"
+						}
+					],
+					"who": "Ustaz Hisham",
+					"phrase": {
+						"arabic": "شاب والقضية سرقة موبايل",
+						"arabicTashkeel": "شَابّ وِالْقَضِيَّة سِرْقَة مُوبَايِل",
+						"transliteration": "shaabb, wil-qadiyya sir'it mubayl",
+						"english": "a young man, and the case is a stolen phone"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1750c4c555b39af3",
+							"text": "هُوَّ بِيْقُول إِنُّه بَرِيء",
+							"lang": "ar"
+						}
+					],
+					"who": "Ustaz Hisham",
+					"phrase": {
+						"arabic": "هو بيقول إنه بريء",
+						"arabicTashkeel": "هُوَّ بِيْقُول إِنُّه بَرِيء",
+						"transliteration": "huwwa biy'ool innu baree'",
+						"english": "he says he's innocent"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4a9dd06205fc349a",
+							"text": "He says he's innocent. Ask if there was a witness.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كان فيه شاهد؟",
+						"arabicTashkeel": "كَان فِيه شَاهِد؟",
+						"transliteration": "kaan feeh shaahid?",
+						"english": "was there a witness?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كان فيه شاهد؟",
+							"arabicTashkeel": "كَان فِيه شَاهِد؟",
+							"transliteration": "kaan feeh shaahid?",
+							"english": "was there a witness?"
+						},
+						"accept": [
+							"كان فيه شاهد؟",
+							"كان في شاهد",
+							"هو كان فيه شاهد"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "69440a415d3c755c",
+							"text": "كَان فِيه شَاهِد؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bdef6b14426d2f7f",
+							"text": "كَان فِيه شَاهِد؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "051712f38002681d",
+							"text": "It means: was there a witness?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0e6e2e210d5730dc",
+								"text": "كَان",
+								"lang": "ar"
+							},
+							{
+								"clip": "e5fe83644524e2cc",
+								"text": "فِيه",
+								"lang": "ar"
+							},
+							{
+								"clip": "4b4bef456b413de0",
+								"text": "شَاهِد؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ec697cdae09c87ba",
+								"text": "Was, there, a witness.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2a29d1a5c68e91b7",
+							"text": "أَيْوَه سِتّ كْبِيرَة شَافِتُه فِي حِتَّة تَانْيَة",
+							"lang": "ar"
+						}
+					],
+					"who": "Ustaz Hisham",
+					"phrase": {
+						"arabic": "أيوه ست كبيرة شافته في حتة تانية",
+						"arabicTashkeel": "أَيْوَه سِتّ كْبِيرَة شَافِتُه فِي حِتَّة تَانْيَة",
+						"transliteration": "aywa, sitt kibeera shafitu f-hitta tanya",
+						"english": "yes, an old woman saw him somewhere else"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4497b273ef25b5c0",
+							"text": "An old woman saw him somewhere else. That's good news.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "4e091d1da7522e4a",
+							"text": "نَاس بِتِسْأَلْنِي بِدَافِع عَنُّه لِيه؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Ustaz Hisham",
+					"phrase": {
+						"arabic": "ناس بتسألني بدافع عنه ليه؟",
+						"arabicTashkeel": "نَاس بِتِسْأَلْنِي بِدَافِع عَنُّه لِيه؟",
+						"transliteration": "naas bitis'alni badaafi' 'annu leh?",
+						"english": "people ask me why I defend him"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0f18c7c9912345d1",
+							"text": "People ask him why he defends someone like that. Give him the answer. Everyone has a right to a lawyer.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كل واحد ليه حق في محامي",
+						"arabicTashkeel": "كُلّ وَاحِد لِيه حَقّ فِي مُحَامِي",
+						"transliteration": "kull waahid leeh ha'' fi muhaami",
+						"english": "everyone has a right to a lawyer"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كل واحد ليه حق في محامي",
+							"arabicTashkeel": "كُلّ وَاحِد لِيه حَقّ فِي مُحَامِي",
+							"transliteration": "kull waahid leeh ha'' fi muhaami",
+							"english": "everyone has a right to a lawyer"
+						},
+						"accept": [
+							"كل واحد ليه حق في محامي",
+							"كل واحد له حق في محامي",
+							"كل واحد ليه الحق في محامي",
+							"كل واحد من حقه محامي",
+							"كل واحد له الحق في محامي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "c4793c75ea89c6eb",
+							"text": "كُلّ وَاحِد لِيه حَقّ فِي مُحَامِي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "49ef9c2a6e1842b5",
+							"text": "كُلّ وَاحِد لِيه حَقّ فِي مُحَامِي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "29d2b81b04ad68f2",
+							"text": "It means: everyone has a right to a lawyer.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2092e554ae974edd",
+								"text": "كُلّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "481f7aef28b9ac1f",
+								"text": "وَاحِد",
+								"lang": "ar"
+							},
+							{
+								"clip": "697ad9763c064719",
+								"text": "لِيه",
+								"lang": "ar"
+							},
+							{
+								"clip": "27c0c6595a4df95d",
+								"text": "حَقّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "c881763597c286f3",
+								"text": "فِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "a734ad639625f643",
+								"text": "مُحَامِي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b00b1f950bd69e05",
+								"text": "Every, one, he has, a right, in, a lawyer.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "29eefae175a05b69",
+							"text": "And say, that's a big responsibility.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "دي مسؤولية كبيرة",
+						"arabicTashkeel": "دِي مَسْؤُولِيَّة كِبِيرَة",
+						"transliteration": "di mas'uliyya kbeera",
+						"english": "that's a big responsibility"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "دي مسؤولية كبيرة",
+							"arabicTashkeel": "دِي مَسْؤُولِيَّة كِبِيرَة",
+							"transliteration": "di mas'uliyya kbeera",
+							"english": "that's a big responsibility"
+						},
+						"accept": [
+							"دي مسؤولية كبيرة",
+							"مسؤولية كبيرة",
+							"دي مسئولية كبيرة",
+							"مسئولية كبيرة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "827c0e5cb6da61d0",
+							"text": "دِي مَسْؤُولِيَّة كِبِيرَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "44bf16a065af3ea6",
+							"text": "دِي مَسْؤُولِيَّة كِبِيرَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5c619428729e6648",
+							"text": "It means: that's a big responsibility.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "909cae86be76e2f5",
+								"text": "دِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "436453cf7e342779",
+								"text": "مَسْؤُولِيَّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "9e081c2169411115",
+								"text": "كِبِيرَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "aa36cdd02b5ec737",
+								"text": "That, a responsibility, big.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "73e207689fcbb658",
+							"text": "Ask when the verdict is.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الحكم إمتى؟",
+						"arabicTashkeel": "الْحُكْم إِمْتَى؟",
+						"transliteration": "il-hukm imta?",
+						"english": "when is the verdict?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الحكم إمتى؟",
+							"arabicTashkeel": "الْحُكْم إِمْتَى؟",
+							"transliteration": "il-hukm imta?",
+							"english": "when is the verdict?"
+						},
+						"accept": [
+							"الحكم إمتى؟",
+							"إمتى الحكم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "c6fefb54461667ac",
+							"text": "الْحُكْم إِمْتَى؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "260b5921688a0805",
+							"text": "الْحُكْم إِمْتَى؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e9f5e21c43fd01c9",
+							"text": "It means: when is the verdict?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "14f4c8d7b53590fc",
+								"text": "الْحُكْم",
+								"lang": "ar"
+							},
+							{
+								"clip": "3f2f90fe211ce572",
+								"text": "إِمْتَى؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f6bf03afee9a60ad",
+								"text": "The verdict, when.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9f63d585ec8cac0f",
+							"text": "الشَّهْر الْجَايّ اِدْعِيلْنَا",
+							"lang": "ar"
+						}
+					],
+					"who": "Ustaz Hisham",
+					"phrase": {
+						"arabic": "الشهر الجاي ادعيلنا",
+						"arabicTashkeel": "الشَّهْر الْجَايّ اِدْعِيلْنَا",
+						"transliteration": "ish-shahr ig-gayy, id'eelna",
+						"english": "next month, pray for us"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3bd73ebb14743c09",
+							"text": "Pray for us, he says. Tell him you hope there will be justice.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أتمنى يكون فيه عدالة",
+						"arabicTashkeel": "أَتْمَنَّى يِكُون فِيه عَدَالَة",
+						"transliteration": "atmanna yikoon feeh 'adaala",
+						"english": "I hope there will be justice"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أتمنى يكون فيه عدالة",
+							"arabicTashkeel": "أَتْمَنَّى يِكُون فِيه عَدَالَة",
+							"transliteration": "atmanna yikoon feeh 'adaala",
+							"english": "I hope there will be justice"
+						},
+						"accept": [
+							"أتمنى يكون فيه عدالة",
+							"بتمنى يكون فيه عدالة",
+							"أتمنى يكون في عدالة",
+							"اتمنى يكون فيه عدالة",
+							"أتمنى يكون فيه عدل"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "0334f1ae659261e4",
+							"text": "أَتْمَنَّى يِكُون فِيه عَدَالَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2e9e0524efb4157c",
+							"text": "أَتْمَنَّى يِكُون فِيه عَدَالَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "35a364662db89e9e",
+							"text": "It means: I hope there will be justice.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "312e10dd169ca6db",
+								"text": "أَتْمَنَّى",
+								"lang": "ar"
+							},
+							{
+								"clip": "5c5885f096fe7a0a",
+								"text": "يِكُون",
+								"lang": "ar"
+							},
+							{
+								"clip": "e5fe83644524e2cc",
+								"text": "فِيه",
+								"lang": "ar"
+							},
+							{
+								"clip": "58b50c7e08eb8c5e",
+								"text": "عَدَالَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6a19624dddfed8e7",
+								"text": "I hope, it will be, there, justice.",
+								"lang": "en"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The rest of the case",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "fb9d7300c40da881",
+							"text": "Now talk it over with him yourself. His phone's been ringing, and there's news from the court.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "b033b8532143d570",
+							"text": "You have two goals. Ask him about the case, and tell him what you think about rights or justice. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "Your friend Ustaz Hisham, a lawyer, has just come out of court. Over coffee he tells you about a case he's working on.",
+				"studentRole": "a curious friend",
+				"otherRole": "Ustaz Hisham, a dedicated defence lawyer",
+				"partner": "Ustaz Hisham",
+				"partnerGender": "m",
+				"goalEnglish": "Understand the case and share your view on justice.",
+				"missions": [
+					{
+						"text": "Ask about the case",
+						"phrase": {
+							"arabic": "القضية عن إيه؟",
+							"arabicTashkeel": "الْقَضِيَّة عَن إِيه؟",
+							"transliteration": "il-qadiyya 'an eh?",
+							"english": "what's the case about?"
+						},
+						"hint": {
+							"clip": "3ca2e4f1d3687c83",
+							"text": "الْقَضِيَّة عَن إِيه؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Share your view",
+						"phrase": {
+							"arabic": "كل واحد ليه حق في محامي",
+							"arabicTashkeel": "كُلّ وَاحِد لِيه حَقّ فِي مُحَامِي",
+							"transliteration": "kull waahid leeh ha'' fi muhaami",
+							"english": "everyone has a right to a lawyer"
+						},
+						"hint": {
+							"clip": "c4793c75ea89c6eb",
+							"text": "كُلّ وَاحِد لِيه حَقّ فِي مُحَامِي",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

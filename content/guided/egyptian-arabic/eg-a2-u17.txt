@@ -1,0 +1,117 @@
+# eg-a2-u17 At the Restaurant (A2), guided.
+@partner Hany | m
+
+@phrase restaurant | مَطْعَم | mat'am | a restaurant
+@phrase restaurant-nice | الْمَطْعَم حِلْو أَوِي | il-mat'am hilw awi | the restaurant is really nice | المطعم جميل أوي ; المطعم حلو قوي ; أيوه المطعم حلو أوي ; المطعم حلو
+@phrase menu | الْمِنْيُو | il-minyu | the menu | منيو ; المنيو ; المينيو ; مينيو
+@phrase menu-please | الْمِنْيُو لَوْ سَمَحْت | il-minyu, law samaht | the menu, please (to a man) | لو سمحت المنيو ; عايز المنيو لو سمحت ; عايزة المنيو لو سمحت ; المينيو لو سمحت ; المنيو من فضلك ; ممكن المنيو لو سمحت ; لو سمحت عايز المنيو ; لو سمحت عايزة المنيو
+@phrase please | مِن فَضْلَك | min fadlak | please (to a man)
+@phrase whats-this | إِيه دَه؟ | eh da? | what's this? | ايه ده ; إيه دا
+@phrase there-is | فِيه | feeh | there is, there are | في
+@phrase there-isnt | مَفِيش | mafeesh | there isn't, there aren't | ما فيش ; مافيش
+@phrase fish-q | فِيه سَمَك؟ | feeh samak? | is there fish? | في سمك
+@phrase kofta | كُفْتَة | kufta | kofta, grilled minced meat
+@phrase kofta-q | فِيه كُفْتَة؟ | feeh kufta? | is there kofta? | في كفتة ; عندكو كفتة ; عندك كفتة
+@phrase no-kofta | آسِف مَفِيش كُفْتَة النَّهَارْدَه | aasif, mafeesh kufta n-naharda | sorry, there's no kofta today
+@phrase shawarma | شَاوِرْمَا | shawirma | shawarma | شاورمة ; شاورما
+@phrase one-m | وَاحِد | waahid | one (for a "he" word) | 1
+@phrase one-f | وَاحْدَة | wahda | one (for a "she" word)
+@phrase one-shawarma | مُمْكِن شَاوِرْمَا وَاحْدَة؟ | mumkin shawirma wahda? | can I have one shawarma? | شاورما واحدة ; ممكن شاورمة واحدة ; ممكن واحد شاورما ; ممكن واحدة شاورما ; عايز شاورما واحدة ; عايزة شاورما واحدة ; ممكن 1 شاورما
+@phrase one-juice | عَصِير وَاحِد | 'aseer waahid | one juice | واحد عصير ; عصير 1 ; 1 عصير
+@phrase shawarma-juice | شَاوِرْمَا وَاحْدَة وِعَصِير وَاحِد | shawirma wahda w-'aseer waahid | one shawarma and one juice | شاورمة واحدة وعصير واحد ; واحد شاورما وواحد عصير ; شاورما واحدة وعصير ; ممكن شاورما واحدة وعصير واحد
+@phrase bill | الْحِسَاب | il-hisaab | the bill | حساب
+@phrase bill-please | الْحِسَاب لَوْ سَمَحْت | il-hisaab, law samaht | the bill, please (to a man) | لو سمحت الحساب ; الحساب من فضلك ; ممكن الحساب لو سمحت ; ممكن الحساب
+@phrase no-thanks | لَأ شُكْرًا | la', shukran | no, thank you | لا شكرا ; شكرا
+@phrase molokhia | دِي مُلُوخِيَّة | di mulukhiyya | this is molokhia
+@phrase welcome | أَهْلًا وَسَهْلًا اِتْفَضَّل | ahlan wa sahlan, itfaddal | welcome, come in (to a man)
+@phrase order-q | تِحِبّ تَاكُل إِيه؟ | tihibb taakul eh? | what would you like to eat? (to a man)
+@phrase else-q | حَاجَة تَانْيَة؟ | haaga tanya? | anything else?
+@phrase like-place-q | الْمَطْعَم عَاجِبَك؟ | il-mat'am 'agbak? | do you like the restaurant? (to a man)
+
+@section Sitting down
+T: You've practiced in cafés and in kitchens. Tonight you're going out for dinner. A restaurant. {restaurant}
+NOTE: ط | A heavy t, right before a squeeze in the throat
+YOU: restaurant
+HELP: A heavy T, then a squeeze. {restaurant:slow}
+T: The menu. {menu}
+YOU: menu
+T: Ask the waiter for it, and say please.
+YOU: menu-please recall
+HELP: The menu, and then please, to a man. {menu-please:slow}
+T: There's another way to say please, a little more formal. Literally, from your kindness. {please}
+YOU: please
+HELP: A heavy D in the middle. {please:slow}
+
+@section What's this?
+T: Egyptian menus are full of surprises, so you'll want this one. What's this? {whats-this}
+YOU: whats-this
+T: There is. {there-is} And there isn't. {there-isnt}
+YOU: there-isnt
+T: See the pattern? An M in front, and S H at the end, just like with, I don't like.
+T: Ask if there's fish.
+YOU: fish-q recall
+HELP: Is there, fish. {fish-q:slow}
+T: Kofta. Minced meat, grilled over charcoal. {kofta}
+YOU: kofta
+T: Now ask if there's kofta.
+YOU: kofta-q recall
+HELP: Is there, kofta. {kofta-q:slow}
+T: Listen, and tell me in English. Is there any kofta tonight? {no-kofta}
+ENG: no-kofta | no ; no there isn't ; there isn't ; there's no kofta ; no kofta ; no there's no kofta ; sorry there's no kofta today ; no kofta today
+
+@section One of each
+T: One, for a he word. {one-m} And one, for a she word. {one-f}
+T: Shawarma ends in A, and it's a she. {shawarma}
+YOU: shawarma
+T: Now ask for one. Can I have one shawarma? Begin with the word for possible, and put one after the food.
+YOU: one-shawarma recall
+HELP: Possible, shawarma, one. {one-shawarma:slow}
+T: Juice is a he. So, one juice?
+YOU: one-juice recall
+HELP: Juice, and then one, for a he word. {one-juice:slow}
+T: One is special that way. It comes after the noun, to make a point of it. The other numbers come first.
+
+@section Paying
+T: The bill. It also means a sum in arithmetic. {bill}
+NOTE: ح | A breathy h from deep in the throat
+YOU: bill
+HELP: Breathe out the H after the word for the. {bill:slow}
+T: The waiter won't bring it until you ask, because that would look like he wants you to leave. So ask, politely.
+YOU: bill-please recall
+HELP: The bill, please. {bill-please:slow}
+T: And if someone at the table grabs it before you do, put up a fight. It's expected.
+
+@section Dinner downtown
+T: You're at a busy grill downtown. Hany, the waiter, is very fast.
+M: {welcome}
+T: Ask him for the menu.
+YOU: menu-please recall
+HELP: The menu, please.
+T: Someone at the next table has a bowl of something bright green. Point at it, and ask what it is.
+YOU: whats-this recall
+HELP: What, this.
+M: {molokhia}
+T: Molokhia. A soup made from green leaves and a lot of garlic. Try it one day, over rice.
+M: {order-q}
+T: What does he want to know, in English?
+ENG: order-q | what would you like to eat ; what do you want to eat ; what I want to eat ; what would I like to eat ; what I'd like to eat ; what to eat ; what do you like to eat
+T: Order one shawarma, and one juice. You don't need, can I have, this time.
+YOU: shawarma-juice recall
+HELP: Shawarma, one, and juice, one. {shawarma-juice:slow}
+M: {else-q}
+T: He asked if you want anything else. Say no, thank you.
+YOU: no-thanks recall
+HELP: No, thanks. {no-thanks:slow}
+M: {like-place-q}
+T: He's asking if you like the restaurant. Tell him it's really nice.
+YOU: restaurant-nice recall
+HELP: The restaurant, nice, very. {restaurant-nice:slow}
+T: And now, the bill.
+YOU: bill-please recall
+HELP: The bill, please.
+
+@section Your table
+T: Now have dinner without me. Hany is already walking over.
+T: You have two goals. Ask for something to eat, and ask for the bill at the end. Say "help" if you need it.
+@mission one-shawarma | Order something to eat
+@mission bill-please | Ask for the bill

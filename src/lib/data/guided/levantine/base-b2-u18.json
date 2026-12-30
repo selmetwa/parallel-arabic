@@ -1,0 +1,1895 @@
+{
+	"topicId": "base-b2-u18",
+	"dialect": "levantine",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "I applied",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "9e51fd7f9b760d31",
+							"text": "There's a long queue outside the admissions office, and you're number seventy-two. Let's use the time. I applied to the university.",
+							"lang": "en"
+						},
+						{
+							"clip": "dec14b3561e294b1",
+							"text": "قَدَّمِت عَالْجامْعَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قدمت عالجامعة",
+						"arabicTashkeel": "قَدَّمِت عَالْجامْعَة",
+						"transliteration": "'addamit 'aj-jam'a",
+						"english": "I applied to the university"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قدمت عالجامعة",
+							"arabicTashkeel": "قَدَّمِت عَالْجامْعَة",
+							"transliteration": "'addamit 'aj-jam'a",
+							"english": "I applied to the university"
+						},
+						"accept": [
+							"قدمت عالجامعة",
+							"قدمت عالجامعة",
+							"قدمت على الجامعة",
+							"أنا قدمت عالجامعة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "dec14b3561e294b1",
+							"text": "قَدَّمِت عَالْجامْعَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "69ff69a55cce9bd5",
+							"text": "قَدَّمِت عَالْجامْعَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a1fcf19a448b5f2f",
+							"text": "It means: I applied to the university.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8b4cbcb7dfc52156",
+								"text": "قَدَّمِت",
+								"lang": "ar"
+							},
+							{
+								"clip": "a96a8a81a169218d",
+								"text": "عَالْجامْعَة",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a983389e18b8efdc",
+							"text": "I applied to three universities.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "قدمت عتلات جامعات",
+						"arabicTashkeel": "قَدَّمِت عَتْلات جامْعات",
+						"transliteration": "'addamit 'a-tlat jam'at",
+						"english": "I applied to three universities"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قدمت عتلات جامعات",
+							"arabicTashkeel": "قَدَّمِت عَتْلات جامْعات",
+							"transliteration": "'addamit 'a-tlat jam'at",
+							"english": "I applied to three universities"
+						},
+						"accept": [
+							"قدمت عتلات جامعات",
+							"قدمت على تلات جامعات",
+							"قدمت عتلات جامعات",
+							"قدمت على ثلاث جامعات",
+							"أنا قدمت على تلات جامعات"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "ceda0bea50cda971",
+							"text": "قَدَّمِت عَتْلات جامْعات",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d8a38e4cdd552a07",
+							"text": "قَدَّمِت عَتْلات جامْعات",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "077335b5e1d0da7a",
+							"text": "It means: I applied to three universities.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8b4cbcb7dfc52156",
+								"text": "قَدَّمِت",
+								"lang": "ar"
+							},
+							{
+								"clip": "6da23e1cb47d9ed0",
+								"text": "عَتْلات",
+								"lang": "ar"
+							},
+							{
+								"clip": "b67a3d74e3856347",
+								"text": "جامْعات",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "93a5b3fadc167126",
+								"text": "I applied, to three, universities.",
+								"lang": "en"
+							},
+							{
+								"clip": "d8a38e4cdd552a07",
+								"text": "قَدَّمِت عَتْلات جامْعات",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7ffdca407a5df537",
+							"text": "I'm waiting for the answer.",
+							"lang": "en"
+						},
+						{
+							"clip": "3c61600d0a710360",
+							"text": "عَمْ إِنْطُر الْجَواب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عم إنطر الجواب",
+						"arabicTashkeel": "عَمْ إِنْطُر الْجَواب",
+						"transliteration": "'am intur ij-jawab",
+						"english": "I'm waiting for the answer"
+					},
+					"note": {
+						"letter": "ط",
+						"text": "A heavy t"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عم إنطر الجواب",
+							"arabicTashkeel": "عَمْ إِنْطُر الْجَواب",
+							"transliteration": "'am intur ij-jawab",
+							"english": "I'm waiting for the answer"
+						},
+						"accept": [
+							"عم إنطر الجواب",
+							"عم انطر الجواب",
+							"عم أنطر الجواب",
+							"عم بنطر الجواب",
+							"عم استنى الجواب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3c61600d0a710360",
+							"text": "عَمْ إِنْطُر الْجَواب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "36766883953fcf63",
+							"text": "عَمْ إِنْطُر الْجَواب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d41f2be06ba0bbe5",
+							"text": "It means: I'm waiting for the answer.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "633ef3a582505ddb",
+								"text": "عَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "db3eec13e859490a",
+								"text": "إِنْطُر",
+								"lang": "ar"
+							},
+							{
+								"clip": "551dad7879924976",
+								"text": "الْجَواب",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7d121e47648595fb",
+								"text": "Now, I wait for, the answer.",
+								"lang": "en"
+							},
+							{
+								"clip": "36766883953fcf63",
+								"text": "عَمْ إِنْطُر الْجَواب",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d0cedf4b5ca194d7",
+							"text": "I applied, and I'm waiting for the answer.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "قدمت وعم إنطر الجواب",
+						"arabicTashkeel": "قَدَّمِت وْعَمْ إِنْطُر الْجَواب",
+						"transliteration": "'addamit w-'am intur ij-jawab",
+						"english": "I applied, and I'm waiting for the answer"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قدمت وعم إنطر الجواب",
+							"arabicTashkeel": "قَدَّمِت وْعَمْ إِنْطُر الْجَواب",
+							"transliteration": "'addamit w-'am intur ij-jawab",
+							"english": "I applied, and I'm waiting for the answer"
+						},
+						"accept": [
+							"قدمت وعم إنطر الجواب",
+							"قدمت وعم انطر الجواب",
+							"قدمت وعم أنطر الجواب",
+							"قدمت وعم استنى الجواب",
+							"قدمت وعم بنطر الجواب"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b7788af7fd12bd65",
+							"text": "قَدَّمِت وْعَمْ إِنْطُر الْجَواب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "75e38e2347f99a0a",
+							"text": "قَدَّمِت وْعَمْ إِنْطُر الْجَواب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a174cc489f5f6c60",
+							"text": "It means: I applied, and I'm waiting for the answer.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8b4cbcb7dfc52156",
+								"text": "قَدَّمِت",
+								"lang": "ar"
+							},
+							{
+								"clip": "ee3868185a125878",
+								"text": "وْعَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "db3eec13e859490a",
+								"text": "إِنْطُر",
+								"lang": "ar"
+							},
+							{
+								"clip": "551dad7879924976",
+								"text": "الْجَواب",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "023f1ec724e952ac",
+								"text": "I applied, and now, I wait for, the answer.",
+								"lang": "en"
+							},
+							{
+								"clip": "75e38e2347f99a0a",
+								"text": "قَدَّمِت وْعَمْ إِنْطُر الْجَواب",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Getting in",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "78c8f7f90372dac5",
+							"text": "Admission.",
+							"lang": "en"
+						},
+						{
+							"clip": "3b053136ccca1112",
+							"text": "الْقُبول",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "القبول",
+						"arabicTashkeel": "الْقُبول",
+						"transliteration": "il-'ubul",
+						"english": "admission"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "القبول",
+							"arabicTashkeel": "الْقُبول",
+							"transliteration": "il-'ubul",
+							"english": "admission"
+						},
+						"accept": [
+							"القبول",
+							"القبول",
+							"قبول"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3b053136ccca1112",
+							"text": "الْقُبول",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "273f4c3d95d1f18d",
+							"text": "الْقُبول",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3672c255da4e2ec2",
+							"text": "It means: admission.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "891489d832e77e0a",
+							"text": "Is admission hard?",
+							"lang": "en"
+						},
+						{
+							"clip": "e0e332d39fb184b4",
+							"text": "الْقُبول صَعِب؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "القبول صعب؟",
+						"arabicTashkeel": "الْقُبول صَعِب؟",
+						"transliteration": "il-'ubul sa'ib?",
+						"english": "is admission hard?"
+					},
+					"note": {
+						"letter": "ع",
+						"text": "Squeeze low in your throat"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "القبول صعب؟",
+							"arabicTashkeel": "الْقُبول صَعِب؟",
+							"transliteration": "il-'ubul sa'ib?",
+							"english": "is admission hard?"
+						},
+						"accept": [
+							"القبول صعب؟",
+							"القبول صعب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e0e332d39fb184b4",
+							"text": "الْقُبول صَعِب؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f718343485c0c53a",
+							"text": "الْقُبول صَعِب؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "99c94560f9454c1f",
+							"text": "It means: is admission hard?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3b053136ccca1112",
+								"text": "الْقُبول",
+								"lang": "ar"
+							},
+							{
+								"clip": "b48b878dfb35cc98",
+								"text": "صَعِب؟",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b8784851a133f46f",
+							"text": "The entrance exam.",
+							"lang": "en"
+						},
+						{
+							"clip": "4da691b7303c3fc1",
+							"text": "إِمْتِحان الدُّخول",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إمتحان الدخول",
+						"arabicTashkeel": "إِمْتِحان الدُّخول",
+						"transliteration": "imtihan id-dukhul",
+						"english": "the entrance exam"
+					},
+					"note": {
+						"letter": "ح",
+						"text": "A strong, breathy h"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إمتحان الدخول",
+							"arabicTashkeel": "إِمْتِحان الدُّخول",
+							"transliteration": "imtihan id-dukhul",
+							"english": "the entrance exam"
+						},
+						"accept": [
+							"إمتحان الدخول",
+							"امتحان الدخول",
+							"إمتحان الدخول"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4da691b7303c3fc1",
+							"text": "إِمْتِحان الدُّخول",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "986671484af21b46",
+							"text": "إِمْتِحان الدُّخول",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "66afd30fc5d182b1",
+							"text": "It means: the entrance exam.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "9f0c85d8b26353e3",
+								"text": "إِمْتِحان",
+								"lang": "ar"
+							},
+							{
+								"clip": "d028a4dd6e91916c",
+								"text": "الدُّخول",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ab94be4e9febb67b",
+								"text": "The exam of, entering.",
+								"lang": "en"
+							},
+							{
+								"clip": "986671484af21b46",
+								"text": "إِمْتِحان الدُّخول",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "12ffd6c34b24e513",
+							"text": "What's in the entrance exam?",
+							"lang": "en"
+						},
+						{
+							"clip": "df5ae1b64eca2ab8",
+							"text": "شو في بِإِمْتِحان الدُّخول؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شو في بإمتحان الدخول؟",
+						"arabicTashkeel": "شو في بِإِمْتِحان الدُّخول؟",
+						"transliteration": "shu fi bi-mtihan id-dukhul?",
+						"english": "what's in the entrance exam?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شو في بإمتحان الدخول؟",
+							"arabicTashkeel": "شو في بِإِمْتِحان الدُّخول؟",
+							"transliteration": "shu fi bi-mtihan id-dukhul?",
+							"english": "what's in the entrance exam?"
+						},
+						"accept": [
+							"شو في بإمتحان الدخول؟",
+							"شو في بامتحان الدخول",
+							"شو في بإمتحان الدخول",
+							"شو في في امتحان الدخول"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "df5ae1b64eca2ab8",
+							"text": "شو في بِإِمْتِحان الدُّخول؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3ee75de8c7ed4513",
+							"text": "شو في بِإِمْتِحان الدُّخول؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "24dfc368a87aeefa",
+							"text": "It means: what's in the entrance exam?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1c13b3dc73753700",
+								"text": "شو",
+								"lang": "ar"
+							},
+							{
+								"clip": "3279144a34a83f11",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "ae13e356cad23924",
+								"text": "بِإِمْتِحان",
+								"lang": "ar"
+							},
+							{
+								"clip": "7210dcecbfeeb590",
+								"text": "الدُّخول؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "57c5a69d2a2f6323",
+								"text": "What, there is, in the exam, of entering.",
+								"lang": "en"
+							},
+							{
+								"clip": "3ee75de8c7ed4513",
+								"text": "شو في بِإِمْتِحان الدُّخول؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Paying for it",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "63feb3aa46f35db1",
+							"text": "A scholarship.",
+							"lang": "en"
+						},
+						{
+							"clip": "36ebf1d8525a1638",
+							"text": "مِنْحَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "منحة",
+						"arabicTashkeel": "مِنْحَة",
+						"transliteration": "minha",
+						"english": "a scholarship"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "منحة",
+							"arabicTashkeel": "مِنْحَة",
+							"transliteration": "minha",
+							"english": "a scholarship"
+						},
+						"accept": [
+							"منحة",
+							"منحة",
+							"المنحة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "36ebf1d8525a1638",
+							"text": "مِنْحَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9557e42c5325e687",
+							"text": "مِنْحَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "390fe73159057068",
+							"text": "It means: a scholarship.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4a6bbef27b1ea804",
+							"text": "How can I get a scholarship?",
+							"lang": "en"
+						},
+						{
+							"clip": "af3dc4b0fa61cd4e",
+							"text": "كيف فيني آخُد مِنْحَة؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كيف فيني آخد منحة؟",
+						"arabicTashkeel": "كيف فيني آخُد مِنْحَة؟",
+						"transliteration": "kif fini akhud minha?",
+						"english": "how can I get a scholarship?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كيف فيني آخد منحة؟",
+							"arabicTashkeel": "كيف فيني آخُد مِنْحَة؟",
+							"transliteration": "kif fini akhud minha?",
+							"english": "how can I get a scholarship?"
+						},
+						"accept": [
+							"كيف فيني آخد منحة؟",
+							"كيف فيني آخد منحة",
+							"كيف فيني اخد منحة",
+							"كيف بقدر آخد منحة",
+							"كيف فيني آخذ منحة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "af3dc4b0fa61cd4e",
+							"text": "كيف فيني آخُد مِنْحَة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "315a956e12b33a35",
+							"text": "كيف فيني آخُد مِنْحَة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e838c2dd94360412",
+							"text": "It means: how can I get a scholarship?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8ce59849f1cf7d10",
+								"text": "كيف",
+								"lang": "ar"
+							},
+							{
+								"clip": "bc8f376ee907560a",
+								"text": "فيني",
+								"lang": "ar"
+							},
+							{
+								"clip": "acbb9b8ccc19195c",
+								"text": "آخُد",
+								"lang": "ar"
+							},
+							{
+								"clip": "7f5f7fa09b0438b2",
+								"text": "مِنْحَة؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "bbea197da3208c57",
+								"text": "How, I can, I take, a scholarship.",
+								"lang": "en"
+							},
+							{
+								"clip": "315a956e12b33a35",
+								"text": "كيف فيني آخُد مِنْحَة؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c874d9ff0ef4081a",
+							"text": "My marks are good.",
+							"lang": "en"
+						},
+						{
+							"clip": "e671d5498fdeff75",
+							"text": "عَلاماتي مْنيحَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "علاماتي منيحة",
+						"arabicTashkeel": "عَلاماتي مْنيحَة",
+						"transliteration": "'alamati mniha",
+						"english": "my marks are good"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "علاماتي منيحة",
+							"arabicTashkeel": "عَلاماتي مْنيحَة",
+							"transliteration": "'alamati mniha",
+							"english": "my marks are good"
+						},
+						"accept": [
+							"علاماتي منيحة",
+							"علاماتي منيحة",
+							"علاماتي كتير منيحة",
+							"علاماتي مناح"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e671d5498fdeff75",
+							"text": "عَلاماتي مْنيحَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d86a725b8d953565",
+							"text": "عَلاماتي مْنيحَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "44fcfcb5c5afbd31",
+							"text": "It means: my marks are good.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "5359c637aa59d744",
+								"text": "عَلاماتي",
+								"lang": "ar"
+							},
+							{
+								"clip": "4342fc3864184bed",
+								"text": "مْنيحَة",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "86bfa32cbc68a85f",
+							"text": "In the last year of school, everything stops for the final exams. When the results come out, whole streets hear about it, and some families set off fireworks before the student has even seen the marks.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "If they accept me",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "66c1562cbec3c6ab",
+							"text": "If they accept me.",
+							"lang": "en"
+						},
+						{
+							"clip": "dacb9430f44d46d6",
+							"text": "إِذا قَبَلوني",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إذا قبلوني",
+						"arabicTashkeel": "إِذا قَبَلوني",
+						"transliteration": "iza abaluni",
+						"english": "if they accept me"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إذا قبلوني",
+							"arabicTashkeel": "إِذا قَبَلوني",
+							"transliteration": "iza abaluni",
+							"english": "if they accept me"
+						},
+						"accept": [
+							"إذا قبلوني",
+							"إذا قبلوني",
+							"اذا قبلوني"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "dacb9430f44d46d6",
+							"text": "إِذا قَبَلوني",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d81d1ae37f434a54",
+							"text": "إِذا قَبَلوني",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5b7552d08744c6e0",
+							"text": "It means: if they accept me.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "40f102abd43ce408",
+								"text": "إِذا",
+								"lang": "ar"
+							},
+							{
+								"clip": "1315ad80a74acf96",
+								"text": "قَبَلوني",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "22aaff3ac684673e",
+							"text": "If they accept me, I'll throw a party.",
+							"lang": "en"
+						},
+						{
+							"clip": "795409973d58f8f5",
+							"text": "إِذا قَبَلوني رَح أَعْمِل حَفْلِة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إذا قبلوني رح أعمل حفلة",
+						"arabicTashkeel": "إِذا قَبَلوني رَح أَعْمِل حَفْلِة",
+						"transliteration": "iza abaluni rah a'mil hafle",
+						"english": "if they accept me, I'll throw a party"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إذا قبلوني رح أعمل حفلة",
+							"arabicTashkeel": "إِذا قَبَلوني رَح أَعْمِل حَفْلِة",
+							"transliteration": "iza abaluni rah a'mil hafle",
+							"english": "if they accept me, I'll throw a party"
+						},
+						"accept": [
+							"إذا قبلوني رح أعمل حفلة",
+							"إذا قبلوني رح أعمل حفلة",
+							"اذا قبلوني رح اعمل حفلة",
+							"إذا قبلوني بعمل حفلة",
+							"إذا قبلوني رح اعمل حفلة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "795409973d58f8f5",
+							"text": "إِذا قَبَلوني رَح أَعْمِل حَفْلِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4246cc4f18959488",
+							"text": "إِذا قَبَلوني رَح أَعْمِل حَفْلِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "95800aeaa21437f8",
+							"text": "It means: if they accept me, I'll throw a party.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "40f102abd43ce408",
+								"text": "إِذا",
+								"lang": "ar"
+							},
+							{
+								"clip": "1315ad80a74acf96",
+								"text": "قَبَلوني",
+								"lang": "ar"
+							},
+							{
+								"clip": "38729d7c2a34c54a",
+								"text": "رَح",
+								"lang": "ar"
+							},
+							{
+								"clip": "227378a1e51eed34",
+								"text": "أَعْمِل",
+								"lang": "ar"
+							},
+							{
+								"clip": "8c7eab90b3be8aaa",
+								"text": "حَفْلِة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e24c395089ce8ffd",
+								"text": "If, they accepted me, I will make, a party.",
+								"lang": "en"
+							},
+							{
+								"clip": "4246cc4f18959488",
+								"text": "إِذا قَبَلوني رَح أَعْمِل حَفْلِة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "654d6df6f1c6b70e",
+							"text": "Now ask the person next to you. What are you studying? To a woman.",
+							"lang": "en"
+						},
+						{
+							"clip": "2df53711cefb8619",
+							"text": "شو عَمْ تُدْرُسي؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شو عم تدرسي؟",
+						"arabicTashkeel": "شو عَمْ تُدْرُسي؟",
+						"transliteration": "shu 'am tudrusi?",
+						"english": "what are you studying? (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شو عم تدرسي؟",
+							"arabicTashkeel": "شو عَمْ تُدْرُسي؟",
+							"transliteration": "shu 'am tudrusi?",
+							"english": "what are you studying? (to a woman)"
+						},
+						"accept": [
+							"شو عم تدرسي؟",
+							"شو عم تدرسي",
+							"شو عم بتدرسي",
+							"شو بتدرسي",
+							"شو عم تدرس"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2df53711cefb8619",
+							"text": "شو عَمْ تُدْرُسي؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "82cdc2c5ede8a7ad",
+							"text": "شو عَمْ تُدْرُسي؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "31dcabeaf4e8dd30",
+							"text": "It means: what are you studying, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1c13b3dc73753700",
+								"text": "شو",
+								"lang": "ar"
+							},
+							{
+								"clip": "633ef3a582505ddb",
+								"text": "عَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "2e3a0ed25a838099",
+								"text": "تُدْرُسي؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ca26a3cc9a38a97f",
+								"text": "What, now, you study.",
+								"lang": "en"
+							},
+							{
+								"clip": "82cdc2c5ede8a7ad",
+								"text": "شو عَمْ تُدْرُسي؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Number seventy-two",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "3ec2fdc1d862d52e",
+							"text": "The number on the screen is thirty-one. The woman in front of you turns round.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "7c1686414a245600",
+							"text": "الدَّوْر طَويل إِنْتَ جْديد هون؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Yasmine",
+					"phrase": {
+						"arabic": "الدور طويل إنت جديد هون؟",
+						"arabicTashkeel": "الدَّوْر طَويل إِنْتَ جْديد هون؟",
+						"transliteration": "id-dor tawil inta jdid hon?",
+						"english": "the queue is long, are you new here? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "20db606bb644f1de",
+							"text": "She asked if you're new. Tell her you applied, and you're waiting for the answer.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "قدمت وعم إنطر الجواب",
+						"arabicTashkeel": "قَدَّمِت وْعَمْ إِنْطُر الْجَواب",
+						"transliteration": "'addamit w-'am intur ij-jawab",
+						"english": "I applied, and I'm waiting for the answer"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قدمت وعم إنطر الجواب",
+							"arabicTashkeel": "قَدَّمِت وْعَمْ إِنْطُر الْجَواب",
+							"transliteration": "'addamit w-'am intur ij-jawab",
+							"english": "I applied, and I'm waiting for the answer"
+						},
+						"accept": [
+							"قدمت وعم إنطر الجواب",
+							"قدمت وعم انطر الجواب",
+							"قدمت وعم أنطر الجواب",
+							"قدمت وعم استنى الجواب",
+							"قدمت وعم بنطر الجواب"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b7788af7fd12bd65",
+							"text": "قَدَّمِت وْعَمْ إِنْطُر الْجَواب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "75e38e2347f99a0a",
+							"text": "قَدَّمِت وْعَمْ إِنْطُر الْجَواب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a174cc489f5f6c60",
+							"text": "It means: I applied, and I'm waiting for the answer.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8b4cbcb7dfc52156",
+								"text": "قَدَّمِت",
+								"lang": "ar"
+							},
+							{
+								"clip": "ee3868185a125878",
+								"text": "وْعَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "db3eec13e859490a",
+								"text": "إِنْطُر",
+								"lang": "ar"
+							},
+							{
+								"clip": "551dad7879924976",
+								"text": "الْجَواب",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "023f1ec724e952ac",
+								"text": "I applied, and now, I wait for, the answer.",
+								"lang": "en"
+							},
+							{
+								"clip": "3c61600d0a710360",
+								"text": "عَمْ إِنْطُر الْجَواب",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c64b78bd5fa9d5e6",
+							"text": "And ask what she's studying.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شو عم تدرسي؟",
+						"arabicTashkeel": "شو عَمْ تُدْرُسي؟",
+						"transliteration": "shu 'am tudrusi?",
+						"english": "what are you studying? (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شو عم تدرسي؟",
+							"arabicTashkeel": "شو عَمْ تُدْرُسي؟",
+							"transliteration": "shu 'am tudrusi?",
+							"english": "what are you studying? (to a woman)"
+						},
+						"accept": [
+							"شو عم تدرسي؟",
+							"شو عم تدرسي",
+							"شو عم بتدرسي",
+							"شو بتدرسي",
+							"شو عم تدرس"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "2df53711cefb8619",
+							"text": "شو عَمْ تُدْرُسي؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "82cdc2c5ede8a7ad",
+							"text": "شو عَمْ تُدْرُسي؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "31dcabeaf4e8dd30",
+							"text": "It means: what are you studying, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1c13b3dc73753700",
+								"text": "شو",
+								"lang": "ar"
+							},
+							{
+								"clip": "633ef3a582505ddb",
+								"text": "عَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "2e3a0ed25a838099",
+								"text": "تُدْرُسي؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ca26a3cc9a38a97f",
+								"text": "What, now, you study.",
+								"lang": "en"
+							},
+							{
+								"clip": "82cdc2c5ede8a7ad",
+								"text": "شو عَمْ تُدْرُسي؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "458dd6ea248dfd34",
+							"text": "ماسْتِر عَمْ إِكْتُب عَن الْقَهْوِة",
+							"lang": "ar"
+						}
+					],
+					"who": "Yasmine",
+					"phrase": {
+						"arabic": "ماستر عم إكتب عن القهوة",
+						"arabicTashkeel": "ماسْتِر عَمْ إِكْتُب عَن الْقَهْوِة",
+						"transliteration": "master 'am iktub 'an il-ahwe",
+						"english": "a master's, I'm writing about coffee"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "03016cf5ae73da2b",
+							"text": "What is she writing about, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ماستر عم إكتب عن القهوة",
+						"arabicTashkeel": "ماسْتِر عَمْ إِكْتُب عَن الْقَهْوِة",
+						"transliteration": "master 'am iktub 'an il-ahwe",
+						"english": "a master's, I'm writing about coffee"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "ماستر عم إكتب عن القهوة",
+							"arabicTashkeel": "ماسْتِر عَمْ إِكْتُب عَن الْقَهْوِة",
+							"transliteration": "master 'am iktub 'an il-ahwe",
+							"english": "a master's, I'm writing about coffee"
+						},
+						"accept": [
+							"coffee",
+							"about coffee",
+							"the coffee"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "407e305290048938",
+							"text": "ماسْتِر عَمْ إِكْتُب عَن الْقَهْوِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8085aaf7e66ca3c7",
+							"text": "ماسْتِر عَمْ إِكْتُب عَن الْقَهْوِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "10920a0a26fb028b",
+							"text": "It means: a master's, I'm writing about coffee.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f39ef2008c2c0d0c",
+							"text": "عَنْجَدّ! تاريخ الْقَهْوِة بِبَيْروت",
+							"lang": "ar"
+						}
+					],
+					"who": "Yasmine",
+					"phrase": {
+						"arabic": "عنجد! تاريخ القهوة ببيروت",
+						"arabicTashkeel": "عَنْجَدّ! تاريخ الْقَهْوِة بِبَيْروت",
+						"transliteration": "'anjadd! tarikh il-ahwe bi-beirut",
+						"english": "seriously! the history of coffee in Beirut"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "180c48ad0b679805",
+							"text": "That's the best subject you've ever heard. Ask her what's in the entrance exam.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شو في بإمتحان الدخول؟",
+						"arabicTashkeel": "شو في بِإِمْتِحان الدُّخول؟",
+						"transliteration": "shu fi bi-mtihan id-dukhul?",
+						"english": "what's in the entrance exam?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شو في بإمتحان الدخول؟",
+							"arabicTashkeel": "شو في بِإِمْتِحان الدُّخول؟",
+							"transliteration": "shu fi bi-mtihan id-dukhul?",
+							"english": "what's in the entrance exam?"
+						},
+						"accept": [
+							"شو في بإمتحان الدخول؟",
+							"شو في بامتحان الدخول",
+							"شو في بإمتحان الدخول",
+							"شو في في امتحان الدخول"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "df5ae1b64eca2ab8",
+							"text": "شو في بِإِمْتِحان الدُّخول؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3ee75de8c7ed4513",
+							"text": "شو في بِإِمْتِحان الدُّخول؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "24dfc368a87aeefa",
+							"text": "It means: what's in the entrance exam?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1c13b3dc73753700",
+								"text": "شو",
+								"lang": "ar"
+							},
+							{
+								"clip": "3279144a34a83f11",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "ae13e356cad23924",
+								"text": "بِإِمْتِحان",
+								"lang": "ar"
+							},
+							{
+								"clip": "7210dcecbfeeb590",
+								"text": "الدُّخول؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "57c5a69d2a2f6323",
+								"text": "What, there is, in the exam, of entering.",
+								"lang": "en"
+							},
+							{
+								"clip": "4da691b7303c3fc1",
+								"text": "إِمْتِحان الدُّخول",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f2d4a5728b533933",
+							"text": "رِياضِيّات وْإِنْجليزي أُدْرُس مْنيح",
+							"lang": "ar"
+						}
+					],
+					"who": "Yasmine",
+					"phrase": {
+						"arabic": "رياضيات وإنجليزي أدرس منيح",
+						"arabicTashkeel": "رِياضِيّات وْإِنْجليزي أُدْرُس مْنيح",
+						"transliteration": "riyadiyyat w-inglizi udrus mnih",
+						"english": "maths and English, study well (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8ad4fe67566def44",
+							"text": "Name one of the subjects, in English.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "رياضيات وإنجليزي أدرس منيح",
+						"arabicTashkeel": "رِياضِيّات وْإِنْجليزي أُدْرُس مْنيح",
+						"transliteration": "riyadiyyat w-inglizi udrus mnih",
+						"english": "maths and English, study well (to a man)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "رياضيات وإنجليزي أدرس منيح",
+							"arabicTashkeel": "رِياضِيّات وْإِنْجليزي أُدْرُس مْنيح",
+							"transliteration": "riyadiyyat w-inglizi udrus mnih",
+							"english": "maths and English, study well (to a man)"
+						},
+						"accept": [
+							"maths",
+							"math",
+							"english",
+							"maths and english",
+							"math and english",
+							"mathematics"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e2d164b16c047aaf",
+							"text": "رِياضِيّات وْإِنْجليزي أُدْرُس مْنيح",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "61417b31d43014ea",
+							"text": "رِياضِيّات وْإِنْجليزي أُدْرُس مْنيح",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "835899f6d06c960a",
+							"text": "It means: maths and English, study well, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bb7e438165258e1c",
+							"text": "Now the money. How can you get a scholarship?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كيف فيني آخد منحة؟",
+						"arabicTashkeel": "كيف فيني آخُد مِنْحَة؟",
+						"transliteration": "kif fini akhud minha?",
+						"english": "how can I get a scholarship?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كيف فيني آخد منحة؟",
+							"arabicTashkeel": "كيف فيني آخُد مِنْحَة؟",
+							"transliteration": "kif fini akhud minha?",
+							"english": "how can I get a scholarship?"
+						},
+						"accept": [
+							"كيف فيني آخد منحة؟",
+							"كيف فيني آخد منحة",
+							"كيف فيني اخد منحة",
+							"كيف بقدر آخد منحة",
+							"كيف فيني آخذ منحة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "af3dc4b0fa61cd4e",
+							"text": "كيف فيني آخُد مِنْحَة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "315a956e12b33a35",
+							"text": "كيف فيني آخُد مِنْحَة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e838c2dd94360412",
+							"text": "It means: how can I get a scholarship?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8ce59849f1cf7d10",
+								"text": "كيف",
+								"lang": "ar"
+							},
+							{
+								"clip": "bc8f376ee907560a",
+								"text": "فيني",
+								"lang": "ar"
+							},
+							{
+								"clip": "acbb9b8ccc19195c",
+								"text": "آخُد",
+								"lang": "ar"
+							},
+							{
+								"clip": "7f5f7fa09b0438b2",
+								"text": "مِنْحَة؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "bbea197da3208c57",
+								"text": "How, I can, I take, a scholarship.",
+								"lang": "en"
+							},
+							{
+								"clip": "36ebf1d8525a1638",
+								"text": "مِنْحَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4620ad280d71f2fe",
+							"text": "لازِم تْكون عَلاماتَك عالْيِة",
+							"lang": "ar"
+						}
+					],
+					"who": "Yasmine",
+					"phrase": {
+						"arabic": "لازم تكون علاماتك عالية",
+						"arabicTashkeel": "لازِم تْكون عَلاماتَك عالْيِة",
+						"transliteration": "lazim tkun 'alamatak 'alye",
+						"english": "your marks have to be high (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ae8d79e6b53124da",
+							"text": "Your marks have to be high. Tell her that they're good.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "علاماتي منيحة",
+						"arabicTashkeel": "عَلاماتي مْنيحَة",
+						"transliteration": "'alamati mniha",
+						"english": "my marks are good"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "علاماتي منيحة",
+							"arabicTashkeel": "عَلاماتي مْنيحَة",
+							"transliteration": "'alamati mniha",
+							"english": "my marks are good"
+						},
+						"accept": [
+							"علاماتي منيحة",
+							"علاماتي منيحة",
+							"علاماتي كتير منيحة",
+							"علاماتي مناح"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "e671d5498fdeff75",
+							"text": "عَلاماتي مْنيحَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d86a725b8d953565",
+							"text": "عَلاماتي مْنيحَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "44fcfcb5c5afbd31",
+							"text": "It means: my marks are good.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "5359c637aa59d744",
+								"text": "عَلاماتي",
+								"lang": "ar"
+							},
+							{
+								"clip": "4342fc3864184bed",
+								"text": "مْنيحَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1a139f072d6446e8",
+								"text": "My marks, good.",
+								"lang": "en"
+							},
+							{
+								"clip": "d86a725b8d953565",
+								"text": "عَلاماتي مْنيحَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d835f5b16a2e6f9a",
+							"text": "قَدِّم عَالْمِنْحَة قَبِل آخِر الشَّهِر",
+							"lang": "ar"
+						}
+					],
+					"who": "Yasmine",
+					"phrase": {
+						"arabic": "قدم عالمنحة قبل آخر الشهر",
+						"arabicTashkeel": "قَدِّم عَالْمِنْحَة قَبِل آخِر الشَّهِر",
+						"transliteration": "'addim 'al-minha abil akhir ish-shahir",
+						"english": "apply for the scholarship before the end of the month (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8c47366e17cd45d0",
+							"text": "When do you have to apply, in English? Before the end of the week, or the end of the month?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "قدم عالمنحة قبل آخر الشهر",
+						"arabicTashkeel": "قَدِّم عَالْمِنْحَة قَبِل آخِر الشَّهِر",
+						"transliteration": "'addim 'al-minha abil akhir ish-shahir",
+						"english": "apply for the scholarship before the end of the month (to a man)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "قدم عالمنحة قبل آخر الشهر",
+							"arabicTashkeel": "قَدِّم عَالْمِنْحَة قَبِل آخِر الشَّهِر",
+							"transliteration": "'addim 'al-minha abil akhir ish-shahir",
+							"english": "apply for the scholarship before the end of the month (to a man)"
+						},
+						"accept": [
+							"month",
+							"the month",
+							"end of the month",
+							"the end of the month",
+							"before the end of the month"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "eb4de310ee6f3946",
+							"text": "قَدِّم عَالْمِنْحَة قَبِل آخِر الشَّهِر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b7f8867b0e92201f",
+							"text": "قَدِّم عَالْمِنْحَة قَبِل آخِر الشَّهِر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "141860eda330b91a",
+							"text": "It means: apply for the scholarship before the end of the month, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a11aadb542d2b13a",
+							"text": "Say what you'll do if they accept you.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "إذا قبلوني رح أعمل حفلة",
+						"arabicTashkeel": "إِذا قَبَلوني رَح أَعْمِل حَفْلِة",
+						"transliteration": "iza abaluni rah a'mil hafle",
+						"english": "if they accept me, I'll throw a party"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إذا قبلوني رح أعمل حفلة",
+							"arabicTashkeel": "إِذا قَبَلوني رَح أَعْمِل حَفْلِة",
+							"transliteration": "iza abaluni rah a'mil hafle",
+							"english": "if they accept me, I'll throw a party"
+						},
+						"accept": [
+							"إذا قبلوني رح أعمل حفلة",
+							"إذا قبلوني رح أعمل حفلة",
+							"اذا قبلوني رح اعمل حفلة",
+							"إذا قبلوني بعمل حفلة",
+							"إذا قبلوني رح اعمل حفلة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "795409973d58f8f5",
+							"text": "إِذا قَبَلوني رَح أَعْمِل حَفْلِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4246cc4f18959488",
+							"text": "إِذا قَبَلوني رَح أَعْمِل حَفْلِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "95800aeaa21437f8",
+							"text": "It means: if they accept me, I'll throw a party.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "40f102abd43ce408",
+								"text": "إِذا",
+								"lang": "ar"
+							},
+							{
+								"clip": "1315ad80a74acf96",
+								"text": "قَبَلوني",
+								"lang": "ar"
+							},
+							{
+								"clip": "38729d7c2a34c54a",
+								"text": "رَح",
+								"lang": "ar"
+							},
+							{
+								"clip": "227378a1e51eed34",
+								"text": "أَعْمِل",
+								"lang": "ar"
+							},
+							{
+								"clip": "8c7eab90b3be8aaa",
+								"text": "حَفْلِة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e24c395089ce8ffd",
+								"text": "If, they accepted me, I will make, a party.",
+								"lang": "en"
+							},
+							{
+								"clip": "dacb9430f44d46d6",
+								"text": "إِذا قَبَلوني",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2b91e2ec17c60829",
+							"text": "وْأَنا مَعْزومِة؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Yasmine",
+					"phrase": {
+						"arabic": "وأنا معزومة؟",
+						"arabicTashkeel": "وْأَنا مَعْزومِة؟",
+						"transliteration": "w-ana ma'zume?",
+						"english": "and am I invited?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d592877fb824535d",
+							"text": "Naturally. And she can bring the coffee.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The letter",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "561986f51f576587",
+							"text": "Two weeks later, you meet her in the same hallway. There's an envelope in your hand, and you haven't opened it.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "52e4a77a0f4c93c6",
+							"text": "You have two goals. Say what you want to study, and what you've done so far. Then ask about admission, exams, or scholarships. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You want to study at a university in Beirut. You meet Yasmine, a master's student, at the admissions office.",
+				"studentRole": "a future student",
+				"otherRole": "Yasmine, a helpful master's student",
+				"partner": "Yasmine",
+				"partnerGender": "f",
+				"goalEnglish": "Find out how to get into university and talk about your study plans.",
+				"missions": [
+					{
+						"text": "Say what you've done so far",
+						"phrase": {
+							"arabic": "قدمت وعم إنطر الجواب",
+							"arabicTashkeel": "قَدَّمِت وْعَمْ إِنْطُر الْجَواب",
+							"transliteration": "'addamit w-'am intur ij-jawab",
+							"english": "I applied, and I'm waiting for the answer"
+						},
+						"hint": {
+							"clip": "b7788af7fd12bd65",
+							"text": "قَدَّمِت وْعَمْ إِنْطُر الْجَواب",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask about the exam",
+						"phrase": {
+							"arabic": "شو في بإمتحان الدخول؟",
+							"arabicTashkeel": "شو في بِإِمْتِحان الدُّخول؟",
+							"transliteration": "shu fi bi-mtihan id-dukhul?",
+							"english": "what's in the entrance exam?"
+						},
+						"hint": {
+							"clip": "df5ae1b64eca2ab8",
+							"text": "شو في بِإِمْتِحان الدُّخول؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask about a scholarship",
+						"phrase": {
+							"arabic": "كيف فيني آخد منحة؟",
+							"arabicTashkeel": "كيف فيني آخُد مِنْحَة؟",
+							"transliteration": "kif fini akhud minha?",
+							"english": "how can I get a scholarship?"
+						},
+						"hint": {
+							"clip": "af3dc4b0fa61cd4e",
+							"text": "كيف فيني آخُد مِنْحَة؟",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

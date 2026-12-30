@@ -1,0 +1,2058 @@
+{
+	"topicId": "base-b2-u17",
+	"dialect": "levantine",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Your idea",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "5e45643957f9f330",
+							"text": "You have ten minutes in front of the whole team, and a manager who never smiles before noon. Let's build your presentation. I want to present an idea.",
+							"lang": "en"
+						},
+						{
+							"clip": "e1a213bdb888a678",
+							"text": "بَدّي إِعْرُض فِكْرَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بدي إعرض فكرة",
+						"arabicTashkeel": "بَدّي إِعْرُض فِكْرَة",
+						"transliteration": "baddi i'rud fikra",
+						"english": "I want to present an idea"
+					},
+					"note": {
+						"letter": "ض",
+						"text": "A heavy d at the end of the second word"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بدي إعرض فكرة",
+							"arabicTashkeel": "بَدّي إِعْرُض فِكْرَة",
+							"transliteration": "baddi i'rud fikra",
+							"english": "I want to present an idea"
+						},
+						"accept": [
+							"بدي إعرض فكرة",
+							"بدي اعرض فكرة",
+							"بدي أعرض فكرة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e1a213bdb888a678",
+							"text": "بَدّي إِعْرُض فِكْرَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "60d7f232f63e8e7e",
+							"text": "بَدّي إِعْرُض فِكْرَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e98741ef7756b792",
+							"text": "It means: I want to present an idea.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "97fc64dc2caa2f83",
+								"text": "بَدّي",
+								"lang": "ar"
+							},
+							{
+								"clip": "fe32e36fa177a554",
+								"text": "إِعْرُض",
+								"lang": "ar"
+							},
+							{
+								"clip": "7c795c88fc5acaff",
+								"text": "فِكْرَة",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b7dd5afd1bee1d97",
+							"text": "Now make it a new idea.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بدي إعرض فكرة جديدة",
+						"arabicTashkeel": "بَدّي إِعْرُض فِكْرَة جْديدِة",
+						"transliteration": "baddi i'rud fikra jdide",
+						"english": "I want to present a new idea"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بدي إعرض فكرة جديدة",
+							"arabicTashkeel": "بَدّي إِعْرُض فِكْرَة جْديدِة",
+							"transliteration": "baddi i'rud fikra jdide",
+							"english": "I want to present a new idea"
+						},
+						"accept": [
+							"بدي إعرض فكرة جديدة",
+							"بدي اعرض فكرة جديدة",
+							"بدي أعرض فكرة جديدة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "20d95ae59adcf427",
+							"text": "بَدّي إِعْرُض فِكْرَة جْديدِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3b6b4ec46385219e",
+							"text": "بَدّي إِعْرُض فِكْرَة جْديدِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ee937fd6bed07282",
+							"text": "It means: I want to present a new idea.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "97fc64dc2caa2f83",
+								"text": "بَدّي",
+								"lang": "ar"
+							},
+							{
+								"clip": "fe32e36fa177a554",
+								"text": "إِعْرُض",
+								"lang": "ar"
+							},
+							{
+								"clip": "7c795c88fc5acaff",
+								"text": "فِكْرَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "347523a500ec86e7",
+								"text": "جْديدِة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "53c3d8dba90b8d50",
+								"text": "I want, I present, an idea, new.",
+								"lang": "en"
+							},
+							{
+								"clip": "3b6b4ec46385219e",
+								"text": "بَدّي إِعْرُض فِكْرَة جْديدِة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "14148dab01fcc90a",
+							"text": "The main point.",
+							"lang": "en"
+						},
+						{
+							"clip": "7191d42d871b7eee",
+							"text": "النُّقْطَة الأَساسِيِّة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "النقطة الأساسية",
+						"arabicTashkeel": "النُّقْطَة الأَساسِيِّة",
+						"transliteration": "in-nu'ta il-asasiyye",
+						"english": "the main point"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "النقطة الأساسية",
+							"arabicTashkeel": "النُّقْطَة الأَساسِيِّة",
+							"transliteration": "in-nu'ta il-asasiyye",
+							"english": "the main point"
+						},
+						"accept": [
+							"النقطة الأساسية",
+							"النقطة الأساسية",
+							"النقطة الاساسية"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7191d42d871b7eee",
+							"text": "النُّقْطَة الأَساسِيِّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cf4dbda3d4620196",
+							"text": "النُّقْطَة الأَساسِيِّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d35ef14cc387ab80",
+							"text": "It means: the main point.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "37507ea558b4ee32",
+								"text": "النُّقْطَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "d055733d77c85016",
+								"text": "الأَساسِيِّة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e32b65fedcc21232",
+								"text": "The point, the basic.",
+								"lang": "en"
+							},
+							{
+								"clip": "cf4dbda3d4620196",
+								"text": "النُّقْطَة الأَساسِيِّة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b0ac93c1f9d2a78d",
+							"text": "The customers have become younger.",
+							"lang": "en"
+						},
+						{
+							"clip": "5351580b17a68901",
+							"text": "الزَّبايِن صاروا أَصْغَر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الزباين صاروا أصغر",
+						"arabicTashkeel": "الزَّبايِن صاروا أَصْغَر",
+						"transliteration": "iz-zabayin saru asghar",
+						"english": "the customers have become younger"
+					},
+					"note": {
+						"letter": "ص",
+						"text": "A heavy s, twice"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الزباين صاروا أصغر",
+							"arabicTashkeel": "الزَّبايِن صاروا أَصْغَر",
+							"transliteration": "iz-zabayin saru asghar",
+							"english": "the customers have become younger"
+						},
+						"accept": [
+							"الزباين صاروا أصغر",
+							"الزباين صاروا أصغر",
+							"الزباين صارو أصغر",
+							"الزباين صاروا اصغر"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5351580b17a68901",
+							"text": "الزَّبايِن صاروا أَصْغَر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7b384177e4353bfc",
+							"text": "الزَّبايِن صاروا أَصْغَر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "70afffcd81b00ba6",
+							"text": "It means: the customers have become younger.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e022cc7a2f3c0158",
+								"text": "الزَّبايِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "589c9342f7349887",
+								"text": "صاروا",
+								"lang": "ar"
+							},
+							{
+								"clip": "a2ef6cd76c17c233",
+								"text": "أَصْغَر",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "866cc55bfd8f7152",
+							"text": "Then put them together. The main point is that the customers have become younger.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "النقطة الأساسية إنو الزباين صاروا أصغر",
+						"arabicTashkeel": "النُّقْطَة الأَساسِيِّة إِنّو الزَّبايِن صاروا أَصْغَر",
+						"transliteration": "in-nu'ta il-asasiyye inno iz-zabayin saru asghar",
+						"english": "the main point is that the customers have become younger"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "النقطة الأساسية إنو الزباين صاروا أصغر",
+							"arabicTashkeel": "النُّقْطَة الأَساسِيِّة إِنّو الزَّبايِن صاروا أَصْغَر",
+							"transliteration": "in-nu'ta il-asasiyye inno iz-zabayin saru asghar",
+							"english": "the main point is that the customers have become younger"
+						},
+						"accept": [
+							"النقطة الأساسية إنو الزباين صاروا أصغر",
+							"النقطة الأساسية إنو الزباين صاروا أصغر",
+							"النقطة الأساسية إنه الزباين صاروا أصغر",
+							"النقطة الأساسية انو الزباين صارو أصغر",
+							"النقطة الأساسية الزباين صاروا أصغر"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b8532b81ab210850",
+							"text": "النُّقْطَة الأَساسِيِّة إِنّو الزَّبايِن صاروا أَصْغَر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "75b8d939c40df1ea",
+							"text": "النُّقْطَة الأَساسِيِّة إِنّو الزَّبايِن صاروا أَصْغَر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "27f41d4546555744",
+							"text": "It means: the main point is that the customers have become younger.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "37507ea558b4ee32",
+								"text": "النُّقْطَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "d055733d77c85016",
+								"text": "الأَساسِيِّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "b87b1d279326cf00",
+								"text": "إِنّو",
+								"lang": "ar"
+							},
+							{
+								"clip": "e022cc7a2f3c0158",
+								"text": "الزَّبايِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "589c9342f7349887",
+								"text": "صاروا",
+								"lang": "ar"
+							},
+							{
+								"clip": "a2ef6cd76c17c233",
+								"text": "أَصْغَر",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "14148dab01fcc90a",
+								"text": "The main point.",
+								"lang": "en"
+							},
+							{
+								"clip": "7191d42d871b7eee",
+								"text": "النُّقْطَة الأَساسِيِّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "cbcab241042f7842",
+								"text": "That, the customers, became, younger.",
+								"lang": "en"
+							},
+							{
+								"clip": "5351580b17a68901",
+								"text": "الزَّبايِن صاروا أَصْغَر",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "An example",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "b2425798aad388a8",
+							"text": "I'll give you an example.",
+							"lang": "en"
+						},
+						{
+							"clip": "ca9fac64fc809644",
+							"text": "رَح أَعْطيكُن مَثَل",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "رح أعطيكن مثل",
+						"arabicTashkeel": "رَح أَعْطيكُن مَثَل",
+						"transliteration": "rah a'tikun matal",
+						"english": "I'll give you an example (to a group)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "رح أعطيكن مثل",
+							"arabicTashkeel": "رَح أَعْطيكُن مَثَل",
+							"transliteration": "rah a'tikun matal",
+							"english": "I'll give you an example (to a group)"
+						},
+						"accept": [
+							"رح أعطيكن مثل",
+							"رح أعطيكن مثل",
+							"رح اعطيكن مثل",
+							"رح أعطيكم مثل",
+							"رح أعطيكن مثال"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ca9fac64fc809644",
+							"text": "رَح أَعْطيكُن مَثَل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9e12c30ca8808eb6",
+							"text": "رَح أَعْطيكُن مَثَل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2e0811d124fc89e8",
+							"text": "It means: I'll give you an example, to a group.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "38729d7c2a34c54a",
+								"text": "رَح",
+								"lang": "ar"
+							},
+							{
+								"clip": "365dee009d405878",
+								"text": "أَعْطيكُن",
+								"lang": "ar"
+							},
+							{
+								"clip": "9ecee98aa8f43b8e",
+								"text": "مَثَل",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "bed86d033b375ec0",
+								"text": "Will, I give you all, an example.",
+								"lang": "en"
+							},
+							{
+								"clip": "9e12c30ca8808eb6",
+								"text": "رَح أَعْطيكُن مَثَل",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1ec10c6433f237e6",
+							"text": "The best meetings here begin with ten minutes about everyone's children. It isn't wasted time. It's when people decide if they like you.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "When they push back",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "ab5186285b5668b0",
+							"text": "Someone will disagree. Never start with, no. Start with, I understand your point. A man says this to a woman.",
+							"lang": "en"
+						},
+						{
+							"clip": "43499803f3d60f8c",
+							"text": "فاهِم عَلَيْكي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "فاهم عليكي",
+						"arabicTashkeel": "فاهِم عَلَيْكي",
+						"transliteration": "fahim 'aleiki",
+						"english": "I understand your point (a man, to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فاهم عليكي",
+							"arabicTashkeel": "فاهِم عَلَيْكي",
+							"transliteration": "fahim 'aleiki",
+							"english": "I understand your point (a man, to a woman)"
+						},
+						"accept": [
+							"فاهم عليكي",
+							"فاهم عليكي",
+							"فاهمة عليكي",
+							"أنا فاهم عليكي",
+							"أنا فاهمة عليكي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "43499803f3d60f8c",
+							"text": "فاهِم عَلَيْكي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "59cb0d2ae6bdeb5a",
+							"text": "فاهِم عَلَيْكي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d424b7f1134ea25a",
+							"text": "It means: I understand your point, a man, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7fab110ef8aadbb9",
+								"text": "فاهِم",
+								"lang": "ar"
+							},
+							{
+								"clip": "0741d9f58e9dbc2c",
+								"text": "عَلَيْكي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "94ba2df705ad9d1b",
+								"text": "Understanding, and then, on you.",
+								"lang": "en"
+							},
+							{
+								"clip": "59cb0d2ae6bdeb5a",
+								"text": "فاهِم عَلَيْكي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9c5778ebd7218df1",
+							"text": "But there's a solution.",
+							"lang": "en"
+						},
+						{
+							"clip": "e3665adfa63be05d",
+							"text": "بَسّ في حَلّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بس في حل",
+						"arabicTashkeel": "بَسّ في حَلّ",
+						"transliteration": "bass fi hall",
+						"english": "but there's a solution"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بس في حل",
+							"arabicTashkeel": "بَسّ في حَلّ",
+							"transliteration": "bass fi hall",
+							"english": "but there's a solution"
+						},
+						"accept": [
+							"بس في حل",
+							"بس في حل",
+							"بس عندي حل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e3665adfa63be05d",
+							"text": "بَسّ في حَلّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "649b5822c59c1723",
+							"text": "بَسّ في حَلّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "520983c89b1bd2a1",
+							"text": "It means: but there's a solution.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e51ffc6665422d5a",
+								"text": "بَسّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "3279144a34a83f11",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "9e833c6e80cbae63",
+								"text": "حَلّ",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7591345f2b30aaff",
+							"text": "I understand your point, but there's a solution.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "فاهم عليكي بس في حل",
+						"arabicTashkeel": "فاهِم عَلَيْكي بَسّ في حَلّ",
+						"transliteration": "fahim 'aleiki bass fi hall",
+						"english": "I understand your point, but there's a solution (a man, to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فاهم عليكي بس في حل",
+							"arabicTashkeel": "فاهِم عَلَيْكي بَسّ في حَلّ",
+							"transliteration": "fahim 'aleiki bass fi hall",
+							"english": "I understand your point, but there's a solution (a man, to a woman)"
+						},
+						"accept": [
+							"فاهم عليكي بس في حل",
+							"فاهم عليكي بس في حل",
+							"فاهمة عليكي بس في حل",
+							"أنا فاهم عليكي بس في حل",
+							"أنا فاهمة عليكي بس في حل"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "71f9c2ca9eb42f6c",
+							"text": "فاهِم عَلَيْكي بَسّ في حَلّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7096f7b75eb5390b",
+							"text": "فاهِم عَلَيْكي بَسّ في حَلّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f4262ea17c7c1c42",
+							"text": "It means: I understand your point, but there's a solution, a man, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7fab110ef8aadbb9",
+								"text": "فاهِم",
+								"lang": "ar"
+							},
+							{
+								"clip": "0741d9f58e9dbc2c",
+								"text": "عَلَيْكي",
+								"lang": "ar"
+							},
+							{
+								"clip": "e51ffc6665422d5a",
+								"text": "بَسّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "3279144a34a83f11",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "9e833c6e80cbae63",
+								"text": "حَلّ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "41a9a60f71e727f4",
+								"text": "I understand your point.",
+								"lang": "en"
+							},
+							{
+								"clip": "43499803f3d60f8c",
+								"text": "فاهِم عَلَيْكي",
+								"lang": "ar"
+							},
+							{
+								"clip": "0148849ebd1c9da9",
+								"text": "But, there is, a solution.",
+								"lang": "en"
+							},
+							{
+								"clip": "e3665adfa63be05d",
+								"text": "بَسّ في حَلّ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Start small",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c27d83484dea9f95",
+							"text": "We start small.",
+							"lang": "en"
+						},
+						{
+							"clip": "3874c677e4ef97f5",
+							"text": "مِنْبَلِّش زْغير",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "منبلش زغير",
+						"arabicTashkeel": "مِنْبَلِّش زْغير",
+						"transliteration": "minballish zghir",
+						"english": "we start small"
+					},
+					"note": {
+						"letter": "غ",
+						"text": "A raspy sound, like a light gargle"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "منبلش زغير",
+							"arabicTashkeel": "مِنْبَلِّش زْغير",
+							"transliteration": "minballish zghir",
+							"english": "we start small"
+						},
+						"accept": [
+							"منبلش زغير",
+							"منبلش زغير",
+							"منبلش صغير"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3874c677e4ef97f5",
+							"text": "مِنْبَلِّش زْغير",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e91c3404672710d5",
+							"text": "مِنْبَلِّش زْغير",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c310ed8c6f63bd2f",
+							"text": "It means: we start small.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bc57467872ad1a1c",
+								"text": "مِنْبَلِّش",
+								"lang": "ar"
+							},
+							{
+								"clip": "007804470024d208",
+								"text": "زْغير",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fb4cdc1049f0a49a",
+							"text": "We start small, and we see.",
+							"lang": "en"
+						},
+						{
+							"clip": "3561daaabeb1a094",
+							"text": "مِنْبَلِّش زْغير وْمِنْشوف",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "منبلش زغير ومنشوف",
+						"arabicTashkeel": "مِنْبَلِّش زْغير وْمِنْشوف",
+						"transliteration": "minballish zghir w-minshuf",
+						"english": "we start small, and we see"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "منبلش زغير ومنشوف",
+							"arabicTashkeel": "مِنْبَلِّش زْغير وْمِنْشوف",
+							"transliteration": "minballish zghir w-minshuf",
+							"english": "we start small, and we see"
+						},
+						"accept": [
+							"منبلش زغير ومنشوف",
+							"منبلش زغير ومنشوف",
+							"منبلش صغير ومنشوف"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3561daaabeb1a094",
+							"text": "مِنْبَلِّش زْغير وْمِنْشوف",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7a234c7f1bdda423",
+							"text": "مِنْبَلِّش زْغير وْمِنْشوف",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cbc9554b14c23fbd",
+							"text": "It means: we start small, and we see.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bc57467872ad1a1c",
+								"text": "مِنْبَلِّش",
+								"lang": "ar"
+							},
+							{
+								"clip": "007804470024d208",
+								"text": "زْغير",
+								"lang": "ar"
+							},
+							{
+								"clip": "6cdc2d81455b5eac",
+								"text": "وْمِنْشوف",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b7ad25372f066f87",
+							"text": "That way we save money.",
+							"lang": "en"
+						},
+						{
+							"clip": "d6e070f63219e3d7",
+							"text": "هَيْك مِنْوَفِّر مَصاري",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هيك منوفر مصاري",
+						"arabicTashkeel": "هَيْك مِنْوَفِّر مَصاري",
+						"transliteration": "heik minwaffir masari",
+						"english": "that way we save money"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هيك منوفر مصاري",
+							"arabicTashkeel": "هَيْك مِنْوَفِّر مَصاري",
+							"transliteration": "heik minwaffir masari",
+							"english": "that way we save money"
+						},
+						"accept": [
+							"هيك منوفر مصاري",
+							"هيك منوفر مصاري",
+							"هيك بنوفر مصاري",
+							"هيك من وفر مصاري"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d6e070f63219e3d7",
+							"text": "هَيْك مِنْوَفِّر مَصاري",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2484e2319a33a015",
+							"text": "هَيْك مِنْوَفِّر مَصاري",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "aba3e1064af46d41",
+							"text": "It means: that way we save money.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d7008a182219e070",
+								"text": "هَيْك",
+								"lang": "ar"
+							},
+							{
+								"clip": "bc01a9f06f282b1f",
+								"text": "مِنْوَفِّر",
+								"lang": "ar"
+							},
+							{
+								"clip": "a9a87f860c9bdc03",
+								"text": "مَصاري",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c5dce3d51bc455eb",
+								"text": "Like this, we save, money.",
+								"lang": "en"
+							},
+							{
+								"clip": "2484e2319a33a015",
+								"text": "هَيْك مِنْوَفِّر مَصاري",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Closing",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "bd7e6176f5cf173b",
+							"text": "Are there any questions?",
+							"lang": "en"
+						},
+						{
+							"clip": "285fe49207120835",
+							"text": "في أَسْئِلِة؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "في أسئلة؟",
+						"arabicTashkeel": "في أَسْئِلِة؟",
+						"transliteration": "fi as'ile?",
+						"english": "are there any questions?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "في أسئلة؟",
+							"arabicTashkeel": "في أَسْئِلِة؟",
+							"transliteration": "fi as'ile?",
+							"english": "are there any questions?"
+						},
+						"accept": [
+							"في أسئلة؟",
+							"في أسئلة",
+							"في اسئلة",
+							"في حدا عنده سؤال"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "285fe49207120835",
+							"text": "في أَسْئِلِة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fcc61edeaa447da5",
+							"text": "في أَسْئِلِة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "303c86b5d99f579c",
+							"text": "It means: are there any questions?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3279144a34a83f11",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "e8121fce2bf199d9",
+								"text": "أَسْئِلِة؟",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d5d2a8d41a17d6eb",
+							"text": "Are we agreed?",
+							"lang": "en"
+						},
+						{
+							"clip": "887ceaefc2cd0030",
+							"text": "مِتِّفْقين؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "متفقين؟",
+						"arabicTashkeel": "مِتِّفْقين؟",
+						"transliteration": "mittif'in?",
+						"english": "are we agreed?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "متفقين؟",
+							"arabicTashkeel": "مِتِّفْقين؟",
+							"transliteration": "mittif'in?",
+							"english": "are we agreed?"
+						},
+						"accept": [
+							"متفقين؟",
+							"متفقين",
+							"اتفقنا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "887ceaefc2cd0030",
+							"text": "مِتِّفْقين؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "505ebdde68fa381e",
+							"text": "مِتِّفْقين؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5b79405bbbb233bf",
+							"text": "It means: are we agreed?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ed5450948bc9f933",
+							"text": "And thank you for listening to me.",
+							"lang": "en"
+						},
+						{
+							"clip": "cc87d718cb1e44ce",
+							"text": "شُكْراً إِنْكُن سْمِعْتوني",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شكرا إنكن سمعتوني",
+						"arabicTashkeel": "شُكْراً إِنْكُن سْمِعْتوني",
+						"transliteration": "shukran innkun smi'tuni",
+						"english": "thank you for listening to me (to a group)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شكرا إنكن سمعتوني",
+							"arabicTashkeel": "شُكْراً إِنْكُن سْمِعْتوني",
+							"transliteration": "shukran innkun smi'tuni",
+							"english": "thank you for listening to me (to a group)"
+						},
+						"accept": [
+							"شكرا إنكن سمعتوني",
+							"شكرا إنكن سمعتوني",
+							"شكرا انكن سمعتوني",
+							"شكرا لأنكن سمعتوني",
+							"شكرا إنكم سمعتوني"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "cc87d718cb1e44ce",
+							"text": "شُكْراً إِنْكُن سْمِعْتوني",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e476df1b82d22c35",
+							"text": "شُكْراً إِنْكُن سْمِعْتوني",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4413065fc06be8b8",
+							"text": "It means: thank you for listening to me, to a group.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "be18e8c629b2325c",
+								"text": "شُكْراً",
+								"lang": "ar"
+							},
+							{
+								"clip": "d36de8f133474492",
+								"text": "إِنْكُن",
+								"lang": "ar"
+							},
+							{
+								"clip": "734e3d0b7487c1fd",
+								"text": "سْمِعْتوني",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8ed5856b9e5b68e9",
+								"text": "Thank you, that you all, listened to me.",
+								"lang": "en"
+							},
+							{
+								"clip": "e476df1b82d22c35",
+								"text": "شُكْراً إِنْكُن سْمِعْتوني",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Ten o'clock",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "6eed10af42541e24",
+							"text": "Eleven people, one projector, and a plate of biscuits that nobody dares to touch.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "e9b5a3531130ed39",
+							"text": "يَلّا تْفَضَّل مَعَك عَشِر دْقايِق",
+							"lang": "ar"
+						}
+					],
+					"who": "Joumana",
+					"phrase": {
+						"arabic": "يلا تفضل معك عشر دقايق",
+						"arabicTashkeel": "يَلّا تْفَضَّل مَعَك عَشِر دْقايِق",
+						"transliteration": "yalla tfaddal ma'ak 'ashir d'ayi'",
+						"english": "go ahead, you have ten minutes (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5c497c8903c8909a",
+							"text": "How long do you have, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "يلا تفضل معك عشر دقايق",
+						"arabicTashkeel": "يَلّا تْفَضَّل مَعَك عَشِر دْقايِق",
+						"transliteration": "yalla tfaddal ma'ak 'ashir d'ayi'",
+						"english": "go ahead, you have ten minutes (to a man)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "يلا تفضل معك عشر دقايق",
+							"arabicTashkeel": "يَلّا تْفَضَّل مَعَك عَشِر دْقايِق",
+							"transliteration": "yalla tfaddal ma'ak 'ashir d'ayi'",
+							"english": "go ahead, you have ten minutes (to a man)"
+						},
+						"accept": [
+							"ten minutes",
+							"10 minutes",
+							"ten",
+							"10"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "cb01cd909c703225",
+							"text": "يَلّا تْفَضَّل مَعَك عَشِر دْقايِق",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "aa19c0245ba84b25",
+							"text": "يَلّا تْفَضَّل مَعَك عَشِر دْقايِق",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "41a82695ddea1511",
+							"text": "It means: go ahead, you have ten minutes, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "13fb6f27e09acbdd",
+							"text": "Breathe. You want to present a new idea.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بدي إعرض فكرة جديدة",
+						"arabicTashkeel": "بَدّي إِعْرُض فِكْرَة جْديدِة",
+						"transliteration": "baddi i'rud fikra jdide",
+						"english": "I want to present a new idea"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بدي إعرض فكرة جديدة",
+							"arabicTashkeel": "بَدّي إِعْرُض فِكْرَة جْديدِة",
+							"transliteration": "baddi i'rud fikra jdide",
+							"english": "I want to present a new idea"
+						},
+						"accept": [
+							"بدي إعرض فكرة جديدة",
+							"بدي اعرض فكرة جديدة",
+							"بدي أعرض فكرة جديدة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "20d95ae59adcf427",
+							"text": "بَدّي إِعْرُض فِكْرَة جْديدِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3b6b4ec46385219e",
+							"text": "بَدّي إِعْرُض فِكْرَة جْديدِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ee937fd6bed07282",
+							"text": "It means: I want to present a new idea.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "97fc64dc2caa2f83",
+								"text": "بَدّي",
+								"lang": "ar"
+							},
+							{
+								"clip": "fe32e36fa177a554",
+								"text": "إِعْرُض",
+								"lang": "ar"
+							},
+							{
+								"clip": "7c795c88fc5acaff",
+								"text": "فِكْرَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "347523a500ec86e7",
+								"text": "جْديدِة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "53c3d8dba90b8d50",
+								"text": "I want, I present, an idea, new.",
+								"lang": "en"
+							},
+							{
+								"clip": "e1a213bdb888a678",
+								"text": "بَدّي إِعْرُض فِكْرَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f68344d384087f2b",
+							"text": "The main point is that the customers have become younger.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "النقطة الأساسية إنو الزباين صاروا أصغر",
+						"arabicTashkeel": "النُّقْطَة الأَساسِيِّة إِنّو الزَّبايِن صاروا أَصْغَر",
+						"transliteration": "in-nu'ta il-asasiyye inno iz-zabayin saru asghar",
+						"english": "the main point is that the customers have become younger"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "النقطة الأساسية إنو الزباين صاروا أصغر",
+							"arabicTashkeel": "النُّقْطَة الأَساسِيِّة إِنّو الزَّبايِن صاروا أَصْغَر",
+							"transliteration": "in-nu'ta il-asasiyye inno iz-zabayin saru asghar",
+							"english": "the main point is that the customers have become younger"
+						},
+						"accept": [
+							"النقطة الأساسية إنو الزباين صاروا أصغر",
+							"النقطة الأساسية إنو الزباين صاروا أصغر",
+							"النقطة الأساسية إنه الزباين صاروا أصغر",
+							"النقطة الأساسية انو الزباين صارو أصغر",
+							"النقطة الأساسية الزباين صاروا أصغر"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b8532b81ab210850",
+							"text": "النُّقْطَة الأَساسِيِّة إِنّو الزَّبايِن صاروا أَصْغَر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "75b8d939c40df1ea",
+							"text": "النُّقْطَة الأَساسِيِّة إِنّو الزَّبايِن صاروا أَصْغَر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "27f41d4546555744",
+							"text": "It means: the main point is that the customers have become younger.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "37507ea558b4ee32",
+								"text": "النُّقْطَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "d055733d77c85016",
+								"text": "الأَساسِيِّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "b87b1d279326cf00",
+								"text": "إِنّو",
+								"lang": "ar"
+							},
+							{
+								"clip": "e022cc7a2f3c0158",
+								"text": "الزَّبايِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "589c9342f7349887",
+								"text": "صاروا",
+								"lang": "ar"
+							},
+							{
+								"clip": "a2ef6cd76c17c233",
+								"text": "أَصْغَر",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ffdb8140b71df05b",
+								"text": "The main point, that, the customers, became, younger.",
+								"lang": "en"
+							},
+							{
+								"clip": "7191d42d871b7eee",
+								"text": "النُّقْطَة الأَساسِيِّة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1c37d584b8970b3c",
+							"text": "كيف عْرِفِت إِنُّن أَصْغَر؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Joumana",
+					"phrase": {
+						"arabic": "كيف عرفت إنن أصغر؟",
+						"arabicTashkeel": "كيف عْرِفِت إِنُّن أَصْغَر؟",
+						"transliteration": "kif 'rifit innun asghar?",
+						"english": "how do you know they're younger? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9d8c06c2109ac7b4",
+							"text": "She wants proof. Tell them you'll give them an example.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "رح أعطيكن مثل",
+						"arabicTashkeel": "رَح أَعْطيكُن مَثَل",
+						"transliteration": "rah a'tikun matal",
+						"english": "I'll give you an example (to a group)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "رح أعطيكن مثل",
+							"arabicTashkeel": "رَح أَعْطيكُن مَثَل",
+							"transliteration": "rah a'tikun matal",
+							"english": "I'll give you an example (to a group)"
+						},
+						"accept": [
+							"رح أعطيكن مثل",
+							"رح أعطيكن مثل",
+							"رح اعطيكن مثل",
+							"رح أعطيكم مثل",
+							"رح أعطيكن مثال"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "ca9fac64fc809644",
+							"text": "رَح أَعْطيكُن مَثَل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9e12c30ca8808eb6",
+							"text": "رَح أَعْطيكُن مَثَل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2e0811d124fc89e8",
+							"text": "It means: I'll give you an example, to a group.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "38729d7c2a34c54a",
+								"text": "رَح",
+								"lang": "ar"
+							},
+							{
+								"clip": "365dee009d405878",
+								"text": "أَعْطيكُن",
+								"lang": "ar"
+							},
+							{
+								"clip": "9ecee98aa8f43b8e",
+								"text": "مَثَل",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "bed86d033b375ec0",
+								"text": "Will, I give you all, an example.",
+								"lang": "en"
+							},
+							{
+								"clip": "9e12c30ca8808eb6",
+								"text": "رَح أَعْطيكُن مَثَل",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "cc9648b769060bc6",
+							"text": "You show them a photo of the queue last Friday. The average age is about nineteen.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "17a0d331f8456ed8",
+							"text": "الْفِكْرَة حِلْوِة بَسّ ما في مَصاري",
+							"lang": "ar"
+						}
+					],
+					"who": "Joumana",
+					"phrase": {
+						"arabic": "الفكرة حلوة بس ما في مصاري",
+						"arabicTashkeel": "الْفِكْرَة حِلْوِة بَسّ ما في مَصاري",
+						"transliteration": "il-fikra hilwe bass ma fi masari",
+						"english": "the idea is nice, but there's no money"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5028bd20f01e8326",
+							"text": "What's the problem, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الفكرة حلوة بس ما في مصاري",
+						"arabicTashkeel": "الْفِكْرَة حِلْوِة بَسّ ما في مَصاري",
+						"transliteration": "il-fikra hilwe bass ma fi masari",
+						"english": "the idea is nice, but there's no money"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "الفكرة حلوة بس ما في مصاري",
+							"arabicTashkeel": "الْفِكْرَة حِلْوِة بَسّ ما في مَصاري",
+							"transliteration": "il-fikra hilwe bass ma fi masari",
+							"english": "the idea is nice, but there's no money"
+						},
+						"accept": [
+							"money",
+							"no money",
+							"there's no money",
+							"there is no money",
+							"the money"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "671a497c5d5556f3",
+							"text": "الْفِكْرَة حِلْوِة بَسّ ما في مَصاري",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "447eed47862a2975",
+							"text": "الْفِكْرَة حِلْوِة بَسّ ما في مَصاري",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ef6b63e0a560207a",
+							"text": "It means: the idea is nice, but there's no money.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "150963338be9b59c",
+							"text": "You understand her point, but there's a solution.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "فاهم عليكي بس في حل",
+						"arabicTashkeel": "فاهِم عَلَيْكي بَسّ في حَلّ",
+						"transliteration": "fahim 'aleiki bass fi hall",
+						"english": "I understand your point, but there's a solution (a man, to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فاهم عليكي بس في حل",
+							"arabicTashkeel": "فاهِم عَلَيْكي بَسّ في حَلّ",
+							"transliteration": "fahim 'aleiki bass fi hall",
+							"english": "I understand your point, but there's a solution (a man, to a woman)"
+						},
+						"accept": [
+							"فاهم عليكي بس في حل",
+							"فاهم عليكي بس في حل",
+							"فاهمة عليكي بس في حل",
+							"أنا فاهم عليكي بس في حل",
+							"أنا فاهمة عليكي بس في حل"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "71f9c2ca9eb42f6c",
+							"text": "فاهِم عَلَيْكي بَسّ في حَلّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7096f7b75eb5390b",
+							"text": "فاهِم عَلَيْكي بَسّ في حَلّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f4262ea17c7c1c42",
+							"text": "It means: I understand your point, but there's a solution, a man, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7fab110ef8aadbb9",
+								"text": "فاهِم",
+								"lang": "ar"
+							},
+							{
+								"clip": "0741d9f58e9dbc2c",
+								"text": "عَلَيْكي",
+								"lang": "ar"
+							},
+							{
+								"clip": "e51ffc6665422d5a",
+								"text": "بَسّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "3279144a34a83f11",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "9e833c6e80cbae63",
+								"text": "حَلّ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "41027018c10e7ea8",
+								"text": "I understand your point, but, there is, a solution.",
+								"lang": "en"
+							},
+							{
+								"clip": "43499803f3d60f8c",
+								"text": "فاهِم عَلَيْكي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fb4cdc1049f0a49a",
+							"text": "We start small, and we see.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "منبلش زغير ومنشوف",
+						"arabicTashkeel": "مِنْبَلِّش زْغير وْمِنْشوف",
+						"transliteration": "minballish zghir w-minshuf",
+						"english": "we start small, and we see"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "منبلش زغير ومنشوف",
+							"arabicTashkeel": "مِنْبَلِّش زْغير وْمِنْشوف",
+							"transliteration": "minballish zghir w-minshuf",
+							"english": "we start small, and we see"
+						},
+						"accept": [
+							"منبلش زغير ومنشوف",
+							"منبلش زغير ومنشوف",
+							"منبلش صغير ومنشوف"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "3561daaabeb1a094",
+							"text": "مِنْبَلِّش زْغير وْمِنْشوف",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7a234c7f1bdda423",
+							"text": "مِنْبَلِّش زْغير وْمِنْشوف",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cbc9554b14c23fbd",
+							"text": "It means: we start small, and we see.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bc57467872ad1a1c",
+								"text": "مِنْبَلِّش",
+								"lang": "ar"
+							},
+							{
+								"clip": "007804470024d208",
+								"text": "زْغير",
+								"lang": "ar"
+							},
+							{
+								"clip": "6cdc2d81455b5eac",
+								"text": "وْمِنْشوف",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a64d87524bfb5042",
+								"text": "We start, small, and we see.",
+								"lang": "en"
+							},
+							{
+								"clip": "3874c677e4ef97f5",
+								"text": "مِنْبَلِّش زْغير",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a2da619f03bfab6a",
+							"text": "وْالزَّبايِن الْكْبار؟ إِمّي بْتِشْتِري مِن عِنّا",
+							"lang": "ar"
+						}
+					],
+					"who": "Joumana",
+					"phrase": {
+						"arabic": "والزباين الكبار؟ إمي بتشتري من عنا",
+						"arabicTashkeel": "وْالزَّبايِن الْكْبار؟ إِمّي بْتِشْتِري مِن عِنّا",
+						"transliteration": "wiz-zabayin il-kbar? immi btishtiri min 'inna",
+						"english": "and the older customers? my mum buys from us"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "428705a00022e6ca",
+							"text": "Everyone laughs. Tell her nobody will forget her mum. Then ask if they're agreed.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "متفقين؟",
+						"arabicTashkeel": "مِتِّفْقين؟",
+						"transliteration": "mittif'in?",
+						"english": "are we agreed?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "متفقين؟",
+							"arabicTashkeel": "مِتِّفْقين؟",
+							"transliteration": "mittif'in?",
+							"english": "are we agreed?"
+						},
+						"accept": [
+							"متفقين؟",
+							"متفقين",
+							"اتفقنا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "887ceaefc2cd0030",
+							"text": "مِتِّفْقين؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "505ebdde68fa381e",
+							"text": "مِتِّفْقين؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5b79405bbbb233bf",
+							"text": "It means: are we agreed?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "3883f7556cd0090a",
+								"text": "It means, in agreement, all of us.",
+								"lang": "en"
+							},
+							{
+								"clip": "505ebdde68fa381e",
+								"text": "مِتِّفْقين؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0362e06fff40e2c2",
+							"text": "طَيِّب مَعَك شَهِر وْرْجاع خَبِّرْنا",
+							"lang": "ar"
+						}
+					],
+					"who": "Joumana",
+					"phrase": {
+						"arabic": "طيب معك شهر ورجاع خبرنا",
+						"arabicTashkeel": "طَيِّب مَعَك شَهِر وْرْجاع خَبِّرْنا",
+						"transliteration": "tayyib ma'ak shahir w-rja' khabbirna",
+						"english": "all right, you have a month, then come back and tell us (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9dc26490724b0ab8",
+							"text": "How long will you have to try it, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "طيب معك شهر ورجاع خبرنا",
+						"arabicTashkeel": "طَيِّب مَعَك شَهِر وْرْجاع خَبِّرْنا",
+						"transliteration": "tayyib ma'ak shahir w-rja' khabbirna",
+						"english": "all right, you have a month, then come back and tell us (to a man)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "طيب معك شهر ورجاع خبرنا",
+							"arabicTashkeel": "طَيِّب مَعَك شَهِر وْرْجاع خَبِّرْنا",
+							"transliteration": "tayyib ma'ak shahir w-rja' khabbirna",
+							"english": "all right, you have a month, then come back and tell us (to a man)"
+						},
+						"accept": [
+							"a month",
+							"one month",
+							"month",
+							"1 month"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "8a891a0d1d358ae9",
+							"text": "طَيِّب مَعَك شَهِر وْرْجاع خَبِّرْنا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4225e8a11998d1d7",
+							"text": "طَيِّب مَعَك شَهِر وْرْجاع خَبِّرْنا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7fb950a36cb5b46c",
+							"text": "It means: all right, you have a month, then come back and tell us, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8e55fcc13490c841",
+							"text": "Thank them for listening.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شكرا إنكن سمعتوني",
+						"arabicTashkeel": "شُكْراً إِنْكُن سْمِعْتوني",
+						"transliteration": "shukran innkun smi'tuni",
+						"english": "thank you for listening to me (to a group)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شكرا إنكن سمعتوني",
+							"arabicTashkeel": "شُكْراً إِنْكُن سْمِعْتوني",
+							"transliteration": "shukran innkun smi'tuni",
+							"english": "thank you for listening to me (to a group)"
+						},
+						"accept": [
+							"شكرا إنكن سمعتوني",
+							"شكرا إنكن سمعتوني",
+							"شكرا انكن سمعتوني",
+							"شكرا لأنكن سمعتوني",
+							"شكرا إنكم سمعتوني"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "cc87d718cb1e44ce",
+							"text": "شُكْراً إِنْكُن سْمِعْتوني",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e476df1b82d22c35",
+							"text": "شُكْراً إِنْكُن سْمِعْتوني",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4413065fc06be8b8",
+							"text": "It means: thank you for listening to me, to a group.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "be18e8c629b2325c",
+								"text": "شُكْراً",
+								"lang": "ar"
+							},
+							{
+								"clip": "d36de8f133474492",
+								"text": "إِنْكُن",
+								"lang": "ar"
+							},
+							{
+								"clip": "734e3d0b7487c1fd",
+								"text": "سْمِعْتوني",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8ed5856b9e5b68e9",
+								"text": "Thank you, that you all, listened to me.",
+								"lang": "en"
+							},
+							{
+								"clip": "e476df1b82d22c35",
+								"text": "شُكْراً إِنْكُن سْمِعْتوني",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "857f168d241b02cf",
+							"text": "بَرافو أَوَّل عَرْض وْما حَدا نام",
+							"lang": "ar"
+						}
+					],
+					"who": "Joumana",
+					"phrase": {
+						"arabic": "برافو أول عرض وما حدا نام",
+						"arabicTashkeel": "بَرافو أَوَّل عَرْض وْما حَدا نام",
+						"transliteration": "bravo awwal 'ard w-ma hada nam",
+						"english": "well done, your first presentation, and nobody slept"
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "One month later",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "6730d2e829f64e6e",
+							"text": "It worked, more or less. Now you have to present the results, and Joumana has written down questions.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "1e52e4d5495d1e63",
+							"text": "You have two goals. Present the main point of your idea. Then answer a difficult question politely, and offer a solution. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're presenting a new idea in a team meeting at your company in Beirut. Your manager Joumana and colleagues ask questions.",
+				"studentRole": "an employee giving a presentation",
+				"otherRole": "Joumana, a demanding but fair team manager",
+				"partner": "Joumana",
+				"partnerGender": "f",
+				"goalEnglish": "Present your idea clearly and handle questions and objections.",
+				"missions": [
+					{
+						"text": "Present your main point",
+						"phrase": {
+							"arabic": "النقطة الأساسية إنو الزباين صاروا أصغر",
+							"arabicTashkeel": "النُّقْطَة الأَساسِيِّة إِنّو الزَّبايِن صاروا أَصْغَر",
+							"transliteration": "in-nu'ta il-asasiyye inno iz-zabayin saru asghar",
+							"english": "the main point is that the customers have become younger"
+						},
+						"hint": {
+							"clip": "b8532b81ab210850",
+							"text": "النُّقْطَة الأَساسِيِّة إِنّو الزَّبايِن صاروا أَصْغَر",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Answer an objection",
+						"phrase": {
+							"arabic": "فاهم عليكي بس في حل",
+							"arabicTashkeel": "فاهِم عَلَيْكي بَسّ في حَلّ",
+							"transliteration": "fahim 'aleiki bass fi hall",
+							"english": "I understand your point, but there's a solution (a man, to a woman)"
+						},
+						"hint": {
+							"clip": "71f9c2ca9eb42f6c",
+							"text": "فاهِم عَلَيْكي بَسّ في حَلّ",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Offer a solution",
+						"phrase": {
+							"arabic": "منبلش زغير ومنشوف",
+							"arabicTashkeel": "مِنْبَلِّش زْغير وْمِنْشوف",
+							"transliteration": "minballish zghir w-minshuf",
+							"english": "we start small, and we see"
+						},
+						"hint": {
+							"clip": "3561daaabeb1a094",
+							"text": "مِنْبَلِّش زْغير وْمِنْشوف",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

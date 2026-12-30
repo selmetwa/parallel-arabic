@@ -1,0 +1,128 @@
+# eg-b1-u04 Travel and Booking Tickets (B1), guided.
+@partner Mr. Samir | m
+
+@phrase train-station | مَحَطِّة الْقَطْر | mahattit il-'atr | the train station | محطة قطر ; محطة القطار
+@phrase ticket-aswan | عَايِز تَذْكَرَة لِأَسْوَان | 'aayiz tazkara li-Aswaan | I'd like a ticket to Aswan (a man) | عايزة تذكرة لأسوان ; تذكرة لأسوان ; عايز تذكرة أسوان ; عايزة تذكرة أسوان ; لو سمحت عايز تذكرة لأسوان ; لو سمحت عايزة تذكرة لأسوان
+@phrase appointment | مِيعَاد | mi'aad | a set time, an appointment
+@phrase leave-when | هَيِطْلَع إِمْتَى؟ | hayitla' imta? | when does it leave? | هتطلع إمتى ; بيطلع إمتى ; القطر هيطلع إمتى ; القطر بيطلع إمتى ; حيطلع إمتى ; هيطلع امتي
+@phrase arrive-when | هَيُوصَل إِمْتَى؟ | hayuusal imta? | when does it arrive? | هيوصل امتى ; بيوصل إمتى ; القطر هيوصل إمتى ; هتوصل إمتى
+@phrase times-q | مُمْكِن أَعْرَف الْمَوَاعِيد؟ | mumkin a'raf il-mawa'eed? | can I see the timetable? | ممكن أعرف مواعيد القطر ; ممكن المواعيد
+@phrase one-way | رَايِح بَسّ | raayih bass | one way (going only) | رايح ; اتجاه واحد ; ذهاب بس ; ذهاب
+@phrase one-way-formal | اِتِّجَاه وَاحِد | ittigaah waahid | one way (as written)
+@phrase return | رَايِح جَايّ | raayih gayy | a return, round trip | رايح وجاي ; ذهاب وعودة ; رايح جي
+@phrase return-please | رَايِح جَايّ لَوْ سَمَحْت | raayih gayy, law samaht | a return, please (to a man) | رايح جاي ; ذهاب وعودة لو سمحت ; ذهاب وعودة ; رايح وجاي لو سمحت ; رايح جاي من فضلك
+@phrase return-formal | ذَهَاب وِعَوْدَة | zahaab wi-'awda | round trip (as written)
+@phrase class | دَرَجَة | daraga | a class, a degree, a grade
+@phrase first-class | دَرَجَة أُولَى | daraga oola | first class | درجة أولي ; الدرجة الأولى
+@phrase second-class | دَرَجَة تَانْيَة | daraga tanya | second class | درجة ثانية ; الدرجة التانية
+@phrase how-much-first | بِكَام التَّذْكَرَة دَرَجَة أُولَى؟ | bi-kaam it-tazkara daraga oola? | how much is a first-class ticket? | التذكرة درجة أولى بكام ; تذكرة درجة أولى بكام ; بكام تذكرة الدرجة الأولى ; بكام الدرجة الأولى ; الدرجة الأولى بكام
+@phrase how-much-ticket | بِكَام التَّذْكَرَة؟ | bi-kaam it-tazkara? | how much is the ticket? | التذكرة بكام
+@phrase book-me | اِحْجِزْلِي | ihgizli | book for me (to a man) | احجز لي ; إحجزلي ; احجزلى
+@phrase book-me-two | اِحْجِزْلِي تَذْكَرْتِين | ihgizli tazkarteen | book me two tickets (to a man) | إحجزلي تذكرتين ; احجز لي تذكرتين ; ممكن تحجزلي تذكرتين
+@phrase two-tickets | تَذْكَرْتِين | tazkarteen | two tickets
+@phrase window | شُبَّاك | shubbaak | a window
+@phrase window-seat | كُرْسِي جَنْب الشُّبَّاك | kursi gamb ish-shubbaak | a window seat | عايز كرسي جنب الشباك ; عايزة كرسي جنب الشباك ; ممكن كرسي جنب الشباك ; كرسي جمب الشباك
+@phrase where-q | رَايِح فِين يَا فَنْدِم؟ | raayih feen ya fandim? | where are you going, sir?
+@phrase eight-night | السَّاعَة تَمَانْيَة بِاللِّيل بِالظَّبْط | is-saa'a tamanya bil-leel biz-zabt | at eight in the evening, exactly
+@phrase one-or-return-q | رَايِح بَسّ وَلَّا رَايِح جَايّ؟ | raayih bass walla raayih gayy? | one way or return?
+@phrase class-q | دَرَجَة أُولَى وَلَّا تَانْيَة؟ | daraga oola walla tanya? | first class or second?
+@phrase price-900 | بِتُسْعُمِيَّة جِنِيه | bi-tus'umiyyat gineeh | it's nine hundred pounds
+@phrase good-trip | تُوصَل بِالسَّلَامَة | tuusal bis-salaama | arrive safely (to a man)
+
+@section At the station
+T: The night train to Aswan. Nearly nine hundred kilometers, with the Nile outside your window. First you need a ticket, and there's a line behind you. The train station. {train-station}
+YOU: train-station
+HELP: Station and train, joined by a T. {train-station:slow}
+T: To say to a place on a ticket, put an L sound on the front of it. I'd like a ticket to Aswan. {ticket-aswan}
+YOU: ticket-aswan
+HELP: I want, a ticket, to Aswan. {ticket-aswan:slow}
+T: Two tickets. Arabic has a special ending for two of anything. {two-tickets}
+YOU: two-tickets
+T: It works everywhere: two days, two hours, two coffees. You don't even need the number.
+
+@section Times
+T: When does it leave? The verb really means, go up, or come out. {leave-when}
+NOTE: ع | A squeeze, right after the L
+YOU: leave-when
+HELP: It will leave, when. {leave-when:slow}
+T: When does it arrive? {arrive-when}
+YOU: arrive-when
+HELP: It will arrive, when. {arrive-when:slow}
+T: A set time, or an appointment. {appointment}
+YOU: appointment
+T: The plural of that word is what you used for work hours. Now it means the timetable. Can I see the timetable? Literally, can I know the times. {times-q}
+YOU: times-q
+HELP: Possible, I know, the times. {times-q:slow}
+
+@section There and back
+T: One way. In the street, people say, going only. {one-way}
+YOU: one-way
+T: And round trip is, going, coming. {return}
+YOU: return
+HELP: Going, coming. {return:slow}
+T: It's also what you say about someone who can't sit still. On a website, or a sign, you'll see the formal words. One way. {one-way-formal} And round trip. {return-formal}
+T: Now ask the clerk for a return, please.
+YOU: return-please recall
+HELP: Going, coming, please. {return-please:slow}
+
+@section First or second?
+T: A class. It's also a degree, for temperature, and a grade at school. {class}
+YOU: class
+T: Second class. {second-class}
+YOU: second-class
+T: First class. First has its own she form here. {first-class}
+YOU: first-class
+T: Ask how much the ticket is.
+YOU: how-much-ticket recall
+HELP: For how much, the ticket. {how-much-ticket:slow}
+T: Now be exact. How much is a first class ticket?
+YOU: how-much-first recall
+HELP: For how much, the ticket, class, first. {how-much-first:slow}
+
+@section Asking for more
+T: Book for me. An order, with, for me, stuck on the end. {book-me}
+NOTE: ح | A breathy h, before a hard g
+YOU: book-me
+HELP: Book, plus, for me. {book-me:slow}
+T: Now say, book me two tickets.
+YOU: book-me-two recall
+HELP: Book for me, two tickets. {book-me-two:slow}
+T: A window. {window}
+T: A window seat. Seat is the word for chair. {window-seat}
+YOU: window-seat
+HELP: A chair, next to, the window. {window-seat:slow}
+
+@section At Mr. Samir's window
+T: You've reached the front of the line at Ramses Station. Mr. Samir looks at you over his glasses.
+M: {where-q}
+T: Tell him you'd like a ticket to Aswan.
+YOU: ticket-aswan recall
+HELP: I want, a ticket, to Aswan.
+M: {one-or-return-q}
+T: What are the two choices, in English?
+ENG: one-or-return-q | one way or return ; one way or round trip ; one-way or return ; return or one way ; one way or both ways ; round trip or one way ; one-way or round trip ; single or return
+T: Ask for a return, please.
+YOU: return-please recall
+HELP: Going, coming, please.
+M: {class-q}
+T: Before you choose, find out what a first class ticket costs.
+YOU: how-much-first recall
+HELP: For how much, the ticket, class, first.
+M: {price-900}
+T: How much is it?
+ENG: price-900 | nine hundred ; 900 ; nine hundred pounds ; 900 pounds ; it's 900 ; it's nine hundred pounds
+T: You'll take it. Now ask when it leaves.
+YOU: leave-when recall
+HELP: It will leave, when.
+M: {eight-night}
+T: And ask for a window seat.
+YOU: window-seat recall
+HELP: A chair, next to, the window.
+M: {good-trip}
+T: May you arrive safely. It's what everyone says to someone who's leaving.
+
+@section Your ticket
+T: Now do it yourself. You're back at the station for another trip, and Mr. Samir recognizes you.
+T: You have two goals. Ask for a ticket to somewhere, and find out when it leaves or how much it costs. Say "help" if you need it.
+@mission ticket-aswan | Ask for a ticket
+@mission leave-when | Ask when it leaves, or the price

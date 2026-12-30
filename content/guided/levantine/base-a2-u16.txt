@@ -1,0 +1,134 @@
+# base-a2-u16 Job Interview 1 (A2), guided.
+@partner Mr. Fouad | m
+
+@phrase work | شِغِل | shighil | work | شغل ; الشغل
+@phrase interview | مُقابَلِة | mu'abale | an interview | مقابلة ; المقابلة
+@phrase i-work | بِشْتِغِل | bishtighil | I work | أنا بشتغل
+@phrase work-teacher | بِشْتِغِل أُسْتاذ | bishtighil ustaz | I work as a teacher (said by a man) | أنا بشتغل أستاذ ; بشتغل أستاذة ; أنا بشتغل أستاذة ; بشتغل محاسب ; بشتغل مهندس ; بشتغل مهندسة ; بشتغل استاذ
+@phrase work-teacher-f | بِشْتِغِل أُسْتاذِة | bishtighil ustaze | I work as a teacher (said by a woman)
+@phrase work-company | بِشْتِغِل بِشِرْكِة | bishtighil bi-shirke | I work at a company | أنا بشتغل بشركة ; بشتغل في شركة ; بشتغل بالشركة
+@phrase company | شِرْكِة | shirke | a company | شركة ; الشركة
+@phrase what-work-q | شو بْتِشْتِغِل؟ | shu btishtighil? | what do you do? (to a man) | شو بتشتغل
+@phrase experience | خِبْرَة | khibra | experience | خبرة
+@phrase have-exp | عِنْدي خِبْرَة | 'indi khibra | I have experience | أنا عندي خبرة ; معي خبرة
+@phrase five-years | خَمِس سْنين | khamis snin | five years | خمس سنين ; 5 سنين ; خمس سنوات
+@phrase exp-five | عِنْدي خِبْرَة خَمِس سْنين | 'indi khibra khamis snin | I have five years' experience | عندي خمس سنين خبرة ; عندي خبرة 5 سنين ; أنا عندي خبرة خمس سنين
+@phrase before | قَبِل | abil | before | قبل ; من قبل
+@phrase i-worked | اِشْتَغَلِت | ishtaghalit | I worked | اشتغلت ; أنا اشتغلت
+@phrase worked-bank | اِشْتَغَلِت بِبَنْك | ishtaghalit bi-bank | I worked at a bank | اشتغلت ببنك ; اشتغلت في بنك ; اشتغلت بالبنك ; قبل اشتغلت ببنك ; اشتغلت ببنك قبل
+@phrase salary | الْمَعاش | il-ma'ash | the salary | معاش ; الراتب
+@phrase salary-q | قَدّيش الْمَعاش؟ | addesh il-ma'ash? | how much is the salary? | قديش المعاش ; كم الراتب ; قديش الراتب ; كم المعاش
+@phrase manager | الْمُدير | il-mudir | the manager | مدير ; المديرة
+@phrase who-manager | مين الْمُدير؟ | min il-mudir? | who's the manager? | مين المدير ; مين هو المدير
+@phrase can-ask | فيني إِسْأَل؟ | fini is'al? | can I ask something? | فيني اسأل ; فيني أسأل ; ممكن اسأل ; ممكن أسأل
+@phrase tsharrafna | تْشَرَّفْنا | tsharrafna | nice to meet you | تشرفنا
+@phrase sit | تْفَضَّل اُقْعُد | tfaddal u'ud | please, sit down (to a man)
+@phrase where-worked-q | وَين اِشْتَغَلِت قَبِل؟ | wen ishtaghalit abil? | where did you work before? (to a man)
+@phrase exp-q | عِنْدَك خِبْرَة؟ | 'indak khibra? | do you have experience? (to a man)
+@phrase questions-q | عِنْدَك أَسْئِلِة؟ | 'indak as'ile? | do you have any questions? (to a man)
+@phrase im-manager | أَنا الْمُدير | ana il-mudir | I'm the manager
+@phrase salary-good | الْمَعاش كْتير مْنيح | il-ma'ash ktir mnih | the salary is very good
+
+@section What do you do?
+T: Today you have a job interview in Beirut. Straighten your collar. An interview. {interview}
+YOU: interview
+HELP: Four beats, with a stop in the throat after the first. {interview:slow}
+T: Work. {work}
+NOTE: غ | A raspy sound, like a light gargle
+YOU: work
+T: I work. {i-work}
+YOU: i-work
+HELP: It has that raspy sound near the end. {i-work:slow}
+T: To say, I work as something, just add the job. No extra word. A man who teaches says {work-teacher} And a woman says {work-teacher-f} Say the one that fits you.
+YOU: work-teacher
+HELP: I work, teacher. {work-teacher:slow}
+T: What do you do? {what-work-q}
+YOU: what-work-q
+HELP: What, and then, you work. {what-work-q:slow}
+
+@section At a company
+T: A company. {company}
+YOU: company
+T: I work at a company.
+YOU: work-company recall
+HELP: I work, and then, in a company. {work-company:slow}
+T: The manager. {manager}
+YOU: manager
+T: Now ask, who's the manager?
+YOU: who-manager recall
+HELP: Who, and then, the manager. {who-manager:slow}
+
+@section Your experience
+T: Experience. {experience}
+NOTE: خ | A raspy sound, like clearing your throat gently
+YOU: experience
+T: I have experience.
+YOU: have-exp recall
+HELP: I have, and then, experience. {have-exp:slow}
+T: Five years. {five-years}
+YOU: five-years
+HELP: Five, and then, years. {five-years:slow}
+T: And all together. I have five years' experience. {exp-five}
+YOU: exp-five
+HELP: I have, experience, five years. {exp-five:slow}
+
+@section Before this
+T: Before. {before}
+YOU: before
+T: I worked. {i-worked}
+YOU: i-worked
+HELP: It ends in a T, like all the I forms in the past. {i-worked:slow}
+T: I worked at a bank.
+YOU: worked-bank recall
+HELP: I worked, and then, in a bank. {worked-bank:slow}
+T: What is he asking, in English? {where-worked-q}
+ENG: where-worked-q | where did you work before ; where did you work ; where did i work ; where did i work before ; where you worked before ; where i worked before ; where i worked
+
+@section Your questions
+T: Can I ask something? {can-ask}
+YOU: can-ask
+HELP: I can, and then, I ask. {can-ask:slow}
+T: The salary. This word comes from the word for living. {salary}
+YOU: salary
+HELP: The squeeze is in the middle. {salary:slow}
+T: How much is the salary?
+YOU: salary-q recall
+HELP: How much, and then, the salary. {salary-q:slow}
+T: Don't be shy about it. But let him ask his questions first.
+
+@section Face to face
+T: The door opens. A man in a grey suit shakes your hand, and points to a chair.
+M: {sit}
+T: Nice to meet you. {tsharrafna}
+YOU: tsharrafna
+HELP: It means, we're honoured. {tsharrafna:slow}
+M: {what-work-q}
+T: Tell him you work at a company.
+YOU: work-company recall
+HELP: I work, in a company. {company}
+M: {exp-q}
+T: Yes. Five years of it.
+YOU: exp-five recall
+HELP: I have, experience, five years. {five-years}
+M: {where-worked-q}
+T: Say you worked at a bank.
+YOU: worked-bank recall
+HELP: I worked, in a bank. {i-worked}
+M: {questions-q}
+T: You certainly do. How much is the salary?
+YOU: salary-q recall
+HELP: How much, the salary. {salary}
+M: {salary-good}
+T: Now ask who the manager is.
+YOU: who-manager recall
+HELP: Who, the manager. {manager}
+M: {im-manager}
+T: Who is it, in English?
+ENG: im-manager | him ; he is ; he's the manager ; he is the manager ; it's him ; mr fouad ; fouad ; i'm the manager ; i am the manager ; me ; himself
+
+@section The second interview
+T: Good news. They want to see you again, and this time, it's just the two of you and a coffee.
+T: You have two goals. Tell him what you do, and where you worked before. Then ask a question about the job. Say "help" if you need it.
+@mission i-work | Say what you do
+@mission worked-bank | Say where you worked before
+@mission salary-q | Ask a question about the job

@@ -1,0 +1,127 @@
+# base-a2-u09 Asking for Directions (A2), guided.
+@partner Abu Tony | m
+
+@phrase excuse-m | لَوْ سَمَحِت | law samahit | excuse me (to a man) | لو سمحت ; لو سمحتي
+@phrase excuse-f | لَوْ سَمَحْتي | law samahti | excuse me (to a woman) | لو سمحتي ; لو سمحت
+@phrase how-reach | كيف بوصَل | kif busal | how do I get | كيف بوصل
+@phrase to-hamra | عَالْحَمْرا | 'al-hamra | to Hamra | على الحمرا ; على الحمراء ; عالحمراء ; للحمرا
+@phrase how-hamra | كيف بوصَل عَالْحَمْرا؟ | kif busal 'al-hamra? | how do I get to Hamra? | كيف بوصل على الحمرا ; كيف بوصل على الحمراء ; كيف بوصل عالحمراء ; كيف بوصل للحمرا ; كيف بروح عالحمرا
+@phrase help-me | فيك تْساعِدْني؟ | fik tsa'idni? | can you help me? (to a man) | فيك تساعدني ; ممكن تساعدني ; فيكي تساعديني
+@phrase lost | أَنا ضايِع | ana dayi' | I'm lost (said by a man) | أنا ضايعة ; ضايع ; ضايعة
+@phrase lost-f | أَنا ضايْعَة | ana day'a | I'm lost (said by a woman)
+@phrase straight | دُغْري | dughri | straight ahead | دغري ; ضغري
+@phrase right | عَالْيَمين | 'al-yamin | to the right | على اليمين ; يمين
+@phrase left | عَالشِّمال | 'ash-shmal | to the left | على الشمال ; شمال ; عالشمال
+@phrase straight-right | دُغْري وْبَعْدين عَالْيَمين | dughri w-ba'dein 'al-yamin | straight, and then right | دغري وبعدين على اليمين ; دغري وبعدين يمين ; دغري بعدين يمين
+@phrase straight-left | دُغْري وْبَعْدين عَالشِّمال | dughri w-ba'dein 'ash-shmal | straight, and then left | دغري وبعدين على الشمال ; دغري وبعدين شمال ; دغري بعدين شمال
+@phrase pharmacy | الصَّيْدَلِيِّة | is-saydaliyye | the pharmacy | صيدلية ; الفرمشية
+@phrase hospital | الْمُسْتَشْفى | il-mustashfa | the hospital | مستشفى ; المشفى ; المستشفى
+@phrase where-pharmacy | وَين الصَّيْدَلِيِّة؟ | wen is-saydaliyye? | where's the pharmacy? | وين الصيدلية ; وين في صيدلية
+@phrase next-hospital | جَنْب الْمُسْتَشْفى | jamb il-mustashfa | next to the hospital | جنب المستشفى ; جمب المستشفى
+@phrase bus-stop | مَوْقَف الْباص | maw'af il-bas | the bus stop | موقف الباص ; موقف باص
+@phrase first-turn | أَوَّل لَفِّة | awwal laffe | the first turn | أول لفة
+@phrase first-right | أَوَّل لَفِّة عَالْيَمين | awwal laffe 'al-yamin | the first turn on the right | أول لفة على اليمين ; أول لفة يمين
+@phrase where-now-q | وَين إِنْتَ هَلَّق؟ | wen inta halla'? | where are you now? (to a man)
+@phrase you-achrafieh | إِنْتَ بِالأَشْرَفِيِّة | inta bil-ashrafiyye | you're in Achrafieh (to a man)
+@phrase dont-know | ما بَعْرِف | ma ba'rif | I don't know | ما بعرف
+@phrase tikram | تِكْرَم عَيْنَك | tikram 'einak | with pleasure (to a man)
+@phrase front-hospital | الصَّيْدَلِيِّة قِدّام الْمُسْتَشْفى | is-saydaliyye iddam il-mustashfa | the pharmacy is in front of the hospital
+
+@section Excuse me
+T: You're lost in Beirut, and your phone is dead. Luckily, people here love giving directions, even when they aren't sure. Start politely. Excuse me, to a man. {excuse-m}
+NOTE: ح | A strong, breathy h
+YOU: excuse-m
+HELP: Literally, if you permit. {excuse-m:slow}
+T: To a woman, it ends in a long E sound. {excuse-f}
+YOU: excuse-f
+T: I'm lost. A man says {lost} And a woman says {lost-f} Say the one that fits you.
+YOU: lost
+HELP: Begin the second word with a heavy D. {lost:slow}
+T: Can you help me? {help-me}
+YOU: help-me
+HELP: Can you, and then, you help me. {help-me:slow}
+
+@section How do I get to Hamra?
+T: Hamra is a famous street in Beirut, full of bookshops, cafes, and students. The name means red. To Hamra. {to-hamra}
+YOU: to-hamra
+T: How do I get to Hamra? {how-hamra}
+YOU: how-hamra
+HELP: How, I arrive, to Hamra. {how-hamra:slow}
+T: Now stop a stranger, and ask. It's all yours.
+YOU: how-hamra recall
+HELP: How, I arrive, to Hamra. {how-reach}
+
+@section Left, right, straight
+T: Straight ahead. This word came from Turkish, and you'll hear it from every taxi driver. {straight}
+NOTE: غ | A raspy sound, like a light gargle
+YOU: straight
+HELP: Gargle lightly before the R. {straight:slow}
+T: To the right. {right}
+YOU: right
+T: To the left. {left}
+YOU: left
+T: Which way is this, in English? {left}
+ENG: left | left ; to the left ; on the left ; go left
+T: Straight, and then right. {straight-right}
+YOU: straight-right
+HELP: Straight, and then, to the right. {straight-right:slow}
+T: Now change it. Straight, and then left.
+YOU: straight-left recall
+HELP: The same start, and then, to the left. {straight-left:slow}
+
+@section Places to look for
+T: Few people here use street names. They'll send you by the hospital, the bakery, or the big tree. The hospital. {hospital}
+YOU: hospital
+HELP: Four beats. Go slowly. {hospital:slow}
+T: The pharmacy. {pharmacy}
+YOU: pharmacy
+HELP: A heavy S at the start. {pharmacy:slow}
+T: Where's the pharmacy?
+YOU: where-pharmacy recall
+HELP: Where, and then, the pharmacy. {where-pharmacy:slow}
+T: Next to the hospital. {next-hospital}
+YOU: next-hospital
+T: The bus stop. {bus-stop}
+YOU: bus-stop
+HELP: The stopping place, the bus. {bus-stop:slow}
+
+@section The first turn
+T: The first turn. {first-turn}
+YOU: first-turn
+T: And the first turn on the right?
+YOU: first-right recall
+HELP: The first turn, and then, to the right. {first-right:slow}
+T: I don't know. It's a brave and useful thing to say. {dont-know}
+YOU: dont-know
+
+@section Outside the shop
+T: An older man is sitting in front of his shop with a coffee. His name is Abu Tony. Ask him for help.
+YOU: help-me recall
+HELP: Can you, you help me. {help-me:slow}
+M: {tikram}
+T: With pleasure. He actually said something about your eyes, which is even nicer.
+M: {where-now-q}
+T: He asked where you are now. You have no idea.
+YOU: dont-know recall
+HELP: Not, and then, I know. {dont-know:slow}
+M: {you-achrafieh}
+T: That's the other side of the city. Ask how to get to Hamra.
+YOU: how-hamra recall
+HELP: How, I arrive, to Hamra. {how-hamra:slow}
+M: {straight-right}
+T: Repeat it back to him, so you're sure.
+YOU: straight-right recall
+HELP: Straight. {straight} And then, to the right. {right}
+T: You also have a headache. Where's the pharmacy?
+YOU: where-pharmacy recall
+HELP: Where, the pharmacy. {pharmacy}
+M: {front-hospital}
+T: Where is it, in English?
+ENG: front-hospital | in front of the hospital ; by the hospital ; at the hospital ; opposite the hospital ; near the hospital ; hospital ; the hospital
+
+@section Finding your way
+T: You walked for ten minutes, and you've somehow come back to Abu Tony's shop. He's delighted.
+T: You have two goals. Politely ask him how to get somewhere. Then repeat his directions, to check that you understood. Say "help" if you need it.
+@mission help-me | Politely ask for help
+@mission how-hamra | Ask how to get somewhere
+@mission straight-right | Repeat the directions

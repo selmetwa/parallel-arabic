@@ -58,6 +58,8 @@ describe('resolvePageMeta', () => {
 			'/keyboard',
 			'/mobile-app',
 			'/for-tutors',
+			'/tutor',
+			'/speak-arabic-with-ai',
 			'/learn/game',
 			'/learn/game/quiz',
 			'/learn/game/word-scramble',

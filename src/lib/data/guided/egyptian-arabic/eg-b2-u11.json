@@ -1,0 +1,2293 @@
+{
+	"topicId": "eg-b2-u11",
+	"dialect": "egyptian-arabic",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Public or private?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c7b391f4b6940548",
+							"text": "You're at a parents' evening in New Cairo. Nothing starts a conversation there faster than schools. The education system.",
+							"lang": "en"
+						},
+						{
+							"clip": "32779ba0c7d83e38",
+							"text": "نِظَام التَّعْلِيم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "نظام التعليم",
+						"arabicTashkeel": "نِظَام التَّعْلِيم",
+						"transliteration": "nizaam it-ta'leem",
+						"english": "the education system"
+					},
+					"note": {
+						"letter": "ظ",
+						"text": "A heavy z"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "نظام التعليم",
+							"arabicTashkeel": "نِظَام التَّعْلِيم",
+							"transliteration": "nizaam it-ta'leem",
+							"english": "the education system"
+						},
+						"accept": [
+							"نظام التعليم",
+							"نظام تعليم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "32779ba0c7d83e38",
+							"text": "نِظَام التَّعْلِيم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "874e6d434e590c4d",
+							"text": "نِظَام التَّعْلِيم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2f64b02fc23bffb0",
+							"text": "It means: the education system.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "58a175a1f02f99f8",
+								"text": "نِظَام",
+								"lang": "ar"
+							},
+							{
+								"clip": "40f8cb08b5800164",
+								"text": "التَّعْلِيم",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "654b93ea21a274fd",
+								"text": "System, of the learning.",
+								"lang": "en"
+							},
+							{
+								"clip": "874e6d434e590c4d",
+								"text": "نِظَام التَّعْلِيم",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d06bb48eb392f516",
+							"text": "Public education. It's the word for government.",
+							"lang": "en"
+						},
+						{
+							"clip": "058f41679e8d5dd1",
+							"text": "تَعْلِيم حُكُومِي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تعليم حكومي",
+						"arabicTashkeel": "تَعْلِيم حُكُومِي",
+						"transliteration": "ta'leem hukoomi",
+						"english": "public education"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تعليم حكومي",
+							"arabicTashkeel": "تَعْلِيم حُكُومِي",
+							"transliteration": "ta'leem hukoomi",
+							"english": "public education"
+						},
+						"accept": [
+							"تعليم حكومي",
+							"التعليم الحكومي",
+							"حكومي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "058f41679e8d5dd1",
+							"text": "تَعْلِيم حُكُومِي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3aeee9aff3f1ff03",
+							"text": "تَعْلِيم حُكُومِي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "853be85e05797ed7",
+							"text": "It means: public education.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "5e095c7cf0f92120",
+								"text": "تَعْلِيم",
+								"lang": "ar"
+							},
+							{
+								"clip": "d5a2f08868918927",
+								"text": "حُكُومِي",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f6e88167f516bc10",
+							"text": "Private education. The same word means special.",
+							"lang": "en"
+						},
+						{
+							"clip": "e7f6afa2d8db4fd3",
+							"text": "تَعْلِيم خَاصّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تعليم خاص",
+						"arabicTashkeel": "تَعْلِيم خَاصّ",
+						"transliteration": "ta'leem khaass",
+						"english": "private education"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تعليم خاص",
+							"arabicTashkeel": "تَعْلِيم خَاصّ",
+							"transliteration": "ta'leem khaass",
+							"english": "private education"
+						},
+						"accept": [
+							"تعليم خاص",
+							"التعليم الخاص",
+							"خاص"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e7f6afa2d8db4fd3",
+							"text": "تَعْلِيم خَاصّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2ad95039636f0144",
+							"text": "تَعْلِيم خَاصّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "735ec6cbbe0171f6",
+							"text": "It means: private education.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "5e095c7cf0f92120",
+								"text": "تَعْلِيم",
+								"lang": "ar"
+							},
+							{
+								"clip": "a0a30d3a8d47e24f",
+								"text": "خَاصّ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "29b6588787e97350",
+								"text": "A rasp, a long A, and then a heavy S that you hold.",
+								"lang": "en"
+							},
+							{
+								"clip": "2ad95039636f0144",
+								"text": "تَعْلِيم خَاصّ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2ad42e9382cb639f",
+							"text": "Most of.",
+							"lang": "en"
+						},
+						{
+							"clip": "e915e4e25e662e88",
+							"text": "مُعْظَم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "معظم",
+						"arabicTashkeel": "مُعْظَم",
+						"transliteration": "mu'zam",
+						"english": "most of"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "معظم",
+							"arabicTashkeel": "مُعْظَم",
+							"transliteration": "mu'zam",
+							"english": "most of"
+						},
+						"accept": [
+							"معظم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e915e4e25e662e88",
+							"text": "مُعْظَم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b537eb77a9e9b9c7",
+							"text": "مُعْظَم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "29a94bec8dd5f1e7",
+							"text": "It means: most of.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f11b5001fefc9f73",
+							"text": "Most people are in public schools.",
+							"lang": "en"
+						},
+						{
+							"clip": "a237c5585872024c",
+							"text": "مُعْظَم النَّاس فِي مَدَارِس حُكُومِيَّة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "معظم الناس في مدارس حكومية",
+						"arabicTashkeel": "مُعْظَم النَّاس فِي مَدَارِس حُكُومِيَّة",
+						"transliteration": "mu'zam in-naas fi madaaris hukumiyya",
+						"english": "most people are in public schools"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "معظم الناس في مدارس حكومية",
+							"arabicTashkeel": "مُعْظَم النَّاس فِي مَدَارِس حُكُومِيَّة",
+							"transliteration": "mu'zam in-naas fi madaaris hukumiyya",
+							"english": "most people are in public schools"
+						},
+						"accept": [
+							"معظم الناس في مدارس حكومية",
+							"أغلب الناس في مدارس حكومية",
+							"معظم الناس بيروحوا مدارس حكومية",
+							"معظم الناس في مدارس حكومة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a237c5585872024c",
+							"text": "مُعْظَم النَّاس فِي مَدَارِس حُكُومِيَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "61af055110aafc02",
+							"text": "مُعْظَم النَّاس فِي مَدَارِس حُكُومِيَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9136e486b3de0ffa",
+							"text": "It means: most people are in public schools.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e915e4e25e662e88",
+								"text": "مُعْظَم",
+								"lang": "ar"
+							},
+							{
+								"clip": "d1d863fed6c60242",
+								"text": "النَّاس",
+								"lang": "ar"
+							},
+							{
+								"clip": "c881763597c286f3",
+								"text": "فِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "ae3172f5e913265e",
+								"text": "مَدَارِس",
+								"lang": "ar"
+							},
+							{
+								"clip": "6a39af29ed1173d4",
+								"text": "حُكُومِيَّة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "760a1519d32e5712",
+								"text": "Most, the people, in, schools, governmental.",
+								"lang": "en"
+							},
+							{
+								"clip": "61af055110aafc02",
+								"text": "مُعْظَم النَّاس فِي مَدَارِس حُكُومِيَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Three stages",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "6699b2c4f69f5a66",
+							"text": "Stages.",
+							"lang": "en"
+						},
+						{
+							"clip": "ca57c0e0b2565870",
+							"text": "مَرَاحِل",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مراحل",
+						"arabicTashkeel": "مَرَاحِل",
+						"transliteration": "maraahil",
+						"english": "stages"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مراحل",
+							"arabicTashkeel": "مَرَاحِل",
+							"transliteration": "maraahil",
+							"english": "stages"
+						},
+						"accept": [
+							"مراحل",
+							"مراحل التعليم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ca57c0e0b2565870",
+							"text": "مَرَاحِل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f97de2142a041fab",
+							"text": "مَرَاحِل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "306922490125d770",
+							"text": "It means: stages.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e96d30bc04411bd3",
+							"text": "We have three stages, like here.",
+							"lang": "en"
+						},
+						{
+							"clip": "36f1e31cec98b245",
+							"text": "عَنْدِنَا تَلَات مَرَاحِل زَيّ هِنَا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عندنا تلات مراحل زي هنا",
+						"arabicTashkeel": "عَنْدِنَا تَلَات مَرَاحِل زَيّ هِنَا",
+						"transliteration": "'andina talat maraahil zayy hina",
+						"english": "we have three stages, like here"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عندنا تلات مراحل زي هنا",
+							"arabicTashkeel": "عَنْدِنَا تَلَات مَرَاحِل زَيّ هِنَا",
+							"transliteration": "'andina talat maraahil zayy hina",
+							"english": "we have three stages, like here"
+						},
+						"accept": [
+							"عندنا تلات مراحل زي هنا",
+							"عندنا 3 مراحل زي هنا",
+							"فيه تلات مراحل زي هنا",
+							"عندنا تلات مراحل تعليم زي هنا",
+							"احنا عندنا تلات مراحل زي هنا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "36f1e31cec98b245",
+							"text": "عَنْدِنَا تَلَات مَرَاحِل زَيّ هِنَا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "85aaf3fd7d3ca3ba",
+							"text": "عَنْدِنَا تَلَات مَرَاحِل زَيّ هِنَا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fed5fb10d7b80683",
+							"text": "It means: we have three stages, like here.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "355843fdca518378",
+								"text": "عَنْدِنَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "61165a2f1392e49c",
+								"text": "تَلَات",
+								"lang": "ar"
+							},
+							{
+								"clip": "ca57c0e0b2565870",
+								"text": "مَرَاحِل",
+								"lang": "ar"
+							},
+							{
+								"clip": "c3664ad7bbae287a",
+								"text": "زَيّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "70575fe7d0ee109c",
+								"text": "هِنَا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b89d00ebd80a6d80",
+								"text": "We have, three, stages, like, here.",
+								"lang": "en"
+							},
+							{
+								"clip": "85aaf3fd7d3ca3ba",
+								"text": "عَنْدِنَا تَلَات مَرَاحِل زَيّ هِنَا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fad5f903ce825016",
+							"text": "Higher education.",
+							"lang": "en"
+						},
+						{
+							"clip": "87ebcb1db411dad3",
+							"text": "تَعْلِيم عَالِي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تعليم عالي",
+						"arabicTashkeel": "تَعْلِيم عَالِي",
+						"transliteration": "ta'leem 'aali",
+						"english": "higher education"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تعليم عالي",
+							"arabicTashkeel": "تَعْلِيم عَالِي",
+							"transliteration": "ta'leem 'aali",
+							"english": "higher education"
+						},
+						"accept": [
+							"تعليم عالي",
+							"التعليم العالي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "87ebcb1db411dad3",
+							"text": "تَعْلِيم عَالِي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "38568b27aaee0dfa",
+							"text": "تَعْلِيم عَالِي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a902165ed83620cd",
+							"text": "It means: higher education.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "5e095c7cf0f92120",
+								"text": "تَعْلِيم",
+								"lang": "ar"
+							},
+							{
+								"clip": "cf483099e1e7b8ca",
+								"text": "عَالِي",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4366e20a5d49427d",
+							"text": "And what you get at the end of it. A university degree.",
+							"lang": "en"
+						},
+						{
+							"clip": "1854cbc1fa3e5097",
+							"text": "شَهَادَة جَامْعِيَّة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شهادة جامعية",
+						"arabicTashkeel": "شَهَادَة جَامْعِيَّة",
+						"transliteration": "shahaada gam'iyya",
+						"english": "a university degree"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شهادة جامعية",
+							"arabicTashkeel": "شَهَادَة جَامْعِيَّة",
+							"transliteration": "shahaada gam'iyya",
+							"english": "a university degree"
+						},
+						"accept": [
+							"شهادة جامعية",
+							"شهادة جامعية",
+							"الشهادة الجامعية"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1854cbc1fa3e5097",
+							"text": "شَهَادَة جَامْعِيَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3b519fb3a75e7df3",
+							"text": "شَهَادَة جَامْعِيَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "bb75c1704f9c438d",
+							"text": "It means: a university degree.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a5b1b8d0330303a1",
+								"text": "شَهَادَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "290819a540dd7a36",
+								"text": "جَامْعِيَّة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "9e9eef5c7cf42d0f",
+								"text": "A certificate, of university.",
+								"lang": "en"
+							},
+							{
+								"clip": "3b519fb3a75e7df3",
+								"text": "شَهَادَة جَامْعِيَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "How people learn",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "7e8172537ac7b0dd",
+							"text": "The curriculum.",
+							"lang": "en"
+						},
+						{
+							"clip": "d05d83c709eddf6f",
+							"text": "الْمَنْهَج",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "المنهج",
+						"arabicTashkeel": "الْمَنْهَج",
+						"transliteration": "il-manhag",
+						"english": "the curriculum"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المنهج",
+							"arabicTashkeel": "الْمَنْهَج",
+							"transliteration": "il-manhag",
+							"english": "the curriculum"
+						},
+						"accept": [
+							"المنهج",
+							"المنهج الدراسي",
+							"منهج"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d05d83c709eddf6f",
+							"text": "الْمَنْهَج",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "999d4510180dfe73",
+							"text": "الْمَنْهَج",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "78d676e4d6b26842",
+							"text": "It means: the curriculum.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2ed9ad129d759185",
+							"text": "Completely. In a negative sentence it means, at all.",
+							"lang": "en"
+						},
+						{
+							"clip": "19b09721855d1157",
+							"text": "خَالِص",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خالص",
+						"arabicTashkeel": "خَالِص",
+						"transliteration": "khaalis",
+						"english": "completely, at all"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خالص",
+							"arabicTashkeel": "خَالِص",
+							"transliteration": "khaalis",
+							"english": "completely, at all"
+						},
+						"accept": [
+							"خالص"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "19b09721855d1157",
+							"text": "خَالِص",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "267ac473e9d4bb63",
+							"text": "خَالِص",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d49a309d9cd3b874",
+							"text": "It means: completely, at all.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b50cc65c889086bd",
+							"text": "So say, the curriculum is completely different.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "المنهج مختلف خالص",
+						"arabicTashkeel": "الْمَنْهَج مُخْتَلِف خَالِص",
+						"transliteration": "il-manhag mukhtalif khaalis",
+						"english": "the curriculum is completely different"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المنهج مختلف خالص",
+							"arabicTashkeel": "الْمَنْهَج مُخْتَلِف خَالِص",
+							"transliteration": "il-manhag mukhtalif khaalis",
+							"english": "the curriculum is completely different"
+						},
+						"accept": [
+							"المنهج مختلف خالص",
+							"المنهج الدراسي مختلف خالص",
+							"المنهج مختلف تماما",
+							"المنهج مختلف"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "0ba268b5785b8e56",
+							"text": "الْمَنْهَج مُخْتَلِف خَالِص",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "391cf14a2030a0a7",
+							"text": "الْمَنْهَج مُخْتَلِف خَالِص",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "34f419334356eaa7",
+							"text": "It means: the curriculum is completely different.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d05d83c709eddf6f",
+								"text": "الْمَنْهَج",
+								"lang": "ar"
+							},
+							{
+								"clip": "d010c26aa6a12a22",
+								"text": "مُخْتَلِف",
+								"lang": "ar"
+							},
+							{
+								"clip": "19b09721855d1157",
+								"text": "خَالِص",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7b44b7a5bf63b4ec",
+								"text": "The curriculum, different, completely.",
+								"lang": "en"
+							},
+							{
+								"clip": "391cf14a2030a0a7",
+								"text": "الْمَنْهَج مُخْتَلِف خَالِص",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "479b5c5c85aedbbb",
+							"text": "Teaching methods.",
+							"lang": "en"
+						},
+						{
+							"clip": "c8f68601a73303c5",
+							"text": "طُرُق التَّدْرِيس",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "طرق التدريس",
+						"arabicTashkeel": "طُرُق التَّدْرِيس",
+						"transliteration": "turu' it-tadrees",
+						"english": "teaching methods"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "طرق التدريس",
+							"arabicTashkeel": "طُرُق التَّدْرِيس",
+							"transliteration": "turu' it-tadrees",
+							"english": "teaching methods"
+						},
+						"accept": [
+							"طرق التدريس",
+							"طرق تدريس"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c8f68601a73303c5",
+							"text": "طُرُق التَّدْرِيس",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "23ffc16d28cc6bdc",
+							"text": "طُرُق التَّدْرِيس",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ac319ecfb6f1c47e",
+							"text": "It means: teaching methods.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7fc2189dd98300cb",
+								"text": "طُرُق",
+								"lang": "ar"
+							},
+							{
+								"clip": "2c2624bfa042df3c",
+								"text": "التَّدْرِيس",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "843d2250384fc25d",
+							"text": "Memorizing.",
+							"lang": "en"
+						},
+						{
+							"clip": "561a7056b44b867f",
+							"text": "حِفْظ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "حفظ",
+						"arabicTashkeel": "حِفْظ",
+						"transliteration": "hifz",
+						"english": "memorizing"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "حفظ",
+							"arabicTashkeel": "حِفْظ",
+							"transliteration": "hifz",
+							"english": "memorizing"
+						},
+						"accept": [
+							"حفظ",
+							"الحفظ"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "561a7056b44b867f",
+							"text": "حِفْظ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "10bd14671a9ea330",
+							"text": "حِفْظ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1f5517231c20371a",
+							"text": "It means: memorizing.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "c17aa8315c78cdd7",
+								"text": "A breathy H, an F, and a heavy Z, close together.",
+								"lang": "en"
+							},
+							{
+								"clip": "10bd14671a9ea330",
+								"text": "حِفْظ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fd204139a9fa9c92",
+							"text": "Discussion.",
+							"lang": "en"
+						},
+						{
+							"clip": "f20518fee5d8c3ab",
+							"text": "مُنَاقْشَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مناقشة",
+						"arabicTashkeel": "مُنَاقْشَة",
+						"transliteration": "muna'sha",
+						"english": "discussion"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مناقشة",
+							"arabicTashkeel": "مُنَاقْشَة",
+							"transliteration": "muna'sha",
+							"english": "discussion"
+						},
+						"accept": [
+							"مناقشة",
+							"مناقشة",
+							"المناقشة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f20518fee5d8c3ab",
+							"text": "مُنَاقْشَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6176557d76d68bc7",
+							"text": "مُنَاقْشَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d4ff5109c5db7662",
+							"text": "It means: discussion.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4ab150e95a26dbbd",
+							"text": "More and less, side by side. More discussion and less memorizing.",
+							"lang": "en"
+						},
+						{
+							"clip": "033e9911653d7d96",
+							"text": "مُنَاقْشَة أَكْتَر وِحِفْظ أَقَلّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مناقشة أكتر وحفظ أقل",
+						"arabicTashkeel": "مُنَاقْشَة أَكْتَر وِحِفْظ أَقَلّ",
+						"transliteration": "muna'sha aktar w-hifz a'all",
+						"english": "more discussion and less memorizing"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مناقشة أكتر وحفظ أقل",
+							"arabicTashkeel": "مُنَاقْشَة أَكْتَر وِحِفْظ أَقَلّ",
+							"transliteration": "muna'sha aktar w-hifz a'all",
+							"english": "more discussion and less memorizing"
+						},
+						"accept": [
+							"مناقشة أكتر وحفظ أقل",
+							"مناقشة أكتر وحفظ أقل",
+							"عندنا مناقشة أكتر وحفظ أقل",
+							"المناقشة أكتر والحفظ أقل",
+							"مناقشة أكثر وحفظ أقل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "033e9911653d7d96",
+							"text": "مُنَاقْشَة أَكْتَر وِحِفْظ أَقَلّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "38dfe8b0012a1035",
+							"text": "مُنَاقْشَة أَكْتَر وِحِفْظ أَقَلّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4618283de23a101e",
+							"text": "It means: more discussion and less memorizing.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f20518fee5d8c3ab",
+								"text": "مُنَاقْشَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "8629a1acc53063a3",
+								"text": "أَكْتَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "2362bdfca4e828db",
+								"text": "وِحِفْظ",
+								"lang": "ar"
+							},
+							{
+								"clip": "ea4ca253e9f53017",
+								"text": "أَقَلّ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1a50f0b102c30fb6",
+								"text": "Discussion, more, and memorizing, less.",
+								"lang": "en"
+							},
+							{
+								"clip": "38dfe8b0012a1035",
+								"text": "مُنَاقْشَة أَكْتَر وِحِفْظ أَقَلّ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The big exam",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "9a09f0ab905f393a",
+							"text": "At the end of high school, Egyptian students sit one enormous set of exams, and the total decides which university will take them. The total score.",
+							"lang": "en"
+						},
+						{
+							"clip": "7731be6f1c83f68c",
+							"text": "الْمَجْمُوع",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "المجموع",
+						"arabicTashkeel": "الْمَجْمُوع",
+						"transliteration": "il-magmoo'",
+						"english": "the total exam score"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المجموع",
+							"arabicTashkeel": "الْمَجْمُوع",
+							"transliteration": "il-magmoo'",
+							"english": "the total exam score"
+						},
+						"accept": [
+							"المجموع",
+							"مجموع"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7731be6f1c83f68c",
+							"text": "الْمَجْمُوع",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0484e5ed0b2c5a15",
+							"text": "الْمَجْمُوع",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "35071e94e5ed4694",
+							"text": "It means: the total exam score.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "c00c5793d6637dff",
+								"text": "End it with a squeeze.",
+								"lang": "en"
+							},
+							{
+								"clip": "0484e5ed0b2c5a15",
+								"text": "الْمَجْمُوع",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4f212d10551c8596",
+							"text": "I got a high score. The verb is, I brought.",
+							"lang": "en"
+						},
+						{
+							"clip": "b052a2c9db8b065a",
+							"text": "جِبْت مَجْمُوع عَالِي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "جبت مجموع عالي",
+						"arabicTashkeel": "جِبْت مَجْمُوع عَالِي",
+						"transliteration": "gibt magmoo' 'aali",
+						"english": "I got a high score"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "جبت مجموع عالي",
+							"arabicTashkeel": "جِبْت مَجْمُوع عَالِي",
+							"transliteration": "gibt magmoo' 'aali",
+							"english": "I got a high score"
+						},
+						"accept": [
+							"جبت مجموع عالي",
+							"أنا جبت مجموع عالي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b052a2c9db8b065a",
+							"text": "جِبْت مَجْمُوع عَالِي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9396fb39d58e2669",
+							"text": "جِبْت مَجْمُوع عَالِي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "191234969fb179b2",
+							"text": "It means: I got a high score.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a7a6a32f87f2c98d",
+								"text": "جِبْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "4ba79e10b7b1b058",
+								"text": "مَجْمُوع",
+								"lang": "ar"
+							},
+							{
+								"clip": "cf483099e1e7b8ca",
+								"text": "عَالِي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "72b4d8357da6bfcd",
+								"text": "I brought, a total, high.",
+								"lang": "en"
+							},
+							{
+								"clip": "9396fb39d58e2669",
+								"text": "جِبْت مَجْمُوع عَالِي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4c2a07dffb404419",
+							"text": "When the results come out, you'll hear cheering in the street. And a lot of doctors were made that day, whether they liked it or not.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "c89dbb6b55e5c9ce",
+							"text": "Students' abilities.",
+							"lang": "en"
+						},
+						{
+							"clip": "c7129c16c1cf3ff7",
+							"text": "قُدْرَات الطُّلَّاب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قدرات الطلاب",
+						"arabicTashkeel": "قُدْرَات الطُّلَّاب",
+						"transliteration": "qudraat it-tullaab",
+						"english": "students' abilities"
+					},
+					"note": {
+						"letter": "ق",
+						"text": "A deep k, because the word is formal"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قدرات الطلاب",
+							"arabicTashkeel": "قُدْرَات الطُّلَّاب",
+							"transliteration": "qudraat it-tullaab",
+							"english": "students' abilities"
+						},
+						"accept": [
+							"قدرات الطلاب",
+							"قدرات الطالب",
+							"القدرات"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c7129c16c1cf3ff7",
+							"text": "قُدْرَات الطُّلَّاب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "de69f83048baeef2",
+							"text": "قُدْرَات الطُّلَّاب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "77008062995a6986",
+							"text": "It means: students' abilities.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a5d336feb90ba30c",
+								"text": "قُدْرَات",
+								"lang": "ar"
+							},
+							{
+								"clip": "8e75afae4706e784",
+								"text": "الطُّلَّاب",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1a5bf5ece9ee17b3",
+							"text": "So here's your opinion. The score isn't everything.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "المجموع مش كل حاجة",
+						"arabicTashkeel": "الْمَجْمُوع مِش كُلّ حَاجَة",
+						"transliteration": "il-magmoo' mish kull haaga",
+						"english": "the score isn't everything"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المجموع مش كل حاجة",
+							"arabicTashkeel": "الْمَجْمُوع مِش كُلّ حَاجَة",
+							"transliteration": "il-magmoo' mish kull haaga",
+							"english": "the score isn't everything"
+						},
+						"accept": [
+							"المجموع مش كل حاجة",
+							"المجموع مش كل حاجه",
+							"بس المجموع مش كل حاجة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "411194e2af8fe86a",
+							"text": "الْمَجْمُوع مِش كُلّ حَاجَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4c76910168d3f288",
+							"text": "الْمَجْمُوع مِش كُلّ حَاجَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fb329839a98b2ff7",
+							"text": "It means: the score isn't everything.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7731be6f1c83f68c",
+								"text": "الْمَجْمُوع",
+								"lang": "ar"
+							},
+							{
+								"clip": "0d1a360557ca7b0b",
+								"text": "مِش",
+								"lang": "ar"
+							},
+							{
+								"clip": "2092e554ae974edd",
+								"text": "كُلّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "18c1e2c862a8b8ea",
+								"text": "حَاجَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b07f4560706bf565",
+								"text": "The total, not, every, thing.",
+								"lang": "en"
+							},
+							{
+								"clip": "4c76910168d3f288",
+								"text": "الْمَجْمُوع مِش كُلّ حَاجَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "617cca812885ddd9",
+							"text": "What isn't everything, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "411194e2af8fe86a",
+							"text": "الْمَجْمُوع مِش كُلّ حَاجَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "المجموع مش كل حاجة",
+						"arabicTashkeel": "الْمَجْمُوع مِش كُلّ حَاجَة",
+						"transliteration": "il-magmoo' mish kull haaga",
+						"english": "the score isn't everything"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "المجموع مش كل حاجة",
+							"arabicTashkeel": "الْمَجْمُوع مِش كُلّ حَاجَة",
+							"transliteration": "il-magmoo' mish kull haaga",
+							"english": "the score isn't everything"
+						},
+						"accept": [
+							"the score",
+							"score",
+							"the total",
+							"the total score",
+							"scores",
+							"grades",
+							"marks",
+							"the exam score",
+							"the grade",
+							"your score",
+							"exam results"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "411194e2af8fe86a",
+							"text": "الْمَجْمُوع مِش كُلّ حَاجَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4c76910168d3f288",
+							"text": "الْمَجْمُوع مِش كُلّ حَاجَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fb329839a98b2ff7",
+							"text": "It means: the score isn't everything.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "That's why",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c2b26d1d3e455d30",
+							"text": "Improving education.",
+							"lang": "en"
+						},
+						{
+							"clip": "64e9c7aa72120ea8",
+							"text": "تَطْوِير التَّعْلِيم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تطوير التعليم",
+						"arabicTashkeel": "تَطْوِير التَّعْلِيم",
+						"transliteration": "tatweer it-ta'leem",
+						"english": "improving education"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تطوير التعليم",
+							"arabicTashkeel": "تَطْوِير التَّعْلِيم",
+							"transliteration": "tatweer it-ta'leem",
+							"english": "improving education"
+						},
+						"accept": [
+							"تطوير التعليم",
+							"تطوير تعليم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "64e9c7aa72120ea8",
+							"text": "تَطْوِير التَّعْلِيم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c11f5d7dc9f61687",
+							"text": "تَطْوِير التَّعْلِيم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "361fa1c98e9d4f31",
+							"text": "It means: improving education.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d4b921a70b502946",
+								"text": "تَطْوِير",
+								"lang": "ar"
+							},
+							{
+								"clip": "40f8cb08b5800164",
+								"text": "التَّعْلِيم",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7211306dbd5fac0e",
+								"text": "Developing, the learning. The first word has a heavy T.",
+								"lang": "en"
+							},
+							{
+								"clip": "c11f5d7dc9f61687",
+								"text": "تَطْوِير التَّعْلِيم",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "550db6329948d47b",
+							"text": "Now, that's why improving education is important.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عشان كده تطوير التعليم مهم",
+						"arabicTashkeel": "عَشَان كِدَه تَطْوِير التَّعْلِيم مُهِمّ",
+						"transliteration": "'ashaan kida tatweer it-ta'leem muhimm",
+						"english": "that's why improving education is important"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عشان كده تطوير التعليم مهم",
+							"arabicTashkeel": "عَشَان كِدَه تَطْوِير التَّعْلِيم مُهِمّ",
+							"transliteration": "'ashaan kida tatweer it-ta'leem muhimm",
+							"english": "that's why improving education is important"
+						},
+						"accept": [
+							"عشان كده تطوير التعليم مهم",
+							"تطوير التعليم مهم",
+							"علشان كده تطوير التعليم مهم",
+							"عشان كدا تطوير التعليم مهم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "ce2205947b9d5fd6",
+							"text": "عَشَان كِدَه تَطْوِير التَّعْلِيم مُهِمّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "040721867243ed11",
+							"text": "عَشَان كِدَه تَطْوِير التَّعْلِيم مُهِمّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e0c6b5992aafbeb3",
+							"text": "It means: that's why improving education is important.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c61c2d632e89ed9c",
+								"text": "عَشَان",
+								"lang": "ar"
+							},
+							{
+								"clip": "d6dc53bd8ea1258c",
+								"text": "كِدَه",
+								"lang": "ar"
+							},
+							{
+								"clip": "d4b921a70b502946",
+								"text": "تَطْوِير",
+								"lang": "ar"
+							},
+							{
+								"clip": "40f8cb08b5800164",
+								"text": "التَّعْلِيم",
+								"lang": "ar"
+							},
+							{
+								"clip": "742c7df2452f9c0d",
+								"text": "مُهِمّ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7f49a80236526a07",
+								"text": "That's why, improving education, important.",
+								"lang": "en"
+							},
+							{
+								"clip": "040721867243ed11",
+								"text": "عَشَان كِدَه تَطْوِير التَّعْلِيم مُهِمّ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "At the parents' evening",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "9cc5909cc44f2940",
+							"text": "There's bad coffee, and very small chairs. Mrs. Amal sits down next to you, and she's not shy.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "9ae579251be44211",
+							"text": "وِالتَّعْلِيم عَنْدِكُو عَامِل إِيه؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Mrs. Amal",
+					"phrase": {
+						"arabic": "والتعليم عندكو عامل إيه؟",
+						"arabicTashkeel": "وِالتَّعْلِيم عَنْدِكُو عَامِل إِيه؟",
+						"transliteration": "wit-ta'leem 'anduku 'aamil eh?",
+						"english": "and what's education like in your country?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4fc56e8ace8952a6",
+							"text": "Start with something neutral. We have three stages, like here.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عندنا تلات مراحل زي هنا",
+						"arabicTashkeel": "عَنْدِنَا تَلَات مَرَاحِل زَيّ هِنَا",
+						"transliteration": "'andina talat maraahil zayy hina",
+						"english": "we have three stages, like here"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عندنا تلات مراحل زي هنا",
+							"arabicTashkeel": "عَنْدِنَا تَلَات مَرَاحِل زَيّ هِنَا",
+							"transliteration": "'andina talat maraahil zayy hina",
+							"english": "we have three stages, like here"
+						},
+						"accept": [
+							"عندنا تلات مراحل زي هنا",
+							"عندنا 3 مراحل زي هنا",
+							"فيه تلات مراحل زي هنا",
+							"عندنا تلات مراحل تعليم زي هنا",
+							"احنا عندنا تلات مراحل زي هنا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "36f1e31cec98b245",
+							"text": "عَنْدِنَا تَلَات مَرَاحِل زَيّ هِنَا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "85aaf3fd7d3ca3ba",
+							"text": "عَنْدِنَا تَلَات مَرَاحِل زَيّ هِنَا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fed5fb10d7b80683",
+							"text": "It means: we have three stages, like here.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "355843fdca518378",
+								"text": "عَنْدِنَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "61165a2f1392e49c",
+								"text": "تَلَات",
+								"lang": "ar"
+							},
+							{
+								"clip": "ca57c0e0b2565870",
+								"text": "مَرَاحِل",
+								"lang": "ar"
+							},
+							{
+								"clip": "c3664ad7bbae287a",
+								"text": "زَيّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "70575fe7d0ee109c",
+								"text": "هِنَا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b89d00ebd80a6d80",
+								"text": "We have, three, stages, like, here.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7d339fbdc282ee39",
+							"text": "وِبِتْوَدُّوا الْوِلَاد مَدَارِس خَاصَّة؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Mrs. Amal",
+					"phrase": {
+						"arabic": "وبتودوا الولاد مدارس خاصة؟",
+						"arabicTashkeel": "وِبِتْوَدُّوا الْوِلَاد مَدَارِس خَاصَّة؟",
+						"transliteration": "wi-bitwaddu l-wilaad madaaris khassa?",
+						"english": "and do you all send the kids to private schools?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1cb580dd5d7c18b6",
+							"text": "What does she want to know, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "وبتودوا الولاد مدارس خاصة؟",
+						"arabicTashkeel": "وِبِتْوَدُّوا الْوِلَاد مَدَارِس خَاصَّة؟",
+						"transliteration": "wi-bitwaddu l-wilaad madaaris khassa?",
+						"english": "and do you all send the kids to private schools?"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "وبتودوا الولاد مدارس خاصة؟",
+							"arabicTashkeel": "وِبِتْوَدُّوا الْوِلَاد مَدَارِس خَاصَّة؟",
+							"transliteration": "wi-bitwaddu l-wilaad madaaris khassa?",
+							"english": "and do you all send the kids to private schools?"
+						},
+						"accept": [
+							"private schools",
+							"do you send your kids to private schools",
+							"if we send kids to private schools",
+							"do you send the kids to private schools",
+							"if kids go to private schools",
+							"do kids go to private schools",
+							"do you send children to private schools",
+							"if you send kids to private schools",
+							"private school",
+							"if we send our kids to private schools"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "17f27ce029264faa",
+							"text": "وِبِتْوَدُّوا الْوِلَاد مَدَارِس خَاصَّة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0817385851513281",
+							"text": "وِبِتْوَدُّوا الْوِلَاد مَدَارِس خَاصَّة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "81de53a9b68986d3",
+							"text": "It means: and do you all send the kids to private schools?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f0e9bb78bd92161a",
+							"text": "Tell her that most people are in public schools.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "معظم الناس في مدارس حكومية",
+						"arabicTashkeel": "مُعْظَم النَّاس فِي مَدَارِس حُكُومِيَّة",
+						"transliteration": "mu'zam in-naas fi madaaris hukumiyya",
+						"english": "most people are in public schools"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "معظم الناس في مدارس حكومية",
+							"arabicTashkeel": "مُعْظَم النَّاس فِي مَدَارِس حُكُومِيَّة",
+							"transliteration": "mu'zam in-naas fi madaaris hukumiyya",
+							"english": "most people are in public schools"
+						},
+						"accept": [
+							"معظم الناس في مدارس حكومية",
+							"أغلب الناس في مدارس حكومية",
+							"معظم الناس بيروحوا مدارس حكومية",
+							"معظم الناس في مدارس حكومة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "a237c5585872024c",
+							"text": "مُعْظَم النَّاس فِي مَدَارِس حُكُومِيَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "61af055110aafc02",
+							"text": "مُعْظَم النَّاس فِي مَدَارِس حُكُومِيَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9136e486b3de0ffa",
+							"text": "It means: most people are in public schools.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e915e4e25e662e88",
+								"text": "مُعْظَم",
+								"lang": "ar"
+							},
+							{
+								"clip": "d1d863fed6c60242",
+								"text": "النَّاس",
+								"lang": "ar"
+							},
+							{
+								"clip": "c881763597c286f3",
+								"text": "فِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "ae3172f5e913265e",
+								"text": "مَدَارِس",
+								"lang": "ar"
+							},
+							{
+								"clip": "6a39af29ed1173d4",
+								"text": "حُكُومِيَّة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "760a1519d32e5712",
+								"text": "Most, the people, in, schools, governmental.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d7db6d62678b8b36",
+							"text": "يَعْنِي الْمَنْهَج زَيّ عَنْدِنَا؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Mrs. Amal",
+					"phrase": {
+						"arabic": "يعني المنهج زي عندنا؟",
+						"arabicTashkeel": "يَعْنِي الْمَنْهَج زَيّ عَنْدِنَا؟",
+						"transliteration": "ya'ni l-manhag zayy 'andina?",
+						"english": "so the curriculum is like ours?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6616c0afc8d99434",
+							"text": "Say the curriculum is completely different.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "المنهج مختلف خالص",
+						"arabicTashkeel": "الْمَنْهَج مُخْتَلِف خَالِص",
+						"transliteration": "il-manhag mukhtalif khaalis",
+						"english": "the curriculum is completely different"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المنهج مختلف خالص",
+							"arabicTashkeel": "الْمَنْهَج مُخْتَلِف خَالِص",
+							"transliteration": "il-manhag mukhtalif khaalis",
+							"english": "the curriculum is completely different"
+						},
+						"accept": [
+							"المنهج مختلف خالص",
+							"المنهج الدراسي مختلف خالص",
+							"المنهج مختلف تماما",
+							"المنهج مختلف"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "0ba268b5785b8e56",
+							"text": "الْمَنْهَج مُخْتَلِف خَالِص",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "391cf14a2030a0a7",
+							"text": "الْمَنْهَج مُخْتَلِف خَالِص",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "34f419334356eaa7",
+							"text": "It means: the curriculum is completely different.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d05d83c709eddf6f",
+								"text": "الْمَنْهَج",
+								"lang": "ar"
+							},
+							{
+								"clip": "d010c26aa6a12a22",
+								"text": "مُخْتَلِف",
+								"lang": "ar"
+							},
+							{
+								"clip": "19b09721855d1157",
+								"text": "خَالِص",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7b44b7a5bf63b4ec",
+								"text": "The curriculum, different, completely.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "87c7e2e128fcd2c9",
+							"text": "مُخْتَلِف إِزَّاي؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Mrs. Amal",
+					"phrase": {
+						"arabic": "مختلف إزاي؟",
+						"arabicTashkeel": "مُخْتَلِف إِزَّاي؟",
+						"transliteration": "mukhtalif izzaay?",
+						"english": "different how?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مناقشة أكتر وحفظ أقل",
+							"arabicTashkeel": "مُنَاقْشَة أَكْتَر وِحِفْظ أَقَلّ",
+							"transliteration": "muna'sha aktar w-hifz a'all",
+							"english": "more discussion and less memorizing"
+						},
+						"accept": [
+							"مناقشة أكتر وحفظ أقل",
+							"مناقشة أكتر وحفظ أقل",
+							"عندنا مناقشة أكتر وحفظ أقل",
+							"المناقشة أكتر والحفظ أقل",
+							"مناقشة أكثر وحفظ أقل"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "033e9911653d7d96",
+							"text": "مُنَاقْشَة أَكْتَر وِحِفْظ أَقَلّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "38dfe8b0012a1035",
+							"text": "مُنَاقْشَة أَكْتَر وِحِفْظ أَقَلّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4618283de23a101e",
+							"text": "It means: more discussion and less memorizing.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f20518fee5d8c3ab",
+								"text": "مُنَاقْشَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "8629a1acc53063a3",
+								"text": "أَكْتَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "2362bdfca4e828db",
+								"text": "وِحِفْظ",
+								"lang": "ar"
+							},
+							{
+								"clip": "ea4ca253e9f53017",
+								"text": "أَقَلّ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1a50f0b102c30fb6",
+								"text": "Discussion, more, and memorizing, less.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e382767f312bf70f",
+							"text": "هِنَا اِمْتِحَان وَاحِد بِيْحَدِّد مُسْتَقْبَلَك",
+							"lang": "ar"
+						}
+					],
+					"who": "Mrs. Amal",
+					"phrase": {
+						"arabic": "هنا امتحان واحد بيحدد مستقبلك",
+						"arabicTashkeel": "هِنَا اِمْتِحَان وَاحِد بِيْحَدِّد مُسْتَقْبَلَك",
+						"transliteration": "hina mtihaan waahid biyhaddid mustaqbalak",
+						"english": "here, one exam decides your future"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e7dcca7c34cac800",
+							"text": "One exam decides your whole future. She sounds tired. Tell her the score isn't everything.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "المجموع مش كل حاجة",
+						"arabicTashkeel": "الْمَجْمُوع مِش كُلّ حَاجَة",
+						"transliteration": "il-magmoo' mish kull haaga",
+						"english": "the score isn't everything"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المجموع مش كل حاجة",
+							"arabicTashkeel": "الْمَجْمُوع مِش كُلّ حَاجَة",
+							"transliteration": "il-magmoo' mish kull haaga",
+							"english": "the score isn't everything"
+						},
+						"accept": [
+							"المجموع مش كل حاجة",
+							"المجموع مش كل حاجه",
+							"بس المجموع مش كل حاجة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "411194e2af8fe86a",
+							"text": "الْمَجْمُوع مِش كُلّ حَاجَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4c76910168d3f288",
+							"text": "الْمَجْمُوع مِش كُلّ حَاجَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fb329839a98b2ff7",
+							"text": "It means: the score isn't everything.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7731be6f1c83f68c",
+								"text": "الْمَجْمُوع",
+								"lang": "ar"
+							},
+							{
+								"clip": "0d1a360557ca7b0b",
+								"text": "مِش",
+								"lang": "ar"
+							},
+							{
+								"clip": "2092e554ae974edd",
+								"text": "كُلّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "18c1e2c862a8b8ea",
+								"text": "حَاجَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b07f4560706bf565",
+								"text": "The total, not, every, thing.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "16edecd0f0365e64",
+							"text": "صَحّ وَاللهِ الْعِيَال تِعْبِت",
+							"lang": "ar"
+						}
+					],
+					"who": "Mrs. Amal",
+					"phrase": {
+						"arabic": "صح والله العيال تعبت",
+						"arabicTashkeel": "صَحّ وَاللهِ الْعِيَال تِعْبِت",
+						"transliteration": "sahh wallaahi, il-'iyaal ti'bit",
+						"english": "so true, the kids are worn out"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7c1e7d2d48f5fb25",
+							"text": "And finish your thought. That's why improving education is important.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عشان كده تطوير التعليم مهم",
+						"arabicTashkeel": "عَشَان كِدَه تَطْوِير التَّعْلِيم مُهِمّ",
+						"transliteration": "'ashaan kida tatweer it-ta'leem muhimm",
+						"english": "that's why improving education is important"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عشان كده تطوير التعليم مهم",
+							"arabicTashkeel": "عَشَان كِدَه تَطْوِير التَّعْلِيم مُهِمّ",
+							"transliteration": "'ashaan kida tatweer it-ta'leem muhimm",
+							"english": "that's why improving education is important"
+						},
+						"accept": [
+							"عشان كده تطوير التعليم مهم",
+							"تطوير التعليم مهم",
+							"علشان كده تطوير التعليم مهم",
+							"عشان كدا تطوير التعليم مهم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "ce2205947b9d5fd6",
+							"text": "عَشَان كِدَه تَطْوِير التَّعْلِيم مُهِمّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "040721867243ed11",
+							"text": "عَشَان كِدَه تَطْوِير التَّعْلِيم مُهِمّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e0c6b5992aafbeb3",
+							"text": "It means: that's why improving education is important.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c61c2d632e89ed9c",
+								"text": "عَشَان",
+								"lang": "ar"
+							},
+							{
+								"clip": "d6dc53bd8ea1258c",
+								"text": "كِدَه",
+								"lang": "ar"
+							},
+							{
+								"clip": "d4b921a70b502946",
+								"text": "تَطْوِير",
+								"lang": "ar"
+							},
+							{
+								"clip": "40f8cb08b5800164",
+								"text": "التَّعْلِيم",
+								"lang": "ar"
+							},
+							{
+								"clip": "742c7df2452f9c0d",
+								"text": "مُهِمّ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7f49a80236526a07",
+								"text": "That's why, improving education, important.",
+								"lang": "en"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Compare them",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "88a9dcdf9c5d287f",
+							"text": "Now talk to her on your own. The meeting's running late, and she's found you a better coffee.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "459929565cd1c598",
+							"text": "You have two goals. Describe schools in your country, and give your opinion about exams or teaching. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "At a parents' evening at an international school in New Cairo, Mrs. Amal asks you how schools work in your country.",
+				"studentRole": "a parent from abroad",
+				"otherRole": "Mrs. Amal, an Egyptian parent with strong opinions about schools",
+				"partner": "Mrs. Amal",
+				"partnerGender": "f",
+				"goalEnglish": "Compare your country's education system with Egypt's.",
+				"missions": [
+					{
+						"text": "Describe schools in your country",
+						"phrase": {
+							"arabic": "المنهج مختلف خالص",
+							"arabicTashkeel": "الْمَنْهَج مُخْتَلِف خَالِص",
+							"transliteration": "il-manhag mukhtalif khaalis",
+							"english": "the curriculum is completely different"
+						},
+						"hint": {
+							"clip": "0ba268b5785b8e56",
+							"text": "الْمَنْهَج مُخْتَلِف خَالِص",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Give your opinion",
+						"phrase": {
+							"arabic": "المجموع مش كل حاجة",
+							"arabicTashkeel": "الْمَجْمُوع مِش كُلّ حَاجَة",
+							"transliteration": "il-magmoo' mish kull haaga",
+							"english": "the score isn't everything"
+						},
+						"hint": {
+							"clip": "411194e2af8fe86a",
+							"text": "الْمَجْمُوع مِش كُلّ حَاجَة",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

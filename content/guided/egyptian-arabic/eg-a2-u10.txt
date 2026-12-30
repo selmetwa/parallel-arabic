@@ -1,0 +1,133 @@
+# eg-a2-u10 Shopping (A2), guided.
+@partner Yasmin | f
+
+@phrase shop | مَحَلّ | mahall | a shop
+@phrase supermarket | سُوبَر مَارْكِت | subar maarkit | a supermarket | سوبرماركت ; السوبر ماركت ; السوبرماركت
+@phrase mall | مُول | mool | a mall | المول
+@phrase want-mall | عَايِز أَرُوح الْمُول | 'aayiz arooh il-mool | I want to go to the mall (a man) | عايزة أروح المول ; أنا عايز أروح المول ; أنا عايزة أروح المول
+@phrase want-m | عَايِز | 'aayiz | I want (a man)
+@phrase want-f | عَايْزَة | 'ayza | I want (a woman)
+@phrase bag | شَنْطَة | shanta | a bag
+@phrase want-bag | عَايِز شَنْطَة | 'aayiz shanta | I want a bag (a man) | عايزة شنطة ; أنا عايز شنطة ; أنا عايزة شنطة
+@phrase how-much | بِكَام دَه؟ | bi-kaam da? | how much is this? | ده بكام ; دي بكام ; بكام دي ; بكم ده ; ده بكم
+@phrase have-m | عَنْدَك | 'andak | do you have (to a man)
+@phrase have-f | عَنْدِك | 'andik | do you have (to a woman)
+@phrase cheaper | أَرْخَص | arkhas | cheaper
+@phrase have-cheaper | عَنْدِك أَرْخَص؟ | 'andik arkhas? | do you have a cheaper one? (to a woman) | عندك أرخص ; عندك حاجة أرخص ; فيه أرخص ; في أرخص
+@phrase money | فُلُوس | filoos | money
+@phrase no-money | مَعَيِش فُلُوس | ma'ayeesh filoos | I don't have any money on me | لأ معيش فلوس ; ما معيش فلوس ; معاييش فلوس ; ماعييش فلوس ; لا معيش فلوس ; معييش فلوس
+@phrase discount | خَصْم | khasm | a discount
+@phrase is-discount | فِيه خَصْم؟ | feeh khasm? | is there a discount? | في خصم ; فيه تخفيض ; في تخفيض
+@phrase bought | اِشْتَرِيت | ishtareet | I bought | إشتريت
+@phrase bought-bag | اِشْتَرِيت شَنْطَة | ishtareet shanta | I bought a bag | إشتريت شنطة ; أنا اشتريت شنطة
+@phrase cart | عَرَبِيَّة | 'arabiyya | a car, a shopping cart
+@phrase where-shop | فِين الْمَحَلّ؟ | feen il-mahall? | where's the shop? | المحل فين
+@phrase where-going-q | رَايِح فِين؟ | raayih feen? | where are you going? (to a man)
+@phrase what-want-q | عَايِز إِيه؟ | 'aayiz eh? | what do you want? (to a man)
+@phrase price-500 | بِخُمْسُمِيَّة | bi-khumsumiyya | it's five hundred
+@phrase discount-yes | أَيْوَه فِيه خَصْم كْبِير | aywa, feeh khasm kbeer | yes, there's a big discount
+@phrase what-bought-q | اِشْتَرِيت إِيه؟ | ishtareet eh? | what did you buy? (to a man)
+@phrase money-q | لِسَّه مَعَاك فُلُوس؟ | lissa ma'aak filoos? | do you still have money? (to a man)
+
+@section Where to shop
+T: Today you'll shop like a local, which means asking the price, and then not accepting it. A shop. {shop}
+NOTE: ح | A breathy h from deep in the throat
+YOU: shop
+HELP: A breathy H in the middle, and hold the L. {shop:slow}
+T: These two won't need a translation. {supermarket}
+YOU: supermarket
+T: Arabic has no P, so it turns into a B. And this one. {mall}
+YOU: mall
+T: Ask where the shop is.
+YOU: where-shop recall
+HELP: Where, the shop. {where-shop:slow}
+
+@section I want
+T: I want. A man says. {want-m}
+T: And a woman says. {want-f}
+T: A bag. It's used for a handbag, a suitcase, and a shopping bag. {bag}
+YOU: bag
+T: Now say you want one. Use the form that fits you.
+YOU: want-bag recall
+HELP: I want, a bag. {want-bag:slow}
+T: And now, I want to go to the mall.
+YOU: want-mall recall
+HELP: I want, I go, the mall. {want-mall:slow}
+
+@section How much?
+T: The most important question of the day. How much is this? {how-much}
+YOU: how-much
+HELP: For how many, this. {how-much:slow}
+T: Do you have. To a man. {have-m}
+T: To a woman, only the last vowel changes. {have-f}
+T: Cheaper. {cheaper}
+NOTE: خ | A raspy sound at the back of the mouth
+YOU: cheaper
+HELP: Rasp in the middle, and a heavy S to finish. {cheaper:slow}
+T: Now ask a woman if she has a cheaper one. You only need two words.
+YOU: have-cheaper recall
+HELP: Do you have, cheaper. {have-cheaper:slow}
+
+@section Money and discounts
+T: Money. {money}
+YOU: money
+T: A discount. {discount}
+YOU: discount
+HELP: A rasp, a heavy S, and an M, all close together. {discount:slow}
+T: Ask if there is one.
+YOU: is-discount recall
+HELP: Is there, a discount. {is-discount:slow}
+T: And when a seller won't give up, this one is hard to argue with. I don't have any money on me. {no-money}
+YOU: no-money
+HELP: Not with me, and then money. {no-money:slow}
+T: The S H sound at the end is what makes it negative. You'll meet it again very soon.
+
+@section What did you buy?
+T: I bought. This is a finished action, so there's no B at the front. {bought}
+YOU: bought
+HELP: The T at the end means I. {bought:slow}
+T: Now say, I bought a bag.
+YOU: bought-bag recall
+HELP: I bought, a bag. {bought-bag:slow}
+T: And a shopping cart. You know this word already. What else does it mean, in English? {cart}
+ENG: cart | car ; a car ; cars ; the car ; shopping cart ; cart
+
+@section A day out with Yasmin
+T: Your friend Yasmin works at the mall. You run into her near the entrance to the metro.
+M: {where-going-q}
+T: She wants to know where you're going. Say you want to go to the mall.
+YOU: want-mall recall
+HELP: I want, I go, the mall.
+T: She takes you to the shop where she works.
+M: {what-want-q}
+T: Tell her you want a bag.
+YOU: want-bag recall
+HELP: I want, a bag.
+T: She shows you a nice one. Ask how much it is.
+YOU: how-much recall
+HELP: For how many, this.
+M: {price-500}
+T: How much is it?
+ENG: price-500 | five hundred ; 500 ; five hundred pounds ; 500 pounds ; it's 500 ; it's five hundred
+T: That's a lot. Ask her if she has a cheaper one.
+YOU: have-cheaper recall
+HELP: Do you have, cheaper.
+T: Now ask if there's a discount.
+YOU: is-discount recall
+HELP: Is there, a discount.
+M: {discount-yes}
+T: It pays to ask. A bit later, she sees you on your way out.
+M: {what-bought-q}
+T: Tell her you bought a bag.
+YOU: bought-bag recall
+HELP: I bought, a bag.
+M: {money-q}
+T: She's asking if you still have any money. Be honest. You don't.
+YOU: no-money recall
+HELP: Not with me, money. {no-money:slow}
+
+@section Your turn to bargain
+T: Now you're in a shop at the mall, looking for a phone case. The seller has hundreds.
+T: You have two goals. Ask how much one is, and ask for a cheaper one, or a discount. Say "help" if you need it.
+@mission how-much | Ask the price
+@mission have-cheaper | Ask for a cheaper one, or a discount

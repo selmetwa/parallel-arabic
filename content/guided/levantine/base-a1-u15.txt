@@ -1,0 +1,139 @@
+# base-a1-u15 Food and Drink (A1), guided.
+@partner Umm Khaled | f
+
+@phrase water | مَيّ | mayy | water | مي ; ماي ; مية ; مياه ; my ; may
+@phrase bread | خِبْز | khibz | bread | خبز
+@phrase tea | شاي | shai | tea | شاي
+@phrase coffee | قَهْوِة | ahwe | coffee | قهوة
+@phrase juice | عَصير | 'asir | juice
+@phrase orange | عَصير بُرْدْقان | 'asir burd'an | orange juice | عصير برتقال ; عصير برتقان ; عصير ليمون ; عصير
+@phrase food | أَكِل | akil | food | الأكل ; أكل
+@phrase coffee-or-tea | قَهْوِة وَلّا شاي؟ | ahwe walla shai? | coffee or tea?
+@phrase baddi | بَدّي | baddi | I want
+@phrase want-coffee | بَدّي قَهْوِة | baddi ahwe | I want coffee | قهوة ; بدي قهوة من فضلك
+@phrase want-water | بَدّي مَيّ | baddi mayy | I want water | بدي مية ; بدي ماي ; مي ; بدي مي من فضلك
+@phrase min-fadlik | مِن فَضْلِك | min fadlik | please (to a woman) | من فضلك ; لو سمحتي ; إذا بتريدي
+@phrase coffee-please | قَهْوِة مِن فَضْلِك | ahwe, min fadlik | coffee, please (to a woman) | قهوة ; بدي قهوة ; بدي قهوة من فضلك ; قهوة لو سمحتي
+@phrase ma-baddi | ما بَدّي | ma baddi | I don't want | لا ما بدي ; ما بدي شي
+@phrase no-more | لأ شُكْراً ما بَدّي كَمان | la' shukran, ma baddi kaman | no thank you, I don't want any more | لا شكرا ما بدي كمان ; لا شكرا ; لأ شكرا ; ما بدي كمان ; شكرا ما بدي ; لا شكرا ما بدي ; لأ شكرا ما بدي
+@phrase kaman | كَمان | kaman | more, also
+@phrase hungry | أَنا جوعان | ana ju'an | I'm hungry (said by a man) | أنا جوعانة ; جوعان ; جوعانة
+@phrase hungry-f | أَنا جوعانِة | ana ju'ane | I'm hungry (said by a woman)
+@phrase thirsty | أَنا عَطْشان | ana 'atshan | I'm thirsty (said by a man) | أنا عطشانة ; عطشان ; عطشانة
+@phrase laziz | لَذيذ | laziz | delicious | لزيز ; لذيذة ; طيب ; زاكي
+@phrase food-laziz | الأَكِل لَذيذ كْتير | il-akil laziz ktir | the food is really delicious | الأكل لذيذ ; الأكل كتير لذيذ ; الأكل طيب كتير ; الأكل كتير طيب ; لذيذ كتير ; كتير لذيذ ; الأكل كثير لذيذ
+@phrase sahtein | صَحْتين | sahtein | enjoy! (two healths) | صحتين وعافية
+@phrase ala-albik | عَلى قَلْبِك | 'ala 'albik | to your heart (the reply, to a woman) | على البك ; ع قلبك ; على قلبك
+@phrase dayme | دايْمِة | dayme | always (may this table always be full) | دايما
+@phrase hungry-q | جوعان؟ | ju'an? | are you hungry? (to a man)
+@phrase drink-q | شو بَدَّك تِشْرَب؟ | shu baddak tishrab? | what do you want to drink? (to a man)
+@phrase food-more-q | أَكِل كَمان؟ | akil kaman? | more food?
+@phrase how-food | كيف الأَكِل؟ | kif il-akil? | how's the food?
+@phrase made-juice | عْمِلْت عَصير بُرْدْقان | 'milt 'asir burd'an | I made orange juice
+
+@section Bread, water, coffee
+T: You're staying with a family in Damascus, and your host mother believes that nobody has ever eaten enough. Today you'll learn to ask for more, and, much harder, to say no.
+T: Water. {water}
+YOU: water
+HELP: Hold the Y a little. {water:slow}
+T: Bread. {bread}
+NOTE: خ | A raspy kh, like the end of "loch"
+YOU: bread
+T: Tea. {tea}
+YOU: tea
+T: Coffee. {coffee}
+YOU: coffee
+HELP: It starts on the vowel, with an H in the middle. {coffee:slow}
+T: And juice. {juice}
+NOTE: ع | Squeeze low in your throat, at the very start
+YOU: juice
+HELP: Squeeze, and then a heavy S. {juice:slow}
+T: Which one is this, in English? {bread}
+ENG: bread | bread
+
+@section I want
+T: I want coffee. You already have both words.
+YOU: want-coffee recall
+HELP: I want. {baddi} Coffee. {coffee}
+T: And I want water?
+YOU: want-water recall
+HELP: I want, and then water.
+T: Please, to a woman. {min-fadlik}
+YOU: min-fadlik
+HELP: It ends like kick. {min-fadlik:slow}
+T: It's breakfast time, and this is Umm Khaled, your host mother. Her name means Khaled's mom. Parents are often called after their oldest son. Ask her for coffee, please.
+M: {coffee-or-tea}
+YOU: coffee-please recall
+HELP: Coffee, and then please. {coffee-please:slow}
+
+@section Hungry and thirsty
+T: I'm hungry. A man says {hungry} And a woman says {hungry-f}
+T: Say the one that fits you.
+YOU: hungry
+HELP: There's a throat letter in the middle. {hungry:slow}
+T: I'm thirsty. It works the same way, with the short E if you're a woman. {thirsty}
+YOU: thirsty
+HELP: The throat letter comes first. {thirsty:slow}
+T: What does this mean, in English? {hungry}
+ENG: hungry | hungry ; i'm hungry ; i am hungry
+T: Umm Khaled can hear your stomach from the kitchen.
+M: {hungry-q}
+YOU: hungry recall
+HELP: I, and then hungry.
+
+@section Delicious!
+T: Food. {food}
+YOU: food
+T: Delicious. {laziz}
+YOU: laziz
+HELP: Two clear Z sounds. {laziz:slow}
+T: The food is really delicious. {food-laziz}
+YOU: food-laziz
+HELP: The food, delicious, very. {food-laziz:slow}
+T: When people see you eating, they'll wish you two healths, one for each half of you. {sahtein}
+NOTE: ح | A strong, breathy h from the throat
+YOU: sahtein
+HELP: Breathe out before the T. {sahtein:slow}
+T: And you answer, to your heart. {ala-albik}
+YOU: ala-albik
+HELP: To, and then your heart. {ala-albik:slow}
+
+@section Saying no
+T: I don't want. Just put one little word in front. {ma-baddi}
+YOU: ma-baddi
+T: More, or also. {kaman}
+YOU: kaman
+T: Now the full escape plan. No thank you, I don't want any more. {no-more:slow}
+YOU: no-more
+HELP: No, thank you, I don't want, more. {no-more:slow}
+T: A warning. The first no doesn't count. Your host will offer again, because it's good manners, and you may have to refuse two or three times.
+T: Here it comes.
+M: {food-more-q}
+YOU: no-more recall
+HELP: You can keep it short. No, thank you. {no-more:slow}
+
+@section Lunch at Umm Khaled's
+T: It's lunchtime. She asks what you want to drink. Say you want water.
+M: {drink-q}
+YOU: want-water recall
+HELP: I want, and then water. {water}
+M: {made-juice}
+T: What did she make, in English?
+ENG: made-juice | orange juice ; juice
+T: Now she's watching your face, and waiting.
+M: {how-food}
+YOU: food-laziz recall
+HELP: The food, delicious, very. {laziz}
+M: {sahtein}
+T: Give her the answer.
+YOU: ala-albik recall
+HELP: To your heart. {ala-albik:slow}
+T: When you finish, there's one more lovely thing to say. Always. As in, may this table always be full. {dayme}
+YOU: dayme
+
+@section Your meal with Umm Khaled
+T: Now it's dinner, and you're on your own. She has cooked for ten people, and there are three of you.
+T: You have two goals. Ask for something to eat or drink. Then politely say no to something, and tell her the food is delicious. Say "help" if you need it.
+@mission want-water | Ask for a drink or some food
+@mission no-more | Politely refuse something
+@mission food-laziz | Say the food is delicious

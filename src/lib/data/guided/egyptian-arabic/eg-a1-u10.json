@@ -1,0 +1,2009 @@
+{
+	"topicId": "eg-a1-u10",
+	"dialect": "egyptian-arabic",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "What, where, when",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "7b5dc4f395dc3ab9",
+							"text": "With just a handful of little words, you can ask almost anything. You already know a few of them, so let's collect the whole set.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "1eebcee526b4b257",
+							"text": "What.",
+							"lang": "en"
+						},
+						{
+							"clip": "cffc3077a7ce0967",
+							"text": "إِيه؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إيه؟",
+						"arabicTashkeel": "إِيه؟",
+						"transliteration": "eh?",
+						"english": "what?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إيه؟",
+							"arabicTashkeel": "إِيه؟",
+							"transliteration": "eh?",
+							"english": "what?"
+						},
+						"accept": [
+							"إيه؟",
+							"e",
+							"ई"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "cffc3077a7ce0967",
+							"text": "إِيه؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "16a9bdfa54960ba9",
+							"text": "إِيه؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "840fd08591618c5e",
+							"text": "It means: what?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c8399f2843a1a8da",
+							"text": "Where.",
+							"lang": "en"
+						},
+						{
+							"clip": "1ce1344ba6eeef6a",
+							"text": "فِين؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "فين؟",
+						"arabicTashkeel": "فِين؟",
+						"transliteration": "feen?",
+						"english": "where?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فين؟",
+							"arabicTashkeel": "فِين؟",
+							"transliteration": "feen?",
+							"english": "where?"
+						},
+						"accept": [
+							"فين؟"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1ce1344ba6eeef6a",
+							"text": "فِين؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2f6a36de38a34261",
+							"text": "فِين؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f795d9fbbe9e3dd0",
+							"text": "It means: where?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "474672224c767915",
+							"text": "When.",
+							"lang": "en"
+						},
+						{
+							"clip": "3f2f90fe211ce572",
+							"text": "إِمْتَى؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إمتى؟",
+						"arabicTashkeel": "إِمْتَى؟",
+						"transliteration": "imta?",
+						"english": "when?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إمتى؟",
+							"arabicTashkeel": "إِمْتَى؟",
+							"transliteration": "imta?",
+							"english": "when?"
+						},
+						"accept": [
+							"إمتى؟"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3f2f90fe211ce572",
+							"text": "إِمْتَى؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ca0cf2d87835865b",
+							"text": "إِمْتَى؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "62d70b4c48fb6526",
+							"text": "It means: when?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "bdc1e62e8cdfb41c",
+								"text": "The weight is on the first half.",
+								"lang": "en"
+							},
+							{
+								"clip": "ca0cf2d87835865b",
+								"text": "إِمْتَى؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3017ceb800c00e31",
+							"text": "Even alone, each one is a complete question. A friend says she's travelling. You just ask, when?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "إمتى؟",
+						"arabicTashkeel": "إِمْتَى؟",
+						"transliteration": "imta?",
+						"english": "when?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إمتى؟",
+							"arabicTashkeel": "إِمْتَى؟",
+							"transliteration": "imta?",
+							"english": "when?"
+						},
+						"accept": [
+							"إمتى؟"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "3f2f90fe211ce572",
+							"text": "إِمْتَى؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ca0cf2d87835865b",
+							"text": "إِمْتَى؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "62d70b4c48fb6526",
+							"text": "It means: when?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "9789824986967058",
+								"text": "It starts with a short I.",
+								"lang": "en"
+							},
+							{
+								"clip": "3f2f90fe211ce572",
+								"text": "إِمْتَى؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0b4ad81f02ca7e63",
+							"text": "Now, which question is this, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "1ce1344ba6eeef6a",
+							"text": "فِين؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "فين؟",
+						"arabicTashkeel": "فِين؟",
+						"transliteration": "feen?",
+						"english": "where?"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "فين؟",
+							"arabicTashkeel": "فِين؟",
+							"transliteration": "feen?",
+							"english": "where?"
+						},
+						"accept": [
+							"where"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1ce1344ba6eeef6a",
+							"text": "فِين؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2f6a36de38a34261",
+							"text": "فِين؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f795d9fbbe9e3dd0",
+							"text": "It means: where?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Who, why, how",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "0757e7310602b70f",
+							"text": "Who.",
+							"lang": "en"
+						},
+						{
+							"clip": "1d82c40894adf059",
+							"text": "مِين؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مين؟",
+						"arabicTashkeel": "مِين؟",
+						"transliteration": "meen?",
+						"english": "who?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مين؟",
+							"arabicTashkeel": "مِين؟",
+							"transliteration": "meen?",
+							"english": "who?"
+						},
+						"accept": [
+							"مين؟"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1d82c40894adf059",
+							"text": "مِين؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bda5f717af72bdf1",
+							"text": "مِين؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "718ce20be37155c0",
+							"text": "It means: who?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "42cc96d0fa5aa644",
+							"text": "Where and who rhyme, so listen to the first letter.",
+							"lang": "en"
+						},
+						{
+							"clip": "1ce1344ba6eeef6a",
+							"text": "فِين؟",
+							"lang": "ar"
+						},
+						{
+							"clip": "1d82c40894adf059",
+							"text": "مِين؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مين؟",
+						"arabicTashkeel": "مِين؟",
+						"transliteration": "meen?",
+						"english": "who?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "439965ccff0b39b9",
+							"text": "Why.",
+							"lang": "en"
+						},
+						{
+							"clip": "d6b7d713b794e41c",
+							"text": "لِيه؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ليه؟",
+						"arabicTashkeel": "لِيه؟",
+						"transliteration": "leh?",
+						"english": "why?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ليه؟",
+							"arabicTashkeel": "لِيه؟",
+							"transliteration": "leh?",
+							"english": "why?"
+						},
+						"accept": [
+							"ليه؟"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d6b7d713b794e41c",
+							"text": "لِيه؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e15547e74ccdd514",
+							"text": "لِيه؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "915a916bfced0cbc",
+							"text": "It means: why?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "050d92d350722584",
+							"text": "It rhymes with what.",
+							"lang": "en"
+						},
+						{
+							"clip": "cffc3077a7ce0967",
+							"text": "إِيه؟",
+							"lang": "ar"
+						},
+						{
+							"clip": "d6b7d713b794e41c",
+							"text": "لِيه؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ليه؟",
+						"arabicTashkeel": "لِيه؟",
+						"transliteration": "leh?",
+						"english": "why?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bd24dc56928d690f",
+							"text": "And how.",
+							"lang": "en"
+						},
+						{
+							"clip": "6e3de57d121017b3",
+							"text": "إِزَّاي؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إزاي؟",
+						"arabicTashkeel": "إِزَّاي؟",
+						"transliteration": "izzaay?",
+						"english": "how?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إزاي؟",
+							"arabicTashkeel": "إِزَّاي؟",
+							"transliteration": "izzaay?",
+							"english": "how?"
+						},
+						"accept": [
+							"إزاي؟"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6e3de57d121017b3",
+							"text": "إِزَّاي؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f21f085857c36a4f",
+							"text": "إِزَّاي؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e834e7ba254bacaf",
+							"text": "It means: how?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "40770b513d8e9c08",
+								"text": "Hold the Z, then let the vowel stretch.",
+								"lang": "en"
+							},
+							{
+								"clip": "f21f085857c36a4f",
+								"text": "إِزَّاي؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ab47042319b2e964",
+							"text": "Do you recognise it? It's hiding inside, how are you.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "5e3e25dae2816cbc",
+							"text": "Which question is this, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "d6b7d713b794e41c",
+							"text": "لِيه؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ليه؟",
+						"arabicTashkeel": "لِيه؟",
+						"transliteration": "leh?",
+						"english": "why?"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "ليه؟",
+							"arabicTashkeel": "لِيه؟",
+							"transliteration": "leh?",
+							"english": "why?"
+						},
+						"accept": [
+							"why"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d6b7d713b794e41c",
+							"text": "لِيه؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e15547e74ccdd514",
+							"text": "لِيه؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "915a916bfced0cbc",
+							"text": "It means: why?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "74c31ee1d759151d",
+							"text": "And this one?",
+							"lang": "en"
+						},
+						{
+							"clip": "1d82c40894adf059",
+							"text": "مِين؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مين؟",
+						"arabicTashkeel": "مِين؟",
+						"transliteration": "meen?",
+						"english": "who?"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "مين؟",
+							"arabicTashkeel": "مِين؟",
+							"transliteration": "meen?",
+							"english": "who?"
+						},
+						"accept": [
+							"who"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1d82c40894adf059",
+							"text": "مِين؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bda5f717af72bdf1",
+							"text": "مِين؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "718ce20be37155c0",
+							"text": "It means: who?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2508119087433907",
+							"text": "Nour says she isn't coming tomorrow. Ask her why.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "7855220b5dfc8e69",
+							"text": "أَنَا مِش جَايَّة بُكْرَه",
+							"lang": "ar"
+						}
+					],
+					"who": "Nour",
+					"phrase": {
+						"arabic": "أنا مش جاية بكره",
+						"arabicTashkeel": "أَنَا مِش جَايَّة بُكْرَه",
+						"transliteration": "ana mish gayya bukra",
+						"english": "I'm not coming tomorrow (said by a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ليه؟",
+							"arabicTashkeel": "لِيه؟",
+							"transliteration": "leh?",
+							"english": "why?"
+						},
+						"accept": [
+							"ليه؟"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "d6b7d713b794e41c",
+							"text": "لِيه؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e15547e74ccdd514",
+							"text": "لِيه؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "915a916bfced0cbc",
+							"text": "It means: why?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "0b837de18213258b",
+								"text": "It rhymes with the word for what.",
+								"lang": "en"
+							},
+							{
+								"clip": "cffc3077a7ce0967",
+								"text": "إِيه؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Where the question goes",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "5b0435e7c9606feb",
+							"text": "Here's what makes a question sound Egyptian. The question word usually goes at the end. What is this?",
+							"lang": "en"
+						},
+						{
+							"clip": "b23607cdf684ac94",
+							"text": "دَه إِيه؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ده إيه؟",
+						"arabicTashkeel": "دَه إِيه؟",
+						"transliteration": "da eh?",
+						"english": "what is this?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ده إيه؟",
+							"arabicTashkeel": "دَه إِيه؟",
+							"transliteration": "da eh?",
+							"english": "what is this?"
+						},
+						"accept": [
+							"ده إيه؟",
+							"إيه ده"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b23607cdf684ac94",
+							"text": "دَه إِيه؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e43b96340ec8e814",
+							"text": "دَه إِيه؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "426da906dff47766",
+							"text": "It means: what is this?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d9d1c8bb906d28a3",
+								"text": "دَه",
+								"lang": "ar"
+							},
+							{
+								"clip": "cffc3077a7ce0967",
+								"text": "إِيه؟",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4e2c1590c7f89e2c",
+							"text": "That's word for word, this what. You can flip it, and people will still be happy. But the end is the natural home.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "3c8221cc8f4938d2",
+							"text": "Where are you? To a man.",
+							"lang": "en"
+						},
+						{
+							"clip": "b41582375db15821",
+							"text": "إِنْتَ فِين؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إنت فين؟",
+						"arabicTashkeel": "إِنْتَ فِين؟",
+						"transliteration": "inta feen?",
+						"english": "where are you? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إنت فين؟",
+							"arabicTashkeel": "إِنْتَ فِين؟",
+							"transliteration": "inta feen?",
+							"english": "where are you? (to a man)"
+						},
+						"accept": [
+							"إنت فين؟"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b41582375db15821",
+							"text": "إِنْتَ فِين؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "83bc7cb699bdaf17",
+							"text": "إِنْتَ فِين؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "baac2c3e45ca4221",
+							"text": "It means: where are you, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b053e678ca851709",
+								"text": "إِنْتَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "1ce1344ba6eeef6a",
+								"text": "فِين؟",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6955e3400006fa6f",
+							"text": "And to a woman. How would that go?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "إنتي فين؟",
+						"arabicTashkeel": "إِنْتِي فِين؟",
+						"transliteration": "inti feen?",
+						"english": "where are you? (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إنتي فين؟",
+							"arabicTashkeel": "إِنْتِي فِين؟",
+							"transliteration": "inti feen?",
+							"english": "where are you? (to a woman)"
+						},
+						"accept": [
+							"إنتي فين؟",
+							"انت فين"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "a82f26cbf3353e0d",
+							"text": "إِنْتِي فِين؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "76e189f5e5c17050",
+							"text": "إِنْتِي فِين؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "26e58b58acd5f33d",
+							"text": "It means: where are you, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "df1a13a2b411b5c1",
+								"text": "إِنْتِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "1ce1344ba6eeef6a",
+								"text": "فِين؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "784f034653c527f6",
+								"text": "Use the you for a woman.",
+								"lang": "en"
+							},
+							{
+								"clip": "76e189f5e5c17050",
+								"text": "إِنْتِي فِين؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d05a4dd9b4dbf74b",
+							"text": "One question word prefers to come first, and that's who, when it's the one doing something. Who's coming?",
+							"lang": "en"
+						},
+						{
+							"clip": "4edd85b7c54a40f4",
+							"text": "مِين جَايّ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مين جاي؟",
+						"arabicTashkeel": "مِين جَايّ؟",
+						"transliteration": "meen gayy?",
+						"english": "who's coming?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مين جاي؟",
+							"arabicTashkeel": "مِين جَايّ؟",
+							"transliteration": "meen gayy?",
+							"english": "who's coming?"
+						},
+						"accept": [
+							"مين جاي؟",
+							"مين جاي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4edd85b7c54a40f4",
+							"text": "مِين جَايّ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "be28351a1e9e8ba5",
+							"text": "مِين جَايّ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "493e8051859746a0",
+							"text": "It means: who's coming?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a357919608a394f4",
+								"text": "مِين",
+								"lang": "ar"
+							},
+							{
+								"clip": "b017a1fb21aa2778",
+								"text": "جَايّ؟",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5ceb610addf774de",
+							"text": "Nour is planning a dinner. Ask her who's coming.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "مين جاي؟",
+						"arabicTashkeel": "مِين جَايّ؟",
+						"transliteration": "meen gayy?",
+						"english": "who's coming?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مين جاي؟",
+							"arabicTashkeel": "مِين جَايّ؟",
+							"transliteration": "meen gayy?",
+							"english": "who's coming?"
+						},
+						"accept": [
+							"مين جاي؟",
+							"مين جاي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "4edd85b7c54a40f4",
+							"text": "مِين جَايّ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "be28351a1e9e8ba5",
+							"text": "مِين جَايّ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "493e8051859746a0",
+							"text": "It means: who's coming?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a357919608a394f4",
+								"text": "مِين",
+								"lang": "ar"
+							},
+							{
+								"clip": "b017a1fb21aa2778",
+								"text": "جَايّ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "83b538bb13bb291e",
+								"text": "Start with who.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4f755dfe6a665489",
+							"text": "كَرِيم وِسَلْمَى",
+							"lang": "ar"
+						}
+					],
+					"who": "Nour",
+					"phrase": {
+						"arabic": "كريم وسلمى",
+						"arabicTashkeel": "كَرِيم وِسَلْمَى",
+						"transliteration": "kareem w-salma",
+						"english": "Karim and Salma"
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "From where?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "94d394fca9311dfa",
+							"text": "Now glue the word for from onto where. You get this.",
+							"lang": "en"
+						},
+						{
+							"clip": "ac247645dc51656b",
+							"text": "مِنِين؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "منين؟",
+						"arabicTashkeel": "مِنِين؟",
+						"transliteration": "mineen?",
+						"english": "from where?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "منين؟",
+							"arabicTashkeel": "مِنِين؟",
+							"transliteration": "mineen?",
+							"english": "from where?"
+						},
+						"accept": [
+							"منين؟",
+							"من فين",
+							"منين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ac247645dc51656b",
+							"text": "مِنِين؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ecae3a0b5c88e18d",
+							"text": "مِنِين؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "906872ba1533ae04",
+							"text": "It means: from where?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "f3a42ee9d2e555bb",
+								"text": "Just two beats, and the second one is long.",
+								"lang": "en"
+							},
+							{
+								"clip": "ecae3a0b5c88e18d",
+								"text": "مِنِين؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8247d990c76f95a3",
+							"text": "Where are you from? To a woman.",
+							"lang": "en"
+						},
+						{
+							"clip": "733613e0497bf9f7",
+							"text": "إِنْتِي مِنِين؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إنتي منين؟",
+						"arabicTashkeel": "إِنْتِي مِنِين؟",
+						"transliteration": "inti mineen?",
+						"english": "where are you from? (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إنتي منين؟",
+							"arabicTashkeel": "إِنْتِي مِنِين؟",
+							"transliteration": "inti mineen?",
+							"english": "where are you from? (to a woman)"
+						},
+						"accept": [
+							"إنتي منين؟",
+							"انت منين",
+							"انت من فين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "733613e0497bf9f7",
+							"text": "إِنْتِي مِنِين؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a8e697c5d701adb7",
+							"text": "إِنْتِي مِنِين؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "050622f607c5f692",
+							"text": "It means: where are you from, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "df1a13a2b411b5c1",
+								"text": "إِنْتِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "ac247645dc51656b",
+								"text": "مِنِين؟",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "599b90499b9394d2",
+							"text": "You'll hear this from every taxi driver and every shopkeeper. To a man, it sounds like this.",
+							"lang": "en"
+						},
+						{
+							"clip": "c98a4a4d28004104",
+							"text": "إِنْتَ مِنِين؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إنت منين؟",
+						"arabicTashkeel": "إِنْتَ مِنِين؟",
+						"transliteration": "inta mineen?",
+						"english": "where are you from? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4e50641dc5734b22",
+							"text": "Ask Nour where she's from.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "إنتي منين؟",
+						"arabicTashkeel": "إِنْتِي مِنِين؟",
+						"transliteration": "inti mineen?",
+						"english": "where are you from? (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إنتي منين؟",
+							"arabicTashkeel": "إِنْتِي مِنِين؟",
+							"transliteration": "inti mineen?",
+							"english": "where are you from? (to a woman)"
+						},
+						"accept": [
+							"إنتي منين؟",
+							"انت منين",
+							"انت من فين"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "733613e0497bf9f7",
+							"text": "إِنْتِي مِنِين؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a8e697c5d701adb7",
+							"text": "إِنْتِي مِنِين؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "050622f607c5f692",
+							"text": "It means: where are you from, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "df1a13a2b411b5c1",
+								"text": "إِنْتِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "ac247645dc51656b",
+								"text": "مِنِين؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b03d440b304f0caa",
+								"text": "You, for a woman, then from where.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0f755b4ec809bea0",
+							"text": "مِن الْمَنْصُورَة",
+							"lang": "ar"
+						}
+					],
+					"who": "Nour",
+					"phrase": {
+						"arabic": "من المنصورة",
+						"arabicTashkeel": "مِن الْمَنْصُورَة",
+						"transliteration": "min il-mansoora",
+						"english": "from Mansoura"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "57fcff1ef8950687",
+							"text": "Mansoura is a city in the Nile Delta. Egyptians will usually tell you their home town, even if they've lived in Cairo all their lives.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Getting around",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "ea02315a83e8d653",
+							"text": "Let's meet somewhere. The café.",
+							"lang": "en"
+						},
+						{
+							"clip": "31b79f0d133e4d2d",
+							"text": "الْقَهْوَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "القهوة",
+						"arabicTashkeel": "الْقَهْوَة",
+						"transliteration": "il-'ahwa",
+						"english": "the café; coffee"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fa70cf32e7338dad",
+							"text": "That's also the word for coffee. The deep K at the start has turned into a catch in the throat, as always in Cairo.",
+							"lang": "en"
+						},
+						{
+							"clip": "49c40224f60c0452",
+							"text": "الْقَهْوَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "القهوة",
+						"arabicTashkeel": "الْقَهْوَة",
+						"transliteration": "il-'ahwa",
+						"english": "the café; coffee"
+					},
+					"note": {
+						"letter": "ق",
+						"text": "In Cairo, just a catch in the throat"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "القهوة",
+							"arabicTashkeel": "الْقَهْوَة",
+							"transliteration": "il-'ahwa",
+							"english": "the café; coffee"
+						},
+						"accept": [
+							"القهوة",
+							"قهوة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "31b79f0d133e4d2d",
+							"text": "الْقَهْوَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "49c40224f60c0452",
+							"text": "الْقَهْوَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "82eb02600bcdc8a0",
+							"text": "It means: the café; coffee.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bd9e48abd62ca7ba",
+							"text": "At the café.",
+							"lang": "en"
+						},
+						{
+							"clip": "dc92d07245863b58",
+							"text": "فِي الْقَهْوَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "في القهوة",
+						"arabicTashkeel": "فِي الْقَهْوَة",
+						"transliteration": "fil-'ahwa",
+						"english": "at the café"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "في القهوة",
+							"arabicTashkeel": "فِي الْقَهْوَة",
+							"transliteration": "fil-'ahwa",
+							"english": "at the café"
+						},
+						"accept": [
+							"في القهوة",
+							"أنا في القهوة",
+							"القهوة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "dc92d07245863b58",
+							"text": "فِي الْقَهْوَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "253737e1bbcc2e44",
+							"text": "فِي الْقَهْوَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7dd02f1deaa967e2",
+							"text": "It means: at the café.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c881763597c286f3",
+								"text": "فِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "31b79f0d133e4d2d",
+								"text": "الْقَهْوَة",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "18661cdcbef3874a",
+							"text": "To ask a woman where she's going.",
+							"lang": "en"
+						},
+						{
+							"clip": "c5d9db8ddef9ce71",
+							"text": "رَايْحَة فِين؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "رايحة فين؟",
+						"arabicTashkeel": "رَايْحَة فِين؟",
+						"transliteration": "rayha feen?",
+						"english": "where are you going? (to a woman)"
+					},
+					"note": {
+						"letter": "ح",
+						"text": "The breathy h, in the middle of the first word"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "رايحة فين؟",
+							"arabicTashkeel": "رَايْحَة فِين؟",
+							"transliteration": "rayha feen?",
+							"english": "where are you going? (to a woman)"
+						},
+						"accept": [
+							"رايحة فين؟",
+							"انت رايحة فين",
+							"فين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c5d9db8ddef9ce71",
+							"text": "رَايْحَة فِين؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d498de0d7108417a",
+							"text": "رَايْحَة فِين؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "dec94f8f397229a4",
+							"text": "It means: where are you going, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2375deab83366b37",
+								"text": "رَايْحَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "1ce1344ba6eeef6a",
+								"text": "فِين؟",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6683dc139eba3a86",
+							"text": "And to ask how to get somewhere. Literally, I go how?",
+							"lang": "en"
+						},
+						{
+							"clip": "058752a95e8421c4",
+							"text": "أَرُوح إِزَّاي؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أروح إزاي؟",
+						"arabicTashkeel": "أَرُوح إِزَّاي؟",
+						"transliteration": "aruuh izzaay?",
+						"english": "how do I get there?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أروح إزاي؟",
+							"arabicTashkeel": "أَرُوح إِزَّاي؟",
+							"transliteration": "aruuh izzaay?",
+							"english": "how do I get there?"
+						},
+						"accept": [
+							"أروح إزاي؟",
+							"أروح هناك إزاي",
+							"إزاي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "058752a95e8421c4",
+							"text": "أَرُوح إِزَّاي؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8bccdbeb5e27cbfa",
+							"text": "أَرُوح إِزَّاي؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "76a5b1d87dabdad4",
+							"text": "It means: how do I get there?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7544ebedd56bb892",
+								"text": "أَرُوح",
+								"lang": "ar"
+							},
+							{
+								"clip": "6e3de57d121017b3",
+								"text": "إِزَّاي؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "019f9ada5f5f5fc8",
+								"text": "I go, and then how.",
+								"lang": "en"
+							},
+							{
+								"clip": "8bccdbeb5e27cbfa",
+								"text": "أَرُوح إِزَّاي؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "On the phone with Nour",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "749c48cbb2ba7e48",
+							"text": "You're meeting Nour, but she's late. She calls you first. Tell her you're at the café.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "b3cfa3e547f699b2",
+							"text": "إِنْتَ فِين؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Nour",
+					"phrase": {
+						"arabic": "إنت فين؟",
+						"arabicTashkeel": "إِنْتَ فِين؟",
+						"transliteration": "inta feen?",
+						"english": "where are you? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "في القهوة",
+							"arabicTashkeel": "فِي الْقَهْوَة",
+							"transliteration": "fil-'ahwa",
+							"english": "at the café"
+						},
+						"accept": [
+							"في القهوة",
+							"أنا في القهوة",
+							"القهوة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "dc92d07245863b58",
+							"text": "فِي الْقَهْوَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "253737e1bbcc2e44",
+							"text": "فِي الْقَهْوَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7dd02f1deaa967e2",
+							"text": "It means: at the café.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c881763597c286f3",
+								"text": "فِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "31b79f0d133e4d2d",
+								"text": "الْقَهْوَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "16665e7255d7cf23",
+								"text": "At, and then the café.",
+								"lang": "en"
+							},
+							{
+								"clip": "253737e1bbcc2e44",
+								"text": "فِي الْقَهْوَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "70bbad2b8244abc5",
+							"text": "Now ask where she is.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "إنتي فين؟",
+						"arabicTashkeel": "إِنْتِي فِين؟",
+						"transliteration": "inti feen?",
+						"english": "where are you? (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إنتي فين؟",
+							"arabicTashkeel": "إِنْتِي فِين؟",
+							"transliteration": "inti feen?",
+							"english": "where are you? (to a woman)"
+						},
+						"accept": [
+							"إنتي فين؟",
+							"انت فين"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "a82f26cbf3353e0d",
+							"text": "إِنْتِي فِين؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "76e189f5e5c17050",
+							"text": "إِنْتِي فِين؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "26e58b58acd5f33d",
+							"text": "It means: where are you, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "df1a13a2b411b5c1",
+								"text": "إِنْتِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "1ce1344ba6eeef6a",
+								"text": "فِين؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a4faf9e0bce7eef6",
+								"text": "You, for a woman, then where.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a91d427aa883a04e",
+							"text": "أَنَا فِي الطَّرِيق",
+							"lang": "ar"
+						}
+					],
+					"who": "Nour",
+					"phrase": {
+						"arabic": "أنا في الطريق",
+						"arabicTashkeel": "أَنَا فِي الطَّرِيق",
+						"transliteration": "ana fit-taree'",
+						"english": "I'm on my way"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "17e87084b55ef31b",
+							"text": "She's on her way. That's what every Egyptian says, sometimes before leaving the house. Ask her when she's coming.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "2ad6ebe393de143a",
+							"text": "Here it is.",
+							"lang": "en"
+						},
+						{
+							"clip": "9a2144ac2917647a",
+							"text": "جَايَّة إِمْتَى؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "جاية إمتى؟",
+						"arabicTashkeel": "جَايَّة إِمْتَى؟",
+						"transliteration": "gayya imta?",
+						"english": "when are you coming? (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "جاية إمتى؟",
+							"arabicTashkeel": "جَايَّة إِمْتَى؟",
+							"transliteration": "gayya imta?",
+							"english": "when are you coming? (to a woman)"
+						},
+						"accept": [
+							"جاية إمتى؟",
+							"انت جاية إمتى",
+							"إمتى",
+							"هتيجي إمتى",
+							"गायत इम्ता",
+							"غاية إمتى"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9a2144ac2917647a",
+							"text": "جَايَّة إِمْتَى؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0d9f732568ab853f",
+							"text": "جَايَّة إِمْتَى؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0281326dfca3908b",
+							"text": "It means: when are you coming, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a5fdc9fa29f9f61a",
+								"text": "جَايَّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "3f2f90fe211ce572",
+								"text": "إِمْتَى؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c601c0a0d2fd0185",
+								"text": "Coming, and then when.",
+								"lang": "en"
+							},
+							{
+								"clip": "0d9f732568ab853f",
+								"text": "جَايَّة إِمْتَى؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "436971f0ef0310eb",
+							"text": "دِلْوَقْتِي",
+							"lang": "ar"
+						}
+					],
+					"who": "Nour",
+					"phrase": {
+						"arabic": "دلوقتي",
+						"arabicTashkeel": "دِلْوَقْتِي",
+						"transliteration": "dilwa'ti",
+						"english": "now"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f88c0078ff6b8301",
+							"text": "In English, when is she coming?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "دلوقتي",
+						"arabicTashkeel": "دِلْوَقْتِي",
+						"transliteration": "dilwa'ti",
+						"english": "now"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "دلوقتي",
+							"arabicTashkeel": "دِلْوَقْتِي",
+							"transliteration": "dilwa'ti",
+							"english": "now"
+						},
+						"accept": [
+							"now",
+							"right now"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ea46653b3e848e34",
+							"text": "دِلْوَقْتِي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2b76fc0cda4ad212",
+							"text": "دِلْوَقْتِي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e50f64094cbd0872",
+							"text": "It means: now.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7d26a289b2ef36b3",
+							"text": "Next week you're going to her place. Ask her how you get there.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أروح إزاي؟",
+						"arabicTashkeel": "أَرُوح إِزَّاي؟",
+						"transliteration": "aruuh izzaay?",
+						"english": "how do I get there?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أروح إزاي؟",
+							"arabicTashkeel": "أَرُوح إِزَّاي؟",
+							"transliteration": "aruuh izzaay?",
+							"english": "how do I get there?"
+						},
+						"accept": [
+							"أروح إزاي؟",
+							"أروح هناك إزاي",
+							"إزاي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "058752a95e8421c4",
+							"text": "أَرُوح إِزَّاي؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8bccdbeb5e27cbfa",
+							"text": "أَرُوح إِزَّاي؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "76a5b1d87dabdad4",
+							"text": "It means: how do I get there?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7544ebedd56bb892",
+								"text": "أَرُوح",
+								"lang": "ar"
+							},
+							{
+								"clip": "6e3de57d121017b3",
+								"text": "إِزَّاي؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "019f9ada5f5f5fc8",
+								"text": "I go, and then how.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "98fc9e8c15ed3fb3",
+							"text": "خُد الْمِتْرُو",
+							"lang": "ar"
+						}
+					],
+					"who": "Nour",
+					"phrase": {
+						"arabic": "خد المترو",
+						"arabicTashkeel": "خُد الْمِتْرُو",
+						"transliteration": "khud il-metro",
+						"english": "take the metro"
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your call with Nour",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "e4d10d97f9b953a1",
+							"text": "Now make the call yourself. You're waiting downtown, you can't find Nour, and she's running late.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "3a52ef50aa2b3b20",
+							"text": "You have two goals. Ask where she is. Then ask when she'll arrive, or how to get to her. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're meeting your friend Nour downtown, but you can't find each other, so you call her.",
+				"studentRole": "a friend waiting downtown",
+				"otherRole": "Nour, your friend who is running late",
+				"partner": "Nour",
+				"partnerGender": "f",
+				"goalEnglish": "Find out where Nour is and how to meet up.",
+				"missions": [
+					{
+						"text": "Ask Nour where she is",
+						"phrase": {
+							"arabic": "إنتي فين؟",
+							"arabicTashkeel": "إِنْتِي فِين؟",
+							"transliteration": "inti feen?",
+							"english": "where are you? (to a woman)"
+						},
+						"hint": {
+							"clip": "a82f26cbf3353e0d",
+							"text": "إِنْتِي فِين؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask when she'll arrive, or how to get to her",
+						"phrase": {
+							"arabic": "جاية إمتى؟",
+							"arabicTashkeel": "جَايَّة إِمْتَى؟",
+							"transliteration": "gayya imta?",
+							"english": "when are you coming? (to a woman)"
+						},
+						"hint": {
+							"clip": "9a2144ac2917647a",
+							"text": "جَايَّة إِمْتَى؟",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

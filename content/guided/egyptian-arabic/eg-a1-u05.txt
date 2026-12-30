@@ -1,0 +1,137 @@
+# eg-a1-u05 Numbers from 1 to 10 (A1), guided.
+@partner Hamada | m
+@roleplayer Fruit seller | m
+
+@phrase one | وَاحِد | waahid | one
+@phrase two | اِتْنِين | itneen | two
+@phrase three | تَلَاتَة | talaata | three | ثلاثة
+@phrase four | أَرْبَعَة | arba'a | four
+@phrase five | خَمْسَة | khamsa | five
+@phrase six | سِتَّة | sitta | six
+@phrase seven | سَبْعَة | sab'a | seven
+@phrase eight | تَمَنْيَة | tamanya | eight | تمانية ; ثمانية
+@phrase nine | تِسْعَة | tis'a | nine
+@phrase ten | عَشَرَة | 'ashara | ten
+@phrase one-to-three | وَاحِد اِتْنِين تَلَاتَة | waahid, itneen, talaata | one, two, three
+@phrase four-to-six | أَرْبَعَة خَمْسَة سِتَّة | arba'a, khamsa, sitta | four, five, six | 456
+@phrase seven-to-ten | سَبْعَة تَمَنْيَة تِسْعَة عَشَرَة | sab'a, tamanya, tis'a, 'ashara | seven, eight, nine, ten | سبعة تمانية تسعة عشرة
+@phrase countdown | تَلَاتَة اِتْنِين وَاحِد | talaata, itneen, waahid | three, two, one
+@phrase one-cup | كُبَّايَة وَاحْدَة | kubbaaya wahda | one cup | واحدة
+@phrase wahda | وَاحْدَة | wahda | one (for a "she" word)
+@phrase kaam | كَام؟ | kaam? | how many? | كم
+@phrase bikaam | بِكَام؟ | bikaam? | how much is it?
+@phrase da-bikaam | دَه بِكَام؟ | da bikaam? | how much is this? | بكام ده ; بكام ; دا بكام
+@phrase pound | جِنِيه | gineeh | pounds
+@phrase five-pounds | خَمْسَة جِنِيه | khamsa gineeh | five pounds | خمسة ; بخمسة جنيه
+@phrase ten-pounds | عَشَرَة جِنِيه | 'ashara gineeh | ten pounds | بعشرة جنيه ; بعشرة
+@phrase seven-pounds | سَبْعَة جِنِيه | sab'a gineeh | seven pounds | سبعة ; بسبعة جنيه
+@phrase bi-ten | بِعَشَرَة جِنِيه | bi-'ashara gineeh | it's ten pounds
+@phrase please | لَوْ سَمَحْت | law samaht | please | من فضلك
+@phrase two-please | اِتْنِين لَوْ سَمَحْت | itneen, law samaht | two, please | اتنين
+@phrase one-or-two | وَاحِد وَلَّا اِتْنِين؟ | waahid walla itneen? | one or two?
+@phrase maashi | مَاشِي | maashi | OK, deal | تمام ; خلاص ; أوكي
+@phrase eight-deal | خَلَاص تَمَنْيَة جِنِيه | khalaas, tamanya gineeh | fine, eight pounds
+
+@section One, two, three
+T: Numbers! With just one to ten, you can buy fruit, give your phone number, and haggle like a local. Let's start with three of them.
+T: One. {one}
+YOU: one
+HELP: There's that breathy H in the middle. {one:slow}
+T: Two. {two}
+YOU: two
+T: Three. {three}
+YOU: three
+HELP: All the T's are light and crisp.
+T: In formal Arabic, that word starts and ends with a T H sound. Egyptians turned it into a plain T, which is easier for everyone. {three}
+T: Now all three in a row. {one-to-three}
+YOU: one-to-three
+T: Let's launch a rocket. Count down from three.
+YOU: countdown recall
+HELP: Backwards: three, two, one.
+
+@section Four, five, six
+T: Four. {four}
+T: Near the end there's a letter from deep in your throat. Squeeze gently, low down, while you say ah. {four:slow}
+NOTE: ع | Squeeze low in your throat while you say "ah"
+YOU: four
+HELP: It's fine if it's soft. Just don't skip it completely.
+T: Five. It starts with that raspy sound from the back of your mouth. {five}
+NOTE: خ | A raspy kh, like the end of "loch"
+YOU: five
+T: Six, and lean on the T. {six}
+YOU: six
+T: Together. {four-to-six}
+YOU: four-to-six
+T: What number is this? Tell me in English. {five}
+ENG: five | five ; 5
+
+@section Seven to ten
+T: Seven. The throat letter is back. {seven}
+YOU: seven
+HELP: There's a little squeeze near the end. {seven:slow}
+T: Eight. {eight}
+YOU: eight
+HELP: Three quick beats. {eight:slow}
+T: Nine. {nine}
+YOU: nine
+T: And ten, which starts with the throat letter. {ten}
+NOTE: ع | Now it's at the very start of the word
+YOU: ten
+T: All four, nice and slow. {seven-to-ten:slow}
+YOU: seven-to-ten
+HELP: Don't worry about speed. Say one at a time.
+T: What number is this, in English? {nine}
+ENG: nine | nine ; 9
+T: And this one? {seven}
+ENG: seven | seven ; 7
+
+@section How many?
+T: To ask how many, you only need one word. {kaam}
+YOU: kaam
+T: You'll hear this from every seller in Egypt. Answer with a number, and add please. {please}
+YOU: please
+HELP: It literally means, if you allow. {please:slow}
+T: Meet Hamada, who sells fresh juice. He wants to know if you'd like one or two. Ask for two, please.
+M: {one-or-two}
+YOU: two-please recall
+HELP: The number first, then please.
+T: One small twist. When you count a she word, like a cup, one changes. One cup. {one-cup}
+T: The other numbers never change like that. Just one. {wahda}
+YOU: one-cup
+HELP: The cup comes first, then one.
+
+@section How much?
+T: To ask the price, put a little B in front of how many. {bikaam}
+YOU: bikaam
+T: Point at anything and say, how much is this? {da-bikaam}
+YOU: da-bikaam
+HELP: This, and then how much.
+T: The money in Egypt is the pound. {pound}
+T: There's the famous Egyptian hard G. And notice it stays the same, however many pounds you have. {ten-pounds}
+YOU: ten-pounds
+T: Your turn to run the shop. A customer asks for the price. Say it's five pounds.
+M: {da-bikaam}
+YOU: five-pounds recall
+HELP: The number, then pounds.
+
+@section Haggling with Hamada
+T: In a market, the first price is only the beginning. Listen, then jump in. Ask how much it is.
+YOU: da-bikaam recall
+HELP: This, and then how much.
+M: {bi-ten}
+T: Too much. Offer him seven pounds.
+YOU: seven-pounds recall
+HELP: Seven, and then pounds.
+M: {eight-deal}
+T: He met you in the middle. What's his new price, in English?
+ENG: eight-deal | eight ; 8 ; eight pounds
+T: To accept, say this. It means OK, and you'll hear it a hundred times a day. {maashi}
+YOU: maashi
+T: Great, you just saved two pounds.
+
+@section Your turn at the fruit stall
+T: Now for real. You're at a fruit stall in a Cairo street market, and the seller is in a good mood.
+T: You have two goals. Ask how much something costs. Then say how many you want, and agree on a price. Say "help" if you get stuck.
+@mission da-bikaam | Ask how much something costs
+@mission two-please | Say how many you want
+@mission maashi | Agree on a price

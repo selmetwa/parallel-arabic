@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { GUIDED_OPEN } from '$lib/constants/feature-flags';
 	import { resolve } from '$app/paths';
 	import { TUTOR_FAQS } from '$lib/constants/tutor-faqs';
 
@@ -31,6 +32,15 @@
 		<p class="-mt-5 mb-8 text-text-200">
 			Prefer a person? <a class="font-semibold text-text-300 underline" href={resolve('/tutors')}>Book one-to-one lessons with a real Arabic teacher</a>.
 		</p>
+		{#if GUIDED_OPEN}
+			<div class="mb-12 rounded-lg border-2 border-tile-600 bg-tile-400 p-6 shadow-lg">
+				<h3 class="mb-2 text-lg font-bold text-text-300">Prefer to be led?</h3>
+				<p class="leading-relaxed text-text-200">
+					In our voice-led lessons the tutor decides what comes next and teaches you each phrase before
+					asking for it. <a class="font-semibold text-text-300 underline" href={resolve('/speak-arabic-with-ai')}>Hear an Egyptian or Levantine demo</a>.
+				</p>
+			</div>
+		{/if}
 		<ol class="mb-12 grid gap-4 sm:grid-cols-3">
 			{#each steps as step, i (step.title)}
 				<li class="rounded-lg border-2 border-tile-600 bg-tile-400 p-6 shadow-lg">

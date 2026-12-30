@@ -1,0 +1,132 @@
+# eg-a2-u02 Clothing (A2), guided.
+@partner Nadia | f
+
+@phrase clothes | هُدُوم | hudoom | clothes
+@phrase shirt | قَمِيص | 'amees | a shirt
+@phrase trousers | بَنْطَلُون | bantaloon | trousers
+@phrase shirt-trousers | قَمِيص وِبَنْطَلُون | 'amees w-bantaloon | a shirt and trousers | عايز قميص وبنطلون ; عايزة قميص وبنطلون
+@phrase dress | فُسْتَان | fustaan | a dress
+@phrase skirt | جِيبَة | jeeba | a skirt | چيبة ; جيبه
+@phrase tshirt | تِي شِيرْت | tee-shirt | a t-shirt | تيشيرت ; تي شرت ; تيشرت ; t-shirt
+@phrase jacket | جَاكِيت | jaakit | a jacket | جاكت ; چاكيت
+@phrase shoes | شُوز | shooz | shoes | shoes
+@phrase flipflops | شِبْشِب | shibshib | flip-flops, slippers
+@phrase socks | شَرَاب | sharaab | socks
+@phrase cap | كَاب | kaab | a cap
+@phrase beanie | طَاقِيَّة | ta'iyya | a hat, a beanie
+@phrase looking-clothes | بَدَوَّر عَلَى هُدُوم | badawwar 'ala hudoom | I'm looking for clothes | أنا بدور على هدوم
+@phrase looking-jacket | بَدَوَّر عَلَى جَاكِيت | badawwar 'ala jaakit | I'm looking for a jacket | أنا بدور على جاكيت ; بدور على جاكت ; أنا بدور على جاكت
+@phrase wearing-m | لَابِس | laabis | wearing (a man) | أنا لابس
+@phrase wearing-f | لَابْسَة | labsa | wearing (a woman) | أنا لابسة
+@phrase wearing-flipflops | أَنَا لَابِس شِبْشِب | ana laabis shibshib | I'm wearing flip-flops (a man) | لابس شبشب ; أنا لابسة شبشب ; لابسة شبشب
+@phrase my-size | مَقَاسِي | ma'aasi | my size
+@phrase my-size-large | مَقَاسِي لَارْج | ma'aasi laarj | my size is large | مقاسي لارچ ; لارج ; مقاسي large ; large
+@phrase small-m | صُغَيَّر | sughayyar | small (for a "he" word)
+@phrase small-f | صُغَيَّرَة | sughayyara | small (for a "she" word)
+@phrase shirt-small | الْقَمِيص دَه صُغَيَّر | il-'amees da sughayyar | this shirt is small | القميص صغير ; ده صغير
+@phrase skirt-small | الْجِيبَة دِي صُغَيَّرَة | ij-jeeba di sughayyara | this skirt is small | الجيبة صغيرة ; دي صغيرة ; الچيبة دي صغيرة ; الجيبه دي صغيرة
+@phrase service-q | أَيّ خِدْمَة؟ | ayy khidma? | can I help you?
+@phrase size-q | مَقَاسَك كَام؟ | ma'aasak kaam? | what's your size? (to a man)
+@phrase cap-beanie-q | عَايِز كَاب وَلَّا طَاقِيَّة؟ | 'aayiz kaab walla ta'iyya? | do you want a cap or a beanie? (to a man)
+@phrase a-cap | كَاب لَوْ سَمَحْتِي | kaab, law samahti | a cap, please (to a woman) | كاب ; عايز كاب ; عايزة كاب ; كاب من فضلك ; عايز كاب لو سمحتي
+@phrase bigger | أَجِيبْلَك أَكْبَر؟ | ageeb-lak akbar? | shall I bring you a bigger one? (to a man)
+
+@section Shirt and trousers
+T: You're going shopping today, at a mall in Cairo. By the end, you'll be able to say what you want, what your size is, and that it doesn't fit.
+T: Clothes. {clothes}
+YOU: clothes
+T: A shirt. {shirt}
+NOTE: ق | In Egypt, usually just a catch in the throat
+YOU: shirt
+HELP: It starts with a small stop in the throat, and ends with a heavy S. {shirt:slow}
+T: Trousers. Think of pantaloons, but Arabic has no P, so it's a B. {trousers}
+YOU: trousers
+T: Now ask for both. A shirt and trousers.
+YOU: shirt-trousers recall
+HELP: The shirt first, then the trousers, with a short and between them. {shirt-trousers:slow}
+T: A dress. {dress}
+YOU: dress
+
+@section Borrowed words
+T: Here's the good news. Egyptians borrowed a lot of their clothes from other languages. What's this? {tshirt}
+ENG: tshirt | t-shirt ; tshirt ; t shirt ; a t-shirt ; tee shirt ; a t shirt
+YOU: tshirt
+T: A jacket. {jacket}
+YOU: jacket
+T: A skirt. This one came from French. {skirt}
+YOU: skirt
+T: You already know that Egyptians say a hard G. These borrowed words are the exception, and keep the soft J.
+T: Shoes. {shoes}
+YOU: shoes
+T: A cap. {cap}
+YOU: cap
+
+@section The tricky ones
+T: Flip-flops. It sounds like walking in them. {flipflops}
+YOU: flipflops
+T: Socks. {socks}
+YOU: socks
+T: Careful, it looks a lot like the word for a drink, so context matters.
+T: A warm hat, or a beanie. {beanie}
+YOU: beanie
+HELP: A heavy T, then a catch in the throat. {beanie:slow}
+
+@section I'm looking for
+T: I'm looking for clothes. {looking-clothes}
+YOU: looking-clothes
+HELP: I look, for, clothes. {looking-clothes:slow}
+T: It's getting cold. Say you're looking for a jacket.
+YOU: looking-jacket recall
+HELP: Start with, I'm looking for. {looking-jacket:slow}
+
+@section What you're wearing
+T: Wearing, for a man. {wearing-m}
+T: And for a woman. {wearing-f}
+T: Use the one that fits you. I'm wearing flip-flops. A man says it like this. {wearing-flipflops}
+YOU: wearing-flipflops
+HELP: I, wearing, flip-flops. {wearing-flipflops:slow}
+
+@section Does it fit?
+T: My size. {my-size}
+YOU: my-size
+HELP: There's a catch in the middle. {my-size:slow}
+T: The sizes themselves are in English. My size is large. {my-size-large}
+YOU: my-size-large
+T: Small. {small-m}
+YOU: small-m
+T: And for a she word, like skirt.
+YOU: small-f recall
+HELP: Add an A at the end. {small-f:slow}
+T: This shirt is small. {shirt-small}
+YOU: shirt-small
+T: Now the skirt. This skirt is small. Everything changes to she.
+YOU: skirt-small recall
+HELP: The skirt, this, small, all in the she form. {skirt-small:slow}
+
+@section In the shop with Nadia
+T: A shop assistant comes over. This is how nearly every shop conversation starts.
+M: {service-q}
+T: She's offering to help. Say you're looking for a jacket.
+YOU: looking-jacket recall
+HELP: I'm looking for, a jacket.
+M: {size-q}
+T: What did she ask you, in English?
+ENG: size-q | what's your size ; what is your size ; my size ; size ; what size are you ; what size
+T: Tell her your size is large.
+YOU: my-size-large recall
+HELP: My size, large. {my-size-large:slow}
+T: You try on a shirt as well, and the buttons are suffering. Tell her this shirt is small.
+YOU: shirt-small recall
+HELP: The shirt, this, small. {shirt-small:slow}
+M: {bigger}
+T: She's going to bring you a bigger one. And then she adds one more thing.
+M: {cap-beanie-q}
+T: A cap, or a beanie? It's August. Ask for a cap, please.
+YOU: a-cap recall
+HELP: The cap, and then please, to a woman. {a-cap:slow}
+
+@section Your shopping trip
+T: Now you're on your own in the shop, and Nadia is ready to help.
+T: You have two goals. Tell her what you're looking for, and tell her your size. Say "help" if you get stuck.
+@mission looking-jacket | Say what you're looking for
+@mission my-size-large | Tell her your size

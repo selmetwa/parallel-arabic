@@ -1,0 +1,125 @@
+# base-a2-u14 Vegetables, Fruits, and Dishes (A2), guided.
+@partner Abu Georges | m
+
+@phrase vegetables | خُضْرَة | khudra | vegetables | خضار ; خضرة ; الخضرة
+@phrase fruit | فَواكِه | fawakih | fruit | الفواكه ; فواكي
+@phrase tomatoes | بَنَدورَة | banadora | tomatoes | بندورة ; البندورة
+@phrase cucumber | خْيار | khyar | cucumbers | خيار ; الخيار
+@phrase potatoes | بَطاطا | batata | potatoes | بطاطا ; البطاطا
+@phrase apples | تُفّاح | tuffah | apples | تفاح ; التفاح
+@phrase oranges | بُرْدْقان | burd'an | oranges | برتقان ; برتقال ; بردقان ; البردقان
+@phrase grapes | عِنَب | 'inab | grapes | عنب ; العنب
+@phrase kilo-tomatoes | كيلو بَنَدورَة | kilo banadora | a kilo of tomatoes | كيلو بندورة ; بدي كيلو بندورة
+@phrase two-kilo | تْنين كيلو | tnein kilo | two kilos | اتنين كيلو ; كيلوين ; 2 كيلو
+@phrase want-kilo | بَدّي كيلو بَنَدورَة | baddi kilo banadora | I want a kilo of tomatoes | بدي كيلو البندورة ; كيلو بندورة ; بدي 1 كيلو بندورة
+@phrase want-grapes | بَدّي عِنَب وْتُفّاح | baddi 'inab w-tuffah | I want grapes and apples | بدي عنب وتفاح ; عنب وتفاح ; بدي تفاح وعنب
+@phrase have-apples-q | عِنْدَك تُفّاح؟ | 'indak tuffah? | do you have apples? (to a man) | عندك تفاح ; في تفاح
+@phrase fresh | طازَة | taza | fresh | طازة ; طازا ; طازج
+@phrase i-make | عَمْ إِعْمِل | 'am i'mil | I'm making | عم أعمل ; عم اعمل ; عم بعمل
+@phrase fattoush | فَتّوش | fattush | fattoush, a bread salad | فتوش
+@phrase mutabbal | مْتَبَّل | mtabbal | mutabbal, a smoky aubergine dip | متبل
+@phrase make-fattoush | عَمْ إِعْمِل فَتّوش | 'am i'mil fattush | I'm making fattoush | عم أعمل فتوش ; عم اعمل فتوش ; عم بعمل فتوش ; بدي أعمل فتوش ; عم اعمل متبل ; عم أعمل متبل
+@phrase guests | عِنْدي ضْيوف | 'indi dyuf | I have guests | عندي ضيوف
+@phrase no-potato | ما بَدّي بَطاطا | ma baddi batata | I don't want potatoes | لا ما بدي بطاطا ; ما بدي البطاطا
+@phrase veg-fruit-q | خُضْرَة وَلّا فَواكِه الْيوم؟ | khudra walla fawakih il-yom? | vegetables or fruit today?
+@phrase cook-what-q | شو عَمْ تُطْبُخ الْيوم؟ | shu 'am tutbukh il-yom? | what are you cooking today? (to a man)
+@phrase potato-q | وْبَطاطا؟ | w-batata? | and potatoes?
+@phrase from-zahle | تُفّاح وْعِنَب مِن زَحْلِة | tuffah w-'inab min zahle | apples and grapes from Zahle
+@phrase best-food | أَحْلى أَكِل | ahla akil | the best food
+@phrase taste | دوق | du' | taste it (to a man)
+
+@section Vegetables
+T: You've invited friends for a Lebanese dinner, and your kitchen is empty. The greengrocer is around the corner. Vegetables. {vegetables}
+NOTE: خ | A raspy sound, like clearing your throat gently
+YOU: vegetables
+HELP: It comes from the word for green. {vegetables:slow}
+T: Tomatoes. It comes from the Italian. {tomatoes}
+YOU: tomatoes
+T: Cucumbers. {cucumber}
+YOU: cucumber
+HELP: A raspy sound, straight into a Y. {cucumber:slow}
+T: Potatoes. {potatoes}
+NOTE: ط | A heavy t, twice in this word
+YOU: potatoes
+T: Which one is this, in English? {cucumber}
+ENG: cucumber | cucumber ; cucumbers ; a cucumber
+
+@section Fruit
+T: Fruit. {fruit}
+YOU: fruit
+T: Apples. {apples}
+NOTE: ح | A strong, breathy h at the end
+YOU: apples
+T: Oranges. The word comes from Portugal, because Portuguese traders brought the sweet ones. {oranges}
+YOU: oranges
+HELP: There's a small stop in the throat near the end. {oranges:slow}
+T: Grapes. {grapes}
+YOU: grapes
+HELP: Begin with the squeeze. {grapes:slow}
+T: Which one is this, in English? {oranges}
+ENG: oranges | oranges ; orange ; an orange
+
+@section A kilo, please
+T: A kilo of tomatoes. {kilo-tomatoes}
+YOU: kilo-tomatoes
+T: Now ask for it. I want a kilo of tomatoes.
+YOU: want-kilo recall
+HELP: I want, a kilo, tomatoes. {want-kilo:slow}
+T: Two kilos. {two-kilo}
+YOU: two-kilo
+T: Do you have apples?
+YOU: have-apples-q recall
+HELP: You have, and then, apples. {have-apples-q:slow}
+T: Fresh. {fresh}
+YOU: fresh
+
+@section What's for dinner?
+T: I'm making. It has that little word for something happening right now. {i-make}
+NOTE: ع | Two squeezes, one in each word
+YOU: i-make
+HELP: Now, and then, I make. {i-make:slow}
+T: You'll find this salad on almost every table in Lebanon. It has crunchy vegetables, toasted bread, and a sour red spice called sumac. {fattoush}
+YOU: fattoush
+T: And this is a smoky aubergine dip, with sesame paste and lemon. {mutabbal}
+YOU: mutabbal
+HELP: Close your lips first, then a T. {mutabbal:slow}
+T: Tell me you're making the salad.
+YOU: make-fattoush recall
+HELP: I'm making, and then the bread salad. {make-fattoush:slow}
+T: I have guests. {guests}
+YOU: guests
+HELP: I have, and then, guests. {guests:slow}
+
+@section At the greengrocer's
+T: Abu Georges has been here since five in the morning, stacking tomatoes like little towers.
+M: {veg-fruit-q}
+T: Say you want a kilo of tomatoes.
+YOU: want-kilo recall
+HELP: I want, a kilo, tomatoes. {tomatoes}
+M: {potato-q}
+T: No. Say you don't want potatoes.
+YOU: no-potato recall
+HELP: I don't want, and then, potatoes. {no-potato:slow}
+T: Now ask if he has apples.
+YOU: have-apples-q recall
+HELP: You have, apples. {apples}
+M: {from-zahle}
+T: What does he have besides apples, in English?
+ENG: from-zahle | grapes ; grape ; apples and grapes ; grapes from zahle
+T: Lovely. Say you want grapes and apples. {want-grapes}
+YOU: want-grapes
+HELP: I want, grapes, and apples. {want-grapes:slow}
+M: {cook-what-q}
+T: He's asking what you're cooking. Tell him about the salad.
+YOU: make-fattoush recall
+HELP: I'm making, and then the salad. {fattoush}
+M: {best-food}
+T: The best food, he says. And now he's holding out a grape.
+M: {taste}
+
+@section Shopping for dinner
+T: Your friends just called. Two more people are coming, so you need more of everything.
+T: You have two goals. Ask Abu Georges for some vegetables or fruit. Then tell him which dish you're making. Say "help" if you need it.
+@mission want-kilo | Ask for vegetables
+@mission want-grapes | Ask for some fruit
+@mission make-fattoush | Say what you're cooking

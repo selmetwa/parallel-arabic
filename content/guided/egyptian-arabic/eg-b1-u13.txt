@@ -1,0 +1,131 @@
+# eg-b1-u13 Drama (B1), guided.
+@partner Rana | f
+
+@phrase film | فِيلْم | film | a film | الفيلم
+@phrase series | مُسَلْسَل | musalsal | a TV series | المسلسل
+@phrase watching-series | بَتْفَرَّج عَلَى مُسَلْسَل | batfarrag 'ala musalsal | I'm watching a series | أنا بتفرج على مسلسل ; بتفرج على مسلسل جديد ; أنا بتفرج على مسلسل جديد
+@phrase actor | مُمَثِّل | mumassil | an actor | الممثل
+@phrase actress | مُمَثِّلَة | mumassila | an actress | الممثلة
+@phrase actress-great | الْمُمَثِّلَة هَايْلَة | il-mumassila hayla | the actress is brilliant | الممثلة جامدة ; الممثلة ممتازة ; الممثلة حلوة
+@phrase director | الْمُخْرِج | il-mukhrig | the director | مخرج
+@phrase who-director | مِين الْمُخْرِج؟ | meen il-mukhrig? | who's the director? | المخرج مين
+@phrase script | السِّينَارْيُو | is-sinaryu | the script | سيناريو
+@phrase story | الْقِصَّة | il-'issa | the story | قصة
+@phrase story-about-q | الْقِصَّة عَن إِيه؟ | il-'issa 'an eh? | what's the story about? | قصته عن إيه ; هو عن إيه ; القصة بتاعته عن إيه
+@phrase about-family | عَن عِيلَة فِي إِسْكِنْدِرِيَّة | 'an 'eela f-Iskindiriyya | about a family in Alexandria | القصة عن عيلة في إسكندرية ; عن عيلة في اسكندرية ; القصة عن عيلة في اسكندرية ; عن عيلة من إسكندرية
+@phrase events | الْأَحْدَاث | il-ahdaas | the events, the plot | أحداث
+@phrase liked-it-m | عَجَبْنِي | 'agabni | I liked it (a "he" word)
+@phrase liked-lot | عَجَبْنِي أَوِي | 'agabni awi | I really liked it | أيوه عجبني أوي ; عجبني قوي ; عجبني جدا ; المسلسل عجبني أوي ; الفيلم عجبني أوي
+@phrase story-liked | الْقِصَّة عَجَبِتْنِي | il-'issa 'agabitni | I liked the story | عجبتني القصة ; القصة عجبتني أوي
+@phrase loved-ending | حَبِّيت النِّهَايَة | habbeet in-nihaaya | I loved the ending | أنا حبيت النهاية ; حبيت نهايته ; حبيت النهاية أوي
+@phrase boring | مُمِلّ | mumill | boring
+@phrase was-boring | كَان مُمِلّ شُوَيَّة | kaan mumill shwayya | it was a bit boring | كان ممل ; الفيلم كان ممل شوية ; هو كان ممل شوية
+@phrase exciting | مُثِير | museer | exciting, thrilling
+@phrase must-watch | لَازِم تِتْفَرَّجِي عَلِيه | laazim titfarragi 'aleeh | you have to watch it (to a woman) | لازم تتفرجي عليه ده ; لازم تشوفيه
+@phrase watching-q | بِتِتْفَرَّج عَلَى إِيه الْيُومِين دُول؟ | bititfarrag 'ala eh il-yomeen dool? | what are you watching these days? (to a man)
+@phrase liked-q | وِعَجَبَك؟ | wi-'agabak? | and did you like it? (to a man)
+@phrase actors-q | وِالْمُمَثِّلِين كُوَيِّسِين؟ | wil-mumassileen kuwayyiseen? | and are the actors good?
+@phrase film-q | وِالْفِيلْم الْجِدِيد كَان مُثِير؟ | wil-film ig-gideed kaan museer? | and was the new film exciting?
+@phrase start-tonight | خَلَاص هَبْدَأ النَّهَارْدَه بِاللِّيل | khalaas, habda' in-naharda bil-leel | right, I'll start tonight
+
+@section Films and series
+T: Cairo has been making films for about a century, and half the Arab world learned to understand Egyptians from their living room. A film. {film}
+YOU: film
+T: A TV series. The word comes from chain, because one episode pulls the next. {series}
+YOU: series
+T: Say, I'm watching a series. Remember the little word that goes with watch.
+YOU: watching-series recall
+HELP: I watch, on, a series. {watching-series:slow}
+T: The best ones come out in Ramadan, when the whole country watches after sunset.
+
+@section Who made it
+T: An actor. In writing, there's a T H sound in the middle, but Egyptians say an S. {actor}
+YOU: actor
+T: And an actress?
+YOU: actress recall
+HELP: Add an A. {actress:slow}
+T: The director. {director}
+NOTE: خ | A raspy sound at the back of the mouth
+YOU: director
+T: Ask who it is.
+YOU: who-director recall
+HELP: Who, the director. {who-director:slow}
+T: The script. You can hear which language this came from. {script}
+YOU: script
+
+@section The story
+T: The story. {story}
+NOTE: ص | A heavy s, and it's doubled here
+YOU: story
+HELP: A catch in the throat, then a heavy, long S. {story:slow}
+T: What's the story about? {story-about-q}
+YOU: story-about-q
+HELP: The story, about, what. {story-about-q:slow}
+T: The events, or the plot. {events}
+YOU: events
+T: Now answer the question. It's about a family in Alexandria.
+YOU: about-family recall
+HELP: About, a family, in, Alexandria. {about-family:slow}
+
+@section I liked it
+T: I liked it. Arabic turns it around. It pleased me. {liked-it-m}
+NOTE: ع | A squeeze right at the start
+YOU: liked-it-m
+HELP: It pleased, and then me. {liked-it-m:slow}
+T: So the film is the one doing the work. And if it's a she word, like story, there's an extra T. I liked the story. {story-liked}
+YOU: story-liked
+HELP: The story, she pleased me. {story-liked:slow}
+T: I really liked it.
+YOU: liked-lot recall
+HELP: It pleased me, very. {liked-lot:slow}
+T: I loved. Here you're the one doing it. I loved the ending. {loved-ending}
+YOU: loved-ending
+HELP: I loved, the ending. {loved-ending:slow}
+
+@section Boring or exciting?
+T: Boring. {boring}
+YOU: boring
+T: Exciting, or thrilling. {exciting}
+YOU: exciting
+T: Be fair. Say, it was a bit boring.
+YOU: was-boring recall
+HELP: It was, boring, a bit. {was-boring:slow}
+T: Is this a good review, or a bad one? {liked-lot}
+ENG: liked-lot | good ; a good one ; good one ; a good review ; good review ; positive
+T: And the strongest thing you can say to a friend. You have to watch it. To a woman. {must-watch}
+YOU: must-watch
+HELP: Must, you watch, on it. {must-watch:slow}
+
+@section Rana needs a series
+T: Rana has the whole weekend free, and nothing to watch.
+M: {watching-q}
+T: Tell her you're watching a series.
+YOU: watching-series recall
+HELP: I watch, on, a series.
+M: {story-about-q}
+YOU: about-family recall
+HELP: About, a family, in, Alexandria.
+M: {actors-q}
+T: She's asking if the actors are good. Say the actress is brilliant. Brilliant is new. {actress-great}
+YOU: actress-great
+HELP: The actress, brilliant. {actress-great:slow}
+M: {liked-q}
+T: Tell her you really liked it.
+YOU: liked-lot recall
+HELP: It pleased me, very.
+M: {film-q}
+T: What's she asking about now, in English?
+ENG: film-q | the new film ; new film ; was the new film exciting ; a film ; the film ; if the new film was exciting ; the new movie ; was the new movie exciting ; if the film was exciting ; if the new movie was exciting ; a movie ; the movie
+T: You nearly fell asleep in that one. Say it was a bit boring.
+YOU: was-boring recall
+HELP: It was, boring, a bit.
+T: Then go back to your series. Tell her she has to watch it.
+YOU: must-watch recall
+HELP: Must, you watch, on it.
+M: {start-tonight}
+
+@section Your recommendation
+T: Now recommend something you've really seen. Rana finished that series in two nights, and she wants more.
+T: You have two goals. Tell her what the story is about, and say what you thought of it. Say "help" if you need it.
+@mission about-family | Say what the story is about
+@mission liked-lot | Say what you thought of it

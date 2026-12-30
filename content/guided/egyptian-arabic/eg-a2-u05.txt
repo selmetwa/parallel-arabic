@@ -1,0 +1,134 @@
+# eg-a2-u05 Sports (A2), guided.
+@partner Omar | m
+
+@phrase ball | كُورَة | koora | a ball, football
+@phrase football | كُورَة قَدَم | koorat 'adam | football, soccer | كورة القدم ; كرة قدم ; كورة
+@phrase basketball | كُورَة سَلَّة | koorat salla | basketball | كرة سلة ; كورة السلة ; باسكت
+@phrase handball | كُورَة يَد | koorat yad | handball | كرة يد ; كورة اليد
+@phrase tennis | تِنِس | tinis | tennis
+@phrase squash | اِسْكْوَاش | iskwaash | squash | سكواش ; إسكواش
+@phrase padel | بَادِل | baadil | padel | بادل
+@phrase play | بَلْعَب | bal'ab | I play | أنا بلعب
+@phrase play-football | بَلْعَب كُورَة | bal'ab koora | I play football | أنا بلعب كورة ; بلعب كورة قدم ; أنا بلعب كورة قدم ; بلعب كرة قدم
+@phrase play-tennis | بَلْعَب تِنِس | bal'ab tinis | I play tennis | أنا بلعب تنس
+@phrase sport | رِيَاضَة | riyaada | sport
+@phrase play-sport | بَلْعَب رِيَاضَة | bal'ab riyaada | I play sports, I exercise | أنا بلعب رياضة
+@phrase i-love | بَحِبّ | bahibb | I like, I love | باحب ; أنا بحب
+@phrase love-sport | بَحِبّ الرِّيَاضَة | bahibb ir-riyaada | I love sport | أنا بحب الرياضة ; باحب الرياضة ; أيوه بحب الرياضة
+@phrase no-play-basketball | لَأ بَلْعَب كُورَة سَلَّة | la', bal'ab koorat salla | no, I play basketball | بلعب كورة سلة ; لا بلعب كورة سلة ; لأ أنا بلعب كورة سلة ; بلعب كرة سلة ; بلعب باسكت
+@phrase match | مَاتْش | matsh | a match | ماتش ; ماتشات
+@phrase watch-match | بَتْفَرَّج عَلَى مَاتْش | batfarrag 'ala matsh | I'm watching a match | أنا بتفرج على ماتش ; بتفرج على الماتش ; باتفرج على ماتش
+@phrase team | فَرِيق | faree' | a team
+@phrase my-team | فَرِيقِي | faree'i | my team
+@phrase my-team-ahly | فَرِيقِي الْأَهْلِي | faree'i l-Ahly | my team is Al Ahly | فريقي الزمالك ; أنا أهلاوي ; الأهلي ; الزمالك
+@phrase win | مَكْسَب | maksab | a win
+@phrase loss | خُسَارَة | khusaara | a loss, a shame
+@phrase loss-sadly | خُسَارَة لِلْأَسَف | khusaara lil-asaf | a loss, unfortunately | للأسف خسارة ; خسارة
+@phrase play-tennis-q | بِتِلْعَب تِنِس؟ | bitil'ab tinis? | do you play tennis? (to a man)
+@phrase love-sport-q | بِتْحِبّ الرِّيَاضَة؟ | bithibb ir-riyaada? | do you like sport? (to a man)
+@phrase team-q | فَرِيقَك إِيه؟ | faree'ak eh? | what's your team? (to a man)
+@phrase tonight-q | بِتِعْمِل إِيه دِلْوَقْتِي؟ | biti'mil eh dilwa'ti? | what are you doing now? (to a man)
+@phrase match-how-q | وِالْمَاتْش عَامِل إِيه؟ | wil-matsh 'aamil eh? | and how's the match going?
+
+@section Different kinds of ball
+T: If you want to make friends in Egypt, learn to talk about football. We'll start with the ball itself. {ball}
+YOU: ball
+T: On its own, that word also means football. Everyone knows which ball you mean.
+T: The full name is, ball of the foot. Listen for the T that appears between the two words. {football}
+YOU: football
+HELP: When one thing belongs to another, that hidden T comes out. {football:slow}
+T: Basketball. The second word means basket. {basketball}
+YOU: basketball
+T: And handball. In English, what does the second word mean? {handball}
+ENG: handball | hand ; handball ; a hand ; the hand ; ball of the hand
+YOU: handball
+
+@section Racket sports
+T: These you'll recognize. Tennis. {tennis}
+YOU: tennis
+T: Squash. Egypt has produced many of the best squash players in the world. {squash}
+YOU: squash
+HELP: Egyptian Arabic avoids starting with two consonants, so it adds a little E in front. {squash:slow}
+T: And padel, which is on every corner in Cairo now. There's no P, so it's a B. {padel}
+YOU: padel
+
+@section I play
+T: I play. You gave this as an order to the kids. Now it has the B and the A for, I. {play}
+NOTE: ع | A squeeze low in the throat
+YOU: play
+HELP: Close on the L, then squeeze. {play:slow}
+T: Now say, I play football. Just the word for ball is enough.
+YOU: play-football recall
+HELP: I play, ball. {play-football:slow}
+T: And, I play tennis.
+YOU: play-tennis recall
+HELP: I play, and then tennis. {play-tennis:slow}
+T: Sport. {sport}
+NOTE: ض | A heavy d. The vowels around it sound darker
+YOU: sport
+T: I play sport also means, I exercise, so it works for the gym too. {play-sport}
+YOU: play-sport
+
+@section I love it
+T: I like, and I love, are the same word in Arabic. {i-love}
+NOTE: ح | A breathy h from deep in the throat
+YOU: i-love
+HELP: Breathe out the H, and press your lips together at the end. {i-love:slow}
+T: I love sport. Arabic says, the sport. {love-sport}
+YOU: love-sport
+HELP: I love, the sport. {love-sport:slow}
+
+@section Match day
+T: A match. That's straight from English. {match}
+YOU: match
+T: I'm watching a match. {watch-match}
+YOU: watch-match
+HELP: I watch, on, a match. {watch-match:slow}
+T: Arabic says you watch on something. That little word in the middle isn't optional.
+T: A win. {win}
+YOU: win
+T: A loss. {loss}
+YOU: loss
+HELP: It starts with a raspy sound. {loss:slow}
+T: That one is also what you say when something is a shame, or a waste.
+
+@section Your team
+T: A team. {team}
+YOU: team
+HELP: It ends with a stop in the throat. {team:slow}
+T: And my team? Add the ending for my.
+YOU: my-team recall
+HELP: Add an E sound at the end. {my-team:slow}
+T: Cairo has two giant clubs, Al Ahly and Zamalek, and families have been split over them. Here's how to pick a side. {my-team-ahly}
+YOU: my-team-ahly
+
+@section At the club with Omar
+T: You've just joined a sports club, and Omar wants to know all about you.
+M: {play-tennis-q}
+T: He asked if you play tennis. Say no, I play basketball.
+YOU: no-play-basketball recall
+HELP: No, I play, basketball. {no-play-basketball:slow}
+M: {love-sport-q}
+T: What's he asking, in English?
+ENG: love-sport-q | do you like sport ; do you like sports ; do you love sport ; do you love sports ; if I like sports ; if I like sport ; like sports
+T: Tell him you love sport.
+YOU: love-sport recall
+HELP: I love, the sport.
+M: {team-q}
+T: This is the big one. Tell him your team is Al Ahly, or Zamalek, if you're feeling brave.
+YOU: my-team-ahly recall
+HELP: My team, and then the name. {my-team-ahly:slow}
+T: Later, Omar calls. You're on the sofa, with the match on.
+M: {tonight-q}
+YOU: watch-match recall
+HELP: I watch, on, a match.
+M: {match-how-q}
+T: It isn't going well. Tell him, a loss, unfortunately. The second word is new. {loss-sadly}
+YOU: loss-sadly
+HELP: Loss, unfortunately. {loss-sadly:slow}
+
+@section Coffee by the courts
+T: Now have the real conversation. You're at the club café, and Omar never gets tired of talking about sport.
+T: You have two goals. Tell him what you play, and tell him which team you support, or that you're watching a match. Say "help" if you need it.
+@mission play-football | Say what you play
+@mission my-team-ahly | Say which team you support

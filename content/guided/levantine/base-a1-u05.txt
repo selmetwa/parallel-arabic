@@ -1,0 +1,141 @@
+# base-a1-u05 Numbers from 1 to 10 (A1), guided.
+@partner Abu Ali | m
+
+@phrase one | واحَد | wahad | one | واحد
+@phrase two | تْنين | tnein | two | اتنين ; اثنين ; ثنين
+@phrase three | تْلاتِة | tlate | three | ثلاثة
+@phrase four | أَرْبَعَة | arb'a | four
+@phrase five | خَمْسِة | khamse | five
+@phrase six | سِتِّة | sitte | six
+@phrase seven | سَبْعَة | sab'a | seven
+@phrase eight | تْمانْيِة | tmanye | eight | ثمانية ; تمنة
+@phrase nine | تِسْعَة | tis'a | nine
+@phrase ten | عَشْرَة | 'ashra | ten
+@phrase one-to-three | واحَد تْنين تْلاتِة | wahad, tnein, tlate | one, two, three | 123 ; 1 2 3 ; واحد اتنين تلاتة ; واحد اثنين ثلاثة
+@phrase four-to-six | أَرْبَعَة خَمْسِة سِتِّة | arb'a, khamse, sitte | four, five, six | 456 ; 4 5 6
+@phrase seven-to-ten | سَبْعَة تْمانْيِة تِسْعَة عَشْرَة | sab'a, tmanye, tis'a, 'ashra | seven, eight, nine, ten | 78910 ; 7 8 9 10
+@phrase countdown | تْلاتِة تْنين واحَد | tlate, tnein, wahad | three, two, one | 321 ; 3 2 1 ; تلاتة اتنين واحد ; ثلاثة اثنين واحد
+@phrase kam | كَم؟ | kam? | how many? | كام
+@phrase kam-sandwich | كَم سَنْدْويشِة؟ | kam sandwishe? | how many sandwiches? | كم ساندويشة ; كم سندويش ; كم ساندويش
+@phrase min-fadlak | مِن فَضْلَك | min fadlak | please (to a man) | لو سمحت ; إذا بتريد
+@phrase two-please | تْنين مِن فَضْلَك | tnein, min fadlak | two, please | اتنين من فضلك ; اثنين من فضلك ; تنين ; اتنين ; اثنين ; تنين لو سمحت ; اتنين لو سمحت ; 2 من فضلك
+@phrase three-please | تْلاتِة مِن فَضْلَك | tlate, min fadlak | three, please | ثلاثة من فضلك ; تلاتة ; ثلاثة ; تلاتة لو سمحت ; 3 من فضلك
+@phrase one-or-two | واحَد وَلّا تْنين؟ | wahad walla tnein? | one or two?
+@phrase addesh | قَدّيش؟ | addesh? | how much? | أديش ; اديه ; قديه
+@phrase addesh-ha22o | قَدّيش حَقّو؟ | addesh ha''o? | how much is it? | قديش حقه ; أديش حقه ; أديش حقو ; قديش ; أديش ; قديش حقها ; بقديش
+@phrase addesh-ha22a | قَدّيش حَقّا؟ | addesh ha''a? | how much is it? (for a "she" word) | قديش حقها ; أديش حقها ; أديش حقا ; قديش حقه
+@phrase dollar | دولار | dolar | dollars
+@phrase five-dollars | خَمْسِة دولار | khamse dolar | five dollars | خمسة ; 5 دولار ; $5 ; خمس دولارات ; خمسة دولارات ; 5$ ; 5 دولارات
+@phrase ha22o-ten | حَقّو عَشْرَة دولار | ha''o 'ashra dolar | it's ten dollars
+@phrase eight-for-you | إِلَك تْمانْيِة | ilak tmanye | for you, eight
+@phrase tamam | تَمام | tamam | OK, great | ماشي ; اوكي ; طيب
+@phrase shukran | شُكْراً | shukran | thank you | شكرا ; يسلمو
+@phrase three-free | تْلات أَقْراص بِبَلاش | tlat a'ras bi-balash | three falafel balls, for free
+
+@section One, two, three
+T: With just one to ten, you can order lunch, give your phone number, and argue about a price. Let's start with three.
+T: One. {one}
+YOU: one
+HELP: There's the breathy H in the middle. {one:slow}
+T: Two. The T and the N are stuck together. {two}
+YOU: two
+HELP: Don't put a vowel in front of it. {two:slow}
+T: Three. {three}
+YOU: three
+HELP: Again, no vowel after the T. {three:slow}
+T: Levantine loves to squeeze out short vowels, so words often start with two consonants in a row. It's a big part of the accent. All three together. {one-to-three}
+YOU: one-to-three
+T: Now a rocket launch. Count down from three.
+YOU: countdown recall
+HELP: Three, two, one. {countdown:slow}
+
+@section Four, five, six
+T: Four. {four}
+T: Near the end, squeeze gently low in your throat while you say ah. {four:slow}
+NOTE: ع | Squeeze low in your throat while you say "ah"
+YOU: four
+HELP: It can be soft. Just don't skip it. {four:slow}
+T: Five. {five}
+NOTE: خ | A raspy kh, like the end of "loch"
+YOU: five
+T: Six, and lean on the T. {six}
+YOU: six
+T: Together. {four-to-six}
+YOU: four-to-six
+T: Did you notice that five and six end in a short E, but four ends in an A? After a throat sound, or a heavy one, the ending opens up to an A. Your ear will learn it before you do.
+T: What number is this, in English? {five}
+ENG: five | five ; 5
+
+@section Seven to ten
+T: Seven. {seven}
+YOU: seven
+T: Eight. {eight}
+YOU: eight
+HELP: It starts with a T and an M together. {eight:slow}
+T: Nine. {nine}
+YOU: nine
+T: And ten. The throat letter comes first. {ten}
+NOTE: ع | Now it's at the very start of the word
+YOU: ten
+T: All four, nice and slow. {seven-to-ten:slow}
+YOU: seven-to-ten
+HELP: Don't worry about speed. Say one at a time.
+T: What number is this, in English? {eight}
+ENG: eight | eight ; 8
+T: And this one? {seven}
+ENG: seven | seven ; 7
+
+@section How many?
+T: How many? {kam}
+YOU: kam
+T: After it, the thing you're counting stays in the singular. So you're really asking, how many sandwich? {kam-sandwich}
+T: Please, to a man. {min-fadlak}
+YOU: min-fadlak
+HELP: Two words, run together. {min-fadlak:slow}
+T: This is Abu Ali, who sells falafel. He's asking, one or two? Ask for two, please.
+M: {one-or-two}
+YOU: two-please recall
+HELP: The number, and then please. {two-please:slow}
+T: Your friends have just turned up, and he asks again. This time, ask for three.
+M: {kam-sandwich}
+YOU: three-please recall
+HELP: Three, and then please. {three-please:slow}
+
+@section How much?
+T: How much? {addesh}
+NOTE: ق | Often just a catch in the throat in the cities, so here it starts straight on the vowel
+YOU: addesh
+HELP: Lean on the D. {addesh:slow}
+T: To ask what something costs, add, its price. {addesh-ha22o}
+T: The word for price is also the word for a right, as in human rights. So you're asking what the thing deserves.
+YOU: addesh-ha22o
+HELP: How much, its price. {addesh-ha22o:slow}
+T: For a she word, like a bottle or a bag, only the last vowel changes. {addesh-ha22a}
+YOU: addesh-ha22a
+T: In Lebanon, many prices are in dollars. Five dollars. {five-dollars}
+YOU: five-dollars
+T: Now you're the seller. Someone points at a sandwich. Say it's five dollars.
+M: {addesh-ha22o}
+YOU: five-dollars recall
+HELP: The number, and then dollars. {dollar}
+
+@section At the falafel stand
+T: Lunch is ready. Ask Abu Ali how much it is.
+YOU: addesh-ha22o recall
+HELP: How much, its price.
+M: {ha22o-ten}
+T: You make a sad face, and wait.
+M: {eight-for-you}
+T: What's the new price, in English?
+ENG: eight-for-you | eight ; 8 ; eight dollars ; $8
+T: Great! That works. {tamam}
+YOU: tamam
+M: {three-free}
+T: And he's throwing in three falafel balls for free. Thank him. {shukran}
+YOU: shukran
+
+@section Your order at the falafel stand
+T: Now order for your whole family. Abu Ali talks fast, so listen for the numbers.
+T: You have two goals. Tell him how many sandwiches you want, and ask how much it costs. Say "help" if you get stuck.
+@mission two-please | Order a number of sandwiches or drinks
+@mission addesh-ha22o | Ask how much it costs
