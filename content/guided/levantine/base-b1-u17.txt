@@ -1,0 +1,111 @@
+# base-b1-u17 Suggestions and Reasons (B1), guided.
+@partner Salma | f
+
+@phrase go-market | شو رَأْيِك نْروح عَالسّوق؟ | shu ra'yik nruh 'as-su'? | how about going to the market? (to a woman) | شو رأيك نروح عالسوق ; شو رأيك نروح على السوق
+@phrase because-cheaper | لَأَنّو أَرْخَص | la'anno arkhas | because it's cheaper | لأنو أرخص ; لأنه أرخص ; لأنو ارخص ; لانه ارخص
+@phrase thats-why | مِشان هَيْك | mishan heik | that's why | مشان هيك ; عشان هيك
+@phrase suggest-f | شو بْتِقْتِرْحي؟ | shu bti'tirhi? | what do you suggest? (to a woman) | شو بتقترحي ; شو بتقترح ; إنتي شو بتقترحي
+@phrase i-suggest | بِقْتِرِح | bi'tirih | I suggest | بقترح ; أنا بقترح
+@phrase suggest-early | بِقْتِرِح نِطْلَع بَكّير | bi'tirih nitla' bakkir | I suggest we leave early | بقترح نطلع بكير ; أنا بقترح نطلع بكير ; بقترح نروح بكير
+@phrase agree | بْوافِق | bwafi' | I agree | بوافق ; أنا بوافق ; موافق ; موافقة
+@phrase disagree | ما بْوافِق | ma bwafi' | I don't agree | ما بوافق ; أنا ما بوافق ; مش موافق ; مش موافقة
+@phrase no-problem | ما عِنْدي مانِع | ma 'indi mani' | I don't mind | ما عندي مانع ; ما عندي مشكلة
+@phrase instead | بَدَل ما | badal ma | instead of | بدل ما
+@phrase instead-car | مْنِمْشي بَدَل ما ناخُد السِّيّارَة | mnimshi badal ma nakhud is-siyyara | we walk instead of taking the car | منمشي بدل ما ناخد السيارة ; منمشي بدل ما ناخذ السيارة ; خلينا نمشي بدل ما ناخد السيارة
+@phrase traffic | الْعَجْقَة | il-'aj'a | the traffic, the crowds | العجقة ; عجقة ; الزحمة ; الأزمة
+@phrase early-reason | لَأَنّو في عَجْقَة | la'anno fi 'aj'a | because there's traffic | لأنو في عجقة ; لأنه في عجقة ; لأنو في زحمة ; لأنه في زحمة
+@phrase tired | رَح نْكون تَعْبانين | rah nkun ta'banin | we'll be tired | رح نكون تعبانين
+@phrase disagree-tired | ما بْوافِق رَح نْكون تَعْبانين | ma bwafi' rah nkun ta'banin | I don't agree, we'll be tired | ما بوافق لأنو رح نكون تعبانين ; مش موافق رح نكون تعبانين ; ما بوافق رح نكون كتير تعبانين ; مش موافقة رح نكون تعبانين
+@phrase s-morning | صَباح الْخَيْر شو مْنَعْمِل الْيوم؟ | sabah il-kheir shu mna'mil il-yom? | good morning, what shall we do today?
+@phrase s-why | لَيْش السّوق؟ السّوبَرْمارْكِت أَقْرَب | lesh is-su'? is-subermarket a'rab | why the market? the supermarket is closer
+@phrase s-when | طَيِّب إيمْتى مْنِطْلَع؟ | tayyib emta mnitla'? | all right, when do we leave?
+@phrase s-six | السّاعَة سِتِّة؟! الْيوم السَّبْت! | is-sa'a sitte?! il-yom is-sabt! | at six?! it's Saturday!
+@phrase s-gym | وْبَعْدين مْنْروح عَالْجيم ساعْتين | w-ba'dein mnruh 'aj-jim sa'tein | and then we go to the gym for two hours
+@phrase s-lunch | خَلَص بَعْد السّوق مْناكُل فَلافِل | khalas ba'd is-su' mnakul falafil | fine, after the market we eat falafel
+
+@section How about it?
+T: It's Saturday, and your flatmate Salma has nothing planned. You know, what do you think? Add a verb about we, and it becomes, how about. How about going to the market? {go-market}
+YOU: go-market
+HELP: What's your opinion, we go, to the market. {go-market:slow}
+T: Or let her decide. What do you suggest? {suggest-f}
+NOTE: ح | A strong, breathy h near the end
+YOU: suggest-f
+T: I suggest. {i-suggest}
+YOU: i-suggest
+T: I suggest we leave early. {suggest-early}
+YOU: suggest-early
+HELP: I suggest, we go out, early. {suggest-early:slow}
+
+@section Give a reason
+T: A suggestion works better with a reason. Because it's cheaper. {because-cheaper}
+YOU: because-cheaper
+HELP: Because it, cheaper. {because-cheaper:slow}
+T: The traffic, or any kind of crowd. {traffic}
+NOTE: ع | Squeeze low in your throat
+YOU: traffic
+T: Because there's traffic.
+YOU: early-reason recall
+HELP: Because, there is, traffic. {early-reason:slow}
+T: And when the reason comes first, link it with this. That's why. {thats-why}
+YOU: thats-why
+T: In Amman, people even call the traffic, the crisis. You may not find that funny after an hour in it.
+
+@section Yes, no, whatever
+T: I agree. {agree}
+YOU: agree
+T: I don't agree.
+YOU: disagree recall
+HELP: Not, and then, I agree. {disagree:slow}
+T: And, I don't mind. {no-problem}
+YOU: no-problem
+HELP: Not, at me, an objection. {no-problem:slow}
+T: We'll be tired. {tired}
+YOU: tired
+T: Now disagree, and say why. I don't agree, we'll be tired.
+YOU: disagree-tired recall
+HELP: I don't agree. {disagree} We'll be tired. {tired}
+
+@section Instead
+T: Instead of. {instead}
+YOU: instead
+T: We walk instead of taking the car. {instead-car}
+YOU: instead-car
+HELP: We walk, instead of, we take, the car. {instead-car:slow}
+
+@section Saturday morning
+T: Salma is in the kitchen, in pyjamas.
+M: {s-morning}
+T: Suggest going to the market.
+YOU: go-market recall
+HELP: What's your opinion, we go, to the market. {go-market:slow}
+M: {s-why}
+T: She thinks the supermarket is closer. Tell her why the market. It's cheaper.
+YOU: because-cheaper recall
+HELP: Because it, cheaper. {because-cheaper:slow}
+M: {s-when}
+T: Suggest leaving early.
+YOU: suggest-early recall
+HELP: I suggest, we go out, early. {i-suggest}
+M: {s-six}
+T: Why is she surprised, in English? What day is it?
+ENG: s-six | saturday ; it's saturday ; it is saturday
+T: Defend yourself. Because there's traffic.
+YOU: early-reason recall
+HELP: Because, there is, traffic. {traffic}
+M: {s-gym}
+T: How long does she want to spend at the gym, in English?
+ENG: s-gym | two hours ; 2 hours ; two ; for two hours
+T: After the market? You don't agree, you'll be tired.
+YOU: disagree-tired recall
+HELP: I don't agree. {disagree} We'll be tired. {tired}
+M: {s-lunch}
+T: Falafel. Now say you agree.
+YOU: agree recall
+HELP: It starts with a B sound. {agree:slow}
+
+@section Sunday
+T: The next day is wide open too, and neither of you wants to cook.
+T: You have two goals. Suggest something, and give a reason. Then agree or disagree with one of her ideas. Say "help" if you need it.
+@mission go-market | Suggest something to do
+@mission because-cheaper | Give a reason
+@mission disagree-tired | Agree or disagree

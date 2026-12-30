@@ -1,0 +1,113 @@
+# base-b2-u16 Law, Order, and Rights (B2), guided.
+@partner Nadim | m
+
+@phrase saw | شِفْت كِلّ شي | shift kill shi | I saw everything | شفت كل شي ; أنا شفت كل شي
+@phrase thief | الْحَرامي | il-harami | the thief | الحرامي ; حرامي
+@phrase stole | سَرَق شَنْطَة | sara' shanta | he stole a bag | سرق شنطة ; سرق الشنطة
+@phrase saw-steal | شِفْت واحَد سَرَق شَنْطَة | shift wahad sara' shanta | I saw someone steal a bag | شفت واحد سرق شنطة ; شفت واحد عم يسرق شنطة ; شفت حدا سرق شنطة
+@phrase police | الشُّرْطَة | ish-shurta | the police | الشرطة ; شرطة ; البوليس
+@phrase police-wrong | الشُّرْطَة مَسَكوا واحَد غَيْرو | ish-shurta masaku wahad ghero | the police caught someone else | الشرطة مسكوا واحد غيره ; الشرطة مسكو واحد غيرو ; الشرطة مسكوا واحد غيرو ; الشرطة مسكت واحد غيره
+@phrase innocent | بَريء | bari' | innocent | بريء ; بريئ ; بري
+@phrase sure-innocent | أَنا مِتْأَكِّد إِنّو بَريء | ana mit'akkid inno bari' | I'm sure he's innocent (said by a man) | أنا متأكد إنو بريء ; أنا متأكد إنه بريء ; أنا متأكدة إنه بريء ; أنا متأكدة إنو بريء ; متأكد إنه بريء ; أنا متأكد انو بريء
+@phrase was-wearing | كان لابِس | kan labis | he was wearing | كان لابس
+@phrase red-hat | الْحَرامي كان لابِس طاقِيِّة حَمْرا | il-harami kan labis ta'iyye hamra | the thief was wearing a red cap | الحرامي كان لابس طاقية حمرا ; الحرامي كان لابس طاقية حمراء
+@phrase what-do | شو لازِم أَعْمِل؟ | shu lazim a'mil? | what should I do? | شو لازم أعمل ; شو لازم اعمل ; شو بعمل
+@phrase my-right | مِن حَقّي | min ha''i | it's my right | من حقي
+@phrase right-translator | مِن حَقّي أُطْلُب مْتَرْجِم؟ | min ha''i utlub mtarjim? | is it my right to ask for a translator? | من حقي أطلب مترجم ; من حقي اطلب مترجم ; من حقي أطلب مترجمة
+@phrase wont-silent | ما فيني إِسْكُت | ma fini iskut | I can't stay silent | ما فيني اسكت ; ما فيني أسكت ; ما بقدر اسكت
+@phrase n-what | شَكْلَك تَعْبان شو صار؟ | shaklak ta'ban shu sar? | you look tired, what happened? (to a man)
+@phrase n-how | وْكيف عْرِفِت إِنّو مِش هُوِّ؟ | w-kif 'rifit inno mish huwwe? | and how do you know it's not him? (to a man)
+@phrase n-go | لازِم تْروح عَالشُّرْطَة وْتَحْكي شو شِفْت | lazim truh 'ash-shurta w-tihki shu shift | you have to go to the police and say what you saw (to a man)
+@phrase n-sure | أَكيد مِن حَقَّك وْأَنا بِجي مَعَك | akid min ha''ak w-ana biji ma'ak | of course it's your right, and I'll come with you (to a man)
+@phrase n-tomorrow | بُكْرا السّاعَة تِسْعَة جيب الْباسْبور | bukra is-sa'a tis'a jib il-basbor | tomorrow at nine, bring your passport (to a man)
+@phrase n-few | كْتير ناس بِتْشوف وْما بْتِحْكي | ktir nas bitshuf w-ma btihki | many people see, and don't speak
+
+@section What you saw
+T: Yesterday, on a busy street in Hamra, you saw something you can't forget. Today you're having coffee with a friend who's a lawyer. First, the facts. I saw everything. {saw}
+YOU: saw
+T: He stole a bag. {stole}
+YOU: stole
+T: I saw someone steal a bag. In Arabic, you saw someone, he stole. {saw-steal}
+YOU: saw-steal
+HELP: I saw, someone, he stole, a bag. {saw-steal:slow}
+T: The thief. {thief}
+NOTE: ح | A strong, breathy h
+YOU: thief
+
+@section The wrong man
+T: The police. {police}
+NOTE: ط | A heavy t
+YOU: police
+T: The police caught someone else. {police-wrong}
+YOU: police-wrong
+HELP: The police, they caught, someone, other than him. {police-wrong:slow}
+T: Innocent. It ends with a small stop. {innocent}
+YOU: innocent
+T: I'm sure he's innocent. A woman adds an A to the word for sure. {sure-innocent}
+YOU: sure-innocent
+HELP: I, sure, that he, innocent. {sure-innocent:slow}
+
+@section How do you know?
+T: He was wearing. {was-wearing}
+YOU: was-wearing
+T: The thief was wearing a red cap. {red-hat}
+YOU: red-hat
+HELP: The thief, was, wearing, a cap, red. {red-hat:slow}
+T: Say it like a witness, from memory.
+YOU: red-hat recall
+HELP: The thief, he was wearing. {was-wearing} A cap, red. {red-hat:slow}
+
+@section Your rights
+T: What should I do? {what-do}
+YOU: what-do
+T: It's my right. Literally, from my right. {my-right}
+YOU: my-right
+HELP: Breathe out, and stop in your throat. {my-right:slow}
+T: Is it my right to ask for a translator? {right-translator}
+YOU: right-translator
+HELP: From my right, I ask for, a translator. {right-translator:slow}
+T: Even if your Arabic is good, ask for one at a police station. The papers are in formal Arabic, and you'll be asked to sign.
+T: And finally, I can't stay silent. {wont-silent}
+YOU: wont-silent
+HELP: I can't, I'm silent. {wont-silent:slow}
+
+@section Coffee with a lawyer
+T: Nadim puts his phone away as soon as he sees your face.
+M: {n-what}
+T: You saw someone steal a bag.
+YOU: saw-steal recall
+HELP: I saw, someone, he stole, a bag. {stole}
+T: And the police caught someone else.
+YOU: police-wrong recall
+HELP: The police, they caught, someone, other than him. {police}
+M: {n-how}
+T: He asks how you know. The thief was wearing a red cap.
+YOU: red-hat recall
+HELP: The thief, was, wearing, a cap, red. {red-hat:slow}
+T: The man they took had no cap at all. Say you're sure he's innocent.
+YOU: sure-innocent recall
+HELP: I, sure, that he, innocent. {innocent}
+T: Ask Nadim what you should do.
+YOU: what-do recall
+HELP: What, must, I do. {what-do:slow}
+M: {n-go}
+T: Where does he want you to go, in English?
+ENG: n-go | the police ; to the police ; police ; the police station ; police station ; to the police station
+M: {n-few}
+T: You can't stay silent. Tell him.
+YOU: wont-silent recall
+HELP: I can't, I'm silent. {wont-silent:slow}
+T: Then ask about the translator.
+YOU: right-translator recall
+HELP: From my right, I ask for, a translator. {my-right}
+M: {n-sure}
+M: {n-tomorrow}
+T: What do you have to bring, in English?
+ENG: n-tomorrow | passport ; my passport ; the passport ; a passport ; your passport
+
+@section Before nine
+T: It's morning, outside the station. Nadim wants to go through it once more, before you walk in.
+T: You have two goals. Describe what happened, and why you think the man is innocent. Then ask about your rights, or what you should do. Say "help" if you need it.
+@mission saw-steal | Say what you saw
+@mission sure-innocent | Say what you're sure of
+@mission right-translator | Ask about your rights

@@ -1,0 +1,110 @@
+# base-b1-u15 Invitations and Occasions (B1), guided.
+@partner Imm Ziad | f
+
+@phrase invitation | عَزيمِة | 'azime | an invitation | عزيمة ; العزيمة
+@phrase occasion | شو الْمُناسَبِة؟ | shu il-munasabe? | what's the occasion? | شو المناسبة ; شو هي المناسبة
+@phrase party | حَفْلِة | hafle | a party | حفلة ; الحفلة
+@phrase where-party | وَين الْحَفْلِة؟ | wen il-hafle? | where's the party? | وين الحفلة ; الحفلة وين
+@phrase at-what | السّاعَة كَم؟ | is-sa'a kam? | at what time? | الساعة كم ; أي ساعة ; ايمتى
+@phrase wish-come | يا رَيْت فيني إِجي | ya reit fini iji | I wish I could come | يا ريت فيني اجي ; يا ريت فيني إجي ; يا ريت بقدر اجي ; يا ريت فيني أجي
+@phrase will-busy | رَح كون مَشْغول | rah kun mashghul | I'll be busy (said by a man) | رح كون مشغول ; رح كون مشغولة ; رح أكون مشغول ; رح أكون مشغولة
+@phrase wish-but | يا رَيْت فيني إِجي بَسّ رَح كون مَشْغول | ya reit fini iji bass rah kun mashghul | I wish I could come, but I'll be busy (said by a man) | يا ريت فيني اجي بس رح كون مشغول ; يا ريت فيني إجي بس رح كون مشغولة ; يا ريت فيني اجي بس رح كون مشغولة ; يا ريت فيني أجي بس رح أكون مشغول
+@phrase apologise | بِعْتِذِر مِنِّك | bi'tizir minnik | I apologise (to a woman) | بعتذر منك ; بعتذر ; أنا بعتذر منك
+@phrase coming | أَكيد جايي | akid jayi | I'm definitely coming (said by a man) | أكيد جايي ; أكيد جاي ; أكيد جاية ; أكيد جايية ; اكيد جاي
+@phrase what-bring | شو جيب مَعي؟ | shu jib ma'i? | what shall I bring with me? | شو جيب معي ; شو بجيب معي ; شو أجيب معي
+@phrase thanks-inv | شُكْراً عَالْعَزيمِة | shukran 'al-'azime | thank you for the invitation | شكرا عالعزيمة ; شكرا على العزيمة
+@phrase birthday | عيد ميلاد | 'id milad | a birthday | عيد ميلاد
+@phrase honour | بِتْشَرّْفونا | bitsharrfuna | you'd honour us (to a group) | بتشرفونا
+@phrase another-time | غَيْر مَرَّة إِنْ شاءَ الله | gheir marra inshalla | another time, hopefully | غير مرة إن شاء الله ; غير مرة ان شاء الله ; مرة تانية ان شاء الله ; غير مرة
+@phrase i-call | أَلو؟ عِنْدي عَزيمِة إِلَك | alo? 'indi 'azime ilak | hello? I have an invitation for you (to a man)
+@phrase i-ziad | عيد ميلاد زِياد يوم السَّبْت | 'id milad ziyad yom is-sabt | it's Ziad's birthday, on Saturday
+@phrase i-home | عِنّا بِالْبَيْت السّاعَة سَبْعَة | 'inna bil-beit is-sa'a sab'a | at our house, at seven
+@phrase i-noexcuse | مَشْغول؟! لا لا لازِم تِجي | mashghul?! la la lazim tiji | busy?! no, no, you must come (to a man)
+@phrase i-food | عْمِلِت مَنْسَف لَعِشْرين شَخْص | 'milit mansaf la-'ishrin shakhs | I'm making mansaf for twenty people
+@phrase i-nothing | ما تْجيب شي بَسّ إِنْتَ | ma tjib shi bass inta | don't bring anything, just yourself (to a man)
+@phrase i-honour | بِتْشَرِّفْنا يا حَبيبي | bitsharrifna ya habibi | you'd honour us, my dear (to a man)
+
+@section An invitation
+T: Your phone is ringing. In this part of the world, that often means you're about to be fed. An invitation. {invitation}
+NOTE: ع | Squeeze low in your throat, right at the start
+YOU: invitation
+T: What's the occasion? {occasion}
+YOU: occasion
+T: A birthday. {birthday}
+YOU: birthday
+T: Where's the party? The word for party has a breathy H. {where-party}
+YOU: where-party
+HELP: Where, the party. {where-party:slow}
+T: And at what time? {at-what}
+YOU: at-what
+
+@section I wish I could
+T: You know how to wish for things. So here's, I wish I could come. {wish-come}
+YOU: wish-come
+HELP: If only, I can, I come. {wish-come:slow}
+T: I'll be busy. A woman adds an A to the last word. {will-busy}
+YOU: will-busy
+HELP: Will, I be, busy. {will-busy:slow}
+T: Put it all together. I wish I could come, but I'll be busy.
+YOU: wish-but recall
+HELP: I wish I could come. {wish-come} But, I'll be busy. {will-busy:slow}
+
+@section Saying no nicely
+T: I apologise. {apologise}
+YOU: apologise
+HELP: I apologise, and then, from you. {apologise:slow}
+T: Another time, hopefully. {another-time}
+YOU: another-time
+HELP: Another, time, and then, hopefully. {another-time:slow}
+T: Never answer with just no. The first no is treated as shyness anyway. The host will ask again, two or three times.
+
+@section Saying yes
+T: I'm definitely coming. {coming}
+YOU: coming
+T: What shall I bring with me?
+YOU: what-bring recall
+HELP: What, I bring, with me. {what-bring:slow}
+T: Thank you for the invitation. {thanks-inv}
+YOU: thanks-inv
+HELP: Thank you, for the invitation. {thanks-inv:slow}
+T: And you'll hear this from the host. You'd honour us. {honour}
+YOU: honour
+
+@section Imm Ziad calls
+T: She's an old family friend in Amman, and she doesn't believe in short calls.
+M: {i-call}
+T: Ask her what the occasion is.
+YOU: occasion recall
+HELP: What, the occasion. {occasion:slow}
+M: {i-ziad}
+T: What is happening on Saturday, in English?
+ENG: i-ziad | a birthday ; birthday ; ziad's birthday ; it's a birthday ; a birthday party ; birthday party
+T: Ask where the party is.
+YOU: where-party recall
+HELP: Where, the party. {party}
+M: {i-home}
+T: Oh no. You work on Saturdays. Say you wish you could come, but you'll be busy.
+YOU: wish-but recall
+HELP: I wish I could come. {wish-come} But, I'll be busy. {will-busy}
+M: {i-noexcuse}
+M: {i-food}
+T: How many people is she cooking for, in English?
+ENG: i-food | twenty ; 20 ; twenty people ; 20 people ; for twenty ; for twenty people
+T: She's making the national dish, with lamb, rice, and yogurt. Suddenly you're not so busy. Say you're definitely coming.
+YOU: coming recall
+HELP: Definitely, coming. {coming:slow}
+M: {i-honour}
+T: Ask what you should bring.
+YOU: what-bring recall
+HELP: What, I bring, with me. {what-bring:slow}
+M: {i-nothing}
+T: Bring sweets anyway. And thank her for the invitation.
+YOU: thanks-inv recall
+HELP: Thank you, for the invitation. {thanks-inv:slow}
+
+@section She's calling again
+T: It's a month later. There's a new occasion, and once again you haven't checked your calendar.
+T: You have two goals. Ask about the occasion, the time, or the place. Then say yes, or politely say no, and thank her. Say "help" if you need it.
+@mission occasion | Ask about the occasion
+@mission wish-but | Say you can't, politely
+@mission thanks-inv | Thank her for the invitation

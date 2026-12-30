@@ -6,7 +6,7 @@ const library = sections.find((s) => s.title === 'Library')!;
 
 describe('nav', () => {
 	it('keeps the course, review, tutor and games at the top', () => {
-		expect(sections[0].groups[0].items.map((i) => i.label)).toEqual(['Home', 'Review', 'Tutor', 'Games']);
+		expect(sections[0].groups[0].items.map((i) => i.label)).toEqual(['Home', 'Course', 'Review', 'Tutor', 'Games']);
 		expect(library.collapsible).toBe(true);
 	});
 
@@ -14,6 +14,7 @@ describe('nav', () => {
 		expect(activeNavHref(sections, '/review/all-words')).toBe('/review/all-words');
 		expect(activeNavHref(sections, '/review')).toBe('/review');
 		expect(activeNavHref(sections, '/')).toBe('/');
+		expect(activeNavHref(sections, '/lessons/structured/levantine')).toBe('/lessons/structured/levantine');
 		expect(activeNavHref(sections, '/learn/game/play')).toBe('/learn/game');
 		expect(activeNavHref(sections, '/alphabet-new')).toBe(null);
 	});

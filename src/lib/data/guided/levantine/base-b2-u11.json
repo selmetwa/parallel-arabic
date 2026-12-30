@@ -1,0 +1,2086 @@
+{
+	"topicId": "base-b2-u11",
+	"dialect": "levantine",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Back to school",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "f57843b100b5a458",
+							"text": "You've decided to do a master's degree in Beirut, and today you're meeting the university adviser. I want to continue my studies.",
+							"lang": "en"
+						},
+						{
+							"clip": "bdd43e74e796736b",
+							"text": "بَدّي كَمِّل دِراسْتي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بدي كمل دراستي",
+						"arabicTashkeel": "بَدّي كَمِّل دِراسْتي",
+						"transliteration": "baddi kammil dirasti",
+						"english": "I want to continue my studies"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بدي كمل دراستي",
+							"arabicTashkeel": "بَدّي كَمِّل دِراسْتي",
+							"transliteration": "baddi kammil dirasti",
+							"english": "I want to continue my studies"
+						},
+						"accept": [
+							"بدي كمل دراستي",
+							"بدي كمل دراستي",
+							"بدي أكمل دراستي",
+							"بدي اكمل دراستي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "bdd43e74e796736b",
+							"text": "بَدّي كَمِّل دِراسْتي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5a0d951fe53e2839",
+							"text": "بَدّي كَمِّل دِراسْتي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ea3a95bdc8246a5b",
+							"text": "It means: I want to continue my studies.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "97fc64dc2caa2f83",
+								"text": "بَدّي",
+								"lang": "ar"
+							},
+							{
+								"clip": "8b8378f3b00ce530",
+								"text": "كَمِّل",
+								"lang": "ar"
+							},
+							{
+								"clip": "dc6f79670e33b400",
+								"text": "دِراسْتي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ee36c07a8ce2dd0d",
+								"text": "I want, I complete, my studies.",
+								"lang": "en"
+							},
+							{
+								"clip": "5a0d951fe53e2839",
+								"text": "بَدّي كَمِّل دِراسْتي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "97acd249539522e1",
+							"text": "The education system.",
+							"lang": "en"
+						},
+						{
+							"clip": "063621ebd9a81ff1",
+							"text": "نِظام التَّعْليم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "نظام التعليم",
+						"arabicTashkeel": "نِظام التَّعْليم",
+						"transliteration": "nizam it-ta'lim",
+						"english": "the education system"
+					},
+					"note": {
+						"letter": "ظ",
+						"text": "A heavy z in the first word"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "نظام التعليم",
+							"arabicTashkeel": "نِظام التَّعْليم",
+							"transliteration": "nizam it-ta'lim",
+							"english": "the education system"
+						},
+						"accept": [
+							"نظام التعليم",
+							"نظام التعليم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "063621ebd9a81ff1",
+							"text": "نِظام التَّعْليم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "107b9e78b3a66454",
+							"text": "نِظام التَّعْليم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2f64b02fc23bffb0",
+							"text": "It means: the education system.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "11f51a72d98dccd5",
+								"text": "نِظام",
+								"lang": "ar"
+							},
+							{
+								"clip": "814fa2b28f0e505f",
+								"text": "التَّعْليم",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fee8efff2bcb4cf0",
+							"text": "Can you explain to me? To a woman.",
+							"lang": "en"
+						},
+						{
+							"clip": "ecc52055e66bff1a",
+							"text": "فيكي تِشْرَحيلي؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "فيكي تشرحيلي؟",
+						"arabicTashkeel": "فيكي تِشْرَحيلي؟",
+						"transliteration": "fiki tishrahili?",
+						"english": "can you explain to me? (to a woman)"
+					},
+					"note": {
+						"letter": "ح",
+						"text": "A strong, breathy h in the middle"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فيكي تشرحيلي؟",
+							"arabicTashkeel": "فيكي تِشْرَحيلي؟",
+							"transliteration": "fiki tishrahili?",
+							"english": "can you explain to me? (to a woman)"
+						},
+						"accept": [
+							"فيكي تشرحيلي؟",
+							"فيكي تشرحيلي",
+							"ممكن تشرحيلي",
+							"فيكي تشرحي لي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ecc52055e66bff1a",
+							"text": "فيكي تِشْرَحيلي؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f145e24d983a8a14",
+							"text": "فيكي تِشْرَحيلي؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d071ffcee144ffc2",
+							"text": "It means: can you explain to me, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2c0959b7d4558653",
+								"text": "فيكي",
+								"lang": "ar"
+							},
+							{
+								"clip": "8c884b6278ed3359",
+								"text": "تِشْرَحيلي؟",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3bb1c82ae3d5b130",
+							"text": "Can you explain the education system here to me?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "فيكي تشرحيلي نظام التعليم هون؟",
+						"arabicTashkeel": "فيكي تِشْرَحيلي نِظام التَّعْليم هون؟",
+						"transliteration": "fiki tishrahili nizam it-ta'lim hon?",
+						"english": "can you explain the education system here to me? (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فيكي تشرحيلي نظام التعليم هون؟",
+							"arabicTashkeel": "فيكي تِشْرَحيلي نِظام التَّعْليم هون؟",
+							"transliteration": "fiki tishrahili nizam it-ta'lim hon?",
+							"english": "can you explain the education system here to me? (to a woman)"
+						},
+						"accept": [
+							"فيكي تشرحيلي نظام التعليم هون؟",
+							"فيكي تشرحيلي نظام التعليم هون",
+							"ممكن تشرحيلي نظام التعليم هون",
+							"فيكي تشرحي لي نظام التعليم هون"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "43eb6364475cf90e",
+							"text": "فيكي تِشْرَحيلي نِظام التَّعْليم هون؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bfda20cde7a64325",
+							"text": "فيكي تِشْرَحيلي نِظام التَّعْليم هون؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "06509a78be03845a",
+							"text": "It means: can you explain the education system here to me, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2c0959b7d4558653",
+								"text": "فيكي",
+								"lang": "ar"
+							},
+							{
+								"clip": "c95fda7eb1dcd036",
+								"text": "تِشْرَحيلي",
+								"lang": "ar"
+							},
+							{
+								"clip": "11f51a72d98dccd5",
+								"text": "نِظام",
+								"lang": "ar"
+							},
+							{
+								"clip": "814fa2b28f0e505f",
+								"text": "التَّعْليم",
+								"lang": "ar"
+							},
+							{
+								"clip": "f3d5064faa23c998",
+								"text": "هون؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "29eee4da1a134474",
+								"text": "Can you explain to me.",
+								"lang": "en"
+							},
+							{
+								"clip": "ecc52055e66bff1a",
+								"text": "فيكي تِشْرَحيلي؟",
+								"lang": "ar"
+							},
+							{
+								"clip": "0c3d1d4b4d1f3311",
+								"text": "The education system, here.",
+								"lang": "en"
+							},
+							{
+								"clip": "bfda20cde7a64325",
+								"text": "فيكي تِشْرَحيلي نِظام التَّعْليم هون؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The degree",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "b4756cc46ec0d81d",
+							"text": "A field of study.",
+							"lang": "en"
+						},
+						{
+							"clip": "efb35ab52f0d7e33",
+							"text": "تَخَصُّص",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تخصص",
+						"arabicTashkeel": "تَخَصُّص",
+						"transliteration": "takhassus",
+						"english": "a major, a field of study"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تخصص",
+							"arabicTashkeel": "تَخَصُّص",
+							"transliteration": "takhassus",
+							"english": "a major, a field of study"
+						},
+						"accept": [
+							"تخصص",
+							"تخصص",
+							"اختصاص"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "efb35ab52f0d7e33",
+							"text": "تَخَصُّص",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8d0f77c03eab2f46",
+							"text": "تَخَصُّص",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "61e74b75fe7bed07",
+							"text": "It means: a major, a field of study.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "37b8fb33c0b5b9ec",
+								"text": "A raspy sound, then a heavy S, twice.",
+								"lang": "en"
+							},
+							{
+								"clip": "8d0f77c03eab2f46",
+								"text": "تَخَصُّص",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e119d642d051e162",
+							"text": "Arabic literature.",
+							"lang": "en"
+						},
+						{
+							"clip": "1bbdfef4c0cbbf62",
+							"text": "أَدَب عَرَبي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أدب عربي",
+						"arabicTashkeel": "أَدَب عَرَبي",
+						"transliteration": "adab 'arabi",
+						"english": "Arabic literature"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أدب عربي",
+							"arabicTashkeel": "أَدَب عَرَبي",
+							"transliteration": "adab 'arabi",
+							"english": "Arabic literature"
+						},
+						"accept": [
+							"أدب عربي",
+							"أدب عربي",
+							"ادب عربي",
+							"الأدب العربي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1bbdfef4c0cbbf62",
+							"text": "أَدَب عَرَبي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c760177ea9f922c0",
+							"text": "أَدَب عَرَبي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e89ae6993d05ca77",
+							"text": "It means: Arabic literature.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "64d8b127ffbdb912",
+								"text": "أَدَب",
+								"lang": "ar"
+							},
+							{
+								"clip": "310ebc41251750b6",
+								"text": "عَرَبي",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "66c729d60e426f64",
+							"text": "The degree. The same word also means testimony.",
+							"lang": "en"
+						},
+						{
+							"clip": "f66686c18cd30fe7",
+							"text": "الشَّهادِة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الشهادة",
+						"arabicTashkeel": "الشَّهادِة",
+						"transliteration": "ish-shahade",
+						"english": "the degree"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الشهادة",
+							"arabicTashkeel": "الشَّهادِة",
+							"transliteration": "ish-shahade",
+							"english": "the degree"
+						},
+						"accept": [
+							"الشهادة",
+							"الشهادة",
+							"شهادة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f66686c18cd30fe7",
+							"text": "الشَّهادِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0dc636a5cc485653",
+							"text": "الشَّهادِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e50b494e7a81e795",
+							"text": "It means: the degree.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6cb0b194c687776a",
+							"text": "Is the degree recognised abroad?",
+							"lang": "en"
+						},
+						{
+							"clip": "3c39ba691a9d64b8",
+							"text": "الشَّهادِة مُعْتَرَف فيها بَرّا؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الشهادة معترف فيها برا؟",
+						"arabicTashkeel": "الشَّهادِة مُعْتَرَف فيها بَرّا؟",
+						"transliteration": "ish-shahade mu'taraf fiya barra?",
+						"english": "is the degree recognised abroad?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الشهادة معترف فيها برا؟",
+							"arabicTashkeel": "الشَّهادِة مُعْتَرَف فيها بَرّا؟",
+							"transliteration": "ish-shahade mu'taraf fiya barra?",
+							"english": "is the degree recognised abroad?"
+						},
+						"accept": [
+							"الشهادة معترف فيها برا؟",
+							"الشهادة معترف فيها برا",
+							"الشهادة معترف فيها برة",
+							"هالشهادة معترف فيها برا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3c39ba691a9d64b8",
+							"text": "الشَّهادِة مُعْتَرَف فيها بَرّا؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a05e8a955b9f4127",
+							"text": "الشَّهادِة مُعْتَرَف فيها بَرّا؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6722b431c3b6c9d6",
+							"text": "It means: is the degree recognised abroad?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f66686c18cd30fe7",
+								"text": "الشَّهادِة",
+								"lang": "ar"
+							},
+							{
+								"clip": "cc6e2c29810802c7",
+								"text": "مُعْتَرَف",
+								"lang": "ar"
+							},
+							{
+								"clip": "0693ef070476f1cd",
+								"text": "فيها",
+								"lang": "ar"
+							},
+							{
+								"clip": "f04114b367744af2",
+								"text": "بَرّا؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "36922feaea77bc56",
+								"text": "The degree, recognised, abroad.",
+								"lang": "en"
+							},
+							{
+								"clip": "a05e8a955b9f4127",
+								"text": "الشَّهادِة مُعْتَرَف فيها بَرّا؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e502db0d18f2b977",
+							"text": "Many families here pay for education before anything else. A house can wait. School fees can't.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "In my country",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "d4deae1d43c113cc",
+							"text": "In my country.",
+							"lang": "en"
+						},
+						{
+							"clip": "1afaecce12fef8f8",
+							"text": "عِنّا بِبَلَدي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عنا ببلدي",
+						"arabicTashkeel": "عِنّا بِبَلَدي",
+						"transliteration": "'inna bi-baladi",
+						"english": "in my country, where I'm from"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عنا ببلدي",
+							"arabicTashkeel": "عِنّا بِبَلَدي",
+							"transliteration": "'inna bi-baladi",
+							"english": "in my country, where I'm from"
+						},
+						"accept": [
+							"عنا ببلدي",
+							"عنا ببلدي",
+							"عنا في بلدي",
+							"ببلدي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1afaecce12fef8f8",
+							"text": "عِنّا بِبَلَدي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1a92df76a508754b",
+							"text": "عِنّا بِبَلَدي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "017745171c4c66d9",
+							"text": "It means: in my country, where I'm from.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bdf3e6a8a54a5439",
+								"text": "عِنّا",
+								"lang": "ar"
+							},
+							{
+								"clip": "98af0beb779afcc6",
+								"text": "بِبَلَدي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e7ca9bed5652bb93",
+								"text": "At ours, in my country.",
+								"lang": "en"
+							},
+							{
+								"clip": "1a92df76a508754b",
+								"text": "عِنّا بِبَلَدي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fee070739618a839",
+							"text": "We discuss a lot in class.",
+							"lang": "en"
+						},
+						{
+							"clip": "ccfa84ce7bf7d255",
+							"text": "مِنْناقِش كْتير بِالصَّفّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "منناقش كتير بالصف",
+						"arabicTashkeel": "مِنْناقِش كْتير بِالصَّفّ",
+						"transliteration": "minna'ish ktir bis-saff",
+						"english": "we discuss a lot in class"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "منناقش كتير بالصف",
+							"arabicTashkeel": "مِنْناقِش كْتير بِالصَّفّ",
+							"transliteration": "minna'ish ktir bis-saff",
+							"english": "we discuss a lot in class"
+						},
+						"accept": [
+							"منناقش كتير بالصف",
+							"مناقش كتير بالصف",
+							"منناقش كتير بالصف",
+							"بنناقش كتير بالصف",
+							"من ناقش كتير بالصف"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ccfa84ce7bf7d255",
+							"text": "مِنْناقِش كْتير بِالصَّفّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4340cef042727522",
+							"text": "مِنْناقِش كْتير بِالصَّفّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8d2a497b622c99d2",
+							"text": "It means: we discuss a lot in class.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1c9fa5bc5340f54e",
+								"text": "مِنْناقِش",
+								"lang": "ar"
+							},
+							{
+								"clip": "d356cefa5da044ac",
+								"text": "كْتير",
+								"lang": "ar"
+							},
+							{
+								"clip": "2d77f0002ccb9ecf",
+								"text": "بِالصَّفّ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "99ffd4609f4ecc64",
+								"text": "We discuss, a lot, in class.",
+								"lang": "en"
+							},
+							{
+								"clip": "4340cef042727522",
+								"text": "مِنْناقِش كْتير بِالصَّفّ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3deeaf5a6e01c67b",
+							"text": "Join them.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عنا ببلدي منناقش كتير بالصف",
+						"arabicTashkeel": "عِنّا بِبَلَدي مِنْناقِش كْتير بِالصَّفّ",
+						"transliteration": "'inna bi-baladi minna'ish ktir bis-saff",
+						"english": "in my country, we discuss a lot in class"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عنا ببلدي منناقش كتير بالصف",
+							"arabicTashkeel": "عِنّا بِبَلَدي مِنْناقِش كْتير بِالصَّفّ",
+							"transliteration": "'inna bi-baladi minna'ish ktir bis-saff",
+							"english": "in my country, we discuss a lot in class"
+						},
+						"accept": [
+							"عنا ببلدي منناقش كتير بالصف",
+							"عنا ببلدي منناقش كتير بالصف",
+							"عنا ببلدي مناقش كتير بالصف",
+							"ببلدي منناقش كتير بالصف",
+							"عنا في بلدي منناقش كتير بالصف"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "c5e8e40bbc335223",
+							"text": "عِنّا بِبَلَدي مِنْناقِش كْتير بِالصَّفّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8ff2b6a28a9fcc41",
+							"text": "عِنّا بِبَلَدي مِنْناقِش كْتير بِالصَّفّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d430994f5d43385f",
+							"text": "It means: in my country, we discuss a lot in class.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bdf3e6a8a54a5439",
+								"text": "عِنّا",
+								"lang": "ar"
+							},
+							{
+								"clip": "98af0beb779afcc6",
+								"text": "بِبَلَدي",
+								"lang": "ar"
+							},
+							{
+								"clip": "1c9fa5bc5340f54e",
+								"text": "مِنْناقِش",
+								"lang": "ar"
+							},
+							{
+								"clip": "d356cefa5da044ac",
+								"text": "كْتير",
+								"lang": "ar"
+							},
+							{
+								"clip": "2d77f0002ccb9ecf",
+								"text": "بِالصَّفّ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "11a0b8e9d22deef6",
+								"text": "At ours, in my country. And then, we discuss, a lot, in class.",
+								"lang": "en"
+							},
+							{
+								"clip": "8ff2b6a28a9fcc41",
+								"text": "عِنّا بِبَلَدي مِنْناقِش كْتير بِالصَّفّ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "dda746be8e8fa7cf",
+							"text": "And learning by heart is this.",
+							"lang": "en"
+						},
+						{
+							"clip": "8335af1bf86119fa",
+							"text": "حِفِظ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "حفظ",
+						"arabicTashkeel": "حِفِظ",
+						"transliteration": "hifiz",
+						"english": "learning by heart"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "حفظ",
+							"arabicTashkeel": "حِفِظ",
+							"transliteration": "hifiz",
+							"english": "learning by heart"
+						},
+						"accept": [
+							"حفظ",
+							"حفظ"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "8335af1bf86119fa",
+							"text": "حِفِظ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "86a4f019d8d70864",
+							"text": "حِفِظ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a708d38db9ce415f",
+							"text": "It means: learning by heart.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "What I prefer",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "110e865f31e526c5",
+							"text": "Studying online.",
+							"lang": "en"
+						},
+						{
+							"clip": "a050627e34c4ddd4",
+							"text": "الدِّراسِة أونْلايْن",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الدراسة أونلاين",
+						"arabicTashkeel": "الدِّراسِة أونْلايْن",
+						"transliteration": "id-dirase online",
+						"english": "studying online"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الدراسة أونلاين",
+							"arabicTashkeel": "الدِّراسِة أونْلايْن",
+							"transliteration": "id-dirase online",
+							"english": "studying online"
+						},
+						"accept": [
+							"الدراسة أونلاين",
+							"الدراسة أونلاين",
+							"الدراسة اونلاين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a050627e34c4ddd4",
+							"text": "الدِّراسِة أونْلايْن",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7fce8170fa01157f",
+							"text": "الدِّراسِة أونْلايْن",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "46a7a256c8af7c2a",
+							"text": "It means: studying online.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d5adef7f7ac8680c",
+								"text": "الدِّراسِة",
+								"lang": "ar"
+							},
+							{
+								"clip": "cb1d5f2987b89ccc",
+								"text": "أونْلايْن",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5495bc31b794d3ae",
+							"text": "I prefer to be in the classroom.",
+							"lang": "en"
+						},
+						{
+							"clip": "b389476242af164d",
+							"text": "بْفَضِّل كون بِالصَّفّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بفضل كون بالصف",
+						"arabicTashkeel": "بْفَضِّل كون بِالصَّفّ",
+						"transliteration": "bfaddil kun bis-saff",
+						"english": "I prefer to be in the classroom"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بفضل كون بالصف",
+							"arabicTashkeel": "بْفَضِّل كون بِالصَّفّ",
+							"transliteration": "bfaddil kun bis-saff",
+							"english": "I prefer to be in the classroom"
+						},
+						"accept": [
+							"بفضل كون بالصف",
+							"بفضل كون بالصف",
+							"بفضل أكون بالصف",
+							"أنا بفضل كون بالصف",
+							"بفضل اكون بالصف"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b389476242af164d",
+							"text": "بْفَضِّل كون بِالصَّفّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "40d3cfa7773f1f3c",
+							"text": "بْفَضِّل كون بِالصَّفّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f8adcf80a8bc052a",
+							"text": "It means: I prefer to be in the classroom.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "6b6bdd3b93544430",
+								"text": "بْفَضِّل",
+								"lang": "ar"
+							},
+							{
+								"clip": "7bb5f6de783136fb",
+								"text": "كون",
+								"lang": "ar"
+							},
+							{
+								"clip": "2d77f0002ccb9ecf",
+								"text": "بِالصَّفّ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ae2886a0067b53c4",
+								"text": "I prefer, I am, in the classroom.",
+								"lang": "en"
+							},
+							{
+								"clip": "40d3cfa7773f1f3c",
+								"text": "بْفَضِّل كون بِالصَّفّ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6d24052f2c84bd96",
+							"text": "The most important thing is the teachers.",
+							"lang": "en"
+						},
+						{
+							"clip": "adedead99c06a6c9",
+							"text": "أَهَمّ شي الأَساتْذِة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أهم شي الأساتذة",
+						"arabicTashkeel": "أَهَمّ شي الأَساتْذِة",
+						"transliteration": "ahamm shi il-asatze",
+						"english": "the most important thing is the teachers"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أهم شي الأساتذة",
+							"arabicTashkeel": "أَهَمّ شي الأَساتْذِة",
+							"transliteration": "ahamm shi il-asatze",
+							"english": "the most important thing is the teachers"
+						},
+						"accept": [
+							"أهم شي الأساتذة",
+							"أهم شي الأساتذة",
+							"أهم شي الاساتذة",
+							"اهم شي الأساتذة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "adedead99c06a6c9",
+							"text": "أَهَمّ شي الأَساتْذِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8c2f7862c199aa0c",
+							"text": "أَهَمّ شي الأَساتْذِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e4fb31bf960201b8",
+							"text": "It means: the most important thing is the teachers.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2ce40da1ee69936a",
+								"text": "أَهَمّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "448190b1a4fa8e7d",
+								"text": "شي",
+								"lang": "ar"
+							},
+							{
+								"clip": "8df31a6063efac21",
+								"text": "الأَساتْذِة",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The more, the more",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "5d42851bc5b2dcce",
+							"text": "Here's a beautiful structure. The more I studied, the more I understood.",
+							"lang": "en"
+						},
+						{
+							"clip": "68972d1221cd6f14",
+							"text": "كِلّ ما دَرَسْت أَكْتَر فْهِمْت أَكْتَر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كل ما درست أكتر فهمت أكتر",
+						"arabicTashkeel": "كِلّ ما دَرَسْت أَكْتَر فْهِمْت أَكْتَر",
+						"transliteration": "kill ma darast aktar fhimt aktar",
+						"english": "the more I studied, the more I understood"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كل ما درست أكتر فهمت أكتر",
+							"arabicTashkeel": "كِلّ ما دَرَسْت أَكْتَر فْهِمْت أَكْتَر",
+							"transliteration": "kill ma darast aktar fhimt aktar",
+							"english": "the more I studied, the more I understood"
+						},
+						"accept": [
+							"كل ما درست أكتر فهمت أكتر",
+							"كل ما درست أكتر فهمت أكتر",
+							"كل ما درست اكتر فهمت اكتر",
+							"كل ما بدرس أكتر بفهم أكتر"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "68972d1221cd6f14",
+							"text": "كِلّ ما دَرَسْت أَكْتَر فْهِمْت أَكْتَر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "adf7b6565eec5d90",
+							"text": "كِلّ ما دَرَسْت أَكْتَر فْهِمْت أَكْتَر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3731f1a99470be52",
+							"text": "It means: the more I studied, the more I understood.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d3064568429407e5",
+								"text": "كِلّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "2babe9dbe0e49f82",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "50161ee8ba8ac8d2",
+								"text": "دَرَسْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "063a8be4221ae403",
+								"text": "أَكْتَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "13d28de30c40e807",
+								"text": "فْهِمْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "063a8be4221ae403",
+								"text": "أَكْتَر",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f0e6e5c45a2e1216",
+								"text": "Every time, I studied, more, I understood, more.",
+								"lang": "en"
+							},
+							{
+								"clip": "adf7b6565eec5d90",
+								"text": "كِلّ ما دَرَسْت أَكْتَر فْهِمْت أَكْتَر",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "696d7d632846fdd7",
+							"text": "Say it once more. After all, it's about you.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كل ما درست أكتر فهمت أكتر",
+						"arabicTashkeel": "كِلّ ما دَرَسْت أَكْتَر فْهِمْت أَكْتَر",
+						"transliteration": "kill ma darast aktar fhimt aktar",
+						"english": "the more I studied, the more I understood"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كل ما درست أكتر فهمت أكتر",
+							"arabicTashkeel": "كِلّ ما دَرَسْت أَكْتَر فْهِمْت أَكْتَر",
+							"transliteration": "kill ma darast aktar fhimt aktar",
+							"english": "the more I studied, the more I understood"
+						},
+						"accept": [
+							"كل ما درست أكتر فهمت أكتر",
+							"كل ما درست أكتر فهمت أكتر",
+							"كل ما درست اكتر فهمت اكتر",
+							"كل ما بدرس أكتر بفهم أكتر"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "68972d1221cd6f14",
+							"text": "كِلّ ما دَرَسْت أَكْتَر فْهِمْت أَكْتَر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "adf7b6565eec5d90",
+							"text": "كِلّ ما دَرَسْت أَكْتَر فْهِمْت أَكْتَر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3731f1a99470be52",
+							"text": "It means: the more I studied, the more I understood.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d3064568429407e5",
+								"text": "كِلّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "2babe9dbe0e49f82",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "50161ee8ba8ac8d2",
+								"text": "دَرَسْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "063a8be4221ae403",
+								"text": "أَكْتَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "13d28de30c40e807",
+								"text": "فْهِمْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "063a8be4221ae403",
+								"text": "أَكْتَر",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f0e6e5c45a2e1216",
+								"text": "Every time, I studied, more, I understood, more.",
+								"lang": "en"
+							},
+							{
+								"clip": "adf7b6565eec5d90",
+								"text": "كِلّ ما دَرَسْت أَكْتَر فْهِمْت أَكْتَر",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Doctor Ghada's office",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "5d8ab71642c85f52",
+							"text": "There are books up to the ceiling, and a small plant that has seen many students cry.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "9b56560153b3aa30",
+							"text": "تْفَضَّل كيف فيني ساعْدَك؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Doctor Ghada",
+					"phrase": {
+						"arabic": "تفضل كيف فيني ساعدك؟",
+						"arabicTashkeel": "تْفَضَّل كيف فيني ساعْدَك؟",
+						"transliteration": "tfaddal kif fini sa'dak?",
+						"english": "please, how can I help you? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2afe890c6bb84e45",
+							"text": "Say you want to continue your studies.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بدي كمل دراستي",
+						"arabicTashkeel": "بَدّي كَمِّل دِراسْتي",
+						"transliteration": "baddi kammil dirasti",
+						"english": "I want to continue my studies"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بدي كمل دراستي",
+							"arabicTashkeel": "بَدّي كَمِّل دِراسْتي",
+							"transliteration": "baddi kammil dirasti",
+							"english": "I want to continue my studies"
+						},
+						"accept": [
+							"بدي كمل دراستي",
+							"بدي كمل دراستي",
+							"بدي أكمل دراستي",
+							"بدي اكمل دراستي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "bdd43e74e796736b",
+							"text": "بَدّي كَمِّل دِراسْتي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5a0d951fe53e2839",
+							"text": "بَدّي كَمِّل دِراسْتي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ea3a95bdc8246a5b",
+							"text": "It means: I want to continue my studies.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "97fc64dc2caa2f83",
+								"text": "بَدّي",
+								"lang": "ar"
+							},
+							{
+								"clip": "8b8378f3b00ce530",
+								"text": "كَمِّل",
+								"lang": "ar"
+							},
+							{
+								"clip": "dc6f79670e33b400",
+								"text": "دِراسْتي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ee36c07a8ce2dd0d",
+								"text": "I want, I complete, my studies.",
+								"lang": "en"
+							},
+							{
+								"clip": "5a0d951fe53e2839",
+								"text": "بَدّي كَمِّل دِراسْتي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "10ded5061b5ba568",
+							"text": "And ask her to explain the education system here.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "فيكي تشرحيلي نظام التعليم هون؟",
+						"arabicTashkeel": "فيكي تِشْرَحيلي نِظام التَّعْليم هون؟",
+						"transliteration": "fiki tishrahili nizam it-ta'lim hon?",
+						"english": "can you explain the education system here to me? (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فيكي تشرحيلي نظام التعليم هون؟",
+							"arabicTashkeel": "فيكي تِشْرَحيلي نِظام التَّعْليم هون؟",
+							"transliteration": "fiki tishrahili nizam it-ta'lim hon?",
+							"english": "can you explain the education system here to me? (to a woman)"
+						},
+						"accept": [
+							"فيكي تشرحيلي نظام التعليم هون؟",
+							"فيكي تشرحيلي نظام التعليم هون",
+							"ممكن تشرحيلي نظام التعليم هون",
+							"فيكي تشرحي لي نظام التعليم هون"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "43eb6364475cf90e",
+							"text": "فيكي تِشْرَحيلي نِظام التَّعْليم هون؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bfda20cde7a64325",
+							"text": "فيكي تِشْرَحيلي نِظام التَّعْليم هون؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "06509a78be03845a",
+							"text": "It means: can you explain the education system here to me, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2c0959b7d4558653",
+								"text": "فيكي",
+								"lang": "ar"
+							},
+							{
+								"clip": "c95fda7eb1dcd036",
+								"text": "تِشْرَحيلي",
+								"lang": "ar"
+							},
+							{
+								"clip": "11f51a72d98dccd5",
+								"text": "نِظام",
+								"lang": "ar"
+							},
+							{
+								"clip": "814fa2b28f0e505f",
+								"text": "التَّعْليم",
+								"lang": "ar"
+							},
+							{
+								"clip": "f3d5064faa23c998",
+								"text": "هون؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ddbf158050b630f2",
+								"text": "Can you explain to me, the education system, here.",
+								"lang": "en"
+							},
+							{
+								"clip": "ecc52055e66bff1a",
+								"text": "فيكي تِشْرَحيلي؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "18cc411a28844b10",
+							"text": "فيه نِظام فْرَنْساوي وْنِظام أَميرْكاني كِلّ جامْعَة غَيْر",
+							"lang": "ar"
+						}
+					],
+					"who": "Doctor Ghada",
+					"phrase": {
+						"arabic": "فيه نظام فرنساوي ونظام أميركاني كل جامعة غير",
+						"arabicTashkeel": "فيه نِظام فْرَنْساوي وْنِظام أَميرْكاني كِلّ جامْعَة غَيْر",
+						"transliteration": "fi nizam fransawi w-nizam amerkani kill jam'a gheir",
+						"english": "there's a French system and an American system, every university is different"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "db19c695856bf39e",
+							"text": "Name one of the two systems, in English.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "فيه نظام فرنساوي ونظام أميركاني كل جامعة غير",
+						"arabicTashkeel": "فيه نِظام فْرَنْساوي وْنِظام أَميرْكاني كِلّ جامْعَة غَيْر",
+						"transliteration": "fi nizam fransawi w-nizam amerkani kill jam'a gheir",
+						"english": "there's a French system and an American system, every university is different"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "فيه نظام فرنساوي ونظام أميركاني كل جامعة غير",
+							"arabicTashkeel": "فيه نِظام فْرَنْساوي وْنِظام أَميرْكاني كِلّ جامْعَة غَيْر",
+							"transliteration": "fi nizam fransawi w-nizam amerkani kill jam'a gheir",
+							"english": "there's a French system and an American system, every university is different"
+						},
+						"accept": [
+							"french",
+							"american",
+							"the french system",
+							"the american system",
+							"french and american",
+							"french system",
+							"american system"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6d640b4f6ff5d221",
+							"text": "فيه نِظام فْرَنْساوي وْنِظام أَميرْكاني كِلّ جامْعَة غَيْر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0579cc16c75d3e77",
+							"text": "فيه نِظام فْرَنْساوي وْنِظام أَميرْكاني كِلّ جامْعَة غَيْر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "148565ec50a44c21",
+							"text": "It means: there's a French system and an American system, every university is different.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8e51bf89e80d90c1",
+							"text": "وْشو تَخَصُّصَك؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Doctor Ghada",
+					"phrase": {
+						"arabic": "وشو تخصصك؟",
+						"arabicTashkeel": "وْشو تَخَصُّصَك؟",
+						"transliteration": "w-shu takhassusak?",
+						"english": "and what's your major? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "574c949e90630f5d",
+							"text": "Your major? Arabic literature.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أدب عربي",
+						"arabicTashkeel": "أَدَب عَرَبي",
+						"transliteration": "adab 'arabi",
+						"english": "Arabic literature"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أدب عربي",
+							"arabicTashkeel": "أَدَب عَرَبي",
+							"transliteration": "adab 'arabi",
+							"english": "Arabic literature"
+						},
+						"accept": [
+							"أدب عربي",
+							"أدب عربي",
+							"ادب عربي",
+							"الأدب العربي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "1bbdfef4c0cbbf62",
+							"text": "أَدَب عَرَبي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c760177ea9f922c0",
+							"text": "أَدَب عَرَبي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e89ae6993d05ca77",
+							"text": "It means: Arabic literature.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "64d8b127ffbdb912",
+								"text": "أَدَب",
+								"lang": "ar"
+							},
+							{
+								"clip": "310ebc41251750b6",
+								"text": "عَرَبي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "fd99f37daa4f7426",
+								"text": "Literature, Arabic.",
+								"lang": "en"
+							},
+							{
+								"clip": "c760177ea9f922c0",
+								"text": "أَدَب عَرَبي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "870235c1c2395a80",
+							"text": "أَدَب عَرَبي! إِنْتَ شُجاع",
+							"lang": "ar"
+						}
+					],
+					"who": "Doctor Ghada",
+					"phrase": {
+						"arabic": "أدب عربي! إنت شجاع",
+						"arabicTashkeel": "أَدَب عَرَبي! إِنْتَ شُجاع",
+						"transliteration": "adab 'arabi! inta shuja'",
+						"english": "Arabic literature! you're brave (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e6e1bd2ad448a922",
+							"text": "Take it as a compliment. Ask if the degree is recognised abroad.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الشهادة معترف فيها برا؟",
+						"arabicTashkeel": "الشَّهادِة مُعْتَرَف فيها بَرّا؟",
+						"transliteration": "ish-shahade mu'taraf fiya barra?",
+						"english": "is the degree recognised abroad?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الشهادة معترف فيها برا؟",
+							"arabicTashkeel": "الشَّهادِة مُعْتَرَف فيها بَرّا؟",
+							"transliteration": "ish-shahade mu'taraf fiya barra?",
+							"english": "is the degree recognised abroad?"
+						},
+						"accept": [
+							"الشهادة معترف فيها برا؟",
+							"الشهادة معترف فيها برا",
+							"الشهادة معترف فيها برة",
+							"هالشهادة معترف فيها برا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "3c39ba691a9d64b8",
+							"text": "الشَّهادِة مُعْتَرَف فيها بَرّا؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a05e8a955b9f4127",
+							"text": "الشَّهادِة مُعْتَرَف فيها بَرّا؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6722b431c3b6c9d6",
+							"text": "It means: is the degree recognised abroad?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f66686c18cd30fe7",
+								"text": "الشَّهادِة",
+								"lang": "ar"
+							},
+							{
+								"clip": "cc6e2c29810802c7",
+								"text": "مُعْتَرَف",
+								"lang": "ar"
+							},
+							{
+								"clip": "0693ef070476f1cd",
+								"text": "فيها",
+								"lang": "ar"
+							},
+							{
+								"clip": "f04114b367744af2",
+								"text": "بَرّا؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "36922feaea77bc56",
+								"text": "The degree, recognised, abroad.",
+								"lang": "en"
+							},
+							{
+								"clip": "f66686c18cd30fe7",
+								"text": "الشَّهادِة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6ab0c9043033daaf",
+							"text": "إِي بِأوروبّا وْأَميرْكا وْكَنَدا",
+							"lang": "ar"
+						}
+					],
+					"who": "Doctor Ghada",
+					"phrase": {
+						"arabic": "إي بأوروبا وأميركا وكندا",
+						"arabicTashkeel": "إِي بِأوروبّا وْأَميرْكا وْكَنَدا",
+						"transliteration": "ee bi-orobba w-amerka w-kanada",
+						"english": "yes, in Europe, America, and Canada"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "cd3a29aae982db4b",
+							"text": "وْكيف الدِّراسِة عِنْدْكُن؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Doctor Ghada",
+					"phrase": {
+						"arabic": "وكيف الدراسة عندكن؟",
+						"arabicTashkeel": "وْكيف الدِّراسِة عِنْدْكُن؟",
+						"transliteration": "w-kif id-dirase 'indkun?",
+						"english": "and how is studying in your country?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f2ed6a7aa8cff987",
+							"text": "Tell her that in your country, you discuss a lot in class.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عنا ببلدي منناقش كتير بالصف",
+						"arabicTashkeel": "عِنّا بِبَلَدي مِنْناقِش كْتير بِالصَّفّ",
+						"transliteration": "'inna bi-baladi minna'ish ktir bis-saff",
+						"english": "in my country, we discuss a lot in class"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عنا ببلدي منناقش كتير بالصف",
+							"arabicTashkeel": "عِنّا بِبَلَدي مِنْناقِش كْتير بِالصَّفّ",
+							"transliteration": "'inna bi-baladi minna'ish ktir bis-saff",
+							"english": "in my country, we discuss a lot in class"
+						},
+						"accept": [
+							"عنا ببلدي منناقش كتير بالصف",
+							"عنا ببلدي منناقش كتير بالصف",
+							"عنا ببلدي مناقش كتير بالصف",
+							"ببلدي منناقش كتير بالصف",
+							"عنا في بلدي منناقش كتير بالصف"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "c5e8e40bbc335223",
+							"text": "عِنّا بِبَلَدي مِنْناقِش كْتير بِالصَّفّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8ff2b6a28a9fcc41",
+							"text": "عِنّا بِبَلَدي مِنْناقِش كْتير بِالصَّفّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d430994f5d43385f",
+							"text": "It means: in my country, we discuss a lot in class.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bdf3e6a8a54a5439",
+								"text": "عِنّا",
+								"lang": "ar"
+							},
+							{
+								"clip": "98af0beb779afcc6",
+								"text": "بِبَلَدي",
+								"lang": "ar"
+							},
+							{
+								"clip": "1c9fa5bc5340f54e",
+								"text": "مِنْناقِش",
+								"lang": "ar"
+							},
+							{
+								"clip": "d356cefa5da044ac",
+								"text": "كْتير",
+								"lang": "ar"
+							},
+							{
+								"clip": "2d77f0002ccb9ecf",
+								"text": "بِالصَّفّ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "3fe95b958036b9b8",
+								"text": "At ours, in my country, we discuss, a lot, in class.",
+								"lang": "en"
+							},
+							{
+								"clip": "1afaecce12fef8f8",
+								"text": "عِنّا بِبَلَدي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "65cb33b1d9f05e8a",
+							"text": "She asks if you'd rather study from home. No. You prefer to be in the classroom.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بفضل كون بالصف",
+						"arabicTashkeel": "بْفَضِّل كون بِالصَّفّ",
+						"transliteration": "bfaddil kun bis-saff",
+						"english": "I prefer to be in the classroom"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بفضل كون بالصف",
+							"arabicTashkeel": "بْفَضِّل كون بِالصَّفّ",
+							"transliteration": "bfaddil kun bis-saff",
+							"english": "I prefer to be in the classroom"
+						},
+						"accept": [
+							"بفضل كون بالصف",
+							"بفضل كون بالصف",
+							"بفضل أكون بالصف",
+							"أنا بفضل كون بالصف",
+							"بفضل اكون بالصف"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b389476242af164d",
+							"text": "بْفَضِّل كون بِالصَّفّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "40d3cfa7773f1f3c",
+							"text": "بْفَضِّل كون بِالصَّفّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f8adcf80a8bc052a",
+							"text": "It means: I prefer to be in the classroom.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "6b6bdd3b93544430",
+								"text": "بْفَضِّل",
+								"lang": "ar"
+							},
+							{
+								"clip": "7bb5f6de783136fb",
+								"text": "كون",
+								"lang": "ar"
+							},
+							{
+								"clip": "2d77f0002ccb9ecf",
+								"text": "بِالصَّفّ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ae2886a0067b53c4",
+								"text": "I prefer, I am, in the classroom.",
+								"lang": "en"
+							},
+							{
+								"clip": "40d3cfa7773f1f3c",
+								"text": "بْفَضِّل كون بِالصَّفّ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4b807c8b25d6221b",
+							"text": "عَبّي هَالْوَرَقَة وْرْجاع لَعِنْدي",
+							"lang": "ar"
+						}
+					],
+					"who": "Doctor Ghada",
+					"phrase": {
+						"arabic": "عبي هالورقة ورجاع لعندي",
+						"arabicTashkeel": "عَبّي هَالْوَرَقَة وْرْجاع لَعِنْدي",
+						"transliteration": "'abbi hal-wara'a w-rja' la-'indi",
+						"english": "fill in this paper and come back to me (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "11e429fcb14ca949",
+							"text": "What do you have to fill in, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عبي هالورقة ورجاع لعندي",
+						"arabicTashkeel": "عَبّي هَالْوَرَقَة وْرْجاع لَعِنْدي",
+						"transliteration": "'abbi hal-wara'a w-rja' la-'indi",
+						"english": "fill in this paper and come back to me (to a man)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "عبي هالورقة ورجاع لعندي",
+							"arabicTashkeel": "عَبّي هَالْوَرَقَة وْرْجاع لَعِنْدي",
+							"transliteration": "'abbi hal-wara'a w-rja' la-'indi",
+							"english": "fill in this paper and come back to me (to a man)"
+						},
+						"accept": [
+							"a form",
+							"form",
+							"a paper",
+							"paper",
+							"the paper",
+							"the form",
+							"this paper"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7b6cbf551f09613a",
+							"text": "عَبّي هَالْوَرَقَة وْرْجاع لَعِنْدي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3268602c221f2a09",
+							"text": "عَبّي هَالْوَرَقَة وْرْجاع لَعِنْدي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "118211811cbda658",
+							"text": "It means: fill in this paper and come back to me, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Second appointment",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "457722dafd354dce",
+							"text": "The form had nine pages. You're back, and she's making tea for both of you.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "038d0e006eba5322",
+							"text": "You have two goals. Ask about the system, or if the degree is recognised. Then compare studying here with studying in your country. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You want to do a master's degree in Beirut. Dr. Ghada, a university advisor, explains the education system and your options.",
+				"studentRole": "a prospective international student",
+				"otherRole": "Dr. Ghada, a helpful and knowledgeable university advisor",
+				"partner": "Doctor Ghada",
+				"partnerGender": "f",
+				"goalEnglish": "Understand the education system and choose the right programme.",
+				"missions": [
+					{
+						"text": "Ask about the system",
+						"phrase": {
+							"arabic": "فيكي تشرحيلي نظام التعليم هون؟",
+							"arabicTashkeel": "فيكي تِشْرَحيلي نِظام التَّعْليم هون؟",
+							"transliteration": "fiki tishrahili nizam it-ta'lim hon?",
+							"english": "can you explain the education system here to me? (to a woman)"
+						},
+						"hint": {
+							"clip": "43eb6364475cf90e",
+							"text": "فيكي تِشْرَحيلي نِظام التَّعْليم هون؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask about the degree",
+						"phrase": {
+							"arabic": "الشهادة معترف فيها برا؟",
+							"arabicTashkeel": "الشَّهادِة مُعْتَرَف فيها بَرّا؟",
+							"transliteration": "ish-shahade mu'taraf fiya barra?",
+							"english": "is the degree recognised abroad?"
+						},
+						"hint": {
+							"clip": "3c39ba691a9d64b8",
+							"text": "الشَّهادِة مُعْتَرَف فيها بَرّا؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Compare it with your country",
+						"phrase": {
+							"arabic": "عنا ببلدي منناقش كتير بالصف",
+							"arabicTashkeel": "عِنّا بِبَلَدي مِنْناقِش كْتير بِالصَّفّ",
+							"transliteration": "'inna bi-baladi minna'ish ktir bis-saff",
+							"english": "in my country, we discuss a lot in class"
+						},
+						"hint": {
+							"clip": "c5e8e40bbc335223",
+							"text": "عِنّا بِبَلَدي مِنْناقِش كْتير بِالصَّفّ",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

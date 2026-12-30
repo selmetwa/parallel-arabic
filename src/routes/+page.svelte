@@ -7,6 +7,7 @@
 	import type { Pathname } from '$app/types';
 	import ContinueCard from '$lib/components/ContinueCard.svelte';
 	import CourseCard from '$lib/components/home/CourseCard.svelte';
+	import SpeakingOffer from '$lib/components/home/SpeakingOffer.svelte';
 	import WordOfTheDay from '$lib/components/WordOfTheDay.svelte';
 	import Leaderboard from '$lib/components/Leaderboard.svelte';
 	import ArabicMap from '$lib/components/ArabicMap.svelte';
@@ -104,6 +105,13 @@
 						Continue your game ({data.resumeGame.progress}) <span aria-hidden="true">→</span>
 					</a>
 				{/if}
+			</div>
+		{/if}
+
+		<!-- ── Voice-led lessons, for someone taking the regular ones ─────────── -->
+		{#if data.speakingOffer}
+			<div class="reveal" style="animation-delay: 70ms;">
+				<SpeakingOffer dialect={data.userDialect} offer={data.speakingOffer} />
 			</div>
 		{/if}
 

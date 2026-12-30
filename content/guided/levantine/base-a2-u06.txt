@@ -1,0 +1,130 @@
+# base-a2-u06 The Body and Health (A2), guided.
+@partner Doctor Maher | m
+
+@phrase head | راسي | rasi | my head | راس ; رأسي
+@phrase eye | عَيْني | 'eini | my eye | عيني ; عين
+@phrase hand | إيدي | idi | my hand | ايدي ; يدي
+@phrase leg | إِجْري | ijri | my leg | اجري ; رجلي ; أجري
+@phrase stomach | بَطْني | batni | my stomach | معدتي
+@phrase back | ضَهْري | dahri | my back | ظهري ; ضهري
+@phrase heart | قَلْبي | albi | my heart | ألبي
+@phrase pain | وَجَع | waja' | pain | وجع
+@phrase headache | عِنْدي وَجَع راس | 'indi waja' ras | I have a headache | معي وجع راس ; وجع راس ; عندي وجع رأس
+@phrase hurts-m | عَمْ يوجَعْني | 'am yuja'ni | it hurts me | عم يوجعني ; بيوجعني
+@phrase back-hurts | ضَهْري عَمْ يوجَعْني | dahri 'am yuja'ni | my back hurts | ظهري عم يوجعني ; ضهري بيوجعني ; ظهري بيوجعني ; ضهري عم بيوجعني
+@phrase head-hurts | راسي عَمْ يوجَعْني | rasi 'am yuja'ni | my head hurts | راسي بيوجعني ; رأسي عم يوجعني ; عندي وجع راس ; راسي عم بيوجعني
+@phrase stomach-hurts | بَطْني عَمْ يوجَعْني | batni 'am yuja'ni | my stomach hurts | بطني بيوجعني ; معدتي عم توجعني ; بطني عم توجعني ; بطني عم بيوجعني
+@phrase hand-hurts | إيدي عَمْ توجَعْني | idi 'am tuja'ni | my hand hurts | ايدي عم توجعني ; إيدي بتوجعني ; إيدي عم يوجعني
+@phrase tired | أَنا تَعْبان | ana ta'ban | I'm tired (said by a man) | أنا تعبانة ; تعبان ; تعبانة
+@phrase tired-f | أَنا تَعْبانِة | ana ta'bane | I'm tired (said by a woman) | أنا تعبان
+@phrase sick | أَنا مَريض | ana marid | I'm sick (said by a man) | أنا مريضة ; مريض ; مريضة
+@phrase sick-f | أَنا مَريضَة | ana marida | I'm sick (said by a woman) | أنا مريض
+@phrase three-days | مِن تْلات أَيّام | min tlat iyyam | for three days | من تلات تيام ; من ثلاث أيام ; صرلي تلات أيام ; تلات أيام ; من 3 أيام ; من ثلاثة أيام
+@phrase what-do | شو لازِم أَعْمِل؟ | shu lazim a'mil? | what should I do? | شو لازم اعمل ; شو لازم إعمل ; شو بعمل
+@phrase whats-wrong | شو بَك؟ | shu bak? | what's wrong? (to a man)
+@phrase where-hurts | وَين الْوَجَع؟ | wen il-waja'? | where's the pain?
+@phrase since-when | مِن إيمْتى؟ | min emta? | since when?
+@phrase rest-water | اِرْتاح وِاشْرَب مَيّ | irtah w-ishrab mayy | rest and drink water (to a man)
+@phrase salamtak | سَلامْتَك | salamtak | get well soon (to a man)
+@phrase allah-salmak | الله يْسَلّمَك | alla ysallmak | God keep you safe (to a man) | الله يسلمك ; الله يسلمكم
+
+@section Head to toe
+T: You've felt terrible for three days, so you're off to see a doctor in Amman. First, you'll need some body parts. Each of these ends in a long E sound, and that means my.
+T: My head. {head}
+YOU: head
+T: My eye. {eye}
+NOTE: ع | Squeeze low in your throat, at the start
+YOU: eye
+HELP: Start with the squeeze. {eye:slow}
+T: People also say my eye as a sweet name, like, my dear. So if a shopkeeper calls you that, nothing is wrong with your face.
+T: My hand. {hand}
+YOU: hand
+T: My leg. It covers the foot, too. {leg}
+YOU: leg
+HELP: A soft J, then an R. {leg:slow}
+
+@section Stomach, back, heart
+T: My stomach. {stomach}
+NOTE: ط | A heavy t. The vowel before it sounds darker
+YOU: stomach
+T: My back. {back}
+NOTE: ض | A heavy d, with a wide tongue
+YOU: back
+HELP: A heavy D, then a light H. {back:slow}
+T: My heart. {heart}
+YOU: heart
+T: Which part of the body is this, in English? {back}
+ENG: back | my back ; back ; the back
+T: And this one? {leg}
+ENG: leg | my leg ; leg ; my foot ; foot ; the leg
+
+@section It hurts
+T: It hurts me. {hurts-m}
+YOU: hurts-m
+HELP: It has a squeeze near the end. {hurts-m:slow}
+T: Now put a body part in front. My back hurts. {back-hurts}
+YOU: back-hurts
+HELP: My back, it hurts me. {back-hurts:slow}
+T: How would you say, my head hurts?
+YOU: head-hurts recall
+HELP: My head, and then, it hurts me. {head-hurts:slow}
+T: And, my stomach hurts?
+YOU: stomach-hurts recall
+HELP: My stomach, it hurts me. {stomach-hurts:slow}
+T: Hands and legs are feminine, so the verb begins with a T instead. {hand-hurts}
+YOU: hand-hurts
+HELP: Change the Y to a T. {hand-hurts:slow}
+
+@section Tired and sick
+T: Pain. {pain}
+YOU: pain
+HELP: Finish with the squeeze. {pain:slow}
+T: I have a headache. Literally, I have head pain. {headache}
+YOU: headache
+HELP: I have, pain, head. {headache:slow}
+T: I'm tired. A man says {tired} And a woman says {tired-f} Say the one that fits you.
+YOU: tired
+HELP: The squeeze is in the middle. {tired:slow}
+T: I'm sick. A man says {sick} And a woman says {sick-f}
+YOU: sick
+HELP: It ends with a heavy D. {sick:slow}
+
+@section In the doctor's office
+T: For three days. {three-days}
+YOU: three-days
+HELP: From, three, days. {three-days:slow}
+T: Doctor Maher is ready for you.
+M: {whats-wrong}
+T: Tell him you're sick.
+YOU: sick recall
+HELP: I, and then, sick. {sick:slow}
+M: {where-hurts}
+T: Say your stomach hurts.
+YOU: stomach-hurts recall
+HELP: My stomach. {stomach} It hurts me. {hurts-m}
+M: {since-when}
+T: Tell him, for three days.
+YOU: three-days recall
+HELP: From, three, days. {three-days:slow}
+
+@section What should I do?
+T: What should I do? {what-do}
+YOU: what-do
+HELP: What, must, I do. {what-do:slow}
+T: Ask him, from memory.
+YOU: what-do recall
+HELP: What, must, I do.
+M: {rest-water}
+T: He said two things. Name one of them, in English.
+ENG: rest-water | rest ; drink water ; water ; rest and drink water ; drink ; relax
+M: {salamtak}
+T: That's what you say to anyone who's ill. It means, your safety. The answer is a wish for him in return. {allah-salmak}
+YOU: allah-salmak
+HELP: God, keep you safe. {allah-salmak:slow}
+
+@section A second visit
+T: A week later you're back, with something new. You choose what's wrong this time.
+T: You have two goals. Tell the doctor what hurts, and since when. Then ask him what you should do. Say "help" if you need it.
+@mission head-hurts | Say what hurts
+@mission three-days | Say how long it has hurt
+@mission what-do | Ask what you should do

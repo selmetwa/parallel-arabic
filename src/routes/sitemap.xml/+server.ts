@@ -17,6 +17,7 @@ import { DEMOS } from '$lib/constants/demos';
 import { SONGS, songHref } from '$lib/data/songs';
 import { countByDialect, listApprovedTutors } from '$lib/server/tutors/store';
 import { GRAMMAR_DIALECTS, GRAMMAR_TOPICS } from '$lib/data/grammar/topics';
+import { GUIDED_OPEN } from '$lib/constants/feature-flags';
 import { dialectWordSlugs } from '$lib/server/dialect-words';
 import { shortForHowToSay, shortForPhrase, shortVideoSitemapTag } from '$lib/data/shorts';
 const BASE_URL = 'https://www.parallel-arabic.com';
@@ -87,6 +88,7 @@ const staticPages = [
 	{ path: '/songs', priority: '0.8', changefreq: 'weekly' },
 	...SONGS.map((s) => ({ path: songHref(s), priority: '0.7', changefreq: 'monthly' })),
 	{ path: '/tutor', priority: '0.9', changefreq: 'weekly' },
+	...(GUIDED_OPEN ? [{ path: '/speak-arabic-with-ai', priority: '0.8', changefreq: 'monthly' }] : []),
 	{ path: '/conjugations', priority: '0.7', changefreq: 'monthly' },
 
 	// Dialect landing pages

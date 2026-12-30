@@ -1,0 +1,125 @@
+# eg-b1-u11 Professions and Jobs (B1), guided.
+@partner Dina | f
+
+@phrase engineer-m | مُهَنْدِس | muhandis | an engineer (a man) | مهندسة
+@phrase engineer-f | مُهَنْدِسَة | muhandisa | an engineer (a woman)
+@phrase im-engineer | أَنَا مُهَنْدِس | ana muhandis | I'm an engineer (a man) | أنا مهندسة ; مهندس ; مهندسة ; أنا دكتور ; أنا دكتورة ; أنا مدرس ; أنا مدرسة ; أنا محامي ; أنا محامية
+@phrase teacher-m | مُدَرِّس | mudarris | a teacher (a man)
+@phrase teacher-f | مُدَرِّسَة | mudarrisa | a teacher (a woman)
+@phrase dad-teacher | أَبُويَا مُدَرِّس | abooya mudarris | my father is a teacher | بابا مدرس ; أبويا مدرس كمان
+@phrase mom-teacher | أُمِّي مُدَرِّسَة | ummi mudarrisa | my mother is a teacher | ماما مدرسة ; وأمي مدرسة ; أمي مدرسة كمان
+@phrase lawyer-m | مُحَامِي | muhaami | a lawyer (a man)
+@phrase lawyer-f | مُحَامِيَة | muhamya | a lawyer (a woman) | محامية
+@phrase sister-lawyer | أُخْتِي مُحَامِيَة | ukhti muhamya | my sister is a lawyer | أختي محامية
+@phrase he-works | بِيِشْتَغَل | biyishtaghal | he works | هو بيشتغل
+@phrase brother-company | أَخُويَا بِيِشْتَغَل فِي شِرْكَة | akhooya biyishtaghal fi shirka | my brother works at a company | أخويا بيشتغل في شركة كبيرة
+@phrase hospital | مُسْتَشْفَى | mustashfa | a hospital | مستشفي ; المستشفى
+@phrase she-hospital | بِتِشْتَغَل فِي مُسْتَشْفَى | bitishtaghal fi mustashfa | she works at a hospital | هي بتشتغل في مستشفى ; بتشتغل في مستشفي ; بتشتغل في المستشفى
+@phrase school | مَدْرَسَة | madrasa | a school
+@phrase office | مَكْتَب | maktab | an office, a desk
+@phrase no-office | مَعَنْدِيش مَكْتَب | ma'andeesh maktab | I don't have an office | ما عنديش مكتب ; أنا معنديش مكتب ; لأ معنديش مكتب ; لأ ما عنديش مكتب
+@phrase from-home | بَشْتَغَل مِن الْبِيت | bashtaghal min il-beet | I work from home | أنا بشتغل من البيت
+@phrase no-office-home | مَعَنْدِيش مَكْتَب بَشْتَغَل مِن الْبِيت | ma'andeesh maktab, bashtaghal min il-beet | I don't have an office, I work from home | ما عنديش مكتب بشتغل من البيت ; بشتغل من البيت ; أنا بشتغل من البيت ; معنديش مكتب أنا بشتغل من البيت ; ما عنديش مكتب أنا بشتغل من البيت
+@phrase love-job | بَحِبّ شُغْلِي | bahibb shughli | I love my job | أيوه بحب شغلي ; أنا بحب شغلي ; باحب شغلي ; بحب شغلي أوي ; بحب شغلي جدا
+@phrase what-do-f | بِتِشْتَغَلِي إِيه؟ | bitishtaghali eh? | what do you do? (to a woman) | وإنتي بتشتغلي إيه ; وانتي بتشتغلي إيه ; إنتي بتشتغلي إيه ; وأنتي بتشتغلي إيه
+@phrase what-do-m | بِتِشْتَغَل إِيه؟ | bitishtaghal eh? | what do you do? (to a man)
+@phrase dina-doctor | أَنَا دُكْتُورَة وِجُوزِي مُدَرِّس | ana duktoora w-goozi mudarris | I'm a doctor, and my husband is a teacher
+@phrase family-q | وِعِيلْتَك بِتِشْتَغَل إِيه؟ | w-'eeltak bitishtaghal eh? | and what does your family do? (to a man)
+@phrase office-q | وِمَكْتَبَك فِين؟ | wi-maktabak feen? | and where's your office? (to a man)
+@phrase love-q | بِتْحِبّ شُغْلَك؟ | bithibb shughlak? | do you like your job? (to a man)
+@phrase lucky | يَا بَخْتَك | ya bakhtak | lucky you (to a man)
+
+@section Doctors and engineers
+T: At an Egyptian wedding, you'll share a table with strangers, and within five minutes they'll know what your whole family does. So let's prepare. An engineer. {engineer-m}
+YOU: engineer-m
+HELP: A soft H in the middle. {engineer-m:slow}
+T: And a woman?
+YOU: engineer-f recall
+HELP: Add an A. {engineer-f:slow}
+T: Engineers and doctors are treated a bit like royalty. Families love to introduce a son as, the engineer, before they mention his name.
+T: A lawyer. {lawyer-m}
+NOTE: ح | A breathy h from deep in the throat
+YOU: lawyer-m
+T: A lawyer, if she's a woman. {lawyer-f}
+YOU: lawyer-f
+
+@section Teachers and schools
+T: A teacher. {teacher-m}
+YOU: teacher-m
+HELP: Hold the R. {teacher-m:slow}
+T: A school. {school}
+YOU: school
+T: Teacher, school, and lesson all grow from the same three letters. A woman who teaches sounds nearly the same as a school. Listen. {teacher-f} {school}
+T: Which one is this, the person or the place? {teacher-f}
+ENG: teacher-f | the person ; person ; a teacher ; teacher ; the teacher ; a woman
+T: Now say, my mother is a teacher.
+YOU: mom-teacher recall
+HELP: My mother, a teacher. No word for is, and no word for a. {mom-teacher:slow}
+T: And, my father is a teacher.
+YOU: dad-teacher recall
+HELP: My father, a teacher. {dad-teacher:slow}
+
+@section Where they work
+T: An office. It's also the word for a desk. The root is about writing, and it starts with an M, so it's a place. {office}
+YOU: office
+T: A hospital. Also a place, where people get well. {hospital}
+YOU: hospital
+HELP: Three clusters, one after the other. {hospital:slow}
+T: He works. {he-works}
+YOU: he-works
+T: My brother works at a company.
+YOU: brother-company recall
+HELP: My brother, he works, in, a company. {brother-company:slow}
+T: Now, she works at a hospital.
+YOU: she-hospital recall
+HELP: She works, with a T after the B. In, a hospital. {she-hospital:slow}
+
+@section About you
+T: I don't have. You know, I have. Wrap it with M and S H. I don't have an office. {no-office}
+YOU: no-office
+HELP: Not with me, and then an office. {no-office:slow}
+T: I work from home. {from-home}
+YOU: from-home
+T: And if it's true, or if your boss is at the table. I love my job.
+YOU: love-job recall
+HELP: I love, my work. {love-job:slow}
+
+@section Asking politely
+T: What do you do? To a man. {what-do-m}
+T: And to a woman, add an E sound to the verb. {what-do-f}
+YOU: what-do-f
+HELP: You work, for a woman, and then what. {what-do-f:slow}
+
+@section Table nine
+T: The band has stopped for a minute, so people can finally hear each other. Dina leans over.
+M: {what-do-m}
+T: Tell her you're an engineer, or give your real job, if you know the word.
+YOU: im-engineer recall
+HELP: I, and then the job. {im-engineer:slow}
+T: Now ask her.
+YOU: what-do-f recall
+HELP: You work, for a woman, what.
+M: {dina-doctor}
+T: What does her husband do, in English?
+ENG: dina-doctor | teacher ; a teacher ; he's a teacher ; he is a teacher ; her husband is a teacher ; he teaches
+M: {family-q}
+T: Start with your sister. She's a lawyer.
+YOU: sister-lawyer recall
+HELP: My sister, a lawyer. {sister-lawyer:slow}
+T: And your brother works at a company.
+YOU: brother-company recall
+HELP: My brother, he works, in, a company.
+M: {office-q}
+T: Where's your office? Say, I don't have an office, I work from home.
+YOU: no-office-home recall
+HELP: I don't have, an office. Then, I work, from the house. {no-office-home:slow}
+M: {love-q}
+YOU: love-job recall
+HELP: I love, my work.
+M: {lucky}
+
+@section More small talk
+T: The food has arrived, and the questions haven't stopped. Now keep the conversation going by yourself.
+T: You have two goals. Tell her what someone in your family does, and ask her about her work. Say "help" if you need it.
+@mission brother-company | Say what someone in your family does
+@mission what-do-f | Ask about her work

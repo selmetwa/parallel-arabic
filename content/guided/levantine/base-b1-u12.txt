@@ -1,0 +1,111 @@
+# base-b1-u12 Electrical and Household Appliances (B1), guided.
+@partner Abu Hassan | m
+
+@phrase fridge | الْبَرّاد | il-barrad | the fridge | براد ; البراد ; الثلاجة ; التلاجة
+@phrase washer | الْغَسّالِة | il-ghassale | the washing machine | غسالة ; الغسالة
+@phrase oven | الْفِرِن | il-firin | the oven | فرن ; الفرن
+@phrase broken | خَرْبان | kharban | broken | خربان ; خربانة
+@phrase fridge-broken | الْبَرّاد خَرْبان | il-barrad kharban | the fridge is broken | البراد خربان ; الثلاجة خربانة ; التلاجة خربانة
+@phrase washer-broken | الْغَسّالِة خَرْبانِة | il-ghassale kharbane | the washing machine is broken | الغسالة خربانة
+@phrase noise | صَوْت | sot | a noise, a sound | صوت
+@phrase washer-noise | الْغَسّالِة بْتَعْمِل صَوْت غَريب | il-ghassale bta'mil sot gharib | the washing machine makes a strange noise | الغسالة بتعمل صوت غريب ; الغسالة عم تعمل صوت غريب ; الغسالة بتعمل صوت
+@phrase fridge-not | الْبَرّاد مِش عَمْ يْبَرِّد | il-barrad mish 'am ybarrid | the fridge isn't cooling | البراد مش عم يبرد ; البراد ما عم يبرد ; البراد ما بيبرد
+@phrase fix-q | فيك تْصَلّْحو؟ | fik tsallho? | can you fix it? (to a man) | فيك تصلحه ; فيك تصلحو ; بتقدر تصلحه
+@phrase how-much-fix | قَدّيش بيكَلِّف؟ | addesh bikallif? | how much does it cost? | قديش بيكلف ; قديش بكلف ; اديش بيكلف
+@phrase power | الْكَهْرَبا مَقْطوعَة | il-kahraba ma'tu'a | the electricity is off | الكهربا مقطوعة ; الكهرباء مقطوعة ; ما في كهربا
+@phrase when-ready | إيمْتى بيخْلَص؟ | emta bikhlas? | when will it be finished? | ايمتى بيخلص ; امتى بيخلص ; إيمتى بخلص
+@phrase h-hello | يَلّا شو الْمُشْكْلِة؟ | yalla shu il-mushkle? | right, what's the problem?
+@phrase h-old | هَالْبَرّاد أَكْبَر مِنّي | hal-barrad akbar minni | this fridge is older than me
+@phrase h-what-else | وْشو كَمان؟ | w-shu kaman? | and what else?
+@phrase h-coin | لْقيت لَيْرَة وِجْرابات بِالْغَسّالِة | l'it leira w-jrabat bil-ghassale | I found a coin and socks in the washing machine
+@phrase h-sure | أَكيد بْصَلّْحو | akid bsallho | of course I can fix it
+@phrase h-price | خَمْسين دينار وْفِنْجان قَهْوِة | khamsin dinar w-finjan ahwe | fifty dinars and a cup of coffee
+@phrase h-hour | بَعْد ساعَة إِنْ شاءَ الله | ba'd sa'a inshalla | in an hour, hopefully
+
+@section The flat
+T: You rented a furnished flat in Amman. The photos were lovely. Then you turned things on. The fridge. {fridge}
+YOU: fridge
+T: The washing machine. {washer}
+NOTE: غ | A raspy sound, like a light gargle
+YOU: washer
+HELP: A light gargle, and then a double S. {washer:slow}
+T: And the oven. {oven}
+YOU: oven
+
+@section It's broken
+T: Broken. {broken}
+NOTE: خ | A raspy sound at the start
+YOU: broken
+T: The fridge is broken.
+YOU: fridge-broken recall
+HELP: The fridge, broken. {fridge-broken:slow}
+T: The washing machine is feminine, so the word gets a longer ending. The washing machine is broken. {washer-broken}
+YOU: washer-broken
+HELP: The washing machine, broken, with an extra ending. {washer-broken:slow}
+
+@section What exactly is wrong?
+T: A repairman will want details. A noise. {noise}
+YOU: noise
+T: The washing machine makes a strange noise. {washer-noise}
+YOU: washer-noise
+HELP: The washing machine, it makes, a noise, strange. {washer-noise:slow}
+T: The fridge isn't cooling. {fridge-not}
+YOU: fridge-not
+HELP: The fridge, not, now, it cools. {fridge-not:slow}
+T: Try that one from memory.
+YOU: fridge-not recall
+HELP: The fridge, and then, it isn't cooling. {fridge-not:slow}
+
+@section No electricity
+T: The electricity is off. Literally, the electricity is cut. {power}
+YOU: power
+HELP: The electricity, cut. {power:slow}
+T: In Beirut, this sentence can be about any day of the week. People know the schedule by heart, and they plan their laundry around it.
+
+@section Can you fix it?
+T: Can you fix it? To a man. {fix-q}
+NOTE: ص | A heavy s, and then a breathy h
+YOU: fix-q
+HELP: You can, you fix it. {fix-q:slow}
+T: How much does it cost? {how-much-fix}
+YOU: how-much-fix
+T: When will it be finished? {when-ready}
+YOU: when-ready
+HELP: When, and then, it finishes. {when-ready:slow}
+
+@section Abu Hassan
+T: The bell rings. It's a man with a toolbox, and he's already shaking his head.
+M: {h-hello}
+T: Start with the fridge. It isn't cooling.
+YOU: fridge-not recall
+HELP: The fridge, not, now, it cools. {fridge}
+M: {h-old}
+T: He says the fridge is older than him. Ask if he can fix it.
+YOU: fix-q recall
+HELP: You can, you fix it. {fix-q:slow}
+M: {h-sure}
+M: {h-what-else}
+T: Tell him about the strange noise in the washing machine.
+YOU: washer-noise recall
+HELP: The washing machine, it makes, a noise, strange. {washer}
+T: He puts his whole arm inside.
+M: {h-coin}
+T: Name one thing he found, in English.
+ENG: h-coin | a coin ; coin ; socks ; money ; a coin and socks ; sock ; coins ; a sock ; a lira ; lira
+T: So that's where they went. Ask how much it costs.
+YOU: how-much-fix recall
+HELP: How much, it costs. {how-much-fix:slow}
+M: {h-price}
+T: Besides the fifty dinars, what does he want, in English?
+ENG: h-price | coffee ; a cup of coffee ; a coffee ; cup of coffee ; he wants coffee
+T: Fair enough. Ask when it will be finished.
+YOU: when-ready recall
+HELP: When, it finishes. {when-ready:slow}
+M: {h-hour}
+
+@section Of course it broke again
+T: It's a week later, and he's back. This time, you choose what's broken.
+T: You have two goals. Name at least two broken things, and say what's wrong. Then ask if he can fix them, or how much it costs. Say "help" if you need it.
+@mission fridge-not | Say what's wrong with something
+@mission washer-noise | Name a second problem
+@mission how-much-fix | Ask what it costs

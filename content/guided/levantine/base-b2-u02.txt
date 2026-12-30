@@ -1,0 +1,109 @@
+# base-b2-u02 Geography and Regions (B2), guided.
+@partner Antoine | m
+
+@phrase coast | السّاحِل | is-sahil | the coast | الساحل ; ساحل
+@phrase between | بَين الْبَحِر وِالْجَبَل | bein il-bahir wij-jabal | between the sea and the mountains | بين البحر والجبل ; بين الجبل والبحر
+@phrase region | الْمَنْطِقَة | il-manti'a | the region, the area | المنطقة ; منطقة
+@phrase villages | الضِّيَع | id-diya' | the villages | الضيع ; ضيع ; القرى
+@phrase calmer | أَهْدا | ahda | calmer | أهدا ; أهدى ; اهدى
+@phrase village-calmer | الْحَياة بِالضَّيْعَة أَهْدا | il-haya bid-dei'a ahda | life in the village is calmer | الحياة بالضيعة أهدا ; الحياة بالضيعة أهدى ; الحياة بالضيعة اهدى ; الحياة في الضيعة أهدى
+@phrase than-city | الْحَياة بِالضَّيْعَة أَهْدا مِن الْمَدينِة | il-haya bid-dei'a ahda min il-madine | life in the village is calmer than in the city | الحياة بالضيعة أهدا من المدينة ; الحياة بالضيعة أهدى من المدينة ; الحياة بالضيعة اهدى من المدينة ; الحياة بالضيعة أهدى من الحياة بالمدينة
+@phrase although | مَعَ إِنّو | ma' inno | although | مع إنو ; مع إنه ; مع انو
+@phrase small-everything | لُبْنان زْغير بَسّ فيه كِلّ شي | lubnan zghir bass fi kill shi | Lebanon is small, but it has everything | لبنان زغير بس فيه كل شي ; لبنان صغير بس فيه كل شي ; لبنان زغير بس في كل شي ; لبنان صغير بس في كل شي
+@phrase although-small | مَعَ إِنّو زْغير فيه كِلّ شي | ma' inno zghir fi kill shi | although it's small, it has everything | مع إنو زغير فيه كل شي ; مع إنه صغير فيه كل شي ; مع إنو صغير فيه كل شي ; مع إنه زغير فيه كل شي ; مع إنه صغير في كل شي ; مع إنو زغير في كل شي
+@phrase crowded | مَعْجوقَة | ma'ju'a | crowded | معجوقة ; عجقة ; مزدحمة
+@phrase beirut-crowded | بَيْروت صارِت مَعْجوقَة كْتير | beirut sarit ma'ju'a ktir | Beirut has become very crowded | بيروت صارت معجوقة كتير ; بيروت صارت كتير معجوقة ; بيروت صارت عجقة كتير
+@phrase biggest-problem | أَكْبَر مُشْكْلِة هِيِّ الْكَهْرَبا | akbar mushkle hiyye il-kahraba | the biggest problem is electricity | أكبر مشكلة هي الكهربا ; أكبر مشكلة هي الكهرباء ; اكبر مشكلة هي الكهربا ; أكبر مشكلة الكهربا
+@phrase difference-q | شو الْفَرْق بَين السّاحِل وِالْبِقاع؟ | shu il-far' bein is-sahil wil-bi'a'? | what's the difference between the coast and the Bekaa? | شو الفرق بين الساحل والبقاع ; ايش الفرق بين الساحل والبقاع
+@phrase a-welcome | أَهْلا شو بَدَّك تَعْرِف عَن لُبْنان؟ | ahla shu baddak ta'rif 'an lubnan? | hello, what do you want to know about Lebanon? (to a man)
+@phrase a-coast | عَالسّاحِل مُدُن وْبِالْبِقاع زِراعَة | 'as-sahil mudun w-bil-bi'a' zira'a | on the coast there are cities, and in the Bekaa there's farming
+@phrase a-ski | فيك تِتْزَلَّج الصُّبُح وْتِسْبَح بَعْد الضُّهِر | fik titzallaj is-subuh w-tisbah ba'd id-duhir | you can ski in the morning and swim in the afternoon (to a man)
+@phrase a-where | وْإِنْتَ وَين بِتْحِبّ تْعيش؟ | w-inta wen bithibb t'ish? | and you, where would you like to live? (to a man)
+@phrase a-problem | وْبِرَأْيَك شو أَكْبَر مُشْكْلِة؟ | w-bi-ra'yak shu akbar mushkle? | and in your opinion, what's the biggest problem? (to a man)
+@phrase a-candles | صَحّ كَتَبِت كِتابي عَضَو الشَّمِع | sahh katabit kitabi 'a-daw ish-shami' | right, I wrote my book by candlelight
+
+@section Sea and mountains
+T: You're preparing a talk about Lebanon, and a retired geography teacher has agreed to help. Let's get you ready for him. The coast. {coast}
+NOTE: ح | A strong, breathy h in the middle
+YOU: coast
+T: Between the sea and the mountains. {between}
+YOU: between
+T: The region, or the area. {region}
+YOU: region
+T: Put two things after between, and you can ask for a comparison. What's the difference between the coast and the Bekaa? {difference-q}
+YOU: difference-q
+HELP: What, the difference, between, the coast, and the Bekaa. {difference-q:slow}
+T: The Bekaa is a high, flat valley behind the mountains. It grows most of the country's vegetables, and its best wine.
+
+@section Although
+T: Lebanon is small, but it has everything. {small-everything}
+YOU: small-everything
+HELP: Lebanon, small, but, in it, everything. {small-everything:slow}
+T: Now an upgrade. Although. {although}
+YOU: although
+T: Although it's small, it has everything. {although-small}
+YOU: although-small
+HELP: Although, small, in it, everything. {although-small:slow}
+T: Once more, without me.
+YOU: although-small recall
+HELP: Although it, small. {although} In it, everything. {although-small:slow}
+
+@section City and village
+T: The villages. {villages}
+NOTE: ض | A heavy d at the start
+YOU: villages
+T: Calmer. {calmer}
+YOU: calmer
+T: Life in the village is calmer. {village-calmer}
+YOU: village-calmer
+T: To say calmer than the city, use the little word that also means from.
+YOU: than-city recall
+HELP: Life in the village is calmer. {village-calmer} From, the city. {than-city:slow}
+T: Ask a Beirut person where they're from, and they'll often name a village. They may go there only in summer, but that's still the answer.
+
+@section What's the problem?
+T: Crowded. {crowded}
+NOTE: ع | Squeeze low in your throat
+YOU: crowded
+T: Beirut has become very crowded. {beirut-crowded}
+YOU: beirut-crowded
+HELP: Beirut, became, crowded, very. {beirut-crowded:slow}
+T: The biggest problem is electricity. {biggest-problem}
+YOU: biggest-problem
+HELP: The biggest, problem, it is, the electricity. {biggest-problem:slow}
+
+@section Antoine's balcony
+T: There's a map on his table, held down by four coffee cups.
+M: {a-welcome}
+T: Start with a clever remark. Although it's small, it has everything.
+YOU: although-small recall
+HELP: Although it, small, in it, everything. {although-small:slow}
+M: {a-ski}
+T: What can you do in the afternoon, in English?
+ENG: a-ski | swim ; swimming ; you can swim ; go swimming
+T: Next, ask about the difference between the coast and the Bekaa.
+YOU: difference-q recall
+HELP: What, the difference, between, the coast, and the Bekaa. {difference-q:slow}
+M: {a-coast}
+T: What is there in the Bekaa, in English? Farming, or big cities?
+ENG: a-coast | farming ; agriculture ; farms ; farm
+M: {a-where}
+T: He's asking where you'd like to live. Say life in the village is calmer than in the city.
+YOU: than-city recall
+HELP: Life in the village, calmer, from, the city. {than-city:slow}
+T: And say Beirut has become very crowded.
+YOU: beirut-crowded recall
+HELP: Beirut, became, crowded, very. {crowded}
+M: {a-problem}
+T: The biggest problem is electricity.
+YOU: biggest-problem recall
+HELP: The biggest, problem, it is, the electricity. {biggest-problem:slow}
+M: {a-candles}
+T: He says he wrote his book by candlelight. You decide to stop complaining about your homework.
+
+@section Your talk
+T: It's the evening before your talk, and Antoine wants to hear you practise.
+T: You have two goals. Compare two regions, or ask him how they differ. Then talk about one problem, and what you think of it. Say "help" if you need it.
+@mission difference-q | Ask how two regions differ
+@mission than-city | Compare the city and the village
+@mission biggest-problem | Talk about a problem

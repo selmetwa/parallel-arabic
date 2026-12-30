@@ -1,0 +1,128 @@
+# eg-a2-u09 Asking for Directions (A2), guided.
+@partner Amm Mahmoud | m
+
+@phrase excuse | لَوْ سَمَحْت | law samaht | excuse me, please (to a man)
+@phrase metro-station | مَحَطِّة الْمِتْرُو | mahattit il-mitru | the metro station | محطة مترو
+@phrase where-metro | فِين مَحَطِّة الْمِتْرُو؟ | feen mahattit il-mitru? | where's the metro station? | محطة المترو فين
+@phrase excuse-metro | لَوْ سَمَحْت فِين مَحَطِّة الْمِتْرُو؟ | law samaht, feen mahattit il-mitru? | excuse me, where's the metro station? (to a man) | لو سمحت محطة المترو فين ; فين محطة المترو ; محطة المترو فين
+@phrase nearest | أَقْرَب | a'rab | nearest
+@phrase nearest-station | أَقْرَب مَحَطَّة | a'rab mahatta | the nearest station | أقرب محطة مترو
+@phrase straight | عَلَى طُول | 'ala tool | straight ahead | علي طول
+@phrase right | يِمِين | yimeen | right
+@phrase turn-right | لِفّ يِمِين | liff yimeen | turn right (to a man) | لف على اليمين ; لف علي اليمين
+@phrase left | شِمَال | shimaal | left
+@phrase turn-left | لِفّ شِمَال | liff shimaal | turn left (to a man) | لف على الشمال ; لف علي الشمال
+@phrase straight-right | عَلَى طُول وِبَعْدِين يِمِين | 'ala tool w-ba'deen yimeen | straight ahead, and then right | على طول وبعدين لف يمين ; علي طول وبعدين يمين
+@phrase front | قُدَّام | 'uddaam | in front of
+@phrase front-bank | قُدَّام الْبَنْك | 'uddaam il-bank | in front of the bank | قدام البنك
+@phrase behind | وَرَا | wara | behind | وراء
+@phrase next | جَنْب | gamb | next to | جمب
+@phrase next-pharmacy | جَنْب الصَّيْدَلِيَّة | gamb is-saydaliyya | next to the pharmacy | جمب الصيدلية
+@phrase there | هِنَاك | hinaak | there
+@phrase can-walk | مُمْكِن أَمْشِي؟ | mumkin amshi? | can I walk? | ممكن أروح مشي ; ينفع أمشي
+@phrase thanks | شُكْرًا | shukran | thank you
+@phrase walk-straight | اِمْشِي عَلَى طُول وِبَعْدِين لِفّ يِمِين | imshi 'ala tool w-ba'deen liff yimeen | go straight ahead, and then turn right (to a man)
+@phrase nearest-dokki | أَقْرَب مَحَطَّة الدُّقِّي | a'rab mahatta id-Du''i | the nearest station is Dokki
+@phrase ten-min | أَيْوَه عَشَر دَقَايِق بَسّ | aywa, 'ashar da'aayi' bass | yes, only ten minutes
+@phrase behind-bank | لَأ وَرَا الْبَنْك جَنْب الصَّيْدَلِيَّة | la', wara l-bank, gamb is-saydaliyya | no, behind the bank, next to the pharmacy
+@phrase front-bank-q | الْمَحَطَّة قُدَّام الْبَنْك؟ | il-mahatta 'uddaam il-bank? | is the station in front of the bank? | هي قدام البنك ; المحطة قدام البنك ; قدام البنك
+@phrase welcome | الْعَفْو | il-'afw | you're welcome
+
+@section Stopping someone
+T: Your phone is dead, and you're lost in Cairo. Good news, people there love giving directions. Start politely. Excuse me, to a man. {excuse}
+YOU: excuse
+HELP: Finish with a breathy H and a clear T. {excuse:slow}
+T: The metro station. {metro-station}
+NOTE: ة | This ending is usually an A, but it becomes a T when another word follows
+YOU: metro-station
+HELP: Two words joined by a T. {metro-station:slow}
+T: Now ask where it is.
+YOU: where-metro recall
+HELP: Where, and then the metro station. {where-metro:slow}
+T: And make it polite. Excuse me, where's the metro station?
+YOU: excuse-metro recall
+HELP: Excuse me, and then your question. {excuse-metro:slow}
+
+@section The nearest one
+T: Nearest. {nearest}
+YOU: nearest
+HELP: There's a catch in the throat in the middle. {nearest:slow}
+T: Now, the nearest station. Put nearest in front.
+YOU: nearest-station recall
+HELP: Nearest, station. {nearest-station:slow}
+T: You'll be given a time, not a distance. If someone says five minutes, take that as encouragement, not as a measurement.
+
+@section Straight, right, left
+T: Straight ahead. Literally, on length. {straight}
+NOTE: ط | A heavy t. It makes the vowel after it sound darker
+YOU: straight
+HELP: A light squeeze first, then a heavy T. {straight:slow}
+T: It also means, right away, so you'll hear it everywhere.
+T: Right. {right}
+YOU: right
+T: Left. {left}
+YOU: left
+T: Turn right. {turn-right}
+YOU: turn-right
+T: So how do you say, turn left?
+YOU: turn-left recall
+HELP: The same first word, and then left. {turn-left:slow}
+T: Now check a direction. Straight ahead, and then right. You know the word for then.
+YOU: straight-right recall
+HELP: Straight ahead, and then, right. {straight-right:slow}
+
+@section In front, behind, next to
+T: In front of. {front}
+YOU: front
+HELP: A catch in the throat to start, and hold the D. {front:slow}
+T: Behind. {behind}
+YOU: behind
+T: Next to. It's written with an N, but most people say it like an M. {next}
+YOU: next
+T: Next to the pharmacy. {next-pharmacy}
+YOU: next-pharmacy
+HELP: Next to, the pharmacy. {next-pharmacy:slow}
+T: So how would you say, in front of the bank? Bank is the same in Arabic.
+YOU: front-bank recall
+HELP: In front of, the bank. {front-bank:slow}
+
+@section Here, there, and can I?
+T: Here you know. There is a little longer. {there}
+YOU: there
+T: Can I walk? {can-walk}
+YOU: can-walk
+HELP: Possible, I walk. {can-walk:slow}
+T: Listen to this one, and tell me in English which way to go. {turn-left}
+ENG: turn-left | left ; turn left ; go left ; to the left
+
+@section Amm Mahmoud knows
+T: Amm Mahmoud is sitting outside his kiosk in Dokki, and he's watched you walk past three times. Ask him, politely, where the metro station is.
+YOU: excuse-metro recall
+HELP: Excuse me, where, the metro station.
+M: {nearest-dokki}
+T: It's called Dokki. Ask him if you can walk.
+YOU: can-walk recall
+HELP: Possible, I walk.
+M: {ten-min}
+T: How long will it take, in English?
+ENG: ten-min | ten minutes ; 10 minutes ; ten ; 10 ; only ten minutes ; only 10 minutes ; yes ten minutes
+M: {walk-straight}
+T: Say it back to him, so you don't forget. Straight ahead, and then right.
+YOU: straight-right recall
+HELP: Straight ahead, and then, right.
+T: Now check. Ask if the station is in front of the bank.
+YOU: front-bank-q recall
+HELP: The station, in front of, the bank. Just make it sound like a question. {front-bank-q:slow}
+M: {behind-bank}
+T: No, it's behind the bank. What is it next to?
+ENG: behind-bank | pharmacy ; the pharmacy ; next to the pharmacy ; a pharmacy ; drugstore ; the drugstore
+T: You've got it. Thank him.
+YOU: thanks recall
+HELP: One word. {thanks:slow}
+M: {welcome}
+
+@section Lost again
+T: A few days later you're lost again, and there's Amm Mahmoud, very happy to see you.
+T: You have two goals. Ask where the metro station is, and repeat his directions back to him. Say "help" if you're really lost.
+@mission where-metro | Ask where the metro station is
+@mission straight-right | Repeat the directions back to him

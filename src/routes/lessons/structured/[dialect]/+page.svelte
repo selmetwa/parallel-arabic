@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { guidedEnabledFor } from '$lib/constants/feature-flags';
 	import { fade, fly } from 'svelte/transition';
 	import { resolve } from '$app/paths';
 	import { dialectAccent } from '$lib/constants/dialect-accents';
@@ -15,6 +16,7 @@
 	import { isNativeApp } from '$lib/helpers/is-native-app';
 	import { trackEvent } from '$lib/analytics';
 	import { grammarForLesson } from '$lib/data/grammar/lesson-notes';
+	import { saveTrack } from '$lib/helpers/save-track';
 	import { SPEAK_PREFIX } from '$lib/constants/lesson-tracks';
 
 	let { data } = $props();
@@ -53,6 +55,7 @@
 	let hasSpeaking = $derived((data as { hasSpeaking?: boolean }).hasSpeaking ?? false);
 	const progressId = (topicId: string) => (track === 'speaking' ? `${SPEAK_PREFIX}${topicId}` : topicId);
 	const trackQuery = () => (track === 'speaking' ? '&track=speaking' : '');
+	const guidedQuery = () => (track === 'speaking' && guidedEnabledFor(data.user?.email) ? '&guided=1' : '');
 
 	// Dialect display names
 	const dialectNames: Record<string, string> = {
@@ -188,11 +191,11 @@
 		isModalOpen = true;
 		if (!useV2) return;
 		try {
-			const res = await fetch(`/api/lessons-v2/${lessonNode.id}?dialect=${encodeURIComponent(lessonNode.dialect)}${trackQuery()}`);
+			const res = await fetch(`/api/lessons-v2/${lessonNode.id}?dialect=${encodeURIComponent(lessonNode.dialect)}${trackQuery()}${guidedQuery()}`);
 			if (!res.ok) return;
 			const lesson = await res.json();
 			const intro = lesson.steps?.find((step: { type: string }) => step.type === 'vocab-intro');
-			const words = (intro?.items ?? []).slice(0, 4).map((w: { arabic: string; arabicTashkeel?: string; transliteration: string; english: string }) => ({
+			const words = (intro?.items ?? lesson.vocab ?? []).slice(0, 4).map((w: { arabic: string; arabicTashkeel?: string; transliteration: string; english: string }) => ({
 				arabic: w.arabicTashkeel || w.arabic,
 				transliteration: w.transliteration,
 				english: w.english
@@ -258,9 +261,11 @@
 
             // Load lesson — v2 (Egyptian) uses the dedicated heavy-practice endpoint.
             const lessonUrl = useV2
-                ? `/api/lessons-v2/${lessonNode.id}?dialect=${encodeURIComponent(lessonNode.dialect)}${trackQuery()}`
+                ? `/api/lessons-v2/${lessonNode.id}?dialect=${encodeURIComponent(lessonNode.dialect)}${trackQuery()}${guidedQuery()}`
                 : `/api/lessons/${lessonNode.id}?dialect=${encodeURIComponent(lessonNode.dialect)}`;
-            const response = await fetch(lessonUrl);
+            // Guided lessons name their recordings, which change when a line is re-recorded:
+            // a copy saved by the browser could ask for clips that no longer exist.
+            const response = await fetch(lessonUrl, track === 'speaking' ? { cache: 'no-cache' } : undefined);
             if (!response.ok) throw new Error('Failed to load lesson');
             const lessonData = await response.json();
 
@@ -382,8 +387,8 @@
 			<p>{track === 'speaking' ? 'Speaking path' : 'Learning path'}</p>
 			{#if hasSpeaking}
 				<nav class="tracks" aria-label="Choose a path">
-					<a href="?track=lessons" class="track-link" class:on={track === 'lessons'} aria-current={track === 'lessons' ? 'page' : undefined} data-sveltekit-noscroll>Lessons</a>
-					<a href="?track=speaking" class="track-link" class:on={track === 'speaking'} aria-current={track === 'speaking' ? 'page' : undefined} data-sveltekit-noscroll>Speaking</a>
+					<a href="?track=lessons" onclick={() => data.user && saveTrack('lessons')} class="track-link" class:on={track === 'lessons'} aria-current={track === 'lessons' ? 'page' : undefined} data-sveltekit-noscroll>Lessons</a>
+					<a href="?track=speaking" onclick={() => data.user && saveTrack('speaking')} class="track-link" class:on={track === 'speaking'} aria-current={track === 'speaking' ? 'page' : undefined} data-sveltekit-noscroll>Speaking</a>
 				</nav>
 			{/if}
 			{#if totalCount > 0}

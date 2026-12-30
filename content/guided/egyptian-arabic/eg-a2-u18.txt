@@ -1,0 +1,131 @@
+# eg-a2-u18 Preferences (A2), guided.
+@partner Rania | f
+
+@phrase better | أَحْسَن | ahsan | better, best
+@phrase this-better | دَه أَحْسَن | da ahsan | this one is better | هو ده أحسن
+@phrase preferable | أَفْضَل | afdal | better, preferable (formal)
+@phrase worse | أَسْوَأ | aswa' | worse | أسوء ; أسوا
+@phrase expensive | غَالِي | ghaali | expensive
+@phrase more-expensive | أَغْلَى | aghla | more expensive | أغلي
+@phrase cheaper | أَرْخَص | arkhas | cheaper
+@phrase this-cheaper | دَه أَرْخَص | da arkhas | this one is cheaper | التاني أرخص ; ده أرخص من ده
+@phrase tall | طَوِيل | taweel | tall, long
+@phrase taller | أَطْوَل | atwal | taller, longer
+@phrase shorter | أَقْصَر | a'sar | shorter
+@phrase prettier | أَجْمَل | agmal | more beautiful
+@phrase nicer | أَحْلَى | ahla | nicer, sweeter | أحلي
+@phrase this-nicer | دَه أَحْلَى | da ahla | this one is nicer | ده أحلي ; اللون ده أحلى
+@phrase more-than | أَكْتَر مِن | aktar min | more than | أكثر من
+@phrase less-than | أَقَلّ مِن | a'all min | less than | أقل من
+@phrase less-1000 | أَقَلّ مِن أَلْف | a'all min alf | less than a thousand | أقل من 1000 ; لأ أقل من ألف ; لأ أقل من 1000
+@phrase taller-than-me | أَخُويَا أَطْوَل مِنِّي | akhooya atwal minni | my brother is taller than me | أخويا أطول مني
+@phrase prefer | بَفَضَّل | bafaddal | I prefer | بافضل ; أنا بفضل
+@phrase prefer-tea | بَفَضَّل الشَّاي | bafaddal ish-shaay | I prefer tea | أنا بفضل الشاي ; بافضل الشاي ; بفضل الشاي أكتر
+@phrase prefer-first | بَفَضَّل الْأَوِّلَانِي | bafaddal il-awwilaani | I prefer the first one | أنا بفضل الأولاني ; بافضل الأولاني ; بفضل الأول ; بفضل التاني ; أنا بفضل التاني
+@phrase first | الْأَوِّلَانِي | il-awwilaani | the first one | الأول
+@phrase second | التَّانِي | it-taani | the second one, the other one | الثاني
+@phrase opinion-m | إِيه رَأْيَك؟ | eh ra'yak? | what do you think? (to a man) | إيه رأيك
+@phrase opinion-f | إِيه رَأْيِك؟ | eh ra'yik? | what do you think? (to a woman) | إيه رأيك
+@phrase take-this | هَاخُد دَه | haakhud da | I'll take this one | هآخد ده ; حاخد ده ; أنا هاخد ده ; هاخد الأولاني ; هاخد التاني
+@phrase more-1000-q | دَه بِأَكْتَر مِن أَلْف؟ | da bi-aktar min alf? | is this one more than a thousand?
+@phrase second-expensive | بَسّ التَّانِي أَغْلَى | bass it-taani aghla | but the second one is more expensive
+@phrase prefer-q | بِتْفَضَّل أَنْهِي؟ | bitfaddal anhi? | which one do you prefer? (to a man)
+@phrase great-choice | اِخْتِيَار مُمْتَاز | ikhtiyaar mumtaaz | an excellent choice
+
+@section Better
+T: You're choosing a new phone today, and you've brought a friend with very strong opinions. So you'll need to compare. Better. {better}
+NOTE: ح | A breathy h from deep in the throat
+YOU: better
+T: It also means best. You don't need two words. This one is better.
+YOU: this-better recall
+HELP: This, better. {this-better:slow}
+T: In adverts, and in more formal talk, you'll hear this one. {preferable}
+YOU: preferable
+T: And worse. {worse}
+YOU: worse
+HELP: It ends with a small catch in the throat. {worse:slow}
+
+@section The secret shape
+T: Now for a trick that gives you dozens of words at once. Expensive. {expensive} More expensive. {more-expensive}
+T: Tall. {tall} Taller. {taller}
+T: Hear it? You put an A in front, and squeeze the rest of the word together. In Arabic, words are built from three main letters, poured into different shapes. This shape means, more.
+YOU: more-expensive
+HELP: A soft gargle in the middle. {more-expensive:slow}
+T: Now, taller.
+YOU: taller
+HELP: A dark, heavy T. {taller:slow}
+T: You used this one at the mall. What does it mean, in English? {cheaper}
+ENG: cheaper | cheaper ; less expensive ; cheapest ; more cheap
+T: Say, this one is cheaper.
+YOU: this-cheaper recall
+HELP: This, cheaper. {this-cheaper:slow}
+
+@section Shorter, prettier, nicer
+T: Shorter. {shorter}
+NOTE: ق | In Egypt, usually just a catch in the throat
+YOU: shorter
+HELP: A, a catch, and then a heavy S. {shorter:slow}
+T: More beautiful. You know the word this comes from. {prettier}
+YOU: prettier
+T: Nicer. It's from the word for sweet. {nicer}
+YOU: nicer
+T: Now say, this one is nicer.
+YOU: this-nicer recall
+HELP: This, nicer. {this-nicer:slow}
+
+@section More than, less than
+T: To compare two things, use the word for from. My brother is taller than me. {taller-than-me}
+YOU: taller-than-me
+HELP: My brother, taller, from me. {taller-than-me:slow}
+T: More than. {more-than}
+YOU: more-than
+T: Less than. {less-than}
+YOU: less-than
+HELP: A catch in the throat, then hold the L. {less-than:slow}
+T: The phone costs less than a thousand. Tell me just that last part. You know the number.
+YOU: less-1000 recall
+HELP: Less, than, a thousand. {less-1000:slow}
+
+@section I prefer
+T: I prefer. {prefer}
+NOTE: ض | A heavy d, and hold it
+YOU: prefer
+HELP: Hold the heavy D. {prefer:slow}
+T: Someone offers tea or coffee. Say you prefer tea.
+YOU: prefer-tea recall
+HELP: I prefer, the tea. {prefer-tea:slow}
+T: The first one. {first}
+YOU: first
+T: The second one, or the other one. {second}
+YOU: second
+T: And the question that starts every argument. What do you think? To a man. {opinion-m} And to a woman. {opinion-f}
+YOU: opinion-f
+
+@section Two phones and Rania
+T: You're in a phone shop with Rania. There are two phones on the counter. Ask her what she thinks.
+YOU: opinion-f recall
+HELP: What, your opinion, to a woman. {opinion-f:slow}
+M: {more-1000-q}
+T: She's pointing at the first one, and asking about the price. What's her question, in English?
+ENG: more-1000-q | is it more than a thousand ; is this more than a thousand ; more than a thousand ; is it more than 1000 ; more than 1000 ; is this one more than a thousand ; is this one more than 1000
+T: Tell her no, less than a thousand. Just the last part is fine.
+YOU: less-1000 recall
+HELP: Less, than, a thousand.
+M: {second-expensive}
+T: She says the second one is more expensive. Point to the first one, and say it's nicer.
+YOU: this-nicer recall
+HELP: This, nicer.
+M: {prefer-q}
+T: Now she wants an answer. Say you prefer the first one.
+YOU: prefer-first recall
+HELP: I prefer, the first one. {prefer-first:slow}
+T: The shopkeeper is waiting. I'll take this one. It's that same H for the future. {take-this}
+YOU: take-this
+HELP: I will take, this. {take-this:slow}
+M: {great-choice}
+
+@section Your choice
+T: Now you decide. Rania has found two more phones, and she won't leave until you've picked one.
+T: You have two goals. Compare the phones in some way, and tell her which one you prefer. Say "help" if you need it.
+@mission this-cheaper | Compare the two phones
+@mission prefer-first | Say which one you prefer

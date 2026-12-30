@@ -1,0 +1,2034 @@
+{
+	"topicId": "base-a2-u06",
+	"dialect": "levantine",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Head to toe",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "bd5091ed312b4af2",
+							"text": "You've felt terrible for three days, so you're off to see a doctor in Amman. First, you'll need some body parts. Each of these ends in a long E sound, and that means my.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "053bcff062c0ae5d",
+							"text": "My head.",
+							"lang": "en"
+						},
+						{
+							"clip": "69130e97b2525437",
+							"text": "راسي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "راسي",
+						"arabicTashkeel": "راسي",
+						"transliteration": "rasi",
+						"english": "my head"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "راسي",
+							"arabicTashkeel": "راسي",
+							"transliteration": "rasi",
+							"english": "my head"
+						},
+						"accept": [
+							"راسي",
+							"راس",
+							"رأسي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "69130e97b2525437",
+							"text": "راسي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f3d4043a2b9ebfaf",
+							"text": "راسي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "be714f8174efa1b6",
+							"text": "It means: my head.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1897f8d54a795715",
+							"text": "My eye.",
+							"lang": "en"
+						},
+						{
+							"clip": "c3eda0d6e87da949",
+							"text": "عَيْني",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عيني",
+						"arabicTashkeel": "عَيْني",
+						"transliteration": "'eini",
+						"english": "my eye"
+					},
+					"note": {
+						"letter": "ع",
+						"text": "Squeeze low in your throat, at the start"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عيني",
+							"arabicTashkeel": "عَيْني",
+							"transliteration": "'eini",
+							"english": "my eye"
+						},
+						"accept": [
+							"عيني",
+							"عيني",
+							"عين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c3eda0d6e87da949",
+							"text": "عَيْني",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9d4d591d11a04f58",
+							"text": "عَيْني",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7a0a680b68fa03ba",
+							"text": "It means: my eye.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "359c781981659161",
+								"text": "Start with the squeeze.",
+								"lang": "en"
+							},
+							{
+								"clip": "9d4d591d11a04f58",
+								"text": "عَيْني",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d66a3e8f3bf27278",
+							"text": "People also say my eye as a sweet name, like, my dear. So if a shopkeeper calls you that, nothing is wrong with your face.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "1462c3870c2d7362",
+							"text": "My hand.",
+							"lang": "en"
+						},
+						{
+							"clip": "6df5f1fac0f83e50",
+							"text": "إيدي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إيدي",
+						"arabicTashkeel": "إيدي",
+						"transliteration": "idi",
+						"english": "my hand"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إيدي",
+							"arabicTashkeel": "إيدي",
+							"transliteration": "idi",
+							"english": "my hand"
+						},
+						"accept": [
+							"إيدي",
+							"ايدي",
+							"يدي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6df5f1fac0f83e50",
+							"text": "إيدي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "aa040768ec62298b",
+							"text": "إيدي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "08ab34bf872fc4c7",
+							"text": "It means: my hand.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8df23d4be8933ff8",
+							"text": "My leg. It covers the foot, too.",
+							"lang": "en"
+						},
+						{
+							"clip": "fe489190d3c85a95",
+							"text": "إِجْري",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إجري",
+						"arabicTashkeel": "إِجْري",
+						"transliteration": "ijri",
+						"english": "my leg"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إجري",
+							"arabicTashkeel": "إِجْري",
+							"transliteration": "ijri",
+							"english": "my leg"
+						},
+						"accept": [
+							"إجري",
+							"اجري",
+							"رجلي",
+							"أجري"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "fe489190d3c85a95",
+							"text": "إِجْري",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b7eb9173e1e4b9f3",
+							"text": "إِجْري",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5d74771751dc8598",
+							"text": "It means: my leg.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "4b1d95e15910d3c3",
+								"text": "A soft J, then an R.",
+								"lang": "en"
+							},
+							{
+								"clip": "b7eb9173e1e4b9f3",
+								"text": "إِجْري",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Stomach, back, heart",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "017304f1301dbb9c",
+							"text": "My stomach.",
+							"lang": "en"
+						},
+						{
+							"clip": "8d643ea4572497f0",
+							"text": "بَطْني",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بطني",
+						"arabicTashkeel": "بَطْني",
+						"transliteration": "batni",
+						"english": "my stomach"
+					},
+					"note": {
+						"letter": "ط",
+						"text": "A heavy t. The vowel before it sounds darker"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بطني",
+							"arabicTashkeel": "بَطْني",
+							"transliteration": "batni",
+							"english": "my stomach"
+						},
+						"accept": [
+							"بطني",
+							"معدتي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "8d643ea4572497f0",
+							"text": "بَطْني",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8eb08057191aa288",
+							"text": "بَطْني",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "850082bef4e56bd2",
+							"text": "It means: my stomach.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b2240a9df65c7bfd",
+							"text": "My back.",
+							"lang": "en"
+						},
+						{
+							"clip": "bc1f322b6ce3eff7",
+							"text": "ضَهْري",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ضهري",
+						"arabicTashkeel": "ضَهْري",
+						"transliteration": "dahri",
+						"english": "my back"
+					},
+					"note": {
+						"letter": "ض",
+						"text": "A heavy d, with a wide tongue"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ضهري",
+							"arabicTashkeel": "ضَهْري",
+							"transliteration": "dahri",
+							"english": "my back"
+						},
+						"accept": [
+							"ضهري",
+							"ظهري",
+							"ضهري"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "bc1f322b6ce3eff7",
+							"text": "ضَهْري",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9955831feba3cbcd",
+							"text": "ضَهْري",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cfd54a9f6c64e248",
+							"text": "It means: my back.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "7172256ca5205963",
+								"text": "A heavy D, then a light H.",
+								"lang": "en"
+							},
+							{
+								"clip": "9955831feba3cbcd",
+								"text": "ضَهْري",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b045f45874cbcd87",
+							"text": "My heart.",
+							"lang": "en"
+						},
+						{
+							"clip": "0c81fe47c15a979a",
+							"text": "قَلْبي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قلبي",
+						"arabicTashkeel": "قَلْبي",
+						"transliteration": "albi",
+						"english": "my heart"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قلبي",
+							"arabicTashkeel": "قَلْبي",
+							"transliteration": "albi",
+							"english": "my heart"
+						},
+						"accept": [
+							"قلبي",
+							"ألبي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0c81fe47c15a979a",
+							"text": "قَلْبي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "180182107d9a3f33",
+							"text": "قَلْبي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7165e6f4e3f21b01",
+							"text": "It means: my heart.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "dd4a4995b965eff1",
+							"text": "Which part of the body is this, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "bc1f322b6ce3eff7",
+							"text": "ضَهْري",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ضهري",
+						"arabicTashkeel": "ضَهْري",
+						"transliteration": "dahri",
+						"english": "my back"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "ضهري",
+							"arabicTashkeel": "ضَهْري",
+							"transliteration": "dahri",
+							"english": "my back"
+						},
+						"accept": [
+							"my back",
+							"back",
+							"the back"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "bc1f322b6ce3eff7",
+							"text": "ضَهْري",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9955831feba3cbcd",
+							"text": "ضَهْري",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cfd54a9f6c64e248",
+							"text": "It means: my back.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "74c31ee1d759151d",
+							"text": "And this one?",
+							"lang": "en"
+						},
+						{
+							"clip": "fe489190d3c85a95",
+							"text": "إِجْري",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إجري",
+						"arabicTashkeel": "إِجْري",
+						"transliteration": "ijri",
+						"english": "my leg"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "إجري",
+							"arabicTashkeel": "إِجْري",
+							"transliteration": "ijri",
+							"english": "my leg"
+						},
+						"accept": [
+							"my leg",
+							"leg",
+							"my foot",
+							"foot",
+							"the leg"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "fe489190d3c85a95",
+							"text": "إِجْري",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b7eb9173e1e4b9f3",
+							"text": "إِجْري",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5d74771751dc8598",
+							"text": "It means: my leg.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "It hurts",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "95ff648c0d2e5c15",
+							"text": "It hurts me.",
+							"lang": "en"
+						},
+						{
+							"clip": "d18a3a3a85759e9a",
+							"text": "عَمْ يوجَعْني",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عم يوجعني",
+						"arabicTashkeel": "عَمْ يوجَعْني",
+						"transliteration": "'am yuja'ni",
+						"english": "it hurts me"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عم يوجعني",
+							"arabicTashkeel": "عَمْ يوجَعْني",
+							"transliteration": "'am yuja'ni",
+							"english": "it hurts me"
+						},
+						"accept": [
+							"عم يوجعني",
+							"عم يوجعني",
+							"بيوجعني"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d18a3a3a85759e9a",
+							"text": "عَمْ يوجَعْني",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "477385abfbdd563e",
+							"text": "عَمْ يوجَعْني",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f4febf81eb01b79e",
+							"text": "It means: it hurts me.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "633ef3a582505ddb",
+								"text": "عَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "1d5581f4e3260ac3",
+								"text": "يوجَعْني",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b26f5fbe75590641",
+								"text": "It has a squeeze near the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "477385abfbdd563e",
+								"text": "عَمْ يوجَعْني",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5380c26d91550ff5",
+							"text": "Now put a body part in front. My back hurts.",
+							"lang": "en"
+						},
+						{
+							"clip": "1678070dcb7d6167",
+							"text": "ضَهْري عَمْ يوجَعْني",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ضهري عم يوجعني",
+						"arabicTashkeel": "ضَهْري عَمْ يوجَعْني",
+						"transliteration": "dahri 'am yuja'ni",
+						"english": "my back hurts"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ضهري عم يوجعني",
+							"arabicTashkeel": "ضَهْري عَمْ يوجَعْني",
+							"transliteration": "dahri 'am yuja'ni",
+							"english": "my back hurts"
+						},
+						"accept": [
+							"ضهري عم يوجعني",
+							"ظهري عم يوجعني",
+							"ضهري بيوجعني",
+							"ظهري بيوجعني",
+							"ضهري عم بيوجعني"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1678070dcb7d6167",
+							"text": "ضَهْري عَمْ يوجَعْني",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "88bada5c6490ac74",
+							"text": "ضَهْري عَمْ يوجَعْني",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3ed179becd409507",
+							"text": "It means: my back hurts.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bc1f322b6ce3eff7",
+								"text": "ضَهْري",
+								"lang": "ar"
+							},
+							{
+								"clip": "633ef3a582505ddb",
+								"text": "عَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "1d5581f4e3260ac3",
+								"text": "يوجَعْني",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7ddfd557770fab83",
+								"text": "My back, it hurts me.",
+								"lang": "en"
+							},
+							{
+								"clip": "88bada5c6490ac74",
+								"text": "ضَهْري عَمْ يوجَعْني",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1369b30808168876",
+							"text": "How would you say, my head hurts?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "راسي عم يوجعني",
+						"arabicTashkeel": "راسي عَمْ يوجَعْني",
+						"transliteration": "rasi 'am yuja'ni",
+						"english": "my head hurts"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "راسي عم يوجعني",
+							"arabicTashkeel": "راسي عَمْ يوجَعْني",
+							"transliteration": "rasi 'am yuja'ni",
+							"english": "my head hurts"
+						},
+						"accept": [
+							"راسي عم يوجعني",
+							"راسي بيوجعني",
+							"رأسي عم يوجعني",
+							"عندي وجع راس",
+							"راسي عم بيوجعني"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "4b1787845677e3d9",
+							"text": "راسي عَمْ يوجَعْني",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b9f18251ef3a1607",
+							"text": "راسي عَمْ يوجَعْني",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "524b6a57e994cfd4",
+							"text": "It means: my head hurts.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "69130e97b2525437",
+								"text": "راسي",
+								"lang": "ar"
+							},
+							{
+								"clip": "633ef3a582505ddb",
+								"text": "عَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "1d5581f4e3260ac3",
+								"text": "يوجَعْني",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f2b0244ef1f20d31",
+								"text": "My head, and then, it hurts me.",
+								"lang": "en"
+							},
+							{
+								"clip": "b9f18251ef3a1607",
+								"text": "راسي عَمْ يوجَعْني",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d085e8220a25f205",
+							"text": "And, my stomach hurts?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بطني عم يوجعني",
+						"arabicTashkeel": "بَطْني عَمْ يوجَعْني",
+						"transliteration": "batni 'am yuja'ni",
+						"english": "my stomach hurts"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بطني عم يوجعني",
+							"arabicTashkeel": "بَطْني عَمْ يوجَعْني",
+							"transliteration": "batni 'am yuja'ni",
+							"english": "my stomach hurts"
+						},
+						"accept": [
+							"بطني عم يوجعني",
+							"بطني بيوجعني",
+							"معدتي عم توجعني",
+							"بطني عم توجعني",
+							"بطني عم بيوجعني"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b2443b57d3edccd3",
+							"text": "بَطْني عَمْ يوجَعْني",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2c2e4ca842b42c2e",
+							"text": "بَطْني عَمْ يوجَعْني",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "65eb8a507967d752",
+							"text": "It means: my stomach hurts.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8d643ea4572497f0",
+								"text": "بَطْني",
+								"lang": "ar"
+							},
+							{
+								"clip": "633ef3a582505ddb",
+								"text": "عَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "1d5581f4e3260ac3",
+								"text": "يوجَعْني",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "4a3470226fc9f62f",
+								"text": "My stomach, it hurts me.",
+								"lang": "en"
+							},
+							{
+								"clip": "2c2e4ca842b42c2e",
+								"text": "بَطْني عَمْ يوجَعْني",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3a1d82ca0183e37b",
+							"text": "Hands and legs are feminine, so the verb begins with a T instead.",
+							"lang": "en"
+						},
+						{
+							"clip": "7fcc2d665bf5b35d",
+							"text": "إيدي عَمْ توجَعْني",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إيدي عم توجعني",
+						"arabicTashkeel": "إيدي عَمْ توجَعْني",
+						"transliteration": "idi 'am tuja'ni",
+						"english": "my hand hurts"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إيدي عم توجعني",
+							"arabicTashkeel": "إيدي عَمْ توجَعْني",
+							"transliteration": "idi 'am tuja'ni",
+							"english": "my hand hurts"
+						},
+						"accept": [
+							"إيدي عم توجعني",
+							"ايدي عم توجعني",
+							"إيدي بتوجعني",
+							"إيدي عم يوجعني"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7fcc2d665bf5b35d",
+							"text": "إيدي عَمْ توجَعْني",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "91d6328630bf0305",
+							"text": "إيدي عَمْ توجَعْني",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3ccc5a56b0777c2c",
+							"text": "It means: my hand hurts.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "6df5f1fac0f83e50",
+								"text": "إيدي",
+								"lang": "ar"
+							},
+							{
+								"clip": "633ef3a582505ddb",
+								"text": "عَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "a4ad5d51548aa1fe",
+								"text": "توجَعْني",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d42303afccf52070",
+								"text": "Change the Y to a T.",
+								"lang": "en"
+							},
+							{
+								"clip": "91d6328630bf0305",
+								"text": "إيدي عَمْ توجَعْني",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Tired and sick",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "58407a27e670cc88",
+							"text": "Pain.",
+							"lang": "en"
+						},
+						{
+							"clip": "6f58be8f0b0d1520",
+							"text": "وَجَع",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "وجع",
+						"arabicTashkeel": "وَجَع",
+						"transliteration": "waja'",
+						"english": "pain"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "وجع",
+							"arabicTashkeel": "وَجَع",
+							"transliteration": "waja'",
+							"english": "pain"
+						},
+						"accept": [
+							"وجع",
+							"وجع"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6f58be8f0b0d1520",
+							"text": "وَجَع",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1f823845714c6f41",
+							"text": "وَجَع",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d21397917e70d651",
+							"text": "It means: pain.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "c3c09aa49dc6cf2c",
+								"text": "Finish with the squeeze.",
+								"lang": "en"
+							},
+							{
+								"clip": "1f823845714c6f41",
+								"text": "وَجَع",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "22ebbdb105b7278e",
+							"text": "I have a headache. Literally, I have head pain.",
+							"lang": "en"
+						},
+						{
+							"clip": "02d8c6fb362c5c13",
+							"text": "عِنْدي وَجَع راس",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عندي وجع راس",
+						"arabicTashkeel": "عِنْدي وَجَع راس",
+						"transliteration": "'indi waja' ras",
+						"english": "I have a headache"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عندي وجع راس",
+							"arabicTashkeel": "عِنْدي وَجَع راس",
+							"transliteration": "'indi waja' ras",
+							"english": "I have a headache"
+						},
+						"accept": [
+							"عندي وجع راس",
+							"معي وجع راس",
+							"وجع راس",
+							"عندي وجع رأس"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "02d8c6fb362c5c13",
+							"text": "عِنْدي وَجَع راس",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "edea9e0d10242287",
+							"text": "عِنْدي وَجَع راس",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "efa59fb2c694bf5a",
+							"text": "It means: I have a headache.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "49f7d45b35f5bd44",
+								"text": "عِنْدي",
+								"lang": "ar"
+							},
+							{
+								"clip": "6f58be8f0b0d1520",
+								"text": "وَجَع",
+								"lang": "ar"
+							},
+							{
+								"clip": "0881dca4942c7e93",
+								"text": "راس",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "0c7c2b048240e140",
+								"text": "I have, pain, head.",
+								"lang": "en"
+							},
+							{
+								"clip": "edea9e0d10242287",
+								"text": "عِنْدي وَجَع راس",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8bd9bc4a282b5bda",
+							"text": "I'm tired. A man says",
+							"lang": "en"
+						},
+						{
+							"clip": "5b43e997cf2def6a",
+							"text": "أَنا تَعْبان",
+							"lang": "ar"
+						},
+						{
+							"clip": "dc6773fd6233ba85",
+							"text": "And a woman says",
+							"lang": "en"
+						},
+						{
+							"clip": "63e2656182c638e6",
+							"text": "أَنا تَعْبانِة",
+							"lang": "ar"
+						},
+						{
+							"clip": "7d69543b9abe8feb",
+							"text": "Say the one that fits you.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أنا تعبان",
+						"arabicTashkeel": "أَنا تَعْبان",
+						"transliteration": "ana ta'ban",
+						"english": "I'm tired (said by a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أنا تعبان",
+							"arabicTashkeel": "أَنا تَعْبان",
+							"transliteration": "ana ta'ban",
+							"english": "I'm tired (said by a man)"
+						},
+						"accept": [
+							"أنا تعبان",
+							"أنا تعبانة",
+							"تعبان",
+							"تعبانة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5b43e997cf2def6a",
+							"text": "أَنا تَعْبان",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "026ef9cfbeb7f6af",
+							"text": "أَنا تَعْبان",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7338e48fc8279a13",
+							"text": "It means: I'm tired, said by a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "642e996f02d751dc",
+								"text": "أَنا",
+								"lang": "ar"
+							},
+							{
+								"clip": "ca3d0ea2c572408d",
+								"text": "تَعْبان",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e024190ddac53b8e",
+								"text": "The squeeze is in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "026ef9cfbeb7f6af",
+								"text": "أَنا تَعْبان",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d0722f4229d3c332",
+							"text": "I'm sick. A man says",
+							"lang": "en"
+						},
+						{
+							"clip": "5492230c93f9e715",
+							"text": "أَنا مَريض",
+							"lang": "ar"
+						},
+						{
+							"clip": "dc6773fd6233ba85",
+							"text": "And a woman says",
+							"lang": "en"
+						},
+						{
+							"clip": "111f932b5500ed83",
+							"text": "أَنا مَريضَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أنا مريض",
+						"arabicTashkeel": "أَنا مَريض",
+						"transliteration": "ana marid",
+						"english": "I'm sick (said by a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أنا مريض",
+							"arabicTashkeel": "أَنا مَريض",
+							"transliteration": "ana marid",
+							"english": "I'm sick (said by a man)"
+						},
+						"accept": [
+							"أنا مريض",
+							"أنا مريضة",
+							"مريض",
+							"مريضة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5492230c93f9e715",
+							"text": "أَنا مَريض",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9b468842dcbc4cd8",
+							"text": "أَنا مَريض",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "409bd169681236b9",
+							"text": "It means: I'm sick, said by a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "642e996f02d751dc",
+								"text": "أَنا",
+								"lang": "ar"
+							},
+							{
+								"clip": "d7dcbe13a6307dbe",
+								"text": "مَريض",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5274f00f5fa1bacb",
+								"text": "It ends with a heavy D.",
+								"lang": "en"
+							},
+							{
+								"clip": "9b468842dcbc4cd8",
+								"text": "أَنا مَريض",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "In the doctor's office",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "88e6b1b53143cb34",
+							"text": "For three days.",
+							"lang": "en"
+						},
+						{
+							"clip": "008be84626191b1c",
+							"text": "مِن تْلات أَيّام",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "من تلات أيام",
+						"arabicTashkeel": "مِن تْلات أَيّام",
+						"transliteration": "min tlat iyyam",
+						"english": "for three days"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "من تلات أيام",
+							"arabicTashkeel": "مِن تْلات أَيّام",
+							"transliteration": "min tlat iyyam",
+							"english": "for three days"
+						},
+						"accept": [
+							"من تلات أيام",
+							"من تلات تيام",
+							"من ثلاث أيام",
+							"صرلي تلات أيام",
+							"تلات أيام",
+							"من 3 أيام",
+							"من ثلاثة أيام"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "008be84626191b1c",
+							"text": "مِن تْلات أَيّام",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bd82b3b0ec117f86",
+							"text": "مِن تْلات أَيّام",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2e59ddff7db405a2",
+							"text": "It means: for three days.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c3ef687623ead6c5",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "7e7eacac63530dae",
+								"text": "تْلات",
+								"lang": "ar"
+							},
+							{
+								"clip": "8e31a051e4f467e2",
+								"text": "أَيّام",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8340769e07a9d7d8",
+								"text": "From, three, days.",
+								"lang": "en"
+							},
+							{
+								"clip": "bd82b3b0ec117f86",
+								"text": "مِن تْلات أَيّام",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7ca6d36cbaf775f7",
+							"text": "Doctor Maher is ready for you.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "7bbb9c793c477750",
+							"text": "شو بَك؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Doctor Maher",
+					"phrase": {
+						"arabic": "شو بك؟",
+						"arabicTashkeel": "شو بَك؟",
+						"transliteration": "shu bak?",
+						"english": "what's wrong? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "61f123569bba0686",
+							"text": "Tell him you're sick.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أنا مريض",
+						"arabicTashkeel": "أَنا مَريض",
+						"transliteration": "ana marid",
+						"english": "I'm sick (said by a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أنا مريض",
+							"arabicTashkeel": "أَنا مَريض",
+							"transliteration": "ana marid",
+							"english": "I'm sick (said by a man)"
+						},
+						"accept": [
+							"أنا مريض",
+							"أنا مريضة",
+							"مريض",
+							"مريضة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "5492230c93f9e715",
+							"text": "أَنا مَريض",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9b468842dcbc4cd8",
+							"text": "أَنا مَريض",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "409bd169681236b9",
+							"text": "It means: I'm sick, said by a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "642e996f02d751dc",
+								"text": "أَنا",
+								"lang": "ar"
+							},
+							{
+								"clip": "d7dcbe13a6307dbe",
+								"text": "مَريض",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f8ae63d10c0f66b6",
+								"text": "I, and then, sick.",
+								"lang": "en"
+							},
+							{
+								"clip": "9b468842dcbc4cd8",
+								"text": "أَنا مَريض",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9e5b1593b38c9949",
+							"text": "وَين الْوَجَع؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Doctor Maher",
+					"phrase": {
+						"arabic": "وين الوجع؟",
+						"arabicTashkeel": "وَين الْوَجَع؟",
+						"transliteration": "wen il-waja'?",
+						"english": "where's the pain?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "310ba656e0cfc75c",
+							"text": "Say your stomach hurts.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بطني عم يوجعني",
+						"arabicTashkeel": "بَطْني عَمْ يوجَعْني",
+						"transliteration": "batni 'am yuja'ni",
+						"english": "my stomach hurts"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بطني عم يوجعني",
+							"arabicTashkeel": "بَطْني عَمْ يوجَعْني",
+							"transliteration": "batni 'am yuja'ni",
+							"english": "my stomach hurts"
+						},
+						"accept": [
+							"بطني عم يوجعني",
+							"بطني بيوجعني",
+							"معدتي عم توجعني",
+							"بطني عم توجعني",
+							"بطني عم بيوجعني"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b2443b57d3edccd3",
+							"text": "بَطْني عَمْ يوجَعْني",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2c2e4ca842b42c2e",
+							"text": "بَطْني عَمْ يوجَعْني",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "65eb8a507967d752",
+							"text": "It means: my stomach hurts.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8d643ea4572497f0",
+								"text": "بَطْني",
+								"lang": "ar"
+							},
+							{
+								"clip": "633ef3a582505ddb",
+								"text": "عَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "1d5581f4e3260ac3",
+								"text": "يوجَعْني",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "017304f1301dbb9c",
+								"text": "My stomach.",
+								"lang": "en"
+							},
+							{
+								"clip": "8d643ea4572497f0",
+								"text": "بَطْني",
+								"lang": "ar"
+							},
+							{
+								"clip": "95ff648c0d2e5c15",
+								"text": "It hurts me.",
+								"lang": "en"
+							},
+							{
+								"clip": "d18a3a3a85759e9a",
+								"text": "عَمْ يوجَعْني",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "82c99110333409ae",
+							"text": "مِن إيمْتى؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Doctor Maher",
+					"phrase": {
+						"arabic": "من إيمتى؟",
+						"arabicTashkeel": "مِن إيمْتى؟",
+						"transliteration": "min emta?",
+						"english": "since when?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "abc588b4decabec3",
+							"text": "Tell him, for three days.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "من تلات أيام",
+						"arabicTashkeel": "مِن تْلات أَيّام",
+						"transliteration": "min tlat iyyam",
+						"english": "for three days"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "من تلات أيام",
+							"arabicTashkeel": "مِن تْلات أَيّام",
+							"transliteration": "min tlat iyyam",
+							"english": "for three days"
+						},
+						"accept": [
+							"من تلات أيام",
+							"من تلات تيام",
+							"من ثلاث أيام",
+							"صرلي تلات أيام",
+							"تلات أيام",
+							"من 3 أيام",
+							"من ثلاثة أيام"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "008be84626191b1c",
+							"text": "مِن تْلات أَيّام",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bd82b3b0ec117f86",
+							"text": "مِن تْلات أَيّام",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2e59ddff7db405a2",
+							"text": "It means: for three days.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c3ef687623ead6c5",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "7e7eacac63530dae",
+								"text": "تْلات",
+								"lang": "ar"
+							},
+							{
+								"clip": "8e31a051e4f467e2",
+								"text": "أَيّام",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8340769e07a9d7d8",
+								"text": "From, three, days.",
+								"lang": "en"
+							},
+							{
+								"clip": "bd82b3b0ec117f86",
+								"text": "مِن تْلات أَيّام",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "What should I do?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "2e2804b3313effef",
+							"text": "What should I do?",
+							"lang": "en"
+						},
+						{
+							"clip": "647d2fb381957220",
+							"text": "شو لازِم أَعْمِل؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شو لازم أعمل؟",
+						"arabicTashkeel": "شو لازِم أَعْمِل؟",
+						"transliteration": "shu lazim a'mil?",
+						"english": "what should I do?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شو لازم أعمل؟",
+							"arabicTashkeel": "شو لازِم أَعْمِل؟",
+							"transliteration": "shu lazim a'mil?",
+							"english": "what should I do?"
+						},
+						"accept": [
+							"شو لازم أعمل؟",
+							"شو لازم اعمل",
+							"شو لازم إعمل",
+							"شو بعمل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "647d2fb381957220",
+							"text": "شو لازِم أَعْمِل؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "053b81e39e9a985d",
+							"text": "شو لازِم أَعْمِل؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2fad2fb6d2efd255",
+							"text": "It means: what should I do?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1c13b3dc73753700",
+								"text": "شو",
+								"lang": "ar"
+							},
+							{
+								"clip": "ffd916f7b02fca5f",
+								"text": "لازِم",
+								"lang": "ar"
+							},
+							{
+								"clip": "72300e05e81b20f0",
+								"text": "أَعْمِل؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5843ee857d262b2f",
+								"text": "What, must, I do.",
+								"lang": "en"
+							},
+							{
+								"clip": "053b81e39e9a985d",
+								"text": "شو لازِم أَعْمِل؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "308671db10bdc6cd",
+							"text": "Ask him, from memory.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شو لازم أعمل؟",
+						"arabicTashkeel": "شو لازِم أَعْمِل؟",
+						"transliteration": "shu lazim a'mil?",
+						"english": "what should I do?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شو لازم أعمل؟",
+							"arabicTashkeel": "شو لازِم أَعْمِل؟",
+							"transliteration": "shu lazim a'mil?",
+							"english": "what should I do?"
+						},
+						"accept": [
+							"شو لازم أعمل؟",
+							"شو لازم اعمل",
+							"شو لازم إعمل",
+							"شو بعمل"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "647d2fb381957220",
+							"text": "شو لازِم أَعْمِل؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "053b81e39e9a985d",
+							"text": "شو لازِم أَعْمِل؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2fad2fb6d2efd255",
+							"text": "It means: what should I do?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1c13b3dc73753700",
+								"text": "شو",
+								"lang": "ar"
+							},
+							{
+								"clip": "ffd916f7b02fca5f",
+								"text": "لازِم",
+								"lang": "ar"
+							},
+							{
+								"clip": "72300e05e81b20f0",
+								"text": "أَعْمِل؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5843ee857d262b2f",
+								"text": "What, must, I do.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "948d0c0329eaddbe",
+							"text": "اِرْتاح وِاشْرَب مَيّ",
+							"lang": "ar"
+						}
+					],
+					"who": "Doctor Maher",
+					"phrase": {
+						"arabic": "ارتاح واشرب مي",
+						"arabicTashkeel": "اِرْتاح وِاشْرَب مَيّ",
+						"transliteration": "irtah w-ishrab mayy",
+						"english": "rest and drink water (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2d097cc972643ce2",
+							"text": "He said two things. Name one of them, in English.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ارتاح واشرب مي",
+						"arabicTashkeel": "اِرْتاح وِاشْرَب مَيّ",
+						"transliteration": "irtah w-ishrab mayy",
+						"english": "rest and drink water (to a man)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "ارتاح واشرب مي",
+							"arabicTashkeel": "اِرْتاح وِاشْرَب مَيّ",
+							"transliteration": "irtah w-ishrab mayy",
+							"english": "rest and drink water (to a man)"
+						},
+						"accept": [
+							"rest",
+							"drink water",
+							"water",
+							"rest and drink water",
+							"drink",
+							"relax"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a67e5a0cb68d2304",
+							"text": "اِرْتاح وِاشْرَب مَيّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1f4ba0108004b500",
+							"text": "اِرْتاح وِاشْرَب مَيّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8c56133bbb5058af",
+							"text": "It means: rest and drink water, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4c892a7d7ccd8333",
+							"text": "سَلامْتَك",
+							"lang": "ar"
+						}
+					],
+					"who": "Doctor Maher",
+					"phrase": {
+						"arabic": "سلامتك",
+						"arabicTashkeel": "سَلامْتَك",
+						"transliteration": "salamtak",
+						"english": "get well soon (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "95b8eeb5c1b872d8",
+							"text": "That's what you say to anyone who's ill. It means, your safety. The answer is a wish for him in return.",
+							"lang": "en"
+						},
+						{
+							"clip": "1a3a9baa5470b9f2",
+							"text": "الله يْسَلّمَك",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الله يسلمك",
+						"arabicTashkeel": "الله يْسَلّمَك",
+						"transliteration": "alla ysallmak",
+						"english": "God keep you safe (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الله يسلمك",
+							"arabicTashkeel": "الله يْسَلّمَك",
+							"transliteration": "alla ysallmak",
+							"english": "God keep you safe (to a man)"
+						},
+						"accept": [
+							"الله يسلمك",
+							"الله يسلمك",
+							"الله يسلمكم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1a3a9baa5470b9f2",
+							"text": "الله يْسَلّمَك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4af1e4e7153318ed",
+							"text": "الله يْسَلّمَك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3be51a8add73f198",
+							"text": "It means: God keep you safe, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7af7c425bf43e9ae",
+								"text": "الله",
+								"lang": "ar"
+							},
+							{
+								"clip": "7e05d74f1457eb1d",
+								"text": "يْسَلّمَك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b6da1638110cd386",
+								"text": "God, keep you safe.",
+								"lang": "en"
+							},
+							{
+								"clip": "4af1e4e7153318ed",
+								"text": "الله يْسَلّمَك",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "A second visit",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "bcbfe60b671fef15",
+							"text": "A week later you're back, with something new. You choose what's wrong this time.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "d6314091b5ac4ad9",
+							"text": "You have two goals. Tell the doctor what hurts, and since when. Then ask him what you should do. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're at a doctor's clinic in Amman because you haven't felt well for three days.",
+				"studentRole": "a patient",
+				"otherRole": "Dr. Maher, a calm and thorough doctor",
+				"partner": "Doctor Maher",
+				"partnerGender": "m",
+				"goalEnglish": "Explain your symptoms and understand the doctor's advice.",
+				"missions": [
+					{
+						"text": "Say what hurts",
+						"phrase": {
+							"arabic": "راسي عم يوجعني",
+							"arabicTashkeel": "راسي عَمْ يوجَعْني",
+							"transliteration": "rasi 'am yuja'ni",
+							"english": "my head hurts"
+						},
+						"hint": {
+							"clip": "4b1787845677e3d9",
+							"text": "راسي عَمْ يوجَعْني",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say how long it has hurt",
+						"phrase": {
+							"arabic": "من تلات أيام",
+							"arabicTashkeel": "مِن تْلات أَيّام",
+							"transliteration": "min tlat iyyam",
+							"english": "for three days"
+						},
+						"hint": {
+							"clip": "008be84626191b1c",
+							"text": "مِن تْلات أَيّام",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask what you should do",
+						"phrase": {
+							"arabic": "شو لازم أعمل؟",
+							"arabicTashkeel": "شو لازِم أَعْمِل؟",
+							"transliteration": "shu lazim a'mil?",
+							"english": "what should I do?"
+						},
+						"hint": {
+							"clip": "647d2fb381957220",
+							"text": "شو لازِم أَعْمِل؟",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

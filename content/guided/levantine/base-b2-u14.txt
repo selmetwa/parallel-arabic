@@ -1,0 +1,116 @@
+# base-b2-u14 Science and Innovation (B2), guided.
+@partner Doctor Hani | m
+
+@phrase how-works | كيف بيشْتِغِل؟ | kif byishtighil? | how does it work? | كيف بيشتغل ; كيف بشتغل
+@phrase works-this | كيف بيشْتِغِل هَالْجِهاز؟ | kif byishtighil haj-jihaz? | how does this device work? | كيف بيشتغل هالجهاز ; كيف بشتغل هالجهاز ; هالجهاز كيف بيشتغل
+@phrase idea-from | مِن وَين إِجِت الْفِكْرَة؟ | min wen ijit il-fikra? | where did the idea come from? | من وين إجت الفكرة ; من وين اجت الفكرة ; من وين جت الفكرة
+@phrase discovered | إِكْتَشَفْنا | iktashafna | we discovered | اكتشفنا ; إكتشفنا
+@phrase invented | إِخْتَرَعْنا | ikhtara'na | we invented | اخترعنا ; إخترعنا
+@phrase research | الْبَحْث | il-bahs | the research | البحث ; بحث
+@phrase how-long | قَدّيش طَوَّل الْبَحْث؟ | addesh tawwal il-bahs? | how long did the research take? | قديش طول البحث ; اديش طول البحث ; قديش أخد البحث
+@phrase so-that | حَتّى | hatta | so that | حتى ; لحتى ; مشان
+@phrase so-save | حَتّى نْوَفِّر مَيّ | hatta nwaffir mayy | so that we save water | حتى نوفر مي ; حتى نوفر ماي ; لحتى نوفر مي ; مشان نوفر مي
+@phrase use-save | مْنِسْتَعْمْلو حَتّى نْوَفِّر مَيّ | mnista'imlo hatta nwaffir mayy | we use it so that we save water | منستعمله حتى نوفر مي ; منستعملو حتى نوفر مي ; منستعمله لحتى نوفر مي ; بنستعمله حتى نوفر مي
+@phrase farmers | الْمُزارْعين | il-muzar'in | the farmers | المزارعين ; مزارعين
+@phrase help-farmers | هَالشّي بيساعِد الْمُزارْعين | hash-shi bisa'id il-muzar'in | this helps the farmers | هالشي بيساعد المزارعين ; هالشي بساعد المزارعين ; هاد بيساعد المزارعين
+@phrase replace | رَح ياخُد مَحَلّ النّاس؟ | rah yakhud mahall in-nas? | will it take people's place? | رح ياخد محل الناس ; رح ياخذ محل الناس
+@phrase afraid | بْخاف ياخُد مَحَلّ النّاس | bkhaf yakhud mahall in-nas | I'm afraid it'll take people's place | بخاف ياخد محل الناس ; أنا بخاف ياخد محل الناس ; بخاف ياخذ محل الناس
+@phrase positive | التَّأْثير إيجابي | it-ta'sir ijabi | the effect is positive | التأثير إيجابي ; التأثير ايجابي ; التاثير ايجابي
+@phrase think-positive | بِرَأْيي التَّأْثير إيجابي | bi-ra'yi it-ta'sir ijabi | in my opinion, the effect is positive | برأيي التأثير إيجابي ; برأيي التأثير ايجابي ; برأيي التاثير ايجابي ; برأيي تأثيره إيجابي
+@phrase h-welcome | قَرِّب قَرِّب هَالْجِهاز بيحْكي مَعَ الشَّجَر | arrib arrib haj-jihaz byihki ma' ish-shajar | come closer, this device talks to the trees (to a man)
+@phrase h-how | بيعْرِف إيمْتى الشَّجْرَة عَطْشانِة | bya'rif emta ish-shajra 'atshane | it knows when the tree is thirsty
+@phrase h-idea | مِن سِتّي كانِت تِحْكي مَعَ الزَّيْتون | min sitti kanit tihki ma' iz-zeitun | from my grandmother, she used to talk to the olive trees
+@phrase h-long | خَمِس سْنين وْكَسَّرْنا عِشْرين جِهاز | khamis snin w-kassarna 'ishrin jihaz | five years, and we broke twenty devices
+@phrase h-people | لا الْجِهاز ما بيعْرِف يْقَطِّف زَيْتون | la ij-jihaz ma bya'rif y'attif zeitun | no, the device doesn't know how to pick olives
+@phrase h-ding | سْمِعِت؟ هَالشَّجْرَة بَدّا مَيّ | smi'it? hash-shajra badda mayy | did you hear? this tree wants water (to a man)
+
+@section How does it work?
+T: There's a science fair at a university in Beirut, and one stand has a real olive tree, with wires. You're going to ask good questions. How does this device work? {works-this}
+YOU: works-this
+HELP: How, it works, this device. {works-this:slow}
+T: Where did the idea come from? {idea-from}
+YOU: idea-from
+HELP: From, where, it came, the idea. {idea-from:slow}
+
+@section Years of work
+T: We discovered. {discovered}
+YOU: discovered
+T: And, we invented. {invented}
+NOTE: خ | A raspy sound, and a squeeze near the end
+YOU: invented
+T: The research. {research}
+NOTE: ح | A strong, breathy h in the middle
+YOU: research
+T: How long did the research take? {how-long}
+YOU: how-long
+HELP: How much, it got long, the research. {how-long:slow}
+T: More than a thousand years ago, scientists writing in Arabic gave us the word algebra. The stars in the night sky still carry their names.
+
+@section So that
+T: To give a purpose, use this. So that. {so-that}
+YOU: so-that
+T: So that we save water. {so-save}
+YOU: so-save
+T: We use it so that we save water.
+YOU: use-save recall
+HELP: We use it, so that, we save, water. {use-save:slow}
+T: The farmers. {farmers}
+YOU: farmers
+T: This helps the farmers. {help-farmers}
+YOU: help-farmers
+HELP: This thing, it helps, the farmers. {help-farmers:slow}
+
+@section A fair worry
+T: Every new machine brings the same question. Will it take people's place? {replace}
+YOU: replace
+HELP: Will, it take, the place of, people. {replace:slow}
+T: I'm afraid it'll take people's place. After, I'm afraid, just add the verb. {afraid}
+YOU: afraid
+HELP: I fear, it takes, the place of, people. {afraid:slow}
+
+@section Your verdict
+T: The effect is positive. {positive}
+YOU: positive
+HELP: The effect, positive. {positive:slow}
+T: Now make it your own. In my opinion, the effect is positive.
+YOU: think-positive recall
+HELP: In my opinion, the effect, positive. {think-positive:slow}
+
+@section The talking tree
+T: The man at the stand has soil on his shoes, and a pen behind each ear.
+M: {h-welcome}
+T: What does the device talk to, in English?
+ENG: h-welcome | trees ; the trees ; tree ; a tree ; the tree
+T: Right. Ask him how this device works.
+YOU: works-this recall
+HELP: How, it works, this device. {how-works}
+M: {h-how}
+T: It knows when the tree is what, in English?
+ENG: h-how | thirsty ; when it's thirsty ; it's thirsty ; when the tree is thirsty
+T: Ask where the idea came from.
+YOU: idea-from recall
+HELP: From, where, it came, the idea. {idea-from:slow}
+M: {h-idea}
+T: His grandmother used to talk to the olive trees. Ask how long the research took.
+YOU: how-long recall
+HELP: How much, it got long, the research. {research}
+M: {h-long}
+T: Five years, and twenty broken devices. Tell him you're afraid it'll take people's place.
+YOU: afraid recall
+HELP: I fear, it takes, the place of, people. {afraid:slow}
+M: {h-people}
+T: It can't pick olives. Good. Then tell him this helps the farmers.
+YOU: help-farmers recall
+HELP: This thing, it helps, the farmers. {farmers}
+T: And in your opinion, the effect is positive.
+YOU: think-positive recall
+HELP: In my opinion, the effect, positive. {positive}
+T: Something beeps behind you.
+M: {h-ding}
+
+@section Doctor Hani wins a prize
+T: It's the evening, and the tree won second place. He'd like to talk to somebody who asks good questions.
+T: You have two goals. Ask about the project, like how it works, or how long it took. Then give your opinion about its effect on people. Say "help" if you need it.
+@mission works-this | Ask how it works
+@mission how-long | Ask about the research
+@mission think-positive | Give your opinion

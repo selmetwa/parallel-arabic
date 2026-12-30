@@ -1,0 +1,153 @@
+# eg-a1-u07 Family Members (A1), guided.
+@partner Salma | f
+
+@phrase my-father | أَبُويَا | abooya | my father | بابا
+@phrase my-mother | أُمِّي | ommi | my mother | ماما
+@phrase brother | أَخ | akh | brother
+@phrase my-brother | أَخُويَا | akhooya | my brother
+@phrase sister | أُخْت | okht | sister
+@phrase my-sister | أُخْتِي | okhti | my sister
+@phrase da-my-father | دَه أَبُويَا | da abooya | this is my father | أبويا ; ده بابا
+@phrase di-my-mother | دِي أُمِّي | di ommi | this is my mother | أمي ; دي ماما
+@phrase parents | دَه أَبُويَا وِدِي أُمِّي | da abooya w-di ommi | this is my father, and this is my mother | أبويا وأمي ; ده بابا ودي ماما
+@phrase have-brother-q | عَنْدَك أَخ؟ | 'andak akh? | do you have a brother?
+@phrase one-brother | عَنْدِي أَخ وَاحِد | 'andi akh waahid | I have one brother | أخ واحد
+@phrase one-sister | عَنْدِي أُخْت وَاحْدَة | 'andi okht wahda | I have one sister | أخت واحدة
+@phrase giddi | جِدِّي | giddi | my grandfather | جدو
+@phrase gidditi | جِدِّتِي | gidditi | my grandmother | ستي ; تيتة
+@phrase uncle-f | عَمِّي | 'ammi | my uncle (father's brother)
+@phrase aunt-f | عَمِّتِي | 'ammiti | my aunt (father's sister)
+@phrase uncle-m | خَالِي | khaali | my uncle (mother's brother)
+@phrase aunt-m | خَالْتِي | khalti | my aunt (mother's sister)
+@phrase da-uncle-m | دَه خَالِي | da khaali | this is my uncle, my mother's brother | خالي
+@phrase son | اِبْن | ibn | a son
+@phrase daughter | بِنْت | bint | a daughter, a girl
+@phrase son-and-daughter | اِبْن وِبِنْت | ibn w-bint | a son and a daughter | ولد وبنت
+@phrase has-kids | عَنْدَهَا اِبْن وِبِنْت | 'andaha ibn w-bint | she has a son and a daughter
+@phrase my-family | عِيلْتِي | 'eelti | my family | عائلتي
+@phrase big | كْبِيرَة | kbeera | big
+@phrase small | صُغَيَّرَة | sughayyara | small
+@phrase family-big | عِيلْتِي كْبِيرَة | 'eelti kbeera | my family is big | كبيرة ; عيلتي صغيرة ; صغيرة ; عائلتي كبيرة
+@phrase family-big-q | عِيلْتَك كْبِيرَة؟ | 'eeltak kbeera? | is your family big?
+@phrase salma-family | عِيلْتِي صُغَيَّرَة أَبُويَا وِأُمِّي وِأَنَا | 'eelti sughayyara: abooya w-ommi w-ana | my family is small: my father, my mother and me
+@phrase meen-da | مِين دَه؟ | meen da? | who is this? (a man) | ده مين ; مين دا
+@phrase meen-di | مِين دِي؟ | meen di? | who is this? (a woman) | دي مين
+@phrase da-akhooya | دَه أَخُويَا | da akhooya | this is my brother
+@phrase da-giddi | دَه جِدِّي | da giddi | this is my grandfather | جدي
+
+@section My father and my mother
+T: Family comes up in almost every first conversation in Egypt. People will ask about yours within minutes, and they really want to know. So let's get you ready.
+T: My mother. {my-mother}
+YOU: my-mother
+HELP: Lean on the M, then finish with a long E. {my-mother:slow}
+T: That long E at the end means my. You heard it already when you told someone your name.
+T: My father has a slightly different ending. {my-father}
+YOU: my-father
+HELP: Three beats, with the weight in the middle. {my-father:slow}
+T: You're showing a friend a photo. This is my father. {da-my-father}
+YOU: da-my-father
+T: And now your mother. Careful, she's a she.
+YOU: di-my-mother recall
+HELP: Use the she version of this, then my mother. {my-mother}
+T: Now both of them in one go. {parents}
+YOU: parents
+HELP: Take it in two halves. {da-my-father} {di-my-mother}
+
+@section Brothers and sisters
+T: Brother is short, and ends with that raspy sound. {brother}
+NOTE: خ | A raspy kh, like the end of "loch"
+YOU: brother
+T: Sister has the same rasp, right before a T. {sister}
+YOU: sister
+HELP: Let the air scrape through, then tap the T. {sister:slow}
+T: And my brother works like my father did. {my-brother}
+YOU: my-brother
+T: So how would you say, my sister? Just add the ending that means my.
+YOU: my-sister recall
+HELP: Sister, plus a long E.
+T: To say you have something, use this. I have one brother. {one-brother}
+YOU: one-brother
+T: For a sister, one changes, because she's a she. {one-sister}
+YOU: one-sister
+HELP: The number comes last. {one-sister:slow}
+T: Your new friend Salma asks if you have a brother. Say you have one.
+M: {have-brother-q}
+YOU: one-brother recall
+HELP: I have, brother, one.
+
+@section Grandparents
+T: My grandfather. {giddi}
+T: Did you hear the hard G? In most countries that's a J. By now you can spot an Egyptian in one word. {giddi:slow}
+NOTE: ج | The Egyptian hard g, as in "go"
+YOU: giddi
+T: My grandmother just gets a little longer. {gidditi}
+YOU: gidditi
+HELP: Three beats, all quick. {gidditi:slow}
+T: At home, many Egyptians call their grandmother Teta, the way you might say Granny.
+T: Salma is pointing at an old photo. Tell her this is your grandfather.
+M: {meen-da}
+YOU: da-giddi recall
+HELP: This, and then my grandfather. {giddi}
+
+@section Two kinds of uncle
+T: In English, an uncle is an uncle. In Arabic, you have to say which side of the family he's from.
+T: Your father's brother is this. {uncle-f}
+NOTE: ع | Squeeze low in your throat, right at the start
+YOU: uncle-f
+T: Your father's sister is almost the same. {aunt-f}
+YOU: aunt-f
+T: Now your mother's side. Her brother is this. {uncle-m}
+YOU: uncle-m
+HELP: It starts with the raspy sound.
+T: And her sister. {aunt-m}
+YOU: aunt-m
+T: Here's a way to remember. The raspy ones are your mother's side. The throaty ones are your father's side.
+T: So which side of the family is this, your mother's or your father's? {uncle-m}
+ENG: uncle-m | mother ; mother's ; my mother's ; mom ; mom's
+T: And this one? {aunt-f}
+ENG: aunt-f | father ; father's ; my father's ; dad ; dad's
+T: Show Salma a photo of your mother's brother.
+M: {meen-da}
+YOU: da-uncle-m recall
+HELP: This, and then the raspy uncle. {uncle-m}
+
+@section Children, and the whole family
+T: A son. {son}
+YOU: son
+T: A daughter. The same word also means girl. {daughter}
+YOU: daughter
+T: A son and a daughter. {son-and-daughter}
+YOU: son-and-daughter
+T: Listen to Salma talk about her aunt.
+M: {has-kids}
+T: In English, what children does her aunt have?
+ENG: has-kids | son and a daughter ; son and daughter ; a boy and a girl ; boy and girl ; two
+T: Now the whole family. {my-family}
+YOU: my-family
+HELP: It starts with the throat letter. {my-family:slow}
+T: Is it big? {big} Or is it small? {small}
+T: My family is big. {family-big}
+YOU: family-big
+
+@section Looking at photos with Salma
+T: You're on Salma's sofa, looking through photos together. She starts.
+M: {family-big-q}
+T: Tell her whether your family is big or small.
+YOU: family-big recall
+HELP: My family, and then big or small. {big} {small}
+M: {salma-family}
+T: In English, how many people are in Salma's family?
+ENG: salma-family | three ; 3
+T: She shows you a photo of a young man. Ask who he is.
+YOU: meen-da recall
+HELP: Who, and then this.
+M: {da-akhooya}
+T: Hm, so she has a brother after all. Now show her your parents. Point at each one.
+YOU: parents recall
+HELP: This is my father, and this is my mother.
+
+@section Your conversation with Salma
+T: Now for the real thing. You're visiting Salma at home. She has more photos to show you, and she wants to hear about your family too.
+T: You have two goals. Tell her who is in your family, and ask about someone in her photos. Say "help" if you need it.
+@mission one-brother | Tell Salma who is in your family
+@mission meen-di | Ask about someone in her photos

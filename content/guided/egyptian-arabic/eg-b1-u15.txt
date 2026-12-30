@@ -1,0 +1,128 @@
+# eg-b1-u15 Invitations and Occasions (B1), guided.
+@partner Mona | f
+
+@phrase invite | عُزُومَة | 'uzooma | an invitation (to a meal or party) | عزومة
+@phrase occasion | مُنَاسْبَة | munasba | an occasion | مناسبة
+@phrase occasion-q | إِيه الْمُنَاسْبَة؟ | eh il-munasba? | what's the occasion? | ايه المناسبة
+@phrase wedding | فَرَح | farah | a wedding | الفرح
+@phrase party | حَفْلَة | hafla | a party | الحفلة
+@phrase birthday | عِيد مِيلَاد | 'eed milaad | a birthday
+@phrase my-birthday | عِيد مِيلَادِي يُوم الْجُمْعَة | 'eed milaadi yoom ig-gum'a | my birthday is on Friday | عيد ميلادي الجمعة ; يوم الجمعة عيد ميلادي
+@phrase come-q | تِيجِي؟ | teegi? | will you come? | هتيجي
+@phrase come-party-q | تِيجِي الْحَفْلَة؟ | teegi l-hafla? | will you come to the party? | هتيجي الحفلة ; تيجي حفلتي ; تيجي حفلة
+@phrase will-come | هَاجِي | haagi | I'll come | هآجي ; حاجي ; هاجي طبعا ; أيوه هاجي ; أنا هاجي
+@phrase definitely | أَكِيد | akeed | definitely
+@phrase definitely-come | أَكِيد هَاجِي | akeed haagi | I'll definitely come | هاجي أكيد ; أكيد هآجي ; أكيد حاجي ; أكيد طبعا
+@phrase wont-come | مِش هَاجِي | mish haagi | I won't come | مش هآجي ; مش حاجي ; أنا مش هاجي
+@phrase sorry-m | آسِف | aasif | sorry (a man) | أنا آسف ; اسف ; آسفة ; أسف
+@phrase sorry-f | آسْفَة | asfa | sorry (a woman)
+@phrase wish-could | يَا رِيت أَقْدَر | ya reet a'dar | I wish I could | ياريت أقدر ; يا ريت اقدر
+@phrase cant-make | مِش هَيِنْفَع | mish hayinfa' | it won't work, I can't make it | مش حينفع ; للأسف مش هينفع
+@phrase wish-cant | يَا رِيت أَقْدَر بَسّ مِش هَيِنْفَع | ya reet a'dar, bass mish hayinfa' | I wish I could, but I can't make it | ياريت أقدر بس مش هينفع ; يا ريت أقدر بس مش حينفع ; يا ريت أقدر بس للأسف مش هينفع ; ياريت أقدر بس مش حينفع
+@phrase because-work | عَشَان عَنْدِي شُغْل | 'ashaan 'andi shughl | because I have work | علشان عندي شغل ; عندي شغل ; بس عندي شغل
+@phrase never-mind | مَعْلِش | ma'lish | never mind, it's OK | معلش ; ماعلش ; معلشي
+@phrase another-time | مَرَّة تَانْيَة إِن شَاء الله | marra tanya, in shaa' allaah | another time, God willing | مرة تانية ; المرة الجاية إن شاء الله ; المرة الجاية ; مرة تانية انشاء الله ; المرة الجاية انشاء الله
+@phrase congrats-sister | أَلْف مَبْرُوك لِأُخْتِك | alf mabrook li-ukhtik | a thousand congratulations to your sister (to a woman) | مبروك لأختك ; ألف مبروك لاختك ; ألف مبروك
+@phrase have-invite | عَنْدِي لَك عُزُومَة | 'andi lak 'uzooma | I have an invitation for you (to a man)
+@phrase engagement | خُطُوبِة أُخْتِي يُوم الْخَمِيس تِيجِي؟ | khutoobit ukhti yoom il-khamees, teegi? | my sister's engagement is on Thursday, will you come?
+@phrase and-friday | وِيُوم الْجُمْعَة تِتْغَدَّى مَعَانَا | wi-yoom ig-gum'a titghadda ma'aana | and on Friday, have lunch with us (to a man)
+@phrase must-come | لَأ لَازِم تِيجِي | la', laazim teegi | no, you have to come
+@phrase ok-next | خَلَاص مَعْلِش هَنِسْتَنَّاك يُوم الْخَمِيس | khalaas, ma'lish, hanistannaak yoom il-khamees | all right, never mind, we'll wait for you on Thursday (to a man)
+
+@section You're invited
+T: Egyptians invite people easily and often. Saying yes is simple. Saying no is an art, and that's today's real lesson. An invitation, to a meal or a party. {invite}
+NOTE: ع | A squeeze low in the throat
+YOU: invite
+HELP: Squeeze first, and then a long vowel. {invite:slow}
+T: A wedding. The same word means joy. {wedding}
+YOU: wedding
+HELP: Finish with a breathy H. {wedding:slow}
+T: A party. {party}
+YOU: party
+T: An occasion. {occasion}
+YOU: occasion
+T: Someone invites you, and you don't know why. Ask what the occasion is.
+YOU: occasion-q recall
+HELP: What, the occasion. {occasion-q:slow}
+
+@section Your birthday
+T: A birthday. It's the feast of your birth. {birthday}
+YOU: birthday
+T: My birthday is on Friday.
+YOU: my-birthday recall
+HELP: Birthday, with an E sound for my, and then the day, Friday. {my-birthday:slow}
+T: Will you come? {come-q}
+YOU: come-q
+T: So invite someone. Will you come to the party?
+YOU: come-party-q recall
+HELP: Will you come, the party. {come-party-q:slow}
+
+@section Saying yes
+T: I'll come. {will-come}
+YOU: will-come
+T: Definitely. {definitely}
+YOU: definitely
+T: Put them together. I'll definitely come.
+YOU: definitely-come recall
+HELP: Definitely, I'll come. {definitely-come:slow}
+
+@section Saying no, nicely
+T: I won't come. It's correct, but on its own it sounds like a slammed door. {wont-come}
+YOU: wont-come
+T: So Egyptians cushion it. Start with a wish. I wish I could. {wish-could}
+YOU: wish-could
+HELP: If only, I can. {wish-could:slow}
+T: Then say it won't work out. Not you. It. {cant-make}
+YOU: cant-make
+HELP: Not, it will work. {cant-make:slow}
+T: Join them with, but. I wish I could, but I can't make it.
+YOU: wish-cant recall
+HELP: If only I can, but, it won't work. {wish-cant:slow}
+T: Give a reason. Because I have work. {because-work}
+YOU: because-work
+T: Is this person coming, or not? {wish-cant}
+ENG: wish-cant | no ; not coming ; they're not coming ; not ; no they're not ; they can't come ; no they aren't ; he's not coming ; she's not coming
+
+@section And leaving the door open
+T: Finish with something hopeful. Another time, God willing.
+T: Here it is. {another-time}
+YOU: another-time
+T: Sorry. A man says. {sorry-m} A woman says. {sorry-f}
+YOU: sorry-m
+T: And the word that fixes everything in Egypt. Never mind, it's all right, sorry about that, poor you. All in one. {never-mind}
+YOU: never-mind
+
+@section Mona's two invitations
+T: Mona has that look on her face.
+M: {have-invite}
+T: Ask her what the occasion is.
+YOU: occasion-q recall
+HELP: What, the occasion.
+M: {engagement}
+T: Whose party is it, in English?
+ENG: engagement | her sister ; her sister's ; Mona's sister ; the sister ; her sister's engagement ; sister ; her sister's party ; my sister ; my sister's
+T: Congratulate her sister. A thousand congratulations to your sister. {congrats-sister}
+YOU: congrats-sister
+HELP: A thousand, congratulations, to your sister. {congrats-sister:slow}
+T: And tell her you'll definitely come.
+YOU: definitely-come recall
+HELP: Definitely, I'll come.
+M: {and-friday}
+T: And on Friday, lunch with the whole family. But you're working. Say you wish you could, but you can't make it.
+YOU: wish-cant recall
+HELP: If only I can, but, it won't work.
+M: {must-come}
+T: Of course she insists. It would be rude not to. Give her a reason. Because I have work.
+YOU: because-work recall
+HELP: Because, I have, work. {because-work:slow}
+T: And leave the door open. Another time, God willing.
+YOU: another-time recall
+HELP: A time, another, God willing. {another-time:slow}
+M: {ok-next}
+T: She's forgiven you. And she'll be waiting on Thursday.
+
+@section One yes, one no
+T: Now do it without me. It's a new week, Mona has two more invitations, and you can only make one of them.
+T: You have two goals. Accept one invitation, and politely turn down the other. Say "help" if you need it.
+@mission definitely-come | Accept one invitation
+@mission wish-cant | Politely turn down the other

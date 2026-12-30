@@ -1,5 +1,6 @@
 import { z } from 'zod';
 import { zodToJsonSchema } from 'zod-to-json-schema';
+import { guidedStepSchema } from '../guided/types';
 
 /**
  * Lesson v2 schemas.
@@ -217,7 +218,9 @@ export const lessonStepV2Schema = z.discriminatedUnion('type', [
 		shown: z.string(),
 		options: z.array(letterOptionSchema),
 		correctIndex: z.number()
-	})
+	}),
+	// Speaking track: a section led by the voice tutor (built by scripts/build-guided.ts)
+	guidedStepSchema
 ]);
 
 export const generatedLessonV2Schema = z.object({

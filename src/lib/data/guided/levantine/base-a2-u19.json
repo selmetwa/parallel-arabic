@@ -1,0 +1,1916 @@
+{
+	"topicId": "base-a2-u19",
+	"dialect": "levantine",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Now or later",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "3da2796b1def7302",
+							"text": "Your brother Ghassan is always in a hurry, and he always needs something. So you'll need words for when, and for where. Now.",
+							"lang": "en"
+						},
+						{
+							"clip": "4ec631f6d4556bed",
+							"text": "هَلَّق",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هلق",
+						"arabicTashkeel": "هَلَّق",
+						"transliteration": "halla'",
+						"english": "now"
+					},
+					"note": {
+						"letter": "ق",
+						"text": "A clean stop in the throat at the end"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هلق",
+							"arabicTashkeel": "هَلَّق",
+							"transliteration": "halla'",
+							"english": "now"
+						},
+						"accept": [
+							"هلق",
+							"هلأ",
+							"هلق",
+							"هلا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4ec631f6d4556bed",
+							"text": "هَلَّق",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9a0a75fafcb5fd2b",
+							"text": "هَلَّق",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e50f64094cbd0872",
+							"text": "It means: now.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "c00edd025e29aa32",
+								"text": "Hold the L, then stop your breath.",
+								"lang": "en"
+							},
+							{
+								"clip": "9a0a75fafcb5fd2b",
+								"text": "هَلَّق",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "21425fee85a5ab9d",
+							"text": "It's two old words squeezed together, meaning, this time. Later.",
+							"lang": "en"
+						},
+						{
+							"clip": "ea21380839957be8",
+							"text": "بَعْدين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بعدين",
+						"arabicTashkeel": "بَعْدين",
+						"transliteration": "ba'dein",
+						"english": "later"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بعدين",
+							"arabicTashkeel": "بَعْدين",
+							"transliteration": "ba'dein",
+							"english": "later"
+						},
+						"accept": [
+							"بعدين",
+							"بعدين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ea21380839957be8",
+							"text": "بَعْدين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "014f564d214409aa",
+							"text": "بَعْدين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "79145e08a15238f6",
+							"text": "It means: later.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b9c035476c311c00",
+							"text": "Not now, later. Your most useful sentence with a brother.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "مش هلق بعدين",
+						"arabicTashkeel": "مِش هَلَّق بَعْدين",
+						"transliteration": "mish halla' ba'dein",
+						"english": "not now, later"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مش هلق بعدين",
+							"arabicTashkeel": "مِش هَلَّق بَعْدين",
+							"transliteration": "mish halla' ba'dein",
+							"english": "not now, later"
+						},
+						"accept": [
+							"مش هلق بعدين",
+							"مش هلأ بعدين",
+							"مش هلق بعدين",
+							"مو هلق بعدين"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "c0dd436736e978d5",
+							"text": "مِش هَلَّق بَعْدين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f7624290ff57a1ea",
+							"text": "مِش هَلَّق بَعْدين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6561361e071a7457",
+							"text": "It means: not now, later.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "40fbe0aa25005057",
+								"text": "مِش",
+								"lang": "ar"
+							},
+							{
+								"clip": "4ec631f6d4556bed",
+								"text": "هَلَّق",
+								"lang": "ar"
+							},
+							{
+								"clip": "ea21380839957be8",
+								"text": "بَعْدين",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "57ae0fb705cc3ede",
+								"text": "Not, now, and then, later.",
+								"lang": "en"
+							},
+							{
+								"clip": "f7624290ff57a1ea",
+								"text": "مِش هَلَّق بَعْدين",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Are you free?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "7ed79e12d86be7bc",
+							"text": "Free, as in, not busy. A man says",
+							"lang": "en"
+						},
+						{
+							"clip": "5259762541a875fb",
+							"text": "فاضي",
+							"lang": "ar"
+						},
+						{
+							"clip": "dc6773fd6233ba85",
+							"text": "And a woman says",
+							"lang": "en"
+						},
+						{
+							"clip": "293b76505f432b68",
+							"text": "فاضْيِة",
+							"lang": "ar"
+						},
+						{
+							"clip": "7d69543b9abe8feb",
+							"text": "Say the one that fits you.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "فاضي",
+						"arabicTashkeel": "فاضي",
+						"transliteration": "fadi",
+						"english": "free, not busy (said by a man)"
+					},
+					"note": {
+						"letter": "ض",
+						"text": "A heavy d. The tongue is wide, and the vowel sounds darker"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فاضي",
+							"arabicTashkeel": "فاضي",
+							"transliteration": "fadi",
+							"english": "free, not busy (said by a man)"
+						},
+						"accept": [
+							"فاضي",
+							"فاضي",
+							"فاضية"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5259762541a875fb",
+							"text": "فاضي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3afa485014bec8c7",
+							"text": "فاضي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a5d3faf63428c3da",
+							"text": "It means: free, not busy, said by a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "05fa83ebc2cb8ec7",
+							"text": "The same word means empty, like an empty glass. Now, I'm free tomorrow.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أنا فاضي بكرا",
+						"arabicTashkeel": "أَنا فاضي بُكْرا",
+						"transliteration": "ana fadi bukra",
+						"english": "I'm free tomorrow"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أنا فاضي بكرا",
+							"arabicTashkeel": "أَنا فاضي بُكْرا",
+							"transliteration": "ana fadi bukra",
+							"english": "I'm free tomorrow"
+						},
+						"accept": [
+							"أنا فاضي بكرا",
+							"أنا فاضية بكرا",
+							"أنا فاضي بكرة",
+							"فاضي بكرا",
+							"بكرا فاضي",
+							"بكرا أنا فاضي",
+							"أنا فاضية بكرة",
+							"بكرة أنا فاضي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "d81ef19ae7b99184",
+							"text": "أَنا فاضي بُكْرا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fb49456e64e92423",
+							"text": "أَنا فاضي بُكْرا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4b35888d847763c3",
+							"text": "It means: I'm free tomorrow.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "642e996f02d751dc",
+								"text": "أَنا",
+								"lang": "ar"
+							},
+							{
+								"clip": "5259762541a875fb",
+								"text": "فاضي",
+								"lang": "ar"
+							},
+							{
+								"clip": "c8150f5fd8ec8ad8",
+								"text": "بُكْرا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "2a965634124873bc",
+								"text": "I, free, tomorrow.",
+								"lang": "en"
+							},
+							{
+								"clip": "fb49456e64e92423",
+								"text": "أَنا فاضي بُكْرا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3a55d8f89e646513",
+							"text": "Yesterday I went to the market.",
+							"lang": "en"
+						},
+						{
+							"clip": "68d37a65a5e4186d",
+							"text": "مْبارِح رِحْت عَالسّوق",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مبارح رحت عالسوق",
+						"arabicTashkeel": "مْبارِح رِحْت عَالسّوق",
+						"transliteration": "mbarih riht 'as-su'",
+						"english": "yesterday I went to the market"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مبارح رحت عالسوق",
+							"arabicTashkeel": "مْبارِح رِحْت عَالسّوق",
+							"transliteration": "mbarih riht 'as-su'",
+							"english": "yesterday I went to the market"
+						},
+						"accept": [
+							"مبارح رحت عالسوق",
+							"امبارح رحت عالسوق",
+							"مبارح رحت على السوق",
+							"رحت عالسوق مبارح",
+							"إمبارح رحت على السوق",
+							"رحت على السوق مبارح"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "68d37a65a5e4186d",
+							"text": "مْبارِح رِحْت عَالسّوق",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "021edc77f809349c",
+							"text": "مْبارِح رِحْت عَالسّوق",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0a43a503f185aaff",
+							"text": "It means: yesterday I went to the market.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "09b99780038ace0c",
+								"text": "مْبارِح",
+								"lang": "ar"
+							},
+							{
+								"clip": "b3004f249fd10d59",
+								"text": "رِحْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "d126c134a5ddd7ac",
+								"text": "عَالسّوق",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6c73695c2c6541ab",
+								"text": "Yesterday, I went, to the market.",
+								"lang": "en"
+							},
+							{
+								"clip": "021edc77f809349c",
+								"text": "مْبارِح رِحْت عَالسّوق",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3eb60ceff621f894",
+							"text": "When did this happen, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "68d37a65a5e4186d",
+							"text": "مْبارِح رِحْت عَالسّوق",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مبارح رحت عالسوق",
+						"arabicTashkeel": "مْبارِح رِحْت عَالسّوق",
+						"transliteration": "mbarih riht 'as-su'",
+						"english": "yesterday I went to the market"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "مبارح رحت عالسوق",
+							"arabicTashkeel": "مْبارِح رِحْت عَالسّوق",
+							"transliteration": "mbarih riht 'as-su'",
+							"english": "yesterday I went to the market"
+						},
+						"accept": [
+							"yesterday"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "68d37a65a5e4186d",
+							"text": "مْبارِح رِحْت عَالسّوق",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "021edc77f809349c",
+							"text": "مْبارِح رِحْت عَالسّوق",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0a43a503f185aaff",
+							"text": "It means: yesterday I went to the market.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Here and there",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "efe2472413f0c1f1",
+							"text": "Here.",
+							"lang": "en"
+						},
+						{
+							"clip": "20fd82db12408fd3",
+							"text": "هون",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هون",
+						"arabicTashkeel": "هون",
+						"transliteration": "hon",
+						"english": "here"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هون",
+							"arabicTashkeel": "هون",
+							"transliteration": "hon",
+							"english": "here"
+						},
+						"accept": [
+							"هون",
+							"هون"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "20fd82db12408fd3",
+							"text": "هون",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3c315fb56d773d67",
+							"text": "هون",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fd74e50c9e64eb64",
+							"text": "It means: here.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8746aa006d64c0b2",
+							"text": "I'm here.",
+							"lang": "en"
+						},
+						{
+							"clip": "25fce52cf5a22d06",
+							"text": "أَنا هون",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أنا هون",
+						"arabicTashkeel": "أَنا هون",
+						"transliteration": "ana hon",
+						"english": "I'm here"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أنا هون",
+							"arabicTashkeel": "أَنا هون",
+							"transliteration": "ana hon",
+							"english": "I'm here"
+						},
+						"accept": [
+							"أنا هون",
+							"أنا هون"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "25fce52cf5a22d06",
+							"text": "أَنا هون",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "09332064ef23fa45",
+							"text": "أَنا هون",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5da5571f07be7f40",
+							"text": "It means: I'm here.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "642e996f02d751dc",
+								"text": "أَنا",
+								"lang": "ar"
+							},
+							{
+								"clip": "20fd82db12408fd3",
+								"text": "هون",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4a02d5265cc8bb2f",
+							"text": "There.",
+							"lang": "en"
+						},
+						{
+							"clip": "fb0361c531b3009f",
+							"text": "هْنيك",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هنيك",
+						"arabicTashkeel": "هْنيك",
+						"transliteration": "hnik",
+						"english": "there"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هنيك",
+							"arabicTashkeel": "هْنيك",
+							"transliteration": "hnik",
+							"english": "there"
+						},
+						"accept": [
+							"هنيك",
+							"هناك",
+							"هنيك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "fb0361c531b3009f",
+							"text": "هْنيك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3d3a6a198f802813",
+							"text": "هْنيك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4b403e1c4758091a",
+							"text": "It means: there.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "91848cec75b35334",
+								"text": "An H and an N, close together.",
+								"lang": "en"
+							},
+							{
+								"clip": "3d3a6a198f802813",
+								"text": "هْنيك",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9b49c5ea71db36ed",
+							"text": "So, the car is there?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "السيارة هنيك",
+						"arabicTashkeel": "السَّيّارَة هْنيك",
+						"transliteration": "is-sayyara hnik",
+						"english": "the car is there"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "السيارة هنيك",
+							"arabicTashkeel": "السَّيّارَة هْنيك",
+							"transliteration": "is-sayyara hnik",
+							"english": "the car is there"
+						},
+						"accept": [
+							"السيارة هنيك",
+							"السيارة هناك",
+							"السيارة هنيك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "8b2657a3c39876bf",
+							"text": "السَّيّارَة هْنيك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "59c2b44a9e6851c3",
+							"text": "السَّيّارَة هْنيك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fcc0d790ac3994bf",
+							"text": "It means: the car is there.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "317bdb52f8a8a173",
+								"text": "السَّيّارَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "fb0361c531b3009f",
+								"text": "هْنيك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "9d10201d5c9f62f1",
+								"text": "The car, and then, there.",
+								"lang": "en"
+							},
+							{
+								"clip": "59c2b44a9e6851c3",
+								"text": "السَّيّارَة هْنيك",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "I will be",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "58369084c8aa568a",
+							"text": "To talk about the future, put one small word in front of the verb. I will be.",
+							"lang": "en"
+						},
+						{
+							"clip": "ff84d2918a59ce9d",
+							"text": "رَح كون",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "رح كون",
+						"arabicTashkeel": "رَح كون",
+						"transliteration": "rah kun",
+						"english": "I will be"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "رح كون",
+							"arabicTashkeel": "رَح كون",
+							"transliteration": "rah kun",
+							"english": "I will be"
+						},
+						"accept": [
+							"رح كون",
+							"رح أكون",
+							"رح كون"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ff84d2918a59ce9d",
+							"text": "رَح كون",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d4cbf6e7f8a9f9e7",
+							"text": "رَح كون",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a472f5443cdb3fc3",
+							"text": "It means: I will be.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "38729d7c2a34c54a",
+								"text": "رَح",
+								"lang": "ar"
+							},
+							{
+								"clip": "7bb5f6de783136fb",
+								"text": "كون",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "0ca1a569629f0b62",
+								"text": "Breathe out at the end of the first word.",
+								"lang": "en"
+							},
+							{
+								"clip": "d4cbf6e7f8a9f9e7",
+								"text": "رَح كون",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c6754687bfc86c2c",
+							"text": "I'll be here tomorrow.",
+							"lang": "en"
+						},
+						{
+							"clip": "b287b3b11a416c8c",
+							"text": "رَح كون هون بُكْرا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "رح كون هون بكرا",
+						"arabicTashkeel": "رَح كون هون بُكْرا",
+						"transliteration": "rah kun hon bukra",
+						"english": "I'll be here tomorrow"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "رح كون هون بكرا",
+							"arabicTashkeel": "رَح كون هون بُكْرا",
+							"transliteration": "rah kun hon bukra",
+							"english": "I'll be here tomorrow"
+						},
+						"accept": [
+							"رح كون هون بكرا",
+							"رح أكون هون بكرا",
+							"رح كون هون بكرة",
+							"بكرا رح كون هون",
+							"رح أكون هون بكرة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b287b3b11a416c8c",
+							"text": "رَح كون هون بُكْرا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "28965584c1522e33",
+							"text": "رَح كون هون بُكْرا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a5ad74d0ffb4f196",
+							"text": "It means: I'll be here tomorrow.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "38729d7c2a34c54a",
+								"text": "رَح",
+								"lang": "ar"
+							},
+							{
+								"clip": "7bb5f6de783136fb",
+								"text": "كون",
+								"lang": "ar"
+							},
+							{
+								"clip": "20fd82db12408fd3",
+								"text": "هون",
+								"lang": "ar"
+							},
+							{
+								"clip": "c8150f5fd8ec8ad8",
+								"text": "بُكْرا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "74830bfa4bbce20b",
+								"text": "I will be, here, tomorrow.",
+								"lang": "en"
+							},
+							{
+								"clip": "28965584c1522e33",
+								"text": "رَح كون هون بُكْرا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b2beaa58b5c10721",
+							"text": "One more time, from memory.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "رح كون هون بكرا",
+						"arabicTashkeel": "رَح كون هون بُكْرا",
+						"transliteration": "rah kun hon bukra",
+						"english": "I'll be here tomorrow"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "رح كون هون بكرا",
+							"arabicTashkeel": "رَح كون هون بُكْرا",
+							"transliteration": "rah kun hon bukra",
+							"english": "I'll be here tomorrow"
+						},
+						"accept": [
+							"رح كون هون بكرا",
+							"رح أكون هون بكرا",
+							"رح كون هون بكرة",
+							"بكرا رح كون هون",
+							"رح أكون هون بكرة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b287b3b11a416c8c",
+							"text": "رَح كون هون بُكْرا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "28965584c1522e33",
+							"text": "رَح كون هون بُكْرا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a5ad74d0ffb4f196",
+							"text": "It means: I'll be here tomorrow.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "38729d7c2a34c54a",
+								"text": "رَح",
+								"lang": "ar"
+							},
+							{
+								"clip": "7bb5f6de783136fb",
+								"text": "كون",
+								"lang": "ar"
+							},
+							{
+								"clip": "20fd82db12408fd3",
+								"text": "هون",
+								"lang": "ar"
+							},
+							{
+								"clip": "c8150f5fd8ec8ad8",
+								"text": "بُكْرا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "74830bfa4bbce20b",
+								"text": "I will be, here, tomorrow.",
+								"lang": "en"
+							},
+							{
+								"clip": "ff84d2918a59ce9d",
+								"text": "رَح كون",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "When I finish",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "71b0f71ac0c27d08",
+							"text": "There are two words for when. One asks a question. This other one joins two parts of a sentence.",
+							"lang": "en"
+						},
+						{
+							"clip": "84150f388f0f2c09",
+							"text": "لَمّا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "لما",
+						"arabicTashkeel": "لَمّا",
+						"transliteration": "lamma",
+						"english": "when, in the middle of a sentence"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لما",
+							"arabicTashkeel": "لَمّا",
+							"transliteration": "lamma",
+							"english": "when, in the middle of a sentence"
+						},
+						"accept": [
+							"لما",
+							"لما"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "84150f388f0f2c09",
+							"text": "لَمّا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2fb1f019a85a937b",
+							"text": "لَمّا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f3050c8de2e40c5b",
+							"text": "It means: when, in the middle of a sentence.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0d12ca42cfcfc922",
+							"text": "When I finish.",
+							"lang": "en"
+						},
+						{
+							"clip": "48a3e987b1253bc3",
+							"text": "لَمّا خَلِّص",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "لما خلص",
+						"arabicTashkeel": "لَمّا خَلِّص",
+						"transliteration": "lamma khallis",
+						"english": "when I finish"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لما خلص",
+							"arabicTashkeel": "لَمّا خَلِّص",
+							"transliteration": "lamma khallis",
+							"english": "when I finish"
+						},
+						"accept": [
+							"لما خلص",
+							"لما خلص",
+							"لما أخلص",
+							"لما بخلص"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "48a3e987b1253bc3",
+							"text": "لَمّا خَلِّص",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "502842990eaad4d6",
+							"text": "لَمّا خَلِّص",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "76b94cbb393084e9",
+							"text": "It means: when I finish.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "84150f388f0f2c09",
+								"text": "لَمّا",
+								"lang": "ar"
+							},
+							{
+								"clip": "172be59caf1cc20d",
+								"text": "خَلِّص",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "be5c9f50267d9dcb",
+							"text": "I'll call you when I finish.",
+							"lang": "en"
+						},
+						{
+							"clip": "67b8d8a4b66afe76",
+							"text": "بْدِقِّلَّك لَمّا خَلِّص",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بدقلك لما خلص",
+						"arabicTashkeel": "بْدِقِّلَّك لَمّا خَلِّص",
+						"transliteration": "bdi''illak lamma khallis",
+						"english": "I'll call you when I finish (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بدقلك لما خلص",
+							"arabicTashkeel": "بْدِقِّلَّك لَمّا خَلِّص",
+							"transliteration": "bdi''illak lamma khallis",
+							"english": "I'll call you when I finish (to a man)"
+						},
+						"accept": [
+							"بدقلك لما خلص",
+							"بدقلك لما خلص",
+							"بدق لك لما خلص",
+							"بدقلك لما أخلص",
+							"بحكيك لما خلص",
+							"بتصل فيك لما خلص"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "67b8d8a4b66afe76",
+							"text": "بْدِقِّلَّك لَمّا خَلِّص",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d836f36132ceb4c4",
+							"text": "بْدِقِّلَّك لَمّا خَلِّص",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "360fac298cb24ebb",
+							"text": "It means: I'll call you when I finish, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f5c4f8f81b7ffde6",
+								"text": "بْدِقِّلَّك",
+								"lang": "ar"
+							},
+							{
+								"clip": "84150f388f0f2c09",
+								"text": "لَمّا",
+								"lang": "ar"
+							},
+							{
+								"clip": "172be59caf1cc20d",
+								"text": "خَلِّص",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "41ab6ceb3442b71a",
+								"text": "I'll call you, and then, when I finish.",
+								"lang": "en"
+							},
+							{
+								"clip": "d836f36132ceb4c4",
+								"text": "بْدِقِّلَّك لَمّا خَلِّص",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5f04f0ebac9d3697",
+							"text": "What are you doing now?",
+							"lang": "en"
+						},
+						{
+							"clip": "e7c892d52755aec2",
+							"text": "شو عَمْ تَعْمِل هَلَّق؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شو عم تعمل هلق؟",
+						"arabicTashkeel": "شو عَمْ تَعْمِل هَلَّق؟",
+						"transliteration": "shu 'am ta'mil halla'?",
+						"english": "what are you doing now? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شو عم تعمل هلق؟",
+							"arabicTashkeel": "شو عَمْ تَعْمِل هَلَّق؟",
+							"transliteration": "shu 'am ta'mil halla'?",
+							"english": "what are you doing now? (to a man)"
+						},
+						"accept": [
+							"شو عم تعمل هلق؟",
+							"شو عم تعمل هلأ",
+							"شو عم بتعمل هلق",
+							"شو عم تعمل",
+							"شو عم تعمل هلق"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e7c892d52755aec2",
+							"text": "شو عَمْ تَعْمِل هَلَّق؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6e47df59d7f74d3d",
+							"text": "شو عَمْ تَعْمِل هَلَّق؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "efa9b3ec1c2e2324",
+							"text": "It means: what are you doing now, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1c13b3dc73753700",
+								"text": "شو",
+								"lang": "ar"
+							},
+							{
+								"clip": "633ef3a582505ddb",
+								"text": "عَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "30f3bd6555ee4720",
+								"text": "تَعْمِل",
+								"lang": "ar"
+							},
+							{
+								"clip": "15c89e90cd17296b",
+								"text": "هَلَّق؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "000711c2e001f807",
+								"text": "What, you're doing, now.",
+								"lang": "en"
+							},
+							{
+								"clip": "6e47df59d7f74d3d",
+								"text": "شو عَمْ تَعْمِل هَلَّق؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Ghassan calls",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "a11d6e09ab0373c0",
+							"text": "You're in the middle of something, and your phone rings. Guess who.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "d3b7b1ffefc96bf9",
+							"text": "فاضي هَلَّق؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Ghassan",
+					"phrase": {
+						"arabic": "فاضي هلق؟",
+						"arabicTashkeel": "فاضي هَلَّق؟",
+						"transliteration": "fadi halla'?",
+						"english": "are you free now? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7f9a5a2461da7147",
+							"text": "Not now, later.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "مش هلق بعدين",
+						"arabicTashkeel": "مِش هَلَّق بَعْدين",
+						"transliteration": "mish halla' ba'dein",
+						"english": "not now, later"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مش هلق بعدين",
+							"arabicTashkeel": "مِش هَلَّق بَعْدين",
+							"transliteration": "mish halla' ba'dein",
+							"english": "not now, later"
+						},
+						"accept": [
+							"مش هلق بعدين",
+							"مش هلأ بعدين",
+							"مش هلق بعدين",
+							"مو هلق بعدين"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "c0dd436736e978d5",
+							"text": "مِش هَلَّق بَعْدين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f7624290ff57a1ea",
+							"text": "مِش هَلَّق بَعْدين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6561361e071a7457",
+							"text": "It means: not now, later.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "40fbe0aa25005057",
+								"text": "مِش",
+								"lang": "ar"
+							},
+							{
+								"clip": "4ec631f6d4556bed",
+								"text": "هَلَّق",
+								"lang": "ar"
+							},
+							{
+								"clip": "ea21380839957be8",
+								"text": "بَعْدين",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "38d1eb37b6d0bddb",
+								"text": "Not now.",
+								"lang": "en"
+							},
+							{
+								"clip": "0ee7479a6ad64012",
+								"text": "مِش هَلَّق",
+								"lang": "ar"
+							},
+							{
+								"clip": "04fc2e348753d272",
+								"text": "Later.",
+								"lang": "en"
+							},
+							{
+								"clip": "ea21380839957be8",
+								"text": "بَعْدين",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c28c37f4e1394637",
+							"text": "طَيِّب بُكْرا؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Ghassan",
+					"phrase": {
+						"arabic": "طيب بكرا؟",
+						"arabicTashkeel": "طَيِّب بُكْرا؟",
+						"transliteration": "tayyib bukra?",
+						"english": "okay, tomorrow?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "91c0434cdcf109d6",
+							"text": "Tell him you're free tomorrow.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أنا فاضي بكرا",
+						"arabicTashkeel": "أَنا فاضي بُكْرا",
+						"transliteration": "ana fadi bukra",
+						"english": "I'm free tomorrow"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أنا فاضي بكرا",
+							"arabicTashkeel": "أَنا فاضي بُكْرا",
+							"transliteration": "ana fadi bukra",
+							"english": "I'm free tomorrow"
+						},
+						"accept": [
+							"أنا فاضي بكرا",
+							"أنا فاضية بكرا",
+							"أنا فاضي بكرة",
+							"فاضي بكرا",
+							"بكرا فاضي",
+							"بكرا أنا فاضي",
+							"أنا فاضية بكرة",
+							"بكرة أنا فاضي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "d81ef19ae7b99184",
+							"text": "أَنا فاضي بُكْرا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fb49456e64e92423",
+							"text": "أَنا فاضي بُكْرا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4b35888d847763c3",
+							"text": "It means: I'm free tomorrow.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "642e996f02d751dc",
+								"text": "أَنا",
+								"lang": "ar"
+							},
+							{
+								"clip": "5259762541a875fb",
+								"text": "فاضي",
+								"lang": "ar"
+							},
+							{
+								"clip": "c8150f5fd8ec8ad8",
+								"text": "بُكْرا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "2a965634124873bc",
+								"text": "I, free, tomorrow.",
+								"lang": "en"
+							},
+							{
+								"clip": "c8150f5fd8ec8ad8",
+								"text": "بُكْرا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "53529c63639e2270",
+							"text": "وَين كِنِت مْبارِح؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Ghassan",
+					"phrase": {
+						"arabic": "وين كنت مبارح؟",
+						"arabicTashkeel": "وَين كِنِت مْبارِح؟",
+						"transliteration": "wen kinit mbarih?",
+						"english": "where were you yesterday? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "90746ebf10b291c4",
+							"text": "He looked for you yesterday. Say you went to the market.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "مبارح رحت عالسوق",
+						"arabicTashkeel": "مْبارِح رِحْت عَالسّوق",
+						"transliteration": "mbarih riht 'as-su'",
+						"english": "yesterday I went to the market"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مبارح رحت عالسوق",
+							"arabicTashkeel": "مْبارِح رِحْت عَالسّوق",
+							"transliteration": "mbarih riht 'as-su'",
+							"english": "yesterday I went to the market"
+						},
+						"accept": [
+							"مبارح رحت عالسوق",
+							"امبارح رحت عالسوق",
+							"مبارح رحت على السوق",
+							"رحت عالسوق مبارح",
+							"إمبارح رحت على السوق",
+							"رحت على السوق مبارح"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "68d37a65a5e4186d",
+							"text": "مْبارِح رِحْت عَالسّوق",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "021edc77f809349c",
+							"text": "مْبارِح رِحْت عَالسّوق",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0a43a503f185aaff",
+							"text": "It means: yesterday I went to the market.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "09b99780038ace0c",
+								"text": "مْبارِح",
+								"lang": "ar"
+							},
+							{
+								"clip": "b3004f249fd10d59",
+								"text": "رِحْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "d126c134a5ddd7ac",
+								"text": "عَالسّوق",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6c73695c2c6541ab",
+								"text": "Yesterday, I went, to the market.",
+								"lang": "en"
+							},
+							{
+								"clip": "d126c134a5ddd7ac",
+								"text": "عَالسّوق",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4718015d48f6e6ad",
+							"text": "There's noise behind him. Ask what he's doing now.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شو عم تعمل هلق؟",
+						"arabicTashkeel": "شو عَمْ تَعْمِل هَلَّق؟",
+						"transliteration": "shu 'am ta'mil halla'?",
+						"english": "what are you doing now? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شو عم تعمل هلق؟",
+							"arabicTashkeel": "شو عَمْ تَعْمِل هَلَّق؟",
+							"transliteration": "shu 'am ta'mil halla'?",
+							"english": "what are you doing now? (to a man)"
+						},
+						"accept": [
+							"شو عم تعمل هلق؟",
+							"شو عم تعمل هلأ",
+							"شو عم بتعمل هلق",
+							"شو عم تعمل",
+							"شو عم تعمل هلق"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "e7c892d52755aec2",
+							"text": "شو عَمْ تَعْمِل هَلَّق؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6e47df59d7f74d3d",
+							"text": "شو عَمْ تَعْمِل هَلَّق؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "efa9b3ec1c2e2324",
+							"text": "It means: what are you doing now, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1c13b3dc73753700",
+								"text": "شو",
+								"lang": "ar"
+							},
+							{
+								"clip": "633ef3a582505ddb",
+								"text": "عَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "30f3bd6555ee4720",
+								"text": "تَعْمِل",
+								"lang": "ar"
+							},
+							{
+								"clip": "15c89e90cd17296b",
+								"text": "هَلَّق؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "000711c2e001f807",
+								"text": "What, you're doing, now.",
+								"lang": "en"
+							},
+							{
+								"clip": "6e47df59d7f74d3d",
+								"text": "شو عَمْ تَعْمِل هَلَّق؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "17a90d737ae209a0",
+							"text": "عَمْ دَوِّر عَالسَّيّارَة",
+							"lang": "ar"
+						}
+					],
+					"who": "Ghassan",
+					"phrase": {
+						"arabic": "عم دور عالسيارة",
+						"arabicTashkeel": "عَمْ دَوِّر عَالسَّيّارَة",
+						"transliteration": "'am dawwir 'as-sayyara",
+						"english": "I'm looking for the car"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b153d9ec8cad47ab",
+							"text": "What is he looking for, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عم دور عالسيارة",
+						"arabicTashkeel": "عَمْ دَوِّر عَالسَّيّارَة",
+						"transliteration": "'am dawwir 'as-sayyara",
+						"english": "I'm looking for the car"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "عم دور عالسيارة",
+							"arabicTashkeel": "عَمْ دَوِّر عَالسَّيّارَة",
+							"transliteration": "'am dawwir 'as-sayyara",
+							"english": "I'm looking for the car"
+						},
+						"accept": [
+							"the car",
+							"car",
+							"a car",
+							"his car",
+							"your car",
+							"my car",
+							"for the car"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "577caa1464f7c9e7",
+							"text": "عَمْ دَوِّر عَالسَّيّارَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5ab54e410afd1199",
+							"text": "عَمْ دَوِّر عَالسَّيّارَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f3d92a6a427c83c3",
+							"text": "It means: I'm looking for the car.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "755f182ded1c7c52",
+							"text": "وَين الْمِفْتاح؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Ghassan",
+					"phrase": {
+						"arabic": "وين المفتاح؟",
+						"arabicTashkeel": "وَين الْمِفْتاح؟",
+						"transliteration": "wen il-miftah?",
+						"english": "where's the key?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c752b64b9f797043",
+							"text": "The key is in the car.",
+							"lang": "en"
+						},
+						{
+							"clip": "6fae0ca58a45ac0c",
+							"text": "الْمِفْتاح بِالسَّيّارَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "المفتاح بالسيارة",
+						"arabicTashkeel": "الْمِفْتاح بِالسَّيّارَة",
+						"transliteration": "il-miftah bis-sayyara",
+						"english": "the key is in the car"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المفتاح بالسيارة",
+							"arabicTashkeel": "الْمِفْتاح بِالسَّيّارَة",
+							"transliteration": "il-miftah bis-sayyara",
+							"english": "the key is in the car"
+						},
+						"accept": [
+							"المفتاح بالسيارة",
+							"المفتاح في السيارة",
+							"المفتاح بالسيارة",
+							"بالسيارة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6fae0ca58a45ac0c",
+							"text": "الْمِفْتاح بِالسَّيّارَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5f0ed6d220a924ca",
+							"text": "الْمِفْتاح بِالسَّيّارَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0206c2b87ef37b45",
+							"text": "It means: the key is in the car.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ed58fcc0d52a87ad",
+								"text": "الْمِفْتاح",
+								"lang": "ar"
+							},
+							{
+								"clip": "3057b384bc63cdd1",
+								"text": "بِالسَّيّارَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1dbbeb4e597ee9bd",
+								"text": "The key, in the car.",
+								"lang": "en"
+							},
+							{
+								"clip": "5f0ed6d220a924ca",
+								"text": "الْمِفْتاح بِالسَّيّارَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0a6ec1af983dbddc",
+							"text": "يِسْلَمو يا خَيّي",
+							"lang": "ar"
+						}
+					],
+					"who": "Ghassan",
+					"phrase": {
+						"arabic": "يسلمو يا خيي",
+						"arabicTashkeel": "يِسْلَمو يا خَيّي",
+						"transliteration": "yislamu ya khayyi",
+						"english": "thanks, brother (to a man)"
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Meeting up",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "776e2049b17b0595",
+							"text": "The next day, he's calling again. This time, you really do need to meet.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "0f8d92ef9d316562",
+							"text": "You have two goals. Tell him what you did yesterday, or when you're free. Then agree on when and where to meet. Say \"help\" if you get stuck.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "Your brother Ghassan wants to meet up, but you're both busy. You need to find a time and place, and he also needs the car key.",
+				"studentRole": "a busy sibling",
+				"otherRole": "Ghassan, your brother, always in a rush",
+				"partner": "Ghassan",
+				"partnerGender": "m",
+				"goalEnglish": "Agree on when and where to meet, and help him find the key.",
+				"missions": [
+					{
+						"text": "Say what you did yesterday",
+						"phrase": {
+							"arabic": "مبارح رحت عالسوق",
+							"arabicTashkeel": "مْبارِح رِحْت عَالسّوق",
+							"transliteration": "mbarih riht 'as-su'",
+							"english": "yesterday I went to the market"
+						},
+						"hint": {
+							"clip": "68d37a65a5e4186d",
+							"text": "مْبارِح رِحْت عَالسّوق",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say when you're free",
+						"phrase": {
+							"arabic": "أنا فاضي بكرا",
+							"arabicTashkeel": "أَنا فاضي بُكْرا",
+							"transliteration": "ana fadi bukra",
+							"english": "I'm free tomorrow"
+						},
+						"hint": {
+							"clip": "d81ef19ae7b99184",
+							"text": "أَنا فاضي بُكْرا",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Agree on when and where to meet",
+						"phrase": {
+							"arabic": "رح كون هون بكرا",
+							"arabicTashkeel": "رَح كون هون بُكْرا",
+							"transliteration": "rah kun hon bukra",
+							"english": "I'll be here tomorrow"
+						},
+						"hint": {
+							"clip": "b287b3b11a416c8c",
+							"text": "رَح كون هون بُكْرا",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

@@ -1,0 +1,117 @@
+# base-b2-u20 Entrepreneurship (B2), guided.
+@partner Rami | m
+
+@phrase project | عِنْدي مَشْروع | 'indi mashru' | I have a project | عندي مشروع ; أنا عندي مشروع
+@phrase app-for | تَطْبيق لَلأَساتْذِة | tatbi' lal-asatze | an app for teachers | تطبيق للأساتذة ; تطبيق للاساتذة ; تطبيق لأساتذة
+@phrase project-app | مَشْروعي تَطْبيق لَلأَساتْذِة | mashru'i tatbi' lal-asatze | my project is an app for teachers | مشروعي تطبيق للأساتذة ; مشروعي تطبيق للاساتذة ; مشروعي هو تطبيق للأساتذة
+@phrase problem-is | الْمُشْكْلِة إِنّو | il-mushkle inno | the problem is that | المشكلة إنو ; المشكلة إنه ; المشكلة انو
+@phrase no-students | الأَساتْذِة ما بيلاقوا تْلاميذ | il-asatze ma bila'u tlamiz | teachers can't find students | الأساتذة ما بيلاقوا تلاميذ ; الاساتذة ما بيلاقو تلاميذ ; الأساتذة ما بيلاقوا طلاب
+@phrase problem-full | الْمُشْكْلِة إِنّو الأَساتْذِة ما بيلاقوا تْلاميذ | il-mushkle inno il-asatze ma bila'u tlamiz | the problem is that teachers can't find students | المشكلة إنو الأساتذة ما بيلاقوا تلاميذ ; المشكلة إنه الأساتذة ما بيلاقوا تلاميذ ; المشكلة انو الاساتذة ما بيلاقو تلاميذ ; المشكلة إنه الأساتذة ما بيلاقوا طلاب
+@phrase subscription | إِشْتِراك شَهْري | ishtirak shahri | a monthly subscription | اشتراك شهري ; إشتراك شهري
+@phrase profit-sub | مِنِرْبَح مِن إِشْتِراك شَهْري | minirbah min ishtirak shahri | we make a profit from a monthly subscription | منربح من اشتراك شهري ; منربح من إشتراك شهري ; من ربح من اشتراك شهري
+@phrase costs | التَّكاليف | it-takalif | the costs | التكاليف ; تكاليف
+@phrase costs-low | التَّكاليف مِش عالْيِة | it-takalif mish 'alye | the costs aren't high | التكاليف مش عالية ; التكاليف مو عالية
+@phrase need-money | بَدْنا حَدا يْمَوِّلْنا | badna hada ymawwilna | we need someone to fund us | بدنا حدا يمولنا
+@phrase risk | في مُخاطَرَة | fi mukhatara | there's a risk | في مخاطرة
+@phrase risk-worth | في مُخاطَرَة بَسّ بْتِسْوى | fi mukhatara bass btiswa | there's a risk, but it's worth it | في مخاطرة بس بتسوى ; في مخاطرة بس بتستاهل ; في مخاطرة بس بيسوى
+@phrase already | عِنّا مِيِّة أُسْتاذ مِن هَلَّق | 'inna miyyit ustaz min halla' | we already have a hundred teachers | عنا مية أستاذ من هلق ; عنا مية استاذ من هلأ ; عنا مية أستاذ من هلأ ; عنا ميت أستاذ من هلأ
+@phrase give-chance | أَعْطيني فُرْصَة | a'tini fursa | give me a chance (to a man) | أعطيني فرصة ; اعطيني فرصة ; عطيني فرصة
+@phrase r-two | مَعَك دْقيقْتين شو الْفِكْرَة؟ | ma'ak d'i'tein shu il-fikra? | you have two minutes, what's the idea? (to a man)
+@phrase r-why | وْمين بَدّو ياه؟ | w-min baddo yah? | and who wants it?
+@phrase r-money | وْكيف بْتِرْبَح؟ | w-kif btirbah? | and how do you make a profit? (to a man)
+@phrase r-first | أَوَّل مَشْروع إِلي خِسِر كِلّ شي | awwal mashru' ili khisir kill shi | my first project lost everything
+@phrase r-scared | إِنْتَ مِش خايِف؟ | inta mish khayif? | aren't you afraid? (to a man)
+@phrase r-yes | عَجَبِتْني بُكْرا مْنِحْكي بِالأَرْقام | 'ajabitni bukra mnihki bil-ar'am | I liked it, tomorrow we'll talk numbers
+
+@section I have a project
+T: This is the last lesson of B2. A mentor in Beirut has agreed to hear your idea, and he's heard hundreds. You need to be short, clear, and calm. I have a project. {project}
+YOU: project
+T: An app for teachers. {app-for}
+YOU: app-for
+T: My project is an app for teachers.
+YOU: project-app recall
+HELP: My project, an app, for teachers. {project-app:slow}
+
+@section The problem
+T: Every good pitch begins with a problem. The problem is that. {problem-is}
+YOU: problem-is
+T: Teachers can't find students. {no-students}
+YOU: no-students
+HELP: Teachers, they don't find, students. {no-students:slow}
+T: The problem is that teachers can't find students.
+YOU: problem-full recall
+HELP: The problem is that. {problem-is} Teachers, they don't find, students. {no-students}
+
+@section The money
+T: A monthly subscription. {subscription}
+YOU: subscription
+T: We make a profit from a monthly subscription. {profit-sub}
+NOTE: ح | A strong, breathy h at the end of the first word
+YOU: profit-sub
+HELP: We profit, from, a subscription, monthly. {profit-sub:slow}
+T: The costs. {costs}
+YOU: costs
+T: The costs aren't high.
+YOU: costs-low recall
+HELP: The costs, not, high. {costs-low:slow}
+T: We need someone to fund us. {need-money}
+YOU: need-money
+HELP: We want, someone, he funds us. {need-money:slow}
+
+@section The risk
+T: There's a risk. {risk}
+NOTE: خ | A raspy sound, and then a heavy t
+YOU: risk
+T: There's a risk, but it's worth it. {risk-worth}
+YOU: risk-worth
+HELP: There is, a risk, but, it's worth it. {risk-worth:slow}
+T: The old trading families of Tripoli, Aleppo, and Sidon would have understood you very well. A new business is only a caravan with better wifi.
+
+@section What you already have
+T: We already have a hundred teachers. {already}
+YOU: already
+HELP: We have, a hundred, teacher, from now. {already:slow}
+T: And if all else fails, give me a chance. {give-chance}
+NOTE: ص | A heavy s
+YOU: give-chance
+
+@section Two minutes
+T: His office is a table, a whiteboard, and a clock that you can hear.
+M: {r-two}
+T: How long do you have, in English?
+ENG: r-two | two minutes ; 2 minutes ; two ; 2
+T: Go. Your project is an app for teachers.
+YOU: project-app recall
+HELP: My project, an app, for teachers. {app-for}
+M: {r-why}
+T: Who wants it? Tell him the problem. Teachers can't find students.
+YOU: problem-full recall
+HELP: The problem is that, teachers, they don't find, students. {problem-full:slow}
+M: {r-money}
+T: You make a profit from a monthly subscription.
+YOU: profit-sub recall
+HELP: We profit, from, a subscription, monthly. {subscription}
+T: And the costs aren't high.
+YOU: costs-low recall
+HELP: The costs, not, high. {costs}
+M: {r-first}
+T: What happened to his first project, in English? Did it win, or did it lose everything?
+ENG: r-first | lost ; it lost everything ; lost everything ; it lost ; lose everything ; lose ; it failed ; he lost everything
+M: {r-scared}
+T: He asks if you're afraid. There's a risk, but it's worth it.
+YOU: risk-worth recall
+HELP: There is, a risk, but, it's worth it. {risk}
+T: Now your best card. You already have a hundred teachers.
+YOU: already recall
+HELP: We have, a hundred, teacher, from now. {already:slow}
+T: He stops writing. The clock ticks.
+M: {r-yes}
+T: When will you talk about the numbers, in English?
+ENG: r-yes | tomorrow ; it's tomorrow
+
+@section The next day
+T: You've brought the numbers. He's brought coffee, for two. That's a very good sign.
+T: You have two goals. Explain your project, and how it makes money. Then answer a hard question about costs, money, or risk. Say "help" if you need it.
+@mission project-app | Explain your project
+@mission profit-sub | Say how it makes money
+@mission risk-worth | Answer a question about the risk

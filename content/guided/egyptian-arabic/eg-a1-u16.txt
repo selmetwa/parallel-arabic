@@ -1,0 +1,133 @@
+# eg-a1-u16 Singular and Plural (A1), guided.
+@partner Hoda | f
+
+@phrase boy | وَلَد | walad | a boy
+@phrase boys | وِلَاد | wilaad | boys | أولاد
+@phrase girl | بِنْت | bint | a girl
+@phrase girls | بَنَات | banaat | girls
+@phrase man | رَاجِل | raagil | a man
+@phrase men | رِجَّالَة | riggaala | men | رجالة
+@phrase woman | سِتّ | sitt | a woman | 6
+@phrase women | سِتَّات | sittaat | women
+@phrase six | سِتَّة | sitta | six
+@phrase house | بِيت | beet | a house
+@phrase houses | بِيُوت | biyoot | houses
+@phrase flat | شَقَّة | sha''a | an apartment
+@phrase flats | شُقَق | shu'a' | apartments | شوا ; شوي
+@phrase book | كِتَاب | kitaab | a book
+@phrase books | كُتُب | kutub | books
+@phrase boys-girls | وِلَاد وِبَنَات | wilaad w-banaat | boys and girls | أولاد وبنات
+@phrase have-boy-girl | عَنْدِي وَلَد وِبِنْت | 'andi walad w-bint | I have a boy and a girl
+@phrase many-books | عَنْدِي كُتُب كْتِير | 'andi kutub kteer | I have lots of books | كتب كتير
+@phrase kteer | كْتِير | kteer | many, a lot
+@phrase who-man | مِين الرَّاجِل دَه؟ | meen ir-raagil da? | who is that man? | الراجل ده مين
+@phrase who-woman | مِين السِّتّ دِي؟ | meen is-sitt di? | who is that woman? | الست دي مين
+@phrase houses-di | الْبِيُوت دِي جِدِيدَة | il-biyoot di gideeda | these houses are new | البيوت جديدة
+@phrase house-da | الْبِيت دَه | il-beet da | this house
+@phrase women-where | السِّتَّات فِين؟ | is-sittaat feen? | where are the women? | فين الستات
+@phrase women-market | السِّتَّات فِي السُّوق | is-sittaat fis-soo' | the women are at the market
+@phrase doorman | دَه الْبَوَّاب | da il-bawwaab | that's the doorman
+@phrase flat-q | عَايِز بِيت وَلَّا شَقَّة؟ | 'aayiz beet walla sha''a? | do you want a house or an apartment? (to a man)
+@phrase want-flat | عَايِز شَقَّة | 'aayiz sha''a | I want an apartment | عايزة شقة ; شقة
+@phrase flats-here | فِيه شُقَق كْتِير هِنَا | fih shu'a' kteer hina | there are lots of apartments here
+@phrase flats-q | فِيه شُقَق هِنَا؟ | fih shu'a' hina? | are there apartments here? | فيه شقق
+@phrase kids-q | عَنْدَك وِلَاد؟ | 'andak wilaad? | do you have children? (to a man)
+
+@section Boys and girls
+T: In English, one book becomes two books. You just add an S. In Arabic, the word itself changes shape. It sounds scary, but there's a rhythm to it, and that's what we'll train today.
+T: A boy. {boy}
+YOU: boy
+T: Boys. {boys}
+YOU: boys
+T: The letters are the same. Only the vowels moved. {boy} {boys}
+T: A girl. {girl}
+YOU: girl
+T: Girls. {girls}
+YOU: girls
+T: Boys and girls. {boys-girls}
+YOU: boys-girls
+T: One or many? Tell me in English, what is this? {girls}
+ENG: girls | girls ; many girls ; many
+
+@section Men and women
+T: A man. {man}
+NOTE: ج | The Egyptian hard g, as in "go"
+YOU: man
+T: Men. {men}
+YOU: men
+HELP: Hold the G, then stretch the A. {men:slow}
+T: A woman. {woman}
+T: It's polite and very Egyptian. Hold the T at the end. {woman:slow}
+YOU: woman
+T: Don't mix it up with six, which has one more vowel. {six}
+T: Women. {women}
+YOU: women
+T: That's the friendly kind of plural, where you only add an ending. Many she words work like this.
+T: One or many? In English, what is this? {men}
+ENG: men | men ; many men ; many
+
+@section Places and books
+T: A house. {house}
+YOU: house
+T: Houses. {houses}
+YOU: houses
+T: An apartment. {flat}
+NOTE: ق | A catch in the throat, held a little longer here
+YOU: flat
+HELP: Sh, then stop your breath, then open. {flat:slow}
+T: Apartments. {flats}
+YOU: flats
+HELP: Two little stops this time. {flats:slow}
+T: You know a book. {book} So here are books. {books}
+YOU: books
+T: From memory. What was the word for houses?
+YOU: houses recall
+HELP: It starts like the word for house, with a long vowel at the end. {houses:slow}
+
+@section Lots of them
+T: To say many, or a lot, put this after the word. {kteer}
+YOU: kteer
+T: I have lots of books. {many-books}
+YOU: many-books
+HELP: I have, books, many. {many-books:slow}
+T: Hoda, your neighbor, asks if you have children. In this lesson, you do. Say you have a boy and a girl.
+M: {kids-q}
+YOU: have-boy-girl recall
+HELP: I have, a boy, and a girl. {have-boy-girl:slow}
+
+@section The secret of plural things
+T: Here's a rule that surprises everyone. This house. {house-da}
+T: House is a he word. But when there are many houses, Arabic treats the whole group as one she. Listen. {houses-di}
+T: That's, these houses are new. The word for this, and the word for new, both sound like they're for one woman. {houses-di:slow}
+YOU: houses-di
+HELP: The houses, this, new. {houses-di:slow}
+T: This only happens with things. People are still they.
+T: To ask about a person you can see, start with who. Who is that man? {who-man}
+YOU: who-man
+T: Now ask, who is that woman?
+YOU: who-woman recall
+HELP: Who, the woman, and then this, for a she. {who-woman:slow}
+
+@section On the balcony with Hoda
+T: You and Hoda are on the balcony, watching the street. A man is sitting by the gate. Ask who he is.
+YOU: who-man recall
+HELP: Who, the man, this. {who-man:slow}
+M: {doorman}
+T: He's the doorman. In Cairo, the doorman knows everything about everyone in the building.
+T: The street is quiet today. Ask where the women are.
+YOU: women-where recall
+HELP: The women, and then where. {women-where:slow}
+M: {women-market}
+T: In English, where are they?
+ENG: women-market | market ; at the market ; the market
+T: Hoda heard you're looking for a place to live. Tell her you want an apartment.
+M: {flat-q}
+YOU: want-flat recall
+HELP: I want, and then an apartment. {flat}
+M: {flats-here}
+
+@section Your chat with Hoda
+T: Now chat with Hoda by yourself. You've just moved in, and she knows everyone on the street.
+T: You have two goals. Ask about one person you can see. Then talk about more than one of something, like apartments, men, or children. Say "help" if you need it.
+@mission who-man | Ask about one person you can see
+@mission flats-q | Talk about more than one of something

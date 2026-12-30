@@ -1,0 +1,131 @@
+# eg-b1-u14 The News Bulletin (B1), guided.
+@partner Uncle Mahmoud | m
+
+@phrase news | الْأَخْبَار | il-akhbaar | the news | أخبار
+@phrase bulletin | نَشْرِة الْأَخْبَار | nashrit il-akhbaar | the news bulletin | نشرة أخبار
+@phrase latest | آخِر الْأَخْبَار | aakhir il-akhbaar | the latest news | أخر الأخبار ; اخر الاخبار
+@phrase latest-weather | عَايِز آخِر الْأَخْبَار عَن الْجَوّ | 'aayiz aakhir il-akhbaar 'an ig-gaww | I want the latest news about the weather (a man) | عايزة آخر الأخبار عن الجو ; عايز أعرف آخر الأخبار عن الجو ; عايزة أعرف آخر الأخبار عن الجو ; آخر الأخبار عن الجو
+@phrase breaking | خَبَر عَاجِل | khabar 'aagil | breaking news
+@phrase headlines | الْعَنَاوِين | il-'anaween | the headlines | عناوين الأخبار ; عناوين
+@phrase anchor | الْمُذِيع | il-muzee' | the news anchor | مذيع ; مذيع الأخبار
+@phrase report | تَقْرِير | ta'reer | a report | التقرير
+@phrase live | بَثّ مُبَاشِر | bass mubaashir | a live broadcast | مباشر ; على الهوا
+@phrase talks-about | بِيِتْكَلِّم عَن | biyitkallim 'an | he's talking about
+@phrase talks-what-q | بِيِتْكَلِّم عَن إِيه؟ | biyitkallim 'an eh? | what's he talking about? | هو بيتكلم عن إيه
+@phrase talks-metro | بِيِتْكَلِّم عَن الْمِتْرُو | biyitkallim 'an il-mitru | he's talking about the metro | هو بيتكلم عن المترو
+@phrase what-happened | حَصَل إِيه؟ | hasal eh? | what happened? | إيه اللي حصل ; إيه حصل
+@phrase important | دَه مُهِمّ | da muhimm | this is important | أيوه ده مهم ; مهم
+@phrase louder | عَلِّي الصُّوت | 'alli s-soot | turn up the volume | علي الصوت شوية ; علي الصوت لو سمحت
+@phrase my-opinion | فِي رَأْيِي | fi ra'yi | in my opinion | رأيي إن ; رأيي
+@phrase opinion-good | فِي رَأْيِي الْمِتْرُو حِلّ كُوَيِّس | fi ra'yi l-mitru hall kwayyis | in my opinion, the metro is a good solution | رأيي إن المترو حل كويس ; المترو حل كويس ; رأيي المترو حل كويس ; في رأيي ده حل كويس ; في رأيي المترو كويس
+@phrase viewpoint | مِن وِجْهِة نَظَرِي | min wighit nazari | from my point of view | من وجهة نظري
+@phrase view-traffic | مِن وِجْهِة نَظَرِي الزَّحْمَة هِيَّ الْمُشْكِلَة | min wighit nazari z-zahma hiyya l-mushkila | from my point of view, the traffic is the problem | من وجهة نظري المشكلة هي الزحمة ; من وجهة نظري المشكلة الزحمة ; من وجهة نظري الزحمة المشكلة ; الزحمة هي المشكلة ; في رأيي الزحمة هي المشكلة
+@phrase agree | مَعَاك حَقّ | ma'aak ha'' | you're right (to a man) | عندك حق
+@phrase not-agree | مِش مُتَّفِق | mish muttafi' | I don't agree (a man) | مش متفقة ; أنا مش متفق ; أنا مش متفقة ; مش موافق ; مش موافقة ; أنا مش موافق ; أنا مش موافقة
+@phrase nine-oclock | السَّاعَة تِسْعَة نَشْرِة الْأَخْبَار | is-saa'a tis'a, nashrit il-akhbaar | it's nine o'clock, the news
+@phrase look-breaking | بُصّ خَبَر عَاجِل | buss, khabar 'aagil | look, breaking news (to a man)
+@phrase new-line | خَطّ مِتْرُو جِدِيد هَيِفْتَح بُكْرَه | khatt mitru gdeed hayiftah bukra | a new metro line will open tomorrow
+@phrase opinion-q | إِيه رَأْيَك يَا اِبْنِي؟ | eh ra'yak ya ibni? | what do you think, my boy?
+@phrase buses | لَأ لَازِم أُتُوبِيسَات أَكْتَر | la', laazim utubisaat aktar | no, there have to be more buses
+
+@section Nine o'clock
+T: In many Egyptian homes, the news is on every evening, and everyone has something to say about it. Tonight that includes you. The news. {news}
+NOTE: خ | A raspy sound at the back of the mouth
+YOU: news
+T: You met one piece of it before, in, oh, white news.
+T: The news bulletin. {bulletin}
+YOU: bulletin
+HELP: Bulletin, of the news, with a T joining them. {bulletin:slow}
+T: The latest news. Latest is the word for last. {latest}
+YOU: latest
+T: Now say, I want the latest news about the weather.
+YOU: latest-weather recall
+HELP: I want, the latest news, about, the weather. {latest-weather:slow}
+
+@section On the screen
+T: News programs use formal Arabic, but these words will get you a long way. Breaking news. {breaking}
+YOU: breaking
+HELP: News, urgent. {breaking:slow}
+T: The headlines. It's also the word for addresses. {headlines}
+YOU: headlines
+T: The anchor. {anchor}
+YOU: anchor
+HELP: It ends with a squeeze. {anchor:slow}
+T: A report. {report}
+YOU: report
+T: And a live broadcast. {live}
+YOU: live
+T: If you see these words in the corner of the screen, is the match recorded, or live? {live}
+ENG: live | live ; it's live ; live broadcast
+
+@section What's he saying?
+T: He's talking about. {talks-about}
+YOU: talks-about
+T: Ask what he's talking about.
+YOU: talks-what-q recall
+HELP: He's talking, about, what. {talks-what-q:slow}
+T: And answer. He's talking about the metro.
+YOU: talks-metro recall
+HELP: He's talking, about, the metro. {talks-metro:slow}
+T: What happened? Here's the quick version, with what at the end. {what-happened}
+YOU: what-happened
+T: This is important. {important}
+YOU: important
+T: Turn up the volume. Literally, raise the sound. {louder}
+YOU: louder
+HELP: Raise, the sound. {louder:slow}
+
+@section In my opinion
+T: In my opinion. {my-opinion}
+YOU: my-opinion
+HELP: In, my opinion, with a small catch after the R. {my-opinion:slow}
+T: In my opinion, the metro is a good solution. {opinion-good}
+YOU: opinion-good
+HELP: In my opinion, the metro, a solution, good. {opinion-good:slow}
+T: And a bit more formal. From my point of view. {viewpoint}
+NOTE: ظ | A heavy z
+YOU: viewpoint
+HELP: From, the direction, of my look. {viewpoint:slow}
+T: From my point of view, the traffic is the problem. {view-traffic}
+YOU: view-traffic
+HELP: From my point of view, the traffic, it's, the problem. {view-traffic:slow}
+
+@section You're right. Or not.
+T: You're right. Literally, you have truth with you. {agree}
+YOU: agree
+T: And, I don't agree. A woman adds an A. {not-agree}
+YOU: not-agree
+T: Disagreeing is fine, even with someone older, as long as you're warm about it. Being silent is what worries people.
+
+@section Watching with Uncle Mahmoud
+T: Dinner's over, and Uncle Mahmoud has the remote.
+M: {nine-oclock}
+T: You're going to the beach tomorrow. Tell him what news you want. The latest, about the weather.
+YOU: latest-weather recall
+HELP: I want, the latest news, about, the weather.
+M: {look-breaking}
+T: Breaking news. You can't hear a thing. Ask him to turn it up.
+YOU: louder recall
+HELP: Raise, the sound.
+T: A man in a suit is standing at a station. Ask what he's talking about.
+YOU: talks-what-q recall
+HELP: He's talking, about, what.
+M: {new-line}
+T: What's opening tomorrow, in English?
+ENG: new-line | a new metro line ; new metro line ; metro line ; a metro line ; the metro ; a new metro ; a new subway line ; the new metro line ; metro ; new metro
+M: {opinion-q}
+T: He's turned the sound off. He really wants to know. Say that in your opinion, the metro is a good solution.
+YOU: opinion-good recall
+HELP: In my opinion, the metro, a solution, good.
+M: {buses}
+T: He says no, there should be more buses. Tell him that from your point of view, the traffic is the problem.
+YOU: view-traffic recall
+HELP: From my point of view, the traffic, it's, the problem.
+M: {agree}
+T: You're right, he says. Enjoy it. It may not happen again tonight.
+
+@section Your opinion
+T: Now watch the news with him on your own. There's a new story on, and he's already shaking his head.
+T: You have two goals. Ask what happened, or what they're talking about, and give your opinion. Say "help" if you need it.
+@mission what-happened | Ask about the story
+@mission opinion-good | Give your opinion

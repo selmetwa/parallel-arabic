@@ -1,0 +1,129 @@
+# eg-b1-u12 Electrical and Household Appliances (B1), guided.
+@partner Mr. Adel | m
+
+@phrase washer | غَسَّالَة | ghassaala | a washing machine | الغسالة
+@phrase is-washer | فِيه غَسَّالَة؟ | feeh ghassaala? | is there a washing machine? | في غسالة ; فيه غسالة في الشقة
+@phrase blender | خَلَّاط | khallaat | a blender | الخلاط
+@phrase heater | دَفَّايَة | daffaaya | a heater | الدفاية
+@phrase water-heater | السَّخَّان | is-sakhkhaan | the water heater | سخان
+@phrase ac | التَّكْيِيف | it-takyeef | the air conditioning | تكييف
+@phrase is-ac | فِيه تَكْيِيف؟ | feeh takyeef? | is there air conditioning? | في تكييف ; فيه تكييف في الشقة
+@phrase vacuum | مَكْنَسَة كَهْرَبَا | maknasa kahraba | a vacuum cleaner | مكنسة كهربائية ; مكنسة ; مكنسة كهرباء
+@phrase iron | مَكْوَة | makwa | an iron | مكواة ; المكوة
+@phrase screen | شَاشَة | shaasha | a screen, a TV | الشاشة
+@phrase charger | الشَّاحِن | ish-shaahin | the charger | شاحن
+@phrase plug-broken | الْفِيشَة بَايْظَة | il-feesha bayza | the plug is broken | الفيشة بايظه ; الفيشة خربانة
+@phrase electricity | الْكَهْرَبَا | ik-kahraba | electricity | الكهرباء ; كهربا
+@phrase power-out | الْكَهْرَبَا قَاطْعَة | ik-kahraba 'at'a | the electricity is off | الكهرباء قاطعة ; النور قاطع ; الكهربا مقطوعة ; الكهرباء مقطوعة ; النور قطع ; الكهربا قطعت
+@phrase works-m | شَغَّال | shaghghaal | working, on (for a "he" word)
+@phrase not-working | مِش شَغَّال | mish shaghghaal | not working (for a "he" word)
+@phrase heater-not | السَّخَّان مِش شَغَّال | is-sakhkhaan mish shaghghaal | the water heater isn't working | سخان المية مش شغال ; السخان بايظ
+@phrase fridge-not | التَّلَّاجَة مِش شَغَّالَة | it-tallaaga mish shaghghaala | the fridge isn't working | التلاجة بايظة
+@phrase ac-not | التَّكْيِيف مِش شَغَّال | it-takyeef mish shaghghaal | the air conditioning isn't working | التكييف بايظ
+@phrase turn-on | شَغَّل التَّكْيِيف | shaghghal it-takyeef | turn on the air conditioning (to a man) | شغل التكييف لو سمحت
+@phrase turn-off | اِطْفِي التِّلِفِزْيُون | itfi t-tilifizyoon | turn off the TV | إطفي التلفزيون ; أطفي التلفزيون ; اقفل التلفزيون
+@phrase fix-q | مُمْكِن تِصَلَّحُه؟ | mumkin tisallahu? | can you fix it? (to a man) | ممكن تصلحه لو سمحت ; ممكن تصلح السخان ; ممكن حد يصلحه
+@phrase hello | أَلُو أَيْوَه خِير؟ | aloo, aywa, kheer? | hello, yes, is everything OK?
+@phrase power-out-q | وِالْكَهْرَبَا شَغَّالَة؟ | wik-kahraba shaghghaala? | and is the electricity on?
+@phrase power-back | هَتِرْجَع كَمَان سَاعَة | hatirga' kamaan saa'a | it'll be back in an hour
+@phrase plumber | هَبْعَتْلَك حَدّ بُكْرَه الصُّبْح | hab'atlak hadd bukra s-subh | I'll send you someone tomorrow morning (to a man)
+@phrase else-q | فِيه مُشْكِلَة تَانْيَة؟ | feeh mushkila tanya? | is there another problem?
+
+@section Machines that do things
+T: Today you're renting a flat in Cairo, and something will definitely break. First, the good news. Arabic has a shape for machines. To wash, becomes a washer. {washer}
+NOTE: غ | Like a soft gargle, similar to a French r
+YOU: washer
+HELP: Double the S, and make the next A long. {washer:slow}
+T: To mix, becomes a mixer. A blender. {blender}
+YOU: blender
+HELP: A rasp, then double the L. {blender:slow}
+T: To make warm, becomes a warmer. A heater. {heater}
+YOU: heater
+T: And from the word for hot water, the water heater. {water-heater}
+YOU: water-heater
+T: A doubled middle, and then a long A. When you hear that shape, think of a thing, or a person, that does something all day.
+
+@section Around the flat
+T: Air conditioning. {ac}
+YOU: ac
+T: An iron, for clothes. {iron}
+YOU: iron
+T: A vacuum cleaner. Literally, an electric broom. {vacuum}
+YOU: vacuum
+HELP: A broom, of electricity. {vacuum:slow}
+T: A screen. People say it for the TV itself. {screen}
+YOU: screen
+T: You're looking at the flat. Ask if there's a washing machine.
+YOU: is-washer recall
+HELP: Is there, a washing machine. {is-washer:slow}
+T: And ask if there's air conditioning. It's July.
+YOU: is-ac recall
+HELP: Is there, air conditioning. {is-ac:slow}
+
+@section On and off
+T: Working, or switched on. The same shape again, from the word for work. {works-m}
+YOU: works-m
+T: Turn on the air conditioning. {turn-on}
+YOU: turn-on
+HELP: Make it work, the air conditioning. {turn-on:slow}
+T: Turn off the TV. It's the verb for putting out a fire. {turn-off}
+YOU: turn-off
+HELP: A heavy T, right at the start. {turn-off:slow}
+
+@section It's not working
+T: Not working. {not-working}
+YOU: not-working
+T: So, the water heater isn't working.
+YOU: heater-not recall
+HELP: The water heater, not, working. {heater-not:slow}
+T: A fridge is a she, so working gets an A. Say, the fridge isn't working.
+YOU: fridge-not recall
+HELP: The fridge, not, working, in its she form. {fridge-not:slow}
+T: Now a wonderful word. It means broken, ruined, or gone off. The plug is broken. {plug-broken}
+YOU: plug-broken
+HELP: The plug, ruined. {plug-broken:slow}
+T: What's the problem here, in English? {ac-not}
+ENG: ac-not | the air conditioning isn't working ; air conditioning ; the ac isn't working ; the air conditioner isn't working ; ac ; the ac is broken ; the air conditioning is broken ; the air conditioning ; the air conditioner ; the ac is not working ; the air conditioning is not working ; air conditioner isn't working
+
+@section When everything goes dark
+T: Electricity. {electricity}
+YOU: electricity
+T: The electricity is off. Literally, it's cut. {power-out}
+NOTE: ق | In Egypt, usually just a catch in the throat
+YOU: power-out
+HELP: The electricity, cutting out. {power-out:slow}
+T: And the charger, which is suddenly the most important thing you own. {charger}
+YOU: charger
+T: Can you fix it? {fix-q}
+YOU: fix-q
+HELP: Possible, you fix it. {fix-q:slow}
+
+@section Calling Mr. Adel
+T: It's a cold January morning, and there's no hot water. You call Mr. Adel, your landlord.
+M: {hello}
+T: He asks if everything's OK. It isn't. Tell him the water heater isn't working.
+YOU: heater-not recall
+HELP: The water heater, not, working.
+M: {power-out-q}
+T: What is he asking about, in English?
+ENG: power-out-q | electricity ; the electricity ; is the electricity on ; if the electricity is on ; if the electricity is working ; is the electricity working ; power ; the power ; is the power on ; if the power is on
+T: You try the lights. Nothing. Tell him the electricity is off.
+YOU: power-out recall
+HELP: The electricity, cutting out.
+M: {power-back}
+T: An hour later, the lights are back, but the water's still cold. You call again, and ask if he can fix it.
+YOU: fix-q recall
+HELP: Possible, you fix it.
+M: {plumber}
+T: He'll send somebody tomorrow morning.
+M: {else-q}
+T: Well, since he asked. Tell him the fridge isn't working, either.
+YOU: fridge-not recall
+HELP: The fridge, not, working, in its she form.
+T: There's a long silence, and then he says he'll come himself.
+
+@section Your flat
+T: Now make the call on your own. Something else has stopped working, and Mr. Adel has just picked up.
+T: You have two goals. Tell him what isn't working, and ask him to fix it. Say "help" if you need it.
+@mission heater-not | Say what isn't working
+@mission fix-q | Ask him to fix it

@@ -1,0 +1,130 @@
+# base-a2-u10 Shopping (A2), guided.
+@partner Abu Walid | m
+
+@phrase how-much | بِكام هاد؟ | bi-kam had? | how much is this? | بكم هاد ; بكم هذا ; قديش هاد ; بكام هاد ; قديش حقه
+@phrase cost-m | قَدّيش حَقّو؟ | addesh ha''o? | how much does it cost? | قديش حقه ; قديش حقو ; بكم هاد
+@phrase cheese | الْجِبْنِة | ij-jibne | the cheese | جبنة ; الجبنة
+@phrase cheese-cost | قَدّيش حَقّ الْجِبْنِة؟ | addesh ha'' ij-jibne? | how much is the cheese? | قديش الجبنة ; قديش حق الجبنة ; بكم الجبنة ; بكام الجبنة
+@phrase want-oil | بَدّي زَيْت | baddi zeit | I want oil | بدي الزيت ; بدي زيت زيتون
+@phrase money | مَصاري | masari | money | مصاري ; المصاري
+@phrase no-money | ما مَعي مَصاري | ma ma'i masari | I don't have money on me | ما معي مصاري ; ما عندي مصاري
+@phrase cash | كاش | kash | cash | كاش ; نقدي
+@phrase card | كَرْت | kart | a card | كارت ; بطاقة ; الكرت
+@phrase pay | إِدْفَع | idfa' | I pay | ادفع ; أدفع
+@phrase pay-card | فيني إِدْفَع بِالْكَرْت؟ | fini idfa' bil-kart? | can I pay by card? | فيني ادفع بالكرت ; فيني أدفع بالكارت ; فيني ادفع بالبطاقة ; ممكن ادفع بالكرت ; فيني ادفع بالكارد ; فيني أدفع بالكرت
+@phrase expensive | غالي | ghali | expensive | غالي ; غالية
+@phrase too-expensive | غالي كْتير | ghali ktir | very expensive | كتير غالي ; غالي كتير
+@phrase cheap | رْخيص | rkhis | cheap | رخيص ; رخيصة
+@phrase discount | خَصِم | khasim | a discount | خصم ; حسم
+@phrase is-discount | في خَصِم؟ | fi khasim? | is there a discount? | في خصم ; في حسم
+@phrase receipt | الْفاتورَة | il-fatura | the receipt | فاتورة ; الفاتورة
+@phrase receipt-please | الْفاتورَة مِن فَضْلَك | il-fatura min fadlak | the receipt, please (to a man) | الفاتورة من فضلك ; الفاتورة لو سمحت ; فاتورة من فضلك
+@phrase bag | كيس | kis | a bag | كيس
+@phrase no-bag | ما بَدّي كيس شُكْراً | ma baddi kis shukran | I don't want a bag, thanks | ما بدي كيس ; لا ما بدي كيس شكرا ; لا شكرا ما بدي كيس
+@phrase what-want-q | شو بَدَّك الْيوم؟ | shu baddak il-yom? | what do you want today? (to a man)
+@phrase ten-dinar | بْعَشْرَة دَنانير | b-'ashra dananir | it's ten dinars
+@phrase for-you-eight | إِلَك بِتْمانْيِة | ilak bi-tmanye | for you, eight (to a man)
+@phrase cash-card-q | كاش وَلّا كَرْت؟ | kash walla kart? | cash or card?
+@phrase bag-q | بَدَّك كيس؟ | baddak kis? | do you want a bag? (to a man)
+
+@section How much is it?
+T: You're in a small shop in Amman, buying food for a dinner party. There are no price tags anywhere. So, point at something. How much is this? {how-much}
+YOU: how-much
+T: Another way to ask is, how much is its price? {cost-m}
+NOTE: ق | A clean stop in the throat, twice in this one
+YOU: cost-m
+HELP: How much, and then, its price. {cost-m:slow}
+T: The cheese. {cheese}
+NOTE: ج | Soft, like the s in measure
+YOU: cheese
+T: How much is the cheese? {cheese-cost}
+YOU: cheese-cost
+HELP: How much, the price of, the cheese. {cheese-cost:slow}
+T: Now ask it from memory.
+YOU: cheese-cost recall
+HELP: How much, the price of, the cheese. {cheese}
+
+@section Expensive and cheap
+T: Expensive. {expensive}
+NOTE: غ | A raspy sound, like a light gargle
+YOU: expensive
+HELP: Start with a gargle. {expensive:slow}
+T: The same word also means dear, as in a dear friend. Now, very expensive.
+YOU: too-expensive recall
+HELP: Expensive, and then, very. {too-expensive:slow}
+T: Cheap. {cheap}
+YOU: cheap
+HELP: An R, then a raspy sound, and a heavy S. {cheap:slow}
+T: What is this, in English? {expensive}
+ENG: expensive | expensive ; it's expensive ; dear
+
+@section A better price
+T: A discount. {discount}
+NOTE: ص | A heavy s, further back in the mouth
+YOU: discount
+T: Is there a discount? You can build that yourself.
+YOU: is-discount recall
+HELP: There is, and then, a discount. {is-discount:slow}
+T: In a small shop or a market, asking is part of the fun. In a supermarket, you'd get a strange look.
+
+@section Money
+T: Money. {money}
+YOU: money
+HELP: Three beats, with a long E at the end. {money:slow}
+T: I don't have money on me. {no-money}
+YOU: no-money
+HELP: Not, with me, money. {no-money:slow}
+T: Cash, and card, are easy. {cash} {card}
+T: I pay. {pay}
+YOU: pay
+HELP: It finishes with a squeeze in the throat. {pay:slow}
+T: Can I pay by card? {pay-card}
+YOU: pay-card
+HELP: Can I, pay, by card. {pay-card:slow}
+
+@section At the till
+T: The receipt. {receipt}
+YOU: receipt
+T: Add please, to a man. The receipt, please.
+YOU: receipt-please recall
+HELP: The receipt, and then, please. {receipt-please:slow}
+T: A bag. {bag}
+YOU: bag
+T: I don't want a bag, thanks. {no-bag}
+YOU: no-bag
+HELP: I don't want, a bag, thanks. {no-bag:slow}
+
+@section Abu Walid's shop
+T: This is Abu Walid's shop. He has the best olive oil in the street, and he'll tell you so.
+M: {what-want-q}
+T: Say you want oil.
+YOU: want-oil recall
+HELP: I want, and then, oil. {want-oil:slow}
+T: Now ask how much it is.
+YOU: how-much recall
+HELP: For how much, and then, this. {how-much:slow}
+M: {ten-dinar}
+T: How many dinars, in English?
+ENG: ten-dinar | ten ; 10 ; ten dinars ; 10 dinars ; ten dinar
+T: Tell him that's very expensive.
+YOU: too-expensive recall
+HELP: Expensive, very. {expensive}
+M: {for-you-eight}
+T: What's the new price?
+ENG: for-you-eight | eight ; 8 ; eight dinars ; 8 dinars ; eight dinar
+T: Well done.
+M: {cash-card-q}
+T: You have no cash. Ask if you can pay by card.
+YOU: pay-card recall
+HELP: Can I, pay, by card. {card}
+M: {bag-q}
+T: You brought your own. Say you don't want a bag.
+YOU: no-bag recall
+HELP: I don't want, a bag. {no-bag:slow}
+
+@section Your turn to bargain
+T: Your guests are coming at eight, and you still need a few things. Go back in, and don't accept the first price.
+T: You have two goals. Ask the price of something. Then ask for a discount, or ask how you can pay. Say "help" if you need it.
+@mission how-much | Ask the price of something
+@mission is-discount | Ask for a discount
+@mission pay-card | Ask how you can pay

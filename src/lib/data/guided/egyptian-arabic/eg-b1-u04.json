@@ -1,0 +1,2006 @@
+{
+	"topicId": "eg-b1-u04",
+	"dialect": "egyptian-arabic",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "At the station",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "00cd433ae2447c35",
+							"text": "The night train to Aswan. Nearly nine hundred kilometers, with the Nile outside your window. First you need a ticket, and there's a line behind you. The train station.",
+							"lang": "en"
+						},
+						{
+							"clip": "d5ce883f69612a39",
+							"text": "مَحَطِّة الْقَطْر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "محطة القطر",
+						"arabicTashkeel": "مَحَطِّة الْقَطْر",
+						"transliteration": "mahattit il-'atr",
+						"english": "the train station"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "محطة القطر",
+							"arabicTashkeel": "مَحَطِّة الْقَطْر",
+							"transliteration": "mahattit il-'atr",
+							"english": "the train station"
+						},
+						"accept": [
+							"محطة القطر",
+							"محطة قطر",
+							"محطة القطار"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d5ce883f69612a39",
+							"text": "مَحَطِّة الْقَطْر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a46873c14ef0857e",
+							"text": "مَحَطِّة الْقَطْر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "78b84727e8b4acc5",
+							"text": "It means: the train station.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a156bacf3b310cff",
+								"text": "مَحَطِّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "2630fe3a811ae2cb",
+								"text": "الْقَطْر",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ae10c386aca4a19d",
+								"text": "Station and train, joined by a T.",
+								"lang": "en"
+							},
+							{
+								"clip": "a46873c14ef0857e",
+								"text": "مَحَطِّة الْقَطْر",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "702d66edfa6860eb",
+							"text": "To say to a place on a ticket, put an L sound on the front of it. I'd like a ticket to Aswan.",
+							"lang": "en"
+						},
+						{
+							"clip": "3278e7fba9019ece",
+							"text": "عَايِز تَذْكَرَة لِأَسْوَان",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عايز تذكرة لأسوان",
+						"arabicTashkeel": "عَايِز تَذْكَرَة لِأَسْوَان",
+						"transliteration": "'aayiz tazkara li-Aswaan",
+						"english": "I'd like a ticket to Aswan (a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عايز تذكرة لأسوان",
+							"arabicTashkeel": "عَايِز تَذْكَرَة لِأَسْوَان",
+							"transliteration": "'aayiz tazkara li-Aswaan",
+							"english": "I'd like a ticket to Aswan (a man)"
+						},
+						"accept": [
+							"عايز تذكرة لأسوان",
+							"عايزة تذكرة لأسوان",
+							"تذكرة لأسوان",
+							"عايز تذكرة أسوان",
+							"عايزة تذكرة أسوان",
+							"لو سمحت عايز تذكرة لأسوان",
+							"لو سمحت عايزة تذكرة لأسوان"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3278e7fba9019ece",
+							"text": "عَايِز تَذْكَرَة لِأَسْوَان",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b74c1314f4daf923",
+							"text": "عَايِز تَذْكَرَة لِأَسْوَان",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7c11c045b2b51dd6",
+							"text": "It means: I'd like a ticket to Aswan, a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "edd8cf8b1e63fc79",
+								"text": "عَايِز",
+								"lang": "ar"
+							},
+							{
+								"clip": "b709963c3847da4d",
+								"text": "تَذْكَرَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "2c2f99f7846e5b0a",
+								"text": "لِأَسْوَان",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1591474e5d0ec260",
+								"text": "I want, a ticket, to Aswan.",
+								"lang": "en"
+							},
+							{
+								"clip": "b74c1314f4daf923",
+								"text": "عَايِز تَذْكَرَة لِأَسْوَان",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f9ba4ca2b76a08c1",
+							"text": "Two tickets. Arabic has a special ending for two of anything.",
+							"lang": "en"
+						},
+						{
+							"clip": "bb9d6c4b00781b31",
+							"text": "تَذْكَرْتِين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تذكرتين",
+						"arabicTashkeel": "تَذْكَرْتِين",
+						"transliteration": "tazkarteen",
+						"english": "two tickets"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تذكرتين",
+							"arabicTashkeel": "تَذْكَرْتِين",
+							"transliteration": "tazkarteen",
+							"english": "two tickets"
+						},
+						"accept": [
+							"تذكرتين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "bb9d6c4b00781b31",
+							"text": "تَذْكَرْتِين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0c6c353c735bb5ce",
+							"text": "تَذْكَرْتِين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8c75ef35b5d58587",
+							"text": "It means: two tickets.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "74c9bf825961237a",
+							"text": "It works everywhere: two days, two hours, two coffees. You don't even need the number.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Times",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "5501ec04e2c5c139",
+							"text": "When does it leave? The verb really means, go up, or come out.",
+							"lang": "en"
+						},
+						{
+							"clip": "08b186ba11d12847",
+							"text": "هَيِطْلَع إِمْتَى؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هيطلع إمتى؟",
+						"arabicTashkeel": "هَيِطْلَع إِمْتَى؟",
+						"transliteration": "hayitla' imta?",
+						"english": "when does it leave?"
+					},
+					"note": {
+						"letter": "ع",
+						"text": "A squeeze, right after the L"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هيطلع إمتى؟",
+							"arabicTashkeel": "هَيِطْلَع إِمْتَى؟",
+							"transliteration": "hayitla' imta?",
+							"english": "when does it leave?"
+						},
+						"accept": [
+							"هيطلع إمتى؟",
+							"هتطلع إمتى",
+							"بيطلع إمتى",
+							"القطر هيطلع إمتى",
+							"القطر بيطلع إمتى",
+							"حيطلع إمتى",
+							"هيطلع امتي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "08b186ba11d12847",
+							"text": "هَيِطْلَع إِمْتَى؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "58e2fcda4729b773",
+							"text": "هَيِطْلَع إِمْتَى؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "63e4533ef06c1e9e",
+							"text": "It means: when does it leave?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d223a5940beafcfe",
+								"text": "هَيِطْلَع",
+								"lang": "ar"
+							},
+							{
+								"clip": "3f2f90fe211ce572",
+								"text": "إِمْتَى؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "26562bb61b8ad035",
+								"text": "It will leave, when.",
+								"lang": "en"
+							},
+							{
+								"clip": "58e2fcda4729b773",
+								"text": "هَيِطْلَع إِمْتَى؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "54be1736b2380327",
+							"text": "When does it arrive?",
+							"lang": "en"
+						},
+						{
+							"clip": "fd1e5472d9f2cd37",
+							"text": "هَيُوصَل إِمْتَى؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هيوصل إمتى؟",
+						"arabicTashkeel": "هَيُوصَل إِمْتَى؟",
+						"transliteration": "hayuusal imta?",
+						"english": "when does it arrive?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هيوصل إمتى؟",
+							"arabicTashkeel": "هَيُوصَل إِمْتَى؟",
+							"transliteration": "hayuusal imta?",
+							"english": "when does it arrive?"
+						},
+						"accept": [
+							"هيوصل إمتى؟",
+							"هيوصل امتى",
+							"بيوصل إمتى",
+							"القطر هيوصل إمتى",
+							"هتوصل إمتى"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "fd1e5472d9f2cd37",
+							"text": "هَيُوصَل إِمْتَى؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4ccbc3940b2970a1",
+							"text": "هَيُوصَل إِمْتَى؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a6e2368b7e26e609",
+							"text": "It means: when does it arrive?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "32cad6d64be79b95",
+								"text": "هَيُوصَل",
+								"lang": "ar"
+							},
+							{
+								"clip": "3f2f90fe211ce572",
+								"text": "إِمْتَى؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8c8ca9bca0286856",
+								"text": "It will arrive, when.",
+								"lang": "en"
+							},
+							{
+								"clip": "4ccbc3940b2970a1",
+								"text": "هَيُوصَل إِمْتَى؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "dc4edfc0132db35f",
+							"text": "A set time, or an appointment.",
+							"lang": "en"
+						},
+						{
+							"clip": "a14916d34134b213",
+							"text": "مِيعَاد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ميعاد",
+						"arabicTashkeel": "مِيعَاد",
+						"transliteration": "mi'aad",
+						"english": "a set time, an appointment"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ميعاد",
+							"arabicTashkeel": "مِيعَاد",
+							"transliteration": "mi'aad",
+							"english": "a set time, an appointment"
+						},
+						"accept": [
+							"ميعاد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a14916d34134b213",
+							"text": "مِيعَاد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "76d6ba722b426d8b",
+							"text": "مِيعَاد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "068fde82160db13c",
+							"text": "It means: a set time, an appointment.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "23e3cfd2f8b88848",
+							"text": "The plural of that word is what you used for work hours. Now it means the timetable. Can I see the timetable? Literally, can I know the times.",
+							"lang": "en"
+						},
+						{
+							"clip": "5ea1e1a681a5c993",
+							"text": "مُمْكِن أَعْرَف الْمَوَاعِيد؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ممكن أعرف المواعيد؟",
+						"arabicTashkeel": "مُمْكِن أَعْرَف الْمَوَاعِيد؟",
+						"transliteration": "mumkin a'raf il-mawa'eed?",
+						"english": "can I see the timetable?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ممكن أعرف المواعيد؟",
+							"arabicTashkeel": "مُمْكِن أَعْرَف الْمَوَاعِيد؟",
+							"transliteration": "mumkin a'raf il-mawa'eed?",
+							"english": "can I see the timetable?"
+						},
+						"accept": [
+							"ممكن أعرف المواعيد؟",
+							"ممكن أعرف مواعيد القطر",
+							"ممكن المواعيد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5ea1e1a681a5c993",
+							"text": "مُمْكِن أَعْرَف الْمَوَاعِيد؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d996685c16a43882",
+							"text": "مُمْكِن أَعْرَف الْمَوَاعِيد؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "14f835980bf496a3",
+							"text": "It means: can I see the timetable?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "de752f2aa8f10200",
+								"text": "مُمْكِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "b16b86ac2b169ea6",
+								"text": "أَعْرَف",
+								"lang": "ar"
+							},
+							{
+								"clip": "4de42ede5690bbbe",
+								"text": "الْمَوَاعِيد؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d74248adaf585fb2",
+								"text": "Possible, I know, the times.",
+								"lang": "en"
+							},
+							{
+								"clip": "d996685c16a43882",
+								"text": "مُمْكِن أَعْرَف الْمَوَاعِيد؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "There and back",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "2af1a8a9a944a8a0",
+							"text": "One way. In the street, people say, going only.",
+							"lang": "en"
+						},
+						{
+							"clip": "e17d8952c97971ec",
+							"text": "رَايِح بَسّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "رايح بس",
+						"arabicTashkeel": "رَايِح بَسّ",
+						"transliteration": "raayih bass",
+						"english": "one way (going only)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "رايح بس",
+							"arabicTashkeel": "رَايِح بَسّ",
+							"transliteration": "raayih bass",
+							"english": "one way (going only)"
+						},
+						"accept": [
+							"رايح بس",
+							"رايح",
+							"اتجاه واحد",
+							"ذهاب بس",
+							"ذهاب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e17d8952c97971ec",
+							"text": "رَايِح بَسّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c16fc23f0badab9d",
+							"text": "رَايِح بَسّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4229ca07a8f55369",
+							"text": "It means: one way, going only.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "26748c8d66623d50",
+								"text": "رَايِح",
+								"lang": "ar"
+							},
+							{
+								"clip": "1ff71e92ab1e0438",
+								"text": "بَسّ",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "334c9de94d6fae7d",
+							"text": "And round trip is, going, coming.",
+							"lang": "en"
+						},
+						{
+							"clip": "bb1695b7e6a0a26e",
+							"text": "رَايِح جَايّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "رايح جاي",
+						"arabicTashkeel": "رَايِح جَايّ",
+						"transliteration": "raayih gayy",
+						"english": "a return, round trip"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "رايح جاي",
+							"arabicTashkeel": "رَايِح جَايّ",
+							"transliteration": "raayih gayy",
+							"english": "a return, round trip"
+						},
+						"accept": [
+							"رايح جاي",
+							"رايح وجاي",
+							"ذهاب وعودة",
+							"رايح جي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "bb1695b7e6a0a26e",
+							"text": "رَايِح جَايّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "12b3db1613528e4f",
+							"text": "رَايِح جَايّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7c0ca0dd2616a0b3",
+							"text": "It means: a return, round trip.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "26748c8d66623d50",
+								"text": "رَايِح",
+								"lang": "ar"
+							},
+							{
+								"clip": "d54653eaec8cccfe",
+								"text": "جَايّ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "84944fab93144d7c",
+								"text": "Going, coming.",
+								"lang": "en"
+							},
+							{
+								"clip": "12b3db1613528e4f",
+								"text": "رَايِح جَايّ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c10ec210d343c8b4",
+							"text": "It's also what you say about someone who can't sit still. On a website, or a sign, you'll see the formal words. One way.",
+							"lang": "en"
+						},
+						{
+							"clip": "c35b81560006738d",
+							"text": "اِتِّجَاه وَاحِد",
+							"lang": "ar"
+						},
+						{
+							"clip": "427c5e06e3db5df0",
+							"text": "And round trip.",
+							"lang": "en"
+						},
+						{
+							"clip": "543c5016ee3d816f",
+							"text": "ذَهَاب وِعَوْدَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ذهاب وعودة",
+						"arabicTashkeel": "ذَهَاب وِعَوْدَة",
+						"transliteration": "zahaab wi-'awda",
+						"english": "round trip (as written)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "42bd425b6e798f24",
+							"text": "Now ask the clerk for a return, please.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "رايح جاي لو سمحت",
+						"arabicTashkeel": "رَايِح جَايّ لَوْ سَمَحْت",
+						"transliteration": "raayih gayy, law samaht",
+						"english": "a return, please (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "رايح جاي لو سمحت",
+							"arabicTashkeel": "رَايِح جَايّ لَوْ سَمَحْت",
+							"transliteration": "raayih gayy, law samaht",
+							"english": "a return, please (to a man)"
+						},
+						"accept": [
+							"رايح جاي لو سمحت",
+							"رايح جاي",
+							"ذهاب وعودة لو سمحت",
+							"ذهاب وعودة",
+							"رايح وجاي لو سمحت",
+							"رايح جاي من فضلك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "66e3a995728f7862",
+							"text": "رَايِح جَايّ لَوْ سَمَحْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "767d6d857c1cef50",
+							"text": "رَايِح جَايّ لَوْ سَمَحْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "92683e1d9ad9367c",
+							"text": "It means: a return, please, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "26748c8d66623d50",
+								"text": "رَايِح",
+								"lang": "ar"
+							},
+							{
+								"clip": "d54653eaec8cccfe",
+								"text": "جَايّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "70b823b5ec75cb8c",
+								"text": "لَوْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "ce2e34061adb8ce8",
+								"text": "سَمَحْت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a46b8cdd48b9c89e",
+								"text": "Going, coming, please.",
+								"lang": "en"
+							},
+							{
+								"clip": "767d6d857c1cef50",
+								"text": "رَايِح جَايّ لَوْ سَمَحْت",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "First or second?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "eb24f43d86a184dd",
+							"text": "A class. It's also a degree, for temperature, and a grade at school.",
+							"lang": "en"
+						},
+						{
+							"clip": "b4737bc0c90f00c0",
+							"text": "دَرَجَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "درجة",
+						"arabicTashkeel": "دَرَجَة",
+						"transliteration": "daraga",
+						"english": "a class, a degree, a grade"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "درجة",
+							"arabicTashkeel": "دَرَجَة",
+							"transliteration": "daraga",
+							"english": "a class, a degree, a grade"
+						},
+						"accept": [
+							"درجة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b4737bc0c90f00c0",
+							"text": "دَرَجَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f6147cc9db1614ed",
+							"text": "دَرَجَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "acfe8b308ddb561a",
+							"text": "It means: a class, a degree, a grade.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3f3eee9a01180ba2",
+							"text": "Second class.",
+							"lang": "en"
+						},
+						{
+							"clip": "41a7ec29d7dec323",
+							"text": "دَرَجَة تَانْيَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "درجة تانية",
+						"arabicTashkeel": "دَرَجَة تَانْيَة",
+						"transliteration": "daraga tanya",
+						"english": "second class"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "درجة تانية",
+							"arabicTashkeel": "دَرَجَة تَانْيَة",
+							"transliteration": "daraga tanya",
+							"english": "second class"
+						},
+						"accept": [
+							"درجة تانية",
+							"درجة ثانية",
+							"الدرجة التانية"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "41a7ec29d7dec323",
+							"text": "دَرَجَة تَانْيَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "86045847088f2974",
+							"text": "دَرَجَة تَانْيَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b6d8761b3b6928bd",
+							"text": "It means: second class.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b4737bc0c90f00c0",
+								"text": "دَرَجَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "aa8f423e444899f9",
+								"text": "تَانْيَة",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "795fb782ba5b0f02",
+							"text": "First class. First has its own she form here.",
+							"lang": "en"
+						},
+						{
+							"clip": "2a84ec8e2217fbf3",
+							"text": "دَرَجَة أُولَى",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "درجة أولى",
+						"arabicTashkeel": "دَرَجَة أُولَى",
+						"transliteration": "daraga oola",
+						"english": "first class"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "درجة أولى",
+							"arabicTashkeel": "دَرَجَة أُولَى",
+							"transliteration": "daraga oola",
+							"english": "first class"
+						},
+						"accept": [
+							"درجة أولى",
+							"درجة أولي",
+							"الدرجة الأولى"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2a84ec8e2217fbf3",
+							"text": "دَرَجَة أُولَى",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "75fe4eec0fb3f4e2",
+							"text": "دَرَجَة أُولَى",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b4d9562cccf5aa70",
+							"text": "It means: first class.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b4737bc0c90f00c0",
+								"text": "دَرَجَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "33277aa8045d1cef",
+								"text": "أُولَى",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "770ec5e40c73c192",
+							"text": "Ask how much the ticket is.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بكام التذكرة؟",
+						"arabicTashkeel": "بِكَام التَّذْكَرَة؟",
+						"transliteration": "bi-kaam it-tazkara?",
+						"english": "how much is the ticket?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بكام التذكرة؟",
+							"arabicTashkeel": "بِكَام التَّذْكَرَة؟",
+							"transliteration": "bi-kaam it-tazkara?",
+							"english": "how much is the ticket?"
+						},
+						"accept": [
+							"بكام التذكرة؟",
+							"التذكرة بكام"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "3660579169527540",
+							"text": "بِكَام التَّذْكَرَة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b668371468419a9e",
+							"text": "بِكَام التَّذْكَرَة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "51d7e2554507e6e2",
+							"text": "It means: how much is the ticket?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0f10638a8c245df1",
+								"text": "بِكَام",
+								"lang": "ar"
+							},
+							{
+								"clip": "a1846a081c14296c",
+								"text": "التَّذْكَرَة؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "08991290fc8a688b",
+								"text": "For how much, the ticket.",
+								"lang": "en"
+							},
+							{
+								"clip": "b668371468419a9e",
+								"text": "بِكَام التَّذْكَرَة؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bf9f3381f8f8062c",
+							"text": "Now be exact. How much is a first class ticket?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بكام التذكرة درجة أولى؟",
+						"arabicTashkeel": "بِكَام التَّذْكَرَة دَرَجَة أُولَى؟",
+						"transliteration": "bi-kaam it-tazkara daraga oola?",
+						"english": "how much is a first-class ticket?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بكام التذكرة درجة أولى؟",
+							"arabicTashkeel": "بِكَام التَّذْكَرَة دَرَجَة أُولَى؟",
+							"transliteration": "bi-kaam it-tazkara daraga oola?",
+							"english": "how much is a first-class ticket?"
+						},
+						"accept": [
+							"بكام التذكرة درجة أولى؟",
+							"التذكرة درجة أولى بكام",
+							"تذكرة درجة أولى بكام",
+							"بكام تذكرة الدرجة الأولى",
+							"بكام الدرجة الأولى",
+							"الدرجة الأولى بكام"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "0811ef0599915391",
+							"text": "بِكَام التَّذْكَرَة دَرَجَة أُولَى؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d6aa82015aecb1f4",
+							"text": "بِكَام التَّذْكَرَة دَرَجَة أُولَى؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a3dd03690eaf80ff",
+							"text": "It means: how much is a first-class ticket?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0f10638a8c245df1",
+								"text": "بِكَام",
+								"lang": "ar"
+							},
+							{
+								"clip": "1da82b509ac44342",
+								"text": "التَّذْكَرَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "b4737bc0c90f00c0",
+								"text": "دَرَجَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "1927de092f0919c0",
+								"text": "أُولَى؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5d5a3170ccdbf8c3",
+								"text": "For how much, the ticket, class, first.",
+								"lang": "en"
+							},
+							{
+								"clip": "d6aa82015aecb1f4",
+								"text": "بِكَام التَّذْكَرَة دَرَجَة أُولَى؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Asking for more",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "18337d3f7b89a8f1",
+							"text": "Book for me. An order, with, for me, stuck on the end.",
+							"lang": "en"
+						},
+						{
+							"clip": "76e5863363c0a61d",
+							"text": "اِحْجِزْلِي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "احجزلي",
+						"arabicTashkeel": "اِحْجِزْلِي",
+						"transliteration": "ihgizli",
+						"english": "book for me (to a man)"
+					},
+					"note": {
+						"letter": "ح",
+						"text": "A breathy h, before a hard g"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "احجزلي",
+							"arabicTashkeel": "اِحْجِزْلِي",
+							"transliteration": "ihgizli",
+							"english": "book for me (to a man)"
+						},
+						"accept": [
+							"احجزلي",
+							"احجز لي",
+							"إحجزلي",
+							"احجزلى"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "76e5863363c0a61d",
+							"text": "اِحْجِزْلِي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3a28a85ca6033cd3",
+							"text": "اِحْجِزْلِي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f7968d7a6f6ed5f3",
+							"text": "It means: book for me, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "8c2664fcc3f792b9",
+								"text": "Book, plus, for me.",
+								"lang": "en"
+							},
+							{
+								"clip": "3a28a85ca6033cd3",
+								"text": "اِحْجِزْلِي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fdf12559ad8391bc",
+							"text": "Now say, book me two tickets.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "احجزلي تذكرتين",
+						"arabicTashkeel": "اِحْجِزْلِي تَذْكَرْتِين",
+						"transliteration": "ihgizli tazkarteen",
+						"english": "book me two tickets (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "احجزلي تذكرتين",
+							"arabicTashkeel": "اِحْجِزْلِي تَذْكَرْتِين",
+							"transliteration": "ihgizli tazkarteen",
+							"english": "book me two tickets (to a man)"
+						},
+						"accept": [
+							"احجزلي تذكرتين",
+							"إحجزلي تذكرتين",
+							"احجز لي تذكرتين",
+							"ممكن تحجزلي تذكرتين"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "2a844bee929b0bbb",
+							"text": "اِحْجِزْلِي تَذْكَرْتِين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ac73e9522ec1fba3",
+							"text": "اِحْجِزْلِي تَذْكَرْتِين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b26423aef6aa6a9d",
+							"text": "It means: book me two tickets, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "76e5863363c0a61d",
+								"text": "اِحْجِزْلِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "bb9d6c4b00781b31",
+								"text": "تَذْكَرْتِين",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "48110c844ae55f8d",
+								"text": "Book for me, two tickets.",
+								"lang": "en"
+							},
+							{
+								"clip": "ac73e9522ec1fba3",
+								"text": "اِحْجِزْلِي تَذْكَرْتِين",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "28fd31aeaf7a7ed5",
+							"text": "A window.",
+							"lang": "en"
+						},
+						{
+							"clip": "5bc54032de39e85f",
+							"text": "شُبَّاك",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شباك",
+						"arabicTashkeel": "شُبَّاك",
+						"transliteration": "shubbaak",
+						"english": "a window"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "396b42897288562d",
+							"text": "A window seat. Seat is the word for chair.",
+							"lang": "en"
+						},
+						{
+							"clip": "cc5d33ee1a540d92",
+							"text": "كُرْسِي جَنْب الشُّبَّاك",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كرسي جنب الشباك",
+						"arabicTashkeel": "كُرْسِي جَنْب الشُّبَّاك",
+						"transliteration": "kursi gamb ish-shubbaak",
+						"english": "a window seat"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كرسي جنب الشباك",
+							"arabicTashkeel": "كُرْسِي جَنْب الشُّبَّاك",
+							"transliteration": "kursi gamb ish-shubbaak",
+							"english": "a window seat"
+						},
+						"accept": [
+							"كرسي جنب الشباك",
+							"عايز كرسي جنب الشباك",
+							"عايزة كرسي جنب الشباك",
+							"ممكن كرسي جنب الشباك",
+							"كرسي جمب الشباك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "cc5d33ee1a540d92",
+							"text": "كُرْسِي جَنْب الشُّبَّاك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2b383ace048bb533",
+							"text": "كُرْسِي جَنْب الشُّبَّاك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "87022857926d6593",
+							"text": "It means: a window seat.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3e0aaabf87e8df3f",
+								"text": "كُرْسِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "1337a5c32b069ba2",
+								"text": "جَنْب",
+								"lang": "ar"
+							},
+							{
+								"clip": "d3b9c12e999bfa91",
+								"text": "الشُّبَّاك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "cf6d507900b13662",
+								"text": "A chair, next to, the window.",
+								"lang": "en"
+							},
+							{
+								"clip": "2b383ace048bb533",
+								"text": "كُرْسِي جَنْب الشُّبَّاك",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "At Mr. Samir's window",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "d00aa9d943d4b0fc",
+							"text": "You've reached the front of the line at Ramses Station. Mr. Samir looks at you over his glasses.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "7093aa83429de37e",
+							"text": "رَايِح فِين يَا فَنْدِم؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Mr. Samir",
+					"phrase": {
+						"arabic": "رايح فين يا فندم؟",
+						"arabicTashkeel": "رَايِح فِين يَا فَنْدِم؟",
+						"transliteration": "raayih feen ya fandim?",
+						"english": "where are you going, sir?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "59da54820e67a187",
+							"text": "Tell him you'd like a ticket to Aswan.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عايز تذكرة لأسوان",
+						"arabicTashkeel": "عَايِز تَذْكَرَة لِأَسْوَان",
+						"transliteration": "'aayiz tazkara li-Aswaan",
+						"english": "I'd like a ticket to Aswan (a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عايز تذكرة لأسوان",
+							"arabicTashkeel": "عَايِز تَذْكَرَة لِأَسْوَان",
+							"transliteration": "'aayiz tazkara li-Aswaan",
+							"english": "I'd like a ticket to Aswan (a man)"
+						},
+						"accept": [
+							"عايز تذكرة لأسوان",
+							"عايزة تذكرة لأسوان",
+							"تذكرة لأسوان",
+							"عايز تذكرة أسوان",
+							"عايزة تذكرة أسوان",
+							"لو سمحت عايز تذكرة لأسوان",
+							"لو سمحت عايزة تذكرة لأسوان"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "3278e7fba9019ece",
+							"text": "عَايِز تَذْكَرَة لِأَسْوَان",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b74c1314f4daf923",
+							"text": "عَايِز تَذْكَرَة لِأَسْوَان",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7c11c045b2b51dd6",
+							"text": "It means: I'd like a ticket to Aswan, a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "edd8cf8b1e63fc79",
+								"text": "عَايِز",
+								"lang": "ar"
+							},
+							{
+								"clip": "b709963c3847da4d",
+								"text": "تَذْكَرَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "2c2f99f7846e5b0a",
+								"text": "لِأَسْوَان",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1591474e5d0ec260",
+								"text": "I want, a ticket, to Aswan.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4eec90975574cf82",
+							"text": "رَايِح بَسّ وَلَّا رَايِح جَايّ؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Mr. Samir",
+					"phrase": {
+						"arabic": "رايح بس ولا رايح جاي؟",
+						"arabicTashkeel": "رَايِح بَسّ وَلَّا رَايِح جَايّ؟",
+						"transliteration": "raayih bass walla raayih gayy?",
+						"english": "one way or return?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "766dbb0a0e645ae2",
+							"text": "What are the two choices, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "رايح بس ولا رايح جاي؟",
+						"arabicTashkeel": "رَايِح بَسّ وَلَّا رَايِح جَايّ؟",
+						"transliteration": "raayih bass walla raayih gayy?",
+						"english": "one way or return?"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "رايح بس ولا رايح جاي؟",
+							"arabicTashkeel": "رَايِح بَسّ وَلَّا رَايِح جَايّ؟",
+							"transliteration": "raayih bass walla raayih gayy?",
+							"english": "one way or return?"
+						},
+						"accept": [
+							"one way or return",
+							"one way or round trip",
+							"one-way or return",
+							"return or one way",
+							"one way or both ways",
+							"round trip or one way",
+							"one-way or round trip",
+							"single or return"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f0bf1b0d6a06a77a",
+							"text": "رَايِح بَسّ وَلَّا رَايِح جَايّ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "841889ea440a8525",
+							"text": "رَايِح بَسّ وَلَّا رَايِح جَايّ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f8ffc5f5c906161f",
+							"text": "It means: one way or return?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "83f2f8e6d59b4ce9",
+							"text": "Ask for a return, please.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "رايح جاي لو سمحت",
+						"arabicTashkeel": "رَايِح جَايّ لَوْ سَمَحْت",
+						"transliteration": "raayih gayy, law samaht",
+						"english": "a return, please (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "رايح جاي لو سمحت",
+							"arabicTashkeel": "رَايِح جَايّ لَوْ سَمَحْت",
+							"transliteration": "raayih gayy, law samaht",
+							"english": "a return, please (to a man)"
+						},
+						"accept": [
+							"رايح جاي لو سمحت",
+							"رايح جاي",
+							"ذهاب وعودة لو سمحت",
+							"ذهاب وعودة",
+							"رايح وجاي لو سمحت",
+							"رايح جاي من فضلك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "66e3a995728f7862",
+							"text": "رَايِح جَايّ لَوْ سَمَحْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "767d6d857c1cef50",
+							"text": "رَايِح جَايّ لَوْ سَمَحْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "92683e1d9ad9367c",
+							"text": "It means: a return, please, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "26748c8d66623d50",
+								"text": "رَايِح",
+								"lang": "ar"
+							},
+							{
+								"clip": "d54653eaec8cccfe",
+								"text": "جَايّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "70b823b5ec75cb8c",
+								"text": "لَوْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "ce2e34061adb8ce8",
+								"text": "سَمَحْت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a46b8cdd48b9c89e",
+								"text": "Going, coming, please.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a6c44d17cbd242dc",
+							"text": "دَرَجَة أُولَى وَلَّا تَانْيَة؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Mr. Samir",
+					"phrase": {
+						"arabic": "درجة أولى ولا تانية؟",
+						"arabicTashkeel": "دَرَجَة أُولَى وَلَّا تَانْيَة؟",
+						"transliteration": "daraga oola walla tanya?",
+						"english": "first class or second?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "59a12cc4a420640b",
+							"text": "Before you choose, find out what a first class ticket costs.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بكام التذكرة درجة أولى؟",
+						"arabicTashkeel": "بِكَام التَّذْكَرَة دَرَجَة أُولَى؟",
+						"transliteration": "bi-kaam it-tazkara daraga oola?",
+						"english": "how much is a first-class ticket?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بكام التذكرة درجة أولى؟",
+							"arabicTashkeel": "بِكَام التَّذْكَرَة دَرَجَة أُولَى؟",
+							"transliteration": "bi-kaam it-tazkara daraga oola?",
+							"english": "how much is a first-class ticket?"
+						},
+						"accept": [
+							"بكام التذكرة درجة أولى؟",
+							"التذكرة درجة أولى بكام",
+							"تذكرة درجة أولى بكام",
+							"بكام تذكرة الدرجة الأولى",
+							"بكام الدرجة الأولى",
+							"الدرجة الأولى بكام"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "0811ef0599915391",
+							"text": "بِكَام التَّذْكَرَة دَرَجَة أُولَى؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d6aa82015aecb1f4",
+							"text": "بِكَام التَّذْكَرَة دَرَجَة أُولَى؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a3dd03690eaf80ff",
+							"text": "It means: how much is a first-class ticket?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0f10638a8c245df1",
+								"text": "بِكَام",
+								"lang": "ar"
+							},
+							{
+								"clip": "1da82b509ac44342",
+								"text": "التَّذْكَرَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "b4737bc0c90f00c0",
+								"text": "دَرَجَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "1927de092f0919c0",
+								"text": "أُولَى؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5d5a3170ccdbf8c3",
+								"text": "For how much, the ticket, class, first.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "03678da87298dcca",
+							"text": "بِتُسْعُمِيَّة جِنِيه",
+							"lang": "ar"
+						}
+					],
+					"who": "Mr. Samir",
+					"phrase": {
+						"arabic": "بتسعمية جنيه",
+						"arabicTashkeel": "بِتُسْعُمِيَّة جِنِيه",
+						"transliteration": "bi-tus'umiyyat gineeh",
+						"english": "it's nine hundred pounds"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6ad43ade3d4cb207",
+							"text": "How much is it?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بتسعمية جنيه",
+						"arabicTashkeel": "بِتُسْعُمِيَّة جِنِيه",
+						"transliteration": "bi-tus'umiyyat gineeh",
+						"english": "it's nine hundred pounds"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "بتسعمية جنيه",
+							"arabicTashkeel": "بِتُسْعُمِيَّة جِنِيه",
+							"transliteration": "bi-tus'umiyyat gineeh",
+							"english": "it's nine hundred pounds"
+						},
+						"accept": [
+							"nine hundred",
+							"900",
+							"nine hundred pounds",
+							"900 pounds",
+							"it's 900",
+							"it's nine hundred pounds"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3fc6780466bcc350",
+							"text": "بِتُسْعُمِيَّة جِنِيه",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1a612c41ef8a900b",
+							"text": "بِتُسْعُمِيَّة جِنِيه",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "dbb9f0ed5e7c6189",
+							"text": "It means: it's nine hundred pounds.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0cda1bf973be5ea1",
+							"text": "You'll take it. Now ask when it leaves.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "هيطلع إمتى؟",
+						"arabicTashkeel": "هَيِطْلَع إِمْتَى؟",
+						"transliteration": "hayitla' imta?",
+						"english": "when does it leave?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هيطلع إمتى؟",
+							"arabicTashkeel": "هَيِطْلَع إِمْتَى؟",
+							"transliteration": "hayitla' imta?",
+							"english": "when does it leave?"
+						},
+						"accept": [
+							"هيطلع إمتى؟",
+							"هتطلع إمتى",
+							"بيطلع إمتى",
+							"القطر هيطلع إمتى",
+							"القطر بيطلع إمتى",
+							"حيطلع إمتى",
+							"هيطلع امتي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "08b186ba11d12847",
+							"text": "هَيِطْلَع إِمْتَى؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "58e2fcda4729b773",
+							"text": "هَيِطْلَع إِمْتَى؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "63e4533ef06c1e9e",
+							"text": "It means: when does it leave?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d223a5940beafcfe",
+								"text": "هَيِطْلَع",
+								"lang": "ar"
+							},
+							{
+								"clip": "3f2f90fe211ce572",
+								"text": "إِمْتَى؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "26562bb61b8ad035",
+								"text": "It will leave, when.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e2df6f4cab88ebc5",
+							"text": "السَّاعَة تَمَانْيَة بِاللِّيل بِالظَّبْط",
+							"lang": "ar"
+						}
+					],
+					"who": "Mr. Samir",
+					"phrase": {
+						"arabic": "الساعة تمانية بالليل بالظبط",
+						"arabicTashkeel": "السَّاعَة تَمَانْيَة بِاللِّيل بِالظَّبْط",
+						"transliteration": "is-saa'a tamanya bil-leel biz-zabt",
+						"english": "at eight in the evening, exactly"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a870fdcab6edcf76",
+							"text": "And ask for a window seat.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كرسي جنب الشباك",
+						"arabicTashkeel": "كُرْسِي جَنْب الشُّبَّاك",
+						"transliteration": "kursi gamb ish-shubbaak",
+						"english": "a window seat"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كرسي جنب الشباك",
+							"arabicTashkeel": "كُرْسِي جَنْب الشُّبَّاك",
+							"transliteration": "kursi gamb ish-shubbaak",
+							"english": "a window seat"
+						},
+						"accept": [
+							"كرسي جنب الشباك",
+							"عايز كرسي جنب الشباك",
+							"عايزة كرسي جنب الشباك",
+							"ممكن كرسي جنب الشباك",
+							"كرسي جمب الشباك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "cc5d33ee1a540d92",
+							"text": "كُرْسِي جَنْب الشُّبَّاك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2b383ace048bb533",
+							"text": "كُرْسِي جَنْب الشُّبَّاك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "87022857926d6593",
+							"text": "It means: a window seat.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3e0aaabf87e8df3f",
+								"text": "كُرْسِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "1337a5c32b069ba2",
+								"text": "جَنْب",
+								"lang": "ar"
+							},
+							{
+								"clip": "d3b9c12e999bfa91",
+								"text": "الشُّبَّاك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "cf6d507900b13662",
+								"text": "A chair, next to, the window.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "91bbe8968d39cc61",
+							"text": "تُوصَل بِالسَّلَامَة",
+							"lang": "ar"
+						}
+					],
+					"who": "Mr. Samir",
+					"phrase": {
+						"arabic": "توصل بالسلامة",
+						"arabicTashkeel": "تُوصَل بِالسَّلَامَة",
+						"transliteration": "tuusal bis-salaama",
+						"english": "arrive safely (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "cf97be8745b8bf9e",
+							"text": "May you arrive safely. It's what everyone says to someone who's leaving.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your ticket",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "25113e8c5b027b67",
+							"text": "Now do it yourself. You're back at the station for another trip, and Mr. Samir recognizes you.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "ea5bef57cce926eb",
+							"text": "You have two goals. Ask for a ticket to somewhere, and find out when it leaves or how much it costs. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're at the ticket window at Ramses Station in Cairo, buying a ticket for the overnight train to Aswan.",
+				"studentRole": "a traveller",
+				"otherRole": "Mr. Samir, a ticket clerk",
+				"partner": "Mr. Samir",
+				"partnerGender": "m",
+				"goalEnglish": "Buy the right train ticket to Aswan.",
+				"missions": [
+					{
+						"text": "Ask for a ticket",
+						"phrase": {
+							"arabic": "عايز تذكرة لأسوان",
+							"arabicTashkeel": "عَايِز تَذْكَرَة لِأَسْوَان",
+							"transliteration": "'aayiz tazkara li-Aswaan",
+							"english": "I'd like a ticket to Aswan (a man)"
+						},
+						"hint": {
+							"clip": "3278e7fba9019ece",
+							"text": "عَايِز تَذْكَرَة لِأَسْوَان",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask when it leaves, or the price",
+						"phrase": {
+							"arabic": "هيطلع إمتى؟",
+							"arabicTashkeel": "هَيِطْلَع إِمْتَى؟",
+							"transliteration": "hayitla' imta?",
+							"english": "when does it leave?"
+						},
+						"hint": {
+							"clip": "08b186ba11d12847",
+							"text": "هَيِطْلَع إِمْتَى؟",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

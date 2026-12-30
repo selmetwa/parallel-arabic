@@ -1,0 +1,2001 @@
+{
+	"topicId": "base-a2-u10",
+	"dialect": "levantine",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "How much is it?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "1a2cdc93565e6c56",
+							"text": "You're in a small shop in Amman, buying food for a dinner party. There are no price tags anywhere. So, point at something. How much is this?",
+							"lang": "en"
+						},
+						{
+							"clip": "7fe0d7ba293aca2c",
+							"text": "بِكام هاد؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بكام هاد؟",
+						"arabicTashkeel": "بِكام هاد؟",
+						"transliteration": "bi-kam had?",
+						"english": "how much is this?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بكام هاد؟",
+							"arabicTashkeel": "بِكام هاد؟",
+							"transliteration": "bi-kam had?",
+							"english": "how much is this?"
+						},
+						"accept": [
+							"بكام هاد؟",
+							"بكم هاد",
+							"بكم هذا",
+							"قديش هاد",
+							"بكام هاد",
+							"قديش حقه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7fe0d7ba293aca2c",
+							"text": "بِكام هاد؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "49556c41f8fe1dfe",
+							"text": "بِكام هاد؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "90b77a7235452f25",
+							"text": "It means: how much is this?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c6b8a54197cc23e0",
+								"text": "بِكام",
+								"lang": "ar"
+							},
+							{
+								"clip": "af5cf12efc76e9d2",
+								"text": "هاد؟",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8de7436549c020ca",
+							"text": "Another way to ask is, how much is its price?",
+							"lang": "en"
+						},
+						{
+							"clip": "d1fc521e7720ee3e",
+							"text": "قَدّيش حَقّو؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قديش حقو؟",
+						"arabicTashkeel": "قَدّيش حَقّو؟",
+						"transliteration": "addesh ha''o?",
+						"english": "how much does it cost?"
+					},
+					"note": {
+						"letter": "ق",
+						"text": "A clean stop in the throat, twice in this one"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قديش حقو؟",
+							"arabicTashkeel": "قَدّيش حَقّو؟",
+							"transliteration": "addesh ha''o?",
+							"english": "how much does it cost?"
+						},
+						"accept": [
+							"قديش حقو؟",
+							"قديش حقه",
+							"قديش حقو",
+							"بكم هاد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d1fc521e7720ee3e",
+							"text": "قَدّيش حَقّو؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9ba47f05dac8f228",
+							"text": "قَدّيش حَقّو؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "df3aa5772066f0d2",
+							"text": "It means: how much does it cost?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "81c7fb892c50e283",
+								"text": "قَدّيش",
+								"lang": "ar"
+							},
+							{
+								"clip": "c8609c4f6f5066ab",
+								"text": "حَقّو؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5fe11efc35607030",
+								"text": "How much, and then, its price.",
+								"lang": "en"
+							},
+							{
+								"clip": "9ba47f05dac8f228",
+								"text": "قَدّيش حَقّو؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c682791069afc915",
+							"text": "The cheese.",
+							"lang": "en"
+						},
+						{
+							"clip": "47f2068af47e3a64",
+							"text": "الْجِبْنِة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الجبنة",
+						"arabicTashkeel": "الْجِبْنِة",
+						"transliteration": "ij-jibne",
+						"english": "the cheese"
+					},
+					"note": {
+						"letter": "ج",
+						"text": "Soft, like the s in measure"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الجبنة",
+							"arabicTashkeel": "الْجِبْنِة",
+							"transliteration": "ij-jibne",
+							"english": "the cheese"
+						},
+						"accept": [
+							"الجبنة",
+							"جبنة",
+							"الجبنة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "47f2068af47e3a64",
+							"text": "الْجِبْنِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fb075069d1c7812c",
+							"text": "الْجِبْنِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5ecbeafbd7276511",
+							"text": "It means: the cheese.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d8491822e5c3ad6e",
+							"text": "How much is the cheese?",
+							"lang": "en"
+						},
+						{
+							"clip": "31efa05fef5a2165",
+							"text": "قَدّيش حَقّ الْجِبْنِة؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قديش حق الجبنة؟",
+						"arabicTashkeel": "قَدّيش حَقّ الْجِبْنِة؟",
+						"transliteration": "addesh ha'' ij-jibne?",
+						"english": "how much is the cheese?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قديش حق الجبنة؟",
+							"arabicTashkeel": "قَدّيش حَقّ الْجِبْنِة؟",
+							"transliteration": "addesh ha'' ij-jibne?",
+							"english": "how much is the cheese?"
+						},
+						"accept": [
+							"قديش حق الجبنة؟",
+							"قديش الجبنة",
+							"قديش حق الجبنة",
+							"بكم الجبنة",
+							"بكام الجبنة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "31efa05fef5a2165",
+							"text": "قَدّيش حَقّ الْجِبْنِة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e20d570477f93f14",
+							"text": "قَدّيش حَقّ الْجِبْنِة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "69885eeb7d6b744d",
+							"text": "It means: how much is the cheese?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "81c7fb892c50e283",
+								"text": "قَدّيش",
+								"lang": "ar"
+							},
+							{
+								"clip": "e2951a2b5adcce7a",
+								"text": "حَقّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "b778974adc877cd7",
+								"text": "الْجِبْنِة؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b7a36f199ce9010f",
+								"text": "How much, the price of, the cheese.",
+								"lang": "en"
+							},
+							{
+								"clip": "e20d570477f93f14",
+								"text": "قَدّيش حَقّ الْجِبْنِة؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8d8acb8eb3ce5951",
+							"text": "Now ask it from memory.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "قديش حق الجبنة؟",
+						"arabicTashkeel": "قَدّيش حَقّ الْجِبْنِة؟",
+						"transliteration": "addesh ha'' ij-jibne?",
+						"english": "how much is the cheese?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قديش حق الجبنة؟",
+							"arabicTashkeel": "قَدّيش حَقّ الْجِبْنِة؟",
+							"transliteration": "addesh ha'' ij-jibne?",
+							"english": "how much is the cheese?"
+						},
+						"accept": [
+							"قديش حق الجبنة؟",
+							"قديش الجبنة",
+							"قديش حق الجبنة",
+							"بكم الجبنة",
+							"بكام الجبنة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "31efa05fef5a2165",
+							"text": "قَدّيش حَقّ الْجِبْنِة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e20d570477f93f14",
+							"text": "قَدّيش حَقّ الْجِبْنِة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "69885eeb7d6b744d",
+							"text": "It means: how much is the cheese?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "81c7fb892c50e283",
+								"text": "قَدّيش",
+								"lang": "ar"
+							},
+							{
+								"clip": "e2951a2b5adcce7a",
+								"text": "حَقّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "b778974adc877cd7",
+								"text": "الْجِبْنِة؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b7a36f199ce9010f",
+								"text": "How much, the price of, the cheese.",
+								"lang": "en"
+							},
+							{
+								"clip": "47f2068af47e3a64",
+								"text": "الْجِبْنِة",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Expensive and cheap",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "691bfe2715180c96",
+							"text": "Expensive.",
+							"lang": "en"
+						},
+						{
+							"clip": "7159918094df921e",
+							"text": "غالي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "غالي",
+						"arabicTashkeel": "غالي",
+						"transliteration": "ghali",
+						"english": "expensive"
+					},
+					"note": {
+						"letter": "غ",
+						"text": "A raspy sound, like a light gargle"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "غالي",
+							"arabicTashkeel": "غالي",
+							"transliteration": "ghali",
+							"english": "expensive"
+						},
+						"accept": [
+							"غالي",
+							"غالي",
+							"غالية"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7159918094df921e",
+							"text": "غالي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8090d7c53a7eb567",
+							"text": "غالي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "201aa12e2701b9a7",
+							"text": "It means: expensive.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "f79cdc4d549c62c9",
+								"text": "Start with a gargle.",
+								"lang": "en"
+							},
+							{
+								"clip": "8090d7c53a7eb567",
+								"text": "غالي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f7a9a793c2eb8550",
+							"text": "The same word also means dear, as in a dear friend. Now, very expensive.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "غالي كتير",
+						"arabicTashkeel": "غالي كْتير",
+						"transliteration": "ghali ktir",
+						"english": "very expensive"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "غالي كتير",
+							"arabicTashkeel": "غالي كْتير",
+							"transliteration": "ghali ktir",
+							"english": "very expensive"
+						},
+						"accept": [
+							"غالي كتير",
+							"كتير غالي",
+							"غالي كتير"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b7f943520d1c01b5",
+							"text": "غالي كْتير",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "233bb095d648cd86",
+							"text": "غالي كْتير",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e310a70e3136fbe9",
+							"text": "It means: very expensive.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7159918094df921e",
+								"text": "غالي",
+								"lang": "ar"
+							},
+							{
+								"clip": "d356cefa5da044ac",
+								"text": "كْتير",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "51951adeeea524fd",
+								"text": "Expensive, and then, very.",
+								"lang": "en"
+							},
+							{
+								"clip": "233bb095d648cd86",
+								"text": "غالي كْتير",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "186b70fd511f5736",
+							"text": "Cheap.",
+							"lang": "en"
+						},
+						{
+							"clip": "68a59bdc96a96530",
+							"text": "رْخيص",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "رخيص",
+						"arabicTashkeel": "رْخيص",
+						"transliteration": "rkhis",
+						"english": "cheap"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "رخيص",
+							"arabicTashkeel": "رْخيص",
+							"transliteration": "rkhis",
+							"english": "cheap"
+						},
+						"accept": [
+							"رخيص",
+							"رخيص",
+							"رخيصة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "68a59bdc96a96530",
+							"text": "رْخيص",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b90f8b4163d3687e",
+							"text": "رْخيص",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a9af6759cd209b76",
+							"text": "It means: cheap.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "3c766789057f1982",
+								"text": "An R, then a raspy sound, and a heavy S.",
+								"lang": "en"
+							},
+							{
+								"clip": "b90f8b4163d3687e",
+								"text": "رْخيص",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "857b7ef7a1a81eb4",
+							"text": "What is this, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "7159918094df921e",
+							"text": "غالي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "غالي",
+						"arabicTashkeel": "غالي",
+						"transliteration": "ghali",
+						"english": "expensive"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "غالي",
+							"arabicTashkeel": "غالي",
+							"transliteration": "ghali",
+							"english": "expensive"
+						},
+						"accept": [
+							"expensive",
+							"it's expensive",
+							"dear"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7159918094df921e",
+							"text": "غالي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8090d7c53a7eb567",
+							"text": "غالي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "201aa12e2701b9a7",
+							"text": "It means: expensive.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "A better price",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "f2c6d88498cdfab6",
+							"text": "A discount.",
+							"lang": "en"
+						},
+						{
+							"clip": "7410da19a239a3c9",
+							"text": "خَصِم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خصم",
+						"arabicTashkeel": "خَصِم",
+						"transliteration": "khasim",
+						"english": "a discount"
+					},
+					"note": {
+						"letter": "ص",
+						"text": "A heavy s, further back in the mouth"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خصم",
+							"arabicTashkeel": "خَصِم",
+							"transliteration": "khasim",
+							"english": "a discount"
+						},
+						"accept": [
+							"خصم",
+							"خصم",
+							"حسم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7410da19a239a3c9",
+							"text": "خَصِم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6c1c8eb9fb339d40",
+							"text": "خَصِم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0d85b78f5b9a7c00",
+							"text": "It means: a discount.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1c19d37654456755",
+							"text": "Is there a discount? You can build that yourself.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "في خصم؟",
+						"arabicTashkeel": "في خَصِم؟",
+						"transliteration": "fi khasim?",
+						"english": "is there a discount?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "في خصم؟",
+							"arabicTashkeel": "في خَصِم؟",
+							"transliteration": "fi khasim?",
+							"english": "is there a discount?"
+						},
+						"accept": [
+							"في خصم؟",
+							"في خصم",
+							"في حسم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "fb6a1cf873ce9166",
+							"text": "في خَصِم؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c90dab4e9432d450",
+							"text": "في خَصِم؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "abc730f6370d292c",
+							"text": "It means: is there a discount?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3279144a34a83f11",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "a12cebdf08075bde",
+								"text": "خَصِم؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "9e7d01a33779e01e",
+								"text": "There is, and then, a discount.",
+								"lang": "en"
+							},
+							{
+								"clip": "c90dab4e9432d450",
+								"text": "في خَصِم؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "98411835f4cc59f9",
+							"text": "In a small shop or a market, asking is part of the fun. In a supermarket, you'd get a strange look.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Money",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "7d18690f3b3b7459",
+							"text": "Money.",
+							"lang": "en"
+						},
+						{
+							"clip": "a9a87f860c9bdc03",
+							"text": "مَصاري",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مصاري",
+						"arabicTashkeel": "مَصاري",
+						"transliteration": "masari",
+						"english": "money"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مصاري",
+							"arabicTashkeel": "مَصاري",
+							"transliteration": "masari",
+							"english": "money"
+						},
+						"accept": [
+							"مصاري",
+							"مصاري",
+							"المصاري"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a9a87f860c9bdc03",
+							"text": "مَصاري",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b6b140344efbadfa",
+							"text": "مَصاري",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5e46714af49c16fb",
+							"text": "It means: money.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "6249dfc95f61f6c4",
+								"text": "Three beats, with a long E at the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "b6b140344efbadfa",
+								"text": "مَصاري",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ec81f4ad27104ea9",
+							"text": "I don't have money on me.",
+							"lang": "en"
+						},
+						{
+							"clip": "1982ec4cd830a59d",
+							"text": "ما مَعي مَصاري",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما معي مصاري",
+						"arabicTashkeel": "ما مَعي مَصاري",
+						"transliteration": "ma ma'i masari",
+						"english": "I don't have money on me"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما معي مصاري",
+							"arabicTashkeel": "ما مَعي مَصاري",
+							"transliteration": "ma ma'i masari",
+							"english": "I don't have money on me"
+						},
+						"accept": [
+							"ما معي مصاري",
+							"ما معي مصاري",
+							"ما عندي مصاري"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1982ec4cd830a59d",
+							"text": "ما مَعي مَصاري",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3c9b16c3c4c4f338",
+							"text": "ما مَعي مَصاري",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "71ffafc93ca9c6f4",
+							"text": "It means: I don't have money on me.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2babe9dbe0e49f82",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "0ce989dc52c04d3e",
+								"text": "مَعي",
+								"lang": "ar"
+							},
+							{
+								"clip": "a9a87f860c9bdc03",
+								"text": "مَصاري",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e96f9f6301e94b6d",
+								"text": "Not, with me, money.",
+								"lang": "en"
+							},
+							{
+								"clip": "3c9b16c3c4c4f338",
+								"text": "ما مَعي مَصاري",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "967c97d111ad2454",
+							"text": "Cash, and card, are easy.",
+							"lang": "en"
+						},
+						{
+							"clip": "47e59ac075b6d71b",
+							"text": "كاش",
+							"lang": "ar"
+						},
+						{
+							"clip": "3c9ea2baeb0155bf",
+							"text": "كَرْت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كرت",
+						"arabicTashkeel": "كَرْت",
+						"transliteration": "kart",
+						"english": "a card"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0e6198db17109a24",
+							"text": "I pay.",
+							"lang": "en"
+						},
+						{
+							"clip": "ff8bbdb88da1e370",
+							"text": "إِدْفَع",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إدفع",
+						"arabicTashkeel": "إِدْفَع",
+						"transliteration": "idfa'",
+						"english": "I pay"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إدفع",
+							"arabicTashkeel": "إِدْفَع",
+							"transliteration": "idfa'",
+							"english": "I pay"
+						},
+						"accept": [
+							"إدفع",
+							"ادفع",
+							"أدفع"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ff8bbdb88da1e370",
+							"text": "إِدْفَع",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c8a3d4e3f636bb1e",
+							"text": "إِدْفَع",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "13c04c26115a9340",
+							"text": "It means: I pay.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "c4c7c599fb13577c",
+								"text": "It finishes with a squeeze in the throat.",
+								"lang": "en"
+							},
+							{
+								"clip": "c8a3d4e3f636bb1e",
+								"text": "إِدْفَع",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9cdb659bc3c36444",
+							"text": "Can I pay by card?",
+							"lang": "en"
+						},
+						{
+							"clip": "6b23e25fc2ebd2d7",
+							"text": "فيني إِدْفَع بِالْكَرْت؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "فيني إدفع بالكرت؟",
+						"arabicTashkeel": "فيني إِدْفَع بِالْكَرْت؟",
+						"transliteration": "fini idfa' bil-kart?",
+						"english": "can I pay by card?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فيني إدفع بالكرت؟",
+							"arabicTashkeel": "فيني إِدْفَع بِالْكَرْت؟",
+							"transliteration": "fini idfa' bil-kart?",
+							"english": "can I pay by card?"
+						},
+						"accept": [
+							"فيني إدفع بالكرت؟",
+							"فيني ادفع بالكرت",
+							"فيني أدفع بالكارت",
+							"فيني ادفع بالبطاقة",
+							"ممكن ادفع بالكرت",
+							"فيني ادفع بالكارد",
+							"فيني أدفع بالكرت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6b23e25fc2ebd2d7",
+							"text": "فيني إِدْفَع بِالْكَرْت؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d38a985a310b0cc0",
+							"text": "فيني إِدْفَع بِالْكَرْت؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ab1d9f2a70a63de9",
+							"text": "It means: can I pay by card?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bc8f376ee907560a",
+								"text": "فيني",
+								"lang": "ar"
+							},
+							{
+								"clip": "ff8bbdb88da1e370",
+								"text": "إِدْفَع",
+								"lang": "ar"
+							},
+							{
+								"clip": "41f8ff1bf951ae49",
+								"text": "بِالْكَرْت؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a712513d220db390",
+								"text": "Can I, pay, by card.",
+								"lang": "en"
+							},
+							{
+								"clip": "d38a985a310b0cc0",
+								"text": "فيني إِدْفَع بِالْكَرْت؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "At the till",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "dfd2e2483e8ef9ba",
+							"text": "The receipt.",
+							"lang": "en"
+						},
+						{
+							"clip": "b8840ea5fa2d8c6c",
+							"text": "الْفاتورَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الفاتورة",
+						"arabicTashkeel": "الْفاتورَة",
+						"transliteration": "il-fatura",
+						"english": "the receipt"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الفاتورة",
+							"arabicTashkeel": "الْفاتورَة",
+							"transliteration": "il-fatura",
+							"english": "the receipt"
+						},
+						"accept": [
+							"الفاتورة",
+							"فاتورة",
+							"الفاتورة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b8840ea5fa2d8c6c",
+							"text": "الْفاتورَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "91ccc31d3cbd99c0",
+							"text": "الْفاتورَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e7f2c2428e2706c7",
+							"text": "It means: the receipt.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3ccb40b3c9391ca3",
+							"text": "Add please, to a man. The receipt, please.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الفاتورة من فضلك",
+						"arabicTashkeel": "الْفاتورَة مِن فَضْلَك",
+						"transliteration": "il-fatura min fadlak",
+						"english": "the receipt, please (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الفاتورة من فضلك",
+							"arabicTashkeel": "الْفاتورَة مِن فَضْلَك",
+							"transliteration": "il-fatura min fadlak",
+							"english": "the receipt, please (to a man)"
+						},
+						"accept": [
+							"الفاتورة من فضلك",
+							"الفاتورة من فضلك",
+							"الفاتورة لو سمحت",
+							"فاتورة من فضلك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "fd0f48509e0003e3",
+							"text": "الْفاتورَة مِن فَضْلَك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8951469a101bef66",
+							"text": "الْفاتورَة مِن فَضْلَك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8b3c193960603b84",
+							"text": "It means: the receipt, please, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b8840ea5fa2d8c6c",
+								"text": "الْفاتورَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "c3ef687623ead6c5",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "6764cb0115a6a8b3",
+								"text": "فَضْلَك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "716ec5615c4c44d0",
+								"text": "The receipt, and then, please.",
+								"lang": "en"
+							},
+							{
+								"clip": "8951469a101bef66",
+								"text": "الْفاتورَة مِن فَضْلَك",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "52692e0f69123c03",
+							"text": "A bag.",
+							"lang": "en"
+						},
+						{
+							"clip": "5e61554bb356439d",
+							"text": "كيس",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كيس",
+						"arabicTashkeel": "كيس",
+						"transliteration": "kis",
+						"english": "a bag"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كيس",
+							"arabicTashkeel": "كيس",
+							"transliteration": "kis",
+							"english": "a bag"
+						},
+						"accept": [
+							"كيس",
+							"كيس"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5e61554bb356439d",
+							"text": "كيس",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e88993bc88da9dcc",
+							"text": "كيس",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4a6eb224e42b0b80",
+							"text": "It means: a bag.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "cae6c984af0dbec2",
+							"text": "I don't want a bag, thanks.",
+							"lang": "en"
+						},
+						{
+							"clip": "74b094b4ac17bbd8",
+							"text": "ما بَدّي كيس شُكْراً",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما بدي كيس شكرا",
+						"arabicTashkeel": "ما بَدّي كيس شُكْراً",
+						"transliteration": "ma baddi kis shukran",
+						"english": "I don't want a bag, thanks"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما بدي كيس شكرا",
+							"arabicTashkeel": "ما بَدّي كيس شُكْراً",
+							"transliteration": "ma baddi kis shukran",
+							"english": "I don't want a bag, thanks"
+						},
+						"accept": [
+							"ما بدي كيس شكرا",
+							"ما بدي كيس",
+							"لا ما بدي كيس شكرا",
+							"لا شكرا ما بدي كيس"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "74b094b4ac17bbd8",
+							"text": "ما بَدّي كيس شُكْراً",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "76c6314b52145c72",
+							"text": "ما بَدّي كيس شُكْراً",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c805181d73a7d303",
+							"text": "It means: I don't want a bag, thanks.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2babe9dbe0e49f82",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "97fc64dc2caa2f83",
+								"text": "بَدّي",
+								"lang": "ar"
+							},
+							{
+								"clip": "5e61554bb356439d",
+								"text": "كيس",
+								"lang": "ar"
+							},
+							{
+								"clip": "be18e8c629b2325c",
+								"text": "شُكْراً",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7b241d0b545d2685",
+								"text": "I don't want, a bag, thanks.",
+								"lang": "en"
+							},
+							{
+								"clip": "76c6314b52145c72",
+								"text": "ما بَدّي كيس شُكْراً",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Abu Walid's shop",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "96f3a8ce6ddc5086",
+							"text": "This is Abu Walid's shop. He has the best olive oil in the street, and he'll tell you so.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "427960dc48e010f3",
+							"text": "شو بَدَّك الْيوم؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Walid",
+					"phrase": {
+						"arabic": "شو بدك اليوم؟",
+						"arabicTashkeel": "شو بَدَّك الْيوم؟",
+						"transliteration": "shu baddak il-yom?",
+						"english": "what do you want today? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bd94b8d1d923655b",
+							"text": "Say you want oil.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بدي زيت",
+						"arabicTashkeel": "بَدّي زَيْت",
+						"transliteration": "baddi zeit",
+						"english": "I want oil"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بدي زيت",
+							"arabicTashkeel": "بَدّي زَيْت",
+							"transliteration": "baddi zeit",
+							"english": "I want oil"
+						},
+						"accept": [
+							"بدي زيت",
+							"بدي الزيت",
+							"بدي زيت زيتون"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "ec49e8f15457eba4",
+							"text": "بَدّي زَيْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "12e206a066196e49",
+							"text": "بَدّي زَيْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "274a2c12bbd05ba9",
+							"text": "It means: I want oil.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "97fc64dc2caa2f83",
+								"text": "بَدّي",
+								"lang": "ar"
+							},
+							{
+								"clip": "514e5e1933b16313",
+								"text": "زَيْت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e23f11960bd2aead",
+								"text": "I want, and then, oil.",
+								"lang": "en"
+							},
+							{
+								"clip": "12e206a066196e49",
+								"text": "بَدّي زَيْت",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "57d16e93e286304b",
+							"text": "Now ask how much it is.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بكام هاد؟",
+						"arabicTashkeel": "بِكام هاد؟",
+						"transliteration": "bi-kam had?",
+						"english": "how much is this?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بكام هاد؟",
+							"arabicTashkeel": "بِكام هاد؟",
+							"transliteration": "bi-kam had?",
+							"english": "how much is this?"
+						},
+						"accept": [
+							"بكام هاد؟",
+							"بكم هاد",
+							"بكم هذا",
+							"قديش هاد",
+							"بكام هاد",
+							"قديش حقه"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "7fe0d7ba293aca2c",
+							"text": "بِكام هاد؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "49556c41f8fe1dfe",
+							"text": "بِكام هاد؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "90b77a7235452f25",
+							"text": "It means: how much is this?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c6b8a54197cc23e0",
+								"text": "بِكام",
+								"lang": "ar"
+							},
+							{
+								"clip": "af5cf12efc76e9d2",
+								"text": "هاد؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "22b19832ba56ad45",
+								"text": "For how much, and then, this.",
+								"lang": "en"
+							},
+							{
+								"clip": "49556c41f8fe1dfe",
+								"text": "بِكام هاد؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "74373f22317e378f",
+							"text": "بْعَشْرَة دَنانير",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Walid",
+					"phrase": {
+						"arabic": "بعشرة دنانير",
+						"arabicTashkeel": "بْعَشْرَة دَنانير",
+						"transliteration": "b-'ashra dananir",
+						"english": "it's ten dinars"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fef9382056626929",
+							"text": "How many dinars, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بعشرة دنانير",
+						"arabicTashkeel": "بْعَشْرَة دَنانير",
+						"transliteration": "b-'ashra dananir",
+						"english": "it's ten dinars"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "بعشرة دنانير",
+							"arabicTashkeel": "بْعَشْرَة دَنانير",
+							"transliteration": "b-'ashra dananir",
+							"english": "it's ten dinars"
+						},
+						"accept": [
+							"ten",
+							"10",
+							"ten dinars",
+							"10 dinars",
+							"ten dinar"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "222c8369937c2e73",
+							"text": "بْعَشْرَة دَنانير",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2c98f282af79d4b6",
+							"text": "بْعَشْرَة دَنانير",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "312ad3a890db3983",
+							"text": "It means: it's ten dinars.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "df2af8882901fa87",
+							"text": "Tell him that's very expensive.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "غالي كتير",
+						"arabicTashkeel": "غالي كْتير",
+						"transliteration": "ghali ktir",
+						"english": "very expensive"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "غالي كتير",
+							"arabicTashkeel": "غالي كْتير",
+							"transliteration": "ghali ktir",
+							"english": "very expensive"
+						},
+						"accept": [
+							"غالي كتير",
+							"كتير غالي",
+							"غالي كتير"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b7f943520d1c01b5",
+							"text": "غالي كْتير",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "233bb095d648cd86",
+							"text": "غالي كْتير",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e310a70e3136fbe9",
+							"text": "It means: very expensive.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7159918094df921e",
+								"text": "غالي",
+								"lang": "ar"
+							},
+							{
+								"clip": "d356cefa5da044ac",
+								"text": "كْتير",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "614e6999a3887fc1",
+								"text": "Expensive, very.",
+								"lang": "en"
+							},
+							{
+								"clip": "7159918094df921e",
+								"text": "غالي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c7759b7dbf63fcac",
+							"text": "إِلَك بِتْمانْيِة",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Walid",
+					"phrase": {
+						"arabic": "إلك بتمانية",
+						"arabicTashkeel": "إِلَك بِتْمانْيِة",
+						"transliteration": "ilak bi-tmanye",
+						"english": "for you, eight (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8e7405c73f450a13",
+							"text": "What's the new price?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "إلك بتمانية",
+						"arabicTashkeel": "إِلَك بِتْمانْيِة",
+						"transliteration": "ilak bi-tmanye",
+						"english": "for you, eight (to a man)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "إلك بتمانية",
+							"arabicTashkeel": "إِلَك بِتْمانْيِة",
+							"transliteration": "ilak bi-tmanye",
+							"english": "for you, eight (to a man)"
+						},
+						"accept": [
+							"eight",
+							"8",
+							"eight dinars",
+							"8 dinars",
+							"eight dinar"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "be3654561d65e3b4",
+							"text": "إِلَك بِتْمانْيِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9faad128ceba2ffd",
+							"text": "إِلَك بِتْمانْيِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7cdbe681294dfd79",
+							"text": "It means: for you, eight, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ec8c1221622e9279",
+							"text": "Well done.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "db171080c5f425c7",
+							"text": "كاش وَلّا كَرْت؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Walid",
+					"phrase": {
+						"arabic": "كاش ولا كرت؟",
+						"arabicTashkeel": "كاش وَلّا كَرْت؟",
+						"transliteration": "kash walla kart?",
+						"english": "cash or card?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5c090ca1224d7c68",
+							"text": "You have no cash. Ask if you can pay by card.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "فيني إدفع بالكرت؟",
+						"arabicTashkeel": "فيني إِدْفَع بِالْكَرْت؟",
+						"transliteration": "fini idfa' bil-kart?",
+						"english": "can I pay by card?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فيني إدفع بالكرت؟",
+							"arabicTashkeel": "فيني إِدْفَع بِالْكَرْت؟",
+							"transliteration": "fini idfa' bil-kart?",
+							"english": "can I pay by card?"
+						},
+						"accept": [
+							"فيني إدفع بالكرت؟",
+							"فيني ادفع بالكرت",
+							"فيني أدفع بالكارت",
+							"فيني ادفع بالبطاقة",
+							"ممكن ادفع بالكرت",
+							"فيني ادفع بالكارد",
+							"فيني أدفع بالكرت"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "6b23e25fc2ebd2d7",
+							"text": "فيني إِدْفَع بِالْكَرْت؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d38a985a310b0cc0",
+							"text": "فيني إِدْفَع بِالْكَرْت؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ab1d9f2a70a63de9",
+							"text": "It means: can I pay by card?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bc8f376ee907560a",
+								"text": "فيني",
+								"lang": "ar"
+							},
+							{
+								"clip": "ff8bbdb88da1e370",
+								"text": "إِدْفَع",
+								"lang": "ar"
+							},
+							{
+								"clip": "41f8ff1bf951ae49",
+								"text": "بِالْكَرْت؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a712513d220db390",
+								"text": "Can I, pay, by card.",
+								"lang": "en"
+							},
+							{
+								"clip": "3c9ea2baeb0155bf",
+								"text": "كَرْت",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5289eec6f3322641",
+							"text": "بَدَّك كيس؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Walid",
+					"phrase": {
+						"arabic": "بدك كيس؟",
+						"arabicTashkeel": "بَدَّك كيس؟",
+						"transliteration": "baddak kis?",
+						"english": "do you want a bag? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7d928d0a5c559fe6",
+							"text": "You brought your own. Say you don't want a bag.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ما بدي كيس شكرا",
+						"arabicTashkeel": "ما بَدّي كيس شُكْراً",
+						"transliteration": "ma baddi kis shukran",
+						"english": "I don't want a bag, thanks"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما بدي كيس شكرا",
+							"arabicTashkeel": "ما بَدّي كيس شُكْراً",
+							"transliteration": "ma baddi kis shukran",
+							"english": "I don't want a bag, thanks"
+						},
+						"accept": [
+							"ما بدي كيس شكرا",
+							"ما بدي كيس",
+							"لا ما بدي كيس شكرا",
+							"لا شكرا ما بدي كيس"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "74b094b4ac17bbd8",
+							"text": "ما بَدّي كيس شُكْراً",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "76c6314b52145c72",
+							"text": "ما بَدّي كيس شُكْراً",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c805181d73a7d303",
+							"text": "It means: I don't want a bag, thanks.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2babe9dbe0e49f82",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "97fc64dc2caa2f83",
+								"text": "بَدّي",
+								"lang": "ar"
+							},
+							{
+								"clip": "5e61554bb356439d",
+								"text": "كيس",
+								"lang": "ar"
+							},
+							{
+								"clip": "be18e8c629b2325c",
+								"text": "شُكْراً",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c8c9340c67dfbb7d",
+								"text": "I don't want, a bag.",
+								"lang": "en"
+							},
+							{
+								"clip": "76c6314b52145c72",
+								"text": "ما بَدّي كيس شُكْراً",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your turn to bargain",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "1aa573ba45f4a1ec",
+							"text": "Your guests are coming at eight, and you still need a few things. Go back in, and don't accept the first price.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "f5bd10e5ab065a16",
+							"text": "You have two goals. Ask the price of something. Then ask for a discount, or ask how you can pay. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're shopping for groceries in a small shop in downtown Amman before a dinner party.",
+				"studentRole": "a customer",
+				"otherRole": "Abu Walid, a friendly shopkeeper who loves to bargain",
+				"partner": "Abu Walid",
+				"partnerGender": "m",
+				"goalEnglish": "Buy what you need, ask prices, and pay.",
+				"missions": [
+					{
+						"text": "Ask the price of something",
+						"phrase": {
+							"arabic": "بكام هاد؟",
+							"arabicTashkeel": "بِكام هاد؟",
+							"transliteration": "bi-kam had?",
+							"english": "how much is this?"
+						},
+						"hint": {
+							"clip": "7fe0d7ba293aca2c",
+							"text": "بِكام هاد؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask for a discount",
+						"phrase": {
+							"arabic": "في خصم؟",
+							"arabicTashkeel": "في خَصِم؟",
+							"transliteration": "fi khasim?",
+							"english": "is there a discount?"
+						},
+						"hint": {
+							"clip": "fb6a1cf873ce9166",
+							"text": "في خَصِم؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask how you can pay",
+						"phrase": {
+							"arabic": "فيني إدفع بالكرت؟",
+							"arabicTashkeel": "فيني إِدْفَع بِالْكَرْت؟",
+							"transliteration": "fini idfa' bil-kart?",
+							"english": "can I pay by card?"
+						},
+						"hint": {
+							"clip": "6b23e25fc2ebd2d7",
+							"text": "فيني إِدْفَع بِالْكَرْت؟",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

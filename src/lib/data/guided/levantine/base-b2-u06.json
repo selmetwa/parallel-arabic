@@ -1,0 +1,1839 @@
+{
+	"topicId": "base-b2-u06",
+	"dialect": "levantine",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Tell me about",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "0b8d2dbf237f92e3",
+							"text": "Your friend's grandfather, Jiddo Elias, is over ninety. He has seen his country begin, break, and begin again. The best history book is sitting in an armchair, so let's learn how to open it. Tell me about.",
+							"lang": "en"
+						},
+						{
+							"clip": "ac8460b11f20e2ed",
+							"text": "خَبِّرْني عَن",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خبرني عن",
+						"arabicTashkeel": "خَبِّرْني عَن",
+						"transliteration": "khabbirni 'an",
+						"english": "tell me about (to a man)"
+					},
+					"note": {
+						"letter": "خ",
+						"text": "A raspy sound at the start"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خبرني عن",
+							"arabicTashkeel": "خَبِّرْني عَن",
+							"transliteration": "khabbirni 'an",
+							"english": "tell me about (to a man)"
+						},
+						"accept": [
+							"خبرني عن",
+							"خبرني عن",
+							"احكيلي عن"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ac8460b11f20e2ed",
+							"text": "خَبِّرْني عَن",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5755b711b6ea73ea",
+							"text": "خَبِّرْني عَن",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6696a4673720e3dd",
+							"text": "It means: tell me about, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "46051a0da8777b24",
+								"text": "خَبِّرْني",
+								"lang": "ar"
+							},
+							{
+								"clip": "5d443fb624b55e47",
+								"text": "عَن",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9d04bf64de1486c7",
+							"text": "Tell me about Beirut in the old days.",
+							"lang": "en"
+						},
+						{
+							"clip": "755625eabfe8357e",
+							"text": "خَبِّرْني عَن بَيْروت زَمان",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خبرني عن بيروت زمان",
+						"arabicTashkeel": "خَبِّرْني عَن بَيْروت زَمان",
+						"transliteration": "khabbirni 'an beirut zaman",
+						"english": "tell me about Beirut in the old days (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خبرني عن بيروت زمان",
+							"arabicTashkeel": "خَبِّرْني عَن بَيْروت زَمان",
+							"transliteration": "khabbirni 'an beirut zaman",
+							"english": "tell me about Beirut in the old days (to a man)"
+						},
+						"accept": [
+							"خبرني عن بيروت زمان",
+							"خبرني عن بيروت زمان",
+							"احكيلي عن بيروت زمان",
+							"خبرني عن بيروت من زمان"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "755625eabfe8357e",
+							"text": "خَبِّرْني عَن بَيْروت زَمان",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c3d0cc7289473f34",
+							"text": "خَبِّرْني عَن بَيْروت زَمان",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d58e05a14e49f0e2",
+							"text": "It means: tell me about Beirut in the old days, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "46051a0da8777b24",
+								"text": "خَبِّرْني",
+								"lang": "ar"
+							},
+							{
+								"clip": "5d443fb624b55e47",
+								"text": "عَن",
+								"lang": "ar"
+							},
+							{
+								"clip": "1fbeca726dfc35a4",
+								"text": "بَيْروت",
+								"lang": "ar"
+							},
+							{
+								"clip": "4672b34bcb81311e",
+								"text": "زَمان",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b85604023f3c60d9",
+								"text": "Tell me, about, Beirut, long ago.",
+								"lang": "en"
+							},
+							{
+								"clip": "c3d0cc7289473f34",
+								"text": "خَبِّرْني عَن بَيْروت زَمان",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ccdb8340721f6956",
+							"text": "Independence.",
+							"lang": "en"
+						},
+						{
+							"clip": "75b6ba22fe6b9507",
+							"text": "الإِسْتِقْلال",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الإستقلال",
+						"arabicTashkeel": "الإِسْتِقْلال",
+						"transliteration": "il-isti'lal",
+						"english": "independence"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الإستقلال",
+							"arabicTashkeel": "الإِسْتِقْلال",
+							"transliteration": "il-isti'lal",
+							"english": "independence"
+						},
+						"accept": [
+							"الإستقلال",
+							"الاستقلال",
+							"استقلال"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "75b6ba22fe6b9507",
+							"text": "الإِسْتِقْلال",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "817978fd7d2242db",
+							"text": "الإِسْتِقْلال",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8995c02ac6f1ff2e",
+							"text": "It means: independence.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "50213a59b54d3fce",
+								"text": "It has four beats.",
+								"lang": "en"
+							},
+							{
+								"clip": "817978fd7d2242db",
+								"text": "الإِسْتِقْلال",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "606c609cb1e15d00",
+							"text": "Lebanon became independent in nineteen forty-three. For a year in the last century, people often drop the nineteen hundred.",
+							"lang": "en"
+						},
+						{
+							"clip": "b3107b2cf81dd9cd",
+							"text": "سِنِة تْلاتِة وْأَرْبْعين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "سنة تلاتة وأربعين",
+						"arabicTashkeel": "سِنِة تْلاتِة وْأَرْبْعين",
+						"transliteration": "sint tlate w-arb'in",
+						"english": "in nineteen forty-three"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "سنة تلاتة وأربعين",
+							"arabicTashkeel": "سِنِة تْلاتِة وْأَرْبْعين",
+							"transliteration": "sint tlate w-arb'in",
+							"english": "in nineteen forty-three"
+						},
+						"accept": [
+							"سنة تلاتة وأربعين",
+							"سنة تلاتة وأربعين",
+							"سنة 43",
+							"سنة ثلاثة وأربعين",
+							"سنة 1943"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b3107b2cf81dd9cd",
+							"text": "سِنِة تْلاتِة وْأَرْبْعين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "50919ee921cb1903",
+							"text": "سِنِة تْلاتِة وْأَرْبْعين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "91dcbf7b4c0da0a3",
+							"text": "It means: in nineteen forty-three.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "4728d366af8d8ffd",
+								"text": "سِنِة",
+								"lang": "ar"
+							},
+							{
+								"clip": "a849c5071bfd4859",
+								"text": "تْلاتِة",
+								"lang": "ar"
+							},
+							{
+								"clip": "b2fc1f2576040627",
+								"text": "وْأَرْبْعين",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Do you still remember?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "dc907f477399cbee",
+							"text": "To say that something is still true, put a small word before it. It changes with the person. Do you still remember? To a man.",
+							"lang": "en"
+						},
+						{
+							"clip": "0c7dc7723775d1cb",
+							"text": "بَعْدَك مِتْذَكِّر؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بعدك متذكر؟",
+						"arabicTashkeel": "بَعْدَك مِتْذَكِّر؟",
+						"transliteration": "ba'dak mitzakkir?",
+						"english": "do you still remember? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بعدك متذكر؟",
+							"arabicTashkeel": "بَعْدَك مِتْذَكِّر؟",
+							"transliteration": "ba'dak mitzakkir?",
+							"english": "do you still remember? (to a man)"
+						},
+						"accept": [
+							"بعدك متذكر؟",
+							"بعدك متذكر",
+							"بعدك بتتذكر",
+							"لسا متذكر"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0c7dc7723775d1cb",
+							"text": "بَعْدَك مِتْذَكِّر؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e95d11e3d13346cf",
+							"text": "بَعْدَك مِتْذَكِّر؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "912a238384d7629d",
+							"text": "It means: do you still remember, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8e479f8319f95051",
+								"text": "بَعْدَك",
+								"lang": "ar"
+							},
+							{
+								"clip": "5b26ca122064b94c",
+								"text": "مِتْذَكِّر؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "611ad4604db098f2",
+								"text": "You still, remembering.",
+								"lang": "en"
+							},
+							{
+								"clip": "e95d11e3d13346cf",
+								"text": "بَعْدَك مِتْذَكِّر؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "63453242ee9623d2",
+							"text": "Do you still remember that day?",
+							"lang": "en"
+						},
+						{
+							"clip": "1d8b71b2026c4abe",
+							"text": "بَعْدَك مِتْذَكِّر هَيْداك الْيوم؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بعدك متذكر هيداك اليوم؟",
+						"arabicTashkeel": "بَعْدَك مِتْذَكِّر هَيْداك الْيوم؟",
+						"transliteration": "ba'dak mitzakkir haydak il-yom?",
+						"english": "do you still remember that day? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بعدك متذكر هيداك اليوم؟",
+							"arabicTashkeel": "بَعْدَك مِتْذَكِّر هَيْداك الْيوم؟",
+							"transliteration": "ba'dak mitzakkir haydak il-yom?",
+							"english": "do you still remember that day? (to a man)"
+						},
+						"accept": [
+							"بعدك متذكر هيداك اليوم؟",
+							"بعدك متذكر هيداك اليوم",
+							"بعدك متذكر هداك اليوم",
+							"بعدك بتتذكر هداك اليوم",
+							"بعدك متذكر هذاك اليوم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1d8b71b2026c4abe",
+							"text": "بَعْدَك مِتْذَكِّر هَيْداك الْيوم؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "254786595739d782",
+							"text": "بَعْدَك مِتْذَكِّر هَيْداك الْيوم؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "139e4d2068a33c03",
+							"text": "It means: do you still remember that day, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8e479f8319f95051",
+								"text": "بَعْدَك",
+								"lang": "ar"
+							},
+							{
+								"clip": "48ac660e209aca0f",
+								"text": "مِتْذَكِّر",
+								"lang": "ar"
+							},
+							{
+								"clip": "c7ef417ba5a349ab",
+								"text": "هَيْداك",
+								"lang": "ar"
+							},
+							{
+								"clip": "c4d16307df430d7f",
+								"text": "الْيوم؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f26c9331a5b51728",
+								"text": "You still, remembering, that, day.",
+								"lang": "en"
+							},
+							{
+								"clip": "254786595739d782",
+								"text": "بَعْدَك مِتْذَكِّر هَيْداك الْيوم؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The hard years",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "13538dd4ed2f6b39",
+							"text": "The war.",
+							"lang": "en"
+						},
+						{
+							"clip": "502e873641a70f5e",
+							"text": "الْحَرْب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الحرب",
+						"arabicTashkeel": "الْحَرْب",
+						"transliteration": "il-harb",
+						"english": "the war"
+					},
+					"note": {
+						"letter": "ح",
+						"text": "A strong, breathy h"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الحرب",
+							"arabicTashkeel": "الْحَرْب",
+							"transliteration": "il-harb",
+							"english": "the war"
+						},
+						"accept": [
+							"الحرب",
+							"الحرب",
+							"حرب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "502e873641a70f5e",
+							"text": "الْحَرْب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d046cbf00347fd54",
+							"text": "الْحَرْب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cf3ba501fedb72a7",
+							"text": "It means: the war.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3e91c47a300d4340",
+							"text": "When people say that word alone, they usually mean the civil war, from nineteen seventy-five to nineteen ninety. It lasted fifteen years.",
+							"lang": "en"
+						},
+						{
+							"clip": "b9016d9c1ff92fc1",
+							"text": "طَوَّلِت خَمِسْتَعْش سِنِة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "طولت خمستعش سنة",
+						"arabicTashkeel": "طَوَّلِت خَمِسْتَعْش سِنِة",
+						"transliteration": "tawwalit khamista'sh sine",
+						"english": "it lasted fifteen years"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "طولت خمستعش سنة",
+							"arabicTashkeel": "طَوَّلِت خَمِسْتَعْش سِنِة",
+							"transliteration": "tawwalit khamista'sh sine",
+							"english": "it lasted fifteen years"
+						},
+						"accept": [
+							"طولت خمستعش سنة",
+							"طولت خمستعش سنة",
+							"طولت خمسة عشر سنة",
+							"طولت 15 سنة",
+							"طولت خمسطعش سنة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b9016d9c1ff92fc1",
+							"text": "طَوَّلِت خَمِسْتَعْش سِنِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e0335949545fd536",
+							"text": "طَوَّلِت خَمِسْتَعْش سِنِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2bb7f498c6bf9523",
+							"text": "It means: it lasted fifteen years.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e835018722cb7408",
+								"text": "طَوَّلِت",
+								"lang": "ar"
+							},
+							{
+								"clip": "044c6ec9c3ef8dbb",
+								"text": "خَمِسْتَعْش",
+								"lang": "ar"
+							},
+							{
+								"clip": "4728d366af8d8ffd",
+								"text": "سِنِة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c44ebea381788ab9",
+								"text": "It got long, fifteen, year.",
+								"lang": "en"
+							},
+							{
+								"clip": "e0335949545fd536",
+								"text": "طَوَّلِت خَمِسْتَعْش سِنِة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "daf5ead579683622",
+							"text": "How did you live during the war? You're asking about the whole family.",
+							"lang": "en"
+						},
+						{
+							"clip": "07701f5b768a2ccc",
+							"text": "كيف كِنْتوا عايْشين بِإِيّام الْحَرْب؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كيف كنتوا عايشين بإيام الحرب؟",
+						"arabicTashkeel": "كيف كِنْتوا عايْشين بِإِيّام الْحَرْب؟",
+						"transliteration": "kif kintu 'ayshin bi-iyyam il-harb?",
+						"english": "how did you live during the war? (to a group)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كيف كنتوا عايشين بإيام الحرب؟",
+							"arabicTashkeel": "كيف كِنْتوا عايْشين بِإِيّام الْحَرْب؟",
+							"transliteration": "kif kintu 'ayshin bi-iyyam il-harb?",
+							"english": "how did you live during the war? (to a group)"
+						},
+						"accept": [
+							"كيف كنتوا عايشين بإيام الحرب؟",
+							"كيف كنتوا عايشين بأيام الحرب",
+							"كيف كنتو عايشين بأيام الحرب",
+							"كيف كنتوا عايشين أيام الحرب",
+							"كيف كنتوا عايشين بايام الحرب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "07701f5b768a2ccc",
+							"text": "كيف كِنْتوا عايْشين بِإِيّام الْحَرْب؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bcfda76874723176",
+							"text": "كيف كِنْتوا عايْشين بِإِيّام الْحَرْب؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1ef9722668f44584",
+							"text": "It means: how did you live during the war, to a group.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8ce59849f1cf7d10",
+								"text": "كيف",
+								"lang": "ar"
+							},
+							{
+								"clip": "3d5de45ff9faa2e8",
+								"text": "كِنْتوا",
+								"lang": "ar"
+							},
+							{
+								"clip": "e87f23a238240fc0",
+								"text": "عايْشين",
+								"lang": "ar"
+							},
+							{
+								"clip": "0a8ae331d07e7360",
+								"text": "بِإِيّام",
+								"lang": "ar"
+							},
+							{
+								"clip": "d98b59056f8759ce",
+								"text": "الْحَرْب؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "76cdf00f623256f2",
+								"text": "How, you all were, living, in the days of the war.",
+								"lang": "en"
+							},
+							{
+								"clip": "bcfda76874723176",
+								"text": "كيف كِنْتوا عايْشين بِإِيّام الْحَرْب؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "49b3bf8d29983c49",
+							"text": "Ask gently, and let him choose how much to say. Some families talk about it every Sunday. Others never do.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "And after?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "307bacbb5952452d",
+							"text": "And how did it end?",
+							"lang": "en"
+						},
+						{
+							"clip": "4e21698ea92e1deb",
+							"text": "وْكيف خِلْصِت؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "وكيف خلصت؟",
+						"arabicTashkeel": "وْكيف خِلْصِت؟",
+						"transliteration": "w-kif khilsit?",
+						"english": "and how did it end?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "وكيف خلصت؟",
+							"arabicTashkeel": "وْكيف خِلْصِت؟",
+							"transliteration": "w-kif khilsit?",
+							"english": "and how did it end?"
+						},
+						"accept": [
+							"وكيف خلصت؟",
+							"كيف خلصت",
+							"وكيف خلصت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4e21698ea92e1deb",
+							"text": "وْكيف خِلْصِت؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0b763a3f2fe54ba9",
+							"text": "وْكيف خِلْصِت؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cf64992a2e0d6dab",
+							"text": "It means: and how did it end?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e499ae3e22dd87f8",
+								"text": "وْكيف",
+								"lang": "ar"
+							},
+							{
+								"clip": "5f5d0a4e8a0ee8b1",
+								"text": "خِلْصِت؟",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "97ffe47aa5092d0d",
+							"text": "What changed after the war?",
+							"lang": "en"
+						},
+						{
+							"clip": "27a6c3fc7b1f3472",
+							"text": "شو تْغَيَّر بَعْد الْحَرْب؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شو تغير بعد الحرب؟",
+						"arabicTashkeel": "شو تْغَيَّر بَعْد الْحَرْب؟",
+						"transliteration": "shu tghayyar ba'd il-harb?",
+						"english": "what changed after the war?"
+					},
+					"note": {
+						"letter": "غ",
+						"text": "A raspy sound, like a light gargle"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شو تغير بعد الحرب؟",
+							"arabicTashkeel": "شو تْغَيَّر بَعْد الْحَرْب؟",
+							"transliteration": "shu tghayyar ba'd il-harb?",
+							"english": "what changed after the war?"
+						},
+						"accept": [
+							"شو تغير بعد الحرب؟",
+							"شو تغير بعد الحرب",
+							"شو اللي تغير بعد الحرب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "27a6c3fc7b1f3472",
+							"text": "شو تْغَيَّر بَعْد الْحَرْب؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c936cfe7fef6dd49",
+							"text": "شو تْغَيَّر بَعْد الْحَرْب؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b9ec74cc5c831ce1",
+							"text": "It means: what changed after the war?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1c13b3dc73753700",
+								"text": "شو",
+								"lang": "ar"
+							},
+							{
+								"clip": "14cb8f3c71faa84b",
+								"text": "تْغَيَّر",
+								"lang": "ar"
+							},
+							{
+								"clip": "751d90a486f680d6",
+								"text": "بَعْد",
+								"lang": "ar"
+							},
+							{
+								"clip": "d98b59056f8759ce",
+								"text": "الْحَرْب؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a1c8d54a8954e627",
+								"text": "What, it changed, after, the war.",
+								"lang": "en"
+							},
+							{
+								"clip": "c936cfe7fef6dd49",
+								"text": "شو تْغَيَّر بَعْد الْحَرْب؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Thanking him",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "925d9292a9f12a76",
+							"text": "I learned a lot from you.",
+							"lang": "en"
+						},
+						{
+							"clip": "7dfa48dfb310034a",
+							"text": "تْعَلَّمْت كْتير مِنَّك",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تعلمت كتير منك",
+						"arabicTashkeel": "تْعَلَّمْت كْتير مِنَّك",
+						"transliteration": "t'allamt ktir minnak",
+						"english": "I learned a lot from you (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تعلمت كتير منك",
+							"arabicTashkeel": "تْعَلَّمْت كْتير مِنَّك",
+							"transliteration": "t'allamt ktir minnak",
+							"english": "I learned a lot from you (to a man)"
+						},
+						"accept": [
+							"تعلمت كتير منك",
+							"تعلمت كتير منك",
+							"اتعلمت كتير منك",
+							"تعلمت منك كتير"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7dfa48dfb310034a",
+							"text": "تْعَلَّمْت كْتير مِنَّك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "abb318b3315c2b43",
+							"text": "تْعَلَّمْت كْتير مِنَّك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "27f5cafc16ca2f4f",
+							"text": "It means: I learned a lot from you, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "326e0f4c5615054f",
+								"text": "تْعَلَّمْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "d356cefa5da044ac",
+								"text": "كْتير",
+								"lang": "ar"
+							},
+							{
+								"clip": "83c0b68ea205067f",
+								"text": "مِنَّك",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d323789756b24de1",
+							"text": "And a blessing for an older person. May God give you a long life.",
+							"lang": "en"
+						},
+						{
+							"clip": "ae45a484d247b0d1",
+							"text": "الله يْطَوِّل بِعُمْرَك",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الله يطول بعمرك",
+						"arabicTashkeel": "الله يْطَوِّل بِعُمْرَك",
+						"transliteration": "alla ytawwil bi-'umrak",
+						"english": "may God give you a long life (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الله يطول بعمرك",
+							"arabicTashkeel": "الله يْطَوِّل بِعُمْرَك",
+							"transliteration": "alla ytawwil bi-'umrak",
+							"english": "may God give you a long life (to a man)"
+						},
+						"accept": [
+							"الله يطول بعمرك",
+							"الله يطول بعمرك",
+							"الله يطول عمرك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ae45a484d247b0d1",
+							"text": "الله يْطَوِّل بِعُمْرَك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ea07aa14bc07dff1",
+							"text": "الله يْطَوِّل بِعُمْرَك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "334a4c5dd0cb2f2d",
+							"text": "It means: may God give you a long life, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7af7c425bf43e9ae",
+								"text": "الله",
+								"lang": "ar"
+							},
+							{
+								"clip": "a843b4a371bd0d60",
+								"text": "يْطَوِّل",
+								"lang": "ar"
+							},
+							{
+								"clip": "6eb61bb495c40e1a",
+								"text": "بِعُمْرَك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5fd66c4ea1c96dca",
+								"text": "God, lengthens, your life.",
+								"lang": "en"
+							},
+							{
+								"clip": "ea07aa14bc07dff1",
+								"text": "الله يْطَوِّل بِعُمْرَك",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "In the armchair",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "9c243f24544f8f39",
+							"text": "The room smells of coffee and old paper. He pats the chair beside him.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "a8aaa8608c38c0f2",
+							"text": "أُقْعُد يا إِبْني شو بَدَّك تَعْرِف؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Jiddo Elias",
+					"phrase": {
+						"arabic": "أقعد يا إبني شو بدك تعرف؟",
+						"arabicTashkeel": "أُقْعُد يا إِبْني شو بَدَّك تَعْرِف؟",
+						"transliteration": "u'ud ya ibni shu baddak ta'rif?",
+						"english": "sit down, my son, what do you want to know? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e0f5c5a84310c599",
+							"text": "Ask him to tell you about Beirut in the old days.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "خبرني عن بيروت زمان",
+						"arabicTashkeel": "خَبِّرْني عَن بَيْروت زَمان",
+						"transliteration": "khabbirni 'an beirut zaman",
+						"english": "tell me about Beirut in the old days (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خبرني عن بيروت زمان",
+							"arabicTashkeel": "خَبِّرْني عَن بَيْروت زَمان",
+							"transliteration": "khabbirni 'an beirut zaman",
+							"english": "tell me about Beirut in the old days (to a man)"
+						},
+						"accept": [
+							"خبرني عن بيروت زمان",
+							"خبرني عن بيروت زمان",
+							"احكيلي عن بيروت زمان",
+							"خبرني عن بيروت من زمان"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "755625eabfe8357e",
+							"text": "خَبِّرْني عَن بَيْروت زَمان",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c3d0cc7289473f34",
+							"text": "خَبِّرْني عَن بَيْروت زَمان",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d58e05a14e49f0e2",
+							"text": "It means: tell me about Beirut in the old days, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "46051a0da8777b24",
+								"text": "خَبِّرْني",
+								"lang": "ar"
+							},
+							{
+								"clip": "5d443fb624b55e47",
+								"text": "عَن",
+								"lang": "ar"
+							},
+							{
+								"clip": "1fbeca726dfc35a4",
+								"text": "بَيْروت",
+								"lang": "ar"
+							},
+							{
+								"clip": "4672b34bcb81311e",
+								"text": "زَمان",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b85604023f3c60d9",
+								"text": "Tell me, about, Beirut, long ago.",
+								"lang": "en"
+							},
+							{
+								"clip": "c3d0cc7289473f34",
+								"text": "خَبِّرْني عَن بَيْروت زَمان",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d450d598f4963ae6",
+							"text": "كان في تْرامْواي وْكِنّا نِرْكَب بَلا مَصاري",
+							"lang": "ar"
+						}
+					],
+					"who": "Jiddo Elias",
+					"phrase": {
+						"arabic": "كان في ترامواي وكنا نركب بلا مصاري",
+						"arabicTashkeel": "كان في تْرامْواي وْكِنّا نِرْكَب بَلا مَصاري",
+						"transliteration": "kan fi tramway w-kinna nirkab bala masari",
+						"english": "there was a tram, and we used to ride it without paying"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f2eec874719091e6",
+							"text": "What did they do without paying, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كان في ترامواي وكنا نركب بلا مصاري",
+						"arabicTashkeel": "كان في تْرامْواي وْكِنّا نِرْكَب بَلا مَصاري",
+						"transliteration": "kan fi tramway w-kinna nirkab bala masari",
+						"english": "there was a tram, and we used to ride it without paying"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "كان في ترامواي وكنا نركب بلا مصاري",
+							"arabicTashkeel": "كان في تْرامْواي وْكِنّا نِرْكَب بَلا مَصاري",
+							"transliteration": "kan fi tramway w-kinna nirkab bala masari",
+							"english": "there was a tram, and we used to ride it without paying"
+						},
+						"accept": [
+							"ride the tram",
+							"the tram",
+							"tram",
+							"take the tram",
+							"they rode the tram",
+							"ride a tram",
+							"rode the tram",
+							"they took the tram"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f659d52791702dcb",
+							"text": "كان في تْرامْواي وْكِنّا نِرْكَب بَلا مَصاري",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3ee9d18893904092",
+							"text": "كان في تْرامْواي وْكِنّا نِرْكَب بَلا مَصاري",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "18bd6777f59ef9de",
+							"text": "It means: there was a tram, and we used to ride it without paying.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6eb2124e81c9cf39",
+							"text": "He was a boy at independence. Ask if he still remembers that day.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بعدك متذكر هيداك اليوم؟",
+						"arabicTashkeel": "بَعْدَك مِتْذَكِّر هَيْداك الْيوم؟",
+						"transliteration": "ba'dak mitzakkir haydak il-yom?",
+						"english": "do you still remember that day? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بعدك متذكر هيداك اليوم؟",
+							"arabicTashkeel": "بَعْدَك مِتْذَكِّر هَيْداك الْيوم؟",
+							"transliteration": "ba'dak mitzakkir haydak il-yom?",
+							"english": "do you still remember that day? (to a man)"
+						},
+						"accept": [
+							"بعدك متذكر هيداك اليوم؟",
+							"بعدك متذكر هيداك اليوم",
+							"بعدك متذكر هداك اليوم",
+							"بعدك بتتذكر هداك اليوم",
+							"بعدك متذكر هذاك اليوم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "1d8b71b2026c4abe",
+							"text": "بَعْدَك مِتْذَكِّر هَيْداك الْيوم؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "254786595739d782",
+							"text": "بَعْدَك مِتْذَكِّر هَيْداك الْيوم؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "139e4d2068a33c03",
+							"text": "It means: do you still remember that day, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8e479f8319f95051",
+								"text": "بَعْدَك",
+								"lang": "ar"
+							},
+							{
+								"clip": "48ac660e209aca0f",
+								"text": "مِتْذَكِّر",
+								"lang": "ar"
+							},
+							{
+								"clip": "c7ef417ba5a349ab",
+								"text": "هَيْداك",
+								"lang": "ar"
+							},
+							{
+								"clip": "c4d16307df430d7f",
+								"text": "الْيوم؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f26c9331a5b51728",
+								"text": "You still, remembering, that, day.",
+								"lang": "en"
+							},
+							{
+								"clip": "0c7dc7723775d1cb",
+								"text": "بَعْدَك مِتْذَكِّر؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3f7794452e3d50df",
+							"text": "مِتْذَكِّر النّاس بِالشّارِع وْبَيّي عَمْ يِبْكي",
+							"lang": "ar"
+						}
+					],
+					"who": "Jiddo Elias",
+					"phrase": {
+						"arabic": "متذكر الناس بالشارع وبيي عم يبكي",
+						"arabicTashkeel": "مِتْذَكِّر النّاس بِالشّارِع وْبَيّي عَمْ يِبْكي",
+						"transliteration": "mitzakkir in-nas bish-shari' w-bayyi 'am yibki",
+						"english": "I remember people in the street, and my father crying"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "dfcc0a77855ade9d",
+							"text": "Who was crying, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "متذكر الناس بالشارع وبيي عم يبكي",
+						"arabicTashkeel": "مِتْذَكِّر النّاس بِالشّارِع وْبَيّي عَمْ يِبْكي",
+						"transliteration": "mitzakkir in-nas bish-shari' w-bayyi 'am yibki",
+						"english": "I remember people in the street, and my father crying"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "متذكر الناس بالشارع وبيي عم يبكي",
+							"arabicTashkeel": "مِتْذَكِّر النّاس بِالشّارِع وْبَيّي عَمْ يِبْكي",
+							"transliteration": "mitzakkir in-nas bish-shari' w-bayyi 'am yibki",
+							"english": "I remember people in the street, and my father crying"
+						},
+						"accept": [
+							"his father",
+							"his dad",
+							"father",
+							"dad",
+							"my father",
+							"the father"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1d7a942408e5f11a",
+							"text": "مِتْذَكِّر النّاس بِالشّارِع وْبَيّي عَمْ يِبْكي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d72262893899400b",
+							"text": "مِتْذَكِّر النّاس بِالشّارِع وْبَيّي عَمْ يِبْكي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "95f85e64f1e68e40",
+							"text": "It means: I remember people in the street, and my father crying.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "58a822662da2a2f7",
+							"text": "Give him a moment. Then ask how they lived during the war.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كيف كنتوا عايشين بإيام الحرب؟",
+						"arabicTashkeel": "كيف كِنْتوا عايْشين بِإِيّام الْحَرْب؟",
+						"transliteration": "kif kintu 'ayshin bi-iyyam il-harb?",
+						"english": "how did you live during the war? (to a group)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كيف كنتوا عايشين بإيام الحرب؟",
+							"arabicTashkeel": "كيف كِنْتوا عايْشين بِإِيّام الْحَرْب؟",
+							"transliteration": "kif kintu 'ayshin bi-iyyam il-harb?",
+							"english": "how did you live during the war? (to a group)"
+						},
+						"accept": [
+							"كيف كنتوا عايشين بإيام الحرب؟",
+							"كيف كنتوا عايشين بأيام الحرب",
+							"كيف كنتو عايشين بأيام الحرب",
+							"كيف كنتوا عايشين أيام الحرب",
+							"كيف كنتوا عايشين بايام الحرب"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "07701f5b768a2ccc",
+							"text": "كيف كِنْتوا عايْشين بِإِيّام الْحَرْب؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bcfda76874723176",
+							"text": "كيف كِنْتوا عايْشين بِإِيّام الْحَرْب؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1ef9722668f44584",
+							"text": "It means: how did you live during the war, to a group.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8ce59849f1cf7d10",
+								"text": "كيف",
+								"lang": "ar"
+							},
+							{
+								"clip": "3d5de45ff9faa2e8",
+								"text": "كِنْتوا",
+								"lang": "ar"
+							},
+							{
+								"clip": "e87f23a238240fc0",
+								"text": "عايْشين",
+								"lang": "ar"
+							},
+							{
+								"clip": "0a8ae331d07e7360",
+								"text": "بِإِيّام",
+								"lang": "ar"
+							},
+							{
+								"clip": "d98b59056f8759ce",
+								"text": "الْحَرْب؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "76cdf00f623256f2",
+								"text": "How, you all were, living, in the days of the war.",
+								"lang": "en"
+							},
+							{
+								"clip": "5fd55569f20a3289",
+								"text": "بِإِيّام الْحَرْب",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a37d6a0766b49732",
+							"text": "كِنّا نْنام بِالدَّرَج كِلّ الْبِنايِة سَوا",
+							"lang": "ar"
+						}
+					],
+					"who": "Jiddo Elias",
+					"phrase": {
+						"arabic": "كنا ننام بالدرج كل البناية سوا",
+						"arabicTashkeel": "كِنّا نْنام بِالدَّرَج كِلّ الْبِنايِة سَوا",
+						"transliteration": "kinna nnam bid-daraj kill il-binaye sawa",
+						"english": "we used to sleep in the stairwell, the whole building together"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a1a58b20219547ff",
+							"text": "They slept in the stairwell, because it had no windows. Ask what changed after the war.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شو تغير بعد الحرب؟",
+						"arabicTashkeel": "شو تْغَيَّر بَعْد الْحَرْب؟",
+						"transliteration": "shu tghayyar ba'd il-harb?",
+						"english": "what changed after the war?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شو تغير بعد الحرب؟",
+							"arabicTashkeel": "شو تْغَيَّر بَعْد الْحَرْب؟",
+							"transliteration": "shu tghayyar ba'd il-harb?",
+							"english": "what changed after the war?"
+						},
+						"accept": [
+							"شو تغير بعد الحرب؟",
+							"شو تغير بعد الحرب",
+							"شو اللي تغير بعد الحرب"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "27a6c3fc7b1f3472",
+							"text": "شو تْغَيَّر بَعْد الْحَرْب؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c936cfe7fef6dd49",
+							"text": "شو تْغَيَّر بَعْد الْحَرْب؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b9ec74cc5c831ce1",
+							"text": "It means: what changed after the war?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1c13b3dc73753700",
+								"text": "شو",
+								"lang": "ar"
+							},
+							{
+								"clip": "14cb8f3c71faa84b",
+								"text": "تْغَيَّر",
+								"lang": "ar"
+							},
+							{
+								"clip": "751d90a486f680d6",
+								"text": "بَعْد",
+								"lang": "ar"
+							},
+							{
+								"clip": "d98b59056f8759ce",
+								"text": "الْحَرْب؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a1c8d54a8954e627",
+								"text": "What, it changed, after, the war.",
+								"lang": "en"
+							},
+							{
+								"clip": "7ed2148889d2350e",
+								"text": "بَعْد الْحَرْب",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f883088ba2fd0f74",
+							"text": "رْجِعْنا عَمَّرْنا بَيْتْنا حَجَر حَجَر",
+							"lang": "ar"
+						}
+					],
+					"who": "Jiddo Elias",
+					"phrase": {
+						"arabic": "رجعنا عمرنا بيتنا حجر حجر",
+						"arabicTashkeel": "رْجِعْنا عَمَّرْنا بَيْتْنا حَجَر حَجَر",
+						"transliteration": "rji'na 'ammarna beitna hajar hajar",
+						"english": "we rebuilt our house, stone by stone"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "863b6d65c7b57720",
+							"text": "They rebuilt their house, stone by stone.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "18422adb14047459",
+							"text": "جيلي بَدّو بَسّ شَغْلِة وِحْدِة السَّلام",
+							"lang": "ar"
+						}
+					],
+					"who": "Jiddo Elias",
+					"phrase": {
+						"arabic": "جيلي بدو بس شغلة وحدة السلام",
+						"arabicTashkeel": "جيلي بَدّو بَسّ شَغْلِة وِحْدِة السَّلام",
+						"transliteration": "jili baddo bass shaghle wihde is-salam",
+						"english": "my generation wants only one thing, peace"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "42cb81eb420532a3",
+							"text": "What does his generation want, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "جيلي بدو بس شغلة وحدة السلام",
+						"arabicTashkeel": "جيلي بَدّو بَسّ شَغْلِة وِحْدِة السَّلام",
+						"transliteration": "jili baddo bass shaghle wihde is-salam",
+						"english": "my generation wants only one thing, peace"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "جيلي بدو بس شغلة وحدة السلام",
+							"arabicTashkeel": "جيلي بَدّو بَسّ شَغْلِة وِحْدِة السَّلام",
+							"transliteration": "jili baddo bass shaghle wihde is-salam",
+							"english": "my generation wants only one thing, peace"
+						},
+						"accept": [
+							"peace",
+							"only peace",
+							"just peace",
+							"they want peace"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6ce3a1d2de366dd6",
+							"text": "جيلي بَدّو بَسّ شَغْلِة وِحْدِة السَّلام",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b07cff8941e8000d",
+							"text": "جيلي بَدّو بَسّ شَغْلِة وِحْدِة السَّلام",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2268173dadf116c3",
+							"text": "It means: my generation wants only one thing, peace.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d1328fd8d8425cff",
+							"text": "Tell him you learned a lot from him.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "تعلمت كتير منك",
+						"arabicTashkeel": "تْعَلَّمْت كْتير مِنَّك",
+						"transliteration": "t'allamt ktir minnak",
+						"english": "I learned a lot from you (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تعلمت كتير منك",
+							"arabicTashkeel": "تْعَلَّمْت كْتير مِنَّك",
+							"transliteration": "t'allamt ktir minnak",
+							"english": "I learned a lot from you (to a man)"
+						},
+						"accept": [
+							"تعلمت كتير منك",
+							"تعلمت كتير منك",
+							"اتعلمت كتير منك",
+							"تعلمت منك كتير"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "7dfa48dfb310034a",
+							"text": "تْعَلَّمْت كْتير مِنَّك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "abb318b3315c2b43",
+							"text": "تْعَلَّمْت كْتير مِنَّك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "27f5cafc16ca2f4f",
+							"text": "It means: I learned a lot from you, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "326e0f4c5615054f",
+								"text": "تْعَلَّمْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "d356cefa5da044ac",
+								"text": "كْتير",
+								"lang": "ar"
+							},
+							{
+								"clip": "83c0b68ea205067f",
+								"text": "مِنَّك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e867f5482e6ab463",
+								"text": "I learned, a lot, from you.",
+								"lang": "en"
+							},
+							{
+								"clip": "abb318b3315c2b43",
+								"text": "تْعَلَّمْت كْتير مِنَّك",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6f27efb3a65f76e8",
+							"text": "And wish him a long life.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الله يطول بعمرك",
+						"arabicTashkeel": "الله يْطَوِّل بِعُمْرَك",
+						"transliteration": "alla ytawwil bi-'umrak",
+						"english": "may God give you a long life (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الله يطول بعمرك",
+							"arabicTashkeel": "الله يْطَوِّل بِعُمْرَك",
+							"transliteration": "alla ytawwil bi-'umrak",
+							"english": "may God give you a long life (to a man)"
+						},
+						"accept": [
+							"الله يطول بعمرك",
+							"الله يطول بعمرك",
+							"الله يطول عمرك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "ae45a484d247b0d1",
+							"text": "الله يْطَوِّل بِعُمْرَك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ea07aa14bc07dff1",
+							"text": "الله يْطَوِّل بِعُمْرَك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "334a4c5dd0cb2f2d",
+							"text": "It means: may God give you a long life, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7af7c425bf43e9ae",
+								"text": "الله",
+								"lang": "ar"
+							},
+							{
+								"clip": "a843b4a371bd0d60",
+								"text": "يْطَوِّل",
+								"lang": "ar"
+							},
+							{
+								"clip": "6eb61bb495c40e1a",
+								"text": "بِعُمْرَك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5fd66c4ea1c96dca",
+								"text": "God, lengthens, your life.",
+								"lang": "en"
+							},
+							{
+								"clip": "ea07aa14bc07dff1",
+								"text": "الله يْطَوِّل بِعُمْرَك",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Next Sunday",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "ad6e6cb76aeb1868",
+							"text": "You're back the next Sunday. He's put on a tie for it, and there are photographs on the table.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "1995744e28db03e7",
+							"text": "You have two goals. Ask about something that happened in his lifetime. Then ask how it changed his life. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're visiting your friend's grandfather, Jiddo Elias, in Beirut. He lived through most of Lebanon's modern history and loves to talk about it.",
+				"studentRole": "a curious young visitor",
+				"otherRole": "Jiddo Elias, a wise grandfather with many memories",
+				"partner": "Jiddo Elias",
+				"partnerGender": "m",
+				"goalEnglish": "Ask about key moments in modern history and how he lived them.",
+				"missions": [
+					{
+						"text": "Ask about the old days",
+						"phrase": {
+							"arabic": "خبرني عن بيروت زمان",
+							"arabicTashkeel": "خَبِّرْني عَن بَيْروت زَمان",
+							"transliteration": "khabbirni 'an beirut zaman",
+							"english": "tell me about Beirut in the old days (to a man)"
+						},
+						"hint": {
+							"clip": "755625eabfe8357e",
+							"text": "خَبِّرْني عَن بَيْروت زَمان",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask how they lived then",
+						"phrase": {
+							"arabic": "كيف كنتوا عايشين بإيام الحرب؟",
+							"arabicTashkeel": "كيف كِنْتوا عايْشين بِإِيّام الْحَرْب؟",
+							"transliteration": "kif kintu 'ayshin bi-iyyam il-harb?",
+							"english": "how did you live during the war? (to a group)"
+						},
+						"hint": {
+							"clip": "07701f5b768a2ccc",
+							"text": "كيف كِنْتوا عايْشين بِإِيّام الْحَرْب؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask what changed",
+						"phrase": {
+							"arabic": "شو تغير بعد الحرب؟",
+							"arabicTashkeel": "شو تْغَيَّر بَعْد الْحَرْب؟",
+							"transliteration": "shu tghayyar ba'd il-harb?",
+							"english": "what changed after the war?"
+						},
+						"hint": {
+							"clip": "27a6c3fc7b1f3472",
+							"text": "شو تْغَيَّر بَعْد الْحَرْب؟",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

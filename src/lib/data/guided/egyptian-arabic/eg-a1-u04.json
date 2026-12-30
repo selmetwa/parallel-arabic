@@ -1,0 +1,1982 @@
+{
+	"topicId": "eg-a1-u04",
+	"dialect": "egyptian-arabic",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "This is a book",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "2c7362069c36004a",
+							"text": "Today you'll learn to point at anything in Egypt and ask, what's this? It's the best trick there is for learning new words on the street.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "0777298e9e6392a9",
+							"text": "Here's the word for this.",
+							"lang": "en"
+						},
+						{
+							"clip": "d9d1c8bb906d28a3",
+							"text": "دَه",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ده",
+						"arabicTashkeel": "دَه",
+						"transliteration": "da",
+						"english": "this (for a \"he\" word)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ده",
+							"arabicTashkeel": "دَه",
+							"transliteration": "da",
+							"english": "this (for a \"he\" word)"
+						},
+						"accept": [
+							"ده",
+							"دا",
+							"da"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d9d1c8bb906d28a3",
+							"text": "دَه",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7662a7e6dd498395",
+							"text": "دَه",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "803a4b96b7983858",
+							"text": "It means: this, for a \"he\" word.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "9bd3f2e6ba6b2196",
+								"text": "Just one short syllable.",
+								"lang": "en"
+							},
+							{
+								"clip": "d9d1c8bb906d28a3",
+								"text": "دَه",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b694518e8d960a07",
+							"text": "Now a thing to point at. A book.",
+							"lang": "en"
+						},
+						{
+							"clip": "abb2f82b80d5c4af",
+							"text": "كِتَاب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كتاب",
+						"arabicTashkeel": "كِتَاب",
+						"transliteration": "kitaab",
+						"english": "a book"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كتاب",
+							"arabicTashkeel": "كِتَاب",
+							"transliteration": "kitaab",
+							"english": "a book"
+						},
+						"accept": [
+							"كتاب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "abb2f82b80d5c4af",
+							"text": "كِتَاب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1a976eacbea701bd",
+							"text": "كِتَاب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5e87f0261cbed03e",
+							"text": "It means: a book.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "f3e2b797a7215abc",
+								"text": "Stretch the second half.",
+								"lang": "en"
+							},
+							{
+								"clip": "1a976eacbea701bd",
+								"text": "كِتَاب",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "53837f9209ec05b6",
+							"text": "Put them side by side, and you have a full sentence. This is a book.",
+							"lang": "en"
+						},
+						{
+							"clip": "27818c59077adf00",
+							"text": "دَه كِتَاب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ده كتاب",
+						"arabicTashkeel": "دَه كِتَاب",
+						"transliteration": "da kitaab",
+						"english": "this is a book"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "267d0d2498479805",
+							"text": "Remember, Arabic doesn't need a word for is.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ده كتاب",
+						"arabicTashkeel": "دَه كِتَاب",
+						"transliteration": "da kitaab",
+						"english": "this is a book"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ده كتاب",
+							"arabicTashkeel": "دَه كِتَاب",
+							"transliteration": "da kitaab",
+							"english": "this is a book"
+						},
+						"accept": [
+							"ده كتاب",
+							"كتاب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "27818c59077adf00",
+							"text": "دَه كِتَاب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "90249d9ecf58b418",
+							"text": "دَه كِتَاب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9f2b40c5e11857a4",
+							"text": "It means: this is a book.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d9d1c8bb906d28a3",
+								"text": "دَه",
+								"lang": "ar"
+							},
+							{
+								"clip": "abb2f82b80d5c4af",
+								"text": "كِتَاب",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a1c5c82d96aefce6",
+							"text": "Another one. A pen.",
+							"lang": "en"
+						},
+						{
+							"clip": "3d2ef368d235b0c7",
+							"text": "قَلَم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قلم",
+						"arabicTashkeel": "قَلَم",
+						"transliteration": "'alam",
+						"english": "a pen"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b1253b9100d0f04e",
+							"text": "That word is spelled with a letter called qaaf, a deep K in formal Arabic. In Cairo, it simply disappears. All that's left is a tiny catch in your throat, like the break in uh-oh.",
+							"lang": "en"
+						},
+						{
+							"clip": "4436a4850eb0a679",
+							"text": "قَلَم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قلم",
+						"arabicTashkeel": "قَلَم",
+						"transliteration": "'alam",
+						"english": "a pen"
+					},
+					"note": {
+						"letter": "ق",
+						"text": "In Cairo, just a catch in the throat, like the break in \"uh-oh\""
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قلم",
+							"arabicTashkeel": "قَلَم",
+							"transliteration": "'alam",
+							"english": "a pen"
+						},
+						"accept": [
+							"قلم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3d2ef368d235b0c7",
+							"text": "قَلَم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4436a4850eb0a679",
+							"text": "قَلَم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a1e3cbfe8dd2746c",
+							"text": "It means: a pen.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "62c60f8dbaa47aba",
+								"text": "Start sharply, straight on the vowel.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9079b5331626c11f",
+							"text": "So how would you say, this is a pen?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ده قلم",
+						"arabicTashkeel": "دَه قَلَم",
+						"transliteration": "da 'alam",
+						"english": "this is a pen"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ده قلم",
+							"arabicTashkeel": "دَه قَلَم",
+							"transliteration": "da 'alam",
+							"english": "this is a pen"
+						},
+						"accept": [
+							"ده قلم",
+							"قلم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "4d19f82f7ed23b82",
+							"text": "دَه قَلَم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3fc670ce5ebc513a",
+							"text": "دَه قَلَم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3c6d2c7ff7d8c3fd",
+							"text": "It means: this is a pen.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d9d1c8bb906d28a3",
+								"text": "دَه",
+								"lang": "ar"
+							},
+							{
+								"clip": "3d2ef368d235b0c7",
+								"text": "قَلَم",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "0dbcf6e735f0bccd",
+								"text": "The word for this, then the word for pen.",
+								"lang": "en"
+							},
+							{
+								"clip": "3d2ef368d235b0c7",
+								"text": "قَلَم",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "He words and she words",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "0422c0168c110705",
+							"text": "Every noun in Arabic is either a he or a she. Book and pen are both he words. A bag is a she word. Listen to how it ends.",
+							"lang": "en"
+						},
+						{
+							"clip": "7b37b5cc00c64dc0",
+							"text": "شَنْطَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شنطة",
+						"arabicTashkeel": "شَنْطَة",
+						"transliteration": "shanta",
+						"english": "a bag"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شنطة",
+							"arabicTashkeel": "شَنْطَة",
+							"transliteration": "shanta",
+							"english": "a bag"
+						},
+						"accept": [
+							"شنطة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7b37b5cc00c64dc0",
+							"text": "شَنْطَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5252e3534163ec5f",
+							"text": "شَنْطَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4a6eb224e42b0b80",
+							"text": "It means: a bag.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "38be621f85b27959",
+								"text": "The T is heavy, so the last vowel sounds dark.",
+								"lang": "en"
+							},
+							{
+								"clip": "5252e3534163ec5f",
+								"text": "شَنْطَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "808fe68c732ce4e0",
+							"text": "See the pattern? Most words that end in A are she words. And for those, the word for this changes.",
+							"lang": "en"
+						},
+						{
+							"clip": "909cae86be76e2f5",
+							"text": "دِي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "دي",
+						"arabicTashkeel": "دِي",
+						"transliteration": "di",
+						"english": "this (for a \"she\" word)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "دي",
+							"arabicTashkeel": "دِي",
+							"transliteration": "di",
+							"english": "this (for a \"she\" word)"
+						},
+						"accept": [
+							"دي",
+							"di",
+							"D"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "909cae86be76e2f5",
+							"text": "دِي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "138fdf8ac3449b93",
+							"text": "دِي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "556d90e2c9319906",
+							"text": "It means: this, for a \"she\" word.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "97cb787e82408735",
+							"text": "This is a bag.",
+							"lang": "en"
+						},
+						{
+							"clip": "c683337e519b12ad",
+							"text": "دِي شَنْطَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "دي شنطة",
+						"arabicTashkeel": "دِي شَنْطَة",
+						"transliteration": "di shanta",
+						"english": "this is a bag"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "دي شنطة",
+							"arabicTashkeel": "دِي شَنْطَة",
+							"transliteration": "di shanta",
+							"english": "this is a bag"
+						},
+						"accept": [
+							"دي شنطة",
+							"شنطة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c683337e519b12ad",
+							"text": "دِي شَنْطَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4028b82196168324",
+							"text": "دِي شَنْطَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5df657907d8070ca",
+							"text": "It means: this is a bag.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "909cae86be76e2f5",
+								"text": "دِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "7b37b5cc00c64dc0",
+								"text": "شَنْطَة",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c153f3814007f822",
+							"text": "Here's a fun one, a table. It sounds almost like a little trapeze.",
+							"lang": "en"
+						},
+						{
+							"clip": "836c92659484ad89",
+							"text": "دِي تَرَابِيزَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "دي ترابيزة",
+						"arabicTashkeel": "دِي تَرَابِيزَة",
+						"transliteration": "di tarabeeza",
+						"english": "this is a table"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "دي ترابيزة",
+							"arabicTashkeel": "دِي تَرَابِيزَة",
+							"transliteration": "di tarabeeza",
+							"english": "this is a table"
+						},
+						"accept": [
+							"دي ترابيزة",
+							"ترابيزة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "836c92659484ad89",
+							"text": "دِي تَرَابِيزَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b497119b672f2319",
+							"text": "دِي تَرَابِيزَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d51238d786fb22c2",
+							"text": "It means: this is a table.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "909cae86be76e2f5",
+								"text": "دِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "8a481d71acb71ffe",
+								"text": "تَرَابِيزَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "28ed67f6888ad2aa",
+								"text": "Take your time, it has four beats.",
+								"lang": "en"
+							},
+							{
+								"clip": "b497119b672f2319",
+								"text": "دِي تَرَابِيزَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2edeed02e0fcbed9",
+							"text": "Now decide for yourself. You're holding a pen. Say, this is a pen.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ده قلم",
+						"arabicTashkeel": "دَه قَلَم",
+						"transliteration": "da 'alam",
+						"english": "this is a pen"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ده قلم",
+							"arabicTashkeel": "دَه قَلَم",
+							"transliteration": "da 'alam",
+							"english": "this is a pen"
+						},
+						"accept": [
+							"ده قلم",
+							"قلم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "4d19f82f7ed23b82",
+							"text": "دَه قَلَم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3fc670ce5ebc513a",
+							"text": "دَه قَلَم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3c6d2c7ff7d8c3fd",
+							"text": "It means: this is a pen.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d9d1c8bb906d28a3",
+								"text": "دَه",
+								"lang": "ar"
+							},
+							{
+								"clip": "3d2ef368d235b0c7",
+								"text": "قَلَم",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "29baba41bc95b892",
+								"text": "Pen doesn't end in A, so it's a he word.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "268e1a66f40756a2",
+							"text": "And now you're holding a bag.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "دي شنطة",
+						"arabicTashkeel": "دِي شَنْطَة",
+						"transliteration": "di shanta",
+						"english": "this is a bag"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "دي شنطة",
+							"arabicTashkeel": "دِي شَنْطَة",
+							"transliteration": "di shanta",
+							"english": "this is a bag"
+						},
+						"accept": [
+							"دي شنطة",
+							"شنطة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "c683337e519b12ad",
+							"text": "دِي شَنْطَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4028b82196168324",
+							"text": "دِي شَنْطَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5df657907d8070ca",
+							"text": "It means: this is a bag.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "909cae86be76e2f5",
+								"text": "دِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "7b37b5cc00c64dc0",
+								"text": "شَنْطَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ca06e5d87e6d2a0e",
+								"text": "Bag ends in A, so it's a she word.",
+								"lang": "en"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "What's this?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "2e182e63e240f3ad",
+							"text": "Now the question that unlocks everything. What's this?",
+							"lang": "en"
+						},
+						{
+							"clip": "5719679150c6296d",
+							"text": "إِيه دَه؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إيه ده؟",
+						"arabicTashkeel": "إِيه دَه؟",
+						"transliteration": "eh da?",
+						"english": "what is this?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إيه ده؟",
+							"arabicTashkeel": "إِيه دَه؟",
+							"transliteration": "eh da?",
+							"english": "what is this?"
+						},
+						"accept": [
+							"إيه ده؟",
+							"ايه دا",
+							"ده إيه",
+							"यह था",
+							"यह दा"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5719679150c6296d",
+							"text": "إِيه دَه؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e38d0bc098709ab2",
+							"text": "إِيه دَه؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "426da906dff47766",
+							"text": "It means: what is this?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f14336fa651b0b4b",
+								"text": "إِيه",
+								"lang": "ar"
+							},
+							{
+								"clip": "7059fa31ba2ed698",
+								"text": "دَه؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1a4ca862e5255f85",
+								"text": "The first word sounds like the start of the letter A.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ad671e632d0623f2",
+							"text": "If you don't know what something is called, you can't know if it's a he or a she. So use this one. Nobody will mind.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "f6dccf798c54f8b8",
+							"text": "When you already know it's a she word, you can ask like this.",
+							"lang": "en"
+						},
+						{
+							"clip": "f30c4cab95fb4b34",
+							"text": "إِيه دِي؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إيه دي؟",
+						"arabicTashkeel": "إِيه دِي؟",
+						"transliteration": "eh di?",
+						"english": "what is this? (for a \"she\" word)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إيه دي؟",
+							"arabicTashkeel": "إِيه دِي؟",
+							"transliteration": "eh di?",
+							"english": "what is this? (for a \"she\" word)"
+						},
+						"accept": [
+							"إيه دي؟",
+							"دي إيه",
+							"اهدي",
+							"يهدي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f30c4cab95fb4b34",
+							"text": "إِيه دِي؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "be7edba513c1beff",
+							"text": "إِيه دِي؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6488d527757281b7",
+							"text": "It means: what is this, for a \"she\" word.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f14336fa651b0b4b",
+								"text": "إِيه",
+								"lang": "ar"
+							},
+							{
+								"clip": "08d43881ef5e8018",
+								"text": "دِي؟",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d0a6e28f92baf3d0",
+							"text": "Let's try it. Hoda, your host mother, is holding something up. Ask her what it is.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "إيه ده؟",
+						"arabicTashkeel": "إِيه دَه؟",
+						"transliteration": "eh da?",
+						"english": "what is this?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إيه ده؟",
+							"arabicTashkeel": "إِيه دَه؟",
+							"transliteration": "eh da?",
+							"english": "what is this?"
+						},
+						"accept": [
+							"إيه ده؟",
+							"ايه دا",
+							"ده إيه",
+							"यह था",
+							"यह दा"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "5719679150c6296d",
+							"text": "إِيه دَه؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e38d0bc098709ab2",
+							"text": "إِيه دَه؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "426da906dff47766",
+							"text": "It means: what is this?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f14336fa651b0b4b",
+								"text": "إِيه",
+								"lang": "ar"
+							},
+							{
+								"clip": "7059fa31ba2ed698",
+								"text": "دَه؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "86efa3b1a1888788",
+								"text": "What, and then this.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7c335cb000fbdd76",
+							"text": "دَه فَانُوس",
+							"lang": "ar"
+						}
+					],
+					"who": "Hoda",
+					"phrase": {
+						"arabic": "ده فانوس",
+						"arabicTashkeel": "دَه فَانُوس",
+						"transliteration": "da fanoos",
+						"english": "this is a lantern"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2f68449c8288bc09",
+							"text": "That's a lantern. During Ramadan you'll see them hanging in every street in Egypt.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "82fc670732f14510",
+							"text": "For people, swap what for who. Who's this?",
+							"lang": "en"
+						},
+						{
+							"clip": "631954786f791d08",
+							"text": "مِين دَه؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مين ده؟",
+						"arabicTashkeel": "مِين دَه؟",
+						"transliteration": "meen da?",
+						"english": "who is this? (a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مين ده؟",
+							"arabicTashkeel": "مِين دَه؟",
+							"transliteration": "meen da?",
+							"english": "who is this? (a man)"
+						},
+						"accept": [
+							"مين ده؟",
+							"مين دا",
+							"ده مين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "631954786f791d08",
+							"text": "مِين دَه؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f9e8a207280a1ed5",
+							"text": "مِين دَه؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b065e82afe6f1128",
+							"text": "It means: who is this, a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a357919608a394f4",
+								"text": "مِين",
+								"lang": "ar"
+							},
+							{
+								"clip": "7059fa31ba2ed698",
+								"text": "دَه؟",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "907f4e0c6c986362",
+							"text": "That was for a man. You're looking at a photo of a woman. How do you ask who she is?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "مين دي؟",
+						"arabicTashkeel": "مِين دِي؟",
+						"transliteration": "meen di?",
+						"english": "who is this? (a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مين دي؟",
+							"arabicTashkeel": "مِين دِي؟",
+							"transliteration": "meen di?",
+							"english": "who is this? (a woman)"
+						},
+						"accept": [
+							"مين دي؟",
+							"دي مين"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "75d087493b970f56",
+							"text": "مِين دِي؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "65985fe72ce17da4",
+							"text": "مِين دِي؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4d3e387632a17bc0",
+							"text": "It means: who is this, a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a357919608a394f4",
+								"text": "مِين",
+								"lang": "ar"
+							},
+							{
+								"clip": "08d43881ef5e8018",
+								"text": "دِي؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "81c1006670f50b78",
+								"text": "Who, and then the she version of this.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8d6f662e515162a2",
+							"text": "دِي سَلْمَى بِنْتِي",
+							"lang": "ar"
+						}
+					],
+					"who": "Hoda",
+					"phrase": {
+						"arabic": "دي سلمى بنتي",
+						"arabicTashkeel": "دِي سَلْمَى بِنْتِي",
+						"transliteration": "di salma, binti",
+						"english": "this is Salma, my daughter"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "313e0d03d9cb2f1d",
+							"text": "In English, who is she?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "دي سلمى بنتي",
+						"arabicTashkeel": "دِي سَلْمَى بِنْتِي",
+						"transliteration": "di salma, binti",
+						"english": "this is Salma, my daughter"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "دي سلمى بنتي",
+							"arabicTashkeel": "دِي سَلْمَى بِنْتِي",
+							"transliteration": "di salma, binti",
+							"english": "this is Salma, my daughter"
+						},
+						"accept": [
+							"daughter",
+							"her daughter",
+							"salma"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5f1617d13bfc2891",
+							"text": "دِي سَلْمَى بِنْتِي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f0b5efb099b6eada",
+							"text": "دِي سَلْمَى بِنْتِي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1233add9e11b30bd",
+							"text": "It means: this is Salma, my daughter.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "These",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "d75cddab4f541ea1",
+							"text": "For more than one, there's a single word, he or she.",
+							"lang": "en"
+						},
+						{
+							"clip": "3800c3415ce754c5",
+							"text": "دُول",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "دول",
+						"arabicTashkeel": "دُول",
+						"transliteration": "dool",
+						"english": "these"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "دول",
+							"arabicTashkeel": "دُول",
+							"transliteration": "dool",
+							"english": "these"
+						},
+						"accept": [
+							"دول"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3800c3415ce754c5",
+							"text": "دُول",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b7e73ba927cdb802",
+							"text": "دُول",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "85d3666c0aab9bc1",
+							"text": "It means: these.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "6fec57686f061b66",
+								"text": "It rhymes with pool.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c9f736a6ca51ee65",
+							"text": "These are boys.",
+							"lang": "en"
+						},
+						{
+							"clip": "4f3c35f0a675d1ab",
+							"text": "دُول وِلَاد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "دول ولاد",
+						"arabicTashkeel": "دُول وِلَاد",
+						"transliteration": "dool wilaad",
+						"english": "these are boys"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "دول ولاد",
+							"arabicTashkeel": "دُول وِلَاد",
+							"transliteration": "dool wilaad",
+							"english": "these are boys"
+						},
+						"accept": [
+							"دول ولاد",
+							"ولاد",
+							"دول أولاد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4f3c35f0a675d1ab",
+							"text": "دُول وِلَاد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "675c63ac8a9a3125",
+							"text": "دُول وِلَاد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "76f967336bd3d0e3",
+							"text": "It means: these are boys.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3800c3415ce754c5",
+								"text": "دُول",
+								"lang": "ar"
+							},
+							{
+								"clip": "626f92cde242c3c0",
+								"text": "وِلَاد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "79f614cf8840ac40",
+								"text": "Two words, and the second one ends with a long vowel.",
+								"lang": "en"
+							},
+							{
+								"clip": "675c63ac8a9a3125",
+								"text": "دُول وِلَاد",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d485ba91e502b951",
+							"text": "You already know how to say what, and who. So, ask what these are.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "إيه دول؟",
+						"arabicTashkeel": "إِيه دُول؟",
+						"transliteration": "eh dool?",
+						"english": "what are these?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إيه دول؟",
+							"arabicTashkeel": "إِيه دُول؟",
+							"transliteration": "eh dool?",
+							"english": "what are these?"
+						},
+						"accept": [
+							"إيه دول؟",
+							"دول إيه",
+							"اهدول"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "9eae0f6e9413714a",
+							"text": "إِيه دُول؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a2c0ee4f7d629b10",
+							"text": "إِيه دُول؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c9d3636dc0f55522",
+							"text": "It means: what are these?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f14336fa651b0b4b",
+								"text": "إِيه",
+								"lang": "ar"
+							},
+							{
+								"clip": "5165854b2eef9af7",
+								"text": "دُول؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c2a6b69a9b7a1a9f",
+								"text": "What, and then these.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d0196d2efb273982",
+							"text": "دُول فَنَاجِين",
+							"lang": "ar"
+						}
+					],
+					"who": "Hoda",
+					"phrase": {
+						"arabic": "دول فناجين",
+						"arabicTashkeel": "دُول فَنَاجِين",
+						"transliteration": "dool fanageen",
+						"english": "these are cups"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2530d8192a33a130",
+							"text": "Those are little cups, for Turkish coffee. Did you catch the hard G in the middle? In most other countries that would be a J.",
+							"lang": "en"
+						}
+					],
+					"note": {
+						"letter": "ج",
+						"text": "A hard g in Cairo, as in \"go\""
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7c8e02a7caad7736",
+							"text": "Now there's a group of people in a photo. Ask who they are.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "مين دول؟",
+						"arabicTashkeel": "مِين دُول؟",
+						"transliteration": "meen dool?",
+						"english": "who are these?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مين دول؟",
+							"arabicTashkeel": "مِين دُول؟",
+							"transliteration": "meen dool?",
+							"english": "who are these?"
+						},
+						"accept": [
+							"مين دول؟",
+							"دول مين"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "696612cbb18e82c7",
+							"text": "مِين دُول؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "61d73447e4e48ec2",
+							"text": "مِين دُول؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4cf292880b72d9bb",
+							"text": "It means: who are these?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a357919608a394f4",
+								"text": "مِين",
+								"lang": "ar"
+							},
+							{
+								"clip": "5165854b2eef9af7",
+								"text": "دُول؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "00ec101518ab2a5f",
+								"text": "Who, and then these.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f860cbdb2be60bb8",
+							"text": "دُول وِلَاد",
+							"lang": "ar"
+						}
+					],
+					"who": "Hoda",
+					"phrase": {
+						"arabic": "دول ولاد",
+						"arabicTashkeel": "دُول وِلَاد",
+						"transliteration": "dool wilaad",
+						"english": "these are boys"
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "This book is nice",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "4e3ce7c5bd271393",
+							"text": "One last twist. Listen to these two.",
+							"lang": "en"
+						},
+						{
+							"clip": "27818c59077adf00",
+							"text": "دَه كِتَاب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ده كتاب",
+						"arabicTashkeel": "دَه كِتَاب",
+						"transliteration": "da kitaab",
+						"english": "this is a book"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "be79b4b0ba6c646d",
+							"text": "That was, this is a book. Now listen.",
+							"lang": "en"
+						},
+						{
+							"clip": "9551c32aaeb84aa5",
+							"text": "الْكِتَاب دَه",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الكتاب ده",
+						"arabicTashkeel": "الْكِتَاب دَه",
+						"transliteration": "il-kitaab da",
+						"english": "this book"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f81ae18b37bdf3e2",
+							"text": "That's just, this book. When this comes first, it's a sentence. When it comes second, you're picking out one particular book.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "1595022cc4a1e148",
+							"text": "Try it. This book.",
+							"lang": "en"
+						},
+						{
+							"clip": "9551c32aaeb84aa5",
+							"text": "الْكِتَاب دَه",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الكتاب ده",
+						"arabicTashkeel": "الْكِتَاب دَه",
+						"transliteration": "il-kitaab da",
+						"english": "this book"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الكتاب ده",
+							"arabicTashkeel": "الْكِتَاب دَه",
+							"transliteration": "il-kitaab da",
+							"english": "this book"
+						},
+						"accept": [
+							"الكتاب ده",
+							"الكتاب دا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9551c32aaeb84aa5",
+							"text": "الْكِتَاب دَه",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "325e88a1edd4fb5d",
+							"text": "الْكِتَاب دَه",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "47eddad763f04079",
+							"text": "It means: this book.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "68cd1545300d868f",
+								"text": "الْكِتَاب",
+								"lang": "ar"
+							},
+							{
+								"clip": "d9d1c8bb906d28a3",
+								"text": "دَه",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c1238bdbe4e2dd31",
+								"text": "The book comes first, and this goes at the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "325e88a1edd4fb5d",
+								"text": "الْكِتَاب دَه",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "eb7b9226b1937e5f",
+							"text": "Now you can say something about it. This book is nice.",
+							"lang": "en"
+						},
+						{
+							"clip": "f2745ea9725cb649",
+							"text": "الْكِتَاب دَه حِلْو",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الكتاب ده حلو",
+						"arabicTashkeel": "الْكِتَاب دَه حِلْو",
+						"transliteration": "il-kitaab da hilw",
+						"english": "this book is nice"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "46246ff444390350",
+							"text": "The last word also means sweet or pretty. Egyptians use it for food, clothes, songs, everything.",
+							"lang": "en"
+						},
+						{
+							"clip": "f6743ee5771cbd28",
+							"text": "الْكِتَاب دَه حِلْو",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الكتاب ده حلو",
+						"arabicTashkeel": "الْكِتَاب دَه حِلْو",
+						"transliteration": "il-kitaab da hilw",
+						"english": "this book is nice"
+					},
+					"note": {
+						"letter": "ح",
+						"text": "The breathy h, like fogging up a mirror"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الكتاب ده حلو",
+							"arabicTashkeel": "الْكِتَاب دَه حِلْو",
+							"transliteration": "il-kitaab da hilw",
+							"english": "this book is nice"
+						},
+						"accept": [
+							"الكتاب ده حلو",
+							"الكتاب دا حلو",
+							"الكتاب حلو"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f2745ea9725cb649",
+							"text": "الْكِتَاب دَه حِلْو",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f6743ee5771cbd28",
+							"text": "الْكِتَاب دَه حِلْو",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "480bc2075dcd767c",
+							"text": "It means: this book is nice.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "68cd1545300d868f",
+								"text": "الْكِتَاب",
+								"lang": "ar"
+							},
+							{
+								"clip": "d9d1c8bb906d28a3",
+								"text": "دَه",
+								"lang": "ar"
+							},
+							{
+								"clip": "aae219a81c34864a",
+								"text": "حِلْو",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "83c2feec0f0230ed",
+								"text": "Build it up: this book, and then, nice.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a4f4b1d2eea2c00b",
+							"text": "Hoda hands you a book from the shelf. Tell her this book is nice.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "b48949043754531a",
+							"text": "دَه كِتَاب",
+							"lang": "ar"
+						}
+					],
+					"who": "Hoda",
+					"phrase": {
+						"arabic": "ده كتاب",
+						"arabicTashkeel": "دَه كِتَاب",
+						"transliteration": "da kitaab",
+						"english": "this is a book"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الكتاب ده حلو",
+							"arabicTashkeel": "الْكِتَاب دَه حِلْو",
+							"transliteration": "il-kitaab da hilw",
+							"english": "this book is nice"
+						},
+						"accept": [
+							"الكتاب ده حلو",
+							"الكتاب دا حلو",
+							"الكتاب حلو"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "f2745ea9725cb649",
+							"text": "الْكِتَاب دَه حِلْو",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f6743ee5771cbd28",
+							"text": "الْكِتَاب دَه حِلْو",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "480bc2075dcd767c",
+							"text": "It means: this book is nice.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "68cd1545300d868f",
+								"text": "الْكِتَاب",
+								"lang": "ar"
+							},
+							{
+								"clip": "d9d1c8bb906d28a3",
+								"text": "دَه",
+								"lang": "ar"
+							},
+							{
+								"clip": "aae219a81c34864a",
+								"text": "حِلْو",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "3bb01af4160cf4ce",
+								"text": "The book comes first, then this, then nice.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a265577515748d78",
+							"text": "She opens the photo album. Ask who the man is.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "مين ده؟",
+						"arabicTashkeel": "مِين دَه؟",
+						"transliteration": "meen da?",
+						"english": "who is this? (a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مين ده؟",
+							"arabicTashkeel": "مِين دَه؟",
+							"transliteration": "meen da?",
+							"english": "who is this? (a man)"
+						},
+						"accept": [
+							"مين ده؟",
+							"مين دا",
+							"ده مين"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "631954786f791d08",
+							"text": "مِين دَه؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f9e8a207280a1ed5",
+							"text": "مِين دَه؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b065e82afe6f1128",
+							"text": "It means: who is this, a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a357919608a394f4",
+								"text": "مِين",
+								"lang": "ar"
+							},
+							{
+								"clip": "7059fa31ba2ed698",
+								"text": "دَه؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "470e56475266a12f",
+								"text": "Who, and then this.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "06695a3a08843fbc",
+							"text": "دَه عَلِي اِبْنِي",
+							"lang": "ar"
+						}
+					],
+					"who": "Hoda",
+					"phrase": {
+						"arabic": "ده علي ابني",
+						"arabicTashkeel": "دَه عَلِي اِبْنِي",
+						"transliteration": "da 'ali, ibni",
+						"english": "this is Ali, my son"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3efcdf4bc0065412",
+							"text": "In English, who is Ali?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ده علي ابني",
+						"arabicTashkeel": "دَه عَلِي اِبْنِي",
+						"transliteration": "da 'ali, ibni",
+						"english": "this is Ali, my son"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "ده علي ابني",
+							"arabicTashkeel": "دَه عَلِي اِبْنِي",
+							"transliteration": "da 'ali, ibni",
+							"english": "this is Ali, my son"
+						},
+						"accept": [
+							"son",
+							"her son",
+							"my son"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "992299134aaffdef",
+							"text": "دَه عَلِي اِبْنِي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cbb36716f16d56d8",
+							"text": "دَه عَلِي اِبْنِي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8b63e31ac44160f1",
+							"text": "It means: this is Ali, my son.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your conversation in the shop",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "3fa747aa1840993a",
+							"text": "You're in a little shop in Khan el-Khalili, Cairo's old market. The shelves are full of things you've never seen, and the owner loves to talk about them.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "ec3f785425f71033",
+							"text": "You have two goals. Ask what one thing is, and ask what several things are. If you get stuck, say \"help\".",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're browsing a small shop in Khan el-Khalili. The shop owner is happy to tell you about everything on the shelves.",
+				"studentRole": "a curious visitor",
+				"otherRole": "a friendly shop owner",
+				"partner": "Shop owner",
+				"partnerGender": "m",
+				"goalEnglish": "Find out what the things in the shop are.",
+				"missions": [
+					{
+						"text": "Ask what one thing is",
+						"phrase": {
+							"arabic": "إيه ده؟",
+							"arabicTashkeel": "إِيه دَه؟",
+							"transliteration": "eh da?",
+							"english": "what is this?"
+						},
+						"hint": {
+							"clip": "5719679150c6296d",
+							"text": "إِيه دَه؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask what several things are",
+						"phrase": {
+							"arabic": "إيه دول؟",
+							"arabicTashkeel": "إِيه دُول؟",
+							"transliteration": "eh dool?",
+							"english": "what are these?"
+						},
+						"hint": {
+							"clip": "9eae0f6e9413714a",
+							"text": "إِيه دُول؟",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

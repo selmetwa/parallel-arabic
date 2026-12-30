@@ -1,0 +1,127 @@
+# eg-a2-u07 Weather and Seasons (A2), guided.
+@partner Mona | f
+
+@phrase weather | الْجَوّ | ig-gaww | the weather
+@phrase how-weather | الْجَوّ عَامِل إِيه؟ | ig-gaww 'aamil eh? | how's the weather? | الجو عامل إيه النهارده ; الجو إيه
+@phrase nice | الْجَوّ حِلْو | ig-gaww hilw | the weather is nice | الجو جميل
+@phrase bad | الْجَوّ وِحِش | ig-gaww wihish | the weather is bad | الجو وحش
+@phrase hot | حَرّ | harr | hot | حار
+@phrase very-hot | حَرّ أَوِي | harr awi | very hot | الجو حر أوي ; حر قوي ; الجو حر قوي ; الدنيا حر أوي
+@phrase cold | بَرْد | bard | cold
+@phrase no-cold | لَأ بَرْد | la', bard | no, it's cold | برد ; لا برد ; لأ الجو برد ; الجو برد ; لأ الدنيا برد
+@phrase sun | شَمْس | shams | sun
+@phrase rain | مَطَر | matar | rain
+@phrase there-rain | فِيه مَطَر | feeh matar | there's rain, it's raining | في مطر
+@phrase wind | رِيَاح | riyaah | wind
+@phrase air | هَوَا | hawa | air, wind | هواء
+@phrase seasons | فُصُول السَّنَة | fusool is-sana | the seasons of the year
+@phrase summer | الصِّيف | is-seef | summer | صيف
+@phrase winter | الشِّتَا | ish-shita | winter | شتا ; الشتاء ; شتاء
+@phrase spring | الرَّبِيع | ir-rabee' | spring | ربيع
+@phrase autumn | الْخَرِيف | il-khareef | autumn, fall | خريف
+@phrase love-summer | بَحِبّ الصِّيف | bahibb is-seef | I love summer | أنا بحب الصيف ; بحب الشتا ; بحب الشتاء ; بحب الربيع ; بحب الخريف ; أنا بحب الشتا ; أنا بحب الربيع ; أنا بحب الخريف ; باحب الصيف
+@phrase winter-cold | الشِّتَا بَرْد | ish-shita bard | winter is cold | الشتاء برد ; الجو برد في الشتا ; في الشتا برد
+@phrase how-friday | الْجَوّ عَامِل إِيه يُوم الْجُمْعَة؟ | ig-gaww 'aamil eh yoom ig-gum'a? | how's the weather on Friday? | الجو عامل إيه الجمعة ; الجو هيبقى عامل إيه يوم الجمعة
+@phrase cairo-hot-q | الْجَوّ حَرّ عَنْدُكُو؟ | ig-gaww harr 'anduku? | is it hot where you are?
+@phrase here-rain | هِنَا بَرْد وِفِيه مَطَر | hina bard w-feeh matar | it's cold here, and there's rain
+@phrase which-season-q | بِتْحِبّ الصِّيف وَلَّا الشِّتَا؟ | bithibb is-seef walla sh-shita? | do you like summer or winter? (to a man)
+@phrase friday-nice | يُوم الْجُمْعَة الْجَوّ حِلْو | yoom ig-gum'a ig-gaww hilw | on Friday the weather is nice
+@phrase come-friday | يِبْقَى هَاجِي الْجُمْعَة | yib'a haagi g-gum'a | so I'll come on Friday | هاجي الجمعة ; هاجي يوم الجمعة ; يبقى هاجي يوم الجمعة ; هآجي الجمعة ; حاجي الجمعة
+
+@section How's the weather?
+T: Everyone talks about the weather, even in a place where it's sunny nearly all year. {weather}
+NOTE: و | A long w, held at the end
+YOU: weather
+HELP: It rhymes with, how, and you hold the end. {weather:slow}
+T: Now the question. Literally, the weather is doing what? {how-weather}
+YOU: how-weather
+HELP: The weather, doing, what. {how-weather:slow}
+T: You've used that same middle word to ask people how they are.
+T: The weather is nice. {nice}
+YOU: nice
+T: The weather is bad. {bad}
+YOU: bad
+HELP: A breathy H in the middle of the second word. {bad:slow}
+T: That second word also means ugly, or naughty. It covers most bad things.
+
+@section Hot and cold
+T: Hot, for weather. {hot}
+NOTE: ح | A breathy h, as if you're fogging up a mirror
+YOU: hot
+HELP: Breathe out first, then roll the R. {hot:slow}
+T: You already know how to say, very. It comes second. Very hot.
+YOU: very-hot recall
+HELP: Hot, and then very. {very-hot:slow}
+T: Cold. {cold}
+YOU: cold
+T: Someone asks if it's hot. Say no, it's cold.
+YOU: no-cold recall
+HELP: No, and then cold. You don't need a word for it's. {no-cold:slow}
+
+@section Sun, rain, and wind
+T: Sun. {sun}
+YOU: sun
+T: Rain. {rain}
+YOU: rain
+T: To say it's raining, just say, there is rain.
+YOU: there-rain recall
+HELP: There is, and then rain. {there-rain:slow}
+T: Wind. This is the word on the weather forecast. {wind}
+YOU: wind
+T: In the street, you'll often hear the word for air instead. {air}
+YOU: air
+
+@section The four seasons
+T: The seasons of the year. {seasons}
+YOU: seasons
+HELP: Seasons, the year. {seasons:slow}
+T: Summer. {summer}
+YOU: summer
+T: Winter. {winter}
+YOU: winter
+T: Spring. {spring}
+YOU: spring
+HELP: It ends in a squeeze. {spring:slow}
+T: And autumn. {autumn}
+YOU: autumn
+HELP: A raspy sound at the start. {autumn:slow}
+T: Which season is this, in English? {winter}
+ENG: winter | winter ; the winter
+T: In spring, Egypt gets hot, sandy winds from the desert. So if someone says spring is lovely, they mean the other days.
+
+@section What do you like?
+T: You know how to say, I love. Tell me you love summer.
+YOU: love-summer recall
+HELP: I love, the summer. {love-summer:slow}
+T: And tell me that winter is cold.
+YOU: winter-cold recall
+HELP: The winter, cold. There's no word for is. {winter-cold:slow}
+
+@section Calling Alexandria
+T: You're in Cairo, and you want to visit Mona by the sea in Alexandria. You call her up.
+M: {cairo-hot-q}
+T: She's asking if it's hot where you are. It's forty degrees. Tell her, very hot.
+YOU: very-hot recall
+HELP: Hot, very.
+M: {here-rain}
+T: What's it like there? Tell me in English.
+ENG: here-rain | cold and rainy ; cold and raining ; it's cold and there's rain ; cold and rain ; cold ; rain ; rainy ; it's cold and rainy ; it's raining
+M: {which-season-q}
+T: Summer or winter? Tell her what you love. Any season is fine.
+YOU: love-summer recall
+HELP: I love, and then the season.
+T: Now the important part. Ask her about Friday. Use the question you know, and put the day at the end.
+YOU: how-friday recall
+HELP: The weather, doing, what, and then the day, Friday. {how-friday:slow}
+M: {friday-nice}
+T: Is that good news, or bad news?
+ENG: friday-nice | good ; good news ; nice ; the weather is nice ; it's nice ; it's good ; the weather is nice on Friday ; the weather is good
+T: Then it's settled. Here's how to say, so I'll come on Friday. {come-friday}
+YOU: come-friday
+HELP: So, I'll come, Friday. {come-friday:slow}
+
+@section Planning your trip
+T: Now make the call yourself. You're choosing a day to visit, and Mona knows what the weather will be like.
+T: You have two goals. Ask how the weather is, and tell her which day you'll come. Say "help" if you need it.
+@mission how-weather | Ask about the weather
+@mission come-friday | Tell her which day you'll come

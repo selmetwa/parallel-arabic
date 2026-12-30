@@ -1,0 +1,1956 @@
+{
+	"topicId": "base-b2-u19",
+	"dialect": "levantine",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "How are things?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "9b7f453a6357eecf",
+							"text": "You're at dinner with your friend's uncle, a retired accountant. In Lebanon, you don't need a newspaper to hear about the economy. You just need to sit down. The situation.",
+							"lang": "en"
+						},
+						{
+							"clip": "1ff2d8e5db9b8751",
+							"text": "الْوَضِع",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الوضع",
+						"arabicTashkeel": "الْوَضِع",
+						"transliteration": "il-wadi'",
+						"english": "the situation"
+					},
+					"note": {
+						"letter": "ض",
+						"text": "A heavy d, then a squeeze in the throat"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الوضع",
+							"arabicTashkeel": "الْوَضِع",
+							"transliteration": "il-wadi'",
+							"english": "the situation"
+						},
+						"accept": [
+							"الوضع",
+							"الوضع",
+							"وضع"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1ff2d8e5db9b8751",
+							"text": "الْوَضِع",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "910b327b61407d97",
+							"text": "الْوَضِع",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8b2092b535046423",
+							"text": "It means: the situation.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a4d6d94c756797b8",
+							"text": "How's the economic situation?",
+							"lang": "en"
+						},
+						{
+							"clip": "6a02255b7d7413dd",
+							"text": "كيف الْوَضِع الإِقْتِصادي؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كيف الوضع الإقتصادي؟",
+						"arabicTashkeel": "كيف الْوَضِع الإِقْتِصادي؟",
+						"transliteration": "kif il-wadi' il-i'tisadi?",
+						"english": "how's the economic situation?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كيف الوضع الإقتصادي؟",
+							"arabicTashkeel": "كيف الْوَضِع الإِقْتِصادي؟",
+							"transliteration": "kif il-wadi' il-i'tisadi?",
+							"english": "how's the economic situation?"
+						},
+						"accept": [
+							"كيف الوضع الإقتصادي؟",
+							"كيف الوضع الاقتصادي",
+							"كيف الوضع الإقتصادي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6a02255b7d7413dd",
+							"text": "كيف الْوَضِع الإِقْتِصادي؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "841905420ae8fc23",
+							"text": "كيف الْوَضِع الإِقْتِصادي؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a81e73681bf272cf",
+							"text": "It means: how's the economic situation?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8ce59849f1cf7d10",
+								"text": "كيف",
+								"lang": "ar"
+							},
+							{
+								"clip": "1ff2d8e5db9b8751",
+								"text": "الْوَضِع",
+								"lang": "ar"
+							},
+							{
+								"clip": "88f2692447921e48",
+								"text": "الإِقْتِصادي؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e50390aa6bfc73b5",
+								"text": "How, the situation, the economic.",
+								"lang": "en"
+							},
+							{
+								"clip": "841905420ae8fc23",
+								"text": "كيف الْوَضِع الإِقْتِصادي؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e9c8b967f59d6d10",
+							"text": "When people here say, the situation, with a sigh, everyone knows which one they mean.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Prices and salaries",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "5b6f05281531b480",
+							"text": "The prices.",
+							"lang": "en"
+						},
+						{
+							"clip": "fdddee344c3daf97",
+							"text": "الأَسْعار",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الأسعار",
+						"arabicTashkeel": "الأَسْعار",
+						"transliteration": "il-as'ar",
+						"english": "the prices"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الأسعار",
+							"arabicTashkeel": "الأَسْعار",
+							"transliteration": "il-as'ar",
+							"english": "the prices"
+						},
+						"accept": [
+							"الأسعار",
+							"الأسعار",
+							"الاسعار",
+							"أسعار"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "fdddee344c3daf97",
+							"text": "الأَسْعار",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "548fca9bb254c004",
+							"text": "الأَسْعار",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "18c01c662c65bf31",
+							"text": "It means: the prices.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "796873c541c0bc8d",
+							"text": "Prices are going up every day.",
+							"lang": "en"
+						},
+						{
+							"clip": "743d5165640922be",
+							"text": "الأَسْعار عَمْ تِغْلى كِلّ يوم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الأسعار عم تغلى كل يوم",
+						"arabicTashkeel": "الأَسْعار عَمْ تِغْلى كِلّ يوم",
+						"transliteration": "il-as'ar 'am tighla kill yom",
+						"english": "prices are going up every day"
+					},
+					"note": {
+						"letter": "غ",
+						"text": "A raspy sound, like a light gargle"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الأسعار عم تغلى كل يوم",
+							"arabicTashkeel": "الأَسْعار عَمْ تِغْلى كِلّ يوم",
+							"transliteration": "il-as'ar 'am tighla kill yom",
+							"english": "prices are going up every day"
+						},
+						"accept": [
+							"الأسعار عم تغلى كل يوم",
+							"الأسعار عم تغلى كل يوم",
+							"الاسعار عم تغلى كل يوم",
+							"الأسعار عم بتغلى كل يوم",
+							"الأسعار عم ترتفع كل يوم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "743d5165640922be",
+							"text": "الأَسْعار عَمْ تِغْلى كِلّ يوم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c7629f8743c648a8",
+							"text": "الأَسْعار عَمْ تِغْلى كِلّ يوم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7e5cb7ec41634d52",
+							"text": "It means: prices are going up every day.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "fdddee344c3daf97",
+								"text": "الأَسْعار",
+								"lang": "ar"
+							},
+							{
+								"clip": "633ef3a582505ddb",
+								"text": "عَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "adf7615c9046d45d",
+								"text": "تِغْلى",
+								"lang": "ar"
+							},
+							{
+								"clip": "d3064568429407e5",
+								"text": "كِلّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "e5214b3c0e160e46",
+								"text": "يوم",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "81f3a542fafecba8",
+								"text": "The prices, now, they get expensive, every day.",
+								"lang": "en"
+							},
+							{
+								"clip": "c7629f8743c648a8",
+								"text": "الأَسْعار عَمْ تِغْلى كِلّ يوم",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7ede5177a6eb0b53",
+							"text": "And the salary is the same.",
+							"lang": "en"
+						},
+						{
+							"clip": "6a575a8100d22a4d",
+							"text": "وْالْمَعاش نَفْسو",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "والمعاش نفسو",
+						"arabicTashkeel": "وْالْمَعاش نَفْسو",
+						"transliteration": "wil-ma'ash nafso",
+						"english": "and the salary is the same"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "والمعاش نفسو",
+							"arabicTashkeel": "وْالْمَعاش نَفْسو",
+							"transliteration": "wil-ma'ash nafso",
+							"english": "and the salary is the same"
+						},
+						"accept": [
+							"والمعاش نفسو",
+							"والمعاش نفسه",
+							"المعاش نفسه",
+							"والمعاش نفسو",
+							"المعاش نفسو"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6a575a8100d22a4d",
+							"text": "وْالْمَعاش نَفْسو",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f3cdcde1def59a1e",
+							"text": "وْالْمَعاش نَفْسو",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a6c3d9934430df4a",
+							"text": "It means: and the salary is the same.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "cab1fada0d79be59",
+								"text": "وْالْمَعاش",
+								"lang": "ar"
+							},
+							{
+								"clip": "ee1615a86cecff04",
+								"text": "نَفْسو",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "29b17318dbfeea3d",
+							"text": "Put the two together. Prices are going up, and the salary is the same.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الأسعار عم تغلى والمعاش نفسو",
+						"arabicTashkeel": "الأَسْعار عَمْ تِغْلى وْالْمَعاش نَفْسو",
+						"transliteration": "il-as'ar 'am tighla wil-ma'ash nafso",
+						"english": "prices are going up, and the salary is the same"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الأسعار عم تغلى والمعاش نفسو",
+							"arabicTashkeel": "الأَسْعار عَمْ تِغْلى وْالْمَعاش نَفْسو",
+							"transliteration": "il-as'ar 'am tighla wil-ma'ash nafso",
+							"english": "prices are going up, and the salary is the same"
+						},
+						"accept": [
+							"الأسعار عم تغلى والمعاش نفسو",
+							"الأسعار عم تغلى والمعاش نفسه",
+							"الأسعار عم تغلى والمعاش نفسو",
+							"الاسعار عم تغلى والمعاش نفسه",
+							"الأسعار عم بتغلى والمعاش نفسه"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "d2f76cfef8f3e4df",
+							"text": "الأَسْعار عَمْ تِغْلى وْالْمَعاش نَفْسو",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4bba7a41f34249eb",
+							"text": "الأَسْعار عَمْ تِغْلى وْالْمَعاش نَفْسو",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "641d9d57a35f094f",
+							"text": "It means: prices are going up, and the salary is the same.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "fdddee344c3daf97",
+								"text": "الأَسْعار",
+								"lang": "ar"
+							},
+							{
+								"clip": "633ef3a582505ddb",
+								"text": "عَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "adf7615c9046d45d",
+								"text": "تِغْلى",
+								"lang": "ar"
+							},
+							{
+								"clip": "cab1fada0d79be59",
+								"text": "وْالْمَعاش",
+								"lang": "ar"
+							},
+							{
+								"clip": "ee1615a86cecff04",
+								"text": "نَفْسو",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "2a7037a0b2e5860b",
+								"text": "The prices, now, they get expensive. And the salary, the same.",
+								"lang": "en"
+							},
+							{
+								"clip": "4bba7a41f34249eb",
+								"text": "الأَسْعار عَمْ تِغْلى وْالْمَعاش نَفْسو",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Asking for advice",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "263c7007cb92b6e1",
+							"text": "I want to save money.",
+							"lang": "en"
+						},
+						{
+							"clip": "47760076f786a02c",
+							"text": "بَدّي وَفِّر مَصاري",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بدي وفر مصاري",
+						"arabicTashkeel": "بَدّي وَفِّر مَصاري",
+						"transliteration": "baddi waffir masari",
+						"english": "I want to save money"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بدي وفر مصاري",
+							"arabicTashkeel": "بَدّي وَفِّر مَصاري",
+							"transliteration": "baddi waffir masari",
+							"english": "I want to save money"
+						},
+						"accept": [
+							"بدي وفر مصاري",
+							"بدي وفر مصاري",
+							"بدي أوفر مصاري",
+							"بدي اوفر مصاري"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "47760076f786a02c",
+							"text": "بَدّي وَفِّر مَصاري",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "586244fe6b85ff7d",
+							"text": "بَدّي وَفِّر مَصاري",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a1d0de5367ba67f8",
+							"text": "It means: I want to save money.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "97fc64dc2caa2f83",
+								"text": "بَدّي",
+								"lang": "ar"
+							},
+							{
+								"clip": "dbd9e9ed48d79d32",
+								"text": "وَفِّر",
+								"lang": "ar"
+							},
+							{
+								"clip": "a9a87f860c9bdc03",
+								"text": "مَصاري",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fba17e50d26a2230",
+							"text": "What do you advise me? To a man.",
+							"lang": "en"
+						},
+						{
+							"clip": "da45b0de1e8c13f8",
+							"text": "بْشو بْتِنْصَحْني؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بشو بتنصحني؟",
+						"arabicTashkeel": "بْشو بْتِنْصَحْني؟",
+						"transliteration": "b-shu btinsahni?",
+						"english": "what do you advise me? (to a man)"
+					},
+					"note": {
+						"letter": "ص",
+						"text": "A heavy s, followed by a breathy h"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بشو بتنصحني؟",
+							"arabicTashkeel": "بْشو بْتِنْصَحْني؟",
+							"transliteration": "b-shu btinsahni?",
+							"english": "what do you advise me? (to a man)"
+						},
+						"accept": [
+							"بشو بتنصحني؟",
+							"بشو بتنصحني",
+							"شو بتنصحني"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "da45b0de1e8c13f8",
+							"text": "بْشو بْتِنْصَحْني؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "74e4bf6a27adf222",
+							"text": "بْشو بْتِنْصَحْني؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e0272edc7ad37cf5",
+							"text": "It means: what do you advise me, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1918c85aa4f2a595",
+								"text": "بْشو",
+								"lang": "ar"
+							},
+							{
+								"clip": "8bed3526f30dd7f5",
+								"text": "بْتِنْصَحْني؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "47ec5296fe7a2d22",
+								"text": "With what, you advise me.",
+								"lang": "en"
+							},
+							{
+								"clip": "74e4bf6a27adf222",
+								"text": "بْشو بْتِنْصَحْني؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f3e3086aa236c51a",
+							"text": "Gold.",
+							"lang": "en"
+						},
+						{
+							"clip": "a99092afa951c41b",
+							"text": "الدَّهَب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الدهب",
+						"arabicTashkeel": "الدَّهَب",
+						"transliteration": "id-dahab",
+						"english": "gold"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الدهب",
+							"arabicTashkeel": "الدَّهَب",
+							"transliteration": "id-dahab",
+							"english": "gold"
+						},
+						"accept": [
+							"الدهب",
+							"الدهب",
+							"دهب",
+							"الذهب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a99092afa951c41b",
+							"text": "الدَّهَب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c9d0ffaa67cf67b0",
+							"text": "الدَّهَب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "888b2fe9dbffbe81",
+							"text": "It means: gold.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "42975ff655079c9b",
+							"text": "Is gold better than the bank?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الدهب أحسن من البنك؟",
+						"arabicTashkeel": "الدَّهَب أَحْسَن مِن الْبَنْك؟",
+						"transliteration": "id-dahab ahsan min il-bank?",
+						"english": "is gold better than the bank?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الدهب أحسن من البنك؟",
+							"arabicTashkeel": "الدَّهَب أَحْسَن مِن الْبَنْك؟",
+							"transliteration": "id-dahab ahsan min il-bank?",
+							"english": "is gold better than the bank?"
+						},
+						"accept": [
+							"الدهب أحسن من البنك؟",
+							"الدهب أحسن من البنك",
+							"الذهب أحسن من البنك",
+							"الدهب احسن من البنك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b67923799d1b6427",
+							"text": "الدَّهَب أَحْسَن مِن الْبَنْك؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0bb78665d07d6a4c",
+							"text": "الدَّهَب أَحْسَن مِن الْبَنْك؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "02f9812af9555960",
+							"text": "It means: is gold better than the bank?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a99092afa951c41b",
+								"text": "الدَّهَب",
+								"lang": "ar"
+							},
+							{
+								"clip": "6d5483899918c01f",
+								"text": "أَحْسَن",
+								"lang": "ar"
+							},
+							{
+								"clip": "c3ef687623ead6c5",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "e3b92e3713a78d3c",
+								"text": "الْبَنْك؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6883975fb2052258",
+								"text": "Gold, better, than, the bank.",
+								"lang": "en"
+							},
+							{
+								"clip": "0bb78665d07d6a4c",
+								"text": "الدَّهَب أَحْسَن مِن الْبَنْك؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "518cb227adf80881",
+							"text": "Gold bracelets have always been a savings account that you can wear. A bride receives them at her wedding, and they're hers to keep.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "People who leave",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "0047b1a5b3e296bf",
+							"text": "It's hard to find work.",
+							"lang": "en"
+						},
+						{
+							"clip": "b8315f276d60c5cb",
+							"text": "صَعِب تْلاقي شِغِل",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "صعب تلاقي شغل",
+						"arabicTashkeel": "صَعِب تْلاقي شِغِل",
+						"transliteration": "sa'ib tla'i shighil",
+						"english": "it's hard to find work"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "صعب تلاقي شغل",
+							"arabicTashkeel": "صَعِب تْلاقي شِغِل",
+							"transliteration": "sa'ib tla'i shighil",
+							"english": "it's hard to find work"
+						},
+						"accept": [
+							"صعب تلاقي شغل",
+							"صعب تلاقي شغل",
+							"صعب الواحد يلاقي شغل",
+							"صعب نلاقي شغل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b8315f276d60c5cb",
+							"text": "صَعِب تْلاقي شِغِل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "727309cd704b41c5",
+							"text": "صَعِب تْلاقي شِغِل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "474e54b4cc451a46",
+							"text": "It means: it's hard to find work.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a82294a847a5d936",
+								"text": "صَعِب",
+								"lang": "ar"
+							},
+							{
+								"clip": "6dfec6166f7d59cf",
+								"text": "تْلاقي",
+								"lang": "ar"
+							},
+							{
+								"clip": "5042cae716ba31b2",
+								"text": "شِغِل",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f09c3ee745bc14c5",
+								"text": "Hard, you find, work.",
+								"lang": "en"
+							},
+							{
+								"clip": "727309cd704b41c5",
+								"text": "صَعِب تْلاقي شِغِل",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "101bb4b84184ca68",
+							"text": "The young people are leaving.",
+							"lang": "en"
+						},
+						{
+							"clip": "e63768157c195776",
+							"text": "الشَّباب عَمْ يْسافْروا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الشباب عم يسافروا",
+						"arabicTashkeel": "الشَّباب عَمْ يْسافْروا",
+						"transliteration": "ish-shabab 'am ysafru",
+						"english": "the young people are leaving"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الشباب عم يسافروا",
+							"arabicTashkeel": "الشَّباب عَمْ يْسافْروا",
+							"transliteration": "ish-shabab 'am ysafru",
+							"english": "the young people are leaving"
+						},
+						"accept": [
+							"الشباب عم يسافروا",
+							"الشباب عم يسافروا",
+							"الشباب عم يسافرو",
+							"الشباب عم بيسافروا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e63768157c195776",
+							"text": "الشَّباب عَمْ يْسافْروا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "73927fdcf59bca95",
+							"text": "الشَّباب عَمْ يْسافْروا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3e890ccd5d9573de",
+							"text": "It means: the young people are leaving.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f8cf873a4661a5aa",
+								"text": "الشَّباب",
+								"lang": "ar"
+							},
+							{
+								"clip": "633ef3a582505ddb",
+								"text": "عَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "1a6baf20496a7899",
+								"text": "يْسافْروا",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4384539724165e3a",
+							"text": "The young people are leaving because there's no work.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الشباب عم يسافروا لأنو ما في شغل",
+						"arabicTashkeel": "الشَّباب عَمْ يْسافْروا لَأَنّو ما في شِغِل",
+						"transliteration": "ish-shabab 'am ysafru la'anno ma fi shighil",
+						"english": "the young people are leaving because there's no work"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الشباب عم يسافروا لأنو ما في شغل",
+							"arabicTashkeel": "الشَّباب عَمْ يْسافْروا لَأَنّو ما في شِغِل",
+							"transliteration": "ish-shabab 'am ysafru la'anno ma fi shighil",
+							"english": "the young people are leaving because there's no work"
+						},
+						"accept": [
+							"الشباب عم يسافروا لأنو ما في شغل",
+							"الشباب عم يسافروا لأنو ما في شغل",
+							"الشباب عم يسافروا لأنه ما في شغل",
+							"الشباب عم يسافرو لأنو ما في شغل",
+							"الشباب عم بيسافروا لأنو ما في شغل"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "38fd326965b591e7",
+							"text": "الشَّباب عَمْ يْسافْروا لَأَنّو ما في شِغِل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6e9f97429dc17050",
+							"text": "الشَّباب عَمْ يْسافْروا لَأَنّو ما في شِغِل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "71332d73fd973a07",
+							"text": "It means: the young people are leaving because there's no work.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f8cf873a4661a5aa",
+								"text": "الشَّباب",
+								"lang": "ar"
+							},
+							{
+								"clip": "633ef3a582505ddb",
+								"text": "عَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "1a6baf20496a7899",
+								"text": "يْسافْروا",
+								"lang": "ar"
+							},
+							{
+								"clip": "ec708ab28948b36b",
+								"text": "لَأَنّو",
+								"lang": "ar"
+							},
+							{
+								"clip": "2babe9dbe0e49f82",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "3279144a34a83f11",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "5042cae716ba31b2",
+								"text": "شِغِل",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "9bcb817cf6d97dad",
+								"text": "The young people, now, they travel. Because, there isn't, work.",
+								"lang": "en"
+							},
+							{
+								"clip": "6e9f97429dc17050",
+								"text": "الشَّباب عَمْ يْسافْروا لَأَنّو ما في شِغِل",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ef1fdbfcf804f662",
+							"text": "And a hopeful ending. Hopefully the situation will improve.",
+							"lang": "en"
+						},
+						{
+							"clip": "72645755feb2886f",
+							"text": "إِنْ شاءَ الله بيتْحَسَّن الْوَضِع",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إن شاء الله بيتحسن الوضع",
+						"arabicTashkeel": "إِنْ شاءَ الله بيتْحَسَّن الْوَضِع",
+						"transliteration": "inshalla byithassan il-wadi'",
+						"english": "hopefully the situation will improve"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إن شاء الله بيتحسن الوضع",
+							"arabicTashkeel": "إِنْ شاءَ الله بيتْحَسَّن الْوَضِع",
+							"transliteration": "inshalla byithassan il-wadi'",
+							"english": "hopefully the situation will improve"
+						},
+						"accept": [
+							"إن شاء الله بيتحسن الوضع",
+							"إن شاء الله بيتحسن الوضع",
+							"ان شاء الله بيتحسن الوضع",
+							"انشالله بيتحسن الوضع",
+							"إن شاء الله بتحسن الوضع"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "72645755feb2886f",
+							"text": "إِنْ شاءَ الله بيتْحَسَّن الْوَضِع",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a462b8847e106fa0",
+							"text": "إِنْ شاءَ الله بيتْحَسَّن الْوَضِع",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c25fa78ceb1ffc56",
+							"text": "It means: hopefully the situation will improve.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "57e3e582eb0ac848",
+								"text": "إِنْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "e4796bb97b971b8a",
+								"text": "شاءَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "7af7c425bf43e9ae",
+								"text": "الله",
+								"lang": "ar"
+							},
+							{
+								"clip": "0b912e95493b5168",
+								"text": "بيتْحَسَّن",
+								"lang": "ar"
+							},
+							{
+								"clip": "1ff2d8e5db9b8751",
+								"text": "الْوَضِع",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "00a591dbcecc9415",
+								"text": "Hopefully, it gets better, the situation.",
+								"lang": "en"
+							},
+							{
+								"clip": "a462b8847e106fa0",
+								"text": "إِنْ شاءَ الله بيتْحَسَّن الْوَضِع",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Dinner with Uncle Fouad",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "23cdeebeccf2d884",
+							"text": "There are eleven dishes on the table, and three people.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "368db669252df5c8",
+							"text": "كول أَوَّل الإِقْتِصاد بيضَيِّع الشَّهِيِّة",
+							"lang": "ar"
+						}
+					],
+					"who": "Uncle Fouad",
+					"phrase": {
+						"arabic": "كول أول الإقتصاد بيضيع الشهية",
+						"arabicTashkeel": "كول أَوَّل الإِقْتِصاد بيضَيِّع الشَّهِيِّة",
+						"transliteration": "kul awwal il-i'tisad bidayyi' ish-shahiyye",
+						"english": "eat first, the economy ruins the appetite (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "01eb4f6a3cd45761",
+							"text": "What does he tell you to do first, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كول أول الإقتصاد بيضيع الشهية",
+						"arabicTashkeel": "كول أَوَّل الإِقْتِصاد بيضَيِّع الشَّهِيِّة",
+						"transliteration": "kul awwal il-i'tisad bidayyi' ish-shahiyye",
+						"english": "eat first, the economy ruins the appetite (to a man)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "كول أول الإقتصاد بيضيع الشهية",
+							"arabicTashkeel": "كول أَوَّل الإِقْتِصاد بيضَيِّع الشَّهِيِّة",
+							"transliteration": "kul awwal il-i'tisad bidayyi' ish-shahiyye",
+							"english": "eat first, the economy ruins the appetite (to a man)"
+						},
+						"accept": [
+							"eat",
+							"eat first",
+							"to eat"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a421ecd4ee09b222",
+							"text": "كول أَوَّل الإِقْتِصاد بيضَيِّع الشَّهِيِّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b94a35f189a065da",
+							"text": "كول أَوَّل الإِقْتِصاد بيضَيِّع الشَّهِيِّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "17815ed0aa4fe305",
+							"text": "It means: eat first, the economy ruins the appetite, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5b78987cec09b138",
+							"text": "You eat. A lot. Then you ask how the economic situation is.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كيف الوضع الإقتصادي؟",
+						"arabicTashkeel": "كيف الْوَضِع الإِقْتِصادي؟",
+						"transliteration": "kif il-wadi' il-i'tisadi?",
+						"english": "how's the economic situation?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كيف الوضع الإقتصادي؟",
+							"arabicTashkeel": "كيف الْوَضِع الإِقْتِصادي؟",
+							"transliteration": "kif il-wadi' il-i'tisadi?",
+							"english": "how's the economic situation?"
+						},
+						"accept": [
+							"كيف الوضع الإقتصادي؟",
+							"كيف الوضع الاقتصادي",
+							"كيف الوضع الإقتصادي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "6a02255b7d7413dd",
+							"text": "كيف الْوَضِع الإِقْتِصادي؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "841905420ae8fc23",
+							"text": "كيف الْوَضِع الإِقْتِصادي؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a81e73681bf272cf",
+							"text": "It means: how's the economic situation?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8ce59849f1cf7d10",
+								"text": "كيف",
+								"lang": "ar"
+							},
+							{
+								"clip": "1ff2d8e5db9b8751",
+								"text": "الْوَضِع",
+								"lang": "ar"
+							},
+							{
+								"clip": "88f2692447921e48",
+								"text": "الإِقْتِصادي؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e50390aa6bfc73b5",
+								"text": "How, the situation, the economic.",
+								"lang": "en"
+							},
+							{
+								"clip": "1ff2d8e5db9b8751",
+								"text": "الْوَضِع",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "af6cee1d090f539e",
+							"text": "فِنْجان الْقَهْوِة كان بِأَلْف وْهَلَّق بْمِيِّة أَلْف",
+							"lang": "ar"
+						}
+					],
+					"who": "Uncle Fouad",
+					"phrase": {
+						"arabic": "فنجان القهوة كان بألف وهلق بمية ألف",
+						"arabicTashkeel": "فِنْجان الْقَهْوِة كان بِأَلْف وْهَلَّق بْمِيِّة أَلْف",
+						"transliteration": "finjan il-ahwe kan bi-alf w-halla' b-miyyit alf",
+						"english": "a cup of coffee used to be a thousand, and now it's a hundred thousand"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3b28f11688bb6d63",
+							"text": "What's he talking about, in English? The price of what?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "فنجان القهوة كان بألف وهلق بمية ألف",
+						"arabicTashkeel": "فِنْجان الْقَهْوِة كان بِأَلْف وْهَلَّق بْمِيِّة أَلْف",
+						"transliteration": "finjan il-ahwe kan bi-alf w-halla' b-miyyit alf",
+						"english": "a cup of coffee used to be a thousand, and now it's a hundred thousand"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "فنجان القهوة كان بألف وهلق بمية ألف",
+							"arabicTashkeel": "فِنْجان الْقَهْوِة كان بِأَلْف وْهَلَّق بْمِيِّة أَلْف",
+							"transliteration": "finjan il-ahwe kan bi-alf w-halla' b-miyyit alf",
+							"english": "a cup of coffee used to be a thousand, and now it's a hundred thousand"
+						},
+						"accept": [
+							"coffee",
+							"a cup of coffee",
+							"a coffee",
+							"cup of coffee",
+							"the coffee"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1c732fa23b405ae2",
+							"text": "فِنْجان الْقَهْوِة كان بِأَلْف وْهَلَّق بْمِيِّة أَلْف",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cf6fe31cab6c7154",
+							"text": "فِنْجان الْقَهْوِة كان بِأَلْف وْهَلَّق بْمِيِّة أَلْف",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fe6fd9f7b118abc4",
+							"text": "It means: a cup of coffee used to be a thousand, and now it's a hundred thousand.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5f4a205636bff5a0",
+							"text": "Agree with him. Prices are going up, and the salary is the same.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الأسعار عم تغلى والمعاش نفسو",
+						"arabicTashkeel": "الأَسْعار عَمْ تِغْلى وْالْمَعاش نَفْسو",
+						"transliteration": "il-as'ar 'am tighla wil-ma'ash nafso",
+						"english": "prices are going up, and the salary is the same"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الأسعار عم تغلى والمعاش نفسو",
+							"arabicTashkeel": "الأَسْعار عَمْ تِغْلى وْالْمَعاش نَفْسو",
+							"transliteration": "il-as'ar 'am tighla wil-ma'ash nafso",
+							"english": "prices are going up, and the salary is the same"
+						},
+						"accept": [
+							"الأسعار عم تغلى والمعاش نفسو",
+							"الأسعار عم تغلى والمعاش نفسه",
+							"الأسعار عم تغلى والمعاش نفسو",
+							"الاسعار عم تغلى والمعاش نفسه",
+							"الأسعار عم بتغلى والمعاش نفسه"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "d2f76cfef8f3e4df",
+							"text": "الأَسْعار عَمْ تِغْلى وْالْمَعاش نَفْسو",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4bba7a41f34249eb",
+							"text": "الأَسْعار عَمْ تِغْلى وْالْمَعاش نَفْسو",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "641d9d57a35f094f",
+							"text": "It means: prices are going up, and the salary is the same.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "fdddee344c3daf97",
+								"text": "الأَسْعار",
+								"lang": "ar"
+							},
+							{
+								"clip": "633ef3a582505ddb",
+								"text": "عَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "adf7615c9046d45d",
+								"text": "تِغْلى",
+								"lang": "ar"
+							},
+							{
+								"clip": "cab1fada0d79be59",
+								"text": "وْالْمَعاش",
+								"lang": "ar"
+							},
+							{
+								"clip": "ee1615a86cecff04",
+								"text": "نَفْسو",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "abf15e24b0c21e8a",
+								"text": "The prices, now, they get expensive, and the salary, the same.",
+								"lang": "en"
+							},
+							{
+								"clip": "fdddee344c3daf97",
+								"text": "الأَسْعار",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "23aa7f13d2b7b805",
+							"text": "You want to save money. Ask what he advises.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بدي وفر مصاري بشو بتنصحني؟",
+						"arabicTashkeel": "بَدّي وَفِّر مَصاري بْشو بْتِنْصَحْني؟",
+						"transliteration": "baddi waffir masari b-shu btinsahni?",
+						"english": "I want to save money, what do you advise me? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بدي وفر مصاري بشو بتنصحني؟",
+							"arabicTashkeel": "بَدّي وَفِّر مَصاري بْشو بْتِنْصَحْني؟",
+							"transliteration": "baddi waffir masari b-shu btinsahni?",
+							"english": "I want to save money, what do you advise me? (to a man)"
+						},
+						"accept": [
+							"بدي وفر مصاري بشو بتنصحني؟",
+							"بدي وفر مصاري بشو بتنصحني",
+							"بدي وفر مصاري شو بتنصحني",
+							"بدي أوفر مصاري بشو بتنصحني",
+							"بدي اوفر مصاري شو بتنصحني"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b962bbb13de9c031",
+							"text": "بَدّي وَفِّر مَصاري بْشو بْتِنْصَحْني؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "83803be1e756495f",
+							"text": "بَدّي وَفِّر مَصاري بْشو بْتِنْصَحْني؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c11b03a58eceb492",
+							"text": "It means: I want to save money, what do you advise me, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "97fc64dc2caa2f83",
+								"text": "بَدّي",
+								"lang": "ar"
+							},
+							{
+								"clip": "dbd9e9ed48d79d32",
+								"text": "وَفِّر",
+								"lang": "ar"
+							},
+							{
+								"clip": "a9a87f860c9bdc03",
+								"text": "مَصاري",
+								"lang": "ar"
+							},
+							{
+								"clip": "1918c85aa4f2a595",
+								"text": "بْشو",
+								"lang": "ar"
+							},
+							{
+								"clip": "8bed3526f30dd7f5",
+								"text": "بْتِنْصَحْني؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "263c7007cb92b6e1",
+								"text": "I want to save money.",
+								"lang": "en"
+							},
+							{
+								"clip": "47760076f786a02c",
+								"text": "بَدّي وَفِّر مَصاري",
+								"lang": "ar"
+							},
+							{
+								"clip": "47ec5296fe7a2d22",
+								"text": "With what, you advise me.",
+								"lang": "en"
+							},
+							{
+								"clip": "da45b0de1e8c13f8",
+								"text": "بْشو بْتِنْصَحْني؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5c089c287236a82f",
+							"text": "سِتَّك كانِت تْخَبّي دَهَب بِالرِّزّ",
+							"lang": "ar"
+						}
+					],
+					"who": "Uncle Fouad",
+					"phrase": {
+						"arabic": "ستك كانت تخبي دهب بالرز",
+						"arabicTashkeel": "سِتَّك كانِت تْخَبّي دَهَب بِالرِّزّ",
+						"transliteration": "sittak kanit tkhabbi dahab bir-rizz",
+						"english": "your grandmother used to hide gold in the rice (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6aef6b167f2ee121",
+							"text": "Where did the grandmother hide the gold, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ستك كانت تخبي دهب بالرز",
+						"arabicTashkeel": "سِتَّك كانِت تْخَبّي دَهَب بِالرِّزّ",
+						"transliteration": "sittak kanit tkhabbi dahab bir-rizz",
+						"english": "your grandmother used to hide gold in the rice (to a man)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "ستك كانت تخبي دهب بالرز",
+							"arabicTashkeel": "سِتَّك كانِت تْخَبّي دَهَب بِالرِّزّ",
+							"transliteration": "sittak kanit tkhabbi dahab bir-rizz",
+							"english": "your grandmother used to hide gold in the rice (to a man)"
+						},
+						"accept": [
+							"in the rice",
+							"rice",
+							"the rice",
+							"with the rice"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "009ee5524ef2b407",
+							"text": "سِتَّك كانِت تْخَبّي دَهَب بِالرِّزّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cf4537cb35bffe77",
+							"text": "سِتَّك كانِت تْخَبّي دَهَب بِالرِّزّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9ab307e828135d76",
+							"text": "It means: your grandmother used to hide gold in the rice, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0700db6ba840a90d",
+							"text": "Follow up. Is gold better than the bank?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الدهب أحسن من البنك؟",
+						"arabicTashkeel": "الدَّهَب أَحْسَن مِن الْبَنْك؟",
+						"transliteration": "id-dahab ahsan min il-bank?",
+						"english": "is gold better than the bank?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الدهب أحسن من البنك؟",
+							"arabicTashkeel": "الدَّهَب أَحْسَن مِن الْبَنْك؟",
+							"transliteration": "id-dahab ahsan min il-bank?",
+							"english": "is gold better than the bank?"
+						},
+						"accept": [
+							"الدهب أحسن من البنك؟",
+							"الدهب أحسن من البنك",
+							"الذهب أحسن من البنك",
+							"الدهب احسن من البنك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b67923799d1b6427",
+							"text": "الدَّهَب أَحْسَن مِن الْبَنْك؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0bb78665d07d6a4c",
+							"text": "الدَّهَب أَحْسَن مِن الْبَنْك؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "02f9812af9555960",
+							"text": "It means: is gold better than the bank?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a99092afa951c41b",
+								"text": "الدَّهَب",
+								"lang": "ar"
+							},
+							{
+								"clip": "6d5483899918c01f",
+								"text": "أَحْسَن",
+								"lang": "ar"
+							},
+							{
+								"clip": "c3ef687623ead6c5",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "e3b92e3713a78d3c",
+								"text": "الْبَنْك؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6883975fb2052258",
+								"text": "Gold, better, than, the bank.",
+								"lang": "en"
+							},
+							{
+								"clip": "a99092afa951c41b",
+								"text": "الدَّهَب",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8569f781624d42d2",
+							"text": "ما تْحُطّ كِلّ الْبَيْض بِسَلِّة وِحْدِة",
+							"lang": "ar"
+						}
+					],
+					"who": "Uncle Fouad",
+					"phrase": {
+						"arabic": "ما تحط كل البيض بسلة وحدة",
+						"arabicTashkeel": "ما تْحُطّ كِلّ الْبَيْض بِسَلِّة وِحْدِة",
+						"transliteration": "ma thutt kill il-bayd bi-salle wihde",
+						"english": "don't put all the eggs in one basket (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "958e9f612870d967",
+							"text": "Not all the eggs in one basket. Some advice needs no translation.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "98ebacbcac8f02f6",
+							"text": "إِبْني بِكَنَدا وْبِنْتي بِدُبَي",
+							"lang": "ar"
+						}
+					],
+					"who": "Uncle Fouad",
+					"phrase": {
+						"arabic": "إبني بكندا وبنتي بدبي",
+						"arabicTashkeel": "إِبْني بِكَنَدا وْبِنْتي بِدُبَي",
+						"transliteration": "ibni bi-kanada w-binti bi-dubai",
+						"english": "my son is in Canada, and my daughter is in Dubai"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3647275b87ee16ef",
+							"text": "He looks at two empty chairs. Say that the young people are leaving because there's no work.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الشباب عم يسافروا لأنو ما في شغل",
+						"arabicTashkeel": "الشَّباب عَمْ يْسافْروا لَأَنّو ما في شِغِل",
+						"transliteration": "ish-shabab 'am ysafru la'anno ma fi shighil",
+						"english": "the young people are leaving because there's no work"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الشباب عم يسافروا لأنو ما في شغل",
+							"arabicTashkeel": "الشَّباب عَمْ يْسافْروا لَأَنّو ما في شِغِل",
+							"transliteration": "ish-shabab 'am ysafru la'anno ma fi shighil",
+							"english": "the young people are leaving because there's no work"
+						},
+						"accept": [
+							"الشباب عم يسافروا لأنو ما في شغل",
+							"الشباب عم يسافروا لأنو ما في شغل",
+							"الشباب عم يسافروا لأنه ما في شغل",
+							"الشباب عم يسافرو لأنو ما في شغل",
+							"الشباب عم بيسافروا لأنو ما في شغل"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "38fd326965b591e7",
+							"text": "الشَّباب عَمْ يْسافْروا لَأَنّو ما في شِغِل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6e9f97429dc17050",
+							"text": "الشَّباب عَمْ يْسافْروا لَأَنّو ما في شِغِل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "71332d73fd973a07",
+							"text": "It means: the young people are leaving because there's no work.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f8cf873a4661a5aa",
+								"text": "الشَّباب",
+								"lang": "ar"
+							},
+							{
+								"clip": "633ef3a582505ddb",
+								"text": "عَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "1a6baf20496a7899",
+								"text": "يْسافْروا",
+								"lang": "ar"
+							},
+							{
+								"clip": "ec708ab28948b36b",
+								"text": "لَأَنّو",
+								"lang": "ar"
+							},
+							{
+								"clip": "2babe9dbe0e49f82",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "3279144a34a83f11",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "5042cae716ba31b2",
+								"text": "شِغِل",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "927e24079a1d1614",
+								"text": "The young people, now, they travel, because, there isn't, work.",
+								"lang": "en"
+							},
+							{
+								"clip": "e63768157c195776",
+								"text": "الشَّباب عَمْ يْسافْروا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "26e36796b37aa859",
+							"text": "And end with hope.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "إن شاء الله بيتحسن الوضع",
+						"arabicTashkeel": "إِنْ شاءَ الله بيتْحَسَّن الْوَضِع",
+						"transliteration": "inshalla byithassan il-wadi'",
+						"english": "hopefully the situation will improve"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إن شاء الله بيتحسن الوضع",
+							"arabicTashkeel": "إِنْ شاءَ الله بيتْحَسَّن الْوَضِع",
+							"transliteration": "inshalla byithassan il-wadi'",
+							"english": "hopefully the situation will improve"
+						},
+						"accept": [
+							"إن شاء الله بيتحسن الوضع",
+							"إن شاء الله بيتحسن الوضع",
+							"ان شاء الله بيتحسن الوضع",
+							"انشالله بيتحسن الوضع",
+							"إن شاء الله بتحسن الوضع"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "72645755feb2886f",
+							"text": "إِنْ شاءَ الله بيتْحَسَّن الْوَضِع",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a462b8847e106fa0",
+							"text": "إِنْ شاءَ الله بيتْحَسَّن الْوَضِع",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c25fa78ceb1ffc56",
+							"text": "It means: hopefully the situation will improve.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "57e3e582eb0ac848",
+								"text": "إِنْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "e4796bb97b971b8a",
+								"text": "شاءَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "7af7c425bf43e9ae",
+								"text": "الله",
+								"lang": "ar"
+							},
+							{
+								"clip": "0b912e95493b5168",
+								"text": "بيتْحَسَّن",
+								"lang": "ar"
+							},
+							{
+								"clip": "1ff2d8e5db9b8751",
+								"text": "الْوَضِع",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "00a591dbcecc9415",
+								"text": "Hopefully, it gets better, the situation.",
+								"lang": "en"
+							},
+							{
+								"clip": "a462b8847e106fa0",
+								"text": "إِنْ شاءَ الله بيتْحَسَّن الْوَضِع",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d6842aaeba97dfe8",
+							"text": "أَهَمّ شي الصَّحَّة وْهَالتَّبّولِة",
+							"lang": "ar"
+						}
+					],
+					"who": "Uncle Fouad",
+					"phrase": {
+						"arabic": "أهم شي الصحة وهالتبولة",
+						"arabicTashkeel": "أَهَمّ شي الصَّحَّة وْهَالتَّبّولِة",
+						"transliteration": "ahamm shi is-sahha w-hat-tabbule",
+						"english": "the most important thing is health, and this tabbouleh"
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Coffee after dinner",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "d8f1d0d49ec883c5",
+							"text": "The table is clear, and he's found an old notebook full of numbers. He's enjoying this.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "6b185d388ec4fc74",
+							"text": "You have two goals. Ask about the economy, like prices, work, or salaries. Then ask for his advice about your money. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're having dinner with your friend's uncle Fouad, an accountant in Beirut. You ask his advice about money and the economy.",
+				"studentRole": "a young person wanting financial advice",
+				"otherRole": "Fouad, a wise and experienced accountant",
+				"partner": "Uncle Fouad",
+				"partnerGender": "m",
+				"goalEnglish": "Discuss the economic situation and what to do with your savings.",
+				"missions": [
+					{
+						"text": "Ask about the economy",
+						"phrase": {
+							"arabic": "كيف الوضع الإقتصادي؟",
+							"arabicTashkeel": "كيف الْوَضِع الإِقْتِصادي؟",
+							"transliteration": "kif il-wadi' il-i'tisadi?",
+							"english": "how's the economic situation?"
+						},
+						"hint": {
+							"clip": "6a02255b7d7413dd",
+							"text": "كيف الْوَضِع الإِقْتِصادي؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say what you've noticed",
+						"phrase": {
+							"arabic": "الأسعار عم تغلى والمعاش نفسو",
+							"arabicTashkeel": "الأَسْعار عَمْ تِغْلى وْالْمَعاش نَفْسو",
+							"transliteration": "il-as'ar 'am tighla wil-ma'ash nafso",
+							"english": "prices are going up, and the salary is the same"
+						},
+						"hint": {
+							"clip": "d2f76cfef8f3e4df",
+							"text": "الأَسْعار عَمْ تِغْلى وْالْمَعاش نَفْسو",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask for advice",
+						"phrase": {
+							"arabic": "بدي وفر مصاري بشو بتنصحني؟",
+							"arabicTashkeel": "بَدّي وَفِّر مَصاري بْشو بْتِنْصَحْني؟",
+							"transliteration": "baddi waffir masari b-shu btinsahni?",
+							"english": "I want to save money, what do you advise me? (to a man)"
+						},
+						"hint": {
+							"clip": "b962bbb13de9c031",
+							"text": "بَدّي وَفِّر مَصاري بْشو بْتِنْصَحْني؟",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

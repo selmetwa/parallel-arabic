@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { CLASSROOM_OPEN, classroomEnabledFor } from './feature-flags';
+import { CLASSROOM_OPEN, classroomEnabledFor, GUIDED_EMAILS, GUIDED_OPEN, guidedEnabledFor } from './feature-flags';
 
 describe('classroomEnabledFor', () => {
 	it.skipIf(CLASSROOM_OPEN)('lets only the beta list in while Classroom is closed', () => {
@@ -16,5 +16,14 @@ describe('classroomEnabledFor', () => {
 		expect(classroomEnabledFor('selmetwa+tutor@evil.com')).toBe(false);
 		expect(classroomEnabledFor('xselmetwa@gmail.com')).toBe(false);
 		expect(classroomEnabledFor('selmetwa2@gmail.com')).toBe(false);
+	});
+});
+
+describe('guidedEnabledFor', () => {
+	it.skipIf(GUIDED_OPEN)('lets only the listed accounts in before launch', () => {
+		expect(GUIDED_EMAILS).toHaveLength(2);
+		for (const email of GUIDED_EMAILS) expect(guidedEnabledFor(email)).toBe(true);
+		expect(guidedEnabledFor('someone@example.com')).toBe(false);
+		expect(guidedEnabledFor(undefined)).toBe(false);
 	});
 });

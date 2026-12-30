@@ -1,0 +1,133 @@
+# eg-a1-u12 At Home (A1), guided.
+@partner Mr. Adel | m
+
+@phrase house | الْبِيت | il-beet | the house, home | بيت
+@phrase room | أُوضَة | ooda | a room | غرفة
+@phrase kitchen | الْمَطْبَخ | il-matbakh | the kitchen | مطبخ
+@phrase bathroom | الْحَمَّام | il-hammaam | the bathroom | حمام
+@phrase bedroom | أُوضَة النُّوم | odt in-noom | the bedroom | أوضة نوم ; غرفة النوم
+@phrase living | أُوضَة الْقَعْدَة | odt il-'a'da | the living room
+@phrase dining | أُوضَة السُّفْرَة | odt is-sufra | the dining room
+@phrase bed | سِرِير | sireer | a bed
+@phrase chair | كُرْسِي | kursi | a chair
+@phrase sofa | كَنَبَة | kanaba | a sofa
+@phrase window | شِبَّاك | shibbaak | a window | الشباك
+@phrase door | الْبَاب | il-baab | the door | باب
+@phrase fih | فِيه | fih | there is | في
+@phrase mafeesh | مَفِيش | mafeesh | there isn't
+@phrase fih-bed | فِيه سِرِير | fih sireer | there's a bed
+@phrase mafeesh-chair | مَفِيش كُرْسِي | mafeesh kursi | there's no chair
+@phrase fih-sofa-q | فِيه كَنَبَة؟ | fih kanaba? | is there a sofa? | كنبة
+@phrase yes-sofa | أَيْوَه فِيه كَنَبَة وِتَرَابِيزَة | aywa, fih kanaba w-tarabeeza | yes, there's a sofa and a table
+@phrase kitchen-where | الْمَطْبَخ فِين؟ | il-matbakh feen? | where's the kitchen? | فين المطبخ
+@phrase bathroom-where | الْحَمَّام فِين؟ | il-hammaam feen? | where's the bathroom? | فين الحمام
+@phrase next-bedroom | جَنْب أُوضَة النُّوم | gamb odt in-noom | next to the bedroom
+@phrase how-many-rooms | فِيه كَام أُوضَة؟ | fih kaam ooda? | how many rooms are there? | كام أوضة ; كام غرفة ; فيه كام غرفة
+@phrase three-rooms | تَلَات أُوَض | talat uwad | three rooms
+@phrase kitchen-here | الْمَطْبَخ هِنَا | il-matbakh hina | the kitchen is here
+@phrase house-nice | الْبِيت حِلْو | il-beet hilw | the house is nice | البيت ده حلو ; الشقة حلوة
+@phrase welcome | أَهْلًا بِيك فِي الْبِيت | ahlan beek fil-beet | welcome to the house (to a man)
+@phrase door-window | الْبَاب وِالشِّبَّاك | il-baab wish-shibbaak | the door and the window | باب وشباك
+
+@section Rooms
+T: Today you're looking at an apartment in Cairo. By the end, you'll be able to ask the landlord what's in it, and where everything is.
+T: First, the house. It also means home. {house}
+YOU: house
+HELP: The second part sounds like bait. {house:slow}
+T: A room. {room}
+T: That's a real Cairo word. It came from Turkish, and the D is heavy, with the tongue flat. {room:slow}
+NOTE: ض | A heavy d. It makes the vowels around it sound darker
+YOU: room
+T: The kitchen. {kitchen}
+NOTE: خ | A raspy kh at the end, like "loch"
+YOU: kitchen
+HELP: It ends on the raspy sound. {kitchen:slow}
+T: And the bathroom. {bathroom}
+YOU: bathroom
+HELP: Hold the M in the middle. {bathroom:slow}
+T: Do hold that M. With a short M, the word means pigeons. In Egypt that's a famous dish, so it's worth getting right.
+
+@section A room for everything
+T: Many rooms are named after what you do in them. Room of sleep, that's the bedroom. {bedroom}
+T: Did you hear the T? When a she word like room is linked to another word, a T appears between them. {bedroom:slow}
+YOU: bedroom
+T: The living room is the room of sitting. {living}
+YOU: living
+HELP: Room of, and then sitting. {living:slow}
+T: And the dining room. {dining}
+YOU: dining
+T: Which room is this, in English? {bedroom}
+ENG: bedroom | bedroom ; bed room ; the bedroom
+T: And this one? {kitchen}
+ENG: kitchen | kitchen
+
+@section There is, there isn't
+T: Here's one of the most useful words in Egyptian. There is. {fih}
+YOU: fih
+T: A bed. {bed}
+YOU: bed
+T: So, there's a bed. {fih-bed}
+YOU: fih-bed
+T: And the opposite, there isn't. {mafeesh}
+T: That sh sound at the end is how Egyptians make things negative. You'll meet it again and again. {mafeesh:slow}
+YOU: mafeesh
+T: A chair. {chair}
+YOU: chair
+T: How would you say, there's no chair?
+YOU: mafeesh-chair recall
+HELP: There isn't, and then chair. {mafeesh} {chair}
+
+@section Furniture
+T: A sofa. {sofa}
+YOU: sofa
+HELP: It's a cousin of the English word canopy. {sofa:slow}
+T: The door. {door}
+YOU: door
+T: And a window. {window}
+YOU: window
+HELP: Hold the B in the middle. {window:slow}
+T: In Egypt, those two make a pair in songs and sayings. The door and the window. {door-window}
+YOU: door-window
+T: To ask if something is there, just raise your voice. Is there a sofa?
+YOU: fih-sofa-q recall
+HELP: There is, sofa, with a question in your voice. {fih} {sofa}
+M: {yes-sofa}
+T: That's Mr. Adel, the landlord. Besides the sofa, what else is there, in English?
+ENG: yes-sofa | table ; a table
+
+@section Asking about the apartment
+T: How many rooms are there? Literally, there is how many room. {how-many-rooms}
+YOU: how-many-rooms
+HELP: There is, how many, room. {how-many-rooms:slow}
+T: After how many, Arabic keeps the word in the singular. The plural comes back when you count, like, three rooms. {three-rooms}
+T: And where's the kitchen? {kitchen-where}
+YOU: kitchen-where
+T: Now you. Ask where the bathroom is.
+YOU: bathroom-where recall
+HELP: The bathroom, and then where. {bathroom}
+M: {next-bedroom}
+T: It's next to which room? Tell me in English.
+ENG: next-bedroom | bedroom ; bed room ; the bedroom
+
+@section The tour with Mr. Adel
+T: Mr. Adel opens the front door for you.
+M: {welcome}
+T: Say something nice. Tell him the house is nice.
+YOU: house-nice recall
+HELP: The house, and then nice. {house-nice:slow}
+T: Ask how many rooms there are.
+YOU: how-many-rooms recall
+HELP: There is, how many, room.
+M: {three-rooms}
+T: How many are there, in English?
+ENG: three-rooms | three ; 3
+T: Now ask where the kitchen is.
+YOU: kitchen-where recall
+HELP: The kitchen, and then where. {kitchen}
+M: {kitchen-here}
+
+@section Your apartment viewing
+T: Your turn to view the apartment. It's in Maadi, a leafy part of Cairo, and Mr. Adel is showing you around.
+T: You have two goals. Ask how many rooms there are, and ask where one of them is. Say "help" if you need it.
+@mission how-many-rooms | Ask how many rooms there are
+@mission kitchen-where | Ask where a room is

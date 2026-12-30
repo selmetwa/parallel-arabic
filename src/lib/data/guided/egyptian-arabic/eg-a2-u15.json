@@ -1,0 +1,1894 @@
+{
+	"topicId": "eg-a2-u15",
+	"dialect": "egyptian-arabic",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "I'm sick",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "a083ddaa0f5ebcb6",
+							"text": "You can already say what hurts. Today you'll deal with a real cold, from the first cough to the pharmacy counter.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "9e111ddab1cf9918",
+							"text": "I'm sick. A man says.",
+							"lang": "en"
+						},
+						{
+							"clip": "95bd778e3b3cb227",
+							"text": "أَنَا عَيَّان",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أنا عيان",
+						"arabicTashkeel": "أَنَا عَيَّان",
+						"transliteration": "ana 'ayyaan",
+						"english": "I'm sick (a man)"
+					},
+					"note": {
+						"letter": "ع",
+						"text": "A squeeze low in the throat"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "95a087f47b1904a8",
+							"text": "And a woman.",
+							"lang": "en"
+						},
+						{
+							"clip": "6c0c25a8d1cb3ba9",
+							"text": "أَنَا عَيَّانَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أنا عيانة",
+						"arabicTashkeel": "أَنَا عَيَّانَة",
+						"transliteration": "ana 'ayyaana",
+						"english": "I'm sick (a woman)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f3c7caa95f9aca0a",
+							"text": "Now you, with the form that fits you.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أنا عيان",
+						"arabicTashkeel": "أَنَا عَيَّان",
+						"transliteration": "ana 'ayyaan",
+						"english": "I'm sick (a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أنا عيان",
+							"arabicTashkeel": "أَنَا عَيَّان",
+							"transliteration": "ana 'ayyaan",
+							"english": "I'm sick (a man)"
+						},
+						"accept": [
+							"أنا عيان",
+							"عيان",
+							"أنا عيانة",
+							"عيانة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "95bd778e3b3cb227",
+							"text": "أَنَا عَيَّان",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e583169386757828",
+							"text": "أَنَا عَيَّان",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c8ec040835a6aea3",
+							"text": "It means: I'm sick, a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bb58a4055322054f",
+								"text": "أَنَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "f4a47b725da016d0",
+								"text": "عَيَّان",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "bf6d84326b206ac5",
+								"text": "Squeeze first, then hold the Y.",
+								"lang": "en"
+							},
+							{
+								"clip": "e583169386757828",
+								"text": "أَنَا عَيَّان",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6fb6dede51f207f2",
+							"text": "Do you remember the word for tired, or unwell? Say, sick and tired. It isn't an angry thing to say in Arabic.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عيان وتعبان",
+						"arabicTashkeel": "عَيَّان وِتَعْبَان",
+						"transliteration": "'ayyaan w-ta'baan",
+						"english": "sick and tired (a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عيان وتعبان",
+							"arabicTashkeel": "عَيَّان وِتَعْبَان",
+							"transliteration": "'ayyaan w-ta'baan",
+							"english": "sick and tired (a man)"
+						},
+						"accept": [
+							"عيان وتعبان",
+							"عيانة وتعبانة",
+							"أنا عيان وتعبان",
+							"أنا عيانة وتعبانة",
+							"عيان وتعبان أوي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "5b894bf11f479de4",
+							"text": "عَيَّان وِتَعْبَان",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9316e0d456ad58bd",
+							"text": "عَيَّان وِتَعْبَان",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6632c54e85e53fe5",
+							"text": "It means: sick and tired, a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f4a47b725da016d0",
+								"text": "عَيَّان",
+								"lang": "ar"
+							},
+							{
+								"clip": "792b0014b383e784",
+								"text": "وِتَعْبَان",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "2e86a8d9cdbe0fdf",
+								"text": "Sick, and, tired.",
+								"lang": "en"
+							},
+							{
+								"clip": "9316e0d456ad58bd",
+								"text": "عَيَّان وِتَعْبَان",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Coughs and fevers",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "939ab104353df288",
+							"text": "A cough. It sounds a lot like one.",
+							"lang": "en"
+						},
+						{
+							"clip": "4d4f6726c697be8d",
+							"text": "كُحَّة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كحة",
+						"arabicTashkeel": "كُحَّة",
+						"transliteration": "kuhha",
+						"english": "a cough"
+					},
+					"note": {
+						"letter": "ح",
+						"text": "A breathy h, held a little"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كحة",
+							"arabicTashkeel": "كُحَّة",
+							"transliteration": "kuhha",
+							"english": "a cough"
+						},
+						"accept": [
+							"كحة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4d4f6726c697be8d",
+							"text": "كُحَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "956d17d7af16dabc",
+							"text": "كُحَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2466f3c8b010241a",
+							"text": "It means: a cough.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "f5718415e8d313da",
+								"text": "Hold the breathy H in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "956d17d7af16dabc",
+								"text": "كُحَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "235d466a889b1e89",
+							"text": "Tell me you have one.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عندي كحة",
+						"arabicTashkeel": "عَنْدِي كُحَّة",
+						"transliteration": "'andi kuhha",
+						"english": "I have a cough"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عندي كحة",
+							"arabicTashkeel": "عَنْدِي كُحَّة",
+							"transliteration": "'andi kuhha",
+							"english": "I have a cough"
+						},
+						"accept": [
+							"عندي كحة",
+							"أنا عندي كحة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "92fcfffb23c054de",
+							"text": "عَنْدِي كُحَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "51858d36b79094a5",
+							"text": "عَنْدِي كُحَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7dfb89ac7e65cf73",
+							"text": "It means: I have a cough.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c102ff9adc4374f1",
+								"text": "عَنْدِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "4d4f6726c697be8d",
+								"text": "كُحَّة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a3e427d9647ceeeb",
+								"text": "I have, a cough.",
+								"lang": "en"
+							},
+							{
+								"clip": "51858d36b79094a5",
+								"text": "عَنْدِي كُحَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fab23852d01d385e",
+							"text": "A fever. It comes from the word for hot.",
+							"lang": "en"
+						},
+						{
+							"clip": "cdf09c5884d94170",
+							"text": "سُخُونِيَّة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "سخونية",
+						"arabicTashkeel": "سُخُونِيَّة",
+						"transliteration": "sukhuniyya",
+						"english": "a fever"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "سخونية",
+							"arabicTashkeel": "سُخُونِيَّة",
+							"transliteration": "sukhuniyya",
+							"english": "a fever"
+						},
+						"accept": [
+							"سخونية"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "cdf09c5884d94170",
+							"text": "سُخُونِيَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "28ac0ac4064a1362",
+							"text": "سُخُونِيَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c94b63379ae9126b",
+							"text": "It means: a fever.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "39ac0a37e57c6983",
+								"text": "A rasp in the middle, and hold the Y.",
+								"lang": "en"
+							},
+							{
+								"clip": "28ac0ac4064a1362",
+								"text": "سُخُونِيَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a5ebb414e43389f1",
+							"text": "And tell me you have a fever.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عندي سخونية",
+						"arabicTashkeel": "عَنْدِي سُخُونِيَّة",
+						"transliteration": "'andi sukhuniyya",
+						"english": "I have a fever"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عندي سخونية",
+							"arabicTashkeel": "عَنْدِي سُخُونِيَّة",
+							"transliteration": "'andi sukhuniyya",
+							"english": "I have a fever"
+						},
+						"accept": [
+							"عندي سخونية",
+							"أنا عندي سخونية",
+							"عندي سخونة",
+							"أيوه عندي سخونية"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "e3ce5f01717d0979",
+							"text": "عَنْدِي سُخُونِيَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f4b2054dfdb52d51",
+							"text": "عَنْدِي سُخُونِيَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a57fb6571ac05d4e",
+							"text": "It means: I have a fever.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c102ff9adc4374f1",
+								"text": "عَنْدِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "cdf09c5884d94170",
+								"text": "سُخُونِيَّة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c1442cd6a641f1e7",
+								"text": "I have, a fever.",
+								"lang": "en"
+							},
+							{
+								"clip": "f4b2054dfdb52d51",
+								"text": "عَنْدِي سُخُونِيَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a08a727c1730739e",
+							"text": "Now the good version. There's no fever. You know the word for, there isn't.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "مفيش سخونية",
+						"arabicTashkeel": "مَفِيش سُخُونِيَّة",
+						"transliteration": "mafeesh sukhuniyya",
+						"english": "there's no fever"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مفيش سخونية",
+							"arabicTashkeel": "مَفِيش سُخُونِيَّة",
+							"transliteration": "mafeesh sukhuniyya",
+							"english": "there's no fever"
+						},
+						"accept": [
+							"مفيش سخونية",
+							"ما فيش سخونية",
+							"لأ مفيش سخونية",
+							"معنديش سخونية",
+							"لأ ما فيش سخونية",
+							"ما عنديش سخونية"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "a9230d6924efd59a",
+							"text": "مَفِيش سُخُونِيَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2d632c1eb80e785a",
+							"text": "مَفِيش سُخُونِيَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f149ff801a5e1444",
+							"text": "It means: there's no fever.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "110777f9d47396d1",
+								"text": "مَفِيش",
+								"lang": "ar"
+							},
+							{
+								"clip": "cdf09c5884d94170",
+								"text": "سُخُونِيَّة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ba44104672f953cf",
+								"text": "There isn't, a fever.",
+								"lang": "en"
+							},
+							{
+								"clip": "2d632c1eb80e785a",
+								"text": "مَفِيش سُخُونِيَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Finding help",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "b2a374e5ab5f567f",
+							"text": "A pharmacy.",
+							"lang": "en"
+						},
+						{
+							"clip": "6ad4b5fbc0c840aa",
+							"text": "صَيْدَلِيَّة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "صيدلية",
+						"arabicTashkeel": "صَيْدَلِيَّة",
+						"transliteration": "saydaliyya",
+						"english": "a pharmacy"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "صيدلية",
+							"arabicTashkeel": "صَيْدَلِيَّة",
+							"transliteration": "saydaliyya",
+							"english": "a pharmacy"
+						},
+						"accept": [
+							"صيدلية",
+							"الصيدلية"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6ad4b5fbc0c840aa",
+							"text": "صَيْدَلِيَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ada45ffa53ed6222",
+							"text": "صَيْدَلِيَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "854983e9fbca8435",
+							"text": "It means: a pharmacy.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "8eb110001f26f92d",
+								"text": "Start with a heavy S.",
+								"lang": "en"
+							},
+							{
+								"clip": "ada45ffa53ed6222",
+								"text": "صَيْدَلِيَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2de3aab684fe17c8",
+							"text": "Ask where it is.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "فين الصيدلية؟",
+						"arabicTashkeel": "فِين الصَّيْدَلِيَّة؟",
+						"transliteration": "feen is-saydaliyya?",
+						"english": "where's the pharmacy?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فين الصيدلية؟",
+							"arabicTashkeel": "فِين الصَّيْدَلِيَّة؟",
+							"transliteration": "feen is-saydaliyya?",
+							"english": "where's the pharmacy?"
+						},
+						"accept": [
+							"فين الصيدلية؟",
+							"الصيدلية فين",
+							"فين أقرب صيدلية"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "8ed4befa756965e2",
+							"text": "فِين الصَّيْدَلِيَّة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b42f749f3a3c375d",
+							"text": "فِين الصَّيْدَلِيَّة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "68d164412eadf517",
+							"text": "It means: where's the pharmacy?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "207a0f36e016f0b8",
+								"text": "فِين",
+								"lang": "ar"
+							},
+							{
+								"clip": "031c75f48da5518b",
+								"text": "الصَّيْدَلِيَّة؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "72dc8dd486cacd0d",
+								"text": "Where, the pharmacy.",
+								"lang": "en"
+							},
+							{
+								"clip": "b42f749f3a3c375d",
+								"text": "فِين الصَّيْدَلِيَّة؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "924e44798c4781fe",
+							"text": "Look for a lit up sign with a green cross or a snake. Many stay open all night, and most will deliver to your door.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "327b97d00fcae310",
+							"text": "A doctor.",
+							"lang": "en"
+						},
+						{
+							"clip": "2c340dcc7992711b",
+							"text": "دُكْتُور",
+							"lang": "ar"
+						},
+						{
+							"clip": "77e07d3d03691d72",
+							"text": "And if she's a woman.",
+							"lang": "en"
+						},
+						{
+							"clip": "e6e19aab06e25c7c",
+							"text": "دُكْتُورَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "دكتور",
+						"arabicTashkeel": "دُكْتُور",
+						"transliteration": "duktoor",
+						"english": "a doctor (a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "دكتور",
+							"arabicTashkeel": "دُكْتُور",
+							"transliteration": "duktoor",
+							"english": "a doctor (a man)"
+						},
+						"accept": [
+							"دكتور",
+							"دكتورة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2c340dcc7992711b",
+							"text": "دُكْتُور",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5f1470df90e65a12",
+							"text": "دُكْتُور",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3dfc879e0fdec05e",
+							"text": "It means: a doctor, a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b10922b864a03488",
+							"text": "Now say you want a doctor.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عايز دكتور",
+						"arabicTashkeel": "عَايِز دُكْتُور",
+						"transliteration": "'aayiz duktoor",
+						"english": "I want a doctor (a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عايز دكتور",
+							"arabicTashkeel": "عَايِز دُكْتُور",
+							"transliteration": "'aayiz duktoor",
+							"english": "I want a doctor (a man)"
+						},
+						"accept": [
+							"عايز دكتور",
+							"عايزة دكتور",
+							"عايز دكتورة",
+							"عايزة دكتورة",
+							"أنا عايز دكتور",
+							"أنا عايزة دكتور"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b70ef198f2f5018e",
+							"text": "عَايِز دُكْتُور",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8c2049b2ad3bea0b",
+							"text": "عَايِز دُكْتُور",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9a2d05c7b4bb3ea7",
+							"text": "It means: I want a doctor, a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "edd8cf8b1e63fc79",
+								"text": "عَايِز",
+								"lang": "ar"
+							},
+							{
+								"clip": "2c340dcc7992711b",
+								"text": "دُكْتُور",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c8d3092408fc2cf7",
+								"text": "I want, a doctor.",
+								"lang": "en"
+							},
+							{
+								"clip": "8c2049b2ad3bea0b",
+								"text": "عَايِز دُكْتُور",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Asking for medicine",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "e74220ec2413417f",
+							"text": "Medicine.",
+							"lang": "en"
+						},
+						{
+							"clip": "a3cb3c56dca0cfdd",
+							"text": "دَوَا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "دوا",
+						"arabicTashkeel": "دَوَا",
+						"transliteration": "dawa",
+						"english": "medicine"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "دوا",
+							"arabicTashkeel": "دَوَا",
+							"transliteration": "dawa",
+							"english": "medicine"
+						},
+						"accept": [
+							"دوا",
+							"دواء"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a3cb3c56dca0cfdd",
+							"text": "دَوَا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e3d47ee60ae655bf",
+							"text": "دَوَا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8e5d32913cce2e84",
+							"text": "It means: medicine.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "799bcb58d8f68f3a",
+							"text": "You may also hear this one, which means treatment.",
+							"lang": "en"
+						},
+						{
+							"clip": "bcc5781c291c874a",
+							"text": "عِلَاج",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "علاج",
+						"arabicTashkeel": "عِلَاج",
+						"transliteration": "'ilaag",
+						"english": "treatment, medicine"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "علاج",
+							"arabicTashkeel": "عِلَاج",
+							"transliteration": "'ilaag",
+							"english": "treatment, medicine"
+						},
+						"accept": [
+							"علاج"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "bcc5781c291c874a",
+							"text": "عِلَاج",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f800224c065ffaa6",
+							"text": "عِلَاج",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "54f896bbf040131b",
+							"text": "It means: treatment, medicine.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ea188e0e8eb1acdc",
+							"text": "A painkiller. It comes from a word for calm, because it quiets things down.",
+							"lang": "en"
+						},
+						{
+							"clip": "3b9ca4af4c5b68a0",
+							"text": "مُسَكِّن",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مسكن",
+						"arabicTashkeel": "مُسَكِّن",
+						"transliteration": "musakkin",
+						"english": "a painkiller"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مسكن",
+							"arabicTashkeel": "مُسَكِّن",
+							"transliteration": "musakkin",
+							"english": "a painkiller"
+						},
+						"accept": [
+							"مسكن"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3b9ca4af4c5b68a0",
+							"text": "مُسَكِّن",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "30bbc2b05532a510",
+							"text": "مُسَكِّن",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c88202a1421df7a8",
+							"text": "It means: a painkiller.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "33cebea83d9cccc7",
+							"text": "Now ask politely. Can I have a painkiller? Start with the word for possible.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ممكن مسكن؟",
+						"arabicTashkeel": "مُمْكِن مُسَكِّن؟",
+						"transliteration": "mumkin musakkin?",
+						"english": "can I have a painkiller?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ممكن مسكن؟",
+							"arabicTashkeel": "مُمْكِن مُسَكِّن؟",
+							"transliteration": "mumkin musakkin?",
+							"english": "can I have a painkiller?"
+						},
+						"accept": [
+							"ممكن مسكن؟",
+							"ممكن مسكن لو سمحت",
+							"عايز مسكن",
+							"عايزة مسكن",
+							"يا ريت مسكن",
+							"ياريت مسكن"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "8ffe09dba6d55aca",
+							"text": "مُمْكِن مُسَكِّن؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "09877e11da25efdc",
+							"text": "مُمْكِن مُسَكِّن؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "23ca26fabef4d993",
+							"text": "It means: can I have a painkiller?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "de752f2aa8f10200",
+								"text": "مُمْكِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "e1af77c9d8667dd9",
+								"text": "مُسَكِّن؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "45739f89ca69d5cb",
+								"text": "Possible, a painkiller.",
+								"lang": "en"
+							},
+							{
+								"clip": "09877e11da25efdc",
+								"text": "مُمْكِن مُسَكِّن؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "773e31e54c9f5d19",
+							"text": "And be specific. Medicine for the cough.",
+							"lang": "en"
+						},
+						{
+							"clip": "b2d875ca5ef23a88",
+							"text": "مُمْكِن دَوَا لِلْكُحَّة؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ممكن دوا للكحة؟",
+						"arabicTashkeel": "مُمْكِن دَوَا لِلْكُحَّة؟",
+						"transliteration": "mumkin dawa lil-kuhha?",
+						"english": "can I have medicine for the cough?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ممكن دوا للكحة؟",
+							"arabicTashkeel": "مُمْكِن دَوَا لِلْكُحَّة؟",
+							"transliteration": "mumkin dawa lil-kuhha?",
+							"english": "can I have medicine for the cough?"
+						},
+						"accept": [
+							"ممكن دوا للكحة؟",
+							"ممكن دواء للكحة",
+							"ممكن علاج للكحة",
+							"عايز دوا للكحة",
+							"عايزة دوا للكحة",
+							"ممكن دوا",
+							"ممكن علاج"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b2d875ca5ef23a88",
+							"text": "مُمْكِن دَوَا لِلْكُحَّة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b87442a368aa0622",
+							"text": "مُمْكِن دَوَا لِلْكُحَّة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ef6578fae730ccd3",
+							"text": "It means: can I have medicine for the cough?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "de752f2aa8f10200",
+								"text": "مُمْكِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "a3cb3c56dca0cfdd",
+								"text": "دَوَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "dae188d9c33e18ed",
+								"text": "لِلْكُحَّة؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "cdcc309f13d0c943",
+								"text": "Possible, medicine, for the cough.",
+								"lang": "en"
+							},
+							{
+								"clip": "b87442a368aa0622",
+								"text": "مُمْكِن دَوَا لِلْكُحَّة؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "How many times a day?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "0586bd13c552bd15",
+							"text": "Once, or one time.",
+							"lang": "en"
+						},
+						{
+							"clip": "8f2d8cb3a839f3a7",
+							"text": "مَرَّة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مرة",
+						"arabicTashkeel": "مَرَّة",
+						"transliteration": "marra",
+						"english": "once, one time"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مرة",
+							"arabicTashkeel": "مَرَّة",
+							"transliteration": "marra",
+							"english": "once, one time"
+						},
+						"accept": [
+							"مرة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "8f2d8cb3a839f3a7",
+							"text": "مَرَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8954df41467bfbd5",
+							"text": "مَرَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5c3137e98c9b0527",
+							"text": "It means: once, one time.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0e24d032863e149e",
+							"text": "Before you leave with any medicine, ask this. How many times a day?",
+							"lang": "en"
+						},
+						{
+							"clip": "1f9008085540fb20",
+							"text": "كَام مَرَّة فِي الْيُوم؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كام مرة في اليوم؟",
+						"arabicTashkeel": "كَام مَرَّة فِي الْيُوم؟",
+						"transliteration": "kaam marra fil-yoom?",
+						"english": "how many times a day?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كام مرة في اليوم؟",
+							"arabicTashkeel": "كَام مَرَّة فِي الْيُوم؟",
+							"transliteration": "kaam marra fil-yoom?",
+							"english": "how many times a day?"
+						},
+						"accept": [
+							"كام مرة في اليوم؟"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1f9008085540fb20",
+							"text": "كَام مَرَّة فِي الْيُوم؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "009338d71d62d815",
+							"text": "كَام مَرَّة فِي الْيُوم؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b7781fe1b8e3f242",
+							"text": "It means: how many times a day?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "18c743624bb7a8aa",
+								"text": "كَام",
+								"lang": "ar"
+							},
+							{
+								"clip": "8f2d8cb3a839f3a7",
+								"text": "مَرَّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "c881763597c286f3",
+								"text": "فِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "b7b9101ddeba7921",
+								"text": "الْيُوم؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8008969be39c0602",
+								"text": "How many, a time, in the day.",
+								"lang": "en"
+							},
+							{
+								"clip": "009338d71d62d815",
+								"text": "كَام مَرَّة فِي الْيُوم؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "590476ce12c61020",
+							"text": "What's the answer here, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "59fae38a55a104ba",
+							"text": "تَلَات مَرَّات بَعْد الْأَكْل",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تلات مرات بعد الأكل",
+						"arabicTashkeel": "تَلَات مَرَّات بَعْد الْأَكْل",
+						"transliteration": "talat marraat ba'd il-akl",
+						"english": "three times, after food"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "تلات مرات بعد الأكل",
+							"arabicTashkeel": "تَلَات مَرَّات بَعْد الْأَكْل",
+							"transliteration": "talat marraat ba'd il-akl",
+							"english": "three times, after food"
+						},
+						"accept": [
+							"three times after food",
+							"three times",
+							"3 times",
+							"three times after eating",
+							"3 times after food",
+							"three times after meals",
+							"three",
+							"after food"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "59fae38a55a104ba",
+							"text": "تَلَات مَرَّات بَعْد الْأَكْل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5ed58bfa3dae6f16",
+							"text": "تَلَات مَرَّات بَعْد الْأَكْل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c9ca72a0d8bc8798",
+							"text": "It means: three times, after food.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Nour is worried",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "dfa31eb6f2298526",
+							"text": "You turn up at work anyway. Nour takes one look at you.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "13516d968dfbb150",
+							"text": "شَكْلَك تَعْبَان مَالَك؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Nour",
+					"phrase": {
+						"arabic": "شكلك تعبان مالك؟",
+						"arabicTashkeel": "شَكْلَك تَعْبَان مَالَك؟",
+						"transliteration": "shaklak ta'baan, maalak?",
+						"english": "you look unwell, what's wrong? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d71a7194e3dc1e5c",
+							"text": "Tell her you're sick.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أنا عيان",
+						"arabicTashkeel": "أَنَا عَيَّان",
+						"transliteration": "ana 'ayyaan",
+						"english": "I'm sick (a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أنا عيان",
+							"arabicTashkeel": "أَنَا عَيَّان",
+							"transliteration": "ana 'ayyaan",
+							"english": "I'm sick (a man)"
+						},
+						"accept": [
+							"أنا عيان",
+							"عيان",
+							"أنا عيانة",
+							"عيانة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "95bd778e3b3cb227",
+							"text": "أَنَا عَيَّان",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e583169386757828",
+							"text": "أَنَا عَيَّان",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c8ec040835a6aea3",
+							"text": "It means: I'm sick, a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bb58a4055322054f",
+								"text": "أَنَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "f4a47b725da016d0",
+								"text": "عَيَّان",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8a51ae32899f8ddd",
+								"text": "I, and then sick.",
+								"lang": "en"
+							},
+							{
+								"clip": "e583169386757828",
+								"text": "أَنَا عَيَّان",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2780df797cecd1b9",
+							"text": "عَنْدَك إِيه؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Nour",
+					"phrase": {
+						"arabic": "عندك إيه؟",
+						"arabicTashkeel": "عَنْدَك إِيه؟",
+						"transliteration": "'andak eh?",
+						"english": "what have you got? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a064bd8e6e6724d3",
+							"text": "She wants to know what you've got. Say, I have a headache and a cough.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عندي صداع وكحة",
+						"arabicTashkeel": "عَنْدِي صُدَاع وِكُحَّة",
+						"transliteration": "'andi sudaa' w-kuhha",
+						"english": "I have a headache and a cough"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عندي صداع وكحة",
+							"arabicTashkeel": "عَنْدِي صُدَاع وِكُحَّة",
+							"transliteration": "'andi sudaa' w-kuhha",
+							"english": "I have a headache and a cough"
+						},
+						"accept": [
+							"عندي صداع وكحة",
+							"أنا عندي صداع وكحة",
+							"عندي كحة وصداع"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "5701618ff5cce22e",
+							"text": "عَنْدِي صُدَاع وِكُحَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d0a7d7cfb4a8f857",
+							"text": "عَنْدِي صُدَاع وِكُحَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f0cfcf5a8aeb935e",
+							"text": "It means: I have a headache and a cough.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c102ff9adc4374f1",
+								"text": "عَنْدِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "e1d44eb89969cf59",
+								"text": "صُدَاع",
+								"lang": "ar"
+							},
+							{
+								"clip": "2aaa273e84e98169",
+								"text": "وِكُحَّة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "4426131b5afe7a1a",
+								"text": "I have, a headache, and, a cough.",
+								"lang": "en"
+							},
+							{
+								"clip": "d0a7d7cfb4a8f857",
+								"text": "عَنْدِي صُدَاع وِكُحَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "95a29aa526b204c8",
+							"text": "عَنْدَك سُخُونِيَّة؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Nour",
+					"phrase": {
+						"arabic": "عندك سخونية؟",
+						"arabicTashkeel": "عَنْدَك سُخُونِيَّة؟",
+						"transliteration": "'andak sukhuniyya?",
+						"english": "do you have a fever? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bf984aaa66736138",
+							"text": "What's she asking about, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عندك سخونية؟",
+						"arabicTashkeel": "عَنْدَك سُخُونِيَّة؟",
+						"transliteration": "'andak sukhuniyya?",
+						"english": "do you have a fever? (to a man)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "عندك سخونية؟",
+							"arabicTashkeel": "عَنْدَك سُخُونِيَّة؟",
+							"transliteration": "'andak sukhuniyya?",
+							"english": "do you have a fever? (to a man)"
+						},
+						"accept": [
+							"fever",
+							"a fever",
+							"do you have a fever",
+							"do I have a fever",
+							"if I have a fever",
+							"have you got a fever",
+							"temperature"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d3d735975781b77d",
+							"text": "عَنْدَك سُخُونِيَّة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "972856a2d5e08cd3",
+							"text": "عَنْدَك سُخُونِيَّة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1613884a15987d2c",
+							"text": "It means: do you have a fever, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f52f39034f8e7908",
+							"text": "You don't. Tell her there's no fever.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "مفيش سخونية",
+						"arabicTashkeel": "مَفِيش سُخُونِيَّة",
+						"transliteration": "mafeesh sukhuniyya",
+						"english": "there's no fever"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مفيش سخونية",
+							"arabicTashkeel": "مَفِيش سُخُونِيَّة",
+							"transliteration": "mafeesh sukhuniyya",
+							"english": "there's no fever"
+						},
+						"accept": [
+							"مفيش سخونية",
+							"ما فيش سخونية",
+							"لأ مفيش سخونية",
+							"معنديش سخونية",
+							"لأ ما فيش سخونية",
+							"ما عنديش سخونية"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "a9230d6924efd59a",
+							"text": "مَفِيش سُخُونِيَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2d632c1eb80e785a",
+							"text": "مَفِيش سُخُونِيَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f149ff801a5e1444",
+							"text": "It means: there's no fever.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "110777f9d47396d1",
+								"text": "مَفِيش",
+								"lang": "ar"
+							},
+							{
+								"clip": "cdf09c5884d94170",
+								"text": "سُخُونِيَّة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ba44104672f953cf",
+								"text": "There isn't, a fever.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "815158b5ed2cec60",
+							"text": "Now ask her where the pharmacy is.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "فين الصيدلية؟",
+						"arabicTashkeel": "فِين الصَّيْدَلِيَّة؟",
+						"transliteration": "feen is-saydaliyya?",
+						"english": "where's the pharmacy?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فين الصيدلية؟",
+							"arabicTashkeel": "فِين الصَّيْدَلِيَّة؟",
+							"transliteration": "feen is-saydaliyya?",
+							"english": "where's the pharmacy?"
+						},
+						"accept": [
+							"فين الصيدلية؟",
+							"الصيدلية فين",
+							"فين أقرب صيدلية"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "8ed4befa756965e2",
+							"text": "فِين الصَّيْدَلِيَّة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b42f749f3a3c375d",
+							"text": "فِين الصَّيْدَلِيَّة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "68d164412eadf517",
+							"text": "It means: where's the pharmacy?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "207a0f36e016f0b8",
+								"text": "فِين",
+								"lang": "ar"
+							},
+							{
+								"clip": "031c75f48da5518b",
+								"text": "الصَّيْدَلِيَّة؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "72dc8dd486cacd0d",
+								"text": "Where, the pharmacy.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0788ef6a19541263",
+							"text": "جَنْب الْبَنْك",
+							"lang": "ar"
+						}
+					],
+					"who": "Nour",
+					"phrase": {
+						"arabic": "جنب البنك",
+						"arabicTashkeel": "جَنْب الْبَنْك",
+						"transliteration": "gamb il-bank",
+						"english": "next to the bank"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ea99eec366ba91ae",
+							"text": "You find it. The pharmacist hands you a small box. What do you need to ask?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كام مرة في اليوم؟",
+						"arabicTashkeel": "كَام مَرَّة فِي الْيُوم؟",
+						"transliteration": "kaam marra fil-yoom?",
+						"english": "how many times a day?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كام مرة في اليوم؟",
+							"arabicTashkeel": "كَام مَرَّة فِي الْيُوم؟",
+							"transliteration": "kaam marra fil-yoom?",
+							"english": "how many times a day?"
+						},
+						"accept": [
+							"كام مرة في اليوم؟"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "1f9008085540fb20",
+							"text": "كَام مَرَّة فِي الْيُوم؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "009338d71d62d815",
+							"text": "كَام مَرَّة فِي الْيُوم؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b7781fe1b8e3f242",
+							"text": "It means: how many times a day?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "18c743624bb7a8aa",
+								"text": "كَام",
+								"lang": "ar"
+							},
+							{
+								"clip": "8f2d8cb3a839f3a7",
+								"text": "مَرَّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "c881763597c286f3",
+								"text": "فِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "b7b9101ddeba7921",
+								"text": "الْيُوم؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d82e1c960d46026e",
+								"text": "How many times a day.",
+								"lang": "en"
+							},
+							{
+								"clip": "009338d71d62d815",
+								"text": "كَام مَرَّة فِي الْيُوم؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c016f18c7850a653",
+							"text": "أَلْف سَلَامَة عَلِيك",
+							"lang": "ar"
+						}
+					],
+					"who": "Nour",
+					"phrase": {
+						"arabic": "ألف سلامة عليك",
+						"arabicTashkeel": "أَلْف سَلَامَة عَلِيك",
+						"transliteration": "alf salaama 'aleek",
+						"english": "get well soon (to a man)"
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "At the pharmacy",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "b72be38b6c763a10",
+							"text": "Now go to the pharmacy yourself. Doctor Sameh is behind the counter. Egyptians call pharmacists doctor, too.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "22db90e7865aa814",
+							"text": "You have two goals. Tell him what's wrong, and ask for something to help, or how often to take it. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You've caught a cold and go to a pharmacy in Heliopolis. The pharmacist asks how he can help.",
+				"studentRole": "a customer with a cold",
+				"otherRole": "a friendly pharmacist",
+				"partner": "Dr. Sameh",
+				"partnerGender": "m",
+				"goalEnglish": "Get the right medicine for your cold.",
+				"missions": [
+					{
+						"text": "Tell him what's wrong",
+						"phrase": {
+							"arabic": "عندي صداع وكحة",
+							"arabicTashkeel": "عَنْدِي صُدَاع وِكُحَّة",
+							"transliteration": "'andi sudaa' w-kuhha",
+							"english": "I have a headache and a cough"
+						},
+						"hint": {
+							"clip": "5701618ff5cce22e",
+							"text": "عَنْدِي صُدَاع وِكُحَّة",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask for medicine",
+						"phrase": {
+							"arabic": "ممكن مسكن؟",
+							"arabicTashkeel": "مُمْكِن مُسَكِّن؟",
+							"transliteration": "mumkin musakkin?",
+							"english": "can I have a painkiller?"
+						},
+						"hint": {
+							"clip": "8ffe09dba6d55aca",
+							"text": "مُمْكِن مُسَكِّن؟",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

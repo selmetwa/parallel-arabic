@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { GUIDED_OPEN } from '$lib/constants/feature-flags';
 	import { resolve } from '$app/paths';
 	import { page } from '$app/state';
 	import { DEMOS } from '$lib/constants/demos';
@@ -48,6 +49,9 @@
 	<p class="body">
 		<a class="link" href={resolve(`/features/${demo.feature.slug}`)}>{demo.feature.label}</a>
 	</p>
+	{#if demo.related && GUIDED_OPEN}
+		<p class="body"><a class="link" href={resolve(demo.related.href)}>{demo.related.label}</a></p>
+	{/if}
 
 	<section class="faq">
 		<h2 class="h2">Common questions</h2>

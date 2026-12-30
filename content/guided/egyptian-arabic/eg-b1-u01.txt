@@ -1,0 +1,125 @@
+# eg-b1-u01 Trips and Entertainment (B1), guided.
+@partner Mariam | f
+
+@phrase trip | رِحْلَة | rihla | a trip
+@phrase outing | فُسْحَة | fusha | an outing
+@phrase holiday | إِجَازَة | agaaza | a holiday, a vacation | أجازة ; الإجازة
+@phrase in-holiday | فِي الْإِجَازَة | fil-agaaza | in the holidays | في الأجازة
+@phrase park | مُنْتَزَه | muntazah | a big park
+@phrase theater | الْمَسْرَح | il-masrah | the theater | مسرح
+@phrase funfair | الْمَلَاهِي | il-malaahi | the amusement park | ملاهي
+@phrase sea | الْبَحْر | il-bahr | the sea | بحر
+@phrase mountain | الْجَبَل | ig-gabal | the mountain | جبل
+@phrase sea-mountain-q | الْبَحْر وَلَّا الْجَبَل؟ | il-bahr walla g-gabal? | the sea or the mountains? | بحر ولا جبل
+@phrase travel | أَسَافِر | asaafir | I travel (after another verb)
+@phrase want-travel-sea | عَايِز أَسَافِر الْبَحْر | 'aayiz asaafir il-bahr | I want to travel to the sea (a man) | عايزة أسافر البحر ; أنا عايز أسافر البحر ; أنا عايزة أسافر البحر
+@phrase lets-cinema | يَلَّا نْرُوح السِّينِمَا | yalla nrooh is-sinima | let's go to the cinema | يلا نروح سينما ; يلا نروح السينما
+@phrase lets-museum | يَلَّا نْرُوح الْمَتْحَف | yalla nrooh il-mathaf | let's go to the museum | يلا نروح المتحف
+@phrase enjoy | بَسْتَمْتِع بِالْبَحْر | bastamti' bil-bahr | I enjoy the sea | أنا بستمتع بالبحر
+@phrase spend-time | هَنِقْضِي وَقْت | hani'di wa't | we'll spend time | هنقضي وقت حلو ; حنقضي وقت
+@phrase spend-time-sea | هَنِقْضِي وَقْت عَلَى الْبَحْر | hani'di wa't 'ala l-bahr | we'll spend time by the sea | هنقضي وقت علي البحر ; حنقضي وقت على البحر
+@phrase will-book | هَحْجِز | hahgiz | I'll book | هاحجز ; حاحجز ; أنا هحجز
+@phrase will-book-tickets | هَحْجِز التَّذَاكِر | hahgiz it-tazaakir | I'll book the tickets | هاحجز التذاكر ; أنا هحجز التذاكر ; حاحجز التذاكر ; هحجز تذاكر
+@phrase fun | مُمْتِعَة | mumti'a | enjoyable (for a "she" word) | ممتع
+@phrase trip-fun | الرِّحْلَة كَانِت مُمْتِعَة | ir-rihla kaanit mumti'a | the trip was enjoyable | كانت ممتعة ; الرحلة كانت ممتعة جدا ; كانت رحلة ممتعة
+@phrase plans-q | هَتِعْمِل إِيه فِي الْإِجَازَة؟ | hati'mil eh fil-agaaza? | what will you do in the holidays? (to a man)
+@phrase dahab | طَب نْسَافِر دَهَب بَحْر وِجَبَل | tab nsaafir Dahab, bahr w-gabal | then let's go to Dahab, sea and mountains
+@phrase friday-q | وِنِعْمِل إِيه يُوم الْجُمْعَة؟ | w-ni'mil eh yoom ig-gum'a? | and what shall we do on Friday?
+@phrase who-books | مِين هَيِحْجِز؟ | meen hayihgiz? | who's going to book?
+@phrase good-idea | فِكْرَة حِلْوَة | fikra hilwa | good idea
+
+@section A break at last
+T: Welcome to level three. You can handle daily life now, so let's do something more fun, and plan a long weekend. A holiday, or time off. {holiday}
+YOU: holiday
+T: A trip. {trip}
+NOTE: ح | A breathy h, right before the L
+YOU: trip
+HELP: Breathe out the H, then the L. {trip:slow}
+T: An outing. It's shorter than a trip: a walk, a boat ride, an ice cream. {outing}
+YOU: outing
+HELP: The S and the breathy H are two separate sounds. {outing:slow}
+T: Now say, in the holidays.
+YOU: in-holiday recall
+HELP: In, the holiday. {in-holiday:slow}
+
+@section Places to go
+T: The theater. {theater}
+YOU: theater
+T: Many Arabic words for places start with an M. You've had the kitchen, the restaurant, the airport, and the museum. So when you hear a new word with an M in front, think of a place.
+T: The amusement park. {funfair}
+YOU: funfair
+T: A big park. {park}
+YOU: park
+T: You know, let's, and you know, the cinema. Suggest going there. We go starts with an N.
+YOU: lets-cinema recall
+HELP: Let's, we go, the cinema. {lets-cinema:slow}
+T: Now suggest the museum.
+YOU: lets-museum recall
+HELP: Let's, we go, the museum. {lets-museum:slow}
+
+@section Sea or mountain
+T: The sea. In summer, half of Cairo is there. {sea}
+YOU: sea
+HELP: The breathy H and the R come together at the end. {sea:slow}
+T: The mountain. {mountain}
+YOU: mountain
+T: Give someone the choice. The sea, or the mountains?
+YOU: sea-mountain-q recall
+HELP: The sea, or, the mountain. {sea-mountain-q:slow}
+T: Now the verb, to travel. After, I want, it has no B. {travel}
+T: So say, I want to travel to the sea.
+YOU: want-travel-sea recall
+HELP: I want, I travel, the sea. There's no word for to. {want-travel-sea:slow}
+
+@section Making plans
+T: You know the H for the future. I'll book. {will-book}
+NOTE: ح | A breathy h, right after a light one
+YOU: will-book
+HELP: A light H for will, then the breathy one in the verb. {will-book:slow}
+T: I'll book the tickets.
+YOU: will-book-tickets recall
+HELP: I'll book, the tickets. {will-book-tickets:slow}
+T: We'll spend time. We has an N. {spend-time}
+YOU: spend-time
+HELP: There's a catch in the throat in both words. {spend-time:slow}
+T: Where are we spending time here, in English? {spend-time-sea}
+ENG: spend-time-sea | the sea ; at the sea ; by the sea ; the beach ; at the beach ; sea ; on the beach ; beach
+
+@section How was it?
+T: I enjoy the sea. This verb needs a little word after it, like with. {enjoy}
+YOU: enjoy
+HELP: I enjoy, with the sea. {enjoy:slow}
+T: Enjoyable. It's from the same family. {fun}
+YOU: fun
+T: And afterwards, people will ask how it went. The trip was enjoyable. {trip-fun}
+YOU: trip-fun
+HELP: The trip, was, enjoyable. {trip-fun:slow}
+
+@section Coffee with Mariam
+T: You're having coffee with Mariam in Maadi, and there's a long weekend coming.
+M: {plans-q}
+T: What's she asking, in English?
+ENG: plans-q | what will you do in the holidays ; what will you do in the holiday ; what are you doing in the holidays ; what are you going to do in the holidays ; what will you do on vacation ; what are you doing on vacation ; what are your plans ; my plans ; what will you do on holiday ; what I'll do in the holidays
+T: Tell her you want to travel to the sea.
+YOU: want-travel-sea recall
+HELP: I want, I travel, the sea.
+M: {dahab}
+T: Dahab is a small town in Sinai, on the Red Sea, with mountains right behind it. Tell her it's a good idea. {good-idea}
+YOU: good-idea
+M: {who-books}
+T: She wants to know who's booking. Offer. Say you'll book the tickets.
+YOU: will-book-tickets recall
+HELP: I'll book, the tickets.
+M: {friday-q}
+T: You don't leave until Saturday, so she's asking about Friday. Suggest the museum.
+YOU: lets-museum recall
+HELP: Let's, we go, the museum.
+T: A week later, someone at work asks how it all went. Tell them the trip was enjoyable.
+YOU: trip-fun recall
+HELP: The trip, was, enjoyable.
+
+@section Your long weekend
+T: Now plan it for real. It's a new month, and there's another long weekend. Mariam is up for anything.
+T: You have two goals. Tell her what you want to do, and offer to book something. Say "help" if you need it.
+@mission want-travel-sea | Say what you want to do
+@mission will-book-tickets | Offer to book

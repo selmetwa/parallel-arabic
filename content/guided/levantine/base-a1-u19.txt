@@ -1,0 +1,137 @@
+# base-a1-u19 The Past Tense (A1), guided.
+@partner Layal | f
+
+@phrase went | رِحْت | riht | I went | أنا رحت ; رحت
+@phrase ate | أَكَلْت | akalt | I ate | أنا أكلت
+@phrase drank | شْرِبْت | shribt | I drank | أنا شربت
+@phrase saw | شِفْت | shift | I saw | أنا شفت ; شفت
+@phrase did | عْمِلْت | 'milt | I did, I made | أنا عملت
+@phrase came | جيت | jit | I came | إجيت ; اجيت ; أجيت
+@phrase yesterday | مْبارِح | mbarih | yesterday | امبارح ; إمبارح
+@phrase went-byblos | رِحْت عَلى جْبَيْل | riht 'ala jbeil | I went to Byblos | رحت عجبيل ; رحت جبيل ; مبارح رحت على جبيل ; رحت على بيروت ; رحت على جبيل
+@phrase jbeil | جْبَيْل | jbeil | Byblos
+@phrase ate-fish | أَكَلْت سَمَك | akalt samak | I ate fish | سمك ; أكلت السمك
+@phrase fish | سَمَك | samak | fish
+@phrase drank-coffee | شْرِبْت قَهْوِة | shribt ahwe | I drank coffee | قهوة ; شربت القهوة
+@phrase saw-sea | شِفْت الْبَحْر | shift il-bahr | I saw the sea | البحر ; شفت بحر
+@phrase sea | الْبَحْر | il-bahr | the sea
+@phrase with-friends | مَعَ رْفْقاتي | ma' rf'ati | with my friends | مع أصحابي ; مع رفيقي ; مع رفقاتي
+@phrase he-studied | دَرَس | daras | he studied
+@phrase she-studied | دَرْسِت | darsit | she studied | درست
+@phrase he-slept | نام | nam | he slept
+@phrase she-slept | نامِت | namit | she slept | نامت
+@phrase slept | نِمْت | nimt | I slept | أنا نمت
+@phrase last-week | الأُسْبوع الْماضي | il-usbu' il-madi | last week | الأسبوع اللي فات ; الأسبوع الماضي
+@phrase last-year | السَّنِة الْماضْيِة | is-sane il-madye | last year | السنة الماضية ; السنة اللي فاتت
+@phrase last-month | الشَّهْر الْماضي | ish-shahr il-madi | last month | الشهر اللي فات
+@phrase last-week-went | الأُسْبوع الْماضي رِحْت عَلى جْبَيْل | il-usbu' il-madi riht 'ala jbeil | last week I went to Byblos | رحت على جبيل الأسبوع الماضي ; الأسبوع الماضي رحت عجبيل ; رحت على جبيل
+@phrase where-went | وَين رِحِت؟ | wen rihit? | where did you go? (to a man)
+@phrase what-ate | شو أَكَلِت؟ | shu akalit? | what did you eat? (to a man)
+@phrase what-saw | شو شِفِت؟ | shu shifit? | what did you see? (to a man)
+@phrase what-did | شو عْمِلِت مْبارِح؟ | shu 'milit mbarih? | what did you do yesterday? (to a man)
+@phrase what-did-f | شو عْمِلْتي مْبارِح؟ | shu 'milti mbarih? | what did you do yesterday? (to a woman) | شو عملت مبارح ; شو عملتي امبارح ; شو عملت امبارح ; شو عملتي
+@phrase layal-did | مْبارِح دَرَسْت وْنِمْت | mbarih darast w-nimt | yesterday I studied and slept
+@phrase didnt | ما رِحْت | ma riht | I didn't go | أنا ما رحت
+@phrase sister-paris | أُخْتي دَرْسِت بِباريس | ukhti darsit bi-baris | my sister studied in Paris
+@phrase i-was | كِنْت | kint | I was
+
+@section I went, I ate, I drank
+T: You've just come back from a trip around Lebanon, and your friend Layal wants every detail. So today, you'll talk about the past.
+T: I went. {went}
+NOTE: ح | A strong, breathy h, just before the t
+YOU: went
+HELP: Breathe out before the T. {went:slow}
+T: I ate. {ate}
+YOU: ate
+T: I drank. {drank}
+YOU: drank
+HELP: It starts with an SH and an R together. {drank:slow}
+T: Do you hear how they all end? {went} {ate} {drank} That T at the end means I. So once you know one, you can guess the others.
+T: What does this one mean, in English? {ate}
+ENG: ate | i ate ; ate ; eat
+
+@section I saw, I did
+T: I saw. {saw}
+YOU: saw
+HELP: It's short. Close it with an F and a T. {saw:slow}
+T: I did, or I made. {did}
+NOTE: ع | Squeeze low in your throat, at the very start
+YOU: did
+T: I came. {came}
+YOU: came
+T: To say you didn't do something, use the little word you know. I didn't go. {didnt}
+YOU: didnt
+T: What does this mean, in English? {saw}
+ENG: saw | i saw ; saw ; see
+
+@section Your trip
+T: Byblos is a small town by the sea, and one of the oldest cities in the world. The name in Arabic is {jbeil}
+T: I went to Byblos. {went-byblos}
+YOU: went-byblos
+HELP: I went, to, Byblos. {went-byblos:slow}
+T: I ate fish. {ate-fish}
+YOU: ate-fish
+T: And I saw the sea. {saw-sea}
+YOU: saw-sea
+HELP: I saw, and then the sea. {saw-sea:slow}
+T: Layal wants to know where you went.
+M: {where-went}
+YOU: went-byblos recall
+HELP: I went, to Byblos. {jbeil}
+M: {what-ate}
+T: You had fish, straight from the boat.
+YOU: ate-fish recall
+HELP: I ate, and then fish. {fish}
+
+@section What did you do yesterday?
+T: Yesterday. {yesterday}
+YOU: yesterday
+HELP: Close your lips first, and breathe out at the end. {yesterday:slow}
+T: What did you do yesterday? To a man, it's almost the same as, I did. {what-did} And to a woman, there's an extra E sound. {what-did-f}
+YOU: what-did-f
+HELP: What, you did, yesterday. {what-did-f:slow}
+T: Ask Layal, from memory.
+YOU: what-did-f recall
+HELP: What, you did, yesterday. {yesterday}
+M: {layal-did}
+T: Name one thing she did, in English.
+ENG: layal-did | studied ; slept ; study ; sleep ; she studied ; she slept ; studied and slept ; she studied and slept
+
+@section He did, she did
+T: He studied. There's no T at the end now, and that's the simplest form of all. {he-studied}
+YOU: he-studied
+T: She studied. {she-studied}
+YOU: she-studied
+HELP: It ends with a short I and a T. {she-studied:slow}
+T: He slept. {he-slept}
+YOU: he-slept
+T: So how would you say, she slept?
+YOU: she-slept recall
+HELP: He slept, with that ending for she. {she-slept:slow}
+M: {sister-paris}
+T: Who studied in Paris, in English?
+ENG: sister-paris | her sister ; sister ; my sister ; layal's sister
+
+@section Last week, last year
+T: Last week. {last-week}
+YOU: last-week
+HELP: The week, and then, the past. {last-week:slow}
+T: Last year. {last-year}
+YOU: last-year
+HELP: The year, and then, the past. {last-year:slow}
+T: When was this, in English? {last-month}
+ENG: last-month | last month
+T: Now a full story. Last week I went to Byblos.
+YOU: last-week-went recall
+HELP: Last week, I went, to Byblos. {last-week-went:slow}
+T: Layal wants to know what you saw there.
+M: {what-saw}
+YOU: saw-sea recall
+HELP: I saw, and then the sea. {sea}
+
+@section Your story for Layal
+T: Now tell her the whole thing, in your own words. You can make it up, she wasn't there.
+T: You have two goals. Tell her where you went, and what you ate or drank. And tell her something you did yesterday, or last week. Say "help" if you get stuck.
+@mission went-byblos | Say where you went
+@mission ate-fish | Say what you ate or drank
+@mission last-week-went | Say what you did yesterday or last week

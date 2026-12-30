@@ -33,3 +33,6 @@ android/app/src/main/res/xml/config.xml
 
 # Signed-in session for scripts/capture-feature-screenshots.ts
 /.auth
+
+# Guided lesson clips: uploaded to the guided-audio bucket (npm run upload:guided)
+/static/audio/guided/

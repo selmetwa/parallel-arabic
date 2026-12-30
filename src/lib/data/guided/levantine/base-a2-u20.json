@@ -1,0 +1,2074 @@
+{
+	"topicId": "base-a2-u20",
+	"dialect": "levantine",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "On foot",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "466217c081c23f8c",
+							"text": "Khalil has booked a table at his favourite restaurant in Amman, and you have to get there on your own. The restaurant.",
+							"lang": "en"
+						},
+						{
+							"clip": "d1bc483563be67d4",
+							"text": "الْمَطْعَم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "المطعم",
+						"arabicTashkeel": "الْمَطْعَم",
+						"transliteration": "il-mat'am",
+						"english": "the restaurant"
+					},
+					"note": {
+						"letter": "ط",
+						"text": "A heavy t, and then a squeeze in the throat"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المطعم",
+							"arabicTashkeel": "الْمَطْعَم",
+							"transliteration": "il-mat'am",
+							"english": "the restaurant"
+						},
+						"accept": [
+							"المطعم",
+							"مطعم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d1bc483563be67d4",
+							"text": "الْمَطْعَم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "97a0b4632bdef965",
+							"text": "الْمَطْعَم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "07fff19bce1a1dc1",
+							"text": "It means: the restaurant.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "70a7255fb645d19c",
+								"text": "A heavy T, then a squeeze.",
+								"lang": "en"
+							},
+							{
+								"clip": "97a0b4632bdef965",
+								"text": "الْمَطْعَم",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e0b40da7db22ce91",
+							"text": "On foot.",
+							"lang": "en"
+						},
+						{
+							"clip": "7efeeb3fb19c1a87",
+							"text": "مَشي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مشي",
+						"arabicTashkeel": "مَشي",
+						"transliteration": "mashi",
+						"english": "walking, on foot"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مشي",
+							"arabicTashkeel": "مَشي",
+							"transliteration": "mashi",
+							"english": "walking, on foot"
+						},
+						"accept": [
+							"مشي",
+							"مشي",
+							"المشي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7efeeb3fb19c1a87",
+							"text": "مَشي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3565793852ff5c3f",
+							"text": "مَشي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1c9ec550cb7100ab",
+							"text": "It means: walking, on foot.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0fd4cd911c326b49",
+							"text": "I'll come on foot.",
+							"lang": "en"
+						},
+						{
+							"clip": "d9cd433c77678dba",
+							"text": "بِجي مَشي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بجي مشي",
+						"arabicTashkeel": "بِجي مَشي",
+						"transliteration": "biji mashi",
+						"english": "I'll come on foot"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بجي مشي",
+							"arabicTashkeel": "بِجي مَشي",
+							"transliteration": "biji mashi",
+							"english": "I'll come on foot"
+						},
+						"accept": [
+							"بجي مشي",
+							"بجي مشي",
+							"بيجي مشي",
+							"أنا بجي مشي",
+							"بروح مشي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d9cd433c77678dba",
+							"text": "بِجي مَشي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c008e3e4b8871b3e",
+							"text": "بِجي مَشي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "82553da0cacd9fbd",
+							"text": "It means: I'll come on foot.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b70eb417e092f8dd",
+								"text": "بِجي",
+								"lang": "ar"
+							},
+							{
+								"clip": "7efeeb3fb19c1a87",
+								"text": "مَشي",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2428edb3ae749b1e",
+							"text": "Amman is built on hills, so ask about the stairs before you promise anything. If you change your mind, by taxi.",
+							"lang": "en"
+						},
+						{
+							"clip": "6ccdebbba1302ae7",
+							"text": "بِالتّاكْسي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بالتاكسي",
+						"arabicTashkeel": "بِالتّاكْسي",
+						"transliteration": "bit-taksi",
+						"english": "by taxi"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بالتاكسي",
+							"arabicTashkeel": "بِالتّاكْسي",
+							"transliteration": "bit-taksi",
+							"english": "by taxi"
+						},
+						"accept": [
+							"بالتاكسي",
+							"بالتكسي",
+							"في التاكسي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6ccdebbba1302ae7",
+							"text": "بِالتّاكْسي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4d58afc7cdb02876",
+							"text": "بِالتّاكْسي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4b207d73dcf0de2e",
+							"text": "It means: by taxi.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "How do I go?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "0ca186be659a9c90",
+							"text": "How do I go to the restaurant?",
+							"lang": "en"
+						},
+						{
+							"clip": "d941ab2b38d7bb5e",
+							"text": "كيف بْروح عَالْمَطْعَم؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كيف بروح عالمطعم؟",
+						"arabicTashkeel": "كيف بْروح عَالْمَطْعَم؟",
+						"transliteration": "kif bruh 'al-mat'am?",
+						"english": "how do I go to the restaurant?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كيف بروح عالمطعم؟",
+							"arabicTashkeel": "كيف بْروح عَالْمَطْعَم؟",
+							"transliteration": "kif bruh 'al-mat'am?",
+							"english": "how do I go to the restaurant?"
+						},
+						"accept": [
+							"كيف بروح عالمطعم؟",
+							"كيف بروح على المطعم",
+							"كيف بدي روح عالمطعم",
+							"كيف بوصل عالمطعم",
+							"كيف بروح عالمطعم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d941ab2b38d7bb5e",
+							"text": "كيف بْروح عَالْمَطْعَم؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c7c317cb12695544",
+							"text": "كيف بْروح عَالْمَطْعَم؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "96b2fdad79360711",
+							"text": "It means: how do I go to the restaurant?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8ce59849f1cf7d10",
+								"text": "كيف",
+								"lang": "ar"
+							},
+							{
+								"clip": "ac55b15b3eb5c4f3",
+								"text": "بْروح",
+								"lang": "ar"
+							},
+							{
+								"clip": "9d4bb60619ccd027",
+								"text": "عَالْمَطْعَم؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "407db2026ceffdc2",
+								"text": "How, I go, to the restaurant.",
+								"lang": "en"
+							},
+							{
+								"clip": "c7c317cb12695544",
+								"text": "كيف بْروح عَالْمَطْعَم؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b56f57e3b7afde73",
+							"text": "Far.",
+							"lang": "en"
+						},
+						{
+							"clip": "cc21c45f3b28e057",
+							"text": "بْعيد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بعيد",
+						"arabicTashkeel": "بْعيد",
+						"transliteration": "b'id",
+						"english": "far"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بعيد",
+							"arabicTashkeel": "بْعيد",
+							"transliteration": "b'id",
+							"english": "far"
+						},
+						"accept": [
+							"بعيد",
+							"بعيد",
+							"بعيدة",
+							"بيعي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "cc21c45f3b28e057",
+							"text": "بْعيد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "78205468dd164fb2",
+							"text": "بْعيد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ff2673b8cc42b0bb",
+							"text": "It means: far.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "da5464a64334f225",
+							"text": "Is it far from here?",
+							"lang": "en"
+						},
+						{
+							"clip": "0375be96c3cf96e6",
+							"text": "بْعيد مِن هون؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بعيد من هون؟",
+						"arabicTashkeel": "بْعيد مِن هون؟",
+						"transliteration": "b'id min hon?",
+						"english": "is it far from here?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بعيد من هون؟",
+							"arabicTashkeel": "بْعيد مِن هون؟",
+							"transliteration": "b'id min hon?",
+							"english": "is it far from here?"
+						},
+						"accept": [
+							"بعيد من هون؟",
+							"بعيد من هون",
+							"بعيد عن هون",
+							"المطعم بعيد",
+							"بعيد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0375be96c3cf96e6",
+							"text": "بْعيد مِن هون؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "82bf16436cc5b6bf",
+							"text": "بْعيد مِن هون؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c5b7bbe131504544",
+							"text": "It means: is it far from here?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "cc21c45f3b28e057",
+								"text": "بْعيد",
+								"lang": "ar"
+							},
+							{
+								"clip": "c3ef687623ead6c5",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "f3d5064faa23c998",
+								"text": "هون؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "41e0175fc5a48117",
+								"text": "Far, from, here.",
+								"lang": "en"
+							},
+							{
+								"clip": "82bf16436cc5b6bf",
+								"text": "بْعيد مِن هون؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c9019b31611706a9",
+							"text": "Now ask the first question again, from memory.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كيف بروح عالمطعم؟",
+						"arabicTashkeel": "كيف بْروح عَالْمَطْعَم؟",
+						"transliteration": "kif bruh 'al-mat'am?",
+						"english": "how do I go to the restaurant?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كيف بروح عالمطعم؟",
+							"arabicTashkeel": "كيف بْروح عَالْمَطْعَم؟",
+							"transliteration": "kif bruh 'al-mat'am?",
+							"english": "how do I go to the restaurant?"
+						},
+						"accept": [
+							"كيف بروح عالمطعم؟",
+							"كيف بروح على المطعم",
+							"كيف بدي روح عالمطعم",
+							"كيف بوصل عالمطعم",
+							"كيف بروح عالمطعم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "d941ab2b38d7bb5e",
+							"text": "كيف بْروح عَالْمَطْعَم؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c7c317cb12695544",
+							"text": "كيف بْروح عَالْمَطْعَم؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "96b2fdad79360711",
+							"text": "It means: how do I go to the restaurant?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8ce59849f1cf7d10",
+								"text": "كيف",
+								"lang": "ar"
+							},
+							{
+								"clip": "ac55b15b3eb5c4f3",
+								"text": "بْروح",
+								"lang": "ar"
+							},
+							{
+								"clip": "9d4bb60619ccd027",
+								"text": "عَالْمَطْعَم؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "407db2026ceffdc2",
+								"text": "How, I go, to the restaurant.",
+								"lang": "en"
+							},
+							{
+								"clip": "d1bc483563be67d4",
+								"text": "الْمَطْعَم",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Turn left, turn right",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "e127a4d65b7ab2fd",
+							"text": "Turn. It's short, and you hold the F.",
+							"lang": "en"
+						},
+						{
+							"clip": "417f274e69f7aa84",
+							"text": "لِفّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "لف",
+						"arabicTashkeel": "لِفّ",
+						"transliteration": "liff",
+						"english": "turn (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لف",
+							"arabicTashkeel": "لِفّ",
+							"transliteration": "liff",
+							"english": "turn (to a man)"
+						},
+						"accept": [
+							"لف",
+							"لف"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "417f274e69f7aa84",
+							"text": "لِفّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "be8f0141503cf762",
+							"text": "لِفّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "add9b33ae3af9653",
+							"text": "It means: turn, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a20f40322d79b3ad",
+							"text": "Which way should you turn, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "c33eaa34ddcb521f",
+							"text": "لِفّ عَالشِّمال",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "لف عالشمال",
+						"arabicTashkeel": "لِفّ عَالشِّمال",
+						"transliteration": "liff 'ash-shmal",
+						"english": "turn left (to a man)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "لف عالشمال",
+							"arabicTashkeel": "لِفّ عَالشِّمال",
+							"transliteration": "liff 'ash-shmal",
+							"english": "turn left (to a man)"
+						},
+						"accept": [
+							"left",
+							"turn left",
+							"to the left"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c33eaa34ddcb521f",
+							"text": "لِفّ عَالشِّمال",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8bf43806188a4dbe",
+							"text": "لِفّ عَالشِّمال",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5e5ee6973fca9f7b",
+							"text": "It means: turn left, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "30d8dfed83d6bddb",
+							"text": "That was Khalil's side. On your side, you say, I turn. I turn right.",
+							"lang": "en"
+						},
+						{
+							"clip": "f1b8b8ce27e68748",
+							"text": "بْلِفّ عَالْيَمين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بلف عاليمين",
+						"arabicTashkeel": "بْلِفّ عَالْيَمين",
+						"transliteration": "bliff 'al-yamin",
+						"english": "I turn right"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بلف عاليمين",
+							"arabicTashkeel": "بْلِفّ عَالْيَمين",
+							"transliteration": "bliff 'al-yamin",
+							"english": "I turn right"
+						},
+						"accept": [
+							"بلف عاليمين",
+							"بلف على اليمين",
+							"بلف يمين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f1b8b8ce27e68748",
+							"text": "بْلِفّ عَالْيَمين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "33d33f7a3a86a76e",
+							"text": "بْلِفّ عَالْيَمين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "49234a510d7e4c7c",
+							"text": "It means: I turn right.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b333001ffc588a1a",
+								"text": "بْلِفّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "8d609ed1ee2d8d22",
+								"text": "عَالْيَمين",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d43a42e06e034960",
+								"text": "I turn, and then, to the right.",
+								"lang": "en"
+							},
+							{
+								"clip": "33d33f7a3a86a76e",
+								"text": "بْلِفّ عَالْيَمين",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1567eada1cb76b08",
+							"text": "And, I turn left?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بلف عالشمال",
+						"arabicTashkeel": "بْلِفّ عَالشِّمال",
+						"transliteration": "bliff 'ash-shmal",
+						"english": "I turn left"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بلف عالشمال",
+							"arabicTashkeel": "بْلِفّ عَالشِّمال",
+							"transliteration": "bliff 'ash-shmal",
+							"english": "I turn left"
+						},
+						"accept": [
+							"بلف عالشمال",
+							"بلف على الشمال",
+							"بلف شمال"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "f698627bb20b6e7c",
+							"text": "بْلِفّ عَالشِّمال",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b5db121b333e4dbf",
+							"text": "بْلِفّ عَالشِّمال",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8f63b262f7348e77",
+							"text": "It means: I turn left.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b333001ffc588a1a",
+								"text": "بْلِفّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "c2e36d5c0cce5a0e",
+								"text": "عَالشِّمال",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "55ae1b4fad4b3775",
+								"text": "I turn, and then, to the left.",
+								"lang": "en"
+							},
+							{
+								"clip": "b5db121b333e4dbf",
+								"text": "بْلِفّ عَالشِّمال",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c492ff0631708199",
+							"text": "You learned this one already. Straight ahead.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "دغري",
+						"arabicTashkeel": "دُغْري",
+						"transliteration": "dughri",
+						"english": "straight ahead"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "دغري",
+							"arabicTashkeel": "دُغْري",
+							"transliteration": "dughri",
+							"english": "straight ahead"
+						},
+						"accept": [
+							"دغري",
+							"دغري",
+							"ضغري"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "e09c1ff47e6a8fcf",
+							"text": "دُغْري",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fc4b42543e07fa3c",
+							"text": "دُغْري",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "396ba3551f09b082",
+							"text": "It means: straight ahead.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "527f54fd474fa38c",
+								"text": "It came from Turkish, and there's a light gargle inside.",
+								"lang": "en"
+							},
+							{
+								"clip": "fc4b42543e07fa3c",
+								"text": "دُغْري",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Traffic lights and mosques",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "e12c59f04436246e",
+							"text": "The traffic light. It really means the signal.",
+							"lang": "en"
+						},
+						{
+							"clip": "65c5668b7a87570d",
+							"text": "الإِشارَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الإشارة",
+						"arabicTashkeel": "الإِشارَة",
+						"transliteration": "il-ishara",
+						"english": "the traffic light"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الإشارة",
+							"arabicTashkeel": "الإِشارَة",
+							"transliteration": "il-ishara",
+							"english": "the traffic light"
+						},
+						"accept": [
+							"الإشارة",
+							"إشارة",
+							"اشارة",
+							"الاشارة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "65c5668b7a87570d",
+							"text": "الإِشارَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fa4eb99deb23a094",
+							"text": "الإِشارَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4ef84d40c57dff24",
+							"text": "It means: the traffic light.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f334c6f32051966f",
+							"text": "At the traffic light.",
+							"lang": "en"
+						},
+						{
+							"clip": "913f7338436d3dbe",
+							"text": "عِنْد الإِشارَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عند الإشارة",
+						"arabicTashkeel": "عِنْد الإِشارَة",
+						"transliteration": "'ind il-ishara",
+						"english": "at the traffic light"
+					},
+					"note": {
+						"letter": "ع",
+						"text": "Squeeze low in your throat, at the start"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عند الإشارة",
+							"arabicTashkeel": "عِنْد الإِشارَة",
+							"transliteration": "'ind il-ishara",
+							"english": "at the traffic light"
+						},
+						"accept": [
+							"عند الإشارة",
+							"عند الاشارة",
+							"عند الإشارة",
+							"جنب الإشارة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "913f7338436d3dbe",
+							"text": "عِنْد الإِشارَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "dcecc5ae2d94a2fb",
+							"text": "عِنْد الإِشارَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "10dc1d78d718d009",
+							"text": "It means: at the traffic light.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f9b3ca75c3a57d42",
+								"text": "عِنْد",
+								"lang": "ar"
+							},
+							{
+								"clip": "65c5668b7a87570d",
+								"text": "الإِشارَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "fa09c581f7d3293c",
+								"text": "At, and then, the traffic light.",
+								"lang": "en"
+							},
+							{
+								"clip": "dcecc5ae2d94a2fb",
+								"text": "عِنْد الإِشارَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d5f35a8bb60801a6",
+							"text": "The end of the street.",
+							"lang": "en"
+						},
+						{
+							"clip": "f44689b89a0c3f0c",
+							"text": "آخِر الشّارِع",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "آخر الشارع",
+						"arabicTashkeel": "آخِر الشّارِع",
+						"transliteration": "akhir ish-shari'",
+						"english": "the end of the street"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "آخر الشارع",
+							"arabicTashkeel": "آخِر الشّارِع",
+							"transliteration": "akhir ish-shari'",
+							"english": "the end of the street"
+						},
+						"accept": [
+							"آخر الشارع",
+							"آخر الشارع",
+							"لآخر الشارع",
+							"اخر الشارع"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f44689b89a0c3f0c",
+							"text": "آخِر الشّارِع",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6077788f4a4ffa5b",
+							"text": "آخِر الشّارِع",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "dba5630e444a1f76",
+							"text": "It means: the end of the street.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2c34cdce3385b205",
+								"text": "آخِر",
+								"lang": "ar"
+							},
+							{
+								"clip": "af77a855853e34a0",
+								"text": "الشّارِع",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "691b57f843d8174c",
+								"text": "A raspy sound in the middle of the first word.",
+								"lang": "en"
+							},
+							{
+								"clip": "6077788f4a4ffa5b",
+								"text": "آخِر الشّارِع",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "dd51ec931ecb3020",
+							"text": "Near the mosque.",
+							"lang": "en"
+						},
+						{
+							"clip": "eab5ad2d925a906c",
+							"text": "قْريب مِن الْجامِع",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قريب من الجامع",
+						"arabicTashkeel": "قْريب مِن الْجامِع",
+						"transliteration": "arib min ij-jami'",
+						"english": "near the mosque"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قريب من الجامع",
+							"arabicTashkeel": "قْريب مِن الْجامِع",
+							"transliteration": "arib min ij-jami'",
+							"english": "near the mosque"
+						},
+						"accept": [
+							"قريب من الجامع",
+							"قريب من الجامع",
+							"جنب الجامع"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "eab5ad2d925a906c",
+							"text": "قْريب مِن الْجامِع",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "26e0a46e44e44e36",
+							"text": "قْريب مِن الْجامِع",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d34dfd0034174132",
+							"text": "It means: near the mosque.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "91a5573fe546608c",
+								"text": "قْريب",
+								"lang": "ar"
+							},
+							{
+								"clip": "c3ef687623ead6c5",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "a28ba962ea36c0b6",
+								"text": "الْجامِع",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "66464c0ecc643e88",
+								"text": "Near, to, the mosque.",
+								"lang": "en"
+							},
+							{
+								"clip": "26e0a46e44e44e36",
+								"text": "قْريب مِن الْجامِع",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2fff2900c445de4a",
+							"text": "Where is this, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "f44689b89a0c3f0c",
+							"text": "آخِر الشّارِع",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "آخر الشارع",
+						"arabicTashkeel": "آخِر الشّارِع",
+						"transliteration": "akhir ish-shari'",
+						"english": "the end of the street"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "آخر الشارع",
+							"arabicTashkeel": "آخِر الشّارِع",
+							"transliteration": "akhir ish-shari'",
+							"english": "the end of the street"
+						},
+						"accept": [
+							"the end of the street",
+							"end of the street",
+							"at the end of the street",
+							"the end of the road",
+							"end of the road"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f44689b89a0c3f0c",
+							"text": "آخِر الشّارِع",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6077788f4a4ffa5b",
+							"text": "آخِر الشّارِع",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "dba5630e444a1f76",
+							"text": "It means: the end of the street.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Checking the way",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "efc56290c8aa16b4",
+							"text": "The best trick is to repeat what you heard, as a question. Do I turn right at the traffic light?",
+							"lang": "en"
+						},
+						{
+							"clip": "9fd948ac0d94f063",
+							"text": "بْلِفّ عَالْيَمين عِنْد الإِشارَة؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بلف عاليمين عند الإشارة؟",
+						"arabicTashkeel": "بْلِفّ عَالْيَمين عِنْد الإِشارَة؟",
+						"transliteration": "bliff 'al-yamin 'ind il-ishara?",
+						"english": "do I turn right at the traffic light?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بلف عاليمين عند الإشارة؟",
+							"arabicTashkeel": "بْلِفّ عَالْيَمين عِنْد الإِشارَة؟",
+							"transliteration": "bliff 'al-yamin 'ind il-ishara?",
+							"english": "do I turn right at the traffic light?"
+						},
+						"accept": [
+							"بلف عاليمين عند الإشارة؟",
+							"بلف على اليمين عند الإشارة",
+							"بلف يمين عند الإشارة",
+							"بلف عاليمين عند الاشارة",
+							"عند الإشارة بلف عاليمين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9fd948ac0d94f063",
+							"text": "بْلِفّ عَالْيَمين عِنْد الإِشارَة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2530c5359ff2209a",
+							"text": "بْلِفّ عَالْيَمين عِنْد الإِشارَة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2edcb8f2e1750e19",
+							"text": "It means: do I turn right at the traffic light?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b333001ffc588a1a",
+								"text": "بْلِفّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "8d609ed1ee2d8d22",
+								"text": "عَالْيَمين",
+								"lang": "ar"
+							},
+							{
+								"clip": "f9b3ca75c3a57d42",
+								"text": "عِنْد",
+								"lang": "ar"
+							},
+							{
+								"clip": "87b91bfd39a6f2c9",
+								"text": "الإِشارَة؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "dbbc6a8bd88a9456",
+								"text": "I turn right.",
+								"lang": "en"
+							},
+							{
+								"clip": "f1b8b8ce27e68748",
+								"text": "بْلِفّ عَالْيَمين",
+								"lang": "ar"
+							},
+							{
+								"clip": "f334c6f32051966f",
+								"text": "At the traffic light.",
+								"lang": "en"
+							},
+							{
+								"clip": "913f7338436d3dbe",
+								"text": "عِنْد الإِشارَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "99ae235ad0d97edb",
+							"text": "I got it.",
+							"lang": "en"
+						},
+						{
+							"clip": "06e9f11a96ae17a4",
+							"text": "فْهِمِت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "فهمت",
+						"arabicTashkeel": "فْهِمِت",
+						"transliteration": "fhimit",
+						"english": "I got it, I understood"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فهمت",
+							"arabicTashkeel": "فْهِمِت",
+							"transliteration": "fhimit",
+							"english": "I got it, I understood"
+						},
+						"accept": [
+							"فهمت",
+							"فهمت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "06e9f11a96ae17a4",
+							"text": "فْهِمِت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1f52f78613c69047",
+							"text": "فْهِمِت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4862487dbda7bbd5",
+							"text": "It means: I got it, I understood.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1e98b7e3dcdb3df9",
+							"text": "I got lost. Hopefully you won't need it.",
+							"lang": "en"
+						},
+						{
+							"clip": "372ab8a4b9f7392e",
+							"text": "ضِعِت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ضعت",
+						"arabicTashkeel": "ضِعِت",
+						"transliteration": "di'it",
+						"english": "I got lost"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ضعت",
+							"arabicTashkeel": "ضِعِت",
+							"transliteration": "di'it",
+							"english": "I got lost"
+						},
+						"accept": [
+							"ضعت",
+							"ضعت",
+							"أنا ضعت",
+							"أنا ضايع"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "372ab8a4b9f7392e",
+							"text": "ضِعِت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "960c84956e854fa1",
+							"text": "ضِعِت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "93add34a313f6502",
+							"text": "It means: I got lost.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "849a87b31f76ba23",
+								"text": "A heavy D, a squeeze, and a T.",
+								"lang": "en"
+							},
+							{
+								"clip": "960c84956e854fa1",
+								"text": "ضِعِت",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Khalil on the phone",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c972be4d9553146a",
+							"text": "You've left the hotel. Call Khalil, and ask how to go to the restaurant.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كيف بروح عالمطعم؟",
+						"arabicTashkeel": "كيف بْروح عَالْمَطْعَم؟",
+						"transliteration": "kif bruh 'al-mat'am?",
+						"english": "how do I go to the restaurant?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كيف بروح عالمطعم؟",
+							"arabicTashkeel": "كيف بْروح عَالْمَطْعَم؟",
+							"transliteration": "kif bruh 'al-mat'am?",
+							"english": "how do I go to the restaurant?"
+						},
+						"accept": [
+							"كيف بروح عالمطعم؟",
+							"كيف بروح على المطعم",
+							"كيف بدي روح عالمطعم",
+							"كيف بوصل عالمطعم",
+							"كيف بروح عالمطعم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "d941ab2b38d7bb5e",
+							"text": "كيف بْروح عَالْمَطْعَم؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c7c317cb12695544",
+							"text": "كيف بْروح عَالْمَطْعَم؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "96b2fdad79360711",
+							"text": "It means: how do I go to the restaurant?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8ce59849f1cf7d10",
+								"text": "كيف",
+								"lang": "ar"
+							},
+							{
+								"clip": "ac55b15b3eb5c4f3",
+								"text": "بْروح",
+								"lang": "ar"
+							},
+							{
+								"clip": "9d4bb60619ccd027",
+								"text": "عَالْمَطْعَم؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "407db2026ceffdc2",
+								"text": "How, I go, to the restaurant.",
+								"lang": "en"
+							},
+							{
+								"clip": "c7c317cb12695544",
+								"text": "كيف بْروح عَالْمَطْعَم؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d1068d2dff05f773",
+							"text": "اِمْشي لَآخِر الشّارِع",
+							"lang": "ar"
+						}
+					],
+					"who": "Khalil",
+					"phrase": {
+						"arabic": "امشي لآخر الشارع",
+						"arabicTashkeel": "اِمْشي لَآخِر الشّارِع",
+						"transliteration": "imshi la-akhir ish-shari'",
+						"english": "walk to the end of the street"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5cea7e0de34fd01d",
+							"text": "Walk to the end of the street, he says. Ask if it's far from here.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بعيد من هون؟",
+						"arabicTashkeel": "بْعيد مِن هون؟",
+						"transliteration": "b'id min hon?",
+						"english": "is it far from here?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بعيد من هون؟",
+							"arabicTashkeel": "بْعيد مِن هون؟",
+							"transliteration": "b'id min hon?",
+							"english": "is it far from here?"
+						},
+						"accept": [
+							"بعيد من هون؟",
+							"بعيد من هون",
+							"بعيد عن هون",
+							"المطعم بعيد",
+							"بعيد"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "0375be96c3cf96e6",
+							"text": "بْعيد مِن هون؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "82bf16436cc5b6bf",
+							"text": "بْعيد مِن هون؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c5b7bbe131504544",
+							"text": "It means: is it far from here?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "cc21c45f3b28e057",
+								"text": "بْعيد",
+								"lang": "ar"
+							},
+							{
+								"clip": "c3ef687623ead6c5",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "f3d5064faa23c998",
+								"text": "هون؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "41e0175fc5a48117",
+								"text": "Far, from, here.",
+								"lang": "en"
+							},
+							{
+								"clip": "cc21c45f3b28e057",
+								"text": "بْعيد",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7f900db96df6b331",
+							"text": "لأ عَشِر دْقايِق مَشي",
+							"lang": "ar"
+						}
+					],
+					"who": "Khalil",
+					"phrase": {
+						"arabic": "لأ عشر دقايق مشي",
+						"arabicTashkeel": "لأ عَشِر دْقايِق مَشي",
+						"transliteration": "la' 'ashir d'ayi' mashi",
+						"english": "no, ten minutes on foot"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7420c0db3bd53ab8",
+							"text": "How many minutes is it, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "لأ عشر دقايق مشي",
+						"arabicTashkeel": "لأ عَشِر دْقايِق مَشي",
+						"transliteration": "la' 'ashir d'ayi' mashi",
+						"english": "no, ten minutes on foot"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "لأ عشر دقايق مشي",
+							"arabicTashkeel": "لأ عَشِر دْقايِق مَشي",
+							"transliteration": "la' 'ashir d'ayi' mashi",
+							"english": "no, ten minutes on foot"
+						},
+						"accept": [
+							"ten",
+							"10",
+							"ten minutes",
+							"10 minutes",
+							"ten minutes on foot",
+							"ten minutes walking"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e787906791cfecc1",
+							"text": "لأ عَشِر دْقايِق مَشي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cc2a647db2ee3ad0",
+							"text": "لأ عَشِر دْقايِق مَشي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1d292dc0287b3147",
+							"text": "It means: no, ten minutes on foot.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b9ca62e14aadba04",
+							"text": "لِفّ عَالْيَمين عِنْد الإِشارَة",
+							"lang": "ar"
+						}
+					],
+					"who": "Khalil",
+					"phrase": {
+						"arabic": "لف عاليمين عند الإشارة",
+						"arabicTashkeel": "لِفّ عَالْيَمين عِنْد الإِشارَة",
+						"transliteration": "liff 'al-yamin 'ind il-ishara",
+						"english": "turn right at the traffic light (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "45f2f1feafd36455",
+							"text": "Check it with him. Do I turn right at the traffic light?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بلف عاليمين عند الإشارة؟",
+						"arabicTashkeel": "بْلِفّ عَالْيَمين عِنْد الإِشارَة؟",
+						"transliteration": "bliff 'al-yamin 'ind il-ishara?",
+						"english": "do I turn right at the traffic light?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بلف عاليمين عند الإشارة؟",
+							"arabicTashkeel": "بْلِفّ عَالْيَمين عِنْد الإِشارَة؟",
+							"transliteration": "bliff 'al-yamin 'ind il-ishara?",
+							"english": "do I turn right at the traffic light?"
+						},
+						"accept": [
+							"بلف عاليمين عند الإشارة؟",
+							"بلف على اليمين عند الإشارة",
+							"بلف يمين عند الإشارة",
+							"بلف عاليمين عند الاشارة",
+							"عند الإشارة بلف عاليمين"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "9fd948ac0d94f063",
+							"text": "بْلِفّ عَالْيَمين عِنْد الإِشارَة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2530c5359ff2209a",
+							"text": "بْلِفّ عَالْيَمين عِنْد الإِشارَة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2edcb8f2e1750e19",
+							"text": "It means: do I turn right at the traffic light?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b333001ffc588a1a",
+								"text": "بْلِفّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "8d609ed1ee2d8d22",
+								"text": "عَالْيَمين",
+								"lang": "ar"
+							},
+							{
+								"clip": "f9b3ca75c3a57d42",
+								"text": "عِنْد",
+								"lang": "ar"
+							},
+							{
+								"clip": "87b91bfd39a6f2c9",
+								"text": "الإِشارَة؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ff3b68084cee16da",
+								"text": "I turn right, at the traffic light.",
+								"lang": "en"
+							},
+							{
+								"clip": "2530c5359ff2209a",
+								"text": "بْلِفّ عَالْيَمين عِنْد الإِشارَة؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "78082d09473b01fb",
+							"text": "You turned. Nothing looks right. Tell him you got lost.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ضعت",
+						"arabicTashkeel": "ضِعِت",
+						"transliteration": "di'it",
+						"english": "I got lost"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ضعت",
+							"arabicTashkeel": "ضِعِت",
+							"transliteration": "di'it",
+							"english": "I got lost"
+						},
+						"accept": [
+							"ضعت",
+							"ضعت",
+							"أنا ضعت",
+							"أنا ضايع"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "372ab8a4b9f7392e",
+							"text": "ضِعِت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "960c84956e854fa1",
+							"text": "ضِعِت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "93add34a313f6502",
+							"text": "It means: I got lost.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "849a87b31f76ba23",
+								"text": "A heavy D, a squeeze, and a T.",
+								"lang": "en"
+							},
+							{
+								"clip": "960c84956e854fa1",
+								"text": "ضِعِت",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7d1b7b803df68686",
+							"text": "شو بِتْشوف؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Khalil",
+					"phrase": {
+						"arabic": "شو بتشوف؟",
+						"arabicTashkeel": "شو بِتْشوف؟",
+						"transliteration": "shu bitshuf?",
+						"english": "what do you see? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "db42b342b83876e3",
+							"text": "Say you see the traffic light.",
+							"lang": "en"
+						},
+						{
+							"clip": "bb5e30967f61e535",
+							"text": "بْشوف الإِشارَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بشوف الإشارة",
+						"arabicTashkeel": "بْشوف الإِشارَة",
+						"transliteration": "bshuf il-ishara",
+						"english": "I see the traffic light"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بشوف الإشارة",
+							"arabicTashkeel": "بْشوف الإِشارَة",
+							"transliteration": "bshuf il-ishara",
+							"english": "I see the traffic light"
+						},
+						"accept": [
+							"بشوف الإشارة",
+							"شايف الإشارة",
+							"بشوف إشارة",
+							"أنا بشوف الإشارة",
+							"شايفة الإشارة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "bb5e30967f61e535",
+							"text": "بْشوف الإِشارَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4020abdf24946607",
+							"text": "بْشوف الإِشارَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d79b4eb431b0a32a",
+							"text": "It means: I see the traffic light.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "4972c683e8d7d20f",
+								"text": "بْشوف",
+								"lang": "ar"
+							},
+							{
+								"clip": "65c5668b7a87570d",
+								"text": "الإِشارَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b1c89a7bcb0fcbe6",
+								"text": "I see, and then, the traffic light.",
+								"lang": "en"
+							},
+							{
+								"clip": "4020abdf24946607",
+								"text": "بْشوف الإِشارَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3d680d1ef6ca2528",
+							"text": "الْمَطْعَم جَنْب الإِشارَة",
+							"lang": "ar"
+						}
+					],
+					"who": "Khalil",
+					"phrase": {
+						"arabic": "المطعم جنب الإشارة",
+						"arabicTashkeel": "الْمَطْعَم جَنْب الإِشارَة",
+						"transliteration": "il-mat'am jamb il-ishara",
+						"english": "the restaurant is next to the traffic light"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "31189a7791861194",
+							"text": "Where's the restaurant, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "المطعم جنب الإشارة",
+						"arabicTashkeel": "الْمَطْعَم جَنْب الإِشارَة",
+						"transliteration": "il-mat'am jamb il-ishara",
+						"english": "the restaurant is next to the traffic light"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "المطعم جنب الإشارة",
+							"arabicTashkeel": "الْمَطْعَم جَنْب الإِشارَة",
+							"transliteration": "il-mat'am jamb il-ishara",
+							"english": "the restaurant is next to the traffic light"
+						},
+						"accept": [
+							"next to the traffic light",
+							"next to the light",
+							"beside the traffic light",
+							"by the traffic light",
+							"near the traffic light",
+							"at the traffic light",
+							"next to the traffic lights",
+							"traffic light"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e5869ad99e162980",
+							"text": "الْمَطْعَم جَنْب الإِشارَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bc303c4294a25d36",
+							"text": "الْمَطْعَم جَنْب الإِشارَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "208ed61c147f3a0a",
+							"text": "It means: the restaurant is next to the traffic light.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5798f076262245da",
+							"text": "وْصِلِت!",
+							"lang": "ar"
+						}
+					],
+					"who": "Khalil",
+					"phrase": {
+						"arabic": "وصلت!",
+						"arabicTashkeel": "وْصِلِت!",
+						"transliteration": "wsilit!",
+						"english": "you've arrived! (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "074b68ab39da43da",
+							"text": "You made it, and all of A2 is behind you. Order something good.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Meeting Khalil again",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "42e7c56f9ffd7690",
+							"text": "Next week, Khalil wants to show you another restaurant, on another hill. Of course he does.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "d4d457d642fb34e7",
+							"text": "You have two goals. Ask him how to get there. Then repeat a direction, to check that you understood. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're staying in Amman and want to meet your friend Khalil at a restaurant. He gives you directions over the phone while you walk.",
+				"studentRole": "a visitor walking in the city",
+				"otherRole": "Khalil, a local friend guiding you by phone",
+				"partner": "Khalil",
+				"partnerGender": "m",
+				"goalEnglish": "Follow and confirm directions to reach the restaurant.",
+				"missions": [
+					{
+						"text": "Ask how to get there",
+						"phrase": {
+							"arabic": "كيف بروح عالمطعم؟",
+							"arabicTashkeel": "كيف بْروح عَالْمَطْعَم؟",
+							"transliteration": "kif bruh 'al-mat'am?",
+							"english": "how do I go to the restaurant?"
+						},
+						"hint": {
+							"clip": "d941ab2b38d7bb5e",
+							"text": "كيف بْروح عَالْمَطْعَم؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask if it's far",
+						"phrase": {
+							"arabic": "بعيد من هون؟",
+							"arabicTashkeel": "بْعيد مِن هون؟",
+							"transliteration": "b'id min hon?",
+							"english": "is it far from here?"
+						},
+						"hint": {
+							"clip": "0375be96c3cf96e6",
+							"text": "بْعيد مِن هون؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Repeat a direction to check",
+						"phrase": {
+							"arabic": "بلف عاليمين عند الإشارة؟",
+							"arabicTashkeel": "بْلِفّ عَالْيَمين عِنْد الإِشارَة؟",
+							"transliteration": "bliff 'al-yamin 'ind il-ishara?",
+							"english": "do I turn right at the traffic light?"
+						},
+						"hint": {
+							"clip": "9fd948ac0d94f063",
+							"text": "بْلِفّ عَالْيَمين عِنْد الإِشارَة؟",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

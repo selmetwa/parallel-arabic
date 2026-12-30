@@ -1,0 +1,140 @@
+# eg-a2-u13 The Farm (A2), guided.
+@partner Amm Saad | m
+
+@phrase farm | مَزْرَعَة | mazra'a | a farm
+@phrase farm-big | الْمَزْرَعَة كْبِيرَة | il-mazra'a kbeera | the farm is big | المزرعة دي كبيرة ; مزرعة كبيرة
+@phrase farmer | فَلَّاح | fallaah | a farmer
+@phrase animals | حَيَوَانَات | hayawanaat | animals
+@phrase birds | طُيُور | tuyoor | birds
+@phrase animals-birds | حَيَوَانَات وِطُيُور | hayawanaat w-tuyoor | animals and birds
+@phrase animals-q | فِيه حَيَوَانَات كْتِير؟ | feeh hayawanaat kteer? | are there lots of animals? | في حيوانات كتير ; فيه حيوانات كتيرة ; فيه حيوانات
+@phrase cow | بَقَرَة | ba'ara | a cow
+@phrase horse | حُصَان | husaan | a horse
+@phrase sheep | خَرُوف | kharoof | a sheep
+@phrase hen | فَرْخَة | farkha | a hen, a chicken
+@phrase duck | بَطَّة | batta | a duck
+@phrase hen-duck-q | دِي فَرْخَة وَلَّا بَطَّة؟ | di farkha walla batta? | is that a hen or a duck? | فرخة ولا بطة ; ده فرخة ولا بطة
+@phrase thats-cow-q | دِي بَقَرَة؟ | di ba'ara? | is that a cow? | ده بقرة ; بقرة
+@phrase he-eats | بِيَاكُل | biyaakul | he eats
+@phrase she-eats | بِتَاكُل | bitaakul | she eats
+@phrase horse-eats-q | الْحُصَان بِيَاكُل إِيه؟ | il-husaan biyaakul eh? | what does the horse eat? | الحصان بيأكل إيه ; بياكل إيه
+@phrase he-drinks | بِيِشْرَب | biyishrab | he drinks
+@phrase she-drinks | بِتِشْرَب | bitishrab | she drinks
+@phrase cow-drinks | الْبَقَرَة بِتِشْرَب مَيَّة | il-ba'ara bitishrab mayya | the cow is drinking water | البقرة بتشرب مياه ; البقرة بتشرب ماية ; البقرة بتشرب ميه
+@phrase he-grows | بِيِزْرَع | biyizra' | he plants, he grows
+@phrase you-grow-q | بِتِزْرَع إِيه؟ | bitizra' eh? | what do you grow? (to a man) | إنت بتزرع إيه ; أنت بتزرع إيه
+@phrase milk | لَبَن | laban | milk
+@phrase eggs | بِيض | beed | eggs | بيض
+@phrase food | أَكْل | akl | food
+@phrase eggs-milk | بِيض وِلَبَن | beed w-laban | eggs and milk | عايز بيض ولبن ; عايزة بيض ولبن
+@phrase welcome | أَهْلًا بِيك فِي الْمَزْرَعَة | ahlan beek fil-mazra'a | welcome to the farm (to a man)
+@phrase duck-hens | دِي بَطَّة الْفِرَاخ هِنَاك | di batta, il-firaakh hinaak | that's a duck, the hens are over there
+@phrase horse-clover | بِيَاكُل بِرْسِيم | biyaakul birseem | it eats clover
+@phrase grow-corn | بَزْرَع دُرَة | bazra' dura | I grow corn
+@phrase breakfast-q | عَايِز إِيه عَلَى الْفِطَار؟ | 'aayiz eh 'ala l-fitaar? | what do you want for breakfast? (to a man)
+@phrase fresh | طَازَة | taaza | fresh
+
+@section Out of the city
+T: An hour or two from Cairo, everything turns green. You're visiting a farm today. {farm}
+NOTE: ع | A squeeze low in the throat, just before the last A
+YOU: farm
+HELP: A squeeze right before the last A. {farm:slow}
+T: A farmer. {farmer}
+YOU: farmer
+HELP: Hold the L, and breathe out at the end. {farmer:slow}
+T: Tell the owner his farm is big. Farm is a she word.
+YOU: farm-big recall
+HELP: The farm, and then big, in its she form. {farm-big:slow}
+T: Animals. {animals}
+YOU: animals
+T: Birds. In farm talk, that means chickens and ducks, too. {birds}
+YOU: birds
+
+@section Four legs
+T: A cow. {cow}
+NOTE: ق | In Egypt, usually just a catch in the throat
+YOU: cow
+HELP: A small catch in the middle. {cow:slow}
+T: A horse. {horse}
+YOU: horse
+HELP: A breathy H, then a heavy S. {horse:slow}
+T: A sheep. {sheep}
+YOU: sheep
+T: Which animal is this, in English? {horse}
+ENG: horse | horse ; a horse ; the horse
+T: Now point at one and ask, is that a cow? A cow is a she, so use the she word for that.
+YOU: thats-cow-q recall
+HELP: That, a cow, with a question in your voice. {thats-cow-q:slow}
+
+@section Two legs
+T: A hen. {hen}
+YOU: hen
+T: A duck. {duck}
+YOU: duck
+HELP: A heavy, doubled T. {duck:slow}
+T: In Egypt, calling someone a duck can be a sweet thing to say. It means they're cute, and a little round.
+T: Now ask, is that a hen or a duck?
+YOU: hen-duck-q recall
+HELP: That, a hen, or, a duck. {hen-duck-q:slow}
+
+@section He eats, she drinks
+T: He eats. {he-eats}
+YOU: he-eats
+T: Do you remember how to turn he into she? Swap the Y for a T. She eats.
+YOU: she-eats recall
+HELP: Put a T after the B. {she-eats:slow}
+T: He drinks. {he-drinks}
+T: And she drinks?
+YOU: she-drinks recall
+HELP: B, T, and then drink. {she-drinks:slow}
+T: Now a full sentence. The cow is drinking water.
+YOU: cow-drinks recall
+HELP: The cow, she drinks, water. {cow-drinks:slow}
+T: He plants, or he grows something. It comes from the same family as farm. {he-grows}
+YOU: he-grows
+HELP: It ends with a squeeze. {he-grows:slow}
+
+@section What the farm gives
+T: Milk. {milk}
+YOU: milk
+T: Eggs. {eggs}
+NOTE: ض | A heavy d, at the end
+YOU: eggs
+T: Food. {food}
+YOU: food
+HELP: Keep the K and the L together. {food:slow}
+
+@section A tour with Amm Saad
+T: Amm Saad has been waiting for you at the gate.
+M: {welcome}
+T: Ask him if there are lots of animals.
+YOU: animals-q recall
+HELP: Are there, animals, a lot. {animals-q:slow}
+M: {animals-birds}
+T: What does he have, in English?
+ENG: animals-birds | animals and birds ; birds and animals ; animals ; birds
+T: Something white walks past. Ask him if it's a hen or a duck.
+YOU: hen-duck-q recall
+HELP: That, a hen, or, a duck.
+M: {duck-hens}
+T: Next, there's a beautiful horse. Ask what the horse eats.
+YOU: horse-eats-q recall
+HELP: The horse, he eats, what. {horse-eats-q:slow}
+M: {horse-clover}
+T: It eats clover. You'll see it growing all over the Nile Delta. Now ask him what he grows.
+YOU: you-grow-q recall
+HELP: You grow, what. You starts with B and T, just like she. {you-grow-q:slow}
+M: {grow-corn}
+T: He grows corn. And now he wants to feed you.
+M: {breakfast-q}
+T: He's asking what you want for breakfast. Say, eggs and milk.
+YOU: eggs-milk recall
+HELP: Eggs, and, milk. {eggs-milk:slow}
+M: {fresh}
+T: It doesn't get fresher than that.
+
+@section Your visit
+T: Now it's your visit. You're on a family farm in Fayoum, and Amm Saad is proud of every corner of it.
+T: You have two goals. Ask him about an animal, and ask what he grows. Say "help" if you need it.
+@mission horse-eats-q | Ask about an animal
+@mission you-grow-q | Ask what he grows

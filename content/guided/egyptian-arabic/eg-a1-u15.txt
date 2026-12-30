@@ -1,0 +1,131 @@
+# eg-a1-u15 Food and Drink (A1), guided.
+@partner Uncle Hassan | m
+
+@phrase water | مَيَّة | mayya | water | مية ; ميه ; ماية ; مياه
+@phrase bread | عِيش | 'eesh | bread
+@phrase tea | شَاي | shaay | tea
+@phrase coffee | قَهْوَة | 'ahwa | coffee
+@phrase juice | عَصِير | 'aseer | juice
+@phrase mango-juice | عَصِير مَانْجَا | 'aseer manga | mango juice | عصير مانجة ; عصير
+@phrase meat | لَحْمَة | lahma | meat
+@phrase chicken | فِرَاخ | firaakh | chicken
+@phrase fish | سَمَك | samak | fish
+@phrase rice | رُزّ | ruzz | rice | أرز
+@phrase veg | خُضَار | khudaar | vegetables
+@phrase fruit | فَاكْهَة | fak-ha | fruit
+@phrase fish-rice | سَمَك وِرُزّ | samak w-ruzz | fish and rice | سمك ورز ; سمك بالرز
+@phrase ayiz | عَايِز | 'aayiz | I want (said by a man)
+@phrase ayza | عَايْزَة | 'ayza | I want (said by a woman)
+@phrase want-water | عَايِز مَيَّة | 'aayiz mayya | I want water | عايزة مية ; عايز مية ; عايزة ماية ; عايز ميه ; عايزة ميه
+@phrase want-chicken | عَايِز فِرَاخ | 'aayiz firaakh | I want chicken | عايزة فراخ ; فراخ
+@phrase want-fish | عَايِز سَمَك وِرُزّ | 'aayiz samak w-ruzz | I want fish and rice | عايزة سمك ورز ; سمك ورز ; عايز سمك بالرز ; عايزة سمك بالرز
+@phrase please | لَوْ سَمَحْت | law samaht | please
+@phrase chicken-please | فِرَاخ لَوْ سَمَحْت | firaakh, law samaht | chicken, please | فراخ ; عايز فراخ ; عايزة فراخ ; عايز فراخ لو سمحت ; عايزة فراخ لو سمحت
+@phrase tea-please | شَاي لَوْ سَمَحْت | shaay, law samaht | tea, please | شاي ; عايز شاي ; عايزة شاي ; عايز شاي لو سمحت ; عايزة شاي لو سمحت
+@phrase i-eat | بَاكُل | baakul | I eat
+@phrase i-drink | بَشْرَب | bashrab | I drink
+@phrase eat-fish | بَاكُل سَمَك | baakul samak | I eat fish | أنا باكل سمك ; أيوه باكل سمك
+@phrase drink-coffee | بَشْرَب قَهْوَة | bashrab 'ahwa | I drink coffee | أنا بشرب قهوة ; قهوة
+@phrase what-want | عَايِز إِيه؟ | 'aayiz eh? | what would you like? (to a man)
+@phrase meat-chicken-q | لَحْمَة وَلَّا فِرَاخ؟ | lahma walla firaakh? | meat or chicken?
+@phrase drink-what | وِهَتِشْرَب إِيه؟ | w-hatishrab eh? | and what will you drink? (to a man)
+@phrase fresh-fish | عَنْدِنَا سَمَك طَازَة النَّهَارْدَه | 'andina samak taaza innaharda | we have fresh fish today
+@phrase morning-q | بِتِشْرَب إِيه الصُّبْح؟ | bitishrab eh is-subh? | what do you drink in the morning? (to a man)
+@phrase bil-hana | بِالْهَنَا وِالشِّفَا | bil-hana wish-shifa | enjoy your meal (with joy and health)
+
+@section Bread and water
+T: By the end of this lesson, you'll be able to sit down in a small Cairo restaurant and order lunch.
+T: Water. {water}
+YOU: water
+HELP: Lean on the Y. {water:slow}
+T: Bread. {bread}
+NOTE: ع | Squeeze low in your throat, at the very start
+YOU: bread
+T: This one says a lot about Egypt. The word for bread also means living, or life. In other countries they use a completely different word for it.
+T: Tea. {tea}
+YOU: tea
+T: And coffee. You know this one from the café. {coffee}
+YOU: coffee
+T: Which drink is this, in English? {tea}
+ENG: tea | tea
+T: And what's this? {bread}
+ENG: bread | bread
+
+@section Main dishes
+T: Meat. {meat}
+NOTE: ح | The breathy h, in the middle of the word
+YOU: meat
+HELP: Breathe out before the M. {meat:slow}
+T: Chicken. {chicken}
+YOU: chicken
+HELP: It ends on the raspy sound. {chicken:slow}
+T: Fish. {fish}
+YOU: fish
+T: And rice. It's easy, it's nearly the English word. {rice}
+YOU: rice
+T: Join them with a quick w, and you have a meal. Fish and rice. {fish-rice}
+YOU: fish-rice
+
+@section The healthy part
+T: Vegetables. {veg}
+NOTE: ض | A heavy d. It makes the vowel after it sound darker
+YOU: veg
+HELP: Start with the raspy sound. {veg:slow}
+T: Fruit. {fruit}
+YOU: fruit
+HELP: Say the K and the H separately. {fruit:slow}
+T: And juice. {juice}
+YOU: juice
+HELP: It opens with a squeeze in the throat. {juice:slow}
+T: Say which juice right after it. Mango juice. {mango-juice}
+YOU: mango-juice
+T: In summer, juice shops all over Cairo squeeze it in front of you. Try the mango.
+
+@section I'd like
+T: To order, say, I want. In Arabic that's not rude at all. A man says this. {ayiz} A woman says this. {ayza}
+T: I want water. {want-water}
+YOU: want-water
+T: How would you say, I want chicken?
+YOU: want-chicken recall
+HELP: I want, and then chicken. {chicken}
+T: Add please, and you're perfectly polite. {please}
+T: This is Uncle Hassan, the waiter. He's offering meat or chicken. Ask for chicken, please.
+M: {meat-chicken-q}
+YOU: chicken-please recall
+HELP: Chicken, and then please. {chicken-please:slow}
+
+@section What I eat, what I drink
+T: Now, what do you usually eat and drink? I eat. {i-eat}
+YOU: i-eat
+T: I drink. {i-drink}
+YOU: i-drink
+T: Both begin with a B. That little B is how Egyptians say something happens regularly, or is happening now.
+T: I eat fish. {eat-fish}
+YOU: eat-fish
+T: Uncle Hassan is curious about your mornings. Tell him you drink coffee.
+M: {morning-q}
+YOU: drink-coffee recall
+HELP: I drink, and then coffee. {i-drink} {coffee}
+
+@section Lunch at Uncle Hassan's
+T: You've found a table. Uncle Hassan has a suggestion.
+M: {fresh-fish}
+T: What does he have today, in English?
+ENG: fresh-fish | fish ; fresh fish
+T: That sounds good. Tell him you want fish and rice.
+M: {what-want}
+YOU: want-fish recall
+HELP: I want, fish, and rice. {want-fish:slow}
+T: Now he asks what you'll drink. Ask for tea, please.
+M: {drink-what}
+YOU: tea-please recall
+HELP: Tea, and then please. {tea-please:slow}
+T: When the food arrives, he'll wish you a good meal. Listen.
+M: {bil-hana}
+T: It means, with joy and good health.
+
+@section Your lunch order
+T: Now order by yourself. You're hungry, and Uncle Hassan is coming to your table.
+T: You have two goals. Order a main dish, and order something to drink. Say "help" if you need it.
+@mission want-chicken | Order a main dish
+@mission want-water | Order something to drink

@@ -1,4 +1,5 @@
-import { SPEAK_PREFIX, prefersSpeaking } from '$lib/constants/lesson-tracks';
+import { SPEAK_PREFIX, defaultTrack, leftTrack } from '$lib/constants/lesson-tracks';
+import { guidedOffer } from '$lib/server/guided-lessons';
 import { checkExistingLessonsV2 } from '$lib/helpers/lesson-file-helper';
 import { supabase } from '$lib/supabaseClient';
 import { dueFilter } from '$lib/server/srs-due';
@@ -16,12 +17,14 @@ import { canOpenLesson, courseProgress, type CourseProgress } from '$lib/helpers
 /** The user row fields this needs (the full row from safeGetSession has them). */
 export interface TodayUser {
 	id: string;
+	email?: string | null;
 	timezone?: string | null;
 	daily_goal?: unknown;
 	daily_review_limit?: number | null;
 	target_dialect?: string | null;
 	proficiency_level?: string | null;
 	learning_challenges?: unknown;
+	preferred_track?: string | null;
 	last_content_type?: string | null;
 	last_content_id?: string | null;
 	last_content_dialect?: string | null;
@@ -37,7 +40,8 @@ export interface InProgressLesson {
 
 /**
  * The lesson they left part-way through, in the dialect they're learning now:
- * after a switch, the old dialect's lesson would pull them back.
+ * after a switch, the old dialect's lesson would pull them back. The same goes
+ * for the track they chose.
  */
 export async function resolveInProgressLesson(user: TodayUser): Promise<InProgressLesson | null> {
 	if (
@@ -48,6 +52,8 @@ export async function resolveInProgressLesson(user: TodayUser): Promise<InProgre
 	) {
 		return null;
 	}
+	const inSpeaking = user.last_content_id.startsWith(SPEAK_PREFIX);
+	if (leftTrack(user, user.last_content_dialect, inSpeaking ? 'speaking' : 'lessons')) return null;
 
 	const { data: lp } = await supabase
 		.from('structured_lesson_progress')
@@ -81,7 +87,11 @@ async function nextLesson(
 	user: TodayUser,
 	isSubscribed: boolean,
 	inProgress: InProgressLesson | null
-): Promise<{ lesson: { href: string; title: string } | null; course: CourseProgress | null }> {
+): Promise<{
+	lesson: { href: string; title: string } | null;
+	course: CourseProgress | null;
+	speakingOffer?: TodayData['speakingOffer'];
+}> {
 	const resume = inProgress
 		? {
 				href: `/lessons/structured/${inProgress.dialect}?lessonId=${encodeURIComponent(inProgress.topicId)}&step=${inProgress.stepIndex}`,
@@ -103,9 +113,9 @@ async function nextLesson(
 		.eq('status', 'completed');
 	const completed = new Set((data ?? []).map((r) => r.topic_id as string));
 
-	// People who picked "Speaking" in onboarding follow the speaking track, which
-	// skips units without a speaking version (the alphabet and the assessments).
-	const speaking = prefersSpeaking(user.learning_challenges, dialect);
+	// The speaking track skips units without a speaking version (the alphabet and the assessments).
+	const speaking =
+		defaultTrack(user, dialect, [...completed].some((id) => !id.startsWith(SPEAK_PREFIX))) === 'speaking';
 	let available: Set<string> | null = null;
 	if (speaking) {
 		const ids = modules.flatMap((m) => m.topics.map((t) => t.id));
@@ -127,7 +137,8 @@ async function nextLesson(
 	const canResume = !!inProgress && canOpenLesson(inProgress.topicId, isSubscribed, course);
 	return {
 		lesson: (canResume ? resume : null) ?? (course.next ? { href: course.next.href, title: course.next.title } : null),
-		course
+		course,
+		speakingOffer: speaking ? null : guidedOffer(user, dialect, modules, completed, isSubscribed)
 	};
 }
 
@@ -167,6 +178,8 @@ export interface TodayData {
 	lessonHref: string | null;
 	/** Where they are in their dialect's course; null without a v2 curriculum. */
 	course: CourseProgress | null;
+	/** A voice-led lesson to suggest to someone taking the regular lessons. */
+	speakingOffer: { title: string; href: string } | null;
 }
 
 /** The path plus the inputs it was built from, which quests reuse. */
@@ -181,7 +194,7 @@ export async function loadToday(
 			? known.inProgressLesson
 			: await resolveInProgressLesson(user);
 
-	const [counts, dueNow, { lesson, course }, challengeDone] = await Promise.all([
+	const [counts, dueNow, { lesson, course, speakingOffer = null }, challengeDone] = await Promise.all([
 		countActivity(user.id, localDayStart(Date.now(), user.timezone)) as Promise<ActivityCounts>,
 		known.dueNow ?? dueNowCapped(user),
 		nextLesson(user, isSubscribed, inProgress),
@@ -195,5 +208,5 @@ export async function loadToday(
 		challengeDone,
 		firstLessonPending: !!course && course.completedLessons === 0
 	});
-	return { path, counts, dueNow, lessonHref: lesson?.href ?? null, course };
+	return { path, counts, dueNow, lessonHref: lesson?.href ?? null, course, speakingOffer };
 }

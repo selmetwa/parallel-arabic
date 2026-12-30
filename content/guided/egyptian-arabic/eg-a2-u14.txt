@@ -1,0 +1,128 @@
+# eg-a2-u14 Vegetables, Fruits, and Dishes (A2), guided.
+@partner Mama Amal | f
+
+@phrase veg | خُضَار | khudaar | vegetables
+@phrase fruit | فَاكْهَة | fakha | fruit
+@phrase rice | رُزّ | ruzz | rice | أرز ; رز
+@phrase rice-veg | رُزّ وِخُضَار | ruzz w-khudaar | rice and vegetables | أرز وخضار
+@phrase chicken | فِرَاخ | firaakh | chicken
+@phrase meat | لَحْمَة | lahma | meat
+@phrase fish | سَمَك | samak | fish
+@phrase fish-please | سَمَك لَوْ سَمَحْتِي | samak, law samahti | fish, please (to a woman) | سمك ; عايز سمك لو سمحتي ; عايزة سمك لو سمحتي ; سمك من فضلك ; عايز سمك ; عايزة سمك
+@phrase potatoes | بَطَاطِس | bataatis | potatoes
+@phrase tomatoes | طَمَاطِم | tamaatim | tomatoes | أوطة ; قوطة
+@phrase onions | بَصَل | basal | onions
+@phrase tomatoes-onions | طَمَاطِم وِبَصَل | tamaatim w-basal | tomatoes and onions | بصل وطماطم
+@phrase bananas | مُوز | mooz | bananas | موز
+@phrase apples | تُفَّاح | tuffaah | apples
+@phrase oranges | بُرْتُقَان | burtu'aan | oranges | برتقال ; برتقان
+@phrase kilo-apples | كِيلُو تُفَّاح | keelu tuffaah | a kilo of apples | عايز كيلو تفاح ; عايزة كيلو تفاح ; كيلو تفاح لو سمحت
+@phrase big-dish | طَبَق كْبِير | taba' kbeer | a big plate | أيوه طبق كبير
+@phrase like-eat | بَحِبّ آكُل | bahibb aakul | I like to eat | باحب آكل ; بحب أكل ; أنا بحب آكل
+@phrase like-fish | بَحِبّ آكُل سَمَك | bahibb aakul samak | I like to eat fish | باحب آكل سمك ; بحب أكل سمك ; أنا بحب آكل سمك ; بحب السمك
+@phrase will-eat | هَاكُل | haakul | I will eat | هآكل ; حاكل ; أنا هاكل
+@phrase will-eat-chicken | هَاكُل فِرَاخ | haakul firaakh | I'll eat chicken | هآكل فراخ ; حاكل فراخ ; أنا هاكل فراخ
+@phrase will-eat-fish | هَاكُل سَمَك وِرُزّ | haakul samak w-ruzz | I'll eat fish and rice | هآكل سمك ورز ; حاكل سمك ورز ; هاكل سمك وأرز ; أنا هاكل سمك ورز ; هآكل سمك وأرز
+@phrase lunch-q | عَايِز إِيه عَلَى الْغَدَا؟ | 'aayiz eh 'ala l-ghada? | what do you want for lunch? (to a man)
+@phrase three-q | فِرَاخ وَلَّا لَحْمَة وَلَّا سَمَك؟ | firaakh walla lahma walla samak? | chicken, meat, or fish?
+@phrase salad-q | مِحْتَاجِين إِيه لِلسَّلَطَة؟ | mihtageen eh lis-salata? | what do we need for the salad?
+@phrase fruit-q | بِتْحِبّ أَنْهِي فَاكْهَة؟ | bithibb anhi fakha? | which fruit do you like? (to a man)
+@phrase like-bananas | بَحِبّ الْمُوز | bahibb il-mooz | I like bananas | بحب التفاح ; بحب البرتقال ; بحب البرتقان ; باحب الموز ; أنا بحب الموز ; بحب الموز والتفاح
+@phrase tonight-q | هَتَاكُل إِيه بِاللِّيل؟ | hataakul eh bil-leel? | what will you eat tonight? (to a man)
+
+@section Vegetables
+T: You're going to the market with an Egyptian mother today, so nobody's going to leave hungry. Vegetables. {veg}
+NOTE: خ | A raspy sound at the back of the mouth
+YOU: veg
+HELP: A rasp to start, and a heavy D. {veg:slow}
+T: Potatoes. {potatoes}
+YOU: potatoes
+T: Tomatoes. {tomatoes}
+YOU: tomatoes
+T: Did you hear the heavy T's? They make the A's around them darker.
+T: Onions. {onions}
+YOU: onions
+T: Put those last two together. Tomatoes and onions.
+YOU: tomatoes-onions recall
+HELP: Tomatoes, and, onions. {tomatoes-onions:slow}
+
+@section Fruit
+T: Fruit. {fruit}
+YOU: fruit
+HELP: Say the K and the H one after the other. {fruit:slow}
+T: Bananas. {bananas}
+YOU: bananas
+T: Apples. {apples}
+NOTE: ح | A breathy h, at the end
+YOU: apples
+T: A lot of Egyptians end the word for oranges with an N. In writing, it's an L. {oranges}
+YOU: oranges
+HELP: There's a catch in the throat before the long A. {oranges:slow}
+T: You buy fruit by weight. Kilo is the same word, and there's no of. So, a kilo of apples?
+YOU: kilo-apples recall
+HELP: Kilo, apples. {kilo-apples:slow}
+
+@section The main dish
+T: Rice. {rice}
+YOU: rice
+T: Chicken. On the farm you said a hen. For food, it's the plural. {chicken}
+YOU: chicken
+T: Meat, usually beef. {meat}
+YOU: meat
+T: And fish. {fish}
+YOU: fish
+T: What's this person ordering, in English? {rice-veg}
+ENG: rice-veg | rice and vegetables ; vegetables and rice ; rice and veg ; rice and veggies ; rice with vegetables
+T: A plate, or a dish, you met in the kitchen. Ask for a big one.
+YOU: big-dish recall
+HELP: Plate, and then big. {big-dish:slow}
+
+@section I like to eat
+T: Here's something new. When one verb follows another, the second one loses its B. I like to eat. {like-eat}
+YOU: like-eat
+HELP: I like, and then I eat, with no B. {like-eat:slow}
+T: It's the same in, I want to go. The second verb is bare.
+T: Now say, I like to eat fish.
+YOU: like-fish recall
+HELP: I like, I eat, fish. {like-fish:slow}
+
+@section I will eat
+T: Ready for the future? It's one letter. Swap the B for an H. I will eat. {will-eat}
+YOU: will-eat
+HELP: Start with a light H, and then, eat. {will-eat:slow}
+T: That H works on every verb. It means, will, or going to.
+T: Tell me you'll eat chicken.
+YOU: will-eat-chicken recall
+HELP: I will eat, chicken. {will-eat-chicken:slow}
+T: Is this about now, or about later? {will-eat-fish}
+ENG: will-eat-fish | later ; the future ; future ; about later ; tonight ; it's later
+
+@section At the market with Mama Amal
+T: Mama Amal is your host mother. She's holding four bags already.
+M: {lunch-q}
+T: She's asking what you want for lunch. Say, rice and vegetables.
+YOU: rice-veg recall
+HELP: Rice, and, vegetables. {rice-veg:slow}
+M: {three-q}
+T: Three choices. Ask for the fish, and say please. She's a woman.
+YOU: fish-please recall
+HELP: Fish, and then please, to a woman. {fish-please:slow}
+M: {salad-q}
+T: What do we need for the salad? Tell her, tomatoes and onions.
+YOU: tomatoes-onions recall
+HELP: Tomatoes, and, onions.
+M: {fruit-q}
+T: She's asking which fruit you like. Say you like bananas, or pick another one.
+YOU: like-bananas recall
+HELP: I like, the bananas. {like-bananas:slow}
+M: {tonight-q}
+T: Listen to that H again. She's asking what you'll eat tonight. Tell her, I'll eat fish and rice.
+YOU: will-eat-fish recall
+HELP: I will eat, fish, and, rice. {will-eat-fish:slow}
+T: She'll make you eat more than that.
+
+@section What's for dinner?
+T: Now plan dinner with her. You're both standing in the market, and she wants to cook something you'll love.
+T: You have two goals. Tell her something you like to eat, and tell her what you'll eat tonight. Say "help" if you need it.
+@mission like-fish | Say what you like to eat
+@mission will-eat-chicken | Say what you'll eat tonight

@@ -1,0 +1,137 @@
+# eg-a1-u13 Adverbs of Place and Directions (A1), guided.
+@partner Hoda | f
+@roleplayer Passer-by | m
+
+@phrase hina | هِنَا | hina | here
+@phrase hinaak | هِنَاك | hinaak | there
+@phrase foo | فُوق | foo' | above, on
+@phrase taht | تَحْت | taht | under, below
+@phrase on-table | فُوق التَّرَابِيزَة | foo' it-tarabeeza | on the table | على الترابيزة
+@phrase under-table | تَحْت التَّرَابِيزَة | taht it-tarabeeza | under the table
+@phrase table | التَّرَابِيزَة | it-tarabeeza | the table
+@phrase uddaam | قُدَّام | 'uddaam | in front of
+@phrase wara | وَرَا | wara | behind | وراء
+@phrase gamb | جَنْب | gamb | next to | جمب
+@phrase front-door | قُدَّام الْبَاب | 'uddaam il-baab | in front of the door
+@phrase behind-house | وَرَا الْبِيت | wara l-beet | behind the house
+@phrase next-bank | جَنْب الْبَنْك | gamb il-bank | next to the bank | جمب البنك
+@phrase yimeen | يِمِين | yimeen | right
+@phrase shimaal | شِمَال | shimaal | left
+@phrase on-right | عَلَى الْيِمِين | 'ala l-yimeen | on the right | اليمين
+@phrase on-left | عَلَى الشِّمَال | 'ala sh-shimaal | on the left | الشمال ; شمال
+@phrase right-left-q | يِمِين وَلَّا شِمَال؟ | yimeen walla shimaal? | right or left?
+@phrase barra | بَرَّه | barra | outside | برا
+@phrase guwwa | جُوَّه | guwwa | inside | جوا
+@phrase cat-where | الْقُطَّة فِين؟ | il-'utta feen? | where's the cat? | فين القطة
+@phrase cat-outside | الْقُطَّة بَرَّه | il-'utta barra | the cat is outside | برا ; بره
+@phrase pharmacy | الصَّيْدَلِيَّة | is-saydaliyya | the pharmacy | صيدلية
+@phrase pharmacy-where | الصَّيْدَلِيَّة فِين؟ | is-saydaliyya feen? | where's the pharmacy? | فين الصيدلية
+@phrase excuse | لَوْ سَمَحْت | law samaht | excuse me, please (to a man) | لو سمحتي
+@phrase excuse-pharmacy | لَوْ سَمَحْت الصَّيْدَلِيَّة فِين؟ | law samaht, is-saydaliyya feen? | excuse me, where's the pharmacy? | لو سمحت فين الصيدلية ; الصيدلية فين ; فين الصيدلية ; لو سمحتي الصيدلية فين
+@phrase left-mosque | شِمَال وَرَا الْجَامِع | shimaal, wara l-gaami' | left, behind the mosque
+@phrase keys-where | الْمَفَاتِيح فِين؟ | il-mafateeh feen? | where are the keys?
+@phrase you-where | إِنْتَ فِين؟ | inta feen? | where are you? (to a man)
+@phrase im-front-door | أَنَا قُدَّام الْبَاب | ana 'uddaam il-baab | I'm in front of the door | قدام الباب ; أنا هنا قدام الباب
+
+@section Here, there, on, under
+T: Google Maps is great, until a street has no sign. In Cairo, people give directions with landmarks, and today you'll learn to follow them.
+T: Here. {hina}
+YOU: hina
+T: There. It's the same word, stretched. {hinaak}
+YOU: hinaak
+T: Now, on, or above. {foo}
+NOTE: ق | At the end it's just a catch in the throat
+YOU: foo
+HELP: Like the English word foe, with a sudden stop. {foo:slow}
+T: And under. {taht}
+YOU: taht
+HELP: Breathe out before the last T. {taht:slow}
+T: Under the table. {under-table}
+YOU: under-table
+T: Hoda has lost her keys again. You can see them on the table. Tell her.
+M: {keys-where}
+YOU: on-table recall
+HELP: On, and then the table. {foo} {table}
+
+@section Front, back, side
+T: In front of. {uddaam}
+YOU: uddaam
+HELP: It begins straight on the vowel. Hold the D. {uddaam:slow}
+T: Behind. {wara}
+YOU: wara
+T: And next to. {gamb}
+NOTE: ج | The Egyptian hard g, as in "go"
+T: It's spelled with an N, but next to a B, your mouth turns it into an M. English does the same thing in, handbag.
+YOU: gamb
+T: None of these need an extra word like of or to. In front of the door. {front-door}
+YOU: front-door
+T: Next to the bank. {next-bank}
+YOU: next-bank
+T: So how would you say, behind the house?
+YOU: behind-house recall
+HELP: Behind, and then the house. {behind-house:slow}
+T: Tell me in English, where is this? {next-bank}
+ENG: next-bank | next to the bank ; beside the bank ; by the bank ; near the bank ; bank
+
+@section Right and left
+T: Right. {yimeen}
+YOU: yimeen
+T: Left. {shimaal}
+YOU: shimaal
+T: These two are all you need in a taxi. Say them as you go, and the driver will turn.
+T: On the right. {on-right}
+YOU: on-right
+T: On the left. This time you do not hear an L. It melts into the next sound. {on-left}
+YOU: on-left
+HELP: Go straight from on to the sh sound. {on-left:slow}
+T: And the question you'll need most. Right or left? {right-left-q}
+YOU: right-left-q
+T: Which way is this, in English? {shimaal}
+ENG: shimaal | left
+
+@section Inside and outside
+T: Outside. {barra}
+YOU: barra
+HELP: Roll the R a little. {barra:slow}
+T: Inside. {guwwa}
+YOU: guwwa
+HELP: A hard G, then lean on the W. {guwwa:slow}
+T: Hoda can't find the cat. You saw her outside.
+M: {cat-where}
+YOU: cat-outside recall
+HELP: You can just say one word, outside. {barra}
+T: Later, she calls to ask where you are. Tell her, I'm in front of the door.
+M: {you-where}
+YOU: im-front-door recall
+HELP: I, in front of, the door. {im-front-door:slow}
+
+@section Asking the way
+T: The pharmacy. It's a long one, so listen first. {pharmacy:slow}
+NOTE: ص | A heavy s. It makes the vowel after it sound darker
+T: At normal speed. {pharmacy}
+YOU: pharmacy
+HELP: Four beats. {pharmacy:slow}
+T: Where's the pharmacy? {pharmacy-where}
+YOU: pharmacy-where
+T: To stop a stranger politely, start with the word you know for please. It also means excuse me. {excuse}
+T: Now the whole thing. {excuse-pharmacy}
+YOU: excuse-pharmacy
+HELP: Excuse me, the pharmacy, where. {excuse-pharmacy:slow}
+
+@section Finding the pharmacy
+T: You're walking with Hoda, and you need a pharmacy. From memory, ask her where it is.
+YOU: pharmacy-where recall
+HELP: The pharmacy, and then where. {pharmacy}
+T: She points down the street, but you can't see which way. Ask, right or left?
+YOU: right-left-q recall
+HELP: Right, or, left. {right-left-q:slow}
+M: {left-mosque}
+T: So, in English, which way do you go?
+ENG: left-mosque | left ; behind the mosque
+T: Yes, left, behind the mosque. A mosque is one of the best landmarks in Cairo, because you can hear it as well as see it.
+
+@section Your walk in Zamalek
+T: Now you're alone in Zamalek, an island in the Nile, looking for a pharmacy. A friendly man is walking past.
+T: You have two goals. Ask where the pharmacy is, and check whether to go right or left. Say "help" if you need it.
+@mission excuse-pharmacy | Ask where the pharmacy is
+@mission right-left-q | Check whether to go right or left

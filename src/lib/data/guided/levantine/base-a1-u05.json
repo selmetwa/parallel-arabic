@@ -1,0 +1,2142 @@
+{
+	"topicId": "base-a1-u05",
+	"dialect": "levantine",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "One, two, three",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "926ba267173122da",
+							"text": "With just one to ten, you can order lunch, give your phone number, and argue about a price. Let's start with three.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "d7b36288b020a5ab",
+							"text": "One.",
+							"lang": "en"
+						},
+						{
+							"clip": "93562e9d61601900",
+							"text": "واحَد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "واحد",
+						"arabicTashkeel": "واحَد",
+						"transliteration": "wahad",
+						"english": "one"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "واحد",
+							"arabicTashkeel": "واحَد",
+							"transliteration": "wahad",
+							"english": "one"
+						},
+						"accept": [
+							"واحد",
+							"واحد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "93562e9d61601900",
+							"text": "واحَد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e396c7217277904a",
+							"text": "واحَد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "07cfaf0804623d04",
+							"text": "It means: one.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "b73c1e3f932a59fc",
+								"text": "There's the breathy H in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "e396c7217277904a",
+								"text": "واحَد",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0ede5fd015a2bf34",
+							"text": "Two. The T and the N are stuck together.",
+							"lang": "en"
+						},
+						{
+							"clip": "5a8ea193c8889fda",
+							"text": "تْنين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تنين",
+						"arabicTashkeel": "تْنين",
+						"transliteration": "tnein",
+						"english": "two"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تنين",
+							"arabicTashkeel": "تْنين",
+							"transliteration": "tnein",
+							"english": "two"
+						},
+						"accept": [
+							"تنين",
+							"اتنين",
+							"اثنين",
+							"ثنين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5a8ea193c8889fda",
+							"text": "تْنين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "88d9fc3e167335cf",
+							"text": "تْنين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f83576b13e2c4b65",
+							"text": "It means: two.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "79399891534da95c",
+								"text": "Don't put a vowel in front of it.",
+								"lang": "en"
+							},
+							{
+								"clip": "88d9fc3e167335cf",
+								"text": "تْنين",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0c7595cb05fdad1d",
+							"text": "Three.",
+							"lang": "en"
+						},
+						{
+							"clip": "a849c5071bfd4859",
+							"text": "تْلاتِة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تلاتة",
+						"arabicTashkeel": "تْلاتِة",
+						"transliteration": "tlate",
+						"english": "three"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تلاتة",
+							"arabicTashkeel": "تْلاتِة",
+							"transliteration": "tlate",
+							"english": "three"
+						},
+						"accept": [
+							"تلاتة",
+							"ثلاثة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a849c5071bfd4859",
+							"text": "تْلاتِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1c2a72ead19164fe",
+							"text": "تْلاتِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "70348c38851f2d86",
+							"text": "It means: three.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "aa2ceea9739e9fe0",
+								"text": "Again, no vowel after the T.",
+								"lang": "en"
+							},
+							{
+								"clip": "1c2a72ead19164fe",
+								"text": "تْلاتِة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ebceb2c950b54018",
+							"text": "Levantine loves to squeeze out short vowels, so words often start with two consonants in a row. It's a big part of the accent. All three together.",
+							"lang": "en"
+						},
+						{
+							"clip": "bcb5a02ebadf579b",
+							"text": "واحَد تْنين تْلاتِة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "واحد تنين تلاتة",
+						"arabicTashkeel": "واحَد تْنين تْلاتِة",
+						"transliteration": "wahad, tnein, tlate",
+						"english": "one, two, three"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "واحد تنين تلاتة",
+							"arabicTashkeel": "واحَد تْنين تْلاتِة",
+							"transliteration": "wahad, tnein, tlate",
+							"english": "one, two, three"
+						},
+						"accept": [
+							"واحد تنين تلاتة",
+							"123",
+							"1 2 3",
+							"واحد اتنين تلاتة",
+							"واحد اثنين ثلاثة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "bcb5a02ebadf579b",
+							"text": "واحَد تْنين تْلاتِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5907fb532ef2b66b",
+							"text": "واحَد تْنين تْلاتِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "73752e7074416ac4",
+							"text": "It means: one, two, three.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "93562e9d61601900",
+								"text": "واحَد",
+								"lang": "ar"
+							},
+							{
+								"clip": "5a8ea193c8889fda",
+								"text": "تْنين",
+								"lang": "ar"
+							},
+							{
+								"clip": "a849c5071bfd4859",
+								"text": "تْلاتِة",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "730ab7ff0b010f6d",
+							"text": "Now a rocket launch. Count down from three.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "تلاتة تنين واحد",
+						"arabicTashkeel": "تْلاتِة تْنين واحَد",
+						"transliteration": "tlate, tnein, wahad",
+						"english": "three, two, one"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تلاتة تنين واحد",
+							"arabicTashkeel": "تْلاتِة تْنين واحَد",
+							"transliteration": "tlate, tnein, wahad",
+							"english": "three, two, one"
+						},
+						"accept": [
+							"تلاتة تنين واحد",
+							"321",
+							"3 2 1",
+							"تلاتة اتنين واحد",
+							"ثلاثة اثنين واحد"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "3975e7150b602966",
+							"text": "تْلاتِة تْنين واحَد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c87872cdf5057ef7",
+							"text": "تْلاتِة تْنين واحَد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "dd7b0da541143c8a",
+							"text": "It means: three, two, one.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a849c5071bfd4859",
+								"text": "تْلاتِة",
+								"lang": "ar"
+							},
+							{
+								"clip": "5a8ea193c8889fda",
+								"text": "تْنين",
+								"lang": "ar"
+							},
+							{
+								"clip": "93562e9d61601900",
+								"text": "واحَد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d134b98836b61fd2",
+								"text": "Three, two, one.",
+								"lang": "en"
+							},
+							{
+								"clip": "c87872cdf5057ef7",
+								"text": "تْلاتِة تْنين واحَد",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Four, five, six",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "6c20c855677e7daa",
+							"text": "Four.",
+							"lang": "en"
+						},
+						{
+							"clip": "738dcee3918433c5",
+							"text": "أَرْبَعَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أربعة",
+						"arabicTashkeel": "أَرْبَعَة",
+						"transliteration": "arb'a",
+						"english": "four"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3499c76d67dda91a",
+							"text": "Near the end, squeeze gently low in your throat while you say ah.",
+							"lang": "en"
+						},
+						{
+							"clip": "a9a2ff501f88f1e0",
+							"text": "أَرْبَعَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أربعة",
+						"arabicTashkeel": "أَرْبَعَة",
+						"transliteration": "arb'a",
+						"english": "four"
+					},
+					"note": {
+						"letter": "ع",
+						"text": "Squeeze low in your throat while you say \"ah\""
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أربعة",
+							"arabicTashkeel": "أَرْبَعَة",
+							"transliteration": "arb'a",
+							"english": "four"
+						},
+						"accept": [
+							"أربعة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "738dcee3918433c5",
+							"text": "أَرْبَعَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a9a2ff501f88f1e0",
+							"text": "أَرْبَعَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3c23a0b51a592d05",
+							"text": "It means: four.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "956025d0b3d0b72c",
+								"text": "It can be soft. Just don't skip it.",
+								"lang": "en"
+							},
+							{
+								"clip": "a9a2ff501f88f1e0",
+								"text": "أَرْبَعَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1f621190d311648f",
+							"text": "Five.",
+							"lang": "en"
+						},
+						{
+							"clip": "26ca61b4f71d3ff8",
+							"text": "خَمْسِة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خمسة",
+						"arabicTashkeel": "خَمْسِة",
+						"transliteration": "khamse",
+						"english": "five"
+					},
+					"note": {
+						"letter": "خ",
+						"text": "A raspy kh, like the end of \"loch\""
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خمسة",
+							"arabicTashkeel": "خَمْسِة",
+							"transliteration": "khamse",
+							"english": "five"
+						},
+						"accept": [
+							"خمسة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "26ca61b4f71d3ff8",
+							"text": "خَمْسِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e3675e55f67f4c91",
+							"text": "خَمْسِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1a8aa1ef0e00a51c",
+							"text": "It means: five.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "94b3fa333e643ece",
+							"text": "Six, and lean on the T.",
+							"lang": "en"
+						},
+						{
+							"clip": "9bce49f7e01fd63e",
+							"text": "سِتِّة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ستة",
+						"arabicTashkeel": "سِتِّة",
+						"transliteration": "sitte",
+						"english": "six"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ستة",
+							"arabicTashkeel": "سِتِّة",
+							"transliteration": "sitte",
+							"english": "six"
+						},
+						"accept": [
+							"ستة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9bce49f7e01fd63e",
+							"text": "سِتِّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4fc4f828e6b6c59c",
+							"text": "سِتِّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d6dd5b615654aa86",
+							"text": "It means: six.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1a83afe1de258d9a",
+							"text": "Together.",
+							"lang": "en"
+						},
+						{
+							"clip": "7ee0acd1645af15f",
+							"text": "أَرْبَعَة خَمْسِة سِتِّة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أربعة خمسة ستة",
+						"arabicTashkeel": "أَرْبَعَة خَمْسِة سِتِّة",
+						"transliteration": "arb'a, khamse, sitte",
+						"english": "four, five, six"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أربعة خمسة ستة",
+							"arabicTashkeel": "أَرْبَعَة خَمْسِة سِتِّة",
+							"transliteration": "arb'a, khamse, sitte",
+							"english": "four, five, six"
+						},
+						"accept": [
+							"أربعة خمسة ستة",
+							"456",
+							"4 5 6"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7ee0acd1645af15f",
+							"text": "أَرْبَعَة خَمْسِة سِتِّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a994aaeffa8ebe50",
+							"text": "أَرْبَعَة خَمْسِة سِتِّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5615363ea6f8da61",
+							"text": "It means: four, five, six.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "738dcee3918433c5",
+								"text": "أَرْبَعَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "26ca61b4f71d3ff8",
+								"text": "خَمْسِة",
+								"lang": "ar"
+							},
+							{
+								"clip": "9bce49f7e01fd63e",
+								"text": "سِتِّة",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9ab3828fd566e365",
+							"text": "Did you notice that five and six end in a short E, but four ends in an A? After a throat sound, or a heavy one, the ending opens up to an A. Your ear will learn it before you do.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "466526c6666bd0b6",
+							"text": "What number is this, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "26ca61b4f71d3ff8",
+							"text": "خَمْسِة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خمسة",
+						"arabicTashkeel": "خَمْسِة",
+						"transliteration": "khamse",
+						"english": "five"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "خمسة",
+							"arabicTashkeel": "خَمْسِة",
+							"transliteration": "khamse",
+							"english": "five"
+						},
+						"accept": [
+							"five",
+							"5"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "26ca61b4f71d3ff8",
+							"text": "خَمْسِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e3675e55f67f4c91",
+							"text": "خَمْسِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1a8aa1ef0e00a51c",
+							"text": "It means: five.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Seven to ten",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "24b3cffec9f27c21",
+							"text": "Seven.",
+							"lang": "en"
+						},
+						{
+							"clip": "35a4a4697f682e58",
+							"text": "سَبْعَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "سبعة",
+						"arabicTashkeel": "سَبْعَة",
+						"transliteration": "sab'a",
+						"english": "seven"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "سبعة",
+							"arabicTashkeel": "سَبْعَة",
+							"transliteration": "sab'a",
+							"english": "seven"
+						},
+						"accept": [
+							"سبعة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "35a4a4697f682e58",
+							"text": "سَبْعَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "45c05deed5b01e6c",
+							"text": "سَبْعَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "aced41916af33042",
+							"text": "It means: seven.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "382a5617a6a66647",
+							"text": "Eight.",
+							"lang": "en"
+						},
+						{
+							"clip": "64880c915afc7f99",
+							"text": "تْمانْيِة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تمانية",
+						"arabicTashkeel": "تْمانْيِة",
+						"transliteration": "tmanye",
+						"english": "eight"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تمانية",
+							"arabicTashkeel": "تْمانْيِة",
+							"transliteration": "tmanye",
+							"english": "eight"
+						},
+						"accept": [
+							"تمانية",
+							"ثمانية",
+							"تمنة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "64880c915afc7f99",
+							"text": "تْمانْيِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b6bb1607d986b8a1",
+							"text": "تْمانْيِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d1dded2ae303adc8",
+							"text": "It means: eight.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "8bbf0c2ebbb6655b",
+								"text": "It starts with a T and an M together.",
+								"lang": "en"
+							},
+							{
+								"clip": "b6bb1607d986b8a1",
+								"text": "تْمانْيِة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "644ba7df257aa2c3",
+							"text": "Nine.",
+							"lang": "en"
+						},
+						{
+							"clip": "b92bebb672d5a730",
+							"text": "تِسْعَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تسعة",
+						"arabicTashkeel": "تِسْعَة",
+						"transliteration": "tis'a",
+						"english": "nine"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تسعة",
+							"arabicTashkeel": "تِسْعَة",
+							"transliteration": "tis'a",
+							"english": "nine"
+						},
+						"accept": [
+							"تسعة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b92bebb672d5a730",
+							"text": "تِسْعَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a9df156c703e8f36",
+							"text": "تِسْعَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1f81f666f3de8c06",
+							"text": "It means: nine.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "279f26a35965a30f",
+							"text": "And ten. The throat letter comes first.",
+							"lang": "en"
+						},
+						{
+							"clip": "5bdbe2561a0c3e01",
+							"text": "عَشْرَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عشرة",
+						"arabicTashkeel": "عَشْرَة",
+						"transliteration": "'ashra",
+						"english": "ten"
+					},
+					"note": {
+						"letter": "ع",
+						"text": "Now it's at the very start of the word"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عشرة",
+							"arabicTashkeel": "عَشْرَة",
+							"transliteration": "'ashra",
+							"english": "ten"
+						},
+						"accept": [
+							"عشرة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5bdbe2561a0c3e01",
+							"text": "عَشْرَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "49728ac7786a3080",
+							"text": "عَشْرَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0e2a59baf5dd86b2",
+							"text": "It means: ten.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3d429b9ce2e892d2",
+							"text": "All four, nice and slow.",
+							"lang": "en"
+						},
+						{
+							"clip": "9850a46ee1a5f86b",
+							"text": "سَبْعَة تْمانْيِة تِسْعَة عَشْرَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "سبعة تمانية تسعة عشرة",
+						"arabicTashkeel": "سَبْعَة تْمانْيِة تِسْعَة عَشْرَة",
+						"transliteration": "sab'a, tmanye, tis'a, 'ashra",
+						"english": "seven, eight, nine, ten"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "سبعة تمانية تسعة عشرة",
+							"arabicTashkeel": "سَبْعَة تْمانْيِة تِسْعَة عَشْرَة",
+							"transliteration": "sab'a, tmanye, tis'a, 'ashra",
+							"english": "seven, eight, nine, ten"
+						},
+						"accept": [
+							"سبعة تمانية تسعة عشرة",
+							"78910",
+							"7 8 9 10"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f930b75efe41912c",
+							"text": "سَبْعَة تْمانْيِة تِسْعَة عَشْرَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9850a46ee1a5f86b",
+							"text": "سَبْعَة تْمانْيِة تِسْعَة عَشْرَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4b6cd8c5c91a2728",
+							"text": "It means: seven, eight, nine, ten.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "35a4a4697f682e58",
+								"text": "سَبْعَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "64880c915afc7f99",
+								"text": "تْمانْيِة",
+								"lang": "ar"
+							},
+							{
+								"clip": "b92bebb672d5a730",
+								"text": "تِسْعَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "5bdbe2561a0c3e01",
+								"text": "عَشْرَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ad6a289de53ff27b",
+								"text": "Don't worry about speed. Say one at a time.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "466526c6666bd0b6",
+							"text": "What number is this, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "64880c915afc7f99",
+							"text": "تْمانْيِة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تمانية",
+						"arabicTashkeel": "تْمانْيِة",
+						"transliteration": "tmanye",
+						"english": "eight"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "تمانية",
+							"arabicTashkeel": "تْمانْيِة",
+							"transliteration": "tmanye",
+							"english": "eight"
+						},
+						"accept": [
+							"eight",
+							"8"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "64880c915afc7f99",
+							"text": "تْمانْيِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b6bb1607d986b8a1",
+							"text": "تْمانْيِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d1dded2ae303adc8",
+							"text": "It means: eight.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "74c31ee1d759151d",
+							"text": "And this one?",
+							"lang": "en"
+						},
+						{
+							"clip": "35a4a4697f682e58",
+							"text": "سَبْعَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "سبعة",
+						"arabicTashkeel": "سَبْعَة",
+						"transliteration": "sab'a",
+						"english": "seven"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "سبعة",
+							"arabicTashkeel": "سَبْعَة",
+							"transliteration": "sab'a",
+							"english": "seven"
+						},
+						"accept": [
+							"seven",
+							"7"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "35a4a4697f682e58",
+							"text": "سَبْعَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "45c05deed5b01e6c",
+							"text": "سَبْعَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "aced41916af33042",
+							"text": "It means: seven.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "How many?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "10715fffef3acb85",
+							"text": "How many?",
+							"lang": "en"
+						},
+						{
+							"clip": "930b72c51abad82a",
+							"text": "كَم؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كم؟",
+						"arabicTashkeel": "كَم؟",
+						"transliteration": "kam?",
+						"english": "how many?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كم؟",
+							"arabicTashkeel": "كَم؟",
+							"transliteration": "kam?",
+							"english": "how many?"
+						},
+						"accept": [
+							"كم؟",
+							"كام"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "930b72c51abad82a",
+							"text": "كَم؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9f8ba3a78a81e313",
+							"text": "كَم؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a4fa140406935855",
+							"text": "It means: how many?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ccb431bcac0b8652",
+							"text": "After it, the thing you're counting stays in the singular. So you're really asking, how many sandwich?",
+							"lang": "en"
+						},
+						{
+							"clip": "c3b45d7d644acdac",
+							"text": "كَم سَنْدْويشِة؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كم سندويشة؟",
+						"arabicTashkeel": "كَم سَنْدْويشِة؟",
+						"transliteration": "kam sandwishe?",
+						"english": "how many sandwiches?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0d178b6f37366c9f",
+							"text": "Please, to a man.",
+							"lang": "en"
+						},
+						{
+							"clip": "23cf61b9ce4ad865",
+							"text": "مِن فَضْلَك",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "من فضلك",
+						"arabicTashkeel": "مِن فَضْلَك",
+						"transliteration": "min fadlak",
+						"english": "please (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "من فضلك",
+							"arabicTashkeel": "مِن فَضْلَك",
+							"transliteration": "min fadlak",
+							"english": "please (to a man)"
+						},
+						"accept": [
+							"من فضلك",
+							"لو سمحت",
+							"إذا بتريد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "23cf61b9ce4ad865",
+							"text": "مِن فَضْلَك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ecdd6ed6bf3b87c2",
+							"text": "مِن فَضْلَك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8653fa7cd57d3e6d",
+							"text": "It means: please, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c3ef687623ead6c5",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "6764cb0115a6a8b3",
+								"text": "فَضْلَك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d56efa520a660093",
+								"text": "Two words, run together.",
+								"lang": "en"
+							},
+							{
+								"clip": "ecdd6ed6bf3b87c2",
+								"text": "مِن فَضْلَك",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2a02da471c7d3e0d",
+							"text": "This is Abu Ali, who sells falafel. He's asking, one or two? Ask for two, please.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "f0b2dbb327fd146c",
+							"text": "واحَد وَلّا تْنين؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Ali",
+					"phrase": {
+						"arabic": "واحد ولا تنين؟",
+						"arabicTashkeel": "واحَد وَلّا تْنين؟",
+						"transliteration": "wahad walla tnein?",
+						"english": "one or two?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تنين من فضلك",
+							"arabicTashkeel": "تْنين مِن فَضْلَك",
+							"transliteration": "tnein, min fadlak",
+							"english": "two, please"
+						},
+						"accept": [
+							"تنين من فضلك",
+							"اتنين من فضلك",
+							"اثنين من فضلك",
+							"تنين",
+							"اتنين",
+							"اثنين",
+							"تنين لو سمحت",
+							"اتنين لو سمحت",
+							"2 من فضلك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "17983d4fe8070b8f",
+							"text": "تْنين مِن فَضْلَك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "517076a4e53bb0e5",
+							"text": "تْنين مِن فَضْلَك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "10ed9992820f4e3d",
+							"text": "It means: two, please.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "5a8ea193c8889fda",
+								"text": "تْنين",
+								"lang": "ar"
+							},
+							{
+								"clip": "c3ef687623ead6c5",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "6764cb0115a6a8b3",
+								"text": "فَضْلَك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "02cd4d3872324fa4",
+								"text": "The number, and then please.",
+								"lang": "en"
+							},
+							{
+								"clip": "517076a4e53bb0e5",
+								"text": "تْنين مِن فَضْلَك",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fa52824d2ad34989",
+							"text": "Your friends have just turned up, and he asks again. This time, ask for three.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "18aec7f111d21266",
+							"text": "كَم سَنْدْويشِة؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Ali",
+					"phrase": {
+						"arabic": "كم سندويشة؟",
+						"arabicTashkeel": "كَم سَنْدْويشِة؟",
+						"transliteration": "kam sandwishe?",
+						"english": "how many sandwiches?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تلاتة من فضلك",
+							"arabicTashkeel": "تْلاتِة مِن فَضْلَك",
+							"transliteration": "tlate, min fadlak",
+							"english": "three, please"
+						},
+						"accept": [
+							"تلاتة من فضلك",
+							"ثلاثة من فضلك",
+							"تلاتة",
+							"ثلاثة",
+							"تلاتة لو سمحت",
+							"3 من فضلك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "2b480cbcbd663e33",
+							"text": "تْلاتِة مِن فَضْلَك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "55e91807e8cbfe93",
+							"text": "تْلاتِة مِن فَضْلَك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "578432c0f12e1496",
+							"text": "It means: three, please.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a849c5071bfd4859",
+								"text": "تْلاتِة",
+								"lang": "ar"
+							},
+							{
+								"clip": "c3ef687623ead6c5",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "6764cb0115a6a8b3",
+								"text": "فَضْلَك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5ff387fafefd8d91",
+								"text": "Three, and then please.",
+								"lang": "en"
+							},
+							{
+								"clip": "55e91807e8cbfe93",
+								"text": "تْلاتِة مِن فَضْلَك",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "How much?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "31960018d85a5189",
+							"text": "How much?",
+							"lang": "en"
+						},
+						{
+							"clip": "e96a690ef3d1c08f",
+							"text": "قَدّيش؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قديش؟",
+						"arabicTashkeel": "قَدّيش؟",
+						"transliteration": "addesh?",
+						"english": "how much?"
+					},
+					"note": {
+						"letter": "ق",
+						"text": "Often just a catch in the throat in the cities, so here it starts straight on the vowel"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قديش؟",
+							"arabicTashkeel": "قَدّيش؟",
+							"transliteration": "addesh?",
+							"english": "how much?"
+						},
+						"accept": [
+							"قديش؟",
+							"أديش",
+							"اديه",
+							"قديه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e96a690ef3d1c08f",
+							"text": "قَدّيش؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c0ac0c77bb2e8eb3",
+							"text": "قَدّيش؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "95f3430cb3849913",
+							"text": "It means: how much?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "4394144be29f34eb",
+								"text": "Lean on the D.",
+								"lang": "en"
+							},
+							{
+								"clip": "c0ac0c77bb2e8eb3",
+								"text": "قَدّيش؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f6efe29f9e9f22f2",
+							"text": "To ask what something costs, add, its price.",
+							"lang": "en"
+						},
+						{
+							"clip": "5621343eec1f7c74",
+							"text": "قَدّيش حَقّو؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قديش حقو؟",
+						"arabicTashkeel": "قَدّيش حَقّو؟",
+						"transliteration": "addesh ha''o?",
+						"english": "how much is it?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ff67c39b40a6a9e5",
+							"text": "The word for price is also the word for a right, as in human rights. So you're asking what the thing deserves.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "قديش حقو؟",
+						"arabicTashkeel": "قَدّيش حَقّو؟",
+						"transliteration": "addesh ha''o?",
+						"english": "how much is it?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قديش حقو؟",
+							"arabicTashkeel": "قَدّيش حَقّو؟",
+							"transliteration": "addesh ha''o?",
+							"english": "how much is it?"
+						},
+						"accept": [
+							"قديش حقو؟",
+							"قديش حقه",
+							"أديش حقه",
+							"أديش حقو",
+							"قديش",
+							"أديش",
+							"قديش حقها",
+							"بقديش"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5621343eec1f7c74",
+							"text": "قَدّيش حَقّو؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "58a4fc00d7607884",
+							"text": "قَدّيش حَقّو؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "59fe16537de22c49",
+							"text": "It means: how much is it?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "81c7fb892c50e283",
+								"text": "قَدّيش",
+								"lang": "ar"
+							},
+							{
+								"clip": "c98d9438e98c00f7",
+								"text": "حَقّو؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1ddae4dad5df685e",
+								"text": "How much, its price.",
+								"lang": "en"
+							},
+							{
+								"clip": "58a4fc00d7607884",
+								"text": "قَدّيش حَقّو؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2acb335fdfb91403",
+							"text": "For a she word, like a bottle or a bag, only the last vowel changes.",
+							"lang": "en"
+						},
+						{
+							"clip": "fd033a2c8e1e4b86",
+							"text": "قَدّيش حَقّا؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قديش حقا؟",
+						"arabicTashkeel": "قَدّيش حَقّا؟",
+						"transliteration": "addesh ha''a?",
+						"english": "how much is it? (for a \"she\" word)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قديش حقا؟",
+							"arabicTashkeel": "قَدّيش حَقّا؟",
+							"transliteration": "addesh ha''a?",
+							"english": "how much is it? (for a \"she\" word)"
+						},
+						"accept": [
+							"قديش حقا؟",
+							"قديش حقها",
+							"أديش حقها",
+							"أديش حقا",
+							"قديش حقه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "fd033a2c8e1e4b86",
+							"text": "قَدّيش حَقّا؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a4e1c063a6147177",
+							"text": "قَدّيش حَقّا؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "700de8421785169b",
+							"text": "It means: how much is it, for a \"she\" word.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "81c7fb892c50e283",
+								"text": "قَدّيش",
+								"lang": "ar"
+							},
+							{
+								"clip": "b363deedb7ac4f20",
+								"text": "حَقّا؟",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "53492b8da5793569",
+							"text": "In Lebanon, many prices are in dollars. Five dollars.",
+							"lang": "en"
+						},
+						{
+							"clip": "e59ca71ee0ba26a8",
+							"text": "خَمْسِة دولار",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خمسة دولار",
+						"arabicTashkeel": "خَمْسِة دولار",
+						"transliteration": "khamse dolar",
+						"english": "five dollars"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خمسة دولار",
+							"arabicTashkeel": "خَمْسِة دولار",
+							"transliteration": "khamse dolar",
+							"english": "five dollars"
+						},
+						"accept": [
+							"خمسة دولار",
+							"خمسة",
+							"5 دولار",
+							"$5",
+							"خمس دولارات",
+							"خمسة دولارات",
+							"5$",
+							"5 دولارات"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e59ca71ee0ba26a8",
+							"text": "خَمْسِة دولار",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "eb2869478f55a415",
+							"text": "خَمْسِة دولار",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e27e01a24a9c43f6",
+							"text": "It means: five dollars.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "26ca61b4f71d3ff8",
+								"text": "خَمْسِة",
+								"lang": "ar"
+							},
+							{
+								"clip": "1effedb8f44dfc8e",
+								"text": "دولار",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "50363253cd061097",
+							"text": "Now you're the seller. Someone points at a sandwich. Say it's five dollars.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "5f7982019655c72a",
+							"text": "قَدّيش حَقّو؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Ali",
+					"phrase": {
+						"arabic": "قديش حقو؟",
+						"arabicTashkeel": "قَدّيش حَقّو؟",
+						"transliteration": "addesh ha''o?",
+						"english": "how much is it?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خمسة دولار",
+							"arabicTashkeel": "خَمْسِة دولار",
+							"transliteration": "khamse dolar",
+							"english": "five dollars"
+						},
+						"accept": [
+							"خمسة دولار",
+							"خمسة",
+							"5 دولار",
+							"$5",
+							"خمس دولارات",
+							"خمسة دولارات",
+							"5$",
+							"5 دولارات"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "e59ca71ee0ba26a8",
+							"text": "خَمْسِة دولار",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "eb2869478f55a415",
+							"text": "خَمْسِة دولار",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e27e01a24a9c43f6",
+							"text": "It means: five dollars.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "26ca61b4f71d3ff8",
+								"text": "خَمْسِة",
+								"lang": "ar"
+							},
+							{
+								"clip": "1effedb8f44dfc8e",
+								"text": "دولار",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "9d3ff1561c1097a7",
+								"text": "The number, and then dollars.",
+								"lang": "en"
+							},
+							{
+								"clip": "1effedb8f44dfc8e",
+								"text": "دولار",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "At the falafel stand",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "b0fd7a1b470094bb",
+							"text": "Lunch is ready. Ask Abu Ali how much it is.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "قديش حقو؟",
+						"arabicTashkeel": "قَدّيش حَقّو؟",
+						"transliteration": "addesh ha''o?",
+						"english": "how much is it?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قديش حقو؟",
+							"arabicTashkeel": "قَدّيش حَقّو؟",
+							"transliteration": "addesh ha''o?",
+							"english": "how much is it?"
+						},
+						"accept": [
+							"قديش حقو؟",
+							"قديش حقه",
+							"أديش حقه",
+							"أديش حقو",
+							"قديش",
+							"أديش",
+							"قديش حقها",
+							"بقديش"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "5621343eec1f7c74",
+							"text": "قَدّيش حَقّو؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "58a4fc00d7607884",
+							"text": "قَدّيش حَقّو؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "59fe16537de22c49",
+							"text": "It means: how much is it?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "81c7fb892c50e283",
+								"text": "قَدّيش",
+								"lang": "ar"
+							},
+							{
+								"clip": "c98d9438e98c00f7",
+								"text": "حَقّو؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1ddae4dad5df685e",
+								"text": "How much, its price.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "27691e283813e5f6",
+							"text": "حَقّو عَشْرَة دولار",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Ali",
+					"phrase": {
+						"arabic": "حقو عشرة دولار",
+						"arabicTashkeel": "حَقّو عَشْرَة دولار",
+						"transliteration": "ha''o 'ashra dolar",
+						"english": "it's ten dollars"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fdc03c0239dd2517",
+							"text": "You make a sad face, and wait.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "3b764fb444ae0c75",
+							"text": "إِلَك تْمانْيِة",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Ali",
+					"phrase": {
+						"arabic": "إلك تمانية",
+						"arabicTashkeel": "إِلَك تْمانْيِة",
+						"transliteration": "ilak tmanye",
+						"english": "for you, eight"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "33e016ba11fd09bd",
+							"text": "What's the new price, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "إلك تمانية",
+						"arabicTashkeel": "إِلَك تْمانْيِة",
+						"transliteration": "ilak tmanye",
+						"english": "for you, eight"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "إلك تمانية",
+							"arabicTashkeel": "إِلَك تْمانْيِة",
+							"transliteration": "ilak tmanye",
+							"english": "for you, eight"
+						},
+						"accept": [
+							"eight",
+							"8",
+							"eight dollars",
+							"$8"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "acdae34f2eb77025",
+							"text": "إِلَك تْمانْيِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "85dea9754435d6bf",
+							"text": "إِلَك تْمانْيِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "33ea46747d9a8f31",
+							"text": "It means: for you, eight.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8c7a8d76b9322276",
+							"text": "Great! That works.",
+							"lang": "en"
+						},
+						{
+							"clip": "62cdec247a936853",
+							"text": "تَمام",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تمام",
+						"arabicTashkeel": "تَمام",
+						"transliteration": "tamam",
+						"english": "OK, great"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تمام",
+							"arabicTashkeel": "تَمام",
+							"transliteration": "tamam",
+							"english": "OK, great"
+						},
+						"accept": [
+							"تمام",
+							"ماشي",
+							"اوكي",
+							"طيب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "62cdec247a936853",
+							"text": "تَمام",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "192e855d19b55789",
+							"text": "تَمام",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "62f6e9ff237b0df0",
+							"text": "It means: OK, great.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "493c80f53b1e9554",
+							"text": "تْلات أَقْراص بِبَلاش",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Ali",
+					"phrase": {
+						"arabic": "تلات أقراص ببلاش",
+						"arabicTashkeel": "تْلات أَقْراص بِبَلاش",
+						"transliteration": "tlat a'ras bi-balash",
+						"english": "three falafel balls, for free"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a5d49bbcc1fe672a",
+							"text": "And he's throwing in three falafel balls for free. Thank him.",
+							"lang": "en"
+						},
+						{
+							"clip": "be18e8c629b2325c",
+							"text": "شُكْراً",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شكرا",
+						"arabicTashkeel": "شُكْراً",
+						"transliteration": "shukran",
+						"english": "thank you"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شكرا",
+							"arabicTashkeel": "شُكْراً",
+							"transliteration": "shukran",
+							"english": "thank you"
+						},
+						"accept": [
+							"شكرا",
+							"شكرا",
+							"يسلمو"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "be18e8c629b2325c",
+							"text": "شُكْراً",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2556e47ee52f48f9",
+							"text": "شُكْراً",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e593696511b74bc4",
+							"text": "It means: thank you.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your order at the falafel stand",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "f85d87ebf03086dc",
+							"text": "Now order for your whole family. Abu Ali talks fast, so listen for the numbers.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "79576ec6041be8f5",
+							"text": "You have two goals. Tell him how many sandwiches you want, and ask how much it costs. Say \"help\" if you get stuck.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're buying lunch for your family at a falafel stand in Beirut. The seller talks fast, so count carefully.",
+				"studentRole": "a customer",
+				"otherRole": "Abu Ali, a cheerful falafel seller",
+				"partner": "Abu Ali",
+				"partnerGender": "m",
+				"goalEnglish": "Order a number of sandwiches and ask the price.",
+				"missions": [
+					{
+						"text": "Order a number of sandwiches or drinks",
+						"phrase": {
+							"arabic": "تنين من فضلك",
+							"arabicTashkeel": "تْنين مِن فَضْلَك",
+							"transliteration": "tnein, min fadlak",
+							"english": "two, please"
+						},
+						"hint": {
+							"clip": "17983d4fe8070b8f",
+							"text": "تْنين مِن فَضْلَك",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask how much it costs",
+						"phrase": {
+							"arabic": "قديش حقو؟",
+							"arabicTashkeel": "قَدّيش حَقّو؟",
+							"transliteration": "addesh ha''o?",
+							"english": "how much is it?"
+						},
+						"hint": {
+							"clip": "5621343eec1f7c74",
+							"text": "قَدّيش حَقّو؟",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

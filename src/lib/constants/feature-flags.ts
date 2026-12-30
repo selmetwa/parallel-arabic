@@ -19,6 +19,21 @@ const withoutPlusTag = (email: string) => email.replace(/\+[^@]*@/, '@');
 
 /** Listed emails and their +tag variants (selmetwa+tutor@gmail.com), so one inbox can test both sides. */
 export function classroomEnabledFor(email: string | null | undefined): boolean {
-	if (CLASSROOM_OPEN) return true;
-	return !!email && CLASSROOM_EMAILS.includes(withoutPlusTag(email.trim().toLowerCase()));
+	return CLASSROOM_OPEN || onList(email, CLASSROOM_EMAILS);
+}
+
+const onList = (email: string | null | undefined, emails: string[]) =>
+	!!email && emails.includes(withoutPlusTag(email.trim().toLowerCase()));
+
+/**
+ * Voice-led speaking lessons (docs/plans/2026-12-29-guided-speaking.md). While
+ * false, only GUIDED_EMAILS get them, the /speak-arabic-with-ai page and the
+ * demo on /about; everyone else keeps the older speaking lessons, and nothing
+ * links to the page. Set true to launch.
+ */
+export const GUIDED_OPEN: boolean = false;
+export const GUIDED_EMAILS = CLASSROOM_EMAILS;
+
+export function guidedEnabledFor(email: string | null | undefined): boolean {
+	return GUIDED_OPEN || onList(email, GUIDED_EMAILS);
 }

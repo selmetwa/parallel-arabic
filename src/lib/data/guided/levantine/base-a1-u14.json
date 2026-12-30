@@ -1,0 +1,1984 @@
+{
+	"topicId": "base-a1-u14",
+	"dialect": "levantine",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "School and people",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "2d0eefed27ecbad4",
+							"text": "It's the first day at your Arabic school in Amman. You're a little early, and a little nervous. Let's get you ready.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "47f76e9b5f9ed28e",
+							"text": "The school.",
+							"lang": "en"
+						},
+						{
+							"clip": "63b00fd40bc32f20",
+							"text": "الْمَدْرَسِة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "المدرسة",
+						"arabicTashkeel": "الْمَدْرَسِة",
+						"transliteration": "il-madrase",
+						"english": "the school"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المدرسة",
+							"arabicTashkeel": "الْمَدْرَسِة",
+							"transliteration": "il-madrase",
+							"english": "the school"
+						},
+						"accept": [
+							"المدرسة",
+							"مدرسة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "63b00fd40bc32f20",
+							"text": "الْمَدْرَسِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ba203fe617c6be7c",
+							"text": "الْمَدْرَسِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ebe410ad26ccb551",
+							"text": "It means: the school.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4c9f5ffd75685de6",
+							"text": "The classroom.",
+							"lang": "en"
+						},
+						{
+							"clip": "c6e6dd37bad0a6eb",
+							"text": "الصَّفّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الصف",
+						"arabicTashkeel": "الصَّفّ",
+						"transliteration": "is-saff",
+						"english": "the classroom"
+					},
+					"note": {
+						"letter": "ص",
+						"text": "A heavy s. It makes the vowel after it sound darker"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الصف",
+							"arabicTashkeel": "الصَّفّ",
+							"transliteration": "is-saff",
+							"english": "the classroom"
+						},
+						"accept": [
+							"الصف",
+							"صف"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c6e6dd37bad0a6eb",
+							"text": "الصَّفّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3524226ac085cf06",
+							"text": "الصَّفّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "018be783bcb07ada",
+							"text": "It means: the classroom.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "7dcadf51e43d5abf",
+								"text": "The word for the melts into the heavy S.",
+								"lang": "en"
+							},
+							{
+								"clip": "3524226ac085cf06",
+								"text": "الصَّفّ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c61c4f80babbaa88",
+							"text": "A teacher.",
+							"lang": "en"
+						},
+						{
+							"clip": "02bdfab0a1f39fbf",
+							"text": "أُسْتاذ",
+							"lang": "ar"
+						},
+						{
+							"clip": "77e07d3d03691d72",
+							"text": "And if she's a woman.",
+							"lang": "en"
+						},
+						{
+							"clip": "a9d83b8c079a1c61",
+							"text": "أُسْتاذِة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أستاذة",
+						"arabicTashkeel": "أُسْتاذِة",
+						"transliteration": "ustaze",
+						"english": "a teacher (a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أستاذة",
+							"arabicTashkeel": "أُسْتاذِة",
+							"transliteration": "ustaze",
+							"english": "a teacher (a woman)"
+						},
+						"accept": [
+							"أستاذة",
+							"الأستاذة",
+							"معلمة",
+							"آنسة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a9d83b8c079a1c61",
+							"text": "أُسْتاذِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "89e094798bd36e92",
+							"text": "أُسْتاذِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "deb647ada23a4a2e",
+							"text": "It means: a teacher, a woman.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "f8e700b1f19953f0",
+								"text": "It ends with a short E.",
+								"lang": "en"
+							},
+							{
+								"clip": "89e094798bd36e92",
+								"text": "أُسْتاذِة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7ebb5e9d4ee8256e",
+							"text": "Students call their teacher by this word, usually with the first name after it. It's friendly and respectful at the same time.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "3a353646fb6636c0",
+							"text": "I'm a student. A man says",
+							"lang": "en"
+						},
+						{
+							"clip": "6d565a7036443968",
+							"text": "أَنا طالِب",
+							"lang": "ar"
+						},
+						{
+							"clip": "f1e8bb8d84d9ec60",
+							"text": "A woman says",
+							"lang": "en"
+						},
+						{
+							"clip": "be5b4bfa09a0a34e",
+							"text": "أَنا طالْبِة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أنا طالب",
+						"arabicTashkeel": "أَنا طالِب",
+						"transliteration": "ana talib",
+						"english": "I'm a student (said by a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أنا طالب",
+							"arabicTashkeel": "أَنا طالِب",
+							"transliteration": "ana talib",
+							"english": "I'm a student (said by a man)"
+						},
+						"accept": [
+							"أنا طالب",
+							"أنا طالبة",
+							"طالب",
+							"طالبة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6d565a7036443968",
+							"text": "أَنا طالِب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ad6274ea205b1391",
+							"text": "أَنا طالِب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "90120300dfa9976d",
+							"text": "It means: I'm a student, said by a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "642e996f02d751dc",
+								"text": "أَنا",
+								"lang": "ar"
+							},
+							{
+								"clip": "f831c6e0f572b3ec",
+								"text": "طالِب",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "cebb2bc4955d0aa4",
+								"text": "I, and then student.",
+								"lang": "en"
+							},
+							{
+								"clip": "ad6274ea205b1391",
+								"text": "أَنا طالِب",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3e21e06d85b3b2bc",
+							"text": "Someone at the door has a question for you.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "7f6526174ebb4de1",
+							"text": "إِنْتَ طالِب هون؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Zeina",
+					"phrase": {
+						"arabic": "إنت طالب هون؟",
+						"arabicTashkeel": "إِنْتَ طالِب هون؟",
+						"transliteration": "inta talib hon?",
+						"english": "are you a student here? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أنا طالب",
+							"arabicTashkeel": "أَنا طالِب",
+							"transliteration": "ana talib",
+							"english": "I'm a student (said by a man)"
+						},
+						"accept": [
+							"أنا طالب",
+							"أنا طالبة",
+							"طالب",
+							"طالبة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "6d565a7036443968",
+							"text": "أَنا طالِب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ad6274ea205b1391",
+							"text": "أَنا طالِب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "90120300dfa9976d",
+							"text": "It means: I'm a student, said by a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "642e996f02d751dc",
+								"text": "أَنا",
+								"lang": "ar"
+							},
+							{
+								"clip": "f831c6e0f572b3ec",
+								"text": "طالِب",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "cebb2bc4955d0aa4",
+								"text": "I, and then student.",
+								"lang": "en"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "What's in your bag?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "153cdcd4ecc06916",
+							"text": "A book.",
+							"lang": "en"
+						},
+						{
+							"clip": "2c543e75402feb48",
+							"text": "كْتاب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كتاب",
+						"arabicTashkeel": "كْتاب",
+						"transliteration": "ktab",
+						"english": "a book"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كتاب",
+							"arabicTashkeel": "كْتاب",
+							"transliteration": "ktab",
+							"english": "a book"
+						},
+						"accept": [
+							"كتاب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2c543e75402feb48",
+							"text": "كْتاب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "802f5d8fdd6b3bfb",
+							"text": "كْتاب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5e87f0261cbed03e",
+							"text": "It means: a book.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "18f7e268efbdd8bf",
+							"text": "A notebook.",
+							"lang": "en"
+						},
+						{
+							"clip": "bd7aafb404a3ca97",
+							"text": "دَفْتَر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "دفتر",
+						"arabicTashkeel": "دَفْتَر",
+						"transliteration": "daftar",
+						"english": "a notebook"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "دفتر",
+							"arabicTashkeel": "دَفْتَر",
+							"transliteration": "daftar",
+							"english": "a notebook"
+						},
+						"accept": [
+							"دفتر"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "bd7aafb404a3ca97",
+							"text": "دَفْتَر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d70559328f0a41cc",
+							"text": "دَفْتَر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "121e4c30fe792d37",
+							"text": "It means: a notebook.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d127be80f579418e",
+							"text": "A pen.",
+							"lang": "en"
+						},
+						{
+							"clip": "6c8cb413acbf4692",
+							"text": "قَلَم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قلم",
+						"arabicTashkeel": "قَلَم",
+						"transliteration": "'alam",
+						"english": "a pen"
+					},
+					"note": {
+						"letter": "ق",
+						"text": "Just a catch in the throat, so it starts straight on the vowel"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قلم",
+							"arabicTashkeel": "قَلَم",
+							"transliteration": "'alam",
+							"english": "a pen"
+						},
+						"accept": [
+							"قلم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6c8cb413acbf4692",
+							"text": "قَلَم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7f5183ea81bd23d2",
+							"text": "قَلَم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a1e3cbfe8dd2746c",
+							"text": "It means: a pen.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "947fb88085ebe38a",
+							"text": "Listen to these two.",
+							"lang": "en"
+						},
+						{
+							"clip": "6c8cb413acbf4692",
+							"text": "قَلَم",
+							"lang": "ar"
+						},
+						{
+							"clip": "2c543e75402feb48",
+							"text": "كْتاب",
+							"lang": "ar"
+						},
+						{
+							"clip": "cb2e3cd8af17b918",
+							"text": "Which one is a pen? Tell me in English, the first or the second?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "قلم",
+						"arabicTashkeel": "قَلَم",
+						"transliteration": "'alam",
+						"english": "a pen"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "قلم",
+							"arabicTashkeel": "قَلَم",
+							"transliteration": "'alam",
+							"english": "a pen"
+						},
+						"accept": [
+							"first",
+							"the first",
+							"the first one",
+							"one",
+							"1",
+							"1st"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6c8cb413acbf4692",
+							"text": "قَلَم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7f5183ea81bd23d2",
+							"text": "قَلَم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a1e3cbfe8dd2746c",
+							"text": "It means: a pen.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6cc18d04b9d88a38",
+							"text": "And a bag, from when you went shopping.",
+							"lang": "en"
+						},
+						{
+							"clip": "7447b788c82fc05c",
+							"text": "شَنْطَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شنطة",
+						"arabicTashkeel": "شَنْطَة",
+						"transliteration": "shanta",
+						"english": "a bag"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شنطة",
+							"arabicTashkeel": "شَنْطَة",
+							"transliteration": "shanta",
+							"english": "a bag"
+						},
+						"accept": [
+							"شنطة",
+							"شنطا",
+							"شنتة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7447b788c82fc05c",
+							"text": "شَنْطَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f05629d795269df0",
+							"text": "شَنْطَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4a6eb224e42b0b80",
+							"text": "It means: a bag.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fc2ba883299f4adc",
+							"text": "To say my, add that E sound at the end. So how would you say, my book?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كتابي",
+						"arabicTashkeel": "كْتابي",
+						"transliteration": "ktabi",
+						"english": "my book"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كتابي",
+							"arabicTashkeel": "كْتابي",
+							"transliteration": "ktabi",
+							"english": "my book"
+						},
+						"accept": [
+							"كتابي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "40398acda1cd9b07",
+							"text": "كْتابي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "83cd4553645df7d1",
+							"text": "كْتابي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0f9a07ce1729c642",
+							"text": "It means: my book.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "238e38d2266f3d16",
+								"text": "A book, with a long E at the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "83cd4553645df7d1",
+								"text": "كْتابي",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Do you have a pen?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "5afa3b5a75258db9",
+							"text": "For things you have with you, right now, Arabic says, with me.",
+							"lang": "en"
+						},
+						{
+							"clip": "0ce989dc52c04d3e",
+							"text": "مَعي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "معي",
+						"arabicTashkeel": "مَعي",
+						"transliteration": "ma'i",
+						"english": "with me, I have"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3b4b96296abe10cd",
+							"text": "With you, to a man.",
+							"lang": "en"
+						},
+						{
+							"clip": "a8ee866559c5639e",
+							"text": "مَعَك",
+							"lang": "ar"
+						},
+						{
+							"clip": "28c619fd55dc8ddb",
+							"text": "So, do you have a pen?",
+							"lang": "en"
+						},
+						{
+							"clip": "7bc4d4f4e5c6e862",
+							"text": "مَعَك قَلَم؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "معك قلم؟",
+						"arabicTashkeel": "مَعَك قَلَم؟",
+						"transliteration": "ma'ak 'alam?",
+						"english": "do you have a pen? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a27e2ba6d11b1800",
+							"text": "And to a woman, only the ending changes.",
+							"lang": "en"
+						},
+						{
+							"clip": "1b431e7cf8efa40d",
+							"text": "مَعِك قَلَم؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "معك قلم؟",
+						"arabicTashkeel": "مَعِك قَلَم؟",
+						"transliteration": "ma'ik 'alam?",
+						"english": "do you have a pen? (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "معك قلم؟",
+							"arabicTashkeel": "مَعِك قَلَم؟",
+							"transliteration": "ma'ik 'alam?",
+							"english": "do you have a pen? (to a woman)"
+						},
+						"accept": [
+							"معك قلم؟",
+							"معك قلم",
+							"عندك قلم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1b431e7cf8efa40d",
+							"text": "مَعِك قَلَم؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7cb68710303a9e6c",
+							"text": "مَعِك قَلَم؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d2f11d3a3d0c5801",
+							"text": "It means: do you have a pen, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "fba5259030f528c0",
+								"text": "مَعِك",
+								"lang": "ar"
+							},
+							{
+								"clip": "0ae3c514c80349c2",
+								"text": "قَلَم؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ab790e2b4f1f0af2",
+								"text": "With you, a pen.",
+								"lang": "en"
+							},
+							{
+								"clip": "7cb68710303a9e6c",
+								"text": "مَعِك قَلَم؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e8d7781ab39f3410",
+							"text": "Zeina is new here too. She's forgotten something.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "ddd2fb81c0bc0117",
+							"text": "نْسيت كْتابي",
+							"lang": "ar"
+						}
+					],
+					"who": "Zeina",
+					"phrase": {
+						"arabic": "نسيت كتابي",
+						"arabicTashkeel": "نْسيت كْتابي",
+						"transliteration": "nsit ktabi",
+						"english": "I forgot my book"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f28442a61e15b32c",
+							"text": "What did she forget, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "نسيت كتابي",
+						"arabicTashkeel": "نْسيت كْتابي",
+						"transliteration": "nsit ktabi",
+						"english": "I forgot my book"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "نسيت كتابي",
+							"arabicTashkeel": "نْسيت كْتابي",
+							"transliteration": "nsit ktabi",
+							"english": "I forgot my book"
+						},
+						"accept": [
+							"her book",
+							"book",
+							"the book",
+							"my book",
+							"a book"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "01d790870ffd72bc",
+							"text": "نْسيت كْتابي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8ef16ba8ff07288c",
+							"text": "نْسيت كْتابي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b8859e9b51d08fd3",
+							"text": "It means: I forgot my book.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9ab2e61e4b6cbc32",
+							"text": "And now she needs a pen. Say yes, I have a pen.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "37f2d25ee84403c1",
+							"text": "مَعَك قَلَم؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Zeina",
+					"phrase": {
+						"arabic": "معك قلم؟",
+						"arabicTashkeel": "مَعَك قَلَم؟",
+						"transliteration": "ma'ak 'alam?",
+						"english": "do you have a pen? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إي معي قلم",
+							"arabicTashkeel": "إِي مَعي قَلَم",
+							"transliteration": "ee, ma'i 'alam",
+							"english": "yes, I have a pen"
+						},
+						"accept": [
+							"إي معي قلم",
+							"معي قلم",
+							"اي معي",
+							"معي",
+							"ايه معي قلم",
+							"اي عندي قلم",
+							"عندي قلم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "0eddcb78ffeeb066",
+							"text": "إِي مَعي قَلَم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "556347663a14ddde",
+							"text": "إِي مَعي قَلَم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2b9f247082cd7f86",
+							"text": "It means: yes, I have a pen.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "478152cb42a66141",
+								"text": "إِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "0ce989dc52c04d3e",
+								"text": "مَعي",
+								"lang": "ar"
+							},
+							{
+								"clip": "6c8cb413acbf4692",
+								"text": "قَلَم",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1efe9b4d3fd86fd3",
+								"text": "Yes, with me, a pen.",
+								"lang": "en"
+							},
+							{
+								"clip": "0ce989dc52c04d3e",
+								"text": "مَعي",
+								"lang": "ar"
+							},
+							{
+								"clip": "6c8cb413acbf4692",
+								"text": "قَلَم",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "What do you study?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "6c852c71a18295fc",
+							"text": "What do you study? To a man.",
+							"lang": "en"
+						},
+						{
+							"clip": "119703271f4132de",
+							"text": "شو بْتِدْرُس؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شو بتدرس؟",
+						"arabicTashkeel": "شو بْتِدْرُس؟",
+						"transliteration": "shu btidrus?",
+						"english": "what do you study? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4054325a958c9d9d",
+							"text": "And to a woman, there's an extra E sound at the end.",
+							"lang": "en"
+						},
+						{
+							"clip": "68113a1037c55544",
+							"text": "شو بْتِدْرُسي؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شو بتدرسي؟",
+						"arabicTashkeel": "شو بْتِدْرُسي؟",
+						"transliteration": "shu btidrusi?",
+						"english": "what do you study? (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شو بتدرسي؟",
+							"arabicTashkeel": "شو بْتِدْرُسي؟",
+							"transliteration": "shu btidrusi?",
+							"english": "what do you study? (to a woman)"
+						},
+						"accept": [
+							"شو بتدرسي؟",
+							"شو بتدرس"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "68113a1037c55544",
+							"text": "شو بْتِدْرُسي؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8621b24cfcba913a",
+							"text": "شو بْتِدْرُسي؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "294480901bdad095",
+							"text": "It means: what do you study, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1c13b3dc73753700",
+								"text": "شو",
+								"lang": "ar"
+							},
+							{
+								"clip": "2cccce190e44638f",
+								"text": "بْتِدْرُسي؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f5cb26fdaaa1e516",
+								"text": "What, and then, you study.",
+								"lang": "en"
+							},
+							{
+								"clip": "8621b24cfcba913a",
+								"text": "شو بْتِدْرُسي؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5294e1fa6b9d0c22",
+							"text": "I study Arabic.",
+							"lang": "en"
+						},
+						{
+							"clip": "73b13700f6568b6b",
+							"text": "بِدْرُس عَرَبي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بدرس عربي",
+						"arabicTashkeel": "بِدْرُس عَرَبي",
+						"transliteration": "bidrus 'arabi",
+						"english": "I study Arabic"
+					},
+					"note": {
+						"letter": "ع",
+						"text": "Squeeze low in your throat, at the start of the second word"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بدرس عربي",
+							"arabicTashkeel": "بِدْرُس عَرَبي",
+							"transliteration": "bidrus 'arabi",
+							"english": "I study Arabic"
+						},
+						"accept": [
+							"بدرس عربي",
+							"أنا بدرس عربي",
+							"عربي",
+							"أدرس عربي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "73b13700f6568b6b",
+							"text": "بِدْرُس عَرَبي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6c27d7bc7fca7cc7",
+							"text": "بِدْرُس عَرَبي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f2479d07c1ee4448",
+							"text": "It means: I study Arabic.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "107e8bab58191f4e",
+								"text": "بِدْرُس",
+								"lang": "ar"
+							},
+							{
+								"clip": "310ebc41251750b6",
+								"text": "عَرَبي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8e8fcfd8e6387a0f",
+								"text": "I study, and then Arabic.",
+								"lang": "en"
+							},
+							{
+								"clip": "6c27d7bc7fca7cc7",
+								"text": "بِدْرُس عَرَبي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6229b875a2bc6f93",
+							"text": "That B at the front of the verb is very Levantine. It tells you that something happens regularly, or in general.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "87cb0ed0bb949c3a",
+							"text": "Zeina is curious.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "6d6708922bb28717",
+							"text": "شو بْتِدْرُس؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Zeina",
+					"phrase": {
+						"arabic": "شو بتدرس؟",
+						"arabicTashkeel": "شو بْتِدْرُس؟",
+						"transliteration": "shu btidrus?",
+						"english": "what do you study? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بدرس عربي",
+							"arabicTashkeel": "بِدْرُس عَرَبي",
+							"transliteration": "bidrus 'arabi",
+							"english": "I study Arabic"
+						},
+						"accept": [
+							"بدرس عربي",
+							"أنا بدرس عربي",
+							"عربي",
+							"أدرس عربي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "73b13700f6568b6b",
+							"text": "بِدْرُس عَرَبي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6c27d7bc7fca7cc7",
+							"text": "بِدْرُس عَرَبي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f2479d07c1ee4448",
+							"text": "It means: I study Arabic.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "107e8bab58191f4e",
+								"text": "بِدْرُس",
+								"lang": "ar"
+							},
+							{
+								"clip": "310ebc41251750b6",
+								"text": "عَرَبي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e63c7b316f14b0cc",
+								"text": "I study, Arabic.",
+								"lang": "en"
+							},
+							{
+								"clip": "107e8bab58191f4e",
+								"text": "بِدْرُس",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d50d844b987a4577",
+							"text": "Ask her the same thing.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شو بتدرسي؟",
+						"arabicTashkeel": "شو بْتِدْرُسي؟",
+						"transliteration": "shu btidrusi?",
+						"english": "what do you study? (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شو بتدرسي؟",
+							"arabicTashkeel": "شو بْتِدْرُسي؟",
+							"transliteration": "shu btidrusi?",
+							"english": "what do you study? (to a woman)"
+						},
+						"accept": [
+							"شو بتدرسي؟",
+							"شو بتدرس"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "68113a1037c55544",
+							"text": "شو بْتِدْرُسي؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8621b24cfcba913a",
+							"text": "شو بْتِدْرُسي؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "294480901bdad095",
+							"text": "It means: what do you study, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1c13b3dc73753700",
+								"text": "شو",
+								"lang": "ar"
+							},
+							{
+								"clip": "2cccce190e44638f",
+								"text": "بْتِدْرُسي؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "22dbc59295eb387f",
+								"text": "What, you study. She's a woman, so there's an extra E at the end.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9505bc3fa1abb49b",
+							"text": "بِدْرُس طِبّ",
+							"lang": "ar"
+						}
+					],
+					"who": "Zeina",
+					"phrase": {
+						"arabic": "بدرس طب",
+						"arabicTashkeel": "بِدْرُس طِبّ",
+						"transliteration": "bidrus tibb",
+						"english": "I study medicine"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "92c50108817df617",
+							"text": "Any guess what she studies, in English? It's the word a doctor would use.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بدرس طب",
+						"arabicTashkeel": "بِدْرُس طِبّ",
+						"transliteration": "bidrus tibb",
+						"english": "I study medicine"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "بدرس طب",
+							"arabicTashkeel": "بِدْرُس طِبّ",
+							"transliteration": "bidrus tibb",
+							"english": "I study medicine"
+						},
+						"accept": [
+							"medicine",
+							"doctor",
+							"medical",
+							"to be a doctor"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6147df58f5d3eb7b",
+							"text": "بِدْرُس طِبّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6921511f40a3c29d",
+							"text": "بِدْرُس طِبّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "eed91a29f3658450",
+							"text": "It means: I study medicine.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "I go to school",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "d10611975b0aa378",
+							"text": "I go to school.",
+							"lang": "en"
+						},
+						{
+							"clip": "f0575c22546d666a",
+							"text": "بْروح عَالْمَدْرَسِة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بروح عالمدرسة",
+						"arabicTashkeel": "بْروح عَالْمَدْرَسِة",
+						"transliteration": "bruh 'al-madrase",
+						"english": "I go to school"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بروح عالمدرسة",
+							"arabicTashkeel": "بْروح عَالْمَدْرَسِة",
+							"transliteration": "bruh 'al-madrase",
+							"english": "I go to school"
+						},
+						"accept": [
+							"بروح عالمدرسة",
+							"أنا بروح عالمدرسة",
+							"بروح على المدرسة",
+							"أنا بروح على المدرسة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f0575c22546d666a",
+							"text": "بْروح عَالْمَدْرَسِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "15db433e967e572b",
+							"text": "بْروح عَالْمَدْرَسِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a5533770fbfcc074",
+							"text": "It means: I go to school.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ac55b15b3eb5c4f3",
+								"text": "بْروح",
+								"lang": "ar"
+							},
+							{
+								"clip": "c374fdfc3dbdd92b",
+								"text": "عَالْمَدْرَسِة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6cecc9d06b9ab633",
+								"text": "I go, and then, to the school.",
+								"lang": "en"
+							},
+							{
+								"clip": "15db433e967e572b",
+								"text": "بْروح عَالْمَدْرَسِة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "686376ef8cd02ce4",
+							"text": "Every day.",
+							"lang": "en"
+						},
+						{
+							"clip": "66f14d1d3976f6f3",
+							"text": "كِلّ يوم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كل يوم",
+						"arabicTashkeel": "كِلّ يوم",
+						"transliteration": "kill yom",
+						"english": "every day"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كل يوم",
+							"arabicTashkeel": "كِلّ يوم",
+							"transliteration": "kill yom",
+							"english": "every day"
+						},
+						"accept": [
+							"كل يوم",
+							"كل يوم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "66f14d1d3976f6f3",
+							"text": "كِلّ يوم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f24975a65386ff5e",
+							"text": "كِلّ يوم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4c694ec907b1011e",
+							"text": "It means: every day.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d3064568429407e5",
+								"text": "كِلّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "e5214b3c0e160e46",
+								"text": "يوم",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ca9328ae13b7af51",
+							"text": "Put them together. I go to school every day.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بروح عالمدرسة كل يوم",
+						"arabicTashkeel": "بْروح عَالْمَدْرَسِة كِلّ يوم",
+						"transliteration": "bruh 'al-madrase kill yom",
+						"english": "I go to school every day"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بروح عالمدرسة كل يوم",
+							"arabicTashkeel": "بْروح عَالْمَدْرَسِة كِلّ يوم",
+							"transliteration": "bruh 'al-madrase kill yom",
+							"english": "I go to school every day"
+						},
+						"accept": [
+							"بروح عالمدرسة كل يوم",
+							"كل يوم بروح عالمدرسة",
+							"بروح على المدرسة كل يوم",
+							"أنا بروح عالمدرسة كل يوم",
+							"كل يوم بروح على المدرسة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "fc6b9cdda1aae564",
+							"text": "بْروح عَالْمَدْرَسِة كِلّ يوم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4525ccb083f0338b",
+							"text": "بْروح عَالْمَدْرَسِة كِلّ يوم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5bbf3c3262ce106d",
+							"text": "It means: I go to school every day.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ac55b15b3eb5c4f3",
+								"text": "بْروح",
+								"lang": "ar"
+							},
+							{
+								"clip": "c374fdfc3dbdd92b",
+								"text": "عَالْمَدْرَسِة",
+								"lang": "ar"
+							},
+							{
+								"clip": "d3064568429407e5",
+								"text": "كِلّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "e5214b3c0e160e46",
+								"text": "يوم",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "afbb528ad480d4d6",
+								"text": "I go, to the school, every day.",
+								"lang": "en"
+							},
+							{
+								"clip": "4525ccb083f0338b",
+								"text": "بْروح عَالْمَدْرَسِة كِلّ يوم",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "In the corridor",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "26f132073e7b0dfa",
+							"text": "The bell has rung, and you're lost. Where's the classroom?",
+							"lang": "en"
+						},
+						{
+							"clip": "6f6abe72ce39dead",
+							"text": "وَين الصَّفّ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "وين الصف؟",
+						"arabicTashkeel": "وَين الصَّفّ؟",
+						"transliteration": "wen is-saff?",
+						"english": "where's the classroom?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "وين الصف؟",
+							"arabicTashkeel": "وَين الصَّفّ؟",
+							"transliteration": "wen is-saff?",
+							"english": "where's the classroom?"
+						},
+						"accept": [
+							"وين الصف؟",
+							"الصف وين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6f6abe72ce39dead",
+							"text": "وَين الصَّفّ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "653d1b3c81f30236",
+							"text": "وَين الصَّفّ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f60c99f3b7ee773f",
+							"text": "It means: where's the classroom?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a1e5ad80bde224a1",
+								"text": "وَين",
+								"lang": "ar"
+							},
+							{
+								"clip": "a8a9ac2e4bee91df",
+								"text": "الصَّفّ؟",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5199164881144323",
+							"text": "فوق عَالْيَمين",
+							"lang": "ar"
+						}
+					],
+					"who": "Zeina",
+					"phrase": {
+						"arabic": "فوق عاليمين",
+						"arabicTashkeel": "فوق عَالْيَمين",
+						"transliteration": "fo' 'al-yamin",
+						"english": "upstairs, on the right"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6be258e147bf9026",
+							"text": "Where is it, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "فوق عاليمين",
+						"arabicTashkeel": "فوق عَالْيَمين",
+						"transliteration": "fo' 'al-yamin",
+						"english": "upstairs, on the right"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "فوق عاليمين",
+							"arabicTashkeel": "فوق عَالْيَمين",
+							"transliteration": "fo' 'al-yamin",
+							"english": "upstairs, on the right"
+						},
+						"accept": [
+							"upstairs",
+							"upstairs on the right",
+							"on the right",
+							"up",
+							"right",
+							"above"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ce95cce636515566",
+							"text": "فوق عَالْيَمين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c65b567094deb2b3",
+							"text": "فوق عَالْيَمين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "265f4c516ca56818",
+							"text": "It means: upstairs, on the right.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "87c83a5e1095c24b",
+							"text": "Now ask, who's the teacher?",
+							"lang": "en"
+						},
+						{
+							"clip": "968c8867d6cba7e0",
+							"text": "مين الأُسْتاذ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مين الأستاذ؟",
+						"arabicTashkeel": "مين الأُسْتاذ؟",
+						"transliteration": "min il-ustaz?",
+						"english": "who's the teacher?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مين الأستاذ؟",
+							"arabicTashkeel": "مين الأُسْتاذ؟",
+							"transliteration": "min il-ustaz?",
+							"english": "who's the teacher?"
+						},
+						"accept": [
+							"مين الأستاذ؟",
+							"مين الأستاذة",
+							"مين المعلم",
+							"مين المعلمة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "968c8867d6cba7e0",
+							"text": "مين الأُسْتاذ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f20b4c007752af5b",
+							"text": "مين الأُسْتاذ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cb831584a2859919",
+							"text": "It means: who's the teacher?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "225a62f752e58906",
+								"text": "مين",
+								"lang": "ar"
+							},
+							{
+								"clip": "61952802f66ac1fd",
+								"text": "الأُسْتاذ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "2f654f207217567c",
+								"text": "Who, and then the teacher.",
+								"lang": "en"
+							},
+							{
+								"clip": "f20b4c007752af5b",
+								"text": "مين الأُسْتاذ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "64b0e5accf9e8faa",
+							"text": "اِسْما رَنا",
+							"lang": "ar"
+						}
+					],
+					"who": "Zeina",
+					"phrase": {
+						"arabic": "اسما رنا",
+						"arabicTashkeel": "اِسْما رَنا",
+						"transliteration": "isma rana",
+						"english": "her name is Rana"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5a1e05cc074fd4fe",
+							"text": "You run upstairs, and there's nobody there. Wrong floor. Ask again.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "وين الصف؟",
+						"arabicTashkeel": "وَين الصَّفّ؟",
+						"transliteration": "wen is-saff?",
+						"english": "where's the classroom?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "وين الصف؟",
+							"arabicTashkeel": "وَين الصَّفّ؟",
+							"transliteration": "wen is-saff?",
+							"english": "where's the classroom?"
+						},
+						"accept": [
+							"وين الصف؟",
+							"الصف وين"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "6f6abe72ce39dead",
+							"text": "وَين الصَّفّ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "653d1b3c81f30236",
+							"text": "وَين الصَّفّ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f60c99f3b7ee773f",
+							"text": "It means: where's the classroom?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a1e5ad80bde224a1",
+								"text": "وَين",
+								"lang": "ar"
+							},
+							{
+								"clip": "a8a9ac2e4bee91df",
+								"text": "الصَّفّ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ba6605355fb44501",
+								"text": "Where, and then the classroom.",
+								"lang": "en"
+							},
+							{
+								"clip": "c6e6dd37bad0a6eb",
+								"text": "الصَّفّ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your first day with Zeina",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "5cb35013a76ec4b2",
+							"text": "Now your real first day. You meet Zeina in the corridor, and she's just as lost as you are.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "0f00789a6ec22b6e",
+							"text": "You have two goals. Tell her what you study, and ask where the classroom is. Say \"help\" if you get stuck.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "It's your first day at an Arabic language school in Amman. You meet a new classmate in the corridor.",
+				"studentRole": "a new student",
+				"otherRole": "Zeina, another new student",
+				"partner": "Zeina",
+				"partnerGender": "f",
+				"goalEnglish": "Talk about school, what you study, and find your classroom.",
+				"missions": [
+					{
+						"text": "Say what you study",
+						"phrase": {
+							"arabic": "بدرس عربي",
+							"arabicTashkeel": "بِدْرُس عَرَبي",
+							"transliteration": "bidrus 'arabi",
+							"english": "I study Arabic"
+						},
+						"hint": {
+							"clip": "73b13700f6568b6b",
+							"text": "بِدْرُس عَرَبي",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask where the classroom is",
+						"phrase": {
+							"arabic": "وين الصف؟",
+							"arabicTashkeel": "وَين الصَّفّ؟",
+							"transliteration": "wen is-saff?",
+							"english": "where's the classroom?"
+						},
+						"hint": {
+							"clip": "6f6abe72ce39dead",
+							"text": "وَين الصَّفّ؟",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

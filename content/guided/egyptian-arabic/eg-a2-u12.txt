@@ -1,0 +1,138 @@
+# eg-a2-u12 Animals (A2), guided.
+@partner Youssef | m
+
+@phrase lion | أَسَد | asad | a lion
+@phrase thats-lion | دَه أَسَد | da asad | that's a lion | أسد
+@phrase tiger | نِمْر | nimr | a tiger
+@phrase bear | دِبّ | dibb | a bear | ديب ; دوب
+@phrase wolf | دِيب | deeb | a wolf | ذئب ; ديب
+@phrase cheetah | فَهْد | fahd | a cheetah
+@phrase crocodile | تِمْسَاح | timsaah | a crocodile
+@phrase snake | تِعْبَان | ti'baan | a snake | ثعبان
+@phrase monkey | قِرْد | 'ird | a monkey
+@phrase where-monkey | الْقِرْد فِين؟ | il-'ird feen? | where's the monkey? | فين القرد
+@phrase animal | حَيَوَان | hayawaan | an animal
+@phrase predator | حَيَوَان مُفْتَرِس | hayawaan muftaris | a predator, a wild animal
+@phrase jungle | غَابَة | ghaaba | a jungle, a forest
+@phrase in-jungle | فِي الْغَابَة | fil-ghaaba | in the jungle | عايش في الغابة ; بيعيش في الغابة
+@phrase meat | لَحْمَة | lahma | meat
+@phrase eats-meat | بِيَاكُل لَحْمَة | biyaakul lahma | it eats meat | هو بياكل لحمة ; بياكل لحم ; الأسد بياكل لحمة
+@phrase hunts | بِيِصْطَاد | biyistaad | it hunts
+@phrase dangerous | خَطِير | khateer | dangerous
+@phrase strong | قَوِي | 'awi | strong | أوي
+@phrase very-dangerous | خَطِير جِدًّا | khateer giddan | very dangerous | أيوه خطير جدا ; خطير أوي ; خطير قوي ; هو خطير جدا
+@phrase crocodile-dangerous | التِّمْسَاح خَطِير | it-timsaah khateer | the crocodile is dangerous | أيوه التمساح خطير ; التمساح خطير جدا ; التمساح خطير أوي
+@phrase lion-strong | الْأَسَد قَوِي | il-asad 'awi | the lion is strong | الأسد قوي جدا ; الأسد أوي
+@phrase look | بُصّ | buss | look! (to a boy or man)
+@phrase what-animal-q | الْحَيَوَان دَه إِيه؟ | il-hayawaan da eh? | what's this animal?
+@phrase live-q | الْأَسَد عَايِش فِين؟ | il-asad 'aayish feen? | where does the lion live?
+@phrase eats-q | وِبِيَاكُل إِيه؟ | w-biyaakul eh? | and what does it eat?
+@phrase crocodile-q | التِّمْسَاح خَطِير؟ | it-timsaah khateer? | is the crocodile dangerous?
+@phrase scared | أَنَا خَايِف مِن التِّعْبَان | ana khaayif min it-ti'baan | I'm scared of the snake (a boy or man)
+@phrase dont-worry | مَتْخَافْش | matkhafsh | don't be scared (to a boy or man) | ما تخافش ; متخافش ; ما تخفش
+
+@section The big cats
+T: You're taking a child to the zoo today, so be ready for a lot of questions. The king first. A lion. {lion}
+YOU: lion
+T: A tiger. {tiger}
+YOU: tiger
+HELP: Put the M and the R together at the end. {tiger:slow}
+T: A cheetah. {cheetah}
+YOU: cheetah
+HELP: Say the H clearly, even before the D. {cheetah:slow}
+T: Those first and last ones are also boys' names, because they sound brave.
+T: Now point to one. That's a lion.
+YOU: thats-lion recall
+HELP: That, a lion. {thats-lion:slow}
+
+@section Bears, wolves, monkeys
+T: A bear. {bear}
+YOU: bear
+T: A wolf. {wolf}
+YOU: wolf
+T: Those two are easy to mix up. The bear is short, the wolf is long. {bear} {wolf}
+T: A monkey. {monkey}
+NOTE: ق | In Egypt, usually just a catch in the throat
+YOU: monkey
+HELP: A catch, a short vowel, and then R and D together. {monkey:slow}
+T: Ask where the monkey is. Egyptians often put where at the end.
+YOU: where-monkey recall
+HELP: The monkey, where. {where-monkey:slow}
+
+@section Cold blood
+T: A crocodile. {crocodile}
+NOTE: ح | A breathy h, at the very end
+YOU: crocodile
+HELP: Keep breathing out at the end. {crocodile:slow}
+T: The ancient Egyptians had a crocodile god, called Sobek. Crocodiles still live in the south, in the lake behind the High Dam.
+T: A snake. {snake}
+YOU: snake
+HELP: There's a squeeze in the middle. {snake:slow}
+T: Careful. It's one small sound away from the word for tired.
+T: What is this one, in English? {crocodile}
+ENG: crocodile | crocodile ; a crocodile ; the crocodile ; alligator ; crocodiles
+
+@section Hunters
+T: An animal. {animal}
+YOU: animal
+T: A jungle, or a forest. {jungle}
+NOTE: غ | Like a soft gargle, similar to a French r
+YOU: jungle
+T: And, in the jungle?
+YOU: in-jungle recall
+HELP: In, the jungle. {in-jungle:slow}
+T: It hunts. {hunts}
+YOU: hunts
+HELP: A heavy S and a heavy T, side by side. {hunts:slow}
+T: You know, he eats, and Arabic uses he for a lion as well. Meat is. {meat}
+YOU: meat
+T: So, it eats meat.
+YOU: eats-meat recall
+HELP: He eats, meat. {eats-meat:slow}
+T: And the word for a predator. {predator}
+YOU: predator
+
+@section Dangerous and strong
+T: Dangerous. {dangerous}
+YOU: dangerous
+HELP: A rasp, then a heavy T. {dangerous:slow}
+T: Very dangerous. This is another way to say very, and it also comes second. {very-dangerous}
+YOU: very-dangerous
+T: Strong. {strong}
+YOU: strong
+T: It sounds just like the first word you learned for very. Same root, different job.
+T: Now say, the lion is strong.
+YOU: lion-strong recall
+HELP: The lion, strong. {lion-strong:slow}
+
+@section At the zoo with Youssef
+T: Youssef is eight, and he's pulling your sleeve.
+M: {look}
+M: {what-animal-q}
+T: It's big, with a lot of hair around its face. Tell him what it is.
+YOU: thats-lion recall
+HELP: That, a lion.
+M: {live-q}
+T: He wants to know where lions live. Tell him, in the jungle.
+YOU: in-jungle recall
+HELP: In, the jungle.
+M: {eats-q}
+T: Tell him it eats meat.
+YOU: eats-meat recall
+HELP: He eats, meat.
+M: {crocodile-q}
+T: What's his question, in English?
+ENG: crocodile-q | is the crocodile dangerous ; is a crocodile dangerous ; are crocodiles dangerous ; if the crocodile is dangerous ; is it dangerous ; crocodile dangerous
+T: His hand is on the fence. Tell him it's very dangerous.
+YOU: very-dangerous recall
+HELP: Dangerous, very. {very-dangerous:slow}
+M: {scared}
+T: He's scared of the snake. Here's, don't be scared. It's that same M and S H, wrapped around the verb. {dont-worry}
+YOU: dont-worry
+HELP: M at the front, S H at the end. {dont-worry:slow}
+
+@section One more animal
+T: Now walk around with him by yourself. Youssef has a question about every single animal.
+T: You have two goals. Tell him the name of an animal, and say something about it, like what it eats, or if it's dangerous. Say "help" if you need it.
+@mission thats-lion | Name an animal
+@mission crocodile-dangerous | Say something about an animal

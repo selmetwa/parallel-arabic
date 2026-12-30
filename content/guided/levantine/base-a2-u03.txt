@@ -1,0 +1,133 @@
+# base-a2-u03 The Kitchen and Its Tools (A2), guided.
+@partner Teta Nawal | f
+
+@phrase kitchen | الْمَطْبَخ | il-matbakh | the kitchen | مطبخ
+@phrase pot | طَنْجَرَة | tanjara | a cooking pot | طنجره
+@phrase big-pot | طَنْجَرَة كْبيرِة | tanjara kbire | a big pot | طنجرة كبيرة
+@phrase pan | مِقْلايِة | mi'laye | a frying pan | مقلاية ; مقلاي
+@phrase knife | سِكّينِة | sikkine | a knife | سكين ; سكينة
+@phrase with-knife | بِالسِّكّينِة | bis-sikkine | with the knife | بسكينة ; بالسكين
+@phrase spoon | مَعْلَقَة | ma'la'a | a spoon | ملعقة ; معلقه
+@phrase fork | شَوْكِة | shoke | a fork | شوكة
+@phrase spoon-fork | مَعْلَقَة وْشَوْكِة | ma'la'a w-shoke | a spoon and a fork | معلقة وشوكة ; ملعقة وشوكة
+@phrase plate | صَحِن | sahin | a plate | صحن
+@phrase plates | صُحون | suhun | plates | صحون
+@phrase glass | كاسِة | kase | a glass | كاسة ; كأس ; كاس
+@phrase four-plates | أَرْبَع صُحون | arba' suhun | four plates | أربعة صحون ; 4 صحون
+@phrase fridge | الْبَرّاد | il-barrad | the fridge | براد ; التلاجة
+@phrase in-fridge | بِالْبَرّاد | bil-barrad | in the fridge | في البراد ; بالتلاجة
+@phrase stove | الْغاز | il-ghaz | the stove | غاز
+@phrase oven | الْفُرُن | il-furun | the oven | فرن
+@phrase want-cook | بَدّي إِطْبُخ | baddi itbukh | I want to cook | بدي أطبخ ; بدي اطبخ
+@phrase what-need | شو بَدْنا؟ | shu badna? | what do we need? | شو بدنا ; شو لازمنا
+@phrase where-knife | وَين السِّكّينِة؟ | wen is-sikkine? | where's the knife? | وين السكينة ; وين السكين
+@phrase clean | نْضيف | ndif | clean | نظيف
+@phrase dirty | وِسِخ | wisikh | dirty | وسخ
+@phrase i-wash | بَغْسِل الصُّحون | baghsil is-suhun | I'll wash the plates | أنا بغسل الصحون ; أنا بغسل ; بغسل صحون
+@phrase bring | جيب مَعْلَقَة وْشَوْكِة | jib ma'la'a w-shoke | bring a spoon and a fork (to a man)
+@phrase need-pot | بَدْنا طَنْجَرَة كْبيرِة | badna tanjara kbire | we need a big pot
+@phrase where-milk | وَين الْحَليب؟ | wen il-halib? | where's the milk?
+@phrase plates-dirty | الصُّحون وِسْخين | is-suhun wiskhin | the plates are dirty
+@phrase bless | يِسْلَمو إيدَيْك | yislamu ideik | bless your hands
+
+@section Pots and pans
+T: Your friend's grandmother is going to teach you to cook. She's from the mountains above Zahle, and nobody leaves her kitchen hungry. The kitchen. {kitchen}
+YOU: kitchen
+HELP: A heavy T, and a raspy ending. {kitchen:slow}
+T: A cooking pot. {pot}
+NOTE: ط | A heavy t. The tongue is wide, and the vowel sounds darker
+YOU: pot
+HELP: A heavy T, then a soft J. {pot:slow}
+T: A big pot. {big-pot}
+YOU: big-pot
+T: And a frying pan. {pan}
+YOU: pan
+HELP: There's a little stop in the throat before the L. {pan:slow}
+T: Which one is this, in English? {pan}
+ENG: pan | frying pan ; a frying pan ; pan ; a pan ; the frying pan
+
+@section Knife, spoon, fork
+T: A knife. {knife}
+YOU: knife
+HELP: Hold the K a little longer. {knife:slow}
+T: With the knife. {with-knife}
+YOU: with-knife
+T: A spoon. This one is a workout for your throat. {spoon}
+NOTE: ع | First a squeeze, then after the L, a clean stop
+YOU: spoon
+HELP: Take it in pieces. {spoon:slow}
+T: A fork. It also means a thorn. {fork}
+YOU: fork
+T: Now say, a spoon and a fork.
+YOU: spoon-fork recall
+HELP: The spoon first, then the fork. {spoon-fork:slow}
+
+@section Setting the table
+T: A plate. {plate}
+NOTE: ص | A heavy s, further back in the mouth
+YOU: plate
+HELP: A heavy S, then a breathy H. {plate:slow}
+T: More than one, and the word gets rearranged. Plates. {plates}
+YOU: plates
+T: You know the number four. Try, four plates.
+YOU: four-plates recall
+HELP: Four, and then, plates. {four-plates:slow}
+T: A glass. {glass}
+YOU: glass
+
+@section Hot and cold
+T: The stove. People simply call it the gas. {stove}
+NOTE: غ | A raspy sound, like a light gargle
+YOU: stove
+T: The oven. {oven}
+YOU: oven
+T: The fridge. It comes from the word for cold. {fridge}
+YOU: fridge
+T: And how would you say, in the fridge?
+YOU: in-fridge recall
+HELP: Put a short B sound on the front. {in-fridge:slow}
+
+@section I want to cook
+T: I want to cook. {want-cook}
+YOU: want-cook
+HELP: I want, and then, I cook. {want-cook:slow}
+T: What do we need? {what-need}
+YOU: what-need
+T: Now ask where the knife is.
+YOU: where-knife recall
+HELP: Where, and then, the knife. {where-knife:slow}
+
+@section Lentils and onions
+T: You're making lentils and rice with fried onions, one of the oldest dishes in the region. Ask her what you need.
+YOU: what-need recall
+HELP: What, and then, we want. {what-need:slow}
+M: {need-pot}
+T: What does she need, in English?
+ENG: need-pot | a big pot ; big pot ; a pot ; pot ; we need a big pot
+M: {bring}
+T: And what should you bring?
+ENG: bring | a spoon and a fork ; spoon and fork ; spoon and a fork ; a fork and a spoon ; fork and spoon ; bring a spoon and a fork
+M: {where-milk}
+T: Tell her, in the fridge.
+YOU: in-fridge recall
+HELP: In, the fridge. {fridge}
+
+@section After dinner
+T: Dirty. {dirty}
+YOU: dirty
+T: Clean. {clean}
+YOU: clean
+HELP: It starts with an N and a D together. {clean:slow}
+M: {plates-dirty}
+T: Offer to help. I'll wash the plates. {i-wash}
+YOU: i-wash
+HELP: I wash, and then, the plates. {i-wash:slow}
+M: {bless}
+T: She just blessed your hands. People say it to anyone who cooks, or helps, or makes something for them.
+
+@section Cooking on your own
+T: Tomorrow you're cooking, and she's watching from her chair. She will have opinions.
+T: You have two goals. Ask where something is, or what you need. And tell her you want to cook, or offer to wash up. Say "help" if you need it.
+@mission what-need | Ask what you need
+@mission where-knife | Ask where a kitchen tool is
+@mission want-cook | Say you want to cook, or offer to wash up

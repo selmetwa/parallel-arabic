@@ -15,6 +15,7 @@
 	import LessonWriteStep from '$lib/components/lesson-v2/LessonWriteStep.svelte';
 	import LessonSayLine from '$lib/components/lesson-v2/LessonSayLine.svelte';
 	import LessonRespondStep from '$lib/components/lesson-v2/LessonRespondStep.svelte';
+	import GuidedLesson from '$lib/components/lesson-v2/GuidedLesson.svelte';
 	import LessonConversationStep from '$lib/components/lesson-v2/LessonConversationStep.svelte';
 	import { SPEAK_PREFIX } from '$lib/constants/lesson-tracks';
 	import { trackEvent } from '$lib/analytics';
@@ -76,7 +77,10 @@
 
 	// Seed the step index from the prop once; subsequent navigation is local.
 	// Clamped: a saved position can point past the end after a lesson is rebuilt shorter.
-	let currentStepIndex = $state(untrack(() => Math.max(0, Math.min(initialStep ?? 0, lesson.steps.length - 1))));
+	// A position past the end was saved in a longer version of this lesson: start over.
+	let currentStepIndex = $state(
+		untrack(() => ((initialStep ?? 0) < lesson.steps.length ? Math.max(0, initialStep ?? 0) : 0))
+	);
 	let currentStep = $derived(lesson.steps[currentStepIndex]);
 	let totalSteps = $derived(lesson.steps.length);
 	let progress = $derived(Math.round(((currentStepIndex + 1) / totalSteps) * 100));
@@ -95,6 +99,7 @@
 
 	// A short label for the current step, shown in the header eyebrow.
 	const STEP_LABELS: Record<string, string> = {
+		guided: '',
 		content: 'Learn',
 		'vocab-intro': 'New words',
 		'multiple-choice': 'Quiz',
@@ -120,6 +125,8 @@
 
 	// Speaking-track lessons: all listening and speaking, tracked as `speak:<topicId>`.
 	let isSpeaking = $derived(lesson.track === 'speaking');
+	// Speaking lessons led by the voice tutor: every step is a section it plays by itself.
+	let guidedSteps = $derived(lesson.steps.filter((s) => s.type === 'guided'));
 	let progressTopicId = $derived(isSpeaking ? `${SPEAK_PREFIX}${lesson.topicId}` : lesson.topicId);
 
 	/** Where in the lesson they are, for analytics. */
@@ -145,7 +152,12 @@
 	// The grammar the lesson teaches: shown before step 1, then one tap away.
 	let grammarTopics = $derived(grammarForLesson(lesson.topicId, lesson.dialect));
 	let grammarIntro = $state(
-		untrack(() => (initialStep ?? 0) === 0 && grammarForLesson(lesson.topicId, lesson.dialect).length > 0)
+		untrack(
+			() =>
+				(initialStep ?? 0) === 0 &&
+				lesson.steps[0]?.type !== 'guided' &&
+				grammarForLesson(lesson.topicId, lesson.dialect).length > 0
+		)
 	);
 	let grammarOpen = $state(untrack(() => grammarIntro));
 
@@ -350,7 +362,7 @@
 				title="Tashkeel"
 				dir="rtl">حَ</button>
 		</div>
-		{#if !showCongratulations}
+		{#if !showCongratulations && !guidedSteps.length}
 			<button class="ghost skip" onclick={goNext}>Skip ›</button>
 		{/if}
 	</div>
@@ -393,6 +405,22 @@
 					<button class="primary" onclick={handleFinish}>Finish &amp; continue</button>
 				{/if}
 				<TodayNext justFinished="lesson" beforeGo={markComplete} />
+			</div>
+		{:else if guidedSteps.length}
+			<div class="step">
+				<section class="card pad">
+					<GuidedLesson
+						steps={guidedSteps}
+						current={currentStepIndex}
+						topicId={lesson.topicId}
+						{dialect}
+						level={lesson.level}
+						{showTransliteration}
+						{showTashkeel}
+						onStep={goNext}
+						onDone={goNext}
+					/>
+				</section>
 			</div>
 		{:else}
 			{#key currentStepIndex}

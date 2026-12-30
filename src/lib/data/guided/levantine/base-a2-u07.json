@@ -1,0 +1,1914 @@
+{
+	"topicId": "base-a2-u07",
+	"dialect": "levantine",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Hot and cold",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "abc0f060a5be3739",
+							"text": "Your friend Mazen is calling from Beirut, and he's about to brag about the sunshine. The weather.",
+							"lang": "en"
+						},
+						{
+							"clip": "0b8f295d16c4c051",
+							"text": "الطَّقْس",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الطقس",
+						"arabicTashkeel": "الطَّقْس",
+						"transliteration": "it-ta's",
+						"english": "the weather"
+					},
+					"note": {
+						"letter": "ط",
+						"text": "A heavy t, then a small stop in the throat before the S"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الطقس",
+							"arabicTashkeel": "الطَّقْس",
+							"transliteration": "it-ta's",
+							"english": "the weather"
+						},
+						"accept": [
+							"الطقس",
+							"طقس",
+							"الطقس"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0b8f295d16c4c051",
+							"text": "الطَّقْس",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ba6406471a35aa05",
+							"text": "الطَّقْس",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1be8fbd5b56b78e7",
+							"text": "It means: the weather.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "9b69e5b573694db8",
+								"text": "A heavy T, a stop, and an S.",
+								"lang": "en"
+							},
+							{
+								"clip": "ba6406471a35aa05",
+								"text": "الطَّقْس",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "dc03cb8a9ab05251",
+							"text": "Hot.",
+							"lang": "en"
+						},
+						{
+							"clip": "4a6a46013d308e7b",
+							"text": "شوب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شوب",
+						"arabicTashkeel": "شوب",
+						"transliteration": "shob",
+						"english": "hot"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شوب",
+							"arabicTashkeel": "شوب",
+							"transliteration": "shob",
+							"english": "hot"
+						},
+						"accept": [
+							"شوب",
+							"الدنيا شوب",
+							"شوب كتير"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4a6a46013d308e7b",
+							"text": "شوب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2ae3053480fcdbd6",
+							"text": "شوب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "642565258eaf4c7f",
+							"text": "It means: hot.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8407216525c60bea",
+							"text": "That's a word for the weather, not for soup or coffee. Now, cold.",
+							"lang": "en"
+						},
+						{
+							"clip": "3211e7db32b3b8f0",
+							"text": "بَرْد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "برد",
+						"arabicTashkeel": "بَرْد",
+						"transliteration": "bard",
+						"english": "cold"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "برد",
+							"arabicTashkeel": "بَرْد",
+							"transliteration": "bard",
+							"english": "cold"
+						},
+						"accept": [
+							"برد",
+							"برد",
+							"الدنيا برد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3211e7db32b3b8f0",
+							"text": "بَرْد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "84a0953dd5774051",
+							"text": "بَرْد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e259e683be7d9ee3",
+							"text": "It means: cold.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7aa452d81a88757d",
+							"text": "Very cold. You already know the word for very.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "برد كتير",
+						"arabicTashkeel": "بَرْد كْتير",
+						"transliteration": "bard ktir",
+						"english": "very cold"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "برد كتير",
+							"arabicTashkeel": "بَرْد كْتير",
+							"transliteration": "bard ktir",
+							"english": "very cold"
+						},
+						"accept": [
+							"برد كتير",
+							"كتير برد",
+							"برد كتير"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "f35e9b5262a8536d",
+							"text": "بَرْد كْتير",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fac54e267e971734",
+							"text": "بَرْد كْتير",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "22d130547fd629c3",
+							"text": "It means: very cold.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3211e7db32b3b8f0",
+								"text": "بَرْد",
+								"lang": "ar"
+							},
+							{
+								"clip": "d356cefa5da044ac",
+								"text": "كْتير",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6399551398190714",
+								"text": "Cold, and then, very.",
+								"lang": "en"
+							},
+							{
+								"clip": "fac54e267e971734",
+								"text": "بَرْد كْتير",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7199529bac6eedca",
+							"text": "What's the weather like, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "3087105afc6e06b5",
+							"text": "هون شوب كْتير",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هون شوب كتير",
+						"arabicTashkeel": "هون شوب كْتير",
+						"transliteration": "hon shob ktir",
+						"english": "it's very hot here"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "هون شوب كتير",
+							"arabicTashkeel": "هون شوب كْتير",
+							"transliteration": "hon shob ktir",
+							"english": "it's very hot here"
+						},
+						"accept": [
+							"hot",
+							"very hot",
+							"it's hot",
+							"it's very hot",
+							"it's very hot here",
+							"it's hot here"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3087105afc6e06b5",
+							"text": "هون شوب كْتير",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "af7a89bf9c2dff83",
+							"text": "هون شوب كْتير",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0bae5fa02225f4ad",
+							"text": "It means: it's very hot here.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Sun and clouds",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "665284b472dda5a1",
+							"text": "Sunny.",
+							"lang": "en"
+						},
+						{
+							"clip": "341d04523d1b5415",
+							"text": "مِشْمِس",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مشمس",
+						"arabicTashkeel": "مِشْمِس",
+						"transliteration": "mishmis",
+						"english": "sunny"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مشمس",
+							"arabicTashkeel": "مِشْمِس",
+							"transliteration": "mishmis",
+							"english": "sunny"
+						},
+						"accept": [
+							"مشمس",
+							"مشمس",
+							"شمس"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "341d04523d1b5415",
+							"text": "مِشْمِس",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b7db82bbf5ec39c0",
+							"text": "مِشْمِس",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fe2c8ab2f090b967",
+							"text": "It means: sunny.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "238fdc42ab7b594c",
+							"text": "Cloudy.",
+							"lang": "en"
+						},
+						{
+							"clip": "b063359af09d0a71",
+							"text": "غايِم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "غايم",
+						"arabicTashkeel": "غايِم",
+						"transliteration": "ghayim",
+						"english": "cloudy"
+					},
+					"note": {
+						"letter": "غ",
+						"text": "A raspy sound, like a light gargle"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "غايم",
+							"arabicTashkeel": "غايِم",
+							"transliteration": "ghayim",
+							"english": "cloudy"
+						},
+						"accept": [
+							"غايم",
+							"غيم",
+							"مغيم",
+							"غايم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b063359af09d0a71",
+							"text": "غايِم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d289f52580e114dc",
+							"text": "غايِم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "62cb4861483ca4da",
+							"text": "It means: cloudy.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "09e9f7cb56a98835",
+								"text": "Gargle lightly, then a long A.",
+								"lang": "en"
+							},
+							{
+								"clip": "d289f52580e114dc",
+								"text": "غايِم",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "64c78f1b0c94ccc3",
+							"text": "The weather is nice.",
+							"lang": "en"
+						},
+						{
+							"clip": "bcc92a172ad968f6",
+							"text": "الطَّقْس حِلو",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الطقس حلو",
+						"arabicTashkeel": "الطَّقْس حِلو",
+						"transliteration": "it-ta's hilu",
+						"english": "the weather is nice"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الطقس حلو",
+							"arabicTashkeel": "الطَّقْس حِلو",
+							"transliteration": "it-ta's hilu",
+							"english": "the weather is nice"
+						},
+						"accept": [
+							"الطقس حلو",
+							"الجو حلو",
+							"الطقس حلو كتير"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "bcc92a172ad968f6",
+							"text": "الطَّقْس حِلو",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "39677eaa2c1bf287",
+							"text": "الطَّقْس حِلو",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "307cbfcfb79fdfca",
+							"text": "It means: the weather is nice.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0b8f295d16c4c051",
+								"text": "الطَّقْس",
+								"lang": "ar"
+							},
+							{
+								"clip": "223f3936ff0f5ae1",
+								"text": "حِلو",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "955bd3cf938cd55b",
+							"text": "Now make it negative. The weather isn't nice.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الطقس مش حلو",
+						"arabicTashkeel": "الطَّقْس مِش حِلو",
+						"transliteration": "it-ta's mish hilu",
+						"english": "the weather isn't nice"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الطقس مش حلو",
+							"arabicTashkeel": "الطَّقْس مِش حِلو",
+							"transliteration": "it-ta's mish hilu",
+							"english": "the weather isn't nice"
+						},
+						"accept": [
+							"الطقس مش حلو",
+							"الجو مش حلو",
+							"الطقس مو حلو"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "55068340c82ea537",
+							"text": "الطَّقْس مِش حِلو",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fcae1e8f2ce62b27",
+							"text": "الطَّقْس مِش حِلو",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4551c79c5a83400f",
+							"text": "It means: the weather isn't nice.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0b8f295d16c4c051",
+								"text": "الطَّقْس",
+								"lang": "ar"
+							},
+							{
+								"clip": "40fbe0aa25005057",
+								"text": "مِش",
+								"lang": "ar"
+							},
+							{
+								"clip": "223f3936ff0f5ae1",
+								"text": "حِلو",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5e740cb3c0c76263",
+								"text": "The weather, not, nice.",
+								"lang": "en"
+							},
+							{
+								"clip": "fcae1e8f2ce62b27",
+								"text": "الطَّقْس مِش حِلو",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Rain and snow",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "39f5b204bfcc2bb9",
+							"text": "It's raining.",
+							"lang": "en"
+						},
+						{
+							"clip": "6e37670ff538abac",
+							"text": "عَمْ بِتْشَتّي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عم بتشتي",
+						"arabicTashkeel": "عَمْ بِتْشَتّي",
+						"transliteration": "'am bitshatti",
+						"english": "it's raining"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عم بتشتي",
+							"arabicTashkeel": "عَمْ بِتْشَتّي",
+							"transliteration": "'am bitshatti",
+							"english": "it's raining"
+						},
+						"accept": [
+							"عم بتشتي",
+							"عم تشتي",
+							"بتشتي",
+							"عم بتشتي",
+							"الدنيا عم تشتي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6e37670ff538abac",
+							"text": "عَمْ بِتْشَتّي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1f3c830d40650d2e",
+							"text": "عَمْ بِتْشَتّي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1157500c3bce081e",
+							"text": "It means: it's raining.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "633ef3a582505ddb",
+								"text": "عَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "60b69c90b6d6beda",
+								"text": "بِتْشَتّي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b981e74ee75f37e7",
+								"text": "Hold the T near the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "1f3c830d40650d2e",
+								"text": "عَمْ بِتْشَتّي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "db5dbd9ac0865b95",
+							"text": "It's from the same word as winter. In the Levant, winter is simply when the rain comes.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "71a7d5bf19508714",
+							"text": "It's snowing.",
+							"lang": "en"
+						},
+						{
+							"clip": "4318bd393ba7905c",
+							"text": "عَمْ بِتْتَلِّج",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عم بتتلج",
+						"arabicTashkeel": "عَمْ بِتْتَلِّج",
+						"transliteration": "'am bittallij",
+						"english": "it's snowing"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عم بتتلج",
+							"arabicTashkeel": "عَمْ بِتْتَلِّج",
+							"transliteration": "'am bittallij",
+							"english": "it's snowing"
+						},
+						"accept": [
+							"عم بتتلج",
+							"عم تتلج",
+							"عم تثلج",
+							"عم بتثلج",
+							"بتتلج",
+							"عم بتتلج"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4318bd393ba7905c",
+							"text": "عَمْ بِتْتَلِّج",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5cda013b33a3853b",
+							"text": "عَمْ بِتْتَلِّج",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1d29f5c0fe4e5776",
+							"text": "It means: it's snowing.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "633ef3a582505ddb",
+								"text": "عَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "1980d98ee1676350",
+								"text": "بِتْتَلِّج",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "cb1b9e6d5ce3d217",
+								"text": "It ends in a soft J.",
+								"lang": "en"
+							},
+							{
+								"clip": "5cda013b33a3853b",
+								"text": "عَمْ بِتْتَلِّج",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f2bcea9d2e62af6b",
+							"text": "And yes, it does snow. In the mountains of Lebanon you can ski in the morning, and be at the sea by the afternoon.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "87f56cbd1341332f",
+							"text": "You know the word for now. Say, it's raining now.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "هلق عم بتشتي",
+						"arabicTashkeel": "هَلَّق عَمْ بِتْشَتّي",
+						"transliteration": "halla' 'am bitshatti",
+						"english": "it's raining now"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هلق عم بتشتي",
+							"arabicTashkeel": "هَلَّق عَمْ بِتْشَتّي",
+							"transliteration": "halla' 'am bitshatti",
+							"english": "it's raining now"
+						},
+						"accept": [
+							"هلق عم بتشتي",
+							"هلق عم تشتي",
+							"هلأ عم بتشتي",
+							"هلأ عم تشتي",
+							"عم بتشتي هلق",
+							"عم تشتي هلأ"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "dd5ba4e54e3753dc",
+							"text": "هَلَّق عَمْ بِتْشَتّي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0efc290d84d1acc6",
+							"text": "هَلَّق عَمْ بِتْشَتّي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fe5d3054b2483605",
+							"text": "It means: it's raining now.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "4ec631f6d4556bed",
+								"text": "هَلَّق",
+								"lang": "ar"
+							},
+							{
+								"clip": "633ef3a582505ddb",
+								"text": "عَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "60b69c90b6d6beda",
+								"text": "بِتْشَتّي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ed87c6f8600babc3",
+								"text": "Now, and then, it's raining.",
+								"lang": "en"
+							},
+							{
+								"clip": "0efc290d84d1acc6",
+								"text": "هَلَّق عَمْ بِتْشَتّي",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Four seasons",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "b39f7e6dd5f7bcb0",
+							"text": "Spring.",
+							"lang": "en"
+						},
+						{
+							"clip": "d30cd5048c838e57",
+							"text": "الرَّبيع",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الربيع",
+						"arabicTashkeel": "الرَّبيع",
+						"transliteration": "ir-rabi'",
+						"english": "spring"
+					},
+					"note": {
+						"letter": "ع",
+						"text": "Finish with a squeeze in the throat"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الربيع",
+							"arabicTashkeel": "الرَّبيع",
+							"transliteration": "ir-rabi'",
+							"english": "spring"
+						},
+						"accept": [
+							"الربيع",
+							"ربيع"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d30cd5048c838e57",
+							"text": "الرَّبيع",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a247e274ecd4ecb8",
+							"text": "الرَّبيع",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cf720baff3601715",
+							"text": "It means: spring.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d778852ecacf0b9a",
+							"text": "Summer.",
+							"lang": "en"
+						},
+						{
+							"clip": "744094aee53edf6a",
+							"text": "الصَّيْف",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الصيف",
+						"arabicTashkeel": "الصَّيْف",
+						"transliteration": "is-seif",
+						"english": "summer"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الصيف",
+							"arabicTashkeel": "الصَّيْف",
+							"transliteration": "is-seif",
+							"english": "summer"
+						},
+						"accept": [
+							"الصيف",
+							"صيف"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "744094aee53edf6a",
+							"text": "الصَّيْف",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ed165dcdcd1cdb30",
+							"text": "الصَّيْف",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "66eb72eaf8b7ed01",
+							"text": "It means: summer.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "318b9fd797dc7627",
+								"text": "A heavy S, then a long A sound.",
+								"lang": "en"
+							},
+							{
+								"clip": "ed165dcdcd1cdb30",
+								"text": "الصَّيْف",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3df4eb5df96db835",
+							"text": "Autumn.",
+							"lang": "en"
+						},
+						{
+							"clip": "366db6d6e3e313d4",
+							"text": "الْخَريف",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الخريف",
+						"arabicTashkeel": "الْخَريف",
+						"transliteration": "il-kharif",
+						"english": "autumn"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الخريف",
+							"arabicTashkeel": "الْخَريف",
+							"transliteration": "il-kharif",
+							"english": "autumn"
+						},
+						"accept": [
+							"الخريف",
+							"خريف"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "366db6d6e3e313d4",
+							"text": "الْخَريف",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0442060d8f308f4c",
+							"text": "الْخَريف",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "accbea0731912242",
+							"text": "It means: autumn.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "65b45c777b7d6355",
+							"text": "Winter.",
+							"lang": "en"
+						},
+						{
+							"clip": "76b2113fc2bd803e",
+							"text": "الشِّتي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الشتي",
+						"arabicTashkeel": "الشِّتي",
+						"transliteration": "ish-shiti",
+						"english": "winter"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الشتي",
+							"arabicTashkeel": "الشِّتي",
+							"transliteration": "ish-shiti",
+							"english": "winter"
+						},
+						"accept": [
+							"الشتي",
+							"الشتا",
+							"الشتاء",
+							"شتي",
+							"الشته"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "76b2113fc2bd803e",
+							"text": "الشِّتي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2bbabe0f70a15dc9",
+							"text": "الشِّتي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "203a8d08e1a8de84",
+							"text": "It means: winter.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "20bf45fa71fd83f2",
+							"text": "Which season is this, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "366db6d6e3e313d4",
+							"text": "الْخَريف",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الخريف",
+						"arabicTashkeel": "الْخَريف",
+						"transliteration": "il-kharif",
+						"english": "autumn"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "الخريف",
+							"arabicTashkeel": "الْخَريف",
+							"transliteration": "il-kharif",
+							"english": "autumn"
+						},
+						"accept": [
+							"autumn",
+							"fall",
+							"the fall"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "366db6d6e3e313d4",
+							"text": "الْخَريف",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0442060d8f308f4c",
+							"text": "الْخَريف",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "accbea0731912242",
+							"text": "It means: autumn.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Which do you like?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "62365381226f41a0",
+							"text": "I love summer.",
+							"lang": "en"
+						},
+						{
+							"clip": "bda98f38397fb735",
+							"text": "بْحِبّ الصَّيْف",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بحب الصيف",
+						"arabicTashkeel": "بْحِبّ الصَّيْف",
+						"transliteration": "bhibb is-seif",
+						"english": "I love summer"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بحب الصيف",
+							"arabicTashkeel": "بْحِبّ الصَّيْف",
+							"transliteration": "bhibb is-seif",
+							"english": "I love summer"
+						},
+						"accept": [
+							"بحب الصيف",
+							"أنا بحب الصيف",
+							"بحب الربيع",
+							"بحب الخريف",
+							"بحب الشتي",
+							"بحب الشتا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "bda98f38397fb735",
+							"text": "بْحِبّ الصَّيْف",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "983eb456dab80987",
+							"text": "بْحِبّ الصَّيْف",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "062315dcad943c18",
+							"text": "It means: I love summer.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "fd952f95c59e8fe7",
+								"text": "بْحِبّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "744094aee53edf6a",
+								"text": "الصَّيْف",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "50686b946d70b8c5",
+								"text": "I love, and then, the summer.",
+								"lang": "en"
+							},
+							{
+								"clip": "983eb456dab80987",
+								"text": "بْحِبّ الصَّيْف",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "224291c67560b39d",
+							"text": "Which season do you like? It sounds like this.",
+							"lang": "en"
+						},
+						{
+							"clip": "a016df6d5c1bc33c",
+							"text": "أَيّ فَصِل بِتْحِبّ؟",
+							"lang": "ar"
+						},
+						{
+							"clip": "dafc65b8aab917f4",
+							"text": "Answer with your own favourite.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بحب الصيف",
+						"arabicTashkeel": "بْحِبّ الصَّيْف",
+						"transliteration": "bhibb is-seif",
+						"english": "I love summer"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بحب الصيف",
+							"arabicTashkeel": "بْحِبّ الصَّيْف",
+							"transliteration": "bhibb is-seif",
+							"english": "I love summer"
+						},
+						"accept": [
+							"بحب الصيف",
+							"أنا بحب الصيف",
+							"بحب الربيع",
+							"بحب الخريف",
+							"بحب الشتي",
+							"بحب الشتا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "bda98f38397fb735",
+							"text": "بْحِبّ الصَّيْف",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "983eb456dab80987",
+							"text": "بْحِبّ الصَّيْف",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "062315dcad943c18",
+							"text": "It means: I love summer.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "fd952f95c59e8fe7",
+								"text": "بْحِبّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "744094aee53edf6a",
+								"text": "الصَّيْف",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "40c18385299db0d2",
+								"text": "I love, and then the season.",
+								"lang": "en"
+							},
+							{
+								"clip": "d30cd5048c838e57",
+								"text": "الرَّبيع",
+								"lang": "ar"
+							},
+							{
+								"clip": "744094aee53edf6a",
+								"text": "الصَّيْف",
+								"lang": "ar"
+							},
+							{
+								"clip": "366db6d6e3e313d4",
+								"text": "الْخَريف",
+								"lang": "ar"
+							},
+							{
+								"clip": "76b2113fc2bd803e",
+								"text": "الشِّتي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8d2414e6f80a735e",
+							"text": "In spring.",
+							"lang": "en"
+						},
+						{
+							"clip": "dad4ade8a88327af",
+							"text": "بِالرَّبيع",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بالربيع",
+						"arabicTashkeel": "بِالرَّبيع",
+						"transliteration": "bir-rabi'",
+						"english": "in spring"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بالربيع",
+							"arabicTashkeel": "بِالرَّبيع",
+							"transliteration": "bir-rabi'",
+							"english": "in spring"
+						},
+						"accept": [
+							"بالربيع",
+							"في الربيع",
+							"بالصيف",
+							"بالخريف"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "dad4ade8a88327af",
+							"text": "بِالرَّبيع",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a21266b1bc28f647",
+							"text": "بِالرَّبيع",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3a81fc679c0e8632",
+							"text": "It means: in spring.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f91fd4cbf7fbe6e7",
+							"text": "How's the weather today?",
+							"lang": "en"
+						},
+						{
+							"clip": "4ea3a00162a3481d",
+							"text": "كيف الطَّقْس الْيوم؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كيف الطقس اليوم؟",
+						"arabicTashkeel": "كيف الطَّقْس الْيوم؟",
+						"transliteration": "kif it-ta's il-yom?",
+						"english": "how's the weather today?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كيف الطقس اليوم؟",
+							"arabicTashkeel": "كيف الطَّقْس الْيوم؟",
+							"transliteration": "kif it-ta's il-yom?",
+							"english": "how's the weather today?"
+						},
+						"accept": [
+							"كيف الطقس اليوم؟",
+							"كيف الطقس",
+							"كيف الجو اليوم",
+							"كيف الجو"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4ea3a00162a3481d",
+							"text": "كيف الطَّقْس الْيوم؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9813f310ce4e5411",
+							"text": "كيف الطَّقْس الْيوم؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "70b2850d6d2f7b29",
+							"text": "It means: how's the weather today?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8ce59849f1cf7d10",
+								"text": "كيف",
+								"lang": "ar"
+							},
+							{
+								"clip": "0b8f295d16c4c051",
+								"text": "الطَّقْس",
+								"lang": "ar"
+							},
+							{
+								"clip": "c4d16307df430d7f",
+								"text": "الْيوم؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "15974890ac15f078",
+								"text": "How, the weather, today.",
+								"lang": "en"
+							},
+							{
+								"clip": "9813f310ce4e5411",
+								"text": "كيف الطَّقْس الْيوم؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Mazen on the phone",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "295441e8faa365aa",
+							"text": "Your phone is ringing. Ask him how the weather is.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كيف الطقس اليوم؟",
+						"arabicTashkeel": "كيف الطَّقْس الْيوم؟",
+						"transliteration": "kif it-ta's il-yom?",
+						"english": "how's the weather today?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كيف الطقس اليوم؟",
+							"arabicTashkeel": "كيف الطَّقْس الْيوم؟",
+							"transliteration": "kif it-ta's il-yom?",
+							"english": "how's the weather today?"
+						},
+						"accept": [
+							"كيف الطقس اليوم؟",
+							"كيف الطقس",
+							"كيف الجو اليوم",
+							"كيف الجو"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "4ea3a00162a3481d",
+							"text": "كيف الطَّقْس الْيوم؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9813f310ce4e5411",
+							"text": "كيف الطَّقْس الْيوم؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "70b2850d6d2f7b29",
+							"text": "It means: how's the weather today?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8ce59849f1cf7d10",
+								"text": "كيف",
+								"lang": "ar"
+							},
+							{
+								"clip": "0b8f295d16c4c051",
+								"text": "الطَّقْس",
+								"lang": "ar"
+							},
+							{
+								"clip": "c4d16307df430d7f",
+								"text": "الْيوم؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "15974890ac15f078",
+								"text": "How, the weather, today.",
+								"lang": "en"
+							},
+							{
+								"clip": "0b8f295d16c4c051",
+								"text": "الطَّقْس",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "434bdd36ea30d580",
+							"text": "مِشْمِس كِلّ يوم",
+							"lang": "ar"
+						}
+					],
+					"who": "Mazen",
+					"phrase": {
+						"arabic": "مشمس كل يوم",
+						"arabicTashkeel": "مِشْمِس كِلّ يوم",
+						"transliteration": "mishmis kill yom",
+						"english": "it's sunny every day"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "38e1a5ac754f67db",
+							"text": "What did he say, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "مشمس كل يوم",
+						"arabicTashkeel": "مِشْمِس كِلّ يوم",
+						"transliteration": "mishmis kill yom",
+						"english": "it's sunny every day"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "مشمس كل يوم",
+							"arabicTashkeel": "مِشْمِس كِلّ يوم",
+							"transliteration": "mishmis kill yom",
+							"english": "it's sunny every day"
+						},
+						"accept": [
+							"sunny",
+							"it's sunny",
+							"it's sunny every day",
+							"sunny every day",
+							"sun every day"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9145553a0e6ba7f5",
+							"text": "مِشْمِس كِلّ يوم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5c3a953b6045d3b0",
+							"text": "مِشْمِس كِلّ يوم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f45ae5e36084d8b7",
+							"text": "It means: it's sunny every day.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "985b77ee64467294",
+							"text": "وْكيف الطَّقْس عِنْدَك؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Mazen",
+					"phrase": {
+						"arabic": "وكيف الطقس عندك؟",
+						"arabicTashkeel": "وْكيف الطَّقْس عِنْدَك؟",
+						"transliteration": "w-kif it-ta's 'indak?",
+						"english": "and how's the weather where you are? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "be669483d7d76493",
+							"text": "Look out of your window. Tell him it's cold here.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "هون برد",
+						"arabicTashkeel": "هون بَرْد",
+						"transliteration": "hon bard",
+						"english": "it's cold here"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هون برد",
+							"arabicTashkeel": "هون بَرْد",
+							"transliteration": "hon bard",
+							"english": "it's cold here"
+						},
+						"accept": [
+							"هون برد",
+							"هون برد كتير",
+							"برد هون",
+							"هون الدنيا برد"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "f8406de7b11b49d4",
+							"text": "هون بَرْد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ad2f4453c9d24d41",
+							"text": "هون بَرْد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3bdb7a1626e96288",
+							"text": "It means: it's cold here.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "20fd82db12408fd3",
+								"text": "هون",
+								"lang": "ar"
+							},
+							{
+								"clip": "3211e7db32b3b8f0",
+								"text": "بَرْد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "72b1820bab0b09c9",
+								"text": "Here, and then, cold.",
+								"lang": "en"
+							},
+							{
+								"clip": "ad2f4453c9d24d41",
+								"text": "هون بَرْد",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "eb2b83eb95eca673",
+							"text": "And it gets worse. Say it's raining.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عم بتشتي",
+						"arabicTashkeel": "عَمْ بِتْشَتّي",
+						"transliteration": "'am bitshatti",
+						"english": "it's raining"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عم بتشتي",
+							"arabicTashkeel": "عَمْ بِتْشَتّي",
+							"transliteration": "'am bitshatti",
+							"english": "it's raining"
+						},
+						"accept": [
+							"عم بتشتي",
+							"عم تشتي",
+							"بتشتي",
+							"عم بتشتي",
+							"الدنيا عم تشتي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "6e37670ff538abac",
+							"text": "عَمْ بِتْشَتّي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1f3c830d40650d2e",
+							"text": "عَمْ بِتْشَتّي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1157500c3bce081e",
+							"text": "It means: it's raining.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "633ef3a582505ddb",
+								"text": "عَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "60b69c90b6d6beda",
+								"text": "بِتْشَتّي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c15aa956b0bf27e2",
+								"text": "Start with the little word for something happening now.",
+								"lang": "en"
+							},
+							{
+								"clip": "1f3c830d40650d2e",
+								"text": "عَمْ بِتْشَتّي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3af0930983426985",
+							"text": "إيمْتى جايي عَلى بَيْروت؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Mazen",
+					"phrase": {
+						"arabic": "إيمتى جايي على بيروت؟",
+						"arabicTashkeel": "إيمْتى جايي عَلى بَيْروت؟",
+						"transliteration": "emta jayi 'ala beirut?",
+						"english": "when are you coming to Beirut? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a835b70b72c590f7",
+							"text": "He wants to know when you're coming to Beirut. Say, I'll come in spring.",
+							"lang": "en"
+						},
+						{
+							"clip": "bd67d7d4d35065e4",
+							"text": "بِجي بِالرَّبيع",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بجي بالربيع",
+						"arabicTashkeel": "بِجي بِالرَّبيع",
+						"transliteration": "biji bir-rabi'",
+						"english": "I'll come in spring"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بجي بالربيع",
+							"arabicTashkeel": "بِجي بِالرَّبيع",
+							"transliteration": "biji bir-rabi'",
+							"english": "I'll come in spring"
+						},
+						"accept": [
+							"بجي بالربيع",
+							"بيجي بالربيع",
+							"أنا بجي بالربيع",
+							"رح إجي بالربيع",
+							"بجي بالصيف",
+							"بجي في الربيع"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "bd67d7d4d35065e4",
+							"text": "بِجي بِالرَّبيع",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1aae40faca1d7c16",
+							"text": "بِجي بِالرَّبيع",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "db9c31e45b586be0",
+							"text": "It means: I'll come in spring.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b70eb417e092f8dd",
+								"text": "بِجي",
+								"lang": "ar"
+							},
+							{
+								"clip": "dad4ade8a88327af",
+								"text": "بِالرَّبيع",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ed28a0eb479fe3e3",
+								"text": "I'll come, in spring.",
+								"lang": "en"
+							},
+							{
+								"clip": "1aae40faca1d7c16",
+								"text": "بِجي بِالرَّبيع",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6f6e20b0aa5946a0",
+							"text": "نِحْنا ناطْرينَك",
+							"lang": "ar"
+						}
+					],
+					"who": "Mazen",
+					"phrase": {
+						"arabic": "نحنا ناطرينك",
+						"arabicTashkeel": "نِحْنا ناطْرينَك",
+						"transliteration": "nihna natrinak",
+						"english": "we're waiting for you (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8c04cbb71a31a7b0",
+							"text": "He said, we're waiting for you. Now you have to go.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Planning the trip",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "f91c2fbd308851d6",
+							"text": "Mazen calls again the next day. This time, tell him about the real weather where you are.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "efe4f7a78640efe6",
+							"text": "You have two goals. Describe your weather today. Then tell him which season you like, and when you'll visit. Say \"help\" if you get stuck.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "Your friend Mazen calls you from Beirut. He wants you to visit and keeps telling you how good the weather is there.",
+				"studentRole": "a friend living in a rainy city",
+				"otherRole": "Mazen, a friend who loves Lebanon's weather",
+				"partner": "Mazen",
+				"partnerGender": "m",
+				"goalEnglish": "Compare the weather in your city and in Beirut and decide when to visit.",
+				"missions": [
+					{
+						"text": "Describe your weather",
+						"phrase": {
+							"arabic": "هون برد",
+							"arabicTashkeel": "هون بَرْد",
+							"transliteration": "hon bard",
+							"english": "it's cold here"
+						},
+						"hint": {
+							"clip": "f8406de7b11b49d4",
+							"text": "هون بَرْد",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say which season you like",
+						"phrase": {
+							"arabic": "بحب الصيف",
+							"arabicTashkeel": "بْحِبّ الصَّيْف",
+							"transliteration": "bhibb is-seif",
+							"english": "I love summer"
+						},
+						"hint": {
+							"clip": "bda98f38397fb735",
+							"text": "بْحِبّ الصَّيْف",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say when you'll visit",
+						"phrase": {
+							"arabic": "بجي بالربيع",
+							"arabicTashkeel": "بِجي بِالرَّبيع",
+							"transliteration": "biji bir-rabi'",
+							"english": "I'll come in spring"
+						},
+						"hint": {
+							"clip": "bd67d7d4d35065e4",
+							"text": "بِجي بِالرَّبيع",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

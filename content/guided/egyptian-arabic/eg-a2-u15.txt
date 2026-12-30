@@ -1,0 +1,129 @@
+# eg-a2-u15 Health and Illness (A2), guided.
+@partner Nour | f
+@roleplayer Dr. Sameh | m
+
+@phrase sick-m | أَنَا عَيَّان | ana 'ayyaan | I'm sick (a man) | عيان ; أنا عيانة ; عيانة
+@phrase sick-f | أَنَا عَيَّانَة | ana 'ayyaana | I'm sick (a woman) | عيانة
+@phrase sick-tired | عَيَّان وِتَعْبَان | 'ayyaan w-ta'baan | sick and tired (a man) | عيانة وتعبانة ; أنا عيان وتعبان ; أنا عيانة وتعبانة ; عيان وتعبان أوي
+@phrase cough | كُحَّة | kuhha | a cough
+@phrase have-cough | عَنْدِي كُحَّة | 'andi kuhha | I have a cough | أنا عندي كحة
+@phrase fever | سُخُونِيَّة | sukhuniyya | a fever
+@phrase have-fever | عَنْدِي سُخُونِيَّة | 'andi sukhuniyya | I have a fever | أنا عندي سخونية ; عندي سخونة ; أيوه عندي سخونية
+@phrase headache-cough | عَنْدِي صُدَاع وِكُحَّة | 'andi sudaa' w-kuhha | I have a headache and a cough | أنا عندي صداع وكحة ; عندي كحة وصداع
+@phrase no-fever | مَفِيش سُخُونِيَّة | mafeesh sukhuniyya | there's no fever | ما فيش سخونية ; لأ مفيش سخونية ; معنديش سخونية ; لأ ما فيش سخونية ; ما عنديش سخونية
+@phrase pharmacy | صَيْدَلِيَّة | saydaliyya | a pharmacy | الصيدلية
+@phrase where-pharmacy | فِين الصَّيْدَلِيَّة؟ | feen is-saydaliyya? | where's the pharmacy? | الصيدلية فين ; فين أقرب صيدلية
+@phrase doctor-m | دُكْتُور | duktoor | a doctor (a man) | دكتورة
+@phrase doctor-f | دُكْتُورَة | duktoora | a doctor (a woman)
+@phrase want-doctor | عَايِز دُكْتُور | 'aayiz duktoor | I want a doctor (a man) | عايزة دكتور ; عايز دكتورة ; عايزة دكتورة ; أنا عايز دكتور ; أنا عايزة دكتور
+@phrase medicine | دَوَا | dawa | medicine | دواء
+@phrase treatment | عِلَاج | 'ilaag | treatment, medicine
+@phrase can-medicine | مُمْكِن دَوَا لِلْكُحَّة؟ | mumkin dawa lil-kuhha? | can I have medicine for the cough? | ممكن دواء للكحة ; ممكن علاج للكحة ; عايز دوا للكحة ; عايزة دوا للكحة ; ممكن دوا ; ممكن علاج
+@phrase painkiller | مُسَكِّن | musakkin | a painkiller
+@phrase want-painkiller | مُمْكِن مُسَكِّن؟ | mumkin musakkin? | can I have a painkiller? | ممكن مسكن لو سمحت ; عايز مسكن ; عايزة مسكن ; يا ريت مسكن ; ياريت مسكن
+@phrase how-many | كَام مَرَّة فِي الْيُوم؟ | kaam marra fil-yoom? | how many times a day?
+@phrase once | مَرَّة | marra | once, one time
+@phrase looks-bad | شَكْلَك تَعْبَان مَالَك؟ | shaklak ta'baan, maalak? | you look unwell, what's wrong? (to a man)
+@phrase have-what-q | عَنْدَك إِيه؟ | 'andak eh? | what have you got? (to a man)
+@phrase fever-q | عَنْدَك سُخُونِيَّة؟ | 'andak sukhuniyya? | do you have a fever? (to a man)
+@phrase near-bank | جَنْب الْبَنْك | gamb il-bank | next to the bank
+@phrase three-times | تَلَات مَرَّات بَعْد الْأَكْل | talat marraat ba'd il-akl | three times, after food
+@phrase get-well | أَلْف سَلَامَة عَلِيك | alf salaama 'aleek | get well soon (to a man)
+
+@section I'm sick
+T: You can already say what hurts. Today you'll deal with a real cold, from the first cough to the pharmacy counter.
+T: I'm sick. A man says. {sick-m}
+NOTE: ع | A squeeze low in the throat
+T: And a woman. {sick-f}
+T: Now you, with the form that fits you.
+YOU: sick-m
+HELP: Squeeze first, then hold the Y. {sick-m:slow}
+T: Do you remember the word for tired, or unwell? Say, sick and tired. It isn't an angry thing to say in Arabic.
+YOU: sick-tired recall
+HELP: Sick, and, tired. {sick-tired:slow}
+
+@section Coughs and fevers
+T: A cough. It sounds a lot like one. {cough}
+NOTE: ح | A breathy h, held a little
+YOU: cough
+HELP: Hold the breathy H in the middle. {cough:slow}
+T: Tell me you have one.
+YOU: have-cough recall
+HELP: I have, a cough. {have-cough:slow}
+T: A fever. It comes from the word for hot. {fever}
+YOU: fever
+HELP: A rasp in the middle, and hold the Y. {fever:slow}
+T: And tell me you have a fever.
+YOU: have-fever recall
+HELP: I have, a fever. {have-fever:slow}
+T: Now the good version. There's no fever. You know the word for, there isn't.
+YOU: no-fever recall
+HELP: There isn't, a fever. {no-fever:slow}
+
+@section Finding help
+T: A pharmacy. {pharmacy}
+YOU: pharmacy
+HELP: Start with a heavy S. {pharmacy:slow}
+T: Ask where it is.
+YOU: where-pharmacy recall
+HELP: Where, the pharmacy. {where-pharmacy:slow}
+T: Look for a lit up sign with a green cross or a snake. Many stay open all night, and most will deliver to your door.
+T: A doctor. {doctor-m} And if she's a woman. {doctor-f}
+YOU: doctor-m
+T: Now say you want a doctor.
+YOU: want-doctor recall
+HELP: I want, a doctor. {want-doctor:slow}
+
+@section Asking for medicine
+T: Medicine. {medicine}
+YOU: medicine
+T: You may also hear this one, which means treatment. {treatment}
+YOU: treatment
+T: A painkiller. It comes from a word for calm, because it quiets things down. {painkiller}
+YOU: painkiller
+T: Now ask politely. Can I have a painkiller? Start with the word for possible.
+YOU: want-painkiller recall
+HELP: Possible, a painkiller. {want-painkiller:slow}
+T: And be specific. Medicine for the cough. {can-medicine}
+YOU: can-medicine
+HELP: Possible, medicine, for the cough. {can-medicine:slow}
+
+@section How many times a day?
+T: Once, or one time. {once}
+YOU: once
+T: Before you leave with any medicine, ask this. How many times a day? {how-many}
+YOU: how-many
+HELP: How many, a time, in the day. {how-many:slow}
+T: What's the answer here, in English? {three-times}
+ENG: three-times | three times after food ; three times ; 3 times ; three times after eating ; 3 times after food ; three times after meals ; three ; after food
+
+@section Nour is worried
+T: You turn up at work anyway. Nour takes one look at you.
+M: {looks-bad}
+T: Tell her you're sick.
+YOU: sick-m recall
+HELP: I, and then sick. {sick-m:slow}
+M: {have-what-q}
+T: She wants to know what you've got. Say, I have a headache and a cough.
+YOU: headache-cough recall
+HELP: I have, a headache, and, a cough. {headache-cough:slow}
+M: {fever-q}
+T: What's she asking about, in English?
+ENG: fever-q | fever ; a fever ; do you have a fever ; do I have a fever ; if I have a fever ; have you got a fever ; temperature
+T: You don't. Tell her there's no fever.
+YOU: no-fever recall
+HELP: There isn't, a fever.
+T: Now ask her where the pharmacy is.
+YOU: where-pharmacy recall
+HELP: Where, the pharmacy.
+M: {near-bank}
+T: You find it. The pharmacist hands you a small box. What do you need to ask?
+YOU: how-many recall
+HELP: How many times a day. {how-many:slow}
+M: {get-well}
+
+@section At the pharmacy
+T: Now go to the pharmacy yourself. Doctor Sameh is behind the counter. Egyptians call pharmacists doctor, too.
+T: You have two goals. Tell him what's wrong, and ask for something to help, or how often to take it. Say "help" if you need it.
+@mission headache-cough | Tell him what's wrong
+@mission want-painkiller | Ask for medicine

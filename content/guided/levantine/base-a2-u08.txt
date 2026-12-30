@@ -1,0 +1,127 @@
+# base-a2-u08 Means of Transportation (A2), guided.
+@partner Hassan | m
+
+@phrase car | سَيّارَة | sayyara | a car | سيارة ; السيارة
+@phrase bus | باص | bas | a bus | الباص ; بص
+@phrase taxi | تاكْسي | taksi | a taxi | تكسي ; التاكسي
+@phrase plane | طَيّارَة | tayyara | a plane | الطيارة ; طيارة
+@phrase by-bus | بِالْباص | bil-bas | by bus | في الباص ; بالبص
+@phrase by-taxi | بِالتّاكْسي | bit-taksi | by taxi | بالتكسي ; في التاكسي
+@phrase go-by-bus | بْروح بِالْباص | bruh bil-bas | I'll go by bus | أنا بروح بالباص ; بروح في الباص ; بدي روح بالباص ; بروح بالتاكسي
+@phrase is-bus | في باص؟ | fi bas? | is there a bus? | في باص
+@phrase want-go | بَدّي روح | baddi ruh | I want to go | بدي أروح ; بدي روح
+@phrase aqaba | عَالْعَقَبِة | 'al-'a'abe | to Aqaba | على العقبة ; العقبة
+@phrase go-aqaba | بَدّي روح عَالْعَقَبِة | baddi ruh 'al-'a'abe | I want to go to Aqaba | بدي أروح على العقبة ; بدي روح على العقبة ; بدي روح عالعقبة ; بدي روح عالبترا
+@phrase go-aqaba-tom | بَدّي روح عَالْعَقَبِة بُكْرا | baddi ruh 'al-'a'abe bukra | I want to go to Aqaba tomorrow | بدي أروح على العقبة بكرا ; بدي روح على العقبة بكرة ; بكرا بدي روح عالعقبة
+@phrase how-get | كيف فيني أوصَل؟ | kif fini usal? | how can I get there? | كيف فيني أوصل ; كيف فيني اوصل ; كيف بوصل ; كيف بقدر أوصل ; كيف ممكن أوصل
+@phrase station | الْمَحَطَّة | il-mahatta | the station | محطة ; المحطة
+@phrase where-station | وَين الْمَحَطَّة؟ | wen il-mahatta? | where's the station? | وين محطة الباص
+@phrase airport | الْمَطار | il-matar | the airport | مطار
+@phrase far | بْعيد | b'id | far | بعيد ; بعيدة ; بيعي
+@phrase near | قْريب | arib | near | قريب ; قريبة ; عرب
+@phrase near-airport | جَنْب الْمَطار | jamb il-matar | next to the airport
+@phrase mishwar | مِشْوار | mishwar | a trip, an outing | مشوار
+@phrase where-to-q | لَوَين رايِح؟ | la-wen rayih? | where are you going? (to a man)
+@phrase bus-four | في باص أَرْبَع ساعات | fi bas arba' sa'at | there's a bus, four hours
+@phrase no-train | ما في قِطار | ma fi itar | there's no train
+@phrase good-trip | الله مَعَك | alla ma'ak | God be with you (to a man)
+
+@section On the road
+T: You're in a hotel in Amman, with a week off and no car. A car, by the way, is one you know. {car}
+YOU: car
+T: A bus. {bus}
+YOU: bus
+T: A taxi. {taxi}
+YOU: taxi
+T: A plane. It sounds a lot like a car, so listen to the beginning. {plane}
+NOTE: ط | A heavy t. The tongue is wide, and the vowel sounds darker
+YOU: plane
+HELP: A heavy T, then hold the Y. {plane:slow}
+T: Which one is this, in English? {plane}
+ENG: plane | plane ; a plane ; airplane ; aeroplane ; an airplane
+T: And this one? {car}
+ENG: car | car ; a car
+
+@section By bus, by plane
+T: By bus. {by-bus}
+YOU: by-bus
+T: It's the word for in, stuck to the front. So how would you say, by taxi?
+YOU: by-taxi recall
+HELP: In the, and then, taxi. {by-taxi:slow}
+T: I'll go by bus. {go-by-bus}
+YOU: go-by-bus
+HELP: I go, and then, by bus. {go-by-bus:slow}
+T: Is there a bus? {is-bus}
+YOU: is-bus
+
+@section I want to go
+T: I want to go. {want-go}
+YOU: want-go
+HELP: I want, and then, I go. {want-go:slow}
+T: Aqaba is Jordan's only city by the sea. There are fish, coral, and very hot afternoons. To Aqaba. {aqaba}
+NOTE: ع | Squeeze low in your throat, near the start
+YOU: aqaba
+HELP: The throat does all the work here. {aqaba:slow}
+T: Put it together. I want to go to Aqaba.
+YOU: go-aqaba recall
+HELP: I want to go, and then, to Aqaba. {go-aqaba:slow}
+T: And now, tomorrow. The whole thing. {go-aqaba-tom}
+YOU: go-aqaba-tom
+HELP: I want to go, to Aqaba, tomorrow. {go-aqaba-tom:slow}
+
+@section How do I get there?
+T: How can I get there? {how-get}
+YOU: how-get
+HELP: How, can I, arrive. {how-get:slow}
+T: You'll use that one everywhere. Say it once more, from memory.
+YOU: how-get recall
+HELP: How, can I, arrive. {how-get:slow}
+T: The station. {station}
+NOTE: ح | A strong, breathy h in the middle
+YOU: station
+T: Where's the station?
+YOU: where-station recall
+HELP: Where, and then, the station. {where-station:slow}
+T: The airport. It's a close cousin of the word for plane. {airport}
+YOU: airport
+
+@section Near and far
+T: Far. {far}
+YOU: far
+T: Near. {near}
+YOU: near
+HELP: A small stop in the throat, then an R. {near:slow}
+T: Here's a word with no good English twin. It's a trip, an errand, or a drive with friends for no reason at all. {mishwar}
+YOU: mishwar
+
+@section At the front desk
+T: Hassan is at reception. He has lived in Amman all his life.
+M: {where-to-q}
+T: Tell him you want to go to Aqaba tomorrow.
+YOU: go-aqaba-tom recall
+HELP: I want to go, to Aqaba, tomorrow. {aqaba}
+M: {no-train}
+T: What is there not, in English?
+ENG: no-train | a train ; train ; no train ; there's no train ; trains ; there is no train
+T: Ask him how you can get there.
+YOU: how-get recall
+HELP: How, can I, arrive. {how-get:slow}
+M: {bus-four}
+T: How long does the bus take?
+ENG: bus-four | four hours ; four ; 4 hours ; 4 ; four hour
+T: That's fine. Tell him you'll go by bus.
+YOU: go-by-bus recall
+HELP: I go, by bus. {by-bus}
+T: Then ask where the station is.
+YOU: where-station recall
+HELP: Where, the station. {station}
+M: {near-airport}
+M: {good-trip}
+T: God be with you. It's a warm way to send someone off on a journey.
+
+@section Plans with Hassan
+T: It's a new morning, and you want another adventure. Maybe Petra, or the desert, or the sea again.
+T: You have two goals. Tell Hassan where you want to go. Then ask how to get there, and choose how you'll travel. Say "help" if you need it.
+@mission go-aqaba | Say where you want to go
+@mission how-get | Ask how to get there
+@mission go-by-bus | Choose how you'll travel

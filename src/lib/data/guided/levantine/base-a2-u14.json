@@ -1,0 +1,1896 @@
+{
+	"topicId": "base-a2-u14",
+	"dialect": "levantine",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Vegetables",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "d95b657648c19dd1",
+							"text": "You've invited friends for a Lebanese dinner, and your kitchen is empty. The greengrocer is around the corner. Vegetables.",
+							"lang": "en"
+						},
+						{
+							"clip": "43359b11838fe497",
+							"text": "خُضْرَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خضرة",
+						"arabicTashkeel": "خُضْرَة",
+						"transliteration": "khudra",
+						"english": "vegetables"
+					},
+					"note": {
+						"letter": "خ",
+						"text": "A raspy sound, like clearing your throat gently"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خضرة",
+							"arabicTashkeel": "خُضْرَة",
+							"transliteration": "khudra",
+							"english": "vegetables"
+						},
+						"accept": [
+							"خضرة",
+							"خضار",
+							"خضرة",
+							"الخضرة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "43359b11838fe497",
+							"text": "خُضْرَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ffbae590cf4e42ff",
+							"text": "خُضْرَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5e1efad91da0bad1",
+							"text": "It means: vegetables.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "cbdd06d08d53b0f3",
+								"text": "It comes from the word for green.",
+								"lang": "en"
+							},
+							{
+								"clip": "ffbae590cf4e42ff",
+								"text": "خُضْرَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "82cec0985b16ca80",
+							"text": "Tomatoes. It comes from the Italian.",
+							"lang": "en"
+						},
+						{
+							"clip": "6820574d04f81c2f",
+							"text": "بَنَدورَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بندورة",
+						"arabicTashkeel": "بَنَدورَة",
+						"transliteration": "banadora",
+						"english": "tomatoes"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بندورة",
+							"arabicTashkeel": "بَنَدورَة",
+							"transliteration": "banadora",
+							"english": "tomatoes"
+						},
+						"accept": [
+							"بندورة",
+							"بندورة",
+							"البندورة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6820574d04f81c2f",
+							"text": "بَنَدورَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b3106d7d9557caac",
+							"text": "بَنَدورَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3bd7c401feb844b0",
+							"text": "It means: tomatoes.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f2b0e26f625bfc73",
+							"text": "Cucumbers.",
+							"lang": "en"
+						},
+						{
+							"clip": "664d864530e1e22e",
+							"text": "خْيار",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خيار",
+						"arabicTashkeel": "خْيار",
+						"transliteration": "khyar",
+						"english": "cucumbers"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خيار",
+							"arabicTashkeel": "خْيار",
+							"transliteration": "khyar",
+							"english": "cucumbers"
+						},
+						"accept": [
+							"خيار",
+							"خيار",
+							"الخيار"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "664d864530e1e22e",
+							"text": "خْيار",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c2b3cf52ead126d2",
+							"text": "خْيار",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7b51423d276d5a27",
+							"text": "It means: cucumbers.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "c90a96078b0bf5f3",
+								"text": "A raspy sound, straight into a Y.",
+								"lang": "en"
+							},
+							{
+								"clip": "c2b3cf52ead126d2",
+								"text": "خْيار",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "319a860155b2c139",
+							"text": "Potatoes.",
+							"lang": "en"
+						},
+						{
+							"clip": "ee2d9ee14eab9299",
+							"text": "بَطاطا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بطاطا",
+						"arabicTashkeel": "بَطاطا",
+						"transliteration": "batata",
+						"english": "potatoes"
+					},
+					"note": {
+						"letter": "ط",
+						"text": "A heavy t, twice in this word"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بطاطا",
+							"arabicTashkeel": "بَطاطا",
+							"transliteration": "batata",
+							"english": "potatoes"
+						},
+						"accept": [
+							"بطاطا",
+							"بطاطا",
+							"البطاطا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ee2d9ee14eab9299",
+							"text": "بَطاطا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8a5ccb1d9eb887ca",
+							"text": "بَطاطا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e44c8d4560740023",
+							"text": "It means: potatoes.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "95835c5d9a87c100",
+							"text": "Which one is this, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "664d864530e1e22e",
+							"text": "خْيار",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خيار",
+						"arabicTashkeel": "خْيار",
+						"transliteration": "khyar",
+						"english": "cucumbers"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "خيار",
+							"arabicTashkeel": "خْيار",
+							"transliteration": "khyar",
+							"english": "cucumbers"
+						},
+						"accept": [
+							"cucumber",
+							"cucumbers",
+							"a cucumber"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "664d864530e1e22e",
+							"text": "خْيار",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c2b3cf52ead126d2",
+							"text": "خْيار",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7b51423d276d5a27",
+							"text": "It means: cucumbers.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Fruit",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "ddc01da56eaa1ae9",
+							"text": "Fruit.",
+							"lang": "en"
+						},
+						{
+							"clip": "cc513c70015c7984",
+							"text": "فَواكِه",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "فواكه",
+						"arabicTashkeel": "فَواكِه",
+						"transliteration": "fawakih",
+						"english": "fruit"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فواكه",
+							"arabicTashkeel": "فَواكِه",
+							"transliteration": "fawakih",
+							"english": "fruit"
+						},
+						"accept": [
+							"فواكه",
+							"الفواكه",
+							"فواكي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "cc513c70015c7984",
+							"text": "فَواكِه",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "eebda0f82a2876b3",
+							"text": "فَواكِه",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "34b0213cebcc42e0",
+							"text": "It means: fruit.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "61bfd30b1593b32b",
+							"text": "Apples.",
+							"lang": "en"
+						},
+						{
+							"clip": "d71c19094823a57b",
+							"text": "تُفّاح",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تفاح",
+						"arabicTashkeel": "تُفّاح",
+						"transliteration": "tuffah",
+						"english": "apples"
+					},
+					"note": {
+						"letter": "ح",
+						"text": "A strong, breathy h at the end"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تفاح",
+							"arabicTashkeel": "تُفّاح",
+							"transliteration": "tuffah",
+							"english": "apples"
+						},
+						"accept": [
+							"تفاح",
+							"تفاح",
+							"التفاح"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d71c19094823a57b",
+							"text": "تُفّاح",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9371ddeb6d677591",
+							"text": "تُفّاح",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "eea95525291e516f",
+							"text": "It means: apples.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e7518e72ace3d60c",
+							"text": "Oranges. The word comes from Portugal, because Portuguese traders brought the sweet ones.",
+							"lang": "en"
+						},
+						{
+							"clip": "b0cda99732341b68",
+							"text": "بُرْدْقان",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بردقان",
+						"arabicTashkeel": "بُرْدْقان",
+						"transliteration": "burd'an",
+						"english": "oranges"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بردقان",
+							"arabicTashkeel": "بُرْدْقان",
+							"transliteration": "burd'an",
+							"english": "oranges"
+						},
+						"accept": [
+							"بردقان",
+							"برتقان",
+							"برتقال",
+							"بردقان",
+							"البردقان"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b0cda99732341b68",
+							"text": "بُرْدْقان",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "533b80c20dfb39d4",
+							"text": "بُرْدْقان",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7414404fa79b4de9",
+							"text": "It means: oranges.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "f9419d87c47ef23f",
+								"text": "There's a small stop in the throat near the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "533b80c20dfb39d4",
+								"text": "بُرْدْقان",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f9016665781f4c72",
+							"text": "Grapes.",
+							"lang": "en"
+						},
+						{
+							"clip": "0d95d776a5763acd",
+							"text": "عِنَب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عنب",
+						"arabicTashkeel": "عِنَب",
+						"transliteration": "'inab",
+						"english": "grapes"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عنب",
+							"arabicTashkeel": "عِنَب",
+							"transliteration": "'inab",
+							"english": "grapes"
+						},
+						"accept": [
+							"عنب",
+							"عنب",
+							"العنب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0d95d776a5763acd",
+							"text": "عِنَب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3201d319307d28a9",
+							"text": "عِنَب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c9eab4c19acc0cb1",
+							"text": "It means: grapes.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "57f56cd72aa0748e",
+								"text": "Begin with the squeeze.",
+								"lang": "en"
+							},
+							{
+								"clip": "3201d319307d28a9",
+								"text": "عِنَب",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "95835c5d9a87c100",
+							"text": "Which one is this, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "b0cda99732341b68",
+							"text": "بُرْدْقان",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بردقان",
+						"arabicTashkeel": "بُرْدْقان",
+						"transliteration": "burd'an",
+						"english": "oranges"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "بردقان",
+							"arabicTashkeel": "بُرْدْقان",
+							"transliteration": "burd'an",
+							"english": "oranges"
+						},
+						"accept": [
+							"oranges",
+							"orange",
+							"an orange"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b0cda99732341b68",
+							"text": "بُرْدْقان",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "533b80c20dfb39d4",
+							"text": "بُرْدْقان",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7414404fa79b4de9",
+							"text": "It means: oranges.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "A kilo, please",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "972dcee68a34326a",
+							"text": "A kilo of tomatoes.",
+							"lang": "en"
+						},
+						{
+							"clip": "275613a85d312ae1",
+							"text": "كيلو بَنَدورَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كيلو بندورة",
+						"arabicTashkeel": "كيلو بَنَدورَة",
+						"transliteration": "kilo banadora",
+						"english": "a kilo of tomatoes"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كيلو بندورة",
+							"arabicTashkeel": "كيلو بَنَدورَة",
+							"transliteration": "kilo banadora",
+							"english": "a kilo of tomatoes"
+						},
+						"accept": [
+							"كيلو بندورة",
+							"كيلو بندورة",
+							"بدي كيلو بندورة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "275613a85d312ae1",
+							"text": "كيلو بَنَدورَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "aa5a5c75f303ef53",
+							"text": "كيلو بَنَدورَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "db2148d33b03a91f",
+							"text": "It means: a kilo of tomatoes.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e5f34044a592dd36",
+								"text": "كيلو",
+								"lang": "ar"
+							},
+							{
+								"clip": "6820574d04f81c2f",
+								"text": "بَنَدورَة",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e312f78639262835",
+							"text": "Now ask for it. I want a kilo of tomatoes.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بدي كيلو بندورة",
+						"arabicTashkeel": "بَدّي كيلو بَنَدورَة",
+						"transliteration": "baddi kilo banadora",
+						"english": "I want a kilo of tomatoes"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بدي كيلو بندورة",
+							"arabicTashkeel": "بَدّي كيلو بَنَدورَة",
+							"transliteration": "baddi kilo banadora",
+							"english": "I want a kilo of tomatoes"
+						},
+						"accept": [
+							"بدي كيلو بندورة",
+							"بدي كيلو البندورة",
+							"كيلو بندورة",
+							"بدي 1 كيلو بندورة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "63dc71ef8bc3d5c1",
+							"text": "بَدّي كيلو بَنَدورَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9e316445f9c35cd7",
+							"text": "بَدّي كيلو بَنَدورَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9f08c65ee9eb8277",
+							"text": "It means: I want a kilo of tomatoes.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "97fc64dc2caa2f83",
+								"text": "بَدّي",
+								"lang": "ar"
+							},
+							{
+								"clip": "e5f34044a592dd36",
+								"text": "كيلو",
+								"lang": "ar"
+							},
+							{
+								"clip": "6820574d04f81c2f",
+								"text": "بَنَدورَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5940ae3fa40f8c88",
+								"text": "I want, a kilo, tomatoes.",
+								"lang": "en"
+							},
+							{
+								"clip": "9e316445f9c35cd7",
+								"text": "بَدّي كيلو بَنَدورَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0a6f7753005d2f4b",
+							"text": "Two kilos.",
+							"lang": "en"
+						},
+						{
+							"clip": "bb2efea54346d533",
+							"text": "تْنين كيلو",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تنين كيلو",
+						"arabicTashkeel": "تْنين كيلو",
+						"transliteration": "tnein kilo",
+						"english": "two kilos"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تنين كيلو",
+							"arabicTashkeel": "تْنين كيلو",
+							"transliteration": "tnein kilo",
+							"english": "two kilos"
+						},
+						"accept": [
+							"تنين كيلو",
+							"اتنين كيلو",
+							"كيلوين",
+							"2 كيلو"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "bb2efea54346d533",
+							"text": "تْنين كيلو",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1b5659c46227823e",
+							"text": "تْنين كيلو",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2d263b576d0134c4",
+							"text": "It means: two kilos.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "5a8ea193c8889fda",
+								"text": "تْنين",
+								"lang": "ar"
+							},
+							{
+								"clip": "e5f34044a592dd36",
+								"text": "كيلو",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "eb41bb7bd96f5849",
+							"text": "Do you have apples?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عندك تفاح؟",
+						"arabicTashkeel": "عِنْدَك تُفّاح؟",
+						"transliteration": "'indak tuffah?",
+						"english": "do you have apples? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عندك تفاح؟",
+							"arabicTashkeel": "عِنْدَك تُفّاح؟",
+							"transliteration": "'indak tuffah?",
+							"english": "do you have apples? (to a man)"
+						},
+						"accept": [
+							"عندك تفاح؟",
+							"عندك تفاح",
+							"في تفاح"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "90611cae03613834",
+							"text": "عِنْدَك تُفّاح؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "168b17d1cbe23a4c",
+							"text": "عِنْدَك تُفّاح؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0be385ea5448deea",
+							"text": "It means: do you have apples, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a5a2c798e9e7c527",
+								"text": "عِنْدَك",
+								"lang": "ar"
+							},
+							{
+								"clip": "0e2badd0807a1a3d",
+								"text": "تُفّاح؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "36379a4c4f328599",
+								"text": "You have, and then, apples.",
+								"lang": "en"
+							},
+							{
+								"clip": "168b17d1cbe23a4c",
+								"text": "عِنْدَك تُفّاح؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c9cc47477008140f",
+							"text": "Fresh.",
+							"lang": "en"
+						},
+						{
+							"clip": "09285e215f7d2822",
+							"text": "طازَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "طازة",
+						"arabicTashkeel": "طازَة",
+						"transliteration": "taza",
+						"english": "fresh"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "طازة",
+							"arabicTashkeel": "طازَة",
+							"transliteration": "taza",
+							"english": "fresh"
+						},
+						"accept": [
+							"طازة",
+							"طازة",
+							"طازا",
+							"طازج"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "09285e215f7d2822",
+							"text": "طازَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "084ee691f47a7738",
+							"text": "طازَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "45789593b0158c5b",
+							"text": "It means: fresh.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "What's for dinner?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c75a6217c1528fec",
+							"text": "I'm making. It has that little word for something happening right now.",
+							"lang": "en"
+						},
+						{
+							"clip": "4504ef46b4d96255",
+							"text": "عَمْ إِعْمِل",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عم إعمل",
+						"arabicTashkeel": "عَمْ إِعْمِل",
+						"transliteration": "'am i'mil",
+						"english": "I'm making"
+					},
+					"note": {
+						"letter": "ع",
+						"text": "Two squeezes, one in each word"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عم إعمل",
+							"arabicTashkeel": "عَمْ إِعْمِل",
+							"transliteration": "'am i'mil",
+							"english": "I'm making"
+						},
+						"accept": [
+							"عم إعمل",
+							"عم أعمل",
+							"عم اعمل",
+							"عم بعمل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4504ef46b4d96255",
+							"text": "عَمْ إِعْمِل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e28078e55c5cf4bc",
+							"text": "عَمْ إِعْمِل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c67269c01d47febe",
+							"text": "It means: I'm making.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "633ef3a582505ddb",
+								"text": "عَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "47d4331e27781511",
+								"text": "إِعْمِل",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "46eca626e211cbe6",
+								"text": "Now, and then, I make.",
+								"lang": "en"
+							},
+							{
+								"clip": "e28078e55c5cf4bc",
+								"text": "عَمْ إِعْمِل",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ad2fd3f9e213dac1",
+							"text": "You'll find this salad on almost every table in Lebanon. It has crunchy vegetables, toasted bread, and a sour red spice called sumac.",
+							"lang": "en"
+						},
+						{
+							"clip": "ea135f87984bf0af",
+							"text": "فَتّوش",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "فتوش",
+						"arabicTashkeel": "فَتّوش",
+						"transliteration": "fattush",
+						"english": "fattoush, a bread salad"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فتوش",
+							"arabicTashkeel": "فَتّوش",
+							"transliteration": "fattush",
+							"english": "fattoush, a bread salad"
+						},
+						"accept": [
+							"فتوش",
+							"فتوش"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ea135f87984bf0af",
+							"text": "فَتّوش",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6b9196b349713bdc",
+							"text": "فَتّوش",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "81233656a63d7b19",
+							"text": "It means: fattoush, a bread salad.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f14a226b0c82e213",
+							"text": "And this is a smoky aubergine dip, with sesame paste and lemon.",
+							"lang": "en"
+						},
+						{
+							"clip": "6009281b29fbdd49",
+							"text": "مْتَبَّل",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "متبل",
+						"arabicTashkeel": "مْتَبَّل",
+						"transliteration": "mtabbal",
+						"english": "mutabbal, a smoky aubergine dip"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "متبل",
+							"arabicTashkeel": "مْتَبَّل",
+							"transliteration": "mtabbal",
+							"english": "mutabbal, a smoky aubergine dip"
+						},
+						"accept": [
+							"متبل",
+							"متبل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6009281b29fbdd49",
+							"text": "مْتَبَّل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "06aa1189d66e4292",
+							"text": "مْتَبَّل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "88468f94b17027eb",
+							"text": "It means: mutabbal, a smoky aubergine dip.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "2e885f05d8f4dd5c",
+								"text": "Close your lips first, then a T.",
+								"lang": "en"
+							},
+							{
+								"clip": "06aa1189d66e4292",
+								"text": "مْتَبَّل",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e5ecc019832cc4bf",
+							"text": "Tell me you're making the salad.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عم إعمل فتوش",
+						"arabicTashkeel": "عَمْ إِعْمِل فَتّوش",
+						"transliteration": "'am i'mil fattush",
+						"english": "I'm making fattoush"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عم إعمل فتوش",
+							"arabicTashkeel": "عَمْ إِعْمِل فَتّوش",
+							"transliteration": "'am i'mil fattush",
+							"english": "I'm making fattoush"
+						},
+						"accept": [
+							"عم إعمل فتوش",
+							"عم أعمل فتوش",
+							"عم اعمل فتوش",
+							"عم بعمل فتوش",
+							"بدي أعمل فتوش",
+							"عم اعمل متبل",
+							"عم أعمل متبل"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "369a5095cf88b23f",
+							"text": "عَمْ إِعْمِل فَتّوش",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "eb87263837a28060",
+							"text": "عَمْ إِعْمِل فَتّوش",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "996e5d52c7e7c9b2",
+							"text": "It means: I'm making fattoush.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "633ef3a582505ddb",
+								"text": "عَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "47d4331e27781511",
+								"text": "إِعْمِل",
+								"lang": "ar"
+							},
+							{
+								"clip": "ea135f87984bf0af",
+								"text": "فَتّوش",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "9f0650fc4c71f48d",
+								"text": "I'm making, and then the bread salad.",
+								"lang": "en"
+							},
+							{
+								"clip": "eb87263837a28060",
+								"text": "عَمْ إِعْمِل فَتّوش",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1b42bcc4d5cd4ca2",
+							"text": "I have guests.",
+							"lang": "en"
+						},
+						{
+							"clip": "e39c05b70c49f953",
+							"text": "عِنْدي ضْيوف",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عندي ضيوف",
+						"arabicTashkeel": "عِنْدي ضْيوف",
+						"transliteration": "'indi dyuf",
+						"english": "I have guests"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عندي ضيوف",
+							"arabicTashkeel": "عِنْدي ضْيوف",
+							"transliteration": "'indi dyuf",
+							"english": "I have guests"
+						},
+						"accept": [
+							"عندي ضيوف",
+							"عندي ضيوف"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e39c05b70c49f953",
+							"text": "عِنْدي ضْيوف",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1188b0c5440f0a89",
+							"text": "عِنْدي ضْيوف",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "80e3d596b84ba4d9",
+							"text": "It means: I have guests.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "49f7d45b35f5bd44",
+								"text": "عِنْدي",
+								"lang": "ar"
+							},
+							{
+								"clip": "130fbf0560bbb48f",
+								"text": "ضْيوف",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "259dd4c9ede42092",
+								"text": "I have, and then, guests.",
+								"lang": "en"
+							},
+							{
+								"clip": "1188b0c5440f0a89",
+								"text": "عِنْدي ضْيوف",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "At the greengrocer's",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "91b8d67e22f1cc3b",
+							"text": "Abu Georges has been here since five in the morning, stacking tomatoes like little towers.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "8781adcfe62c7a77",
+							"text": "خُضْرَة وَلّا فَواكِه الْيوم؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Georges",
+					"phrase": {
+						"arabic": "خضرة ولا فواكه اليوم؟",
+						"arabicTashkeel": "خُضْرَة وَلّا فَواكِه الْيوم؟",
+						"transliteration": "khudra walla fawakih il-yom?",
+						"english": "vegetables or fruit today?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e122ed495e9223fc",
+							"text": "Say you want a kilo of tomatoes.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بدي كيلو بندورة",
+						"arabicTashkeel": "بَدّي كيلو بَنَدورَة",
+						"transliteration": "baddi kilo banadora",
+						"english": "I want a kilo of tomatoes"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بدي كيلو بندورة",
+							"arabicTashkeel": "بَدّي كيلو بَنَدورَة",
+							"transliteration": "baddi kilo banadora",
+							"english": "I want a kilo of tomatoes"
+						},
+						"accept": [
+							"بدي كيلو بندورة",
+							"بدي كيلو البندورة",
+							"كيلو بندورة",
+							"بدي 1 كيلو بندورة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "63dc71ef8bc3d5c1",
+							"text": "بَدّي كيلو بَنَدورَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9e316445f9c35cd7",
+							"text": "بَدّي كيلو بَنَدورَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9f08c65ee9eb8277",
+							"text": "It means: I want a kilo of tomatoes.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "97fc64dc2caa2f83",
+								"text": "بَدّي",
+								"lang": "ar"
+							},
+							{
+								"clip": "e5f34044a592dd36",
+								"text": "كيلو",
+								"lang": "ar"
+							},
+							{
+								"clip": "6820574d04f81c2f",
+								"text": "بَنَدورَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5940ae3fa40f8c88",
+								"text": "I want, a kilo, tomatoes.",
+								"lang": "en"
+							},
+							{
+								"clip": "6820574d04f81c2f",
+								"text": "بَنَدورَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6df337870773ca5a",
+							"text": "وْبَطاطا؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Georges",
+					"phrase": {
+						"arabic": "وبطاطا؟",
+						"arabicTashkeel": "وْبَطاطا؟",
+						"transliteration": "w-batata?",
+						"english": "and potatoes?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "725f756714cf8e64",
+							"text": "No. Say you don't want potatoes.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ما بدي بطاطا",
+						"arabicTashkeel": "ما بَدّي بَطاطا",
+						"transliteration": "ma baddi batata",
+						"english": "I don't want potatoes"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما بدي بطاطا",
+							"arabicTashkeel": "ما بَدّي بَطاطا",
+							"transliteration": "ma baddi batata",
+							"english": "I don't want potatoes"
+						},
+						"accept": [
+							"ما بدي بطاطا",
+							"لا ما بدي بطاطا",
+							"ما بدي البطاطا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "69e153428c0b5cef",
+							"text": "ما بَدّي بَطاطا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4095c3e0af091c10",
+							"text": "ما بَدّي بَطاطا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "adaac6651deb5639",
+							"text": "It means: I don't want potatoes.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2babe9dbe0e49f82",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "97fc64dc2caa2f83",
+								"text": "بَدّي",
+								"lang": "ar"
+							},
+							{
+								"clip": "ee2d9ee14eab9299",
+								"text": "بَطاطا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a1068b5c0d95d735",
+								"text": "I don't want, and then, potatoes.",
+								"lang": "en"
+							},
+							{
+								"clip": "4095c3e0af091c10",
+								"text": "ما بَدّي بَطاطا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2d4ccc43df2089bc",
+							"text": "Now ask if he has apples.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عندك تفاح؟",
+						"arabicTashkeel": "عِنْدَك تُفّاح؟",
+						"transliteration": "'indak tuffah?",
+						"english": "do you have apples? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عندك تفاح؟",
+							"arabicTashkeel": "عِنْدَك تُفّاح؟",
+							"transliteration": "'indak tuffah?",
+							"english": "do you have apples? (to a man)"
+						},
+						"accept": [
+							"عندك تفاح؟",
+							"عندك تفاح",
+							"في تفاح"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "90611cae03613834",
+							"text": "عِنْدَك تُفّاح؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "168b17d1cbe23a4c",
+							"text": "عِنْدَك تُفّاح؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0be385ea5448deea",
+							"text": "It means: do you have apples, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a5a2c798e9e7c527",
+								"text": "عِنْدَك",
+								"lang": "ar"
+							},
+							{
+								"clip": "0e2badd0807a1a3d",
+								"text": "تُفّاح؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6041380199d659af",
+								"text": "You have, apples.",
+								"lang": "en"
+							},
+							{
+								"clip": "d71c19094823a57b",
+								"text": "تُفّاح",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c92c974db5e89643",
+							"text": "تُفّاح وْعِنَب مِن زَحْلِة",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Georges",
+					"phrase": {
+						"arabic": "تفاح وعنب من زحلة",
+						"arabicTashkeel": "تُفّاح وْعِنَب مِن زَحْلِة",
+						"transliteration": "tuffah w-'inab min zahle",
+						"english": "apples and grapes from Zahle"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4666ef65f5f49348",
+							"text": "What does he have besides apples, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "تفاح وعنب من زحلة",
+						"arabicTashkeel": "تُفّاح وْعِنَب مِن زَحْلِة",
+						"transliteration": "tuffah w-'inab min zahle",
+						"english": "apples and grapes from Zahle"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "تفاح وعنب من زحلة",
+							"arabicTashkeel": "تُفّاح وْعِنَب مِن زَحْلِة",
+							"transliteration": "tuffah w-'inab min zahle",
+							"english": "apples and grapes from Zahle"
+						},
+						"accept": [
+							"grapes",
+							"grape",
+							"apples and grapes",
+							"grapes from zahle"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "858d4e14737d7f3e",
+							"text": "تُفّاح وْعِنَب مِن زَحْلِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "53cf57070449ab39",
+							"text": "تُفّاح وْعِنَب مِن زَحْلِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8f7519fea9a9023b",
+							"text": "It means: apples and grapes from Zahle.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3dbc94f84cff1988",
+							"text": "Lovely. Say you want grapes and apples.",
+							"lang": "en"
+						},
+						{
+							"clip": "1a5b99099f9f1c1f",
+							"text": "بَدّي عِنَب وْتُفّاح",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بدي عنب وتفاح",
+						"arabicTashkeel": "بَدّي عِنَب وْتُفّاح",
+						"transliteration": "baddi 'inab w-tuffah",
+						"english": "I want grapes and apples"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بدي عنب وتفاح",
+							"arabicTashkeel": "بَدّي عِنَب وْتُفّاح",
+							"transliteration": "baddi 'inab w-tuffah",
+							"english": "I want grapes and apples"
+						},
+						"accept": [
+							"بدي عنب وتفاح",
+							"بدي عنب وتفاح",
+							"عنب وتفاح",
+							"بدي تفاح وعنب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1a5b99099f9f1c1f",
+							"text": "بَدّي عِنَب وْتُفّاح",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d1702b0ede6b20da",
+							"text": "بَدّي عِنَب وْتُفّاح",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6c3ec7497601823e",
+							"text": "It means: I want grapes and apples.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "97fc64dc2caa2f83",
+								"text": "بَدّي",
+								"lang": "ar"
+							},
+							{
+								"clip": "0d95d776a5763acd",
+								"text": "عِنَب",
+								"lang": "ar"
+							},
+							{
+								"clip": "8ac3ac3685207ae8",
+								"text": "وْتُفّاح",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "11fc130ea960c09f",
+								"text": "I want, grapes, and apples.",
+								"lang": "en"
+							},
+							{
+								"clip": "d1702b0ede6b20da",
+								"text": "بَدّي عِنَب وْتُفّاح",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7f84805111bee820",
+							"text": "شو عَمْ تُطْبُخ الْيوم؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Georges",
+					"phrase": {
+						"arabic": "شو عم تطبخ اليوم؟",
+						"arabicTashkeel": "شو عَمْ تُطْبُخ الْيوم؟",
+						"transliteration": "shu 'am tutbukh il-yom?",
+						"english": "what are you cooking today? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "740a51f69765d5ba",
+							"text": "He's asking what you're cooking. Tell him about the salad.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عم إعمل فتوش",
+						"arabicTashkeel": "عَمْ إِعْمِل فَتّوش",
+						"transliteration": "'am i'mil fattush",
+						"english": "I'm making fattoush"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عم إعمل فتوش",
+							"arabicTashkeel": "عَمْ إِعْمِل فَتّوش",
+							"transliteration": "'am i'mil fattush",
+							"english": "I'm making fattoush"
+						},
+						"accept": [
+							"عم إعمل فتوش",
+							"عم أعمل فتوش",
+							"عم اعمل فتوش",
+							"عم بعمل فتوش",
+							"بدي أعمل فتوش",
+							"عم اعمل متبل",
+							"عم أعمل متبل"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "369a5095cf88b23f",
+							"text": "عَمْ إِعْمِل فَتّوش",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "eb87263837a28060",
+							"text": "عَمْ إِعْمِل فَتّوش",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "996e5d52c7e7c9b2",
+							"text": "It means: I'm making fattoush.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "633ef3a582505ddb",
+								"text": "عَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "47d4331e27781511",
+								"text": "إِعْمِل",
+								"lang": "ar"
+							},
+							{
+								"clip": "ea135f87984bf0af",
+								"text": "فَتّوش",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d75416dfad0c90c1",
+								"text": "I'm making, and then the salad.",
+								"lang": "en"
+							},
+							{
+								"clip": "ea135f87984bf0af",
+								"text": "فَتّوش",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b443342acacd8412",
+							"text": "أَحْلى أَكِل",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Georges",
+					"phrase": {
+						"arabic": "أحلى أكل",
+						"arabicTashkeel": "أَحْلى أَكِل",
+						"transliteration": "ahla akil",
+						"english": "the best food"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5f3f87956b73a304",
+							"text": "The best food, he says. And now he's holding out a grape.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "8d8d05dfaa5d7aaa",
+							"text": "دوق",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Georges",
+					"phrase": {
+						"arabic": "دوق",
+						"arabicTashkeel": "دوق",
+						"transliteration": "du'",
+						"english": "taste it (to a man)"
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Shopping for dinner",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "2994d16517cd3223",
+							"text": "Your friends just called. Two more people are coming, so you need more of everything.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "f30cdb2185900fec",
+							"text": "You have two goals. Ask Abu Georges for some vegetables or fruit. Then tell him which dish you're making. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're buying fruit and vegetables at Abu Georges's shop in Mar Mikhael. You're having friends over for a Lebanese dinner.",
+				"studentRole": "a customer planning a dinner",
+				"otherRole": "Abu Georges, a friendly greengrocer with lots of advice",
+				"partner": "Abu Georges",
+				"partnerGender": "m",
+				"goalEnglish": "Buy what you need and talk about the dishes you're making.",
+				"missions": [
+					{
+						"text": "Ask for vegetables",
+						"phrase": {
+							"arabic": "بدي كيلو بندورة",
+							"arabicTashkeel": "بَدّي كيلو بَنَدورَة",
+							"transliteration": "baddi kilo banadora",
+							"english": "I want a kilo of tomatoes"
+						},
+						"hint": {
+							"clip": "63dc71ef8bc3d5c1",
+							"text": "بَدّي كيلو بَنَدورَة",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask for some fruit",
+						"phrase": {
+							"arabic": "بدي عنب وتفاح",
+							"arabicTashkeel": "بَدّي عِنَب وْتُفّاح",
+							"transliteration": "baddi 'inab w-tuffah",
+							"english": "I want grapes and apples"
+						},
+						"hint": {
+							"clip": "1a5b99099f9f1c1f",
+							"text": "بَدّي عِنَب وْتُفّاح",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say what you're cooking",
+						"phrase": {
+							"arabic": "عم إعمل فتوش",
+							"arabicTashkeel": "عَمْ إِعْمِل فَتّوش",
+							"transliteration": "'am i'mil fattush",
+							"english": "I'm making fattoush"
+						},
+						"hint": {
+							"clip": "369a5095cf88b23f",
+							"text": "عَمْ إِعْمِل فَتّوش",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

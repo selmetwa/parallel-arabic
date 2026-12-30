@@ -1,0 +1,125 @@
+# eg-b2-u15 Fashion (B2), guided.
+@partner Yasmin | f
+
+@phrase fashion | الْمُوضَة | il-mooda | fashion | موضة
+@phrase latest-q | إِيه آخِر صَيْحَة؟ | eh aakhir seeha? | what's the latest trend? | إيه آخر صيحة في الموضة ; إيه أخر صيحة ; آخر صيحة إيه ; إيه آخر موضة
+@phrase chic | شِيك | sheek | chic, elegant
+@phrase always-chic | إِنْتِي دَايْمًا شِيك | inti dayman sheek | you're always chic (to a woman) | انتي دايما شيك ; إنتي دايما شيك أوي ; أنتي دايما شيك ; دايما شيك
+@phrase accessories | إِكْسِسْوَارَات | iksiswaraat | accessories | الإكسسوارات ; اكسسوارات
+@phrase suit | بَدْلَة | badla | a man's suit | البدلة ; بدله
+@phrase outfit | طَقْم | ta'm | an outfit, a set | الطقم
+@phrase dress | فُسْتَان | fustaan | a dress | الفستان
+@phrase need-wedding | مِحْتَاج حَاجَة أَلْبِسْهَا فِي الْفَرَح | mihtaag haaga albis-ha fil-farah | I need something to wear to the wedding (a man) | محتاجة حاجة ألبسها في الفرح ; أنا محتاج حاجة ألبسها في الفرح ; أنا محتاجة حاجة ألبسها في الفرح ; محتاج حاجة للفرح ; محتاجة حاجة للفرح ; عايز حاجة ألبسها في الفرح ; عايزة حاجة ألبسها في الفرح
+@phrase taste | ذُوق | zoo' | taste, good manners | الذوق ; زوق
+@phrase your-taste | ذُوقِك حِلْو | zoo'ik hilw | you have good taste (to a woman) | زوقك حلو ; ذوقك حلو أوي ; إنتي ذوقك حلو ; ذوقك جميل
+@phrase old-fashioned | مُوضَة قَدِيمَة | mooda 'adeema | old-fashioned | دي موضة قديمة ; ده موضة قديمة
+@phrase its-old | دَه مُوضَة قَدِيمَة | da mooda 'adeema | that's old-fashioned | دي موضة قديمة ; موضة قديمة ; لأ ده موضة قديمة
+@phrase suits-you | بِيْلِيق عَلِيكِي | biylee' 'aleeki | it suits you (to a woman) | لايق عليكي ; ده بيليق عليكي ; بيليق عليكي أوي ; الفستان ده بيليق عليكي ; لايق عليكي أوي
+@phrase suits-me-q | دَه لَايِق عَلَيَّا؟ | da laayi' 'alayya? | does this suit me? | ده بيليق عليا ; لايق عليا ; ده لايق علي ; دي لايقة عليا
+@phrase tight | ضَيَّق شُوَيَّة | dayya' shwayya | a bit tight | ده ضيق شوية ; هو ضيق شوية
+@phrase loose | وَاسِع | waasi' | loose, wide
+@phrase try-q | مُمْكِن أَقِيسُه؟ | mumkin a'eesu? | can I try it on? | ممكن أقيس ده ; ممكن أقيسها ; ممكن أجربه
+@phrase wear-what-q | هَتِلْبِس إِيه فِي الْفَرَح؟ | hatilbis eh fil-farah? | what will you wear to the wedding? (to a man)
+@phrase wide-now | الْوَاسِع كُلُّه وَاسِع السَّنَة دِي | il-waasi', kullu waasi' is-sana di | loose, everything's loose this year
+@phrase this-q | إِيه رَأْيَك فِي دَه؟ مِن عَنْد مَامَا | eh ra'yak f-da? min 'and maama | what do you think of this? it was my mom's (to a man)
+@phrase and-dress-q | طَب وِالْفُسْتَان الْأَزْرَق؟ | tab wil-fustaan il-azra'? | OK, and the blue dress?
+@phrase try-this | جَرَّب الْجَاكِيت دَه | garrab ig-jakit da | try this jacket (to a man)
+@phrase bigger-size | نْجِيب مَقَاس أَكْبَر وِالْبَاقِي إِكْسِسْوَارَات | ngeeb ma'aas akbar, wil-baa'i iksiswaraat | we'll get a bigger size, and the rest is accessories
+
+@section In style
+T: There's a wedding next week, and you've got nothing to wear. Luckily, Yasmin has opinions. Fashion. {fashion}
+NOTE: ض | A heavy d
+YOU: fashion
+T: A trend is literally a shout. So, what's the latest shout? {latest-q}
+YOU: latest-q
+HELP: What, last, shout. {latest-q:slow}
+T: Chic. You already speak this Arabic. {chic}
+YOU: chic
+T: You're always chic. You're speaking to a woman.
+YOU: always-chic recall
+HELP: You, always, chic. {always-chic:slow}
+
+@section What to wear
+T: A dress. {dress}
+YOU: dress
+T: A man's suit. {suit}
+YOU: suit
+T: An outfit, where everything matches. {outfit}
+YOU: outfit
+HELP: A heavy T, a catch, and then an M. {outfit:slow}
+T: Accessories. {accessories}
+YOU: accessories
+T: I need something to wear to the wedding. {need-wedding}
+YOU: need-wedding
+HELP: Needing, a thing, I wear it, in, the wedding. {need-wedding:slow}
+T: Notice the little ending on wear. Arabic says, a thing, I wear it.
+
+@section Trying things on
+T: You know clothes shops from before. Now ask, can I try it on? The verb is to measure. {try-q}
+YOU: try-q
+HELP: Possible, I measure it. {try-q:slow}
+T: Loose. {loose}
+YOU: loose
+T: A bit tight. {tight}
+YOU: tight
+HELP: A heavy D, a double Y, and a catch. {tight:slow}
+T: Does this suit me? {suits-me-q}
+YOU: suits-me-q
+HELP: This, suiting, on me. {suits-me-q:slow}
+
+@section Compliments
+T: It suits you. To a woman. {suits-you}
+YOU: suits-you
+HELP: It suits, on you. {suits-you:slow}
+T: Taste. It means style, and it also means good manners. {taste}
+YOU: taste
+T: You have good taste.
+YOU: your-taste recall
+HELP: Your taste, for a woman, nice. {your-taste:slow}
+T: Is this a compliment, or an insult? {your-taste}
+ENG: your-taste | a compliment ; compliment ; it's a compliment ; the compliment ; good ; nice
+
+@section And the truth
+T: Good friends are honest. Old-fashioned.
+T: You can build it. Fashion, old.
+YOU: old-fashioned recall
+HELP: Fashion, old. {old-fashioned:slow}
+T: That's old-fashioned.
+YOU: its-old recall
+HELP: That, fashion, old. {its-old:slow}
+T: Say it to a friend, not to a shop owner. And say it before they pay.
+
+@section Shopping with Yasmin
+T: You're in Zamalek, on your third shop. Yasmin walks fast.
+M: {wear-what-q}
+T: You have no idea. Tell her you need something to wear to the wedding.
+YOU: need-wedding recall
+HELP: Needing, a thing, I wear it, in, the wedding.
+T: And ask what the latest trend is.
+YOU: latest-q recall
+HELP: What, last, shout.
+M: {wide-now}
+T: What's in fashion this year, in English?
+ENG: wide-now | loose clothes ; loose ; everything loose ; wide ; loose clothing ; wide clothes ; everything is loose ; baggy ; baggy clothes ; everything's loose ; wide clothing ; loose things
+M: {this-q}
+T: She's holding up something with enormous shoulders. It was her mother's. Be honest. That's old-fashioned.
+YOU: its-old recall
+HELP: That, fashion, old.
+M: {and-dress-q}
+T: Now that's better. Tell her it suits her.
+YOU: suits-you recall
+HELP: It suits, on you.
+M: {try-this}
+T: You put it on, and you can't lift your arms. Say it's a bit tight.
+YOU: tight recall
+HELP: A heavy D, a double Y, and a catch.
+M: {bigger-size}
+T: She's right about all of it. Tell her she has good taste.
+YOU: your-taste recall
+HELP: Your taste, for a woman, nice.
+
+@section One more shop
+T: Now shop with her on your own. There's one more place, she says, and it's the best one.
+T: You have two goals. Say what you need, and give your opinion on something she tries. Say "help" if you need it.
+@mission need-wedding | Say what you need
+@mission suits-you | Give your opinion

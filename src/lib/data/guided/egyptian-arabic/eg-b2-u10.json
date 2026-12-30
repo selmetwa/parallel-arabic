@@ -1,0 +1,2147 @@
+{
+	"topicId": "eg-b2-u10",
+	"dialect": "egyptian-arabic",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Paper and ink",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "848f4bbb520cda8a",
+							"text": "Your friend Nermeen has big news, and it's about the news. Before dinner, let's get the words ready. The newspaper. It came from the Italian for journal.",
+							"lang": "en"
+						},
+						{
+							"clip": "b44567855e437559",
+							"text": "الْجُرْنَال",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الجرنال",
+						"arabicTashkeel": "الْجُرْنَال",
+						"transliteration": "ig-gurnaal",
+						"english": "the newspaper"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الجرنال",
+							"arabicTashkeel": "الْجُرْنَال",
+							"transliteration": "ig-gurnaal",
+							"english": "the newspaper"
+						},
+						"accept": [
+							"الجرنال",
+							"الجرنان",
+							"جرنال",
+							"جرنان",
+							"الجورنال",
+							"الجريدة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b44567855e437559",
+							"text": "الْجُرْنَال",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "624d142ab5480ea1",
+							"text": "الْجُرْنَال",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3e06b0fb4ca3a09e",
+							"text": "It means: the newspaper.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "c3a38c87f426b9e2",
+								"text": "A hard G, then a rolled R.",
+								"lang": "en"
+							},
+							{
+								"clip": "624d142ab5480ea1",
+								"text": "الْجُرْنَال",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9f7f0b300d9f0680",
+							"text": "A magazine.",
+							"lang": "en"
+						},
+						{
+							"clip": "a408e2cd6a53a497",
+							"text": "مَجَلَّة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مجلة",
+						"arabicTashkeel": "مَجَلَّة",
+						"transliteration": "magalla",
+						"english": "a magazine"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مجلة",
+							"arabicTashkeel": "مَجَلَّة",
+							"transliteration": "magalla",
+							"english": "a magazine"
+						},
+						"accept": [
+							"مجلة",
+							"المجلة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a408e2cd6a53a497",
+							"text": "مَجَلَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6f034c4fa47fcb4f",
+							"text": "مَجَلَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "dfe36ee802c92a93",
+							"text": "It means: a magazine.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6874f45725da360c",
+							"text": "You know the word for not yet. It also means still. So say, I still read the newspaper.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "لسه بقرا الجرنال",
+						"arabicTashkeel": "لِسَّه بَقْرَا الْجُرْنَال",
+						"transliteration": "lissa ba'ra g-gurnaal",
+						"english": "I still read the newspaper"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لسه بقرا الجرنال",
+							"arabicTashkeel": "لِسَّه بَقْرَا الْجُرْنَال",
+							"transliteration": "lissa ba'ra g-gurnaal",
+							"english": "I still read the newspaper"
+						},
+						"accept": [
+							"لسه بقرا الجرنال",
+							"لسه بقرا الجرنان",
+							"لسه بقرأ الجرنال",
+							"أنا لسه بقرا الجرنال",
+							"لسه بقرا الجورنال",
+							"أيوه لسه بقرا الجرنال"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "3756e7ee20c276c0",
+							"text": "لِسَّه بَقْرَا الْجُرْنَال",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "586df472e5c6774c",
+							"text": "لِسَّه بَقْرَا الْجُرْنَال",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2978a55556240b3b",
+							"text": "It means: I still read the newspaper.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "36e7e6b457706899",
+								"text": "لِسَّه",
+								"lang": "ar"
+							},
+							{
+								"clip": "efe7efc1ed7d0028",
+								"text": "بَقْرَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "b44567855e437559",
+								"text": "الْجُرْنَال",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a3df3e54ac44419c",
+								"text": "Still, I read, the newspaper.",
+								"lang": "en"
+							},
+							{
+								"clip": "586df472e5c6774c",
+								"text": "لِسَّه بَقْرَا الْجُرْنَال",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "904db63c8e159752",
+							"text": "A headline. This one came from French.",
+							"lang": "en"
+						},
+						{
+							"clip": "21e047833c1077c6",
+							"text": "مَانْشِيت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مانشيت",
+						"arabicTashkeel": "مَانْشِيت",
+						"transliteration": "mansheet",
+						"english": "a headline"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مانشيت",
+							"arabicTashkeel": "مَانْشِيت",
+							"transliteration": "mansheet",
+							"english": "a headline"
+						},
+						"accept": [
+							"مانشيت",
+							"المانشيت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "21e047833c1077c6",
+							"text": "مَانْشِيت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a561051c2315bf37",
+							"text": "مَانْشِيت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "157b377617025684",
+							"text": "It means: a headline.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ab0f6a3bcae4e19b",
+							"text": "An article.",
+							"lang": "en"
+						},
+						{
+							"clip": "91e3875b0c9ff799",
+							"text": "مَقَال",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مقال",
+						"arabicTashkeel": "مَقَال",
+						"transliteration": "ma'aal",
+						"english": "an article"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مقال",
+							"arabicTashkeel": "مَقَال",
+							"transliteration": "ma'aal",
+							"english": "an article"
+						},
+						"accept": [
+							"مقال",
+							"المقال",
+							"مقالة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "91e3875b0c9ff799",
+							"text": "مَقَال",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "155a77a0b7f137f9",
+							"text": "مَقَال",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b8717ae5549b24a1",
+							"text": "It means: an article.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "On air",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "31f2ff5558f3eb82",
+							"text": "A TV channel. It's the same word as canal, as in the Suez Canal.",
+							"lang": "en"
+						},
+						{
+							"clip": "af7cb01396a51563",
+							"text": "قَنَاة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قناة",
+						"arabicTashkeel": "قَنَاة",
+						"transliteration": "qanaah",
+						"english": "a TV channel"
+					},
+					"note": {
+						"letter": "ق",
+						"text": "A deep k, because the word is formal"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قناة",
+							"arabicTashkeel": "قَنَاة",
+							"transliteration": "qanaah",
+							"english": "a TV channel"
+						},
+						"accept": [
+							"قناة",
+							"القناة",
+							"قناه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "af7cb01396a51563",
+							"text": "قَنَاة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8896da1e1ade5259",
+							"text": "قَنَاة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ca1f1dc4cf3cb710",
+							"text": "It means: a TV channel.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5fcebcb617c228f0",
+							"text": "A radio station.",
+							"lang": "en"
+						},
+						{
+							"clip": "549cf366e4ddac9e",
+							"text": "مَحَطِّة رَادْيُو",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "محطة راديو",
+						"arabicTashkeel": "مَحَطِّة رَادْيُو",
+						"transliteration": "mahattit radyo",
+						"english": "a radio station"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "محطة راديو",
+							"arabicTashkeel": "مَحَطِّة رَادْيُو",
+							"transliteration": "mahattit radyo",
+							"english": "a radio station"
+						},
+						"accept": [
+							"محطة راديو",
+							"محطة الراديو",
+							"راديو"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "549cf366e4ddac9e",
+							"text": "مَحَطِّة رَادْيُو",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "446c5f6e01dabbca",
+							"text": "مَحَطِّة رَادْيُو",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "50752639f646aad7",
+							"text": "It means: a radio station.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a156bacf3b310cff",
+								"text": "مَحَطِّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "20f01552f2cff8a4",
+								"text": "رَادْيُو",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "dc7a81aee15d052b",
+							"text": "A presenter, a woman. You met the man's form with Uncle Mahmoud.",
+							"lang": "en"
+						},
+						{
+							"clip": "41b09fb3250d2252",
+							"text": "مُذِيعَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مذيعة",
+						"arabicTashkeel": "مُذِيعَة",
+						"transliteration": "muzee'a",
+						"english": "a presenter (a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مذيعة",
+							"arabicTashkeel": "مُذِيعَة",
+							"transliteration": "muzee'a",
+							"english": "a presenter (a woman)"
+						},
+						"accept": [
+							"مذيعة",
+							"المذيعة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "41b09fb3250d2252",
+							"text": "مُذِيعَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "022b651d12dc5136",
+							"text": "مُذِيعَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "064b18c1234c7ac5",
+							"text": "It means: a presenter, a woman.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "6035b4d1c1c814a7",
+								"text": "End with a squeeze, and an A.",
+								"lang": "en"
+							},
+							{
+								"clip": "022b651d12dc5136",
+								"text": "مُذِيعَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "eea302e091dd051d",
+							"text": "He broadcasts. It's the same root.",
+							"lang": "en"
+						},
+						{
+							"clip": "0611432ff869b96f",
+							"text": "بِيْذِيع",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بيذيع",
+						"arabicTashkeel": "بِيْذِيع",
+						"transliteration": "biyzee'",
+						"english": "he broadcasts, he presents"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ff6d717c527e0a9a",
+							"text": "A program.",
+							"lang": "en"
+						},
+						{
+							"clip": "fe9bce9aa8a12589",
+							"text": "بَرْنَامِج",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "برنامج",
+						"arabicTashkeel": "بَرْنَامِج",
+						"transliteration": "birnaamig",
+						"english": "a program"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "برنامج",
+							"arabicTashkeel": "بَرْنَامِج",
+							"transliteration": "birnaamig",
+							"english": "a program"
+						},
+						"accept": [
+							"برنامج",
+							"البرنامج"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "fe9bce9aa8a12589",
+							"text": "بَرْنَامِج",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9e5a9d0837ed4c7f",
+							"text": "بَرْنَامِج",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "19e45c8743896a4f",
+							"text": "It means: a program.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4aa8eff1916a3dbc",
+							"text": "Which one? You asked which governorate. Now ask which program.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أنهي برنامج؟",
+						"arabicTashkeel": "أَنْهِي بَرْنَامِج؟",
+						"transliteration": "anhi birnaamig?",
+						"english": "which program?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أنهي برنامج؟",
+							"arabicTashkeel": "أَنْهِي بَرْنَامِج؟",
+							"transliteration": "anhi birnaamig?",
+							"english": "which program?"
+						},
+						"accept": [
+							"أنهي برنامج؟",
+							"أنهي برنامج ده",
+							"برنامج إيه"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "1aae017b59965ff1",
+							"text": "أَنْهِي بَرْنَامِج؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8b690c244a5a0701",
+							"text": "أَنْهِي بَرْنَامِج؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0ce4788c83653e72",
+							"text": "It means: which program?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f10005aff4bd0ed6",
+								"text": "أَنْهِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "cf1ac8ef2d76fe65",
+								"text": "بَرْنَامِج؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "48aa8546929d1397",
+								"text": "Which, program.",
+								"lang": "en"
+							},
+							{
+								"clip": "8b690c244a5a0701",
+								"text": "أَنْهِي بَرْنَامِج؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "I thought you were",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "2a62fd9e7999d609",
+							"text": "I thought, but it turned out differently. You used it for the stolen wallet. When a full sentence follows, add, that you. I thought you were in radio.",
+							"lang": "en"
+						},
+						{
+							"clip": "07ecd98fde21708a",
+							"text": "كُنْت فَاكِر إِنِّك فِي الرَّادْيُو",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كنت فاكر إنك في الراديو",
+						"arabicTashkeel": "كُنْت فَاكِر إِنِّك فِي الرَّادْيُو",
+						"transliteration": "kunt faakir innik fir-radyo",
+						"english": "I thought you were in radio (a man, to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كنت فاكر إنك في الراديو",
+							"arabicTashkeel": "كُنْت فَاكِر إِنِّك فِي الرَّادْيُو",
+							"transliteration": "kunt faakir innik fir-radyo",
+							"english": "I thought you were in radio (a man, to a woman)"
+						},
+						"accept": [
+							"كنت فاكر إنك في الراديو",
+							"كنت فاكرة إنك في الراديو",
+							"كنت فاكر إنك في محطة راديو",
+							"كنت فاكرة إنك في محطة راديو",
+							"أنا كنت فاكر إنك في الراديو"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "07ecd98fde21708a",
+							"text": "كُنْت فَاكِر إِنِّك فِي الرَّادْيُو",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f58f9a45125aff91",
+							"text": "كُنْت فَاكِر إِنِّك فِي الرَّادْيُو",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ebc7494dfe7077e0",
+							"text": "It means: I thought you were in radio, a man, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1079b7c6ec7c13b7",
+								"text": "كُنْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "5f67b663714b95f7",
+								"text": "فَاكِر",
+								"lang": "ar"
+							},
+							{
+								"clip": "96d437467a27148d",
+								"text": "إِنِّك",
+								"lang": "ar"
+							},
+							{
+								"clip": "c881763597c286f3",
+								"text": "فِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "bf0133172871dd00",
+								"text": "الرَّادْيُو",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1d6471d58605a9ec",
+								"text": "I was thinking, that you, in, the radio.",
+								"lang": "en"
+							},
+							{
+								"clip": "f58f9a45125aff91",
+								"text": "كُنْت فَاكِر إِنِّك فِي الرَّادْيُو",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3ed125351e2ba61e",
+							"text": "He analyzes the news.",
+							"lang": "en"
+						},
+						{
+							"clip": "040ee20d98f75f2c",
+							"text": "بِيْحَلِّل الْأَخْبَار",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بيحلل الأخبار",
+						"arabicTashkeel": "بِيْحَلِّل الْأَخْبَار",
+						"transliteration": "biyhallil il-akhbaar",
+						"english": "he analyzes the news"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بيحلل الأخبار",
+							"arabicTashkeel": "بِيْحَلِّل الْأَخْبَار",
+							"transliteration": "biyhallil il-akhbaar",
+							"english": "he analyzes the news"
+						},
+						"accept": [
+							"بيحلل الأخبار",
+							"هو بيحلل الأخبار"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "040ee20d98f75f2c",
+							"text": "بِيْحَلِّل الْأَخْبَار",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f239e65b82a85432",
+							"text": "بِيْحَلِّل الْأَخْبَار",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ab76a9511c45c7e8",
+							"text": "It means: he analyzes the news.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8b2239aa1342b335",
+								"text": "بِيْحَلِّل",
+								"lang": "ar"
+							},
+							{
+								"clip": "1a57f4db14d68066",
+								"text": "الْأَخْبَار",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "4597919f54a7c2d5",
+								"text": "A breathy H, then a double L.",
+								"lang": "en"
+							},
+							{
+								"clip": "f239e65b82a85432",
+								"text": "بِيْحَلِّل الْأَخْبَار",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "aa55992c5a270a60",
+							"text": "Every channel has at least one of those, and every family has two.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "How you follow the news",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "0542ec23fba8c84a",
+							"text": "I follow. It's used for news, for football, and for people on social media.",
+							"lang": "en"
+						},
+						{
+							"clip": "1996f0b232136475",
+							"text": "بَتَابِع",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بتابع",
+						"arabicTashkeel": "بَتَابِع",
+						"transliteration": "bataabi'",
+						"english": "I follow, I keep up with"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بتابع",
+							"arabicTashkeel": "بَتَابِع",
+							"transliteration": "bataabi'",
+							"english": "I follow, I keep up with"
+						},
+						"accept": [
+							"بتابع",
+							"باتابع",
+							"أنا بتابع"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1996f0b232136475",
+							"text": "بَتَابِع",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ce98585915d6d1d7",
+							"text": "بَتَابِع",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "de15f93f3b2148a6",
+							"text": "It means: I follow, I keep up with.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "23ba93d86a13b591",
+								"text": "It ends with a squeeze.",
+								"lang": "en"
+							},
+							{
+								"clip": "ce98585915d6d1d7",
+								"text": "بَتَابِع",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "812e3bd6589947c0",
+							"text": "I follow the news on my phone.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بتابع الأخبار على الموبايل",
+						"arabicTashkeel": "بَتَابِع الْأَخْبَار عَلَى الْمُوبَايِل",
+						"transliteration": "bataabi' il-akhbaar 'ala l-mubayl",
+						"english": "I follow the news on my phone"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بتابع الأخبار على الموبايل",
+							"arabicTashkeel": "بَتَابِع الْأَخْبَار عَلَى الْمُوبَايِل",
+							"transliteration": "bataabi' il-akhbaar 'ala l-mubayl",
+							"english": "I follow the news on my phone"
+						},
+						"accept": [
+							"بتابع الأخبار على الموبايل",
+							"أنا بتابع الأخبار على الموبايل",
+							"باتابع الأخبار على الموبايل",
+							"بتابع الأخبار علي الموبايل",
+							"بتابع الأخبار من الموبايل",
+							"بتابع الأخبار على موبايلي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "86c5a4e5c83e9d9a",
+							"text": "بَتَابِع الْأَخْبَار عَلَى الْمُوبَايِل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9bd919fd905e8d9b",
+							"text": "بَتَابِع الْأَخْبَار عَلَى الْمُوبَايِل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6fbb6730c0774d8f",
+							"text": "It means: I follow the news on my phone.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1996f0b232136475",
+								"text": "بَتَابِع",
+								"lang": "ar"
+							},
+							{
+								"clip": "1a57f4db14d68066",
+								"text": "الْأَخْبَار",
+								"lang": "ar"
+							},
+							{
+								"clip": "28a7e30111a575ca",
+								"text": "عَلَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "ef05d140ae54a1fa",
+								"text": "الْمُوبَايِل",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1b033295b6714dc9",
+								"text": "I follow, the news, on, the mobile.",
+								"lang": "en"
+							},
+							{
+								"clip": "9bd919fd905e8d9b",
+								"text": "بَتَابِع الْأَخْبَار عَلَى الْمُوبَايِل",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b7eea957772e063a",
+							"text": "And a confession. I only read the headline. Only goes at the end.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بقرا المانشيت بس",
+						"arabicTashkeel": "بَقْرَا الْمَانْشِيت بَسّ",
+						"transliteration": "ba'ra l-mansheet bass",
+						"english": "I only read the headline"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بقرا المانشيت بس",
+							"arabicTashkeel": "بَقْرَا الْمَانْشِيت بَسّ",
+							"transliteration": "ba'ra l-mansheet bass",
+							"english": "I only read the headline"
+						},
+						"accept": [
+							"بقرا المانشيت بس",
+							"بقرأ المانشيت بس",
+							"أنا بقرا المانشيت بس",
+							"بقرا المانشيتات بس",
+							"بقرا العنوان بس",
+							"بقرا العناوين بس"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "9a97dae4e8371d27",
+							"text": "بَقْرَا الْمَانْشِيت بَسّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "be6fc9681a3a2163",
+							"text": "بَقْرَا الْمَانْشِيت بَسّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fccaf4ba58b0a08c",
+							"text": "It means: I only read the headline.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "efe7efc1ed7d0028",
+								"text": "بَقْرَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "a640d3b4bb45bbc5",
+								"text": "الْمَانْشِيت",
+								"lang": "ar"
+							},
+							{
+								"clip": "1ff71e92ab1e0438",
+								"text": "بَسّ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "2d5a6c878e21e0e9",
+								"text": "I read, the headline, only.",
+								"lang": "en"
+							},
+							{
+								"clip": "be6fc9681a3a2163",
+								"text": "بَقْرَا الْمَانْشِيت بَسّ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "cd90af995febe703",
+							"text": "How much of the story does this person read, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "9a97dae4e8371d27",
+							"text": "بَقْرَا الْمَانْشِيت بَسّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بقرا المانشيت بس",
+						"arabicTashkeel": "بَقْرَا الْمَانْشِيت بَسّ",
+						"transliteration": "ba'ra l-mansheet bass",
+						"english": "I only read the headline"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "بقرا المانشيت بس",
+							"arabicTashkeel": "بَقْرَا الْمَانْشِيت بَسّ",
+							"transliteration": "ba'ra l-mansheet bass",
+							"english": "I only read the headline"
+						},
+						"accept": [
+							"the headline",
+							"only the headline",
+							"just the headline",
+							"headline",
+							"headlines",
+							"only the headlines",
+							"just the headlines",
+							"the headline only",
+							"only headlines"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9a97dae4e8371d27",
+							"text": "بَقْرَا الْمَانْشِيت بَسّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "be6fc9681a3a2163",
+							"text": "بَقْرَا الْمَانْشِيت بَسّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fccaf4ba58b0a08c",
+							"text": "It means: I only read the headline.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Can you trust it?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "5b7f4ca90279fb4c",
+							"text": "I trust. In this one, people keep that deep K.",
+							"lang": "en"
+						},
+						{
+							"clip": "47a13d9a1010fe9f",
+							"text": "بَثِق فِي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بثق في",
+						"arabicTashkeel": "بَثِق فِي",
+						"transliteration": "basiq fi",
+						"english": "I trust"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بثق في",
+							"arabicTashkeel": "بَثِق فِي",
+							"transliteration": "basiq fi",
+							"english": "I trust"
+						},
+						"accept": [
+							"بثق في",
+							"باثق في"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "47a13d9a1010fe9f",
+							"text": "بَثِق فِي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "698993f4c5bf9d12",
+							"text": "بَثِق فِي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fe4a45d132a1f805",
+							"text": "It means: I trust.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bde2bb5f2bb7558a",
+								"text": "بَثِق",
+								"lang": "ar"
+							},
+							{
+								"clip": "c881763597c286f3",
+								"text": "فِي",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "59649f6f874645bd",
+							"text": "I don't trust everything.",
+							"lang": "en"
+						},
+						{
+							"clip": "49bddf13435a9ffb",
+							"text": "مِش بَثِق فِي كُلّ حَاجَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مش بثق في كل حاجة",
+						"arabicTashkeel": "مِش بَثِق فِي كُلّ حَاجَة",
+						"transliteration": "mish basiq fi kull haaga",
+						"english": "I don't trust everything"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مش بثق في كل حاجة",
+							"arabicTashkeel": "مِش بَثِق فِي كُلّ حَاجَة",
+							"transliteration": "mish basiq fi kull haaga",
+							"english": "I don't trust everything"
+						},
+						"accept": [
+							"مش بثق في كل حاجة",
+							"مبثقش في كل حاجة",
+							"ما بثقش في كل حاجة",
+							"أنا مش بثق في كل حاجة",
+							"مش بثق في كل حاجه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "49bddf13435a9ffb",
+							"text": "مِش بَثِق فِي كُلّ حَاجَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "85bfa7dd652bc27f",
+							"text": "مِش بَثِق فِي كُلّ حَاجَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "62f9f8acabb16f79",
+							"text": "It means: I don't trust everything.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0d1a360557ca7b0b",
+								"text": "مِش",
+								"lang": "ar"
+							},
+							{
+								"clip": "bde2bb5f2bb7558a",
+								"text": "بَثِق",
+								"lang": "ar"
+							},
+							{
+								"clip": "c881763597c286f3",
+								"text": "فِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "2092e554ae974edd",
+								"text": "كُلّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "18c1e2c862a8b8ea",
+								"text": "حَاجَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f08e5f9cea5d79c3",
+								"text": "Not, I trust, in, every, thing.",
+								"lang": "en"
+							},
+							{
+								"clip": "85bfa7dd652bc27f",
+								"text": "مِش بَثِق فِي كُلّ حَاجَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5e7d685638cc924b",
+							"text": "A source.",
+							"lang": "en"
+						},
+						{
+							"clip": "c4fc180e9ebde0a9",
+							"text": "مَصْدَر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مصدر",
+						"arabicTashkeel": "مَصْدَر",
+						"transliteration": "masdar",
+						"english": "a source"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مصدر",
+							"arabicTashkeel": "مَصْدَر",
+							"transliteration": "masdar",
+							"english": "a source"
+						},
+						"accept": [
+							"مصدر",
+							"المصدر"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c4fc180e9ebde0a9",
+							"text": "مَصْدَر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8026463c2d91473c",
+							"text": "مَصْدَر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "306fbd4acfb8a53a",
+							"text": "It means: a source.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e3e99fc65a91e2e4",
+							"text": "And the most useful question of our time. What's the source of this news?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "مصدر الخبر ده إيه؟",
+						"arabicTashkeel": "مَصْدَر الْخَبَر دَه إِيه؟",
+						"transliteration": "masdar il-khabar da eh?",
+						"english": "what's the source of this news?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مصدر الخبر ده إيه؟",
+							"arabicTashkeel": "مَصْدَر الْخَبَر دَه إِيه؟",
+							"transliteration": "masdar il-khabar da eh?",
+							"english": "what's the source of this news?"
+						},
+						"accept": [
+							"مصدر الخبر ده إيه؟",
+							"إيه مصدر الخبر ده",
+							"الخبر ده مصدره إيه",
+							"مصدر الخبر إيه",
+							"إيه مصدر الخبر"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "d67786e992ed836c",
+							"text": "مَصْدَر الْخَبَر دَه إِيه؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "79871502badfc7a4",
+							"text": "مَصْدَر الْخَبَر دَه إِيه؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "48b4a5f17cb03d9c",
+							"text": "It means: what's the source of this news?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c4fc180e9ebde0a9",
+								"text": "مَصْدَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "717c733ebaae10bf",
+								"text": "الْخَبَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "d9d1c8bb906d28a3",
+								"text": "دَه",
+								"lang": "ar"
+							},
+							{
+								"clip": "cffc3077a7ce0967",
+								"text": "إِيه؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "aea81cb12a6184eb",
+								"text": "Source, of the news item, this, what.",
+								"lang": "en"
+							},
+							{
+								"clip": "79871502badfc7a4",
+								"text": "مَصْدَر الْخَبَر دَه إِيه؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Dinner with Nermeen",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "39c22dc0406f0739",
+							"text": "She's ordered for both of you, and she can't sit still.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "78275bcca9abb13b",
+							"text": "خَمِّن بَقِيت مُذِيعَة فِي قَنَاة تِلِفِزْيُون!",
+							"lang": "ar"
+						}
+					],
+					"who": "Nermeen",
+					"phrase": {
+						"arabic": "خمن بقيت مذيعة في قناة تلفزيون!",
+						"arabicTashkeel": "خَمِّن بَقِيت مُذِيعَة فِي قَنَاة تِلِفِزْيُون!",
+						"transliteration": "khammin, ba'eet muzee'a f-qanaat tilifizyoon!",
+						"english": "guess what, I've become a presenter on a TV channel! (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "340b2d6eb59e4ae9",
+							"text": "You're surprised. Tell her you thought she was in radio.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كنت فاكر إنك في الراديو",
+						"arabicTashkeel": "كُنْت فَاكِر إِنِّك فِي الرَّادْيُو",
+						"transliteration": "kunt faakir innik fir-radyo",
+						"english": "I thought you were in radio (a man, to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كنت فاكر إنك في الراديو",
+							"arabicTashkeel": "كُنْت فَاكِر إِنِّك فِي الرَّادْيُو",
+							"transliteration": "kunt faakir innik fir-radyo",
+							"english": "I thought you were in radio (a man, to a woman)"
+						},
+						"accept": [
+							"كنت فاكر إنك في الراديو",
+							"كنت فاكرة إنك في الراديو",
+							"كنت فاكر إنك في محطة راديو",
+							"كنت فاكرة إنك في محطة راديو",
+							"أنا كنت فاكر إنك في الراديو"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "07ecd98fde21708a",
+							"text": "كُنْت فَاكِر إِنِّك فِي الرَّادْيُو",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f58f9a45125aff91",
+							"text": "كُنْت فَاكِر إِنِّك فِي الرَّادْيُو",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ebc7494dfe7077e0",
+							"text": "It means: I thought you were in radio, a man, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1079b7c6ec7c13b7",
+								"text": "كُنْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "5f67b663714b95f7",
+								"text": "فَاكِر",
+								"lang": "ar"
+							},
+							{
+								"clip": "96d437467a27148d",
+								"text": "إِنِّك",
+								"lang": "ar"
+							},
+							{
+								"clip": "c881763597c286f3",
+								"text": "فِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "bf0133172871dd00",
+								"text": "الرَّادْيُو",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1d6471d58605a9ec",
+								"text": "I was thinking, that you, in, the radio.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a1610c2352a7e534",
+							"text": "لَأ سِبْت الرَّادْيُو مِن شَهْرِين",
+							"lang": "ar"
+						}
+					],
+					"who": "Nermeen",
+					"phrase": {
+						"arabic": "لأ سبت الراديو من شهرين",
+						"arabicTashkeel": "لَأ سِبْت الرَّادْيُو مِن شَهْرِين",
+						"transliteration": "la', sibt ir-radyo min shahreen",
+						"english": "no, I left radio two months ago"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3b4e70bf16e8c61f",
+							"text": "When did she leave, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "لأ سبت الراديو من شهرين",
+						"arabicTashkeel": "لَأ سِبْت الرَّادْيُو مِن شَهْرِين",
+						"transliteration": "la', sibt ir-radyo min shahreen",
+						"english": "no, I left radio two months ago"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "لأ سبت الراديو من شهرين",
+							"arabicTashkeel": "لَأ سِبْت الرَّادْيُو مِن شَهْرِين",
+							"transliteration": "la', sibt ir-radyo min shahreen",
+							"english": "no, I left radio two months ago"
+						},
+						"accept": [
+							"two months ago",
+							"2 months ago",
+							"two months",
+							"she left two months ago",
+							"two months back",
+							"about two months ago"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d92b90bdc03857f0",
+							"text": "لَأ سِبْت الرَّادْيُو مِن شَهْرِين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "132473e37f205ccf",
+							"text": "لَأ سِبْت الرَّادْيُو مِن شَهْرِين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e248a91c97814420",
+							"text": "It means: no, I left radio two months ago.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3d2885996d54bb14",
+							"text": "Ask her which program.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أنهي برنامج؟",
+						"arabicTashkeel": "أَنْهِي بَرْنَامِج؟",
+						"transliteration": "anhi birnaamig?",
+						"english": "which program?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أنهي برنامج؟",
+							"arabicTashkeel": "أَنْهِي بَرْنَامِج؟",
+							"transliteration": "anhi birnaamig?",
+							"english": "which program?"
+						},
+						"accept": [
+							"أنهي برنامج؟",
+							"أنهي برنامج ده",
+							"برنامج إيه"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "1aae017b59965ff1",
+							"text": "أَنْهِي بَرْنَامِج؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8b690c244a5a0701",
+							"text": "أَنْهِي بَرْنَامِج؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0ce4788c83653e72",
+							"text": "It means: which program?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f10005aff4bd0ed6",
+								"text": "أَنْهِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "cf1ac8ef2d76fe65",
+								"text": "بَرْنَامِج؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "48aa8546929d1397",
+								"text": "Which, program.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f9feb19c967871ec",
+							"text": "بَرْنَامِج الصُّبْح السَّاعَة سَبْعَة",
+							"lang": "ar"
+						}
+					],
+					"who": "Nermeen",
+					"phrase": {
+						"arabic": "برنامج الصبح الساعة سبعة",
+						"arabicTashkeel": "بَرْنَامِج الصُّبْح السَّاعَة سَبْعَة",
+						"transliteration": "birnaamig is-subh, is-saa'a sab'a",
+						"english": "the morning program, at seven o'clock"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a2cc19f444ea1142",
+							"text": "وِانْتَ بِتْتَابِع الْأَخْبَار إِزَّاي؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Nermeen",
+					"phrase": {
+						"arabic": "وانت بتتابع الأخبار إزاي؟",
+						"arabicTashkeel": "وِانْتَ بِتْتَابِع الْأَخْبَار إِزَّاي؟",
+						"transliteration": "w-inta bittaabi' il-akhbaar izzaay?",
+						"english": "and how do you follow the news? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4e889134693e7eef",
+							"text": "She wants to know how you follow the news. Say, on your phone.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بتابع الأخبار على الموبايل",
+						"arabicTashkeel": "بَتَابِع الْأَخْبَار عَلَى الْمُوبَايِل",
+						"transliteration": "bataabi' il-akhbaar 'ala l-mubayl",
+						"english": "I follow the news on my phone"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بتابع الأخبار على الموبايل",
+							"arabicTashkeel": "بَتَابِع الْأَخْبَار عَلَى الْمُوبَايِل",
+							"transliteration": "bataabi' il-akhbaar 'ala l-mubayl",
+							"english": "I follow the news on my phone"
+						},
+						"accept": [
+							"بتابع الأخبار على الموبايل",
+							"أنا بتابع الأخبار على الموبايل",
+							"باتابع الأخبار على الموبايل",
+							"بتابع الأخبار علي الموبايل",
+							"بتابع الأخبار من الموبايل",
+							"بتابع الأخبار على موبايلي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "86c5a4e5c83e9d9a",
+							"text": "بَتَابِع الْأَخْبَار عَلَى الْمُوبَايِل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9bd919fd905e8d9b",
+							"text": "بَتَابِع الْأَخْبَار عَلَى الْمُوبَايِل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6fbb6730c0774d8f",
+							"text": "It means: I follow the news on my phone.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1996f0b232136475",
+								"text": "بَتَابِع",
+								"lang": "ar"
+							},
+							{
+								"clip": "1a57f4db14d68066",
+								"text": "الْأَخْبَار",
+								"lang": "ar"
+							},
+							{
+								"clip": "28a7e30111a575ca",
+								"text": "عَلَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "ef05d140ae54a1fa",
+								"text": "الْمُوبَايِل",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1b033295b6714dc9",
+								"text": "I follow, the news, on, the mobile.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f56c33c58cacedf2",
+							"text": "وِبِتِقْرَا الْخَبَر كُلُّه؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Nermeen",
+					"phrase": {
+						"arabic": "وبتقرا الخبر كله؟",
+						"arabicTashkeel": "وِبِتِقْرَا الْخَبَر كُلُّه؟",
+						"transliteration": "wi-biti'ra l-khabar kullu?",
+						"english": "and do you read the whole story? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "83925efbd9fb9c24",
+							"text": "Be honest with her. You only read the headline.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بقرا المانشيت بس",
+						"arabicTashkeel": "بَقْرَا الْمَانْشِيت بَسّ",
+						"transliteration": "ba'ra l-mansheet bass",
+						"english": "I only read the headline"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بقرا المانشيت بس",
+							"arabicTashkeel": "بَقْرَا الْمَانْشِيت بَسّ",
+							"transliteration": "ba'ra l-mansheet bass",
+							"english": "I only read the headline"
+						},
+						"accept": [
+							"بقرا المانشيت بس",
+							"بقرأ المانشيت بس",
+							"أنا بقرا المانشيت بس",
+							"بقرا المانشيتات بس",
+							"بقرا العنوان بس",
+							"بقرا العناوين بس"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "9a97dae4e8371d27",
+							"text": "بَقْرَا الْمَانْشِيت بَسّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "be6fc9681a3a2163",
+							"text": "بَقْرَا الْمَانْشِيت بَسّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fccaf4ba58b0a08c",
+							"text": "It means: I only read the headline.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "efe7efc1ed7d0028",
+								"text": "بَقْرَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "a640d3b4bb45bbc5",
+								"text": "الْمَانْشِيت",
+								"lang": "ar"
+							},
+							{
+								"clip": "1ff71e92ab1e0438",
+								"text": "بَسّ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "2d5a6c878e21e0e9",
+								"text": "I read, the headline, only.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5ad79dea83722eeb",
+							"text": "دِي مُشْكِلَة الْمَانْشِيت مِش كُلّ حَاجَة",
+							"lang": "ar"
+						}
+					],
+					"who": "Nermeen",
+					"phrase": {
+						"arabic": "دي مشكلة المانشيت مش كل حاجة",
+						"arabicTashkeel": "دِي مُشْكِلَة الْمَانْشِيت مِش كُلّ حَاجَة",
+						"transliteration": "di mushkila, il-mansheet mish kull haaga",
+						"english": "that's a problem, the headline isn't everything"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e64062a2cba2c179",
+							"text": "Defend yourself. You don't trust everything.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "مش بثق في كل حاجة",
+						"arabicTashkeel": "مِش بَثِق فِي كُلّ حَاجَة",
+						"transliteration": "mish basiq fi kull haaga",
+						"english": "I don't trust everything"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مش بثق في كل حاجة",
+							"arabicTashkeel": "مِش بَثِق فِي كُلّ حَاجَة",
+							"transliteration": "mish basiq fi kull haaga",
+							"english": "I don't trust everything"
+						},
+						"accept": [
+							"مش بثق في كل حاجة",
+							"مبثقش في كل حاجة",
+							"ما بثقش في كل حاجة",
+							"أنا مش بثق في كل حاجة",
+							"مش بثق في كل حاجه"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "49bddf13435a9ffb",
+							"text": "مِش بَثِق فِي كُلّ حَاجَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "85bfa7dd652bc27f",
+							"text": "مِش بَثِق فِي كُلّ حَاجَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "62f9f8acabb16f79",
+							"text": "It means: I don't trust everything.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0d1a360557ca7b0b",
+								"text": "مِش",
+								"lang": "ar"
+							},
+							{
+								"clip": "bde2bb5f2bb7558a",
+								"text": "بَثِق",
+								"lang": "ar"
+							},
+							{
+								"clip": "c881763597c286f3",
+								"text": "فِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "2092e554ae974edd",
+								"text": "كُلّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "18c1e2c862a8b8ea",
+								"text": "حَاجَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f08e5f9cea5d79c3",
+								"text": "Not, I trust, in, every, thing.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a1079446e1ea9183",
+							"text": "And you always ask, what's the source of this news?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "مصدر الخبر ده إيه؟",
+						"arabicTashkeel": "مَصْدَر الْخَبَر دَه إِيه؟",
+						"transliteration": "masdar il-khabar da eh?",
+						"english": "what's the source of this news?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مصدر الخبر ده إيه؟",
+							"arabicTashkeel": "مَصْدَر الْخَبَر دَه إِيه؟",
+							"transliteration": "masdar il-khabar da eh?",
+							"english": "what's the source of this news?"
+						},
+						"accept": [
+							"مصدر الخبر ده إيه؟",
+							"إيه مصدر الخبر ده",
+							"الخبر ده مصدره إيه",
+							"مصدر الخبر إيه",
+							"إيه مصدر الخبر"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "d67786e992ed836c",
+							"text": "مَصْدَر الْخَبَر دَه إِيه؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "79871502badfc7a4",
+							"text": "مَصْدَر الْخَبَر دَه إِيه؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "48b4a5f17cb03d9c",
+							"text": "It means: what's the source of this news?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c4fc180e9ebde0a9",
+								"text": "مَصْدَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "717c733ebaae10bf",
+								"text": "الْخَبَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "d9d1c8bb906d28a3",
+								"text": "دَه",
+								"lang": "ar"
+							},
+							{
+								"clip": "cffc3077a7ce0967",
+								"text": "إِيه؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "aea81cb12a6184eb",
+								"text": "Source, of the news item, this, what.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "51538f525690edb2",
+							"text": "صَحّ لَازِم تِسْأَل دَايْمًا",
+							"lang": "ar"
+						}
+					],
+					"who": "Nermeen",
+					"phrase": {
+						"arabic": "صح لازم تسأل دايما",
+						"arabicTashkeel": "صَحّ لَازِم تِسْأَل دَايْمًا",
+						"transliteration": "sahh, laazim tis'al dayman",
+						"english": "right, you always have to ask (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c52cf51e28e7ebbc",
+							"text": "And before the bill comes, make her happy. I read your article.",
+							"lang": "en"
+						},
+						{
+							"clip": "0ab6080f64d73055",
+							"text": "قَرِيت مَقَالِك",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قريت مقالك",
+						"arabicTashkeel": "قَرِيت مَقَالِك",
+						"transliteration": "'areet ma'aalik",
+						"english": "I read your article (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قريت مقالك",
+							"arabicTashkeel": "قَرِيت مَقَالِك",
+							"transliteration": "'areet ma'aalik",
+							"english": "I read your article (to a woman)"
+						},
+						"accept": [
+							"قريت مقالك",
+							"أنا قريت مقالك",
+							"قريت مقالتك",
+							"قرأت مقالك",
+							"أيوه قريت مقالك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0ab6080f64d73055",
+							"text": "قَرِيت مَقَالِك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e2eb62bcea6292c0",
+							"text": "قَرِيت مَقَالِك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1ca26ae1ec7d98b9",
+							"text": "It means: I read your article, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3ea28e85a9fc68a0",
+								"text": "قَرِيت",
+								"lang": "ar"
+							},
+							{
+								"clip": "d19e0111a4120bbf",
+								"text": "مَقَالِك",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Off the record",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "8c1461eb54a636a0",
+							"text": "Now keep the conversation going by yourself. She's thinking of doing a piece about people like you.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "e338ee919424d3ee",
+							"text": "You have two goals. Tell her how you follow the news, and ask about her work. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're having dinner with Nermeen, a friend who has just become a TV presenter. She wants to know how people like you get their news.",
+				"studentRole": "a friend who follows the news",
+				"otherRole": "Nermeen, a TV presenter and journalist",
+				"partner": "Nermeen",
+				"partnerGender": "f",
+				"goalEnglish": "Talk about how you follow the news and learn about her job.",
+				"missions": [
+					{
+						"text": "Say how you follow the news",
+						"phrase": {
+							"arabic": "بتابع الأخبار على الموبايل",
+							"arabicTashkeel": "بَتَابِع الْأَخْبَار عَلَى الْمُوبَايِل",
+							"transliteration": "bataabi' il-akhbaar 'ala l-mubayl",
+							"english": "I follow the news on my phone"
+						},
+						"hint": {
+							"clip": "86c5a4e5c83e9d9a",
+							"text": "بَتَابِع الْأَخْبَار عَلَى الْمُوبَايِل",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask about her work",
+						"phrase": {
+							"arabic": "أنهي برنامج؟",
+							"arabicTashkeel": "أَنْهِي بَرْنَامِج؟",
+							"transliteration": "anhi birnaamig?",
+							"english": "which program?"
+						},
+						"hint": {
+							"clip": "1aae017b59965ff1",
+							"text": "أَنْهِي بَرْنَامِج؟",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

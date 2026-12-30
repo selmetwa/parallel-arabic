@@ -1,0 +1,134 @@
+# eg-b1-u03 Trips and Travel (B1), guided.
+@partner Hassan | m
+
+@phrase plan-trip | بَخَطَّط لِرِحْلَة | bakhattat li-rihla | I'm planning a trip | أنا بخطط لرحلة ; بخطط رحلة ; أنا بخطط رحلة
+@phrase camp | كَامْب | kamb | a camp | كامپ
+@phrase tent | خَيْمَة | kheema | a tent
+@phrase sleep-tent | هَنَام فِي خَيْمَة | hanaam fi kheema | I'll sleep in a tent | حنام في خيمة ; أنا هنام في خيمة
+@phrase desert | الصَّحْرَا | is-sahra | the desert | الصحراء ; صحرا
+@phrase hotel | فُنْدُق | fundu' | a hotel
+@phrase booked | حَجَزْت | hagazt | I booked | أنا حجزت
+@phrase booked-hotel | حَجَزْت فُنْدُق | hagazt fundu' | I booked a hotel | أنا حجزت فندق ; أيوه حجزت فندق
+@phrase ticket | تَذْكَرَة | tazkara | a ticket
+@phrase not-yet | لِسَّه | lissa | not yet, still
+@phrase book-it-tomorrow | لِسَّه هَحْجِزْهَا بُكْرَه | lissa, hahgizha bukra | not yet, I'll book it tomorrow | هحجزها بكرة ; هحجزها بكره ; لسه هحجزها بكرة ; لأ لسه هحجزها بكرة ; لسه حاحجزها بكرة
+@phrase will-book-it | هَحْجِزْهَا | hahgizha | I'll book it (for a "she" word) | حاحجزها ; هاحجزها
+@phrase suitcase | شَنْطِة السَّفَر | shantit is-safar | the suitcase | شنطة سفر
+@phrase passport | جَوَاز السَّفَر | gawaaz is-safar | the passport | جواز سفر ; الباسبور ; باسبور
+@phrase my-passport | جَوَاز السَّفَر مَعَايَا | gawaaz is-safar ma'aaya | I have the passport with me | معايا جواز السفر ; أيوه معايا جواز السفر ; أيوه جواز السفر معايا ; جواز السفر معايه ; معايا الباسبور
+@phrase need-passport-q | مِحْتَاج جَوَاز السَّفَر؟ | mihtaag gawaaz is-safar? | do I need the passport? (a man) | محتاجة جواز السفر ; أنا محتاج جواز السفر ; محتاج الباسبور ; محتاجة الباسبور ; محتاج جواز سفر ; محتاجة جواز سفر
+@phrase oasis | الْوَاحَة | il-waaha | the oasis | واحة
+@phrase want-explore | عَايِز أَسْتَكْشِف الْوَاحَة | 'aayiz astakshif il-waaha | I want to explore the oasis (a man) | عايزة أستكشف الواحة ; أنا عايز أستكشف الواحة ; أنا عايزة أستكشف الواحة
+@phrase sights | مَعَالِم سِيَاحِيَّة | ma'aalim siyahiyya | tourist sights | المعالم السياحية
+@phrase sights-q | إِيه الْمَعَالِم السِّيَاحِيَّة هِنَاك؟ | eh il-ma'aalim is-siyahiyya hinaak? | what are the sights there? | فيه معالم سياحية هناك ; إيه المعالم اللي هناك ; فيه إيه هناك ; في معالم سياحية هناك
+@phrase when-travel-q | هَتْسَافِر إِمْتَى؟ | hatsaafir imta? | when will you travel? (to a man)
+@phrase next-month | الشَّهْر الْجَايّ | ish-shahr ig-gayy | next month | الشهر اللي جاي
+@phrase sleep-where-q | وِهَتْنَام فِين؟ | wi-hatnaam feen? | and where will you sleep? (to a man)
+@phrase ticket-q | اِشْتَرِيت التَّذْكَرَة؟ | ishtareet it-tazkara? | did you buy the ticket? (to a man)
+@phrase yes-checkpoint | أَيْوَه خُدُه مَعَاك | aywa, khudu ma'aak | yes, take it with you (to a man)
+@phrase shali | شَالِي وِعِين كْلِيُوبَاتْرَا | Shaali w-'een Kliyubatra | Shali, and Cleopatra's Spring
+
+@section Out to the desert
+T: Hours west of Cairo, near Libya, there's an oasis called Siwa, full of palm trees and salt lakes. Let's plan how to get you there. I'm planning a trip. {plan-trip}
+NOTE: ط | A heavy t. Here there are two in the word, and the first is doubled
+YOU: plan-trip
+HELP: I plan, for a trip. {plan-trip:slow}
+T: The desert. {desert}
+YOU: desert
+HELP: A heavy S, then a breathy H. {desert:slow}
+T: The oasis. {oasis}
+YOU: oasis
+T: Next month. Literally, the month that's coming. {next-month}
+YOU: next-month
+HELP: The month, the coming. {next-month:slow}
+
+@section Where you'll sleep
+T: A camp. In Egypt that's usually a few simple huts and a fire. {camp}
+YOU: camp
+T: A tent. {tent}
+YOU: tent
+HELP: Start with a rasp. {tent:slow}
+T: Now say, I'll sleep in a tent. Use the H for will.
+YOU: sleep-tent recall
+HELP: I'll sleep, in, a tent. {sleep-tent:slow}
+T: A hotel. This is a word that Italian traders carried around the Mediterranean, too. {hotel}
+YOU: hotel
+T: I booked. {booked}
+YOU: booked
+HELP: A breathy H to start, and a T for I at the end. {booked:slow}
+T: Say, I booked a hotel.
+YOU: booked-hotel recall
+HELP: I booked, a hotel. {booked-hotel:slow}
+
+@section Not yet
+T: A ticket. {ticket}
+YOU: ticket
+T: Here's a word you'll love. It means not yet, and also still. {not-yet}
+YOU: not-yet
+T: Did you eat? Not yet. Are you ready? Not yet. It never sounds rude.
+T: I'll book it. A ticket is a she, so it gets the ending for her. {will-book-it}
+YOU: will-book-it
+HELP: I'll book, plus the ending for her. {will-book-it:slow}
+T: Put it all together. Not yet, I'll book it tomorrow.
+YOU: book-it-tomorrow recall
+HELP: Not yet, I'll book it, tomorrow. {book-it-tomorrow:slow}
+
+@section What to pack
+T: Your passport. Literally, the permit of travel. {passport}
+YOU: passport
+HELP: Remember the hard G at the start. {passport:slow}
+T: The suitcase. It's the bag of travel, with that T joining the two. {suitcase}
+YOU: suitcase
+T: Do I need the passport? I need, you know from the shop. {need-passport-q}
+YOU: need-passport-q
+HELP: Needing, the passport. {need-passport-q:slow}
+T: And, I have it with me. {my-passport}
+YOU: my-passport
+T: What is it that I have with me, in English? {my-passport}
+ENG: my-passport | passport ; the passport ; your passport ; my passport ; a passport
+
+@section What you'll see
+T: I want to explore the oasis. {want-explore}
+YOU: want-explore
+HELP: I want, I explore, the oasis. {want-explore:slow}
+T: Tourist sights. {sights}
+NOTE: ع | A squeeze low in the throat
+YOU: sights
+HELP: Take the second word slowly. {sights:slow}
+T: Ask what the sights are over there.
+YOU: sights-q recall
+HELP: What, the sights, the touristy, there. {sights-q:slow}
+
+@section Hassan's advice
+T: Hassan works in travel, and he's been to Siwa eleven times. You call him. Start by telling him you're planning a trip.
+YOU: plan-trip recall
+HELP: I plan, for a trip.
+M: {when-travel-q}
+T: What's he asking, in English?
+ENG: when-travel-q | when will you travel ; when are you travelling ; when are you traveling ; when will you go ; when are you going ; when ; when I'll travel ; when I'm travelling ; when I'm traveling
+T: Tell him, next month.
+YOU: next-month recall
+HELP: The month, the coming.
+M: {sleep-where-q}
+T: Tell him you'll sleep in a tent.
+YOU: sleep-tent recall
+HELP: I'll sleep, in, a tent.
+M: {ticket-q}
+T: He asked if you've bought the ticket. You haven't. Say, not yet, I'll book it tomorrow.
+YOU: book-it-tomorrow recall
+HELP: Not yet, I'll book it, tomorrow.
+T: Ask him if you need the passport.
+YOU: need-passport-q recall
+HELP: Needing, the passport.
+M: {yes-checkpoint}
+T: Take it with you. There are checkpoints on the desert roads. Last question. Ask him about the sights there.
+YOU: sights-q recall
+HELP: What, the sights, there.
+M: {shali}
+T: Shali is an old town made of salt and mud. And you can swim in Cleopatra's Spring.
+
+@section Plan your trip
+T: Now plan it with him yourself. Hassan has a map open, and a lot of opinions.
+T: You have two goals. Tell him where you want to sleep or what you want to see, and ask him a question about the trip. Say "help" if you need it.
+@mission want-explore | Say what you want to do there
+@mission need-passport-q | Ask him something about the trip

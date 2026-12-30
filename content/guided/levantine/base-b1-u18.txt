@@ -1,0 +1,122 @@
+# base-b1-u18 Eating Habits (B1), guided.
+@partner Doctor Lama | f
+
+@phrase meal | وَجْبِة | wajbe | a meal | وجبة
+@phrase two-meals | وَجْبْتين | wajbtein | two meals | وجبتين ; وجبة
+@phrase eat-two | باكُل وَجْبْتين بِالْيوم | bakul wajbtein bil-yom | I eat two meals a day | باكل وجبتين باليوم ; بأكل وجبتين باليوم ; أنا باكل وجبتين باليوم ; باكل وجبتين في اليوم
+@phrase no-breakfast | ما بِتْرَوَّق | ma bitrawwa' | I don't have breakfast | ما بتروق ; ما بفطر ; أنا ما بتروق
+@phrase dinner-late | بِتْعَشّى مْتَأَخِّر | bit'ashsha mit'akhkhir | I have dinner late | بتعشى متأخر ; أنا بتعشى متأخر ; بتعشى متاخر
+@phrase healthy | أَكِل صِحّي | akil sihhi | healthy food | أكل صحي ; اكل صحي
+@phrase sugar | سِكَّر | sikkar | sugar | السكر ; سكر
+@phrase too-sugar | باكُل سِكَّر كْتير | bakul sikkar ktir | I eat a lot of sugar | باكل سكر كتير ; باكل كتير سكر ; أنا باكل سكر كتير ; بأكل سكر كتير
+@phrase vegetables | خُضْرَة | khudra | vegetables | خضرة ; الخضرة ; خضار
+@phrase hungry | بْجوع | bju' | I get hungry | بجوع ; أنا بجوع
+@phrase hungry-night | بْجوع بِاللَّيْل | bju' bil-leil | I get hungry at night | بجوع بالليل ; أنا بجوع بالليل ; بجوع في الليل
+@phrase full | شْبِعِت | shbi'it | I'm full | شبعت ; أنا شبعت
+@phrase less | أَقَلّ | a'all | less | أقل ; اقل
+@phrase more | أَكْتَر | aktar | more | أكتر ; اكتر
+@phrase will-less | رَح خَفِّف السِّكَّر | rah khaffif is-sikkar | I'll cut down on sugar | رح خفف السكر ; رح أخفف السكر ; رح اخفف السكر ; رح خفف سكر
+@phrase will-more | رَح إِشْرَب مَيّ أَكْتَر | rah ishrab mayy aktar | I'll drink more water | رح اشرب مي أكتر ; رح أشرب مي أكتر ; رح إشرب مي أكتر ; رح اشرب مي اكتر ; رح اشرب أكتر مي ; رح أشرب ماي أكتر
+@phrase slowly | شْوَيّ شْوَيّ | shwayy shwayy | bit by bit, slowly | شوي شوي
+@phrase prefer-slow | بْفَضِّل غَيِّر شْوَيّ شْوَيّ | bfaddil ghayyir shwayy shwayy | I prefer to change bit by bit | بفضل غير شوي شوي ; بفضل أغير شوي شوي ; أنا بفضل غير شوي شوي
+@phrase d-how | خَبِّرْني كَم وَجْبِة بْتاكُل بِالْيوم؟ | khabbirni kam wajbe btakul bil-yom? | tell me, how many meals do you eat a day? (to a man)
+@phrase d-breakfast | وْالتَّرْويقَة؟ | wit-tarwi'a? | and breakfast?
+@phrase d-coffee | الْقَهْوِة مِش وَجْبِة | il-ahwe mish wajbe | coffee isn't a meal
+@phrase d-evening | وْالْمَسا؟ إيمْتى بْتِتْعَشّى؟ | wil-masa? emta btit'ashsha? | and the evening? when do you have dinner? (to a man)
+@phrase d-knafe | كْنافِة كِلّ يوم؟! | knafe kill yom?! | knafe every day?!
+@phrase d-change | لازِم تْغَيِّر شْوَيّ أَقَلّ سِكَّر وْأَكْتَر خُضْرَة | lazim tghayyir shwayy a'all sikkar w-aktar khudra | you have to change a little, less sugar and more vegetables (to a man)
+@phrase d-week | بَرافو تَعا لَعِنْدي بَعْد شَهِر | bravo ta'a la-'indi ba'd shahir | well done, come and see me in a month (to a man)
+
+@section Two meals a day
+T: You've finally made an appointment with a nutritionist. Honesty will help. A meal. {meal}
+YOU: meal
+T: Two meals. You can guess the ending by now.
+YOU: two-meals recall
+HELP: It ends just like two tickets and two nights. {two-meals:slow}
+T: I eat two meals a day. {eat-two}
+YOU: eat-two
+HELP: I eat, two meals, in the day. {eat-two:slow}
+
+@section Confessions
+T: I don't have breakfast. {no-breakfast}
+YOU: no-breakfast
+T: I have dinner late. {dinner-late}
+NOTE: خ | A raspy sound near the end
+YOU: dinner-late
+HELP: I have dinner, late. {dinner-late:slow}
+T: I get hungry. {hungry}
+YOU: hungry
+T: Now add, at night.
+YOU: hungry-night recall
+HELP: I get hungry, in the night. {hungry-night:slow}
+T: And after dinner, I'm full. {full}
+YOU: full
+T: Say it early. At a Levantine table, your plate is refilled the moment it looks empty, so leave a little food on it.
+
+@section Healthy or not?
+T: Healthy food. {healthy}
+NOTE: ص | A heavy s, followed by a breathy h
+YOU: healthy
+HELP: Food, healthy. {healthy:slow}
+T: Sugar. {sugar}
+YOU: sugar
+T: I eat a lot of sugar.
+YOU: too-sugar recall
+HELP: I eat, sugar, a lot. {too-sugar:slow}
+T: Vegetables. {vegetables}
+YOU: vegetables
+
+@section Small promises
+T: Less. {less} And more. {more}
+YOU: less
+T: I'll drink more water. {will-more}
+YOU: will-more
+HELP: Will, I drink, water, more. {will-more:slow}
+T: There's a neat verb for cutting down. It means, I make it lighter. I'll cut down on sugar. {will-less}
+YOU: will-less
+HELP: Will, I lighten, the sugar. {will-less:slow}
+T: Bit by bit. {slowly}
+YOU: slowly
+T: I prefer to change bit by bit. {prefer-slow}
+YOU: prefer-slow
+HELP: I prefer, I change, bit by bit. {prefer-slow:slow}
+
+@section The nutritionist
+T: Her office has a bowl of apples, and a poster about sugar. You try not to look at it.
+M: {d-how}
+T: You eat two meals a day.
+YOU: eat-two recall
+HELP: I eat, two meals, in the day. {two-meals}
+M: {d-breakfast}
+T: Admit it. You don't have breakfast. You only drink coffee.
+YOU: no-breakfast recall
+HELP: Not, and then, I have breakfast. {no-breakfast:slow}
+M: {d-coffee}
+T: What isn't a meal, in English?
+ENG: d-coffee | coffee ; the coffee ; coffee isn't a meal ; coffee is not a meal
+M: {d-evening}
+T: You have dinner late.
+YOU: dinner-late recall
+HELP: I have dinner, late. {dinner-late:slow}
+T: And you eat a lot of sugar. Tell her, quietly.
+YOU: too-sugar recall
+HELP: I eat, sugar, a lot. {sugar}
+M: {d-knafe}
+T: She's asking about warm cheese pastry in syrup, every day. You don't deny it.
+M: {d-change}
+T: What does she want you to eat more of, in English?
+ENG: d-change | vegetables ; more vegetables ; veggies ; vegetable
+T: Tell her you prefer to change bit by bit.
+YOU: prefer-slow recall
+HELP: I prefer, I change, bit by bit. {slowly}
+T: And make one promise. You'll drink more water.
+YOU: will-more recall
+HELP: Will, I drink, water, more. {will-more:slow}
+M: {d-week}
+
+@section One month later
+T: You're back. There's a small stain of syrup on your sleeve, and she has seen it.
+T: You have two goals. Describe when and what you eat in a day. Then say what you'll change. Say "help" if you get stuck.
+@mission eat-two | Describe your meals
+@mission dinner-late | Say when you eat
+@mission will-less | Say what you'll change

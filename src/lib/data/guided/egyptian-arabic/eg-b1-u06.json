@@ -1,0 +1,1982 @@
+{
+	"topicId": "eg-b1-u06",
+	"dialect": "egyptian-arabic",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "From the top",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "8ab0969646868fad",
+							"text": "You once told a coworker about your day, one short sentence at a time. Now you're being interviewed for an article, so let's join those sentences up. I have breakfast.",
+							"lang": "en"
+						},
+						{
+							"clip": "67d0079f47d07661",
+							"text": "بَفْطَر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بفطر",
+						"arabicTashkeel": "بَفْطَر",
+						"transliteration": "baftar",
+						"english": "I have breakfast"
+					},
+					"note": {
+						"letter": "ط",
+						"text": "A heavy t"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بفطر",
+							"arabicTashkeel": "بَفْطَر",
+							"transliteration": "baftar",
+							"english": "I have breakfast"
+						},
+						"accept": [
+							"بفطر",
+							"أنا بفطر"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "67d0079f47d07661",
+							"text": "بَفْطَر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "30d5049a73428d97",
+							"text": "بَفْطَر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "06e5af43ab39f5be",
+							"text": "It means: I have breakfast.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e818602ed51a5b45",
+							"text": "The word for breakfast, and the meal that ends the fast in Ramadan, come from this same verb. It means, to break a fast, just like in English.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "f60a92948f62bde5",
+							"text": "Say, I have breakfast at home.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بفطر في البيت",
+						"arabicTashkeel": "بَفْطَر فِي الْبِيت",
+						"transliteration": "baftar fil-beet",
+						"english": "I have breakfast at home"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بفطر في البيت",
+							"arabicTashkeel": "بَفْطَر فِي الْبِيت",
+							"transliteration": "baftar fil-beet",
+							"english": "I have breakfast at home"
+						},
+						"accept": [
+							"بفطر في البيت",
+							"أنا بفطر في البيت"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "433fdac752834f02",
+							"text": "بَفْطَر فِي الْبِيت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a612e1c0f185486d",
+							"text": "بَفْطَر فِي الْبِيت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "531dc18c5bc273be",
+							"text": "It means: I have breakfast at home.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "67d0079f47d07661",
+								"text": "بَفْطَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "c881763597c286f3",
+								"text": "فِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "85b53de8e622690c",
+								"text": "الْبِيت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d46482bdb0046f02",
+								"text": "I have breakfast, in the house.",
+								"lang": "en"
+							},
+							{
+								"clip": "a612e1c0f185486d",
+								"text": "بَفْطَر فِي الْبِيت",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "82db09e198e891cb",
+							"text": "And, I wake up at half past six. You have all the pieces.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بصحى الساعة ستة ونص",
+						"arabicTashkeel": "بَصْحَى السَّاعَة سِتَّة وِنُصّ",
+						"transliteration": "bas-ha s-saa'a sitta w-nuss",
+						"english": "I wake up at half past six"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بصحى الساعة ستة ونص",
+							"arabicTashkeel": "بَصْحَى السَّاعَة سِتَّة وِنُصّ",
+							"transliteration": "bas-ha s-saa'a sitta w-nuss",
+							"english": "I wake up at half past six"
+						},
+						"accept": [
+							"بصحى الساعة ستة ونص",
+							"بصحى الساعة 6:30",
+							"بصحى الساعة 6.5",
+							"أنا بصحى الساعة ستة ونص",
+							"بصحى ستة ونص",
+							"بصحى الساعة 6 ونص"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "65cba5b76ab8e17c",
+							"text": "بَصْحَى السَّاعَة سِتَّة وِنُصّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8497ef51aa7d1777",
+							"text": "بَصْحَى السَّاعَة سِتَّة وِنُصّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "44d4aa21f7f2ca0e",
+							"text": "It means: I wake up at half past six.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e6f69357a367fe4a",
+								"text": "بَصْحَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "89fdd2987354a62a",
+								"text": "السَّاعَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "5b67f980d8fc5230",
+								"text": "سِتَّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "988cda1b79fb0dcf",
+								"text": "وِنُصّ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "716b9dc404df626e",
+								"text": "I wake up, the hour, six, and a half.",
+								"lang": "en"
+							},
+							{
+								"clip": "8497ef51aa7d1777",
+								"text": "بَصْحَى السَّاعَة سِتَّة وِنُصّ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "And then",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "812e6272b00e9ef7",
+							"text": "The easiest way to sound fluent is to connect things. And then.",
+							"lang": "en"
+						},
+						{
+							"clip": "a42c293e9aa24e75",
+							"text": "وِبَعْدِين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "وبعدين",
+						"arabicTashkeel": "وِبَعْدِين",
+						"transliteration": "w-ba'deen",
+						"english": "and then"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "وبعدين",
+							"arabicTashkeel": "وِبَعْدِين",
+							"transliteration": "w-ba'deen",
+							"english": "and then"
+						},
+						"accept": [
+							"وبعدين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a42c293e9aa24e75",
+							"text": "وِبَعْدِين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ecb62feb319c7913",
+							"text": "وِبَعْدِين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b71b104d1e6714b8",
+							"text": "It means: and then.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f35e7d6564eddc52",
+							"text": "I finish work.",
+							"lang": "en"
+						},
+						{
+							"clip": "a252f5d19f1257c3",
+							"text": "بَخَلَّص شُغْل",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بخلص شغل",
+						"arabicTashkeel": "بَخَلَّص شُغْل",
+						"transliteration": "bakhallas shughl",
+						"english": "I finish work"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بخلص شغل",
+							"arabicTashkeel": "بَخَلَّص شُغْل",
+							"transliteration": "bakhallas shughl",
+							"english": "I finish work"
+						},
+						"accept": [
+							"بخلص شغل",
+							"بخلص الشغل",
+							"أنا بخلص شغل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a252f5d19f1257c3",
+							"text": "بَخَلَّص شُغْل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d639a4fbba8357ab",
+							"text": "بَخَلَّص شُغْل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "395efaa31cc3bfb6",
+							"text": "It means: I finish work.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "66f89857f5942d3f",
+								"text": "بَخَلَّص",
+								"lang": "ar"
+							},
+							{
+								"clip": "de1e36862a53cb52",
+								"text": "شُغْل",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ef554db41eb9c937",
+							"text": "Add a time. I finish work at four.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بخلص شغل الساعة أربعة",
+						"arabicTashkeel": "بَخَلَّص شُغْل السَّاعَة أَرْبَعَة",
+						"transliteration": "bakhallas shughl is-saa'a arba'a",
+						"english": "I finish work at four"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بخلص شغل الساعة أربعة",
+							"arabicTashkeel": "بَخَلَّص شُغْل السَّاعَة أَرْبَعَة",
+							"transliteration": "bakhallas shughl is-saa'a arba'a",
+							"english": "I finish work at four"
+						},
+						"accept": [
+							"بخلص شغل الساعة أربعة",
+							"بخلص شغل الساعة 4",
+							"أنا بخلص شغل الساعة أربعة",
+							"بخلص الشغل الساعة أربعة",
+							"بخلص الشغل الساعة 4",
+							"أنا بخلص شغل الساعة 4"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "dc127156a70414db",
+							"text": "بَخَلَّص شُغْل السَّاعَة أَرْبَعَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "85e57eef332cfac1",
+							"text": "بَخَلَّص شُغْل السَّاعَة أَرْبَعَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4391e3b7ecd30e4f",
+							"text": "It means: I finish work at four.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "66f89857f5942d3f",
+								"text": "بَخَلَّص",
+								"lang": "ar"
+							},
+							{
+								"clip": "de1e36862a53cb52",
+								"text": "شُغْل",
+								"lang": "ar"
+							},
+							{
+								"clip": "89fdd2987354a62a",
+								"text": "السَّاعَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "610975e35fe0b9dc",
+								"text": "أَرْبَعَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "529887342581f227",
+								"text": "I finish, work, the hour, four.",
+								"lang": "en"
+							},
+							{
+								"clip": "85e57eef332cfac1",
+								"text": "بَخَلَّص شُغْل السَّاعَة أَرْبَعَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c7899b6a970cfe36",
+							"text": "Now carry on from there. And then I have lunch at home.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "وبعدين بتغدى في البيت",
+						"arabicTashkeel": "وِبَعْدِين بَتْغَدَّى فِي الْبِيت",
+						"transliteration": "w-ba'deen batghadda fil-beet",
+						"english": "and then I have lunch at home"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "وبعدين بتغدى في البيت",
+							"arabicTashkeel": "وِبَعْدِين بَتْغَدَّى فِي الْبِيت",
+							"transliteration": "w-ba'deen batghadda fil-beet",
+							"english": "and then I have lunch at home"
+						},
+						"accept": [
+							"وبعدين بتغدى في البيت",
+							"بعدين بتغدى في البيت",
+							"وبعدين باتغدى في البيت",
+							"بتغدى في البيت"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "4f68b784b3f017ca",
+							"text": "وِبَعْدِين بَتْغَدَّى فِي الْبِيت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "39015ee84f49567c",
+							"text": "وِبَعْدِين بَتْغَدَّى فِي الْبِيت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f8fc272c605aa1f1",
+							"text": "It means: and then I have lunch at home.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a42c293e9aa24e75",
+								"text": "وِبَعْدِين",
+								"lang": "ar"
+							},
+							{
+								"clip": "f7ef87f3dd981264",
+								"text": "بَتْغَدَّى",
+								"lang": "ar"
+							},
+							{
+								"clip": "c881763597c286f3",
+								"text": "فِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "85b53de8e622690c",
+								"text": "الْبِيت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "85402fa319fba410",
+								"text": "And then, I have lunch, in the house.",
+								"lang": "en"
+							},
+							{
+								"clip": "39015ee84f49567c",
+								"text": "وِبَعْدِين بَتْغَدَّى فِي الْبِيت",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Before I sleep",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "d1cc4e157c3701bd",
+							"text": "Another connector. Before I sleep. Hear the tiny word in the middle? You need it whenever a verb comes after before.",
+							"lang": "en"
+						},
+						{
+							"clip": "af392d905ed6a256",
+							"text": "قَبْل مَا أَنَام",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قبل ما أنام",
+						"arabicTashkeel": "قَبْل مَا أَنَام",
+						"transliteration": "'abl ma anaam",
+						"english": "before I sleep"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قبل ما أنام",
+							"arabicTashkeel": "قَبْل مَا أَنَام",
+							"transliteration": "'abl ma anaam",
+							"english": "before I sleep"
+						},
+						"accept": [
+							"قبل ما أنام",
+							"قبل ما انام"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "af392d905ed6a256",
+							"text": "قَبْل مَا أَنَام",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0e7fb4731876f57b",
+							"text": "قَبْل مَا أَنَام",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1d4e4c0f36fa40fa",
+							"text": "It means: before I sleep.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "9ed21c2b3b4506ba",
+								"text": "قَبْل",
+								"lang": "ar"
+							},
+							{
+								"clip": "d4aa507d98d755dd",
+								"text": "مَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "d2d81d4d63e57770",
+								"text": "أَنَام",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7b8d5355e1507f60",
+								"text": "Before, that, I sleep.",
+								"lang": "en"
+							},
+							{
+								"clip": "0e7fb4731876f57b",
+								"text": "قَبْل مَا أَنَام",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1741ba2648aff287",
+							"text": "And the verb has no B. Now, I watch TV before I sleep.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بتفرج على التلفزيون قبل ما أنام",
+						"arabicTashkeel": "بَتْفَرَّج عَلَى التِّلِفِزْيُون قَبْل مَا أَنَام",
+						"transliteration": "batfarrag 'ala t-tilifizyoon 'abl ma anaam",
+						"english": "I watch TV before I sleep"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بتفرج على التلفزيون قبل ما أنام",
+							"arabicTashkeel": "بَتْفَرَّج عَلَى التِّلِفِزْيُون قَبْل مَا أَنَام",
+							"transliteration": "batfarrag 'ala t-tilifizyoon 'abl ma anaam",
+							"english": "I watch TV before I sleep"
+						},
+						"accept": [
+							"بتفرج على التلفزيون قبل ما أنام",
+							"بتفرج على التلفزيون قبل ما انام",
+							"أنا بتفرج على التلفزيون قبل ما أنام",
+							"قبل ما أنام بتفرج على التلفزيون"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "a9b949df80ff004b",
+							"text": "بَتْفَرَّج عَلَى التِّلِفِزْيُون قَبْل مَا أَنَام",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d5dc785495c9c280",
+							"text": "بَتْفَرَّج عَلَى التِّلِفِزْيُون قَبْل مَا أَنَام",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ae87900c29ffddb5",
+							"text": "It means: I watch TV before I sleep.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e6a0e2b2509eec74",
+								"text": "بَتْفَرَّج",
+								"lang": "ar"
+							},
+							{
+								"clip": "28a7e30111a575ca",
+								"text": "عَلَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "de18f382831c2f2b",
+								"text": "التِّلِفِزْيُون",
+								"lang": "ar"
+							},
+							{
+								"clip": "9ed21c2b3b4506ba",
+								"text": "قَبْل",
+								"lang": "ar"
+							},
+							{
+								"clip": "d4aa507d98d755dd",
+								"text": "مَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "d2d81d4d63e57770",
+								"text": "أَنَام",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c05829585a1736cf",
+								"text": "I watch, on, the TV, before I sleep.",
+								"lang": "en"
+							},
+							{
+								"clip": "d5dc785495c9c280",
+								"text": "بَتْفَرَّج عَلَى التِّلِفِزْيُون قَبْل مَا أَنَام",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "178b0148385c4e41",
+							"text": "When does this person watch TV, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "a9b949df80ff004b",
+							"text": "بَتْفَرَّج عَلَى التِّلِفِزْيُون قَبْل مَا أَنَام",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بتفرج على التلفزيون قبل ما أنام",
+						"arabicTashkeel": "بَتْفَرَّج عَلَى التِّلِفِزْيُون قَبْل مَا أَنَام",
+						"transliteration": "batfarrag 'ala t-tilifizyoon 'abl ma anaam",
+						"english": "I watch TV before I sleep"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "بتفرج على التلفزيون قبل ما أنام",
+							"arabicTashkeel": "بَتْفَرَّج عَلَى التِّلِفِزْيُون قَبْل مَا أَنَام",
+							"transliteration": "batfarrag 'ala t-tilifizyoon 'abl ma anaam",
+							"english": "I watch TV before I sleep"
+						},
+						"accept": [
+							"before they sleep",
+							"before bed",
+							"before sleeping",
+							"before I sleep",
+							"before they go to sleep",
+							"before going to bed",
+							"before he sleeps",
+							"before I go to sleep",
+							"at night",
+							"before sleep"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a9b949df80ff004b",
+							"text": "بَتْفَرَّج عَلَى التِّلِفِزْيُون قَبْل مَا أَنَام",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d5dc785495c9c280",
+							"text": "بَتْفَرَّج عَلَى التِّلِفِزْيُون قَبْل مَا أَنَام",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ae87900c29ffddb5",
+							"text": "It means: I watch TV before I sleep.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Friends and Fridays",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "8986b322c2e337c6",
+							"text": "My friends.",
+							"lang": "en"
+						},
+						{
+							"clip": "9fdb13da36e275b7",
+							"text": "صُحَابِي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "صحابي",
+						"arabicTashkeel": "صُحَابِي",
+						"transliteration": "suhaabi",
+						"english": "my friends"
+					},
+					"note": {
+						"letter": "ح",
+						"text": "A breathy h from deep in the throat"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "صحابي",
+							"arabicTashkeel": "صُحَابِي",
+							"transliteration": "suhaabi",
+							"english": "my friends"
+						},
+						"accept": [
+							"صحابي",
+							"أصحابي",
+							"اصحابي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9fdb13da36e275b7",
+							"text": "صُحَابِي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "18b7fec885ed40bb",
+							"text": "صُحَابِي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "237417b243f5727f",
+							"text": "It means: my friends.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "aa6e983d205262e8",
+							"text": "I spend time with my friends.",
+							"lang": "en"
+						},
+						{
+							"clip": "b5b6a1d048998c93",
+							"text": "بَقْضِي وَقْت مَعَ صُحَابِي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بقضي وقت مع صحابي",
+						"arabicTashkeel": "بَقْضِي وَقْت مَعَ صُحَابِي",
+						"transliteration": "ba'di wa't ma'a suhaabi",
+						"english": "I spend time with my friends"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بقضي وقت مع صحابي",
+							"arabicTashkeel": "بَقْضِي وَقْت مَعَ صُحَابِي",
+							"transliteration": "ba'di wa't ma'a suhaabi",
+							"english": "I spend time with my friends"
+						},
+						"accept": [
+							"بقضي وقت مع صحابي",
+							"بقضي وقت مع أصحابي",
+							"أنا بقضي وقت مع صحابي",
+							"أنا بقضي وقت مع أصحابي",
+							"بقضي وقتي مع صحابي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b5b6a1d048998c93",
+							"text": "بَقْضِي وَقْت مَعَ صُحَابِي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7c597720fe47473b",
+							"text": "بَقْضِي وَقْت مَعَ صُحَابِي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a88f071717cf8f9e",
+							"text": "It means: I spend time with my friends.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d85fdc6082220385",
+								"text": "بَقْضِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "014d9e4d663f1a68",
+								"text": "وَقْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "91b6147eb49e8c88",
+								"text": "مَعَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "9fdb13da36e275b7",
+								"text": "صُحَابِي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "0985ce25af97f084",
+								"text": "I spend, time, with, my friends.",
+								"lang": "en"
+							},
+							{
+								"clip": "7c597720fe47473b",
+								"text": "بَقْضِي وَقْت مَعَ صُحَابِي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "319f905016b41a26",
+							"text": "I clean the house.",
+							"lang": "en"
+						},
+						{
+							"clip": "f4aaeeb687047eaa",
+							"text": "بَنَضَّف الْبِيت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بنضف البيت",
+						"arabicTashkeel": "بَنَضَّف الْبِيت",
+						"transliteration": "banaddaf il-beet",
+						"english": "I clean the house"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بنضف البيت",
+							"arabicTashkeel": "بَنَضَّف الْبِيت",
+							"transliteration": "banaddaf il-beet",
+							"english": "I clean the house"
+						},
+						"accept": [
+							"بنضف البيت",
+							"أنا بنضف البيت",
+							"بنظف البيت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f4aaeeb687047eaa",
+							"text": "بَنَضَّف الْبِيت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "38eb5949def963b7",
+							"text": "بَنَضَّف الْبِيت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "efc7182b09c74a2c",
+							"text": "It means: I clean the house.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ed246a6843340b05",
+								"text": "بَنَضَّف",
+								"lang": "ar"
+							},
+							{
+								"clip": "85b53de8e622690c",
+								"text": "الْبِيت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "9a4a1df68ad71f4c",
+								"text": "A heavy D, and hold it.",
+								"lang": "en"
+							},
+							{
+								"clip": "38eb5949def963b7",
+								"text": "بَنَضَّف الْبِيت",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5f5070c5d945c3db",
+							"text": "Friday is the day off, so say, on Fridays I clean the house. Start with the day.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "يوم الجمعة بنضف البيت",
+						"arabicTashkeel": "يُوم الْجُمْعَة بَنَضَّف الْبِيت",
+						"transliteration": "yoom ig-gum'a banaddaf il-beet",
+						"english": "on Fridays I clean the house"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يوم الجمعة بنضف البيت",
+							"arabicTashkeel": "يُوم الْجُمْعَة بَنَضَّف الْبِيت",
+							"transliteration": "yoom ig-gum'a banaddaf il-beet",
+							"english": "on Fridays I clean the house"
+						},
+						"accept": [
+							"يوم الجمعة بنضف البيت",
+							"بنضف البيت يوم الجمعة",
+							"يوم الجمعة أنا بنضف البيت",
+							"يوم الجمعة بنظف البيت",
+							"أنا بنضف البيت يوم الجمعة",
+							"الجمعة بنضف البيت"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "ad4da84a4fbc1593",
+							"text": "يُوم الْجُمْعَة بَنَضَّف الْبِيت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "72a390fdb2dc657f",
+							"text": "يُوم الْجُمْعَة بَنَضَّف الْبِيت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "247737e29933911d",
+							"text": "It means: on Fridays I clean the house.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "dc48ff28d5e70b79",
+								"text": "يُوم",
+								"lang": "ar"
+							},
+							{
+								"clip": "c37e8b4fa874967f",
+								"text": "الْجُمْعَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "ed246a6843340b05",
+								"text": "بَنَضَّف",
+								"lang": "ar"
+							},
+							{
+								"clip": "85b53de8e622690c",
+								"text": "الْبِيت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "4f848fe238b2a971",
+								"text": "Friday, I clean, the house.",
+								"lang": "en"
+							},
+							{
+								"clip": "72a390fdb2dc657f",
+								"text": "يُوم الْجُمْعَة بَنَضَّف الْبِيت",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "How you usually are",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "1172e6b19cf5bc65",
+							"text": "Usually. This one is a bit more careful and formal.",
+							"lang": "en"
+						},
+						{
+							"clip": "6671a0901fffe37c",
+							"text": "عَادَةً",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عادة",
+						"arabicTashkeel": "عَادَةً",
+						"transliteration": "'aadatan",
+						"english": "usually"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عادة",
+							"arabicTashkeel": "عَادَةً",
+							"transliteration": "'aadatan",
+							"english": "usually"
+						},
+						"accept": [
+							"عادة",
+							"عادة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6671a0901fffe37c",
+							"text": "عَادَةً",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "26ffd8cea16fba65",
+							"text": "عَادَةً",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "bff70232f491f690",
+							"text": "It means: usually.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c93ad03c14a9e7bd",
+							"text": "I'm tired, you know. But to say you're usually tired at a certain time, Egyptians add a verb. It means something like, I become.",
+							"lang": "en"
+						},
+						{
+							"clip": "0ccd57c1734cc1e3",
+							"text": "بَبْقَى تَعْبَان",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ببقى تعبان",
+						"arabicTashkeel": "بَبْقَى تَعْبَان",
+						"transliteration": "bab'a ta'baan",
+						"english": "I'm (usually) tired (a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ببقى تعبان",
+							"arabicTashkeel": "بَبْقَى تَعْبَان",
+							"transliteration": "bab'a ta'baan",
+							"english": "I'm (usually) tired (a man)"
+						},
+						"accept": [
+							"ببقى تعبان",
+							"ببقى تعبانة",
+							"أنا ببقى تعبان",
+							"أنا ببقى تعبانة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0ccd57c1734cc1e3",
+							"text": "بَبْقَى تَعْبَان",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0cc2fae8f9cb252b",
+							"text": "بَبْقَى تَعْبَان",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "48c70386f87aede6",
+							"text": "It means: I'm, usually tired, a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7cd466bad2c56419",
+								"text": "بَبْقَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "210dc7aebab99e73",
+								"text": "تَعْبَان",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f5ae9a66edb183a6",
+								"text": "I become, tired.",
+								"lang": "en"
+							},
+							{
+								"clip": "0cc2fae8f9cb252b",
+								"text": "بَبْقَى تَعْبَان",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2d788b18d0d916ba",
+							"text": "So, in the morning I'm tired.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الصبح ببقى تعبان",
+						"arabicTashkeel": "الصُّبْح بَبْقَى تَعْبَان",
+						"transliteration": "is-subh bab'a ta'baan",
+						"english": "in the morning I'm tired (a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الصبح ببقى تعبان",
+							"arabicTashkeel": "الصُّبْح بَبْقَى تَعْبَان",
+							"transliteration": "is-subh bab'a ta'baan",
+							"english": "in the morning I'm tired (a man)"
+						},
+						"accept": [
+							"الصبح ببقى تعبان",
+							"الصبح ببقى تعبانة",
+							"ببقى تعبان الصبح",
+							"ببقى تعبانة الصبح",
+							"أنا ببقى تعبان الصبح",
+							"أنا ببقى تعبانة الصبح"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "0e0455ef1f20b8b5",
+							"text": "الصُّبْح بَبْقَى تَعْبَان",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "71ea17ec5bc0f5c4",
+							"text": "الصُّبْح بَبْقَى تَعْبَان",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "24087ccd2d6b68d2",
+							"text": "It means: in the morning I'm tired, a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "cf93fa871567e30c",
+								"text": "الصُّبْح",
+								"lang": "ar"
+							},
+							{
+								"clip": "7cd466bad2c56419",
+								"text": "بَبْقَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "210dc7aebab99e73",
+								"text": "تَعْبَان",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "efbfca6519d9328e",
+								"text": "The morning, I become, tired.",
+								"lang": "en"
+							},
+							{
+								"clip": "71ea17ec5bc0f5c4",
+								"text": "الصُّبْح بَبْقَى تَعْبَان",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f55b116ba790a010",
+							"text": "Energetic.",
+							"lang": "en"
+						},
+						{
+							"clip": "b21df3456b6cd5d1",
+							"text": "نِشِيط",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "نشيط",
+						"arabicTashkeel": "نِشِيط",
+						"transliteration": "nisheet",
+						"english": "energetic, active (a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "نشيط",
+							"arabicTashkeel": "نِشِيط",
+							"transliteration": "nisheet",
+							"english": "energetic, active (a man)"
+						},
+						"accept": [
+							"نشيط",
+							"نشيطة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b21df3456b6cd5d1",
+							"text": "نِشِيط",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f14547971ec542d4",
+							"text": "نِشِيط",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4e4f1656eb5ebf7b",
+							"text": "It means: energetic, active, a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8a3feed22b5494a0",
+							"text": "And, at night I'm full of energy.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بالليل ببقى نشيط",
+						"arabicTashkeel": "بِاللِّيل بَبْقَى نِشِيط",
+						"transliteration": "bil-leel bab'a nisheet",
+						"english": "at night I'm full of energy (a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بالليل ببقى نشيط",
+							"arabicTashkeel": "بِاللِّيل بَبْقَى نِشِيط",
+							"transliteration": "bil-leel bab'a nisheet",
+							"english": "at night I'm full of energy (a man)"
+						},
+						"accept": [
+							"بالليل ببقى نشيط",
+							"بالليل ببقى نشيطة",
+							"ببقى نشيط بالليل",
+							"ببقى نشيطة بالليل",
+							"بليل ببقى نشيط",
+							"بليل ببقى نشيطة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "c81e07e118fc1fa6",
+							"text": "بِاللِّيل بَبْقَى نِشِيط",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0931aed6b3172f08",
+							"text": "بِاللِّيل بَبْقَى نِشِيط",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "78e71199a296cd1e",
+							"text": "It means: at night I'm full of energy, a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "9287c55bac2dca49",
+								"text": "بِاللِّيل",
+								"lang": "ar"
+							},
+							{
+								"clip": "7cd466bad2c56419",
+								"text": "بَبْقَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "b21df3456b6cd5d1",
+								"text": "نِشِيط",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ea5875eca9cf7004",
+								"text": "At night, I become, energetic.",
+								"lang": "en"
+							},
+							{
+								"clip": "0931aed6b3172f08",
+								"text": "بِاللِّيل بَبْقَى نِشِيط",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Heba's article",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "f16a721aa35bdcf1",
+							"text": "Heba is a journalist, writing about foreigners who live in Cairo. She puts her phone on the table, and presses record.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "e786be1a7f34f959",
+							"text": "اِحْكِيلِي عَن يُومَك بِتِصْحَى إِمْتَى؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Heba",
+					"phrase": {
+						"arabic": "احكيلي عن يومك بتصحى إمتى؟",
+						"arabicTashkeel": "اِحْكِيلِي عَن يُومَك بِتِصْحَى إِمْتَى؟",
+						"transliteration": "ihkeeli 'an yoomak, bitis-ha imta?",
+						"english": "tell me about your day, when do you wake up? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "86f93fb237bd621a",
+							"text": "Tell her you wake up at half past six.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بصحى الساعة ستة ونص",
+						"arabicTashkeel": "بَصْحَى السَّاعَة سِتَّة وِنُصّ",
+						"transliteration": "bas-ha s-saa'a sitta w-nuss",
+						"english": "I wake up at half past six"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بصحى الساعة ستة ونص",
+							"arabicTashkeel": "بَصْحَى السَّاعَة سِتَّة وِنُصّ",
+							"transliteration": "bas-ha s-saa'a sitta w-nuss",
+							"english": "I wake up at half past six"
+						},
+						"accept": [
+							"بصحى الساعة ستة ونص",
+							"بصحى الساعة 6:30",
+							"بصحى الساعة 6.5",
+							"أنا بصحى الساعة ستة ونص",
+							"بصحى ستة ونص",
+							"بصحى الساعة 6 ونص"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "65cba5b76ab8e17c",
+							"text": "بَصْحَى السَّاعَة سِتَّة وِنُصّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8497ef51aa7d1777",
+							"text": "بَصْحَى السَّاعَة سِتَّة وِنُصّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "44d4aa21f7f2ca0e",
+							"text": "It means: I wake up at half past six.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e6f69357a367fe4a",
+								"text": "بَصْحَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "89fdd2987354a62a",
+								"text": "السَّاعَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "5b67f980d8fc5230",
+								"text": "سِتَّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "988cda1b79fb0dcf",
+								"text": "وِنُصّ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "716b9dc404df626e",
+								"text": "I wake up, the hour, six, and a half.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7460749bed102d3a",
+							"text": "وِبِتْخَلَّص شُغْل إِمْتَى؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Heba",
+					"phrase": {
+						"arabic": "وبتخلص شغل إمتى؟",
+						"arabicTashkeel": "وِبِتْخَلَّص شُغْل إِمْتَى؟",
+						"transliteration": "wi-bitkhallas shughl imta?",
+						"english": "and when do you finish work? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1cb580dd5d7c18b6",
+							"text": "What does she want to know, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "وبتخلص شغل إمتى؟",
+						"arabicTashkeel": "وِبِتْخَلَّص شُغْل إِمْتَى؟",
+						"transliteration": "wi-bitkhallas shughl imta?",
+						"english": "and when do you finish work? (to a man)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "وبتخلص شغل إمتى؟",
+							"arabicTashkeel": "وِبِتْخَلَّص شُغْل إِمْتَى؟",
+							"transliteration": "wi-bitkhallas shughl imta?",
+							"english": "and when do you finish work? (to a man)"
+						},
+						"accept": [
+							"when do you finish work",
+							"when I finish work",
+							"when do I finish work",
+							"what time do you finish work",
+							"what time I finish work",
+							"when you finish work",
+							"finish work"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2fece40ec20badf0",
+							"text": "وِبِتْخَلَّص شُغْل إِمْتَى؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "957d468967cb8ef6",
+							"text": "وِبِتْخَلَّص شُغْل إِمْتَى؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3c7728b6b22b1d99",
+							"text": "It means: and when do you finish work, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bc1145fd9d6533d3",
+							"text": "Tell her you finish work at four.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بخلص شغل الساعة أربعة",
+						"arabicTashkeel": "بَخَلَّص شُغْل السَّاعَة أَرْبَعَة",
+						"transliteration": "bakhallas shughl is-saa'a arba'a",
+						"english": "I finish work at four"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بخلص شغل الساعة أربعة",
+							"arabicTashkeel": "بَخَلَّص شُغْل السَّاعَة أَرْبَعَة",
+							"transliteration": "bakhallas shughl is-saa'a arba'a",
+							"english": "I finish work at four"
+						},
+						"accept": [
+							"بخلص شغل الساعة أربعة",
+							"بخلص شغل الساعة 4",
+							"أنا بخلص شغل الساعة أربعة",
+							"بخلص الشغل الساعة أربعة",
+							"بخلص الشغل الساعة 4",
+							"أنا بخلص شغل الساعة 4"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "dc127156a70414db",
+							"text": "بَخَلَّص شُغْل السَّاعَة أَرْبَعَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "85e57eef332cfac1",
+							"text": "بَخَلَّص شُغْل السَّاعَة أَرْبَعَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4391e3b7ecd30e4f",
+							"text": "It means: I finish work at four.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "66f89857f5942d3f",
+								"text": "بَخَلَّص",
+								"lang": "ar"
+							},
+							{
+								"clip": "de1e36862a53cb52",
+								"text": "شُغْل",
+								"lang": "ar"
+							},
+							{
+								"clip": "89fdd2987354a62a",
+								"text": "السَّاعَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "610975e35fe0b9dc",
+								"text": "أَرْبَعَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "529887342581f227",
+								"text": "I finish, work, the hour, four.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d06a4d0e70c7ff05",
+							"text": "وِبِاللِّيل بِتِعْمِل إِيه؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Heba",
+					"phrase": {
+						"arabic": "وبالليل بتعمل إيه؟",
+						"arabicTashkeel": "وِبِاللِّيل بِتِعْمِل إِيه؟",
+						"transliteration": "wi-bil-leel biti'mil eh?",
+						"english": "and what do you do in the evening? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d4a6305d0d5f1e5a",
+							"text": "Say you spend time with your friends.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بقضي وقت مع صحابي",
+						"arabicTashkeel": "بَقْضِي وَقْت مَعَ صُحَابِي",
+						"transliteration": "ba'di wa't ma'a suhaabi",
+						"english": "I spend time with my friends"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بقضي وقت مع صحابي",
+							"arabicTashkeel": "بَقْضِي وَقْت مَعَ صُحَابِي",
+							"transliteration": "ba'di wa't ma'a suhaabi",
+							"english": "I spend time with my friends"
+						},
+						"accept": [
+							"بقضي وقت مع صحابي",
+							"بقضي وقت مع أصحابي",
+							"أنا بقضي وقت مع صحابي",
+							"أنا بقضي وقت مع أصحابي",
+							"بقضي وقتي مع صحابي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b5b6a1d048998c93",
+							"text": "بَقْضِي وَقْت مَعَ صُحَابِي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7c597720fe47473b",
+							"text": "بَقْضِي وَقْت مَعَ صُحَابِي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a88f071717cf8f9e",
+							"text": "It means: I spend time with my friends.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d85fdc6082220385",
+								"text": "بَقْضِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "014d9e4d663f1a68",
+								"text": "وَقْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "91b6147eb49e8c88",
+								"text": "مَعَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "9fdb13da36e275b7",
+								"text": "صُحَابِي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "0985ce25af97f084",
+								"text": "I spend, time, with, my friends.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "061ebd4c211d9159",
+							"text": "وِيُوم الْجُمْعَة؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Heba",
+					"phrase": {
+						"arabic": "ويوم الجمعة؟",
+						"arabicTashkeel": "وِيُوم الْجُمْعَة؟",
+						"transliteration": "wi-yoom ig-gum'a?",
+						"english": "and on Friday?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "31928f862dbae7de",
+							"text": "And on Fridays, you clean the house.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "يوم الجمعة بنضف البيت",
+						"arabicTashkeel": "يُوم الْجُمْعَة بَنَضَّف الْبِيت",
+						"transliteration": "yoom ig-gum'a banaddaf il-beet",
+						"english": "on Fridays I clean the house"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يوم الجمعة بنضف البيت",
+							"arabicTashkeel": "يُوم الْجُمْعَة بَنَضَّف الْبِيت",
+							"transliteration": "yoom ig-gum'a banaddaf il-beet",
+							"english": "on Fridays I clean the house"
+						},
+						"accept": [
+							"يوم الجمعة بنضف البيت",
+							"بنضف البيت يوم الجمعة",
+							"يوم الجمعة أنا بنضف البيت",
+							"يوم الجمعة بنظف البيت",
+							"أنا بنضف البيت يوم الجمعة",
+							"الجمعة بنضف البيت"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "ad4da84a4fbc1593",
+							"text": "يُوم الْجُمْعَة بَنَضَّف الْبِيت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "72a390fdb2dc657f",
+							"text": "يُوم الْجُمْعَة بَنَضَّف الْبِيت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "247737e29933911d",
+							"text": "It means: on Fridays I clean the house.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "dc48ff28d5e70b79",
+								"text": "يُوم",
+								"lang": "ar"
+							},
+							{
+								"clip": "c37e8b4fa874967f",
+								"text": "الْجُمْعَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "ed246a6843340b05",
+								"text": "بَنَضَّف",
+								"lang": "ar"
+							},
+							{
+								"clip": "85b53de8e622690c",
+								"text": "الْبِيت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "4f848fe238b2a971",
+								"text": "Friday, I clean, the house.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "58028a36a9dab6fc",
+							"text": "She wants one honest detail. Say, in the morning I'm tired.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الصبح ببقى تعبان",
+						"arabicTashkeel": "الصُّبْح بَبْقَى تَعْبَان",
+						"transliteration": "is-subh bab'a ta'baan",
+						"english": "in the morning I'm tired (a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الصبح ببقى تعبان",
+							"arabicTashkeel": "الصُّبْح بَبْقَى تَعْبَان",
+							"transliteration": "is-subh bab'a ta'baan",
+							"english": "in the morning I'm tired (a man)"
+						},
+						"accept": [
+							"الصبح ببقى تعبان",
+							"الصبح ببقى تعبانة",
+							"ببقى تعبان الصبح",
+							"ببقى تعبانة الصبح",
+							"أنا ببقى تعبان الصبح",
+							"أنا ببقى تعبانة الصبح"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "0e0455ef1f20b8b5",
+							"text": "الصُّبْح بَبْقَى تَعْبَان",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "71ea17ec5bc0f5c4",
+							"text": "الصُّبْح بَبْقَى تَعْبَان",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "24087ccd2d6b68d2",
+							"text": "It means: in the morning I'm tired, a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "cf93fa871567e30c",
+								"text": "الصُّبْح",
+								"lang": "ar"
+							},
+							{
+								"clip": "7cd466bad2c56419",
+								"text": "بَبْقَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "210dc7aebab99e73",
+								"text": "تَعْبَان",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "efbfca6519d9328e",
+								"text": "The morning, I become, tired.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6ab384a3c984b62c",
+							"text": "دِي حَيَاة الْقَاهِرَة",
+							"lang": "ar"
+						}
+					],
+					"who": "Heba",
+					"phrase": {
+						"arabic": "دي حياة القاهرة",
+						"arabicTashkeel": "دِي حَيَاة الْقَاهِرَة",
+						"transliteration": "di hayaat il-Qaahira",
+						"english": "that's Cairo life"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2aa4249b2be410cf",
+							"text": "That's Cairo life, she says. She's got her headline.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your own day",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "6efd972a69d60a29",
+							"text": "Now do the interview for real. Heba wants to hear about your own day, so tell her the truth, or make up something better.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "98b292c2bc6dae43",
+							"text": "You have two goals. Say what you do on a normal day, and how you spend your free time. Join your sentences with, and then. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "Heba, a journalist, is writing an article about foreigners living in Cairo and interviews you about your daily life.",
+				"studentRole": "a foreigner living in Cairo",
+				"otherRole": "Heba, a curious journalist",
+				"partner": "Heba",
+				"partnerGender": "f",
+				"goalEnglish": "Describe a typical day in your life in Cairo.",
+				"missions": [
+					{
+						"text": "Describe a normal day",
+						"phrase": {
+							"arabic": "بخلص شغل الساعة أربعة",
+							"arabicTashkeel": "بَخَلَّص شُغْل السَّاعَة أَرْبَعَة",
+							"transliteration": "bakhallas shughl is-saa'a arba'a",
+							"english": "I finish work at four"
+						},
+						"hint": {
+							"clip": "dc127156a70414db",
+							"text": "بَخَلَّص شُغْل السَّاعَة أَرْبَعَة",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say how you spend your free time",
+						"phrase": {
+							"arabic": "بقضي وقت مع صحابي",
+							"arabicTashkeel": "بَقْضِي وَقْت مَعَ صُحَابِي",
+							"transliteration": "ba'di wa't ma'a suhaabi",
+							"english": "I spend time with my friends"
+						},
+						"hint": {
+							"clip": "b5b6a1d048998c93",
+							"text": "بَقْضِي وَقْت مَعَ صُحَابِي",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

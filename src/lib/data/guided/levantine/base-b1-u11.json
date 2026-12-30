@@ -1,0 +1,1871 @@
+{
+	"topicId": "base-b1-u11",
+	"dialect": "levantine",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "What do you do?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "9a12b75f992d4b15",
+							"text": "It's ten years since you left school, and there's a reunion tonight. Everyone will ask the same question. What do you do for work? Literally, what do you work?",
+							"lang": "en"
+						},
+						{
+							"clip": "0afeac6e586ad153",
+							"text": "شو بْتِشْتِغِل؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شو بتشتغل؟",
+						"arabicTashkeel": "شو بْتِشْتِغِل؟",
+						"transliteration": "shu btishtighil?",
+						"english": "what do you do for work? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شو بتشتغل؟",
+							"arabicTashkeel": "شو بْتِشْتِغِل؟",
+							"transliteration": "shu btishtighil?",
+							"english": "what do you do for work? (to a man)"
+						},
+						"accept": [
+							"شو بتشتغل؟",
+							"شو بتشتغل",
+							"شو شغلك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0afeac6e586ad153",
+							"text": "شو بْتِشْتِغِل؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "82c8ea37d7ebe179",
+							"text": "شو بْتِشْتِغِل؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "db6bbef7a5dae8a7",
+							"text": "It means: what do you do for work, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1c13b3dc73753700",
+								"text": "شو",
+								"lang": "ar"
+							},
+							{
+								"clip": "374e61f3b562d6e6",
+								"text": "بْتِشْتِغِل؟",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e09767818dc7d4d7",
+							"text": "The answer is just as short. I work, plus the job. I work as a translator. A woman adds an A at the end.",
+							"lang": "en"
+						},
+						{
+							"clip": "6529fb7d34d39096",
+							"text": "بِشْتِغِل مْتَرْجِم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بشتغل مترجم",
+						"arabicTashkeel": "بِشْتِغِل مْتَرْجِم",
+						"transliteration": "bishtighil mtarjim",
+						"english": "I work as a translator (said by a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بشتغل مترجم",
+							"arabicTashkeel": "بِشْتِغِل مْتَرْجِم",
+							"transliteration": "bishtighil mtarjim",
+							"english": "I work as a translator (said by a man)"
+						},
+						"accept": [
+							"بشتغل مترجم",
+							"بشتغل مترجم",
+							"بشتغل مترجمة",
+							"أنا بشتغل مترجم",
+							"أنا بشتغل مترجمة",
+							"أنا مترجم",
+							"أنا مترجمة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6529fb7d34d39096",
+							"text": "بِشْتِغِل مْتَرْجِم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e2da5b647ed01930",
+							"text": "بِشْتِغِل مْتَرْجِم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "07a43bd148cb826b",
+							"text": "It means: I work as a translator, said by a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0f082e524b71f9a4",
+								"text": "بِشْتِغِل",
+								"lang": "ar"
+							},
+							{
+								"clip": "60161d722f1df7fd",
+								"text": "مْتَرْجِم",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "781958d4b374ddd3",
+								"text": "I work, translator. There's no word for as.",
+								"lang": "en"
+							},
+							{
+								"clip": "e2da5b647ed01930",
+								"text": "بِشْتِغِل مْتَرْجِم",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "cd00fb3471d33632",
+							"text": "I love my job.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بحب شغلي",
+						"arabicTashkeel": "بْحِبّ شِغْلي",
+						"transliteration": "bhibb shighli",
+						"english": "I love my job"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بحب شغلي",
+							"arabicTashkeel": "بْحِبّ شِغْلي",
+							"transliteration": "bhibb shighli",
+							"english": "I love my job"
+						},
+						"accept": [
+							"بحب شغلي",
+							"بحب شغلي",
+							"أنا بحب شغلي",
+							"كتير بحب شغلي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "3a76bee6519465e4",
+							"text": "بْحِبّ شِغْلي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9069f96c0bdb992c",
+							"text": "بْحِبّ شِغْلي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5b1ca79cea3fd8ea",
+							"text": "It means: I love my job.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "fd952f95c59e8fe7",
+								"text": "بْحِبّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "163609ec68a20f0f",
+								"text": "شِغْلي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5833d515f444abb9",
+								"text": "I love, my work.",
+								"lang": "en"
+							},
+							{
+								"clip": "9069f96c0bdb992c",
+								"text": "بْحِبّ شِغْلي",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Where?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "693bfbafa40fbffe",
+							"text": "A company.",
+							"lang": "en"
+						},
+						{
+							"clip": "1c7ab1128a4e3fff",
+							"text": "شِرْكِة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شركة",
+						"arabicTashkeel": "شِرْكِة",
+						"transliteration": "shirke",
+						"english": "a company"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شركة",
+							"arabicTashkeel": "شِرْكِة",
+							"transliteration": "shirke",
+							"english": "a company"
+						},
+						"accept": [
+							"شركة",
+							"شركة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1c7ab1128a4e3fff",
+							"text": "شِرْكِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4bfb4c76ba580995",
+							"text": "شِرْكِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "06901e938b794b30",
+							"text": "It means: a company.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2cdb4f5a6803116c",
+							"text": "I work at a big company.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بشتغل بشركة كبيرة",
+						"arabicTashkeel": "بِشْتِغِل بِشِرْكِة كْبيرِة",
+						"transliteration": "bishtighil bi-shirke kbire",
+						"english": "I work at a big company"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بشتغل بشركة كبيرة",
+							"arabicTashkeel": "بِشْتِغِل بِشِرْكِة كْبيرِة",
+							"transliteration": "bishtighil bi-shirke kbire",
+							"english": "I work at a big company"
+						},
+						"accept": [
+							"بشتغل بشركة كبيرة",
+							"بشتغل بشركة كبيرة",
+							"أنا بشتغل بشركة كبيرة",
+							"بشتغل في شركة كبيرة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "db42b571fba7e901",
+							"text": "بِشْتِغِل بِشِرْكِة كْبيرِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8bbd242ecbc968a5",
+							"text": "بِشْتِغِل بِشِرْكِة كْبيرِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6a332554c1882b38",
+							"text": "It means: I work at a big company.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0f082e524b71f9a4",
+								"text": "بِشْتِغِل",
+								"lang": "ar"
+							},
+							{
+								"clip": "6376f68cc8fcc37c",
+								"text": "بِشِرْكِة",
+								"lang": "ar"
+							},
+							{
+								"clip": "66c16dc07c5c2e62",
+								"text": "كْبيرِة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7b0139a819815535",
+								"text": "I work, in a company, big.",
+								"lang": "en"
+							},
+							{
+								"clip": "8bbd242ecbc968a5",
+								"text": "بِشْتِغِل بِشِرْكِة كْبيرِة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "943bfe700e78e3b3",
+							"text": "For five years. In Arabic you say, from five years.",
+							"lang": "en"
+						},
+						{
+							"clip": "fd65d5741698b209",
+							"text": "مِن خَمِس سْنين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "من خمس سنين",
+						"arabicTashkeel": "مِن خَمِس سْنين",
+						"transliteration": "min khamis snin",
+						"english": "for five years, since five years ago"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "من خمس سنين",
+							"arabicTashkeel": "مِن خَمِس سْنين",
+							"transliteration": "min khamis snin",
+							"english": "for five years, since five years ago"
+						},
+						"accept": [
+							"من خمس سنين",
+							"من خمس سنين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "fd65d5741698b209",
+							"text": "مِن خَمِس سْنين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4156754bfcc3012d",
+							"text": "مِن خَمِس سْنين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2a73d94aba689fff",
+							"text": "It means: for five years, since five years ago.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c3ef687623ead6c5",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "58e4e1bfef81c932",
+								"text": "خَمِس",
+								"lang": "ar"
+							},
+							{
+								"clip": "b79bc4e0eddfcbd3",
+								"text": "سْنين",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "41edc516794eff95",
+							"text": "I've worked there for five years. The verb stays in the present, because you're still working there.",
+							"lang": "en"
+						},
+						{
+							"clip": "5bad48e4f25a04ab",
+							"text": "بِشْتِغِل هونيك مِن خَمِس سْنين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بشتغل هونيك من خمس سنين",
+						"arabicTashkeel": "بِشْتِغِل هونيك مِن خَمِس سْنين",
+						"transliteration": "bishtighil hunik min khamis snin",
+						"english": "I've worked there for five years"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بشتغل هونيك من خمس سنين",
+							"arabicTashkeel": "بِشْتِغِل هونيك مِن خَمِس سْنين",
+							"transliteration": "bishtighil hunik min khamis snin",
+							"english": "I've worked there for five years"
+						},
+						"accept": [
+							"بشتغل هونيك من خمس سنين",
+							"بشتغل هونيك من خمس سنين",
+							"بشتغل هنيك من خمس سنين",
+							"بشتغل هناك من خمس سنين",
+							"صرلي خمس سنين بشتغل هونيك",
+							"من خمس سنين بشتغل هونيك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5bad48e4f25a04ab",
+							"text": "بِشْتِغِل هونيك مِن خَمِس سْنين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3a2524bccc7234a2",
+							"text": "بِشْتِغِل هونيك مِن خَمِس سْنين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2271761ded975906",
+							"text": "It means: I've worked there for five years.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0f082e524b71f9a4",
+								"text": "بِشْتِغِل",
+								"lang": "ar"
+							},
+							{
+								"clip": "ae0b7faad2559cc4",
+								"text": "هونيك",
+								"lang": "ar"
+							},
+							{
+								"clip": "c3ef687623ead6c5",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "58e4e1bfef81c932",
+								"text": "خَمِس",
+								"lang": "ar"
+							},
+							{
+								"clip": "b79bc4e0eddfcbd3",
+								"text": "سْنين",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "27cdb8af4f2e8513",
+								"text": "I work, there, from five years.",
+								"lang": "en"
+							},
+							{
+								"clip": "3a2524bccc7234a2",
+								"text": "بِشْتِغِل هونيك مِن خَمِس سْنين",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Everyone's job",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "9f103aff9f2630b1",
+							"text": "An engineer.",
+							"lang": "en"
+						},
+						{
+							"clip": "6102b3abc1126062",
+							"text": "مْهَنْدِس",
+							"lang": "ar"
+						},
+						{
+							"clip": "2fc969a68726fe1f",
+							"text": "And if it's a woman,",
+							"lang": "en"
+						},
+						{
+							"clip": "afd9fd93ae83350e",
+							"text": "مْهَنْدْسِة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مهندس",
+						"arabicTashkeel": "مْهَنْدِس",
+						"transliteration": "mhandis",
+						"english": "an engineer (a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مهندس",
+							"arabicTashkeel": "مْهَنْدِس",
+							"transliteration": "mhandis",
+							"english": "an engineer (a man)"
+						},
+						"accept": [
+							"مهندس",
+							"مهندس",
+							"مهندسة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6102b3abc1126062",
+							"text": "مْهَنْدِس",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d6fc053f57b34b35",
+							"text": "مْهَنْدِس",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "83730068064e1c2b",
+							"text": "It means: an engineer, a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c02f288cc32d54b6",
+							"text": "A lawyer.",
+							"lang": "en"
+						},
+						{
+							"clip": "7d4b966776b085ce",
+							"text": "مُحامي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "محامي",
+						"arabicTashkeel": "مُحامي",
+						"transliteration": "muhami",
+						"english": "a lawyer (a man)"
+					},
+					"note": {
+						"letter": "ح",
+						"text": "A strong, breathy h in the middle"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "محامي",
+							"arabicTashkeel": "مُحامي",
+							"transliteration": "muhami",
+							"english": "a lawyer (a man)"
+						},
+						"accept": [
+							"محامي",
+							"محامي",
+							"محامية"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7d4b966776b085ce",
+							"text": "مُحامي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ce099bcb5231c655",
+							"text": "مُحامي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5434961c07b5c13c",
+							"text": "It means: a lawyer, a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ae78ec147c2a7a21",
+							"text": "And a manager, a woman.",
+							"lang": "en"
+						},
+						{
+							"clip": "01d5280443b04768",
+							"text": "مُديرَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مديرة",
+						"arabicTashkeel": "مُديرَة",
+						"transliteration": "mudira",
+						"english": "a manager (a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مديرة",
+							"arabicTashkeel": "مُديرَة",
+							"transliteration": "mudira",
+							"english": "a manager (a woman)"
+						},
+						"accept": [
+							"مديرة",
+							"مديرة",
+							"مدير"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "01d5280443b04768",
+							"text": "مُديرَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d9a1a7dd13bcd982",
+							"text": "مُديرَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1f55f314a4dbb03b",
+							"text": "It means: a manager, a woman.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3261c72be5a47263",
+							"text": "Is this a man or a woman? Tell me in English.",
+							"lang": "en"
+						},
+						{
+							"clip": "afd9fd93ae83350e",
+							"text": "مْهَنْدْسِة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مهندسة",
+						"arabicTashkeel": "مْهَنْدْسِة",
+						"transliteration": "mhandse",
+						"english": "an engineer (a woman)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "مهندسة",
+							"arabicTashkeel": "مْهَنْدْسِة",
+							"transliteration": "mhandse",
+							"english": "an engineer (a woman)"
+						},
+						"accept": [
+							"a woman",
+							"woman",
+							"female",
+							"a female",
+							"it's a woman"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "afd9fd93ae83350e",
+							"text": "مْهَنْدْسِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ed15e86acbae7696",
+							"text": "مْهَنْدْسِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8c69a36659310641",
+							"text": "It means: an engineer, a woman.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bbd39ac331bfb14f",
+							"text": "Engineers and doctors are treated like royalty. You'll hear people use the job as a title, even at the grocer's. He'll shout, hello engineer!",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "What became of him?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "662765630851b258",
+							"text": "He became.",
+							"lang": "en"
+						},
+						{
+							"clip": "443ba431dc487f8d",
+							"text": "صار",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "صار",
+						"arabicTashkeel": "صار",
+						"transliteration": "sar",
+						"english": "he became"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "صار",
+							"arabicTashkeel": "صار",
+							"transliteration": "sar",
+							"english": "he became"
+						},
+						"accept": [
+							"صار",
+							"صار"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "443ba431dc487f8d",
+							"text": "صار",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "47db7c7131ca597f",
+							"text": "صار",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c858c839bf03c098",
+							"text": "It means: he became.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "33bc18c2ff1f0f7d",
+							"text": "My friend Sami became a lawyer.",
+							"lang": "en"
+						},
+						{
+							"clip": "3fdd729bc331460e",
+							"text": "رْفيقي سامي صار مُحامي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "رفيقي سامي صار محامي",
+						"arabicTashkeel": "رْفيقي سامي صار مُحامي",
+						"transliteration": "rfi'i sami sar muhami",
+						"english": "my friend Sami became a lawyer"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "رفيقي سامي صار محامي",
+							"arabicTashkeel": "رْفيقي سامي صار مُحامي",
+							"transliteration": "rfi'i sami sar muhami",
+							"english": "my friend Sami became a lawyer"
+						},
+						"accept": [
+							"رفيقي سامي صار محامي",
+							"رفيقي سامي صار محامي",
+							"سامي صار محامي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3fdd729bc331460e",
+							"text": "رْفيقي سامي صار مُحامي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5b6dd39d28985586",
+							"text": "رْفيقي سامي صار مُحامي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9d32c89d795b7a5e",
+							"text": "It means: my friend Sami became a lawyer.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ca4f7bf65c9ccfb3",
+								"text": "رْفيقي",
+								"lang": "ar"
+							},
+							{
+								"clip": "17cce7310aaa1fa5",
+								"text": "سامي",
+								"lang": "ar"
+							},
+							{
+								"clip": "443ba431dc487f8d",
+								"text": "صار",
+								"lang": "ar"
+							},
+							{
+								"clip": "7d4b966776b085ce",
+								"text": "مُحامي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b184bc8a60fa75eb",
+								"text": "My friend, Sami, became, a lawyer.",
+								"lang": "en"
+							},
+							{
+								"clip": "5b6dd39d28985586",
+								"text": "رْفيقي سامي صار مُحامي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7574a50f71af34c6",
+							"text": "He has an office.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عندو مكتب",
+						"arabicTashkeel": "عِنْدو مَكْتَب",
+						"transliteration": "'indo maktab",
+						"english": "he has an office"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عندو مكتب",
+							"arabicTashkeel": "عِنْدو مَكْتَب",
+							"transliteration": "'indo maktab",
+							"english": "he has an office"
+						},
+						"accept": [
+							"عندو مكتب",
+							"عنده مكتب",
+							"عندو مكتب"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "be279845b5865868",
+							"text": "عِنْدو مَكْتَب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9718192feb8eb324",
+							"text": "عِنْدو مَكْتَب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f8e44fb02e60e3e3",
+							"text": "It means: he has an office.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "064ed36d197cc393",
+								"text": "عِنْدو",
+								"lang": "ar"
+							},
+							{
+								"clip": "67b56c8fd1f65028",
+								"text": "مَكْتَب",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7a1dd8f090ce745e",
+								"text": "At him, and then, an office.",
+								"lang": "en"
+							},
+							{
+								"clip": "9718192feb8eb324",
+								"text": "عِنْدو مَكْتَب",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6679cd135e0c9776",
+							"text": "And his sister became a manager. The verb gets a T at the end, for her.",
+							"lang": "en"
+						},
+						{
+							"clip": "6b984122ce2f2b69",
+							"text": "أُخْتو صارِت مُديرَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أختو صارت مديرة",
+						"arabicTashkeel": "أُخْتو صارِت مُديرَة",
+						"transliteration": "ukhto sarit mudira",
+						"english": "his sister became a manager"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أختو صارت مديرة",
+							"arabicTashkeel": "أُخْتو صارِت مُديرَة",
+							"transliteration": "ukhto sarit mudira",
+							"english": "his sister became a manager"
+						},
+						"accept": [
+							"أختو صارت مديرة",
+							"أخته صارت مديرة",
+							"اخته صارت مديرة",
+							"أختو صارت مديرة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6b984122ce2f2b69",
+							"text": "أُخْتو صارِت مُديرَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "27a8ff78ff3018c8",
+							"text": "أُخْتو صارِت مُديرَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6609701b5f931332",
+							"text": "It means: his sister became a manager.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "196993ea8ed5afd5",
+								"text": "أُخْتو",
+								"lang": "ar"
+							},
+							{
+								"clip": "7e296d9ce38c2570",
+								"text": "صارِت",
+								"lang": "ar"
+							},
+							{
+								"clip": "01d5280443b04768",
+								"text": "مُديرَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f32fd66771795f56",
+								"text": "His sister, became, a manager.",
+								"lang": "en"
+							},
+							{
+								"clip": "27a8ff78ff3018c8",
+								"text": "أُخْتو صارِت مُديرَة",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "A little boast",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "6ca7b5e06cede989",
+							"text": "The salary is good.",
+							"lang": "en"
+						},
+						{
+							"clip": "61d93bee216ad0be",
+							"text": "الْمَعاش مْنيح",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "المعاش منيح",
+						"arabicTashkeel": "الْمَعاش مْنيح",
+						"transliteration": "il-ma'ash mnih",
+						"english": "the salary is good"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المعاش منيح",
+							"arabicTashkeel": "الْمَعاش مْنيح",
+							"transliteration": "il-ma'ash mnih",
+							"english": "the salary is good"
+						},
+						"accept": [
+							"المعاش منيح",
+							"المعاش منيح",
+							"الراتب منيح"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "61d93bee216ad0be",
+							"text": "الْمَعاش مْنيح",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a49e6d8ad5b3c063",
+							"text": "الْمَعاش مْنيح",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5401e3f534592445",
+							"text": "It means: the salary is good.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1ba263cf8d178089",
+								"text": "الْمَعاش",
+								"lang": "ar"
+							},
+							{
+								"clip": "a0deb6e647f23ca0",
+								"text": "مْنيح",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c6d7866aa7abd522",
+								"text": "The salary, good.",
+								"lang": "en"
+							},
+							{
+								"clip": "a49e6d8ad5b3c063",
+								"text": "الْمَعاش مْنيح",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2204f1f12377a8f5",
+							"text": "Asking a near stranger what they earn is less rude here than you might expect. A smile, and thank God, is a complete answer.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The reunion",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "7e88619fb91f186c",
+							"text": "The music is too loud, and somebody is waving at you. It's Bassel, from the back row.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "fde1dd154eb67c60",
+							"text": "مِش مَعْقول! عَشِر سْنين! شو بْتِشْتِغِل؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Bassel",
+					"phrase": {
+						"arabic": "مش معقول! عشر سنين! شو بتشتغل؟",
+						"arabicTashkeel": "مِش مَعْقول! عَشِر سْنين! شو بْتِشْتِغِل؟",
+						"transliteration": "mish ma'ul! 'ashir snin! shu btishtighil?",
+						"english": "unbelievable! ten years! what do you do for work? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "135c605b5c1706d4",
+							"text": "Tell him you work as a translator.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بشتغل مترجم",
+						"arabicTashkeel": "بِشْتِغِل مْتَرْجِم",
+						"transliteration": "bishtighil mtarjim",
+						"english": "I work as a translator (said by a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بشتغل مترجم",
+							"arabicTashkeel": "بِشْتِغِل مْتَرْجِم",
+							"transliteration": "bishtighil mtarjim",
+							"english": "I work as a translator (said by a man)"
+						},
+						"accept": [
+							"بشتغل مترجم",
+							"بشتغل مترجم",
+							"بشتغل مترجمة",
+							"أنا بشتغل مترجم",
+							"أنا بشتغل مترجمة",
+							"أنا مترجم",
+							"أنا مترجمة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "6529fb7d34d39096",
+							"text": "بِشْتِغِل مْتَرْجِم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e2da5b647ed01930",
+							"text": "بِشْتِغِل مْتَرْجِم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "07a43bd148cb826b",
+							"text": "It means: I work as a translator, said by a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0f082e524b71f9a4",
+								"text": "بِشْتِغِل",
+								"lang": "ar"
+							},
+							{
+								"clip": "60161d722f1df7fd",
+								"text": "مْتَرْجِم",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "38b317adafa856af",
+								"text": "I work, translator.",
+								"lang": "en"
+							},
+							{
+								"clip": "60161d722f1df7fd",
+								"text": "مْتَرْجِم",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6e3e3ee0e1f031c5",
+							"text": "حِلو وَين؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Bassel",
+					"phrase": {
+						"arabic": "حلو وين؟",
+						"arabicTashkeel": "حِلو وَين؟",
+						"transliteration": "hilu wen?",
+						"english": "nice, where?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4ef654da7e24dc4e",
+							"text": "At a big company.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بشتغل بشركة كبيرة",
+						"arabicTashkeel": "بِشْتِغِل بِشِرْكِة كْبيرِة",
+						"transliteration": "bishtighil bi-shirke kbire",
+						"english": "I work at a big company"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بشتغل بشركة كبيرة",
+							"arabicTashkeel": "بِشْتِغِل بِشِرْكِة كْبيرِة",
+							"transliteration": "bishtighil bi-shirke kbire",
+							"english": "I work at a big company"
+						},
+						"accept": [
+							"بشتغل بشركة كبيرة",
+							"بشتغل بشركة كبيرة",
+							"أنا بشتغل بشركة كبيرة",
+							"بشتغل في شركة كبيرة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "db42b571fba7e901",
+							"text": "بِشْتِغِل بِشِرْكِة كْبيرِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8bbd242ecbc968a5",
+							"text": "بِشْتِغِل بِشِرْكِة كْبيرِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6a332554c1882b38",
+							"text": "It means: I work at a big company.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0f082e524b71f9a4",
+								"text": "بِشْتِغِل",
+								"lang": "ar"
+							},
+							{
+								"clip": "6376f68cc8fcc37c",
+								"text": "بِشِرْكِة",
+								"lang": "ar"
+							},
+							{
+								"clip": "66c16dc07c5c2e62",
+								"text": "كْبيرِة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7b0139a819815535",
+								"text": "I work, in a company, big.",
+								"lang": "en"
+							},
+							{
+								"clip": "1c7ab1128a4e3fff",
+								"text": "شِرْكِة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bca8aaf64b09f259",
+							"text": "And how long? You've worked there for five years.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بشتغل هونيك من خمس سنين",
+						"arabicTashkeel": "بِشْتِغِل هونيك مِن خَمِس سْنين",
+						"transliteration": "bishtighil hunik min khamis snin",
+						"english": "I've worked there for five years"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بشتغل هونيك من خمس سنين",
+							"arabicTashkeel": "بِشْتِغِل هونيك مِن خَمِس سْنين",
+							"transliteration": "bishtighil hunik min khamis snin",
+							"english": "I've worked there for five years"
+						},
+						"accept": [
+							"بشتغل هونيك من خمس سنين",
+							"بشتغل هونيك من خمس سنين",
+							"بشتغل هنيك من خمس سنين",
+							"بشتغل هناك من خمس سنين",
+							"صرلي خمس سنين بشتغل هونيك",
+							"من خمس سنين بشتغل هونيك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "5bad48e4f25a04ab",
+							"text": "بِشْتِغِل هونيك مِن خَمِس سْنين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3a2524bccc7234a2",
+							"text": "بِشْتِغِل هونيك مِن خَمِس سْنين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2271761ded975906",
+							"text": "It means: I've worked there for five years.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0f082e524b71f9a4",
+								"text": "بِشْتِغِل",
+								"lang": "ar"
+							},
+							{
+								"clip": "ae0b7faad2559cc4",
+								"text": "هونيك",
+								"lang": "ar"
+							},
+							{
+								"clip": "c3ef687623ead6c5",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "58e4e1bfef81c932",
+								"text": "خَمِس",
+								"lang": "ar"
+							},
+							{
+								"clip": "b79bc4e0eddfcbd3",
+								"text": "سْنين",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "27cdb8af4f2e8513",
+								"text": "I work, there, from five years.",
+								"lang": "en"
+							},
+							{
+								"clip": "fd65d5741698b209",
+								"text": "مِن خَمِس سْنين",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "844cebb9bf95ef2d",
+							"text": "Your turn to ask him. What does he do?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شو بتشتغل؟",
+						"arabicTashkeel": "شو بْتِشْتِغِل؟",
+						"transliteration": "shu btishtighil?",
+						"english": "what do you do for work? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شو بتشتغل؟",
+							"arabicTashkeel": "شو بْتِشْتِغِل؟",
+							"transliteration": "shu btishtighil?",
+							"english": "what do you do for work? (to a man)"
+						},
+						"accept": [
+							"شو بتشتغل؟",
+							"شو بتشتغل",
+							"شو شغلك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "0afeac6e586ad153",
+							"text": "شو بْتِشْتِغِل؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "82c8ea37d7ebe179",
+							"text": "شو بْتِشْتِغِل؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "db6bbef7a5dae8a7",
+							"text": "It means: what do you do for work, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1c13b3dc73753700",
+								"text": "شو",
+								"lang": "ar"
+							},
+							{
+								"clip": "374e61f3b562d6e6",
+								"text": "بْتِشْتِغِل؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b9a66523c2e6b185",
+								"text": "What, you work.",
+								"lang": "en"
+							},
+							{
+								"clip": "82c8ea37d7ebe179",
+								"text": "شو بْتِشْتِغِل؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9a543433707dc100",
+							"text": "أَنا صَيْدَلي بَسّ بْحِبّ الْمَسْرَح",
+							"lang": "ar"
+						}
+					],
+					"who": "Bassel",
+					"phrase": {
+						"arabic": "أنا صيدلي بس بحب المسرح",
+						"arabicTashkeel": "أَنا صَيْدَلي بَسّ بْحِبّ الْمَسْرَح",
+						"transliteration": "ana saydali bass bhibb il-masrah",
+						"english": "I'm a pharmacist, but I love the theatre"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ea1f385348d25e41",
+							"text": "What does he love, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أنا صيدلي بس بحب المسرح",
+						"arabicTashkeel": "أَنا صَيْدَلي بَسّ بْحِبّ الْمَسْرَح",
+						"transliteration": "ana saydali bass bhibb il-masrah",
+						"english": "I'm a pharmacist, but I love the theatre"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "أنا صيدلي بس بحب المسرح",
+							"arabicTashkeel": "أَنا صَيْدَلي بَسّ بْحِبّ الْمَسْرَح",
+							"transliteration": "ana saydali bass bhibb il-masrah",
+							"english": "I'm a pharmacist, but I love the theatre"
+						},
+						"accept": [
+							"theatre",
+							"the theatre",
+							"theater",
+							"the theater",
+							"he loves the theatre",
+							"he loves the theater"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "cd14afa63aa5142d",
+							"text": "أَنا صَيْدَلي بَسّ بْحِبّ الْمَسْرَح",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a8fc79c2ca58d1de",
+							"text": "أَنا صَيْدَلي بَسّ بْحِبّ الْمَسْرَح",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "544b42323fc008d3",
+							"text": "It means: I'm a pharmacist, but I love the theatre.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "833fd956f60994ef",
+							"text": "وْسامي شو صار مَعو؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Bassel",
+					"phrase": {
+						"arabic": "وسامي شو صار معو؟",
+						"arabicTashkeel": "وْسامي شو صار مَعو؟",
+						"transliteration": "w-sami shu sar ma'o?",
+						"english": "and Sami, what happened to him?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3ce0a917e29d2fe7",
+							"text": "Tell him. Your friend Sami became a lawyer.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "رفيقي سامي صار محامي",
+						"arabicTashkeel": "رْفيقي سامي صار مُحامي",
+						"transliteration": "rfi'i sami sar muhami",
+						"english": "my friend Sami became a lawyer"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "رفيقي سامي صار محامي",
+							"arabicTashkeel": "رْفيقي سامي صار مُحامي",
+							"transliteration": "rfi'i sami sar muhami",
+							"english": "my friend Sami became a lawyer"
+						},
+						"accept": [
+							"رفيقي سامي صار محامي",
+							"رفيقي سامي صار محامي",
+							"سامي صار محامي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "3fdd729bc331460e",
+							"text": "رْفيقي سامي صار مُحامي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5b6dd39d28985586",
+							"text": "رْفيقي سامي صار مُحامي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9d32c89d795b7a5e",
+							"text": "It means: my friend Sami became a lawyer.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ca4f7bf65c9ccfb3",
+								"text": "رْفيقي",
+								"lang": "ar"
+							},
+							{
+								"clip": "17cce7310aaa1fa5",
+								"text": "سامي",
+								"lang": "ar"
+							},
+							{
+								"clip": "443ba431dc487f8d",
+								"text": "صار",
+								"lang": "ar"
+							},
+							{
+								"clip": "7d4b966776b085ce",
+								"text": "مُحامي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b184bc8a60fa75eb",
+								"text": "My friend, Sami, became, a lawyer.",
+								"lang": "en"
+							},
+							{
+								"clip": "5b6dd39d28985586",
+								"text": "رْفيقي سامي صار مُحامي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ffb659ce2cd3c57e",
+							"text": "سامي؟! كان يْنام بِالصَّفّ!",
+							"lang": "ar"
+						}
+					],
+					"who": "Bassel",
+					"phrase": {
+						"arabic": "سامي؟! كان ينام بالصف!",
+						"arabicTashkeel": "سامي؟! كان يْنام بِالصَّفّ!",
+						"transliteration": "sami?! kan ynam bis-saff!",
+						"english": "Sami?! he used to sleep in class!"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bcf6977683bc5fce",
+							"text": "What did Sami use to do in class, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "سامي؟! كان ينام بالصف!",
+						"arabicTashkeel": "سامي؟! كان يْنام بِالصَّفّ!",
+						"transliteration": "sami?! kan ynam bis-saff!",
+						"english": "Sami?! he used to sleep in class!"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "سامي؟! كان ينام بالصف!",
+							"arabicTashkeel": "سامي؟! كان يْنام بِالصَّفّ!",
+							"transliteration": "sami?! kan ynam bis-saff!",
+							"english": "Sami?! he used to sleep in class!"
+						},
+						"accept": [
+							"sleep",
+							"he used to sleep",
+							"he slept",
+							"sleeping",
+							"sleep in class",
+							"he used to sleep in class"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e1395cec844709e0",
+							"text": "سامي؟! كان يْنام بِالصَّفّ!",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e58961d37e77f02b",
+							"text": "سامي؟! كان يْنام بِالصَّفّ!",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c131673134d51256",
+							"text": "It means: Sami?! he used to sleep in class!.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a8b163c0b2c68684",
+							"text": "Well, now he has an office. Tell him.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عندو مكتب",
+						"arabicTashkeel": "عِنْدو مَكْتَب",
+						"transliteration": "'indo maktab",
+						"english": "he has an office"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عندو مكتب",
+							"arabicTashkeel": "عِنْدو مَكْتَب",
+							"transliteration": "'indo maktab",
+							"english": "he has an office"
+						},
+						"accept": [
+							"عندو مكتب",
+							"عنده مكتب",
+							"عندو مكتب"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "be279845b5865868",
+							"text": "عِنْدو مَكْتَب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9718192feb8eb324",
+							"text": "عِنْدو مَكْتَب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f8e44fb02e60e3e3",
+							"text": "It means: he has an office.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "064ed36d197cc393",
+								"text": "عِنْدو",
+								"lang": "ar"
+							},
+							{
+								"clip": "67b56c8fd1f65028",
+								"text": "مَكْتَب",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "33652e4b08cab176",
+								"text": "At him, an office.",
+								"lang": "en"
+							},
+							{
+								"clip": "9718192feb8eb324",
+								"text": "عِنْدو مَكْتَب",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ea0e909163b672e9",
+							"text": "وْالأُسْتاذ ناجي بَعْدو بِالْمَدْرَسِة",
+							"lang": "ar"
+						}
+					],
+					"who": "Bassel",
+					"phrase": {
+						"arabic": "والأستاذ ناجي بعدو بالمدرسة",
+						"arabicTashkeel": "وْالأُسْتاذ ناجي بَعْدو بِالْمَدْرَسِة",
+						"transliteration": "wil-ustaz naji ba'do bil-madrase",
+						"english": "and Mr. Naji is still at the school"
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "By the dessert table",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c6134c353b4428aa",
+							"text": "Bassel finds you again, with two plates of cake. This time, use your real job, if you can.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "8e1994e99bdbb046",
+							"text": "You have two goals. Say what you do for work, and where. Then say what somebody else became. Say \"help\" if you get stuck.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're at a school reunion in Beirut, ten years after graduation. Your old classmate Bassel wants to know what everyone does now.",
+				"studentRole": "a former student",
+				"otherRole": "Bassel, a chatty former classmate",
+				"partner": "Bassel",
+				"partnerGender": "m",
+				"goalEnglish": "Talk about your job and the jobs of people you know.",
+				"missions": [
+					{
+						"text": "Say what you do",
+						"phrase": {
+							"arabic": "بشتغل مترجم",
+							"arabicTashkeel": "بِشْتِغِل مْتَرْجِم",
+							"transliteration": "bishtighil mtarjim",
+							"english": "I work as a translator (said by a man)"
+						},
+						"hint": {
+							"clip": "6529fb7d34d39096",
+							"text": "بِشْتِغِل مْتَرْجِم",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say where you work",
+						"phrase": {
+							"arabic": "بشتغل بشركة كبيرة",
+							"arabicTashkeel": "بِشْتِغِل بِشِرْكِة كْبيرِة",
+							"transliteration": "bishtighil bi-shirke kbire",
+							"english": "I work at a big company"
+						},
+						"hint": {
+							"clip": "db42b571fba7e901",
+							"text": "بِشْتِغِل بِشِرْكِة كْبيرِة",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say what someone else became",
+						"phrase": {
+							"arabic": "رفيقي سامي صار محامي",
+							"arabicTashkeel": "رْفيقي سامي صار مُحامي",
+							"transliteration": "rfi'i sami sar muhami",
+							"english": "my friend Sami became a lawyer"
+						},
+						"hint": {
+							"clip": "3fdd729bc331460e",
+							"text": "رْفيقي سامي صار مُحامي",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

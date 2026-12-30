@@ -1,0 +1,133 @@
+# eg-b1-u09 At the Hotel (B1), guided.
+@partner Mr. Tamer | m
+
+@phrase room | أُوضَة | ooda | a room | أوضه ; غرفة
+@phrase want-book-room | عَايِز أَحْجِز أُوضَة | 'aayiz ahgiz ooda | I'd like to book a room (a man) | عايزة أحجز أوضة ; أنا عايز أحجز أوضة ; أنا عايزة أحجز أوضة ; عايز أحجز غرفة ; عايزة أحجز غرفة ; لو سمحت عايز أحجز أوضة ; لو سمحت عايزة أحجز أوضة
+@phrase single | أُوضَة سِنْجِل | ooda singil | a single room | سنجل ; أوضة سينجل ; غرفة سنجل ; سينجل
+@phrase double | أُوضَة دَبِل | ooda dabil | a double room | دبل ; أوضة دابل ; غرفة دبل ; دابل
+@phrase double-please | أُوضَة دَبِل لَوْ سَمَحْت | ooda dabil, law samaht | a double room, please (to a man) | دبل لو سمحت ; أوضة دبل ; دبل ; دابل لو سمحت ; أوضة دابل لو سمحت ; دابل
+@phrase nights-q | كَام لِيلَة؟ | kaam leela? | how many nights?
+@phrase three-nights | تَلَات لَيَالِي | talat layaali | three nights | 3 ليالي ; تلت ليالي ; ثلاث ليالي
+@phrase wifi-q | فِيه وَاي فَاي؟ | feeh waay faay? | is there Wi-Fi? | في واي فاي ; فيه wifi ; فيه Wi-Fi ; في Wi-Fi ; فيه وايفاي
+@phrase breakfast | الْفِطَار | il-fitaar | breakfast | الفطور ; فطار
+@phrase breakfast-incl-q | الْفِطَار مَعَاهَا؟ | il-fitaar ma'aaha? | is breakfast included? | الفطار معاها ; الفطار داخل ; فيه فطار ; الأوضة بالفطار
+@phrase pool | حَمَّام السِّبَاحَة | hammaam is-sibaaha | the swimming pool | حمام سباحة ; البيسين ; بيسين
+@phrase where-pool | فِين حَمَّام السِّبَاحَة؟ | feen hammaam is-sibaaha? | where's the pool? | حمام السباحة فين ; فين البيسين
+@phrase service | خِدْمِة الْغُرَف | khidmit il-ghuraf | room service | خدمة غرف ; الروم سيرفس
+@phrase see-room | مُمْكِن أَشُوف الْأُوضَة؟ | mumkin ashoof il-ooda? | can I see the room? | ممكن أشوف الأوضة الأول ; ممكن أشوف الغرفة
+@phrase another-room | مُمْكِن أُوضَة تَانْيَة؟ | mumkin ooda tanya? | can I have another room? | ممكن أشوف أوضة تانية ; عايز أوضة تانية ; عايزة أوضة تانية ; ممكن غرفة تانية ; ممكن أغير الأوضة
+@phrase not-clean | الْأُوضَة مِش نِضِيفَة | il-ooda mish nideefa | the room isn't clean | الأوضة مش نظيفة ; الغرفة مش نضيفة ; الغرفة مش نظيفة ; لأ الأوضة مش نضيفة
+@phrase not-hot | الْمَيَّة مِش سُخْنَة | il-mayya mish sukhna | the water isn't hot | المياه مش سخنة ; الماية مش سخنة ; الميه مش سخنة ; المايه مش سخنة ; لأ المية مش سخنة ; مفيش مية سخنة
+@phrase bill | الْفَاتُورَة | il-fatoora | the bill, the invoice | فاتورة
+@phrase can-bill | مُمْكِن الْفَاتُورَة؟ | mumkin il-fatoora? | can I have the bill? | ممكن الفاتورة لو سمحت ; الفاتورة لو سمحت ; ممكن الحساب
+@phrase key | الْمُفْتَاح | il-muftaah | the key | مفتاح
+@phrase welcome | مَسَاء الْخِير أَهْلًا بِيك فِي الْفُنْدُق | masaa' il-kheer, ahlan beek fil-fundu' | good evening, welcome to the hotel (to a man)
+@phrase single-double-q | سِنْجِل وَلَّا دَبِل؟ | singil walla dabil? | single or double?
+@phrase breakfast-7-10 | أَيْوَه مِن سَبْعَة لِعَشَرَة | aywa, min sab'a li-'ashara | yes, from seven to ten
+@phrase sorry-change | آسْفِين جِدًّا هَنْغَيَّرْهَا حَالًا | asfeen giddan, hanghayyarha haalan | we're very sorry, we'll change it right away
+@phrase fix-it | هَنْصَلَّحْهَا حَالًا | hansallah-ha haalan | we'll fix it right away
+@phrase all-ok-q | كُلُّه تَمَام يَا فَنْدِم؟ | kullu tamaam ya fandim? | is everything all right, sir?
+@phrase key-here | اِتْفَضَّل الْمُفْتَاح | itfaddal il-muftaah | here's your key (to a man)
+
+@section A room for the night
+T: You've just arrived in Luxor, it's late, and your legs are full of dust. A room. {room}
+NOTE: ض | A heavy d. The vowels around it sound darker
+YOU: room
+T: I'd like to book a room.
+YOU: want-book-room recall
+HELP: I want, I book, a room. {want-book-room:slow}
+T: The rest you nearly know. A single room. {single}
+YOU: single
+T: And a double. {double}
+YOU: double
+
+@section How many nights?
+T: A night, you know. How many nights? After how many, Arabic uses just one of the thing. {nights-q}
+YOU: nights-q
+T: But with a number like three, it's more than one, and the word changes. Three nights. {three-nights}
+YOU: three-nights
+HELP: Three, nights. {three-nights:slow}
+T: The key. It's from the same family as the word for open. {key}
+YOU: key
+
+@section What's included?
+T: Is there Wi-Fi?
+YOU: wifi-q recall
+HELP: Is there, and then Wi-Fi, just as in English. {wifi-q:slow}
+T: Breakfast. {breakfast}
+YOU: breakfast
+T: Is breakfast included? People ask it like this. Is breakfast with it? {breakfast-incl-q}
+YOU: breakfast-incl-q
+HELP: The breakfast, with her. A room is a she. {breakfast-incl-q:slow}
+T: The swimming pool. The first word, on its own, means bathroom, so don't stop halfway. {pool}
+NOTE: ح | A breathy h, once at the start, and once near the end
+YOU: pool
+HELP: Bathroom, of swimming. {pool:slow}
+T: Ask where it is.
+YOU: where-pool recall
+HELP: Where, and then the pool. {where-pool:slow}
+T: And room service. Here they use the formal word for rooms. {service}
+YOU: service
+HELP: Service, of the rooms. {service:slow}
+
+@section When something's wrong
+T: The room isn't clean. {not-clean}
+YOU: not-clean
+HELP: The room, not, clean. {not-clean:slow}
+T: The water isn't hot. {not-hot}
+YOU: not-hot
+HELP: The water, not, hot. There's a rasp in the last word. {not-hot:slow}
+T: What's the problem here, in English? {not-hot}
+ENG: not-hot | the water isn't hot ; the water is not hot ; no hot water ; water isn't hot ; the water is cold ; cold water ; there's no hot water ; water is not hot ; water
+T: So ask to change it. Can I have another room? You've heard the word for another from a waiter.
+YOU: another-room recall
+HELP: Possible, a room, another. {another-room:slow}
+T: Better still, ask before you pay. Can I see the room?
+YOU: see-room recall
+HELP: Possible, I see, the room. {see-room:slow}
+
+@section Checking out
+T: The bill. In a restaurant you asked for the total. In a hotel, or for electricity, it's an invoice. {bill}
+YOU: bill
+T: Ask for it politely.
+YOU: can-bill recall
+HELP: Possible, the bill. {can-bill:slow}
+
+@section A long evening with Mr. Tamer
+T: The receptionist straightens his tie.
+M: {welcome}
+T: Tell him you'd like to book a room.
+YOU: want-book-room recall
+HELP: I want, I book, a room.
+M: {single-double-q}
+T: Ask for a double room, please.
+YOU: double-please recall
+HELP: A room, double, please. {double-please:slow}
+M: {nights-q}
+T: Tell him, three nights.
+YOU: three-nights recall
+HELP: Three, nights.
+T: Check about breakfast. Is it included?
+YOU: breakfast-incl-q recall
+HELP: The breakfast, with her.
+M: {breakfast-7-10}
+T: When is breakfast, in English?
+ENG: breakfast-7-10 | seven to ten ; from seven to ten ; 7 to 10 ; from 7 to 10 ; between seven and ten ; between 7 and 10 ; 7-10
+M: {key-here}
+T: You go up. You come straight back down.
+M: {all-ok-q}
+T: It isn't. Tell him the room isn't clean.
+YOU: not-clean recall
+HELP: The room, not, clean.
+M: {sorry-change}
+T: A new room, spotless. You turn on the shower, and you call reception. The water isn't hot.
+YOU: not-hot recall
+HELP: The water, not, hot.
+M: {fix-it}
+T: They'll fix it right away. In Egypt, right away is a flexible idea, but he does sound sorry.
+
+@section Your stay
+T: Now check in by yourself. A new city, a new hotel, and Mr. Tamer has been promoted.
+T: You have two goals. Get a room, and tell him about a problem. Say "help" if you need it.
+@mission want-book-room | Get a room
+@mission not-hot | Report a problem

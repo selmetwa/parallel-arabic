@@ -1,0 +1,115 @@
+# eg-a2-u11 Favorite Hobbies (A2), guided.
+@partner Laila | f
+
+@phrase hobby | هِوَايَة | hiwaaya | a hobby
+@phrase hobbies | هِوَايَات | hiwayaat | hobbies
+@phrase many-hobbies | عَنْدِي هِوَايَات كْتِير | 'andi hiwayaat kteer | I have lots of hobbies | عندي هوايات كثير ; عندي هوايات كتيرة ; أنا عندي هوايات كتير
+@phrase my-hobby | هِوَايْتِي | hiwayti | my hobby | هوايتي
+@phrase like | بَحِبّ | bahibb | I like, I love | باحب ; أنا بحب
+@phrase dont-like | مَبَحِبِّش | mabahibbish | I don't like | ما بحبش ; مابحبش ; أنا مبحبش ; ما باحبش
+@phrase reading | الْقِرَايَة | il-'iraaya | reading | القراية ; القراءة ; قراية ; قراءة
+@phrase writing | الْكِتَابَة | il-kitaaba | writing | كتابة
+@phrase drawing | الرَّسْم | ir-rasm | drawing | رسم
+@phrase cooking | الطَّبْخ | it-tabkh | cooking | الطبيخ ; طبخ
+@phrase travel | السَّفَر | is-safar | travelling | سفر
+@phrase music | الْمُوسِيقَى | il-museeqa | music | المزيكا ; موسيقى ; الموسيقي ; مزيكا
+@phrase movies | أَفْلَام | aflaam | movies
+@phrase watch-movies | بَتْفَرَّج عَلَى أَفْلَام | batfarrag 'ala aflaam | I watch movies | أنا بتفرج على أفلام ; بتفرج على الأفلام ; باتفرج على أفلام
+@phrase like-reading | بَحِبّ الْقِرَايَة | bahibb il-'iraaya | I like reading | بحب القراءة ; أنا بحب القراية ; أنا بحب القراءة ; باحب القراءة
+@phrase like-travel | بَحِبّ السَّفَر | bahibb is-safar | I like travelling | أنا بحب السفر ; باحب السفر
+@phrase dont-like-sport | مَبَحِبِّش الرِّيَاضَة | mabahibbish ir-riyaada | I don't like sport | ما بحبش الرياضة ; مابحبش الرياضة ; أنا مبحبش الرياضة ; لأ مبحبش الرياضة ; لأ ما بحبش الرياضة
+@phrase dont-like-cooking | لَأ مَبَحِبِّش الطَّبْخ | la', mabahibbish it-tabkh | no, I don't like cooking | مبحبش الطبخ ; لأ ما بحبش الطبخ ; ما بحبش الطبخ ; لا مبحبش الطبخ ; لأ مابحبش الطبخ ; لأ مبحبش الطبيخ
+@phrase hobby-drawing | هِوَايْتِي الرَّسْم | hiwayti r-rasm | my hobby is drawing | هوايتي الرسم
+@phrase hobby-music | هِوَايْتِي الْمُوسِيقَى | hiwayti l-museeqa | my hobby is music | هوايتي المزيكا ; هوايتي الموسيقي ; هوايتي القراءة ; هوايتي القراية ; هوايتي الرسم ; هوايتي الرياضة ; هوايتي السفر ; هوايتي الطبخ
+@phrase me-too | وَأَنَا كَمَان | w-ana kamaan | me too | أنا كمان
+@phrase hobby-q | إِيه هِوَايْتَك؟ | eh hiwaytak? | what's your hobby? (to a man) | هوايتك إيه
+@phrase and-you-f | وِانْتِي؟ | w-inti? | and you? (to a woman) | وإنتي ; وأنتي ; وإنت ; وانت
+@phrase like-cooking-q | بِتْحِبّ الطَّبْخ؟ | bithibb it-tabkh? | do you like cooking? (to a man)
+@phrase i-like-music | أَنَا بَحِبّ الْمُوسِيقَى وِالسَّفَر | ana bahibb il-museeqa wis-safar | I love music and travelling
+
+@section What's your hobby?
+T: Once people have asked where you're from, and whether you're married, they'll ask this. What's your hobby? The word for hobby is. {hobby}
+YOU: hobby
+T: And hobbies. Listen to the end. {hobbies}
+YOU: hobbies
+T: That ending makes a lot of she words plural.
+T: You know, I have, and you know, a lot. Tell me you have lots of hobbies.
+YOU: many-hobbies recall
+HELP: I have, hobbies, a lot. {many-hobbies:slow}
+
+@section Quiet hobbies
+T: Reading. {reading}
+NOTE: ق | In Egypt, usually just a catch in the throat
+YOU: reading
+HELP: A catch after the word for the. {reading:slow}
+T: Writing. {writing}
+YOU: writing
+T: Drawing. {drawing}
+YOU: drawing
+T: Music. This one keeps the deep K sound, far back in the throat, because it's a more formal word. {music}
+YOU: music
+HELP: Say the K as far back as you can. {music:slow}
+T: When you like something in general, Arabic adds, the. I like the reading. Try it.
+YOU: like-reading recall
+HELP: I like, the reading. {like-reading:slow}
+
+@section Out and about
+T: Travelling. {travel}
+YOU: travel
+T: Cooking. {cooking}
+NOTE: ط | A heavy t
+YOU: cooking
+HELP: It ends with a B and a rasp, close together. {cooking:slow}
+T: Movies. That's the word film, made plural the Arabic way. {movies}
+YOU: movies
+T: I watch movies. {watch-movies}
+YOU: watch-movies
+HELP: I watch, on, movies. {watch-movies:slow}
+T: Now tell me you like travelling.
+YOU: like-travel recall
+HELP: I like, the travel. {like-travel:slow}
+
+@section I don't like it
+T: Here's one of the most Egyptian things you can learn. To make a verb negative, you wrap it. An M sound in front, and S H at the end.
+T: I like. {like} I don't like. {dont-like}
+NOTE: ش | The sh at the end works like not
+YOU: dont-like
+HELP: It's, I like, with an M before it, and S H after it. {dont-like:slow}
+T: Now say, I don't like sport.
+YOU: dont-like-sport recall
+HELP: I don't like, the sport. {dont-like-sport:slow}
+T: Tell me in English, does this person like cooking? {dont-like-cooking}
+ENG: dont-like-cooking | no ; no they don't ; they don't like cooking ; no I don't like cooking ; I don't like cooking ; he doesn't like cooking ; no he doesn't ; doesn't like cooking
+
+@section My hobby is
+T: My hobby. The ending changes a little to make room for my. {my-hobby}
+YOU: my-hobby
+HELP: Hear the T come out, just before the E sound. {my-hobby:slow}
+T: So how do you say, my hobby is drawing?
+YOU: hobby-drawing recall
+HELP: My hobby, the drawing. There's no word for is. {hobby-drawing:slow}
+
+@section Language exchange with Laila
+T: You're at a language exchange evening at a café in Zamalek. Laila sits down opposite you.
+M: {hobby-q}
+T: Tell her your hobby is music, or choose another one that's true.
+YOU: hobby-music recall
+HELP: My hobby, and then the thing you like. {hobby-music:slow}
+T: Ask her back. And you? She's a woman, so you need the she form.
+YOU: and-you-f recall
+HELP: And, you. {and-you-f:slow}
+M: {i-like-music}
+T: What does she like? One thing is enough.
+ENG: i-like-music | music ; travelling ; traveling ; travel ; music and travelling ; music and traveling ; music and travel ; she likes music
+T: You've got something in common. Here's, me too. {me-too}
+YOU: me-too
+M: {like-cooking-q}
+T: She's asking about cooking. Say no, you don't like it.
+YOU: dont-like-cooking recall
+HELP: No, I don't like, the cooking. {dont-like-cooking:slow}
+
+@section Finding things in common
+T: Now keep the conversation going by yourself. Laila wants to find out what the two of you have in common.
+T: You have two goals. Tell her something you like, and something you don't like. Say "help" if you need it.
+@mission like-travel | Say something you like
+@mission dont-like-sport | Say something you don't like
