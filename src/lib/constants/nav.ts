@@ -28,7 +28,6 @@ export const LIBRARY_OPEN_KEY = 'pa-nav-library';
  */
 export function getNavSections(session: unknown, dialect: string): NavSection[] {
 	const reference: NavItem[] = [
-		{ label: 'Course', href: `/lessons/structured/${dialect}`, icon: '📚' },
 		{ label: 'Alphabet', href: '/alphabet', icon: '✍️' },
 		{ label: 'Grammar', href: `/grammar/${dialect}`, icon: '📐' },
 		{ label: 'Dictionary', href: `/dictionary/${dialect}`, icon: '🔎' },
@@ -47,6 +46,7 @@ export function getNavSections(session: unknown, dialect: string): NavSection[] 
 				{
 					items: [
 						{ label: 'Home', href: '/', icon: '🏠' },
+						{ label: 'Course', href: `/lessons/structured/${dialect}`, icon: '📚' },
 						{ label: 'Review', href: '/review', icon: '🧠' },
 						{ label: 'Tutor', href: '/tutor', icon: '💬' },
 						{ label: 'Games', href: '/learn/game', icon: '🎮' }
