@@ -321,6 +321,7 @@ export const load: PageServerLoad = async ({ parent }) => {
     weekActivityDates,
     weekStartTimestamp,
     todayPath,
+    speakingOffer: today?.speakingOffer ?? null,
     quests,
     course,
     courseCta,
