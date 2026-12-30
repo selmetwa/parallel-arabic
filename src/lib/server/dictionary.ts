@@ -272,19 +272,24 @@ export async function topicNeighbours(dialect: string, word: DictionaryWord, tak
 	return others.slice(start, start + take);
 }
 
-/** Other words in the dialect built on the same root letters. */
+/**
+ * Other words in the dialect built on the same root letters. Queried from
+ * word_details so the index on root narrows it to a few dozen rows: starting
+ * from word looks up the details of every word in the dialect.
+ */
 export async function sameRootWords(dialect: string, word: DictionaryWord, root: string, take = 12): Promise<DictionaryWord[]> {
 	const { data, error } = await supabase
-		.from('word')
-		.select(`${COLUMNS}, word_details!inner(root)`)
-		.eq('dialect', dialect)
-		.eq('word_details.root', root)
-		.neq('id', word.id)
-		.order('frequency', { ascending: false, nullsFirst: false })
+		.from('word_details')
+		.select(`word!inner(${COLUMNS})`)
+		.eq('root', root)
+		.eq('word.dialect', dialect)
+		.neq('word_id', word.id)
+		.order('word(frequency)', { ascending: false, nullsFirst: false })
 		.limit(40);
 	if (error) throw error;
 	const seen = new Set([plainArabic(word.arabic)]);
-	return ((data ?? []) as unknown as WordRow[])
+	return ((data ?? []) as unknown as { word: WordRow }[])
+		.map((row) => row.word)
 		.filter(isDictionaryWord)
 		.filter((row) => {
 			const arabic = plainArabic(row.arabic_word);
