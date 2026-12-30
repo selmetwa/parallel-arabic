@@ -30,8 +30,8 @@ type NudgeUser = {
 const paywalled = (u: NudgeUser) => isPaywalled(u, checkUserSubscription(u));
 
 // The same first lesson onboarding pointed them to, not a page to choose from.
-function getCtaUrl(proficiencyLevel: string | null, targetDialect: string | null): string {
-  return firstLesson(targetDialect, proficiencyLevel).href;
+function getCtaUrl(user: NudgeUser): string {
+  return firstLesson(user.target_dialect, user.proficiency_level, false, user.email).href;
 }
 
 /**
@@ -124,7 +124,7 @@ export const GET: RequestHandler = async ({ request }) => {
       const users = ((data ?? []) as NudgeUser[]).filter((u) => !paywalled(u));
       emailsSent += await sendInBatches(
         users,
-        (u) => sendOnboardingNudgeEmail(u.email, u.id, w.day, getCtaUrl(u.proficiency_level, u.target_dialect)),
+        (u) => sendOnboardingNudgeEmail(u.email, u.id, w.day, getCtaUrl(u)),
         `day-${w.day} onboarding nudge`
       );
     }

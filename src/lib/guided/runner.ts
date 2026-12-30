@@ -147,7 +147,9 @@ export class GuidedRunner {
 		private dialect: string,
 		private events: GuidedEvents,
 		/** The lesson's phrases, from `lessonPhrases`. */
-		private phrases: string[] = []
+		private phrases: string[] = [],
+		/** Wrong answers in Arabic before the tutor moves on. */
+		private maxTries = MAX_TRIES
 	) {}
 
 	/** Plays a section from `from` to its end. */
@@ -298,7 +300,7 @@ export class GuidedRunner {
 				await this.say(this.line(tries === 1 && result.score >= 90 ? 'great' : 'praise'), signal);
 				return 'done';
 			}
-			if (tries >= MAX_TRIES || (isReview && tries >= 2)) {
+			if (tries >= this.maxTries || (isReview && tries >= 2)) {
 				if (!isReview) this.review.push(ask);
 				await this.say(this.line('moveOn'), signal);
 				return 'done';
