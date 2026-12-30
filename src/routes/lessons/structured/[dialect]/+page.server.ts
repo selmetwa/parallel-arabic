@@ -2,7 +2,7 @@ import { redirect } from '@sveltejs/kit';
 import { curriculum } from '$lib/data/curriculum';
 import { getCurriculumV2 } from '$lib/data/curriculum-v2';
 import { checkExistingLessons, checkExistingLessonsV2, type LessonTrack } from '$lib/helpers/lesson-file-helper';
-import { SPEAK_PREFIX, prefersSpeaking } from '$lib/constants/lesson-tracks';
+import { SPEAK_PREFIX, defaultTrack } from '$lib/constants/lesson-tracks';
 import { supabase } from '$lib/supabaseClient';
 import { isEmailWhitelisted } from '$lib/helpers/subscription';
 
@@ -49,16 +49,6 @@ export const load = async ({ params, parent, url }) => {
 	const dialectName = dialectMap[dialect.toLowerCase()] || dialect.toLowerCase();
 	const normalizedDialect = normalizeDialect(dialectName);
 
-	// With no track in the URL, people who picked "Speaking" in onboarding land on the speaking track.
-	const trackParam = url.searchParams.get('track');
-	const track: LessonTrack = rawLessonId?.startsWith(SPEAK_PREFIX)
-		? 'speaking'
-		: trackParam === 'speaking' || trackParam === 'lessons'
-			? trackParam
-			: !rawLessonId && prefersSpeaking(user?.learning_challenges, dialectName)
-				? 'speaking'
-				: 'lessons';
-
 	// Any dialect with a v2 curriculum uses the new heavy-practice lessons.
 	// Dialects without one fall through to the legacy path below, unchanged.
 	const v2Curriculum = getCurriculumV2(dialectName);
@@ -69,30 +59,43 @@ export const load = async ({ params, parent, url }) => {
 			checkExistingLessonsV2(v2TopicIds, dialectName, 'speaking')
 		]);
 		const hasSpeaking = Object.values(speakingExisting).some((info) => info.exists);
+		const { data: progressRows } =
+			user && session
+				? await supabase
+						.from('structured_lesson_progress')
+						.select('topic_id, status, completed_at')
+						.eq('user_id', user.id)
+						.eq('dialect', dialectName)
+				: { data: null };
+
+		// A lesson link opens its own track; otherwise the URL decides, then their default.
+		const trackParam = url.searchParams.get('track');
+		const track: LessonTrack = rawLessonId?.startsWith(SPEAK_PREFIX)
+			? 'speaking'
+			: trackParam === 'speaking' || trackParam === 'lessons'
+				? trackParam
+				: rawLessonId
+					? 'lessons'
+					: defaultTrack(
+							user,
+							dialectName,
+							(progressRows ?? []).some((r) => r.status === 'completed' && !r.topic_id.startsWith(SPEAK_PREFIX))
+						);
+
 		const existingLessons: Record<string, { exists: boolean }> = {};
 		for (const [topicId, info] of Object.entries(track === 'speaking' ? speakingExisting : v2Existing)) {
 			existingLessons[topicId] = { exists: info.exists };
 		}
 
 		const userProgress: Record<string, { status: string; completed_at?: number }> = {};
-		if (user && session) {
-			const { data: progressData, error: progressError } = await supabase
-				.from('structured_lesson_progress')
-				.select('topic_id, status, completed_at')
-				.eq('user_id', user.id)
-				.eq('dialect', dialectName);
-
-			if (!progressError && progressData) {
-				for (const progress of progressData) {
-					// Each track only sees its own rows: speaking ones are stored as `speak:<topicId>`.
-					const isSpeaking = progress.topic_id.startsWith(SPEAK_PREFIX);
-					if (isSpeaking !== (track === 'speaking')) continue;
-					userProgress[progress.topic_id.replace(SPEAK_PREFIX, '')] = {
-						status: progress.status,
-						completed_at: progress.completed_at || undefined
-					};
-				}
-			}
+		for (const progress of progressRows ?? []) {
+			// Each track only sees its own rows: speaking ones are stored as `speak:<topicId>`.
+			const isSpeaking = progress.topic_id.startsWith(SPEAK_PREFIX);
+			if (isSpeaking !== (track === 'speaking')) continue;
+			userProgress[progress.topic_id.replace(SPEAK_PREFIX, '')] = {
+				status: progress.status,
+				completed_at: progress.completed_at || undefined
+			};
 		}
 
 		return {

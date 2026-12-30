@@ -1,4 +1,4 @@
-import { SPEAK_PREFIX, prefersSpeaking } from '$lib/constants/lesson-tracks';
+import { SPEAK_PREFIX, defaultTrack, leftTrack } from '$lib/constants/lesson-tracks';
 import { checkExistingLessonsV2 } from '$lib/helpers/lesson-file-helper';
 import { supabase } from '$lib/supabaseClient';
 import { dueFilter } from '$lib/server/srs-due';
@@ -16,12 +16,14 @@ import { canOpenLesson, courseProgress, type CourseProgress } from '$lib/helpers
 /** The user row fields this needs (the full row from safeGetSession has them). */
 export interface TodayUser {
 	id: string;
+	email?: string | null;
 	timezone?: string | null;
 	daily_goal?: unknown;
 	daily_review_limit?: number | null;
 	target_dialect?: string | null;
 	proficiency_level?: string | null;
 	learning_challenges?: unknown;
+	preferred_track?: string | null;
 	last_content_type?: string | null;
 	last_content_id?: string | null;
 	last_content_dialect?: string | null;
@@ -37,7 +39,8 @@ export interface InProgressLesson {
 
 /**
  * The lesson they left part-way through, in the dialect they're learning now:
- * after a switch, the old dialect's lesson would pull them back.
+ * after a switch, the old dialect's lesson would pull them back. The same goes
+ * for the track they chose.
  */
 export async function resolveInProgressLesson(user: TodayUser): Promise<InProgressLesson | null> {
 	if (
@@ -48,6 +51,8 @@ export async function resolveInProgressLesson(user: TodayUser): Promise<InProgre
 	) {
 		return null;
 	}
+	const inSpeaking = user.last_content_id.startsWith(SPEAK_PREFIX);
+	if (leftTrack(user, user.last_content_dialect, inSpeaking ? 'speaking' : 'lessons')) return null;
 
 	const { data: lp } = await supabase
 		.from('structured_lesson_progress')
@@ -103,9 +108,9 @@ async function nextLesson(
 		.eq('status', 'completed');
 	const completed = new Set((data ?? []).map((r) => r.topic_id as string));
 
-	// People who picked "Speaking" in onboarding follow the speaking track, which
-	// skips units without a speaking version (the alphabet and the assessments).
-	const speaking = prefersSpeaking(user.learning_challenges, dialect);
+	// The speaking track skips units without a speaking version (the alphabet and the assessments).
+	const speaking =
+		defaultTrack(user, dialect, [...completed].some((id) => !id.startsWith(SPEAK_PREFIX))) === 'speaking';
 	let available: Set<string> | null = null;
 	if (speaking) {
 		const ids = modules.flatMap((m) => m.topics.map((t) => t.id));

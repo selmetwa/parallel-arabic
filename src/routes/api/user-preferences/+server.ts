@@ -10,7 +10,7 @@ export const POST: RequestHandler = async ({ request, locals }) => {
   }
 
   const body = await request.json();
-  const { show_arabic, show_transliteration, show_english, preferred_font_size } = body;
+  const { show_arabic, show_transliteration, show_english, preferred_font_size, preferred_track } = body;
 
   // Build update object with only provided fields
   const updateData: Record<string, boolean | string> = {};
@@ -29,6 +29,11 @@ export const POST: RequestHandler = async ({ request, locals }) => {
   
   if (preferred_font_size && ['small', 'medium', 'large'].includes(preferred_font_size)) {
     updateData.preferred_font_size = preferred_font_size;
+  }
+
+  // The Lessons | Speaking tab on the course page.
+  if (preferred_track === 'lessons' || preferred_track === 'speaking') {
+    updateData.preferred_track = preferred_track;
   }
 
   if (Object.keys(updateData).length === 0) {

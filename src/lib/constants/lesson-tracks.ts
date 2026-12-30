@@ -1,3 +1,5 @@
+import { guidedEnabledFor } from '$lib/constants/feature-flags';
+
 /**
  * Speaking-track lessons share topic IDs with the regular v2 lessons. Their
  * progress rows and resume pointer use this prefix (`speak:eg-a1-u02`) so the
@@ -37,3 +39,33 @@ export const guidedLevel = (level: string | null | undefined) =>
 /** The first voice-led lesson for their level; undefined for dialects without any. */
 export const guidedFirst = (dialect: string | null | undefined, level: string | null | undefined) =>
 	GUIDED_LESSONS[dialect ?? '']?.first[guidedLevel(level)];
+
+export type Track = 'lessons' | 'speaking';
+
+interface TrackUser {
+	email?: string | null;
+	learning_challenges?: unknown;
+	preferred_track?: string | null;
+}
+
+/**
+ * The track to open when nothing asks for one: the tab they last chose, else
+ * speaking wherever the dialect has it. Until voice-led lessons launch, that
+ * default is only for people who have them or who picked "Speaking" in
+ * onboarding. Anyone already part-way through the regular lessons keeps their
+ * place until they switch.
+ */
+export function defaultTrack(
+	user: TrackUser | null | undefined,
+	dialect: string | null | undefined,
+	hasCompletedLessons: boolean
+): Track {
+	if (!supportsSpeaking(dialect)) return 'lessons';
+	if (user?.preferred_track === 'speaking' || user?.preferred_track === 'lessons') return user.preferred_track;
+	if (prefersSpeaking(user?.learning_challenges, dialect)) return 'speaking';
+	return guidedEnabledFor(user?.email) && !hasCompletedLessons ? 'speaking' : 'lessons';
+}
+
+/** Whether they chose the other tab since this lesson, in a dialect that has both. */
+export const leftTrack = (user: TrackUser, dialect: string, lessonTrack: Track) =>
+	supportsSpeaking(dialect) && !!user.preferred_track && user.preferred_track !== lessonTrack;
