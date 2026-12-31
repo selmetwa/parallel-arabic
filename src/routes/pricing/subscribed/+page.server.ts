@@ -62,7 +62,7 @@ export const load: PageServerLoad = async ({ url, locals }) => {
 	if (stripeSession?.client_reference_id) {
 		const { data: user } = await supabase
 			.from('user')
-			.select('target_dialect, proficiency_level')
+			.select('email, target_dialect, proficiency_level')
 			.eq('id', stripeSession.client_reference_id)
 			.single();
 		redirect(
@@ -70,7 +70,8 @@ export const load: PageServerLoad = async ({ url, locals }) => {
 			welcomeLessonHref(
 				user?.target_dialect,
 				user?.proficiency_level,
-				result.isTrial ? 'trial' : 'subscribed'
+				result.isTrial ? 'trial' : 'subscribed',
+				user?.email
 			)
 		);
 	}

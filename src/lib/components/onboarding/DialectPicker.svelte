@@ -13,6 +13,7 @@
 		description: string;
 		accent: string;
 		deep: string;
+		badge?: string;
 	};
 
 	type Props = {
@@ -204,7 +205,10 @@
 				onblur={() => (hovered = '')}
 			>
 				<span class="pick-emoji" aria-hidden="true">{dialect.emoji}</span>
-				<span class="pick-name">{dialect.label}</span>
+				<span class="pick-name">
+					{dialect.label}
+					{#if dialect.badge}<span class="pick-badge">{dialect.badge}</span>{/if}
+				</span>
 				{#if value === dialect.id}
 					<span class="pick-check" in:scale={{ duration: 250, easing: backOut }} aria-hidden="true">
 						<svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3.5">
@@ -380,6 +384,14 @@
 		font-weight: 600;
 		line-height: 1.2;
 		color: var(--text1);
+	}
+
+	.pick-badge {
+		display: block;
+		font-size: 0.7rem;
+		font-weight: 600;
+		line-height: 1.2;
+		color: var(--text2);
 	}
 
 	.pick-check {

@@ -6,7 +6,7 @@
 	import RecordButton from '$lib/components/RecordButton.svelte';
 	import Similarity from '$lib/components/Similarity.svelte';
 	import { onboardingLines, type TutorScenario } from '$lib/constants/tutor-scenarios';
-	import { userLevel, userXp } from '$lib/store/xp-store';
+	import { awardFirstWin } from '$lib/helpers/first-win';
 	import { calculateWordSimilarity } from '$lib/utils/pronunciation-similarity';
 	import { trackEvent } from '$lib/analytics';
 	import { requestAppReview } from '$lib/helpers/request-app-review';
@@ -195,28 +195,9 @@
 		trackEvent('onboarding_conversation_finished', { dialect, scenario: scenario?.id, mode });
 		phase = 'finished';
 		hapticSuccess();
-		awardFirstWin();
+		awardFirstWin().then((xp) => (xpAwarded = xp));
 		// They just spoke their first Arabic: the best moment to ask for a rating.
 		requestAppReview();
-	}
-
-	/** The first conversation counts: XP, and day one of their streak. */
-	async function awardFirstWin() {
-		try {
-			const res = await fetch('/api/award-xp', {
-				method: 'POST',
-				headers: { 'Content-Type': 'application/json' },
-				body: JSON.stringify({ eventType: 'onboarding_conversation' })
-			});
-			const result = await res.json();
-			if (result.success) {
-				xpAwarded = result.xpAwarded;
-				userXp.set(result.newTotalXp);
-				if (result.leveledUp) userLevel.set(result.newLevel);
-			}
-		} catch {
-			// XP is non-critical.
-		}
 	}
 </script>
 

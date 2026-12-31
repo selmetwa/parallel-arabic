@@ -26,12 +26,12 @@ const onList = (email: string | null | undefined, emails: string[]) =>
 	!!email && emails.includes(withoutPlusTag(email.trim().toLowerCase()));
 
 /**
- * Voice-led speaking lessons (docs/plans/2026-12-29-guided-speaking.md). While
- * false, only GUIDED_EMAILS get them, the /speak-arabic-with-ai page and the
- * demo on /about; everyone else keeps the older speaking lessons, and nothing
- * links to the page. Set true to launch.
+ * Voice-led speaking lessons (docs/plans/2026-12-29-guided-speaking.md), open to
+ * everyone. Set false to turn them off for all but GUIDED_EMAILS: everyone else
+ * goes back to the older speaking lessons and onboarding, and the
+ * /speak-arabic-with-ai page and every link to it are hidden.
  */
-export const GUIDED_OPEN: boolean = false;
+export const GUIDED_OPEN: boolean = true;
 export const GUIDED_EMAILS = CLASSROOM_EMAILS;
 
 export function guidedEnabledFor(email: string | null | undefined): boolean {

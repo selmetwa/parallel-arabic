@@ -30,3 +30,11 @@ describe.skipIf(GUIDED_OPEN)('voice-led lessons before launch', () => {
 		expect(shared.cache).toContain('public');
 	});
 });
+
+describe.runIf(GUIDED_OPEN)('voice-led lessons once open', () => {
+	it('gives everyone the voice-led version from the shared cache', async () => {
+		const lesson = await open('&track=speaking&guided=1', 'someone@example.com');
+		expect(lesson.type).toBe('guided');
+		expect(lesson.cache).toContain('public');
+	});
+});

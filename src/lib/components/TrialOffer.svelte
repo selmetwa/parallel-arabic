@@ -6,6 +6,8 @@
 	import SubscribeButton from '$lib/components/SubscribeButton.svelte';
 	import EmbeddedCheckout from '$lib/components/EmbeddedCheckout.svelte';
 	import type { PlanId } from '$lib/constants/pricing';
+	import { guidedEnabledFor } from '$lib/constants/feature-flags';
+	import { GUIDED_LESSONS, guidedFirst } from '$lib/constants/lesson-tracks';
 	import { welcomeLessonHref } from '$lib/helpers/first-lesson';
 	import TestimonialWall from '$lib/components/TestimonialWall.svelte';
 	import IncludedFeatures from '$lib/components/IncludedFeatures.svelte';
@@ -20,6 +22,8 @@
 	type Props = {
 		/** e.g. "Egyptian Arabic"; falls back to generic copy when empty. */
 		dialectName?: string;
+		/** From onboarding, where the page data still has the answers from before. */
+		dialect?: string;
 		/** Renders "Continue with the free plan". Left out for the hard paywall. */
 		onSkip?: () => void;
 		onLogout?: () => void;
@@ -37,6 +41,7 @@
 
 	let {
 		dialectName = '',
+		dialect = '',
 		onSkip,
 		onLogout,
 		tried = NOTHING_TRIED,
@@ -100,6 +105,13 @@
 		grammar: 4
 	};
 
+	/** Leads the list where their dialect has voice-led lessons: it's what they just tried. */
+	const voiceLed = $derived.by(() => {
+		const d = dialect || page.data.targetDialect;
+		if (!guidedEnabledFor(page.data.user?.email) || !guidedFirst(d, proficiencyLevel || page.data.proficiencyLevel)) return '';
+		return `${GUIDED_LESSONS[d].count} voice-led speaking lessons: your tutor leads, you talk`;
+	});
+
 	const benefits = $derived.by(() => {
 		const list = [
 			`Speak ${dialectName || 'Arabic'} with live corrections`,
@@ -111,7 +123,8 @@
 			'Games, verb drills and pronunciation practice'
 		];
 		const lead = challenges.map((c) => BENEFIT_FOR[c]).find((i) => i !== undefined);
-		return lead ? [list[lead], ...list.filter((_, i) => i !== lead)] : list;
+		const ordered = lead ? [list[lead], ...list.filter((_, i) => i !== lead)] : list;
+		return voiceLed ? [voiceLed, ...ordered] : ordered;
 	});
 
 	// Someone who already used their trial (or let it lapse) can only subscribe.
@@ -125,7 +138,12 @@
 
 	// iOS: after the Apple purchase, straight into their first lesson (web gets there via /pricing/subscribed).
 	let afterPurchaseHref = $derived(
-		welcomeLessonHref(page.data.targetDialect, page.data.proficiencyLevel, appleTrial ? 'trial' : 'subscribed')
+		welcomeLessonHref(
+			dialect || page.data.targetDialect,
+			proficiencyLevel || page.data.proficiencyLevel,
+			appleTrial ? 'trial' : 'subscribed',
+			page.data.user?.email
+		)
 	);
 
 	onMount(() => {

@@ -4,6 +4,7 @@
 	import { currentDialect } from '$lib/store/store';
 	import { goto } from '$app/navigation';
 	import OnboardingConversation from '$lib/components/onboarding/OnboardingConversation.svelte';
+	import OnboardingGuided from '$lib/components/onboarding/OnboardingGuided.svelte';
 	import LevelSlider from '$lib/components/onboarding/LevelSlider.svelte';
 	import DialectPicker from '$lib/components/onboarding/DialectPicker.svelte';
 	import YourPlan from '$lib/components/onboarding/YourPlan.svelte';
@@ -32,6 +33,7 @@
 	} from '$lib/constants/onboarding-questions';
 	import { enablePush, pushPermission, snoozePushPrompt } from '$lib/helpers/push-notifications';
 	import { firstLesson } from '$lib/helpers/first-lesson';
+	import { GUIDED_LESSONS, guidedFirst } from '$lib/constants/lesson-tracks';
 	import TrialOffer from '$lib/components/TrialOffer.svelte';
 	import { CEFR_LEVELS, type CefrLevel } from '$lib/constants/cefr-levels';
 	import { onMount } from 'svelte';
@@ -42,7 +44,7 @@
 	import { isSelectableDialect } from '$lib/constants/dialects';
 	import { DEFAULT_VARIETY, getVarietyInfo, isVarietyOf } from '$lib/constants/varieties';
 	import { takeVarietyHint } from '$lib/helpers/variety-hint';
-	import { NUR_ENABLED } from '$lib/constants/feature-flags';
+	import { guidedEnabledFor, NUR_ENABLED } from '$lib/constants/feature-flags';
 
 	type Props = {
 		isOpen: boolean;
@@ -124,6 +126,9 @@
 		};
 	});
 
+	/** Voice-led lessons are limited to listed accounts until launch. */
+	const guidedOn = guidedEnabledFor(page.data.user?.email);
+
 	// Accents match the dialect colours used across the rest of the app.
 	const dialects = [
 		{
@@ -182,7 +187,9 @@
 			accent: '#2563eb',
 			deep: '#1e40af'
 		}
-	].filter((d) => isSelectableDialect(d.id));
+	]
+		.filter((d) => isSelectableDialect(d.id))
+		.map((d) => ({ ...d, badge: guidedOn && d.id in GUIDED_LESSONS ? 'Voice-led lessons' : undefined }));
 
 	const learningReasons = [
 		{ id: 'Travel', label: 'Travel', emoji: '✈️', accent: '#0ea5e9', deep: '#0369a1' },
@@ -228,7 +235,10 @@
 		return d ? `${d.label} Arabic` : '';
 	});
 
-	let lesson = $derived(firstLesson(targetDialect, proficiencyLevel, page.data.isSubscribed === true));
+	let lesson = $derived(firstLesson(targetDialect, proficiencyLevel, page.data.isSubscribed === true, page.data.user?.email));
+
+	/** Their dialect has voice-led lessons: they try one here, and it's where the plan starts. */
+	let guided = $derived(guidedOn && !!proficiencyLevel && !!guidedFirst(targetDialect, proficiencyLevel));
 
 	/** How the app answers each challenge they picked, in their order (up to three on the help screen). */
 	let helps = $derived(
@@ -241,6 +251,9 @@
 	let helpCards = $derived(helps.slice(0, 3));
 	/** The plan's first stop: the place that answers their first challenge, if it has one. */
 	let focusStart = $derived(helps.find((h) => h.start)?.start ?? null);
+	let guidedStart = $derived({ href: lesson.href, title: 'Your first voice-led lesson' });
+	/** Offered second: the place for their first challenge, unless that's speaking anyway. */
+	let altStart = $derived(helps.find((h) => h.start && h.id !== 'speaking')?.start ?? null);
 	/** On a Try-it step that tackles one of their challenges, which one. */
 	let tryFocus = $derived.by(() => {
 		const key = step === STEP.READ ? 'read' : step === STEP.CONVERSATION ? 'conversation' : null;
@@ -273,7 +286,8 @@
 		inTry ? TRY_STEPS : inHabit ? HABIT_STEPS : STEPPER_STEPS
 	);
 	let showStepper = $derived(
-		inTry || inHabit || STEPPER_STEPS.includes(step as (typeof STEPPER_STEPS)[number])
+		// The voice-led try is a single screen, so there's nothing to count.
+		(inTry && !guided) || inHabit || STEPPER_STEPS.includes(step as (typeof STEPPER_STEPS)[number])
 	);
 
 	/** Read needs written content; without it, it's left out. */
@@ -458,7 +472,7 @@
 		isSubmitting = false;
 		// The time they have is their daily goal now; the plan and trial offer recap it.
 		tried.goal = dailyMinutes ? buildGoal(dailyMinutes, challenges, targetDialect) : null;
-		step = tryData ? STEP.READ : STEP.CONVERSATION;
+		step = tryData && !guided ? STEP.READ : STEP.CONVERSATION;
 	}
 
 	function getStaggerDelay(index: number) {
@@ -924,11 +938,19 @@
 					<!-- Try it: say it, as a three-line conversation -->
 					{#if step === STEP.CONVERSATION}
 						<div in:fly={{ y: 30, duration: 500, easing: cubicOut }}>
-							<OnboardingConversation
-								dialect={targetDialect as Dialect}
-								{scenario}
-								onFinish={handleConversationFinish}
-							/>
+							{#if guided && proficiencyLevel}
+								<OnboardingGuided
+									dialect={targetDialect as Dialect}
+									level={proficiencyLevel}
+									onFinish={handleConversationFinish}
+								/>
+							{:else}
+								<OnboardingConversation
+									dialect={targetDialect as Dialect}
+									{scenario}
+									onFinish={handleConversationFinish}
+								/>
+							{/if}
 						</div>
 					{/if}
 
@@ -944,8 +966,8 @@
 							{proficiencyLevel}
 							{goalLevel}
 							{tried}
-							{lesson}
-							{focusStart}
+							lesson={guided ? (altStart ?? guidedStart) : lesson}
+							focusStart={guided ? altStart && guidedStart : focusStart}
 							{streakGoal}
 							{reminderWindow}
 							onStart={handlePlanStart}
@@ -956,6 +978,7 @@
 					{#if step === STEP.TRIAL}
 						<TrialOffer
 							dialectName={chosenDialectName}
+							dialect={targetDialect}
 							onSkip={isHardPaywall ? undefined : skipTrial}
 							{tried}
 							{proficiencyLevel}

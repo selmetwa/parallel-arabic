@@ -1,9 +1,10 @@
 <script lang="ts">
-	import { onDestroy, untrack } from 'svelte';
+	import { onDestroy, untrack, type Snippet } from 'svelte';
 	import type { Dialect } from '$lib/types/index';
 	import commonLines from '$lib/data/guided/common.json';
 	import { GuidedAudio } from '$lib/guided/audio';
 	import { clipUrl } from '$lib/guided/clips';
+	import { listenOnly, TURN, TURN_MS } from '$lib/guided/onboarding';
 	import {
 		EMPTY_VIEW,
 		GuidedRunner,
@@ -35,10 +36,16 @@
 		showTashkeel: boolean;
 		onStep: (index: number) => void;
 		onDone: () => void;
+		/** Wrong answers before the tutor moves on; the runner's own limit when left out. */
+		maxTries?: number;
+		/** Replaces the start screen. `start` must be called from a tap; `listen` plays it without the microphone. */
+		intro?: Snippet<[{ start: (o?: { listen: boolean }) => void; starting: boolean; error: string }]>;
 	}
 
-	let { steps, current, topicId, dialect, level, showTransliteration, showTashkeel, onStep, onDone }: Props = $props();
+	let { steps: lessonSteps, current, topicId, dialect, level, showTransliteration, showTashkeel, onStep, onDone, maxTries, intro }: Props = $props();
 
+	let listening = $state(false);
+	let steps = $derived(listening ? lessonSteps.map(listenOnly) : lessonSteps);
 	let started = $state(false);
 	let starting = $state(false);
 	let paused = $state(false);
@@ -74,12 +81,17 @@
 			...b.say,
 			...(b.ask ? [b.ask.normal, b.ask.slow, ...b.ask.words, ...b.ask.help] : [])
 		]);
-		for (const seg of segs) if (seg.clip !== 'chime') audio.load(clipUrl(seg.clip)).catch(() => {});
+		for (const seg of segs) if (seg.clip !== 'chime' && seg !== TURN) audio.load(clipUrl(seg.clip)).catch(() => {});
 	}
 
 	const io: GuidedIO = {
 		async play(seg, signal) {
 			if (seg.clip === 'chime') return audio!.chime(signal);
+			if (seg === TURN) {
+				await audio!.chime(signal);
+				view.phase = 'listening';
+				return audio!.sleep(TURN_MS, signal);
+			}
 			await audio!.playUrl(clipUrl(seg.clip), signal);
 			await audio!.sleep(150, signal);
 		},
@@ -170,7 +182,7 @@
 		onView: (patch) => Object.assign(view, patch),
 		onAttempt: (a) => trackEvent('guided_attempt', { topic_id: topicId, dialect, ...a }),
 		onCommand: (command) => trackEvent('guided_command', { topic_id: topicId, dialect, command, by: 'voice' })
-	}, phrases);
+	}, phrases, untrack(() => maxTries));
 
 	/** Plays from a beat of the current section to the end of the lesson. */
 	async function play(from: number) {
@@ -198,10 +210,11 @@
 		}
 	}
 
-	async function start() {
+	async function start({ listen } = { listen: false }) {
 		if (starting) return;
 		startError = '';
-		if (!checkMediaRecorderSupport()) {
+		listening = listen;
+		if (!listen && !checkMediaRecorderSupport()) {
 			startError = 'This browser can’t record audio.';
 			return;
 		}
@@ -210,7 +223,7 @@
 		const opened = new GuidedAudio(pause);
 		audio = opened;
 		try {
-			await opened.openMic();
+			if (!listen) await opened.openMic();
 			if (audio !== opened) return;
 			for (const seg of Object.values(common).flat()) opened.load(clipUrl(seg.clip)).catch(() => {});
 			started = true;
@@ -299,12 +312,14 @@
 
 <svelte:document onvisibilitychange={() => document.hidden && pause()} />
 
-{#if !started}
+{#if !started && intro}
+	{@render intro({ start, starting, error: startError })}
+{:else if !started}
 	<div class="intro">
 		<h2 class="head">{steps[current].title}</h2>
 		<p class="lead">Your tutor will talk you through this lesson. Listen, and answer out loud when you hear the sound.</p>
 		<p class="lead small">Headphones help. You can say “repeat”, “slower” or “skip” at any time.</p>
-		<button class="primary" onclick={start} disabled={starting}>{starting ? 'Starting…' : 'Start talking'}</button>
+		<button class="primary" onclick={() => start()} disabled={starting}>{starting ? 'Starting…' : 'Start talking'}</button>
 		{#if startError}<p class="error" role="alert">{startError}</p>{/if}
 	</div>
 {:else}

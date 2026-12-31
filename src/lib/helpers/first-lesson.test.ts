@@ -1,30 +1,40 @@
 import { describe, expect, it } from 'vitest';
 import { firstLesson, welcomeLessonHref } from './first-lesson';
-import { getCurriculumV2 } from '$lib/data/curriculum-v2';
 import { onboardingLines, onboardingScenario } from '$lib/constants/tutor-scenarios';
+import { getCurriculumV2 } from '$lib/data/curriculum-v2';
+import { GUIDED_EMAILS, GUIDED_OPEN } from '$lib/constants/feature-flags';
+
+/** An account with voice-led lessons before launch. */
+const LISTED = GUIDED_EMAILS[0];
 
 describe('firstLesson', () => {
-	it('starts beginners on the first tracked lesson, not the alphabet', () => {
-		const first = getCurriculumV2('levantine')![0].topics[0];
-		const href = `/lessons/structured/levantine?lessonId=${first.id}`;
-		expect(firstLesson('levantine', 'A1').href).toBe(href);
-		expect(firstLesson('levantine', null).href).toBe(href);
-		expect(firstLesson('levantine', 'A1', true).href).toBe(href);
+	const speak = (dialect: string, id: string) => `/lessons/structured/${dialect}?lessonId=speak%3A${id}`;
+
+	it('starts beginners on the first voice-led lesson, not the alphabet', () => {
+		expect(firstLesson('levantine', 'A1', false, LISTED).href).toBe(speak('levantine', 'base-a1-u02'));
+		expect(firstLesson('levantine', null, false, LISTED).href).toBe(speak('levantine', 'base-a1-u02'));
+		expect(firstLesson('levantine', 'A1', true, LISTED).href).toBe(speak('levantine', 'base-a1-u02'));
 	});
 
-	it('deep-links free accounts to the one free lesson', () => {
-		const first = getCurriculumV2('levantine')![0].topics[0];
-		expect(firstLesson('levantine', 'B1')).toEqual({
-			href: `/lessons/structured/levantine?lessonId=${first.id}`,
-			title: first.title
-		});
+	it('gives free accounts the free lesson, whatever their level', () => {
+		expect(firstLesson('egyptian-arabic', 'B1', false, LISTED).href).toBe(speak('egyptian-arabic', 'eg-a1-u02'));
 	});
 
-	it('deep-links subscribers to the first lesson at their level', () => {
-		const b1 = getCurriculumV2('egyptian-arabic')!.find((m) => m.level === 'B1')!;
-		expect(firstLesson('egyptian-arabic', 'B1', true).href).toBe(
-			`/lessons/structured/egyptian-arabic?lessonId=${b1.topics[0].id}`
-		);
+	it('gives subscribers the first voice-led lesson at their level', () => {
+		expect(firstLesson('egyptian-arabic', 'B1', true, LISTED).href).toBe(speak('egyptian-arabic', 'eg-b1-u01'));
+	});
+
+	it('gives C1 and C2 subscribers the B2 voice-led lessons, the highest recorded', () => {
+		expect(firstLesson('egyptian-arabic', 'C1', true, LISTED).href).toBe(speak('egyptian-arabic', 'eg-b2-u01'));
+		expect(firstLesson('levantine', 'C2', true, LISTED).href).toBe(speak('levantine', 'base-b2-u01'));
+	});
+
+	it.skipIf(GUIDED_OPEN)('keeps the regular lessons for everyone else before launch', () => {
+		const modules = getCurriculumV2('levantine')!;
+		const b1 = modules.find((m) => m.level === 'B1')!;
+		const regular = (id: string) => `/lessons/structured/levantine?lessonId=${id}`;
+		expect(firstLesson('levantine', 'B1', true, 'someone@example.com').href).toBe(regular(b1.topics[0].id));
+		expect(firstLesson('levantine', 'B1').href).toBe(regular(modules[0].topics[0].id));
 	});
 
 	it('falls back to the lesson path for dialects without a v2 curriculum', () => {
@@ -63,9 +73,8 @@ describe('onboardingLines', () => {
 
 describe('welcomeLessonHref', () => {
 	it('opens the first lesson at their level, flagged for the welcome banner', () => {
-		const b1 = getCurriculumV2('egyptian-arabic')!.find((m) => m.level === 'B1')!;
-		expect(welcomeLessonHref('egyptian-arabic', 'B1', 'trial')).toBe(
-			`/lessons/structured/egyptian-arabic?lessonId=${b1.topics[0].id}&welcome=trial`
+		expect(welcomeLessonHref('egyptian-arabic', 'B1', 'trial', LISTED)).toBe(
+			'/lessons/structured/egyptian-arabic?lessonId=speak%3Aeg-b1-u01&welcome=trial'
 		);
 	});
 

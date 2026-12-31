@@ -264,7 +264,7 @@ export const load: PageServerLoad = async ({ parent }) => {
     } else if (course) {
       courseCta = { label: 'See your course', href: courseHref, state: 'course' };
     } else if (isNew) {
-      const first = firstLesson(userDialect, user.proficiency_level, isSubscribed);
+      const first = firstLesson(userDialect, user.proficiency_level, isSubscribed, user.email);
       courseCta = { label: `Start: ${first.title}`, href: first.href, state: 'start' };
     } else {
       courseCta = { label: 'Continue your course', href: courseHref, state: 'course' };

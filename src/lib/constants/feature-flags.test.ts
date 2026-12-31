@@ -20,6 +20,11 @@ describe('classroomEnabledFor', () => {
 });
 
 describe('guidedEnabledFor', () => {
+	it.runIf(GUIDED_OPEN)('lets everyone in once open', () => {
+		expect(guidedEnabledFor('someone@example.com')).toBe(true);
+		expect(guidedEnabledFor(null)).toBe(true);
+	});
+
 	it.skipIf(GUIDED_OPEN)('lets only the listed accounts in before launch', () => {
 		expect(GUIDED_EMAILS).toHaveLength(2);
 		for (const email of GUIDED_EMAILS) expect(guidedEnabledFor(email)).toBe(true);
