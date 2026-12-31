@@ -95,16 +95,6 @@
 					</div>
 				</article>
 			{/each}
-			<p class="fine">
-				What we say about each app comes from its own website, checked in {COMPARE_UPDATED}:
-				{#each COMPARED_APPS as app, i (app.id)}
-					<a class="link" href={app.source} target="_blank" rel="noopener nofollow">{app.name}</a>{i <
-					COMPARED_APPS.length - 1
-						? ', '
-						: '. '}
-				{/each}
-				Apps change, so check theirs before you pay for anything.
-			</p>
 		</div>
 	</section>
 

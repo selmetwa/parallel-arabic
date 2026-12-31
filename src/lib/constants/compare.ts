@@ -18,6 +18,7 @@ export interface ComparedApp {
 	summary: string;
 	pickThem: string;
 	pickUs: string;
+	/** Where the facts came from. Not shown on the page. */
 	source: string;
 }
 
