@@ -1,0 +1,1649 @@
+{
+	"topicId": "alphabet-2",
+	"dialect": "levantine",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Jeem",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "ca0753d78959424c",
+							"text": "Welcome back. Today there are five letters, but only two new shapes. The rest is dots.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "02f062640dbf2226",
+							"text": "The first one is:",
+							"lang": "en"
+						},
+						{
+							"clip": "c8ce8932e55d2eab",
+							"text": "جِيم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "جيم",
+						"arabicTashkeel": "جِيم",
+						"transliteration": "jeem",
+						"english": "the letter jeem"
+					},
+					"letter": {
+						"glyph": "ج",
+						"forms": [
+							{
+								"label": "Start",
+								"glyph": "ﺟ"
+							},
+							{
+								"label": "Middle",
+								"glyph": "ﺠ"
+							},
+							{
+								"label": "End",
+								"glyph": "ﺞ"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a70049d9e90b3263",
+							"text": "It's a hook with a big open belly, and one dot inside the belly. When it joins to the next letter, the belly disappears, and you're left with the hook and its dot.",
+							"lang": "en"
+						}
+					],
+					"letter": {
+						"glyph": "ج",
+						"forms": [
+							{
+								"label": "Start",
+								"glyph": "ﺟ"
+							},
+							{
+								"label": "Middle",
+								"glyph": "ﺠ"
+							},
+							{
+								"label": "End",
+								"glyph": "ﺞ"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "945be17f75507630",
+							"text": "In Beirut and Damascus it's usually a soft sound, like the S in \"measure\". In other places you'll hear a J, as in \"jam\". Both are fine.",
+							"lang": "en"
+						}
+					],
+					"letter": {
+						"glyph": "ج",
+						"forms": [
+							{
+								"label": "Start",
+								"glyph": "ﺟ"
+							},
+							{
+								"label": "Middle",
+								"glyph": "ﺠ"
+							},
+							{
+								"label": "End",
+								"glyph": "ﺞ"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ae771bc01a599206",
+							"text": "Here it is at the start of the word for camel.",
+							"lang": "en"
+						},
+						{
+							"clip": "78b35ab5f1df9def",
+							"text": "جَمَل",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "جمل",
+						"arabicTashkeel": "جَمَل",
+						"transliteration": "jamal",
+						"english": "camel"
+					},
+					"note": {
+						"letter": "جـ",
+						"text": "The hook at the start, with one dot under it."
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2d89743c600cb8bf",
+							"text": "Say camel.",
+							"lang": "en"
+						},
+						{
+							"clip": "78b35ab5f1df9def",
+							"text": "جَمَل",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "جمل",
+						"arabicTashkeel": "جَمَل",
+						"transliteration": "jamal",
+						"english": "camel"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "جمل",
+							"arabicTashkeel": "جَمَل",
+							"transliteration": "jamal",
+							"english": "camel"
+						},
+						"accept": [
+							"جمل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "78b35ab5f1df9def",
+							"text": "جَمَل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cab14f782d5e9143",
+							"text": "جَمَل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ea4520dc28b3ffae",
+							"text": "It means: camel.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "4f02355a830cc97d",
+								"text": "Two short, equal beats.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bf504fd674efe194",
+							"text": "And in the middle of the word for star.",
+							"lang": "en"
+						},
+						{
+							"clip": "f48693bbe3c5da97",
+							"text": "نِجْمِة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "نجمة",
+						"arabicTashkeel": "نِجْمِة",
+						"transliteration": "nijme",
+						"english": "star"
+					},
+					"note": {
+						"letter": "ـجـ",
+						"text": "The second letter from the right. Look for the dot below."
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b557985bb649247d",
+							"text": "Say star.",
+							"lang": "en"
+						},
+						{
+							"clip": "f48693bbe3c5da97",
+							"text": "نِجْمِة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "نجمة",
+						"arabicTashkeel": "نِجْمِة",
+						"transliteration": "nijme",
+						"english": "star"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "نجمة",
+							"arabicTashkeel": "نِجْمِة",
+							"transliteration": "nijme",
+							"english": "star"
+						},
+						"accept": [
+							"نجمة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f48693bbe3c5da97",
+							"text": "نِجْمِة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "efcb74c85773abef",
+							"text": "نِجْمِة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d52532b5819a70ad",
+							"text": "It means: star.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "d0424602dfc3d818",
+								"text": "It ends with a short \"eh\".",
+								"lang": "en"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Haa",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "06ab57628acb4474",
+							"text": "Next:",
+							"lang": "en"
+						},
+						{
+							"clip": "8af27cf4ba794a2f",
+							"text": "حَاء",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "حاء",
+						"arabicTashkeel": "حَاء",
+						"transliteration": "7aa'",
+						"english": "the letter haa"
+					},
+					"letter": {
+						"glyph": "ح",
+						"forms": [
+							{
+								"label": "Start",
+								"glyph": "ﺣ"
+							},
+							{
+								"label": "Middle",
+								"glyph": "ﺤ"
+							},
+							{
+								"label": "End",
+								"glyph": "ﺢ"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b6a1afe4a718408e",
+							"text": "It's the same shape, with no dot at all.",
+							"lang": "en"
+						}
+					],
+					"letter": {
+						"glyph": "ح",
+						"forms": [
+							{
+								"label": "Start",
+								"glyph": "ﺣ"
+							},
+							{
+								"label": "Middle",
+								"glyph": "ﺤ"
+							},
+							{
+								"label": "End",
+								"glyph": "ﺢ"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d23bab9ebc0724ac",
+							"text": "The sound is new for English speakers. It's a strong, breathy H from deep in your throat, like fogging up a mirror. When Arabic is written in English letters, it's often shown as a seven, because the shapes look alike.",
+							"lang": "en"
+						}
+					],
+					"letter": {
+						"glyph": "ح",
+						"forms": [
+							{
+								"label": "Start",
+								"glyph": "ﺣ"
+							},
+							{
+								"label": "Middle",
+								"glyph": "ﺤ"
+							},
+							{
+								"label": "End",
+								"glyph": "ﺢ"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ef1f77b5e9192e37",
+							"text": "Here it is at the start of the word for milk.",
+							"lang": "en"
+						},
+						{
+							"clip": "b6e0c27d76b32923",
+							"text": "حَليب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "حليب",
+						"arabicTashkeel": "حَليب",
+						"transliteration": "7aleeb",
+						"english": "milk"
+					},
+					"note": {
+						"letter": "حـ",
+						"text": "The hook at the start, with no dot."
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f88f58aa0bfedfeb",
+							"text": "Try it. Breathe the first sound out.",
+							"lang": "en"
+						},
+						{
+							"clip": "b6e0c27d76b32923",
+							"text": "حَليب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "حليب",
+						"arabicTashkeel": "حَليب",
+						"transliteration": "7aleeb",
+						"english": "milk"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "حليب",
+							"arabicTashkeel": "حَليب",
+							"transliteration": "7aleeb",
+							"english": "milk"
+						},
+						"accept": [
+							"حليب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b6e0c27d76b32923",
+							"text": "حَليب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "83332175e01e1330",
+							"text": "حَليب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0d7d15c08e0c3752",
+							"text": "It means: milk.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "bb0a88ebfb2df646",
+								"text": "Fog up the mirror first, then say the rest.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "83d7ab9af3140cdd",
+							"text": "Here it is in the middle of the word for sea.",
+							"lang": "en"
+						},
+						{
+							"clip": "10ec0256cb3d63bc",
+							"text": "بَحِر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بحر",
+						"arabicTashkeel": "بَحِر",
+						"transliteration": "ba7ir",
+						"english": "sea"
+					},
+					"note": {
+						"letter": "ـحـ",
+						"text": "No dot, between ba and the last letter."
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "19af00f33f43708d",
+							"text": "Say sea.",
+							"lang": "en"
+						},
+						{
+							"clip": "10ec0256cb3d63bc",
+							"text": "بَحِر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بحر",
+						"arabicTashkeel": "بَحِر",
+						"transliteration": "ba7ir",
+						"english": "sea"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بحر",
+							"arabicTashkeel": "بَحِر",
+							"transliteration": "ba7ir",
+							"english": "sea"
+						},
+						"accept": [
+							"بحر"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "10ec0256cb3d63bc",
+							"text": "بَحِر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3e29a4f7bb281d0a",
+							"text": "بَحِر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7ea4a3fdbb993791",
+							"text": "It means: sea.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "1d718b24ab59d04f",
+								"text": "Let the air out in the middle of the word.",
+								"lang": "en"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Khaa",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "00f725b291f4e87a",
+							"text": "Same shape again, this time with a dot on top.",
+							"lang": "en"
+						},
+						{
+							"clip": "ba42de0e47427ea4",
+							"text": "خَاء",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خاء",
+						"arabicTashkeel": "خَاء",
+						"transliteration": "khaa'",
+						"english": "the letter khaa"
+					},
+					"letter": {
+						"glyph": "خ",
+						"forms": [
+							{
+								"label": "Start",
+								"glyph": "ﺧ"
+							},
+							{
+								"label": "Middle",
+								"glyph": "ﺨ"
+							},
+							{
+								"label": "End",
+								"glyph": "ﺦ"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "16eafd7ea4da4aa6",
+							"text": "It's a raspy sound from the back of your mouth, like the end of the Scottish word \"loch\".",
+							"lang": "en"
+						}
+					],
+					"letter": {
+						"glyph": "خ",
+						"forms": [
+							{
+								"label": "Start",
+								"glyph": "ﺧ"
+							},
+							{
+								"label": "Middle",
+								"glyph": "ﺨ"
+							},
+							{
+								"label": "End",
+								"glyph": "ﺦ"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "dd7fe99431e74280",
+							"text": "This is the word for bread.",
+							"lang": "en"
+						},
+						{
+							"clip": "ffbfae9da8661a56",
+							"text": "خِبْز",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خبز",
+						"arabicTashkeel": "خِبْز",
+						"transliteration": "khibz",
+						"english": "bread"
+					},
+					"note": {
+						"letter": "خـ",
+						"text": "The hook at the start, with the dot on top."
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9e87d5adce557dfb",
+							"text": "Your turn.",
+							"lang": "en"
+						},
+						{
+							"clip": "ffbfae9da8661a56",
+							"text": "خِبْز",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خبز",
+						"arabicTashkeel": "خِبْز",
+						"transliteration": "khibz",
+						"english": "bread"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خبز",
+							"arabicTashkeel": "خِبْز",
+							"transliteration": "khibz",
+							"english": "bread"
+						},
+						"accept": [
+							"خبز"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ffbfae9da8661a56",
+							"text": "خِبْز",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "66dd99d15b54a6e7",
+							"text": "خِبْز",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3c43738f6646ef03",
+							"text": "It means: bread.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "350f77c2dfd0a99b",
+								"text": "Start with a light scrape at the back of your mouth.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9423c9e4ef02f83e",
+							"text": "And this short word means brother.",
+							"lang": "en"
+						},
+						{
+							"clip": "a31c15d2c35b7587",
+							"text": "أَخ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أخ",
+						"arabicTashkeel": "أَخ",
+						"transliteration": "akh",
+						"english": "brother"
+					},
+					"note": {
+						"letter": "خ",
+						"text": "It has its full shape here, because alif never joins to the letter after it."
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "37cbeee482b46e7d",
+							"text": "Say brother.",
+							"lang": "en"
+						},
+						{
+							"clip": "a31c15d2c35b7587",
+							"text": "أَخ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أخ",
+						"arabicTashkeel": "أَخ",
+						"transliteration": "akh",
+						"english": "brother"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أخ",
+							"arabicTashkeel": "أَخ",
+							"transliteration": "akh",
+							"english": "brother"
+						},
+						"accept": [
+							"أخ"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a31c15d2c35b7587",
+							"text": "أَخ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a1b28dc14b095b06",
+							"text": "أَخ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d8f06c89e93cf029",
+							"text": "It means: brother.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "4f1e7410dbd94030",
+								"text": "A short A, then the scrape.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "dade5a0418957ac7",
+							"text": "So that's one shape and three letters. Dot below, no dot, dot on top.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Dal and dhal",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c491d5677a05de60",
+							"text": "Now the second new shape.",
+							"lang": "en"
+						},
+						{
+							"clip": "da1a6358406259ca",
+							"text": "دَال",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "دال",
+						"arabicTashkeel": "دَال",
+						"transliteration": "daal",
+						"english": "the letter dal"
+					},
+					"letter": {
+						"glyph": "د",
+						"forms": [
+							{
+								"label": "End",
+								"glyph": "ﺪ"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fef88b82f7c6ee96",
+							"text": "It's a small open corner, and it sounds like a D. Like alif, it never joins to the letter after it.",
+							"lang": "en"
+						}
+					],
+					"letter": {
+						"glyph": "د",
+						"forms": [
+							{
+								"label": "End",
+								"glyph": "ﺪ"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a0fe120034799b76",
+							"text": "Here's the word for lesson.",
+							"lang": "en"
+						},
+						{
+							"clip": "b846e4c59c695544",
+							"text": "دَرْس",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "درس",
+						"arabicTashkeel": "دَرْس",
+						"transliteration": "dars",
+						"english": "lesson"
+					},
+					"note": {
+						"letter": "د",
+						"text": "The first letter on the right. See the gap after it."
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2b98f546c3a85984",
+							"text": "Say lesson.",
+							"lang": "en"
+						},
+						{
+							"clip": "b846e4c59c695544",
+							"text": "دَرْس",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "درس",
+						"arabicTashkeel": "دَرْس",
+						"transliteration": "dars",
+						"english": "lesson"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "درس",
+							"arabicTashkeel": "دَرْس",
+							"transliteration": "dars",
+							"english": "lesson"
+						},
+						"accept": [
+							"درس"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b846e4c59c695544",
+							"text": "دَرْس",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "75a4d1a0a1d5cc11",
+							"text": "دَرْس",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c2375ceebcb7dc29",
+							"text": "It means: lesson.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "7f750e9b7ceb9f15",
+								"text": "Tap the R in the middle, just once.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "75fc46e5c2389a75",
+							"text": "And here it is at the end of the word for boy.",
+							"lang": "en"
+						},
+						{
+							"clip": "a26f63455bb49858",
+							"text": "وَلَد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ولد",
+						"arabicTashkeel": "وَلَد",
+						"transliteration": "walad",
+						"english": "boy"
+					},
+					"note": {
+						"letter": "ـد",
+						"text": "The last letter, joined to the one before it."
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ed91524dc2892041",
+							"text": "Say boy.",
+							"lang": "en"
+						},
+						{
+							"clip": "a26f63455bb49858",
+							"text": "وَلَد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ولد",
+						"arabicTashkeel": "وَلَد",
+						"transliteration": "walad",
+						"english": "boy"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ولد",
+							"arabicTashkeel": "وَلَد",
+							"transliteration": "walad",
+							"english": "boy"
+						},
+						"accept": [
+							"ولد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a26f63455bb49858",
+							"text": "وَلَد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7ecf42661adac007",
+							"text": "وَلَد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "57a24ef15156b335",
+							"text": "It means: boy.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "7a77b1c8659df510",
+								"text": "Two short beats, starting with a W.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3799ed0069ecc3f9",
+							"text": "Put a dot on top, and you get the last letter for today.",
+							"lang": "en"
+						},
+						{
+							"clip": "64204f5afb25fe88",
+							"text": "ذَال",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ذال",
+						"arabicTashkeel": "ذَال",
+						"transliteration": "dhaal",
+						"english": "the letter dhal"
+					},
+					"letter": {
+						"glyph": "ذ",
+						"forms": [
+							{
+								"label": "End",
+								"glyph": "ﺬ"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "18ac2e43ae5fb65e",
+							"text": "In formal Arabic it's the T H sound in \"this\". Just like the letter with three dots, it changes in everyday speech. It becomes a D or a Z, depending on the word.",
+							"lang": "en"
+						}
+					],
+					"letter": {
+						"glyph": "ذ",
+						"forms": [
+							{
+								"label": "End",
+								"glyph": "ﺬ"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2ac3430a2ca74e2e",
+							"text": "In older, everyday words it's a D. This is gold.",
+							"lang": "en"
+						},
+						{
+							"clip": "679bda01483aaaa1",
+							"text": "ذَهَب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ذهب",
+						"arabicTashkeel": "ذَهَب",
+						"transliteration": "dahab",
+						"english": "gold"
+					},
+					"note": {
+						"letter": "ذ",
+						"text": "The dot is there, but the sound is a plain D."
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bb6c16cee65d8c0e",
+							"text": "You say it.",
+							"lang": "en"
+						},
+						{
+							"clip": "679bda01483aaaa1",
+							"text": "ذَهَب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ذهب",
+						"arabicTashkeel": "ذَهَب",
+						"transliteration": "dahab",
+						"english": "gold"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ذهب",
+							"arabicTashkeel": "ذَهَب",
+							"transliteration": "dahab",
+							"english": "gold"
+						},
+						"accept": [
+							"ذهب",
+							"دهب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "679bda01483aaaa1",
+							"text": "ذَهَب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8a6a700c571d5332",
+							"text": "ذَهَب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "888b2fe9dbffbe81",
+							"text": "It means: gold.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "f89178f56c0503c7",
+								"text": "Start with a plain D, as in \"door\".",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "24ec1583b92d445e",
+							"text": "In words that came from formal Arabic it's a Z. This is what you call a teacher or a professor.",
+							"lang": "en"
+						},
+						{
+							"clip": "02bdfab0a1f39fbf",
+							"text": "أُسْتاذ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أستاذ",
+						"arabicTashkeel": "أُسْتاذ",
+						"transliteration": "ustaaz",
+						"english": "teacher (a man)"
+					},
+					"note": {
+						"letter": "ذ",
+						"text": "The last letter. Here it sounds like Z."
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "af7f34718d77d8bf",
+							"text": "Say it.",
+							"lang": "en"
+						},
+						{
+							"clip": "02bdfab0a1f39fbf",
+							"text": "أُسْتاذ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أستاذ",
+						"arabicTashkeel": "أُسْتاذ",
+						"transliteration": "ustaaz",
+						"english": "teacher (a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أستاذ",
+							"arabicTashkeel": "أُسْتاذ",
+							"transliteration": "ustaaz",
+							"english": "teacher (a man)"
+						},
+						"accept": [
+							"أستاذ",
+							"استاز"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "02bdfab0a1f39fbf",
+							"text": "أُسْتاذ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "52805bae530e5f08",
+							"text": "أُسْتاذ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7ef2cafc1c44270f",
+							"text": "It means: teacher, a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "5b5c787ffdb1a26d",
+								"text": "Stretch the second part, and end on a Z.",
+								"lang": "en"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Read it yourself",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "574768e2f0e921b2",
+							"text": "Time to read. One thing first. Arabic usually doesn't write its short vowels, so I'll tell you which one is missing.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "d60a16a75c1bafe2",
+							"text": "This is a word you know. The alif at the start gives you the A.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أخ",
+						"arabicTashkeel": "أَخ",
+						"transliteration": "akh",
+						"english": "brother"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أخ",
+							"arabicTashkeel": "أَخ",
+							"transliteration": "akh",
+							"english": "brother"
+						},
+						"accept": [
+							"أخ"
+						],
+						"recall": false,
+						"read": true,
+						"normal": {
+							"clip": "a31c15d2c35b7587",
+							"text": "أَخ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a1b28dc14b095b06",
+							"text": "أَخ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d8f06c89e93cf029",
+							"text": "It means: brother.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "acf07db0af98c562",
+								"text": "A short A, then the letter with the dot on top.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5dc97320f62982ae",
+							"text": "That's brother.",
+							"lang": "en"
+						},
+						{
+							"clip": "a31c15d2c35b7587",
+							"text": "أَخ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أخ",
+						"arabicTashkeel": "أَخ",
+						"transliteration": "akh",
+						"english": "brother"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4170f618aecb0caf",
+							"text": "Now a new one. There's a short A after the first letter.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "تحت",
+						"arabicTashkeel": "تَحْت",
+						"transliteration": "ta7t",
+						"english": "under"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تحت",
+							"arabicTashkeel": "تَحْت",
+							"transliteration": "ta7t",
+							"english": "under"
+						},
+						"accept": [
+							"تحت"
+						],
+						"recall": false,
+						"read": true,
+						"normal": {
+							"clip": "0e8e57ffea04eb43",
+							"text": "تَحْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a973d2e29664e6e0",
+							"text": "تَحْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a404b76e8099c1c8",
+							"text": "It means: under.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "f831778fe6ef2451",
+								"text": "Two dots on top is T. Then A, then the breathy H, then T again.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3f9355bc15fde80b",
+							"text": "That means under.",
+							"lang": "en"
+						},
+						{
+							"clip": "0e8e57ffea04eb43",
+							"text": "تَحْت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تحت",
+						"arabicTashkeel": "تَحْت",
+						"transliteration": "ta7t",
+						"english": "under"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "77a0bb3af6fdc922",
+							"text": "One more new word. It starts and ends with the same letter, and the A is written.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "جاج",
+						"arabicTashkeel": "جاج",
+						"transliteration": "jaaj",
+						"english": "chicken"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "جاج",
+							"arabicTashkeel": "جاج",
+							"transliteration": "jaaj",
+							"english": "chicken"
+						},
+						"accept": [
+							"جاج",
+							"دجاج"
+						],
+						"recall": false,
+						"read": true,
+						"normal": {
+							"clip": "d94fdf8183b57170",
+							"text": "جاج",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9bf1b222e9c3b920",
+							"text": "جاج",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2dee1592775bc256",
+							"text": "It means: chicken.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "38f8e909ba753392",
+								"text": "It's the first letter you learned today, then a long A, then the same letter again.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7f2416e9503a6f92",
+							"text": "That's chicken, the everyday word for it.",
+							"lang": "en"
+						},
+						{
+							"clip": "d94fdf8183b57170",
+							"text": "جاج",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "جاج",
+						"arabicTashkeel": "جاج",
+						"transliteration": "jaaj",
+						"english": "chicken"
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Before you go",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "4b4116da956f24c6",
+							"text": "Let's see what stuck. How do you say camel?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "جمل",
+						"arabicTashkeel": "جَمَل",
+						"transliteration": "jamal",
+						"english": "camel"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "جمل",
+							"arabicTashkeel": "جَمَل",
+							"transliteration": "jamal",
+							"english": "camel"
+						},
+						"accept": [
+							"جمل"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "78b35ab5f1df9def",
+							"text": "جَمَل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cab14f782d5e9143",
+							"text": "جَمَل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ea4520dc28b3ffae",
+							"text": "It means: camel.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "7b13aa6bed02d6e0",
+								"text": "It starts with the first letter you learned today.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8a83d2e4398288c4",
+							"text": "And how do you say brother?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أخ",
+						"arabicTashkeel": "أَخ",
+						"transliteration": "akh",
+						"english": "brother"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أخ",
+							"arabicTashkeel": "أَخ",
+							"transliteration": "akh",
+							"english": "brother"
+						},
+						"accept": [
+							"أخ"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "a31c15d2c35b7587",
+							"text": "أَخ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a1b28dc14b095b06",
+							"text": "أَخ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d8f06c89e93cf029",
+							"text": "It means: brother.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "a40883016aa3430c",
+								"text": "It ends with the raspy sound.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "90b9d24c2c802a11",
+							"text": "A quick recap. The hook with a dot below:",
+							"lang": "en"
+						}
+					],
+					"letter": {
+						"glyph": "ج",
+						"forms": [
+							{
+								"label": "Start",
+								"glyph": "ﺟ"
+							},
+							{
+								"label": "Middle",
+								"glyph": "ﺠ"
+							},
+							{
+								"label": "End",
+								"glyph": "ﺞ"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e2ca34a3a1eb1182",
+							"text": "The hook with no dot, the breathy H:",
+							"lang": "en"
+						}
+					],
+					"letter": {
+						"glyph": "ح",
+						"forms": [
+							{
+								"label": "Start",
+								"glyph": "ﺣ"
+							},
+							{
+								"label": "Middle",
+								"glyph": "ﺤ"
+							},
+							{
+								"label": "End",
+								"glyph": "ﺢ"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1748dfd2788efbd8",
+							"text": "The hook with a dot on top, the raspy one:",
+							"lang": "en"
+						}
+					],
+					"letter": {
+						"glyph": "خ",
+						"forms": [
+							{
+								"label": "Start",
+								"glyph": "ﺧ"
+							},
+							{
+								"label": "Middle",
+								"glyph": "ﺨ"
+							},
+							{
+								"label": "End",
+								"glyph": "ﺦ"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "774c5f8a2aaf0a70",
+							"text": "The small corner is a D:",
+							"lang": "en"
+						}
+					],
+					"letter": {
+						"glyph": "د",
+						"forms": [
+							{
+								"label": "End",
+								"glyph": "ﺪ"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3720754f99569344",
+							"text": "And with a dot, it's a D or a Z, depending on the word.",
+							"lang": "en"
+						}
+					],
+					"letter": {
+						"glyph": "ذ",
+						"forms": [
+							{
+								"label": "End",
+								"glyph": "ﺬ"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "902e19b29ca0d7d3",
+							"text": "That's nine letters so far. Nice work. See you in the next lesson.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"review": true
+		}
+	]
+}

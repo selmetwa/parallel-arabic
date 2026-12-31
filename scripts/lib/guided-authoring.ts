@@ -7,6 +7,8 @@ import { createHash } from 'crypto';
 import { existsSync, readFileSync } from 'fs';
 import { stripArabicDiacritics } from '../../src/lib/utils/arabic-normalization';
 import { NATIVE_VOICE_ID, TUTOR_VOICE } from '../../src/lib/guided/voices';
+import { lessonLetter } from '../../src/lib/data/alphabet/lessons';
+import { LETTER_KEYS } from '../../src/lib/data/alphabet/letters';
 import { parseCommand } from '../../src/lib/guided/commands';
 import { scoreBest } from '../../src/lib/utils/word-score';
 import type { Ask, Beat, GuidedScript, GuidedStep, Phrase, Roleplay, Seg } from '../../src/lib/guided/types';
@@ -67,7 +69,7 @@ export function parseCommon(text: string, clips: ClipList): Record<string, Seg[]
 	return out;
 }
 
-export function parseGuided(text: string, clips: ClipList, brief: Brief): GuidedStep[] {
+export function parseGuided(text: string, clips: ClipList, brief?: Brief): GuidedStep[] {
 	const phrases = new Map<string, { phrase: Phrase; accept: string[] }>();
 	const steps: GuidedStep[] = [];
 	const missions: Roleplay['missions'] = [];
@@ -103,14 +105,15 @@ export function parseGuided(text: string, clips: ClipList, brief: Brief): Guided
 			}
 			return { segs, phrase };
 		};
-		const ask = (id: string, kind: Ask['kind'], accept: string[], recall: boolean): Ask => {
+		const ask = (id: string, kind: Ask['kind'], accept: string[], mode?: string): Ask => {
 			const { phrase } = get(id);
 			const tokens = phrase.arabicTashkeel.split(/\s+/);
 			return {
 				kind,
 				phrase,
 				accept,
-				recall,
+				recall: mode === 'recall',
+				...(mode === 'read' && { read: true }),
 				normal: clips.add('native', phrase.arabicTashkeel),
 				slow: clips.add('slow', phrase.arabicTashkeel),
 				meaning: clips.add('tutor', `It means: ${phrase.english.replace(/\((.+?)\)/g, ', $1').replace(/\??\s*,/g, ',')}.`.replace('?.', '?')),
@@ -127,7 +130,7 @@ export function parseGuided(text: string, clips: ClipList, brief: Brief): Guided
 		};
 
 		if (line.startsWith('@')) {
-			const [, tag, body] = line.match(/^@(\w+)\s+(.+)$/) ?? fail('bad tag');
+			const [, tag, body] = line.match(/^@(\w+)\s*(.*)$/) ?? fail('bad tag');
 			if (tag === 'partner' || tag === 'roleplayer') {
 				const [name, gender] = cells(body);
 				if (gender !== 'f' && gender !== 'm') fail('needs name | f or m');
@@ -147,7 +150,8 @@ export function parseGuided(text: string, clips: ClipList, brief: Brief): Guided
 				const [id, what] = cells(body);
 				const { phrase } = get(id);
 				missions.push({ text: what, phrase, hint: clips.add('native', phrase.arabicTashkeel) });
-			} else fail('unknown tag');
+			} else if (tag === 'review') step().review = true;
+			else fail('unknown tag');
 			return;
 		}
 
@@ -161,13 +165,17 @@ export function parseGuided(text: string, clips: ClipList, brief: Brief): Guided
 		} else if (tag === 'NOTE') {
 			const [letter, what] = cells(body);
 			lastBeat().note = { letter, text: what };
+		} else if (tag === 'LETTER') {
+			const key = LETTER_KEYS.find((k) => k === body) ?? fail('unknown letter');
+			const { glyph, forms } = lessonLetter(key, 'egyptian-arabic');
+			lastBeat().letter = { glyph, forms };
 		} else if (tag === 'YOU') {
 			const [id, mode] = body.split(/\s+/);
-			if (mode && mode !== 'recall') fail('only "recall" can follow the phrase');
-			attach(ask(id, 'arabic', get(id).accept, mode === 'recall'));
+			if (mode && mode !== 'recall' && mode !== 'read') fail('only "recall" or "read" can follow the phrase');
+			attach(ask(id, 'arabic', get(id).accept, mode));
 		} else if (tag === 'ENG') {
 			const [id, accept] = cells(body);
-			attach(ask(id, 'english', list(accept), false));
+			attach(ask(id, 'english', list(accept)));
 		} else if (tag === 'HELP') {
 			const a = lastBeat().ask ?? fail('HELP must follow YOU');
 			a.help = segments(body, false).segs;
@@ -177,6 +185,7 @@ export function parseGuided(text: string, clips: ClipList, brief: Brief): Guided
 	const actor = (roleplayer ?? partner) as { name: string; gender: 'f' | 'm' } | null;
 	if (missions.length) {
 		if (!actor) throw new Error('no @partner for the role-play');
+		if (!brief) throw new Error('no speaking source for the role-play');
 		const { situation, studentRole, otherRole, goalEnglish } = brief;
 		steps[steps.length - 1].roleplay = {
 			situation, studentRole, otherRole, goalEnglish,
@@ -188,10 +197,13 @@ export function parseGuided(text: string, clips: ClipList, brief: Brief): Guided
 	return steps;
 }
 
+/** Alphabet lessons (alphabet-1…) have no speaking source and no role-play. */
+export const isAlphabet = (topicId: string) => topicId.startsWith('alphabet-');
+
 /** Mistakes in a draft that would only show up while someone is playing it. */
-export function checkGuided({ steps, dialect }: GuidedScript): string[] {
+export function checkGuided({ topicId, steps, dialect }: GuidedScript): string[] {
 	const problems: string[] = [];
-	if (!steps[steps.length - 1].roleplay) problems.push('no @mission: the lesson must end in a role-play');
+	if (!isAlphabet(topicId) && !steps[steps.length - 1].roleplay) problems.push('no @mission: the lesson must end in a role-play');
 	for (const step of steps) {
 		if (!step.beats.length) problems.push(`section "${step.title}" is empty`);
 		for (const beat of step.beats) {

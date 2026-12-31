@@ -54,6 +54,20 @@ function setup(answers: (string | null | Error)[], replies: { arabic: string; mi
 }
 
 describe('guided asks', () => {
+	it('never says the word before the learner has read it', async () => {
+		const { runner, log, signal } = setup([null, 'صباح الخير']);
+		await runner.run(step(ask({ read: true })), 0, signal);
+		expect(log).toEqual(['prompt', 'nudge', 'great']);
+	});
+
+	it('goes back over missed words in a review section without a role-play', async () => {
+		const { runner, log, left, signal } = setup(['لا', 'لا', 'لا', 'صباح الخير']);
+		await runner.run(step(ask({ read: true })), 0, signal);
+		await runner.run({ ...step(), review: true }, 0, signal);
+		expect(log.slice(-4)).toEqual(['reviewWords', 'normal', 'great', 'reviewDone']);
+		expect(left).toHaveLength(0);
+	});
+
 	it('passes a clock time that speech-to-text wrote in digits, but not another time', async () => {
 		const time = ask({ accept: ['تمانية وربع', '8:15'] });
 		const right = setup(['8:15.']);

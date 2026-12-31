@@ -41,7 +41,7 @@ function word(key: LetterKey, dialect: Dialect): VocabItem {
 	};
 }
 
-function letter(key: LetterKey, dialect: Dialect): LessonLetter {
+export function lessonLetter(key: LetterKey, dialect: Dialect): LessonLetter {
 	const s = shapes.get(key)!;
 	const { sound, note } = LETTER_INFO[key];
 	const forms = [
@@ -106,7 +106,7 @@ export function buildAlphabetLesson(index: number, dialect: Dialect): GeneratedL
 		});
 	}
 	keys.forEach((key, i) => {
-		steps.push({ type: 'letter-intro', letter: letter(key, dialect) });
+		steps.push({ type: 'letter-intro', letter: lessonLetter(key, dialect) });
 		if (i > 0) steps.push(quiz(key, 'listen'), quiz(keys[i - 1], 'shape'));
 	});
 

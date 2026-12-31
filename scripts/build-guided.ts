@@ -26,7 +26,7 @@ import { execFileSync } from 'child_process';
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'fs';
 import { join } from 'path';
 import dotenv from 'dotenv';
-import { checkGuided, ClipList, parseCommon, parseGuided, type Clip } from './lib/guided-authoring';
+import { checkGuided, ClipList, isAlphabet, parseCommon, parseGuided, type Clip } from './lib/guided-authoring';
 import { guidedScriptSchema } from '../src/lib/guided/types';
 import { NATIVE_VOICE_ID, PARTNER_VOICE, STRETCH_SLOW, TUTOR_VOICE } from '../src/lib/guided/voices';
 import { nurVoiceFor } from '../src/lib/constants/varieties';
@@ -175,7 +175,7 @@ async function main() {
 			found.add(topicId);
 			try {
 				const clips = new ClipList(dialect);
-				const brief = JSON.parse(readFileSync(join('content', 'speaking-v2', dialect, `${topicId}.json`), 'utf-8')).roleplay;
+				const brief = isAlphabet(topicId) ? undefined : JSON.parse(readFileSync(join('content', 'speaking-v2', dialect, `${topicId}.json`), 'utf-8')).roleplay;
 				const steps = parseGuided(readFileSync(join(SRC, dialect, file), 'utf-8'), clips, brief);
 				const script = guidedScriptSchema.parse({ topicId, dialect, steps });
 				const problems = checkGuided(script);
