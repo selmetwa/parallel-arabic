@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { appleTrialColumns, isStripeTrialConversion, stripeTrialColumns } from './trial';
+import { applePlan, appleTrialColumns, isStripeTrialConversion, stripePlan, stripeTrialColumns } from './trial';
 
 describe('stripeTrialColumns', () => {
 	it('records the trial in ms while trialing', () => {
@@ -42,5 +42,20 @@ describe('isStripeTrialConversion', () => {
 		expect(isStripeTrialConversion({ status: 'past_due' }, { status: 'trialing' })).toBe(false);
 		expect(isStripeTrialConversion({ status: 'active' }, {})).toBe(false);
 		expect(isStripeTrialConversion({ status: 'active' }, undefined)).toBe(false);
+	});
+});
+
+describe('stripePlan', () => {
+	const sub = (unit_amount: number, interval: string) => ({ items: { data: [{ price: { unit_amount, recurring: { interval } } }] } });
+	it('names the plan and its price', () => {
+		expect(stripePlan(sub(9600, 'year'))).toEqual({ plan: 'annual', amount: 96 });
+		expect(stripePlan(sub(1000, 'month'))).toEqual({ plan: 'monthly', amount: 10 });
+	});
+});
+
+describe('applePlan', () => {
+	it('names the plan and its price', () => {
+		expect(applePlan({ product_id: 'com.parallelarabic.app.premium.annual', price: 99.99 })).toEqual({ plan: 'annual', amount: 99.99 });
+		expect(applePlan({ product_id: 'com.parallelarabic.app.premium.monthly' })).toEqual({ plan: 'monthly', amount: null });
 	});
 });

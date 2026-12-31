@@ -37,6 +37,8 @@
 		challenges?: ChallengeId[];
 		/** Where the offer is shown; recorded when checkout starts. */
 		source?: string;
+		/** Offer only the annual plan. */
+		annualOnly?: boolean;
 	};
 
 	let {
@@ -49,7 +51,8 @@
 		goalLevel = '',
 		egyptianQuote = false,
 		challenges = [],
-		source = 'trial_offer'
+		source = 'trial_offer',
+		annualOnly = false
 	}: Props = $props();
 
 	// Web: Stripe's form opens here, in place, instead of on /pricing/checkout.
@@ -151,7 +154,10 @@
 		const userId = page.data.purchasesUserId;
 		if (isNative && userId) {
 			RevenueCatService.getPlans(userId).then((plans) => {
-				appleTrial = !!(plans?.monthly.trialDays || plans?.annual?.trialDays);
+				appleTrial =
+					annualOnly && plans?.annual
+						? !!plans.annual.trialDays
+						: !!(plans?.monthly.trialDays || plans?.annual?.trialDays);
 			});
 		}
 	});
@@ -243,6 +249,7 @@
 					<SubscribeButton
 						className="!py-3 !text-lg w-full !rounded-2xl"
 						{source}
+						{annualOnly}
 						onCheckout={startCheckout}
 						{afterPurchaseHref}
 					/>
@@ -255,6 +262,7 @@
 		<SubscribeButton
 			className="!py-3 !text-lg w-full !rounded-2xl"
 			{source}
+			{annualOnly}
 			onCheckout={startCheckout}
 			{afterPurchaseHref}
 		/>

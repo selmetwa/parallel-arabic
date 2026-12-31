@@ -44,3 +44,20 @@ export function isStripeTrialConversion(
 ): boolean {
 	return previous?.status === 'trialing' && subscription.status === 'active';
 }
+
+/** The plan and its price in dollars, for analytics. */
+export function stripePlan(subscription: {
+	items: { data: { price: { unit_amount: number | null; recurring: { interval: string } | null } }[] };
+}): { plan: 'annual' | 'monthly'; amount: number } | undefined {
+	const price = subscription.items.data[0]?.price;
+	if (!price) return undefined;
+	return { plan: price.recurring?.interval === 'year' ? 'annual' : 'monthly', amount: (price.unit_amount ?? 0) / 100 };
+}
+
+/** The same for a RevenueCat event. Its `price` is in US dollars, before Apple's commission. */
+export function applePlan(event: {
+	product_id?: string | null;
+	price?: number | null;
+}): { plan: 'annual' | 'monthly'; amount: number | null } {
+	return { plan: event.product_id?.endsWith('.annual') ? 'annual' : 'monthly', amount: event.price ?? null };
+}

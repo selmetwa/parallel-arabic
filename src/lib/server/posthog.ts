@@ -24,6 +24,8 @@ export function getPostHogClient(): PostHog | null {
 			flushInterval: 0,
 			requestTimeout: 2000,
 			fetchRetryCount: 0,
+			// A flag is read while someone waits for the page.
+			featureFlagsRequestTimeoutMs: 1000,
 			// Redact prompt and completion content in AI Observability: tutor and support chats
 			// are user content. Model, tokens, latency and errors are still captured.
 			privacyMode: true,

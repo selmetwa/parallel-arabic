@@ -19,6 +19,8 @@
     onCheckout?: (plan: PlanId) => void | Promise<void>;
     /** iOS only: where to go after a new Apple purchase is saved, instead of reloading this page. */
     afterPurchaseHref?: string;
+    /** No monthly plan to choose. Annual is already the selected one. In the app, monthly still shows if Apple has no annual plan to sell. */
+    annualOnly?: boolean;
   }
 
   let {
@@ -28,7 +30,8 @@
     planLayout = 'toggle',
     source,
     onCheckout,
-    afterPurchaseHref
+    afterPurchaseHref,
+    annualOnly = false
   }: Props = $props();
 
   function trackCheckout() {
@@ -150,7 +153,12 @@
         return;
       }
 
-      const pkg = (nativePlan ?? (await RevenueCatService.getPlans(userId))?.monthly)?.pkg;
+      let applePlan = nativePlan;
+      if (!applePlan) {
+        const plans = await RevenueCatService.getPlans(userId);
+        applePlan = (annualOnly && plans?.annual) || (plans?.monthly ?? null);
+      }
+      const pkg = applePlan?.pkg;
       if (!pkg) {
         purchaseError = 'No subscription products available. Please try again later.';
         return;
@@ -237,7 +245,9 @@
   </Button>
 {:else if isNative}
   <!-- Apple prices and trial only. Never Stripe prices or PLANS copy (App Store 3.1.1). -->
-  {#if storePlans?.annual && planLayout === 'cards'}
+  {#if annualOnly}
+    <!-- One plan, so nothing to choose. -->
+  {:else if storePlans?.annual && planLayout === 'cards'}
     {@render planCards({
       annual: {
         detail: `${storePlans.annual.priceString} billed yearly`,
@@ -282,7 +292,9 @@
   </button>
 {:else}
   <form method="POST" action="/?/subscribe" onsubmit={handleWebSubmit}>
-    {#if planLayout === 'cards'}
+    {#if annualOnly}
+      <input type="hidden" name="plan" value="annual" />
+    {:else if planLayout === 'cards'}
       {@render planCards({
         annual: { detail: `${PLANS.annual.price.replace('/year', '')} billed yearly`, price: PLANS.annual.perMonth, badge: PLANS.annual.savings },
         monthly: { detail: 'Cancel any time', price: PLANS.monthly.price.replace('/month', '/mo') }
