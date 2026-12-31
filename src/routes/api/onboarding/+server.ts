@@ -4,6 +4,7 @@ import { supabase } from '$lib/supabaseClient';
 import { getPostHogClient } from '$lib/server/posthog';
 import { CEFR_LEVELS, isCefrLevel } from '$lib/constants/cefr-levels';
 import { checkUserSubscription } from '$lib/helpers/subscription';
+import { offerAnnualOnly } from '$lib/server/annual-only-test';
 import type { PaywallVariant } from '$lib/server/paywall-experiment';
 import { isDialect } from '$lib/constants/dialects';
 import { NUR_ENABLED } from '$lib/constants/feature-flags';
@@ -140,6 +141,18 @@ export const POST: RequestHandler = async ({ request, locals }) => {
 			if (habitsError) console.error('Error saving onboarding habits:', habitsError);
 		}
 
+		const annualOnly =
+			!!dbUser &&
+			!checkUserSubscription(dbUser) &&
+			(await offerAnnualOnly(
+				{
+					id: user.id,
+					paywall_variant: variant,
+					paywall_variant_assigned_at: newVariant ? Date.now() : dbUser.paywall_variant_assigned_at
+				},
+				{ count: true }
+			));
+
 		const posthog = getPostHogClient();
 		if (posthog) {
 			posthog.capture({
@@ -157,7 +170,7 @@ export const POST: RequestHandler = async ({ request, locals }) => {
 			await posthog.flush().catch(() => {});
 		}
 
-		return json({ success: true, variant });
+		return json({ success: true, variant, annualOnly });
 	} catch (e) {
 		console.error('Exception updating onboarding data:', e);
 		return json({ error: 'Something went wrong' }, { status: 500 });

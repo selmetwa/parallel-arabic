@@ -7,7 +7,7 @@ import { supabase } from '$lib/supabaseClient';
 import { syncStripeSubscription } from '$lib/server/stripe-link';
 import { getPostHogClient } from '$lib/server/posthog';
 import { appLogger } from '$lib/server/logger';
-import { isStripeTrialConversion } from '$lib/server/trial';
+import { isStripeTrialConversion, stripePlan } from '$lib/server/trial';
 
 // Initialize Stripe with your secret key
 const stripe = new Stripe(STRIPE_SECRET, {
@@ -118,7 +118,7 @@ export const POST: RequestHandler = async ({ request }) => {
         posthog.capture({
           distinctId: syncResult.userId,
           event: 'trial_converted',
-          properties: { provider: 'stripe' }
+          properties: { provider: 'stripe', ...stripePlan(event.data.object) }
         });
         appLogger.info('stripe trial converted', { provider: 'stripe' });
         await posthog.flush().catch(() => {});

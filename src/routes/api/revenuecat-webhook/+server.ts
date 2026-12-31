@@ -5,7 +5,7 @@ import { createClient } from '@supabase/supabase-js';
 import { PUBLIC_SUPABASE_URL } from '$env/static/public';
 import { fetchRevenueCatEntitlement, resolveUserRowId } from '$lib/server/revenuecat-entitlement';
 import { getPostHogClient } from '$lib/server/posthog';
-import { appleTrialColumns } from '$lib/server/trial';
+import { applePlan, appleTrialColumns } from '$lib/server/trial';
 
 export const POST: RequestHandler = async ({ request }) => {
   console.log('[RC webhook] ========== REQUEST RECEIVED ==========');
@@ -145,7 +145,7 @@ export const POST: RequestHandler = async ({ request }) => {
           posthog.capture({
             distinctId: String(rowId),
             event: 'trial_converted',
-            properties: { provider: 'apple', product_id: event.product_id ?? null }
+            properties: { provider: 'apple', product_id: event.product_id ?? null, ...applePlan(event) }
           });
           await posthog.flush().catch(() => {});
         }

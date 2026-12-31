@@ -107,6 +107,8 @@
 	// Paywall group, assigned by /api/onboarding. 'hard' (web test) and
 	// 'hard_ios' (every new iOS signup) hide the skip link.
 	let paywallVariant = $state<string | null>(null);
+	/** In the annual-only test (see annual-only-test.ts). */
+	let annualOnly = $state(false);
 	const isHardPaywall = $derived(paywallVariant === 'hard' || paywallVariant === 'hard_ios');
 
 	onMount(() => {
@@ -463,6 +465,7 @@
 				throw new Error(data.error || 'Failed to save onboarding data');
 			}
 			paywallVariant = data.variant ?? null;
+			annualOnly = data.annualOnly === true;
 		} catch (e) {
 			error = e instanceof Error ? e.message : 'Something went wrong';
 			isSubmitting = false;
@@ -500,7 +503,7 @@
 		const showOffer =
 			isNative === false ? page.data.trialEligible === true : paywallVariant === 'hard_ios';
 		if (showOffer) {
-			trackEvent('trial_offer_shown', { placement: 'onboarding', variant: paywallVariant });
+			trackEvent('trial_offer_shown', { placement: 'onboarding', variant: paywallVariant, annual_only: annualOnly });
 			step = STEP.TRIAL;
 			return;
 		}
@@ -986,6 +989,7 @@
 							egyptianQuote={targetDialect === 'egyptian-arabic'}
 							{challenges}
 							source="onboarding"
+							{annualOnly}
 						/>
 					{/if}
 
