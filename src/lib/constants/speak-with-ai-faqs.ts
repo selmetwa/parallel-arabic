@@ -21,7 +21,7 @@ export const SPEAK_WITH_AI_FAQS = [
 	{
 		question: 'Is it free?',
 		answer:
-			'The demos on this page are free and need no account. With a free account you can do the first speaking lesson in each dialect. The rest are part of a subscription.'
+			'The demos on this page are free and need no account. The full lessons are part of a subscription, and new subscribers start with a free trial.'
 	},
 	{
 		question: 'How is this different from the AI Tutor?',

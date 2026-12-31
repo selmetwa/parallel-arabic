@@ -68,7 +68,7 @@
 				you say it, and tells you if it understood. Tap once to start, then put your phone down.
 			</p>
 			{@render starts()}
-			<p class="fine">Your first speaking lesson is free with an account.</p>
+			<p class="fine">New subscribers start with a free trial.</p>
 		</div>
 		<GuidedDemo source="speak-with-ai" />
 	</header>

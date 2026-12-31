@@ -60,6 +60,7 @@ describe('resolvePageMeta', () => {
 			'/for-tutors',
 			'/tutor',
 			'/speak-arabic-with-ai',
+			'/compare',
 			'/learn/game',
 			'/learn/game/quiz',
 			'/learn/game/word-scramble',

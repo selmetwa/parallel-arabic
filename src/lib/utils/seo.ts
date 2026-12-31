@@ -353,6 +353,13 @@ export function getPageMeta(page: string, data?: any): PageMeta {
 			url: `${baseUrl}/tutor`,
 			type: 'website'
 		},
+		compare: {
+			title: 'Best App to Learn Arabic? Duolingo, Pimsleur & More Compared',
+			description:
+				'Which Arabic does each app teach? Compare Parallel Arabic with Duolingo, Pimsleur, Rosetta Stone, Mango, Busuu and Kaleela, and see when to pick each one.',
+			url: `${baseUrl}/compare`,
+			type: 'website'
+		},
 		'speak-arabic-with-ai': {
 			title: 'Speak Arabic with AI: Voice-Led Egyptian & Levantine Lessons',
 			description:
@@ -919,6 +926,7 @@ export function resolvePageKey(
 	const simple: Record<string, string> = {
 		'/tutor': 'tutor',
 		'/speak-arabic-with-ai': 'speak-arabic-with-ai',
+		'/compare': 'compare',
 		'/keyboard': 'keyboard',
 		'/mobile-app': 'mobile-app',
 		'/for-tutors': 'for-tutors',
