@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { PASS_THRESHOLD, scorePronunciation } from './pronunciation';
+import { PASS_THRESHOLD, scorePronunciation, micErrorReason } from './pronunciation';
 
 describe('scorePronunciation', () => {
 	it('scores an exact match at 100', () => {
@@ -66,5 +66,15 @@ describe('scorePronunciation with a dialect', () => {
 		expect(scorePronunciation('قَهْوَة', 'أهوة', 'egyptian-arabic')).toBe(100);
 		expect(scorePronunciation('قَدّيش', 'أديش', 'levantine')).toBe(100);
 		expect(scorePronunciation('قَهْوَة', 'أهوة', 'fusha')).toBeLessThan(100);
+	});
+});
+
+describe('micErrorReason', () => {
+	it('keeps what the browser said', () => {
+		expect(micErrorReason(new DOMException('Permission dismissed', 'NotAllowedError'))).toEqual({
+			reason: 'NotAllowedError',
+			message: 'Permission dismissed'
+		});
+		expect(micErrorReason('boom')).toEqual({ reason: 'unknown', message: 'boom' });
 	});
 });

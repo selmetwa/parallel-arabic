@@ -17,7 +17,7 @@
 		type TutorReply
 	} from '$lib/guided/runner';
 	import type { GuidedStep, Roleplay } from '$lib/guided/types';
-	import { checkMediaRecorderSupport, describeRecordingError } from '$lib/utils/pronunciation';
+	import { checkMediaRecorderSupport, describeRecordingError, micErrorReason } from '$lib/utils/pronunciation';
 	import { trackEvent } from '$lib/analytics';
 
 	/**
@@ -205,6 +205,8 @@
 		} catch (e) {
 			if (run.signal.aborted) return;
 			console.error('[guided]', e);
+			// The mic is opened again if it was lost, so it can also fail part-way through.
+			if (e instanceof DOMException && e.name.startsWith('Not')) trackEvent('speaking_mic_error', { kind: 'mid_lesson', topic_id: topicId, dialect, ...micErrorReason(e) });
 			paused = true;
 			view.error = 'Something went wrong. Check your connection, then tap to go on.';
 		}
@@ -216,6 +218,7 @@
 		listening = listen;
 		if (!listen && !checkMediaRecorderSupport()) {
 			startError = 'This browser can’t record audio.';
+			trackEvent('speaking_mic_error', { kind: 'unsupported', topic_id: topicId, dialect });
 			return;
 		}
 		starting = true;
@@ -235,7 +238,7 @@
 			if (audio !== opened) return;
 			audio = null;
 			startError = describeRecordingError(e);
-			trackEvent('speaking_mic_error', { kind: 'mic', dialect });
+			trackEvent('speaking_mic_error', { kind: 'mic', topic_id: topicId, dialect, ...micErrorReason(e) });
 		} finally {
 			starting = false;
 		}
