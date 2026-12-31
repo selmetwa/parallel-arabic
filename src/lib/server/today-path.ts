@@ -1,4 +1,4 @@
-import { SPEAK_PREFIX, defaultTrack, leftTrack } from '$lib/constants/lesson-tracks';
+import { SPEAK_PREFIX, defaultTrack, guidedLevel, leftTrack } from '$lib/constants/lesson-tracks';
 import { guidedOffer } from '$lib/server/guided-lessons';
 import { checkExistingLessonsV2 } from '$lib/helpers/lesson-file-helper';
 import { supabase } from '$lib/supabaseClient';
@@ -128,7 +128,8 @@ async function nextLesson(
 		modules,
 		completed,
 		isSubscribed,
-		proficiencyLevel: user.proficiency_level,
+		// C1 and C2 learners start speaking at B2, the highest voice-led level.
+		proficiencyLevel: speaking ? guidedLevel(user.proficiency_level) : user.proficiency_level,
 		prefix: speaking ? SPEAK_PREFIX : '',
 		available
 	});
