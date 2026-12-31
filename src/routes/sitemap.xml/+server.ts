@@ -112,6 +112,7 @@ const staticPages = [
 	// Resources
 	{ path: '/anki-decks', priority: '0.7', changefreq: 'monthly' },
 	{ path: '/keyboard', priority: '0.8', changefreq: 'monthly' },
+	{ path: '/compare', priority: '0.8', changefreq: 'monthly' },
 	{ path: '/mobile-app', priority: '0.7', changefreq: 'monthly' },
 	{ path: '/for-tutors', priority: '0.7', changefreq: 'monthly' },
 	{ path: '/tutors', priority: '0.7', changefreq: 'weekly' },

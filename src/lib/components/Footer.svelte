@@ -36,6 +36,7 @@
 				{ label: 'Arabic phrasebook', href: resolve('/how-to-say') },
 				{ label: 'Guides', href: resolve('/blog') },
 				{ label: 'All features', href: resolve('/features') },
+				{ label: 'Compare Arabic apps', href: resolve('/compare') },
 				{ label: 'Pricing', href: resolve('/pricing') }
 			]
 		},
