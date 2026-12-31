@@ -76,11 +76,7 @@ export const load = async ({ params, parent, url }) => {
 				? trackParam
 				: rawLessonId
 					? 'lessons'
-					: defaultTrack(
-							user,
-							dialectName,
-							(progressRows ?? []).some((r) => r.status === 'completed' && !r.topic_id.startsWith(SPEAK_PREFIX))
-						);
+					: defaultTrack(user, dialectName);
 
 		const existingLessons: Record<string, { exists: boolean }> = {};
 		for (const [topicId, info] of Object.entries(track === 'speaking' ? speakingExisting : v2Existing)) {

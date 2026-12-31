@@ -8,9 +8,10 @@ describe('defaultTrack', () => {
 	it('opens speaking for people with voice-led lessons', () => {
 		expect(defaultTrack({ email }, 'levantine', false)).toBe('speaking');
 		expect(defaultTrack({ email }, 'egyptian-arabic', false)).toBe('speaking');
+		expect(defaultTrack({ email }, 'egyptian-arabic')).toBe('speaking');
 	});
 
-	it('keeps the place of anyone part-way through the regular lessons', () => {
+	it('keeps the place on Home of anyone part-way through the regular lessons', () => {
 		expect(defaultTrack({ email }, 'levantine', true)).toBe('lessons');
 	});
 
