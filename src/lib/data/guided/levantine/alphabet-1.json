@@ -1,0 +1,1529 @@
+{
+	"topicId": "alphabet-1",
+	"dialect": "levantine",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Alif",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "7ba49d5fef499f3e",
+							"text": "Welcome to the Arabic alphabet. Today you'll learn four letters, and by the end you'll read whole words on your own.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "ef2d296aeaf3c704",
+							"text": "Two things before we start. Arabic is read from right to left. And the letters in a word join up, like handwriting, so a letter changes shape a little depending on where it sits.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "4a0713cb8bdb7d09",
+							"text": "Here's the first one:",
+							"lang": "en"
+						},
+						{
+							"clip": "55a15f0d8dcc70df",
+							"text": "أَلِف",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ألف",
+						"arabicTashkeel": "أَلِف",
+						"transliteration": "alif",
+						"english": "the letter alif"
+					},
+					"letter": {
+						"glyph": "ا",
+						"forms": [
+							{
+								"label": "End",
+								"glyph": "ﺎ"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "73cd1a9f32c2315f",
+							"text": "Alif is just a tall line. It joins to the letter before it, but never to the letter after it. Remember that. It'll help you later.",
+							"lang": "en"
+						}
+					],
+					"letter": {
+						"glyph": "ا",
+						"forms": [
+							{
+								"label": "End",
+								"glyph": "ﺎ"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2c99224edb37d883",
+							"text": "At the start of a word, alif carries a short vowel. Look at the right-hand side of this word. It means I, or me.",
+							"lang": "en"
+						},
+						{
+							"clip": "cc8fc4d86610b2ed",
+							"text": "أَنَا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أنا",
+						"arabicTashkeel": "أَنَا",
+						"transliteration": "ana",
+						"english": "I, me"
+					},
+					"note": {
+						"letter": "أ",
+						"text": "Alif at the start, with a small mark called a hamza on top."
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ffbf43d7249a6a15",
+							"text": "Now you say it.",
+							"lang": "en"
+						},
+						{
+							"clip": "cc8fc4d86610b2ed",
+							"text": "أَنَا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أنا",
+						"arabicTashkeel": "أَنَا",
+						"transliteration": "ana",
+						"english": "I, me"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أنا",
+							"arabicTashkeel": "أَنَا",
+							"transliteration": "ana",
+							"english": "I, me"
+						},
+						"accept": [
+							"أنا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "cc8fc4d86610b2ed",
+							"text": "أَنَا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f1eca9dbf43dfd77",
+							"text": "أَنَا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "07f3d2538218c7c6",
+							"text": "It means: I, me.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "9d4e76b53efb0534",
+								"text": "Two short beats, with the weight on the first.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ad2e3e1e6b15ff1a",
+							"text": "In the middle of a word, alif is a long A. Stretch it out. Here it is in the word for tea.",
+							"lang": "en"
+						},
+						{
+							"clip": "cf5a6497e0b50d35",
+							"text": "شاي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شاي",
+						"arabicTashkeel": "شاي",
+						"transliteration": "shaay",
+						"english": "tea"
+					},
+					"note": {
+						"letter": "ـا",
+						"text": "The tall line in the middle is alif."
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "76594800443c15d5",
+							"text": "Your turn. Say tea.",
+							"lang": "en"
+						},
+						{
+							"clip": "cf5a6497e0b50d35",
+							"text": "شاي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شاي",
+						"arabicTashkeel": "شاي",
+						"transliteration": "shaay",
+						"english": "tea"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شاي",
+							"arabicTashkeel": "شاي",
+							"transliteration": "shaay",
+							"english": "tea"
+						},
+						"accept": [
+							"شاي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "cf5a6497e0b50d35",
+							"text": "شاي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "51c6855c97f1ddad",
+							"text": "شاي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "27c3e3ba52e48276",
+							"text": "It means: tea.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "3c0181ac30b5f57d",
+								"text": "Hold the A for longer than feels natural.",
+								"lang": "en"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Ba",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "35de6c8603c47516",
+							"text": "Next letter:",
+							"lang": "en"
+						},
+						{
+							"clip": "dff9f9193a640440",
+							"text": "بَاء",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "باء",
+						"arabicTashkeel": "بَاء",
+						"transliteration": "baa'",
+						"english": "the letter ba"
+					},
+					"letter": {
+						"glyph": "ب",
+						"forms": [
+							{
+								"label": "Start",
+								"glyph": "ﺑ"
+							},
+							{
+								"label": "Middle",
+								"glyph": "ﺒ"
+							},
+							{
+								"label": "End",
+								"glyph": "ﺐ"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4caa62ae86101b57",
+							"text": "Picture a shallow bowl with one dot underneath. It sounds like the B in \"book\". One dot, below. B for below.",
+							"lang": "en"
+						}
+					],
+					"letter": {
+						"glyph": "ب",
+						"forms": [
+							{
+								"label": "Start",
+								"glyph": "ﺑ"
+							},
+							{
+								"label": "Middle",
+								"glyph": "ﺒ"
+							},
+							{
+								"label": "End",
+								"glyph": "ﺐ"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a77f86db1052e049",
+							"text": "When it joins to the next letter, the bowl shrinks to a small tooth. The dot stays underneath, so look for the dot.",
+							"lang": "en"
+						}
+					],
+					"letter": {
+						"glyph": "ب",
+						"forms": [
+							{
+								"label": "Start",
+								"glyph": "ﺑ"
+							},
+							{
+								"label": "Middle",
+								"glyph": "ﺒ"
+							},
+							{
+								"label": "End",
+								"glyph": "ﺐ"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "179c26feba87d6bc",
+							"text": "This word has a ba at both ends, with an alif between them. It means door.",
+							"lang": "en"
+						},
+						{
+							"clip": "d553ea28f3f3401b",
+							"text": "بَاب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "باب",
+						"arabicTashkeel": "بَاب",
+						"transliteration": "baab",
+						"english": "door"
+					},
+					"note": {
+						"letter": "بـ",
+						"text": "A small tooth at the start, and the full bowl at the end."
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "09783186b573adfb",
+							"text": "Say door.",
+							"lang": "en"
+						},
+						{
+							"clip": "d553ea28f3f3401b",
+							"text": "بَاب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "باب",
+						"arabicTashkeel": "بَاب",
+						"transliteration": "baab",
+						"english": "door"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "باب",
+							"arabicTashkeel": "بَاب",
+							"transliteration": "baab",
+							"english": "door"
+						},
+						"accept": [
+							"باب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d553ea28f3f3401b",
+							"text": "بَاب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4c1f7082d256f6e1",
+							"text": "بَاب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3d4a813c30244ff9",
+							"text": "It means: door.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "461cbe4e97aaf00d",
+								"text": "It's one long beat, with a B on each side.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bc78b686f5cc9d4e",
+							"text": "Here's ba at the start of the word for house.",
+							"lang": "en"
+						},
+						{
+							"clip": "e857dfb2f5075bb6-2",
+							"text": "بَيْت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بيت",
+						"arabicTashkeel": "بَيْت",
+						"transliteration": "bayt",
+						"english": "house"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بيت",
+							"arabicTashkeel": "بَيْت",
+							"transliteration": "bayt",
+							"english": "house"
+						},
+						"accept": [
+							"بيت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e857dfb2f5075bb6-2",
+							"text": "بَيْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "230d454c65f1c0df-2",
+							"text": "بَيْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7d2a48859163e50f",
+							"text": "It means: house.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "0c1ea62dfd09e3f7",
+								"text": "One long beat, from B to T.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0897ffc3b1cd6fb7",
+							"text": "And here it is at the end of the word for book.",
+							"lang": "en"
+						},
+						{
+							"clip": "2c543e75402feb48",
+							"text": "كْتاب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كتاب",
+						"arabicTashkeel": "كْتاب",
+						"transliteration": "ktaab",
+						"english": "book"
+					},
+					"note": {
+						"letter": "ب",
+						"text": "It keeps its full shape here, because alif never joins to the letter after it."
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fcf0b0c9b62ae71e",
+							"text": "Say book.",
+							"lang": "en"
+						},
+						{
+							"clip": "2c543e75402feb48",
+							"text": "كْتاب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كتاب",
+						"arabicTashkeel": "كْتاب",
+						"transliteration": "ktaab",
+						"english": "book"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كتاب",
+							"arabicTashkeel": "كْتاب",
+							"transliteration": "ktaab",
+							"english": "book"
+						},
+						"accept": [
+							"كتاب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2c543e75402feb48",
+							"text": "كْتاب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "802f5d8fdd6b3bfb",
+							"text": "كْتاب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "290a4854e55c8e28",
+							"text": "It means: book.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "c245baa523c9fcda",
+								"text": "Say the K and T together, then stretch the A.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "617badd8052e4550",
+							"text": "One more thing. Arabic has no letter P, so many people use this letter for P in foreign words.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Ta",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "5352d1383aa9e829",
+							"text": "Letter number three:",
+							"lang": "en"
+						},
+						{
+							"clip": "85f01ab7833dcb36",
+							"text": "تَاء",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تاء",
+						"arabicTashkeel": "تَاء",
+						"transliteration": "taa'",
+						"english": "the letter ta"
+					},
+					"letter": {
+						"glyph": "ت",
+						"forms": [
+							{
+								"label": "Start",
+								"glyph": "ﺗ"
+							},
+							{
+								"label": "Middle",
+								"glyph": "ﺘ"
+							},
+							{
+								"label": "End",
+								"glyph": "ﺖ"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "068bb375885133ca",
+							"text": "It's the same bowl as ba, but with two dots on top. It's a T, as in \"tea\". Two dots, for T.",
+							"lang": "en"
+						}
+					],
+					"letter": {
+						"glyph": "ت",
+						"forms": [
+							{
+								"label": "Start",
+								"glyph": "ﺗ"
+							},
+							{
+								"label": "Middle",
+								"glyph": "ﺘ"
+							},
+							{
+								"label": "End",
+								"glyph": "ﺖ"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7e9ecab69e740aa5",
+							"text": "Keep it light, with the tip of your tongue right behind your top teeth. Arabic has a second, heavier T, and you'll meet that one later.",
+							"lang": "en"
+						}
+					],
+					"letter": {
+						"glyph": "ت",
+						"forms": [
+							{
+								"label": "Start",
+								"glyph": "ﺗ"
+							},
+							{
+								"label": "Middle",
+								"glyph": "ﺘ"
+							},
+							{
+								"label": "End",
+								"glyph": "ﺖ"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "df89a7e08b160906",
+							"text": "Here it is at the start of the word for apples.",
+							"lang": "en"
+						},
+						{
+							"clip": "d71c19094823a57b",
+							"text": "تُفّاح",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تفاح",
+						"arabicTashkeel": "تُفّاح",
+						"transliteration": "tuffaa7",
+						"english": "apples"
+					},
+					"note": {
+						"letter": "تـ",
+						"text": "Two dots on top, on the first letter from the right."
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3da7956418aff4c9",
+							"text": "Say apples. The last sound is a strong, breathy H. Just do your best with it for now.",
+							"lang": "en"
+						},
+						{
+							"clip": "d71c19094823a57b",
+							"text": "تُفّاح",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تفاح",
+						"arabicTashkeel": "تُفّاح",
+						"transliteration": "tuffaa7",
+						"english": "apples"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تفاح",
+							"arabicTashkeel": "تُفّاح",
+							"transliteration": "tuffaa7",
+							"english": "apples"
+						},
+						"accept": [
+							"تفاح"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d71c19094823a57b",
+							"text": "تُفّاح",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9371ddeb6d677591",
+							"text": "تُفّاح",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "eea95525291e516f",
+							"text": "It means: apples.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "fae4316000f336f4",
+								"text": "Hold the F in the middle, then stretch the A.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c566086f81c2e8ef",
+							"text": "And here it is at the end of the word for girl.",
+							"lang": "en"
+						},
+						{
+							"clip": "1fb441f8d7bb6b28",
+							"text": "بِنْت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بنت",
+						"arabicTashkeel": "بِنْت",
+						"transliteration": "bint",
+						"english": "girl"
+					},
+					"note": {
+						"letter": "ـت",
+						"text": "The first letter has one dot below: ba. The last has two on top: ta."
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بنت",
+							"arabicTashkeel": "بِنْت",
+							"transliteration": "bint",
+							"english": "girl"
+						},
+						"accept": [
+							"بنت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1fb441f8d7bb6b28",
+							"text": "بِنْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9decca3860acd410",
+							"text": "بِنْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9253967c4c09c211",
+							"text": "It means: girl.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "8332cba906dd92c0",
+								"text": "One quick beat: B, a short I, then N and T together.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c9376cfddba2914d",
+							"text": "Now look at the word for book again. The second letter from the right is a ta. You were already reading around it.",
+							"lang": "en"
+						},
+						{
+							"clip": "2c543e75402feb48",
+							"text": "كْتاب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كتاب",
+						"arabicTashkeel": "كْتاب",
+						"transliteration": "ktaab",
+						"english": "book"
+					},
+					"note": {
+						"letter": "ـتـ",
+						"text": "Ta in the middle: a small tooth with two dots on top."
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Tha",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "10e66a925b224091",
+							"text": "Last one for today:",
+							"lang": "en"
+						},
+						{
+							"clip": "7a73ad40c9b24fd5",
+							"text": "ثَاء",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ثاء",
+						"arabicTashkeel": "ثَاء",
+						"transliteration": "thaa'",
+						"english": "the letter tha"
+					},
+					"letter": {
+						"glyph": "ث",
+						"forms": [
+							{
+								"label": "Start",
+								"glyph": "ﺛ"
+							},
+							{
+								"label": "Middle",
+								"glyph": "ﺜ"
+							},
+							{
+								"label": "End",
+								"glyph": "ﺚ"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4de83cd20cf8a312",
+							"text": "Same bowl again, now with three dots on top. In formal Arabic it's the T H sound in \"think\".",
+							"lang": "en"
+						}
+					],
+					"letter": {
+						"glyph": "ث",
+						"forms": [
+							{
+								"label": "Start",
+								"glyph": "ﺛ"
+							},
+							{
+								"label": "Middle",
+								"glyph": "ﺜ"
+							},
+							{
+								"label": "End",
+								"glyph": "ﺚ"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "64fdc37cf38da1bd",
+							"text": "But in everyday Levantine you'll hardly ever hear that sound. This letter becomes either an S or a T, depending on the word.",
+							"lang": "en"
+						}
+					],
+					"letter": {
+						"glyph": "ث",
+						"forms": [
+							{
+								"label": "Start",
+								"glyph": "ﺛ"
+							},
+							{
+								"label": "Middle",
+								"glyph": "ﺜ"
+							},
+							{
+								"label": "End",
+								"glyph": "ﺚ"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "541001422adaa1f9",
+							"text": "In words that came from formal Arabic, it's usually an S. Here's one you'll hear all the time. It means for example.",
+							"lang": "en"
+						},
+						{
+							"clip": "b25732a72668695e",
+							"text": "مَثَلًا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مثلا",
+						"arabicTashkeel": "مَثَلًا",
+						"transliteration": "masalan",
+						"english": "for example"
+					},
+					"note": {
+						"letter": "ـثـ",
+						"text": "Three dots on top. Here it sounds like S."
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "21d34f824dd8c3fc",
+							"text": "You try. For example.",
+							"lang": "en"
+						},
+						{
+							"clip": "b25732a72668695e",
+							"text": "مَثَلًا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مثلا",
+						"arabicTashkeel": "مَثَلًا",
+						"transliteration": "masalan",
+						"english": "for example"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مثلا",
+							"arabicTashkeel": "مَثَلًا",
+							"transliteration": "masalan",
+							"english": "for example"
+						},
+						"accept": [
+							"مثلا",
+							"مسلا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b25732a72668695e",
+							"text": "مَثَلًا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b19e47b8703a6ee0",
+							"text": "مَثَلًا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2624938815356f60",
+							"text": "It means: for example.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "4162435645f7c5f9",
+								"text": "Three quick beats. The letter with three dots is an S.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7ba2db04aadba305",
+							"text": "In some older, everyday words, it's a T. This one means garlic.",
+							"lang": "en"
+						},
+						{
+							"clip": "cfe89de1a3a02ffb",
+							"text": "ثُوم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ثوم",
+						"arabicTashkeel": "ثُوم",
+						"transliteration": "toom",
+						"english": "garlic"
+					},
+					"note": {
+						"letter": "ثـ",
+						"text": "The same three dots. Here it sounds like T."
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8aae6563e0d0e8fe",
+							"text": "Say garlic.",
+							"lang": "en"
+						},
+						{
+							"clip": "cfe89de1a3a02ffb",
+							"text": "ثُوم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ثوم",
+						"arabicTashkeel": "ثُوم",
+						"transliteration": "toom",
+						"english": "garlic"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ثوم",
+							"arabicTashkeel": "ثُوم",
+							"transliteration": "toom",
+							"english": "garlic"
+						},
+						"accept": [
+							"ثوم",
+							"توم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "cfe89de1a3a02ffb",
+							"text": "ثُوم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bed70b963d243468",
+							"text": "ثُوم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e4cc014840768af7",
+							"text": "It means: garlic.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "eac7951d6c04a8a5",
+								"text": "It rhymes with the English word \"dome\".",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0cfe38ab128eeeb5",
+							"text": "There's no rule you need to memorize. When you see three dots in a new word, guess S, and listen for the words that use T.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Read it yourself",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "ddadbb5d68d23002",
+							"text": "Now it's your turn to read. I'll show you a word in Arabic, and I won't say it first. Start from the right.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "d7089f606ab5c4b7",
+							"text": "Here's the first one. You've seen it today. Read it out loud.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "باب",
+						"arabicTashkeel": "بَاب",
+						"transliteration": "baab",
+						"english": "door"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "باب",
+							"arabicTashkeel": "بَاب",
+							"transliteration": "baab",
+							"english": "door"
+						},
+						"accept": [
+							"باب"
+						],
+						"recall": false,
+						"read": true,
+						"normal": {
+							"clip": "d553ea28f3f3401b",
+							"text": "بَاب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4c1f7082d256f6e1",
+							"text": "بَاب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3d4a813c30244ff9",
+							"text": "It means: door.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "6f697ee06300d0d6",
+								"text": "One dot below is B. The tall line is a long A. Then B again.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c8cf093fb02422d6",
+							"text": "That's door.",
+							"lang": "en"
+						},
+						{
+							"clip": "d553ea28f3f3401b",
+							"text": "بَاب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "باب",
+						"arabicTashkeel": "بَاب",
+						"transliteration": "baab",
+						"english": "door"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "eab6a2a83072b7b8",
+							"text": "This next one is new, but you know every letter in it.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بابا",
+						"arabicTashkeel": "بَابَا",
+						"transliteration": "baaba",
+						"english": "dad"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بابا",
+							"arabicTashkeel": "بَابَا",
+							"transliteration": "baaba",
+							"english": "dad"
+						},
+						"accept": [
+							"بابا"
+						],
+						"recall": false,
+						"read": true,
+						"normal": {
+							"clip": "c3f0a0b6a3e52c10",
+							"text": "بَابَا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "347f42ad1862913b",
+							"text": "بَابَا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e5201cd745c41fd2",
+							"text": "It means: dad.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "a00e189910259480",
+								"text": "It's B, long A, B, long A.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0cef4e4a2adda5f9",
+							"text": "That means dad. You just read a word nobody had taught you.",
+							"lang": "en"
+						},
+						{
+							"clip": "c3f0a0b6a3e52c10",
+							"text": "بَابَا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بابا",
+						"arabicTashkeel": "بَابَا",
+						"transliteration": "baaba",
+						"english": "dad"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "39ed613537eafaba",
+							"text": "One more. The middle letter is an N, which you haven't learned yet. You know the ones on each side.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بنت",
+						"arabicTashkeel": "بِنْت",
+						"transliteration": "bint",
+						"english": "girl"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بنت",
+							"arabicTashkeel": "بِنْت",
+							"transliteration": "bint",
+							"english": "girl"
+						},
+						"accept": [
+							"بنت"
+						],
+						"recall": false,
+						"read": true,
+						"normal": {
+							"clip": "1fb441f8d7bb6b28",
+							"text": "بِنْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9decca3860acd410",
+							"text": "بِنْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9253967c4c09c211",
+							"text": "It means: girl.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "6eb088f817dd4f2f",
+								"text": "One dot below is B. Then an N. Two dots on top is T.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "82dc8dd47d7980a9",
+							"text": "That's girl.",
+							"lang": "en"
+						},
+						{
+							"clip": "1fb441f8d7bb6b28",
+							"text": "بِنْت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بنت",
+						"arabicTashkeel": "بِنْت",
+						"transliteration": "bint",
+						"english": "girl"
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Before you go",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "4ccae0dce4f8e545",
+							"text": "Let's see what stuck. How do you say garlic?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ثوم",
+						"arabicTashkeel": "ثُوم",
+						"transliteration": "toom",
+						"english": "garlic"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ثوم",
+							"arabicTashkeel": "ثُوم",
+							"transliteration": "toom",
+							"english": "garlic"
+						},
+						"accept": [
+							"ثوم",
+							"توم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "cfe89de1a3a02ffb",
+							"text": "ثُوم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bed70b963d243468",
+							"text": "ثُوم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e4cc014840768af7",
+							"text": "It means: garlic.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "a50a99bfe6670cd1",
+								"text": "It starts with the three-dot letter, said as a T.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "81c981aa48d13caf",
+							"text": "And how do you say for example?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "مثلا",
+						"arabicTashkeel": "مَثَلًا",
+						"transliteration": "masalan",
+						"english": "for example"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مثلا",
+							"arabicTashkeel": "مَثَلًا",
+							"transliteration": "masalan",
+							"english": "for example"
+						},
+						"accept": [
+							"مثلا",
+							"مسلا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b25732a72668695e",
+							"text": "مَثَلًا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b19e47b8703a6ee0",
+							"text": "مَثَلًا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2624938815356f60",
+							"text": "It means: for example.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "f6db5f418c335a66",
+								"text": "This time the three-dot letter is an S.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "953e2fe7f0cdba80",
+							"text": "Here's a quick way to remember today's letters. A tall line is alif.",
+							"lang": "en"
+						}
+					],
+					"letter": {
+						"glyph": "ا",
+						"forms": [
+							{
+								"label": "End",
+								"glyph": "ﺎ"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ceafee99918dc9ca",
+							"text": "One dot below is ba.",
+							"lang": "en"
+						}
+					],
+					"letter": {
+						"glyph": "ب",
+						"forms": [
+							{
+								"label": "Start",
+								"glyph": "ﺑ"
+							},
+							{
+								"label": "Middle",
+								"glyph": "ﺒ"
+							},
+							{
+								"label": "End",
+								"glyph": "ﺐ"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f7c7928c26d6dcf4",
+							"text": "Two dots on top is ta.",
+							"lang": "en"
+						}
+					],
+					"letter": {
+						"glyph": "ت",
+						"forms": [
+							{
+								"label": "Start",
+								"glyph": "ﺗ"
+							},
+							{
+								"label": "Middle",
+								"glyph": "ﺘ"
+							},
+							{
+								"label": "End",
+								"glyph": "ﺖ"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "cabf40a3d46a263c",
+							"text": "And three dots on top is tha: usually an S, and sometimes a T.",
+							"lang": "en"
+						}
+					],
+					"letter": {
+						"glyph": "ث",
+						"forms": [
+							{
+								"label": "Start",
+								"glyph": "ﺛ"
+							},
+							{
+								"label": "Middle",
+								"glyph": "ﺜ"
+							},
+							{
+								"label": "End",
+								"glyph": "ﺚ"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e0b75cdff67b267a",
+							"text": "That's four letters, and you can already read with them. Well done. See you in the next lesson.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"review": true
+		}
+	]
+}

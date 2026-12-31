@@ -6,6 +6,7 @@
 	import { dialectAccent } from '$lib/constants/dialect-accents';
 	import { getDialectInfo, isDialect } from '$lib/constants/dialects';
 	import { ALPHABET_LESSONS, alphabetLessonTitle, buildAlphabetLesson, glyphOf } from '$lib/data/alphabet/lessons';
+	import type { GuidedScript } from '$lib/guided/types';
 	import type { GeneratedLessonV2 } from '$lib/schemas/lesson-v2-schema';
 	import type { Dialect } from '$lib/types/index';
 	import { trackEvent } from '$lib/analytics';
@@ -59,12 +60,19 @@
 
 	let active = $state<{ index: number; lesson: GeneratedLessonV2 } | null>(null);
 
-	function open(index: number) {
+	// Lessons led by the voice tutor; a dialect without one keeps the tap-through lesson.
+	const guided = import.meta.glob<GuidedScript>('../../lib/data/guided/*/alphabet-*.json', { import: 'default' });
+	/** Where a lesson was left is counted in steps, and the two kinds have different ones. */
+	const stepKey = (lesson: GeneratedLessonV2) => (lesson.steps[0].type === 'guided' ? `${lesson.topicId}:guided` : lesson.topicId);
+
+	async function open(index: number) {
 		if (index > 0 && !isSubscribed) {
 			showPaywall = true;
 			return;
 		}
-		active = { index, lesson: buildAlphabetLesson(index, dialect) };
+		const lesson = buildAlphabetLesson(index, dialect);
+		const script = await guided[`../../lib/data/guided/${dialect}/${lesson.topicId}.json`]?.();
+		active = { index, lesson: script ? { ...lesson, steps: script.steps } : lesson };
 	}
 
 	function complete() {
@@ -72,20 +80,20 @@
 		const id = ALPHABET_LESSONS[active.index].id;
 		trackEvent('lessons_lesson_completed', { lesson_id: id, dialect });
 		saved.done = [...new Set([...saved.done, id])];
-		delete saved.step[id];
+		delete saved.step[stepKey(active.lesson)];
 		persist();
 		active = null;
 	}
 </script>
 
 {#if active}
-	{@const id = ALPHABET_LESSONS[active.index].id}
+	{@const key = stepKey(active.lesson)}
 	<LessonPlayerV2
 		lesson={active.lesson}
 		user={page.data.user}
-		initialStep={saved.step[id] ?? 0}
+		initialStep={saved.step[key] ?? 0}
 		onProgress={(step) => {
-			saved.step[id] = step;
+			saved.step[key] = step;
 			persist();
 		}}
 		onClose={() => (active = null)}

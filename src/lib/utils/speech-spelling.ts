@@ -40,6 +40,10 @@ const PREFIXES = ['وال', 'فال', 'بال', 'لل', 'ال', 'و', 'ف', 'ب'
 const SPOKEN_WORDS: Record<string, string | null> = {
 	قرآن: null,
 	قران: null,
+	// Letter names
+	ثاء: null,
+	ذال: null,
+	قاف: null,
 	ثقافة: 'سقافة',
 	ثقافي: 'سقافي',
 	ثورة: 'سورة',

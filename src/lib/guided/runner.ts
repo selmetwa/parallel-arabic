@@ -43,8 +43,9 @@ export interface GuidedView {
 	who: string;
 	phrase: Phrase | null;
 	/** The part of the phrase the learner has to come up with. */
-	hidden: 'arabic' | 'english' | null;
+	hidden: 'arabic' | 'english' | 'all but arabic' | null;
 	note: { letter: string; text: string } | null;
+	letter: Beat['letter'] | null;
 	heard: string;
 	error: string;
 	missionsDone: number[];
@@ -58,6 +59,7 @@ export const EMPTY_VIEW: GuidedView = {
 	phrase: null,
 	hidden: null,
 	note: null,
+	letter: null,
 	heard: '',
 	error: '',
 	missionsDone: []
@@ -75,6 +77,7 @@ export type CommonLine =
 	| 'unclear'
 	| 'trouble'
 	| 'review'
+	| 'reviewWords'
 	| 'reviewDone'
 	| 'youCouldSay'
 	| 'onScreen'
@@ -156,7 +159,7 @@ export class GuidedRunner {
 	async run(step: GuidedStep, from: number, signal: AbortSignal): Promise<void> {
 		this.beatIndex = from;
 		this.reviewing = false;
-		if (step.roleplay && this.review.length) await this.playReview(signal);
+		if ((step.roleplay || step.review) && this.review.length) await this.playReview(signal, step.roleplay ? 'review' : 'reviewWords');
 		for (this.beatIndex = from; this.beatIndex < step.beats.length; this.beatIndex++) {
 			await this.playBeat(step.beats[this.beatIndex], signal);
 		}
@@ -185,7 +188,7 @@ export class GuidedRunner {
 
 	private async playBeat(beat: Beat, signal: AbortSignal, isReview = false) {
 		const { ask } = beat;
-		const hidden = ask?.kind === 'english' ? 'english' : ask?.recall ? 'arabic' : null;
+		const hidden = ask?.kind === 'english' ? 'english' : ask?.recall ? 'arabic' : ask?.read ? 'all but arabic' : null;
 		for (;;) {
 			this.events.onView({
 				who: beat.who ?? '',
@@ -193,6 +196,7 @@ export class GuidedRunner {
 				// The partner's own line is never the thing being recalled.
 				hidden: beat.who && hidden === 'arabic' ? null : hidden,
 				note: beat.note ?? null,
+				letter: beat.letter ?? null,
 				heard: '',
 				error: ''
 			});
@@ -252,7 +256,7 @@ export class GuidedRunner {
 		const reveal = () => this.events.onView({ phrase: ask.phrase, hidden: null });
 		let tries = 0;
 		for (;;) {
-			const heard = await this.hear(ask.kind === 'english' ? 'en' : 'ar', ask.recall ? [] : model, signal);
+			const heard = await this.hear(ask.kind === 'english' ? 'en' : 'ar', ask.recall || ask.read ? [] : model, signal);
 
 			const command = parseCommand(heard);
 			// "what" and "next" can be real English answers; an accepted answer always wins.
@@ -316,14 +320,14 @@ export class GuidedRunner {
 		}
 	}
 
-	/** Brings back what they missed, once, before the role-play. */
-	private async playReview(signal: AbortSignal) {
+	/** Brings back what they missed, once, before the last section. */
+	private async playReview(signal: AbortSignal, intro: 'review' | 'reviewWords') {
 		this.reviewing = true;
-		await this.say(this.line('review'), signal);
+		await this.say(this.line(intro), signal);
 		// Each one leaves the list as it starts, so a pause here doesn't repeat the ones already done.
 		for (let n = 0; n < MAX_REVIEW && this.review.length; n++) {
 			const ask = this.review.shift()!;
-			await this.playBeat({ say: [ask.normal], phrase: ask.phrase, ask: { ...ask, recall: false } }, signal, true);
+			await this.playBeat({ say: [ask.normal], phrase: ask.phrase, ask: { ...ask, recall: false, read: false } }, signal, true);
 		}
 		this.review = [];
 		await this.say(this.line('reviewDone'), signal);
@@ -341,7 +345,7 @@ export class GuidedRunner {
 			this.chat = null;
 			await this.say(this.line('roleplayDone'), signal);
 		};
-		this.events.onView({ missionsDone: [...done], note: null, heard: '' });
+		this.events.onView({ missionsDone: [...done], note: null, letter: null, heard: '' });
 
 		for (;;) {
 			// After a pause the last reply is still there: say it again instead of asking for a new one.

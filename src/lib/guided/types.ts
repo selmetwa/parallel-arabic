@@ -18,6 +18,8 @@ export const askSchema = z.object({
 	accept: z.array(z.string()).min(1),
 	/** Asked from memory: the Arabic stays hidden until the first miss. */
 	recall: z.boolean(),
+	/** Read aloud: only the Arabic shows until they've had a go. */
+	read: z.boolean().optional(),
 	normal: segSchema,
 	slow: segSchema,
 	meaning: segSchema,
@@ -33,6 +35,8 @@ export const beatSchema = z.object({
 	who: z.string().optional(),
 	phrase: phraseSchema.optional(),
 	note: z.object({ letter: z.string(), text: z.string() }).optional(),
+	/** The letter being taught, shown large with its joined shapes. */
+	letter: z.object({ glyph: z.string(), forms: z.array(z.object({ label: z.string(), glyph: z.string() })) }).optional(),
 	ask: askSchema.optional()
 });
 
@@ -51,6 +55,8 @@ export const guidedStepSchema = z.object({
 	type: z.literal('guided'),
 	title: z.string(),
 	beats: z.array(beatSchema),
+	/** Starts by going back over what they missed. A role-play section always does. */
+	review: z.boolean().optional(),
 	roleplay: roleplaySchema.optional()
 });
 

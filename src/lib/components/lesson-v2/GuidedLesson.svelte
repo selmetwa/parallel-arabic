@@ -327,14 +327,23 @@
 		<p class="section">{steps[current].title}</p>
 
 		<div class="stage">
-			{#if view.phrase}
+			{#if view.letter}
+				<div class="letter-card">
+					<p class="glyph" dir="rtl">{view.letter.glyph}</p>
+					<ul class="forms" dir="rtl">
+						{#each view.letter.forms as form (form.label)}
+							<li><span class="form">{form.glyph}</span><span class="form-label" dir="ltr">{form.label}</span></li>
+						{/each}
+					</ul>
+				</div>
+			{:else if view.phrase}
 				<div class="phrase">
 					{#if view.who}<span class="who">{view.who}</span>{/if}
 					{#if view.hidden !== 'arabic'}
 						<p class="ar" dir="rtl">{(showTashkeel && view.phrase.arabicTashkeel) || view.phrase.arabic}</p>
-						{#if showTransliteration}<p class="tr">{view.phrase.transliteration}</p>{/if}
+						{#if showTransliteration && view.hidden !== 'all but arabic'}<p class="tr">{view.phrase.transliteration}</p>{/if}
 					{/if}
-					{#if view.hidden !== 'english'}
+					{#if view.hidden !== 'english' && view.hidden !== 'all but arabic'}
 						<p class="en" class:cue={view.hidden === 'arabic'}>{view.phrase.english}</p>
 					{/if}
 				</div>
@@ -449,6 +458,40 @@
 		font-size: 1.35rem;
 		font-weight: 600;
 		color: var(--text1);
+	}
+	.letter-card {
+		display: grid;
+		justify-items: center;
+		gap: 0.6rem;
+	}
+	.glyph {
+		font-size: 5rem;
+		line-height: 1.4;
+		color: var(--text1);
+	}
+	.forms {
+		display: flex;
+		gap: 0.6rem;
+		list-style: none;
+		padding: 0;
+	}
+	.forms li {
+		display: grid;
+		justify-items: center;
+		min-width: 4.5rem;
+		padding: 0.4rem 0.6rem;
+		border-radius: 0.9rem;
+		border: 2px solid var(--tile4);
+		background: var(--tile2);
+	}
+	.form {
+		font-size: 1.7rem;
+		line-height: 1.5;
+		color: var(--text1);
+	}
+	.form-label {
+		font-size: 0.78rem;
+		color: var(--text2);
 	}
 	.note {
 		display: flex;
