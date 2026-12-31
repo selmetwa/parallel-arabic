@@ -56,6 +56,16 @@ export function scorePronunciation(target: string, spoken: string, dialect?: str
 	return maxLength > 0 ? Math.round((1 - distance / maxLength) * 100) : 0;
 }
 
+/**
+ * Why the mic failed, for analytics. The name says blocked (NotAllowedError), none
+ * found (NotFoundError) or in use (NotReadableError); in Chrome the message also
+ * tells a dismissed prompt from a block by the system.
+ */
+export function micErrorReason(e: unknown): { reason: string; message: string } {
+	const { name, message } = e instanceof DOMException || e instanceof Error ? e : { name: 'unknown', message: String(e) };
+	return { reason: name, message };
+}
+
 /** Turn a mic failure into something worth showing the learner. */
 export function describeRecordingError(e: unknown): string {
 	if (e instanceof DOMException && e.name === 'NotAllowedError') {

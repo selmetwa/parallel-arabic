@@ -1,11 +1,11 @@
 <script lang="ts">
 	import { onDestroy } from 'svelte';
-	import { checkMediaRecorderSupport, describeRecordingError, transcribe } from '$lib/utils/pronunciation';
+	import { checkMediaRecorderSupport, describeRecordingError, micErrorReason, transcribe } from '$lib/utils/pronunciation';
 	import { trackEvent } from '$lib/analytics';
 
 	// Only the speaking course uses this button (via LessonSayLine).
-	const trackError = (kind: 'unsupported' | 'mic' | 'too_short' | 'transcribe', dialect: string) =>
-		trackEvent('speaking_mic_error', { kind, dialect });
+	const trackError = (kind: 'unsupported' | 'mic' | 'too_short' | 'transcribe', dialect: string, why = {}) =>
+		trackEvent('speaking_mic_error', { kind, dialect, ...why });
 
 	interface Props {
 		dialect: string;
@@ -34,7 +34,7 @@
 			stream = await navigator.mediaDevices.getUserMedia({ audio: true });
 		} catch (e) {
 			error = describeRecordingError(e);
-			trackError('mic', dialect);
+			trackError('mic', dialect, micErrorReason(e));
 			return;
 		}
 		chunks = [];
