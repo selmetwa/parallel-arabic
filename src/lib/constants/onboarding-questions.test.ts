@@ -109,6 +109,6 @@ describe('challengeHelp: speaking', () => {
 	});
 
 	it('falls back to the first lesson, never the tutor, when it does not', () => {
-		expect(challengeHelp('speaking', 'iraqi', 'Iraqi').start).toBeUndefined();
+		expect(challengeHelp('speaking', 'saudi', 'Saudi').start).toBeUndefined();
 	});
 });

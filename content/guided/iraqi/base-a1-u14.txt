@@ -1,0 +1,135 @@
+# base-a1-u14 At School (A1), guided.
+@partner Yousif | m
+
+@phrase school | الْمَدْرَسَة | il-madrasa | the school | المدرسة ; المدرسه ; مدرسة
+@phrase class | الصَّفّ | is-saff | the classroom | الصف ; صف
+@phrase teacher-m | أُسْتاذ | ustaath | a teacher (a man)
+@phrase teacher-f | سِتّ | sitt | a teacher (a woman) | ست
+@phrase im-student | آني طالِب | aani taalib | I'm a student (said by a man) | اني طالب ; انا طالب ; اني طالبة ; انا طالبة ; آني طالبة ; اني طالبه
+@phrase im-student-f | آني طالْبَة | aani taalba | I'm a student (said by a woman)
+@phrase ktab | كْتاب | ktaab | a book | كتاب
+@phrase daftar | دَفْتَر | daftar | a notebook
+@phrase alam | قَلَم | galam | a pen | قلم
+@phrase shanta | جُنْطَة | junta | a bag | جنطة ; جنطه ; شنطة
+@phrase my-book | كْتابي | ktaabi | my book | كتابي
+@phrase have-pen-q | عِنْدَك قَلَم؟ | 3indak galam? | do you have a pen? (to a man) | عندك قلم
+@phrase maak | عِنْدَك | 3indak | you have (to a man)
+@phrase have-pen-qf | عِنْدِك قَلَم؟ | 3indich galam? | do you have a pen? (to a woman)
+@phrase have-pen | إي عِنْدي قَلَم | ee, 3indi galam | yes, I have a pen | اي عندي قلم ; ايه عندي قلم ; نعم عندي قلم ; عندي قلم
+@phrase maai | عِنْدي | 3indi | I have
+@phrase forgot | نِسيت كْتابي | niseet ktaabi | I forgot my book
+@phrase shu-study | شْتِدْرُس؟ | shtidrus? | what do you study? (to a man) | شتدرس ; اشتدرس ; شنو تدرس ; ايش تدرس
+@phrase shu-study-f | شْتِدْرُسين؟ | shtidruseen? | what do you study? (to a woman)
+@phrase i-study | أَدْرُس عَرَبي | adrus 3arabi | I study Arabic | ادرس عربي
+@phrase study | أَدْرُس | adrus | I study
+@phrase i-go | أَروح لِلْمَدْرَسَة | aroo7 lil-madrasa | I go to school | اروح للمدرسة ; اروح للمدرسه
+@phrase every-day | كُلّ يوم | kull yoom | every day | كل يوم
+@phrase i-go-daily | أَروح لِلْمَدْرَسَة كُلّ يوم | aroo7 lil-madrasa kull yoom | I go to school every day | اروح للمدرسة كل يوم ; اروح للمدرسه كل يوم
+@phrase where-class | وين الصَّفّ؟ | ween is-saff? | where's the classroom? | وين الصف
+@phrase upstairs | فوق عَالْيِمين | foog, 3al-yimeen | upstairs, on the right
+@phrase min-teacher | مِنو الأُسْتاذ؟ | minu l-ustaath? | who's the teacher? | منو الاستاذ ; منو الأستاذ
+@phrase rana | إِسْمَه سامِر | isma saamir | his name is Samir
+@phrase medicine | أَدْرُس طِبّ | adrus tibb | I study medicine
+@phrase you-student | إِنْتَ طالِب هْنا؟ | inta taalib hnaa? | are you a student here? (to a man)
+
+@section School and people
+T: It's the first day at your Arabic school in Baghdad. You're a little early, and a little nervous. Let's get you ready.
+T: The school. {school}
+YOU: school
+T: The classroom. {class}
+NOTE: ص | A heavy s. It makes the vowel after it sound darker
+YOU: class
+HELP: The word for the melts into the heavy S. {class:slow}
+T: A teacher. {teacher-m} And if she's a woman. {teacher-f}
+YOU: teacher-f
+HELP: One short word, and you hold the T. {teacher-f:slow}
+T: Students call their teacher by these words, usually with the first name after it. It's friendly and respectful at the same time.
+T: I'm a student. A man says {im-student} A woman says {im-student-f}
+YOU: im-student
+HELP: I, and then student. {im-student:slow}
+T: Someone at the door has a question for you.
+M: {you-student}
+YOU: im-student recall
+HELP: I, and then student.
+
+@section What's in your bag?
+T: A book. {ktab}
+YOU: ktab
+T: A notebook. {daftar}
+YOU: daftar
+T: A pen. {alam}
+YOU: alam
+HELP: It starts with a hard G. {alam:slow}
+T: Listen to these two. {alam} {ktab} Which one is a pen? Tell me in English, the first or the second?
+ENG: alam | first ; the first ; the first one ; one ; 1 ; 1st
+T: And a bag, from when you went shopping. {shanta}
+YOU: shanta
+T: To say my, add that E sound at the end. So how would you say, my book?
+YOU: my-book recall
+HELP: A book, with a long E at the end. {my-book:slow}
+
+@section Do you have a pen?
+T: You already know how to say, I have. {maai}
+T: With you, to a man. {maak} So, do you have a pen? {have-pen-q}
+T: And to a woman, it ends in our C H. {have-pen-qf} Now you, to a man.
+YOU: have-pen-q
+HELP: You have, a pen. {have-pen-q:slow}
+T: Yousif is new here too. He's forgotten something.
+M: {forgot}
+T: What did he forget, in English?
+ENG: forgot | his book ; book ; the book ; my book ; a book
+T: And now he needs a pen. Say yes, I have a pen.
+M: {have-pen-q}
+YOU: have-pen recall
+HELP: Yes, I have, a pen. {maai} {alam}
+
+@section What do you study?
+T: What do you study? Iraqis shrink the word for what to just an SH, and stick it on the front. {shu-study}
+T: To a woman, there's a long ending, as in seen. {shu-study-f} Now you, to a man.
+YOU: shu-study
+HELP: Start with the SH, and then, you study. {shu-study:slow}
+T: I study Arabic. {i-study}
+NOTE: ع | Squeeze low in your throat, at the start of the second word
+YOU: i-study
+HELP: I study, and then Arabic. {i-study:slow}
+T: The A at the front is what means I. There's nothing else to add, so Iraqi verbs are nice and short.
+T: Yousif is curious.
+M: {shu-study}
+YOU: i-study recall
+HELP: I study, Arabic. {study}
+T: Ask him the same thing.
+YOU: shu-study recall
+HELP: What, you study. It starts with the SH.
+M: {medicine}
+T: Any guess what he studies, in English? It's the word a doctor would use.
+ENG: medicine | medicine ; doctor ; medical ; to be a doctor
+
+@section I go to school
+T: I go to school. {i-go}
+YOU: i-go
+HELP: I go, and then, to the school. {i-go:slow}
+T: Every day. {every-day}
+YOU: every-day
+T: Put them together. I go to school every day.
+YOU: i-go-daily recall
+HELP: I go, to the school, every day. {i-go-daily:slow}
+
+@section In the corridor
+T: The bell has rung, and you're lost. Where's the classroom? {where-class}
+YOU: where-class
+M: {upstairs}
+T: Where is it, in English?
+ENG: upstairs | upstairs ; upstairs on the right ; on the right ; up ; right ; above
+T: Now ask, who's the teacher? {min-teacher}
+YOU: min-teacher
+HELP: Who, and then the teacher. {min-teacher:slow}
+M: {rana}
+T: You run upstairs, and there's nobody there. Wrong floor. Ask again.
+YOU: where-class recall
+HELP: Where, and then the classroom. {class}
+
+@section Your first day with Yousif
+T: Now your real first day. You meet Yousif in the corridor, and he's just as lost as you are.
+T: You have two goals. Tell him what you study, and ask where the classroom is. Say "help" if you get stuck.
+@mission i-study | Say what you study
+@mission where-class | Ask where the classroom is

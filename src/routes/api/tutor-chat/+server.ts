@@ -1,4 +1,5 @@
 import { fixQafTransliterations } from '$lib/utils/qaf-transliteration';
+import { TASHKEEL_FIELD, withTashkeel } from '$lib/utils/tashkeel-from-translit';
 import { error, json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { env } from '$env/dynamic/private';
@@ -71,7 +72,7 @@ export const POST: RequestHandler = async ({ request, locals }) => {
     }
     
     const ai = createGeminiClient(apiKey);
-    const { message, dialect, conversation, conversationId: clientConversationId, proficiencyLevel: clientProficiencyLevel, variety: requestedVariety, sessionId, missions: rawMissions, analyzeUserMessage } = await request.json();
+    const { message, dialect, conversation, conversationId: clientConversationId, proficiencyLevel: clientProficiencyLevel, variety: requestedVariety, sessionId, missions: rawMissions, analyzeUserMessage, isSetup } = await request.json();
     // /tutor: also check and translate the student's message in this same call.
     const analyzeUser = analyzeUserMessage === true;
     // Speaking-track role-plays: goals the student should complete, tracked per reply.
@@ -129,8 +130,9 @@ export const POST: RequestHandler = async ({ request, locals }) => {
           level = normalizeCefrLevel(learnerContext.profile.proficiency_level);
         }
 
-        // Save user message without blocking the Gemini call
-        saveMessage(conversationId, 'user', null, message, null, null).catch(e =>
+        // Save user message without blocking the Gemini call. Role-play instructions
+        // aren't something the student said, so they stay out of the history.
+        if (isSetup !== true) saveMessage(conversationId, 'user', null, message, null, null).catch(e =>
           console.error('Error saving user message:', e)
         );
       } catch (contextError) {
@@ -205,12 +207,14 @@ EXAMPLES:
 After your Arabic response, you must also provide:
 1. An English translation of your response
 2. A transliteration (phonetic spelling using Latin letters) of your Arabic response
+3. "arabicTashkeel": ${TASHKEEL_FIELD}
 
 Format your response as JSON with this exact structure:
 {
   "arabic": "your Arabic response here",
   "english": "English translation here",
   "transliteration": "transliteration here",
+  "arabicTashkeel": "your Arabic response with tashkeel here",
   "wordAlignments": [
     { "arabic": "first Arabic word", "english": "its literal English meaning", "transliteration": "its transliteration" },
     { "arabic": "second Arabic word", "english": "its literal English meaning", "transliteration": "its transliteration" }
@@ -242,7 +246,7 @@ Also return "missionsDone": the numbers of EVERY goal the student has completed 
 
     const translationSchema = createTutorReplySchema({ missions: missions.length > 0, analyzeUser });
     type UserCheck = { arabic: string; english: string; transliteration: string; feedback: string; wordAlignments?: unknown[]; suggestedSentence?: { arabic: string; transliteration: string } };
-    type TutorReply = { arabic: string; english: string; transliteration: string; wordAlignments?: unknown[]; missionsDone?: number[]; userMessage?: UserCheck };
+    type TutorReply = { arabic: string; arabicTashkeel?: string; english: string; transliteration: string; wordAlignments?: unknown[]; missionsDone?: number[]; userMessage?: UserCheck };
     const ask = async (contents: string): Promise<TutorReply> => {
     const response = await generateContentWithRetry(ai, {
       model: "gemini-2.5-flash",
@@ -323,6 +327,7 @@ Also return "missionsDone": the numbers of EVERY goal the student has completed 
 
     return json({
       arabic: parsedResponse.arabic,
+      arabicTashkeel: withTashkeel(parsedResponse.arabic, parsedResponse.arabicTashkeel, parsedResponse.transliteration),
       english: parsedResponse.english,
       transliteration: parsedResponse.transliteration,
       wordAlignments: parsedResponse.wordAlignments || [],

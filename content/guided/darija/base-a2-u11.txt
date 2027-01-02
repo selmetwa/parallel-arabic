@@ -1,0 +1,127 @@
+# base-a2-u11 Favorite Hobbies (A2), guided.
+@partner Mouna | f
+
+@phrase hobby | هِوايَة | hiwaya | a hobby | هواية
+@phrase hobbies | هِوايات | hiwayat | hobbies | هوايات
+@phrase my-hobby | الْهِوايَة ديالي | l-hiwaya dyali | my hobby | الهواية ديالي
+@phrase many-hobbies | عَنْدي بْزّاف دْ الْهِوايات | 'andi bezzaf d l-hiwayat | I have a lot of hobbies | عندي بزاف د الهوايات ; عندي بزاف الهوايات ; عندي بزاف ديال الهوايات ; عندي هوايات بزاف
+@phrase i-like | كَنْبْغي | kan-bghi | I like, I love | كنبغي
+@phrase dont-like | ما كَنْبْغيش | ma kan-bghish | I don't like | ما كنبغيش ; ماكنبغيش ; مكنبغيش
+@phrase reading | الْقْرايَة | l-qraya | reading | القراية ; القراءة ; قراية
+@phrase like-reading | كَنْبْغي الْقْرايَة | kan-bghi l-qraya | I like reading | كنبغي القراية ; كنبغي القراءة
+@phrase cooking | الطّْياب | t-tyab | cooking | الطياب ; طياب
+@phrase like-cooking | كَنْبْغي الطّْياب | kan-bghi t-tyab | I like cooking | كنبغي الطياب
+@phrase no-cooking | ما كَنْبْغيش الطّْياب | ma kan-bghish t-tyab | I don't like cooking | ما كنبغيش الطياب ; ماكنبغيش الطياب ; مكنبغيش الطياب
+@phrase drawing | الرَّسْم | r-resm | drawing | الرسم ; رسم
+@phrase music | الْموسيقى | l-musiqa | music | الموسيقى
+@phrase love-music | كَنْموت عْلى الْموسيقى | kan-mut 'la l-musiqa | I'm crazy about music | كنموت على الموسيقى ; كنموت عالموسيقى
+@phrase travel | السّْفَر | s-sfer | travelling | السفر ; سفر
+@phrase like-travel | كَنْبْغي السّْفَر | kan-bghi s-sfer | I like travelling | كنبغي السفر
+@phrase photos | التَّصْوير | t-teswir | photography | التصوير ; تصوير
+@phrase hobby-photos | الْهِوايَة ديالي هِيَ التَّصْوير | l-hiwaya dyali hiya t-teswir | my hobby is photography | الهواية ديالي هي التصوير ; الهواية ديالي التصوير ; الهواية ديالي هي القراية ; الهواية ديالي هي الطياب ; الهواية ديالي هي الرسم ; الهواية ديالي هي الموسيقى ; الهواية ديالي هي السفر
+@phrase fav-q-f | شْنو هِيَ الْهِوايَة الْمُفَضَّلَة ديالَك؟ | shnu hiya l-hiwaya l-mufeddala dyalek? | what's your favourite hobby? | شنو هي الهواية المفضلة ديالك ; اشنو هي الهواية المفضلة ديالك ; أشنو هي الهواية المفضلة ديالك ; شنو الهواية المفضلة ديالك
+@phrase me-too | حَتّى أَنا | hetta ana | me too | حتى أنا ; حتى انا ; وحتى أنا
+@phrase mouna-reading | كَنْبْغي الْقْرايَة وَلاكِن ما كَنْبْغيش الْكْتابَة | kan-bghi l-qraya walakin ma kan-bghish l-ktaba | I like reading, but I don't like writing
+@phrase cook-q | واش كَتْبْغي الطّْياب؟ | wash kat-bghi t-tyab? | do you like cooking?
+@phrase mouna-travel | أَنا كَنْموت عْلى السّْفَر | ana kan-mut 'la s-sfer | I'm crazy about travelling
+@phrase but | وَلاكِن | walakin | but | ولكن ; ولاكن ; والاكن
+
+@section What do you do for fun?
+T: You're at a birthday party in Casablanca, and you only know the person whose birthday it is. Time to make a friend. A hobby. {hobby}
+YOU: hobby
+HELP: Three beats, with the weight on the middle one. {hobby:slow}
+T: And more than one. {hobbies}
+YOU: hobbies
+HELP: The ending gets longer, and closes with a T. {hobbies:slow}
+T: Say, I have a lot of hobbies.
+YOU: many-hobbies recall
+HELP: I have, a lot, of, the hobbies. {many-hobbies:slow}
+
+@section I like reading
+T: I like, and I love, are the same word. {i-like}
+NOTE: غ | A raspy sound, like a light gargle
+YOU: i-like
+HELP: The piece for I do, then B, and a light gargle. {i-like:slow}
+T: Reading. {reading}
+YOU: reading
+HELP: Start with the deep K and an R together. {reading:slow}
+T: So, I like reading.
+YOU: like-reading recall
+HELP: I like, and then, reading. {like-reading:slow}
+T: Cooking. {cooking}
+NOTE: ط | A heavy t. It makes the vowel after it sound darker
+YOU: cooking
+HELP: A heavy T, and then a Y. {cooking:slow}
+T: Which hobby is this, in English? {reading}
+ENG: reading | reading ; read ; books
+
+@section And I don't like it
+T: I don't like. Wrap it, with one piece in front and a sh sound at the end. {dont-like}
+YOU: dont-like
+HELP: Not, I like, and finish with sh. {dont-like:slow}
+T: Now, I don't like cooking.
+YOU: no-cooking recall
+HELP: I don't like, and then, cooking. {no-cooking:slow}
+T: But. Use it to join two sides of the story. {but}
+YOU: but
+HELP: Three beats, with a light K. {but:slow}
+T: Listen to this. What does she not like, in English? {mouna-reading}
+ENG: mouna-reading | writing ; write ; she doesn't like writing ; to write
+
+@section Art and music
+T: Drawing. {drawing}
+YOU: drawing
+HELP: The R at the start is held for a moment. {drawing:slow}
+T: Photography. {photos}
+NOTE: ص | A heavy s, further back in the mouth
+YOU: photos
+HELP: A heavy S in the middle, then a long E. {photos:slow}
+T: Music. {music}
+YOU: music
+T: When you like something a whole lot, you can say you die over it. I'm crazy about music. {love-music}
+YOU: love-music
+HELP: I die, over, music. {love-music:slow}
+T: Travelling. {travel}
+YOU: travel
+HELP: S and F, close together. {travel:slow}
+
+@section My hobby
+T: My hobby. {my-hobby}
+YOU: my-hobby
+HELP: The hobby, of mine. {my-hobby:slow}
+T: My hobby is photography. Put the word for she in the middle. It does the job of is. {hobby-photos}
+YOU: hobby-photos
+HELP: My hobby, she, photography. {hobby-photos:slow}
+T: What's your favourite hobby? You can ask a man or a woman like this. {fav-q-f}
+YOU: fav-q-f
+HELP: What is, the hobby, the favourite, of yours. {fav-q-f:slow}
+T: Me too. This is how friendships begin. {me-too}
+YOU: me-too
+HELP: Even, and then, I. {me-too:slow}
+
+@section Next to the cake
+T: Someone is standing by the cake, looking friendly. Her name is Mouna.
+M: {fav-q-f}
+T: Tell her your hobby is photography, or pick another one.
+YOU: hobby-photos recall
+HELP: My hobby, she, and then the hobby. {my-hobby}
+M: {cook-q}
+T: Say you like cooking.
+YOU: like-cooking recall
+HELP: I like, and then, cooking. {cooking}
+T: Now ask her. What's your favourite hobby?
+YOU: fav-q-f recall
+HELP: What is, the hobby, the favourite, of yours. {fav-q-f:slow}
+M: {mouna-travel}
+T: What is she crazy about, in English?
+ENG: mouna-travel | travelling ; traveling ; travel ; she loves travelling ; to travel
+T: Tell her you like travelling as well.
+YOU: like-travel recall
+HELP: I like, and then, travelling. {like-travel:slow}
+
+@section Getting to know Mouna
+T: The music is quieter now, and you can really talk. Tell her about yourself, honestly.
+T: You have two goals. Tell her what you like, and what you don't like. And ask about her favourite hobby. Say "help" if you get stuck.
+@mission like-reading | Say what you like
+@mission no-cooking | Say what you don't like
+@mission fav-q-f | Ask about her favourite hobby

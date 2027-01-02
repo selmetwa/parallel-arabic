@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { parseCommand } from './commands';
 import { Endpointer } from './endpointer';
-import { GuidedRunner, HearingError, lessonPhrases, matchesEnglish, MAX_ROLEPLAY_TURNS, type CommonLines, type GuidedIO } from './runner';
+import { GuidedRunner, HearingError, lessonPhrases, matchesEnglish, MAX_ROLEPLAY_TURNS, type CommonLines, type GuidedIO, type GuidedView } from './runner';
 import { guidedScriptSchema, type Ask, type GuidedStep, type Seg } from './types';
 import greetings from '$lib/data/guided/egyptian-arabic/eg-a1-u02.json';
 
@@ -28,7 +28,7 @@ const step = (...asks: Ask[]): GuidedStep => ({
 });
 
 /** `answers`: what the learner says each turn; null = silence, '' = unclear, an Error = can't check. */
-function setup(answers: (string | null | Error)[], replies: { arabic: string; missionsDone: number[] }[] = [], phrases: string[] = []) {
+function setup(answers: (string | null | Error)[], replies: { arabic: string; arabicTashkeel?: string; missionsDone: number[] }[] = [], phrases: string[] = []) {
 	const log: string[] = [];
 	const queue = [...answers];
 	let next: string | Error = '';
@@ -49,8 +49,9 @@ function setup(answers: (string | null | Error)[], replies: { arabic: string; mi
 		converse: async () => ({ english: '', transliteration: '', ...(replies.shift() ?? { arabic: '?', missionsDone: [] }) }),
 		waitForTap: async () => void log.push('TAP')
 	};
-	const runner = new GuidedRunner(io, common, 'egyptian-arabic', { onView: () => {} }, phrases);
-	return { runner, log, left: queue, signal: new AbortController().signal };
+	const views: Partial<GuidedView>[] = [];
+	const runner = new GuidedRunner(io, common, 'egyptian-arabic', { onView: (patch) => void views.push(patch) }, phrases);
+	return { runner, log, views, left: queue, signal: new AbortController().signal };
 }
 
 describe('guided asks', () => {
@@ -182,6 +183,18 @@ describe('guided role-play', () => {
 		);
 		await runner.run(scene, 0, signal);
 		expect(log).toEqual(['mona:1', 'mona:2', 'youCouldSay', 'hint1', 'mona:3', 'roleplayDone']);
+	});
+
+	it('keeps every line that was said, and voices the reply with its vowels', async () => {
+		const { runner, log, views, signal } = setup(
+			['أنا اسمي سام'],
+			[{ arabic: 'اهلا', arabicTashkeel: 'أَهْلا', missionsDone: [] }, { arabic: 'تمام', missionsDone: [0, 1] }]
+		);
+		await runner.run(scene, 0, signal);
+		expect(log).toContain('mona:أَهْلا');
+		expect(views.filter((v) => v.lines).at(-1)?.lines?.map((l) => [l.role, l.arabic])).toEqual([
+			['assistant', 'اهلا'], ['user', 'أنا اسمي سام'], ['assistant', 'تمام']
+		]);
 	});
 
 	it('ends after the turn limit even when no goal is done', async () => {

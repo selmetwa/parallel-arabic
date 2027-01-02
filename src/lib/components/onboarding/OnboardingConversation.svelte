@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { arabicFor } from '$lib/stores/tashkeel.svelte';
 	import { fade, fly } from 'svelte/transition';
 	import { cubicOut } from 'svelte/easing';
 	import AudioButton from '$lib/components/AudioButton.svelte';
@@ -284,12 +285,12 @@
 						🎤 Your turn
 					</span>
 				{/if}
-				<p class="font-bold text-text-300 text-3xl mt-4 mb-2" dir="rtl" lang="ar">{currentLine.arabic}</p>
+				<p class="font-bold text-text-300 text-3xl mt-4 mb-2" dir="rtl" lang="ar">{arabicFor(currentLine.arabicTashkeel)}</p>
 				<p class="text-lg text-text-200 mb-1">{currentLine.transliteration}</p>
 				<p class="text-sm text-text-200 mb-5">{currentLine.english}</p>
 				{#if mode !== 'read'}
 					<div class="flex justify-center">
-						<AudioButton text={currentLine.arabic} {dialect} bypassPaywall>Hear Audio</AudioButton>
+						<AudioButton text={currentLine.arabicTashkeel} {dialect} bypassPaywall>Hear Audio</AudioButton>
 					</div>
 				{/if}
 			</div>

@@ -1,0 +1,116 @@
+# base-a2-u15 Health and Illness (A2), guided.
+@partner Zaid | m
+
+@phrase sick | آني مَريض | aani mareedh | I'm sick (said by a man) | اني مريض ; انا مريض ; اني مريضة ; انا مريضة ; آني مريضة ; مريض ; مريضة
+@phrase sick-f | آني مَريضَة | aani mareedha | I'm sick (said by a woman)
+@phrase fever | حَرارَة | 7araara | a fever | حرارة ; حراره
+@phrase have-fever | عِنْدي حَرارَة | 3indi 7araara | I have a fever | عندي حرارة ; عندي حراره
+@phrase throat | بَلْعومي | bal3oomi | my throat | بلعومي
+@phrase pain-throat | عِنْدي وَجَع بِبَلْعومي | 3indi waja3 b-bal3oomi | I have pain in my throat | عندي وجع ببلعومي ; عندي وجع بلعومي
+@phrase cough | دا أَكُحّ | da-aku77 | I'm coughing | دا اكح ; داكح ; اكح
+@phrase since-yesterday | مِن الْبارْحَة | min il-baar7a | since yesterday | من البارحة ; من البارحه
+@phrase fever-yesterday | عِنْدي حَرارَة مِن الْبارْحَة | 3indi 7araara min il-baar7a | I've had a fever since yesterday | عندي حرارة من البارحة ; عندي حراره من البارحه
+@phrase since-when | مِن يَمْتى؟ | min yamta? | since when? | من يمتى ; من يمته ; من شوكت
+@phrase medicine | دَوا | dawa | medicine | دوا ; دواء ; دوه
+@phrase need-medicine | أَريد دَوا | areed dawa | I want medicine | اريد دوا ; اريد دواء ; اريد دوه
+@phrase from-pharmacy | مِن الصَّيْدَلِيَّة | min is-saydaliyya | from the pharmacy | من الصيدلية ; من الصيدليه
+@phrase doctor | دِكْتور | diktoor | a doctor | دكتور
+@phrase must-doctor | لازِم أَشوف دِكْتور | laazim ashoof diktoor | I have to see a doctor | لازم اشوف دكتور
+@phrase look-tired | مْبَيِّن عَليك تَعْبان | mbayyin 3aleek ta3baan | you look tired (to a man)
+@phrase wrong-q | شْصايِر وِيّاك؟ | shsaayir wiyyaak? | what's going on with you? (to a man)
+@phrase pharm-down | أَكو صَيْدَلِيَّة جَوَّه | aku saydaliyya jawwa | there's a pharmacy downstairs
+@phrase go-home | روح لِلْبيت وْإِرْتاح | roo7 lil-beet w-irtaa7 | go home and rest (to a man)
+@phrase salamtak | سَلامْتَك | salaamtak | get well soon (to a man)
+@phrase allah-salmik | الله يْسَلّْمَك | allah ysallmak | God keep you safe (to a man) | الله يسلمك
+
+@section How do you feel?
+T: You're at work in Baghdad, and your head is full of cotton. Everyone can see it. First, I'm sick. A man says {sick} And a woman says {sick-f} Say the one that fits you.
+YOU: sick
+HELP: It ends with a dark TH. {sick:slow}
+T: A fever. It's also the word for heat. {fever}
+NOTE: ح | A strong, breathy h
+YOU: fever
+HELP: A breath, and then two light R sounds. {fever:slow}
+T: So, I have a fever?
+YOU: have-fever recall
+HELP: I have, and then, a fever. {have-fever:slow}
+
+@section A sore throat
+T: My throat. Fittingly, there's a throat letter in it. {throat}
+YOU: throat
+T: I have pain in my throat. {pain-throat}
+NOTE: ع | Two squeezes, one in the second word and one in the last
+YOU: pain-throat
+HELP: I have, pain, in my throat. {pain-throat:slow}
+T: I'm coughing. The word even sounds a bit like a cough. {cough}
+YOU: cough
+HELP: The first beat means right now. Then a K, and two breathy Hs. {cough:slow}
+T: What does this mean, in English? {have-fever}
+ENG: have-fever | i have a fever ; a fever ; fever ; i have fever ; i've got a fever ; temperature ; i have a temperature
+
+@section Since when?
+T: Since yesterday. {since-yesterday}
+YOU: since-yesterday
+HELP: From, yesterday. {since-yesterday:slow}
+T: In Arabic, you say, I have a fever from yesterday. No special tense.
+YOU: fever-yesterday recall
+HELP: I have a fever, and then, from yesterday. {fever-yesterday:slow}
+T: Since when? You'll hear this from every doctor and every aunt. {since-when}
+YOU: since-when
+
+@section Medicine
+T: Medicine. {medicine}
+YOU: medicine
+T: I want medicine.
+YOU: need-medicine recall
+HELP: I want, and then, medicine. {need-medicine:slow}
+T: From the pharmacy. {from-pharmacy}
+YOU: from-pharmacy
+HELP: From, the pharmacy. {from-pharmacy:slow}
+T: Pharmacists here do a lot more than sell pills. Many people ask them first, and only see a doctor if it gets worse.
+T: And before the medicine, somebody will tell you to drink hot lemon tea. It's not a suggestion.
+
+@section See a doctor
+T: A doctor. {doctor}
+YOU: doctor
+T: I have to see a doctor. {must-doctor}
+YOU: must-doctor
+HELP: Must, I see, a doctor. {must-doctor:slow}
+T: Say it again, from memory.
+YOU: must-doctor recall
+HELP: Must, I see, a doctor. {doctor}
+
+@section Zaid notices
+T: Zaid sits at the desk next to yours. He has stopped typing, and he's looking at you.
+M: {look-tired}
+T: Tell him you're sick.
+YOU: sick recall
+HELP: I, and then, sick. {sick:slow}
+M: {wrong-q}
+T: Say you have a fever.
+YOU: have-fever recall
+HELP: I have, a fever. {fever}
+M: {since-when}
+T: Tell him, since yesterday.
+YOU: since-yesterday recall
+HELP: From, yesterday. {since-yesterday:slow}
+M: {pharm-down}
+T: Where's the pharmacy, in English?
+ENG: pharm-down | downstairs ; down ; below ; it's downstairs ; there's a pharmacy downstairs ; under ; down stairs
+T: You feel really bad. Say you have to see a doctor.
+YOU: must-doctor recall
+HELP: Must, I see, a doctor. {must-doctor:slow}
+M: {go-home}
+T: He gave you two orders. Name one of them, in English.
+ENG: go-home | go home ; rest ; home ; go home and rest ; relax
+M: {salamtak}
+T: He wished you good health. Answer him. {allah-salmik}
+YOU: allah-salmik
+HELP: God, keep you safe. {allah-salmik:slow}
+
+@section The next morning
+T: You came back to work too early, and Zaid isn't happy about it. Tell him how you really feel.
+T: You have two goals. Say what hurts, and since when. Then ask about a doctor, a pharmacy, or medicine. Say "help" if you need it.
+@mission pain-throat | Say what hurts
+@mission fever-yesterday | Say how long you've been ill
+@mission need-medicine | Ask about medicine or a doctor

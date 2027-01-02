@@ -1,0 +1,127 @@
+# base-a2-u05 Sports (A2), guided.
+@partner Yassine | m
+
+@phrase sport | الرِّياضَة | r-riyada | sport | الرياضة ; رياضة
+@phrase love-sport | كَنْبْغي الرِّياضَة | kan-bghi r-riyada | I love sport | كنبغي الرياضة ; كتعجبني الرياضة ; كيعجبني الرياضة
+@phrase football | الْكورَة | l-kura | football | الكورة ; الكرة ; كورة
+@phrase basketball | الْباسْكيط | l-baskit | basketball | الباسكيط ; الباسكت ; باسكيط
+@phrase swimming | الْعومان | l-'uman | swimming | العومان ; العوم ; السباحة
+@phrase running | الْجْرا | l-jra | running | الجرا ; الجري ; الجرى
+@phrase i-play | كَنْلْعَب | kan-l'eb | I play | كنلعب
+@phrase play-football | كَنْلْعَب الْكورَة | kan-l'eb l-kura | I play football | كنلعب الكورة ; كنلعب الكرة ; كنلعب كورة
+@phrase what-play-q | شْنو كَتْلْعَب؟ | shnu kat-l'eb? | what do you play? (to a man) | شنو كتلعب ; اشنو كتلعب ; أشنو كتلعب
+@phrase favourite | الرِّياضَة الْمُفَضَّلَة ديالي | r-riyada l-mufeddala dyali | my favourite sport | الرياضة المفضلة ديالي
+@phrase fav-swim | الرِّياضَة الْمُفَضَّلَة ديالي هِيَ الْعومان | r-riyada l-mufeddala dyali hiya l-'uman | my favourite sport is swimming | الرياضة المفضلة ديالي هي العومان ; الرياضة المفضلة ديالي العومان ; الرياضة المفضلة ديالي هي السباحة ; الرياضة المفضلة ديالي هي الكورة ; الرياضة المفضلة ديالي هي
+@phrase exercise | كَنْتْمَرَّن | kan-tmerren | I exercise | كنتمرن ; كندير الرياضة
+@phrase every-day | كُلّ نْهار | kull nhar | every day | كل نهار ; كل يوم
+@phrase exercise-daily | كَنْتْمَرَّن كُلّ نْهار | kan-tmerren kull nhar | I exercise every day | كنتمرن كل نهار ; كنتمرن كل يوم ; كل نهار كنتمرن
+@phrase not-sport | ما كَنْديرْش الرِّياضَة | ma kan-dirsh r-riyada | I don't do any sport | ما كنديرش الرياضة ; ماكنديرش الرياضة ; مكنديرش الرياضة
+@phrase match | الْماتْش | l-matsh | the match | الماتش ; الماطش
+@phrase come-match | غادي نْجي لْ الْماتْش | ghadi nji l l-matsh | I'll come to the match | غادي نجي للماتش ; غادي نجي الماتش ; نجي للماتش ; غادي نجي لماتش
+@phrase gym | لاصال | lasal | the gym | لاصال ; لا صال ; لاسال ; صال
+@phrase go-gym | بْغيت نْمْشي لْ لاصال | bghit nmshi l lasal | I want to go to the gym | بغيت نمشي لاصال ; بغيت نمشي للاصال ; بغيت نمشي ل لاصال ; بغيت نمشي لا صال ; بغيت نمشي لاسال ; بغيت نمشي للصال
+@phrase you-like-sport | واش كَتْبْغي الرِّياضَة؟ | wash kat-bghi r-riyada? | do you like sport?
+@phrase yas-plays | كَنْلْعَب الْباسْكيط وْ كَنْتْمَرَّن كُلّ نْهار | kan-l'eb l-baskit u kan-tmerren kull nhar | I play basketball and I exercise every day
+@phrase come-inv | أَجي لْ الْماتْش نْهار السَّبْت | aji l l-matsh nhar s-sebt | come to the match on Saturday (to a man)
+@phrase gym-six | لاصال كَتْحَلّ مْعَ السَّتَّة دْ الصّْباح | lasal kat-hell m'a s-setta d s-sbah | the gym opens at six in the morning
+@phrase evening | في الْعْشِيَّة | f l-'shiya | in the evening
+@phrase gym-evening | بْغيت نْمْشي لْ لاصال في الْعْشِيَّة | bghit nmshi l lasal f l-'shiya | I want to go to the gym in the evening | بغيت نمشي لاصال فالعشية ; بغيت نمشي للاصال فالعشية ; بغيت نمشي لا صال فالعشية ; بغيت نمشي لاصال في العشية ; بغيت نمشي فالعشية ; بغيت نمشي لاسال فالعشية
+
+@section Do you like sport?
+T: Your colleague Yassine does every sport there is, and he'd love some company. Sport. {sport}
+NOTE: ض | A heavy d. The tongue is wide, and the vowel sounds darker
+YOU: sport
+HELP: End with a heavy D and an open A. {sport:slow}
+T: I love sport. {love-sport}
+YOU: love-sport
+HELP: I love, and then, the sport. {love-sport:slow}
+T: Football. It's simply, the ball, because in Morocco there's only one ball that matters. {football}
+YOU: football
+HELP: A light K, and a long oo sound, as in moon. {football:slow}
+T: In twenty twenty-two Morocco reached the semi-finals of the World Cup, and people here still talk about it every day.
+
+@section More sports
+T: Swimming. {swimming}
+NOTE: ع | Squeeze low in your throat, right after the l
+YOU: swimming
+HELP: Three beats, and the first has a squeeze. {swimming:slow}
+T: Running. {running}
+YOU: running
+HELP: It's short. A soft J and an R, pressed together. {running:slow}
+T: Basketball. {basketball}
+YOU: basketball
+HELP: Just the first half of the English word. {basketball:slow}
+T: Which sport is this, in English? {running}
+ENG: running | running ; run ; jogging
+
+@section I play
+T: I play. {i-play}
+NOTE: ع | Squeeze low in your throat, in the middle
+YOU: i-play
+HELP: A squeeze right after the L. {i-play:slow}
+T: Now try, I play football.
+YOU: play-football recall
+HELP: I play, and then, football. {play-football:slow}
+T: What do you play? {what-play-q}
+YOU: what-play-q
+HELP: What, and then, you play. {what-play-q:slow}
+T: And if the honest answer is nothing at all, say, I don't do any sport. {not-sport}
+YOU: not-sport
+HELP: Wrap the verb: not, I do, sh. And then, sport. {not-sport:slow}
+
+@section My favourite sport
+T: My favourite sport. {favourite}
+YOU: favourite
+HELP: The sport, the preferred one, of mine. {favourite:slow}
+T: Now just add the sport, and you have a full sentence. My favourite sport is swimming. {fav-swim}
+YOU: fav-swim
+HELP: The start you know, then she, and then, swimming. {fav-swim:slow}
+T: Now use your own favourite, or stay with swimming.
+YOU: fav-swim recall
+HELP: My favourite sport, and then the sport. {favourite}
+
+@section Training
+T: I exercise. {exercise}
+YOU: exercise
+HELP: Lean on the R. {exercise:slow}
+T: Every day. {every-day}
+YOU: every-day
+HELP: Every, and then day. {every-day:slow}
+T: So, I exercise every day?
+YOU: exercise-daily recall
+HELP: I exercise, every day. {exercise-daily:slow}
+T: The gym. It comes from French, like a lot of modern life in Morocco. {gym}
+YOU: gym
+HELP: Two open beats, and a heavy S. {gym:slow}
+T: I want to go to the gym. {go-gym}
+YOU: go-gym
+HELP: I want, I go, to the gym. {go-gym:slow}
+
+@section Yassine doesn't take no
+T: You're at the coffee machine, and here he comes, in running shoes.
+M: {you-like-sport}
+YOU: love-sport recall
+HELP: I love, the sport. {sport}
+M: {yas-plays}
+T: Which sport does he play, in English?
+ENG: yas-plays | basketball ; he plays basketball ; basket ball
+T: The match. It's the English word, and everyone uses it. {match}
+YOU: match
+HELP: The word for the, and then match. {match:slow}
+M: {come-inv}
+T: What's he inviting you to, in English?
+ENG: come-inv | the match ; a match ; match ; the game ; a game ; a match on saturday ; the match on saturday ; saturday's match
+T: Be a good colleague. Say you'll come. {come-match}
+YOU: come-match
+HELP: I'll come, to the match. {come-match:slow}
+M: {gym-six}
+T: Six in the morning. No. Tell him you want to go in the evening. {evening}
+YOU: gym-evening recall
+HELP: I want to go to the gym, in the evening. {gym-evening:slow}
+
+@section Making a plan with Yassine
+T: Yassine has his calendar open. Talk to him about what you really like.
+T: You have two goals. Tell him your favourite sport, or what you play. Then agree to go to the gym or a match, or find a good excuse. Say "help" if you get stuck.
+@mission fav-swim | Say your favourite sport
+@mission play-football | Say what you play or do
+@mission go-gym | Agree on the gym or a match

@@ -9,7 +9,7 @@
 		'There’s no Android app in the store yet. On Android you use the website, which you can add to your home screen.',
 		'It needs an internet connection.',
 		'The tutor checks whether you were understood. It doesn’t grade how native you sound.',
-		'Our Moroccan course is shorter than the others, and voice-led lessons are only in Egyptian and Levantine so far.'
+		'Our Moroccan course is shorter than the others, and voice-led lessons aren’t in Saudi Arabic yet.'
 	];
 </script>
 
@@ -109,8 +109,8 @@
 			<div>
 				<h2 class="title">See for yourself</h2>
 				<p class="body">
-					<a class="link" href={resolve('/speak-arabic-with-ai')}>Play a voice-led lesson</a> in Egyptian
-					or Levantine, <a class="link" href={resolve('/arabic-dialects')}>compare the dialects</a> side
+					<a class="link" href={resolve('/speak-arabic-with-ai')}>Play a voice-led lesson</a> in Egyptian,
+					Levantine or Modern Standard, <a class="link" href={resolve('/arabic-dialects')}>compare the dialects</a> side
 					by side, or look up a phrase in the
 					<a class="link" href={resolve('/how-to-say')}>phrasebook</a>. You don’t need an account for any
 					of them.

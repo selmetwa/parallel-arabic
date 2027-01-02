@@ -1,4 +1,5 @@
 import { fixQafTransliterations } from '$lib/utils/qaf-transliteration';
+import { TASHKEEL_FIELD, withTashkeel } from '$lib/utils/tashkeel-from-translit';
 import { error, json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { env } from '$env/dynamic/private';
@@ -74,6 +75,7 @@ Produce two things:
 
 For EVERY item (in both lists) provide:
 - "arabic": the word/phrase/sentence in ${dialectName} (beginner-appropriate).
+- "arabicTashkeel": ${TASHKEEL_FIELD}.
 - "transliteration": Latin-letter transliteration.
 - "english": the English meaning.
 - "teachingLine": one short, warm sentence a tutor would say out loud to introduce it. For vocab, name the English meaning and the transliteration, e.g. "The word for 'my name' is 'ismi'." For sentences, e.g. "Now try a full sentence: 'ana ismi Sara' — 'My name is Sara'." One sentence, no quotes around the whole line.
@@ -81,10 +83,10 @@ For EVERY item (in both lists) provide:
 Respond as JSON with this exact shape:
 {
   "vocab": [
-    { "arabic": "...", "transliteration": "...", "english": "...", "teachingLine": "..." }
+    { "arabic": "...", "arabicTashkeel": "...", "transliteration": "...", "english": "...", "teachingLine": "..." }
   ],
   "sentences": [
-    { "arabic": "...", "transliteration": "...", "english": "...", "teachingLine": "..." }
+    { "arabic": "...", "arabicTashkeel": "...", "transliteration": "...", "english": "...", "teachingLine": "..." }
   ]
 }`;
 
@@ -110,7 +112,10 @@ Respond as JSON with this exact shape:
 
     const parsed = fixQafTransliterations(parseJsonFromGeminiResponse(responseContent, zodSchema), dialect);
 
-    return json({ vocab: parsed.vocab, sentences: parsed.sentences });
+    const marked = (items: typeof parsed.vocab) =>
+      items.map((w) => ({ ...w, arabicTashkeel: withTashkeel(w.arabic, w.arabicTashkeel, w.transliteration) }));
+
+    return json({ vocab: marked(parsed.vocab), sentences: marked(parsed.sentences) });
   } catch (e) {
     console.error('Scenario intro error:', e);
     if (e instanceof GeminiApiError && e.is503) {

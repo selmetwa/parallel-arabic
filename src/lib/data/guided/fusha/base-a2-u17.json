@@ -1,0 +1,1598 @@
+{
+	"topicId": "base-a2-u17",
+	"dialect": "fusha",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "A table for two",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "75a9c4f5c2c947b2",
+							"text": "Tonight we're going out. You've ordered lunch at a tiny family place, but this is a real restaurant, with candles. When you walk in, say",
+							"lang": "en"
+						},
+						{
+							"clip": "10ca12cf4f5fe8e0",
+							"text": "طَاوِلَةٌ لِشَخْصَيْنْ، مِنْ فَضْلِكْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "طاولة لشخصين، من فضلك",
+						"arabicTashkeel": "طَاوِلَةٌ لِشَخْصَيْنْ، مِنْ فَضْلِكْ",
+						"transliteration": "ṭāwilatun li-shakhṣayn, min faḍlik",
+						"english": "a table for two, please"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "05fe76d7f23c790d",
+							"text": "For two people is one word, thanks to that special ending for two.",
+							"lang": "en"
+						},
+						{
+							"clip": "063f8b517a9ab456",
+							"text": "طَاوِلَةٌ لِشَخْصَيْنْ، مِنْ فَضْلِكْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "طاولة لشخصين، من فضلك",
+						"arabicTashkeel": "طَاوِلَةٌ لِشَخْصَيْنْ، مِنْ فَضْلِكْ",
+						"transliteration": "ṭāwilatun li-shakhṣayn, min faḍlik",
+						"english": "a table for two, please"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "طاولة لشخصين، من فضلك",
+							"arabicTashkeel": "طَاوِلَةٌ لِشَخْصَيْنْ، مِنْ فَضْلِكْ",
+							"transliteration": "ṭāwilatun li-shakhṣayn, min faḍlik",
+							"english": "a table for two, please"
+						},
+						"accept": [
+							"طاولة لشخصين، من فضلك",
+							"طاولة لشخصين",
+							"أريد طاولة لشخصين",
+							"طاولة لاثنين",
+							"أريد طاولة لشخصين من فضلك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "10ca12cf4f5fe8e0",
+							"text": "طَاوِلَةٌ لِشَخْصَيْنْ، مِنْ فَضْلِكْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "063f8b517a9ab456",
+							"text": "طَاوِلَةٌ لِشَخْصَيْنْ، مِنْ فَضْلِكْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ce35a909a2a56ea0",
+							"text": "It means: a table for two, please.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "6a14ed1c31b97f97",
+								"text": "طَاوِلَةٌ",
+								"lang": "ar"
+							},
+							{
+								"clip": "18030d1b3fafb13f",
+								"text": "لِشَخْصَيْنْ،",
+								"lang": "ar"
+							},
+							{
+								"clip": "7e2230282796beff",
+								"text": "مِنْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "108ee5aa08039462",
+								"text": "فَضْلِكْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ce567bb6ece1981f",
+								"text": "A table, for two people, please.",
+								"lang": "en"
+							},
+							{
+								"clip": "063f8b517a9ab456",
+								"text": "طَاوِلَةٌ لِشَخْصَيْنْ، مِنْ فَضْلِكْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6d554f78b2ffe403",
+							"text": "Then ask for the menu. It's the list of food.",
+							"lang": "en"
+						},
+						{
+							"clip": "075e812a3bb8582a",
+							"text": "قَائِمَةُ الطَّعَامْ، مِنْ فَضْلِكْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قائمة الطعام، من فضلك",
+						"arabicTashkeel": "قَائِمَةُ الطَّعَامْ، مِنْ فَضْلِكْ",
+						"transliteration": "qāʾimatu ṭ-ṭaʿām, min faḍlik",
+						"english": "the menu, please"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قائمة الطعام، من فضلك",
+							"arabicTashkeel": "قَائِمَةُ الطَّعَامْ، مِنْ فَضْلِكْ",
+							"transliteration": "qāʾimatu ṭ-ṭaʿām, min faḍlik",
+							"english": "the menu, please"
+						},
+						"accept": [
+							"قائمة الطعام، من فضلك",
+							"قائمة الطعام",
+							"أريد قائمة الطعام",
+							"المنيو من فضلك",
+							"أريد قائمة الطعام من فضلك",
+							"القائمة من فضلك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "075e812a3bb8582a",
+							"text": "قَائِمَةُ الطَّعَامْ، مِنْ فَضْلِكْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d7e6c6b12bd267be",
+							"text": "قَائِمَةُ الطَّعَامْ، مِنْ فَضْلِكْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "867f54c4ecb64774",
+							"text": "It means: the menu, please.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "578e214fb59adebe",
+								"text": "قَائِمَةُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "cf3f71acdc7b3b3f",
+								"text": "الطَّعَامْ،",
+								"lang": "ar"
+							},
+							{
+								"clip": "7e2230282796beff",
+								"text": "مِنْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "108ee5aa08039462",
+								"text": "فَضْلِكْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f88360f863997154",
+								"text": "List, with a T, the food, please.",
+								"lang": "en"
+							},
+							{
+								"clip": "d7e6c6b12bd267be",
+								"text": "قَائِمَةُ الطَّعَامْ، مِنْ فَضْلِكْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "What do you have?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "a9b21e87002c2c0a",
+							"text": "Formal Arabic has another way to say have, and you'll hear it in restaurants and hotels. Do you have soup?",
+							"lang": "en"
+						},
+						{
+							"clip": "5fa58e7f44cdbd35",
+							"text": "هَلْ لَدَيْكُمْ حَسَاءْ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هل لديكم حساء؟",
+						"arabicTashkeel": "هَلْ لَدَيْكُمْ حَسَاءْ؟",
+						"transliteration": "hal ladaykum ḥasāʾ?",
+						"english": "do you have soup?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هل لديكم حساء؟",
+							"arabicTashkeel": "هَلْ لَدَيْكُمْ حَسَاءْ؟",
+							"transliteration": "hal ladaykum ḥasāʾ?",
+							"english": "do you have soup?"
+						},
+						"accept": [
+							"هل لديكم حساء؟",
+							"هل عندكم حساء",
+							"هل لديكم شوربة",
+							"هل عندكم شوربة",
+							"لديكم حساء"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5fa58e7f44cdbd35",
+							"text": "هَلْ لَدَيْكُمْ حَسَاءْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b10e74461f64d067",
+							"text": "هَلْ لَدَيْكُمْ حَسَاءْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4ea7f25997c97eb9",
+							"text": "It means: do you have soup?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "26dc7fbf32466eda",
+								"text": "هَلْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "b315be9543c365ca",
+								"text": "لَدَيْكُمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "a5d64444ad217ccc",
+								"text": "حَسَاءْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "23629acb62bfa3a3",
+								"text": "The question word, you all have, soup.",
+								"lang": "en"
+							},
+							{
+								"clip": "b10e74461f64d067",
+								"text": "هَلْ لَدَيْكُمْ حَسَاءْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "609adcdcc8f2fb5c",
+							"text": "Now ask if they have salad.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "هل لديكم سلطة؟",
+						"arabicTashkeel": "هَلْ لَدَيْكُمْ سَلَطَةْ؟",
+						"transliteration": "hal ladaykum salaṭa?",
+						"english": "do you have salad?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هل لديكم سلطة؟",
+							"arabicTashkeel": "هَلْ لَدَيْكُمْ سَلَطَةْ؟",
+							"transliteration": "hal ladaykum salaṭa?",
+							"english": "do you have salad?"
+						},
+						"accept": [
+							"هل لديكم سلطة؟",
+							"هل عندكم سلطة",
+							"لديكم سلطة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "a462dede8954fbf7",
+							"text": "هَلْ لَدَيْكُمْ سَلَطَةْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f97a439f6d1e6f52",
+							"text": "هَلْ لَدَيْكُمْ سَلَطَةْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7832172f7698d71b",
+							"text": "It means: do you have salad?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "26dc7fbf32466eda",
+								"text": "هَلْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "b315be9543c365ca",
+								"text": "لَدَيْكُمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "0c4a622ccdc34d0a",
+								"text": "سَلَطَةْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "41aab95a21cb8786",
+								"text": "The start is the same, and the last word is salad.",
+								"lang": "en"
+							},
+							{
+								"clip": "f97a439f6d1e6f52",
+								"text": "هَلْ لَدَيْكُمْ سَلَطَةْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "I'll have",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c0b64f75aa8c72cb",
+							"text": "When you've made up your mind, say, I'll have the fish.",
+							"lang": "en"
+						},
+						{
+							"clip": "7965f377c26784b2",
+							"text": "سَآخُذُ السَّمَكْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "سآخذ السمك",
+						"arabicTashkeel": "سَآخُذُ السَّمَكْ",
+						"transliteration": "sa-ākhudhu s-samak",
+						"english": "I'll have the fish"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fecaaf05ee311d86",
+							"text": "The S at the very front is what makes it the future. That's all it takes, one little sound.",
+							"lang": "en"
+						},
+						{
+							"clip": "c314aca01b6c4089",
+							"text": "سَآخُذُ السَّمَكْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "سآخذ السمك",
+						"arabicTashkeel": "سَآخُذُ السَّمَكْ",
+						"transliteration": "sa-ākhudhu s-samak",
+						"english": "I'll have the fish"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "سآخذ السمك",
+							"arabicTashkeel": "سَآخُذُ السَّمَكْ",
+							"transliteration": "sa-ākhudhu s-samak",
+							"english": "I'll have the fish"
+						},
+						"accept": [
+							"سآخذ السمك",
+							"أريد السمك",
+							"سآخذ سمك",
+							"سآخذ السمك من فضلك",
+							"آخذ السمك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7965f377c26784b2",
+							"text": "سَآخُذُ السَّمَكْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c314aca01b6c4089",
+							"text": "سَآخُذُ السَّمَكْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ab44a22f2a7a5814",
+							"text": "It means: I'll have the fish.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "124461fadc138b6d",
+								"text": "سَآخُذُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "6179627741b0288a",
+								"text": "السَّمَكْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7f4670ac20aeedb2",
+								"text": "I will take, and then the fish.",
+								"lang": "en"
+							},
+							{
+								"clip": "c314aca01b6c4089",
+								"text": "سَآخُذُ السَّمَكْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c8e3c716cb207ec9",
+							"text": "Your friend would rather have chicken. Order it.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "سآخذ الدجاج",
+						"arabicTashkeel": "سَآخُذُ الدَّجَاجْ",
+						"transliteration": "sa-ākhudhu d-dajāj",
+						"english": "I'll have the chicken"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "سآخذ الدجاج",
+							"arabicTashkeel": "سَآخُذُ الدَّجَاجْ",
+							"transliteration": "sa-ākhudhu d-dajāj",
+							"english": "I'll have the chicken"
+						},
+						"accept": [
+							"سآخذ الدجاج",
+							"أريد الدجاج",
+							"سآخذ دجاج",
+							"آخذ الدجاج",
+							"سآخذ الدجاج من فضلك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "6c3c0766fed3a473",
+							"text": "سَآخُذُ الدَّجَاجْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8606416f69cea1f6",
+							"text": "سَآخُذُ الدَّجَاجْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3039c2a579560d82",
+							"text": "It means: I'll have the chicken.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "124461fadc138b6d",
+								"text": "سَآخُذُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "bb6ab95044a9cf3f",
+								"text": "الدَّجَاجْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "9ba586dd6b586a60",
+								"text": "I will take, and then the chicken.",
+								"lang": "en"
+							},
+							{
+								"clip": "8606416f69cea1f6",
+								"text": "سَآخُذُ الدَّجَاجْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Something to drink",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "be2aa619814bad97",
+							"text": "Orange juice.",
+							"lang": "en"
+						},
+						{
+							"clip": "5bbd2f2d24b48b95",
+							"text": "عَصِيرُ بُرْتُقَالْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عصير برتقال",
+						"arabicTashkeel": "عَصِيرُ بُرْتُقَالْ",
+						"transliteration": "ʿaṣīru burtuqāl",
+						"english": "orange juice"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عصير برتقال",
+							"arabicTashkeel": "عَصِيرُ بُرْتُقَالْ",
+							"transliteration": "ʿaṣīru burtuqāl",
+							"english": "orange juice"
+						},
+						"accept": [
+							"عصير برتقال",
+							"عصير البرتقال",
+							"أريد عصير برتقال",
+							"عصير برتقال من فضلك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5bbd2f2d24b48b95",
+							"text": "عَصِيرُ بُرْتُقَالْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e06981937b9226b5",
+							"text": "عَصِيرُ بُرْتُقَالْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ba7e192bbf640b9a",
+							"text": "It means: orange juice.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7da13a9c93ac267b",
+								"text": "عَصِيرُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "794d247cf8bc986a",
+								"text": "بُرْتُقَالْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ecf141fc1c668ce7",
+								"text": "Juice, and then orange.",
+								"lang": "en"
+							},
+							{
+								"clip": "e06981937b9226b5",
+								"text": "عَصِيرُ بُرْتُقَالْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1178e560075239dc",
+							"text": "And for later, coffee without sugar.",
+							"lang": "en"
+						},
+						{
+							"clip": "0c84e6a6b013625d",
+							"text": "قَهْوَةٌ بِدُونِ سُكَّرْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قهوة بدون سكر",
+						"arabicTashkeel": "قَهْوَةٌ بِدُونِ سُكَّرْ",
+						"transliteration": "qahwatun bi-dūni sukkar",
+						"english": "coffee without sugar"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "23094d7be7ee2c7c",
+							"text": "The word for sugar traveled from Arabic into half the languages of Europe.",
+							"lang": "en"
+						},
+						{
+							"clip": "c760d83601b28d63",
+							"text": "قَهْوَةٌ بِدُونِ سُكَّرْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قهوة بدون سكر",
+						"arabicTashkeel": "قَهْوَةٌ بِدُونِ سُكَّرْ",
+						"transliteration": "qahwatun bi-dūni sukkar",
+						"english": "coffee without sugar"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قهوة بدون سكر",
+							"arabicTashkeel": "قَهْوَةٌ بِدُونِ سُكَّرْ",
+							"transliteration": "qahwatun bi-dūni sukkar",
+							"english": "coffee without sugar"
+						},
+						"accept": [
+							"قهوة بدون سكر",
+							"قهوة بلا سكر",
+							"قهوة من دون سكر",
+							"أريد قهوة بدون سكر",
+							"قهوة سادة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0c84e6a6b013625d",
+							"text": "قَهْوَةٌ بِدُونِ سُكَّرْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c760d83601b28d63",
+							"text": "قَهْوَةٌ بِدُونِ سُكَّرْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "555533f6d54ffacc",
+							"text": "It means: coffee without sugar.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c86078d5ebcc4b20",
+								"text": "قَهْوَةٌ",
+								"lang": "ar"
+							},
+							{
+								"clip": "5e6917c6d411d5ae",
+								"text": "بِدُونِ",
+								"lang": "ar"
+							},
+							{
+								"clip": "7d6b196a982ad158",
+								"text": "سُكَّرْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a3ba6e59d40a6609",
+								"text": "Coffee, without, sugar.",
+								"lang": "en"
+							},
+							{
+								"clip": "c760d83601b28d63",
+								"text": "قَهْوَةٌ بِدُونِ سُكَّرْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The end of the meal",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "7e1735c21fd62757",
+							"text": "Say something nice about the food. The fish is delicious.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "السمك لذيذ",
+						"arabicTashkeel": "السَّمَكُ لَذِيذْ",
+						"transliteration": "as-samaku ladhīdh",
+						"english": "the fish is delicious"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "السمك لذيذ",
+							"arabicTashkeel": "السَّمَكُ لَذِيذْ",
+							"transliteration": "as-samaku ladhīdh",
+							"english": "the fish is delicious"
+						},
+						"accept": [
+							"السمك لذيذ",
+							"السمك لذيذ جدا",
+							"سمك لذيذ",
+							"لذيذ"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "57d965f555e98603",
+							"text": "السَّمَكُ لَذِيذْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9c60fafe328a3e2b",
+							"text": "السَّمَكُ لَذِيذْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cf43afb9861f0549",
+							"text": "It means: the fish is delicious.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "257beb51ac42e7ee",
+								"text": "السَّمَكُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "25e555d7c70d3045",
+								"text": "لَذِيذْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "4a94cd2a9703b56c",
+								"text": "The fish, and then delicious.",
+								"lang": "en"
+							},
+							{
+								"clip": "9c60fafe328a3e2b",
+								"text": "السَّمَكُ لَذِيذْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d896af2bd889cbcc",
+							"text": "And when you're ready to leave, ask for the check.",
+							"lang": "en"
+						},
+						{
+							"clip": "9f71ef2f2535730b",
+							"text": "الْحِسَابْ، مِنْ فَضْلِكْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الحساب، من فضلك",
+						"arabicTashkeel": "الْحِسَابْ، مِنْ فَضْلِكْ",
+						"transliteration": "al-ḥisāb, min faḍlik",
+						"english": "the check, please"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الحساب، من فضلك",
+							"arabicTashkeel": "الْحِسَابْ، مِنْ فَضْلِكْ",
+							"transliteration": "al-ḥisāb, min faḍlik",
+							"english": "the check, please"
+						},
+						"accept": [
+							"الحساب، من فضلك",
+							"الحساب",
+							"الفاتورة من فضلك",
+							"أريد الحساب",
+							"أريد الحساب من فضلك",
+							"الحساب لو سمحت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9f71ef2f2535730b",
+							"text": "الْحِسَابْ، مِنْ فَضْلِكْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7dff7882095f45a7",
+							"text": "الْحِسَابْ، مِنْ فَضْلِكْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4c7063da37476c9b",
+							"text": "It means: the check, please.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "9df354f9284e6118",
+								"text": "الْحِسَابْ،",
+								"lang": "ar"
+							},
+							{
+								"clip": "7e2230282796beff",
+								"text": "مِنْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "108ee5aa08039462",
+								"text": "فَضْلِكْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6540c99e7e9b63a1",
+								"text": "The check, please. It has the breathy H near the start.",
+								"lang": "en"
+							},
+							{
+								"clip": "7dff7882095f45a7",
+								"text": "الْحِسَابْ، مِنْ فَضْلِكْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4d45f4bbe6dc22e3",
+							"text": "If you're with Arab friends, be quick. Everyone at the table will fight to pay.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Dinner by candlelight",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "ee2a5696ff5c8ba7",
+							"text": "You and a friend are standing at the door of the restaurant. A waiter comes over.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "f96a06786a5d88d0",
+							"text": "كَمْ شَخْصًا؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Waiter",
+					"phrase": {
+						"arabic": "كم شخصا؟",
+						"arabicTashkeel": "كَمْ شَخْصًا؟",
+						"transliteration": "kam shakhṣan?",
+						"english": "how many people?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2a17cbd7787d76ff",
+							"text": "What does he want to know, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كم شخصا؟",
+						"arabicTashkeel": "كَمْ شَخْصًا؟",
+						"transliteration": "kam shakhṣan?",
+						"english": "how many people?"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "كم شخصا؟",
+							"arabicTashkeel": "كَمْ شَخْصًا؟",
+							"transliteration": "kam shakhṣan?",
+							"english": "how many people?"
+						},
+						"accept": [
+							"how many people",
+							"how many",
+							"how many persons",
+							"how many of us",
+							"number of people",
+							"how many people are we"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0d6c6c9c587afae2",
+							"text": "كَمْ شَخْصًا؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f257e93c1ded570b",
+							"text": "كَمْ شَخْصًا؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "678940a5a4f445eb",
+							"text": "It means: how many people?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4b7c0c3ca5befd08",
+							"text": "Ask for a table for two, please.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "طاولة لشخصين، من فضلك",
+						"arabicTashkeel": "طَاوِلَةٌ لِشَخْصَيْنْ، مِنْ فَضْلِكْ",
+						"transliteration": "ṭāwilatun li-shakhṣayn, min faḍlik",
+						"english": "a table for two, please"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "طاولة لشخصين، من فضلك",
+							"arabicTashkeel": "طَاوِلَةٌ لِشَخْصَيْنْ، مِنْ فَضْلِكْ",
+							"transliteration": "ṭāwilatun li-shakhṣayn, min faḍlik",
+							"english": "a table for two, please"
+						},
+						"accept": [
+							"طاولة لشخصين، من فضلك",
+							"طاولة لشخصين",
+							"أريد طاولة لشخصين",
+							"طاولة لاثنين",
+							"أريد طاولة لشخصين من فضلك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "10ca12cf4f5fe8e0",
+							"text": "طَاوِلَةٌ لِشَخْصَيْنْ، مِنْ فَضْلِكْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "063f8b517a9ab456",
+							"text": "طَاوِلَةٌ لِشَخْصَيْنْ، مِنْ فَضْلِكْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ce35a909a2a56ea0",
+							"text": "It means: a table for two, please.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "6a14ed1c31b97f97",
+								"text": "طَاوِلَةٌ",
+								"lang": "ar"
+							},
+							{
+								"clip": "18030d1b3fafb13f",
+								"text": "لِشَخْصَيْنْ،",
+								"lang": "ar"
+							},
+							{
+								"clip": "7e2230282796beff",
+								"text": "مِنْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "108ee5aa08039462",
+								"text": "فَضْلِكْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ce567bb6ece1981f",
+								"text": "A table, for two people, please.",
+								"lang": "en"
+							},
+							{
+								"clip": "063f8b517a9ab456",
+								"text": "طَاوِلَةٌ لِشَخْصَيْنْ، مِنْ فَضْلِكْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4ef0429c3a822577",
+							"text": "He seats you by the window. It's cold outside, so ask if they have soup.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "هل لديكم حساء؟",
+						"arabicTashkeel": "هَلْ لَدَيْكُمْ حَسَاءْ؟",
+						"transliteration": "hal ladaykum ḥasāʾ?",
+						"english": "do you have soup?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هل لديكم حساء؟",
+							"arabicTashkeel": "هَلْ لَدَيْكُمْ حَسَاءْ؟",
+							"transliteration": "hal ladaykum ḥasāʾ?",
+							"english": "do you have soup?"
+						},
+						"accept": [
+							"هل لديكم حساء؟",
+							"هل عندكم حساء",
+							"هل لديكم شوربة",
+							"هل عندكم شوربة",
+							"لديكم حساء"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "5fa58e7f44cdbd35",
+							"text": "هَلْ لَدَيْكُمْ حَسَاءْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b10e74461f64d067",
+							"text": "هَلْ لَدَيْكُمْ حَسَاءْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4ea7f25997c97eb9",
+							"text": "It means: do you have soup?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "26dc7fbf32466eda",
+								"text": "هَلْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "b315be9543c365ca",
+								"text": "لَدَيْكُمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "a5d64444ad217ccc",
+								"text": "حَسَاءْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "23629acb62bfa3a3",
+								"text": "The question word, you all have, soup.",
+								"lang": "en"
+							},
+							{
+								"clip": "b10e74461f64d067",
+								"text": "هَلْ لَدَيْكُمْ حَسَاءْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "702d7beede513c1c",
+							"text": "نَعَمْ، حَسَاءُ الْعَدَسْ",
+							"lang": "ar"
+						}
+					],
+					"who": "Waiter",
+					"phrase": {
+						"arabic": "نعم، حساء العدس",
+						"arabicTashkeel": "نَعَمْ، حَسَاءُ الْعَدَسْ",
+						"transliteration": "naʿam, ḥasāʾu l-ʿadas",
+						"english": "yes, lentil soup"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b3d3bdeaa00674d6",
+							"text": "Lentil soup, perfect for winter. Now order the fish.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "سآخذ السمك",
+						"arabicTashkeel": "سَآخُذُ السَّمَكْ",
+						"transliteration": "sa-ākhudhu s-samak",
+						"english": "I'll have the fish"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "سآخذ السمك",
+							"arabicTashkeel": "سَآخُذُ السَّمَكْ",
+							"transliteration": "sa-ākhudhu s-samak",
+							"english": "I'll have the fish"
+						},
+						"accept": [
+							"سآخذ السمك",
+							"أريد السمك",
+							"سآخذ سمك",
+							"سآخذ السمك من فضلك",
+							"آخذ السمك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "7965f377c26784b2",
+							"text": "سَآخُذُ السَّمَكْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c314aca01b6c4089",
+							"text": "سَآخُذُ السَّمَكْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ab44a22f2a7a5814",
+							"text": "It means: I'll have the fish.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "124461fadc138b6d",
+								"text": "سَآخُذُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "6179627741b0288a",
+								"text": "السَّمَكْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1ac6c1d2c8796099",
+								"text": "I will take, the fish.",
+								"lang": "en"
+							},
+							{
+								"clip": "c314aca01b6c4089",
+								"text": "سَآخُذُ السَّمَكْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ed26a8c8e993dbb2",
+							"text": "وَمَاذَا تَشْرَبْ؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Waiter",
+					"phrase": {
+						"arabic": "وماذا تشرب؟",
+						"arabicTashkeel": "وَمَاذَا تَشْرَبْ؟",
+						"transliteration": "wa-mādhā tashrab?",
+						"english": "and to drink? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bebf730978a82b09",
+							"text": "Ask for orange juice.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عصير برتقال",
+						"arabicTashkeel": "عَصِيرُ بُرْتُقَالْ",
+						"transliteration": "ʿaṣīru burtuqāl",
+						"english": "orange juice"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عصير برتقال",
+							"arabicTashkeel": "عَصِيرُ بُرْتُقَالْ",
+							"transliteration": "ʿaṣīru burtuqāl",
+							"english": "orange juice"
+						},
+						"accept": [
+							"عصير برتقال",
+							"عصير البرتقال",
+							"أريد عصير برتقال",
+							"عصير برتقال من فضلك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "5bbd2f2d24b48b95",
+							"text": "عَصِيرُ بُرْتُقَالْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e06981937b9226b5",
+							"text": "عَصِيرُ بُرْتُقَالْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ba7e192bbf640b9a",
+							"text": "It means: orange juice.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7da13a9c93ac267b",
+								"text": "عَصِيرُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "794d247cf8bc986a",
+								"text": "بُرْتُقَالْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c41714abb941b8e7",
+								"text": "Juice, orange.",
+								"lang": "en"
+							},
+							{
+								"clip": "e06981937b9226b5",
+								"text": "عَصِيرُ بُرْتُقَالْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ac627b23612b6427",
+							"text": "An hour goes by, and the plates are empty.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "75e092ed6e4ede74",
+							"text": "هَلْ أَعْجَبَكَ الطَّعَامْ؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Waiter",
+					"phrase": {
+						"arabic": "هل أعجبك الطعام؟",
+						"arabicTashkeel": "هَلْ أَعْجَبَكَ الطَّعَامْ؟",
+						"transliteration": "hal aʿjabaka ṭ-ṭaʿām?",
+						"english": "did you like the food? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "021ba496982394dd",
+							"text": "What does he ask, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "هل أعجبك الطعام؟",
+						"arabicTashkeel": "هَلْ أَعْجَبَكَ الطَّعَامْ؟",
+						"transliteration": "hal aʿjabaka ṭ-ṭaʿām?",
+						"english": "did you like the food? (to a man)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "هل أعجبك الطعام؟",
+							"arabicTashkeel": "هَلْ أَعْجَبَكَ الطَّعَامْ؟",
+							"transliteration": "hal aʿjabaka ṭ-ṭaʿām?",
+							"english": "did you like the food? (to a man)"
+						},
+						"accept": [
+							"did you like the food",
+							"did i like the food",
+							"if i liked the food",
+							"how was the food",
+							"did you like it",
+							"if i liked it",
+							"was the food good"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0f40eafe8103a908",
+							"text": "هَلْ أَعْجَبَكَ الطَّعَامْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cf754719adb8aed2",
+							"text": "هَلْ أَعْجَبَكَ الطَّعَامْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "791500e8fe77effd",
+							"text": "It means: did you like the food, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "eb110a6e81d41bfc",
+							"text": "Tell him the fish is delicious.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "السمك لذيذ",
+						"arabicTashkeel": "السَّمَكُ لَذِيذْ",
+						"transliteration": "as-samaku ladhīdh",
+						"english": "the fish is delicious"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "السمك لذيذ",
+							"arabicTashkeel": "السَّمَكُ لَذِيذْ",
+							"transliteration": "as-samaku ladhīdh",
+							"english": "the fish is delicious"
+						},
+						"accept": [
+							"السمك لذيذ",
+							"السمك لذيذ جدا",
+							"سمك لذيذ",
+							"لذيذ"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "57d965f555e98603",
+							"text": "السَّمَكُ لَذِيذْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9c60fafe328a3e2b",
+							"text": "السَّمَكُ لَذِيذْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cf43afb9861f0549",
+							"text": "It means: the fish is delicious.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "257beb51ac42e7ee",
+								"text": "السَّمَكُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "25e555d7c70d3045",
+								"text": "لَذِيذْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b965c0a1ac85781f",
+								"text": "The fish, delicious.",
+								"lang": "en"
+							},
+							{
+								"clip": "9c60fafe328a3e2b",
+								"text": "السَّمَكُ لَذِيذْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f157d827f16d8747",
+							"text": "Now, quickly, before your friend does it. Ask for the check.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الحساب، من فضلك",
+						"arabicTashkeel": "الْحِسَابْ، مِنْ فَضْلِكْ",
+						"transliteration": "al-ḥisāb, min faḍlik",
+						"english": "the check, please"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الحساب، من فضلك",
+							"arabicTashkeel": "الْحِسَابْ، مِنْ فَضْلِكْ",
+							"transliteration": "al-ḥisāb, min faḍlik",
+							"english": "the check, please"
+						},
+						"accept": [
+							"الحساب، من فضلك",
+							"الحساب",
+							"الفاتورة من فضلك",
+							"أريد الحساب",
+							"أريد الحساب من فضلك",
+							"الحساب لو سمحت"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "9f71ef2f2535730b",
+							"text": "الْحِسَابْ، مِنْ فَضْلِكْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7dff7882095f45a7",
+							"text": "الْحِسَابْ، مِنْ فَضْلِكْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4c7063da37476c9b",
+							"text": "It means: the check, please.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "9df354f9284e6118",
+								"text": "الْحِسَابْ،",
+								"lang": "ar"
+							},
+							{
+								"clip": "7e2230282796beff",
+								"text": "مِنْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "108ee5aa08039462",
+								"text": "فَضْلِكْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ea0e624b47778bb3",
+								"text": "The check, please.",
+								"lang": "en"
+							},
+							{
+								"clip": "7dff7882095f45a7",
+								"text": "الْحِسَابْ، مِنْ فَضْلِكْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your conversation with the waiter",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "3a65e0ee85f5e32c",
+							"text": "It was so good that you're back on your own. Order whatever you feel like tonight.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "e76733a6481553d8",
+							"text": "You have three goals. Ask for the menu, order something, and ask for the check. If you get stuck, just say \"help\".",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "A cosy restaurant in Amman in the evening. The menu has soup, chicken, fish, salad, juice, tea and coffee. The waiter speaks natural spoken Fusha: short, simple sentences, no dialect, and no case endings at the end of a phrase.",
+				"studentRole": "a guest in a restaurant",
+				"otherRole": "a friendly waiter",
+				"partner": "Waiter",
+				"partnerGender": "m",
+				"goalEnglish": "Ask for the menu, order something to eat or drink, and ask for the bill.",
+				"missions": [
+					{
+						"text": "Ask for the menu",
+						"phrase": {
+							"arabic": "قائمة الطعام، من فضلك",
+							"arabicTashkeel": "قَائِمَةُ الطَّعَامْ، مِنْ فَضْلِكْ",
+							"transliteration": "qāʾimatu ṭ-ṭaʿām, min faḍlik",
+							"english": "the menu, please"
+						},
+						"hint": {
+							"clip": "075e812a3bb8582a",
+							"text": "قَائِمَةُ الطَّعَامْ، مِنْ فَضْلِكْ",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Order something",
+						"phrase": {
+							"arabic": "سآخذ السمك",
+							"arabicTashkeel": "سَآخُذُ السَّمَكْ",
+							"transliteration": "sa-ākhudhu s-samak",
+							"english": "I'll have the fish"
+						},
+						"hint": {
+							"clip": "7965f377c26784b2",
+							"text": "سَآخُذُ السَّمَكْ",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask for the check",
+						"phrase": {
+							"arabic": "الحساب، من فضلك",
+							"arabicTashkeel": "الْحِسَابْ، مِنْ فَضْلِكْ",
+							"transliteration": "al-ḥisāb, min faḍlik",
+							"english": "the check, please"
+						},
+						"hint": {
+							"clip": "9f71ef2f2535730b",
+							"text": "الْحِسَابْ، مِنْ فَضْلِكْ",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

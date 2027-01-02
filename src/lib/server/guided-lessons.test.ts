@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { GUIDED_EMAILS, GUIDED_OPEN } from '$lib/constants/feature-flags';
 import { getCurriculumV2 } from '$lib/data/curriculum-v2';
-import { guidedOffer } from './guided-lessons';
+import { guidedOffer, guidedOnlyLesson } from './guided-lessons';
 
 const email = GUIDED_EMAILS[0];
 const modules = getCurriculumV2('levantine')!;
@@ -31,10 +31,20 @@ describe('guidedOffer', () => {
 	});
 
 	it('has nothing for dialects without voice-led lessons', () => {
-		expect(guidedOffer({ email }, 'iraqi', getCurriculumV2('iraqi')!, new Set(), true)).toBeNull();
+		expect(guidedOffer({ email }, 'saudi', getCurriculumV2('saudi')!, new Set(), true)).toBeNull();
 	});
 
 	it.skipIf(GUIDED_OPEN)('shows nobody else anything before launch', () => {
 		expect(offer({ email: 'someone@example.com', proficiency_level: 'A1' })).toBeUndefined();
+	});
+});
+
+describe('guidedOnlyLesson, Darija', () => {
+	it('opens all 79 lessons, titled from the course outline', async () => {
+		const ids = getCurriculumV2('darija')!.flatMap((m) => m.topics.map((t) => t.id));
+		const lessons = (await Promise.all(ids.map((id) => guidedOnlyLesson(id, 'darija')))).filter((l) => l !== null);
+		expect(lessons).toHaveLength(79);
+		expect(lessons[0]).toMatchObject({ topicId: 'base-a1-u02', title: 'Greetings and Introductions', level: 'A1', track: 'speaking' });
+		for (const l of lessons) expect(l.steps[0].type).toBe('guided');
 	});
 });

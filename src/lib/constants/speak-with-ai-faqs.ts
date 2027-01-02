@@ -11,7 +11,7 @@ export const SPEAK_WITH_AI_FAQS = [
 	{
 		question: 'Which Arabic dialects can I speak?',
 		answer:
-			'Voice-led lessons are ready in Egyptian and Levantine Arabic, from A1 to B2. Moroccan Darija, Iraqi, Gulf, Saudi and Modern Standard Arabic are coming. All of them already have regular lessons, stories and games.'
+			'Voice-led lessons are ready in Egyptian, Levantine, Moroccan Darija, Iraqi, Gulf and Modern Standard Arabic (Fusha), from A1 to B2. Saudi is coming. All of them already have regular lessons, stories and games.'
 	},
 	{
 		question: 'Do I need to read Arabic first?',

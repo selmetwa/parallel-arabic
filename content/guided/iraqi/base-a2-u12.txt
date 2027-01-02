@@ -1,0 +1,121 @@
+# base-a2-u12 Animals (A2), guided.
+@partner Anas | m
+
+@phrase animal | حَيوان | 7aywaan | an animal
+@phrase animals | حَيوانات | 7aywaanaat | animals
+@phrase love-animals | أَحِبّ الْحَيوانات | a7ibb il-7aywaanaat | I love animals | احب الحيوانات
+@phrase wild | حَيوان بَرّي | 7aywaan barri | a wild animal
+@phrase lion | أَسَد | asad | a lion | اسد
+@phrase the-lion | الأَسَد | il-asad | the lion | الاسد
+@phrase tiger | نِمِر | nimir | a tiger
+@phrase bear | دِبّ | dibb | a bear | دب
+@phrase wolf | ذيب | theeb | a wolf | ذيب ; ذئب
+@phrase elephant | فيل | feel | an elephant
+@phrase the-elephant | الْفيل | il-feel | the elephant
+@phrase love-elephant | أَحِبّ الْفيل | a7ibb il-feel | I love the elephant | احب الفيل
+@phrase giraffe | زَرافَة | zaraafa | a giraffe | زرافة ; زرافه
+@phrase monkey | قِرِد | qirid | a monkey | قرد
+@phrase snake | حَيَّة | 7ayya | a snake | حية ; حيه
+@phrase i-see | أَشوف | ashoof | I see | اشوف
+@phrase see-monkey | أَشوف قِرِد | ashoof qirid | I see a monkey | اشوف قرد
+@phrase see-snake | أَشوف حَيَّة | ashoof 7ayya | I see a snake | اشوف حية ; اشوف حيه
+@phrase where-lion | وين الأَسَد؟ | ween il-asad? | where's the lion? | وين الاسد
+@phrase next-tiger | يَمّ النِّمِر | yamm in-nimir | next to the tiger
+@phrase live-q | وين تْعيش الأُسود؟ | ween t3eesh il-usood? | where do lions live? | وين تعيش الاسود
+@phrase in-africa | بِأَفْريقيا | b-afreeqya | in Africa
+@phrase which-q | يا حَيوان تْحِبّ أَكْثَر؟ | yaa 7aywaan t7ibb akthar? | which animal do you like most? (to a man)
+@phrase elephant-giraffe | الْفيل وِيّا الزَّرافَة | il-feel wiyya z-zaraafa | the elephant is with the giraffe
+@phrase careful | دير بالَك! | deer baalak! | be careful! (to a man) | دير بالك
+@phrase yalla | يَلّا نْروح | yalla nroo7 | come on, let's go
+
+@section At the park
+T: You've taken your son to the zoo in Baghdad, and he has a hundred questions. An animal. {animal}
+NOTE: ح | A strong, breathy h
+YOU: animal
+HELP: Two beats, starting with a breath. {animal:slow}
+T: And animals. {animals}
+YOU: animals
+T: How would you say, I love animals?
+YOU: love-animals recall
+HELP: I love, and then, the animals. {love-animals:slow}
+
+@section Dangerous ones
+T: A lion. {lion}
+YOU: lion
+T: He's the king of the jungle in Arabic stories, too. A tiger. {tiger}
+YOU: tiger
+T: A bear. {bear}
+YOU: bear
+HELP: Short, and hold your lips closed at the end. {bear:slow}
+T: A wolf. {wolf}
+YOU: wolf
+T: Which animal is this, in English? {tiger}
+ENG: tiger | tiger ; a tiger ; the tiger
+T: A wild animal. {wild}
+YOU: wild
+HELP: Animal, and then, of the wild. {wild:slow}
+
+@section Friendlier ones
+T: An elephant. {elephant}
+YOU: elephant
+T: A giraffe. The English word comes from this one. {giraffe}
+YOU: giraffe
+T: A monkey. {monkey}
+NOTE: ق | A K from far back in the mouth, almost in the throat
+YOU: monkey
+T: There's a famous saying about this one. In his mother's eyes, even a monkey is a gazelle.
+T: Which animal is this, in English? {giraffe}
+ENG: giraffe | giraffe ; a giraffe ; the giraffe
+
+@section I see
+T: I see. {i-see}
+YOU: i-see
+T: I see a monkey.
+YOU: see-monkey recall
+HELP: I see, and then, a monkey. {see-monkey:slow}
+T: A snake. It sounds close to the word for life. {snake}
+YOU: snake
+HELP: A breathy H, and hold the Y. {snake:slow}
+T: And, I see a snake?
+YOU: see-snake recall
+HELP: I see, and then, a snake. {see-snake:slow}
+T: Be careful! Iraqis say this all day long, to children, to drivers, and to friends. {careful}
+YOU: careful
+
+@section Where do they live?
+T: Where's the lion?
+YOU: where-lion recall
+HELP: Where, and then, the lion. {where-lion:slow}
+T: One lion is easy. Lions, in general, change shape. Where do lions live? {live-q}
+YOU: live-q
+HELP: Where, they live, the lions. {live-q:slow}
+T: Can you guess this answer, in English? {in-africa}
+ENG: in-africa | in africa ; africa
+
+@section With Anas
+T: Anas is your guide, and he knows every animal by name.
+M: {which-q}
+T: Your son loves the elephant, and so do you.
+YOU: love-elephant recall
+HELP: I love, and then, the elephant. {the-elephant}
+M: {elephant-giraffe}
+T: Who is the elephant with, in English?
+ENG: elephant-giraffe | the giraffe ; a giraffe ; giraffe ; with the giraffe
+T: Now ask where the lion is.
+YOU: where-lion recall
+HELP: Where, the lion. {the-lion}
+M: {next-tiger}
+T: Where is it, in English?
+ENG: next-tiger | next to the tiger ; beside the tiger ; near the tiger ; by the tiger ; with the tiger ; tiger
+M: {careful}
+T: There's something in the grass. Tell him you see a snake.
+YOU: see-snake recall
+HELP: I see, a snake. {snake}
+M: {yalla}
+
+@section One more round
+T: Your son wants to see everything again, so Anas walks around with you a second time.
+T: You have two goals. Ask him where an animal is. And tell him which animals you see, or which one you love. Say "help" if you need it.
+@mission where-lion | Ask where an animal is
+@mission see-monkey | Say which animal you see
+@mission love-elephant | Say which animal you love

@@ -26,7 +26,7 @@ import { execFileSync } from 'child_process';
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'fs';
 import { join } from 'path';
 import dotenv from 'dotenv';
-import { checkGuided, ClipList, isAlphabet, parseCommon, parseGuided, type Clip } from './lib/guided-authoring';
+import { checkGuided, ClipList, isAlphabet, isScenario, parseCommon, parseGuided, type Clip } from './lib/guided-authoring';
 import { guidedScriptSchema } from '../src/lib/guided/types';
 import { NATIVE_VOICE_ID, PARTNER_VOICE, STRETCH_SLOW, TUTOR_VOICE } from '../src/lib/guided/voices';
 import { nurVoiceFor } from '../src/lib/constants/varieties';
@@ -37,6 +37,8 @@ import { GoogleAuth } from 'google-auth-library';
 dotenv.config({ path: '.env.local' });
 
 const RECORD = (process.argv.find((a) => a.startsWith('--record='))?.slice(9) ?? '').split(',').filter(Boolean);
+/** Topic ids repeat across dialects: `levantine/base-a1-u02` records one, `base-a1-u02` records every dialect's. */
+const wanted = (dialect: string, id: string) => RECORD.includes(id) || RECORD.includes(`${dialect}/${id}`);
 const SRC = join('content', 'guided');
 const DATA = join('src', 'lib', 'data', 'guided');
 const AUDIO = join('static', 'audio', 'guided');
@@ -89,8 +91,9 @@ async function record(clip: Clip, dialect: string): Promise<Buffer> {
 	if (clip.voice === 'tutor') return recordTutor(clip.text);
 	const arabic = () => {
 		const text = spellForSpeech(clip.text, dialect);
-		// A full stop keeps the Egyptian voices from adding a vowel to the last word ("sharaba" for sharab).
-		return dialect === 'egyptian-arabic' && !/[.!؟?]$/.test(text) ? `${text}.` : text;
+		// A full stop keeps the Egyptian voices from adding a vowel to the last word ("sharaba" for sharab),
+		// and the Fusha, Darija, Iraqi, Khaleeji and Saudi ones from leaving seconds of silence or stray sounds after it.
+		return (dialect === 'egyptian-arabic' || dialect === 'fusha' || dialect === 'darija' || dialect === 'iraqi' || dialect === 'khaleeji' || dialect === 'saudi') && !/[.!؟?]$/.test(text) ? `${text.replace(/،$/, '')}.` : text;
 	};
 	if (clip.voice === 'slow' && STRETCH_SLOW.has(dialect)) {
 		const file = join(AUDIO, `${new ClipList(dialect).add('native', clip.text).clip}.mp3`);
@@ -160,7 +163,7 @@ async function main() {
 		if (!dialect) continue;
 		const clips = new ClipList(dialect);
 		const lines = parseCommon(readFileSync(join(SRC, file), 'utf-8'), clips);
-		const recording = RECORD.some((id) => existsSync(join(SRC, dialect, `${id}.txt`)));
+		const recording = readdirSync(join(SRC, dialect)).some((f) => wanted(dialect, f.replace(/\.txt$/, '')));
 		collect(clips, dialect, recording);
 		if (recording) outputs.push({ file: join(DATA, `common.${dialect}.json`), data: lines });
 	}
@@ -168,19 +171,23 @@ async function main() {
 	const found = new Set<string>();
 	let broken = 0;
 	for (const dialect of readdirSync(SRC, { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name)) {
-		if (!PARTNER_VOICE[dialect]) throw new Error(`No partner voice for ${dialect} (src/lib/guided/voices.ts)`);
+		// A dialect whose voices aren't chosen yet can be drafted and checked, not recorded.
+		if (!PARTNER_VOICE[dialect] && readdirSync(join(SRC, dialect)).some((f) => wanted(dialect, f.replace(/\.txt$/, '')))) {
+			throw new Error(`No partner voice for ${dialect} (src/lib/guided/voices.ts)`);
+		}
 		mkdirSync(join(DATA, dialect), { recursive: true });
 		for (const file of readdirSync(join(SRC, dialect)).filter((f) => f.endsWith('.txt')).sort()) {
 			const topicId = file.replace(/\.txt$/, '');
-			found.add(topicId);
+			found.add(topicId).add(`${dialect}/${topicId}`);
 			try {
 				const clips = new ClipList(dialect);
-				const brief = isAlphabet(topicId) ? undefined : JSON.parse(readFileSync(join('content', 'speaking-v2', dialect, `${topicId}.json`), 'utf-8')).roleplay;
+				const briefFile = (dir: string) => JSON.parse(readFileSync(join('content', dir, dialect, `${topicId}.json`), 'utf-8'));
+				const brief = isAlphabet(topicId) ? undefined : isScenario(topicId) ? briefFile('guided') : briefFile('speaking-v2').roleplay;
 				const steps = parseGuided(readFileSync(join(SRC, dialect, file), 'utf-8'), clips, brief);
 				const script = guidedScriptSchema.parse({ topicId, dialect, steps });
 				const problems = checkGuided(script);
 				if (problems.length) throw new Error(problems.join('\n    '));
-				const record = RECORD.includes(topicId);
+				const record = wanted(dialect, topicId);
 				collect(clips, dialect, record);
 				if (record) outputs.push({ file: join(DATA, dialect, `${topicId}.json`), data: script });
 				const asks = steps.flatMap((s) => s.beats).filter((b) => b.ask).length;
@@ -188,7 +195,7 @@ async function main() {
 				console.log(`✓ ${topicId}: ${steps.length} sections, ${asks} speaking turns, ${clips.clips.size} clips, ${english} tutor characters`);
 			} catch (e) {
 				// Someone may be part-way through writing another draft; that shouldn't stop this recording.
-				if (!RECORD.length || RECORD.includes(topicId)) broken++;
+				if (!RECORD.length || wanted(dialect, topicId)) broken++;
 				console.error(`✗ ${topicId}: ${e instanceof Error ? e.message : e}`);
 			}
 		}

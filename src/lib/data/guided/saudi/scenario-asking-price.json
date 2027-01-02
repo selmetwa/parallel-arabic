@@ -1,0 +1,555 @@
+{
+	"topicId": "scenario-asking-price",
+	"dialect": "saudi",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "What you'll need",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "d1728775fb546ccc",
+							"text": "You're at a market in Jeddah, and you've found something you like. Let's get you ready to buy it. Then you'll talk to the shopkeeper.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "7852c3bbfe465010",
+							"text": "Hold it up, and ask how much it is.",
+							"lang": "en"
+						},
+						{
+							"clip": "93478b1f38b526bb",
+							"text": "بِكَم دا؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بكم دا؟",
+						"arabicTashkeel": "بِكَم دا؟",
+						"transliteration": "bikam da?",
+						"english": "how much is this?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بكم دا؟",
+							"arabicTashkeel": "بِكَم دا؟",
+							"transliteration": "bikam da?",
+							"english": "how much is this?"
+						},
+						"accept": [
+							"بكم دا؟",
+							"بكم دا",
+							"بكم ده",
+							"بكم هذا",
+							"بكم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "93478b1f38b526bb",
+							"text": "بِكَم دا؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a0880b2450627e3b",
+							"text": "بِكَم دا؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "90b77a7235452f25",
+							"text": "It means: how much is this?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e0cbaee7fdbb3ef9",
+								"text": "بِكَم",
+								"lang": "ar"
+							},
+							{
+								"clip": "e940d51f32cb3264",
+								"text": "دا؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d620129db678433e",
+								"text": "Listen once more, slowly.",
+								"lang": "en"
+							},
+							{
+								"clip": "a0880b2450627e3b",
+								"text": "بِكَم دا؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "52f7b5908388def3",
+							"text": "Whatever he says, you can say it's very expensive. That's how bargaining starts.",
+							"lang": "en"
+						},
+						{
+							"clip": "6232995a65ed135c",
+							"text": "غالي مَرَّة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "غالي مرة",
+						"arabicTashkeel": "غالي مَرَّة",
+						"transliteration": "ghaali marra",
+						"english": "very expensive"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "غالي مرة",
+							"arabicTashkeel": "غالي مَرَّة",
+							"transliteration": "ghaali marra",
+							"english": "very expensive"
+						},
+						"accept": [
+							"غالي مرة",
+							"غالي مرة",
+							"غالي",
+							"مرة غالي",
+							"دا غالي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6232995a65ed135c",
+							"text": "غالي مَرَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "aeaadfb10f838022",
+							"text": "غالي مَرَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e310a70e3136fbe9",
+							"text": "It means: very expensive.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "91c16e99d9183ef7",
+								"text": "غالي",
+								"lang": "ar"
+							},
+							{
+								"clip": "47dfa6c7e2d27be7",
+								"text": "مَرَّة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d9079a5ffff23c6d",
+								"text": "Here it is again, slowly.",
+								"lang": "en"
+							},
+							{
+								"clip": "aeaadfb10f838022",
+								"text": "غالي مَرَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Making the deal",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "f9e6b7fae7391708",
+							"text": "When you like the price, say, I'll take it.",
+							"lang": "en"
+						},
+						{
+							"clip": "6f5527a2bbca5b7d",
+							"text": "حَآخُد دا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "حآخد دا",
+						"arabicTashkeel": "حَآخُد دا",
+						"transliteration": "7a-aakhud da",
+						"english": "I'll take it"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "حآخد دا",
+							"arabicTashkeel": "حَآخُد دا",
+							"transliteration": "7a-aakhud da",
+							"english": "I'll take it"
+						},
+						"accept": [
+							"حآخد دا",
+							"حاخد دا",
+							"آخد دا",
+							"حآخذه",
+							"باخذه",
+							"آخذه",
+							"حاخده"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6f5527a2bbca5b7d",
+							"text": "حَآخُد دا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "73e365047a4d93fa",
+							"text": "حَآخُد دا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5aabda067f69556c",
+							"text": "It means: I'll take it.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ffaa960d30e47928",
+								"text": "حَآخُد",
+								"lang": "ar"
+							},
+							{
+								"clip": "99ed437d5cbccdc2",
+								"text": "دا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d620129db678433e",
+								"text": "Listen once more, slowly.",
+								"lang": "en"
+							},
+							{
+								"clip": "73e365047a4d93fa",
+								"text": "حَآخُد دا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2582b7993e9aeec2",
+							"text": "Let's practice. Ask him how much it is.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بكم دا؟",
+						"arabicTashkeel": "بِكَم دا؟",
+						"transliteration": "bikam da?",
+						"english": "how much is this?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بكم دا؟",
+							"arabicTashkeel": "بِكَم دا؟",
+							"transliteration": "bikam da?",
+							"english": "how much is this?"
+						},
+						"accept": [
+							"بكم دا؟",
+							"بكم دا",
+							"بكم ده",
+							"بكم هذا",
+							"بكم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "93478b1f38b526bb",
+							"text": "بِكَم دا؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a0880b2450627e3b",
+							"text": "بِكَم دا؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "90b77a7235452f25",
+							"text": "It means: how much is this?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e0cbaee7fdbb3ef9",
+								"text": "بِكَم",
+								"lang": "ar"
+							},
+							{
+								"clip": "e940d51f32cb3264",
+								"text": "دا؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f0744b44206e4855",
+								"text": "How much is this?",
+								"lang": "en"
+							},
+							{
+								"clip": "a0880b2450627e3b",
+								"text": "بِكَم دا؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ef9a80cea2f8e489",
+							"text": "عِشْرين رِيال",
+							"lang": "ar"
+						}
+					],
+					"who": "Karim",
+					"phrase": {
+						"arabic": "عشرين ريال",
+						"arabicTashkeel": "عِشْرين رِيال",
+						"transliteration": "3ishreen riyaal",
+						"english": "twenty riyals"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7c32af59955139c3",
+							"text": "That was a number. He said twenty. Tell him it's very expensive.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "غالي مرة",
+						"arabicTashkeel": "غالي مَرَّة",
+						"transliteration": "ghaali marra",
+						"english": "very expensive"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "غالي مرة",
+							"arabicTashkeel": "غالي مَرَّة",
+							"transliteration": "ghaali marra",
+							"english": "very expensive"
+						},
+						"accept": [
+							"غالي مرة",
+							"غالي مرة",
+							"غالي",
+							"مرة غالي",
+							"دا غالي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "6232995a65ed135c",
+							"text": "غالي مَرَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "aeaadfb10f838022",
+							"text": "غالي مَرَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e310a70e3136fbe9",
+							"text": "It means: very expensive.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "91c16e99d9183ef7",
+								"text": "غالي",
+								"lang": "ar"
+							},
+							{
+								"clip": "47dfa6c7e2d27be7",
+								"text": "مَرَّة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "4f4d89fc81d73aeb",
+								"text": "Very expensive.",
+								"lang": "en"
+							},
+							{
+								"clip": "aeaadfb10f838022",
+								"text": "غالي مَرَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7743cbe3fad1c0cc",
+							"text": "He came down a little, and you like the new price. Tell him you'll take it.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "حآخد دا",
+						"arabicTashkeel": "حَآخُد دا",
+						"transliteration": "7a-aakhud da",
+						"english": "I'll take it"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "حآخد دا",
+							"arabicTashkeel": "حَآخُد دا",
+							"transliteration": "7a-aakhud da",
+							"english": "I'll take it"
+						},
+						"accept": [
+							"حآخد دا",
+							"حاخد دا",
+							"آخد دا",
+							"حآخذه",
+							"باخذه",
+							"آخذه",
+							"حاخده"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "6f5527a2bbca5b7d",
+							"text": "حَآخُد دا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "73e365047a4d93fa",
+							"text": "حَآخُد دا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5aabda067f69556c",
+							"text": "It means: I'll take it.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ffaa960d30e47928",
+								"text": "حَآخُد",
+								"lang": "ar"
+							},
+							{
+								"clip": "99ed437d5cbccdc2",
+								"text": "دا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "0874a654f4e89af3",
+								"text": "I'll take it.",
+								"lang": "en"
+							},
+							{
+								"clip": "73e365047a4d93fa",
+								"text": "حَآخُد دا",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "At the market",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "53c164f558a29030",
+							"text": "Now it's the real thing. The shopkeeper is called Karim, and you talk to him in your own words. Ask the price, tell him it's expensive, and then take it. If you get stuck, say, help. Here he is.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "A market stall in Jeddah with scarves, lamps and small gifts. The student has picked something up and wants to buy it.",
+				"studentRole": "a customer",
+				"otherRole": "Karim, the shopkeeper, who enjoys bargaining and will come down a little",
+				"partner": "Karim",
+				"partnerGender": "m",
+				"goalEnglish": "Ask how much it costs, say it is too expensive, and then say you will take it.",
+				"missions": [
+					{
+						"text": "Ask how much something costs",
+						"phrase": {
+							"arabic": "بكم دا؟",
+							"arabicTashkeel": "بِكَم دا؟",
+							"transliteration": "bikam da?",
+							"english": "how much is this?"
+						},
+						"hint": {
+							"clip": "93478b1f38b526bb",
+							"text": "بِكَم دا؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say if it is too expensive",
+						"phrase": {
+							"arabic": "غالي مرة",
+							"arabicTashkeel": "غالي مَرَّة",
+							"transliteration": "ghaali marra",
+							"english": "very expensive"
+						},
+						"hint": {
+							"clip": "6232995a65ed135c",
+							"text": "غالي مَرَّة",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say you will take it",
+						"phrase": {
+							"arabic": "حآخد دا",
+							"arabicTashkeel": "حَآخُد دا",
+							"transliteration": "7a-aakhud da",
+							"english": "I'll take it"
+						},
+						"hint": {
+							"clip": "6f5527a2bbca5b7d",
+							"text": "حَآخُد دا",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

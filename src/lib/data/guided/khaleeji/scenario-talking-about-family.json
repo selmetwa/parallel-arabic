@@ -1,0 +1,586 @@
+{
+	"topicId": "scenario-talking-about-family",
+	"dialect": "khaleeji",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "What you'll need",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "0c07a867d2fc8393",
+							"text": "You're having tea with a new friend in Dubai, and he'll want to hear about your family. Everyone asks. Let's get you ready, and then you'll talk to him.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "9fc84e7be3e0bc69",
+							"text": "Here's how to say, I have a brother and a sister.",
+							"lang": "en"
+						},
+						{
+							"clip": "0eee8d5afec8d558",
+							"text": "عِنْدي أَخ وْأُخْت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عندي أخ وأخت",
+						"arabicTashkeel": "عِنْدي أَخ وْأُخْت",
+						"transliteration": "3indi akh w-ukht",
+						"english": "I have a brother and a sister"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عندي أخ وأخت",
+							"arabicTashkeel": "عِنْدي أَخ وْأُخْت",
+							"transliteration": "3indi akh w-ukht",
+							"english": "I have a brother and a sister"
+						},
+						"accept": [
+							"عندي أخ وأخت",
+							"عندي أخ وأخت",
+							"عندي أخ",
+							"عندي أخت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0eee8d5afec8d558",
+							"text": "عِنْدي أَخ وْأُخْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f9bea4e89f355783",
+							"text": "عِنْدي أَخ وْأُخْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "90dff273c8769ea9",
+							"text": "It means: I have a brother and a sister.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8f2d412d6f7fccf7",
+								"text": "عِنْدي",
+								"lang": "ar"
+							},
+							{
+								"clip": "0abd1138f90d5539",
+								"text": "أَخ",
+								"lang": "ar"
+							},
+							{
+								"clip": "aec5af40b998a912",
+								"text": "وْأُخْت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "9432b495e29c3428",
+								"text": "I have, a brother, and a sister.",
+								"lang": "en"
+							},
+							{
+								"clip": "f9bea4e89f355783",
+								"text": "عِنْدي أَخ وْأُخْت",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "af15596d6a53fab8",
+							"text": "In the real conversation, just say what's true for you.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "3ccd06ee9b5112cc",
+							"text": "Next, something about your parents. This one says, my father is a doctor.",
+							"lang": "en"
+						},
+						{
+							"clip": "02ebdc82f2ae9ca3",
+							"text": "أَبوي دُكْتور",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أبوي دكتور",
+						"arabicTashkeel": "أَبوي دُكْتور",
+						"transliteration": "abooy duktoor",
+						"english": "my father is a doctor"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d0847a3e98a50aa6",
+							"text": "Arabic doesn't need a word for is, or for a. It's just, my father, doctor.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أبوي دكتور",
+						"arabicTashkeel": "أَبوي دُكْتور",
+						"transliteration": "abooy duktoor",
+						"english": "my father is a doctor"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أبوي دكتور",
+							"arabicTashkeel": "أَبوي دُكْتور",
+							"transliteration": "abooy duktoor",
+							"english": "my father is a doctor"
+						},
+						"accept": [
+							"أبوي دكتور",
+							"أبوي دكتور",
+							"أبويا دكتور"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "02ebdc82f2ae9ca3",
+							"text": "أَبوي دُكْتور",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cdee2e6a24d42f47",
+							"text": "أَبوي دُكْتور",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "96a863c8d493bc41",
+							"text": "It means: my father is a doctor.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "dd8b6078fb9071e8",
+								"text": "أَبوي",
+								"lang": "ar"
+							},
+							{
+								"clip": "79ae8479fd2c26ea",
+								"text": "دُكْتور",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "9bbed8a731435ee1",
+								"text": "My father, doctor.",
+								"lang": "en"
+							},
+							{
+								"clip": "cdee2e6a24d42f47",
+								"text": "أَبوي دُكْتور",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Ask about his family",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "7d39558537ca7fa8",
+							"text": "Now ask a man if he has brothers and sisters.",
+							"lang": "en"
+						},
+						{
+							"clip": "18a6795b3d3e416a",
+							"text": "عِنْدَك إِخْوان؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عندك إخوان؟",
+						"arabicTashkeel": "عِنْدَك إِخْوان؟",
+						"transliteration": "3indak ikhwaan?",
+						"english": "do you have brothers and sisters? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عندك إخوان؟",
+							"arabicTashkeel": "عِنْدَك إِخْوان؟",
+							"transliteration": "3indak ikhwaan?",
+							"english": "do you have brothers and sisters? (to a man)"
+						},
+						"accept": [
+							"عندك إخوان؟",
+							"عندك إخوان",
+							"عندك اخوان",
+							"عندك إخوة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "18a6795b3d3e416a",
+							"text": "عِنْدَك إِخْوان؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1d0e8e8bf5787c9d",
+							"text": "عِنْدَك إِخْوان؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d3b409b78045b322",
+							"text": "It means: do you have brothers and sisters, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "209a1d7192495a15",
+								"text": "عِنْدَك",
+								"lang": "ar"
+							},
+							{
+								"clip": "2b3cbe4baad752e0",
+								"text": "إِخْوان؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d620129db678433e",
+								"text": "Listen once more, slowly.",
+								"lang": "en"
+							},
+							{
+								"clip": "1d0e8e8bf5787c9d",
+								"text": "عِنْدَك إِخْوان؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5372394e12617f30",
+							"text": "Let's try it. Here's your friend. Listen.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "7bb5de5d0ae0385b",
+							"text": "عِنْدَك إِخْوان؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Youssef",
+					"phrase": {
+						"arabic": "عندك إخوان؟",
+						"arabicTashkeel": "عِنْدَك إِخْوان؟",
+						"transliteration": "3indak ikhwaan?",
+						"english": "do you have brothers and sisters? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "531022a9f339d5ff",
+							"text": "He's asking about your brothers and sisters. Say you have a brother and a sister.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عندي أخ وأخت",
+						"arabicTashkeel": "عِنْدي أَخ وْأُخْت",
+						"transliteration": "3indi akh w-ukht",
+						"english": "I have a brother and a sister"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عندي أخ وأخت",
+							"arabicTashkeel": "عِنْدي أَخ وْأُخْت",
+							"transliteration": "3indi akh w-ukht",
+							"english": "I have a brother and a sister"
+						},
+						"accept": [
+							"عندي أخ وأخت",
+							"عندي أخ وأخت",
+							"عندي أخ",
+							"عندي أخت"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "0eee8d5afec8d558",
+							"text": "عِنْدي أَخ وْأُخْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f9bea4e89f355783",
+							"text": "عِنْدي أَخ وْأُخْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "90dff273c8769ea9",
+							"text": "It means: I have a brother and a sister.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8f2d412d6f7fccf7",
+								"text": "عِنْدي",
+								"lang": "ar"
+							},
+							{
+								"clip": "0abd1138f90d5539",
+								"text": "أَخ",
+								"lang": "ar"
+							},
+							{
+								"clip": "aec5af40b998a912",
+								"text": "وْأُخْت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "634312beb2b1f042",
+								"text": "I have a brother and a sister.",
+								"lang": "en"
+							},
+							{
+								"clip": "f9bea4e89f355783",
+								"text": "عِنْدي أَخ وْأُخْت",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "93b01d1b7455daa9",
+							"text": "Tell him your father is a doctor.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أبوي دكتور",
+						"arabicTashkeel": "أَبوي دُكْتور",
+						"transliteration": "abooy duktoor",
+						"english": "my father is a doctor"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أبوي دكتور",
+							"arabicTashkeel": "أَبوي دُكْتور",
+							"transliteration": "abooy duktoor",
+							"english": "my father is a doctor"
+						},
+						"accept": [
+							"أبوي دكتور",
+							"أبوي دكتور",
+							"أبويا دكتور"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "02ebdc82f2ae9ca3",
+							"text": "أَبوي دُكْتور",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cdee2e6a24d42f47",
+							"text": "أَبوي دُكْتور",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "96a863c8d493bc41",
+							"text": "It means: my father is a doctor.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "dd8b6078fb9071e8",
+								"text": "أَبوي",
+								"lang": "ar"
+							},
+							{
+								"clip": "79ae8479fd2c26ea",
+								"text": "دُكْتور",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "9bbed8a731435ee1",
+								"text": "My father, doctor.",
+								"lang": "en"
+							},
+							{
+								"clip": "cdee2e6a24d42f47",
+								"text": "أَبوي دُكْتور",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bc846a4ace3f6739",
+							"text": "And ask him about his brothers and sisters.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عندك إخوان؟",
+						"arabicTashkeel": "عِنْدَك إِخْوان؟",
+						"transliteration": "3indak ikhwaan?",
+						"english": "do you have brothers and sisters? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عندك إخوان؟",
+							"arabicTashkeel": "عِنْدَك إِخْوان؟",
+							"transliteration": "3indak ikhwaan?",
+							"english": "do you have brothers and sisters? (to a man)"
+						},
+						"accept": [
+							"عندك إخوان؟",
+							"عندك إخوان",
+							"عندك اخوان",
+							"عندك إخوة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "18a6795b3d3e416a",
+							"text": "عِنْدَك إِخْوان؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1d0e8e8bf5787c9d",
+							"text": "عِنْدَك إِخْوان؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d3b409b78045b322",
+							"text": "It means: do you have brothers and sisters, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "209a1d7192495a15",
+								"text": "عِنْدَك",
+								"lang": "ar"
+							},
+							{
+								"clip": "2b3cbe4baad752e0",
+								"text": "إِخْوان؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7b0977c10c038463",
+								"text": "Do you have brothers and sisters?",
+								"lang": "en"
+							},
+							{
+								"clip": "1d0e8e8bf5787c9d",
+								"text": "عِنْدَك إِخْوان؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Tea with Youssef",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "b7dc3ff3808ae2a4",
+							"text": "Now it's the real thing. Your friend is called Youssef, and you answer in your own words. Tell him about your brothers and sisters, say something about your parents, and ask about his family. If you get stuck, say, help. Here he is.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "Tea at a new friend's home in Dubai. They are getting to know each other and talking about their families.",
+				"studentRole": "a guest",
+				"otherRole": "Youssef, a new friend who loves talking about family",
+				"partner": "Youssef",
+				"partnerGender": "m",
+				"goalEnglish": "Say how many brothers or sisters you have, say something about your parents, and ask about his family.",
+				"missions": [
+					{
+						"text": "Say how many brothers or sisters you have",
+						"phrase": {
+							"arabic": "عندي أخ وأخت",
+							"arabicTashkeel": "عِنْدي أَخ وْأُخْت",
+							"transliteration": "3indi akh w-ukht",
+							"english": "I have a brother and a sister"
+						},
+						"hint": {
+							"clip": "0eee8d5afec8d558",
+							"text": "عِنْدي أَخ وْأُخْت",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say something about your parents",
+						"phrase": {
+							"arabic": "أبوي دكتور",
+							"arabicTashkeel": "أَبوي دُكْتور",
+							"transliteration": "abooy duktoor",
+							"english": "my father is a doctor"
+						},
+						"hint": {
+							"clip": "02ebdc82f2ae9ca3",
+							"text": "أَبوي دُكْتور",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask about their family",
+						"phrase": {
+							"arabic": "عندك إخوان؟",
+							"arabicTashkeel": "عِنْدَك إِخْوان؟",
+							"transliteration": "3indak ikhwaan?",
+							"english": "do you have brothers and sisters? (to a man)"
+						},
+						"hint": {
+							"clip": "18a6795b3d3e416a",
+							"text": "عِنْدَك إِخْوان؟",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

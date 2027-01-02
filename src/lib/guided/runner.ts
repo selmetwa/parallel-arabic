@@ -13,11 +13,27 @@ import type { Ask, Beat, GuidedStep, Phrase, Roleplay, Seg } from './types';
 
 export interface TutorReply {
 	arabic: string;
+	/** With its vowels marked: what the voice reads. */
+	arabicTashkeel?: string;
 	english: string;
 	transliteration: string;
 	missionsDone: number[];
 }
 export type ChatTurn = { role: 'user' | 'assistant'; content: string };
+
+/** One line of the role-play so far, as the learner sees it. What they said themselves has only `arabic`. */
+export type ChatLine = { role: 'user' | 'assistant'; arabic: string; arabicTashkeel?: string; transliteration?: string; english?: string };
+
+/** What the scene partner is told before their first line. */
+export function roleplayOpener(rp: Roleplay, dialect: string): string {
+	return (
+		`Let's do a short roleplay for practice. Situation: ${rp.situation} ` +
+		`You play ${rp.otherRole}; I play ${rp.studentRole}. My goal: ${rp.goalEnglish} ` +
+		`${dialect === 'fusha' ? 'Speak simple Modern Standard Arabic the way people say it out loud, never a dialect.' : 'Speak only the way people really talk, never Modern Standard Arabic.'} Keep every reply to one short sentence. ` +
+		`Gently steer me toward saying: ${rp.missions.map((m) => `${m.phrase.arabic} (${m.phrase.english})`).join(', ')}. ` +
+		`Begin now with one short, natural opening line.`
+	);
+}
 
 /** A message worth showing the learner (limit reached, no connection). */
 export class HearingError extends Error {}
@@ -49,6 +65,8 @@ export interface GuidedView {
 	heard: string;
 	error: string;
 	missionsDone: number[];
+	/** The role-play so far, oldest first. */
+	lines: ChatLine[];
 }
 
 export const EMPTY_VIEW: GuidedView = {
@@ -62,7 +80,8 @@ export const EMPTY_VIEW: GuidedView = {
 	letter: null,
 	heard: '',
 	error: '',
-	missionsDone: []
+	missionsDone: [],
+	lines: []
 };
 
 export type CommonLine =
@@ -140,7 +159,7 @@ export class GuidedRunner {
 	/** Phrases the learner moved past without getting right. */
 	private review: Ask[] = [];
 	/** The role-play so far, kept so a pause doesn't start it over. */
-	private chat: { history: ChatTurn[]; reply: TutorReply | null; done: Set<number> } | null = null;
+	private chat: { history: ChatTurn[]; lines: ChatLine[]; reply: TutorReply | null; done: Set<number> } | null = null;
 	private reviewing = false;
 	private turns: Partial<Record<CommonLine, number>> = {};
 
@@ -335,8 +354,12 @@ export class GuidedRunner {
 	}
 
 	private async playRoleplay(rp: Roleplay, signal: AbortSignal) {
-		const chat = (this.chat ??= { history: [], reply: null, done: new Set() });
+		const chat = (this.chat ??= { history: [], lines: [], reply: null, done: new Set() });
 		const { history, done } = chat;
+		const add = (line: ChatLine) => {
+			chat.lines.push(line);
+			this.events.onView({ lines: [...chat.lines] });
+		};
 		const hint = () => {
 			const i = rp.missions.findIndex((_, k) => !done.has(k));
 			return i < 0 ? [] : [...this.line('youCouldSay'), rp.missions[i].hint];
@@ -345,7 +368,7 @@ export class GuidedRunner {
 			this.chat = null;
 			await this.say(this.line('roleplayDone'), signal);
 		};
-		this.events.onView({ missionsDone: [...done], note: null, letter: null, heard: '' });
+		this.events.onView({ missionsDone: [...done], lines: [...chat.lines], note: null, letter: null, heard: '' });
 
 		for (;;) {
 			// After a pause the last reply is still there: say it again instead of asking for a new one.
@@ -353,6 +376,8 @@ export class GuidedRunner {
 				this.events.onView({ phase: 'thinking' });
 				chat.reply = await this.io.converse(rp, history, signal);
 				history.push({ role: 'assistant', content: chat.reply.arabic });
+				const { arabic, arabicTashkeel, transliteration, english } = chat.reply;
+				add({ role: 'assistant', arabic, arabicTashkeel, transliteration, english });
 			}
 			const reply = chat.reply;
 			reply.missionsDone.forEach((i) => i >= 0 && i < rp.missions.length && done.add(i));
@@ -361,13 +386,13 @@ export class GuidedRunner {
 					phase: 'speaking',
 					who: rp.partner,
 					caption: '',
-					phrase: { ...reply, arabicTashkeel: '' },
+					phrase: { ...reply, arabicTashkeel: reply.arabicTashkeel ?? '' },
 					hidden: null,
 					heard: '',
 					missionsDone: [...done]
 				});
 			show();
-			await this.io.speak(reply.arabic, signal);
+			await this.io.speak(reply.arabicTashkeel || reply.arabic, signal);
 			const turns = history.filter((t) => t.role === 'user').length;
 			if (done.size === rp.missions.length || turns >= MAX_ROLEPLAY_TURNS) return finish();
 
@@ -387,10 +412,11 @@ export class GuidedRunner {
 				else if (command === 'meaning') await this.say(this.line('onScreen'), signal);
 				else {
 					show();
-					await this.io.speak(reply.arabic, signal);
+					await this.io.speak(reply.arabicTashkeel || reply.arabic, signal);
 				}
 			}
 			history.push({ role: 'user', content: said });
+			add({ role: 'user', arabic: said });
 			chat.reply = null;
 		}
 	}

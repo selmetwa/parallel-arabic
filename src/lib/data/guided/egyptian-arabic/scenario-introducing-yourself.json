@@ -1,0 +1,631 @@
+{
+	"topicId": "scenario-introducing-yourself",
+	"dialect": "egyptian-arabic",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "What you'll need",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "a4544dbe08885351",
+							"text": "You're at a get-together in Cairo, and you don't know anyone yet. Let's get you ready to introduce yourself. Then you'll meet someone for real.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "24fb54cb46cee48d",
+							"text": "First, hello.",
+							"lang": "en"
+						},
+						{
+							"clip": "5f31212e1566687d",
+							"text": "أَهْلًا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أهلا",
+						"arabicTashkeel": "أَهْلًا",
+						"transliteration": "ahlan",
+						"english": "hello"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أهلا",
+							"arabicTashkeel": "أَهْلًا",
+							"transliteration": "ahlan",
+							"english": "hello"
+						},
+						"accept": [
+							"أهلا",
+							"أهلين",
+							"السلام عليكم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5f31212e1566687d",
+							"text": "أَهْلًا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "36aaec3c5478566a",
+							"text": "أَهْلًا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "775fcde440578203",
+							"text": "It means: hello.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "d9079a5ffff23c6d",
+								"text": "Here it is again, slowly.",
+								"lang": "en"
+							},
+							{
+								"clip": "36aaec3c5478566a",
+								"text": "أَهْلًا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "17fcb14970d70237",
+							"text": "This means, my name is.",
+							"lang": "en"
+						},
+						{
+							"clip": "c222b6ab6b13397a",
+							"text": "أَنَا اِسْمِي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أنا اسمي",
+						"arabicTashkeel": "أَنَا اِسْمِي",
+						"transliteration": "ana ismi",
+						"english": "my name is"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1f167b1606a9ce7f",
+							"text": "Say it, and finish with your own name.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أنا اسمي",
+						"arabicTashkeel": "أَنَا اِسْمِي",
+						"transliteration": "ana ismi",
+						"english": "my name is"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أنا اسمي",
+							"arabicTashkeel": "أَنَا اِسْمِي",
+							"transliteration": "ana ismi",
+							"english": "my name is"
+						},
+						"accept": [
+							"أنا اسمي",
+							"اسمي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c222b6ab6b13397a",
+							"text": "أَنَا اِسْمِي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f09cd9af3c075e68",
+							"text": "أَنَا اِسْمِي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0cfcec74710d16ca",
+							"text": "It means: my name is.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bb58a4055322054f",
+								"text": "أَنَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "f4161848687058ad",
+								"text": "اِسْمِي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e18a31a768ad6e57",
+								"text": "Start with this, then add your name.",
+								"lang": "en"
+							},
+							{
+								"clip": "f09cd9af3c075e68",
+								"text": "أَنَا اِسْمِي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c2badb4fbf37df2f",
+							"text": "Next, where you're from.",
+							"lang": "en"
+						},
+						{
+							"clip": "dd368253bbb8ddc6",
+							"text": "أَنَا مِنْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أنا من",
+						"arabicTashkeel": "أَنَا مِنْ",
+						"transliteration": "ana min",
+						"english": "I'm from"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "65cc4a1d16ee35af",
+							"text": "Say it, and then name your country or your city.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أنا من",
+						"arabicTashkeel": "أَنَا مِنْ",
+						"transliteration": "ana min",
+						"english": "I'm from"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أنا من",
+							"arabicTashkeel": "أَنَا مِنْ",
+							"transliteration": "ana min",
+							"english": "I'm from"
+						},
+						"accept": [
+							"أنا من",
+							"من"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "dd368253bbb8ddc6",
+							"text": "أَنَا مِنْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "401b5af05b58ab60",
+							"text": "أَنَا مِنْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7d5150769189af0b",
+							"text": "It means: I'm from.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bb58a4055322054f",
+								"text": "أَنَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "dae2ff247320bf77",
+								"text": "مِنْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e6acf4714d45ed7e",
+								"text": "Start with this, then name the place.",
+								"lang": "en"
+							},
+							{
+								"clip": "401b5af05b58ab60",
+								"text": "أَنَا مِنْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Ask them back",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "b3553c38fcedd67d",
+							"text": "Now turn it around. This asks a man where he's from.",
+							"lang": "en"
+						},
+						{
+							"clip": "c98a4a4d28004104",
+							"text": "إِنْتَ مِنِين؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إنت منين؟",
+						"arabicTashkeel": "إِنْتَ مِنِين؟",
+						"transliteration": "inta mineen?",
+						"english": "where are you from? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إنت منين؟",
+							"arabicTashkeel": "إِنْتَ مِنِين؟",
+							"transliteration": "inta mineen?",
+							"english": "where are you from? (to a man)"
+						},
+						"accept": [
+							"إنت منين؟",
+							"انت منين",
+							"منين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c98a4a4d28004104",
+							"text": "إِنْتَ مِنِين؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5e72cd3206b0756b",
+							"text": "إِنْتَ مِنِين؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6d09985517edc1be",
+							"text": "It means: where are you from, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b053e678ca851709",
+								"text": "إِنْتَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "ac247645dc51656b",
+								"text": "مِنِين؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d620129db678433e",
+								"text": "Listen once more, slowly.",
+								"lang": "en"
+							},
+							{
+								"clip": "5e72cd3206b0756b",
+								"text": "إِنْتَ مِنِين؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c4033ae4fc1fe965",
+							"text": "And when you've just met someone, say, nice to meet you.",
+							"lang": "en"
+						},
+						{
+							"clip": "573757d6f64841b4",
+							"text": "تَشَرَّفْنَا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تشرفنا",
+						"arabicTashkeel": "تَشَرَّفْنَا",
+						"transliteration": "tasharrafna",
+						"english": "nice to meet you"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تشرفنا",
+							"arabicTashkeel": "تَشَرَّفْنَا",
+							"transliteration": "tasharrafna",
+							"english": "nice to meet you"
+						},
+						"accept": [
+							"تشرفنا",
+							"اتشرفنا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "573757d6f64841b4",
+							"text": "تَشَرَّفْنَا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e507056ff9b193f6",
+							"text": "تَشَرَّفْنَا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4db718971479afc7",
+							"text": "It means: nice to meet you.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "e25dcc1d9fa1bffa",
+								"text": "Take your time with it.",
+								"lang": "en"
+							},
+							{
+								"clip": "e507056ff9b193f6",
+								"text": "تَشَرَّفْنَا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6baac2b293b55bd0",
+							"text": "Here comes someone. Listen to what he asks you.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "cdb5c442119b8aee",
+							"text": "إِنْتَ مِنِين؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Omar",
+					"phrase": {
+						"arabic": "إنت منين؟",
+						"arabicTashkeel": "إِنْتَ مِنِين؟",
+						"transliteration": "inta mineen?",
+						"english": "where are you from? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ad0d0f055b196f12",
+							"text": "He's asking where you're from. Tell him.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أنا من",
+						"arabicTashkeel": "أَنَا مِنْ",
+						"transliteration": "ana min",
+						"english": "I'm from"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أنا من",
+							"arabicTashkeel": "أَنَا مِنْ",
+							"transliteration": "ana min",
+							"english": "I'm from"
+						},
+						"accept": [
+							"أنا من",
+							"من"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "dd368253bbb8ddc6",
+							"text": "أَنَا مِنْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "401b5af05b58ab60",
+							"text": "أَنَا مِنْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7d5150769189af0b",
+							"text": "It means: I'm from.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bb58a4055322054f",
+								"text": "أَنَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "dae2ff247320bf77",
+								"text": "مِنْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e6acf4714d45ed7e",
+								"text": "Start with this, then name the place.",
+								"lang": "en"
+							},
+							{
+								"clip": "401b5af05b58ab60",
+								"text": "أَنَا مِنْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "eb1b9c64bee8999d",
+							"text": "And ask him the same thing.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "إنت منين؟",
+						"arabicTashkeel": "إِنْتَ مِنِين؟",
+						"transliteration": "inta mineen?",
+						"english": "where are you from? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إنت منين؟",
+							"arabicTashkeel": "إِنْتَ مِنِين؟",
+							"transliteration": "inta mineen?",
+							"english": "where are you from? (to a man)"
+						},
+						"accept": [
+							"إنت منين؟",
+							"انت منين",
+							"منين"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "c98a4a4d28004104",
+							"text": "إِنْتَ مِنِين؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5e72cd3206b0756b",
+							"text": "إِنْتَ مِنِين؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6d09985517edc1be",
+							"text": "It means: where are you from, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b053e678ca851709",
+								"text": "إِنْتَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "ac247645dc51656b",
+								"text": "مِنِين؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5c5376d7ae337b4d",
+								"text": "Where are you from?",
+								"lang": "en"
+							},
+							{
+								"clip": "5e72cd3206b0756b",
+								"text": "إِنْتَ مِنِين؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Meeting Omar",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "1304e8b3508fe0c8",
+							"text": "Now it's the real thing. His name is Omar, and you answer in your own words. Tell him your name, say where you're from, and ask where he's from. If you get stuck, say, help. Here he comes.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "A relaxed get-together in Cairo. Someone the student hasn't met yet comes over to say hello.",
+				"studentRole": "a new guest",
+				"otherRole": "Omar, a friendly local",
+				"partner": "Omar",
+				"partnerGender": "m",
+				"goalEnglish": "Say your name, say where you are from, and ask where Omar is from.",
+				"missions": [
+					{
+						"text": "Say your name",
+						"phrase": {
+							"arabic": "أنا اسمي",
+							"arabicTashkeel": "أَنَا اِسْمِي",
+							"transliteration": "ana ismi",
+							"english": "my name is"
+						},
+						"hint": {
+							"clip": "c222b6ab6b13397a",
+							"text": "أَنَا اِسْمِي",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say where you are from",
+						"phrase": {
+							"arabic": "أنا من",
+							"arabicTashkeel": "أَنَا مِنْ",
+							"transliteration": "ana min",
+							"english": "I'm from"
+						},
+						"hint": {
+							"clip": "dd368253bbb8ddc6",
+							"text": "أَنَا مِنْ",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask where they are from",
+						"phrase": {
+							"arabic": "إنت منين؟",
+							"arabicTashkeel": "إِنْتَ مِنِين؟",
+							"transliteration": "inta mineen?",
+							"english": "where are you from? (to a man)"
+						},
+						"hint": {
+							"clip": "c98a4a4d28004104",
+							"text": "إِنْتَ مِنِين؟",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

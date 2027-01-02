@@ -1,6 +1,5 @@
 import { SPEAK_PREFIX, defaultTrack, guidedLevel, leftTrack } from '$lib/constants/lesson-tracks';
-import { guidedOffer } from '$lib/server/guided-lessons';
-import { checkExistingLessonsV2 } from '$lib/helpers/lesson-file-helper';
+import { existingSpeakingLessons, guidedOffer } from '$lib/server/guided-lessons';
 import { supabase } from '$lib/supabaseClient';
 import { dueFilter } from '$lib/server/srs-due';
 import { countActivity } from '$lib/server/activity';
@@ -119,7 +118,7 @@ async function nextLesson(
 	let available: Set<string> | null = null;
 	if (speaking) {
 		const ids = modules.flatMap((m) => m.topics.map((t) => t.id));
-		const existing = await checkExistingLessonsV2(ids, dialect, 'speaking');
+		const existing = await existingSpeakingLessons(ids, dialect);
 		available = new Set(ids.filter((id) => existing[id]?.exists));
 	}
 

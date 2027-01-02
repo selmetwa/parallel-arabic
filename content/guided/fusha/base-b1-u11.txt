@@ -1,0 +1,110 @@
+# base-b1-u11 Professions and Jobs (B1), guided.
+@partner Neighbor | m
+@roleplayer Neighbor | m
+
+@phrase muhandis | مُهَنْدِسْ | muhandis | an engineer (a man) | مهندسة ; المهندس
+@phrase muhasib | مُحَاسِبْ | muḥāsib | an accountant (a man) | محاسبة ; المحاسب
+@phrase mumarrida | مُمَرِّضَةْ | mumarriḍa | a nurse (a woman) | ممرض ; الممرضة
+@phrase tabbakh | طَبَّاخْ | ṭabbākh | a cook (a man) | طباخة ; الطباخ
+@phrase sahafi | صَحَفِيّ | ṣaḥafiyy | a journalist (a man) | صحفية ; صحافي ; الصحفي
+@phrase maktab | مَكْتَبْ | maktab | an office, a desk | المكتب
+@phrase madha-tamal | مَاذَا تَعْمَلْ؟ | mādhā taʿmal? | what do you do for work? (to a man) | ما عملك ; ما مهنتك ; ماذا تعمل أنت ; وماذا تعمل ; ما وظيفتك
+@phrase aamal-muallim | أَعْمَلُ مُعَلِّمًا | aʿmalu muʿalliman | I work as a teacher (a man speaking) | أعمل معلمة ; أنا معلم ; أنا معلمة ; أعمل معلم ; أنا أعمل معلما
+@phrase aamal-maktab | أَعْمَلُ فِي مَكْتَبٍ كَبِيرْ | aʿmalu fī maktabin kabīr | I work in a big office | أنا أعمل في مكتب كبير ; أعمل في مكتب
+@phrase sab | الْعَمَلُ صَعْبْ | al-ʿamalu ṣaʿb | the work is hard | عملي صعب ; العمل صعب جدا ; صعب
+@phrase sahl | الْعَمَلُ سَهْلْ | al-ʿamalu sahl | the work is easy | عملي سهل ; سهل ; العمل سهل جدا
+@phrase sab-mumti | عَمَلِي صَعْبٌ وَلَكِنَّهُ مُمْتِعْ | ʿamalī ṣaʿbun wa-lākinnahu mumtiʿ | my work is hard, but it's enjoyable | العمل صعب ولكنه ممتع ; عملي صعب ولكن ممتع ; عملي صعب لكنه ممتع ; صعب ولكنه ممتع ; العمل صعب لكنه ممتع
+@phrase mundhu-sanatayn | مُنْذُ سَنَتَيْنْ | mundhu sanatayn | for two years | من سنتين ; منذ عامين ; سنتان
+@phrase hal-tuhibb | هَلْ تُحِبُّ عَمَلَكْ؟ | hal tuḥibbu ʿamalak? | do you like your job? (to a man) | تحب عملك ; هل يعجبك عملك
+@phrase naam-uhibb | نَعَمْ، أُحِبُّ عَمَلِي | naʿam, uḥibbu ʿamalī | yes, I love my job | أحب عملي ; نعم أنا أحب عملي ; نعم أحب عملي كثيرا
+@phrase muhandis-sharika | أَنَا مُهَنْدِسٌ فِي شَرِكَةٍ كَبِيرَةْ | anā muhandisun fī sharikatin kabīra | I'm an engineer in a big company
+@phrase mundhu-mata-tamal | مُنْذُ مَتَى تَعْمَلُ هُنَاكْ؟ | mundhu matā taʿmalu hunāk? | how long have you worked there? (to a man)
+@phrase abni-jisr | الْآنَ نَبْنِي جِسْرًا جَدِيدًا | al-āna nabnī jisran jadīdan | right now we're building a new bridge
+
+@section Who does what?
+T: At any party, in any country, someone will ask about your work. Let's get you ready. An engineer. In Arabic it comes from geometry. {muhandis}
+YOU: muhandis
+HELP: Three beats, with a soft H. {muhandis:slow}
+T: These are all the forms for a man. For a woman, you know what to add. An accountant. It's the relative of the check in a restaurant. {muhasib}
+YOU: muhasib
+HELP: The breathy H, and then a long A. {muhasib:slow}
+T: A nurse, and this time it's a woman. {mumarrida}
+YOU: mumarrida
+HELP: Four beats, with a strong R and a heavy D. {mumarrida:slow}
+T: A cook. When the middle letter of a word is doubled like this, it's often someone who does it all day long. {tabbakh}
+YOU: tabbakh
+HELP: A heavy T, a strong B, and the rough sound at the end. {tabbakh:slow}
+T: And a journalist, like Layla's cousin hopes to be. {sahafi}
+YOU: sahafi
+HELP: A heavy S, the breathy H, and a long E at the end. {sahafi:slow}
+
+@section What do you do?
+T: What do you do for work, to a man. {madha-tamal}
+YOU: madha-tamal
+HELP: What, and then you work. {madha-tamal:slow}
+T: To answer, you can say, I work as, and then your job with an N sound at the end. I work as a teacher. {aamal-muallim}
+YOU: aamal-muallim
+HELP: I work, and then a teacher. {aamal-muallim:slow}
+T: An office is, the place of writing. You can hear the word for book in it. {maktab}
+YOU: maktab
+HELP: Two beats. {maktab:slow}
+T: Now say that you work in a big office.
+YOU: aamal-maktab recall
+HELP: I work, in, an office, big. {aamal-maktab:slow}
+
+@section Hard, but fun
+T: The work is hard. {sab}
+YOU: sab
+HELP: The work, and then hard, with a heavy S and the deep throat sound. {sab:slow}
+T: The work is easy. {sahl}
+YOU: sahl
+HELP: The work, and then easy, with a soft H. {sahl:slow}
+T: Real life is usually a bit of both, and that's what but is for. My work is hard, but it's enjoyable. {sab-mumti}
+T: But and it are glued together into one word. {sab-mumti:slow}
+YOU: sab-mumti
+HELP: My work, hard, but it is, enjoyable. {sab-mumti:slow}
+
+@section How long?
+T: You used since to talk about a cold. It works for a job too. For two years, or really, since two years. {mundhu-sanatayn}
+YOU: mundhu-sanatayn
+HELP: Since, and then two years. {mundhu-sanatayn:slow}
+T: And a question that gets people talking. Do you like your job? {hal-tuhibb}
+YOU: hal-tuhibb
+HELP: The question word, you like, your work. {hal-tuhibb:slow}
+T: Say, yes, I love my job.
+YOU: naam-uhibb recall
+HELP: Yes, I love, my work. {naam-uhibb:slow}
+
+@section The street party
+T: There are lights strung between the houses, and the smell of grilled corn. A neighbor you've only ever waved at comes over with two glasses of lemonade.
+M: {madha-tamal}
+T: Let's say you work as a teacher. Tell him.
+YOU: aamal-muallim recall
+HELP: I work, a teacher. {aamal-muallim:slow}
+M: {mundhu-mata-tamal}
+T: What does he want to know, in English?
+ENG: mundhu-mata-tamal | how long ; how long have i worked there ; how long have you worked there ; since when ; how long i've worked there ; how long have i been working there ; how long have you been working there ; since when do i work there
+T: It's been two years.
+YOU: mundhu-sanatayn recall
+HELP: Since, two years. {mundhu-sanatayn:slow}
+T: Now ask him what he does.
+YOU: madha-tamal recall
+HELP: What, you work. {madha-tamal:slow}
+M: {muhandis-sharika}
+T: What's his job, in English?
+ENG: muhandis-sharika | engineer ; an engineer ; he's an engineer ; engineer in a big company ; he's an engineer in a big company ; i'm an engineer ; an engineer in a big company
+T: Ask him if he likes it.
+YOU: hal-tuhibb recall
+HELP: The question word, you like, your work. {hal-tuhibb:slow}
+M: {sab-mumti}
+M: {abni-jisr}
+T: What are they building, in English?
+ENG: abni-jisr | a bridge ; a new bridge ; bridge ; new bridge ; the bridge ; they're building a bridge ; they're building a new bridge
+T: It's the one you can see from your own balcony.
+
+@section Your conversation with your neighbor
+T: The music has started, but he'd still like to talk. This time, tell him about your real job, or your dream job.
+T: You have three goals. Say what your job is, say what you think of it, and ask if he likes his. If you get stuck, just say "help".
+@mission aamal-muallim | Say what your job is
+@mission sab-mumti | Say what you think of it
+@mission hal-tuhibb | Ask if he likes his job

@@ -1,0 +1,1986 @@
+{
+	"topicId": "base-a1-u09",
+	"dialect": "khaleeji",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Today, tomorrow, yesterday",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "435ab817260b1d71",
+							"text": "Making plans with friends takes some patience. Today you'll learn the days, and get one very busy man to have coffee with you.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "d30a3df15fca227b",
+							"text": "Today.",
+							"lang": "en"
+						},
+						{
+							"clip": "5a0d780a1fe80f99",
+							"text": "الْيوم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "اليوم",
+						"arabicTashkeel": "الْيوم",
+						"transliteration": "il-yoom",
+						"english": "today"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "اليوم",
+							"arabicTashkeel": "الْيوم",
+							"transliteration": "il-yoom",
+							"english": "today"
+						},
+						"accept": [
+							"اليوم",
+							"اليوم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5a0d780a1fe80f99",
+							"text": "الْيوم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7c67cba5d78f1ef2",
+							"text": "الْيوم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5a75a6038fd75845",
+							"text": "It means: today.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "95183f4f9c683856",
+							"text": "Tomorrow. There's that Gulf C H again.",
+							"lang": "en"
+						},
+						{
+							"clip": "be7e63e09117e60c",
+							"text": "باكِر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "باكر",
+						"arabicTashkeel": "باكِر",
+						"transliteration": "baachir",
+						"english": "tomorrow"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "باكر",
+							"arabicTashkeel": "باكِر",
+							"transliteration": "baachir",
+							"english": "tomorrow"
+						},
+						"accept": [
+							"باكر",
+							"باكر",
+							"باجر",
+							"باچر",
+							"بكرة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "be7e63e09117e60c",
+							"text": "باكِر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8084f32f19f922c5",
+							"text": "باكِر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7450caed98cfe5db",
+							"text": "It means: tomorrow.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "181da3829d43f203",
+							"text": "Yesterday. It's one tiny word.",
+							"lang": "en"
+						},
+						{
+							"clip": "ce4f8cff98e032bb",
+							"text": "أَمْس",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أمس",
+						"arabicTashkeel": "أَمْس",
+						"transliteration": "ams",
+						"english": "yesterday"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أمس",
+							"arabicTashkeel": "أَمْس",
+							"transliteration": "ams",
+							"english": "yesterday"
+						},
+						"accept": [
+							"أمس",
+							"امس"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ce4f8cff98e032bb",
+							"text": "أَمْس",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "475c3c6d53155b8a",
+							"text": "أَمْس",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9a185f406c6f49ca",
+							"text": "It means: yesterday.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "7889571c245ea32f",
+								"text": "It sounds a bit like the start of Amsterdam.",
+								"lang": "en"
+							},
+							{
+								"clip": "475c3c6d53155b8a",
+								"text": "أَمْس",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "837e14ec625321fc",
+							"text": "Not today.",
+							"lang": "en"
+						},
+						{
+							"clip": "fd67200af8c83ab4",
+							"text": "مو الْيوم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مو اليوم",
+						"arabicTashkeel": "مو الْيوم",
+						"transliteration": "moo il-yoom",
+						"english": "not today"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مو اليوم",
+							"arabicTashkeel": "مو الْيوم",
+							"transliteration": "moo il-yoom",
+							"english": "not today"
+						},
+						"accept": [
+							"مو اليوم",
+							"مو اليوم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "fd67200af8c83ab4",
+							"text": "مو الْيوم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ccaed12787d4718e",
+							"text": "مو الْيوم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "af17066ff4413e21",
+							"text": "It means: not today.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0e3d9a39d21f4630",
+								"text": "مو",
+								"lang": "ar"
+							},
+							{
+								"clip": "5a0d780a1fe80f99",
+								"text": "الْيوم",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e508a0cbc676bc14",
+							"text": "That little word for not rhymes with who, and it goes in front of almost anything.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "f0ffe1976874f6b6",
+							"text": "Which day is this, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "ce4f8cff98e032bb",
+							"text": "أَمْس",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أمس",
+						"arabicTashkeel": "أَمْس",
+						"transliteration": "ams",
+						"english": "yesterday"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "أمس",
+							"arabicTashkeel": "أَمْس",
+							"transliteration": "ams",
+							"english": "yesterday"
+						},
+						"accept": [
+							"yesterday"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ce4f8cff98e032bb",
+							"text": "أَمْس",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "475c3c6d53155b8a",
+							"text": "أَمْس",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9a185f406c6f49ca",
+							"text": "It means: yesterday.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "I'm busy",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "5e15ebed121eb3b1",
+							"text": "Busy. A man says",
+							"lang": "en"
+						},
+						{
+							"clip": "e5bf554cf55fcb04",
+							"text": "أَنا مَشْغول",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أنا مشغول",
+						"arabicTashkeel": "أَنا مَشْغول",
+						"transliteration": "ana mashghool",
+						"english": "I'm busy (said by a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d59091c49487444e",
+							"text": "A woman adds a short A at the end. Say the one that fits you.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أنا مشغول",
+						"arabicTashkeel": "أَنا مَشْغول",
+						"transliteration": "ana mashghool",
+						"english": "I'm busy (said by a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أنا مشغول",
+							"arabicTashkeel": "أَنا مَشْغول",
+							"transliteration": "ana mashghool",
+							"english": "I'm busy (said by a man)"
+						},
+						"accept": [
+							"أنا مشغول",
+							"انا مشغول",
+							"انا مشغولة",
+							"مشغول"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e5bf554cf55fcb04",
+							"text": "أَنا مَشْغول",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ebda4e4210328f68",
+							"text": "أَنا مَشْغول",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3353e69aa93ebcaf",
+							"text": "It means: I'm busy, said by a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "aa6543e7f738f3b0",
+								"text": "أَنا",
+								"lang": "ar"
+							},
+							{
+								"clip": "7065a004644e7d46",
+								"text": "مَشْغول",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "179f688af1f95cab",
+								"text": "There's a gargle in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "5ecbb7789d3c4367",
+								"text": "مَشْغول",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "dfb2e7ef9edfb726",
+							"text": "This is Hamdan. He wants to have coffee today, but you can't. Tell him, today I'm busy.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "386aceb3ede3d4c1",
+							"text": "قَهْوَة الْيوم؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Hamdan",
+					"phrase": {
+						"arabic": "قهوة اليوم؟",
+						"arabicTashkeel": "قَهْوَة الْيوم؟",
+						"transliteration": "gahwa il-yoom?",
+						"english": "coffee today?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "اليوم أنا مشغول",
+							"arabicTashkeel": "الْيوم أَنا مَشْغول",
+							"transliteration": "il-yoom ana mashghool",
+							"english": "today I'm busy"
+						},
+						"accept": [
+							"اليوم أنا مشغول",
+							"اليوم انا مشغول"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "93a0e18d4631ebe6",
+							"text": "الْيوم أَنا مَشْغول",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6b68122dce68ec37",
+							"text": "الْيوم أَنا مَشْغول",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b8c774eb30fea6db",
+							"text": "It means: today I'm busy.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "5a0d780a1fe80f99",
+								"text": "الْيوم",
+								"lang": "ar"
+							},
+							{
+								"clip": "aa6543e7f738f3b0",
+								"text": "أَنا",
+								"lang": "ar"
+							},
+							{
+								"clip": "7065a004644e7d46",
+								"text": "مَشْغول",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b202d1be3754c027",
+								"text": "Today, I, busy.",
+								"lang": "en"
+							},
+							{
+								"clip": "6b68122dce68ec37",
+								"text": "الْيوم أَنا مَشْغول",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1aeded8f1ca222a1",
+							"text": "He's not giving up. Say tomorrow is fine.",
+							"lang": "en"
+						},
+						{
+							"clip": "7f5238b4cff23942",
+							"text": "باكِر زين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "باكر زين",
+						"arabicTashkeel": "باكِر زين",
+						"transliteration": "baachir zeen",
+						"english": "tomorrow is fine"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "51c79915d05ffec2",
+							"text": "زين باكِر؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Hamdan",
+					"phrase": {
+						"arabic": "زين باكر؟",
+						"arabicTashkeel": "زين باكِر؟",
+						"transliteration": "zeen, baachir?",
+						"english": "OK, tomorrow?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "باكر زين",
+							"arabicTashkeel": "باكِر زين",
+							"transliteration": "baachir zeen",
+							"english": "tomorrow is fine"
+						},
+						"accept": [
+							"باكر زين",
+							"باكر زين",
+							"باجر زين",
+							"باچر زين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7f5238b4cff23942",
+							"text": "باكِر زين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7edef57460ac6125",
+							"text": "باكِر زين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ad93e533df22b9ab",
+							"text": "It means: tomorrow is fine.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "be7e63e09117e60c",
+								"text": "باكِر",
+								"lang": "ar"
+							},
+							{
+								"clip": "5c1e067a2c70aaf9",
+								"text": "زين",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "0a7c77d62280fb3d",
+								"text": "Tomorrow, and then fine.",
+								"lang": "en"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Sunday to Wednesday",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "930670ab01660ddc",
+							"text": "Now the days. Most of them are just numbers. Sunday is day one.",
+							"lang": "en"
+						},
+						{
+							"clip": "ab54ce03eb26316f",
+							"text": "الأَحَد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الأحد",
+						"arabicTashkeel": "الأَحَد",
+						"transliteration": "il-a7ad",
+						"english": "Sunday"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الأحد",
+							"arabicTashkeel": "الأَحَد",
+							"transliteration": "il-a7ad",
+							"english": "Sunday"
+						},
+						"accept": [
+							"الأحد",
+							"الاحد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ab54ce03eb26316f",
+							"text": "الأَحَد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "297eb82b6f6461e0",
+							"text": "الأَحَد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2957db96b374b53b",
+							"text": "It means: Sunday.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "082584e3235c83e8",
+								"text": "The breathy H is in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "297eb82b6f6461e0",
+								"text": "الأَحَد",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2ab99d302446ba8a",
+							"text": "Monday is day two.",
+							"lang": "en"
+						},
+						{
+							"clip": "2b1438e8cb5410bd",
+							"text": "الإِثْنين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الإثنين",
+						"arabicTashkeel": "الإِثْنين",
+						"transliteration": "il-ithneen",
+						"english": "Monday"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الإثنين",
+							"arabicTashkeel": "الإِثْنين",
+							"transliteration": "il-ithneen",
+							"english": "Monday"
+						},
+						"accept": [
+							"الإثنين",
+							"الاثنين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2b1438e8cb5410bd",
+							"text": "الإِثْنين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9c368b72417d98b6",
+							"text": "الإِثْنين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "604b637013e9582e",
+							"text": "It means: Monday.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0be56a0efb74ac12",
+							"text": "Tuesday, day three. The word for the melts into the TH.",
+							"lang": "en"
+						},
+						{
+							"clip": "a3f2be54d2d73107",
+							"text": "الثَّلاثا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الثلاثا",
+						"arabicTashkeel": "الثَّلاثا",
+						"transliteration": "ith-thalaatha",
+						"english": "Tuesday"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الثلاثا",
+							"arabicTashkeel": "الثَّلاثا",
+							"transliteration": "ith-thalaatha",
+							"english": "Tuesday"
+						},
+						"accept": [
+							"الثلاثا",
+							"الثلاثا",
+							"الثلاثاء"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a3f2be54d2d73107",
+							"text": "الثَّلاثا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "788e70807ba9464c",
+							"text": "الثَّلاثا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2c608e20e2dd517a",
+							"text": "It means: Tuesday.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a15b3de42c147d49",
+							"text": "And Wednesday, day four.",
+							"lang": "en"
+						},
+						{
+							"clip": "bbd15fb81193a62e",
+							"text": "الأَرْبِعاء",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الأربعاء",
+						"arabicTashkeel": "الأَرْبِعاء",
+						"transliteration": "il-arbi3aa",
+						"english": "Wednesday"
+					},
+					"note": {
+						"letter": "ع",
+						"text": "Squeeze low in your throat, near the end"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الأربعاء",
+							"arabicTashkeel": "الأَرْبِعاء",
+							"transliteration": "il-arbi3aa",
+							"english": "Wednesday"
+						},
+						"accept": [
+							"الأربعاء",
+							"الاربعاء",
+							"الاربعا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "bbd15fb81193a62e",
+							"text": "الأَرْبِعاء",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3a87bd7ab2a5c267",
+							"text": "الأَرْبِعاء",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "796b245d494edac0",
+							"text": "It means: Wednesday.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "6e7dee15da3b9d1c",
+								"text": "It's like the number four.",
+								"lang": "en"
+							},
+							{
+								"clip": "3a87bd7ab2a5c267",
+								"text": "الأَرْبِعاء",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f0ffe1976874f6b6",
+							"text": "Which day is this, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "a3f2be54d2d73107",
+							"text": "الثَّلاثا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الثلاثا",
+						"arabicTashkeel": "الثَّلاثا",
+						"transliteration": "ith-thalaatha",
+						"english": "Tuesday"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "الثلاثا",
+							"arabicTashkeel": "الثَّلاثا",
+							"transliteration": "ith-thalaatha",
+							"english": "Tuesday"
+						},
+						"accept": [
+							"tuesday"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a3f2be54d2d73107",
+							"text": "الثَّلاثا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "788e70807ba9464c",
+							"text": "الثَّلاثا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2c608e20e2dd517a",
+							"text": "It means: Tuesday.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "74c31ee1d759151d",
+							"text": "And this one?",
+							"lang": "en"
+						},
+						{
+							"clip": "ab54ce03eb26316f",
+							"text": "الأَحَد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الأحد",
+						"arabicTashkeel": "الأَحَد",
+						"transliteration": "il-a7ad",
+						"english": "Sunday"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "الأحد",
+							"arabicTashkeel": "الأَحَد",
+							"transliteration": "il-a7ad",
+							"english": "Sunday"
+						},
+						"accept": [
+							"sunday"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ab54ce03eb26316f",
+							"text": "الأَحَد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "297eb82b6f6461e0",
+							"text": "الأَحَد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2957db96b374b53b",
+							"text": "It means: Sunday.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Thursday to Saturday",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "8222258a6a3ba150",
+							"text": "Thursday, day five.",
+							"lang": "en"
+						},
+						{
+							"clip": "f751e9536af9f731",
+							"text": "الْخَميس",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الخميس",
+						"arabicTashkeel": "الْخَميس",
+						"transliteration": "il-khamees",
+						"english": "Thursday"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الخميس",
+							"arabicTashkeel": "الْخَميس",
+							"transliteration": "il-khamees",
+							"english": "Thursday"
+						},
+						"accept": [
+							"الخميس",
+							"الخميس"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f751e9536af9f731",
+							"text": "الْخَميس",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "85acf306e3cfb67e",
+							"text": "الْخَميس",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9df73a1dbd035264",
+							"text": "It means: Thursday.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "965b989b24acbc70",
+								"text": "There's a raspy sound after the L.",
+								"lang": "en"
+							},
+							{
+								"clip": "85acf306e3cfb67e",
+								"text": "الْخَميس",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8cca1ee493a8b0bd",
+							"text": "Friday isn't a number. It means gathering, because it's the day of the big prayer. And the J of standard Arabic turns into a Y here.",
+							"lang": "en"
+						},
+						{
+							"clip": "1cef1104f7e9cfd9",
+							"text": "الْجِمْعَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الجمعة",
+						"arabicTashkeel": "الْجِمْعَة",
+						"transliteration": "il-yim3a",
+						"english": "Friday"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الجمعة",
+							"arabicTashkeel": "الْجِمْعَة",
+							"transliteration": "il-yim3a",
+							"english": "Friday"
+						},
+						"accept": [
+							"الجمعة",
+							"الجمعة",
+							"اليمعة",
+							"الجمعه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1cef1104f7e9cfd9",
+							"text": "الْجِمْعَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e62167ffeafb7afb",
+							"text": "الْجِمْعَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0c9080526140fe79",
+							"text": "It means: Friday.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4b26b6bfc40e685a",
+							"text": "And Saturday is a cousin of the word Sabbath.",
+							"lang": "en"
+						},
+						{
+							"clip": "a772daf4c41aba23",
+							"text": "السَّبْت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "السبت",
+						"arabicTashkeel": "السَّبْت",
+						"transliteration": "is-sabt",
+						"english": "Saturday"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "السبت",
+							"arabicTashkeel": "السَّبْت",
+							"transliteration": "is-sabt",
+							"english": "Saturday"
+						},
+						"accept": [
+							"السبت",
+							"السبت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a772daf4c41aba23",
+							"text": "السَّبْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0131e00de16c8078",
+							"text": "السَّبْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6db15be67da5dfbf",
+							"text": "It means: Saturday.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "df96a8c60354c3fc",
+							"text": "In the Emirates, the weekend is Saturday and Sunday. In most other Gulf countries, it's Friday and Saturday.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "9f25980312c80539",
+							"text": "Which day?",
+							"lang": "en"
+						},
+						{
+							"clip": "1cef1104f7e9cfd9",
+							"text": "الْجِمْعَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الجمعة",
+						"arabicTashkeel": "الْجِمْعَة",
+						"transliteration": "il-yim3a",
+						"english": "Friday"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "الجمعة",
+							"arabicTashkeel": "الْجِمْعَة",
+							"transliteration": "il-yim3a",
+							"english": "Friday"
+						},
+						"accept": [
+							"friday"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1cef1104f7e9cfd9",
+							"text": "الْجِمْعَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e62167ffeafb7afb",
+							"text": "الْجِمْعَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0c9080526140fe79",
+							"text": "It means: Friday.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Week, month, year",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "76bf0148f3b81b41",
+							"text": "The week.",
+							"lang": "en"
+						},
+						{
+							"clip": "7e41250f1bbc08f4",
+							"text": "الأُسْبوع",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الأسبوع",
+						"arabicTashkeel": "الأُسْبوع",
+						"transliteration": "il-usboo3",
+						"english": "the week"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الأسبوع",
+							"arabicTashkeel": "الأُسْبوع",
+							"transliteration": "il-usboo3",
+							"english": "the week"
+						},
+						"accept": [
+							"الأسبوع",
+							"الاسبوع"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7e41250f1bbc08f4",
+							"text": "الأُسْبوع",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "96e5d047bf6c0c86",
+							"text": "الأُسْبوع",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a35bc75e68834ce4",
+							"text": "It means: the week.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "443de14379fc7869",
+								"text": "It ends with a squeeze in the throat.",
+								"lang": "en"
+							},
+							{
+								"clip": "96e5d047bf6c0c86",
+								"text": "الأُسْبوع",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1f8ad7020f311332",
+							"text": "The month.",
+							"lang": "en"
+						},
+						{
+							"clip": "2d475c0c7d81ffc9",
+							"text": "الشَّهَر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الشهر",
+						"arabicTashkeel": "الشَّهَر",
+						"transliteration": "ish-shahar",
+						"english": "the month"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الشهر",
+							"arabicTashkeel": "الشَّهَر",
+							"transliteration": "ish-shahar",
+							"english": "the month"
+						},
+						"accept": [
+							"الشهر",
+							"الشهر"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2d475c0c7d81ffc9",
+							"text": "الشَّهَر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "67978e2d14e76618",
+							"text": "الشَّهَر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c7a5e8a5939cf5ec",
+							"text": "It means: the month.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "bd924114000d7833",
+								"text": "Say the H clearly in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "67978e2d14e76618",
+								"text": "الشَّهَر",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7a547944afd7016b",
+							"text": "The year.",
+							"lang": "en"
+						},
+						{
+							"clip": "4a768efb81b021e0",
+							"text": "السَّنَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "السنة",
+						"arabicTashkeel": "السَّنَة",
+						"transliteration": "is-sana",
+						"english": "the year"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "السنة",
+							"arabicTashkeel": "السَّنَة",
+							"transliteration": "is-sana",
+							"english": "the year"
+						},
+						"accept": [
+							"السنة",
+							"السنة",
+							"السنه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4a768efb81b021e0",
+							"text": "السَّنَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7bf6ad86766d4ea3",
+							"text": "السَّنَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9e50411be483f9ac",
+							"text": "It means: the year.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8c331f4d5b7fd79a",
+							"text": "To say next, use, the coming one. Next week.",
+							"lang": "en"
+						},
+						{
+							"clip": "f31b3df679519207",
+							"text": "الأُسْبوع الْجاي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الأسبوع الجاي",
+						"arabicTashkeel": "الأُسْبوع الْجاي",
+						"transliteration": "il-usboo3 il-yaay",
+						"english": "next week"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الأسبوع الجاي",
+							"arabicTashkeel": "الأُسْبوع الْجاي",
+							"transliteration": "il-usboo3 il-yaay",
+							"english": "next week"
+						},
+						"accept": [
+							"الأسبوع الجاي",
+							"الاسبوع الجاي",
+							"الاسبوع الياي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f31b3df679519207",
+							"text": "الأُسْبوع الْجاي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8168830cbb28e737",
+							"text": "الأُسْبوع الْجاي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3792d2842209475d",
+							"text": "It means: next week.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7e41250f1bbc08f4",
+								"text": "الأُسْبوع",
+								"lang": "ar"
+							},
+							{
+								"clip": "7aae479083fc565f",
+								"text": "الْجاي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "15b3efc815e69782",
+								"text": "The week, and then, the coming one. It starts with a Y.",
+								"lang": "en"
+							},
+							{
+								"clip": "8168830cbb28e737",
+								"text": "الأُسْبوع الْجاي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "00262eebab2c9cd9",
+							"text": "So how would you say, next month?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الشهر الجاي",
+						"arabicTashkeel": "الشَّهَر الْجاي",
+						"transliteration": "ish-shahar il-yaay",
+						"english": "next month"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الشهر الجاي",
+							"arabicTashkeel": "الشَّهَر الْجاي",
+							"transliteration": "ish-shahar il-yaay",
+							"english": "next month"
+						},
+						"accept": [
+							"الشهر الجاي",
+							"الشهر الجاي",
+							"الشهر الياي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "e2b0af6d3c78c5fd",
+							"text": "الشَّهَر الْجاي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "85bed62c761e44da",
+							"text": "الشَّهَر الْجاي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9a45251927e85b34",
+							"text": "It means: next month.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2d475c0c7d81ffc9",
+								"text": "الشَّهَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "7aae479083fc565f",
+								"text": "الْجاي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "685445cff52800de",
+								"text": "The month, and then, the coming one.",
+								"lang": "en"
+							},
+							{
+								"clip": "85bed62c761e44da",
+								"text": "الشَّهَر الْجاي",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Coffee with Hamdan, maybe",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c399b685730ee651",
+							"text": "Hamdan has canceled tomorrow. Let's try again. First, ask him, which day?",
+							"lang": "en"
+						},
+						{
+							"clip": "1a62e3b184bc26cd",
+							"text": "أَيّ يوم؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أي يوم؟",
+						"arabicTashkeel": "أَيّ يوم؟",
+						"transliteration": "ayy yoom?",
+						"english": "which day?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أي يوم؟",
+							"arabicTashkeel": "أَيّ يوم؟",
+							"transliteration": "ayy yoom?",
+							"english": "which day?"
+						},
+						"accept": [
+							"أي يوم؟",
+							"اي يوم",
+							"أي يوم",
+							"يا يوم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1a62e3b184bc26cd",
+							"text": "أَيّ يوم؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "195a21a20ae6995c",
+							"text": "أَيّ يوم؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "546c1ccb3ee1402f",
+							"text": "It means: which day?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "71e4f4a3a5e7fff8",
+								"text": "أَيّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "c5f4193dfbba7c68",
+								"text": "يوم؟",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "149b98271a60b7ec",
+							"text": "He's thinking. Ask if Thursday is OK.",
+							"lang": "en"
+						},
+						{
+							"clip": "e7da33bb9340ec40",
+							"text": "الْخَميس زين؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الخميس زين؟",
+						"arabicTashkeel": "الْخَميس زين؟",
+						"transliteration": "il-khamees zeen?",
+						"english": "is Thursday OK?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الخميس زين؟",
+							"arabicTashkeel": "الْخَميس زين؟",
+							"transliteration": "il-khamees zeen?",
+							"english": "is Thursday OK?"
+						},
+						"accept": [
+							"الخميس زين؟",
+							"الخميس زين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e7da33bb9340ec40",
+							"text": "الْخَميس زين؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8229ecc5a0d1984b",
+							"text": "الْخَميس زين؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7baee0149ddd6baa",
+							"text": "It means: is Thursday OK?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f751e9536af9f731",
+								"text": "الْخَميس",
+								"lang": "ar"
+							},
+							{
+								"clip": "62c95b9d2d6b438b",
+								"text": "زين؟",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6f6eab2558874298",
+							"text": "لا الْخَميس أَنا مْسافِر",
+							"lang": "ar"
+						}
+					],
+					"who": "Hamdan",
+					"phrase": {
+						"arabic": "لا الخميس أنا مسافر",
+						"arabicTashkeel": "لا الْخَميس أَنا مْسافِر",
+						"transliteration": "la, il-khamees ana msaafir",
+						"english": "no, on Thursday I'm traveling"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4aa5224b0f11e61a",
+							"text": "He's traveling. What about Friday?",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "bb083ef85fdcd45e",
+							"text": "الْجِمْعَة أَنا وِيّا الأَهَل",
+							"lang": "ar"
+						}
+					],
+					"who": "Hamdan",
+					"phrase": {
+						"arabic": "الجمعة أنا ويا الأهل",
+						"arabicTashkeel": "الْجِمْعَة أَنا وِيّا الأَهَل",
+						"transliteration": "il-yim3a ana wiyya l-ahal",
+						"english": "on Friday I'm with the family"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0302e34fa4b22425",
+							"text": "Why can't he come on Friday, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الجمعة أنا ويا الأهل",
+						"arabicTashkeel": "الْجِمْعَة أَنا وِيّا الأَهَل",
+						"transliteration": "il-yim3a ana wiyya l-ahal",
+						"english": "on Friday I'm with the family"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "الجمعة أنا ويا الأهل",
+							"arabicTashkeel": "الْجِمْعَة أَنا وِيّا الأَهَل",
+							"transliteration": "il-yim3a ana wiyya l-ahal",
+							"english": "on Friday I'm with the family"
+						},
+						"accept": [
+							"family",
+							"he's with his family",
+							"with family",
+							"with the family",
+							"he is with his family",
+							"with his family"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d226747d40774e75",
+							"text": "الْجِمْعَة أَنا وِيّا الأَهَل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d38a9e058308b6d1",
+							"text": "الْجِمْعَة أَنا وِيّا الأَهَل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4de9f5331e64b54e",
+							"text": "It means: on Friday I'm with the family.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0bcfee9217461e05",
+							"text": "One last idea. Saturday evening.",
+							"lang": "en"
+						},
+						{
+							"clip": "9ebdc1c8e81016fd",
+							"text": "السَّبْت الْمَسا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "السبت المسا",
+						"arabicTashkeel": "السَّبْت الْمَسا",
+						"transliteration": "is-sabt il-masa",
+						"english": "Saturday evening"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "السبت المسا",
+							"arabicTashkeel": "السَّبْت الْمَسا",
+							"transliteration": "is-sabt il-masa",
+							"english": "Saturday evening"
+						},
+						"accept": [
+							"السبت المسا",
+							"السبت المسا",
+							"السبت المساء",
+							"السبت مسا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9ebdc1c8e81016fd",
+							"text": "السَّبْت الْمَسا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2d00eac473bf3379",
+							"text": "السَّبْت الْمَسا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "13faa2423542c6f9",
+							"text": "It means: Saturday evening.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a772daf4c41aba23",
+								"text": "السَّبْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "0516c0556b118521",
+								"text": "الْمَسا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6aa09561f1beea29",
+								"text": "Saturday, the evening.",
+								"lang": "en"
+							},
+							{
+								"clip": "2d00eac473bf3379",
+								"text": "السَّبْت الْمَسا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "255f020aa3771c0b",
+							"text": "Now he's asking you. Suggest it, from memory.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "dc7dec1f3b141df2",
+							"text": "أَيّ يوم؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Hamdan",
+					"phrase": {
+						"arabic": "أي يوم؟",
+						"arabicTashkeel": "أَيّ يوم؟",
+						"transliteration": "ayy yoom?",
+						"english": "which day?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "السبت المسا",
+							"arabicTashkeel": "السَّبْت الْمَسا",
+							"transliteration": "is-sabt il-masa",
+							"english": "Saturday evening"
+						},
+						"accept": [
+							"السبت المسا",
+							"السبت المسا",
+							"السبت المساء",
+							"السبت مسا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "9ebdc1c8e81016fd",
+							"text": "السَّبْت الْمَسا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2d00eac473bf3379",
+							"text": "السَّبْت الْمَسا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "13faa2423542c6f9",
+							"text": "It means: Saturday evening.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a772daf4c41aba23",
+								"text": "السَّبْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "0516c0556b118521",
+								"text": "الْمَسا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "89ca47be2380cde6",
+								"text": "Saturday, and then, the evening.",
+								"lang": "en"
+							},
+							{
+								"clip": "0516c0556b118521",
+								"text": "الْمَسا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6e1b73f009b8bbe9",
+							"text": "تَمّ",
+							"lang": "ar"
+						}
+					],
+					"who": "Hamdan",
+					"phrase": {
+						"arabic": "تم",
+						"arabicTashkeel": "تَمّ",
+						"transliteration": "tamm",
+						"english": "done, it's a deal"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a2de20e550c72ab1",
+							"text": "That means, it's done. You'll hear it all over the Gulf when a plan is settled. It's a deal!",
+							"lang": "en"
+						},
+						{
+							"clip": "00700e6d055459f9",
+							"text": "تَمّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تم",
+						"arabicTashkeel": "تَمّ",
+						"transliteration": "tamm",
+						"english": "done, it's a deal"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تم",
+							"arabicTashkeel": "تَمّ",
+							"transliteration": "tamm",
+							"english": "done, it's a deal"
+						},
+						"accept": [
+							"تم",
+							"تم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "00700e6d055459f9",
+							"text": "تَمّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c6f9a4fac2a96d72",
+							"text": "تَمّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "23e45847ecdf576c",
+							"text": "It means: done, it's a deal.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "b66e45baa7b30593",
+								"text": "One short word, and you hold the M.",
+								"lang": "en"
+							},
+							{
+								"clip": "c6f9a4fac2a96d72",
+								"text": "تَمّ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your plans with Hamdan",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "392c9e03bf29f558",
+							"text": "Now do it for real. You and Hamdan both have a crazy week, and he keeps changing his mind.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "9f061b0751e3e017",
+							"text": "You have two goals. Suggest a day to meet, and tell him about a day when you're busy. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You and your friend Hamdan want to meet for coffee in Dubai, but you're both very busy this week.",
+				"studentRole": "a busy friend",
+				"otherRole": "Hamdan, a friend who keeps changing plans",
+				"partner": "Hamdan",
+				"partnerGender": "m",
+				"goalEnglish": "Agree on a day to meet.",
+				"missions": [
+					{
+						"text": "Suggest a day to meet",
+						"phrase": {
+							"arabic": "الخميس زين؟",
+							"arabicTashkeel": "الْخَميس زين؟",
+							"transliteration": "il-khamees zeen?",
+							"english": "is Thursday OK?"
+						},
+						"hint": {
+							"clip": "e7da33bb9340ec40",
+							"text": "الْخَميس زين؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say a day when you're busy",
+						"phrase": {
+							"arabic": "اليوم أنا مشغول",
+							"arabicTashkeel": "الْيوم أَنا مَشْغول",
+							"transliteration": "il-yoom ana mashghool",
+							"english": "today I'm busy"
+						},
+						"hint": {
+							"clip": "93a0e18d4631ebe6",
+							"text": "الْيوم أَنا مَشْغول",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

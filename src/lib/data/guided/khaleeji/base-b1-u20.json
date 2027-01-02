@@ -1,0 +1,2056 @@
+{
+	"topicId": "base-b1-u20",
+	"dialect": "khaleeji",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Your new home",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "55b3709adc5ff665",
+							"text": "This is the last lesson of B1. You've moved to an old building in Dubai, and there are boxes everywhere. Someone will knock very soon. To a woman, your new neighbour.",
+							"lang": "en"
+						},
+						{
+							"clip": "5c560c33ad75eb70",
+							"text": "جارِك الْجْديد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "جارك الجديد",
+						"arabicTashkeel": "جارِك الْجْديد",
+						"transliteration": "yaarich il-ydeed",
+						"english": "your new neighbour (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "جارك الجديد",
+							"arabicTashkeel": "جارِك الْجْديد",
+							"transliteration": "yaarich il-ydeed",
+							"english": "your new neighbour (to a woman)"
+						},
+						"accept": [
+							"جارك الجديد",
+							"جارك الجديد",
+							"جارج الجديد",
+							"يارك اليديد",
+							"جارتك الجديدة",
+							"يارج اليديد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5c560c33ad75eb70",
+							"text": "جارِك الْجْديد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ef9adb772e65a0b2",
+							"text": "جارِك الْجْديد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3d1e422a1d26b596",
+							"text": "It means: your new neighbour, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0ddae522fc79efa7",
+								"text": "جارِك",
+								"lang": "ar"
+							},
+							{
+								"clip": "08b116a49b26f567",
+								"text": "الْجْديد",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4fcb3f0e7df0e299",
+							"text": "I'm your new neighbour.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أنا جارك الجديد",
+						"arabicTashkeel": "أَنا جارِك الْجْديد",
+						"transliteration": "ana yaarich il-ydeed",
+						"english": "I'm your new neighbour (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أنا جارك الجديد",
+							"arabicTashkeel": "أَنا جارِك الْجْديد",
+							"transliteration": "ana yaarich il-ydeed",
+							"english": "I'm your new neighbour (to a woman)"
+						},
+						"accept": [
+							"أنا جارك الجديد",
+							"انا جارك الجديد",
+							"انا جارج الجديد",
+							"انا يارك اليديد",
+							"انا جارتك الجديدة",
+							"انا يارج اليديد"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "04e9aa7399d3b0ba",
+							"text": "أَنا جارِك الْجْديد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f908500eaf33009f",
+							"text": "أَنا جارِك الْجْديد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "edd356f63eefb25d",
+							"text": "It means: I'm your new neighbour, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "aa6543e7f738f3b0",
+								"text": "أَنا",
+								"lang": "ar"
+							},
+							{
+								"clip": "0ddae522fc79efa7",
+								"text": "جارِك",
+								"lang": "ar"
+							},
+							{
+								"clip": "08b116a49b26f567",
+								"text": "الْجْديد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e9534829d52ae99a",
+								"text": "I, your neighbour, the new.",
+								"lang": "en"
+							},
+							{
+								"clip": "f908500eaf33009f",
+								"text": "أَنا جارِك الْجْديد",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ac13c011644b272e",
+							"text": "The flat.",
+							"lang": "en"
+						},
+						{
+							"clip": "bb80ccecb776f1d9",
+							"text": "الشَّقَّة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الشقة",
+						"arabicTashkeel": "الشَّقَّة",
+						"transliteration": "ish-shagga",
+						"english": "the flat"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الشقة",
+							"arabicTashkeel": "الشَّقَّة",
+							"transliteration": "ish-shagga",
+							"english": "the flat"
+						},
+						"accept": [
+							"الشقة",
+							"الشقة",
+							"الشقه",
+							"الشكة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "bb80ccecb776f1d9",
+							"text": "الشَّقَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b0c1f201074ff572",
+							"text": "الشَّقَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c30970d2b32d7319",
+							"text": "It means: the flat.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "45e392af0c36b40d",
+								"text": "Hold that hard G for a moment.",
+								"lang": "en"
+							},
+							{
+								"clip": "b0c1f201074ff572",
+								"text": "الشَّقَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "195da815739500b8",
+							"text": "I'm renting the flat.",
+							"lang": "en"
+						},
+						{
+							"clip": "54fbf6af668e57eb",
+							"text": "مْأَجِّر الشَّقَّة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مأجر الشقة",
+						"arabicTashkeel": "مْأَجِّر الشَّقَّة",
+						"transliteration": "m2ajjir ish-shagga",
+						"english": "I'm renting the flat (said by a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مأجر الشقة",
+							"arabicTashkeel": "مْأَجِّر الشَّقَّة",
+							"transliteration": "m2ajjir ish-shagga",
+							"english": "I'm renting the flat (said by a man)"
+						},
+						"accept": [
+							"مأجر الشقة",
+							"ماجر الشقة",
+							"مأجر الشقة",
+							"مأجرة الشقة",
+							"مؤجر الشقة",
+							"ماجرة الشقة",
+							"مأجر الشكة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "54fbf6af668e57eb",
+							"text": "مْأَجِّر الشَّقَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e996c404f0cddaab",
+							"text": "مْأَجِّر الشَّقَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6fece91d9e09f638",
+							"text": "It means: I'm renting the flat, said by a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "dde4f86b4c5e65c5",
+								"text": "مْأَجِّر",
+								"lang": "ar"
+							},
+							{
+								"clip": "bb80ccecb776f1d9",
+								"text": "الشَّقَّة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "fadd6c062246ed25",
+								"text": "Renting, the flat.",
+								"lang": "en"
+							},
+							{
+								"clip": "e996c404f0cddaab",
+								"text": "مْأَجِّر الشَّقَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Before and now",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "3df3d649d569be38",
+							"text": "I was living in Sharjah, the city next door to Dubai. A woman adds a short ending to the second word.",
+							"lang": "en"
+						},
+						{
+							"clip": "31d8f47f356dcaae",
+							"text": "كِنْت ساكِن في الشّارْجَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كنت ساكن في الشارجة",
+						"arabicTashkeel": "كِنْت ساكِن في الشّارْجَة",
+						"transliteration": "kint saakin fi sh-shaarja",
+						"english": "I was living in Sharjah (said by a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كنت ساكن في الشارجة",
+							"arabicTashkeel": "كِنْت ساكِن في الشّارْجَة",
+							"transliteration": "kint saakin fi sh-shaarja",
+							"english": "I was living in Sharjah (said by a man)"
+						},
+						"accept": [
+							"كنت ساكن في الشارجة",
+							"كنت ساكن في الشارجة",
+							"كنت ساكن في الشارقة",
+							"كنت ساكنة في الشارقة",
+							"كنت ساكن بالشارقة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "31d8f47f356dcaae",
+							"text": "كِنْت ساكِن في الشّارْجَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8f8ecaaa79ce2ec9",
+							"text": "كِنْت ساكِن في الشّارْجَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ebaccb6028a77a97",
+							"text": "It means: I was living in Sharjah, said by a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "235a8b6a5f4552f3",
+								"text": "كِنْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "60881894b83b51e4",
+								"text": "ساكِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "c5e89daf7f86b8e6",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "2fe558d04ae6c2b2",
+								"text": "الشّارْجَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "4f691bd98b65d218",
+								"text": "I was, living, in Sharjah.",
+								"lang": "en"
+							},
+							{
+								"clip": "8f8ecaaa79ce2ec9",
+								"text": "كِنْت ساكِن في الشّارْجَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b1403d535c37291f",
+							"text": "Now I live here.",
+							"lang": "en"
+						},
+						{
+							"clip": "d7c431e52b47e03b",
+							"text": "الْحين ساكِن هِني",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الحين ساكن هني",
+						"arabicTashkeel": "الْحين ساكِن هِني",
+						"transliteration": "il-7een saakin hini",
+						"english": "now I live here (said by a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الحين ساكن هني",
+							"arabicTashkeel": "الْحين ساكِن هِني",
+							"transliteration": "il-7een saakin hini",
+							"english": "now I live here (said by a man)"
+						},
+						"accept": [
+							"الحين ساكن هني",
+							"الحين ساكن هني"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d7c431e52b47e03b",
+							"text": "الْحين ساكِن هِني",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b331b94afc1d17d7",
+							"text": "الْحين ساكِن هِني",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6ca36bb358170c21",
+							"text": "It means: now I live here, said by a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "6ccb1db5f2f6d172",
+								"text": "الْحين",
+								"lang": "ar"
+							},
+							{
+								"clip": "60881894b83b51e4",
+								"text": "ساكِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "2cd6cb70ea0a6a10",
+								"text": "هِني",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "611adda3f3af6f3e",
+							"text": "Tell the whole story. I was living in Sharjah, and now I live here.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كنت ساكن في الشارجة والحين ساكن هني",
+						"arabicTashkeel": "كِنْت ساكِن في الشّارْجَة وْالْحين ساكِن هِني",
+						"transliteration": "kint saakin fi sh-shaarja, w-il-7een saakin hini",
+						"english": "I was living in Sharjah, and now I live here (said by a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كنت ساكن في الشارجة والحين ساكن هني",
+							"arabicTashkeel": "كِنْت ساكِن في الشّارْجَة وْالْحين ساكِن هِني",
+							"transliteration": "kint saakin fi sh-shaarja, w-il-7een saakin hini",
+							"english": "I was living in Sharjah, and now I live here (said by a man)"
+						},
+						"accept": [
+							"كنت ساكن في الشارجة والحين ساكن هني",
+							"كنت ساكن في الشارجة والحين ساكن هني",
+							"كنت ساكن في الشارقة والحين ساكن هني",
+							"كنت ساكنة في الشارقة والحين ساكنة هني",
+							"كنت ساكن في الشارقة والحين ساكن هنا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "7393c81445c2d193",
+							"text": "كِنْت ساكِن في الشّارْجَة وْالْحين ساكِن هِني",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5d55ebd08e283cd9",
+							"text": "كِنْت ساكِن في الشّارْجَة وْالْحين ساكِن هِني",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ba91c491eb5fcba4",
+							"text": "It means: I was living in Sharjah, and now I live here, said by a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "235a8b6a5f4552f3",
+								"text": "كِنْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "60881894b83b51e4",
+								"text": "ساكِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "c5e89daf7f86b8e6",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "2fe558d04ae6c2b2",
+								"text": "الشّارْجَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "5cae50046dc74324",
+								"text": "وْالْحين",
+								"lang": "ar"
+							},
+							{
+								"clip": "60881894b83b51e4",
+								"text": "ساكِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "2cd6cb70ea0a6a10",
+								"text": "هِني",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5ab11e357519239d",
+								"text": "I was living in Sharjah.",
+								"lang": "en"
+							},
+							{
+								"clip": "31d8f47f356dcaae",
+								"text": "كِنْت ساكِن في الشّارْجَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "07a9851e203a3f26",
+								"text": "And now, I live here.",
+								"lang": "en"
+							},
+							{
+								"clip": "d7c431e52b47e03b",
+								"text": "الْحين ساكِن هِني",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "76bed5ce0a937044",
+							"text": "I live alone. In the Gulf you say, with my soul.",
+							"lang": "en"
+						},
+						{
+							"clip": "18908d737075d4d0",
+							"text": "ساكِن بْروحي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ساكن بروحي",
+						"arabicTashkeel": "ساكِن بْروحي",
+						"transliteration": "saakin b-roo7i",
+						"english": "I live alone (said by a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ساكن بروحي",
+							"arabicTashkeel": "ساكِن بْروحي",
+							"transliteration": "saakin b-roo7i",
+							"english": "I live alone (said by a man)"
+						},
+						"accept": [
+							"ساكن بروحي",
+							"ساكن بروحي",
+							"ساكنة بروحي",
+							"ساكن لحالي",
+							"ساكن وحدي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "18908d737075d4d0",
+							"text": "ساكِن بْروحي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "99b279c78c8a447d",
+							"text": "ساكِن بْروحي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f19ce0145b3b7e11",
+							"text": "It means: I live alone, said by a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "60881894b83b51e4",
+								"text": "ساكِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "2de10036e56a70b7",
+								"text": "بْروحي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6a6640a5ef3fd945",
+								"text": "Living, and then, by myself.",
+								"lang": "en"
+							},
+							{
+								"clip": "99b279c78c8a447d",
+								"text": "ساكِن بْروحي",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The building",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "49b5eae6ffa15a09",
+							"text": "The rent.",
+							"lang": "en"
+						},
+						{
+							"clip": "d7c22ea166da49b3",
+							"text": "الإيجار",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الإيجار",
+						"arabicTashkeel": "الإيجار",
+						"transliteration": "il-eejaar",
+						"english": "the rent"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الإيجار",
+							"arabicTashkeel": "الإيجار",
+							"transliteration": "il-eejaar",
+							"english": "the rent"
+						},
+						"accept": [
+							"الإيجار",
+							"الايجار",
+							"الإيجار",
+							"ايجار"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d7c22ea166da49b3",
+							"text": "الإيجار",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5a384163734bb990",
+							"text": "الإيجار",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f57dfb16c7b12d39",
+							"text": "It means: the rent.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8dfe11412697b259",
+							"text": "The rent is a bit high.",
+							"lang": "en"
+						},
+						{
+							"clip": "3ab03c7628686238",
+							"text": "الإيجار غالي شْوَي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الإيجار غالي شوي",
+						"arabicTashkeel": "الإيجار غالي شْوَي",
+						"transliteration": "il-eejaar ghaali shway",
+						"english": "the rent is a bit high"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الإيجار غالي شوي",
+							"arabicTashkeel": "الإيجار غالي شْوَي",
+							"transliteration": "il-eejaar ghaali shway",
+							"english": "the rent is a bit high"
+						},
+						"accept": [
+							"الإيجار غالي شوي",
+							"الايجار غالي شوي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3ab03c7628686238",
+							"text": "الإيجار غالي شْوَي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e0593a4212b6251c",
+							"text": "الإيجار غالي شْوَي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a1620a17654ed37e",
+							"text": "It means: the rent is a bit high.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d7c22ea166da49b3",
+								"text": "الإيجار",
+								"lang": "ar"
+							},
+							{
+								"clip": "043062cd82c45156",
+								"text": "غالي",
+								"lang": "ar"
+							},
+							{
+								"clip": "3a50af5ba544b768",
+								"text": "شْوَي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "413eedd13f9e3934",
+								"text": "The rent, expensive, a little.",
+								"lang": "en"
+							},
+							{
+								"clip": "e0593a4212b6251c",
+								"text": "الإيجار غالي شْوَي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "675ab13c08a3aa82",
+							"text": "The building is quiet.",
+							"lang": "en"
+						},
+						{
+							"clip": "8c05b42210304cac",
+							"text": "الْبِنايَة هادْيَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "البناية هادية",
+						"arabicTashkeel": "الْبِنايَة هادْيَة",
+						"transliteration": "il-binaaya haadya",
+						"english": "the building is quiet"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "البناية هادية",
+							"arabicTashkeel": "الْبِنايَة هادْيَة",
+							"transliteration": "il-binaaya haadya",
+							"english": "the building is quiet"
+						},
+						"accept": [
+							"البناية هادية",
+							"البناية هادية",
+							"البنايه هاديه",
+							"البناية هادئة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "8c05b42210304cac",
+							"text": "الْبِنايَة هادْيَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "224c21e4bbce7179",
+							"text": "الْبِنايَة هادْيَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b873a14280d6d3b5",
+							"text": "It means: the building is quiet.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0198cb92af310e3e",
+								"text": "الْبِنايَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "852e311b406128ae",
+								"text": "هادْيَة",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "50c8a71a7891133d",
+							"text": "I love the area a lot.",
+							"lang": "en"
+						},
+						{
+							"clip": "ab3798b96eafcb58",
+							"text": "أَحِبّ الْمَنْطِقَة وايِد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أحب المنطقة وايد",
+						"arabicTashkeel": "أَحِبّ الْمَنْطِقَة وايِد",
+						"transliteration": "a7ibb il-mantiga waayid",
+						"english": "I love the area a lot"
+					},
+					"note": {
+						"letter": "ط",
+						"text": "A heavy t in the middle"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أحب المنطقة وايد",
+							"arabicTashkeel": "أَحِبّ الْمَنْطِقَة وايِد",
+							"transliteration": "a7ibb il-mantiga waayid",
+							"english": "I love the area a lot"
+						},
+						"accept": [
+							"أحب المنطقة وايد",
+							"احب المنطقة وايد",
+							"احب المنطقه وايد",
+							"احب المنطكة وايد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ab3798b96eafcb58",
+							"text": "أَحِبّ الْمَنْطِقَة وايِد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "dd6956f8ed4019f7",
+							"text": "أَحِبّ الْمَنْطِقَة وايِد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "93a5d820e6c0c88d",
+							"text": "It means: I love the area a lot.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "969e90059cd5df66",
+								"text": "أَحِبّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "b6a1be41cd2a19e0",
+								"text": "الْمَنْطِقَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "96023c6dd2aa87a3",
+								"text": "وايِد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8ffddc2c1acb7b59",
+								"text": "I love, the area, a lot.",
+								"lang": "en"
+							},
+							{
+								"clip": "dd6956f8ed4019f7",
+								"text": "أَحِبّ الْمَنْطِقَة وايِد",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The neighbours",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "d74395a0b8d5e670",
+							"text": "The neighbours.",
+							"lang": "en"
+						},
+						{
+							"clip": "d4335569d76d7f67",
+							"text": "الْجيران",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الجيران",
+						"arabicTashkeel": "الْجيران",
+						"transliteration": "il-yeeraan",
+						"english": "the neighbours"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الجيران",
+							"arabicTashkeel": "الْجيران",
+							"transliteration": "il-yeeraan",
+							"english": "the neighbours"
+						},
+						"accept": [
+							"الجيران",
+							"الجيران",
+							"اليران",
+							"الييران"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d4335569d76d7f67",
+							"text": "الْجيران",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5b1b05b545ced591",
+							"text": "الْجيران",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "966a998077036cf2",
+							"text": "It means: the neighbours.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "965a2f35f58860fa",
+							"text": "The neighbours are very kind.",
+							"lang": "en"
+						},
+						{
+							"clip": "005046c4f0fd05e2",
+							"text": "الْجيران طَيّْبين وايِد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الجيران طيبين وايد",
+						"arabicTashkeel": "الْجيران طَيّْبين وايِد",
+						"transliteration": "il-yeeraan tayybeen waayid",
+						"english": "the neighbours are very kind"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الجيران طيبين وايد",
+							"arabicTashkeel": "الْجيران طَيّْبين وايِد",
+							"transliteration": "il-yeeraan tayybeen waayid",
+							"english": "the neighbours are very kind"
+						},
+						"accept": [
+							"الجيران طيبين وايد",
+							"الجيران طيبين وايد",
+							"الييران طيبين وايد",
+							"الجيران وايد طيبين",
+							"اليران طيبين وايد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "005046c4f0fd05e2",
+							"text": "الْجيران طَيّْبين وايِد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "95b9633e053fa93d",
+							"text": "الْجيران طَيّْبين وايِد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b4bb152fcf0cbce5",
+							"text": "It means: the neighbours are very kind.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d4335569d76d7f67",
+								"text": "الْجيران",
+								"lang": "ar"
+							},
+							{
+								"clip": "b18982ceef13f6e5",
+								"text": "طَيّْبين",
+								"lang": "ar"
+							},
+							{
+								"clip": "96023c6dd2aa87a3",
+								"text": "وايِد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "61e1d4d182dd20f1",
+								"text": "The neighbours, kind, very.",
+								"lang": "en"
+							},
+							{
+								"clip": "95b9633e053fa93d",
+								"text": "الْجيران طَيّْبين وايِد",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1f1076938b5789ca",
+							"text": "What does this mean, in English? Does everyone know each other, or is everyone new?",
+							"lang": "en"
+						},
+						{
+							"clip": "fb6757d6c79998b2",
+							"text": "الْكِلّ يَعْرِف الْكِلّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الكل يعرف الكل",
+						"arabicTashkeel": "الْكِلّ يَعْرِف الْكِلّ",
+						"transliteration": "il-kil ya3rif il-kil",
+						"english": "everyone knows each other"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "الكل يعرف الكل",
+							"arabicTashkeel": "الْكِلّ يَعْرِف الْكِلّ",
+							"transliteration": "il-kil ya3rif il-kil",
+							"english": "everyone knows each other"
+						},
+						"accept": [
+							"everyone knows each other",
+							"know each other",
+							"everybody knows each other",
+							"they know each other",
+							"knows each other",
+							"they all know each other"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "fb6757d6c79998b2",
+							"text": "الْكِلّ يَعْرِف الْكِلّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "522df115d831b118",
+							"text": "الْكِلّ يَعْرِف الْكِلّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ac65f836ff0737ed",
+							"text": "It means: everyone knows each other.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "589c670daa8762c0",
+							"text": "There's an old saying. Choose the neighbour before the house. In a building like this, your neighbour has your spare key, and your secrets.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "f0772a0527257198",
+							"text": "When somebody is at the door, say, please, come in. To a woman.",
+							"lang": "en"
+						},
+						{
+							"clip": "ae0306686a2480ee",
+							"text": "تْفَضَّلي حَيّاك",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تفضلي حياك",
+						"arabicTashkeel": "تْفَضَّلي حَيّاك",
+						"transliteration": "tfadhdhali, 7ayyaach",
+						"english": "please, come in (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تفضلي حياك",
+							"arabicTashkeel": "تْفَضَّلي حَيّاك",
+							"transliteration": "tfadhdhali, 7ayyaach",
+							"english": "please, come in (to a woman)"
+						},
+						"accept": [
+							"تفضلي حياك",
+							"تفضلي حياك",
+							"تفضلي حياج",
+							"تفضلي حياچ",
+							"تفضلي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ae0306686a2480ee",
+							"text": "تْفَضَّلي حَيّاك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "55af5a31c8de02cc",
+							"text": "تْفَضَّلي حَيّاك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cb7f3631c67ba9d5",
+							"text": "It means: please, come in, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "056a5efb89014eeb",
+								"text": "تْفَضَّلي",
+								"lang": "ar"
+							},
+							{
+								"clip": "120777aba7d76b8e",
+								"text": "حَيّاك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "0420857fc9215aba",
+								"text": "Please, and then, welcome.",
+								"lang": "en"
+							},
+							{
+								"clip": "55af5a31c8de02cc",
+								"text": "تْفَضَّلي حَيّاك",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "A knock on the door",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "bcaa43b366bb0eee",
+							"text": "You've been here for forty minutes. There's a woman at the door, with a big pot.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "8a6e630e6fe754c4",
+							"text": "حَيّاك الله جِبْت لَك مَكْبوس",
+							"lang": "ar"
+						}
+					],
+					"who": "Umm Fahad",
+					"phrase": {
+						"arabic": "حياك الله جبت لك مكبوس",
+						"arabicTashkeel": "حَيّاك الله جِبْت لَك مَكْبوس",
+						"transliteration": "7ayyaak allah, yibt lak machboos",
+						"english": "welcome, I brought you machboos (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "229a3dda10b22747",
+							"text": "Tell her you're the new neighbour.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أنا جارك الجديد",
+						"arabicTashkeel": "أَنا جارِك الْجْديد",
+						"transliteration": "ana yaarich il-ydeed",
+						"english": "I'm your new neighbour (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أنا جارك الجديد",
+							"arabicTashkeel": "أَنا جارِك الْجْديد",
+							"transliteration": "ana yaarich il-ydeed",
+							"english": "I'm your new neighbour (to a woman)"
+						},
+						"accept": [
+							"أنا جارك الجديد",
+							"انا جارك الجديد",
+							"انا جارج الجديد",
+							"انا يارك اليديد",
+							"انا جارتك الجديدة",
+							"انا يارج اليديد"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "04e9aa7399d3b0ba",
+							"text": "أَنا جارِك الْجْديد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f908500eaf33009f",
+							"text": "أَنا جارِك الْجْديد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "edd356f63eefb25d",
+							"text": "It means: I'm your new neighbour, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "aa6543e7f738f3b0",
+								"text": "أَنا",
+								"lang": "ar"
+							},
+							{
+								"clip": "0ddae522fc79efa7",
+								"text": "جارِك",
+								"lang": "ar"
+							},
+							{
+								"clip": "08b116a49b26f567",
+								"text": "الْجْديد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e9534829d52ae99a",
+								"text": "I, your neighbour, the new.",
+								"lang": "en"
+							},
+							{
+								"clip": "f908500eaf33009f",
+								"text": "أَنا جارِك الْجْديد",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2b081d017d2e46e6",
+							"text": "And ask her in.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "تفضلي حياك",
+						"arabicTashkeel": "تْفَضَّلي حَيّاك",
+						"transliteration": "tfadhdhali, 7ayyaach",
+						"english": "please, come in (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تفضلي حياك",
+							"arabicTashkeel": "تْفَضَّلي حَيّاك",
+							"transliteration": "tfadhdhali, 7ayyaach",
+							"english": "please, come in (to a woman)"
+						},
+						"accept": [
+							"تفضلي حياك",
+							"تفضلي حياك",
+							"تفضلي حياج",
+							"تفضلي حياچ",
+							"تفضلي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "ae0306686a2480ee",
+							"text": "تْفَضَّلي حَيّاك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "55af5a31c8de02cc",
+							"text": "تْفَضَّلي حَيّاك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cb7f3631c67ba9d5",
+							"text": "It means: please, come in, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "056a5efb89014eeb",
+								"text": "تْفَضَّلي",
+								"lang": "ar"
+							},
+							{
+								"clip": "120777aba7d76b8e",
+								"text": "حَيّاك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "0420857fc9215aba",
+								"text": "Please, and then, welcome.",
+								"lang": "en"
+							},
+							{
+								"clip": "55af5a31c8de02cc",
+								"text": "تْفَضَّلي حَيّاك",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7224b98e97da3785",
+							"text": "وين كِنْت ساكِن قَبِل؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Umm Fahad",
+					"phrase": {
+						"arabic": "وين كنت ساكن قبل؟",
+						"arabicTashkeel": "وين كِنْت ساكِن قَبِل؟",
+						"transliteration": "ween kint saakin gabil?",
+						"english": "where were you living before? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c0a1225551ffc0fb",
+							"text": "Before, you were living in Sharjah. Now you live here.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كنت ساكن في الشارجة والحين ساكن هني",
+						"arabicTashkeel": "كِنْت ساكِن في الشّارْجَة وْالْحين ساكِن هِني",
+						"transliteration": "kint saakin fi sh-shaarja, w-il-7een saakin hini",
+						"english": "I was living in Sharjah, and now I live here (said by a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كنت ساكن في الشارجة والحين ساكن هني",
+							"arabicTashkeel": "كِنْت ساكِن في الشّارْجَة وْالْحين ساكِن هِني",
+							"transliteration": "kint saakin fi sh-shaarja, w-il-7een saakin hini",
+							"english": "I was living in Sharjah, and now I live here (said by a man)"
+						},
+						"accept": [
+							"كنت ساكن في الشارجة والحين ساكن هني",
+							"كنت ساكن في الشارجة والحين ساكن هني",
+							"كنت ساكن في الشارقة والحين ساكن هني",
+							"كنت ساكنة في الشارقة والحين ساكنة هني",
+							"كنت ساكن في الشارقة والحين ساكن هنا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "7393c81445c2d193",
+							"text": "كِنْت ساكِن في الشّارْجَة وْالْحين ساكِن هِني",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5d55ebd08e283cd9",
+							"text": "كِنْت ساكِن في الشّارْجَة وْالْحين ساكِن هِني",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ba91c491eb5fcba4",
+							"text": "It means: I was living in Sharjah, and now I live here, said by a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "235a8b6a5f4552f3",
+								"text": "كِنْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "60881894b83b51e4",
+								"text": "ساكِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "c5e89daf7f86b8e6",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "2fe558d04ae6c2b2",
+								"text": "الشّارْجَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "5cae50046dc74324",
+								"text": "وْالْحين",
+								"lang": "ar"
+							},
+							{
+								"clip": "60881894b83b51e4",
+								"text": "ساكِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "2cd6cb70ea0a6a10",
+								"text": "هِني",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5ab11e357519239d",
+								"text": "I was living in Sharjah.",
+								"lang": "en"
+							},
+							{
+								"clip": "31d8f47f356dcaae",
+								"text": "كِنْت ساكِن في الشّارْجَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "07a9851e203a3f26",
+								"text": "And now, I live here.",
+								"lang": "en"
+							},
+							{
+								"clip": "d7c431e52b47e03b",
+								"text": "الْحين ساكِن هِني",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "233c640845e8f174",
+							"text": "وْساكِن بْروحَك؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Umm Fahad",
+					"phrase": {
+						"arabic": "وساكن بروحك؟",
+						"arabicTashkeel": "وْساكِن بْروحَك؟",
+						"transliteration": "w-saakin b-roo7ak?",
+						"english": "and do you live alone? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b10ecf9d158ca4e1",
+							"text": "Yes. You live alone.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ساكن بروحي",
+						"arabicTashkeel": "ساكِن بْروحي",
+						"transliteration": "saakin b-roo7i",
+						"english": "I live alone (said by a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ساكن بروحي",
+							"arabicTashkeel": "ساكِن بْروحي",
+							"transliteration": "saakin b-roo7i",
+							"english": "I live alone (said by a man)"
+						},
+						"accept": [
+							"ساكن بروحي",
+							"ساكن بروحي",
+							"ساكنة بروحي",
+							"ساكن لحالي",
+							"ساكن وحدي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "18908d737075d4d0",
+							"text": "ساكِن بْروحي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "99b279c78c8a447d",
+							"text": "ساكِن بْروحي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f19ce0145b3b7e11",
+							"text": "It means: I live alone, said by a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "60881894b83b51e4",
+								"text": "ساكِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "2de10036e56a70b7",
+								"text": "بْروحي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d02f87856fc5c017",
+								"text": "Living, by myself.",
+								"lang": "en"
+							},
+							{
+								"clip": "99b279c78c8a447d",
+								"text": "ساكِن بْروحي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9c896531ec4d0358",
+							"text": "بْروحَك؟ ليش مو مِعْرِس؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Umm Fahad",
+					"phrase": {
+						"arabic": "بروحك؟ ليش مو معرس؟",
+						"arabicTashkeel": "بْروحَك؟ ليش مو مِعْرِس؟",
+						"transliteration": "b-roo7ak? leesh moo mi3ris?",
+						"english": "alone? why aren't you married? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e2b1ae7401cc785e",
+							"text": "What does she want to know, in English? Why you're not what?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بروحك؟ ليش مو معرس؟",
+						"arabicTashkeel": "بْروحَك؟ ليش مو مِعْرِس؟",
+						"transliteration": "b-roo7ak? leesh moo mi3ris?",
+						"english": "alone? why aren't you married? (to a man)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "بروحك؟ ليش مو معرس؟",
+							"arabicTashkeel": "بْروحَك؟ ليش مو مِعْرِس؟",
+							"transliteration": "b-roo7ak? leesh moo mi3ris?",
+							"english": "alone? why aren't you married? (to a man)"
+						},
+						"accept": [
+							"married",
+							"not married",
+							"why i'm not married",
+							"why i am not married",
+							"why you're not married"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5c8fc4c1e5e51df7",
+							"text": "بْروحَك؟ ليش مو مِعْرِس؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3aa608464756650e",
+							"text": "بْروحَك؟ ليش مو مِعْرِس؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "db599122f38b17a2",
+							"text": "It means: alone? why aren't you married, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "445e3622816b1403",
+							"text": "Four minutes. That's a new record. Talk about the area instead. You love it.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أحب المنطقة وايد",
+						"arabicTashkeel": "أَحِبّ الْمَنْطِقَة وايِد",
+						"transliteration": "a7ibb il-mantiga waayid",
+						"english": "I love the area a lot"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أحب المنطقة وايد",
+							"arabicTashkeel": "أَحِبّ الْمَنْطِقَة وايِد",
+							"transliteration": "a7ibb il-mantiga waayid",
+							"english": "I love the area a lot"
+						},
+						"accept": [
+							"أحب المنطقة وايد",
+							"احب المنطقة وايد",
+							"احب المنطقه وايد",
+							"احب المنطكة وايد"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "ab3798b96eafcb58",
+							"text": "أَحِبّ الْمَنْطِقَة وايِد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "dd6956f8ed4019f7",
+							"text": "أَحِبّ الْمَنْطِقَة وايِد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "93a5d820e6c0c88d",
+							"text": "It means: I love the area a lot.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "969e90059cd5df66",
+								"text": "أَحِبّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "b6a1be41cd2a19e0",
+								"text": "الْمَنْطِقَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "96023c6dd2aa87a3",
+								"text": "وايِد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8ffddc2c1acb7b59",
+								"text": "I love, the area, a lot.",
+								"lang": "en"
+							},
+							{
+								"clip": "dd6956f8ed4019f7",
+								"text": "أَحِبّ الْمَنْطِقَة وايِد",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "387ad801f06b1259",
+							"text": "وْالإيجار كَم؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Umm Fahad",
+					"phrase": {
+						"arabic": "والإيجار كم؟",
+						"arabicTashkeel": "وْالإيجار كَم؟",
+						"transliteration": "w-il-eejaar cham?",
+						"english": "and how much is the rent?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a198273f4583fbbf",
+							"text": "Say the rent is a bit high.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الإيجار غالي شوي",
+						"arabicTashkeel": "الإيجار غالي شْوَي",
+						"transliteration": "il-eejaar ghaali shway",
+						"english": "the rent is a bit high"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الإيجار غالي شوي",
+							"arabicTashkeel": "الإيجار غالي شْوَي",
+							"transliteration": "il-eejaar ghaali shway",
+							"english": "the rent is a bit high"
+						},
+						"accept": [
+							"الإيجار غالي شوي",
+							"الايجار غالي شوي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "3ab03c7628686238",
+							"text": "الإيجار غالي شْوَي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e0593a4212b6251c",
+							"text": "الإيجار غالي شْوَي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a1620a17654ed37e",
+							"text": "It means: the rent is a bit high.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d7c22ea166da49b3",
+								"text": "الإيجار",
+								"lang": "ar"
+							},
+							{
+								"clip": "043062cd82c45156",
+								"text": "غالي",
+								"lang": "ar"
+							},
+							{
+								"clip": "3a50af5ba544b768",
+								"text": "شْوَي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "413eedd13f9e3934",
+								"text": "The rent, expensive, a little.",
+								"lang": "en"
+							},
+							{
+								"clip": "d7c22ea166da49b3",
+								"text": "الإيجار",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c279cf0f1800f239",
+							"text": "راعي الْبِنايَة وِلْد عَمّي بَتْكَلَّم وِيّاه",
+							"lang": "ar"
+						}
+					],
+					"who": "Umm Fahad",
+					"phrase": {
+						"arabic": "راعي البناية ولد عمي بتكلم وياه",
+						"arabicTashkeel": "راعي الْبِنايَة وِلْد عَمّي بَتْكَلَّم وِيّاه",
+						"transliteration": "raa3i l-binaaya wild 3ammi, batkallam wiyyaa",
+						"english": "the landlord is my cousin, I'll talk to him"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b5744d4068ec033b",
+							"text": "Who will she talk to, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "راعي البناية ولد عمي بتكلم وياه",
+						"arabicTashkeel": "راعي الْبِنايَة وِلْد عَمّي بَتْكَلَّم وِيّاه",
+						"transliteration": "raa3i l-binaaya wild 3ammi, batkallam wiyyaa",
+						"english": "the landlord is my cousin, I'll talk to him"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "راعي البناية ولد عمي بتكلم وياه",
+							"arabicTashkeel": "راعي الْبِنايَة وِلْد عَمّي بَتْكَلَّم وِيّاه",
+							"transliteration": "raa3i l-binaaya wild 3ammi, batkallam wiyyaa",
+							"english": "the landlord is my cousin, I'll talk to him"
+						},
+						"accept": [
+							"the landlord",
+							"landlord",
+							"her cousin",
+							"the owner",
+							"cousin",
+							"owner",
+							"the building owner",
+							"my cousin"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6a7128da32d0dae9",
+							"text": "راعي الْبِنايَة وِلْد عَمّي بَتْكَلَّم وِيّاه",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "495a330772892263",
+							"text": "راعي الْبِنايَة وِلْد عَمّي بَتْكَلَّم وِيّاه",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f4b44802980f86b9",
+							"text": "It means: the landlord is my cousin, I'll talk to him.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c46a2f78117d1eb3",
+							"text": "Suddenly, this is the best neighbour in the city. Say the neighbours are very kind.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الجيران طيبين وايد",
+						"arabicTashkeel": "الْجيران طَيّْبين وايِد",
+						"transliteration": "il-yeeraan tayybeen waayid",
+						"english": "the neighbours are very kind"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الجيران طيبين وايد",
+							"arabicTashkeel": "الْجيران طَيّْبين وايِد",
+							"transliteration": "il-yeeraan tayybeen waayid",
+							"english": "the neighbours are very kind"
+						},
+						"accept": [
+							"الجيران طيبين وايد",
+							"الجيران طيبين وايد",
+							"الييران طيبين وايد",
+							"الجيران وايد طيبين",
+							"اليران طيبين وايد"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "005046c4f0fd05e2",
+							"text": "الْجيران طَيّْبين وايِد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "95b9633e053fa93d",
+							"text": "الْجيران طَيّْبين وايِد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b4bb152fcf0cbce5",
+							"text": "It means: the neighbours are very kind.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d4335569d76d7f67",
+								"text": "الْجيران",
+								"lang": "ar"
+							},
+							{
+								"clip": "b18982ceef13f6e5",
+								"text": "طَيّْبين",
+								"lang": "ar"
+							},
+							{
+								"clip": "96023c6dd2aa87a3",
+								"text": "وايِد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "61e1d4d182dd20f1",
+								"text": "The neighbours, kind, very.",
+								"lang": "en"
+							},
+							{
+								"clip": "d4335569d76d7f67",
+								"text": "الْجيران",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "17a1155bb1ea26a2",
+							"text": "بِنْت أُخْتي دَخْتَرَة وْطَيّْبَة وايِد",
+							"lang": "ar"
+						}
+					],
+					"who": "Umm Fahad",
+					"phrase": {
+						"arabic": "بنت أختي دخترة وطيبة وايد",
+						"arabicTashkeel": "بِنْت أُخْتي دَخْتَرَة وْطَيّْبَة وايِد",
+						"transliteration": "bint ikhti dakhtara w-tayyba waayid",
+						"english": "my sister's daughter is a doctor, and very kind"
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Tea upstairs",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "df6d351a630f4c31",
+							"text": "It's the next day, and you're returning the empty pot. Don't return it empty, by the way. Put something in it.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "4f69093bacf580a9",
+							"text": "You have two goals. Say where you live now, and where you lived before. Then talk about the flat, the rent, or the neighbours. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You just moved into an old building in Deira, Dubai. Your neighbour Umm Fahad knocks on your door to welcome you.",
+				"studentRole": "a new tenant",
+				"otherRole": "Umm Fahad, a warm neighbour who knows everyone in the building",
+				"partner": "Umm Fahad",
+				"partnerGender": "f",
+				"goalEnglish": "Talk about your new home, the rent, and the neighbours.",
+				"missions": [
+					{
+						"text": "Say where you lived before",
+						"phrase": {
+							"arabic": "كنت ساكن في الشارجة والحين ساكن هني",
+							"arabicTashkeel": "كِنْت ساكِن في الشّارْجَة وْالْحين ساكِن هِني",
+							"transliteration": "kint saakin fi sh-shaarja, w-il-7een saakin hini",
+							"english": "I was living in Sharjah, and now I live here (said by a man)"
+						},
+						"hint": {
+							"clip": "7393c81445c2d193",
+							"text": "كِنْت ساكِن في الشّارْجَة وْالْحين ساكِن هِني",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Talk about the rent",
+						"phrase": {
+							"arabic": "الإيجار غالي شوي",
+							"arabicTashkeel": "الإيجار غالي شْوَي",
+							"transliteration": "il-eejaar ghaali shway",
+							"english": "the rent is a bit high"
+						},
+						"hint": {
+							"clip": "3ab03c7628686238",
+							"text": "الإيجار غالي شْوَي",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say something about the neighbours",
+						"phrase": {
+							"arabic": "الجيران طيبين وايد",
+							"arabicTashkeel": "الْجيران طَيّْبين وايِد",
+							"transliteration": "il-yeeraan tayybeen waayid",
+							"english": "the neighbours are very kind"
+						},
+						"hint": {
+							"clip": "005046c4f0fd05e2",
+							"text": "الْجيران طَيّْبين وايِد",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

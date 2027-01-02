@@ -1,0 +1,133 @@
+# base-a2-u08 Means of Transportation (A2), guided.
+@partner Hassan | m
+
+@phrase car | طوموبيل | tomobil | a car | طوموبيل ; طموبيل ; الطوموبيل
+@phrase bus | كار | kar | a coach | كار ; الكار
+@phrase taxi | طاكْسي | taksi | a taxi | طاكسي ; تاكسي
+@phrase plane | طَيّارَة | teyyara | a plane | طيارة ; الطيارة
+@phrase by-bus | في الْكار | f l-kar | by coach | فالكار ; في الكار
+@phrase by-taxi | في الطّاكْسي | f t-taksi | by taxi | فالطاكسي ; في الطاكسي ; فالتاكسي ; في التاكسي
+@phrase go-by-bus | غادي نْمْشي في الْكار | ghadi nmshi f l-kar | I'll go by coach | غادي نمشي فالكار ; غادي نمشي في الكار ; نمشي فالكار
+@phrase is-bus | كايْن شي كار؟ | kayn shi kar? | is there a coach? | كاين شي كار ; واش كاين شي كار ; كاين كار ; واش كاين الكار ; كاين الكار
+@phrase want-go | بْغيت نْمْشي | bghit nmshi | I want to go | بغيت نمشي
+@phrase aqaba | لْ أَگادير | l agadir | to Agadir | لأكادير ; لاكادير ; أكادير ; لأگادير ; اكادير ; لأغادير ; أغادير
+@phrase go-aqaba | بْغيت نْمْشي لْ أَگادير | bghit nmshi l agadir | I want to go to Agadir | بغيت نمشي لأكادير ; بغيت نمشي لاكادير ; بغيت نمشي أكادير ; بغيت نمشي لأگادير ; بغيت نمشي لأغادير ; بغيت نمشي اكادير
+@phrase go-aqaba-tom | بْغيت نْمْشي لْ أَگادير غَدّا | bghit nmshi l agadir ghedda | I want to go to Agadir tomorrow | بغيت نمشي لأكادير غدا ; بغيت نمشي لاكادير غدا ; بغيت نمشي أكادير غدا ; بغيت نمشي لأگادير غدا ; بغيت نمشي لأغادير غدا ; غدا بغيت نمشي لأكادير
+@phrase how-get | كيفاش نْقْدَر نْوْصَل؟ | kifash neqder nwsel? | how can I get there? | كيفاش نقدر نوصل ; كفاش نقدر نوصل ; كيفاش نوصل
+@phrase station | الْمْحَطَّة | l-mhetta | the station | المحطة ; محطة
+@phrase where-station | فين الْمْحَطَّة؟ | fin l-mhetta? | where's the station? | فين المحطة ; فين كاينة المحطة
+@phrase airport | الْمَطار | l-matar | the airport | المطار ; مطار
+@phrase far | بْعيد | b'id | far | بعيد
+@phrase near | قْريب | qrib | near | قريب
+@phrase near-airport | حْدا الْمَطار | hda l-matar | next to the airport
+@phrase mishwar | دورَة | dura | a stroll, a turn around town | دورة ; دورا ; ضورة
+@phrase where-to-q | فين غادي؟ | fin ghadi? | where are you going? (to a man)
+@phrase bus-four | كايْن كار رَبْعَة دْ السّْوايَع | kayn kar, reb'a d s-swaye' | there's a coach, four hours
+@phrase no-train | ما كايْنْش التْران | ma kaynsh t-tran | there's no train
+@phrase good-trip | طْريق السّْلامَة | triq s-slama | have a safe trip (the road of safety)
+
+@section On the road
+T: You're in a hotel in Marrakesh, with a week off and no car. A car, by the way, is one you know. {car}
+YOU: car
+T: A coach, the long-distance bus between cities. {bus}
+YOU: bus
+HELP: It sounds like the English word car, so don't mix them up. {bus:slow}
+T: A taxi. {taxi}
+YOU: taxi
+T: A plane. {plane}
+NOTE: ط | A heavy t. The tongue is wide, and the vowel sounds darker
+YOU: plane
+HELP: A heavy T, then hold the Y. {plane:slow}
+T: Which one is this, in English? {plane}
+ENG: plane | plane ; a plane ; airplane ; aeroplane ; an airplane
+T: And this one? {car}
+ENG: car | car ; a car
+
+@section By bus, by plane
+T: By coach. {by-bus}
+YOU: by-bus
+T: It's the word for in, stuck to the front. So how would you say, by taxi?
+YOU: by-taxi recall
+HELP: In the, and then, taxi. {by-taxi:slow}
+T: I'll go by coach. {go-by-bus}
+YOU: go-by-bus
+HELP: I'm going to, go, by coach. {go-by-bus:slow}
+T: Is there a coach? {is-bus}
+YOU: is-bus
+HELP: There is, some, coach. {is-bus:slow}
+
+@section I want to go
+T: I want to go. {want-go}
+YOU: want-go
+HELP: I want, and then, I go. {want-go:slow}
+T: Agadir is a city on the Atlantic, with a beach that goes on for miles and very good grilled fish. To Agadir. {aqaba}
+NOTE: گ | A hard g, as in go
+YOU: aqaba
+HELP: To, and then the city. Three beats. {aqaba:slow}
+T: Put it together. I want to go to Agadir.
+YOU: go-aqaba recall
+HELP: I want to go, and then, to the city. {go-aqaba:slow}
+T: And now, tomorrow. The whole thing. {go-aqaba-tom}
+YOU: go-aqaba-tom
+HELP: I want to go, to the city, tomorrow. {go-aqaba-tom:slow}
+
+@section How do I get there?
+T: How can I get there? {how-get}
+YOU: how-get
+HELP: How, can I, arrive. {how-get:slow}
+T: You'll use that one everywhere. Say it once more, from memory.
+YOU: how-get recall
+HELP: How, can I, arrive. {how-get:slow}
+T: The station. {station}
+NOTE: ح | A strong, breathy h in the middle
+YOU: station
+HELP: Lean on the heavy T. {station:slow}
+T: Where's the station?
+YOU: where-station recall
+HELP: Where, and then, the station. {where-station:slow}
+T: The airport. It's a close cousin of the word for plane. {airport}
+YOU: airport
+HELP: Two beats, with a heavy T in the middle. {airport:slow}
+
+@section Near and far
+T: Far. {far}
+YOU: far
+HELP: There's a squeeze right after the B. {far:slow}
+T: Near. {near}
+YOU: near
+HELP: A deep K, then an R. {near:slow}
+T: In the evening, when the heat drops, the whole city goes out for one of these. It's a stroll, with no plan at all. {mishwar}
+YOU: mishwar
+HELP: A long oo sound, as in moon, and a light R. {mishwar:slow}
+
+@section At the front desk
+T: Hassan is at reception. He has lived in Marrakesh all his life.
+M: {where-to-q}
+T: Tell him you want to go to Agadir tomorrow.
+YOU: go-aqaba-tom recall
+HELP: I want to go, to the city, tomorrow. {aqaba}
+M: {no-train}
+T: What is there not, in English?
+ENG: no-train | a train ; train ; no train ; there's no train ; trains ; there is no train
+T: Ask him how you can get there.
+YOU: how-get recall
+HELP: How, can I, arrive. {how-get:slow}
+M: {bus-four}
+T: How long does the coach take?
+ENG: bus-four | four hours ; four ; 4 hours ; 4 ; four hour
+T: That's fine. Tell him you'll go by coach.
+YOU: go-by-bus recall
+HELP: I'm going to, go, by coach. {by-bus}
+T: Then ask where the station is.
+YOU: where-station recall
+HELP: Where, the station. {station}
+M: {near-airport}
+M: {good-trip}
+T: The road of safety. It's what you say to send someone off on a journey.
+
+@section Plans with Hassan
+T: It's a new morning, and you want another adventure. Maybe the desert, or the mountains, or the sea again.
+T: You have two goals. Tell Hassan where you want to go. Then ask how to get there, and choose how you'll travel. Say "help" if you need it.
+@mission go-aqaba | Say where you want to go
+@mission how-get | Ask how to get there
+@mission go-by-bus | Choose how you'll travel

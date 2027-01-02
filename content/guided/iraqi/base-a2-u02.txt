@@ -1,0 +1,124 @@
+# base-a2-u02 Clothing (A2), guided.
+@partner Saif | m
+
+@phrase clothes | مَلابِس | malaabis | clothes
+@phrase shirt | قَميص | qamees | a shirt
+@phrase pants | بَنْطَرون | bantaroon | trousers | بنطرون ; بنطلون
+@phrase shirt-pants | قَميص وْبَنْطَرون | qamees w-bantaroon | a shirt and trousers | قميص وبنطرون ; قميص وبنطلون
+@phrase dress | نَفْنوف | nafnoof | a dress | نفنوف ; فستان
+@phrase skirt | تَنّورَة | tannoora | a skirt | تنورة ; تنوره
+@phrase jacket | جاكيت | jaakeet | a jacket | جاكيت ; جاكت
+@phrase shoes | قُنْدَرَة | qundara | a pair of shoes | قندرة ; قندره ; كندرة
+@phrase socks | جْواريب | jwaareeb | socks | جواريب ; جوارب
+@phrase belt | حِزام | 7izaam | a belt
+@phrase hat | شَفْقَة | shafqa | a cap | شفقة ; شفقه
+@phrase buy | أَريد أَشْتِري | areed ashtiri | I want to buy | اريد اشتري
+@phrase buy-clothes | أَريد أَشْتِري مَلابِس | areed ashtiri malaabis | I want to buy clothes | اريد اشتري ملابس
+@phrase new-clothes | مَلابِس جِديدَة | malaabis jideeda | new clothes | ملابس جديدة ; ملابس جديده
+@phrase buy-new | أَريد أَشْتِري مَلابِس جِديدَة | areed ashtiri malaabis jideeda | I want to buy new clothes | اريد اشتري ملابس جديدة ; اريد اشتري ملابس جديده
+@phrase jacket-shoes | أَريد جاكيت وْقُنْدَرَة | areed jaakeet w-qundara | I want a jacket and shoes | اريد جاكيت وقندرة ; اريد جاكيت وقندره ; اريد جاكيت وكندرة
+@phrase wedding | عِرِس | 3iris | a wedding | عرس
+@phrase for-wedding | لِلْعِرِس | lil-3iris | for the wedding | للعرس
+@phrase no-sandal | ما أَريد نَعال | ma areed na3aal | I don't want sandals | ما اريد نعال ; ماريد نعال
+@phrase no-want | لا ما أَريد | la, ma areed | no, I don't want it | لا ما اريد ; لا ماريد ; ما اريد
+@phrase he-wore | لِبَس | libas | he wore | لبس
+@phrase brother-wore | أَخويا لِبَس جاكيت | akhooya libas jaakeet | my brother wore a jacket
+@phrase looking-q | دا تْدَوِّر عَلى شي؟ | da-tdawwir 3ala shi? | are you looking for something? (to a man)
+@phrase wedding-q | عِنْدَك عِرِس؟ | 3indak 3iris? | do you have a wedding? (to a man)
+@phrase and-sandal | وْنَعال لِلْمَسْبَح؟ | w-na3aal lil-masba7? | and sandals for the pool?
+@phrase and-hat | وْشَفْقَة لِلشَّمِس؟ | w-shafqa lish-shamis? | and a cap for the sun?
+@phrase mabruk | مَبْروك | mabrook | congratulations
+
+@section Shirt and trousers
+T: You have a wedding next week, and nothing to wear. So today, you're going shopping in Baghdad. The word for clothes is {clothes}
+YOU: clothes
+HELP: Three beats, with the weight in the middle. {clothes:slow}
+T: A shirt. {shirt}
+NOTE: ق | A K from far back in the mouth, almost in the throat
+YOU: shirt
+T: Trousers. {pants}
+YOU: pants
+HELP: Three easy beats. {pants:slow}
+T: If that reminds you of the old word pantaloons, you're right. They're cousins. Now say, a shirt and trousers.
+YOU: shirt-pants recall
+HELP: A shirt, and, trousers. {shirt-pants:slow}
+
+@section Dressing up
+T: A dress. You'll only hear this one in Iraq. {dress}
+YOU: dress
+T: A skirt. {skirt}
+YOU: skirt
+HELP: Hold the N, then a long O sound. {skirt:slow}
+T: A jacket. {jacket}
+YOU: jacket
+T: Shoes. One word covers the whole pair. {shoes}
+YOU: shoes
+T: Which piece of clothing is this, in English? {dress}
+ENG: dress | dress ; a dress
+
+@section I want to buy
+T: I want to buy. {buy}
+YOU: buy
+HELP: I want, and then, I buy. {buy:slow}
+T: Now add clothes. I want to buy clothes.
+YOU: buy-clothes recall
+HELP: I want to buy, and then, clothes. {clothes}
+T: New clothes. The describing word goes second. {new-clothes}
+YOU: new-clothes
+T: So, the whole sentence. I want to buy new clothes.
+YOU: buy-new recall
+HELP: I want to buy, clothes, new. {buy-new:slow}
+
+@section Small things
+T: Socks. {socks}
+YOU: socks
+HELP: Press the J and the W together, then a long A. {socks:slow}
+T: A belt. {belt}
+NOTE: ح | A strong, breathy h
+YOU: belt
+HELP: Breathe out, and then hum the Z. {belt:slow}
+T: A cap. {hat}
+YOU: hat
+HELP: Two short beats, with that deep K in the second. {hat:slow}
+T: What is this, in English? {socks}
+ENG: socks | socks ; a pair of socks
+
+@section The wedding
+T: A wedding. {wedding}
+NOTE: ع | Squeeze low in your throat, right at the start
+YOU: wedding
+T: For the wedding. {for-wedding}
+YOU: for-wedding
+HELP: Stick the word for, on the front. {for-wedding:slow}
+T: He wore. Remember, he is the simplest form in the past. {he-wore}
+YOU: he-wore
+T: What did my brother wear? Tell me in English. {brother-wore}
+ENG: brother-wore | a jacket ; jacket ; he wore a jacket ; my brother wore a jacket
+
+@section Saif wants to help
+T: This is Saif. He works in the shop, and he'd like you to leave with a lot of bags.
+M: {looking-q}
+T: Tell him you want to buy clothes.
+YOU: buy-clothes recall
+HELP: I want to buy, clothes. {buy}
+M: {wedding-q}
+T: Yes. Ask for a jacket and shoes.
+YOU: jacket-shoes recall
+HELP: I want, a jacket, and, shoes. {jacket-shoes:slow}
+M: {and-sandal}
+T: Sandals, at a wedding? Say you don't want sandals. {no-sandal}
+YOU: no-sandal
+HELP: I don't want, and then, sandals. {no-sandal:slow}
+M: {and-hat}
+T: He won't give up. Say, no, I don't want it.
+YOU: no-want recall
+HELP: No. And then, I don't want. {no-want:slow}
+M: {mabruk}
+T: That means congratulations. You'll hear it for weddings and babies, and also for a new pair of shoes.
+
+@section Shopping with Saif
+T: The wedding is getting closer, and Saif has just seen you come back in.
+T: You have two goals. Tell him which clothes you need. And when he offers you too much, say what you don't want. Say "help" if you need it.
+@mission buy-clothes | Say you want to buy clothes
+@mission jacket-shoes | Say which clothes you need
+@mission no-want | Say what you don't want

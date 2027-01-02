@@ -1,0 +1,115 @@
+# base-b2-u10 Media (B2), guided.
+@partner Qais | m
+
+@phrase radio | الرّاديو | ir-raadyo | the radio | الراديو ; راديو
+@phrase journalist | صَحَفي | sa7afi | a journalist (a man)
+@phrase report | تَقْرير | taqreer | a report
+@phrase who-writes | مِنو يِكْتِب الأَخْبار؟ | minu yiktib il-akhbaar? | who writes the news? | منو يكتب الاخبار
+@phrase who-reads | وْمِنو يِقْراها؟ | w-minu yiqraaha? | and who reads it? | ومنو يقراها ; منو يقراها ; ومنو يقرأها
+@phrase responsible | مِنو الْمَسْؤول عَن الأَخْبار؟ | minu l-mas2ool 3an il-akhbaar? | who's responsible for the news? | منو المسؤول عن الاخبار ; منو المسئول عن الاخبار
+@phrase make-sure | لازِم نِتْأَكَّد مِن الْخَبَر | laazim nit2akkad min il-khabar | we have to check the story | لازم نتأكد من الخبر ; لازم نتاكد من الخبر
+@phrase before-publish | قَبُل ما نِنْشُرَه | gabul ma ninshura | before we publish it | قبل ما ننشره ; كبل ما ننشره ; گبل ما ننشره ; قبل ما ننشرة
+@phrase check-publish | لازِم نِتْأَكَّد مِن الْخَبَر قَبُل ما نِنْشُرَه | laazim nit2akkad min il-khabar gabul ma ninshura | we have to check the story before we publish it | لازم نتأكد من الخبر قبل ما ننشره ; لازم نتاكد من الخبر قبل ما ننشره ; لازم نتأكد من الخبر گبل ما ننشره ; لازم نتأكد من الخبر كبل ما ننشره
+@phrase two-sources | مَصْدَرين | masdareen | two sources
+@phrase good-journalist | الصَّحَفي الزّين يِسْأَل هْوايَة | is-sa7afi z-zeen yis2al hwaaya | a good journalist asks a lot | الصحفي الزين يسأل هواية ; الصحفي الزين يسال هواية ; الصحفي الزين يسأل هوايه
+@phrase truth | الْحَقيقَة | il-7aqeeqa | the truth | الحقيقة ; الحقيقه ; حقيقة
+@phrase truth-important | الْحَقيقَة أَهَمّ مِن السُّرْعَة | il-7aqeeqa ahamm min is-sur3a | the truth is more important than speed | الحقيقة اهم من السرعة ; الحقيقه اهم من السرعه ; الحقيقة أهم من السرعة
+@phrase live | عَالْهَوا | 3al-hawa | on air, live | عالهوا ; على الهوا ; عالهواء ; على الهواء
+@phrase nervous | مِتْوَتِّر شْوَيَّة | mitwattir shwayya | a bit nervous (said by a man) | متوتر شوية ; متوتر شويه ; متوترة شوية
+@phrase n-welcome | أَهْلاً بيك بِالرّاديو أَوَّل يوم؟ | ahlan beek bir-raadyo, awwal yoom? | welcome to the radio, first day? (to a man)
+@phrase n-team | سَمير يِكْتِب وْآني أَقْرا وْإِنْتَ تْجيب الشّاي | sameer yiktib, w-aani aqra, w-inta tjeeb ich-chaay | Samir writes, I read, and you bring the tea (to a man)
+@phrase n-break | خَبَر! يْقولون سَدَّوا الْمَطار | khabar! ygooloon saddaw il-mataar | news! they're saying the airport has closed
+@phrase n-run | يَلّا عَالْهَوا قَبُل غيرْنا! | yalla 3al-hawa, gabul gheerna! | come on, on air, before the others!
+@phrase n-false | الْحَقّ وِيّاك الْمَطار مَفْتوح بَسّ الْكافِتيرْيا سَدَّوْها | il-7aqq wiyyaak, il-mataar maftoo7, bas il-kaafiteerya saddawha | you're right, the airport is open, they only closed the cafeteria (to a man)
+@phrase n-report | باكِر إِنْتَ تْسَوّي التَّقْرير | baachir inta tsawwi t-taqreer | tomorrow you're making the report (to a man)
+
+@section Inside the station
+T: It's your first day at a radio station in Baghdad. It has one studio, four people, and a lot of cables. The radio. {radio}
+YOU: radio
+T: A journalist. {journalist}
+NOTE: ص | A heavy s, followed by a breathy h
+YOU: journalist
+T: A report. {report}
+YOU: report
+
+@section Who does what?
+T: Who writes the news? {who-writes}
+YOU: who-writes
+HELP: Who, he writes, the news. {who-writes:slow}
+T: And who reads it? {who-reads}
+YOU: who-reads
+HELP: And who, he reads it. {who-reads:slow}
+T: Who's responsible for the news? {responsible}
+YOU: responsible
+HELP: Who, the responsible, about, the news. {responsible:slow}
+
+@section Before we publish
+T: To check something, Arabic says, we make ourselves sure of it. We have to check the story. {make-sure}
+YOU: make-sure
+HELP: We must, we make sure, of, the story. {make-sure:slow}
+T: Before we publish it. You know that small sound after before. {before-publish}
+YOU: before-publish
+T: Say the whole rule. We have to check the story before we publish it.
+YOU: check-publish recall
+HELP: We have to check the story. {make-sure} Before we publish it. {before-publish}
+T: Two sources. {two-sources}
+YOU: two-sources
+
+@section What matters most
+T: The truth. {truth}
+NOTE: ح | A strong, breathy h, then two deep Ks
+YOU: truth
+HELP: Breathe out first. The long E sits between the two deep Ks. {truth:slow}
+T: The truth is more important than speed. {truth-important}
+YOU: truth-important
+HELP: The truth, more important, than, speed. {truth-important:slow}
+T: A good journalist asks a lot. {good-journalist}
+YOU: good-journalist
+HELP: The journalist, the good, he asks, a lot. {good-journalist:slow}
+T: In old Baghdad there's a whole street of booksellers. They leave their books outside overnight, because, they say, readers don't steal, and thieves don't read.
+
+@section On air
+T: On air. Literally, on the air, just like in English. {live}
+YOU: live
+T: A bit nervous. {nervous}
+YOU: nervous
+
+@section Ten to eight
+T: The bulletin starts in ten minutes. Qais is wearing headphones around his neck, and holding three phones.
+M: {n-welcome}
+T: Tell him you're a bit nervous.
+YOU: nervous recall
+HELP: Stressed, a little. {nervous:slow}
+T: Now show some interest. Ask who writes the news.
+YOU: who-writes recall
+HELP: Who, he writes, the news. {who-writes:slow}
+M: {n-team}
+T: What's your job, in English?
+ENG: n-team | tea ; bring the tea ; the tea ; bringing tea ; i bring the tea ; bring tea ; getting the tea ; making tea ; make tea
+T: Everyone starts somewhere. Then all three phones ring.
+M: {n-break}
+T: What do they say has closed, in English?
+ENG: n-break | the airport ; airport ; baghdad airport
+M: {n-run}
+T: He wants to be first. Stop him. We have to check the story before we publish it.
+YOU: check-publish recall
+HELP: We must, we make sure, of, the story, before, we publish it. {check-publish:slow}
+T: And tell him the truth is more important than speed.
+YOU: truth-important recall
+HELP: The truth, more important, than, speed. {truth}
+T: He looks at you for a moment. Then he calls the airport.
+M: {n-false}
+T: What really closed, in English?
+ENG: n-false | the cafeteria ; cafeteria ; only the cafeteria ; the cafe ; just the cafeteria
+T: You just saved the station. Say, a good journalist asks a lot.
+YOU: good-journalist recall
+HELP: The journalist, the good, he asks, a lot. {journalist}
+M: {n-report}
+T: From tea to reports, in one evening.
+
+@section After the bulletin
+T: The red light is off, and Qais opens a bag of pistachios. Now he has time for your questions.
+T: You have two goals. Ask who does what at the station. Then say what makes a good journalist, or a good source. Say "help" if you need it.
+@mission responsible | Ask who's responsible for something
+@mission check-publish | Say what journalists have to do
+@mission good-journalist | Say what makes a good journalist

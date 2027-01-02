@@ -104,7 +104,7 @@ export const COMPARED_APPS: ComparedApp[] = [
 		pickThem:
 			'You want Jordanian and Syrian taught as separate courses, or you need an Android app from the store. Ours is on iPhone and the web. It also explains things in more languages than English.',
 		pickUs:
-			'You want to practice talking, not only repeating. You can hold a spoken conversation with our AI Tutor, and in Egyptian and Levantine a voice can lead the whole lesson. We also teach Moroccan and Gulf Arabic.',
+			'You want to practice talking, not only repeating. You can hold a spoken conversation with our AI Tutor, and in Egyptian, Levantine, Moroccan, Gulf and Modern Standard a voice can lead the whole lesson.',
 		source: 'https://kaleela.com/'
 	},
 	{

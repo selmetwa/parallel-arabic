@@ -220,10 +220,13 @@ function normalizeTranslit(tr: string): string[] {
 export function tashkeelFromTranslit(arabic: string, transliteration?: string | null): string {
 	if (!arabic || !transliteration || HAS_VOWELS.test(arabic)) return arabic;
 	const parts = arabic.replace(MARKS, '').split(/(\s+)/);
-	const trWords = normalizeTranslit(transliteration);
+	let trWords = normalizeTranslit(transliteration);
 	// Punctuation (، ؟ .) around each word stays outside the alignment.
 	const split = parts.map((part) => (ARABIC_LETTER.test(part) ? AROUND_WORD.exec(part)!.slice(1) : null));
 	const cores = split.flatMap((p) => (p ? [p[1]] : []));
+
+	// "and" is joined to the next word in Arabic but often not in the transliteration: "w mineen" = ومنين.
+	if (cores.length < trWords.length) trWords = trWords.join(' ').replace(/(^| )(w|u|we|wa) (?=\S)/g, '$1$2').split(' ');
 
 	let aligned: (string | null)[];
 	if (cores.length === trWords.length) {
@@ -283,3 +286,36 @@ export function transplantTashkeel(original: string, vowelled: string): string |
 	}
 	return i === source.length ? out : null;
 }
+
+/**
+ * Marks that come out wrong: a hamza with no vowel (وأنت against "we enta" → وِإْنْتَ),
+ * ي with a sukun after a consonant or a kasra ("seedy" → سِيدْيْ, "weyn" → وِيْنْ), and a
+ * final kasra, which turns "inte" into the word for a woman.
+ */
+const MISREAD = /[أإ]\u0652|[\u0652\u0650]ي\u0652|\u0650[^\u0621-\u06D3]*$/;
+
+/**
+ * `arabic` with every vowel marked, word by word: from the transliteration, where
+ * the model writes the dialect's own vowels, and otherwise from the model's
+ * voweled copy, which slips into formal ones (مِنَيْن for "mineen"). Words with ال
+ * keep the copy's marks, since it has the sun letters right. What a voice should
+ * read, since it guesses the vowels that aren't written.
+ */
+export function withTashkeel(arabic: string, vowelled: string | null | undefined, transliteration?: string | null): string {
+	const plain = arabic.replace(MARKS, '');
+	const heard = tashkeelFromTranslit(plain, transliteration);
+	const copy = vowelled && transplantTashkeel(arabic, vowelled);
+	if (!copy) return heard;
+	const copyWords = copy.split(/(\s+)/);
+	const toWoman = /\b2?[ie]nti\b/i.test(transliteration ?? '');
+	return heard
+		.split(/(\s+)/)
+		.map((word, i) => (HAS_VOWELS.test(word) && !MISREAD.test(word) && !/^[^\u0621-\u06D3]*ال/.test(word) ? word : copyWords[i]))
+		.join('')
+		// Left without an ending, a voice says "init" for "you".
+		.replace(/([إا]\u0650?ن)\u0652?ت(?![\u0621-\u06D3])/g, toWoman ? '$&' : '$1\u0652ت\u064E');
+}
+
+/** What to ask a model for in an "arabicTashkeel" field. */
+export const TASHKEEL_FIELD =
+	'the same text as "arabic", letter for letter, with tashkeel on every word. Mark the vowels the way the dialect is really spoken, matching your transliteration, and never add formal case endings (no tanween or final short vowel that people don\'t say). A voice reads this aloud';

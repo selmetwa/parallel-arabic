@@ -1,0 +1,130 @@
+# base-a2-u18 Preferences (A2), guided.
+@partner Kenza | f
+
+@phrase better | حْسَن | hsen | better | حسن ; أحسن ; احسن
+@phrase cheaper | رْخَص | rkhes | cheaper | رخص ; أرخص ; ارخص
+@phrase pricier | غْلى | ghla | more expensive | غلى ; أغلى ; اغلى ; غلا
+@phrase nicer | زْيَن | zyen | nicer, prettier | زين ; زوين ; أزين
+@phrase bigger | كْبَر | kber | bigger | كبر ; أكبر ; اكبر
+@phrase smaller | صْغَر | sgher | smaller | صغر ; أصغر ; اصغر
+@phrase this-cheaper | هادا رْخَص | hada rkhes | this one is cheaper | هادا رخص ; هذا رخص ; هادا أرخص ; هذا أرخص ; هذا ارخص
+@phrase this-pricier | هادا غْلى | hada ghla | this one is more expensive | هادا غلى ; هذا غلى ; هذا أغلى ; هادا أغلى ; هادا غلا ; هذا غلا
+@phrase than-that | مَن هاداك | men hadak | than that one | من هاداك ; من هداك ; من هذاك
+@phrase better-than | هادا حْسَن مَن هاداك | hada hsen men hadak | this one is better than that one | هادا حسن من هاداك ; هذا حسن من هاداك ; هذا أحسن من هاداك ; هادا أحسن من هاداك ; هذا حسن من هداك ; هذا أحسن من هداك ; هذا احسن من هذاك
+@phrase cheaper-than | هادا رْخَص مَن هاداك | hada rkhes men hadak | this one is cheaper than that one | هادا رخص من هاداك ; هذا رخص من هاداك ; هذا أرخص من هاداك ; هادا أرخص من هاداك ; هذا رخص من هداك ; هذا أرخص من هداك
+@phrase prefer | كَنْفَضَّل | kan-feddel | I prefer | كنفضل
+@phrase prefer-tea | كَنْفَضَّل أَتاي | kan-feddel atay | I prefer tea | كنفضل اتاي ; كنفضل أتاي
+@phrase blue | الزّْرَق | z-zreq | the blue one | الزرق ; الأزرق ; الازرق
+@phrase prefer-blue | كَنْفَضَّل الزّْرَق | kan-feddel z-zreq | I prefer the blue one | كنفضل الزرق ; كنفضل الأزرق ; كنفضل الازرق
+@phrase dont-like | ما عْجَبْنيش | ma 'jebnish | I don't like it | ما عجبنيش ; ماعجبنيش ; معجبنيش
+@phrase which | أَشْمَن واحَد | ashmen wahed | which one
+@phrase which-f | أَشْمَن واحَد كَتْفَضّْلي؟ | ashmen wahed kat-feddli? | which one do you prefer? (to a woman) | أشمن واحد كتفضلي ; اشمن واحد كتفضلي ; اشمن واحد كتفضل ; أش من واحد كتفضلي ; اش من واحد كتفضلي
+@phrase because | حيت | hit | because | حيت ; حيث
+@phrase because-cheap | حيت رْخَص | hit rkhes | because it's cheaper | حيت رخص ; حيت أرخص ; حيت ارخص ; حيث رخص ; حيت هو رخص
+@phrase camera | الْكاميرا حْسَن | l-kamira hsen | the camera is better
+@phrase which-m-q | أَشْمَن واحَد كَتْفَضَّل؟ | ashmen wahed kat-feddel? | which one do you prefer? (to a man)
+@phrase why | عْلاش؟ | 'lash? | why?
+@phrase lara-red | أَنا كَنْفَضَّل الْحْمَر | ana kan-feddel l-hmer | I prefer the red one
+@phrase zo | دَوْقَك زْوين | dewqek zwin | you have good taste
+
+@section Better and cheaper
+T: You need a new phone, and you've brought your friend Kenza along. She has strong opinions. Better. {better}
+NOTE: ح | A strong, breathy h
+YOU: better
+HELP: One beat. A breathy H, straight into an S. {better:slow}
+T: Cheaper. {cheaper}
+YOU: cheaper
+HELP: An R, a raspy sound, and a heavy S, in one beat. {cheaper:slow}
+T: More expensive. {pricier}
+YOU: pricier
+HELP: A light gargle, then an L. {pricier:slow}
+T: Listen to the three of them. {better} {cheaper} {pricier} They're all very short. To say more, Darija squeezes the long vowel out of the word, and leaves one quick beat.
+T: Which one is this, in English? {cheaper}
+ENG: cheaper | cheaper ; more cheap ; it's cheaper ; less expensive
+
+@section Bigger, smaller, nicer
+T: You know the word for big. Now bigger. {bigger}
+YOU: bigger
+HELP: One beat. K and B, close together. {bigger:slow}
+T: And smaller. {smaller}
+YOU: smaller
+HELP: There's a light gargle right after the S. {smaller:slow}
+T: Nicer. {nicer}
+YOU: nicer
+HELP: Z and Y, close together. {nicer:slow}
+T: What does this one mean, in English? {bigger}
+ENG: bigger | bigger ; larger ; it's bigger
+
+@section This one or that one
+T: This one is cheaper. {this-cheaper}
+YOU: this-cheaper
+HELP: This, and then, cheaper. {this-cheaper:slow}
+T: And, this one is more expensive?
+YOU: this-pricier recall
+HELP: This, and then, more expensive. {this-pricier:slow}
+T: To compare two things, use the word for from. Than that one. {than-that}
+YOU: than-that
+HELP: From, and then, that. {than-that:slow}
+T: This one is better than that one. {better-than}
+YOU: better-than
+HELP: This, better, than that. {better-than:slow}
+T: Now change one word. This one is cheaper than that one.
+YOU: cheaper-than recall
+HELP: This, cheaper, than that. {cheaper-than:slow}
+
+@section I prefer
+T: I prefer. {prefer}
+NOTE: ض | A heavy d, held for a moment
+YOU: prefer
+HELP: The piece for I do, and then stay on the heavy D. {prefer:slow}
+T: Tea or coffee? For now, let's say, I prefer tea.
+YOU: prefer-tea recall
+HELP: I prefer, and then, the tea. {prefer-tea:slow}
+T: I prefer the blue one. The colour is enough, you don't need a word for one. {prefer-blue}
+YOU: prefer-blue
+HELP: I prefer, the blue. {prefer-blue:slow}
+T: I don't like it. {dont-like}
+YOU: dont-like
+HELP: Not, it pleased me, and finish with sh. {dont-like:slow}
+
+@section Which one, and why?
+T: Which one do you prefer? To a woman. {which-f}
+YOU: which-f
+HELP: Which, one, you prefer. {which-f:slow}
+T: Because. {because}
+YOU: because
+HELP: A breathy H, and then a long E sound. {because:slow}
+T: Because it's cheaper.
+YOU: because-cheap recall
+HELP: Because, and then, cheaper. {because-cheap:slow}
+
+@section In the phone shop
+T: There are two phones on the counter, a red one and a blue one. Ask Kenza which one she prefers.
+YOU: which-f recall
+HELP: Which one, you prefer. {which}
+M: {lara-red}
+T: Which one does she want, in English?
+ENG: lara-red | the red one ; red ; the red ; red one ; the red phone
+M: {which-m-q}
+T: You disagree, of course. Say you prefer the blue one.
+YOU: prefer-blue recall
+HELP: I prefer, the blue. {blue}
+M: {why}
+T: Because it's cheaper.
+YOU: because-cheap recall
+HELP: Because, cheaper. {cheaper}
+M: {camera}
+T: What's better on hers, in English?
+ENG: camera | the camera ; camera ; the camera is better ; a camera
+T: Stand your ground. This one is better than that one.
+YOU: better-than recall
+HELP: This, better, than that. {than-that}
+M: {zo}
+T: You have good taste, she says. That's as close to losing as Kenza gets.
+
+@section Still deciding
+T: The salesman has just put two more phones on the counter. Here we go again.
+T: You have two goals. Compare two of the phones. Then say which one you prefer, and why. Say "help" if you need it.
+@mission cheaper-than | Compare two phones
+@mission prefer-blue | Say which one you prefer
+@mission because-cheap | Say why

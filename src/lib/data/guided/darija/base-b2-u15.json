@@ -1,0 +1,2029 @@
+{
+	"topicId": "base-b2-u15",
+	"dialect": "darija",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "I don't care about fashion",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "0659fa189c8b69fa",
+							"text": "Your cousin's wedding is on Saturday. You own one good shirt. So your friend Rim has cancelled her afternoon, and taken you shopping. Fashion.",
+							"lang": "en"
+						},
+						{
+							"clip": "83a791228de5af40",
+							"text": "الْموضَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الموضة",
+						"arabicTashkeel": "الْموضَة",
+						"transliteration": "l-muda",
+						"english": "fashion"
+					},
+					"note": {
+						"letter": "ض",
+						"text": "A heavy d near the end"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الموضة",
+							"arabicTashkeel": "الْموضَة",
+							"transliteration": "l-muda",
+							"english": "fashion"
+						},
+						"accept": [
+							"الموضة",
+							"الموضة",
+							"موضة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "83a791228de5af40",
+							"text": "الْموضَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e6d16ce7945eb05e",
+							"text": "الْموضَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f5ac9f8d83e0050c",
+							"text": "It means: fashion.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d4b34f1de96c0693",
+							"text": "I don't care about fashion.",
+							"lang": "en"
+						},
+						{
+							"clip": "e50a1fe52e21a66a",
+							"text": "ما كَتْهَمّْنيش الْموضَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما كتهمنيش الموضة",
+						"arabicTashkeel": "ما كَتْهَمّْنيش الْموضَة",
+						"transliteration": "ma kat-hemmnish l-muda",
+						"english": "I don't care about fashion"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما كتهمنيش الموضة",
+							"arabicTashkeel": "ما كَتْهَمّْنيش الْموضَة",
+							"transliteration": "ma kat-hemmnish l-muda",
+							"english": "I don't care about fashion"
+						},
+						"accept": [
+							"ما كتهمنيش الموضة",
+							"ما كتهمنيش الموضة",
+							"ماكتهمنيش الموضة",
+							"مكتهمنيش الموضة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e50a1fe52e21a66a",
+							"text": "ما كَتْهَمّْنيش الْموضَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e76c6ddd3dce6423",
+							"text": "ما كَتْهَمّْنيش الْموضَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "415e525df39031a5",
+							"text": "It means: I don't care about fashion.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3cc8f5677e794ebd",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "8453eeb48f86fcc1",
+								"text": "كَتْهَمّْنيش",
+								"lang": "ar"
+							},
+							{
+								"clip": "83a791228de5af40",
+								"text": "الْموضَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d3ad72814531685b",
+								"text": "Not, it matters to me, sh. Then, fashion.",
+								"lang": "en"
+							},
+							{
+								"clip": "e76c6ddd3dce6423",
+								"text": "ما كَتْهَمّْنيش الْموضَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c5d6809f7e346c27",
+							"text": "The most important thing is to be comfortable. A woman adds an A sound at the end.",
+							"lang": "en"
+						},
+						{
+							"clip": "201811ea9e5ca49d",
+							"text": "أَهَمّ حاجَة نْكون مَرْتاح",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أهم حاجة نكون مرتاح",
+						"arabicTashkeel": "أَهَمّ حاجَة نْكون مَرْتاح",
+						"transliteration": "ahemm haja nkun mertah",
+						"english": "the most important thing is to be comfortable (said by a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أهم حاجة نكون مرتاح",
+							"arabicTashkeel": "أَهَمّ حاجَة نْكون مَرْتاح",
+							"transliteration": "ahemm haja nkun mertah",
+							"english": "the most important thing is to be comfortable (said by a man)"
+						},
+						"accept": [
+							"أهم حاجة نكون مرتاح",
+							"أهم حاجة نكون مرتاح",
+							"اهم حاجة نكون مرتاح",
+							"أهم حاجة نكون مرتاحة",
+							"أهم حاجة هي نكون مرتاح"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "201811ea9e5ca49d",
+							"text": "أَهَمّ حاجَة نْكون مَرْتاح",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fc4c129883243bde",
+							"text": "أَهَمّ حاجَة نْكون مَرْتاح",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "49f011df0db7ff90",
+							"text": "It means: the most important thing is to be comfortable, said by a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e2cc13d7817442f6",
+								"text": "أَهَمّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "64eea5cd68cfd53e",
+								"text": "حاجَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "eac2b08cf14bd0b0",
+								"text": "نْكون",
+								"lang": "ar"
+							},
+							{
+								"clip": "db73141b4d7bf7ae",
+								"text": "مَرْتاح",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "4daeb754066f20cc",
+								"text": "The most important thing, I am, comfortable.",
+								"lang": "en"
+							},
+							{
+								"clip": "fc4c129883243bde",
+								"text": "أَهَمّ حاجَة نْكون مَرْتاح",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Something formal",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "3afce299c57af253",
+							"text": "Formal.",
+							"lang": "en"
+						},
+						{
+							"clip": "f8a8c7f58beff3b3",
+							"text": "رَسْمي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "رسمي",
+						"arabicTashkeel": "رَسْمي",
+						"transliteration": "resmi",
+						"english": "formal"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "رسمي",
+							"arabicTashkeel": "رَسْمي",
+							"transliteration": "resmi",
+							"english": "formal"
+						},
+						"accept": [
+							"رسمي",
+							"رسمي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f8a8c7f58beff3b3",
+							"text": "رَسْمي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "176731249feaac91",
+							"text": "رَسْمي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f58d3799b3ae419a",
+							"text": "It means: formal.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "aafb20ece5785c9f",
+								"text": "Two beats, and a long E at the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "176731249feaac91",
+								"text": "رَسْمي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "eac15a06e17bb2d5",
+							"text": "I want something formal, but comfortable. Thing is a she word, so both words end in A.",
+							"lang": "en"
+						},
+						{
+							"clip": "980b85bfb93b5d86",
+							"text": "بْغيت شي حاجَة رَسْمِيَّة وَلاكِن مُريحَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بغيت شي حاجة رسمية ولاكن مريحة",
+						"arabicTashkeel": "بْغيت شي حاجَة رَسْمِيَّة وَلاكِن مُريحَة",
+						"transliteration": "bghit shi haja resmiya walakin muriha",
+						"english": "I want something formal, but comfortable"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بغيت شي حاجة رسمية ولاكن مريحة",
+							"arabicTashkeel": "بْغيت شي حاجَة رَسْمِيَّة وَلاكِن مُريحَة",
+							"transliteration": "bghit shi haja resmiya walakin muriha",
+							"english": "I want something formal, but comfortable"
+						},
+						"accept": [
+							"بغيت شي حاجة رسمية ولاكن مريحة",
+							"بغيت شي حاجة رسمية ولكن مريحة",
+							"بغيت شي حاجة رسمية ولاكن مريحة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "980b85bfb93b5d86",
+							"text": "بْغيت شي حاجَة رَسْمِيَّة وَلاكِن مُريحَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c051d61afa0fbf50",
+							"text": "بْغيت شي حاجَة رَسْمِيَّة وَلاكِن مُريحَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7ca88c639deeb46b",
+							"text": "It means: I want something formal, but comfortable.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bb8b34997f10eb0c",
+								"text": "بْغيت",
+								"lang": "ar"
+							},
+							{
+								"clip": "38370f9cb03ba7c7",
+								"text": "شي",
+								"lang": "ar"
+							},
+							{
+								"clip": "64eea5cd68cfd53e",
+								"text": "حاجَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "84f28f85dc1cdf36",
+								"text": "رَسْمِيَّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "8a86e415180a3d91",
+								"text": "وَلاكِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "fe1a38d5f0b80700",
+								"text": "مُريحَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "0c32736d48a330ff",
+								"text": "I want, some thing, formal, but, comfortable.",
+								"lang": "en"
+							},
+							{
+								"clip": "c051d61afa0fbf50",
+								"text": "بْغيت شي حاجَة رَسْمِيَّة وَلاكِن مُريحَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7ce4859b5f750455",
+							"text": "The suit.",
+							"lang": "en"
+						},
+						{
+							"clip": "faf32a97fc0ca266",
+							"text": "الْكوسْتيم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الكوستيم",
+						"arabicTashkeel": "الْكوسْتيم",
+						"transliteration": "l-kustim",
+						"english": "the suit"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الكوستيم",
+							"arabicTashkeel": "الْكوسْتيم",
+							"transliteration": "l-kustim",
+							"english": "the suit"
+						},
+						"accept": [
+							"الكوستيم",
+							"الكوستيم",
+							"الكستيم",
+							"كوستيم",
+							"الكوستوم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "faf32a97fc0ca266",
+							"text": "الْكوسْتيم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "676cb47490f9a59b",
+							"text": "الْكوسْتيم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "309df110258d6324",
+							"text": "It means: the suit.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "d5ae2b5755100bfe",
+								"text": "It's close to the French and the English. Costume.",
+								"lang": "en"
+							},
+							{
+								"clip": "676cb47490f9a59b",
+								"text": "الْكوسْتيم",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a1c69477a7464a4d",
+							"text": "At a Moroccan wedding, the guests dress like royalty, and the bride is carried around the room on people's shoulders. Nobody has ever been overdressed at one.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "It suits you",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "7b3315144e779554",
+							"text": "The caftan. It's the long, embroidered dress that Moroccan women wear to weddings.",
+							"lang": "en"
+						},
+						{
+							"clip": "82a41e64c0b3f5b4",
+							"text": "الْقَفْطان",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "القفطان",
+						"arabicTashkeel": "الْقَفْطان",
+						"transliteration": "l-qeftan",
+						"english": "the caftan"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "القفطان",
+							"arabicTashkeel": "الْقَفْطان",
+							"transliteration": "l-qeftan",
+							"english": "the caftan"
+						},
+						"accept": [
+							"القفطان",
+							"القفطان",
+							"قفطان"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "82a41e64c0b3f5b4",
+							"text": "الْقَفْطان",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "971e0074f9ec70c1",
+							"text": "الْقَفْطان",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8b0fdb128ef5ceba",
+							"text": "It means: the caftan.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8841664d6e80483d",
+							"text": "It really suits you. Literally, it came with you, a lot.",
+							"lang": "en"
+						},
+						{
+							"clip": "ada041a9c58cd142",
+							"text": "جا مْعاك بْزّاف",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "جا معاك بزاف",
+						"arabicTashkeel": "جا مْعاك بْزّاف",
+						"transliteration": "ja m'ak bezzaf",
+						"english": "it really suits you"
+					},
+					"note": {
+						"letter": "ع",
+						"text": "Squeeze low in your throat"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "جا معاك بزاف",
+							"arabicTashkeel": "جا مْعاك بْزّاف",
+							"transliteration": "ja m'ak bezzaf",
+							"english": "it really suits you"
+						},
+						"accept": [
+							"جا معاك بزاف",
+							"جا معاك بزاف",
+							"جاي معاك بزاف"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ada041a9c58cd142",
+							"text": "جا مْعاك بْزّاف",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fd8ad57ddde9ac59",
+							"text": "جا مْعاك بْزّاف",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a67bbcce14a39337",
+							"text": "It means: it really suits you.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b06a04b6bc2ec26d",
+								"text": "جا",
+								"lang": "ar"
+							},
+							{
+								"clip": "e2a381e2604dcb01",
+								"text": "مْعاك",
+								"lang": "ar"
+							},
+							{
+								"clip": "313f327f9e3b7dd6",
+								"text": "بْزّاف",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "2be44ea67b0c6c86",
+								"text": "It came, with you, a lot.",
+								"lang": "en"
+							},
+							{
+								"clip": "fd8ad57ddde9ac59",
+								"text": "جا مْعاك بْزّاف",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d7b236cbab4ce4d2",
+							"text": "This caftan really suits you.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "هاد القفطان جا معاك بزاف",
+						"arabicTashkeel": "هاد الْقَفْطان جا مْعاك بْزّاف",
+						"transliteration": "had l-qeftan ja m'ak bezzaf",
+						"english": "this caftan really suits you"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هاد القفطان جا معاك بزاف",
+							"arabicTashkeel": "هاد الْقَفْطان جا مْعاك بْزّاف",
+							"transliteration": "had l-qeftan ja m'ak bezzaf",
+							"english": "this caftan really suits you"
+						},
+						"accept": [
+							"هاد القفطان جا معاك بزاف",
+							"هاد القفطان جا معاك بزاف",
+							"هاد القفطان جاي معاك بزاف",
+							"هذا القفطان جا معاك بزاف"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "fa1543a9256d3935",
+							"text": "هاد الْقَفْطان جا مْعاك بْزّاف",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7db5d5f5894c4e61",
+							"text": "هاد الْقَفْطان جا مْعاك بْزّاف",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8ac106224c4fe208",
+							"text": "It means: this caftan really suits you.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "fd1bb71ed8fafd91",
+								"text": "هاد",
+								"lang": "ar"
+							},
+							{
+								"clip": "82a41e64c0b3f5b4",
+								"text": "الْقَفْطان",
+								"lang": "ar"
+							},
+							{
+								"clip": "b06a04b6bc2ec26d",
+								"text": "جا",
+								"lang": "ar"
+							},
+							{
+								"clip": "e2a381e2604dcb01",
+								"text": "مْعاك",
+								"lang": "ar"
+							},
+							{
+								"clip": "313f327f9e3b7dd6",
+								"text": "بْزّاف",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "2f66a204c9f4d9a1",
+								"text": "This caftan, it came, with you, a lot.",
+								"lang": "en"
+							},
+							{
+								"clip": "7db5d5f5894c4e61",
+								"text": "هاد الْقَفْطان جا مْعاك بْزّاف",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "461be0272e579b15",
+							"text": "Elegant, for a woman.",
+							"lang": "en"
+						},
+						{
+							"clip": "82c2d1a65b1840f0",
+							"text": "أَنيقَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أنيقة",
+						"arabicTashkeel": "أَنيقَة",
+						"transliteration": "aniqa",
+						"english": "elegant (about a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أنيقة",
+							"arabicTashkeel": "أَنيقَة",
+							"transliteration": "aniqa",
+							"english": "elegant (about a woman)"
+						},
+						"accept": [
+							"أنيقة",
+							"أنيقة",
+							"انيقة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "82c2d1a65b1840f0",
+							"text": "أَنيقَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "be13b04d40e01e6f",
+							"text": "أَنيقَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "416e67dae9750f57",
+							"text": "It means: elegant, about a woman.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "e360666864d0372e",
+								"text": "Three beats, with a deep K near the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "be13b04d40e01e6f",
+								"text": "أَنيقَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6948b8d0541f3a23",
+							"text": "You look very elegant. The first word literally means, you came.",
+							"lang": "en"
+						},
+						{
+							"clip": "0fd1a91c0f6d939f",
+							"text": "جيتي أَنيقَة بْزّاف",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "جيتي أنيقة بزاف",
+						"arabicTashkeel": "جيتي أَنيقَة بْزّاف",
+						"transliteration": "jiti aniqa bezzaf",
+						"english": "you look very elegant (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "جيتي أنيقة بزاف",
+							"arabicTashkeel": "جيتي أَنيقَة بْزّاف",
+							"transliteration": "jiti aniqa bezzaf",
+							"english": "you look very elegant (to a woman)"
+						},
+						"accept": [
+							"جيتي أنيقة بزاف",
+							"جيتي أنيقة بزاف",
+							"جيتي انيقة بزاف"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0fd1a91c0f6d939f",
+							"text": "جيتي أَنيقَة بْزّاف",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ecdacd9a465a43ba",
+							"text": "جيتي أَنيقَة بْزّاف",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2f1fabe9c95c45e1",
+							"text": "It means: you look very elegant, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1a7a0c950fadba89",
+								"text": "جيتي",
+								"lang": "ar"
+							},
+							{
+								"clip": "82c2d1a65b1840f0",
+								"text": "أَنيقَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "313f327f9e3b7dd6",
+								"text": "بْزّاف",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "909de3229cc1986d",
+								"text": "You came, elegant, very.",
+								"lang": "en"
+							},
+							{
+								"clip": "ecdacd9a465a43ba",
+								"text": "جيتي أَنيقَة بْزّاف",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "There's no need",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "2c6509a6c8c690fe",
+							"text": "I'll wear it only once. You're talking about a tie, and it's a she word.",
+							"lang": "en"
+						},
+						{
+							"clip": "7974a7c2a24a04fd",
+							"text": "غادي نْلْبَسْها غير مَرَّة وَحْدَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "غادي نلبسها غير مرة وحدة",
+						"arabicTashkeel": "غادي نْلْبَسْها غير مَرَّة وَحْدَة",
+						"transliteration": "ghadi nlebsha ghir merra wehda",
+						"english": "I'll wear it only once"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "غادي نلبسها غير مرة وحدة",
+							"arabicTashkeel": "غادي نْلْبَسْها غير مَرَّة وَحْدَة",
+							"transliteration": "ghadi nlebsha ghir merra wehda",
+							"english": "I'll wear it only once"
+						},
+						"accept": [
+							"غادي نلبسها غير مرة وحدة",
+							"غادي نلبسها غير مرة وحدة",
+							"غادي نلبسها غير مرة واحدة",
+							"غادي نلبسها غي مرة وحدة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7974a7c2a24a04fd",
+							"text": "غادي نْلْبَسْها غير مَرَّة وَحْدَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c7146e914e1b58dd",
+							"text": "غادي نْلْبَسْها غير مَرَّة وَحْدَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "396eaed055013ce1",
+							"text": "It means: I'll wear it only once.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d4c6cc8108b40272",
+								"text": "غادي",
+								"lang": "ar"
+							},
+							{
+								"clip": "4964f9944fd611f5",
+								"text": "نْلْبَسْها",
+								"lang": "ar"
+							},
+							{
+								"clip": "beff40bd0c37f1dd",
+								"text": "غير",
+								"lang": "ar"
+							},
+							{
+								"clip": "43ddc0d4cf135773",
+								"text": "مَرَّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "5f5d53998f508f43",
+								"text": "وَحْدَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "775dd5526806c1b3",
+								"text": "Going to, I wear her, only, time, one.",
+								"lang": "en"
+							},
+							{
+								"clip": "c7146e914e1b58dd",
+								"text": "غادي نْلْبَسْها غير مَرَّة وَحْدَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "31d500a8cd6ff420",
+							"text": "There's no need. Literally, there isn't a why.",
+							"lang": "en"
+						},
+						{
+							"clip": "cdd5d32e5ce4f50b",
+							"text": "ما كايْنْش عْلاش",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما كاينش علاش",
+						"arabicTashkeel": "ما كايْنْش عْلاش",
+						"transliteration": "ma kaynsh 'lash",
+						"english": "there's no need"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما كاينش علاش",
+							"arabicTashkeel": "ما كايْنْش عْلاش",
+							"transliteration": "ma kaynsh 'lash",
+							"english": "there's no need"
+						},
+						"accept": [
+							"ما كاينش علاش",
+							"ما كاينش علاش",
+							"ماكاينش علاش",
+							"مكاينش علاش"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "cdd5d32e5ce4f50b",
+							"text": "ما كايْنْش عْلاش",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "887a61e6dfa61234",
+							"text": "ما كايْنْش عْلاش",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3e4859d04ffc7f6b",
+							"text": "It means: there's no need.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3cc8f5677e794ebd",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "46ff76334a09caf0",
+								"text": "كايْنْش",
+								"lang": "ar"
+							},
+							{
+								"clip": "d17e733f7aecffc8",
+								"text": "عْلاش",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "428ed24f35e147fb",
+								"text": "There isn't, and then, why.",
+								"lang": "en"
+							},
+							{
+								"clip": "887a61e6dfa61234",
+								"text": "ما كايْنْش عْلاش",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8465650c473dd640",
+							"text": "There's no need to buy something expensive.",
+							"lang": "en"
+						},
+						{
+							"clip": "422648c879c8cbc9",
+							"text": "ما كايْنْش عْلاش نْشْري شي حاجَة غالْيَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما كاينش علاش نشري شي حاجة غالية",
+						"arabicTashkeel": "ما كايْنْش عْلاش نْشْري شي حاجَة غالْيَة",
+						"transliteration": "ma kaynsh 'lash neshri shi haja ghalya",
+						"english": "there's no need to buy something expensive"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما كاينش علاش نشري شي حاجة غالية",
+							"arabicTashkeel": "ما كايْنْش عْلاش نْشْري شي حاجَة غالْيَة",
+							"transliteration": "ma kaynsh 'lash neshri shi haja ghalya",
+							"english": "there's no need to buy something expensive"
+						},
+						"accept": [
+							"ما كاينش علاش نشري شي حاجة غالية",
+							"ما كاينش علاش نشري شي حاجة غالية",
+							"ماكاينش علاش نشري شي حاجة غالية",
+							"مكاينش علاش نشري شي حاجة غالية",
+							"ما كاينش علاش نشري حاجة غالية"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "422648c879c8cbc9",
+							"text": "ما كايْنْش عْلاش نْشْري شي حاجَة غالْيَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ba1f46ccd3fb82d4",
+							"text": "ما كايْنْش عْلاش نْشْري شي حاجَة غالْيَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f55291d5a96839b7",
+							"text": "It means: there's no need to buy something expensive.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3cc8f5677e794ebd",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "46ff76334a09caf0",
+								"text": "كايْنْش",
+								"lang": "ar"
+							},
+							{
+								"clip": "d17e733f7aecffc8",
+								"text": "عْلاش",
+								"lang": "ar"
+							},
+							{
+								"clip": "b5ee11f9add28ef0",
+								"text": "نْشْري",
+								"lang": "ar"
+							},
+							{
+								"clip": "38370f9cb03ba7c7",
+								"text": "شي",
+								"lang": "ar"
+							},
+							{
+								"clip": "64eea5cd68cfd53e",
+								"text": "حاجَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "6c7bed80bfeb8692",
+								"text": "غالْيَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "38df12cb6480beab",
+								"text": "There's no need, I buy, a thing, expensive.",
+								"lang": "en"
+							},
+							{
+								"clip": "ba1f46ccd3fb82d4",
+								"text": "ما كايْنْش عْلاش نْشْري شي حاجَة غالْيَة",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Can I borrow?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "aead9fc0aa39323d",
+							"text": "Can I borrow a tie?",
+							"lang": "en"
+						},
+						{
+							"clip": "df639eab4293f8ed",
+							"text": "واش نْقْدَر نْتْسَلَّف كْراڤاطَة؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "واش نقدر نتسلف كراڤاطة؟",
+						"arabicTashkeel": "واش نْقْدَر نْتْسَلَّف كْراڤاطَة؟",
+						"transliteration": "wash neqder ntsellef kravata?",
+						"english": "can I borrow a tie?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "واش نقدر نتسلف كراڤاطة؟",
+							"arabicTashkeel": "واش نْقْدَر نْتْسَلَّف كْراڤاطَة؟",
+							"transliteration": "wash neqder ntsellef kravata?",
+							"english": "can I borrow a tie?"
+						},
+						"accept": [
+							"واش نقدر نتسلف كراڤاطة؟",
+							"واش نقدر نتسلف كرافاطة",
+							"نقدر نتسلف كرافاطة",
+							"واش نقدر نتسلف كرافاتة",
+							"واش نقدر نتسلف كرافطة",
+							"واش نقدر نتسلف الكرافاطة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "df639eab4293f8ed",
+							"text": "واش نْقْدَر نْتْسَلَّف كْراڤاطَة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "72b1005e26c08a76",
+							"text": "واش نْقْدَر نْتْسَلَّف كْراڤاطَة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c3e9656795baa023",
+							"text": "It means: can I borrow a tie?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2d4d0c24335f2010",
+								"text": "واش",
+								"lang": "ar"
+							},
+							{
+								"clip": "f3cbe6e023f9d68b",
+								"text": "نْقْدَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "8b199fd5f81fff7b",
+								"text": "نْتْسَلَّف",
+								"lang": "ar"
+							},
+							{
+								"clip": "262776c83035947f",
+								"text": "كْراڤاطَة؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "434d27a31dad72c8",
+								"text": "The question word, I can, I borrow, a tie.",
+								"lang": "en"
+							},
+							{
+								"clip": "72b1005e26c08a76",
+								"text": "واش نْقْدَر نْتْسَلَّف كْراڤاطَة؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "500e3dd3a58f2ab4",
+							"text": "The word for tie came from French. So did half the wardrobe.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The third shop",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "fe2417e689e37dd0",
+							"text": "You wanted to stop at the first one. Rim is holding up something shiny.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "db270ccfd248b33d",
+							"text": "الْعْرَس السَّبْت وْ نْتا بْغيتي تْلْبَس الدْجين؟!",
+							"lang": "ar"
+						}
+					],
+					"who": "Rim",
+					"phrase": {
+						"arabic": "العرس السبت و نتا بغيتي تلبس الدجين؟!",
+						"arabicTashkeel": "الْعْرَس السَّبْت وْ نْتا بْغيتي تْلْبَس الدْجين؟!",
+						"transliteration": "l-'ers s-sebt, u nta bghiti telbes d-djin?!",
+						"english": "the wedding is on Saturday, and you want to wear jeans?! (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bf09fe60e06b067b",
+							"text": "What did you want to wear, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "العرس السبت و نتا بغيتي تلبس الدجين؟!",
+						"arabicTashkeel": "الْعْرَس السَّبْت وْ نْتا بْغيتي تْلْبَس الدْجين؟!",
+						"transliteration": "l-'ers s-sebt, u nta bghiti telbes d-djin?!",
+						"english": "the wedding is on Saturday, and you want to wear jeans?! (to a man)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "العرس السبت و نتا بغيتي تلبس الدجين؟!",
+							"arabicTashkeel": "الْعْرَس السَّبْت وْ نْتا بْغيتي تْلْبَس الدْجين؟!",
+							"transliteration": "l-'ers s-sebt, u nta bghiti telbes d-djin?!",
+							"english": "the wedding is on Saturday, and you want to wear jeans?! (to a man)"
+						},
+						"accept": [
+							"jeans",
+							"the jeans",
+							"a pair of jeans"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "32c22dfddb31bb38",
+							"text": "الْعْرَس السَّبْت وْ نْتا بْغيتي تْلْبَس الدْجين؟!",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "317d5808bd799942",
+							"text": "الْعْرَس السَّبْت وْ نْتا بْغيتي تْلْبَس الدْجين؟!",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7bb9b1c0b5d4019a",
+							"text": "It means: the wedding is on Saturday, and you want to wear jeans?!, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "77ae5473d63d1c4f",
+							"text": "Defend yourself. The most important thing is to be comfortable.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أهم حاجة نكون مرتاح",
+						"arabicTashkeel": "أَهَمّ حاجَة نْكون مَرْتاح",
+						"transliteration": "ahemm haja nkun mertah",
+						"english": "the most important thing is to be comfortable (said by a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أهم حاجة نكون مرتاح",
+							"arabicTashkeel": "أَهَمّ حاجَة نْكون مَرْتاح",
+							"transliteration": "ahemm haja nkun mertah",
+							"english": "the most important thing is to be comfortable (said by a man)"
+						},
+						"accept": [
+							"أهم حاجة نكون مرتاح",
+							"أهم حاجة نكون مرتاح",
+							"اهم حاجة نكون مرتاح",
+							"أهم حاجة نكون مرتاحة",
+							"أهم حاجة هي نكون مرتاح"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "201811ea9e5ca49d",
+							"text": "أَهَمّ حاجَة نْكون مَرْتاح",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fc4c129883243bde",
+							"text": "أَهَمّ حاجَة نْكون مَرْتاح",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "49f011df0db7ff90",
+							"text": "It means: the most important thing is to be comfortable, said by a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e2cc13d7817442f6",
+								"text": "أَهَمّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "64eea5cd68cfd53e",
+								"text": "حاجَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "eac2b08cf14bd0b0",
+								"text": "نْكون",
+								"lang": "ar"
+							},
+							{
+								"clip": "db73141b4d7bf7ae",
+								"text": "مَرْتاح",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "4daeb754066f20cc",
+								"text": "The most important thing, I am, comfortable.",
+								"lang": "en"
+							},
+							{
+								"clip": "fc4c129883243bde",
+								"text": "أَهَمّ حاجَة نْكون مَرْتاح",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "332d15018287e54b",
+							"text": "She raises an eyebrow. All right. You want something formal, but comfortable.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بغيت شي حاجة رسمية ولاكن مريحة",
+						"arabicTashkeel": "بْغيت شي حاجَة رَسْمِيَّة وَلاكِن مُريحَة",
+						"transliteration": "bghit shi haja resmiya walakin muriha",
+						"english": "I want something formal, but comfortable"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بغيت شي حاجة رسمية ولاكن مريحة",
+							"arabicTashkeel": "بْغيت شي حاجَة رَسْمِيَّة وَلاكِن مُريحَة",
+							"transliteration": "bghit shi haja resmiya walakin muriha",
+							"english": "I want something formal, but comfortable"
+						},
+						"accept": [
+							"بغيت شي حاجة رسمية ولاكن مريحة",
+							"بغيت شي حاجة رسمية ولكن مريحة",
+							"بغيت شي حاجة رسمية ولاكن مريحة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "980b85bfb93b5d86",
+							"text": "بْغيت شي حاجَة رَسْمِيَّة وَلاكِن مُريحَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c051d61afa0fbf50",
+							"text": "بْغيت شي حاجَة رَسْمِيَّة وَلاكِن مُريحَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7ca88c639deeb46b",
+							"text": "It means: I want something formal, but comfortable.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bb8b34997f10eb0c",
+								"text": "بْغيت",
+								"lang": "ar"
+							},
+							{
+								"clip": "38370f9cb03ba7c7",
+								"text": "شي",
+								"lang": "ar"
+							},
+							{
+								"clip": "64eea5cd68cfd53e",
+								"text": "حاجَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "84f28f85dc1cdf36",
+								"text": "رَسْمِيَّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "8a86e415180a3d91",
+								"text": "وَلاكِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "fe1a38d5f0b80700",
+								"text": "مُريحَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5549cf4bbf1eb9cd",
+								"text": "I want, a thing, formal, but, comfortable.",
+								"lang": "en"
+							},
+							{
+								"clip": "f8a8c7f58beff3b3",
+								"text": "رَسْمي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "04d66ea22709cb83",
+							"text": "جَرَّب هاد الْكوسْتيم غير بْ عْشَر آلاف دَرْهَم",
+							"lang": "ar"
+						}
+					],
+					"who": "Rim",
+					"phrase": {
+						"arabic": "جرب هاد الكوستيم غير ب عشر آلاف درهم",
+						"arabicTashkeel": "جَرَّب هاد الْكوسْتيم غير بْ عْشَر آلاف دَرْهَم",
+						"transliteration": "jerreb had l-kustim, ghir b 'esher alaf derhem",
+						"english": "try this suit, it's only ten thousand dirhams"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2cd8231ac742e995",
+							"text": "How much is it, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "جرب هاد الكوستيم غير ب عشر آلاف درهم",
+						"arabicTashkeel": "جَرَّب هاد الْكوسْتيم غير بْ عْشَر آلاف دَرْهَم",
+						"transliteration": "jerreb had l-kustim, ghir b 'esher alaf derhem",
+						"english": "try this suit, it's only ten thousand dirhams"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "جرب هاد الكوستيم غير ب عشر آلاف درهم",
+							"arabicTashkeel": "جَرَّب هاد الْكوسْتيم غير بْ عْشَر آلاف دَرْهَم",
+							"transliteration": "jerreb had l-kustim, ghir b 'esher alaf derhem",
+							"english": "try this suit, it's only ten thousand dirhams"
+						},
+						"accept": [
+							"ten thousand dirhams",
+							"ten thousand",
+							"10000 dirhams",
+							"10000",
+							"10,000",
+							"10,000 dirhams",
+							"ten thousand dirham"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4facf65fde16afca",
+							"text": "جَرَّب هاد الْكوسْتيم غير بْ عْشَر آلاف دَرْهَم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "28bb513325f9829e",
+							"text": "جَرَّب هاد الْكوسْتيم غير بْ عْشَر آلاف دَرْهَم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4bb5c4478f929045",
+							"text": "It means: try this suit, it's only ten thousand dirhams.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ed617f4212533e64",
+							"text": "There's no need to buy something expensive. Tell her.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ما كاينش علاش نشري شي حاجة غالية",
+						"arabicTashkeel": "ما كايْنْش عْلاش نْشْري شي حاجَة غالْيَة",
+						"transliteration": "ma kaynsh 'lash neshri shi haja ghalya",
+						"english": "there's no need to buy something expensive"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما كاينش علاش نشري شي حاجة غالية",
+							"arabicTashkeel": "ما كايْنْش عْلاش نْشْري شي حاجَة غالْيَة",
+							"transliteration": "ma kaynsh 'lash neshri shi haja ghalya",
+							"english": "there's no need to buy something expensive"
+						},
+						"accept": [
+							"ما كاينش علاش نشري شي حاجة غالية",
+							"ما كاينش علاش نشري شي حاجة غالية",
+							"ماكاينش علاش نشري شي حاجة غالية",
+							"مكاينش علاش نشري شي حاجة غالية",
+							"ما كاينش علاش نشري حاجة غالية"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "422648c879c8cbc9",
+							"text": "ما كايْنْش عْلاش نْشْري شي حاجَة غالْيَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ba1f46ccd3fb82d4",
+							"text": "ما كايْنْش عْلاش نْشْري شي حاجَة غالْيَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f55291d5a96839b7",
+							"text": "It means: there's no need to buy something expensive.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3cc8f5677e794ebd",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "46ff76334a09caf0",
+								"text": "كايْنْش",
+								"lang": "ar"
+							},
+							{
+								"clip": "d17e733f7aecffc8",
+								"text": "عْلاش",
+								"lang": "ar"
+							},
+							{
+								"clip": "b5ee11f9add28ef0",
+								"text": "نْشْري",
+								"lang": "ar"
+							},
+							{
+								"clip": "38370f9cb03ba7c7",
+								"text": "شي",
+								"lang": "ar"
+							},
+							{
+								"clip": "64eea5cd68cfd53e",
+								"text": "حاجَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "6c7bed80bfeb8692",
+								"text": "غالْيَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "38df12cb6480beab",
+								"text": "There's no need, I buy, a thing, expensive.",
+								"lang": "en"
+							},
+							{
+								"clip": "cdd5d32e5ce4f50b",
+								"text": "ما كايْنْش عْلاش",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fc647df15dee7c91",
+							"text": "She holds up a silk tie. It costs more than your shoes. Tell her you'll wear it only once.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "غادي نلبسها غير مرة وحدة",
+						"arabicTashkeel": "غادي نْلْبَسْها غير مَرَّة وَحْدَة",
+						"transliteration": "ghadi nlebsha ghir merra wehda",
+						"english": "I'll wear it only once"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "غادي نلبسها غير مرة وحدة",
+							"arabicTashkeel": "غادي نْلْبَسْها غير مَرَّة وَحْدَة",
+							"transliteration": "ghadi nlebsha ghir merra wehda",
+							"english": "I'll wear it only once"
+						},
+						"accept": [
+							"غادي نلبسها غير مرة وحدة",
+							"غادي نلبسها غير مرة وحدة",
+							"غادي نلبسها غير مرة واحدة",
+							"غادي نلبسها غي مرة وحدة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "7974a7c2a24a04fd",
+							"text": "غادي نْلْبَسْها غير مَرَّة وَحْدَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c7146e914e1b58dd",
+							"text": "غادي نْلْبَسْها غير مَرَّة وَحْدَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "396eaed055013ce1",
+							"text": "It means: I'll wear it only once.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d4c6cc8108b40272",
+								"text": "غادي",
+								"lang": "ar"
+							},
+							{
+								"clip": "4964f9944fd611f5",
+								"text": "نْلْبَسْها",
+								"lang": "ar"
+							},
+							{
+								"clip": "beff40bd0c37f1dd",
+								"text": "غير",
+								"lang": "ar"
+							},
+							{
+								"clip": "43ddc0d4cf135773",
+								"text": "مَرَّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "5f5d53998f508f43",
+								"text": "وَحْدَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "775dd5526806c1b3",
+								"text": "Going to, I wear her, only, time, one.",
+								"lang": "en"
+							},
+							{
+								"clip": "c7146e914e1b58dd",
+								"text": "غادي نْلْبَسْها غير مَرَّة وَحْدَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "46d5de5fe9508c45",
+							"text": "خويا عَنْدو كوسْتيم غادي يْجي مْعاك",
+							"lang": "ar"
+						}
+					],
+					"who": "Rim",
+					"phrase": {
+						"arabic": "خويا عندو كوستيم غادي يجي معاك",
+						"arabicTashkeel": "خويا عَنْدو كوسْتيم غادي يْجي مْعاك",
+						"transliteration": "khuya 'andu kustim ghadi yji m'ak",
+						"english": "my brother has a suit that will suit you"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ee92eddab96ffe7c",
+							"text": "Her brother has a suit. You're saved. Ask if you can borrow a tie, too.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "واش نقدر نتسلف كراڤاطة؟",
+						"arabicTashkeel": "واش نْقْدَر نْتْسَلَّف كْراڤاطَة؟",
+						"transliteration": "wash neqder ntsellef kravata?",
+						"english": "can I borrow a tie?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "واش نقدر نتسلف كراڤاطة؟",
+							"arabicTashkeel": "واش نْقْدَر نْتْسَلَّف كْراڤاطَة؟",
+							"transliteration": "wash neqder ntsellef kravata?",
+							"english": "can I borrow a tie?"
+						},
+						"accept": [
+							"واش نقدر نتسلف كراڤاطة؟",
+							"واش نقدر نتسلف كرافاطة",
+							"نقدر نتسلف كرافاطة",
+							"واش نقدر نتسلف كرافاتة",
+							"واش نقدر نتسلف كرافطة",
+							"واش نقدر نتسلف الكرافاطة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "df639eab4293f8ed",
+							"text": "واش نْقْدَر نْتْسَلَّف كْراڤاطَة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "72b1005e26c08a76",
+							"text": "واش نْقْدَر نْتْسَلَّف كْراڤاطَة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c3e9656795baa023",
+							"text": "It means: can I borrow a tie?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2d4d0c24335f2010",
+								"text": "واش",
+								"lang": "ar"
+							},
+							{
+								"clip": "f3cbe6e023f9d68b",
+								"text": "نْقْدَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "8b199fd5f81fff7b",
+								"text": "نْتْسَلَّف",
+								"lang": "ar"
+							},
+							{
+								"clip": "262776c83035947f",
+								"text": "كْراڤاطَة؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "434d27a31dad72c8",
+								"text": "The question word, I can, I borrow, a tie.",
+								"lang": "en"
+							},
+							{
+								"clip": "72b1005e26c08a76",
+								"text": "واش نْقْدَر نْتْسَلَّف كْراڤاطَة؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "192f501f0fdd6379",
+							"text": "وْ أَنا شْنو رايَك في هاد الْقَفْطان؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Rim",
+					"phrase": {
+						"arabic": "و أنا شنو رايك في هاد القفطان؟",
+						"arabicTashkeel": "وْ أَنا شْنو رايَك في هاد الْقَفْطان؟",
+						"transliteration": "u ana, shnu rayek f had l-qeftan?",
+						"english": "and me, what do you think of this caftan?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "07270067166b080c",
+							"text": "Now it's about her. This caftan really suits her.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "هاد القفطان جا معاك بزاف",
+						"arabicTashkeel": "هاد الْقَفْطان جا مْعاك بْزّاف",
+						"transliteration": "had l-qeftan ja m'ak bezzaf",
+						"english": "this caftan really suits you"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هاد القفطان جا معاك بزاف",
+							"arabicTashkeel": "هاد الْقَفْطان جا مْعاك بْزّاف",
+							"transliteration": "had l-qeftan ja m'ak bezzaf",
+							"english": "this caftan really suits you"
+						},
+						"accept": [
+							"هاد القفطان جا معاك بزاف",
+							"هاد القفطان جا معاك بزاف",
+							"هاد القفطان جاي معاك بزاف",
+							"هذا القفطان جا معاك بزاف"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "fa1543a9256d3935",
+							"text": "هاد الْقَفْطان جا مْعاك بْزّاف",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7db5d5f5894c4e61",
+							"text": "هاد الْقَفْطان جا مْعاك بْزّاف",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8ac106224c4fe208",
+							"text": "It means: this caftan really suits you.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "fd1bb71ed8fafd91",
+								"text": "هاد",
+								"lang": "ar"
+							},
+							{
+								"clip": "82a41e64c0b3f5b4",
+								"text": "الْقَفْطان",
+								"lang": "ar"
+							},
+							{
+								"clip": "b06a04b6bc2ec26d",
+								"text": "جا",
+								"lang": "ar"
+							},
+							{
+								"clip": "e2a381e2604dcb01",
+								"text": "مْعاك",
+								"lang": "ar"
+							},
+							{
+								"clip": "313f327f9e3b7dd6",
+								"text": "بْزّاف",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "2f66a204c9f4d9a1",
+								"text": "This caftan, it came, with you, a lot.",
+								"lang": "en"
+							},
+							{
+								"clip": "ada041a9c58cd142",
+								"text": "جا مْعاك بْزّاف",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "703914c56e78c298",
+							"text": "وْ الصّبّاط؟ رَدّ بالَك تْگول سْپْرْدينَة!",
+							"lang": "ar"
+						}
+					],
+					"who": "Rim",
+					"phrase": {
+						"arabic": "و الصباط؟ رد بالك تگول سپردينة!",
+						"arabicTashkeel": "وْ الصّبّاط؟ رَدّ بالَك تْگول سْپْرْدينَة!",
+						"transliteration": "u s-sebbat? redd balek tgul sberdina!",
+						"english": "and the shoes? careful, don't say trainers!"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ef13b32cbcd0dfa4",
+							"text": "You were about to say trainers.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Saturday evening",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "dd7e1eadabdbd49f",
+							"text": "The suit fits. The tie is straight. Rim is coming down the stairs in that caftan.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "fa2c8fc19e83cc9b",
+							"text": "جيتي حْسَن مَن الْعْريس!",
+							"lang": "ar"
+						}
+					],
+					"who": "Rim",
+					"phrase": {
+						"arabic": "جيتي حسن من العريس!",
+						"arabicTashkeel": "جيتي حْسَن مَن الْعْريس!",
+						"transliteration": "jiti hsen men l-'ris!",
+						"english": "you look better than the groom!"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7412bdbab88812ba",
+							"text": "You have two goals. Say what you like to wear, and why. Then pay her a proper compliment. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're shopping in Maarif, Casablanca, with your fashionable friend Rim for a cousin's wedding next week.",
+				"studentRole": "someone who doesn't care much about fashion",
+				"otherRole": "Rim, a friend who loves fashion and brands",
+				"partner": "Rim",
+				"partnerGender": "f",
+				"goalEnglish": "Choose what to wear and give compliments.",
+				"missions": [
+					{
+						"text": "Say what matters to you in clothes",
+						"phrase": {
+							"arabic": "أهم حاجة نكون مرتاح",
+							"arabicTashkeel": "أَهَمّ حاجَة نْكون مَرْتاح",
+							"transliteration": "ahemm haja nkun mertah",
+							"english": "the most important thing is to be comfortable (said by a man)"
+						},
+						"hint": {
+							"clip": "201811ea9e5ca49d",
+							"text": "أَهَمّ حاجَة نْكون مَرْتاح",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Compliment her caftan",
+						"phrase": {
+							"arabic": "هاد القفطان جا معاك بزاف",
+							"arabicTashkeel": "هاد الْقَفْطان جا مْعاك بْزّاف",
+							"transliteration": "had l-qeftan ja m'ak bezzaf",
+							"english": "this caftan really suits you"
+						},
+						"hint": {
+							"clip": "fa1543a9256d3935",
+							"text": "هاد الْقَفْطان جا مْعاك بْزّاف",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Tell her how she looks",
+						"phrase": {
+							"arabic": "جيتي أنيقة بزاف",
+							"arabicTashkeel": "جيتي أَنيقَة بْزّاف",
+							"transliteration": "jiti aniqa bezzaf",
+							"english": "you look very elegant (to a woman)"
+						},
+						"hint": {
+							"clip": "0fd1a91c0f6d939f",
+							"text": "جيتي أَنيقَة بْزّاف",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

@@ -1,0 +1,96 @@
+# base-a2-u18 Preferences (A2), guided.
+@partner Karim | m
+
+@phrase akbar | أَكْبَرْ | akbar | bigger | الأكبر
+@phrase asghar | أَصْغَرْ | aṣghar | smaller | الأصغر
+@phrase atwal | أَطْوَلْ | aṭwal | taller, longer | الأطول
+@phrase aqsar | أَقْصَرْ | aqṣar | shorter | الأقصر
+@phrase ajmal | أَجْمَلْ | ajmal | more beautiful | الأجمل
+@phrase arkhas | أَرْخَصْ | arkhaṣ | cheaper | الأرخص
+@phrase afdal | أَفْضَلْ | afḍal | better | أحسن ; الأفضل
+@phrase aswa | أَسْوَأْ | aswaʾ | worse
+@phrase akbar-min | هَذَا أَكْبَرُ مِنْ ذَلِكْ | hādhā akbaru min dhālik | this is bigger than that | هذا أكبر من ذاك ; هذا أكبر ; هذا أكبر من هذا
+@phrase ajmal-min | هَذَا أَجْمَلُ مِنْ ذَلِكْ | hādhā ajmalu min dhālik | this is more beautiful than that | هذا أجمل من ذاك ; هذا أجمل ; هذا أجمل من هذا
+@phrase ufaddil | أُفَضِّلُ الْقَهْوَةْ | ufaḍḍilu l-qahwa | I prefer coffee | أنا أفضل القهوة
+@phrase ufaddil-ala | أُفَضِّلُ الْقَهْوَةَ عَلَى الشَّايْ | ufaḍḍilu l-qahwata ʿala sh-shāy | I prefer coffee to tea | أنا أفضل القهوة على الشاي ; أفضل القهوة
+@phrase ufaddil-shay | أُفَضِّلُ الشَّايَ عَلَى الْقَهْوَةْ | ufaḍḍilu sh-shāya ʿala l-qahwa | I prefer tea to coffee
+@phrase madha-tufaddil | مَاذَا تُفَضِّلْ؟ | mādhā tufaḍḍil? | what do you prefer? (to a man) | أيهما تفضل ; ماذا تفضل أنت ; أي شقة تفضل
+@phrase shaqqa-akbar | هَذِهِ الشَّقَّةُ أَكْبَرْ | hādhihi sh-shaqqatu akbar | this apartment is bigger | الشقة أكبر ; هذه أكبر
+@phrase shaqqa-arkhas | تِلْكَ الشَّقَّةُ أَرْخَصْ | tilka sh-shaqqatu arkhaṣ | that apartment is cheaper | تلك أرخص ; هذه الشقة أرخص
+@phrase ufaddil-hadhihi | أُفَضِّلُ هَذِهِ الشَّقَّةْ | ufaḍḍilu hādhihi sh-shaqqa | I prefer this apartment | أنا أفضل هذه الشقة ; أفضل هذه
+@phrase matbakh-akbar | الْمَطْبَخُ أَكْبَرْ | al-maṭbakhu akbar | the kitchen is bigger
+
+@section Bigger, smaller
+T: Choosing between things means comparing them, and Arabic has a lovely trick for that. Listen to big, and then bigger. {akbar}
+T: Put an A at the front, and squeeze the rest together. {akbar:slow}
+YOU: akbar
+HELP: Two beats, starting with a short A. {akbar:slow}
+T: Small follows the same pattern. {asghar}
+YOU: asghar
+HELP: A heavy S, and then the gentle gargle. {asghar:slow}
+T: Taller, or longer. {atwal}
+YOU: atwal
+HELP: Two beats, with a heavy T. {atwal:slow}
+T: And shorter. {aqsar}
+YOU: aqsar
+HELP: The deep K, and then a heavy S. {aqsar:slow}
+
+@section Better and cheaper
+T: You've got the melody now. Beautiful was three letters, J, M, and L. So how would you say more beautiful?
+YOU: ajmal recall
+HELP: A short A, then J and M close together. {ajmal:slow}
+T: Cheaper. {arkhas}
+YOU: arkhas
+HELP: The rough sound in the middle, and a heavy S. {arkhas:slow}
+T: And better. {afdal}
+YOU: afdal
+HELP: Two beats, with a heavy D. {afdal:slow}
+T: These words don't change for he or she. One form fits everything, so this is easier than the plain ones.
+
+@section Bigger than
+T: Than is the same word as from. This is bigger than that. {akbar-min}
+YOU: akbar-min
+HELP: This, bigger, from, that. {akbar-min:slow}
+T: Now say that this is more beautiful than that.
+YOU: ajmal-min recall
+HELP: This, more beautiful, from, that. {ajmal-min:slow}
+
+@section I prefer
+T: I prefer coffee. The verb comes from the same letters as better. {ufaddil}
+YOU: ufaddil
+HELP: I prefer, with a strong, heavy D, and then coffee. {ufaddil:slow}
+T: To name both, put on between them. I prefer coffee, over tea. {ufaddil-ala}
+YOU: ufaddil-ala
+HELP: I prefer, coffee, on, tea. {ufaddil-ala:slow}
+T: Ask a man what he prefers. You know what happens at the front of the verb.
+YOU: madha-tufaddil recall
+HELP: What, and then you prefer, starting with a T. {madha-tufaddil:slow}
+
+@section Two apartments
+T: You and Karim have to move, and you've seen two apartments today. Now you're in a café with a list of pros and cons. First, the important things. Ask what he prefers to drink.
+YOU: madha-tufaddil recall
+HELP: What, you prefer. {madha-tufaddil:slow}
+M: {ufaddil-shay}
+T: Which one does he prefer, in English?
+ENG: ufaddil-shay | tea ; he prefers tea ; tea to coffee ; tea over coffee ; i prefer tea to coffee ; i prefer tea
+T: Of course he does. You prefer coffee to tea. Tell him.
+YOU: ufaddil-ala recall
+HELP: I prefer, coffee, on, tea. {ufaddil-ala:slow}
+T: Now to business. You look at the photos of the first apartment. Say, this apartment is bigger. {shaqqa-akbar}
+YOU: shaqqa-akbar
+HELP: This, the apartment, bigger. {shaqqa-akbar:slow}
+M: {shaqqa-arkhas}
+T: What's good about the other one, in English?
+ENG: shaqqa-arkhas | cheaper ; it's cheaper ; that apartment is cheaper ; the price ; it is cheaper ; less expensive
+T: That's a strong point. But you've seen the view from the first one. Tell him you prefer this apartment.
+YOU: ufaddil-hadhihi recall
+HELP: I prefer, this, the apartment. {ufaddil-hadhihi:slow}
+M: {matbakh-akbar}
+T: The kitchen is bigger, too. For a man who loves to cook, that settles it.
+
+@section Your conversation with Karim
+T: There's another choice to make, between two cafés, two movies, or anything else you like. See if you and Karim can agree.
+T: You have three goals. Say what you prefer, compare two things, and ask Karim what he prefers. If you get stuck, just say "help".
+@mission ufaddil | Say what you prefer
+@mission ajmal-min | Compare two things
+@mission madha-tufaddil | Ask what he prefers

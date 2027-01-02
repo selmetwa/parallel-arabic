@@ -1,0 +1,42 @@
+# The tutor page's "asking directions" scenario, led by voice. Its brief is scenario-asking-directions.json, next to this file.
+@partner Youssef | m
+
+@phrase thanks | شُكْرًا | shukran | thank you | شكرا جزيلا
+@phrase museum | الْمَتْحَفْ | al-matḥaf | the museum
+@phrase wheremuseum | أَيْنَ الْمَتْحَفْ؟ | ayna l-matḥaf? | where's the museum? | عفوا أين المتحف ; من فضلك أين المتحف
+@phrase farq | هَلْ هُوَ بَعِيدْ؟ | hal huwa baʿīd? | is it far? | بعيد ; هو بعيد ; هل هو بعيد من هنا
+@phrase near | لَا، هُوَ قَرِيبْ | lā, huwa qarīb | no, it's near
+@phrase excuse | عَفْوًا | ʿafwan | excuse me (to a man) | من فضلك ; لو سمحت
+
+@section What you'll need
+T: You're out walking in Amman, and you can't find the museum. Let's get you ready to ask someone. Then you'll stop a real person.
+T: First, get his attention politely. {excuse}
+YOU: excuse
+HELP: Here it is again, slowly. {excuse:slow}
+T: This is the museum. {museum}
+T: And this asks where it is. {wheremuseum}
+YOU: wheremuseum
+HELP: Two words. You need, where, and, the museum. {wheremuseum:slow}
+
+@section Near or far
+T: Next, find out if you can walk. This asks if it's far. {farq}
+YOU: farq
+HELP: Listen once more, slowly. {farq:slow}
+T: And thank him for the help. {thanks}
+YOU: thanks
+HELP: Here it is again, slowly. {thanks:slow}
+T: Let's try it. Stop this man, and ask where the museum is.
+YOU: wheremuseum recall
+HELP: Where's the museum? {wheremuseum:slow}
+T: Now ask him if it's far.
+YOU: farq recall
+HELP: Is it far? {farq:slow}
+M: {near}
+T: Did you catch that? Tell me in English. Is it near, or far?
+ENG: near | near ; close ; nearby ; not far ; no
+
+@section On the street
+T: Now it's the real thing. His name is Youssef, and you talk to him in your own words. Ask where the museum is, ask if it's far, and thank him. If you get stuck, say, help. Here he is.
+@mission wheremuseum | Ask where a place is
+@mission farq | Ask if it is near or far
+@mission thanks | Thank them for the help

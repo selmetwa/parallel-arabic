@@ -1,0 +1,137 @@
+# base-a1-u08 Colors and Basic Adjectives (A1), guided.
+@partner Shamma | f
+
+@phrase ahmar | أَحْمَر | a7mar | red | احمر
+@phrase hamra | حَمْرا | 7amra | red (for a "she" word) | حمرا ; حمراء
+@phrase akhdar | أَخْضَر | akhdhar | green | اخضر
+@phrase azra | أَزْرَق | azrag | blue | ازرق
+@phrase asfar | أَصْفَر | asfar | yellow | اصفر
+@phrase abyad | أَبْيَض | abyadh | white | ابيض
+@phrase aswad | أَسْوَد | aswad | black | اسود
+@phrase sawda | سودا | sooda | black (for a "she" word) | سودا ; سوداء ; سوده
+@phrase amis | قَميص | gamees | a shirt | قميص
+@phrase shanta | شَنْطَة | shanta | a bag | شنطة
+@phrase blue-shirt | قَميص أَزْرَق | gamees azrag | a blue shirt | قميص ازرق
+@phrase red-bag | شَنْطَة حَمْرا | shanta 7amra | a red bag | شنطة حمرا ; شنطة حمراء
+@phrase black-bag | شَنْطَة سودا | shanta sooda | a black bag | شنطة سودا ; شنطة سوداء
+@phrase kbir | كْبير | chbeer | big | كبير ; جبير ; چبير
+@phrase kbire | كْبيرَة | chbeera | big (for a "she" word) | كبيرة ; كبيره ; جبيرة
+@phrase zghir | صْغَيِّر | sghayyir | small | صغير ; صغيّر ; زغير
+@phrase big-bag | شَنْطَة كْبيرَة | shanta chbeera | a big bag | شنطة كبيرة
+@phrase want-blue-shirt | أَبي قَميص أَزْرَق | abi gamees azrag | I want a blue shirt | ابي قميص ازرق
+@phrase want-black-bag | أَبي شَنْطَة سودا | abi shanta sooda | I want a black bag | ابي شنطة سودا ; ابي شنطة سوداء
+@phrase want-bigger | أَبي أَكْبَر | abi akbar | I want a bigger one | ابي اكبر
+@phrase akbar | أَكْبَر | akbar | bigger | اكبر
+@phrase azghar | أَصْغَر | asghar | smaller | اصغر ; ازغر
+@phrase small-on-me | صْغَيِّر عَلَي | sghayyir 3alay | it's too small for me | صغير علي ; زغير علي
+@phrase what-color-want | أَيّ لون تَبي؟ | ayy loon tabi? | what color do you want? (to a man) | اي لون تبي
+@phrase fi-green | في أَخْضَر؟ | fee akhdhar? | is there a green one? | في اخضر ; فيه اخضر ; عندك اخضر ; عندكم اخضر
+@phrase only-yellow | لا بَسّ أَصْفَر | la, bas asfar | no, only yellow
+@phrase tfaddal | تْفَضَّل | tfadhdhal | here you are, go ahead (to a man) | تفضل
+@phrase how-size | شْلون الْقَميص؟ | shloon il-gamees? | how's the shirt? | شلون القميص
+@phrase want-bag-q | تَبي شَنْطَة بَعَد؟ | tabi shanta ba3ad? | do you want a bag too? (to a man)
+
+@section Red, green, blue
+T: The malls in Dubai are where everyone goes to shop, to eat, and to escape the heat. By the end of today, you'll be able to shop there too.
+T: Red. {ahmar}
+NOTE: ح | A strong, breathy h from the throat, like fogging up a mirror
+YOU: ahmar
+HELP: Breathe out before the M. {ahmar:slow}
+T: Green. {akhdar}
+NOTE: ض | A heavy sound, like the th in "this" but darker
+YOU: akhdar
+HELP: First the raspy sound, then a dark TH. {akhdar:slow}
+T: Blue. {azra}
+YOU: azra
+HELP: It ends with a hard G. {azra:slow}
+T: Do you hear the rhythm? They all start with an A, and have the same shape. {ahmar} {akhdar} {azra}
+T: Which color is this, in English? {akhdar}
+ENG: akhdar | green
+
+@section Yellow, white, black
+T: Yellow. {asfar}
+YOU: asfar
+T: White. {abyad}
+YOU: abyad
+HELP: It ends with that dark TH. {abyad:slow}
+T: Black. {aswad}
+YOU: aswad
+T: Which is this, white or black? Tell me in English. {abyad}
+ENG: abyad | white
+T: And this one? {asfar}
+ENG: asfar | yellow
+
+@section Shirts and bags
+T: A shirt. {amis}
+YOU: amis
+T: The color comes after the thing. A blue shirt is, shirt blue. {blue-shirt}
+YOU: blue-shirt
+HELP: The shirt, and then blue. {blue-shirt:slow}
+T: A bag. {shanta}
+YOU: shanta
+T: A bag is a she word, and colors have a special form for those. The A moves from the front to the end. Red. {ahmar} Red, for a she. {hamra}
+T: A red bag. {red-bag}
+YOU: red-bag
+HELP: The bag, and then red. {red-bag:slow}
+T: Black, for a she word, is {sawda}
+YOU: sawda
+T: So how would you say, a black bag?
+YOU: black-bag recall
+HELP: The bag, and then black, for a she. {sawda}
+
+@section Big and small
+T: Big. {kbir}
+YOU: kbir
+HELP: It starts with a C H, straight into the B. {kbir:slow}
+T: For a she word, just add a short A. {kbire}
+YOU: kbire
+T: Small. {zghir}
+NOTE: غ | Like gargling, or a French r
+YOU: zghir
+HELP: Start with an S, then gargle, and lean on the Y. {zghir:slow}
+T: A big bag. You have both words. Try it.
+YOU: big-bag recall
+HELP: The bag, and then big, for a she. {kbire}
+
+@section Trying it on
+T: Too small for me. {small-on-me}
+YOU: small-on-me
+HELP: Small, and then, on me. {small-on-me:slow}
+T: Bigger. It has the same shape as the colors. {akbar}
+YOU: akbar
+T: And smaller. {azghar}
+YOU: azghar
+HELP: There's that gargle again. {azghar:slow}
+T: I want a bigger one. {want-bigger}
+YOU: want-bigger
+T: Shamma works in the shop. She asks how the shirt is, and you can barely breathe in it.
+M: {how-size}
+YOU: small-on-me recall
+HELP: Small, on me. {zghir}
+T: So what do you want?
+YOU: want-bigger recall
+HELP: I want, and then bigger. {akbar}
+
+@section In Shamma's shop
+T: Now the whole visit. Shamma asks which color you want. You're looking for a blue shirt.
+M: {what-color-want}
+YOU: want-blue-shirt recall
+HELP: I want, a shirt, blue. {want-blue-shirt:slow}
+M: {tfaddal}
+T: That's what people say when they hand you something, or hold the door for you. Now, is there a green one? {fi-green}
+YOU: fi-green
+HELP: The first word means, is there. You'll use it all day in the Gulf. {fi-green:slow}
+M: {only-yellow}
+T: What color does she have, in English?
+ENG: only-yellow | yellow ; only yellow
+T: Shamma never gives up.
+M: {want-bag-q}
+T: Say you want a black bag.
+YOU: want-black-bag recall
+HELP: I want, a bag, black. {black-bag:slow}
+
+@section Your shopping trip
+T: Now it's your trip. You're in the mall, and Shamma keeps bringing things out.
+T: You have two goals. Tell her which color you want, and ask for a bigger or a smaller size. Say "help" if you get stuck.
+@mission want-blue-shirt | Say which color you want
+@mission want-bigger | Ask for a bigger or smaller size

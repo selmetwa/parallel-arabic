@@ -1,0 +1,136 @@
+# base-a1-u19 The Past Tense (A1), guided.
+@partner Houda | f
+
+@phrase went | مْشيت | mshit | I went | مشيت
+@phrase ate | كْليت | klit | I ate | كليت
+@phrase drank | شْرَبْت | shrebt | I drank | شربت
+@phrase saw | شَفْت | sheft | I saw | شفت
+@phrase did | دَرْت | dert | I did, I made | درت
+@phrase came | جيت | jit | I came | جيت
+@phrase yesterday | الْبارْح | l-bareh | yesterday | البارح
+@phrase went-byblos | مْشيت لْ الصّْويرَة | mshit l s-swira | I went to Essaouira | مشيت للصويرة ; مشيت الصويرة ; مشيت لصويرة ; مشيت لسويرة ; مشيت للسويرة
+@phrase jbeil | الصّْويرَة | s-swira | Essaouira
+@phrase ate-fish | كْليت الْحوت | klit l-hut | I ate fish | كليت الحوت ; كليت حوت
+@phrase fish | الْحوت | l-hut | fish
+@phrase saw-sea | شَفْت الْبْحَر | sheft l-bher | I saw the sea | شفت البحر
+@phrase sea | الْبْحَر | l-bher | the sea
+@phrase he-studied | قْرا | qra | he studied | قرا ; قرأ ; هو قرا
+@phrase she-studied | قْرات | qrat | she studied | قرات ; قرأت ; هي قرات
+@phrase he-slept | نْعَس | n'es | he slept | نعس ; هو نعس
+@phrase she-slept | نَعْسات | ne'sat | she slept | نعسات ; نعست ; هي نعسات
+@phrase last-week | السّيمانَة اللّي دازَت | s-simana lli dazet | last week | السيمانة اللي دازت ; السيمانة لي دازت ; السيمانة اللي فاتت
+@phrase last-year | الْعام اللّي داز | l-'am lli daz | last year | العام اللي داز ; العام لي داز ; العام اللي فات ; عام اللي داز
+@phrase last-month | الشّْهَر اللّي داز | sh-shher lli daz | last month
+@phrase last-week-went | السّيمانَة اللّي دازَت مْشيت لْ الصّْويرَة | s-simana lli dazet mshit l s-swira | last week I went to Essaouira | السيمانة اللي دازت مشيت للصويرة ; السيمانة لي دازت مشيت للصويرة ; مشيت للصويرة السيمانة اللي دازت ; السيمانة اللي دازت مشيت لصويرة ; السيمانة اللي فاتت مشيت للصويرة ; مشيت للصويرة
+@phrase where-went | فين مْشيتي؟ | fin mshiti? | where did you go?
+@phrase what-ate | شْنو كْليتي؟ | shnu kliti? | what did you eat?
+@phrase what-saw | شْنو شَفْتي؟ | shnu shefti? | what did you see?
+@phrase you-did | دَرْتي | derti | you did
+@phrase what-did | شْنو دَرْتي الْبارْح؟ | shnu derti l-bareh? | what did you do yesterday? | شنو درتي البارح ; اشنو درتي البارح ; أشنو درتي البارح ; آش درتي البارح
+@phrase layal-did | الْبارْح قْريت وْ نْعَسْت | l-bareh qrit u n'est | yesterday I studied and slept
+@phrase didnt | ما مْشيتْش | ma mshitsh | I didn't go | ما مشيتش ; مامشيتش ; مشيتش
+@phrase sister-paris | خْتي قْرات في باريز | khti qrat f bariz | my sister studied in Paris
+
+@section I went, I ate, I drank
+T: You've just come back from the windy coast of Morocco, and your friend Houda wants every detail. So today, you'll talk about the past.
+T: I went. {went}
+YOU: went
+HELP: M and SH together, and then a long E sound. {went:slow}
+T: I ate. {ate}
+YOU: ate
+HELP: K and L together, and the same long E sound. {ate:slow}
+T: I drank. {drank}
+YOU: drank
+HELP: It starts with an SH and an R together. {drank:slow}
+T: Do you hear how they all end? {went} {ate} {drank} That T at the end means I. So once you know one, you can guess the others.
+T: What does this one mean, in English? {ate}
+ENG: ate | i ate ; ate ; eat
+
+@section I saw, I did
+T: I saw. {saw}
+YOU: saw
+HELP: It's short. Close it with an F and a T. {saw:slow}
+T: I did, or I made. {did}
+YOU: did
+HELP: It's short. The R runs straight into the T. {did:slow}
+T: I came. {came}
+YOU: came
+T: To say you didn't do something, use the wrap you know. I didn't go. {didnt}
+YOU: didnt
+HELP: Not, I went, and finish with sh. {didnt:slow}
+T: What does this mean, in English? {saw}
+ENG: saw | i saw ; saw ; see
+
+@section Your trip
+T: Essaouira is a white town by the sea, famous for its wind and its blue fishing boats. Moroccans call it {jbeil}
+T: I went to Essaouira. {went-byblos}
+YOU: went-byblos
+HELP: I went, to, and then the town. {went-byblos:slow}
+T: I ate fish. In Morocco you choose it at the port, and they grill it in front of you. {ate-fish}
+YOU: ate-fish
+HELP: I ate, and then the fish, with a breathy H. {ate-fish:slow}
+T: And I saw the sea. {saw-sea}
+YOU: saw-sea
+HELP: I saw, and then the sea. {saw-sea:slow}
+T: Houda wants to know where you went.
+M: {where-went}
+YOU: went-byblos recall
+HELP: I went, to, and then the town. {jbeil}
+M: {what-ate}
+T: You had fish, straight from the boat.
+YOU: ate-fish recall
+HELP: I ate, and then fish. {fish}
+
+@section What did you do yesterday?
+T: Yesterday. {yesterday}
+YOU: yesterday
+HELP: Close your lips first, and breathe out at the end. {yesterday:slow}
+T: I did ends in a T. For you did, just add a long E. {did} {you-did}
+YOU: what-did
+HELP: What, you did, yesterday. {what-did:slow}
+T: It's the same for a man or a woman. So now ask Houda, from memory.
+YOU: what-did recall
+HELP: What, you did, yesterday. {yesterday}
+M: {layal-did}
+T: Name one thing she did, in English.
+ENG: layal-did | studied ; slept ; study ; sleep ; she studied ; she slept ; studied and slept ; she studied and slept
+
+@section He did, she did
+T: He studied. There's no T at the end now, and that's the simplest form of all. {he-studied}
+YOU: he-studied
+T: She studied. {she-studied}
+YOU: she-studied
+HELP: It ends with a long A and a T. {she-studied:slow}
+T: He slept. {he-slept}
+YOU: he-slept
+HELP: There's a squeeze in the middle. {he-slept:slow}
+T: So how would you say, she slept?
+YOU: she-slept recall
+HELP: He slept, with that T at the end for she. {she-slept:slow}
+M: {sister-paris}
+T: Who studied in Paris, in English?
+ENG: sister-paris | her sister ; sister ; my sister ; houda's sister
+
+@section Last week, last year
+T: Last week is, the week that passed. {last-week}
+YOU: last-week
+HELP: The week, that, passed. {last-week:slow}
+T: Last year. {last-year}
+YOU: last-year
+HELP: The year, that, passed. {last-year:slow}
+T: When was this, in English? {last-month}
+ENG: last-month | last month
+T: Now a full story. Last week I went to Essaouira.
+YOU: last-week-went recall
+HELP: The week that passed, I went, to the town. {last-week-went:slow}
+T: Houda wants to know what you saw there.
+M: {what-saw}
+YOU: saw-sea recall
+HELP: I saw, and then the sea. {sea}
+
+@section Your story for Houda
+T: Now tell her the whole thing, in your own words. You can make it up, she wasn't there.
+T: You have two goals. Tell her where you went, and what you ate or drank. And tell her something you did yesterday, or last week. Say "help" if you get stuck.
+@mission went-byblos | Say where you went
+@mission ate-fish | Say what you ate or drank
+@mission last-week-went | Say what you did yesterday or last week

@@ -28,7 +28,7 @@ async function play(step: GuidedStep, dialect: string, heard: () => string, maxT
 
 describe('guided lesson counts', () => {
 	it.each(Object.entries(GUIDED_LESSONS))('%s matches the recorded lessons', (dialect, { count, first }) => {
-		const ids = files.filter((f) => f.includes(`/${dialect}/`) && !f.includes('/alphabet-')).map((f) => f.split('/').pop()!.replace('.json', ''));
+		const ids = files.filter((f) => f.includes(`/${dialect}/`) && !f.includes('/alphabet-') && !f.includes('/scenario-')).map((f) => f.split('/').pop()!.replace('.json', ''));
 		expect(ids).toHaveLength(count);
 		for (const id of Object.values(first)) expect(ids).toContain(id);
 		expect(Object.keys(ONBOARDING_LESSONS[dialect])).toEqual(Object.keys(first));

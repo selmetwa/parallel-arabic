@@ -1,0 +1,1928 @@
+{
+	"topicId": "base-b1-u18",
+	"dialect": "iraqi",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Two meals a day",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "4b089d7d570f3d94",
+							"text": "You've finally made an appointment with a nutritionist. Honesty will help. A meal.",
+							"lang": "en"
+						},
+						{
+							"clip": "621830753dbb7521",
+							"text": "وَجْبَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "وجبة",
+						"arabicTashkeel": "وَجْبَة",
+						"transliteration": "wajba",
+						"english": "a meal"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "وجبة",
+							"arabicTashkeel": "وَجْبَة",
+							"transliteration": "wajba",
+							"english": "a meal"
+						},
+						"accept": [
+							"وجبة",
+							"وجبة",
+							"وجبه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "621830753dbb7521",
+							"text": "وَجْبَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "38af081b84440b86",
+							"text": "وَجْبَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f24e2d537b28b74f",
+							"text": "It means: a meal.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e74e11439f5047f0",
+							"text": "Two meals. You can guess the ending by now.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "وجبتين",
+						"arabicTashkeel": "وَجِبْتين",
+						"transliteration": "wajibteen",
+						"english": "two meals"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "وجبتين",
+							"arabicTashkeel": "وَجِبْتين",
+							"transliteration": "wajibteen",
+							"english": "two meals"
+						},
+						"accept": [
+							"وجبتين",
+							"وجبتين"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "42fdb9844d09dc4c",
+							"text": "وَجِبْتين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "276bd06b8017890a",
+							"text": "وَجِبْتين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "888a020708065783",
+							"text": "It means: two meals.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "c881ff6922317d31",
+								"text": "It ends just like two tickets and two nights.",
+								"lang": "en"
+							},
+							{
+								"clip": "276bd06b8017890a",
+								"text": "وَجِبْتين",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "333173a0828fb20a",
+							"text": "I eat two meals a day.",
+							"lang": "en"
+						},
+						{
+							"clip": "e719fd639996ed23",
+							"text": "آكُل وَجِبْتين بِالْيوم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "آكل وجبتين باليوم",
+						"arabicTashkeel": "آكُل وَجِبْتين بِالْيوم",
+						"transliteration": "aakul wajibteen bil-yoom",
+						"english": "I eat two meals a day"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "آكل وجبتين باليوم",
+							"arabicTashkeel": "آكُل وَجِبْتين بِالْيوم",
+							"transliteration": "aakul wajibteen bil-yoom",
+							"english": "I eat two meals a day"
+						},
+						"accept": [
+							"آكل وجبتين باليوم",
+							"اكل وجبتين باليوم",
+							"آكل وجبتين باليوم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e719fd639996ed23",
+							"text": "آكُل وَجِبْتين بِالْيوم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6730a7617a33d570",
+							"text": "آكُل وَجِبْتين بِالْيوم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5071ca8ad4987b65",
+							"text": "It means: I eat two meals a day.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "14a48843082b0456",
+								"text": "آكُل",
+								"lang": "ar"
+							},
+							{
+								"clip": "42fdb9844d09dc4c",
+								"text": "وَجِبْتين",
+								"lang": "ar"
+							},
+							{
+								"clip": "4235badf699a70f3",
+								"text": "بِالْيوم",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1013611d058e43de",
+								"text": "I eat, two meals, in the day.",
+								"lang": "en"
+							},
+							{
+								"clip": "6730a7617a33d570",
+								"text": "آكُل وَجِبْتين بِالْيوم",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Confessions",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c296d3ca06fedcdc",
+							"text": "I don't have breakfast.",
+							"lang": "en"
+						},
+						{
+							"clip": "f454a6f99eef4c3b",
+							"text": "ما أَتْرَيَّق",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما أتريق",
+						"arabicTashkeel": "ما أَتْرَيَّق",
+						"transliteration": "ma atrayyag",
+						"english": "I don't have breakfast"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما أتريق",
+							"arabicTashkeel": "ما أَتْرَيَّق",
+							"transliteration": "ma atrayyag",
+							"english": "I don't have breakfast"
+						},
+						"accept": [
+							"ما أتريق",
+							"ما اتريق",
+							"ما اتريك",
+							"ما اتريگ",
+							"ما افطر"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f454a6f99eef4c3b",
+							"text": "ما أَتْرَيَّق",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "dffd8ff25623757d",
+							"text": "ما أَتْرَيَّق",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "038343a4a87dd462",
+							"text": "It means: I don't have breakfast.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b0136045b49f3571",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "dd7732d696c51c58",
+								"text": "أَتْرَيَّق",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "60c0b209964a6afd",
+							"text": "I have dinner late.",
+							"lang": "en"
+						},
+						{
+							"clip": "516b1926dbb62b49",
+							"text": "أَتْعَشّى مِتْأَخِّر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أتعشى متأخر",
+						"arabicTashkeel": "أَتْعَشّى مِتْأَخِّر",
+						"transliteration": "at3ashsha mit2akhkhir",
+						"english": "I have dinner late"
+					},
+					"note": {
+						"letter": "خ",
+						"text": "A raspy sound near the end"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أتعشى متأخر",
+							"arabicTashkeel": "أَتْعَشّى مِتْأَخِّر",
+							"transliteration": "at3ashsha mit2akhkhir",
+							"english": "I have dinner late"
+						},
+						"accept": [
+							"أتعشى متأخر",
+							"اتعشى متأخر",
+							"اتعشى متاخر",
+							"اتعشا متأخر"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "516b1926dbb62b49",
+							"text": "أَتْعَشّى مِتْأَخِّر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "52b8c9abf1d983b6",
+							"text": "أَتْعَشّى مِتْأَخِّر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7881c685009f3f33",
+							"text": "It means: I have dinner late.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b89059f9ba736cf2",
+								"text": "أَتْعَشّى",
+								"lang": "ar"
+							},
+							{
+								"clip": "c6cf46b3e9c0c05d",
+								"text": "مِتْأَخِّر",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "aab917236286d41d",
+								"text": "I have dinner, late.",
+								"lang": "en"
+							},
+							{
+								"clip": "52b8c9abf1d983b6",
+								"text": "أَتْعَشّى مِتْأَخِّر",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ab09f30d122443bc",
+							"text": "I get hungry.",
+							"lang": "en"
+						},
+						{
+							"clip": "c046576deb2682ce",
+							"text": "أَجوع",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أجوع",
+						"arabicTashkeel": "أَجوع",
+						"transliteration": "ajoo3",
+						"english": "I get hungry"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أجوع",
+							"arabicTashkeel": "أَجوع",
+							"transliteration": "ajoo3",
+							"english": "I get hungry"
+						},
+						"accept": [
+							"أجوع",
+							"اجوع"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c046576deb2682ce",
+							"text": "أَجوع",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "337918193e294404",
+							"text": "أَجوع",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "82b45a7983e52551",
+							"text": "It means: I get hungry.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5751d62924c6972a",
+							"text": "Now add, at night.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أجوع بالليل",
+						"arabicTashkeel": "أَجوع بِالليل",
+						"transliteration": "ajoo3 bil-leel",
+						"english": "I get hungry at night"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أجوع بالليل",
+							"arabicTashkeel": "أَجوع بِالليل",
+							"transliteration": "ajoo3 bil-leel",
+							"english": "I get hungry at night"
+						},
+						"accept": [
+							"أجوع بالليل",
+							"اجوع بالليل"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "88c15d59ac8b7172",
+							"text": "أَجوع بِالليل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ee72c035c2c55bf8",
+							"text": "أَجوع بِالليل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "eb0d5fb019f5954b",
+							"text": "It means: I get hungry at night.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c046576deb2682ce",
+								"text": "أَجوع",
+								"lang": "ar"
+							},
+							{
+								"clip": "f6fe050002c1b3c2",
+								"text": "بِالليل",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e50c34c74fb2698e",
+								"text": "I get hungry, in the night.",
+								"lang": "en"
+							},
+							{
+								"clip": "ee72c035c2c55bf8",
+								"text": "أَجوع بِالليل",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ac76f565f402b546",
+							"text": "And after dinner, I'm full.",
+							"lang": "en"
+						},
+						{
+							"clip": "e840e7bd07ff9cec",
+							"text": "شِبَعِت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شبعت",
+						"arabicTashkeel": "شِبَعِت",
+						"transliteration": "shiba3it",
+						"english": "I'm full"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شبعت",
+							"arabicTashkeel": "شِبَعِت",
+							"transliteration": "shiba3it",
+							"english": "I'm full"
+						},
+						"accept": [
+							"شبعت",
+							"شبعت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e840e7bd07ff9cec",
+							"text": "شِبَعِت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "72c8f1200dcff8ae",
+							"text": "شِبَعِت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2f3e5ad4b1b7568d",
+							"text": "It means: I'm full.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1f1dd05f7e6c4015",
+							"text": "Say it early. At an Iraqi table, your plate is refilled the moment it looks empty, so leave a little food on it.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Healthy or not?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "65980616d470563f",
+							"text": "Healthy food.",
+							"lang": "en"
+						},
+						{
+							"clip": "5fc1c6193296fd79",
+							"text": "أَكِل صِحّي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أكل صحي",
+						"arabicTashkeel": "أَكِل صِحّي",
+						"transliteration": "akil si77i",
+						"english": "healthy food"
+					},
+					"note": {
+						"letter": "ص",
+						"text": "A heavy s, followed by a breathy h"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أكل صحي",
+							"arabicTashkeel": "أَكِل صِحّي",
+							"transliteration": "akil si77i",
+							"english": "healthy food"
+						},
+						"accept": [
+							"أكل صحي",
+							"اكل صحي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5fc1c6193296fd79",
+							"text": "أَكِل صِحّي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7158855e5d646c8f",
+							"text": "أَكِل صِحّي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "24dc72e00bbcede4",
+							"text": "It means: healthy food.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b3ed05f26a59d712",
+								"text": "أَكِل",
+								"lang": "ar"
+							},
+							{
+								"clip": "1f79f734de99b234",
+								"text": "صِحّي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "111a2fb46bc4c9c7",
+								"text": "Food, healthy.",
+								"lang": "en"
+							},
+							{
+								"clip": "7158855e5d646c8f",
+								"text": "أَكِل صِحّي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ddc78e47e72bb5f3",
+							"text": "Sugar. The Iraqi word starts with a SH.",
+							"lang": "en"
+						},
+						{
+							"clip": "9f5784c7d03f4ef2",
+							"text": "شَكَر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شكر",
+						"arabicTashkeel": "شَكَر",
+						"transliteration": "shakar",
+						"english": "sugar"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شكر",
+							"arabicTashkeel": "شَكَر",
+							"transliteration": "shakar",
+							"english": "sugar"
+						},
+						"accept": [
+							"شكر",
+							"شكر",
+							"سكر"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9f5784c7d03f4ef2",
+							"text": "شَكَر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c1ffbfa9e57957f5",
+							"text": "شَكَر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1256a87bdb89e1a7",
+							"text": "It means: sugar.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "507fde89c7f8d08c",
+							"text": "I eat a lot of sugar.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "آكل شكر هواية",
+						"arabicTashkeel": "آكُل شَكَر هْوايَة",
+						"transliteration": "aakul shakar hwaaya",
+						"english": "I eat a lot of sugar"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "آكل شكر هواية",
+							"arabicTashkeel": "آكُل شَكَر هْوايَة",
+							"transliteration": "aakul shakar hwaaya",
+							"english": "I eat a lot of sugar"
+						},
+						"accept": [
+							"آكل شكر هواية",
+							"اكل شكر هواية",
+							"آكل شكر هواية",
+							"اكل شكر هوايه",
+							"اكل سكر هواية"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "6190375da835f284",
+							"text": "آكُل شَكَر هْوايَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a60ce38fd3200a96",
+							"text": "آكُل شَكَر هْوايَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "43dc940eb9be5eb3",
+							"text": "It means: I eat a lot of sugar.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "14a48843082b0456",
+								"text": "آكُل",
+								"lang": "ar"
+							},
+							{
+								"clip": "9f5784c7d03f4ef2",
+								"text": "شَكَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "61208b6af5407ad6",
+								"text": "هْوايَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "476f4a8557bf033e",
+								"text": "I eat, sugar, a lot.",
+								"lang": "en"
+							},
+							{
+								"clip": "a60ce38fd3200a96",
+								"text": "آكُل شَكَر هْوايَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d9b493b8dd9e9086",
+							"text": "Vegetables.",
+							"lang": "en"
+						},
+						{
+							"clip": "600ba6633819db16",
+							"text": "خُضْرَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خضرة",
+						"arabicTashkeel": "خُضْرَة",
+						"transliteration": "khudhra",
+						"english": "vegetables"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خضرة",
+							"arabicTashkeel": "خُضْرَة",
+							"transliteration": "khudhra",
+							"english": "vegetables"
+						},
+						"accept": [
+							"خضرة",
+							"خضرة",
+							"خضره",
+							"خضروات"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "600ba6633819db16",
+							"text": "خُضْرَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "733f4e9fcc4c2d8b",
+							"text": "خُضْرَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5e1efad91da0bad1",
+							"text": "It means: vegetables.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Small promises",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "31a39283ae84c80c",
+							"text": "Less.",
+							"lang": "en"
+						},
+						{
+							"clip": "24403ec2e2b9bd20",
+							"text": "أَقَلّ",
+							"lang": "ar"
+						},
+						{
+							"clip": "df5297103971d31c",
+							"text": "And more.",
+							"lang": "en"
+						},
+						{
+							"clip": "bf16a26d84281da8",
+							"text": "أَكْثَر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أقل",
+						"arabicTashkeel": "أَقَلّ",
+						"transliteration": "aqall",
+						"english": "less"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أقل",
+							"arabicTashkeel": "أَقَلّ",
+							"transliteration": "aqall",
+							"english": "less"
+						},
+						"accept": [
+							"أقل",
+							"اقل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "24403ec2e2b9bd20",
+							"text": "أَقَلّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bda0d8c164181450",
+							"text": "أَقَلّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "198a02223bd64546",
+							"text": "It means: less.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4e8a6bb144fe55d8",
+							"text": "I'll drink more water.",
+							"lang": "en"
+						},
+						{
+							"clip": "572179fe38895d9e",
+							"text": "راح أَشْرَب ماي أَكْثَر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "راح أشرب ماي أكثر",
+						"arabicTashkeel": "راح أَشْرَب ماي أَكْثَر",
+						"transliteration": "raa7 ashrab maay akthar",
+						"english": "I'll drink more water"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "راح أشرب ماي أكثر",
+							"arabicTashkeel": "راح أَشْرَب ماي أَكْثَر",
+							"transliteration": "raa7 ashrab maay akthar",
+							"english": "I'll drink more water"
+						},
+						"accept": [
+							"راح أشرب ماي أكثر",
+							"راح اشرب ماي اكثر",
+							"رح اشرب ماي اكثر"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "572179fe38895d9e",
+							"text": "راح أَشْرَب ماي أَكْثَر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "eb40cd0bce788f6d",
+							"text": "راح أَشْرَب ماي أَكْثَر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7cc22c4a38b72109",
+							"text": "It means: I'll drink more water.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f8c72da002dbf8b3",
+								"text": "راح",
+								"lang": "ar"
+							},
+							{
+								"clip": "cafdcb3194728415",
+								"text": "أَشْرَب",
+								"lang": "ar"
+							},
+							{
+								"clip": "11b976d5fe8c11da",
+								"text": "ماي",
+								"lang": "ar"
+							},
+							{
+								"clip": "bf16a26d84281da8",
+								"text": "أَكْثَر",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c35301459321353f",
+								"text": "Will, I drink, water, more.",
+								"lang": "en"
+							},
+							{
+								"clip": "eb40cd0bce788f6d",
+								"text": "راح أَشْرَب ماي أَكْثَر",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "03ae0ba822903fa5",
+							"text": "There's a neat verb for cutting down. It's made from the word for less. I'll cut down on sugar.",
+							"lang": "en"
+						},
+						{
+							"clip": "c616d07657bbb94c",
+							"text": "راح أَقَلِّل الشَّكَر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "راح أقلل الشكر",
+						"arabicTashkeel": "راح أَقَلِّل الشَّكَر",
+						"transliteration": "raa7 aqallil ish-shakar",
+						"english": "I'll cut down on sugar"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "راح أقلل الشكر",
+							"arabicTashkeel": "راح أَقَلِّل الشَّكَر",
+							"transliteration": "raa7 aqallil ish-shakar",
+							"english": "I'll cut down on sugar"
+						},
+						"accept": [
+							"راح أقلل الشكر",
+							"راح اقلل الشكر",
+							"رح اقلل الشكر",
+							"راح اقلل السكر"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c616d07657bbb94c",
+							"text": "راح أَقَلِّل الشَّكَر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "790abad591e5801c",
+							"text": "راح أَقَلِّل الشَّكَر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ad88c0faedadec41",
+							"text": "It means: I'll cut down on sugar.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f8c72da002dbf8b3",
+								"text": "راح",
+								"lang": "ar"
+							},
+							{
+								"clip": "9243a40fc928bef8",
+								"text": "أَقَلِّل",
+								"lang": "ar"
+							},
+							{
+								"clip": "39f6fe4f172e3ed0",
+								"text": "الشَّكَر",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "656c16a8de7a2348",
+								"text": "Will, I make less, the sugar.",
+								"lang": "en"
+							},
+							{
+								"clip": "790abad591e5801c",
+								"text": "راح أَقَلِّل الشَّكَر",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4e18382e468ec657",
+							"text": "Bit by bit.",
+							"lang": "en"
+						},
+						{
+							"clip": "592bbf57eb995507",
+							"text": "شْوَيَّة شْوَيَّة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شوية شوية",
+						"arabicTashkeel": "شْوَيَّة شْوَيَّة",
+						"transliteration": "shwayya shwayya",
+						"english": "bit by bit, slowly"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شوية شوية",
+							"arabicTashkeel": "شْوَيَّة شْوَيَّة",
+							"transliteration": "shwayya shwayya",
+							"english": "bit by bit, slowly"
+						},
+						"accept": [
+							"شوية شوية",
+							"شوية شوية",
+							"شويه شويه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "592bbf57eb995507",
+							"text": "شْوَيَّة شْوَيَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e4d6ce71cabe947e",
+							"text": "شْوَيَّة شْوَيَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7c7881df3c4996f0",
+							"text": "It means: bit by bit, slowly.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ce514c5feedb79cf",
+								"text": "شْوَيَّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "ce514c5feedb79cf",
+								"text": "شْوَيَّة",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1aa2b933d6ba0da0",
+							"text": "I prefer to change bit by bit.",
+							"lang": "en"
+						},
+						{
+							"clip": "db69f685ca3720cf",
+							"text": "أَفَضِّل أَتْغَيَّر شْوَيَّة شْوَيَّة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أفضل أتغير شوية شوية",
+						"arabicTashkeel": "أَفَضِّل أَتْغَيَّر شْوَيَّة شْوَيَّة",
+						"transliteration": "afadhdhil atghayyar shwayya shwayya",
+						"english": "I prefer to change bit by bit"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أفضل أتغير شوية شوية",
+							"arabicTashkeel": "أَفَضِّل أَتْغَيَّر شْوَيَّة شْوَيَّة",
+							"transliteration": "afadhdhil atghayyar shwayya shwayya",
+							"english": "I prefer to change bit by bit"
+						},
+						"accept": [
+							"أفضل أتغير شوية شوية",
+							"افضل اتغير شوية شوية",
+							"افضل اتغير شويه شويه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "db69f685ca3720cf",
+							"text": "أَفَضِّل أَتْغَيَّر شْوَيَّة شْوَيَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5b0987dcc3bb5b44",
+							"text": "أَفَضِّل أَتْغَيَّر شْوَيَّة شْوَيَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "810b7358e1d60607",
+							"text": "It means: I prefer to change bit by bit.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b962a656ad9724f5",
+								"text": "أَفَضِّل",
+								"lang": "ar"
+							},
+							{
+								"clip": "f37669d4ba97f8d1",
+								"text": "أَتْغَيَّر",
+								"lang": "ar"
+							},
+							{
+								"clip": "ce514c5feedb79cf",
+								"text": "شْوَيَّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "ce514c5feedb79cf",
+								"text": "شْوَيَّة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1a0ed9343357778f",
+								"text": "I prefer, I change, bit by bit.",
+								"lang": "en"
+							},
+							{
+								"clip": "5b0987dcc3bb5b44",
+								"text": "أَفَضِّل أَتْغَيَّر شْوَيَّة شْوَيَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The nutritionist",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "69476ce7f524372d",
+							"text": "His office has a bowl of apples, and a poster about sugar. You try not to look at it.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "6bd46dcdff4628d2",
+							"text": "قُلّي كَم وَجْبَة تاكُل بِالْيوم؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Doctor Nizar",
+					"phrase": {
+						"arabic": "قلي كم وجبة تاكل باليوم؟",
+						"arabicTashkeel": "قُلّي كَم وَجْبَة تاكُل بِالْيوم؟",
+						"transliteration": "gulli, cham wajba taakul bil-yoom?",
+						"english": "tell me, how many meals do you eat a day? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "00b939d38b6a5494",
+							"text": "You eat two meals a day.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "آكل وجبتين باليوم",
+						"arabicTashkeel": "آكُل وَجِبْتين بِالْيوم",
+						"transliteration": "aakul wajibteen bil-yoom",
+						"english": "I eat two meals a day"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "آكل وجبتين باليوم",
+							"arabicTashkeel": "آكُل وَجِبْتين بِالْيوم",
+							"transliteration": "aakul wajibteen bil-yoom",
+							"english": "I eat two meals a day"
+						},
+						"accept": [
+							"آكل وجبتين باليوم",
+							"اكل وجبتين باليوم",
+							"آكل وجبتين باليوم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "e719fd639996ed23",
+							"text": "آكُل وَجِبْتين بِالْيوم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6730a7617a33d570",
+							"text": "آكُل وَجِبْتين بِالْيوم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5071ca8ad4987b65",
+							"text": "It means: I eat two meals a day.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "14a48843082b0456",
+								"text": "آكُل",
+								"lang": "ar"
+							},
+							{
+								"clip": "42fdb9844d09dc4c",
+								"text": "وَجِبْتين",
+								"lang": "ar"
+							},
+							{
+								"clip": "4235badf699a70f3",
+								"text": "بِالْيوم",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1013611d058e43de",
+								"text": "I eat, two meals, in the day.",
+								"lang": "en"
+							},
+							{
+								"clip": "42fdb9844d09dc4c",
+								"text": "وَجِبْتين",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "119359a23ed0ed97",
+							"text": "وْالرّْيوق؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Doctor Nizar",
+					"phrase": {
+						"arabic": "والريوق؟",
+						"arabicTashkeel": "وْالرّْيوق؟",
+						"transliteration": "wir-ryoog?",
+						"english": "and breakfast?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "53ad5084950e8dd8",
+							"text": "Admit it. You don't have breakfast. You only drink tea.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ما أتريق",
+						"arabicTashkeel": "ما أَتْرَيَّق",
+						"transliteration": "ma atrayyag",
+						"english": "I don't have breakfast"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما أتريق",
+							"arabicTashkeel": "ما أَتْرَيَّق",
+							"transliteration": "ma atrayyag",
+							"english": "I don't have breakfast"
+						},
+						"accept": [
+							"ما أتريق",
+							"ما اتريق",
+							"ما اتريك",
+							"ما اتريگ",
+							"ما افطر"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "f454a6f99eef4c3b",
+							"text": "ما أَتْرَيَّق",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "dffd8ff25623757d",
+							"text": "ما أَتْرَيَّق",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "038343a4a87dd462",
+							"text": "It means: I don't have breakfast.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b0136045b49f3571",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "dd7732d696c51c58",
+								"text": "أَتْرَيَّق",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "75fd9b6ac7c51b59",
+								"text": "Not, and then, I have breakfast.",
+								"lang": "en"
+							},
+							{
+								"clip": "dffd8ff25623757d",
+								"text": "ما أَتْرَيَّق",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "063aa5c7e7cf57b0",
+							"text": "الشّاي مو وَجْبَة",
+							"lang": "ar"
+						}
+					],
+					"who": "Doctor Nizar",
+					"phrase": {
+						"arabic": "الشاي مو وجبة",
+						"arabicTashkeel": "الشّاي مو وَجْبَة",
+						"transliteration": "ich-chaay moo wajba",
+						"english": "tea isn't a meal"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "95c1521985502f1d",
+							"text": "What isn't a meal, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الشاي مو وجبة",
+						"arabicTashkeel": "الشّاي مو وَجْبَة",
+						"transliteration": "ich-chaay moo wajba",
+						"english": "tea isn't a meal"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "الشاي مو وجبة",
+							"arabicTashkeel": "الشّاي مو وَجْبَة",
+							"transliteration": "ich-chaay moo wajba",
+							"english": "tea isn't a meal"
+						},
+						"accept": [
+							"tea",
+							"the tea",
+							"tea isn't a meal",
+							"tea is not a meal"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b7ad8fb89c915c5e",
+							"text": "الشّاي مو وَجْبَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f9ef9afa8c9567de",
+							"text": "الشّاي مو وَجْبَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "87c95ce226310584",
+							"text": "It means: tea isn't a meal.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9ec4e232523a88ee",
+							"text": "وْالْمَسا؟ يَمْتى تِتْعَشّى؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Doctor Nizar",
+					"phrase": {
+						"arabic": "والمسا؟ يمتى تتعشى؟",
+						"arabicTashkeel": "وْالْمَسا؟ يَمْتى تِتْعَشّى؟",
+						"transliteration": "wil-masa? yamta tit3ashsha?",
+						"english": "and the evening? when do you have dinner? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d33a672f1dcac8a8",
+							"text": "You have dinner late.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أتعشى متأخر",
+						"arabicTashkeel": "أَتْعَشّى مِتْأَخِّر",
+						"transliteration": "at3ashsha mit2akhkhir",
+						"english": "I have dinner late"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أتعشى متأخر",
+							"arabicTashkeel": "أَتْعَشّى مِتْأَخِّر",
+							"transliteration": "at3ashsha mit2akhkhir",
+							"english": "I have dinner late"
+						},
+						"accept": [
+							"أتعشى متأخر",
+							"اتعشى متأخر",
+							"اتعشى متاخر",
+							"اتعشا متأخر"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "516b1926dbb62b49",
+							"text": "أَتْعَشّى مِتْأَخِّر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "52b8c9abf1d983b6",
+							"text": "أَتْعَشّى مِتْأَخِّر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7881c685009f3f33",
+							"text": "It means: I have dinner late.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b89059f9ba736cf2",
+								"text": "أَتْعَشّى",
+								"lang": "ar"
+							},
+							{
+								"clip": "c6cf46b3e9c0c05d",
+								"text": "مِتْأَخِّر",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "aab917236286d41d",
+								"text": "I have dinner, late.",
+								"lang": "en"
+							},
+							{
+								"clip": "52b8c9abf1d983b6",
+								"text": "أَتْعَشّى مِتْأَخِّر",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "410bbbc5b80746b2",
+							"text": "And you eat a lot of sugar. Tell him, quietly.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "آكل شكر هواية",
+						"arabicTashkeel": "آكُل شَكَر هْوايَة",
+						"transliteration": "aakul shakar hwaaya",
+						"english": "I eat a lot of sugar"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "آكل شكر هواية",
+							"arabicTashkeel": "آكُل شَكَر هْوايَة",
+							"transliteration": "aakul shakar hwaaya",
+							"english": "I eat a lot of sugar"
+						},
+						"accept": [
+							"آكل شكر هواية",
+							"اكل شكر هواية",
+							"آكل شكر هواية",
+							"اكل شكر هوايه",
+							"اكل سكر هواية"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "6190375da835f284",
+							"text": "آكُل شَكَر هْوايَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a60ce38fd3200a96",
+							"text": "آكُل شَكَر هْوايَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "43dc940eb9be5eb3",
+							"text": "It means: I eat a lot of sugar.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "14a48843082b0456",
+								"text": "آكُل",
+								"lang": "ar"
+							},
+							{
+								"clip": "9f5784c7d03f4ef2",
+								"text": "شَكَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "61208b6af5407ad6",
+								"text": "هْوايَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "476f4a8557bf033e",
+								"text": "I eat, sugar, a lot.",
+								"lang": "en"
+							},
+							{
+								"clip": "9f5784c7d03f4ef2",
+								"text": "شَكَر",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "31aa300193c95bd3",
+							"text": "بَقْلاوَة كُلّ يوم؟!",
+							"lang": "ar"
+						}
+					],
+					"who": "Doctor Nizar",
+					"phrase": {
+						"arabic": "بقلاوة كل يوم؟!",
+						"arabicTashkeel": "بَقْلاوَة كُلّ يوم؟!",
+						"transliteration": "baqlaawa kull yoom?!",
+						"english": "baklava every day?!"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "33d1c88ff5628c12",
+							"text": "He's asking about little layers of pastry in syrup, every day. You don't deny it.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "1c7ad0c2e03c6d35",
+							"text": "لازِم تِتْغَيَّر شْوَيَّة شَكَر أَقَلّ وْخُضْرَة أَكْثَر",
+							"lang": "ar"
+						}
+					],
+					"who": "Doctor Nizar",
+					"phrase": {
+						"arabic": "لازم تتغير شوية شكر أقل وخضرة أكثر",
+						"arabicTashkeel": "لازِم تِتْغَيَّر شْوَيَّة شَكَر أَقَلّ وْخُضْرَة أَكْثَر",
+						"transliteration": "laazim titghayyar shwayya, shakar aqall w-khudhra akthar",
+						"english": "you have to change a little, less sugar and more vegetables (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f121df399b78a15d",
+							"text": "What does he want you to eat more of, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "لازم تتغير شوية شكر أقل وخضرة أكثر",
+						"arabicTashkeel": "لازِم تِتْغَيَّر شْوَيَّة شَكَر أَقَلّ وْخُضْرَة أَكْثَر",
+						"transliteration": "laazim titghayyar shwayya, shakar aqall w-khudhra akthar",
+						"english": "you have to change a little, less sugar and more vegetables (to a man)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "لازم تتغير شوية شكر أقل وخضرة أكثر",
+							"arabicTashkeel": "لازِم تِتْغَيَّر شْوَيَّة شَكَر أَقَلّ وْخُضْرَة أَكْثَر",
+							"transliteration": "laazim titghayyar shwayya, shakar aqall w-khudhra akthar",
+							"english": "you have to change a little, less sugar and more vegetables (to a man)"
+						},
+						"accept": [
+							"vegetables",
+							"more vegetables",
+							"veggies",
+							"vegetable"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "fbc13087017d273b",
+							"text": "لازِم تِتْغَيَّر شْوَيَّة شَكَر أَقَلّ وْخُضْرَة أَكْثَر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "20eca89b0924432f",
+							"text": "لازِم تِتْغَيَّر شْوَيَّة شَكَر أَقَلّ وْخُضْرَة أَكْثَر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e28add4f6c33a266",
+							"text": "It means: you have to change a little, less sugar and more vegetables, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "cc5b58dca0168362",
+							"text": "Tell him you prefer to change bit by bit.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أفضل أتغير شوية شوية",
+						"arabicTashkeel": "أَفَضِّل أَتْغَيَّر شْوَيَّة شْوَيَّة",
+						"transliteration": "afadhdhil atghayyar shwayya shwayya",
+						"english": "I prefer to change bit by bit"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أفضل أتغير شوية شوية",
+							"arabicTashkeel": "أَفَضِّل أَتْغَيَّر شْوَيَّة شْوَيَّة",
+							"transliteration": "afadhdhil atghayyar shwayya shwayya",
+							"english": "I prefer to change bit by bit"
+						},
+						"accept": [
+							"أفضل أتغير شوية شوية",
+							"افضل اتغير شوية شوية",
+							"افضل اتغير شويه شويه"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "db69f685ca3720cf",
+							"text": "أَفَضِّل أَتْغَيَّر شْوَيَّة شْوَيَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5b0987dcc3bb5b44",
+							"text": "أَفَضِّل أَتْغَيَّر شْوَيَّة شْوَيَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "810b7358e1d60607",
+							"text": "It means: I prefer to change bit by bit.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b962a656ad9724f5",
+								"text": "أَفَضِّل",
+								"lang": "ar"
+							},
+							{
+								"clip": "f37669d4ba97f8d1",
+								"text": "أَتْغَيَّر",
+								"lang": "ar"
+							},
+							{
+								"clip": "ce514c5feedb79cf",
+								"text": "شْوَيَّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "ce514c5feedb79cf",
+								"text": "شْوَيَّة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1a0ed9343357778f",
+								"text": "I prefer, I change, bit by bit.",
+								"lang": "en"
+							},
+							{
+								"clip": "592bbf57eb995507",
+								"text": "شْوَيَّة شْوَيَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1e15f658946e45dc",
+							"text": "And make one promise. You'll drink more water.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "راح أشرب ماي أكثر",
+						"arabicTashkeel": "راح أَشْرَب ماي أَكْثَر",
+						"transliteration": "raa7 ashrab maay akthar",
+						"english": "I'll drink more water"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "راح أشرب ماي أكثر",
+							"arabicTashkeel": "راح أَشْرَب ماي أَكْثَر",
+							"transliteration": "raa7 ashrab maay akthar",
+							"english": "I'll drink more water"
+						},
+						"accept": [
+							"راح أشرب ماي أكثر",
+							"راح اشرب ماي اكثر",
+							"رح اشرب ماي اكثر"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "572179fe38895d9e",
+							"text": "راح أَشْرَب ماي أَكْثَر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "eb40cd0bce788f6d",
+							"text": "راح أَشْرَب ماي أَكْثَر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7cc22c4a38b72109",
+							"text": "It means: I'll drink more water.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f8c72da002dbf8b3",
+								"text": "راح",
+								"lang": "ar"
+							},
+							{
+								"clip": "cafdcb3194728415",
+								"text": "أَشْرَب",
+								"lang": "ar"
+							},
+							{
+								"clip": "11b976d5fe8c11da",
+								"text": "ماي",
+								"lang": "ar"
+							},
+							{
+								"clip": "bf16a26d84281da8",
+								"text": "أَكْثَر",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c35301459321353f",
+								"text": "Will, I drink, water, more.",
+								"lang": "en"
+							},
+							{
+								"clip": "eb40cd0bce788f6d",
+								"text": "راح أَشْرَب ماي أَكْثَر",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "62f72e0ac11a9d7d",
+							"text": "عافْيَة تَعال يَمّي بَعَد شَهَر",
+							"lang": "ar"
+						}
+					],
+					"who": "Doctor Nizar",
+					"phrase": {
+						"arabic": "عافية تعال يمي بعد شهر",
+						"arabicTashkeel": "عافْيَة تَعال يَمّي بَعَد شَهَر",
+						"transliteration": "3aafya, ta3aal yammi ba3ad shahar",
+						"english": "well done, come and see me in a month (to a man)"
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "One month later",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "b7ba594f507b8094",
+							"text": "You're back. There's a small stain of syrup on your sleeve, and he has seen it.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "aed297986f47fbb9",
+							"text": "You have two goals. Describe when and what you eat in a day. Then say what you'll change. Say \"help\" if you get stuck.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're seeing Doctor Nizar, a nutritionist in Baghdad, because you want to eat better. He asks about your daily eating habits.",
+				"studentRole": "a patient wanting to eat better",
+				"otherRole": "Doctor Nizar, a friendly but honest nutritionist",
+				"partner": "Doctor Nizar",
+				"partnerGender": "m",
+				"goalEnglish": "Describe your eating habits and agree on small changes.",
+				"missions": [
+					{
+						"text": "Describe your meals",
+						"phrase": {
+							"arabic": "آكل وجبتين باليوم",
+							"arabicTashkeel": "آكُل وَجِبْتين بِالْيوم",
+							"transliteration": "aakul wajibteen bil-yoom",
+							"english": "I eat two meals a day"
+						},
+						"hint": {
+							"clip": "e719fd639996ed23",
+							"text": "آكُل وَجِبْتين بِالْيوم",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say when you eat",
+						"phrase": {
+							"arabic": "أتعشى متأخر",
+							"arabicTashkeel": "أَتْعَشّى مِتْأَخِّر",
+							"transliteration": "at3ashsha mit2akhkhir",
+							"english": "I have dinner late"
+						},
+						"hint": {
+							"clip": "516b1926dbb62b49",
+							"text": "أَتْعَشّى مِتْأَخِّر",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say what you'll change",
+						"phrase": {
+							"arabic": "راح أقلل الشكر",
+							"arabicTashkeel": "راح أَقَلِّل الشَّكَر",
+							"transliteration": "raa7 aqallil ish-shakar",
+							"english": "I'll cut down on sugar"
+						},
+						"hint": {
+							"clip": "c616d07657bbb94c",
+							"text": "راح أَقَلِّل الشَّكَر",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

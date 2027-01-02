@@ -1,0 +1,1971 @@
+{
+	"topicId": "base-a2-u11",
+	"dialect": "darija",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "What do you do for fun?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "1502f521404ed90d",
+							"text": "You're at a birthday party in Casablanca, and you only know the person whose birthday it is. Time to make a friend. A hobby.",
+							"lang": "en"
+						},
+						{
+							"clip": "bb14f43d77e37b35",
+							"text": "هِوايَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هواية",
+						"arabicTashkeel": "هِوايَة",
+						"transliteration": "hiwaya",
+						"english": "a hobby"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هواية",
+							"arabicTashkeel": "هِوايَة",
+							"transliteration": "hiwaya",
+							"english": "a hobby"
+						},
+						"accept": [
+							"هواية",
+							"هواية"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "bb14f43d77e37b35",
+							"text": "هِوايَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bb59de7cdbb6c6f1",
+							"text": "هِوايَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "81b0444413cae661",
+							"text": "It means: a hobby.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "1d6cca6982d699ef",
+								"text": "Three beats, with the weight on the middle one.",
+								"lang": "en"
+							},
+							{
+								"clip": "bb59de7cdbb6c6f1",
+								"text": "هِوايَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "99aba2d468e2e2ba",
+							"text": "And more than one.",
+							"lang": "en"
+						},
+						{
+							"clip": "ecc8bada26210146",
+							"text": "هِوايات",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هوايات",
+						"arabicTashkeel": "هِوايات",
+						"transliteration": "hiwayat",
+						"english": "hobbies"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هوايات",
+							"arabicTashkeel": "هِوايات",
+							"transliteration": "hiwayat",
+							"english": "hobbies"
+						},
+						"accept": [
+							"هوايات",
+							"هوايات"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ecc8bada26210146",
+							"text": "هِوايات",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5b2fe11cbdb735ce",
+							"text": "هِوايات",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "bd786ee376157567",
+							"text": "It means: hobbies.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "58b0b99ea348f234",
+								"text": "The ending gets longer, and closes with a T.",
+								"lang": "en"
+							},
+							{
+								"clip": "5b2fe11cbdb735ce",
+								"text": "هِوايات",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d42dc02150521685",
+							"text": "Say, I have a lot of hobbies.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عندي بزاف د الهوايات",
+						"arabicTashkeel": "عَنْدي بْزّاف دْ الْهِوايات",
+						"transliteration": "'andi bezzaf d l-hiwayat",
+						"english": "I have a lot of hobbies"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عندي بزاف د الهوايات",
+							"arabicTashkeel": "عَنْدي بْزّاف دْ الْهِوايات",
+							"transliteration": "'andi bezzaf d l-hiwayat",
+							"english": "I have a lot of hobbies"
+						},
+						"accept": [
+							"عندي بزاف د الهوايات",
+							"عندي بزاف د الهوايات",
+							"عندي بزاف الهوايات",
+							"عندي بزاف ديال الهوايات",
+							"عندي هوايات بزاف"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "1de2869330172b6c",
+							"text": "عَنْدي بْزّاف دْ الْهِوايات",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f2ac0c5bce07b54f",
+							"text": "عَنْدي بْزّاف دْ الْهِوايات",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6d3f64f26fc27c53",
+							"text": "It means: I have a lot of hobbies.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "035849b5e860ad87",
+								"text": "عَنْدي",
+								"lang": "ar"
+							},
+							{
+								"clip": "313f327f9e3b7dd6",
+								"text": "بْزّاف",
+								"lang": "ar"
+							},
+							{
+								"clip": "cea2fc20f8bc614c",
+								"text": "دْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "6179e479afca09bb",
+								"text": "الْهِوايات",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ee677b7b3143fe42",
+								"text": "I have, a lot, of, the hobbies.",
+								"lang": "en"
+							},
+							{
+								"clip": "f2ac0c5bce07b54f",
+								"text": "عَنْدي بْزّاف دْ الْهِوايات",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "I like reading",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "461c3fc12106fa01",
+							"text": "I like, and I love, are the same word.",
+							"lang": "en"
+						},
+						{
+							"clip": "2b0bdee8e3c545b2",
+							"text": "كَنْبْغي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كنبغي",
+						"arabicTashkeel": "كَنْبْغي",
+						"transliteration": "kan-bghi",
+						"english": "I like, I love"
+					},
+					"note": {
+						"letter": "غ",
+						"text": "A raspy sound, like a light gargle"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كنبغي",
+							"arabicTashkeel": "كَنْبْغي",
+							"transliteration": "kan-bghi",
+							"english": "I like, I love"
+						},
+						"accept": [
+							"كنبغي",
+							"كنبغي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2b0bdee8e3c545b2",
+							"text": "كَنْبْغي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "01c17bac22cd1e6e",
+							"text": "كَنْبْغي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c42074a02e2d6d7b",
+							"text": "It means: I like, I love.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "7a8042ba06e85087",
+								"text": "The piece for I do, then B, and a light gargle.",
+								"lang": "en"
+							},
+							{
+								"clip": "01c17bac22cd1e6e",
+								"text": "كَنْبْغي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9b96ed395cadd289",
+							"text": "Reading.",
+							"lang": "en"
+						},
+						{
+							"clip": "87db452df6cca3fe",
+							"text": "الْقْرايَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "القراية",
+						"arabicTashkeel": "الْقْرايَة",
+						"transliteration": "l-qraya",
+						"english": "reading"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "القراية",
+							"arabicTashkeel": "الْقْرايَة",
+							"transliteration": "l-qraya",
+							"english": "reading"
+						},
+						"accept": [
+							"القراية",
+							"القراية",
+							"القراءة",
+							"قراية"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "87db452df6cca3fe",
+							"text": "الْقْرايَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "90d92a8543de90b6",
+							"text": "الْقْرايَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c7356d1848d27ea3",
+							"text": "It means: reading.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "4f790bea5b92b7aa",
+								"text": "Start with the deep K and an R together.",
+								"lang": "en"
+							},
+							{
+								"clip": "90d92a8543de90b6",
+								"text": "الْقْرايَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9f9916c007d9bc1c",
+							"text": "So, I like reading.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كنبغي القراية",
+						"arabicTashkeel": "كَنْبْغي الْقْرايَة",
+						"transliteration": "kan-bghi l-qraya",
+						"english": "I like reading"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كنبغي القراية",
+							"arabicTashkeel": "كَنْبْغي الْقْرايَة",
+							"transliteration": "kan-bghi l-qraya",
+							"english": "I like reading"
+						},
+						"accept": [
+							"كنبغي القراية",
+							"كنبغي القراية",
+							"كنبغي القراءة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "042b4096d987658e",
+							"text": "كَنْبْغي الْقْرايَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "12dab44e80d3336d",
+							"text": "كَنْبْغي الْقْرايَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2cf2c71580d48032",
+							"text": "It means: I like reading.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2b0bdee8e3c545b2",
+								"text": "كَنْبْغي",
+								"lang": "ar"
+							},
+							{
+								"clip": "87db452df6cca3fe",
+								"text": "الْقْرايَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b991c9734a9e14e4",
+								"text": "I like, and then, reading.",
+								"lang": "en"
+							},
+							{
+								"clip": "12dab44e80d3336d",
+								"text": "كَنْبْغي الْقْرايَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "88bf5ee47a78544e",
+							"text": "Cooking.",
+							"lang": "en"
+						},
+						{
+							"clip": "590329293ed81169",
+							"text": "الطّْياب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الطياب",
+						"arabicTashkeel": "الطّْياب",
+						"transliteration": "t-tyab",
+						"english": "cooking"
+					},
+					"note": {
+						"letter": "ط",
+						"text": "A heavy t. It makes the vowel after it sound darker"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الطياب",
+							"arabicTashkeel": "الطّْياب",
+							"transliteration": "t-tyab",
+							"english": "cooking"
+						},
+						"accept": [
+							"الطياب",
+							"الطياب",
+							"طياب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "590329293ed81169",
+							"text": "الطّْياب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "84fb2350ef1daeb0",
+							"text": "الطّْياب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b06b46e92731805e",
+							"text": "It means: cooking.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "cbb77a51b1f68884",
+								"text": "A heavy T, and then a Y.",
+								"lang": "en"
+							},
+							{
+								"clip": "84fb2350ef1daeb0",
+								"text": "الطّْياب",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "972da84b5d6c56b0",
+							"text": "Which hobby is this, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "87db452df6cca3fe",
+							"text": "الْقْرايَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "القراية",
+						"arabicTashkeel": "الْقْرايَة",
+						"transliteration": "l-qraya",
+						"english": "reading"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "القراية",
+							"arabicTashkeel": "الْقْرايَة",
+							"transliteration": "l-qraya",
+							"english": "reading"
+						},
+						"accept": [
+							"reading",
+							"read",
+							"books"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "87db452df6cca3fe",
+							"text": "الْقْرايَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "90d92a8543de90b6",
+							"text": "الْقْرايَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c7356d1848d27ea3",
+							"text": "It means: reading.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "And I don't like it",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "2d4b01237174002d",
+							"text": "I don't like. Wrap it, with one piece in front and a sh sound at the end.",
+							"lang": "en"
+						},
+						{
+							"clip": "56cffbec63e872e0",
+							"text": "ما كَنْبْغيش",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما كنبغيش",
+						"arabicTashkeel": "ما كَنْبْغيش",
+						"transliteration": "ma kan-bghish",
+						"english": "I don't like"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما كنبغيش",
+							"arabicTashkeel": "ما كَنْبْغيش",
+							"transliteration": "ma kan-bghish",
+							"english": "I don't like"
+						},
+						"accept": [
+							"ما كنبغيش",
+							"ما كنبغيش",
+							"ماكنبغيش",
+							"مكنبغيش"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "56cffbec63e872e0",
+							"text": "ما كَنْبْغيش",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b70ae232f3f66ace",
+							"text": "ما كَنْبْغيش",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8efcc5a9f08bec7f",
+							"text": "It means: I don't like.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3cc8f5677e794ebd",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "690dd7729fa93936",
+								"text": "كَنْبْغيش",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "892a79565c48f99b",
+								"text": "Not, I like, and finish with sh.",
+								"lang": "en"
+							},
+							{
+								"clip": "b70ae232f3f66ace",
+								"text": "ما كَنْبْغيش",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9b272c0628a2bfbf",
+							"text": "Now, I don't like cooking.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ما كنبغيش الطياب",
+						"arabicTashkeel": "ما كَنْبْغيش الطّْياب",
+						"transliteration": "ma kan-bghish t-tyab",
+						"english": "I don't like cooking"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما كنبغيش الطياب",
+							"arabicTashkeel": "ما كَنْبْغيش الطّْياب",
+							"transliteration": "ma kan-bghish t-tyab",
+							"english": "I don't like cooking"
+						},
+						"accept": [
+							"ما كنبغيش الطياب",
+							"ما كنبغيش الطياب",
+							"ماكنبغيش الطياب",
+							"مكنبغيش الطياب"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "21aa6aba5c6fdfff",
+							"text": "ما كَنْبْغيش الطّْياب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "789fd0d5d820758d",
+							"text": "ما كَنْبْغيش الطّْياب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "93dc52cc58b28025",
+							"text": "It means: I don't like cooking.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3cc8f5677e794ebd",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "690dd7729fa93936",
+								"text": "كَنْبْغيش",
+								"lang": "ar"
+							},
+							{
+								"clip": "590329293ed81169",
+								"text": "الطّْياب",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "87687e47b518fe60",
+								"text": "I don't like, and then, cooking.",
+								"lang": "en"
+							},
+							{
+								"clip": "789fd0d5d820758d",
+								"text": "ما كَنْبْغيش الطّْياب",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1bdf5584d3bcb239",
+							"text": "But. Use it to join two sides of the story.",
+							"lang": "en"
+						},
+						{
+							"clip": "8a86e415180a3d91",
+							"text": "وَلاكِن",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ولاكن",
+						"arabicTashkeel": "وَلاكِن",
+						"transliteration": "walakin",
+						"english": "but"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ولاكن",
+							"arabicTashkeel": "وَلاكِن",
+							"transliteration": "walakin",
+							"english": "but"
+						},
+						"accept": [
+							"ولاكن",
+							"ولكن",
+							"ولاكن",
+							"والاكن"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "8a86e415180a3d91",
+							"text": "وَلاكِن",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0d35b14837a993c7",
+							"text": "وَلاكِن",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "71cf9ddadaca1072",
+							"text": "It means: but.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "4784199aa0c1a717",
+								"text": "Three beats, with a light K.",
+								"lang": "en"
+							},
+							{
+								"clip": "0d35b14837a993c7",
+								"text": "وَلاكِن",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "af1842ff77960f1a",
+							"text": "Listen to this. What does she not like, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "dd78f5a00d847ed4",
+							"text": "كَنْبْغي الْقْرايَة وَلاكِن ما كَنْبْغيش الْكْتابَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كنبغي القراية ولاكن ما كنبغيش الكتابة",
+						"arabicTashkeel": "كَنْبْغي الْقْرايَة وَلاكِن ما كَنْبْغيش الْكْتابَة",
+						"transliteration": "kan-bghi l-qraya walakin ma kan-bghish l-ktaba",
+						"english": "I like reading, but I don't like writing"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "كنبغي القراية ولاكن ما كنبغيش الكتابة",
+							"arabicTashkeel": "كَنْبْغي الْقْرايَة وَلاكِن ما كَنْبْغيش الْكْتابَة",
+							"transliteration": "kan-bghi l-qraya walakin ma kan-bghish l-ktaba",
+							"english": "I like reading, but I don't like writing"
+						},
+						"accept": [
+							"writing",
+							"write",
+							"she doesn't like writing",
+							"to write"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "dd78f5a00d847ed4",
+							"text": "كَنْبْغي الْقْرايَة وَلاكِن ما كَنْبْغيش الْكْتابَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "984c60934accf3bf",
+							"text": "كَنْبْغي الْقْرايَة وَلاكِن ما كَنْبْغيش الْكْتابَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "95f601ee03b5f644",
+							"text": "It means: I like reading, but I don't like writing.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Art and music",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "0fc53e6c3ff92dba",
+							"text": "Drawing.",
+							"lang": "en"
+						},
+						{
+							"clip": "c0e88c0c3033b27e",
+							"text": "الرَّسْم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الرسم",
+						"arabicTashkeel": "الرَّسْم",
+						"transliteration": "r-resm",
+						"english": "drawing"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الرسم",
+							"arabicTashkeel": "الرَّسْم",
+							"transliteration": "r-resm",
+							"english": "drawing"
+						},
+						"accept": [
+							"الرسم",
+							"الرسم",
+							"رسم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c0e88c0c3033b27e",
+							"text": "الرَّسْم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "03bc237134049c7c",
+							"text": "الرَّسْم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "39c896497956c7ef",
+							"text": "It means: drawing.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "3d178455342db9a4",
+								"text": "The R at the start is held for a moment.",
+								"lang": "en"
+							},
+							{
+								"clip": "03bc237134049c7c",
+								"text": "الرَّسْم",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "da2a0da00e70e779",
+							"text": "Photography.",
+							"lang": "en"
+						},
+						{
+							"clip": "586fc55a1293e045",
+							"text": "التَّصْوير",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "التصوير",
+						"arabicTashkeel": "التَّصْوير",
+						"transliteration": "t-teswir",
+						"english": "photography"
+					},
+					"note": {
+						"letter": "ص",
+						"text": "A heavy s, further back in the mouth"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "التصوير",
+							"arabicTashkeel": "التَّصْوير",
+							"transliteration": "t-teswir",
+							"english": "photography"
+						},
+						"accept": [
+							"التصوير",
+							"التصوير",
+							"تصوير"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "586fc55a1293e045",
+							"text": "التَّصْوير",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c32923c3e5135a1a",
+							"text": "التَّصْوير",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6db277d668500473",
+							"text": "It means: photography.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "74c6cfc59a552778",
+								"text": "A heavy S in the middle, then a long E.",
+								"lang": "en"
+							},
+							{
+								"clip": "c32923c3e5135a1a",
+								"text": "التَّصْوير",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d1b334ba975eb0bc",
+							"text": "Music.",
+							"lang": "en"
+						},
+						{
+							"clip": "72ab316b2ac26145",
+							"text": "الْموسيقى",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الموسيقى",
+						"arabicTashkeel": "الْموسيقى",
+						"transliteration": "l-musiqa",
+						"english": "music"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الموسيقى",
+							"arabicTashkeel": "الْموسيقى",
+							"transliteration": "l-musiqa",
+							"english": "music"
+						},
+						"accept": [
+							"الموسيقى",
+							"الموسيقى"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "72ab316b2ac26145",
+							"text": "الْموسيقى",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8e678e56f052e5ed",
+							"text": "الْموسيقى",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "40a35b28d25a8a32",
+							"text": "It means: music.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f88a83c13345cd99",
+							"text": "When you like something a whole lot, you can say you die over it. I'm crazy about music.",
+							"lang": "en"
+						},
+						{
+							"clip": "0b0788517a107f24",
+							"text": "كَنْموت عْلى الْموسيقى",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كنموت على الموسيقى",
+						"arabicTashkeel": "كَنْموت عْلى الْموسيقى",
+						"transliteration": "kan-mut 'la l-musiqa",
+						"english": "I'm crazy about music"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كنموت على الموسيقى",
+							"arabicTashkeel": "كَنْموت عْلى الْموسيقى",
+							"transliteration": "kan-mut 'la l-musiqa",
+							"english": "I'm crazy about music"
+						},
+						"accept": [
+							"كنموت على الموسيقى",
+							"كنموت على الموسيقى",
+							"كنموت عالموسيقى"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0b0788517a107f24",
+							"text": "كَنْموت عْلى الْموسيقى",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b78d4cd42a7e9fa5",
+							"text": "كَنْموت عْلى الْموسيقى",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "314a0289b999542c",
+							"text": "It means: I'm crazy about music.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "68407859ec0bf84b",
+								"text": "كَنْموت",
+								"lang": "ar"
+							},
+							{
+								"clip": "196a0149792f6ce1",
+								"text": "عْلى",
+								"lang": "ar"
+							},
+							{
+								"clip": "72ab316b2ac26145",
+								"text": "الْموسيقى",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "2a5f66c90efc1b90",
+								"text": "I die, over, music.",
+								"lang": "en"
+							},
+							{
+								"clip": "b78d4cd42a7e9fa5",
+								"text": "كَنْموت عْلى الْموسيقى",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a34d8a2e028bac97",
+							"text": "Travelling.",
+							"lang": "en"
+						},
+						{
+							"clip": "f862a9599ce94ce5",
+							"text": "السّْفَر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "السفر",
+						"arabicTashkeel": "السّْفَر",
+						"transliteration": "s-sfer",
+						"english": "travelling"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "السفر",
+							"arabicTashkeel": "السّْفَر",
+							"transliteration": "s-sfer",
+							"english": "travelling"
+						},
+						"accept": [
+							"السفر",
+							"السفر",
+							"سفر"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f862a9599ce94ce5",
+							"text": "السّْفَر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "297cacecefb0cb2d",
+							"text": "السّْفَر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b16650998ecf78a8",
+							"text": "It means: travelling.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "34f029335a28dde1",
+								"text": "S and F, close together.",
+								"lang": "en"
+							},
+							{
+								"clip": "297cacecefb0cb2d",
+								"text": "السّْفَر",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "My hobby",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "b4a6f1561084cbf4",
+							"text": "My hobby.",
+							"lang": "en"
+						},
+						{
+							"clip": "ee28e582c49a2311",
+							"text": "الْهِوايَة ديالي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الهواية ديالي",
+						"arabicTashkeel": "الْهِوايَة ديالي",
+						"transliteration": "l-hiwaya dyali",
+						"english": "my hobby"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الهواية ديالي",
+							"arabicTashkeel": "الْهِوايَة ديالي",
+							"transliteration": "l-hiwaya dyali",
+							"english": "my hobby"
+						},
+						"accept": [
+							"الهواية ديالي",
+							"الهواية ديالي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ee28e582c49a2311",
+							"text": "الْهِوايَة ديالي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "adb5d4e9e2f4ddcd",
+							"text": "الْهِوايَة ديالي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "66f7d56e91781fbf",
+							"text": "It means: my hobby.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "65012b59e55eaccb",
+								"text": "الْهِوايَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "233ad78b868f30e4",
+								"text": "ديالي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "41222c9fb6140750",
+								"text": "The hobby, of mine.",
+								"lang": "en"
+							},
+							{
+								"clip": "adb5d4e9e2f4ddcd",
+								"text": "الْهِوايَة ديالي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5e0452864ffbb819",
+							"text": "My hobby is photography. Put the word for she in the middle. It does the job of is.",
+							"lang": "en"
+						},
+						{
+							"clip": "33a571e53cfa328c",
+							"text": "الْهِوايَة ديالي هِيَ التَّصْوير",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الهواية ديالي هي التصوير",
+						"arabicTashkeel": "الْهِوايَة ديالي هِيَ التَّصْوير",
+						"transliteration": "l-hiwaya dyali hiya t-teswir",
+						"english": "my hobby is photography"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الهواية ديالي هي التصوير",
+							"arabicTashkeel": "الْهِوايَة ديالي هِيَ التَّصْوير",
+							"transliteration": "l-hiwaya dyali hiya t-teswir",
+							"english": "my hobby is photography"
+						},
+						"accept": [
+							"الهواية ديالي هي التصوير",
+							"الهواية ديالي هي التصوير",
+							"الهواية ديالي التصوير",
+							"الهواية ديالي هي القراية",
+							"الهواية ديالي هي الطياب",
+							"الهواية ديالي هي الرسم",
+							"الهواية ديالي هي الموسيقى",
+							"الهواية ديالي هي السفر"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "33a571e53cfa328c",
+							"text": "الْهِوايَة ديالي هِيَ التَّصْوير",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6d521df68926edc8",
+							"text": "الْهِوايَة ديالي هِيَ التَّصْوير",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "db617eb7cd66d7f3",
+							"text": "It means: my hobby is photography.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "65012b59e55eaccb",
+								"text": "الْهِوايَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "233ad78b868f30e4",
+								"text": "ديالي",
+								"lang": "ar"
+							},
+							{
+								"clip": "012ed028ad4d727c",
+								"text": "هِيَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "586fc55a1293e045",
+								"text": "التَّصْوير",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "2181268aeca59633",
+								"text": "My hobby, she, photography.",
+								"lang": "en"
+							},
+							{
+								"clip": "6d521df68926edc8",
+								"text": "الْهِوايَة ديالي هِيَ التَّصْوير",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3a19dab8e2a5a4fd",
+							"text": "What's your favourite hobby? You can ask a man or a woman like this.",
+							"lang": "en"
+						},
+						{
+							"clip": "389078791e960705",
+							"text": "شْنو هِيَ الْهِوايَة الْمُفَضَّلَة ديالَك؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شنو هي الهواية المفضلة ديالك؟",
+						"arabicTashkeel": "شْنو هِيَ الْهِوايَة الْمُفَضَّلَة ديالَك؟",
+						"transliteration": "shnu hiya l-hiwaya l-mufeddala dyalek?",
+						"english": "what's your favourite hobby?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شنو هي الهواية المفضلة ديالك؟",
+							"arabicTashkeel": "شْنو هِيَ الْهِوايَة الْمُفَضَّلَة ديالَك؟",
+							"transliteration": "shnu hiya l-hiwaya l-mufeddala dyalek?",
+							"english": "what's your favourite hobby?"
+						},
+						"accept": [
+							"شنو هي الهواية المفضلة ديالك؟",
+							"شنو هي الهواية المفضلة ديالك",
+							"اشنو هي الهواية المفضلة ديالك",
+							"أشنو هي الهواية المفضلة ديالك",
+							"شنو الهواية المفضلة ديالك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "389078791e960705",
+							"text": "شْنو هِيَ الْهِوايَة الْمُفَضَّلَة ديالَك؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9c4e62e6fc48755a",
+							"text": "شْنو هِيَ الْهِوايَة الْمُفَضَّلَة ديالَك؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f0ffd6d82c756c3d",
+							"text": "It means: what's your favourite hobby?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "fa769842943cd4cf",
+								"text": "شْنو",
+								"lang": "ar"
+							},
+							{
+								"clip": "012ed028ad4d727c",
+								"text": "هِيَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "65012b59e55eaccb",
+								"text": "الْهِوايَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "51a4d70dc9e12784",
+								"text": "الْمُفَضَّلَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "eb5909afc663e65f",
+								"text": "ديالَك؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "2ea51b17d209c4d9",
+								"text": "What is, the hobby, the favourite, of yours.",
+								"lang": "en"
+							},
+							{
+								"clip": "9c4e62e6fc48755a",
+								"text": "شْنو هِيَ الْهِوايَة الْمُفَضَّلَة ديالَك؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "adc53ba61361501f",
+							"text": "Me too. This is how friendships begin.",
+							"lang": "en"
+						},
+						{
+							"clip": "041f4ad83c1b006a",
+							"text": "حَتّى أَنا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "حتى أنا",
+						"arabicTashkeel": "حَتّى أَنا",
+						"transliteration": "hetta ana",
+						"english": "me too"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "حتى أنا",
+							"arabicTashkeel": "حَتّى أَنا",
+							"transliteration": "hetta ana",
+							"english": "me too"
+						},
+						"accept": [
+							"حتى أنا",
+							"حتى أنا",
+							"حتى انا",
+							"وحتى أنا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "041f4ad83c1b006a",
+							"text": "حَتّى أَنا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ab475a8ac1dd1fe7",
+							"text": "حَتّى أَنا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "de0e5545d38c2387",
+							"text": "It means: me too.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1cd89faa52bedfcf",
+								"text": "حَتّى",
+								"lang": "ar"
+							},
+							{
+								"clip": "82b7d9d14e9cd257",
+								"text": "أَنا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "fa26ac5f775b7c61",
+								"text": "Even, and then, I.",
+								"lang": "en"
+							},
+							{
+								"clip": "ab475a8ac1dd1fe7",
+								"text": "حَتّى أَنا",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Next to the cake",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c6e10d8163dc0a5b",
+							"text": "Someone is standing by the cake, looking friendly. Her name is Mouna.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "75211d722ed1f415",
+							"text": "شْنو هِيَ الْهِوايَة الْمُفَضَّلَة ديالَك؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Mouna",
+					"phrase": {
+						"arabic": "شنو هي الهواية المفضلة ديالك؟",
+						"arabicTashkeel": "شْنو هِيَ الْهِوايَة الْمُفَضَّلَة ديالَك؟",
+						"transliteration": "shnu hiya l-hiwaya l-mufeddala dyalek?",
+						"english": "what's your favourite hobby?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0dc537e82d19df96",
+							"text": "Tell her your hobby is photography, or pick another one.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الهواية ديالي هي التصوير",
+						"arabicTashkeel": "الْهِوايَة ديالي هِيَ التَّصْوير",
+						"transliteration": "l-hiwaya dyali hiya t-teswir",
+						"english": "my hobby is photography"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الهواية ديالي هي التصوير",
+							"arabicTashkeel": "الْهِوايَة ديالي هِيَ التَّصْوير",
+							"transliteration": "l-hiwaya dyali hiya t-teswir",
+							"english": "my hobby is photography"
+						},
+						"accept": [
+							"الهواية ديالي هي التصوير",
+							"الهواية ديالي هي التصوير",
+							"الهواية ديالي التصوير",
+							"الهواية ديالي هي القراية",
+							"الهواية ديالي هي الطياب",
+							"الهواية ديالي هي الرسم",
+							"الهواية ديالي هي الموسيقى",
+							"الهواية ديالي هي السفر"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "33a571e53cfa328c",
+							"text": "الْهِوايَة ديالي هِيَ التَّصْوير",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6d521df68926edc8",
+							"text": "الْهِوايَة ديالي هِيَ التَّصْوير",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "db617eb7cd66d7f3",
+							"text": "It means: my hobby is photography.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "65012b59e55eaccb",
+								"text": "الْهِوايَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "233ad78b868f30e4",
+								"text": "ديالي",
+								"lang": "ar"
+							},
+							{
+								"clip": "012ed028ad4d727c",
+								"text": "هِيَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "586fc55a1293e045",
+								"text": "التَّصْوير",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a681d81c05c84d35",
+								"text": "My hobby, she, and then the hobby.",
+								"lang": "en"
+							},
+							{
+								"clip": "ee28e582c49a2311",
+								"text": "الْهِوايَة ديالي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6ae11ac3c5d6404c",
+							"text": "واش كَتْبْغي الطّْياب؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Mouna",
+					"phrase": {
+						"arabic": "واش كتبغي الطياب؟",
+						"arabicTashkeel": "واش كَتْبْغي الطّْياب؟",
+						"transliteration": "wash kat-bghi t-tyab?",
+						"english": "do you like cooking?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "da0da229f009bd22",
+							"text": "Say you like cooking.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كنبغي الطياب",
+						"arabicTashkeel": "كَنْبْغي الطّْياب",
+						"transliteration": "kan-bghi t-tyab",
+						"english": "I like cooking"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كنبغي الطياب",
+							"arabicTashkeel": "كَنْبْغي الطّْياب",
+							"transliteration": "kan-bghi t-tyab",
+							"english": "I like cooking"
+						},
+						"accept": [
+							"كنبغي الطياب",
+							"كنبغي الطياب"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "6d4e9bebd6a8a40b",
+							"text": "كَنْبْغي الطّْياب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1928b87ba87651f9",
+							"text": "كَنْبْغي الطّْياب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "dedfeb488798e9aa",
+							"text": "It means: I like cooking.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2b0bdee8e3c545b2",
+								"text": "كَنْبْغي",
+								"lang": "ar"
+							},
+							{
+								"clip": "590329293ed81169",
+								"text": "الطّْياب",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "cd6a7ecb8b3cfd2d",
+								"text": "I like, and then, cooking.",
+								"lang": "en"
+							},
+							{
+								"clip": "590329293ed81169",
+								"text": "الطّْياب",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "cccf5d4385f3d201",
+							"text": "Now ask her. What's your favourite hobby?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شنو هي الهواية المفضلة ديالك؟",
+						"arabicTashkeel": "شْنو هِيَ الْهِوايَة الْمُفَضَّلَة ديالَك؟",
+						"transliteration": "shnu hiya l-hiwaya l-mufeddala dyalek?",
+						"english": "what's your favourite hobby?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شنو هي الهواية المفضلة ديالك؟",
+							"arabicTashkeel": "شْنو هِيَ الْهِوايَة الْمُفَضَّلَة ديالَك؟",
+							"transliteration": "shnu hiya l-hiwaya l-mufeddala dyalek?",
+							"english": "what's your favourite hobby?"
+						},
+						"accept": [
+							"شنو هي الهواية المفضلة ديالك؟",
+							"شنو هي الهواية المفضلة ديالك",
+							"اشنو هي الهواية المفضلة ديالك",
+							"أشنو هي الهواية المفضلة ديالك",
+							"شنو الهواية المفضلة ديالك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "389078791e960705",
+							"text": "شْنو هِيَ الْهِوايَة الْمُفَضَّلَة ديالَك؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9c4e62e6fc48755a",
+							"text": "شْنو هِيَ الْهِوايَة الْمُفَضَّلَة ديالَك؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f0ffd6d82c756c3d",
+							"text": "It means: what's your favourite hobby?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "fa769842943cd4cf",
+								"text": "شْنو",
+								"lang": "ar"
+							},
+							{
+								"clip": "012ed028ad4d727c",
+								"text": "هِيَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "65012b59e55eaccb",
+								"text": "الْهِوايَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "51a4d70dc9e12784",
+								"text": "الْمُفَضَّلَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "eb5909afc663e65f",
+								"text": "ديالَك؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "2ea51b17d209c4d9",
+								"text": "What is, the hobby, the favourite, of yours.",
+								"lang": "en"
+							},
+							{
+								"clip": "9c4e62e6fc48755a",
+								"text": "شْنو هِيَ الْهِوايَة الْمُفَضَّلَة ديالَك؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "abe19f54aeff9dca",
+							"text": "أَنا كَنْموت عْلى السّْفَر",
+							"lang": "ar"
+						}
+					],
+					"who": "Mouna",
+					"phrase": {
+						"arabic": "أنا كنموت على السفر",
+						"arabicTashkeel": "أَنا كَنْموت عْلى السّْفَر",
+						"transliteration": "ana kan-mut 'la s-sfer",
+						"english": "I'm crazy about travelling"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0f4971812a8a9f4a",
+							"text": "What is she crazy about, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أنا كنموت على السفر",
+						"arabicTashkeel": "أَنا كَنْموت عْلى السّْفَر",
+						"transliteration": "ana kan-mut 'la s-sfer",
+						"english": "I'm crazy about travelling"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "أنا كنموت على السفر",
+							"arabicTashkeel": "أَنا كَنْموت عْلى السّْفَر",
+							"transliteration": "ana kan-mut 'la s-sfer",
+							"english": "I'm crazy about travelling"
+						},
+						"accept": [
+							"travelling",
+							"traveling",
+							"travel",
+							"she loves travelling",
+							"to travel"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e19ddbab67030ea2",
+							"text": "أَنا كَنْموت عْلى السّْفَر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4eec7fde9939dd9a",
+							"text": "أَنا كَنْموت عْلى السّْفَر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9970f2ab383b437f",
+							"text": "It means: I'm crazy about travelling.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "75e210e13d5c28ef",
+							"text": "Tell her you like travelling as well.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كنبغي السفر",
+						"arabicTashkeel": "كَنْبْغي السّْفَر",
+						"transliteration": "kan-bghi s-sfer",
+						"english": "I like travelling"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كنبغي السفر",
+							"arabicTashkeel": "كَنْبْغي السّْفَر",
+							"transliteration": "kan-bghi s-sfer",
+							"english": "I like travelling"
+						},
+						"accept": [
+							"كنبغي السفر",
+							"كنبغي السفر"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "19ff7ddc57346c16",
+							"text": "كَنْبْغي السّْفَر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f38e10da88e93905",
+							"text": "كَنْبْغي السّْفَر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "34944c1490a0a2c7",
+							"text": "It means: I like travelling.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2b0bdee8e3c545b2",
+								"text": "كَنْبْغي",
+								"lang": "ar"
+							},
+							{
+								"clip": "f862a9599ce94ce5",
+								"text": "السّْفَر",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "0e4dadc24e76bcc5",
+								"text": "I like, and then, travelling.",
+								"lang": "en"
+							},
+							{
+								"clip": "f38e10da88e93905",
+								"text": "كَنْبْغي السّْفَر",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Getting to know Mouna",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "6a4e101905947d9a",
+							"text": "The music is quieter now, and you can really talk. Tell her about yourself, honestly.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "89bdd71d53b470ab",
+							"text": "You have two goals. Tell her what you like, and what you don't like. And ask about her favourite hobby. Say \"help\" if you get stuck.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're at a friend's birthday party in Casablanca and meet Mouna, who seems fun.",
+				"studentRole": "a guest at the party",
+				"otherRole": "Mouna, a friendly guest at the party",
+				"partner": "Mouna",
+				"partnerGender": "f",
+				"goalEnglish": "Talk about your hobbies and find something you both enjoy.",
+				"missions": [
+					{
+						"text": "Say what you like",
+						"phrase": {
+							"arabic": "كنبغي القراية",
+							"arabicTashkeel": "كَنْبْغي الْقْرايَة",
+							"transliteration": "kan-bghi l-qraya",
+							"english": "I like reading"
+						},
+						"hint": {
+							"clip": "042b4096d987658e",
+							"text": "كَنْبْغي الْقْرايَة",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say what you don't like",
+						"phrase": {
+							"arabic": "ما كنبغيش الطياب",
+							"arabicTashkeel": "ما كَنْبْغيش الطّْياب",
+							"transliteration": "ma kan-bghish t-tyab",
+							"english": "I don't like cooking"
+						},
+						"hint": {
+							"clip": "21aa6aba5c6fdfff",
+							"text": "ما كَنْبْغيش الطّْياب",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask about her favourite hobby",
+						"phrase": {
+							"arabic": "شنو هي الهواية المفضلة ديالك؟",
+							"arabicTashkeel": "شْنو هِيَ الْهِوايَة الْمُفَضَّلَة ديالَك؟",
+							"transliteration": "shnu hiya l-hiwaya l-mufeddala dyalek?",
+							"english": "what's your favourite hobby?"
+						},
+						"hint": {
+							"clip": "389078791e960705",
+							"text": "شْنو هِيَ الْهِوايَة الْمُفَضَّلَة ديالَك؟",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

@@ -1,0 +1,1986 @@
+{
+	"topicId": "base-b2-u01",
+	"dialect": "darija",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "It was my first time",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "7ea6857341cb1c28",
+							"text": "Welcome to B2. You can already hold a conversation. Now we'll make your sentences longer, and your stories better. You're just back from two weeks in the desert. It was my first time.",
+							"lang": "en"
+						},
+						{
+							"clip": "05648c25e56c22da",
+							"text": "كانَت أَوَّل مَرَّة لِيّا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كانت أول مرة ليا",
+						"arabicTashkeel": "كانَت أَوَّل مَرَّة لِيّا",
+						"transliteration": "kanet ewwel merra liya",
+						"english": "it was my first time"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كانت أول مرة ليا",
+							"arabicTashkeel": "كانَت أَوَّل مَرَّة لِيّا",
+							"transliteration": "kanet ewwel merra liya",
+							"english": "it was my first time"
+						},
+						"accept": [
+							"كانت أول مرة ليا",
+							"كانت أول مرة ليا",
+							"كانت اول مرة ليا",
+							"أول مرة ليا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "05648c25e56c22da",
+							"text": "كانَت أَوَّل مَرَّة لِيّا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bcc58a61e948e8d8",
+							"text": "كانَت أَوَّل مَرَّة لِيّا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9a89e879fd0c9c91",
+							"text": "It means: it was my first time.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "30e6adff947e479d",
+								"text": "كانَت",
+								"lang": "ar"
+							},
+							{
+								"clip": "63f8e002b449371b",
+								"text": "أَوَّل",
+								"lang": "ar"
+							},
+							{
+								"clip": "43ddc0d4cf135773",
+								"text": "مَرَّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "6a56b00200b7ed18",
+								"text": "لِيّا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "fdf9bd45f750abeb",
+								"text": "It was, the first, time, for me.",
+								"lang": "en"
+							},
+							{
+								"clip": "bcc58a61e948e8d8",
+								"text": "كانَت أَوَّل مَرَّة لِيّا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7b652b620766c3f5",
+							"text": "The desert. Yes, the English name for the biggest one comes from this word.",
+							"lang": "en"
+						},
+						{
+							"clip": "ad01990f68fd2a86",
+							"text": "الصَّحْرا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الصحرا",
+						"arabicTashkeel": "الصَّحْرا",
+						"transliteration": "s-sehra",
+						"english": "the desert"
+					},
+					"note": {
+						"letter": "ح",
+						"text": "A strong, breathy h, before a light r"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الصحرا",
+							"arabicTashkeel": "الصَّحْرا",
+							"transliteration": "s-sehra",
+							"english": "the desert"
+						},
+						"accept": [
+							"الصحرا",
+							"الصحرا",
+							"الصحراء"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ad01990f68fd2a86",
+							"text": "الصَّحْرا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "211709fd6273b901",
+							"text": "الصَّحْرا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "419fc8ad9fa5d3d2",
+							"text": "It means: the desert.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "824ce44e24c8d7bd",
+							"text": "So say the whole thing. It was my first time in the desert.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كانت أول مرة ليا في الصحرا",
+						"arabicTashkeel": "كانَت أَوَّل مَرَّة لِيّا في الصَّحْرا",
+						"transliteration": "kanet ewwel merra liya f s-sehra",
+						"english": "it was my first time in the desert"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كانت أول مرة ليا في الصحرا",
+							"arabicTashkeel": "كانَت أَوَّل مَرَّة لِيّا في الصَّحْرا",
+							"transliteration": "kanet ewwel merra liya f s-sehra",
+							"english": "it was my first time in the desert"
+						},
+						"accept": [
+							"كانت أول مرة ليا في الصحرا",
+							"كانت أول مرة ليا فالصحرا",
+							"كانت أول مرة ليا في الصحراء",
+							"كانت اول مرة ليا فالصحراء",
+							"كانت أول مرة ليا فالصحراء",
+							"كانت اول مرة ليا في الصحراء"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "46753bc5815904ef",
+							"text": "كانَت أَوَّل مَرَّة لِيّا في الصَّحْرا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b1724ddcd5604f7f",
+							"text": "كانَت أَوَّل مَرَّة لِيّا في الصَّحْرا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ce7b64e7ee28408f",
+							"text": "It means: it was my first time in the desert.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "30e6adff947e479d",
+								"text": "كانَت",
+								"lang": "ar"
+							},
+							{
+								"clip": "63f8e002b449371b",
+								"text": "أَوَّل",
+								"lang": "ar"
+							},
+							{
+								"clip": "43ddc0d4cf135773",
+								"text": "مَرَّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "6a56b00200b7ed18",
+								"text": "لِيّا",
+								"lang": "ar"
+							},
+							{
+								"clip": "319b5708a0db5947",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "ad01990f68fd2a86",
+								"text": "الصَّحْرا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "26cdd9a5923d0bdb",
+								"text": "It was my first time.",
+								"lang": "en"
+							},
+							{
+								"clip": "05648c25e56c22da",
+								"text": "كانَت أَوَّل مَرَّة لِيّا",
+								"lang": "ar"
+							},
+							{
+								"clip": "831c4e88e8dedcad",
+								"text": "In the desert.",
+								"lang": "en"
+							},
+							{
+								"clip": "b1724ddcd5604f7f",
+								"text": "كانَت أَوَّل مَرَّة لِيّا في الصَّحْرا",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Not only, but also",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "b715aa2ce558918c",
+							"text": "Merzouga is a village at the foot of the highest dunes in Morocco. I visited Merzouga.",
+							"lang": "en"
+						},
+						{
+							"clip": "a546227574aa2ed3",
+							"text": "زَرْت مَرْزوگَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "زرت مرزوگة",
+						"arabicTashkeel": "زَرْت مَرْزوگَة",
+						"transliteration": "zert merzuga",
+						"english": "I visited Merzouga"
+					},
+					"note": {
+						"letter": "گ",
+						"text": "A hard g, as in go"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "زرت مرزوگة",
+							"arabicTashkeel": "زَرْت مَرْزوگَة",
+							"transliteration": "zert merzuga",
+							"english": "I visited Merzouga"
+						},
+						"accept": [
+							"زرت مرزوگة",
+							"زرت مرزوگة",
+							"زرت مرزوكة",
+							"زرت مرزوقة",
+							"زرت مرزوغة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a546227574aa2ed3",
+							"text": "زَرْت مَرْزوگَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0c441258f91b8ca2",
+							"text": "زَرْت مَرْزوگَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c414a2a26465778f",
+							"text": "It means: I visited Merzouga.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "5073eacae13fe5fe",
+								"text": "زَرْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "7bc77438be5531f9",
+								"text": "مَرْزوگَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "238a52ff5dca3edf",
+								"text": "I visited, and then, the village.",
+								"lang": "en"
+							},
+							{
+								"clip": "0c441258f91b8ca2",
+								"text": "زَرْت مَرْزوگَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7bb92c806535f049",
+							"text": "Here's a structure that makes you sound fluent at once. Not only.",
+							"lang": "en"
+						},
+						{
+							"clip": "90140ebd420f1d84",
+							"text": "ماشي غير",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ماشي غير",
+						"arabicTashkeel": "ماشي غير",
+						"transliteration": "mashi ghir",
+						"english": "not only"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ماشي غير",
+							"arabicTashkeel": "ماشي غير",
+							"transliteration": "mashi ghir",
+							"english": "not only"
+						},
+						"accept": [
+							"ماشي غير",
+							"ماشي غير"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "90140ebd420f1d84",
+							"text": "ماشي غير",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "03167064a08fbf54",
+							"text": "ماشي غير",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6c0f8b55284ffb22",
+							"text": "It means: not only.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "161bb469ff601076",
+								"text": "ماشي",
+								"lang": "ar"
+							},
+							{
+								"clip": "beff40bd0c37f1dd",
+								"text": "غير",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a339976026065dd1",
+								"text": "Not, and then, only.",
+								"lang": "en"
+							},
+							{
+								"clip": "03167064a08fbf54",
+								"text": "ماشي غير",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "46d635b9a6b56486",
+							"text": "I visited not only Merzouga, but also Ouarzazate and Zagora.",
+							"lang": "en"
+						},
+						{
+							"clip": "8cc41bfcc2e35206",
+							"text": "زَرْت ماشي غير مَرْزوگَة حَتّى وَرْزازات وْ زاگورَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "زرت ماشي غير مرزوگة حتى ورزازات و زاگورة",
+						"arabicTashkeel": "زَرْت ماشي غير مَرْزوگَة حَتّى وَرْزازات وْ زاگورَة",
+						"transliteration": "zert mashi ghir merzuga, hetta werzazat u zagura",
+						"english": "I visited not only Merzouga, but also Ouarzazate and Zagora"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "زرت ماشي غير مرزوگة حتى ورزازات و زاگورة",
+							"arabicTashkeel": "زَرْت ماشي غير مَرْزوگَة حَتّى وَرْزازات وْ زاگورَة",
+							"transliteration": "zert mashi ghir merzuga, hetta werzazat u zagura",
+							"english": "I visited not only Merzouga, but also Ouarzazate and Zagora"
+						},
+						"accept": [
+							"زرت ماشي غير مرزوگة حتى ورزازات و زاگورة",
+							"زرت ماشي غير مرزوكة حتى ورزازات وزاكورة",
+							"زرت ماشي غير مرزوگة حتى ورزازات وزاگورة",
+							"زرت ماشي غير مرزوقة حتى ورزازات وزاكورة",
+							"زرت ماشي غير مرزوكة حتى ورززات وزاكورة",
+							"ماشي غير مرزوكة حتى ورزازات وزاكورة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "8cc41bfcc2e35206",
+							"text": "زَرْت ماشي غير مَرْزوگَة حَتّى وَرْزازات وْ زاگورَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "503ccecba7a1fc03",
+							"text": "زَرْت ماشي غير مَرْزوگَة حَتّى وَرْزازات وْ زاگورَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "860e72a259c1a966",
+							"text": "It means: I visited not only Merzouga, but also Ouarzazate and Zagora.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "5073eacae13fe5fe",
+								"text": "زَرْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "161bb469ff601076",
+								"text": "ماشي",
+								"lang": "ar"
+							},
+							{
+								"clip": "beff40bd0c37f1dd",
+								"text": "غير",
+								"lang": "ar"
+							},
+							{
+								"clip": "7bc77438be5531f9",
+								"text": "مَرْزوگَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "1cd89faa52bedfcf",
+								"text": "حَتّى",
+								"lang": "ar"
+							},
+							{
+								"clip": "b85f312618d3412f",
+								"text": "وَرْزازات",
+								"lang": "ar"
+							},
+							{
+								"clip": "587c21fd0ed419d1",
+								"text": "وْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "55dff8dba52c2b3d",
+								"text": "زاگورَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7e9b981bbad12e8a",
+								"text": "I visited, not only, the first place, even, the second, and the third.",
+								"lang": "en"
+							},
+							{
+								"clip": "503ccecba7a1fc03",
+								"text": "زَرْت ماشي غير مَرْزوگَة حَتّى وَرْزازات وْ زاگورَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9cbfd078eb932bf0",
+							"text": "Half the deserts you've seen in films are really around Ouarzazate. There's a big studio outside town, and the guard may have been a Roman soldier last week.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The hospitality",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "4c3659d1a0e86da8",
+							"text": "The hospitality.",
+							"lang": "en"
+						},
+						{
+							"clip": "a5d42080180d5bf8",
+							"text": "الضِّيافَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الضيافة",
+						"arabicTashkeel": "الضِّيافَة",
+						"transliteration": "d-diyafa",
+						"english": "the hospitality"
+					},
+					"note": {
+						"letter": "ض",
+						"text": "A heavy d, right at the start"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الضيافة",
+							"arabicTashkeel": "الضِّيافَة",
+							"transliteration": "d-diyafa",
+							"english": "the hospitality"
+						},
+						"accept": [
+							"الضيافة",
+							"الضيافة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a5d42080180d5bf8",
+							"text": "الضِّيافَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d79133fd8b011546",
+							"text": "الضِّيافَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1fe1e959d005e32f",
+							"text": "It means: the hospitality.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "aeff82c6a4b9fcd8",
+							"text": "The hospitality was something you can't describe.",
+							"lang": "en"
+						},
+						{
+							"clip": "5687e7e13e551f92",
+							"text": "الضِّيافَة كانَت شي حاجَة ما كَتْوْصَفْش",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الضيافة كانت شي حاجة ما كتوصفش",
+						"arabicTashkeel": "الضِّيافَة كانَت شي حاجَة ما كَتْوْصَفْش",
+						"transliteration": "d-diyafa kanet shi haja ma kat-wsefsh",
+						"english": "the hospitality was something you can't describe"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الضيافة كانت شي حاجة ما كتوصفش",
+							"arabicTashkeel": "الضِّيافَة كانَت شي حاجَة ما كَتْوْصَفْش",
+							"transliteration": "d-diyafa kanet shi haja ma kat-wsefsh",
+							"english": "the hospitality was something you can't describe"
+						},
+						"accept": [
+							"الضيافة كانت شي حاجة ما كتوصفش",
+							"الضيافة كانت شي حاجة ما كتوصفش",
+							"الضيافة كانت شي حاجة ماكتوصفش",
+							"الضيافة كانت شي حاجة مكتوصفش",
+							"الضيافة كانت شي حاجة ما كتتوصفش"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5687e7e13e551f92",
+							"text": "الضِّيافَة كانَت شي حاجَة ما كَتْوْصَفْش",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3b54d1912105c1be",
+							"text": "الضِّيافَة كانَت شي حاجَة ما كَتْوْصَفْش",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b286e30987e19dee",
+							"text": "It means: the hospitality was something you can't describe.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a5d42080180d5bf8",
+								"text": "الضِّيافَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "30e6adff947e479d",
+								"text": "كانَت",
+								"lang": "ar"
+							},
+							{
+								"clip": "38370f9cb03ba7c7",
+								"text": "شي",
+								"lang": "ar"
+							},
+							{
+								"clip": "64eea5cd68cfd53e",
+								"text": "حاجَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "3cc8f5677e794ebd",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "ccaa733a761de846",
+								"text": "كَتْوْصَفْش",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ccafd456dad89a7a",
+								"text": "The hospitality, was, something, that isn't described.",
+								"lang": "en"
+							},
+							{
+								"clip": "3b54d1912105c1be",
+								"text": "الضِّيافَة كانَت شي حاجَة ما كَتْوْصَفْش",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9603ed993c9b8b0e",
+							"text": "Give an example, because examples are what people remember. A family that didn't know me invited me to lunch.",
+							"lang": "en"
+						},
+						{
+							"clip": "ed6d5eccf4fc6da1",
+							"text": "عائِلَة ما كَتْعْرَفْنيش عَرْضات عْلِيّا لْ الْغْدا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عائلة ما كتعرفنيش عرضات عليا ل الغدا",
+						"arabicTashkeel": "عائِلَة ما كَتْعْرَفْنيش عَرْضات عْلِيّا لْ الْغْدا",
+						"transliteration": "'a'ila ma kat-'refnish 'erdat 'liya l l-ghda",
+						"english": "a family that didn't know me invited me to lunch"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عائلة ما كتعرفنيش عرضات عليا ل الغدا",
+							"arabicTashkeel": "عائِلَة ما كَتْعْرَفْنيش عَرْضات عْلِيّا لْ الْغْدا",
+							"transliteration": "'a'ila ma kat-'refnish 'erdat 'liya l l-ghda",
+							"english": "a family that didn't know me invited me to lunch"
+						},
+						"accept": [
+							"عائلة ما كتعرفنيش عرضات عليا ل الغدا",
+							"عائلة ما كتعرفنيش عرضات عليا للغدا",
+							"عائلة ماكتعرفنيش عرضات عليا للغدا",
+							"عايلة ما كتعرفنيش عرضات عليا للغدا",
+							"عائلة مكتعرفنيش عرضات عليا للغدا",
+							"عائلة ما كتعرفنيش عرضت عليا للغداء",
+							"عائلة ما كتعرفنيش عرضات عليا الغدا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ed6d5eccf4fc6da1",
+							"text": "عائِلَة ما كَتْعْرَفْنيش عَرْضات عْلِيّا لْ الْغْدا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "756b022bd1e7553b",
+							"text": "عائِلَة ما كَتْعْرَفْنيش عَرْضات عْلِيّا لْ الْغْدا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d39431fb5ef1649f",
+							"text": "It means: a family that didn't know me invited me to lunch.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f77a3b08123e0bbf",
+								"text": "عائِلَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "3cc8f5677e794ebd",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "e8ee1b1d852f3cf2",
+								"text": "كَتْعْرَفْنيش",
+								"lang": "ar"
+							},
+							{
+								"clip": "9316b71de7a99c3d",
+								"text": "عَرْضات",
+								"lang": "ar"
+							},
+							{
+								"clip": "39ae10054de6a5ce",
+								"text": "عْلِيّا",
+								"lang": "ar"
+							},
+							{
+								"clip": "e256b144fd5da293",
+								"text": "لْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "04db44dc4a2240bb",
+								"text": "الْغْدا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d9c1fd3db05aee54",
+								"text": "A family, doesn't know me, invited me, to lunch.",
+								"lang": "en"
+							},
+							{
+								"clip": "756b022bd1e7553b",
+								"text": "عائِلَة ما كَتْعْرَفْنيش عَرْضات عْلِيّا لْ الْغْدا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8ab09da77d704777",
+							"text": "Did you notice? In Darija, there's no word for, that, after a family. The two parts just sit side by side.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "What surprised me",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "0386835e5503306c",
+							"text": "What surprised me most.",
+							"lang": "en"
+						},
+						{
+							"clip": "082c164356089499",
+							"text": "كْثَر حاجَة فاجْأَتْني",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كثر حاجة فاجأتني",
+						"arabicTashkeel": "كْثَر حاجَة فاجْأَتْني",
+						"transliteration": "kter haja faj'etni",
+						"english": "what surprised me most"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كثر حاجة فاجأتني",
+							"arabicTashkeel": "كْثَر حاجَة فاجْأَتْني",
+							"transliteration": "kter haja faj'etni",
+							"english": "what surprised me most"
+						},
+						"accept": [
+							"كثر حاجة فاجأتني",
+							"كتر حاجة فاجأتني",
+							"أكثر حاجة فاجأتني",
+							"كثر حاجة فاجأتني",
+							"اكثر حاجة فاجاتني"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "082c164356089499",
+							"text": "كْثَر حاجَة فاجْأَتْني",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5af1ab7d3c6cd77d",
+							"text": "كْثَر حاجَة فاجْأَتْني",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d2adaf42f1c8c584",
+							"text": "It means: what surprised me most.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c6fa625863d01468",
+								"text": "كْثَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "64eea5cd68cfd53e",
+								"text": "حاجَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "d65140da5ef353b3",
+								"text": "فاجْأَتْني",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "0ee4ff60b656b324",
+								"text": "The most, thing, it surprised me.",
+								"lang": "en"
+							},
+							{
+								"clip": "5af1ab7d3c6cd77d",
+								"text": "كْثَر حاجَة فاجْأَتْني",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b4e6b10a0934289a",
+							"text": "What surprised me most was how kind people were.",
+							"lang": "en"
+						},
+						{
+							"clip": "ce20da79bf9e1904",
+							"text": "كْثَر حاجَة فاجْأَتْني هِيَ الطّيبَة دْ النّاس",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كثر حاجة فاجأتني هي الطيبة د الناس",
+						"arabicTashkeel": "كْثَر حاجَة فاجْأَتْني هِيَ الطّيبَة دْ النّاس",
+						"transliteration": "kter haja faj'etni hiya t-tiba d n-nas",
+						"english": "what surprised me most was how kind people were"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كثر حاجة فاجأتني هي الطيبة د الناس",
+							"arabicTashkeel": "كْثَر حاجَة فاجْأَتْني هِيَ الطّيبَة دْ النّاس",
+							"transliteration": "kter haja faj'etni hiya t-tiba d n-nas",
+							"english": "what surprised me most was how kind people were"
+						},
+						"accept": [
+							"كثر حاجة فاجأتني هي الطيبة د الناس",
+							"كتر حاجة فاجأتني هي الطيبة د الناس",
+							"أكثر حاجة فاجأتني هي الطيبة د الناس",
+							"كثر حاجة فاجأتني هي الطيبة ديال الناس",
+							"أكثر حاجة فاجأتني هي الطيبة ديال الناس",
+							"أكثر حاجة فاجأتني هي طيبة الناس",
+							"أكثر حاجة فاجأتني هي الطيبة الناس"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ce20da79bf9e1904",
+							"text": "كْثَر حاجَة فاجْأَتْني هِيَ الطّيبَة دْ النّاس",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "725486084040845c",
+							"text": "كْثَر حاجَة فاجْأَتْني هِيَ الطّيبَة دْ النّاس",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9a1cf106f857565e",
+							"text": "It means: what surprised me most was how kind people were.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c6fa625863d01468",
+								"text": "كْثَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "64eea5cd68cfd53e",
+								"text": "حاجَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "d65140da5ef353b3",
+								"text": "فاجْأَتْني",
+								"lang": "ar"
+							},
+							{
+								"clip": "012ed028ad4d727c",
+								"text": "هِيَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "00273998fe7f47f1",
+								"text": "الطّيبَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "cea2fc20f8bc614c",
+								"text": "دْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "e1fa24ee62a4a015",
+								"text": "النّاس",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "04c7fc961e092071",
+								"text": "What surprised me most, it is, the kindness, of people.",
+								"lang": "en"
+							},
+							{
+								"clip": "725486084040845c",
+								"text": "كْثَر حاجَة فاجْأَتْني هِيَ الطّيبَة دْ النّاس",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c6395ccd1ac541e0",
+							"text": "An experience.",
+							"lang": "en"
+						},
+						{
+							"clip": "baa709cec595e012",
+							"text": "تَجْرِبَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تجربة",
+						"arabicTashkeel": "تَجْرِبَة",
+						"transliteration": "tejriba",
+						"english": "an experience"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تجربة",
+							"arabicTashkeel": "تَجْرِبَة",
+							"transliteration": "tejriba",
+							"english": "an experience"
+						},
+						"accept": [
+							"تجربة",
+							"تجربة",
+							"التجربة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "baa709cec595e012",
+							"text": "تَجْرِبَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "94a567f38cf3a722",
+							"text": "تَجْرِبَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c03b1628032abcc6",
+							"text": "It means: an experience.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "cd054f5e87083ae4",
+							"text": "One of the best experiences of my life.",
+							"lang": "en"
+						},
+						{
+							"clip": "c57fe2eb65caea89",
+							"text": "مَن أَحْسَن التَّجارِب في حَياتي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "من أحسن التجارب في حياتي",
+						"arabicTashkeel": "مَن أَحْسَن التَّجارِب في حَياتي",
+						"transliteration": "men ahsen t-tejarib f hyati",
+						"english": "one of the best experiences of my life"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "من أحسن التجارب في حياتي",
+							"arabicTashkeel": "مَن أَحْسَن التَّجارِب في حَياتي",
+							"transliteration": "men ahsen t-tejarib f hyati",
+							"english": "one of the best experiences of my life"
+						},
+						"accept": [
+							"من أحسن التجارب في حياتي",
+							"من أحسن التجارب فحياتي",
+							"من أحسن التجارب في حياتي",
+							"من احسن التجارب في حياتي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c57fe2eb65caea89",
+							"text": "مَن أَحْسَن التَّجارِب في حَياتي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e13ee9ea737abb39",
+							"text": "مَن أَحْسَن التَّجارِب في حَياتي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b750d17161a1fde9",
+							"text": "It means: one of the best experiences of my life.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "742389863743ab3f",
+								"text": "مَن",
+								"lang": "ar"
+							},
+							{
+								"clip": "bdecf9bbc0137dc5",
+								"text": "أَحْسَن",
+								"lang": "ar"
+							},
+							{
+								"clip": "0c34ea0f184c3262",
+								"text": "التَّجارِب",
+								"lang": "ar"
+							},
+							{
+								"clip": "319b5708a0db5947",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "04d21d565b7b7124",
+								"text": "حَياتي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b079b1a555e657df",
+								"text": "From, the best, experiences, in my life.",
+								"lang": "en"
+							},
+							{
+								"clip": "e13ee9ea737abb39",
+								"text": "مَن أَحْسَن التَّجارِب في حَياتي",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Lunch with Mehdi",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "a09ad60bbdfe47e6",
+							"text": "He's your colleague in Casablanca, and he's been saving you a seat.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "10d614e68d35ebb5",
+							"text": "رْجَعْتي! عاوَد لِيّا كيفاش كانَت الرِّحْلَة؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Mehdi",
+					"phrase": {
+						"arabic": "رجعتي! عاود ليا كيفاش كانت الرحلة؟",
+						"arabicTashkeel": "رْجَعْتي! عاوَد لِيّا كيفاش كانَت الرِّحْلَة؟",
+						"transliteration": "rje'ti! 'awed liya, kifash kanet r-rihla?",
+						"english": "you're back! tell me, how was the trip?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "92b7058b501724ea",
+							"text": "First, say it was your first time in the desert.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كانت أول مرة ليا في الصحرا",
+						"arabicTashkeel": "كانَت أَوَّل مَرَّة لِيّا في الصَّحْرا",
+						"transliteration": "kanet ewwel merra liya f s-sehra",
+						"english": "it was my first time in the desert"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كانت أول مرة ليا في الصحرا",
+							"arabicTashkeel": "كانَت أَوَّل مَرَّة لِيّا في الصَّحْرا",
+							"transliteration": "kanet ewwel merra liya f s-sehra",
+							"english": "it was my first time in the desert"
+						},
+						"accept": [
+							"كانت أول مرة ليا في الصحرا",
+							"كانت أول مرة ليا فالصحرا",
+							"كانت أول مرة ليا في الصحراء",
+							"كانت اول مرة ليا فالصحراء",
+							"كانت أول مرة ليا فالصحراء",
+							"كانت اول مرة ليا في الصحراء"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "46753bc5815904ef",
+							"text": "كانَت أَوَّل مَرَّة لِيّا في الصَّحْرا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b1724ddcd5604f7f",
+							"text": "كانَت أَوَّل مَرَّة لِيّا في الصَّحْرا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ce7b64e7ee28408f",
+							"text": "It means: it was my first time in the desert.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "30e6adff947e479d",
+								"text": "كانَت",
+								"lang": "ar"
+							},
+							{
+								"clip": "63f8e002b449371b",
+								"text": "أَوَّل",
+								"lang": "ar"
+							},
+							{
+								"clip": "43ddc0d4cf135773",
+								"text": "مَرَّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "6a56b00200b7ed18",
+								"text": "لِيّا",
+								"lang": "ar"
+							},
+							{
+								"clip": "319b5708a0db5947",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "ad01990f68fd2a86",
+								"text": "الصَّحْرا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5cf82f467e50ddcd",
+								"text": "It was my first time, in the desert.",
+								"lang": "en"
+							},
+							{
+								"clip": "b1724ddcd5604f7f",
+								"text": "كانَت أَوَّل مَرَّة لِيّا في الصَّحْرا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "99ea970d9715e5d7",
+							"text": "فين مْشيتي؟ غير لْ مَرْزوگَة؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Mehdi",
+					"phrase": {
+						"arabic": "فين مشيتي؟ غير ل مرزوگة؟",
+						"arabicTashkeel": "فين مْشيتي؟ غير لْ مَرْزوگَة؟",
+						"transliteration": "fin mshiti? ghir l merzuga?",
+						"english": "where did you go? only to Merzouga?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "860fea8a5b18671b",
+							"text": "He thinks you only saw Merzouga. Correct him. Not only Merzouga, but also Ouarzazate and Zagora.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "زرت ماشي غير مرزوگة حتى ورزازات و زاگورة",
+						"arabicTashkeel": "زَرْت ماشي غير مَرْزوگَة حَتّى وَرْزازات وْ زاگورَة",
+						"transliteration": "zert mashi ghir merzuga, hetta werzazat u zagura",
+						"english": "I visited not only Merzouga, but also Ouarzazate and Zagora"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "زرت ماشي غير مرزوگة حتى ورزازات و زاگورة",
+							"arabicTashkeel": "زَرْت ماشي غير مَرْزوگَة حَتّى وَرْزازات وْ زاگورَة",
+							"transliteration": "zert mashi ghir merzuga, hetta werzazat u zagura",
+							"english": "I visited not only Merzouga, but also Ouarzazate and Zagora"
+						},
+						"accept": [
+							"زرت ماشي غير مرزوگة حتى ورزازات و زاگورة",
+							"زرت ماشي غير مرزوكة حتى ورزازات وزاكورة",
+							"زرت ماشي غير مرزوگة حتى ورزازات وزاگورة",
+							"زرت ماشي غير مرزوقة حتى ورزازات وزاكورة",
+							"زرت ماشي غير مرزوكة حتى ورززات وزاكورة",
+							"ماشي غير مرزوكة حتى ورزازات وزاكورة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "8cc41bfcc2e35206",
+							"text": "زَرْت ماشي غير مَرْزوگَة حَتّى وَرْزازات وْ زاگورَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "503ccecba7a1fc03",
+							"text": "زَرْت ماشي غير مَرْزوگَة حَتّى وَرْزازات وْ زاگورَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "860e72a259c1a966",
+							"text": "It means: I visited not only Merzouga, but also Ouarzazate and Zagora.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "5073eacae13fe5fe",
+								"text": "زَرْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "161bb469ff601076",
+								"text": "ماشي",
+								"lang": "ar"
+							},
+							{
+								"clip": "beff40bd0c37f1dd",
+								"text": "غير",
+								"lang": "ar"
+							},
+							{
+								"clip": "7bc77438be5531f9",
+								"text": "مَرْزوگَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "1cd89faa52bedfcf",
+								"text": "حَتّى",
+								"lang": "ar"
+							},
+							{
+								"clip": "b85f312618d3412f",
+								"text": "وَرْزازات",
+								"lang": "ar"
+							},
+							{
+								"clip": "587c21fd0ed419d1",
+								"text": "وْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "55dff8dba52c2b3d",
+								"text": "زاگورَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7e9b981bbad12e8a",
+								"text": "I visited, not only, the first place, even, the second, and the third.",
+								"lang": "en"
+							},
+							{
+								"clip": "90140ebd420f1d84",
+								"text": "ماشي غير",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f2d66e298adc0260",
+							"text": "وْ النّاس كيفاش كانو؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Mehdi",
+					"phrase": {
+						"arabic": "و الناس كيفاش كانو؟",
+						"arabicTashkeel": "وْ النّاس كيفاش كانو؟",
+						"transliteration": "u n-nas, kifash kanu?",
+						"english": "and the people, how were they?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "985dba6c25fcb557",
+							"text": "Say the hospitality was something you can't describe.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الضيافة كانت شي حاجة ما كتوصفش",
+						"arabicTashkeel": "الضِّيافَة كانَت شي حاجَة ما كَتْوْصَفْش",
+						"transliteration": "d-diyafa kanet shi haja ma kat-wsefsh",
+						"english": "the hospitality was something you can't describe"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الضيافة كانت شي حاجة ما كتوصفش",
+							"arabicTashkeel": "الضِّيافَة كانَت شي حاجَة ما كَتْوْصَفْش",
+							"transliteration": "d-diyafa kanet shi haja ma kat-wsefsh",
+							"english": "the hospitality was something you can't describe"
+						},
+						"accept": [
+							"الضيافة كانت شي حاجة ما كتوصفش",
+							"الضيافة كانت شي حاجة ما كتوصفش",
+							"الضيافة كانت شي حاجة ماكتوصفش",
+							"الضيافة كانت شي حاجة مكتوصفش",
+							"الضيافة كانت شي حاجة ما كتتوصفش"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "5687e7e13e551f92",
+							"text": "الضِّيافَة كانَت شي حاجَة ما كَتْوْصَفْش",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3b54d1912105c1be",
+							"text": "الضِّيافَة كانَت شي حاجَة ما كَتْوْصَفْش",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b286e30987e19dee",
+							"text": "It means: the hospitality was something you can't describe.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a5d42080180d5bf8",
+								"text": "الضِّيافَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "30e6adff947e479d",
+								"text": "كانَت",
+								"lang": "ar"
+							},
+							{
+								"clip": "38370f9cb03ba7c7",
+								"text": "شي",
+								"lang": "ar"
+							},
+							{
+								"clip": "64eea5cd68cfd53e",
+								"text": "حاجَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "3cc8f5677e794ebd",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "ccaa733a761de846",
+								"text": "كَتْوْصَفْش",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ccafd456dad89a7a",
+								"text": "The hospitality, was, something, that isn't described.",
+								"lang": "en"
+							},
+							{
+								"clip": "a5d42080180d5bf8",
+								"text": "الضِّيافَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8bf4d8754d9e3d54",
+							"text": "And back it up. A family that didn't know you invited you to lunch.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عائلة ما كتعرفنيش عرضات عليا ل الغدا",
+						"arabicTashkeel": "عائِلَة ما كَتْعْرَفْنيش عَرْضات عْلِيّا لْ الْغْدا",
+						"transliteration": "'a'ila ma kat-'refnish 'erdat 'liya l l-ghda",
+						"english": "a family that didn't know me invited me to lunch"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عائلة ما كتعرفنيش عرضات عليا ل الغدا",
+							"arabicTashkeel": "عائِلَة ما كَتْعْرَفْنيش عَرْضات عْلِيّا لْ الْغْدا",
+							"transliteration": "'a'ila ma kat-'refnish 'erdat 'liya l l-ghda",
+							"english": "a family that didn't know me invited me to lunch"
+						},
+						"accept": [
+							"عائلة ما كتعرفنيش عرضات عليا ل الغدا",
+							"عائلة ما كتعرفنيش عرضات عليا للغدا",
+							"عائلة ماكتعرفنيش عرضات عليا للغدا",
+							"عايلة ما كتعرفنيش عرضات عليا للغدا",
+							"عائلة مكتعرفنيش عرضات عليا للغدا",
+							"عائلة ما كتعرفنيش عرضت عليا للغداء",
+							"عائلة ما كتعرفنيش عرضات عليا الغدا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "ed6d5eccf4fc6da1",
+							"text": "عائِلَة ما كَتْعْرَفْنيش عَرْضات عْلِيّا لْ الْغْدا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "756b022bd1e7553b",
+							"text": "عائِلَة ما كَتْعْرَفْنيش عَرْضات عْلِيّا لْ الْغْدا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d39431fb5ef1649f",
+							"text": "It means: a family that didn't know me invited me to lunch.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f77a3b08123e0bbf",
+								"text": "عائِلَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "3cc8f5677e794ebd",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "e8ee1b1d852f3cf2",
+								"text": "كَتْعْرَفْنيش",
+								"lang": "ar"
+							},
+							{
+								"clip": "9316b71de7a99c3d",
+								"text": "عَرْضات",
+								"lang": "ar"
+							},
+							{
+								"clip": "39ae10054de6a5ce",
+								"text": "عْلِيّا",
+								"lang": "ar"
+							},
+							{
+								"clip": "e256b144fd5da293",
+								"text": "لْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "04db44dc4a2240bb",
+								"text": "الْغْدا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d9c1fd3db05aee54",
+								"text": "A family, doesn't know me, invited me, to lunch.",
+								"lang": "en"
+							},
+							{
+								"clip": "756b022bd1e7553b",
+								"text": "عائِلَة ما كَتْعْرَفْنيش عَرْضات عْلِيّا لْ الْغْدا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8a032591950ddba6",
+							"text": "وْ شْنو كْليتي عَنْدْهُم؟ أَكيد الطّاجين",
+							"lang": "ar"
+						}
+					],
+					"who": "Mehdi",
+					"phrase": {
+						"arabic": "و شنو كليتي عندهم؟ أكيد الطاجين",
+						"arabicTashkeel": "وْ شْنو كْليتي عَنْدْهُم؟ أَكيد الطّاجين",
+						"transliteration": "u shnu kliti 'andhum? akid t-tajin",
+						"english": "and what did you eat at theirs? tagine, for sure"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1d7e17fd3ab03a30",
+							"text": "What does he think you did there, in English? Did you eat, or did you sleep?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "و شنو كليتي عندهم؟ أكيد الطاجين",
+						"arabicTashkeel": "وْ شْنو كْليتي عَنْدْهُم؟ أَكيد الطّاجين",
+						"transliteration": "u shnu kliti 'andhum? akid t-tajin",
+						"english": "and what did you eat at theirs? tagine, for sure"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "و شنو كليتي عندهم؟ أكيد الطاجين",
+							"arabicTashkeel": "وْ شْنو كْليتي عَنْدْهُم؟ أَكيد الطّاجين",
+							"transliteration": "u shnu kliti 'andhum? akid t-tajin",
+							"english": "and what did you eat at theirs? tagine, for sure"
+						},
+						"accept": [
+							"eat",
+							"ate",
+							"i ate",
+							"you ate",
+							"food",
+							"eating"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "769baa9f8ca90ac4",
+							"text": "وْ شْنو كْليتي عَنْدْهُم؟ أَكيد الطّاجين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b07182662e22ccc9",
+							"text": "وْ شْنو كْليتي عَنْدْهُم؟ أَكيد الطّاجين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "09cdd94d0d2c5128",
+							"text": "It means: and what did you eat at theirs? tagine, for sure.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "76ff564fecf20d54",
+							"text": "شْنو هِيَ كْثَر حاجَة فاجْأَتَك؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Mehdi",
+					"phrase": {
+						"arabic": "شنو هي كثر حاجة فاجأتك؟",
+						"arabicTashkeel": "شْنو هِيَ كْثَر حاجَة فاجْأَتَك؟",
+						"transliteration": "shnu hiya kter haja faj'etek?",
+						"english": "what surprised you most?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5c55029e9f2d8196",
+							"text": "What surprised you most was how kind people were.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كثر حاجة فاجأتني هي الطيبة د الناس",
+						"arabicTashkeel": "كْثَر حاجَة فاجْأَتْني هِيَ الطّيبَة دْ النّاس",
+						"transliteration": "kter haja faj'etni hiya t-tiba d n-nas",
+						"english": "what surprised me most was how kind people were"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كثر حاجة فاجأتني هي الطيبة د الناس",
+							"arabicTashkeel": "كْثَر حاجَة فاجْأَتْني هِيَ الطّيبَة دْ النّاس",
+							"transliteration": "kter haja faj'etni hiya t-tiba d n-nas",
+							"english": "what surprised me most was how kind people were"
+						},
+						"accept": [
+							"كثر حاجة فاجأتني هي الطيبة د الناس",
+							"كتر حاجة فاجأتني هي الطيبة د الناس",
+							"أكثر حاجة فاجأتني هي الطيبة د الناس",
+							"كثر حاجة فاجأتني هي الطيبة ديال الناس",
+							"أكثر حاجة فاجأتني هي الطيبة ديال الناس",
+							"أكثر حاجة فاجأتني هي طيبة الناس",
+							"أكثر حاجة فاجأتني هي الطيبة الناس"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "ce20da79bf9e1904",
+							"text": "كْثَر حاجَة فاجْأَتْني هِيَ الطّيبَة دْ النّاس",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "725486084040845c",
+							"text": "كْثَر حاجَة فاجْأَتْني هِيَ الطّيبَة دْ النّاس",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9a1cf106f857565e",
+							"text": "It means: what surprised me most was how kind people were.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c6fa625863d01468",
+								"text": "كْثَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "64eea5cd68cfd53e",
+								"text": "حاجَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "d65140da5ef353b3",
+								"text": "فاجْأَتْني",
+								"lang": "ar"
+							},
+							{
+								"clip": "012ed028ad4d727c",
+								"text": "هِيَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "00273998fe7f47f1",
+								"text": "الطّيبَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "cea2fc20f8bc614c",
+								"text": "دْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "e1fa24ee62a4a015",
+								"text": "النّاس",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "0386835e5503306c",
+								"text": "What surprised me most.",
+								"lang": "en"
+							},
+							{
+								"clip": "082c164356089499",
+								"text": "كْثَر حاجَة فاجْأَتْني",
+								"lang": "ar"
+							},
+							{
+								"clip": "14a1e032bd54add1",
+								"text": "It is, the kindness, of people.",
+								"lang": "en"
+							},
+							{
+								"clip": "725486084040845c",
+								"text": "كْثَر حاجَة فاجْأَتْني هِيَ الطّيبَة دْ النّاس",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "68b5bd7cd6d999b0",
+							"text": "الْمَرَّة الْجّايَة خَصَّك تْمْشي لْ الشَّمال",
+							"lang": "ar"
+						}
+					],
+					"who": "Mehdi",
+					"phrase": {
+						"arabic": "المرة الجاية خصك تمشي ل الشمال",
+						"arabicTashkeel": "الْمَرَّة الْجّايَة خَصَّك تْمْشي لْ الشَّمال",
+						"transliteration": "l-merra j-jaya khessek temshi l sh-shamal",
+						"english": "next time you have to go to the north"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "069bf5d446fd18b5",
+							"text": "Where does he want you to go next, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "المرة الجاية خصك تمشي ل الشمال",
+						"arabicTashkeel": "الْمَرَّة الْجّايَة خَصَّك تْمْشي لْ الشَّمال",
+						"transliteration": "l-merra j-jaya khessek temshi l sh-shamal",
+						"english": "next time you have to go to the north"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "المرة الجاية خصك تمشي ل الشمال",
+							"arabicTashkeel": "الْمَرَّة الْجّايَة خَصَّك تْمْشي لْ الشَّمال",
+							"transliteration": "l-merra j-jaya khessek temshi l sh-shamal",
+							"english": "next time you have to go to the north"
+						},
+						"accept": [
+							"the north",
+							"north",
+							"to the north",
+							"up north",
+							"northern morocco"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "19e312131b0aaf50",
+							"text": "الْمَرَّة الْجّايَة خَصَّك تْمْشي لْ الشَّمال",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "218d48aafe76184b",
+							"text": "الْمَرَّة الْجّايَة خَصَّك تْمْشي لْ الشَّمال",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d2a1aa7c45091055",
+							"text": "It means: next time you have to go to the north.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "02dc47b7f11aae96",
+							"text": "Good plan. But first, tell him you want to go back next year.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بغيت نرجع العام الجاي",
+						"arabicTashkeel": "بْغيت نْرْجَع الْعام الْجّايْ",
+						"transliteration": "bghit nrje' l-'am j-jay",
+						"english": "I want to go back next year"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بغيت نرجع العام الجاي",
+							"arabicTashkeel": "بْغيت نْرْجَع الْعام الْجّايْ",
+							"transliteration": "bghit nrje' l-'am j-jay",
+							"english": "I want to go back next year"
+						},
+						"accept": [
+							"بغيت نرجع العام الجاي",
+							"بغيت نرجع العام الجاي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "a6f5ec3024696842",
+							"text": "بْغيت نْرْجَع الْعام الْجّايْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cdb1a004bc67c08e",
+							"text": "بْغيت نْرْجَع الْعام الْجّايْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ea2f8382ed10dac8",
+							"text": "It means: I want to go back next year.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bb8b34997f10eb0c",
+								"text": "بْغيت",
+								"lang": "ar"
+							},
+							{
+								"clip": "7c9927c2d3631e0b",
+								"text": "نْرْجَع",
+								"lang": "ar"
+							},
+							{
+								"clip": "202bd4aca31c1669",
+								"text": "الْعام",
+								"lang": "ar"
+							},
+							{
+								"clip": "82243c95bc754303",
+								"text": "الْجّايْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "41486a16dbc1f0f6",
+								"text": "I want, I return, the year, the coming.",
+								"lang": "en"
+							},
+							{
+								"clip": "cdb1a004bc67c08e",
+								"text": "بْغيت نْرْجَع الْعام الْجّايْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The slide show",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "93e5dc96f08e70c8",
+							"text": "You've brought your photos, and Mehdi has brought coffee. He wants the long version now.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "7c688fb7038ea065",
+							"text": "You have two goals. Describe the places you visited. Then describe the people, and give an example of their hospitality. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You've just come back from two weeks in the Moroccan desert. Your colleague Mehdi wants to hear all about it at lunch in Casablanca.",
+				"studentRole": "a traveller back from the desert",
+				"otherRole": "Mehdi, a curious colleague who has travelled a lot around Morocco",
+				"partner": "Mehdi",
+				"partnerGender": "m",
+				"goalEnglish": "Describe your trip: places, people, and what made it special.",
+				"missions": [
+					{
+						"text": "Describe the places",
+						"phrase": {
+							"arabic": "زرت ماشي غير مرزوگة حتى ورزازات و زاگورة",
+							"arabicTashkeel": "زَرْت ماشي غير مَرْزوگَة حَتّى وَرْزازات وْ زاگورَة",
+							"transliteration": "zert mashi ghir merzuga, hetta werzazat u zagura",
+							"english": "I visited not only Merzouga, but also Ouarzazate and Zagora"
+						},
+						"hint": {
+							"clip": "8cc41bfcc2e35206",
+							"text": "زَرْت ماشي غير مَرْزوگَة حَتّى وَرْزازات وْ زاگورَة",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Give an example of the hospitality",
+						"phrase": {
+							"arabic": "عائلة ما كتعرفنيش عرضات عليا ل الغدا",
+							"arabicTashkeel": "عائِلَة ما كَتْعْرَفْنيش عَرْضات عْلِيّا لْ الْغْدا",
+							"transliteration": "'a'ila ma kat-'refnish 'erdat 'liya l l-ghda",
+							"english": "a family that didn't know me invited me to lunch"
+						},
+						"hint": {
+							"clip": "ed6d5eccf4fc6da1",
+							"text": "عائِلَة ما كَتْعْرَفْنيش عَرْضات عْلِيّا لْ الْغْدا",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say what surprised you",
+						"phrase": {
+							"arabic": "كثر حاجة فاجأتني هي الطيبة د الناس",
+							"arabicTashkeel": "كْثَر حاجَة فاجْأَتْني هِيَ الطّيبَة دْ النّاس",
+							"transliteration": "kter haja faj'etni hiya t-tiba d n-nas",
+							"english": "what surprised me most was how kind people were"
+						},
+						"hint": {
+							"clip": "ce20da79bf9e1904",
+							"text": "كْثَر حاجَة فاجْأَتْني هِيَ الطّيبَة دْ النّاس",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

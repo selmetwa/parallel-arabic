@@ -1,0 +1,674 @@
+{
+	"topicId": "scenario-ordering-coffee",
+	"dialect": "egyptian-arabic",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "What you'll need",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "980a8505be97ed14",
+							"text": "You're at a small café in Cairo, and the waiter is on his way over. Let's get you ready to order. Four quick things, and then you'll talk to him.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "3f12c2f65cd0ae6f",
+							"text": "First, coffee. In Cairo, it starts with just a little catch in the throat.",
+							"lang": "en"
+						},
+						{
+							"clip": "109486ca4588257c",
+							"text": "قَهْوَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قهوة",
+						"arabicTashkeel": "قَهْوَة",
+						"transliteration": "'ahwa",
+						"english": "coffee"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fe7f25cf7591ac5f",
+							"text": "To say you want one, say this.",
+							"lang": "en"
+						},
+						{
+							"clip": "081526eebf3735b3",
+							"text": "عَايِز قَهْوَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عايز قهوة",
+						"arabicTashkeel": "عَايِز قَهْوَة",
+						"transliteration": "'aayiz 'ahwa",
+						"english": "I want coffee"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عايز قهوة",
+							"arabicTashkeel": "عَايِز قَهْوَة",
+							"transliteration": "'aayiz 'ahwa",
+							"english": "I want coffee"
+						},
+						"accept": [
+							"عايز قهوة",
+							"عايزة قهوة",
+							"قهوة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "081526eebf3735b3",
+							"text": "عَايِز قَهْوَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "86ef56c68024505f",
+							"text": "عَايِز قَهْوَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "329c5e8491b1649e",
+							"text": "It means: I want coffee.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "edd8cf8b1e63fc79",
+								"text": "عَايِز",
+								"lang": "ar"
+							},
+							{
+								"clip": "109486ca4588257c",
+								"text": "قَهْوَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c2a79c388a54d7fc",
+								"text": "Two words. I want, then coffee.",
+								"lang": "en"
+							},
+							{
+								"clip": "86ef56c68024505f",
+								"text": "عَايِز قَهْوَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0971980dc91fef24",
+							"text": "If you're a woman, the first word changes a little.",
+							"lang": "en"
+						},
+						{
+							"clip": "7a91090d085b4347",
+							"text": "عَايْزَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عايزة",
+						"arabicTashkeel": "عَايْزَة",
+						"transliteration": "'ayza",
+						"english": "I want (said by a woman)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a286eaec980090fd",
+							"text": "Egyptians say how sweet they want it when they order. This is medium sweet, and it's the safe choice.",
+							"lang": "en"
+						},
+						{
+							"clip": "d09d11ab21daa714",
+							"text": "مَظْبُوط",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مظبوط",
+						"arabicTashkeel": "مَظْبُوط",
+						"transliteration": "mazboot",
+						"english": "medium sweet"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مظبوط",
+							"arabicTashkeel": "مَظْبُوط",
+							"transliteration": "mazboot",
+							"english": "medium sweet"
+						},
+						"accept": [
+							"مظبوط",
+							"مزبوط",
+							"مظبوطة",
+							"مزبوطة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d09d11ab21daa714",
+							"text": "مَظْبُوط",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "eec9105bc9c9e68f",
+							"text": "مَظْبُوط",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d250254524eb07bf",
+							"text": "It means: medium sweet.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "fb37875b23560890",
+								"text": "Two beats, and the second one is long.",
+								"lang": "en"
+							},
+							{
+								"clip": "eec9105bc9c9e68f",
+								"text": "مَظْبُوط",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7465cc23de50fec0",
+							"text": "And, please.",
+							"lang": "en"
+						},
+						{
+							"clip": "22ac4fd935a96bf5",
+							"text": "لَوْ سَمَحْت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "لو سمحت",
+						"arabicTashkeel": "لَوْ سَمَحْت",
+						"transliteration": "law samaht",
+						"english": "please"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لو سمحت",
+							"arabicTashkeel": "لَوْ سَمَحْت",
+							"transliteration": "law samaht",
+							"english": "please"
+						},
+						"accept": [
+							"لو سمحت",
+							"من فضلك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "22ac4fd935a96bf5",
+							"text": "لَوْ سَمَحْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "749b05c25649c212",
+							"text": "لَوْ سَمَحْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b758c0996a6f3193",
+							"text": "It means: please.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "70b823b5ec75cb8c",
+								"text": "لَوْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "ce2e34061adb8ce8",
+								"text": "سَمَحْت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e05bffc4d823acc5",
+								"text": "There's a breathy H near the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "749b05c25649c212",
+								"text": "لَوْ سَمَحْت",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b5538e97033927f6",
+							"text": "Now put it all together. Order a medium sweet coffee, and say please.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عايز قهوة مظبوط لو سمحت",
+						"arabicTashkeel": "عَايِز قَهْوَة مَظْبُوط لَوْ سَمَحْت",
+						"transliteration": "'aayiz 'ahwa mazboot, law samaht",
+						"english": "I want a medium sweet coffee, please"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عايز قهوة مظبوط لو سمحت",
+							"arabicTashkeel": "عَايِز قَهْوَة مَظْبُوط لَوْ سَمَحْت",
+							"transliteration": "'aayiz 'ahwa mazboot, law samaht",
+							"english": "I want a medium sweet coffee, please"
+						},
+						"accept": [
+							"عايز قهوة مظبوط لو سمحت",
+							"عايزة قهوة مظبوط لو سمحت",
+							"عايز قهوة مزبوط لو سمحت",
+							"عايزة قهوة مزبوط لو سمحت",
+							"قهوة مظبوط لو سمحت",
+							"قهوة مزبوط لو سمحت",
+							"عايز قهوة لو سمحت",
+							"عايزة قهوة لو سمحت",
+							"قهوة لو سمحت",
+							"عايز قهوة مظبوط",
+							"عايزة قهوة مظبوط",
+							"قهوة مظبوط"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "23c2fe9e6a4ea9f6",
+							"text": "عَايِز قَهْوَة مَظْبُوط لَوْ سَمَحْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "97fbe27945a0d5c2",
+							"text": "عَايِز قَهْوَة مَظْبُوط لَوْ سَمَحْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a9c61f2d8126e916",
+							"text": "It means: I want a medium sweet coffee, please.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "edd8cf8b1e63fc79",
+								"text": "عَايِز",
+								"lang": "ar"
+							},
+							{
+								"clip": "109486ca4588257c",
+								"text": "قَهْوَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "d09d11ab21daa714",
+								"text": "مَظْبُوط",
+								"lang": "ar"
+							},
+							{
+								"clip": "70b823b5ec75cb8c",
+								"text": "لَوْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "ce2e34061adb8ce8",
+								"text": "سَمَحْت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c63250a3f3b7e753",
+								"text": "I want coffee, medium sweet, please.",
+								"lang": "en"
+							},
+							{
+								"clip": "97fbe27945a0d5c2",
+								"text": "عَايِز قَهْوَة مَظْبُوط لَوْ سَمَحْت",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Before you pay",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "fd75c4068fa0e1c6",
+							"text": "To ask the price, one word is enough.",
+							"lang": "en"
+						},
+						{
+							"clip": "7f8604d1ebe1b749",
+							"text": "بِكَام؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بكام؟",
+						"arabicTashkeel": "بِكَام؟",
+						"transliteration": "bikaam?",
+						"english": "how much is it?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بكام؟",
+							"arabicTashkeel": "بِكَام؟",
+							"transliteration": "bikaam?",
+							"english": "how much is it?"
+						},
+						"accept": [
+							"بكام؟",
+							"بكم",
+							"كام",
+							"ده بكام",
+							"بكام ده",
+							"القهوة بكام",
+							"بكام القهوة",
+							"الحساب كام"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7f8604d1ebe1b749",
+							"text": "بِكَام؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8776a66c2e6dbe85",
+							"text": "بِكَام؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "59fe16537de22c49",
+							"text": "It means: how much is it?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "e8d656b46088b5a7",
+								"text": "The second half is long.",
+								"lang": "en"
+							},
+							{
+								"clip": "8776a66c2e6dbe85",
+								"text": "بِكَام؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9e18bcca77aee8ca",
+							"text": "And when he brings your coffee, thank him.",
+							"lang": "en"
+						},
+						{
+							"clip": "60fb6d356f39f81d",
+							"text": "شُكْرًا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شكرا",
+						"arabicTashkeel": "شُكْرًا",
+						"transliteration": "shukran",
+						"english": "thank you"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شكرا",
+							"arabicTashkeel": "شُكْرًا",
+							"transliteration": "shukran",
+							"english": "thank you"
+						},
+						"accept": [
+							"شكرا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "60fb6d356f39f81d",
+							"text": "شُكْرًا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "413a179c133b3dcb",
+							"text": "شُكْرًا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e593696511b74bc4",
+							"text": "It means: thank you.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0d0ebb55dbb435fd",
+							"text": "Here comes the waiter. His name is Hassan. Listen to what he asks you.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "d33cd379a4684bf0",
+							"text": "تِشْرَب إِيه؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Hassan",
+					"phrase": {
+						"arabic": "تشرب إيه؟",
+						"arabicTashkeel": "تِشْرَب إِيه؟",
+						"transliteration": "tishrab eh?",
+						"english": "what will you drink? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "07302834ecafa370",
+							"text": "He's asking what you'll drink. Give him your order.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عايز قهوة مظبوط لو سمحت",
+						"arabicTashkeel": "عَايِز قَهْوَة مَظْبُوط لَوْ سَمَحْت",
+						"transliteration": "'aayiz 'ahwa mazboot, law samaht",
+						"english": "I want a medium sweet coffee, please"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عايز قهوة مظبوط لو سمحت",
+							"arabicTashkeel": "عَايِز قَهْوَة مَظْبُوط لَوْ سَمَحْت",
+							"transliteration": "'aayiz 'ahwa mazboot, law samaht",
+							"english": "I want a medium sweet coffee, please"
+						},
+						"accept": [
+							"عايز قهوة مظبوط لو سمحت",
+							"عايزة قهوة مظبوط لو سمحت",
+							"عايز قهوة مزبوط لو سمحت",
+							"عايزة قهوة مزبوط لو سمحت",
+							"قهوة مظبوط لو سمحت",
+							"قهوة مزبوط لو سمحت",
+							"عايز قهوة لو سمحت",
+							"عايزة قهوة لو سمحت",
+							"قهوة لو سمحت",
+							"عايز قهوة مظبوط",
+							"عايزة قهوة مظبوط",
+							"قهوة مظبوط"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "23c2fe9e6a4ea9f6",
+							"text": "عَايِز قَهْوَة مَظْبُوط لَوْ سَمَحْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "97fbe27945a0d5c2",
+							"text": "عَايِز قَهْوَة مَظْبُوط لَوْ سَمَحْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a9c61f2d8126e916",
+							"text": "It means: I want a medium sweet coffee, please.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "edd8cf8b1e63fc79",
+								"text": "عَايِز",
+								"lang": "ar"
+							},
+							{
+								"clip": "109486ca4588257c",
+								"text": "قَهْوَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "d09d11ab21daa714",
+								"text": "مَظْبُوط",
+								"lang": "ar"
+							},
+							{
+								"clip": "70b823b5ec75cb8c",
+								"text": "لَوْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "ce2e34061adb8ce8",
+								"text": "سَمَحْت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c63250a3f3b7e753",
+								"text": "I want coffee, medium sweet, please.",
+								"lang": "en"
+							},
+							{
+								"clip": "97fbe27945a0d5c2",
+								"text": "عَايِز قَهْوَة مَظْبُوط لَوْ سَمَحْت",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "At the café",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "bc74a2e199bbad7c",
+							"text": "Now it's the real thing. Hassan will talk to you, and you answer in your own words. Order your coffee, ask how much it is, and thank him. If you get stuck, say, help. Here he comes.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "A small, friendly café in Cairo. The customer has just sat down and wants a coffee.",
+				"studentRole": "a customer",
+				"otherRole": "Hassan, the waiter",
+				"partner": "Hassan",
+				"partnerGender": "m",
+				"goalEnglish": "Order a drink, ask how much it costs, and thank the waiter.",
+				"missions": [
+					{
+						"text": "Order a drink",
+						"phrase": {
+							"arabic": "عايز قهوة مظبوط لو سمحت",
+							"arabicTashkeel": "عَايِز قَهْوَة مَظْبُوط لَوْ سَمَحْت",
+							"transliteration": "'aayiz 'ahwa mazboot, law samaht",
+							"english": "I want a medium sweet coffee, please"
+						},
+						"hint": {
+							"clip": "23c2fe9e6a4ea9f6",
+							"text": "عَايِز قَهْوَة مَظْبُوط لَوْ سَمَحْت",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask how much it costs",
+						"phrase": {
+							"arabic": "بكام؟",
+							"arabicTashkeel": "بِكَام؟",
+							"transliteration": "bikaam?",
+							"english": "how much is it?"
+						},
+						"hint": {
+							"clip": "7f8604d1ebe1b749",
+							"text": "بِكَام؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say thank you",
+						"phrase": {
+							"arabic": "شكرا",
+							"arabicTashkeel": "شُكْرًا",
+							"transliteration": "shukran",
+							"english": "thank you"
+						},
+						"hint": {
+							"clip": "60fb6d356f39f81d",
+							"text": "شُكْرًا",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

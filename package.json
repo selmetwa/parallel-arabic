@@ -30,6 +30,7 @@
     "reassemble:lessons-v2": "vite-node scripts/reassemble-lessons-v2.ts",
     "build:speaking": "vite-node scripts/build-speaking-v2.ts",
     "build:guided": "vite-node scripts/build-guided.ts",
+    "check:voice": "vite-node scripts/check-voice.ts",
     "upload:guided": "vite-node scripts/upload-guided-audio.ts",
     "seed:wotd:dry": "vite-node scripts/seed-word-of-the-day.ts --dry-run",
     "upload:lessons": "vite-node scripts/upload-lessons-to-storage.ts",

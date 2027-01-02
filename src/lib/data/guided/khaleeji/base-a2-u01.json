@@ -1,0 +1,1855 @@
+{
+	"topicId": "base-a2-u01",
+	"dialect": "khaleeji",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Waking up",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "e0fdad90eb00d1cb",
+							"text": "You've just moved into a shared flat in Dubai. There's one bathroom, and your flatmate Amna likes a plan. So today, you'll talk about your day.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "da5f00b00d1d5762",
+							"text": "I wake up. This one is pure Gulf.",
+							"lang": "en"
+						},
+						{
+							"clip": "cfe0fb1e16701ea9",
+							"text": "أَنَشّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أنش",
+						"arabicTashkeel": "أَنَشّ",
+						"transliteration": "anishsh",
+						"english": "I wake up"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أنش",
+							"arabicTashkeel": "أَنَشّ",
+							"transliteration": "anishsh",
+							"english": "I wake up"
+						},
+						"accept": [
+							"أنش",
+							"انش",
+							"اقوم",
+							"اصحى"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "cfe0fb1e16701ea9",
+							"text": "أَنَشّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c1f8e797f6c4d58f",
+							"text": "أَنَشّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b5dd349bf818c5a5",
+							"text": "It means: I wake up.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "65da7ecf715f2c36",
+								"text": "It ends in a long, strong SH, as in, hush.",
+								"lang": "en"
+							},
+							{
+								"clip": "c1f8e797f6c4d58f",
+								"text": "أَنَشّ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "158db84c7e0e681d",
+							"text": "Waking up is one thing. Getting out of bed is another. I get up.",
+							"lang": "en"
+						},
+						{
+							"clip": "780d502e17e003d1",
+							"text": "أَقوم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أقوم",
+						"arabicTashkeel": "أَقوم",
+						"transliteration": "agoom",
+						"english": "I get up"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أقوم",
+							"arabicTashkeel": "أَقوم",
+							"transliteration": "agoom",
+							"english": "I get up"
+						},
+						"accept": [
+							"أقوم",
+							"اقوم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "780d502e17e003d1",
+							"text": "أَقوم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c23961900b3027ca",
+							"text": "أَقوم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8aab3c0740f1e102",
+							"text": "It means: I get up.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "0e94fb3c7a51823e",
+								"text": "A short A, a hard G, and a long O.",
+								"lang": "en"
+							},
+							{
+								"clip": "c23961900b3027ca",
+								"text": "أَقوم",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7b5ecabf805dfe1e",
+							"text": "Do you hear how both start with an A?",
+							"lang": "en"
+						},
+						{
+							"clip": "cfe0fb1e16701ea9",
+							"text": "أَنَشّ",
+							"lang": "ar"
+						},
+						{
+							"clip": "780d502e17e003d1",
+							"text": "أَقوم",
+							"lang": "ar"
+						},
+						{
+							"clip": "4a72bfa216b08126",
+							"text": "In Gulf Arabic, that A is all you need for, I.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أقوم",
+						"arabicTashkeel": "أَقوم",
+						"transliteration": "agoom",
+						"english": "I get up"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7d940ca697167404",
+							"text": "At seven.",
+							"lang": "en"
+						},
+						{
+							"clip": "4b65512c3ca469d9",
+							"text": "السّاعَة سَبْع",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الساعة سبع",
+						"arabicTashkeel": "السّاعَة سَبْع",
+						"transliteration": "is-saa3a sab3",
+						"english": "at seven"
+					},
+					"note": {
+						"letter": "ع",
+						"text": "Squeeze low in your throat, near the end"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الساعة سبع",
+							"arabicTashkeel": "السّاعَة سَبْع",
+							"transliteration": "is-saa3a sab3",
+							"english": "at seven"
+						},
+						"accept": [
+							"الساعة سبع",
+							"الساعة سبع",
+							"الساعة سبعة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4b65512c3ca469d9",
+							"text": "السّاعَة سَبْع",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "704b5072b72d5c84",
+							"text": "السّاعَة سَبْع",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0328740e2b947ba8",
+							"text": "It means: at seven.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d2f91eb932db0c9e",
+								"text": "السّاعَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "935c257046130f85",
+								"text": "سَبْع",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4555e907e034e617",
+							"text": "So how do you say, I wake up at seven?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أنش الساعة سبع",
+						"arabicTashkeel": "أَنَشّ السّاعَة سَبْع",
+						"transliteration": "anishsh is-saa3a sab3",
+						"english": "I wake up at seven"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أنش الساعة سبع",
+							"arabicTashkeel": "أَنَشّ السّاعَة سَبْع",
+							"transliteration": "anishsh is-saa3a sab3",
+							"english": "I wake up at seven"
+						},
+						"accept": [
+							"أنش الساعة سبع",
+							"انش الساعة سبع",
+							"انش الساعة سبعة",
+							"اقوم الساعة سبع",
+							"اقوم الساعة سبعة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "1c1a175c0fb78cce",
+							"text": "أَنَشّ السّاعَة سَبْع",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a4bd61eeb6d4741d",
+							"text": "أَنَشّ السّاعَة سَبْع",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a97d6f31943b3d2a",
+							"text": "It means: I wake up at seven.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "cfe0fb1e16701ea9",
+								"text": "أَنَشّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "d2f91eb932db0c9e",
+								"text": "السّاعَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "935c257046130f85",
+								"text": "سَبْع",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "2459e57e8c5e07ba",
+								"text": "I wake up, and then, at seven.",
+								"lang": "en"
+							},
+							{
+								"clip": "a4bd61eeb6d4741d",
+								"text": "أَنَشّ السّاعَة سَبْع",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The morning",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "b935f71822f07e24",
+							"text": "I eat.",
+							"lang": "en"
+						},
+						{
+							"clip": "c053d3e3e631a078",
+							"text": "آكُل",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "آكل",
+						"arabicTashkeel": "آكُل",
+						"transliteration": "aakul",
+						"english": "I eat"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "آكل",
+							"arabicTashkeel": "آكُل",
+							"transliteration": "aakul",
+							"english": "I eat"
+						},
+						"accept": [
+							"آكل",
+							"اكل",
+							"آكل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c053d3e3e631a078",
+							"text": "آكُل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9dd051fc0e95906f",
+							"text": "آكُل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3475737781a272ec",
+							"text": "It means: I eat.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "acd401070c06bd26",
+							"text": "Breakfast. This is another Gulf word.",
+							"lang": "en"
+						},
+						{
+							"clip": "2d806b9d0eec5daf",
+							"text": "رْيوق",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ريوق",
+						"arabicTashkeel": "رْيوق",
+						"transliteration": "ryoog",
+						"english": "breakfast"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ريوق",
+							"arabicTashkeel": "رْيوق",
+							"transliteration": "ryoog",
+							"english": "breakfast"
+						},
+						"accept": [
+							"ريوق",
+							"ريوق",
+							"الريوق"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2d806b9d0eec5daf",
+							"text": "رْيوق",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7fc2406faf5e0cfa",
+							"text": "رْيوق",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "bfe3472b4a20a61c",
+							"text": "It means: breakfast.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "265b97100aa09f66",
+								"text": "Press the R and the Y together, then a long O and a hard G.",
+								"lang": "en"
+							},
+							{
+								"clip": "7fc2406faf5e0cfa",
+								"text": "رْيوق",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0745503ba7378615",
+							"text": "Now put them together. I eat breakfast.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "آكل ريوق",
+						"arabicTashkeel": "آكُل رْيوق",
+						"transliteration": "aakul ryoog",
+						"english": "I eat breakfast"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "آكل ريوق",
+							"arabicTashkeel": "آكُل رْيوق",
+							"transliteration": "aakul ryoog",
+							"english": "I eat breakfast"
+						},
+						"accept": [
+							"آكل ريوق",
+							"اكل ريوق",
+							"آكل ريوق",
+							"اكل ريوك",
+							"اكل فطور"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "82b6da491d77a532",
+							"text": "آكُل رْيوق",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ee1dfc6d58b1607c",
+							"text": "آكُل رْيوق",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3bf0ac340f588360",
+							"text": "It means: I eat breakfast.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c053d3e3e631a078",
+								"text": "آكُل",
+								"lang": "ar"
+							},
+							{
+								"clip": "2d806b9d0eec5daf",
+								"text": "رْيوق",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "bb37fae0dad735b3",
+								"text": "I eat, and then, breakfast.",
+								"lang": "en"
+							},
+							{
+								"clip": "ee1dfc6d58b1607c",
+								"text": "آكُل رْيوق",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4224d8569e99de34",
+							"text": "I drink tea.",
+							"lang": "en"
+						},
+						{
+							"clip": "e6bbfa2a24de0393",
+							"text": "أَشْرَب شاي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أشرب شاي",
+						"arabicTashkeel": "أَشْرَب شاي",
+						"transliteration": "ashrab chaay",
+						"english": "I drink tea"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أشرب شاي",
+							"arabicTashkeel": "أَشْرَب شاي",
+							"transliteration": "ashrab chaay",
+							"english": "I drink tea"
+						},
+						"accept": [
+							"أشرب شاي",
+							"اشرب شاي",
+							"اشرب جاي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e6bbfa2a24de0393",
+							"text": "أَشْرَب شاي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2ba5069b865ac175",
+							"text": "أَشْرَب شاي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fc6d2813efca4543",
+							"text": "It means: I drink tea.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ce3b89ed98535da5",
+								"text": "أَشْرَب",
+								"lang": "ar"
+							},
+							{
+								"clip": "73de40193ae1242e",
+								"text": "شاي",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f1aedb95ce4ff103",
+							"text": "In the Gulf, the favorite is tea with milk, sugar, and a little cardamom. Nobody can stop at one.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Work, and back again",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "7292d4baccc18b70",
+							"text": "Work.",
+							"lang": "en"
+						},
+						{
+							"clip": "72378961c80612bb",
+							"text": "الشُّغْل",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الشغل",
+						"arabicTashkeel": "الشُّغْل",
+						"transliteration": "ish-shughl",
+						"english": "work"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الشغل",
+							"arabicTashkeel": "الشُّغْل",
+							"transliteration": "ish-shughl",
+							"english": "work"
+						},
+						"accept": [
+							"الشغل",
+							"الشغل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "72378961c80612bb",
+							"text": "الشُّغْل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6f2b76b9a8f409ce",
+							"text": "الشُّغْل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f89ca15aa890db7e",
+							"text": "It means: work.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "1786e3075ea21645",
+								"text": "It starts with a strong SH, and there's a light gargle in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "6f2b76b9a8f409ce",
+								"text": "الشُّغْل",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "21f56cc49928abd4",
+							"text": "I go to work.",
+							"lang": "en"
+						},
+						{
+							"clip": "51a4db3bd93a5181",
+							"text": "أَروح الشُّغْل",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أروح الشغل",
+						"arabicTashkeel": "أَروح الشُّغْل",
+						"transliteration": "aroo7 ish-shughl",
+						"english": "I go to work"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أروح الشغل",
+							"arabicTashkeel": "أَروح الشُّغْل",
+							"transliteration": "aroo7 ish-shughl",
+							"english": "I go to work"
+						},
+						"accept": [
+							"أروح الشغل",
+							"اروح الشغل",
+							"اروح للشغل",
+							"اروح الدوام"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "51a4db3bd93a5181",
+							"text": "أَروح الشُّغْل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8868c8dbce4a4d01",
+							"text": "أَروح الشُّغْل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "64ab3a518d395046",
+							"text": "It means: I go to work.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1a247f4f6eb4cc56",
+								"text": "أَروح",
+								"lang": "ar"
+							},
+							{
+								"clip": "72378961c80612bb",
+								"text": "الشُّغْل",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "70376a2231ba68dc",
+							"text": "And the best part of the day. I go back home.",
+							"lang": "en"
+						},
+						{
+							"clip": "bd9b7c7be17405af",
+							"text": "أَرْجَع الْبيت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أرجع البيت",
+						"arabicTashkeel": "أَرْجَع الْبيت",
+						"transliteration": "arja3 il-beet",
+						"english": "I go back home"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أرجع البيت",
+							"arabicTashkeel": "أَرْجَع الْبيت",
+							"transliteration": "arja3 il-beet",
+							"english": "I go back home"
+						},
+						"accept": [
+							"أرجع البيت",
+							"ارجع البيت",
+							"ارجع للبيت",
+							"ارد البيت",
+							"اريع البيت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "bd9b7c7be17405af",
+							"text": "أَرْجَع الْبيت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "35a686338feb9150",
+							"text": "أَرْجَع الْبيت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e02d93be4e10f3e5",
+							"text": "It means: I go back home.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "91e7ffdcc3c3cb76",
+								"text": "أَرْجَع",
+								"lang": "ar"
+							},
+							{
+								"clip": "13dac92f7a306e5b",
+								"text": "الْبيت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "dffc69f7138dbb61",
+								"text": "I go back, and then, the house.",
+								"lang": "en"
+							},
+							{
+								"clip": "35a686338feb9150",
+								"text": "أَرْجَع الْبيت",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "57c289c91ee4356a",
+							"text": "What does this mean, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "e25d665aa053a932",
+							"text": "أَتْغَدّى",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أتغدى",
+						"arabicTashkeel": "أَتْغَدّى",
+						"transliteration": "atghadda",
+						"english": "I have lunch"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "أتغدى",
+							"arabicTashkeel": "أَتْغَدّى",
+							"transliteration": "atghadda",
+							"english": "I have lunch"
+						},
+						"accept": [
+							"i have lunch",
+							"i eat lunch",
+							"have lunch",
+							"lunch"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e25d665aa053a932",
+							"text": "أَتْغَدّى",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "386deb70f3fb7cce",
+							"text": "أَتْغَدّى",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cbe4d2604e787cfe",
+							"text": "It means: I have lunch.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "cb17e88000cdc527",
+							"text": "Many families eat their big meal in the afternoon, when everyone is back. So lunch at four is quite normal.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The evening",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "9efff7fd7dbd5612",
+							"text": "I have dinner.",
+							"lang": "en"
+						},
+						{
+							"clip": "ac9deb5a9f4496d0",
+							"text": "أَتْعَشّى",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أتعشى",
+						"arabicTashkeel": "أَتْعَشّى",
+						"transliteration": "at3ashsha",
+						"english": "I have dinner"
+					},
+					"note": {
+						"letter": "ع",
+						"text": "A squeeze in the throat, right after the t"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أتعشى",
+							"arabicTashkeel": "أَتْعَشّى",
+							"transliteration": "at3ashsha",
+							"english": "I have dinner"
+						},
+						"accept": [
+							"أتعشى",
+							"اتعشى",
+							"اتعشا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ac9deb5a9f4496d0",
+							"text": "أَتْعَشّى",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "79d0322efb32315f",
+							"text": "أَتْعَشّى",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2d5e6a3094010896",
+							"text": "It means: I have dinner.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "e1fc5d5b1ffc61b6",
+								"text": "Take it slowly.",
+								"lang": "en"
+							},
+							{
+								"clip": "79d0322efb32315f",
+								"text": "أَتْعَشّى",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6e165b6952bd85f7",
+							"text": "I watch TV.",
+							"lang": "en"
+						},
+						{
+							"clip": "08f09af8762e8819",
+							"text": "أَشوف تِلِفِزْيون",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أشوف تلفزيون",
+						"arabicTashkeel": "أَشوف تِلِفِزْيون",
+						"transliteration": "ashoof tilifizyoon",
+						"english": "I watch TV"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أشوف تلفزيون",
+							"arabicTashkeel": "أَشوف تِلِفِزْيون",
+							"transliteration": "ashoof tilifizyoon",
+							"english": "I watch TV"
+						},
+						"accept": [
+							"أشوف تلفزيون",
+							"اشوف تلفزيون"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "08f09af8762e8819",
+							"text": "أَشوف تِلِفِزْيون",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4a2c8b35804954eb",
+							"text": "أَشوف تِلِفِزْيون",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f78f1c36dbd69209",
+							"text": "It means: I watch TV.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c5f1338444fd0e6e",
+								"text": "أَشوف",
+								"lang": "ar"
+							},
+							{
+								"clip": "c232045bf4fb28de",
+								"text": "تِلِفِزْيون",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e43c8db721d8b683",
+								"text": "The second word is close to the English.",
+								"lang": "en"
+							},
+							{
+								"clip": "4a2c8b35804954eb",
+								"text": "أَشوف تِلِفِزْيون",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ae4e2f2de5525a2b",
+							"text": "I sleep.",
+							"lang": "en"
+						},
+						{
+							"clip": "69c200e1d8675add",
+							"text": "أَنام",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أنام",
+						"arabicTashkeel": "أَنام",
+						"transliteration": "anaam",
+						"english": "I sleep"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أنام",
+							"arabicTashkeel": "أَنام",
+							"transliteration": "anaam",
+							"english": "I sleep"
+						},
+						"accept": [
+							"أنام",
+							"انام"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "69c200e1d8675add",
+							"text": "أَنام",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cd64bc1d9117b10a",
+							"text": "أَنام",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f22ffc7d36e09fdd",
+							"text": "It means: I sleep.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8aaa8c95398df2fa",
+							"text": "Amna goes to bed at ten. How would you say, I sleep at ten?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أنام الساعة عشر",
+						"arabicTashkeel": "أَنام السّاعَة عَشْر",
+						"transliteration": "anaam is-saa3a 3ashr",
+						"english": "I sleep at ten"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أنام الساعة عشر",
+							"arabicTashkeel": "أَنام السّاعَة عَشْر",
+							"transliteration": "anaam is-saa3a 3ashr",
+							"english": "I sleep at ten"
+						},
+						"accept": [
+							"أنام الساعة عشر",
+							"انام الساعة عشر",
+							"انام الساعة عشرة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "3c77c27db5d58bad",
+							"text": "أَنام السّاعَة عَشْر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d9dea847fddc91ae",
+							"text": "أَنام السّاعَة عَشْر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4d9aa6752b371e4b",
+							"text": "It means: I sleep at ten.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "69c200e1d8675add",
+								"text": "أَنام",
+								"lang": "ar"
+							},
+							{
+								"clip": "d2f91eb932db0c9e",
+								"text": "السّاعَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "c839563196758b0b",
+								"text": "عَشْر",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "edc8c2dbafc2b3f2",
+								"text": "I sleep, the hour, ten.",
+								"lang": "en"
+							},
+							{
+								"clip": "d9dea847fddc91ae",
+								"text": "أَنام السّاعَة عَشْر",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "And then",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "ebdc356c50911738",
+							"text": "And then. This little word turns a list into a story.",
+							"lang": "en"
+						},
+						{
+							"clip": "e8506c73f0107a46",
+							"text": "وْبَعْدين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "وبعدين",
+						"arabicTashkeel": "وْبَعْدين",
+						"transliteration": "w-ba3dain",
+						"english": "and then"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "وبعدين",
+							"arabicTashkeel": "وْبَعْدين",
+							"transliteration": "w-ba3dain",
+							"english": "and then"
+						},
+						"accept": [
+							"وبعدين",
+							"وبعدين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e8506c73f0107a46",
+							"text": "وْبَعْدين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "759ce895d7b6da93",
+							"text": "وْبَعْدين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b71b104d1e6714b8",
+							"text": "It means: and then.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8b58e30b02b39a1e",
+							"text": "I drink tea, and then I go to work.",
+							"lang": "en"
+						},
+						{
+							"clip": "06cbb7168fcbc5c3",
+							"text": "أَشْرَب شاي وْبَعْدين أَروح الشُّغْل",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أشرب شاي وبعدين أروح الشغل",
+						"arabicTashkeel": "أَشْرَب شاي وْبَعْدين أَروح الشُّغْل",
+						"transliteration": "ashrab chaay w-ba3dain aroo7 ish-shughl",
+						"english": "I drink tea and then I go to work"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أشرب شاي وبعدين أروح الشغل",
+							"arabicTashkeel": "أَشْرَب شاي وْبَعْدين أَروح الشُّغْل",
+							"transliteration": "ashrab chaay w-ba3dain aroo7 ish-shughl",
+							"english": "I drink tea and then I go to work"
+						},
+						"accept": [
+							"أشرب شاي وبعدين أروح الشغل",
+							"اشرب شاي وبعدين اروح الشغل",
+							"اشرب شاي وبعدين اروح للشغل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "06cbb7168fcbc5c3",
+							"text": "أَشْرَب شاي وْبَعْدين أَروح الشُّغْل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "080af8887f9d6d74",
+							"text": "أَشْرَب شاي وْبَعْدين أَروح الشُّغْل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e246ff103f5ff5fc",
+							"text": "It means: I drink tea and then I go to work.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ce3b89ed98535da5",
+								"text": "أَشْرَب",
+								"lang": "ar"
+							},
+							{
+								"clip": "73de40193ae1242e",
+								"text": "شاي",
+								"lang": "ar"
+							},
+							{
+								"clip": "e8506c73f0107a46",
+								"text": "وْبَعْدين",
+								"lang": "ar"
+							},
+							{
+								"clip": "1a247f4f6eb4cc56",
+								"text": "أَروح",
+								"lang": "ar"
+							},
+							{
+								"clip": "72378961c80612bb",
+								"text": "الشُّغْل",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ca04dd18b7416ded",
+								"text": "Tea first. Then, and then. Then work.",
+								"lang": "en"
+							},
+							{
+								"clip": "080af8887f9d6d74",
+								"text": "أَشْرَب شاي وْبَعْدين أَروح الشُّغْل",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "58976bb853ccadd4",
+							"text": "Now say it from memory.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أشرب شاي وبعدين أروح الشغل",
+						"arabicTashkeel": "أَشْرَب شاي وْبَعْدين أَروح الشُّغْل",
+						"transliteration": "ashrab chaay w-ba3dain aroo7 ish-shughl",
+						"english": "I drink tea and then I go to work"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أشرب شاي وبعدين أروح الشغل",
+							"arabicTashkeel": "أَشْرَب شاي وْبَعْدين أَروح الشُّغْل",
+							"transliteration": "ashrab chaay w-ba3dain aroo7 ish-shughl",
+							"english": "I drink tea and then I go to work"
+						},
+						"accept": [
+							"أشرب شاي وبعدين أروح الشغل",
+							"اشرب شاي وبعدين اروح الشغل",
+							"اشرب شاي وبعدين اروح للشغل"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "06cbb7168fcbc5c3",
+							"text": "أَشْرَب شاي وْبَعْدين أَروح الشُّغْل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "080af8887f9d6d74",
+							"text": "أَشْرَب شاي وْبَعْدين أَروح الشُّغْل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e246ff103f5ff5fc",
+							"text": "It means: I drink tea and then I go to work.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ce3b89ed98535da5",
+								"text": "أَشْرَب",
+								"lang": "ar"
+							},
+							{
+								"clip": "73de40193ae1242e",
+								"text": "شاي",
+								"lang": "ar"
+							},
+							{
+								"clip": "e8506c73f0107a46",
+								"text": "وْبَعْدين",
+								"lang": "ar"
+							},
+							{
+								"clip": "1a247f4f6eb4cc56",
+								"text": "أَروح",
+								"lang": "ar"
+							},
+							{
+								"clip": "72378961c80612bb",
+								"text": "الشُّغْل",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "459648061da394f2",
+								"text": "I drink tea, and then, I go to work.",
+								"lang": "en"
+							},
+							{
+								"clip": "e8506c73f0107a46",
+								"text": "وْبَعْدين",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Who gets the bathroom?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "938b295fafeee792",
+							"text": "Amna has a pen and a piece of paper. She's making a schedule.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "3f0a8ad899a49c36",
+							"text": "أَنا أَنَشّ السّاعَة سِتّ",
+							"lang": "ar"
+						}
+					],
+					"who": "Amna",
+					"phrase": {
+						"arabic": "أنا أنش الساعة ست",
+						"arabicTashkeel": "أَنا أَنَشّ السّاعَة سِتّ",
+						"transliteration": "ana anishsh is-saa3a sitt",
+						"english": "I wake up at six"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2deaa54d3420d369",
+							"text": "What time does she wake up, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أنا أنش الساعة ست",
+						"arabicTashkeel": "أَنا أَنَشّ السّاعَة سِتّ",
+						"transliteration": "ana anishsh is-saa3a sitt",
+						"english": "I wake up at six"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "أنا أنش الساعة ست",
+							"arabicTashkeel": "أَنا أَنَشّ السّاعَة سِتّ",
+							"transliteration": "ana anishsh is-saa3a sitt",
+							"english": "I wake up at six"
+						},
+						"accept": [
+							"six",
+							"at six",
+							"6",
+							"six o'clock",
+							"she wakes up at six"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a55beeb1f6163a06",
+							"text": "أَنا أَنَشّ السّاعَة سِتّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8bd2860d32852a50",
+							"text": "أَنا أَنَشّ السّاعَة سِتّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f773b2bde61ede52",
+							"text": "It means: I wake up at six.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bb04b57a4be7504d",
+							"text": "مِتى تْنَشّ؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Amna",
+					"phrase": {
+						"arabic": "متى تنش؟",
+						"arabicTashkeel": "مِتى تْنَشّ؟",
+						"transliteration": "mita tnishsh?",
+						"english": "when do you wake up? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4df2007cb28173b4",
+							"text": "Tell her seven.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أنش الساعة سبع",
+						"arabicTashkeel": "أَنَشّ السّاعَة سَبْع",
+						"transliteration": "anishsh is-saa3a sab3",
+						"english": "I wake up at seven"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أنش الساعة سبع",
+							"arabicTashkeel": "أَنَشّ السّاعَة سَبْع",
+							"transliteration": "anishsh is-saa3a sab3",
+							"english": "I wake up at seven"
+						},
+						"accept": [
+							"أنش الساعة سبع",
+							"انش الساعة سبع",
+							"انش الساعة سبعة",
+							"اقوم الساعة سبع",
+							"اقوم الساعة سبعة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "1c1a175c0fb78cce",
+							"text": "أَنَشّ السّاعَة سَبْع",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a4bd61eeb6d4741d",
+							"text": "أَنَشّ السّاعَة سَبْع",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a97d6f31943b3d2a",
+							"text": "It means: I wake up at seven.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "cfe0fb1e16701ea9",
+								"text": "أَنَشّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "d2f91eb932db0c9e",
+								"text": "السّاعَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "935c257046130f85",
+								"text": "سَبْع",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c81fe2101fe2446b",
+								"text": "I wake up, at seven.",
+								"lang": "en"
+							},
+							{
+								"clip": "4b65512c3ca469d9",
+								"text": "السّاعَة سَبْع",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "03b71a3fa42758e9",
+							"text": "شو تْسَوّي الْمَسا؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Amna",
+					"phrase": {
+						"arabic": "شو تسوي المسا؟",
+						"arabicTashkeel": "شو تْسَوّي الْمَسا؟",
+						"transliteration": "shu tsawwi l-masa?",
+						"english": "what do you do in the evening? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c3becdeec78ff97c",
+							"text": "Say you have dinner.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أتعشى",
+						"arabicTashkeel": "أَتْعَشّى",
+						"transliteration": "at3ashsha",
+						"english": "I have dinner"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أتعشى",
+							"arabicTashkeel": "أَتْعَشّى",
+							"transliteration": "at3ashsha",
+							"english": "I have dinner"
+						},
+						"accept": [
+							"أتعشى",
+							"اتعشى",
+							"اتعشا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "ac9deb5a9f4496d0",
+							"text": "أَتْعَشّى",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "79d0322efb32315f",
+							"text": "أَتْعَشّى",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2d5e6a3094010896",
+							"text": "It means: I have dinner.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "efcedaa3aec29473",
+								"text": "It starts with an A and a T, then the squeeze.",
+								"lang": "en"
+							},
+							{
+								"clip": "79d0322efb32315f",
+								"text": "أَتْعَشّى",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e4a8053be7a76c48",
+							"text": "Now ask her a question. When do you sleep?",
+							"lang": "en"
+						},
+						{
+							"clip": "bfb0c35b8089e497",
+							"text": "مِتى تْنامين؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "متى تنامين؟",
+						"arabicTashkeel": "مِتى تْنامين؟",
+						"transliteration": "mita tnaameen?",
+						"english": "when do you sleep? (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "متى تنامين؟",
+							"arabicTashkeel": "مِتى تْنامين؟",
+							"transliteration": "mita tnaameen?",
+							"english": "when do you sleep? (to a woman)"
+						},
+						"accept": [
+							"متى تنامين؟",
+							"متى تنامين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "bfb0c35b8089e497",
+							"text": "مِتى تْنامين؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "faa936671d6e4995",
+							"text": "مِتى تْنامين؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b0c3efaa1dfeb3ea",
+							"text": "It means: when do you sleep, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3691a7e4167be6c6",
+								"text": "مِتى",
+								"lang": "ar"
+							},
+							{
+								"clip": "36b5878c5a1b8d59",
+								"text": "تْنامين؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "51a14a9d70a0e529",
+								"text": "When, and then, you sleep, with the long ending for a woman.",
+								"lang": "en"
+							},
+							{
+								"clip": "faa936671d6e4995",
+								"text": "مِتى تْنامين؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0a239565e9ed2b1c",
+							"text": "أَنام السّاعَة عَشْر",
+							"lang": "ar"
+						}
+					],
+					"who": "Amna",
+					"phrase": {
+						"arabic": "أنام الساعة عشر",
+						"arabicTashkeel": "أَنام السّاعَة عَشْر",
+						"transliteration": "anaam is-saa3a 3ashr",
+						"english": "I sleep at ten"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fdc8ac575e5a7f0c",
+							"text": "وْيوم السَّبْت؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Amna",
+					"phrase": {
+						"arabic": "ويوم السبت؟",
+						"arabicTashkeel": "وْيوم السَّبْت؟",
+						"transliteration": "w-yoom is-sabt?",
+						"english": "and on Saturday?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b8143cf94629f323",
+							"text": "Say you see your friends.",
+							"lang": "en"
+						},
+						{
+							"clip": "a46bb293c4c73527",
+							"text": "أَشوف رَبْعي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أشوف ربعي",
+						"arabicTashkeel": "أَشوف رَبْعي",
+						"transliteration": "ashoof rab3i",
+						"english": "I see my friends"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أشوف ربعي",
+							"arabicTashkeel": "أَشوف رَبْعي",
+							"transliteration": "ashoof rab3i",
+							"english": "I see my friends"
+						},
+						"accept": [
+							"أشوف ربعي",
+							"اشوف ربعي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a46bb293c4c73527",
+							"text": "أَشوف رَبْعي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bab1d243434f1199",
+							"text": "أَشوف رَبْعي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "74ebe413f0e1c5b8",
+							"text": "It means: I see my friends.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c5f1338444fd0e6e",
+								"text": "أَشوف",
+								"lang": "ar"
+							},
+							{
+								"clip": "c4ccdb45ea570e0a",
+								"text": "رَبْعي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "cbdc752bc5f9fb3a",
+								"text": "I see, my friends.",
+								"lang": "en"
+							},
+							{
+								"clip": "bab1d243434f1199",
+								"text": "أَشوف رَبْعي",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Planning with Amna",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "2dec0c4c812ec500",
+							"text": "The schedule is nearly done. Now talk it through with her, using your real day.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "ad28ff2f721470ae",
+							"text": "You have two goals. Tell her what time you wake up, and when you go to work. Then tell her about your evening. Say \"help\" if you get stuck.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You just moved into a shared flat in Dubai. Your new flatmate Amna wants to compare routines so you don't fight over the bathroom.",
+				"studentRole": "a new flatmate",
+				"otherRole": "Amna, an early-rising, organised flatmate",
+				"partner": "Amna",
+				"partnerGender": "f",
+				"goalEnglish": "Describe your daily routine and plan around each other.",
+				"missions": [
+					{
+						"text": "Say what time you wake up",
+						"phrase": {
+							"arabic": "أنش الساعة سبع",
+							"arabicTashkeel": "أَنَشّ السّاعَة سَبْع",
+							"transliteration": "anishsh is-saa3a sab3",
+							"english": "I wake up at seven"
+						},
+						"hint": {
+							"clip": "1c1a175c0fb78cce",
+							"text": "أَنَشّ السّاعَة سَبْع",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say when you go to work",
+						"phrase": {
+							"arabic": "أروح الشغل",
+							"arabicTashkeel": "أَروح الشُّغْل",
+							"transliteration": "aroo7 ish-shughl",
+							"english": "I go to work"
+						},
+						"hint": {
+							"clip": "51a4db3bd93a5181",
+							"text": "أَروح الشُّغْل",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Describe your evening",
+						"phrase": {
+							"arabic": "أشوف تلفزيون",
+							"arabicTashkeel": "أَشوف تِلِفِزْيون",
+							"transliteration": "ashoof tilifizyoon",
+							"english": "I watch TV"
+						},
+						"hint": {
+							"clip": "08f09af8762e8819",
+							"text": "أَشوف تِلِفِزْيون",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

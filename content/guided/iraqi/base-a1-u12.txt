@@ -1,0 +1,134 @@
+# base-a1-u12 At Home (A1), guided.
+@partner Abu Laith | m
+
+@phrase beit | الْبيت | il-beet | the house, home | البيت ; بيت
+@phrase ghurfe | غُرْفَة | ghurfa | a room | غرفه
+@phrase bedroom | غُرْفِة النّوم | ghurfat in-noom | the bedroom | غرفة النوم ; غرفه النوم
+@phrase living | الْهول | il-hool | the living room | الهول ; هول ; الصالة
+@phrase matbakh | الْمَطْبَخ | il-matbakh | the kitchen | مطبخ
+@phrase hammam | الْحَمّام | il-7ammaam | the bathroom | حمام
+@phrase where-kitchen | وين الْمَطْبَخ؟ | ween il-matbakh? | where's the kitchen?
+@phrase where-bath | وين الْحَمّام؟ | ween il-7ammaam? | where's the bathroom?
+@phrase where-bedroom | وين غُرْفِة النّوم؟ | ween ghurfat in-noom? | where's the bedroom? | وين غرفة النوم ; وين غرفه النوم
+@phrase takht | سَرير | sareer | a bed
+@phrase tawle | ميز | meez | a table | ميز ; طاولة
+@phrase kirsi | كُرْسي | kursi | a chair
+@phrase kanabaye | قَنَفَة | ganafa | a sofa | قنفة ; قنفه ; كنفة ; جنفة
+@phrase khzane | كَنْتور | kantoor | a wardrobe | كنتور ; قنطور
+@phrase shibbak | شِبّاك | shibbaach | a window | شباك ; شباج ; شباچ
+@phrase fi | أَكو؟ | aku? | is there? | اكو
+@phrase fi-takht | أَكو سَرير؟ | aku sareer? | is there a bed? | اكو سرير
+@phrase fi-table | أَكو ميز بِالْمَطْبَخ؟ | aku meez bil-matbakh? | is there a table in the kitchen? | اكو ميز بالمطبخ
+@phrase in-kitchen | بِالْمَطْبَخ | bil-matbakh | in the kitchen
+@phrase yes-table | إي ميز وْأَرْبَع كَراسي | ee, meez w-arba3 karaasi | yes, a table and four chairs
+@phrase yes-bed | إي سَرير وْكَنْتور | ee, sareer w-kantoor | yes, a bed and a wardrobe
+@phrase three-rooms | بيه ثْلاث غُرَف | beeh thlaath ghuraf | it has three rooms
+@phrase window-sea | الشِّبّاك عَالشَّطّ | ish-shibbaach 3ash-shatt | the window looks onto the river
+@phrase here-hamam | هْنا يَمّ الْمَطْبَخ | hnaa, yamm il-matbakh | here, next to the kitchen
+@phrase where-sofa | وين تْريد الْقَنَفَة؟ | ween treed il-ganafa? | where do you want the sofa? (to a man)
+@phrase in-living | بِالْهول | bil-hool | in the living room | بالهول ; بالصالة
+@phrase house-nice | الْبيت كُلِّش حِلو | il-beet kullish 7ilu | the house is very nice | البيت كلش حلو
+@phrase welcome | أَهْلاً وْسَهْلاً | ahlan w-sahlan | welcome
+
+@section Rooms
+T: You're looking for a flat in Baghdad. Before you sign anything, you'll need the rooms, the furniture, and a few good questions.
+T: The house, or home. People use this word for a flat as well. {beit}
+YOU: beit
+T: A room. {ghurfe}
+NOTE: غ | Like gargling, or a French r
+YOU: ghurfe
+HELP: Start with the gargle. {ghurfe:slow}
+T: The kitchen. {matbakh}
+YOU: matbakh
+HELP: It ends with the raspy sound. {matbakh:slow}
+T: The bathroom. {hammam}
+NOTE: ح | A strong, breathy h from the throat
+YOU: hammam
+HELP: Lean on the M in the middle. {hammam:slow}
+T: It's the same word as for the old steam baths in Baghdad and Mosul.
+T: Which room is this, in English? {matbakh}
+ENG: matbakh | kitchen ; the kitchen
+
+@section The bedroom and the living room
+T: The bedroom is, the room of sleep. {bedroom}
+T: Listen to the end of the first word. When a room belongs to something, a T appears. On its own. {ghurfe} And together. {bedroom:slow}
+YOU: bedroom
+HELP: Room, with a T, and then sleep. {bedroom:slow}
+T: And the living room. Iraqis borrowed this one from English. Say hall, with an Iraqi accent. {living}
+YOU: living
+HELP: The vowel is long, as in hole. {living:slow}
+T: Which room is this, in English? {bedroom}
+ENG: bedroom | bedroom ; the bedroom ; the room of sleep
+
+@section Where's the kitchen?
+T: Now put where in front. Where's the kitchen? {where-kitchen}
+YOU: where-kitchen
+T: How would you ask for the bathroom? You'll need this one, everywhere you go.
+YOU: where-bath recall
+HELP: Where, and then the bathroom. {hammam}
+T: This is Abu Laith, the landlord. He'll show you around. Ask him where the bedroom is.
+M: {welcome}
+YOU: where-bedroom recall
+HELP: Where, and then, the room of sleep. {bedroom}
+T: Now add a B sound in front, and it means: in the kitchen. {in-kitchen}
+YOU: in-kitchen
+
+@section Furniture
+T: A bed. {takht}
+YOU: takht
+HELP: There's a raspy sound before the last T. {takht:slow}
+T: A table. {tawle}
+YOU: tawle
+T: Arabic speakers in other countries use a different word. This one is a little piece of Iraq.
+T: A chair. {kirsi}
+YOU: kirsi
+T: A sofa. {kanabaye}
+YOU: kanabaye
+HELP: Three light beats, and a hard G at the start. {kanabaye:slow}
+T: A wardrobe. {khzane}
+YOU: khzane
+HELP: The second half is long, as in tour. {khzane:slow}
+T: And a window. It ends in our Iraqi C H. {shibbak}
+YOU: shibbak
+T: What's this, in English? {takht}
+ENG: takht | bed ; a bed
+
+@section Is there a bed?
+T: Here's one of the most useful little words in Iraqi, and you won't hear it anywhere else. Is there? {fi}
+T: The answer uses it too. As a question your voice goes up. Is there a bed? {fi-takht}
+YOU: fi-takht
+T: Is there a table in the kitchen? {fi-table}
+YOU: fi-table
+HELP: Is there, a table, in the kitchen. {fi-table:slow}
+M: {yes-table}
+T: How many chairs are there, in English?
+ENG: yes-table | four ; 4 ; four chairs
+T: Now you want to know about the bedroom. Ask if there's a bed.
+YOU: fi-takht recall
+HELP: Is there, and then a bed. {takht}
+M: {yes-bed}
+
+@section The tour
+T: Let's do the whole visit.
+M: {three-rooms}
+T: How many rooms does it have, in English?
+ENG: three-rooms | three ; 3 ; three rooms
+T: Ask where the bathroom is.
+YOU: where-bath recall
+HELP: Where, and then the bathroom. {where-bath:slow}
+M: {here-hamam}
+T: Then he opens the curtains.
+M: {window-sea}
+T: The window looks onto the Tigris! Tell him the house is very nice. {house-nice}
+YOU: house-nice
+HELP: The house, very, nice. {house-nice:slow}
+T: You take it. On moving day he helps carry the sofa, and asks where you want it. Say, in the living room.
+M: {where-sofa}
+YOU: in-living recall
+HELP: In, and then the living room. {in-living:slow}
+
+@section Your visit with Abu Laith
+T: Now view another flat by yourself. Abu Laith loves to talk, so keep asking.
+T: You have two goals. Ask where a room is, and ask what furniture there is. Say "help" if you get stuck.
+@mission where-bedroom | Ask where a room is
+@mission fi-table | Ask what furniture there is

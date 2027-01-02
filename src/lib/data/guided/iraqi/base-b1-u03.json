@@ -1,0 +1,1878 @@
+{
+	"topicId": "base-b1-u03",
+	"dialect": "iraqi",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Under the stars",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "a185fa946fc70be7",
+							"text": "Your friend Hadi wants to take you to the mountains for the weekend, and there's no hotel. Camping.",
+							"lang": "en"
+						},
+						{
+							"clip": "5212102acda05088",
+							"text": "التَّخْييم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "التخييم",
+						"arabicTashkeel": "التَّخْييم",
+						"transliteration": "it-takhyeem",
+						"english": "camping"
+					},
+					"note": {
+						"letter": "خ",
+						"text": "A raspy sound, like clearing your throat gently"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "التخييم",
+							"arabicTashkeel": "التَّخْييم",
+							"transliteration": "it-takhyeem",
+							"english": "camping"
+						},
+						"accept": [
+							"التخييم",
+							"التخييم",
+							"تخييم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5212102acda05088",
+							"text": "التَّخْييم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ad8889eba74c4778",
+							"text": "التَّخْييم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b103fe34ae3368a1",
+							"text": "It means: camping.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "53b6b176c05abf06",
+								"text": "A raspy sound, then a long E.",
+								"lang": "en"
+							},
+							{
+								"clip": "ad8889eba74c4778",
+								"text": "التَّخْييم",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3463e245ec57f231",
+							"text": "A tent. You can hear it's from the same family.",
+							"lang": "en"
+						},
+						{
+							"clip": "021d0cf3ec28f86c",
+							"text": "خيمَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خيمة",
+						"arabicTashkeel": "خيمَة",
+						"transliteration": "kheema",
+						"english": "a tent"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خيمة",
+							"arabicTashkeel": "خيمَة",
+							"transliteration": "kheema",
+							"english": "a tent"
+						},
+						"accept": [
+							"خيمة",
+							"خيمة",
+							"خيمه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "021d0cf3ec28f86c",
+							"text": "خيمَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4275d31047c8d33f",
+							"text": "خيمَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7509216589db895e",
+							"text": "It means: a tent.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f1da978b830b52c2",
+							"text": "Now a very useful pattern. For, I've never, you say, my life, not.",
+							"lang": "en"
+						},
+						{
+							"clip": "627030358d04a912",
+							"text": "عُمْري ما",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عمري ما",
+						"arabicTashkeel": "عُمْري ما",
+						"transliteration": "3umri ma",
+						"english": "I've never"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عمري ما",
+							"arabicTashkeel": "عُمْري ما",
+							"transliteration": "3umri ma",
+							"english": "I've never"
+						},
+						"accept": [
+							"عمري ما"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "627030358d04a912",
+							"text": "عُمْري ما",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a97ff5c13d0bbecb",
+							"text": "عُمْري ما",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4f35c37370f6ae8d",
+							"text": "It means: I've never.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "4890e4b455821a58",
+								"text": "عُمْري",
+								"lang": "ar"
+							},
+							{
+								"clip": "b0136045b49f3571",
+								"text": "ما",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bdacfd9ac20a6a87",
+							"text": "I've never slept in a tent.",
+							"lang": "en"
+						},
+						{
+							"clip": "f5b462374609d403",
+							"text": "عُمْري ما نِمِت بِخيمَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عمري ما نمت بخيمة",
+						"arabicTashkeel": "عُمْري ما نِمِت بِخيمَة",
+						"transliteration": "3umri ma nimit b-kheema",
+						"english": "I've never slept in a tent"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عمري ما نمت بخيمة",
+							"arabicTashkeel": "عُمْري ما نِمِت بِخيمَة",
+							"transliteration": "3umri ma nimit b-kheema",
+							"english": "I've never slept in a tent"
+						},
+						"accept": [
+							"عمري ما نمت بخيمة",
+							"عمري ما نمت بخيمة",
+							"عمري ما نمت بخيمه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f5b462374609d403",
+							"text": "عُمْري ما نِمِت بِخيمَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7070e35ff3be9e00",
+							"text": "عُمْري ما نِمِت بِخيمَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "061d4466583c6e1d",
+							"text": "It means: I've never slept in a tent.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "4890e4b455821a58",
+								"text": "عُمْري",
+								"lang": "ar"
+							},
+							{
+								"clip": "b0136045b49f3571",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "328a23218a2b295a",
+								"text": "نِمِت",
+								"lang": "ar"
+							},
+							{
+								"clip": "86a05f8c0d7cdc14",
+								"text": "بِخيمَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "eb6dc65baee897bf",
+								"text": "My life, I didn't sleep, in a tent.",
+								"lang": "en"
+							},
+							{
+								"clip": "7070e35ff3be9e00",
+								"text": "عُمْري ما نِمِت بِخيمَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d556b55d17ef22d0",
+							"text": "Now you, from memory. I've never slept in a tent.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عمري ما نمت بخيمة",
+						"arabicTashkeel": "عُمْري ما نِمِت بِخيمَة",
+						"transliteration": "3umri ma nimit b-kheema",
+						"english": "I've never slept in a tent"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عمري ما نمت بخيمة",
+							"arabicTashkeel": "عُمْري ما نِمِت بِخيمَة",
+							"transliteration": "3umri ma nimit b-kheema",
+							"english": "I've never slept in a tent"
+						},
+						"accept": [
+							"عمري ما نمت بخيمة",
+							"عمري ما نمت بخيمة",
+							"عمري ما نمت بخيمه"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "f5b462374609d403",
+							"text": "عُمْري ما نِمِت بِخيمَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7070e35ff3be9e00",
+							"text": "عُمْري ما نِمِت بِخيمَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "061d4466583c6e1d",
+							"text": "It means: I've never slept in a tent.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "4890e4b455821a58",
+								"text": "عُمْري",
+								"lang": "ar"
+							},
+							{
+								"clip": "b0136045b49f3571",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "328a23218a2b295a",
+								"text": "نِمِت",
+								"lang": "ar"
+							},
+							{
+								"clip": "86a05f8c0d7cdc14",
+								"text": "بِخيمَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e5d71bc7c088fbe1",
+								"text": "I've never.",
+								"lang": "en"
+							},
+							{
+								"clip": "627030358d04a912",
+								"text": "عُمْري ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "96a72ff8b8437790",
+								"text": "And then, I slept in a tent.",
+								"lang": "en"
+							},
+							{
+								"clip": "7070e35ff3be9e00",
+								"text": "عُمْري ما نِمِت بِخيمَة",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Up in the mountains",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "62bd1126dea324ea",
+							"text": "Nature.",
+							"lang": "en"
+						},
+						{
+							"clip": "fceb5f56754b930c",
+							"text": "الطَّبيعَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الطبيعة",
+						"arabicTashkeel": "الطَّبيعَة",
+						"transliteration": "it-tabee3a",
+						"english": "nature"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الطبيعة",
+							"arabicTashkeel": "الطَّبيعَة",
+							"transliteration": "it-tabee3a",
+							"english": "nature"
+						},
+						"accept": [
+							"الطبيعة",
+							"الطبيعة",
+							"الطبيعه",
+							"طبيعة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "fceb5f56754b930c",
+							"text": "الطَّبيعَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "273e684ae0be9c47",
+							"text": "الطَّبيعَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "07ac2797dc9754ec",
+							"text": "It means: nature.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "d334e4973b740311",
+								"text": "A heavy T, and a squeeze near the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "273e684ae0be9c47",
+								"text": "الطَّبيعَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9ec18e62fe0e87a6",
+							"text": "A forest.",
+							"lang": "en"
+						},
+						{
+							"clip": "a005aad70f72b5f4",
+							"text": "غابَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "غابة",
+						"arabicTashkeel": "غابَة",
+						"transliteration": "ghaaba",
+						"english": "a forest"
+					},
+					"note": {
+						"letter": "غ",
+						"text": "A raspy sound, like a light gargle"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "غابة",
+							"arabicTashkeel": "غابَة",
+							"transliteration": "ghaaba",
+							"english": "a forest"
+						},
+						"accept": [
+							"غابة",
+							"غابة",
+							"غابه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a005aad70f72b5f4",
+							"text": "غابَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2898a0b79db399b6",
+							"text": "غابَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "00681773ea593db7",
+							"text": "It means: a forest.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "13729fdfe9660be9",
+							"text": "I love nature and the mountains.",
+							"lang": "en"
+						},
+						{
+							"clip": "7ad0ee23a9073d1f",
+							"text": "أَحِبّ الطَّبيعَة وْالْجِبال",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أحب الطبيعة والجبال",
+						"arabicTashkeel": "أَحِبّ الطَّبيعَة وْالْجِبال",
+						"transliteration": "a7ibb it-tabee3a wij-jibaal",
+						"english": "I love nature and the mountains"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أحب الطبيعة والجبال",
+							"arabicTashkeel": "أَحِبّ الطَّبيعَة وْالْجِبال",
+							"transliteration": "a7ibb it-tabee3a wij-jibaal",
+							"english": "I love nature and the mountains"
+						},
+						"accept": [
+							"أحب الطبيعة والجبال",
+							"احب الطبيعة والجبال",
+							"احب الطبيعه والجبال"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7ad0ee23a9073d1f",
+							"text": "أَحِبّ الطَّبيعَة وْالْجِبال",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b8a73002d438cf19",
+							"text": "أَحِبّ الطَّبيعَة وْالْجِبال",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b93ccd5320ba0eeb",
+							"text": "It means: I love nature and the mountains.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d3ce4c87ed4648d4",
+								"text": "أَحِبّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "fceb5f56754b930c",
+								"text": "الطَّبيعَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "1c81adac242a60fe",
+								"text": "وْالْجِبال",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f9ddfb6217138451",
+								"text": "I love, nature, and the mountains.",
+								"lang": "en"
+							},
+							{
+								"clip": "b8a73002d438cf19",
+								"text": "أَحِبّ الطَّبيعَة وْالْجِبال",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "57dfc392fc578ff1",
+							"text": "Here's a word young people use all day long. It's amazing. Literally, it drives you crazy.",
+							"lang": "en"
+						},
+						{
+							"clip": "44b698d3b91d2003",
+							"text": "تْخَبِّل",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تخبل",
+						"arabicTashkeel": "تْخَبِّل",
+						"transliteration": "tkhabbil",
+						"english": "it's amazing, it drives you crazy"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تخبل",
+							"arabicTashkeel": "تْخَبِّل",
+							"transliteration": "tkhabbil",
+							"english": "it's amazing, it drives you crazy"
+						},
+						"accept": [
+							"تخبل",
+							"تخبل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "44b698d3b91d2003",
+							"text": "تْخَبِّل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3563bb374c8263e8",
+							"text": "تْخَبِّل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9131d44a3a7da333",
+							"text": "It means: it's amazing, it drives you crazy.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a57a554ca56ed540",
+							"text": "How would you say, nature there is amazing?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الطبيعة هناك تخبل",
+						"arabicTashkeel": "الطَّبيعَة هْناك تْخَبِّل",
+						"transliteration": "it-tabee3a hnaak tkhabbil",
+						"english": "nature there is amazing"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الطبيعة هناك تخبل",
+							"arabicTashkeel": "الطَّبيعَة هْناك تْخَبِّل",
+							"transliteration": "it-tabee3a hnaak tkhabbil",
+							"english": "nature there is amazing"
+						},
+						"accept": [
+							"الطبيعة هناك تخبل",
+							"الطبيعة هناك تخبل",
+							"الطبيعه هناك تخبل"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "cd63df4409d1d463",
+							"text": "الطَّبيعَة هْناك تْخَبِّل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a8084a9e3c454520",
+							"text": "الطَّبيعَة هْناك تْخَبِّل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6fa545bbe212e203",
+							"text": "It means: nature there is amazing.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "fceb5f56754b930c",
+								"text": "الطَّبيعَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "611f72567d9bc2f6",
+								"text": "هْناك",
+								"lang": "ar"
+							},
+							{
+								"clip": "44b698d3b91d2003",
+								"text": "تْخَبِّل",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d405c1b5aa2dafa2",
+								"text": "Nature, there, drives you crazy.",
+								"lang": "en"
+							},
+							{
+								"clip": "a8084a9e3c454520",
+								"text": "الطَّبيعَة هْناك تْخَبِّل",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Where will we go?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "0560a63f2c5881c3",
+							"text": "Where will we go?",
+							"lang": "en"
+						},
+						{
+							"clip": "f851bb165ed03e77",
+							"text": "وين راح نْروح؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "وين راح نروح؟",
+						"arabicTashkeel": "وين راح نْروح؟",
+						"transliteration": "ween raa7 nroo7?",
+						"english": "where will we go?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "وين راح نروح؟",
+							"arabicTashkeel": "وين راح نْروح؟",
+							"transliteration": "ween raa7 nroo7?",
+							"english": "where will we go?"
+						},
+						"accept": [
+							"وين راح نروح؟",
+							"وين راح نروح",
+							"وين رح نروح"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f851bb165ed03e77",
+							"text": "وين راح نْروح؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fa831e501fec9db7",
+							"text": "وين راح نْروح؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "15ec47b9200d080f",
+							"text": "It means: where will we go?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1f192ddc5dffaa06",
+								"text": "وين",
+								"lang": "ar"
+							},
+							{
+								"clip": "f8c72da002dbf8b3",
+								"text": "راح",
+								"lang": "ar"
+							},
+							{
+								"clip": "6ae19c3715360d3a",
+								"text": "نْروح؟",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1dfa29474a3f6843",
+							"text": "A fire.",
+							"lang": "en"
+						},
+						{
+							"clip": "8018b28074065bda",
+							"text": "نار",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "نار",
+						"arabicTashkeel": "نار",
+						"transliteration": "naar",
+						"english": "a fire"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "نار",
+							"arabicTashkeel": "نار",
+							"transliteration": "naar",
+							"english": "a fire"
+						},
+						"accept": [
+							"نار"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "8018b28074065bda",
+							"text": "نار",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6451334ad3b95d02",
+							"text": "نار",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "66fb572ece95453c",
+							"text": "It means: a fire.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "92e1a6975e8eda76",
+							"text": "We'll make a fire.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "راح نسوي نار",
+						"arabicTashkeel": "راح نْسَوّي نار",
+						"transliteration": "raa7 nsawwi naar",
+						"english": "we'll make a fire"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "راح نسوي نار",
+							"arabicTashkeel": "راح نْسَوّي نار",
+							"transliteration": "raa7 nsawwi naar",
+							"english": "we'll make a fire"
+						},
+						"accept": [
+							"راح نسوي نار",
+							"راح نسوي نار",
+							"رح نسوي نار"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "ca40131dbdd40f17",
+							"text": "راح نْسَوّي نار",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "46773b521c2af94f",
+							"text": "راح نْسَوّي نار",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8927ac4d4a1e658f",
+							"text": "It means: we'll make a fire.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f8c72da002dbf8b3",
+								"text": "راح",
+								"lang": "ar"
+							},
+							{
+								"clip": "52bbc9b60af7166c",
+								"text": "نْسَوّي",
+								"lang": "ar"
+							},
+							{
+								"clip": "8018b28074065bda",
+								"text": "نار",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "405fbada6f573080",
+								"text": "Will, we make, a fire.",
+								"lang": "en"
+							},
+							{
+								"clip": "46773b521c2af94f",
+								"text": "راح نْسَوّي نار",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bed33d57b33e4488",
+							"text": "The mountains in the north of Iraq have waterfalls, oak forests, and cool air. In August, when Baghdad is boiling, half the city seems to be up there.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Getting ready",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "2bf42b2f14d2003f",
+							"text": "What should I bring with me?",
+							"lang": "en"
+						},
+						{
+							"clip": "e91f0435f452f602",
+							"text": "شْلازِم أَجيب وِيّايَه؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شلازم أجيب ويايه؟",
+						"arabicTashkeel": "شْلازِم أَجيب وِيّايَه؟",
+						"transliteration": "shlaazim ajeeb wiyyaaya?",
+						"english": "what should I bring with me?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شلازم أجيب ويايه؟",
+							"arabicTashkeel": "شْلازِم أَجيب وِيّايَه؟",
+							"transliteration": "shlaazim ajeeb wiyyaaya?",
+							"english": "what should I bring with me?"
+						},
+						"accept": [
+							"شلازم أجيب ويايه؟",
+							"شلازم اجيب وياية",
+							"شلازم اجيب ويايه",
+							"شلازم اجيب ويايا",
+							"شنو لازم اجيب وياية"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e91f0435f452f602",
+							"text": "شْلازِم أَجيب وِيّايَه؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c68151fefd18b628",
+							"text": "شْلازِم أَجيب وِيّايَه؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "46884678c977d81a",
+							"text": "It means: what should I bring with me?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a167d4270370c82b",
+								"text": "شْلازِم",
+								"lang": "ar"
+							},
+							{
+								"clip": "71122d8614826f30",
+								"text": "أَجيب",
+								"lang": "ar"
+							},
+							{
+								"clip": "f19d2ca07a22b095",
+								"text": "وِيّايَه؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6cd65c0cc4333ddd",
+								"text": "What, must, I bring, with me.",
+								"lang": "en"
+							},
+							{
+								"clip": "c68151fefd18b628",
+								"text": "شْلازِم أَجيب وِيّايَه؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3195eff09334f2ad",
+							"text": "I packed the bag.",
+							"lang": "en"
+						},
+						{
+							"clip": "fb8af4ed5402f8cc",
+							"text": "حَضَّرِت الْجُنْطَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "حضرت الجنطة",
+						"arabicTashkeel": "حَضَّرِت الْجُنْطَة",
+						"transliteration": "7adhdharit ij-junta",
+						"english": "I packed the bag"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "حضرت الجنطة",
+							"arabicTashkeel": "حَضَّرِت الْجُنْطَة",
+							"transliteration": "7adhdharit ij-junta",
+							"english": "I packed the bag"
+						},
+						"accept": [
+							"حضرت الجنطة",
+							"حضرت الجنطة",
+							"حضرت الجنطه",
+							"حضرت الشنطة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "fb8af4ed5402f8cc",
+							"text": "حَضَّرِت الْجُنْطَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5c996e826c53a998",
+							"text": "حَضَّرِت الْجُنْطَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a660bcd91cbb2e83",
+							"text": "It means: I packed the bag.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ece2ddaf121a238a",
+								"text": "حَضَّرِت",
+								"lang": "ar"
+							},
+							{
+								"clip": "33e8d3ec3954a730",
+								"text": "الْجُنْطَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8847c1096f7cd4b5",
+								"text": "I prepared, and then, the bag.",
+								"lang": "en"
+							},
+							{
+								"clip": "5c996e826c53a998",
+								"text": "حَضَّرِت الْجُنْطَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e26ad0ddb445f07f",
+							"text": "I want to book.",
+							"lang": "en"
+						},
+						{
+							"clip": "0fb5b3b304aa4503",
+							"text": "أَريد أَحْجِز",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أريد أحجز",
+						"arabicTashkeel": "أَريد أَحْجِز",
+						"transliteration": "areed a7jiz",
+						"english": "I want to book"
+					},
+					"note": {
+						"letter": "ح",
+						"text": "A strong, breathy h, just before a soft j"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أريد أحجز",
+							"arabicTashkeel": "أَريد أَحْجِز",
+							"transliteration": "areed a7jiz",
+							"english": "I want to book"
+						},
+						"accept": [
+							"أريد أحجز",
+							"اريد احجز"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0fb5b3b304aa4503",
+							"text": "أَريد أَحْجِز",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b9ecd1121d287428",
+							"text": "أَريد أَحْجِز",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "03ceb6cb7898e56a",
+							"text": "It means: I want to book.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "678057612385616d",
+								"text": "أَريد",
+								"lang": "ar"
+							},
+							{
+								"clip": "023ccc235429e86b",
+								"text": "أَحْجِز",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3b0af52403627af4",
+							"text": "Now add, a place.",
+							"lang": "en"
+						},
+						{
+							"clip": "d4bd6cd210ee8bb8",
+							"text": "أَريد أَحْجِز مُكان",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أريد أحجز مكان",
+						"arabicTashkeel": "أَريد أَحْجِز مُكان",
+						"transliteration": "areed a7jiz mukaan",
+						"english": "I want to book a place"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أريد أحجز مكان",
+							"arabicTashkeel": "أَريد أَحْجِز مُكان",
+							"transliteration": "areed a7jiz mukaan",
+							"english": "I want to book a place"
+						},
+						"accept": [
+							"أريد أحجز مكان",
+							"اريد احجز مكان"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d4bd6cd210ee8bb8",
+							"text": "أَريد أَحْجِز مُكان",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f6d31b5577a8ae95",
+							"text": "أَريد أَحْجِز مُكان",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2100daa7825c1d09",
+							"text": "It means: I want to book a place.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "678057612385616d",
+								"text": "أَريد",
+								"lang": "ar"
+							},
+							{
+								"clip": "023ccc235429e86b",
+								"text": "أَحْجِز",
+								"lang": "ar"
+							},
+							{
+								"clip": "0df797f9116de54a",
+								"text": "مُكان",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b81f0cec72f21be7",
+								"text": "I want, I book, a place.",
+								"lang": "en"
+							},
+							{
+								"clip": "f6d31b5577a8ae95",
+								"text": "أَريد أَحْجِز مُكان",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Hadi has an idea",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "1f12ad8bc04f187b",
+							"text": "Hadi is wearing hiking boots, in a cafe. You can guess what's coming.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "083cdb53b15c7d65",
+							"text": "شِنو رَأْيَك بِالتَّخْييم؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Hadi",
+					"phrase": {
+						"arabic": "شنو رأيك بالتخييم؟",
+						"arabicTashkeel": "شِنو رَأْيَك بِالتَّخْييم؟",
+						"transliteration": "shinu ra2yak bit-takhyeem?",
+						"english": "how about camping? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "86541d32c29e4171",
+							"text": "Be honest. You've never slept in a tent.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عمري ما نمت بخيمة",
+						"arabicTashkeel": "عُمْري ما نِمِت بِخيمَة",
+						"transliteration": "3umri ma nimit b-kheema",
+						"english": "I've never slept in a tent"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عمري ما نمت بخيمة",
+							"arabicTashkeel": "عُمْري ما نِمِت بِخيمَة",
+							"transliteration": "3umri ma nimit b-kheema",
+							"english": "I've never slept in a tent"
+						},
+						"accept": [
+							"عمري ما نمت بخيمة",
+							"عمري ما نمت بخيمة",
+							"عمري ما نمت بخيمه"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "f5b462374609d403",
+							"text": "عُمْري ما نِمِت بِخيمَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7070e35ff3be9e00",
+							"text": "عُمْري ما نِمِت بِخيمَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "061d4466583c6e1d",
+							"text": "It means: I've never slept in a tent.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "4890e4b455821a58",
+								"text": "عُمْري",
+								"lang": "ar"
+							},
+							{
+								"clip": "b0136045b49f3571",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "328a23218a2b295a",
+								"text": "نِمِت",
+								"lang": "ar"
+							},
+							{
+								"clip": "86a05f8c0d7cdc14",
+								"text": "بِخيمَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "eb6dc65baee897bf",
+								"text": "My life, I didn't sleep, in a tent.",
+								"lang": "en"
+							},
+							{
+								"clip": "021d0cf3ec28f86c",
+								"text": "خيمَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9346c6a3cd5c3d7a",
+							"text": "لا تْدير بال عِنْدي خيمَة كْبيرَة",
+							"lang": "ar"
+						}
+					],
+					"who": "Hadi",
+					"phrase": {
+						"arabic": "لا تدير بال عندي خيمة كبيرة",
+						"arabicTashkeel": "لا تْدير بال عِنْدي خيمَة كْبيرَة",
+						"transliteration": "la tdeer baal, 3indi kheema chbeera",
+						"english": "don't worry, I have a big tent (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "24f838a64dbf26fd",
+							"text": "What does he have, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "لا تدير بال عندي خيمة كبيرة",
+						"arabicTashkeel": "لا تْدير بال عِنْدي خيمَة كْبيرَة",
+						"transliteration": "la tdeer baal, 3indi kheema chbeera",
+						"english": "don't worry, I have a big tent (to a man)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "لا تدير بال عندي خيمة كبيرة",
+							"arabicTashkeel": "لا تْدير بال عِنْدي خيمَة كْبيرَة",
+							"transliteration": "la tdeer baal, 3indi kheema chbeera",
+							"english": "don't worry, I have a big tent (to a man)"
+						},
+						"accept": [
+							"a tent",
+							"a big tent",
+							"big tent",
+							"tent",
+							"he has a big tent"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c5e22129dbc0f574",
+							"text": "لا تْدير بال عِنْدي خيمَة كْبيرَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "82dc1d15f7cd1560",
+							"text": "لا تْدير بال عِنْدي خيمَة كْبيرَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "bbaed9b077e31c08",
+							"text": "It means: don't worry, I have a big tent, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fba496c0cb9a0d2c",
+							"text": "Ask him where you'll go.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "وين راح نروح؟",
+						"arabicTashkeel": "وين راح نْروح؟",
+						"transliteration": "ween raa7 nroo7?",
+						"english": "where will we go?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "وين راح نروح؟",
+							"arabicTashkeel": "وين راح نْروح؟",
+							"transliteration": "ween raa7 nroo7?",
+							"english": "where will we go?"
+						},
+						"accept": [
+							"وين راح نروح؟",
+							"وين راح نروح",
+							"وين رح نروح"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "f851bb165ed03e77",
+							"text": "وين راح نْروح؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fa831e501fec9db7",
+							"text": "وين راح نْروح؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "15ec47b9200d080f",
+							"text": "It means: where will we go?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1f192ddc5dffaa06",
+								"text": "وين",
+								"lang": "ar"
+							},
+							{
+								"clip": "f8c72da002dbf8b3",
+								"text": "راح",
+								"lang": "ar"
+							},
+							{
+								"clip": "6ae19c3715360d3a",
+								"text": "نْروح؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8f78485e874ad304",
+								"text": "Where, will, we go.",
+								"lang": "en"
+							},
+							{
+								"clip": "fa831e501fec9db7",
+								"text": "وين راح نْروح؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9b78812c4b732026",
+							"text": "لِلشِّمال أَكو غابَة يَمّ الشَّلّال",
+							"lang": "ar"
+						}
+					],
+					"who": "Hadi",
+					"phrase": {
+						"arabic": "للشمال أكو غابة يم الشلال",
+						"arabicTashkeel": "لِلشِّمال أَكو غابَة يَمّ الشَّلّال",
+						"transliteration": "lish-shimaal, aku ghaaba yamm ish-shallaal",
+						"english": "to the north, there's a forest next to the waterfall"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "daf4aac92499b379",
+							"text": "Tell him you love nature and the mountains.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أحب الطبيعة والجبال",
+						"arabicTashkeel": "أَحِبّ الطَّبيعَة وْالْجِبال",
+						"transliteration": "a7ibb it-tabee3a wij-jibaal",
+						"english": "I love nature and the mountains"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أحب الطبيعة والجبال",
+							"arabicTashkeel": "أَحِبّ الطَّبيعَة وْالْجِبال",
+							"transliteration": "a7ibb it-tabee3a wij-jibaal",
+							"english": "I love nature and the mountains"
+						},
+						"accept": [
+							"أحب الطبيعة والجبال",
+							"احب الطبيعة والجبال",
+							"احب الطبيعه والجبال"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "7ad0ee23a9073d1f",
+							"text": "أَحِبّ الطَّبيعَة وْالْجِبال",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b8a73002d438cf19",
+							"text": "أَحِبّ الطَّبيعَة وْالْجِبال",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b93ccd5320ba0eeb",
+							"text": "It means: I love nature and the mountains.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d3ce4c87ed4648d4",
+								"text": "أَحِبّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "fceb5f56754b930c",
+								"text": "الطَّبيعَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "1c81adac242a60fe",
+								"text": "وْالْجِبال",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f9ddfb6217138451",
+								"text": "I love, nature, and the mountains.",
+								"lang": "en"
+							},
+							{
+								"clip": "fceb5f56754b930c",
+								"text": "الطَّبيعَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "12c7e019fd659baf",
+							"text": "Then ask what you should bring.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شلازم أجيب ويايه؟",
+						"arabicTashkeel": "شْلازِم أَجيب وِيّايَه؟",
+						"transliteration": "shlaazim ajeeb wiyyaaya?",
+						"english": "what should I bring with me?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شلازم أجيب ويايه؟",
+							"arabicTashkeel": "شْلازِم أَجيب وِيّايَه؟",
+							"transliteration": "shlaazim ajeeb wiyyaaya?",
+							"english": "what should I bring with me?"
+						},
+						"accept": [
+							"شلازم أجيب ويايه؟",
+							"شلازم اجيب وياية",
+							"شلازم اجيب ويايه",
+							"شلازم اجيب ويايا",
+							"شنو لازم اجيب وياية"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "e91f0435f452f602",
+							"text": "شْلازِم أَجيب وِيّايَه؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c68151fefd18b628",
+							"text": "شْلازِم أَجيب وِيّايَه؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "46884678c977d81a",
+							"text": "It means: what should I bring with me?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a167d4270370c82b",
+								"text": "شْلازِم",
+								"lang": "ar"
+							},
+							{
+								"clip": "71122d8614826f30",
+								"text": "أَجيب",
+								"lang": "ar"
+							},
+							{
+								"clip": "f19d2ca07a22b095",
+								"text": "وِيّايَه؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6cd65c0cc4333ddd",
+								"text": "What, must, I bring, with me.",
+								"lang": "en"
+							},
+							{
+								"clip": "c68151fefd18b628",
+								"text": "شْلازِم أَجيب وِيّايَه؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "891b78d9cfa17dc1",
+							"text": "جيب جاكيت وْجْواريب بِالليل بارِد",
+							"lang": "ar"
+						}
+					],
+					"who": "Hadi",
+					"phrase": {
+						"arabic": "جيب جاكيت وجواريب بالليل بارد",
+						"arabicTashkeel": "جيب جاكيت وْجْواريب بِالليل بارِد",
+						"transliteration": "jeeb jaakeet w-jwaareeb, bil-leel baarid",
+						"english": "bring a jacket and socks, it's cold at night (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e63e24b28ac221d0",
+							"text": "Name one thing he told you to bring, in English.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "جيب جاكيت وجواريب بالليل بارد",
+						"arabicTashkeel": "جيب جاكيت وْجْواريب بِالليل بارِد",
+						"transliteration": "jeeb jaakeet w-jwaareeb, bil-leel baarid",
+						"english": "bring a jacket and socks, it's cold at night (to a man)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "جيب جاكيت وجواريب بالليل بارد",
+							"arabicTashkeel": "جيب جاكيت وْجْواريب بِالليل بارِد",
+							"transliteration": "jeeb jaakeet w-jwaareeb, bil-leel baarid",
+							"english": "bring a jacket and socks, it's cold at night (to a man)"
+						},
+						"accept": [
+							"a jacket",
+							"jacket",
+							"socks",
+							"jacket and socks",
+							"a jacket and socks"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ab87abd5f95d851f",
+							"text": "جيب جاكيت وْجْواريب بِالليل بارِد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0051671cfa5e6838",
+							"text": "جيب جاكيت وْجْواريب بِالليل بارِد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9bdb3d9d2c7a49d5",
+							"text": "It means: bring a jacket and socks, it's cold at night, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "87c9b98e2e7dfbbe",
+							"text": "بَسّ لازِم نِحْجِز الْيوم",
+							"lang": "ar"
+						}
+					],
+					"who": "Hadi",
+					"phrase": {
+						"arabic": "بس لازم نحجز اليوم",
+						"arabicTashkeel": "بَسّ لازِم نِحْجِز الْيوم",
+						"transliteration": "bas laazim ni7jiz il-yoom",
+						"english": "but we have to book today"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2653b24ed2327638",
+							"text": "Say you want to book a place.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أريد أحجز مكان",
+						"arabicTashkeel": "أَريد أَحْجِز مُكان",
+						"transliteration": "areed a7jiz mukaan",
+						"english": "I want to book a place"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أريد أحجز مكان",
+							"arabicTashkeel": "أَريد أَحْجِز مُكان",
+							"transliteration": "areed a7jiz mukaan",
+							"english": "I want to book a place"
+						},
+						"accept": [
+							"أريد أحجز مكان",
+							"اريد احجز مكان"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "d4bd6cd210ee8bb8",
+							"text": "أَريد أَحْجِز مُكان",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f6d31b5577a8ae95",
+							"text": "أَريد أَحْجِز مُكان",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2100daa7825c1d09",
+							"text": "It means: I want to book a place.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "678057612385616d",
+								"text": "أَريد",
+								"lang": "ar"
+							},
+							{
+								"clip": "023ccc235429e86b",
+								"text": "أَحْجِز",
+								"lang": "ar"
+							},
+							{
+								"clip": "0df797f9116de54a",
+								"text": "مُكان",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b81f0cec72f21be7",
+								"text": "I want, I book, a place.",
+								"lang": "en"
+							},
+							{
+								"clip": "0fb5b3b304aa4503",
+								"text": "أَريد أَحْجِز",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "83d6e95ba258b7f2",
+							"text": "لا تْخاف ماكو دِبَبَة",
+							"lang": "ar"
+						}
+					],
+					"who": "Hadi",
+					"phrase": {
+						"arabic": "لا تخاف ماكو دببة",
+						"arabicTashkeel": "لا تْخاف ماكو دِبَبَة",
+						"transliteration": "la tkhaaf, maaku dibaba",
+						"english": "don't be afraid, there are no bears (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6a2e618ef87038ef",
+							"text": "He says not to be afraid, because there are no bears. You hadn't thought about bears until now.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The night before",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "3466dab996e50695",
+							"text": "It's the evening before the trip. Call Hadi, and go through everything one last time.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "5690c73b6e3284d1",
+							"text": "You have two goals. Ask where you'll go, and what you need. Then tell him what you've packed, or what you want to book. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "Your friend Hadi wants to take you camping in the mountains in the north of Iraq. You've never been camping before.",
+				"studentRole": "a first-time camper",
+				"otherRole": "Hadi, an experienced and enthusiastic camper",
+				"partner": "Hadi",
+				"partnerGender": "m",
+				"goalEnglish": "Plan the camping trip: where, what to bring and what to book.",
+				"missions": [
+					{
+						"text": "Ask where you'll go",
+						"phrase": {
+							"arabic": "وين راح نروح؟",
+							"arabicTashkeel": "وين راح نْروح؟",
+							"transliteration": "ween raa7 nroo7?",
+							"english": "where will we go?"
+						},
+						"hint": {
+							"clip": "f851bb165ed03e77",
+							"text": "وين راح نْروح؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask what to bring",
+						"phrase": {
+							"arabic": "شلازم أجيب ويايه؟",
+							"arabicTashkeel": "شْلازِم أَجيب وِيّايَه؟",
+							"transliteration": "shlaazim ajeeb wiyyaaya?",
+							"english": "what should I bring with me?"
+						},
+						"hint": {
+							"clip": "e91f0435f452f602",
+							"text": "شْلازِم أَجيب وِيّايَه؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say what you've prepared",
+						"phrase": {
+							"arabic": "حضرت الجنطة",
+							"arabicTashkeel": "حَضَّرِت الْجُنْطَة",
+							"transliteration": "7adhdharit ij-junta",
+							"english": "I packed the bag"
+						},
+						"hint": {
+							"clip": "fb8af4ed5402f8cc",
+							"text": "حَضَّرِت الْجُنْطَة",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

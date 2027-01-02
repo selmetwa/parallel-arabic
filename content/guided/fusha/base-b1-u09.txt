@@ -1,0 +1,104 @@
+# base-b1-u09 At the Hotel (B1), guided.
+@partner Receptionist | f
+@roleplayer Receptionist | f
+
+@phrase arghab | أَرْغَبُ فِي حَجْزِ غُرْفَةْ | arghabu fī ḥajzi ghurfa | I'd like to book a room | أريد حجز غرفة ; أريد أن أحجز غرفة ; أنا أرغب في حجز غرفة ; أود حجز غرفة
+@phrase fardiyya | غُرْفَةٌ فَرْدِيَّةْ | ghurfatun fardiyya | a single room | غرفة مفردة ; غرفة لشخص واحد
+@phrase muzdawaja | غُرْفَةٌ مُزْدَوَجَةْ | ghurfatun muzdawaja | a double room | غرفة لشخصين ; غرفة مزدوجة من فضلك
+@phrase indi-hajz | عِنْدِي حَجْزٌ بِاسْمِي | ʿindī ḥajzun bi-smī | I have a reservation in my name | لدي حجز باسمي ; عندي حجز ; لدي حجز
+@phrase kam-layla | كَمْ سِعْرُ اللَّيْلَةْ؟ | kam siʿru l-layla? | how much is it per night? | بكم الليلة ; ما سعر الليلة ; كم سعر الغرفة في الليلة
+@phrase hal-fatur | هَلِ الْفُطُورُ مَعَ الْغُرْفَةْ؟ | hali l-fuṭūru maʿa l-ghurfa? | is breakfast included? | هل يوجد فطور ; هل الفطور مشمول ; هل هناك فطور ; هل لديكم فطور
+@phrase laylatayn | لِلَيْلَتَيْنْ | li-laylatayn | for two nights | ليلتان ; ليلتين ; لمدة ليلتين
+@phrase mushkila | عِنْدِي مُشْكِلَةٌ فِي الْغُرْفَةْ | ʿindī mushkilatun fi l-ghurfa | I have a problem in the room | لدي مشكلة في الغرفة ; هناك مشكلة في الغرفة ; عندي مشكلة ; يوجد مشكلة في الغرفة ; توجد مشكلة في الغرفة
+@phrase la-yujad | لَا يُوجَدُ مَاءٌ سَاخِنْ | lā yūjadu māʾun sākhin | there's no hot water | ليس هناك ماء ساخن ; لا يوجد ماء ساخن ; الماء ليس ساخنا ; ما في ماء ساخن
+@phrase ghayr-nazifa | الْغُرْفَةُ غَيْرُ نَظِيفَةْ | al-ghurfatu ghayru naẓīfa | the room isn't clean | الغرفة ليست نظيفة ; غرفتي غير نظيفة ; غير نظيفة
+@phrase ghurfa-ukhra | هَلْ يُمْكِنُنِي تَغْيِيرُ الْغُرْفَةْ؟ | hal yumkinunī taghyīru l-ghurfa? | can I change rooms? | هل يمكن تغيير الغرفة ; أريد غرفة أخرى ; هل يمكنني أن أغير الغرفة ; أريد تغيير الغرفة
+@phrase khuruj | مَتَى تَسْجِيلُ الْخُرُوجْ؟ | matā tasjīlu l-khurūj? | when is check-out? | متى الخروج ; متى موعد تسجيل الخروج ; متى وقت الخروج
+@phrase miftah | الْمِفْتَاحْ | al-miftāḥ | the key | مفتاح
+@phrase ahlan-hajz | مَسَاءُ الْخَيْرْ! هَلْ عِنْدَكَ حَجْزْ؟ | masāʾu l-khayr! hal ʿindaka ḥajz? | good evening! do you have a reservation? (to a man)
+@phrase kam-laylatan | كَمْ لَيْلَةْ؟ | kam layla? | how many nights?
+@phrase thalathin | ثَلَاثُونَ دِينَارًا مَعَ الْفُطُورْ | thalāthūna dīnāran maʿa l-fuṭūr | thirty dinars with breakfast
+@phrase nataadhir | نَعْتَذِرُ جِدًّا، هَذَا مِفْتَاحُ غُرْفَةٍ أُخْرَى | naʿtadhiru jiddan, hādhā miftāḥu ghurfatin ukhrā | we're very sorry, here's the key to another room
+
+@section Booking a room
+T: Tonight, you're staying in the old town of Madaba, where the church floors are covered in ancient maps. But first, you need a bed. A polite way to say I'd like is {arghab}
+T: It means, I wish for the booking of a room. {arghab:slow}
+YOU: arghab
+HELP: I wish, for, booking, a room. {arghab:slow}
+T: A single room. {fardiyya}
+YOU: fardiyya
+HELP: A room, and then single. {fardiyya:slow}
+T: And a double. {muzdawaja}
+YOU: muzdawaja
+HELP: A room, and then double, in four beats. {muzdawaja:slow}
+T: If you've booked already, say that you have a reservation in your name. {indi-hajz}
+YOU: indi-hajz
+HELP: I have, a reservation, in my name. {indi-hajz:slow}
+
+@section The details
+T: How much is it per night? {kam-layla}
+YOU: kam-layla
+HELP: How much, the price of, the night. {kam-layla:slow}
+T: Is breakfast included? You can simply ask if it comes with the room. {hal-fatur}
+YOU: hal-fatur
+HELP: The question word, breakfast, with, the room. {hal-fatur:slow}
+T: For two nights. Night, with that special ending for two. {laylatayn}
+YOU: laylatayn
+HELP: For, and then two nights. {laylatayn:slow}
+T: And the last thing to ask on arrival. When is check-out? {khuruj}
+YOU: khuruj
+HELP: When, the registration of, leaving. {khuruj:slow}
+
+@section Something's wrong
+T: Most stays go well. But just in case, here's how to open a complaint politely. I have a problem in the room. {mushkila}
+YOU: mushkila
+HELP: I have, a problem, in, the room. {mushkila:slow}
+T: There isn't any, in formal Arabic, is, it is not found. So, there's no hot water, is {la-yujad}
+YOU: la-yujad
+HELP: There is no, water, hot. {la-yujad:slow}
+T: And here's another way to make an opposite. Put one word before clean, and it becomes unclean. The room isn't clean. {ghayr-nazifa}
+YOU: ghayr-nazifa
+HELP: The room, other than, clean. {ghayr-nazifa:slow}
+
+@section Asking for a change
+T: You already know how to begin, can I. From there, changing the room. {ghurfa-ukhra}
+YOU: ghurfa-ukhra
+HELP: Is it possible for me, changing, the room. {ghurfa-ukhra:slow}
+T: And the small thing that opens everything, the key. {miftah}
+YOU: miftah
+HELP: It comes from the word open. It ends in the breathy H. {miftah:slow}
+
+@section One night in Madaba
+T: You push open a heavy wooden door. Behind the desk, a woman looks up from her book.
+M: {ahlan-hajz}
+T: What does she want to know, in English?
+ENG: ahlan-hajz | do i have a reservation ; if i have a reservation ; do you have a reservation ; reservation ; whether i have a reservation ; do you have a booking ; if i have a booking ; do i have a booking
+T: You don't. Tell her you'd like to book a room.
+YOU: arghab recall
+HELP: I wish, for, booking, a room. {arghab:slow}
+M: {kam-laylatan}
+T: She's asking how many nights. Say, for two nights.
+YOU: laylatayn recall
+HELP: For, two nights. {laylatayn:slow}
+T: Before you say yes, ask how much it is per night.
+YOU: kam-layla recall
+HELP: How much, the price of, the night. {kam-layla:slow}
+M: {thalathin}
+T: Thirty dinars, and what's included, in English?
+ENG: thalathin | breakfast ; with breakfast ; the breakfast ; breakfast is included
+T: Lovely. You carry your bag upstairs and turn on the shower. It's freezing. You go back down. First, say you have a problem in the room.
+YOU: mushkila recall
+HELP: I have, a problem, in, the room. {mushkila:slow}
+T: And explain it. There's no hot water.
+YOU: la-yujad recall
+HELP: There is no, water, hot. {la-yujad:slow}
+M: {nataadhir}
+T: What does she give you, in English?
+ENG: nataadhir | a key ; the key ; key ; another room ; a key to another room ; the key to another room ; another key ; a new room ; a different room
+
+@section Your conversation with the receptionist
+T: Word has spread that you're a polite guest, so you're welcome back at any time. This is your next visit.
+T: You have three goals. Say you'd like to book a room, ask the price per night, and report a problem. If you get stuck, just say "help".
+@mission arghab | Say you'd like to book a room
+@mission kam-layla | Ask the price per night
+@mission mushkila | Report a problem

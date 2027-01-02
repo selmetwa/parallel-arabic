@@ -1,0 +1,574 @@
+{
+	"topicId": "scenario-asking-for-help",
+	"dialect": "levantine",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "What you'll need",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "7d7632769fc2fc26",
+							"text": "You're lost in Damascus, and people are talking fast. Three short phrases will get you out of trouble. Let's learn them, and then you'll use them.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "b357b970f64a7fd3",
+							"text": "The most useful one first. I don't understand.",
+							"lang": "en"
+						},
+						{
+							"clip": "16c53938233d0432",
+							"text": "ما بِفْهَم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما بفهم",
+						"arabicTashkeel": "ما بِفْهَم",
+						"transliteration": "ma bifham",
+						"english": "I don't understand"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما بفهم",
+							"arabicTashkeel": "ما بِفْهَم",
+							"transliteration": "ma bifham",
+							"english": "I don't understand"
+						},
+						"accept": [
+							"ما بفهم",
+							"ما فهمت",
+							"ما بفهم",
+							"مش فاهم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "16c53938233d0432",
+							"text": "ما بِفْهَم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "45228a54614c5c6a",
+							"text": "ما بِفْهَم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2c50b5039d9d3350",
+							"text": "It means: I don't understand.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2babe9dbe0e49f82",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "42a810f73005a3fe",
+								"text": "بِفْهَم",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d9079a5ffff23c6d",
+								"text": "Here it is again, slowly.",
+								"lang": "en"
+							},
+							{
+								"clip": "45228a54614c5c6a",
+								"text": "ما بِفْهَم",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c3c5fc0e12553594",
+							"text": "Then ask them to slow down. Slowly, please.",
+							"lang": "en"
+						},
+						{
+							"clip": "6bb101a1f134de3d",
+							"text": "شْوَيّ شْوَيّ مِن فَضْلَك",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شوي شوي من فضلك",
+						"arabicTashkeel": "شْوَيّ شْوَيّ مِن فَضْلَك",
+						"transliteration": "shwayy shwayy, min fadlak",
+						"english": "slowly, please"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شوي شوي من فضلك",
+							"arabicTashkeel": "شْوَيّ شْوَيّ مِن فَضْلَك",
+							"transliteration": "shwayy shwayy, min fadlak",
+							"english": "slowly, please"
+						},
+						"accept": [
+							"شوي شوي من فضلك",
+							"شوي شوي",
+							"شوي شوي لو سمحت",
+							"على مهلك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6bb101a1f134de3d",
+							"text": "شْوَيّ شْوَيّ مِن فَضْلَك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b92fe003f27d0136",
+							"text": "شْوَيّ شْوَيّ مِن فَضْلَك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7cf748ccac8d831c",
+							"text": "It means: slowly, please.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c4b3f56f5e18317b",
+								"text": "شْوَيّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "c4b3f56f5e18317b",
+								"text": "شْوَيّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "c3ef687623ead6c5",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "6764cb0115a6a8b3",
+								"text": "فَضْلَك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d620129db678433e",
+								"text": "Listen once more, slowly.",
+								"lang": "en"
+							},
+							{
+								"clip": "b92fe003f27d0136",
+								"text": "شْوَيّ شْوَيّ مِن فَضْلَك",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Asking for help",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "381c20ba69b9bf61",
+							"text": "And this asks a man if he can help you.",
+							"lang": "en"
+						},
+						{
+							"clip": "ad9f40ec6e8fc922",
+							"text": "فيك تْساعِدْني؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "فيك تساعدني؟",
+						"arabicTashkeel": "فيك تْساعِدْني؟",
+						"transliteration": "fik tsa'idni?",
+						"english": "can you help me? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فيك تساعدني؟",
+							"arabicTashkeel": "فيك تْساعِدْني؟",
+							"transliteration": "fik tsa'idni?",
+							"english": "can you help me? (to a man)"
+						},
+						"accept": [
+							"فيك تساعدني؟",
+							"ممكن تساعدني",
+							"ساعدني",
+							"تساعدني"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ad9f40ec6e8fc922",
+							"text": "فيك تْساعِدْني؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ca5dc47184157e4f",
+							"text": "فيك تْساعِدْني؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e0e9f018df29ecf4",
+							"text": "It means: can you help me, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b156d20a42429fab",
+								"text": "فيك",
+								"lang": "ar"
+							},
+							{
+								"clip": "0b69e5622492e457",
+								"text": "تْساعِدْني؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e25dcc1d9fa1bffa",
+								"text": "Take your time with it.",
+								"lang": "en"
+							},
+							{
+								"clip": "ca5dc47184157e4f",
+								"text": "فيك تْساعِدْني؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3402b5418efd556a",
+							"text": "Let's try it. Someone just said something very fast, and you missed it. Tell him you don't understand.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ما بفهم",
+						"arabicTashkeel": "ما بِفْهَم",
+						"transliteration": "ma bifham",
+						"english": "I don't understand"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما بفهم",
+							"arabicTashkeel": "ما بِفْهَم",
+							"transliteration": "ma bifham",
+							"english": "I don't understand"
+						},
+						"accept": [
+							"ما بفهم",
+							"ما فهمت",
+							"ما بفهم",
+							"مش فاهم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "16c53938233d0432",
+							"text": "ما بِفْهَم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "45228a54614c5c6a",
+							"text": "ما بِفْهَم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2c50b5039d9d3350",
+							"text": "It means: I don't understand.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2babe9dbe0e49f82",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "42a810f73005a3fe",
+								"text": "بِفْهَم",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7bede3f9a5e003c1",
+								"text": "I don't understand.",
+								"lang": "en"
+							},
+							{
+								"clip": "45228a54614c5c6a",
+								"text": "ما بِفْهَم",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "46c684b3526cf75a",
+							"text": "Ask him to slow down.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شوي شوي من فضلك",
+						"arabicTashkeel": "شْوَيّ شْوَيّ مِن فَضْلَك",
+						"transliteration": "shwayy shwayy, min fadlak",
+						"english": "slowly, please"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شوي شوي من فضلك",
+							"arabicTashkeel": "شْوَيّ شْوَيّ مِن فَضْلَك",
+							"transliteration": "shwayy shwayy, min fadlak",
+							"english": "slowly, please"
+						},
+						"accept": [
+							"شوي شوي من فضلك",
+							"شوي شوي",
+							"شوي شوي لو سمحت",
+							"على مهلك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "6bb101a1f134de3d",
+							"text": "شْوَيّ شْوَيّ مِن فَضْلَك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b92fe003f27d0136",
+							"text": "شْوَيّ شْوَيّ مِن فَضْلَك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7cf748ccac8d831c",
+							"text": "It means: slowly, please.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c4b3f56f5e18317b",
+								"text": "شْوَيّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "c4b3f56f5e18317b",
+								"text": "شْوَيّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "c3ef687623ead6c5",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "6764cb0115a6a8b3",
+								"text": "فَضْلَك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c09c901bc108dc74",
+								"text": "Slowly, please.",
+								"lang": "en"
+							},
+							{
+								"clip": "b92fe003f27d0136",
+								"text": "شْوَيّ شْوَيّ مِن فَضْلَك",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "95fd93531275012a",
+							"text": "Now he says this.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "2f7d6973b42a83f5",
+							"text": "شو بَدَّك؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Omar",
+					"phrase": {
+						"arabic": "شو بدك؟",
+						"arabicTashkeel": "شو بَدَّك؟",
+						"transliteration": "shu baddak?",
+						"english": "what do you need? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "455ac058c05e01bb",
+							"text": "He's asking what you need. Ask him if he can help you.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "فيك تساعدني؟",
+						"arabicTashkeel": "فيك تْساعِدْني؟",
+						"transliteration": "fik tsa'idni?",
+						"english": "can you help me? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فيك تساعدني؟",
+							"arabicTashkeel": "فيك تْساعِدْني؟",
+							"transliteration": "fik tsa'idni?",
+							"english": "can you help me? (to a man)"
+						},
+						"accept": [
+							"فيك تساعدني؟",
+							"ممكن تساعدني",
+							"ساعدني",
+							"تساعدني"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "ad9f40ec6e8fc922",
+							"text": "فيك تْساعِدْني؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ca5dc47184157e4f",
+							"text": "فيك تْساعِدْني؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e0e9f018df29ecf4",
+							"text": "It means: can you help me, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b156d20a42429fab",
+								"text": "فيك",
+								"lang": "ar"
+							},
+							{
+								"clip": "0b69e5622492e457",
+								"text": "تْساعِدْني؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c70e25b1f4defcac",
+								"text": "Can you help me?",
+								"lang": "en"
+							},
+							{
+								"clip": "ca5dc47184157e4f",
+								"text": "فيك تْساعِدْني؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Outside the station",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "0a14931d42480e61",
+							"text": "Now it's the real thing. His name is Omar, and you talk to him in your own words. Tell him when you don't understand, ask him to slow down, and ask for his help. If you get stuck, say, help. Here he comes.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "Outside a train station in Damascus. The student is lost and is holding a map. A passerby stops and starts talking quickly.",
+				"studentRole": "a lost visitor",
+				"otherRole": "Omar, a kind passerby who talks a little too fast at first",
+				"partner": "Omar",
+				"partnerGender": "m",
+				"goalEnglish": "Say you do not understand, ask him to slow down, and ask for help.",
+				"missions": [
+					{
+						"text": "Say you don't understand",
+						"phrase": {
+							"arabic": "ما بفهم",
+							"arabicTashkeel": "ما بِفْهَم",
+							"transliteration": "ma bifham",
+							"english": "I don't understand"
+						},
+						"hint": {
+							"clip": "16c53938233d0432",
+							"text": "ما بِفْهَم",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask them to repeat or speak slowly",
+						"phrase": {
+							"arabic": "شوي شوي من فضلك",
+							"arabicTashkeel": "شْوَيّ شْوَيّ مِن فَضْلَك",
+							"transliteration": "shwayy shwayy, min fadlak",
+							"english": "slowly, please"
+						},
+						"hint": {
+							"clip": "6bb101a1f134de3d",
+							"text": "شْوَيّ شْوَيّ مِن فَضْلَك",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask for help with something",
+						"phrase": {
+							"arabic": "فيك تساعدني؟",
+							"arabicTashkeel": "فيك تْساعِدْني؟",
+							"transliteration": "fik tsa'idni?",
+							"english": "can you help me? (to a man)"
+						},
+						"hint": {
+							"clip": "ad9f40ec6e8fc922",
+							"text": "فيك تْساعِدْني؟",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

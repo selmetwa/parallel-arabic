@@ -1,0 +1,102 @@
+# base-a2-u02 Clothing (A2), guided.
+@partner Karim | m
+
+@phrase malabis | مَلَابِسْ | malābis | clothes | الملابس
+@phrase qamis | قَمِيصْ | qamīṣ | a shirt
+@phrase bintal | بِنْطَالْ | binṭāl | pants | بنطلون ; سروال
+@phrase fustan | فُسْتَانْ | fustān | a dress
+@phrase hidha | حِذَاءْ | ḥidhāʾ | shoes, a pair of shoes | الحذاء
+@phrase mitaf | مِعْطَفْ | miʿṭaf | a coat
+@phrase qubbaa | قُبَّعَةْ | qubbaʿa | a hat
+@phrase albas | أَلْبَسُ مِعْطَفًا | albasu miʿṭafan | I'm wearing a coat | ألبس معطف ; أنا ألبس معطفا ; أرتدي معطفا
+@phrase ashtari | أُرِيدُ أَنْ أَشْتَرِيَ قَمِيصًا | urīdu an ashtariya qamīṣan | I want to buy a shirt | أريد قميصا ; أريد أن أشتري قميص ; أريد شراء قميص ; أريد قميص
+@phrase ashtari-hidha | أُرِيدُ أَنْ أَشْتَرِيَ حِذَاءً | urīdu an ashtariya ḥidhāʾan | I want to buy shoes | أريد حذاء ; أريد أن أشتري حذاء ; أريد شراء حذاء
+@phrase jadid | جَدِيدْ | jadīd | new
+@phrase qamis-jadid | قَمِيصٌ جَدِيدْ | qamīṣun jadīd | a new shirt | قميص جديد
+@phrase akbar | هَلْ عِنْدَكَ مَقَاسٌ أَكْبَرْ؟ | hal ʿindaka maqāsun akbar? | do you have a bigger size? (to a man) | هل عندك أكبر ; هل لديك مقاس أكبر ; هل عندك مقاس أكبر ; هل يوجد مقاس أكبر
+@phrase bikam | بِكَمْ هَذَا؟ | bi-kam hādhā? | how much is this? | كم سعر هذا ; بكم ; كم السعر ; بكم القميص
+@phrase ayy-lawn | أَيُّ لَوْنْ؟ | ayyu lawn? | which color?
+@phrase azraq | أَزْرَقْ، مِنْ فَضْلِكْ | azraq, min faḍlik | blue, please | أزرق ; الأزرق من فضلك ; الأزرق ; اللون الأزرق ; أريد الأزرق
+@phrase naam-akbar | نَعَمْ، هَذَا أَكْبَرْ | naʿam, hādhā akbar | yes, this one is bigger
+@phrase bi-twenty | بِعِشْرِينَ دِينَارًا | bi-ʿishrīna dīnāran | twenty dinars
+@phrase kam-urid | مَاذَا تُرِيدُ أَنْ تَشْتَرِي؟ | mādhā turīdu an tashtarī? | what do you want to buy? (to a man)
+
+@section In your closet
+T: Today we're going shopping for clothes. First, the word for clothes. {malabis}
+YOU: malabis
+HELP: Three beats, and the middle one is long. {malabis:slow}
+T: A shirt. You've met this one. {qamis}
+YOU: qamis
+HELP: The deep K first, and a heavy S at the end. {qamis:slow}
+T: Pants. {bintal}
+YOU: bintal
+HELP: A heavy T in the middle, and a long second beat. {bintal:slow}
+T: A dress. {fustan}
+YOU: fustan
+HELP: Two beats, and the second one is long. {fustan:slow}
+
+@section From head to toe
+T: A coat. {mitaf}
+YOU: mitaf
+HELP: The deep throat sound, and then a heavy T. {mitaf:slow}
+T: Shoes. In Arabic, one word covers the pair. {hidha}
+YOU: hidha
+HELP: The breathy H, and then the TH of this. {hidha:slow}
+T: And a hat. {qubbaa}
+YOU: qubbaa
+HELP: The deep K, a strong B, and a squeeze at the end. {qubbaa:slow}
+T: Winter in Amman is colder than most visitors expect. It can even snow. So you might need this. I'm wearing a coat. {albas}
+YOU: albas
+HELP: I wear, then a coat. {albas:slow}
+
+@section I want to buy
+T: You know I want. To add another verb, like buy, you link them with a tiny word, a bit like to in English. {ashtari}
+T: I want, to, I buy, a shirt. Yes, each verb says I by itself. {ashtari:slow}
+YOU: ashtari
+HELP: I want, to, I buy, a shirt. {ashtari:slow}
+T: Now change the ending. Say that you want to buy shoes.
+YOU: ashtari-hidha recall
+HELP: The start is the same. Only the last word is different. {ashtari-hidha:slow}
+
+@section New, and bigger
+T: New. {jadid}
+YOU: jadid
+HELP: Two beats, and the second one is long. {jadid:slow}
+T: The describing word comes second. So how would you say a new shirt?
+YOU: qamis-jadid recall
+HELP: Shirt first, then new. {qamis-jadid:slow}
+T: And here's a lifesaver. Do you have a bigger size? {akbar}
+T: The last word comes from the word for big. {akbar:slow}
+YOU: akbar
+HELP: The question word, you have, a size, bigger. {akbar:slow}
+
+@section Saturday at the shop
+T: Karim has a Saturday job in a clothes shop downtown. You need a shirt for a wedding next week.
+M: {kam-urid}
+T: What is he asking, in English?
+ENG: kam-urid | what do you want to buy ; what you want to buy ; what i want to buy ; what do you want
+T: Tell him you want to buy a shirt.
+YOU: ashtari recall
+HELP: I want, to, I buy, a shirt. {ashtari:slow}
+M: {ayy-lawn}
+T: He's asking which color. Blue, please. {azraq}
+YOU: azraq
+HELP: Blue, and then please. {azraq:slow}
+T: You try it on, and your arms don't fit. Ask if he has a bigger size.
+YOU: akbar recall
+HELP: The question word, you have, a size, bigger. {akbar:slow}
+M: {naam-akbar}
+T: Much better. Ask how much it is.
+YOU: bikam recall
+HELP: For how much, this. {bikam:slow}
+M: {bi-twenty}
+T: How much is the shirt, in English?
+ENG: bi-twenty | twenty ; 20 ; twenty dinars ; 20 dinars ; it's twenty dinars
+T: He folds it carefully and puts it in a bag. You are ready for that wedding.
+
+@section Your conversation with Karim
+T: It's Saturday again, and you need something else to wear. What will it be this time?
+T: You have three goals. Say what you want to buy, ask for a bigger size, and ask the price. If you get stuck, just say "help".
+@mission ashtari | Say what you want to buy
+@mission akbar | Ask for a bigger size
+@mission bikam | Ask the price

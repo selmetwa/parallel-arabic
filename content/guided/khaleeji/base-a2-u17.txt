@@ -1,0 +1,125 @@
+# base-a2-u17 At the Restaurant (A2), guided.
+@partner Faisal | m
+
+@phrase table | طاوْلَة | taawla | a table | طاولة
+@phrase table-two | طاوْلَة حَقّ شَخْصين | taawla 7agg shakhseen | a table for two | طاولة حق شخصين ; طاولة لشخصين ; طاولة حج شخصين
+@phrase menu | الْمِنْيو | il-minyu | the menu | المنيو ; المينيو ; منيو
+@phrase menu-please | الْمِنْيو لَو سَمَحْت | il-minyu, law sama7t | the menu, please | المنيو لو سمحت
+@phrase hummus | كَباب | kabaab | kebab | كباب
+@phrase want-hummus | أَبي كَباب | abi kabaab | I want kebab | ابي كباب
+@phrase hummus-please | أَبي كَباب لَو سَمَحْت | abi kabaab, law sama7t | I want kebab, please | ابي كباب لو سمحت
+@phrase drinks | مَشْروبات | mashroobaat | drinks | مشروبات
+@phrase drinks-q | شو عِنْدَكُم مَشْروبات؟ | shu 3indakum mashroobaat? | what drinks do you have? | شو عندكم مشروبات ; شو المشروبات اللي عندكم
+@phrase lemonade | لَبَن | laban | a yoghurt drink | لبن
+@phrase want-lemonade | أَبي لَبَن | abi laban | I want a yoghurt drink | ابي لبن
+@phrase delicious | زاكي | zaaki | delicious, tasty | زاكي
+@phrase very-del | زاكي وايِد | zaaki waayid | really delicious | زاكي وايد ; وايد زاكي ; لذيذ وايد
+@phrase bill | الْحْساب | il-7saab | the bill | الحساب ; الفاتورة
+@phrase bill-please | الْحْساب لَو سَمَحْت | il-7saab, law sama7t | the bill, please | الحساب لو سمحت ; الفاتورة لو سمحت
+@phrase without-meat | بْدون لَحَم | bdoon la7am | without meat | بدون لحم ; بدون لحمة
+@phrase another | واحِد ثاني | waa7id thaani | another one | واحد ثاني ; واحد بعد
+@phrase on-me | عَلى حْسابي | 3ala 7saabi | it's on me | على حسابي
+@phrase welcome | حَيّاكُم الله | 7ayyaakum allah | welcome (to a group) | حياكم الله
+@phrase order-q | شو تْحِبّ تُطْلُب؟ | shu t7ibb tutlub? | what would you like to order? (to a man) | شو تحب تطلب
+@phrase drink-q | وْشو تْحِبّ تِشْرَب؟ | w-shu t7ibb tishrab? | and what would you like to drink? (to a man) | وشو تحب تشرب
+@phrase drinks-list | عِنْدَنا عَصير وْلَبَن وْشاي | 3indana 3aseer w-laban w-chaay | we have juice, yoghurt drink, and tea
+@phrase food-q | شْلون الأَكْل؟ | shloon il-akl? | how's the food?
+@phrase anything-q | شَي ثاني؟ | shay thaani? | anything else? | شي ثاني
+@phrase sahtein | بِالْعافْيَة | bil-3aafya | enjoy! (with health)
+
+@section A table for two
+T: You're taking your friend Lina to dinner in Dubai, and you're doing the talking. A table. {table}
+YOU: table
+T: A table for two. {table-two}
+YOU: table-two
+HELP: A table, and then, for two people. {table-two:slow}
+T: The menu. It's a foreign word, and everybody uses it. {menu}
+YOU: menu
+T: Now ask the waiter for it. The menu, please.
+YOU: menu-please recall
+HELP: The menu, and then, please. {menu-please:slow}
+
+@section I'd like the kebab
+T: Here's the star of every grill. You know it, but listen to how it's really said. {hummus}
+YOU: hummus
+HELP: The second half is long. {hummus:slow}
+T: Here it comes hot off the charcoal, with grilled tomatoes and fresh bread. How would you say, I want kebab?
+YOU: want-hummus recall
+HELP: I want, and then, kebab. {want-hummus:slow}
+T: Polite version. I want kebab, please.
+YOU: hummus-please recall
+HELP: Add please at the end. {hummus-please:slow}
+T: Without meat. If you don't eat meat, learn this one well, because you'll need it here. {without-meat}
+YOU: without-meat
+HELP: Without, and then, meat. {without-meat:slow}
+
+@section Something to drink
+T: Drinks. {drinks}
+YOU: drinks
+T: What drinks do you have? {drinks-q}
+YOU: drinks-q
+HELP: What, you have, drinks. {drinks-q:slow}
+T: The classic drink with a kebab is made of yoghurt, water, and a little salt. It's cold, and it's perfect. {lemonade}
+YOU: lemonade
+T: I want a yoghurt drink.
+YOU: want-lemonade recall
+HELP: I want, and then, the yoghurt drink. {want-lemonade:slow}
+
+@section How is it?
+T: Delicious. You learned this one at Umm Khalid's table. {delicious}
+YOU: delicious
+T: Really delicious.
+YOU: very-del recall
+HELP: Delicious, and then, very. {very-del:slow}
+T: Another one. For when the plate is suddenly empty. It really means, a second one. {another}
+YOU: another
+T: What does this mean, in English? {without-meat}
+ENG: without-meat | without meat ; no meat ; meatless
+
+@section Paying
+T: The bill. {bill}
+YOU: bill
+HELP: A breathy H, straight into an S. {bill:slow}
+T: The bill, please.
+YOU: bill-please recall
+HELP: The bill, and then, please. {bill-please:slow}
+T: Now, a warning. When the bill arrives, there may be a small fight. Everyone wants to pay, and nobody splits. If you want to win, say, it's on me. {on-me}
+YOU: on-me
+HELP: On, and then, my bill. {on-me:slow}
+
+@section Dinner with Lina
+T: The place is full, and it smells of charcoal and fresh bread. Faisal is your waiter.
+M: {welcome}
+T: Ask for a table for two.
+YOU: table-two recall
+HELP: A table, for two people. {table}
+M: {order-q}
+T: Order kebab. Be polite.
+YOU: hummus-please recall
+HELP: I want, kebab, please. {hummus}
+M: {drink-q}
+T: Ask what drinks they have.
+YOU: drinks-q recall
+HELP: What, you have, drinks. {drinks}
+M: {drinks-list}
+T: Name one of them, in English.
+ENG: drinks-list | juice ; yoghurt ; yogurt ; yoghurt drink ; yogurt drink ; tea ; juice and yogurt and tea ; juice yogurt and tea ; juice yogurt tea
+T: Have the yoghurt drink.
+YOU: want-lemonade recall
+HELP: I want, the yoghurt drink. {lemonade}
+M: {food-q}
+T: Tell him it's really delicious.
+YOU: very-del recall
+HELP: Delicious, very. {delicious}
+M: {sahtein}
+M: {anything-q}
+T: No, you're full. Ask for the bill.
+YOU: bill-please recall
+HELP: The bill, please. {bill}
+
+@section Back for more
+T: A week later you're back at the same table. Faisal remembers you, and he's already smiling.
+T: You have two goals. Order something to eat and something to drink. Then ask for the bill. Say "help" if you need it.
+@mission hummus-please | Order a dish politely
+@mission want-lemonade | Order a drink
+@mission bill-please | Ask for the bill

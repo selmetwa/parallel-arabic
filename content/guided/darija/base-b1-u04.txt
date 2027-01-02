@@ -1,0 +1,127 @@
+# base-b1-u04 Travel and Booking Tickets (B1), guided.
+@partner Siham | f
+
+@phrase ticket | وَرْقَة | werqa | a ticket | ورقة ; الورقة
+@phrase two-tickets | جوج دْ الْوْراق | juj d l-wraq | two tickets | جوج د الوراق ; جوج الوراق ; جوج ديال الوراق ; جوج وراق ; جوج الأوراق
+@phrase book-ticket | بْغيت نْحْجَز وَرْقَة | bghit nehjez werqa | I want to book a ticket | بغيت نحجز ورقة
+@phrase to-istanbul | لْ إِسْطَنْبول | l istanbul | to Istanbul
+@phrase book-istanbul | بْغيت نْحْجَز وَرْقَة لْ إِسْطَنْبول | bghit nehjez werqa l istanbul | I want to book a ticket to Istanbul | بغيت نحجز ورقة لإسطنبول ; بغيت نحجز ورقة لاسطنبول ; بغيت نحجز ورقة إسطنبول ; بغيت نحجز ورقة ل إسطنبول ; بغيت نحجز ورقة لإستنبول
+@phrase flight | رِحْلَة | rihla | a flight, a trip
+@phrase morning-flight | واش كايْنَة شي رِحْلَة في الصّْباح؟ | wash kayna shi rihla f s-sbah? | is there a flight in the morning? | واش كاينة شي رحلة فالصباح ; واش كاينة شي رحلة في الصباح ; كاينة شي رحلة فالصباح ; واش كاينة رحلة فالصباح
+@phrase when-plane | إيمْتى كَتْطْلَع الطَّيّارَة؟ | imta kat-tle' t-teyyara? | when does the plane leave? | امتى كتطلع الطيارة ; إمتى كتطلع الطيارة ; فوقاش كتطلع الطيارة ; وقتاش كتطلع الطيارة ; إيمتى كطلع الطيارة ; امتى كطلع الطيارة
+@phrase when-arrive | وْ إيمْتى كَتْوْصَل؟ | u imta kat-wsel? | and when does it arrive? | وامتى كتوصل ; وإمتى كتوصل ; وفوقاش كتوصل ; امتى كتوصل ; إيمتى كتوصل ; وإيمتى كتوصل
+@phrase economy | الدَّرَجَة السِّياحِيَّة | d-dereja s-siyahiya | economy class | الدرجة السياحية
+@phrase first-class | الدَّرَجَة الْأولى | d-dereja l-ula | first class | الدرجة الأولى ; الدرجة الاولى
+@phrase round-trip | الْمَشْيَة وْ الرَّجْعَة | l-meshya u r-rej'a | a round trip | المشية والرجعة
+@phrase one-way | غير الْمَشْيَة | ghir l-meshya | one way only | غير المشية
+@phrase round-please | الْمَشْيَة وْ الرَّجْعَة عافاك | l-meshya u r-rej'a, 'afak | a round trip, please | المشية والرجعة عافاك ; المشية والرجعة عفاك
+@phrase passport | الْباسْبور | l-paspor | the passport | الباسبور ; باسبور ; الپاسپور ; الباصبور
+@phrase here-passport | ها الْباسْبور | ha l-paspor | here's the passport | ها الباسبور ; هاد الباسبور ; هالباسبور ; ها الپاسپور
+@phrase after-week | غادي نْرْجَع مَن بَعْد سيمانَة | ghadi nrje' men be'd simana | I'm coming back after a week | غادي نرجع من بعد سيمانة ; غادي نرجع بعد سيمانة
+@phrase cheaper-q | واش كايْنَة شي حاجَة رْخَص؟ | wash kayna shi haja rkhes? | is there anything cheaper? | واش كاينة شي حاجة رخص ; كاينة شي حاجة رخص ; واش كاينة شي حاجة أرخص ; واش كاين شي حاجة رخص ; واش كاينة شي حاجة رخيصة
+@phrase help-q | مَرْحْبا باش نْقْدَر نْعاوْنَك؟ | merhba, bash neqder n'awnek? | hello, how can I help you?
+@phrase eight-ten | كايْنَة رِحْلَة مْعَ التّْمَنْيَة وْ رِحْلَة مْعَ الْعَشْرَة | kayna rihla m'a t-tmenya u rihla m'a l-'ashra | there's a flight at eight and a flight at ten
+@phrase arrives-ten | كَتْوْصَل مْعَ الْجّوج | kat-wsel m'a j-juj | it arrives at two
+@phrase class-q | الدَّرَجَة السِّياحِيَّة وَلّا الْأولى؟ | d-dereja s-siyahiya wlla l-ula? | economy class or first?
+@phrase round-q | الْمَشْيَة وْ الرَّجْعَة وَلّا غير الْمَشْيَة؟ | l-meshya u r-rej'a wlla ghir l-meshya? | round trip or one way?
+@phrase passport-q | عْطيني الْباسْبور عافاك | 'tini l-paspor, 'afak | give me the passport, please
+@phrase safe-trip | تَوْصَل بْ السّْلامَة | tewsel b s-slama | have a safe trip (to a man)
+
+@section I'd like to book
+T: You're off to Istanbul for a week, and you're doing it the old way, with a real travel agent. A ticket. It also means a piece of paper, or a leaf on a tree. {ticket}
+YOU: ticket
+HELP: Two beats, with a deep K in the middle. {ticket:slow}
+T: For two, you know the pattern. Two, of the tickets. {two-tickets}
+YOU: two-tickets
+HELP: Two, of, the tickets. {two-tickets:slow}
+T: You know, I want to book. Now add a ticket.
+YOU: book-ticket recall
+HELP: I want, I book, a ticket. {book-ticket:slow}
+T: And say where to. I want to book a ticket to Istanbul. {book-istanbul}
+YOU: book-istanbul
+HELP: I want to book a ticket. {book-ticket} To Istanbul. {to-istanbul}
+
+@section Morning or evening?
+T: A flight. It's the same word as a trip. Is there a flight in the morning? {morning-flight}
+YOU: morning-flight
+HELP: The question word, there is, some flight, in the morning. {morning-flight:slow}
+T: When does the plane leave? {when-plane}
+NOTE: ط | A heavy t, twice in this sentence
+YOU: when-plane
+HELP: When, it goes up, the plane. {when-plane:slow}
+T: And when does it arrive?
+YOU: when-arrive recall
+HELP: And when, and then, it arrives. {when-arrive:slow}
+
+@section Which class?
+T: Economy class. In Arabic it's called tourist class. {economy}
+YOU: economy
+HELP: The class, and then, of tourists. {economy:slow}
+T: First class. {first-class}
+YOU: first-class
+HELP: The class, and then, the first. {first-class:slow}
+T: Which one is this, in English? {economy}
+ENG: economy | economy ; economy class ; tourist class ; tourist
+T: Is there anything cheaper? {cheaper-q}
+YOU: cheaper-q
+HELP: The question word, there is, something, cheaper. {cheaper-q:slow}
+
+@section There and back
+T: A round trip. People say, the going, and the coming back. {round-trip}
+YOU: round-trip
+HELP: The going, and, the return. {round-trip:slow}
+T: And one way is, only the going. {one-way}
+YOU: one-way
+HELP: Only, and then, the going. {one-way:slow}
+T: Ask politely. A round trip, please.
+YOU: round-please recall
+HELP: The going, and the return, please. {round-please:slow}
+T: I'm coming back after a week. {after-week}
+YOU: after-week
+HELP: I'm going to return, after, a week. {after-week:slow}
+T: The word for week is the French one, and it took root so well that nobody hears it as French anymore.
+
+@section The passport
+T: The passport. People use the French word. {passport}
+YOU: passport
+T: When you hand something over, start with one short, breathy sound. It means, here it is. Here's the passport. {here-passport}
+YOU: here-passport
+HELP: Here is, and then, the passport. {here-passport:slow}
+
+@section At Siham's desk
+T: The office has a fan, a map of the world, and a very fast typist. That's Siham.
+M: {help-q}
+T: Say you want to book a ticket to Istanbul.
+YOU: book-istanbul recall
+HELP: I want, I book, a ticket, to Istanbul. {book-istanbul:slow}
+T: And ask if there's a flight in the morning.
+YOU: morning-flight recall
+HELP: The question word, there is, some flight, in the morning. {flight}
+M: {eight-ten}
+T: Name one of the two times, in English.
+ENG: eight-ten | eight ; ten ; 8 ; 10 ; eight and ten ; at eight ; at ten ; 8 and 10 ; eight o'clock ; ten o'clock
+T: For the first one, ask when it arrives.
+YOU: when-arrive recall
+HELP: And when, it arrives. {when-arrive:slow}
+M: {arrives-ten}
+M: {class-q}
+T: Economy class.
+YOU: economy recall
+HELP: The class, of tourists. {economy:slow}
+M: {round-q}
+T: You do want to come home. A round trip, please.
+YOU: round-please recall
+HELP: The going, and the return, please. {round-trip}
+M: {passport-q}
+T: Hand it to her.
+YOU: here-passport recall
+HELP: Here is, the passport. {passport}
+M: {safe-trip}
+T: It means, may you arrive safely. Say it to anyone with a suitcase.
+
+@section Another trip
+T: You had such a good time that you're back, two months later. This time, choose your own city.
+T: You have two goals. Tell her where you want to go, and ask about the flight times. Then choose a class, and round trip or one way. Say "help" if you need it.
+@mission book-ticket | Say you want to book a ticket
+@mission when-plane | Ask about the flight times
+@mission round-please | Choose round trip or one way

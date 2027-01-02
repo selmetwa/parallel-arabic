@@ -1,6 +1,6 @@
 import { json } from '@sveltejs/kit';
 import { loadLessonV2 } from '$lib/helpers/lesson-file-helper';
-import { withGuidedSteps } from '$lib/server/guided-lessons';
+import { guidedOnlyLesson, withGuidedSteps } from '$lib/server/guided-lessons';
 import { GUIDED_OPEN, guidedEnabledFor } from '$lib/constants/feature-flags';
 
 export const GET = async ({ params, url, locals, setHeaders }) => {
@@ -17,7 +17,9 @@ export const GET = async ({ params, url, locals, setHeaders }) => {
 	}
 
 	try {
-		const lesson = await loadLessonV2(id, dialect, track);
+		const guided = wantsGuided && guidedEnabledFor(user?.email);
+		const written = await loadLessonV2(id, dialect, track);
+		const lesson = guided ? (written ? await withGuidedSteps(written, id, dialect) : await guidedOnlyLesson(id, dialect)) : written;
 		if (!lesson) {
 			return json({ error: 'Lesson not found' }, { status: 404 });
 		}
@@ -29,7 +31,7 @@ export const GET = async ({ params, url, locals, setHeaders }) => {
 					: 'public, max-age=3600, s-maxage=86400, stale-while-revalidate=86400'
 		});
 
-		return json(wantsGuided && guidedEnabledFor(user?.email) ? await withGuidedSteps(lesson, id, dialect) : lesson);
+		return json(lesson);
 	} catch (error) {
 		console.error('Error loading v2 lesson:', error);
 		return json({ error: 'Failed to load lesson' }, { status: 500 });

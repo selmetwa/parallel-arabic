@@ -37,7 +37,7 @@
 				<h3 class="mb-2 text-lg font-bold text-text-300">Prefer to be led?</h3>
 				<p class="leading-relaxed text-text-200">
 					In our voice-led lessons the tutor decides what comes next and teaches you each phrase before
-					asking for it. <a class="font-semibold text-text-300 underline" href={resolve('/speak-arabic-with-ai')}>Hear an Egyptian or Levantine demo</a>.
+					asking for it. <a class="font-semibold text-text-300 underline" href={resolve('/speak-arabic-with-ai')}>Hear an Egyptian, Levantine or Fusha demo</a>.
 				</p>
 			</div>
 		{/if}

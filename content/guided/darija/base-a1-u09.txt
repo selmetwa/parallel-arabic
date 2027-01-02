@@ -1,0 +1,137 @@
+# base-a1-u09 Days of the Week and Months (A1), guided.
+@partner Omar | m
+
+@phrase today | الْيوم | l-yum | today | اليوم
+@phrase tomorrow | غَدّا | ghedda | tomorrow | غدا ; غدة
+@phrase yesterday | الْبارْح | l-bareh | yesterday | البارح ; امبارح
+@phrase not-today | ماشي الْيوم | mashi l-yum | not today | ماشي اليوم
+@phrase busy | مَشْغول | meshghul | busy
+@phrase im-busy | أَنا مَشْغول | ana meshghul | I'm busy (said by a man) | أنا مشغولة ; مشغول ; مشغولة ; انا مشغول
+@phrase today-busy | الْيوم أَنا مَشْغول | l-yum ana meshghul | today I'm busy | اليوم مشغول ; اليوم أنا مشغولة ; اليوم مشغولة ; أنا مشغول اليوم ; أنا مشغولة اليوم
+@phrase sunday | الْحَدّ | l-hedd | Sunday | الحد ; الأحد
+@phrase monday | التّْنين | t-tnin | Monday | الاثنين ; التنين ; الإثنين
+@phrase tuesday | التّْلات | t-tlat | Tuesday | الثلاثاء ; التلات ; الثلاث ; التلاتاء
+@phrase wednesday | الْأَرْبَع | l-arbe' | Wednesday | الأربعاء ; الاربع ; الأربعا ; لاربع
+@phrase thursday | الْخْميس | l-khmis | Thursday | الخميس
+@phrase friday | الْجَمْعَة | j-jem'a | Friday | الجمعة
+@phrase saturday | السَّبْت | s-sebt | Saturday | السبت
+@phrase which-day | أَشْمَن نْهار؟ | ashmen nhar? | which day? | اشمن نهار ; أش من نهار ; شمن نهار ; أي نهار
+@phrase thursday-ok | الْخْميس مَزْيان؟ | l-khmis mezyan? | is Thursday OK? | الخميس مزيان ; واش الخميس مزيان
+@phrase sat-evening | السَّبْت في الْعْشِيَّة | s-sebt f l-'shiya | Saturday evening | السبت فالعشية ; السبت العشية ; السبت في العشية
+@phrase evening | الْعْشِيَّة | l-'shiya | the evening | العشية
+@phrase week | السّيمانَة | s-simana | the week | السيمانة ; سيمانة
+@phrase month | الشّْهَر | sh-shher | the month | الشهر
+@phrase year | الْعام | l-'am | the year | العام
+@phrase next-week | السّيمانَة الْجايَّة | s-simana j-jayya | next week | السيمانة الجاية ; السيمانة الجايا
+@phrase next-month | الشّْهَر الْجاي | sh-shher j-jay | next month | الشهر الجاي
+@phrase coffee-today | قَهْوَة الْيوم؟ | qehwa l-yum? | coffee today?
+@phrase tomorrow-q | واخّا غَدّا؟ | wakha, ghedda? | OK, tomorrow?
+@phrase tomorrow-ok | غَدّا مَزْيان | ghedda mezyan | tomorrow is fine | غدا مزيان ; مزيان غدا
+@phrase friday-family | الْجَمْعَة أَنا مْعَ الْعائِلَة | j-jem'a ana m'a l-'a'ila | on Friday I'm with the family
+@phrase thursday-travel | لا الْخْميس أَنا مْسافَر | la, l-khmis ana msafer | no, on Thursday I'm traveling
+@phrase deal | تّافَقْنا | ttafeqna | it's a deal | اتفقنا ; تافقنا
+
+@section Today, tomorrow, yesterday
+T: Making plans with friends takes some patience. Today you'll learn the days, and get one very busy man to have coffee with you.
+T: Today. {today}
+YOU: today
+T: Tomorrow. {tomorrow}
+YOU: tomorrow
+HELP: It starts with a soft gargle, like a French R. {tomorrow:slow}
+T: Yesterday. It ends with the breathy H. {yesterday}
+NOTE: ح | A strong, breathy h, at the very end
+YOU: yesterday
+HELP: A long A in the middle, then breathe out at the end. {yesterday:slow}
+T: Not today. {not-today}
+YOU: not-today
+T: That first word means, is not. It's how Moroccans say no to a word, rather than to an action.
+T: Which day is this, in English? {yesterday}
+ENG: yesterday | yesterday
+
+@section I'm busy
+T: Busy. A man says {im-busy}
+T: A woman adds an A at the end. Say the one that fits you.
+YOU: im-busy
+HELP: There's a gargle in the middle. {busy:slow}
+T: This is Omar. He wants to have coffee today, but you can't. Tell him, today I'm busy.
+M: {coffee-today}
+YOU: today-busy recall
+HELP: Today, I, busy. {today-busy:slow}
+T: He's not giving up. Say tomorrow is good. {tomorrow-ok}
+M: {tomorrow-q}
+YOU: tomorrow-ok
+HELP: Tomorrow, and then good. {tomorrow-ok:slow}
+
+@section Sunday to Wednesday
+T: Now the days. Most of them are just numbers. Sunday is day one. {sunday}
+YOU: sunday
+HELP: The breathy H comes right after the L, and it's short. {sunday:slow}
+T: Monday is day two. {monday}
+YOU: monday
+T: You don't hear an L there. The word for the melts into the T. Tuesday, day three. {tuesday}
+YOU: tuesday
+T: And Wednesday, day four. {wednesday}
+NOTE: ع | Squeeze low in your throat, near the end
+YOU: wednesday
+HELP: It's close to the number four, with a squeeze at the end. {wednesday:slow}
+T: Which day is this, in English? {tuesday}
+ENG: tuesday | tuesday
+T: And this one? {sunday}
+ENG: sunday | sunday
+
+@section Thursday to Saturday
+T: Thursday, day five. {thursday}
+YOU: thursday
+HELP: There's a raspy sound after the L. {thursday:slow}
+T: Friday isn't a number. It means gathering, because it's the day of the big prayer. In Morocco, it's also the day of couscous. {friday}
+YOU: friday
+T: And Saturday is a cousin of the word Sabbath. {saturday}
+YOU: saturday
+T: In Morocco, the weekend is Saturday and Sunday, and many people take a long lunch on Friday.
+T: Which day? {friday}
+ENG: friday | friday
+
+@section Week, month, year
+T: The week. This one comes from Spanish. {week}
+YOU: week
+HELP: Three beats, and the first two sound like semi. {week:slow}
+T: The month. {month}
+YOU: month
+HELP: Say the H clearly in the middle. {month:slow}
+T: The year. You've heard it before, when you talked about your age. {year}
+YOU: year
+HELP: Squeeze low in your throat, then a long A. {year:slow}
+T: To say next, use, the coming one. Next week. {next-week}
+YOU: next-week
+HELP: The week, and then, the coming one. {next-week:slow}
+T: So how would you say, next month?
+YOU: next-month recall
+HELP: The month, and then, the coming one. {next-month:slow}
+
+@section Coffee with Omar, maybe
+T: Omar has canceled tomorrow. Let's try again. First, ask him, which day? {which-day}
+YOU: which-day
+T: He's thinking. Ask if Thursday is good. {thursday-ok}
+YOU: thursday-ok
+M: {thursday-travel}
+T: He's traveling. What about Friday?
+M: {friday-family}
+T: Why can't he come on Friday, in English?
+ENG: friday-family | family ; he's with his family ; with family ; with the family ; he is with his family ; with his family
+T: One last idea. Saturday evening. {sat-evening}
+YOU: sat-evening
+HELP: Saturday, the evening. {sat-evening:slow}
+T: Now he's asking you. Suggest it, from memory.
+M: {which-day}
+YOU: sat-evening recall
+HELP: Saturday, and then, the evening. {evening}
+M: {deal}
+T: That means, we've agreed. It's a deal! {deal}
+YOU: deal
+HELP: Hold the T at the start. {deal:slow}
+
+@section Your plans with Omar
+T: Now do it for real. You and Omar both have a crazy week in Rabat, and he keeps changing his mind.
+T: You have two goals. Suggest a day to meet, and tell him about a day when you're busy. Say "help" if you need it.
+@mission thursday-ok | Suggest a day to meet
+@mission today-busy | Say a day when you're busy

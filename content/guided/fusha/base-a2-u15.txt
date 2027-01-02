@@ -1,0 +1,108 @@
+# base-a2-u15 Health and Illness (A2), guided.
+@partner Pharmacist | f
+@roleplayer Pharmacist | f
+
+@phrase tabib | طَبِيبْ | ṭabīb | a doctor | دكتور ; الطبيب
+@phrase dawa | دَوَاءْ | dawāʾ | medicine | الدواء
+@phrase zukam | عِنْدِي زُكَامْ | ʿindī zukām | I have a cold | لدي زكام ; أنا عندي زكام ; عندي رشح
+@phrase sual | عِنْدِي سُعَالْ | ʿindī suʿāl | I have a cough | لدي سعال ; عندي كحة
+@phrase suda | عِنْدِي صُدَاعْ | ʿindī ṣudāʿ | I have a headache | لدي صداع ; رأسي يؤلمني
+@phrase harara | حَرَارَتِي مُرْتَفِعَةْ | ḥarāratī murtafiʿa | I have a fever | عندي حرارة ; درجة حرارتي مرتفعة ; عندي حمى
+@phrase ahtaj-dawa | أَحْتَاجُ إِلَى دَوَاءْ | aḥtāju ilā dawāʾ | I need medicine | أنا أحتاج إلى دواء ; أريد دواء ; أحتاج دواء
+@phrase ahtaj-tabib | أَحْتَاجُ إِلَى طَبِيبْ | aḥtāju ilā ṭabīb | I need a doctor | أنا أحتاج إلى طبيب ; أريد طبيبا ; أحتاج طبيب
+@phrase hal-dawa | هَلْ عِنْدَكِ دَوَاءٌ لِلصُّدَاعْ؟ | hal ʿindaki dawāʾun li-ṣ-ṣudāʿ? | do you have medicine for a headache? (to a woman) | هل لديك دواء للصداع ; هل عندكم دواء للصداع ; أريد دواء للصداع
+@phrase mundhu-mata | مُنْذُ مَتَى؟ | mundhu matā? | since when?
+@phrase mundhu-ams | مُنْذُ أَمْسْ | mundhu ams | since yesterday | من أمس ; منذ البارحة ; منذ يوم أمس
+@phrase kam-marra | كَمْ مَرَّةً فِي الْيَوْمْ؟ | kam marratan fi l-yawm? | how many times a day? | كم مرة في اليوم ; كم مرة ; كم مرة كل يوم
+@phrase marratan | مَرَّتَيْنِ فِي الْيَوْمْ | marratayni fi l-yawm | twice a day
+@phrase three-marrat | ثَلَاثَ مَرَّاتٍ فِي الْيَوْمْ | thalātha marrātin fi l-yawm | three times a day | ثلاث مرات في اليوم ; 3 مرات في اليوم ; ثلاث مرات
+@phrase bada-akl | بَعْدَ الطَّعَامْ | baʿda ṭ-ṭaʿām | after food | بعد الأكل
+@phrase qabla-nawm | قَبْلَ النَّوْمْ | qabla n-nawm | before bed
+@phrase ma-mushkila | مَا الْمُشْكِلَةْ؟ | ma l-mushkila? | what's the problem?
+@phrase afaka | عَافَاكَ اللّٰهْ | ʿāfāka llāh | may God give you health (to a man)
+
+@section What's wrong?
+T: You know how to say that something hurts. Today you'll learn to get some help. A doctor. {tabib}
+YOU: tabib
+HELP: A heavy T, and a long second beat. {tabib:slow}
+T: Medicine. {dawa}
+YOU: dawa
+HELP: Two beats. The second one is long and stops short. {dawa:slow}
+T: The most common complaint of all. I have a cold. {zukam}
+YOU: zukam
+HELP: I have, and then a cold, with a long A. {zukam:slow}
+T: And its best friend, a cough. {sual}
+YOU: sual
+HELP: I have, and then a cough, with the deep throat sound in it. {sual:slow}
+
+@section Hot and cold
+T: I have a fever. Arabic says, my temperature is high. {harara}
+YOU: harara
+HELP: My temperature, and then high. {harara:slow}
+T: You learned another one in the lesson about the body. Say, I have a headache.
+YOU: suda recall
+HELP: I have, and then headache. {suda:slow}
+T: A pharmacist will want to know when it began. Since when? {mundhu-mata}
+YOU: mundhu-mata
+HELP: Since, and then when. {mundhu-mata:slow}
+T: It started yesterday. So how do you answer?
+YOU: mundhu-ams recall
+HELP: Since, and then yesterday. {mundhu-ams:slow}
+
+@section I need medicine
+T: You used I need in the kitchen. Now, I need medicine. {ahtaj-dawa}
+YOU: ahtaj-dawa
+HELP: I need, to, medicine. {ahtaj-dawa:slow}
+T: And if it's serious, say that you need a doctor.
+YOU: ahtaj-tabib recall
+HELP: I need, to, a doctor. {ahtaj-tabib:slow}
+T: To ask for something specific, say what it's for. Do you have medicine for a headache? {hal-dawa}
+T: For is just a small L sound, stuck to the next word. {hal-dawa:slow}
+YOU: hal-dawa
+HELP: The question word, you have, medicine, for headache. {hal-dawa:slow}
+
+@section How many times?
+T: How many times a day? {kam-marra}
+YOU: kam-marra
+HELP: How many, time, in the day. {kam-marra:slow}
+T: Three times a day. {three-marrat}
+YOU: three-marrat
+HELP: Three, times, in the day. {three-marrat:slow}
+T: After food. {bada-akl}
+YOU: bada-akl
+HELP: After, and then the food. {bada-akl:slow}
+T: Listen for this one too. Before bed. {qabla-nawm}
+
+@section At the pharmacy
+T: It's late, your nose is red, and the green light of the pharmacy has never looked so beautiful. The pharmacist looks up.
+M: {ma-mushkila}
+T: Tell her you have a cold.
+YOU: zukam recall
+HELP: I have, a cold. {zukam:slow}
+M: {mundhu-mata}
+T: What does she want to know, in English?
+ENG: mundhu-mata | since when ; when did it start ; how long ; for how long ; since when i have a cold ; when it started
+T: It started yesterday. Tell her.
+YOU: mundhu-ams recall
+HELP: Since, yesterday. {mundhu-ams:slow}
+T: Your head is pounding too. Ask if she has medicine for a headache.
+YOU: hal-dawa recall
+HELP: The question word, you have, medicine, for headache. {hal-dawa:slow}
+T: She puts a small box on the counter. Ask how many times a day.
+YOU: kam-marra recall
+HELP: How many, time, in the day. {kam-marra:slow}
+M: {marratan}
+T: Listen for the special ending that means two. How often, in English?
+ENG: marratan | twice ; twice a day ; two times ; two times a day ; 2 times a day ; 2 times
+M: {bada-akl}
+T: And when, in English?
+ENG: bada-akl | after food ; after eating ; after meals ; after the food ; after a meal
+M: {afaka}
+T: She's wishing you good health. You'll sleep well tonight.
+
+@section Your conversation with the pharmacist
+T: A month later, you're back at the same pharmacy. She remembers you. What is it this time?
+T: You have three goals. Say what's wrong, say you need medicine, and ask how many times a day. If you get stuck, just say "help".
+@mission sual | Say what's wrong
+@mission ahtaj-dawa | Say you need medicine
+@mission kam-marra | Ask how many times a day

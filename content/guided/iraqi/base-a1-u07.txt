@@ -1,0 +1,125 @@
+# base-a1-u07 Family Members (A1), guided.
+@partner Omar | m
+
+@phrase family | أَهَل | ahal | family | اهل ; عائلة
+@phrase my-family | أَهْلي | ahli | my family | اهلي ; عائلتي
+@phrase abi | أَبويا | abooya | my father | ابويا ; ابوي ; أبوي
+@phrase immi | أُمّي | ummi | my mother | امي
+@phrase this-abi | هَذا أَبويا | haatha abooya | this is my father | هذا ابويا ; هذا ابوي
+@phrase this-immi | هاي أُمّي | haay ummi | this is my mother | هاي امي ; هذي امي
+@phrase khayyi | أَخويا | akhooya | my brother | اخويا ; اخوي ; أخوي
+@phrase ukhti | أُخْتي | ukhti | my sister | اختي
+@phrase indi | عِنْدي | 3indi | I have
+@phrase akh | أَخ | akh | a brother | اخ
+@phrase ukht | أُخُت | ukhut | a sister | اخت
+@phrase have-both | عِنْدي أَخ وْأُخُت | 3indi akh w-ukhut | I have a brother and a sister | عندي اخ واخت
+@phrase have-sister | عِنْدي أُخُت | 3indi ukhut | I have a sister | عندي اخت
+@phrase ma-indi | ما عِنْدي | ma 3indi | I don't have | ماعندي
+@phrase have-q-m | عِنْدَك إِخْوان؟ | 3indak ikhwaan? | do you have brothers and sisters? (to a man)
+@phrase jiddi | جِدّي | jiddi | my grandfather
+@phrase sitti | جِدّْتي | jiddti | my grandmother | جدتي
+@phrase teta | بيبي | bibi | grandma
+@phrase ammi | عَمّي | 3ammi | my uncle (your father's brother)
+@phrase khali | خالي | khaali | my uncle (your mother's brother)
+@phrase ammti | عَمّْتي | 3amti | my aunt (your father's sister) | عمتي
+@phrase khalti | خالْتي | khaalti | my aunt (your mother's sister) | خالتي
+@phrase ibn-ammi | إِبِن عَمّي | ibin 3ammi | my cousin (a man, father's side) | ابن عمي
+@phrase bint-ammi | بِنِت عَمّي | bint 3ammi | my cousin (a woman, father's side) | بنت عمي
+@phrase min-haad | مِنو هَذا؟ | minu haatha? | who's this? (a man) | منو هذا ; من هذا
+@phrase min-hay | مِنو هاي؟ | minu haay? | who's this? (a woman) | منو هاي ; من هاي ; منو هذي
+@phrase nour-family | هَذولَة أَهْلي | hathoola ahli | this is my family
+
+@section Mother and father
+T: Show anyone in Iraq a photo of your family, and you'll be friends in five minutes. Today you'll learn who's who.
+T: Family. You'll hear it in the word for welcome, too. {family}
+YOU: family
+T: My family. An E sound at the end is how you say my. {my-family}
+YOU: my-family
+HELP: Two beats, and it ends with a long E sound. {my-family:slow}
+T: My father. {abi}
+YOU: abi
+T: Small children say something closer to papa, but this one works everywhere.
+T: My mother. {immi}
+YOU: immi
+HELP: It starts like oops, and you lean on the M. {immi:slow}
+T: This is my father. {this-abi}
+YOU: this-abi
+T: For a woman, this gets short and quick. {this-immi}
+YOU: this-immi
+
+@section Brothers and sisters
+T: My brother. {khayyi}
+NOTE: خ | A raspy kh, like the end of "loch"
+YOU: khayyi
+HELP: The raspy sound first, and then a long vowel, as in boot. {khayyi:slow}
+T: My sister. {ukhti}
+YOU: ukhti
+HELP: The raspy sound is in the middle now. {ukhti:slow}
+T: I have. {indi}
+YOU: indi
+T: I have a brother and a sister. Without the my, a brother is a shorter word. {have-both}
+YOU: have-both
+HELP: I have. {indi} A brother. {akh} And a sister. {ukht}
+T: If you don't have something, put this in front. {ma-indi}
+YOU: ma-indi
+T: Omar is asking if you have brothers or sisters. Say you have a sister.
+M: {have-q-m}
+YOU: have-sister recall
+HELP: I have, and then a sister. {ukht}
+
+@section Grandparents
+T: My grandfather. {jiddi}
+YOU: jiddi
+HELP: Lean on the D. {jiddi:slow}
+T: My grandmother. {sitti}
+YOU: sitti
+T: At home, most Iraqis say this instead. {teta} You'll hear it shouted across every family lunch.
+T: Who's this, in English? {jiddi}
+ENG: jiddi | grandfather ; my grandfather ; grandpa ; granddad ; my grandpa
+
+@section Two kinds of uncle
+T: Here's something English can't do. Arabic has a different word for each side of the family. Your father's brother is {ammi}
+YOU: ammi
+HELP: It begins with a squeeze in the throat. {ammi:slow}
+T: Your mother's brother is {khali}
+YOU: khali
+T: Aunts work the same way. Your mother's sister. {khalti}
+YOU: khalti
+HELP: Take my uncle, and slip a T in before the end. {khalti:slow}
+T: And your father's sister. {ammti}
+YOU: ammti
+HELP: Squeeze, lean on the M, and then the T. {ammti:slow}
+T: Quick check. Is this one from your mother's side, or your father's side? {khali}
+ENG: khali | mother ; my mother ; mother's side ; my mother's side ; mom ; mom's side ; mother's
+T: There's no word for cousin at all. You say, my uncle's son. {ibn-ammi}
+YOU: ibn-ammi
+T: So how would you say, my uncle's daughter? Daughter is the same word as girl.
+YOU: bint-ammi recall
+HELP: Girl, and then my uncle. {bint-ammi:slow}
+
+@section Omar's wedding photos
+T: Omar has two hundred photos of a family wedding in Baghdad. Make yourself comfortable.
+M: {nour-family}
+T: You see an older man. Ask who he is.
+YOU: min-haad recall
+HELP: Who, and then this.
+M: {jiddi}
+T: Who is he, in English?
+ENG: jiddi | grandfather ; his grandfather ; my grandfather ; grandpa ; his grandpa
+T: Now a woman in a gold dress. Who's this? For a woman. {min-hay}
+YOU: min-hay
+M: {khalti}
+T: Now it's his turn to look at your photos. It's your mother.
+M: {min-hay}
+YOU: this-immi recall
+HELP: This, for a woman, and then my mother.
+T: And next to her is your father.
+M: {min-haad}
+YOU: this-abi recall
+HELP: This, and then my father.
+
+@section Your chat with Omar
+T: Now a real conversation. Omar keeps scrolling, and he'd love to hear about your family too.
+T: You have two goals. Ask who someone in a photo is, and tell him who is in your own family. Say "help" if you need it.
+@mission min-haad | Ask who someone in the photo is
+@mission have-both | Say who is in your own family

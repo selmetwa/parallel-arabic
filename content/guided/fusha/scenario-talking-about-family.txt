@@ -1,0 +1,39 @@
+# The tutor page's "talking about family" scenario, led by voice. Its brief is scenario-talking-about-family.json, next to this file.
+@partner Youssef | m
+
+@phrase brosis | عِنْدِي أَخٌ وَأُخْتْ | ʿindī akhun wa-ukht | I have a brother and a sister | عندي أخ ; عندي أخت ; لدي أخ وأخت
+@phrase father | أَبِي طَبِيبْ | abī ṭabīb | my father is a doctor | والدي طبيب
+@phrase broq | هَلْ عِنْدَكَ إِخْوَةْ؟ | hal ʿindaka ikhwa? | do you have brothers and sisters? (to a man) | عندك إخوة ; هل لديك إخوة
+
+@section What you'll need
+T: You're having tea with a new friend in Amman, and he'll want to hear about your family. Everyone asks. Let's get you ready, and then you'll talk to him.
+T: Here's how to say, I have a brother and a sister. {brosis}
+YOU: brosis
+HELP: I have, a brother, and a sister. {brosis:slow}
+T: In the real conversation, just say what's true for you.
+T: Next, something about your parents. This one says, my father is a doctor. {father}
+T: Arabic doesn't need a word for is, or for a. It's just, my father, doctor.
+YOU: father
+HELP: My father, doctor. {father:slow}
+
+@section Ask about his family
+T: Now ask a man if he has brothers and sisters. {broq}
+YOU: broq
+HELP: Listen once more, slowly. {broq:slow}
+T: Let's try it. Here's your friend. Listen.
+M: {broq}
+T: He's asking about your brothers and sisters. Say you have a brother and a sister.
+YOU: brosis recall
+HELP: I have a brother and a sister. {brosis:slow}
+T: Tell him your father is a doctor.
+YOU: father recall
+HELP: My father, doctor. {father:slow}
+T: And ask him about his brothers and sisters.
+YOU: broq recall
+HELP: Do you have brothers and sisters? {broq:slow}
+
+@section Tea with Youssef
+T: Now it's the real thing. Your friend is called Youssef, and you answer in your own words. Tell him about your brothers and sisters, say something about your parents, and ask about his family. If you get stuck, say, help. Here he is.
+@mission brosis | Say how many brothers or sisters you have
+@mission father | Say something about your parents
+@mission broq | Ask about their family

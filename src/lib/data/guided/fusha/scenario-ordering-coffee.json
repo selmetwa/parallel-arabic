@@ -1,0 +1,569 @@
+{
+	"topicId": "scenario-ordering-coffee",
+	"dialect": "fusha",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "What you'll need",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "f6752d5e55444b93",
+							"text": "You're at a small café in Amman, and the waiter is on his way over. Let's get you ready to order. A few quick things, and then you'll talk to him.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "a533606ac3525be2",
+							"text": "First, coffee.",
+							"lang": "en"
+						},
+						{
+							"clip": "c86078d5ebcc4b20",
+							"text": "قَهْوَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قهوة",
+						"arabicTashkeel": "قَهْوَةْ",
+						"transliteration": "qahwa",
+						"english": "coffee"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fe7f25cf7591ac5f",
+							"text": "To say you want one, say this.",
+							"lang": "en"
+						},
+						{
+							"clip": "73607d17e9228ad2",
+							"text": "أُرِيدُ قَهْوَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أريد قهوة",
+						"arabicTashkeel": "أُرِيدُ قَهْوَةْ",
+						"transliteration": "urīdu qahwa",
+						"english": "I want coffee"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أريد قهوة",
+							"arabicTashkeel": "أُرِيدُ قَهْوَةْ",
+							"transliteration": "urīdu qahwa",
+							"english": "I want coffee"
+						},
+						"accept": [
+							"أريد قهوة",
+							"قهوة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "73607d17e9228ad2",
+							"text": "أُرِيدُ قَهْوَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fe9be561c62caeb3",
+							"text": "أُرِيدُ قَهْوَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "329c5e8491b1649e",
+							"text": "It means: I want coffee.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "4539b1ccc480370e",
+								"text": "أُرِيدُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "c86078d5ebcc4b20",
+								"text": "قَهْوَةْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c2a79c388a54d7fc",
+								"text": "Two words. I want, then coffee.",
+								"lang": "en"
+							},
+							{
+								"clip": "fe9be561c62caeb3",
+								"text": "أُرِيدُ قَهْوَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7465cc23de50fec0",
+							"text": "And, please.",
+							"lang": "en"
+						},
+						{
+							"clip": "a5f38386c46849e4",
+							"text": "مِنْ فَضْلِكْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "من فضلك",
+						"arabicTashkeel": "مِنْ فَضْلِكْ",
+						"transliteration": "min faḍlik",
+						"english": "please"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "من فضلك",
+							"arabicTashkeel": "مِنْ فَضْلِكْ",
+							"transliteration": "min faḍlik",
+							"english": "please"
+						},
+						"accept": [
+							"من فضلك",
+							"لو سمحت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a5f38386c46849e4",
+							"text": "مِنْ فَضْلِكْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e0ea5a9990ad321c",
+							"text": "مِنْ فَضْلِكْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b758c0996a6f3193",
+							"text": "It means: please.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7e2230282796beff",
+								"text": "مِنْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "108ee5aa08039462",
+								"text": "فَضْلِكْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d9079a5ffff23c6d",
+								"text": "Here it is again, slowly.",
+								"lang": "en"
+							},
+							{
+								"clip": "e0ea5a9990ad321c",
+								"text": "مِنْ فَضْلِكْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fac93d6942371eca",
+							"text": "Now put it together. Order a coffee, and say please.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أريد قهوة، من فضلك",
+						"arabicTashkeel": "أُرِيدُ قَهْوَةْ، مِنْ فَضْلِكْ",
+						"transliteration": "urīdu qahwa, min faḍlik",
+						"english": "I want coffee, please"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أريد قهوة، من فضلك",
+							"arabicTashkeel": "أُرِيدُ قَهْوَةْ، مِنْ فَضْلِكْ",
+							"transliteration": "urīdu qahwa, min faḍlik",
+							"english": "I want coffee, please"
+						},
+						"accept": [
+							"أريد قهوة، من فضلك",
+							"قهوة من فضلك",
+							"أريد قهوة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "eab07a228493ae20",
+							"text": "أُرِيدُ قَهْوَةْ، مِنْ فَضْلِكْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9bd702aa1e2fc081",
+							"text": "أُرِيدُ قَهْوَةْ، مِنْ فَضْلِكْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d91dfd5072312e5d",
+							"text": "It means: I want coffee, please.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "4539b1ccc480370e",
+								"text": "أُرِيدُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "0bfee371b39142c7",
+								"text": "قَهْوَةْ،",
+								"lang": "ar"
+							},
+							{
+								"clip": "7e2230282796beff",
+								"text": "مِنْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "108ee5aa08039462",
+								"text": "فَضْلِكْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b4894145e8c65988",
+								"text": "I want coffee, please.",
+								"lang": "en"
+							},
+							{
+								"clip": "9bd702aa1e2fc081",
+								"text": "أُرِيدُ قَهْوَةْ، مِنْ فَضْلِكْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Before you pay",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "fd75c4068fa0e1c6",
+							"text": "To ask the price, one word is enough.",
+							"lang": "en"
+						},
+						{
+							"clip": "39fbc98b31d6edef",
+							"text": "بِكَمْ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بكم؟",
+						"arabicTashkeel": "بِكَمْ؟",
+						"transliteration": "bi-kam?",
+						"english": "how much is it?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بكم؟",
+							"arabicTashkeel": "بِكَمْ؟",
+							"transliteration": "bi-kam?",
+							"english": "how much is it?"
+						},
+						"accept": [
+							"بكم؟",
+							"كم",
+							"كم السعر",
+							"كم الأجرة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "39fbc98b31d6edef",
+							"text": "بِكَمْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4891b7fa29fc90d1",
+							"text": "بِكَمْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "59fe16537de22c49",
+							"text": "It means: how much is it?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "d620129db678433e",
+								"text": "Listen once more, slowly.",
+								"lang": "en"
+							},
+							{
+								"clip": "4891b7fa29fc90d1",
+								"text": "بِكَمْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9e18bcca77aee8ca",
+							"text": "And when he brings your coffee, thank him.",
+							"lang": "en"
+						},
+						{
+							"clip": "8ad86a9ff2b1ce4d",
+							"text": "شُكْرًا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شكرا",
+						"arabicTashkeel": "شُكْرًا",
+						"transliteration": "shukran",
+						"english": "thank you"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شكرا",
+							"arabicTashkeel": "شُكْرًا",
+							"transliteration": "shukran",
+							"english": "thank you"
+						},
+						"accept": [
+							"شكرا",
+							"شكرا جزيلا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "8ad86a9ff2b1ce4d",
+							"text": "شُكْرًا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "aefc2ab23b36bb8d",
+							"text": "شُكْرًا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e593696511b74bc4",
+							"text": "It means: thank you.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "d9079a5ffff23c6d",
+								"text": "Here it is again, slowly.",
+								"lang": "en"
+							},
+							{
+								"clip": "aefc2ab23b36bb8d",
+								"text": "شُكْرًا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0d0ebb55dbb435fd",
+							"text": "Here comes the waiter. His name is Hassan. Listen to what he asks you.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "403c8e07d11e41e8",
+							"text": "مَاذَا تُرِيدُ أَنْ تَشْرَبْ؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Hassan",
+					"phrase": {
+						"arabic": "ماذا تريد أن تشرب؟",
+						"arabicTashkeel": "مَاذَا تُرِيدُ أَنْ تَشْرَبْ؟",
+						"transliteration": "mādhā turīdu an tashrab?",
+						"english": "what do you want to drink? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a792b497d83420dc",
+							"text": "He's asking what you'd like to drink. Give him your order.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أريد قهوة، من فضلك",
+						"arabicTashkeel": "أُرِيدُ قَهْوَةْ، مِنْ فَضْلِكْ",
+						"transliteration": "urīdu qahwa, min faḍlik",
+						"english": "I want coffee, please"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أريد قهوة، من فضلك",
+							"arabicTashkeel": "أُرِيدُ قَهْوَةْ، مِنْ فَضْلِكْ",
+							"transliteration": "urīdu qahwa, min faḍlik",
+							"english": "I want coffee, please"
+						},
+						"accept": [
+							"أريد قهوة، من فضلك",
+							"قهوة من فضلك",
+							"أريد قهوة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "eab07a228493ae20",
+							"text": "أُرِيدُ قَهْوَةْ، مِنْ فَضْلِكْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9bd702aa1e2fc081",
+							"text": "أُرِيدُ قَهْوَةْ، مِنْ فَضْلِكْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d91dfd5072312e5d",
+							"text": "It means: I want coffee, please.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "4539b1ccc480370e",
+								"text": "أُرِيدُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "0bfee371b39142c7",
+								"text": "قَهْوَةْ،",
+								"lang": "ar"
+							},
+							{
+								"clip": "7e2230282796beff",
+								"text": "مِنْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "108ee5aa08039462",
+								"text": "فَضْلِكْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b4894145e8c65988",
+								"text": "I want coffee, please.",
+								"lang": "en"
+							},
+							{
+								"clip": "9bd702aa1e2fc081",
+								"text": "أُرِيدُ قَهْوَةْ، مِنْ فَضْلِكْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "At the café",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "bc74a2e199bbad7c",
+							"text": "Now it's the real thing. Hassan will talk to you, and you answer in your own words. Order your coffee, ask how much it is, and thank him. If you get stuck, say, help. Here he comes.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "A small, friendly café in Amman. The customer has just sat down and wants a coffee.",
+				"studentRole": "a customer",
+				"otherRole": "Hassan, the waiter",
+				"partner": "Hassan",
+				"partnerGender": "m",
+				"goalEnglish": "Order a drink, ask how much it costs, and thank the waiter.",
+				"missions": [
+					{
+						"text": "Order a drink",
+						"phrase": {
+							"arabic": "أريد قهوة، من فضلك",
+							"arabicTashkeel": "أُرِيدُ قَهْوَةْ، مِنْ فَضْلِكْ",
+							"transliteration": "urīdu qahwa, min faḍlik",
+							"english": "I want coffee, please"
+						},
+						"hint": {
+							"clip": "eab07a228493ae20",
+							"text": "أُرِيدُ قَهْوَةْ، مِنْ فَضْلِكْ",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask how much it costs",
+						"phrase": {
+							"arabic": "بكم؟",
+							"arabicTashkeel": "بِكَمْ؟",
+							"transliteration": "bi-kam?",
+							"english": "how much is it?"
+						},
+						"hint": {
+							"clip": "39fbc98b31d6edef",
+							"text": "بِكَمْ؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say thank you",
+						"phrase": {
+							"arabic": "شكرا",
+							"arabicTashkeel": "شُكْرًا",
+							"transliteration": "shukran",
+							"english": "thank you"
+						},
+						"hint": {
+							"clip": "8ad86a9ff2b1ce4d",
+							"text": "شُكْرًا",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

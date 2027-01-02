@@ -1,0 +1,1937 @@
+{
+	"topicId": "base-a1-u12",
+	"dialect": "khaleeji",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Rooms",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "51e7d417f3b6adaf",
+							"text": "You're looking for a flat in Dubai. Before you sign anything, you'll need the rooms, the furniture, and a few good questions.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "aac67903043c975f",
+							"text": "The house, or home. People use this word for a flat as well.",
+							"lang": "en"
+						},
+						{
+							"clip": "13dac92f7a306e5b",
+							"text": "الْبيت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "البيت",
+						"arabicTashkeel": "الْبيت",
+						"transliteration": "il-beet",
+						"english": "the house, home"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "البيت",
+							"arabicTashkeel": "الْبيت",
+							"transliteration": "il-beet",
+							"english": "the house, home"
+						},
+						"accept": [
+							"البيت",
+							"البيت",
+							"بيت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "13dac92f7a306e5b",
+							"text": "الْبيت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2c3cad3322f87f38",
+							"text": "الْبيت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f9851546dd95c83c",
+							"text": "It means: the house, home.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1bbb4a7869a5e2cc",
+							"text": "A room.",
+							"lang": "en"
+						},
+						{
+							"clip": "fbb4417050ea5d3b",
+							"text": "غُرْفَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "غرفة",
+						"arabicTashkeel": "غُرْفَة",
+						"transliteration": "ghurfa",
+						"english": "a room"
+					},
+					"note": {
+						"letter": "غ",
+						"text": "Like gargling, or a French r"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "غرفة",
+							"arabicTashkeel": "غُرْفَة",
+							"transliteration": "ghurfa",
+							"english": "a room"
+						},
+						"accept": [
+							"غرفة",
+							"غرفة",
+							"غرفه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "fbb4417050ea5d3b",
+							"text": "غُرْفَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b29df8fcca522b83",
+							"text": "غُرْفَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7ff11ab3a46e8a91",
+							"text": "It means: a room.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "17f3272d74351aba",
+								"text": "Start with the gargle.",
+								"lang": "en"
+							},
+							{
+								"clip": "b29df8fcca522b83",
+								"text": "غُرْفَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0f069000b09cdd17",
+							"text": "The kitchen.",
+							"lang": "en"
+						},
+						{
+							"clip": "a2f18590b084aba0",
+							"text": "الْمَطْبَخ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "المطبخ",
+						"arabicTashkeel": "الْمَطْبَخ",
+						"transliteration": "il-matbakh",
+						"english": "the kitchen"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المطبخ",
+							"arabicTashkeel": "الْمَطْبَخ",
+							"transliteration": "il-matbakh",
+							"english": "the kitchen"
+						},
+						"accept": [
+							"المطبخ",
+							"المطبخ",
+							"مطبخ"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a2f18590b084aba0",
+							"text": "الْمَطْبَخ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "119488b496a28c5d",
+							"text": "الْمَطْبَخ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6f837c93524b1ff5",
+							"text": "It means: the kitchen.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "a40883016aa3430c",
+								"text": "It ends with the raspy sound.",
+								"lang": "en"
+							},
+							{
+								"clip": "119488b496a28c5d",
+								"text": "الْمَطْبَخ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "383ea5632bf2ac6d",
+							"text": "The bathroom.",
+							"lang": "en"
+						},
+						{
+							"clip": "120eaa44dd9c853b",
+							"text": "الْحَمّام",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الحمام",
+						"arabicTashkeel": "الْحَمّام",
+						"transliteration": "il-7ammaam",
+						"english": "the bathroom"
+					},
+					"note": {
+						"letter": "ح",
+						"text": "A strong, breathy h from the throat"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الحمام",
+							"arabicTashkeel": "الْحَمّام",
+							"transliteration": "il-7ammaam",
+							"english": "the bathroom"
+						},
+						"accept": [
+							"الحمام",
+							"الحمام",
+							"حمام"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "120eaa44dd9c853b",
+							"text": "الْحَمّام",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5d3e2e0af9c8fe62",
+							"text": "الْحَمّام",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e243a2c46819e638",
+							"text": "It means: the bathroom.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "fa91cf973b0984c1",
+								"text": "Lean on the M in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "5d3e2e0af9c8fe62",
+								"text": "الْحَمّام",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f78be703d35f042a",
+							"text": "It's the same word as for the old steam baths you may have seen in other countries.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "f774a188e7be03d9",
+							"text": "Which room is this, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "a2f18590b084aba0",
+							"text": "الْمَطْبَخ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "المطبخ",
+						"arabicTashkeel": "الْمَطْبَخ",
+						"transliteration": "il-matbakh",
+						"english": "the kitchen"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "المطبخ",
+							"arabicTashkeel": "الْمَطْبَخ",
+							"transliteration": "il-matbakh",
+							"english": "the kitchen"
+						},
+						"accept": [
+							"kitchen",
+							"the kitchen"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a2f18590b084aba0",
+							"text": "الْمَطْبَخ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "119488b496a28c5d",
+							"text": "الْمَطْبَخ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6f837c93524b1ff5",
+							"text": "It means: the kitchen.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The bedroom and the living room",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "ae8dc07a6b2ce021",
+							"text": "The bedroom is, the room of sleep.",
+							"lang": "en"
+						},
+						{
+							"clip": "ac98df9c7a857ba7",
+							"text": "غُرْفِة النّوم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "غرفة النوم",
+						"arabicTashkeel": "غُرْفِة النّوم",
+						"transliteration": "ghurfat in-noom",
+						"english": "the bedroom"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "cf0965485ce5c80f",
+							"text": "Listen to the end of the first word. When a room belongs to something, a T appears. On its own.",
+							"lang": "en"
+						},
+						{
+							"clip": "fbb4417050ea5d3b",
+							"text": "غُرْفَة",
+							"lang": "ar"
+						},
+						{
+							"clip": "3b44823cd0d018bb",
+							"text": "And together.",
+							"lang": "en"
+						},
+						{
+							"clip": "508170693cc0015a",
+							"text": "غُرْفِة النّوم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "غرفة النوم",
+						"arabicTashkeel": "غُرْفِة النّوم",
+						"transliteration": "ghurfat in-noom",
+						"english": "the bedroom"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "غرفة النوم",
+							"arabicTashkeel": "غُرْفِة النّوم",
+							"transliteration": "ghurfat in-noom",
+							"english": "the bedroom"
+						},
+						"accept": [
+							"غرفة النوم",
+							"غرفة النوم",
+							"غرفه النوم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ac98df9c7a857ba7",
+							"text": "غُرْفِة النّوم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "508170693cc0015a",
+							"text": "غُرْفِة النّوم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ce538686090497d7",
+							"text": "It means: the bedroom.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c8305fb9645bad0d",
+								"text": "غُرْفِة",
+								"lang": "ar"
+							},
+							{
+								"clip": "9dc3ca97d46b481d",
+								"text": "النّوم",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "10f096c949ff0a2c",
+								"text": "Room, with a T, and then sleep.",
+								"lang": "en"
+							},
+							{
+								"clip": "508170693cc0015a",
+								"text": "غُرْفِة النّوم",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e049e541ebc3dfea",
+							"text": "And the living room.",
+							"lang": "en"
+						},
+						{
+							"clip": "18111f661631ef57",
+							"text": "الصّالَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الصالة",
+						"arabicTashkeel": "الصّالَة",
+						"transliteration": "is-saala",
+						"english": "the living room"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الصالة",
+							"arabicTashkeel": "الصّالَة",
+							"transliteration": "is-saala",
+							"english": "the living room"
+						},
+						"accept": [
+							"الصالة",
+							"الصالة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "18111f661631ef57",
+							"text": "الصّالَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "16978d635aae8ddd",
+							"text": "الصّالَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f815a46ad7ba4c43",
+							"text": "It means: the living room.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "7d82891384832a85",
+								"text": "The S is a heavy one, and the vowel after it is long.",
+								"lang": "en"
+							},
+							{
+								"clip": "16978d635aae8ddd",
+								"text": "الصّالَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f774a188e7be03d9",
+							"text": "Which room is this, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "ac98df9c7a857ba7",
+							"text": "غُرْفِة النّوم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "غرفة النوم",
+						"arabicTashkeel": "غُرْفِة النّوم",
+						"transliteration": "ghurfat in-noom",
+						"english": "the bedroom"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "غرفة النوم",
+							"arabicTashkeel": "غُرْفِة النّوم",
+							"transliteration": "ghurfat in-noom",
+							"english": "the bedroom"
+						},
+						"accept": [
+							"bedroom",
+							"the bedroom",
+							"the room of sleep"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ac98df9c7a857ba7",
+							"text": "غُرْفِة النّوم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "508170693cc0015a",
+							"text": "غُرْفِة النّوم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ce538686090497d7",
+							"text": "It means: the bedroom.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Where's the kitchen?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "b4c365da4085bd39",
+							"text": "Now put where in front. Where's the kitchen?",
+							"lang": "en"
+						},
+						{
+							"clip": "f80fd4259487cebb",
+							"text": "وين الْمَطْبَخ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "وين المطبخ؟",
+						"arabicTashkeel": "وين الْمَطْبَخ؟",
+						"transliteration": "ween il-matbakh?",
+						"english": "where's the kitchen?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "وين المطبخ؟",
+							"arabicTashkeel": "وين الْمَطْبَخ؟",
+							"transliteration": "ween il-matbakh?",
+							"english": "where's the kitchen?"
+						},
+						"accept": [
+							"وين المطبخ؟",
+							"وين المطبخ"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f80fd4259487cebb",
+							"text": "وين الْمَطْبَخ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e4bcd2bb68974495",
+							"text": "وين الْمَطْبَخ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "033cb068ce655902",
+							"text": "It means: where's the kitchen?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "40f00813ca8a1c04",
+								"text": "وين",
+								"lang": "ar"
+							},
+							{
+								"clip": "1e84b5336d314e0a",
+								"text": "الْمَطْبَخ؟",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fd19d62f248710a7",
+							"text": "How would you ask for the bathroom? You'll need this one, everywhere you go.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "وين الحمام؟",
+						"arabicTashkeel": "وين الْحَمّام؟",
+						"transliteration": "ween il-7ammaam?",
+						"english": "where's the bathroom?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "وين الحمام؟",
+							"arabicTashkeel": "وين الْحَمّام؟",
+							"transliteration": "ween il-7ammaam?",
+							"english": "where's the bathroom?"
+						},
+						"accept": [
+							"وين الحمام؟",
+							"وين الحمام"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "4228ed553c8b09c1",
+							"text": "وين الْحَمّام؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fb858aac4bee38c3",
+							"text": "وين الْحَمّام؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "87586ca496806db0",
+							"text": "It means: where's the bathroom?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "40f00813ca8a1c04",
+								"text": "وين",
+								"lang": "ar"
+							},
+							{
+								"clip": "436b9a341047a132",
+								"text": "الْحَمّام؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e2df77ea5864dca7",
+								"text": "Where, and then the bathroom.",
+								"lang": "en"
+							},
+							{
+								"clip": "120eaa44dd9c853b",
+								"text": "الْحَمّام",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "931cf792fb9a433e",
+							"text": "This is Abu Yousif, the landlord. He'll show you around. Ask him where the bedroom is.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "bd40e1f302eb0734",
+							"text": "حَيّاك الله",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Yousif",
+					"phrase": {
+						"arabic": "حياك الله",
+						"arabicTashkeel": "حَيّاك الله",
+						"transliteration": "7ayyaak allah",
+						"english": "welcome (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "وين غرفة النوم؟",
+							"arabicTashkeel": "وين غُرْفِة النّوم؟",
+							"transliteration": "ween ghurfat in-noom?",
+							"english": "where's the bedroom?"
+						},
+						"accept": [
+							"وين غرفة النوم؟",
+							"وين غرفة النوم",
+							"وين غرفه النوم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b7e8326eccf8f077",
+							"text": "وين غُرْفِة النّوم؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5f33846a1495e269",
+							"text": "وين غُرْفِة النّوم؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9328fff32f8367b6",
+							"text": "It means: where's the bedroom?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "40f00813ca8a1c04",
+								"text": "وين",
+								"lang": "ar"
+							},
+							{
+								"clip": "c8305fb9645bad0d",
+								"text": "غُرْفِة",
+								"lang": "ar"
+							},
+							{
+								"clip": "14588c7a3343a3d6",
+								"text": "النّوم؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "0ea25c01ae7a4e55",
+								"text": "Where, and then, the room of sleep.",
+								"lang": "en"
+							},
+							{
+								"clip": "ac98df9c7a857ba7",
+								"text": "غُرْفِة النّوم",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "543b78cfabc42983",
+							"text": "Now add a B sound in front, and it means: in the kitchen.",
+							"lang": "en"
+						},
+						{
+							"clip": "3dd3296561287f53",
+							"text": "بِالْمَطْبَخ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بالمطبخ",
+						"arabicTashkeel": "بِالْمَطْبَخ",
+						"transliteration": "bil-matbakh",
+						"english": "in the kitchen"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بالمطبخ",
+							"arabicTashkeel": "بِالْمَطْبَخ",
+							"transliteration": "bil-matbakh",
+							"english": "in the kitchen"
+						},
+						"accept": [
+							"بالمطبخ",
+							"بالمطبخ"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3dd3296561287f53",
+							"text": "بِالْمَطْبَخ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a94b0de865665e4e",
+							"text": "بِالْمَطْبَخ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "88ae13d6370e0164",
+							"text": "It means: in the kitchen.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Furniture",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "cbafabf29f06dd62",
+							"text": "A bed.",
+							"lang": "en"
+						},
+						{
+							"clip": "de55784b62690e87",
+							"text": "سَرير",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "سرير",
+						"arabicTashkeel": "سَرير",
+						"transliteration": "sareer",
+						"english": "a bed"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "سرير",
+							"arabicTashkeel": "سَرير",
+							"transliteration": "sareer",
+							"english": "a bed"
+						},
+						"accept": [
+							"سرير",
+							"سرير"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "de55784b62690e87",
+							"text": "سَرير",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "28984baa59cd68d8",
+							"text": "سَرير",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "396e37651c06670f",
+							"text": "It means: a bed.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "b03108b82e840e40",
+								"text": "There's a raspy sound before the last T.",
+								"lang": "en"
+							},
+							{
+								"clip": "28984baa59cd68d8",
+								"text": "سَرير",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4644fdca069d553f",
+							"text": "A table.",
+							"lang": "en"
+						},
+						{
+							"clip": "e04db33eb1502783",
+							"text": "طاوْلَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "طاولة",
+						"arabicTashkeel": "طاوْلَة",
+						"transliteration": "taawla",
+						"english": "a table"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "طاولة",
+							"arabicTashkeel": "طاوْلَة",
+							"transliteration": "taawla",
+							"english": "a table"
+						},
+						"accept": [
+							"طاولة",
+							"طاولة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e04db33eb1502783",
+							"text": "طاوْلَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "54cb50ee5ec7479e",
+							"text": "طاوْلَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7e492cfe8f0fe6d4",
+							"text": "It means: a table.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b6d48295a45abebd",
+							"text": "A chair.",
+							"lang": "en"
+						},
+						{
+							"clip": "fc79bf539f3a18c7",
+							"text": "كِرْسي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كرسي",
+						"arabicTashkeel": "كِرْسي",
+						"transliteration": "kirsi",
+						"english": "a chair"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كرسي",
+							"arabicTashkeel": "كِرْسي",
+							"transliteration": "kirsi",
+							"english": "a chair"
+						},
+						"accept": [
+							"كرسي",
+							"كرسي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "fc79bf539f3a18c7",
+							"text": "كِرْسي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9169726d5dbac2bc",
+							"text": "كِرْسي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1b22d2ff015f24b2",
+							"text": "It means: a chair.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d15e251a5ccb1048",
+							"text": "A sofa.",
+							"lang": "en"
+						},
+						{
+							"clip": "9cf70634da3c6b91",
+							"text": "قَنَفَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قنفة",
+						"arabicTashkeel": "قَنَفَة",
+						"transliteration": "ganafa",
+						"english": "a sofa"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قنفة",
+							"arabicTashkeel": "قَنَفَة",
+							"transliteration": "ganafa",
+							"english": "a sofa"
+						},
+						"accept": [
+							"قنفة",
+							"قنفة",
+							"قنفه",
+							"كنفة",
+							"جنفة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9cf70634da3c6b91",
+							"text": "قَنَفَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fbf3c118bcf279a8",
+							"text": "قَنَفَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0d2fae48c57e2ac9",
+							"text": "It means: a sofa.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "24e5fb12220839fe",
+								"text": "Three light beats, and a hard G at the start.",
+								"lang": "en"
+							},
+							{
+								"clip": "fbf3c118bcf279a8",
+								"text": "قَنَفَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "908c446e2a89393e",
+							"text": "A wardrobe.",
+							"lang": "en"
+						},
+						{
+							"clip": "b2b2e3bddf53476d",
+							"text": "كَبَت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كبت",
+						"arabicTashkeel": "كَبَت",
+						"transliteration": "kabat",
+						"english": "a wardrobe"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كبت",
+							"arabicTashkeel": "كَبَت",
+							"transliteration": "kabat",
+							"english": "a wardrobe"
+						},
+						"accept": [
+							"كبت",
+							"كبت",
+							"كبد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b2b2e3bddf53476d",
+							"text": "كَبَت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "716a87230cf5d179",
+							"text": "كَبَت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c8d74d2d706acd0d",
+							"text": "It means: a wardrobe.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "3e1edb576f91eb5f",
+								"text": "Two quick beats. The word came to the Gulf from English: cupboard.",
+								"lang": "en"
+							},
+							{
+								"clip": "716a87230cf5d179",
+								"text": "كَبَت",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "818ec9be46b4da4e",
+							"text": "And a window. This is a real Gulf word that came from Persian.",
+							"lang": "en"
+						},
+						{
+							"clip": "719d27a18943bab6",
+							"text": "دَريشَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "دريشة",
+						"arabicTashkeel": "دَريشَة",
+						"transliteration": "dareesha",
+						"english": "a window"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "دريشة",
+							"arabicTashkeel": "دَريشَة",
+							"transliteration": "dareesha",
+							"english": "a window"
+						},
+						"accept": [
+							"دريشة",
+							"دريشة",
+							"دريشه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "719d27a18943bab6",
+							"text": "دَريشَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "10a6c0680872b6e6",
+							"text": "دَريشَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fa5db991cff8f575",
+							"text": "It means: a window.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "52689f9b9a8dd800",
+							"text": "What's this, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "de55784b62690e87",
+							"text": "سَرير",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "سرير",
+						"arabicTashkeel": "سَرير",
+						"transliteration": "sareer",
+						"english": "a bed"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "سرير",
+							"arabicTashkeel": "سَرير",
+							"transliteration": "sareer",
+							"english": "a bed"
+						},
+						"accept": [
+							"bed",
+							"a bed"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "de55784b62690e87",
+							"text": "سَرير",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "28984baa59cd68d8",
+							"text": "سَرير",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "396e37651c06670f",
+							"text": "It means: a bed.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Is there a bed?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "089c77dadfcff2ff",
+							"text": "Here's one of the most useful little words in Arabic. Is there?",
+							"lang": "en"
+						},
+						{
+							"clip": "5e73784b8e57ebaf",
+							"text": "في؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "في؟",
+						"arabicTashkeel": "في؟",
+						"transliteration": "fee?",
+						"english": "is there?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "acf919ecaded6cf9",
+							"text": "The answer uses it too. As a question your voice goes up. Is there a bed?",
+							"lang": "en"
+						},
+						{
+							"clip": "edff04c50d2e8cb5",
+							"text": "في سَرير؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "في سرير؟",
+						"arabicTashkeel": "في سَرير؟",
+						"transliteration": "fee sareer?",
+						"english": "is there a bed?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "في سرير؟",
+							"arabicTashkeel": "في سَرير؟",
+							"transliteration": "fee sareer?",
+							"english": "is there a bed?"
+						},
+						"accept": [
+							"في سرير؟",
+							"في سرير",
+							"فيه سرير"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "edff04c50d2e8cb5",
+							"text": "في سَرير؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "764f6c1d9979120f",
+							"text": "في سَرير؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "94daf227e174622c",
+							"text": "It means: is there a bed?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c5e89daf7f86b8e6",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "13c9e965b170d12c",
+								"text": "سَرير؟",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "290cd7497b7edff2",
+							"text": "Is there a table in the kitchen?",
+							"lang": "en"
+						},
+						{
+							"clip": "1f508550d10d6cd1",
+							"text": "في طاوْلَة بِالْمَطْبَخ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "في طاولة بالمطبخ؟",
+						"arabicTashkeel": "في طاوْلَة بِالْمَطْبَخ؟",
+						"transliteration": "fee taawla bil-matbakh?",
+						"english": "is there a table in the kitchen?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "في طاولة بالمطبخ؟",
+							"arabicTashkeel": "في طاوْلَة بِالْمَطْبَخ؟",
+							"transliteration": "fee taawla bil-matbakh?",
+							"english": "is there a table in the kitchen?"
+						},
+						"accept": [
+							"في طاولة بالمطبخ؟",
+							"في طاولة بالمطبخ",
+							"فيه طاولة بالمطبخ"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1f508550d10d6cd1",
+							"text": "في طاوْلَة بِالْمَطْبَخ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bdfd2e4c16a7b8ed",
+							"text": "في طاوْلَة بِالْمَطْبَخ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9ab30c3fbbfadffe",
+							"text": "It means: is there a table in the kitchen?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c5e89daf7f86b8e6",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "e04db33eb1502783",
+								"text": "طاوْلَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "039e760dd0cbe566",
+								"text": "بِالْمَطْبَخ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "dc2f5fa972652513",
+								"text": "Is there, a table, in the kitchen.",
+								"lang": "en"
+							},
+							{
+								"clip": "bdfd2e4c16a7b8ed",
+								"text": "في طاوْلَة بِالْمَطْبَخ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "91c5ab976a88a509",
+							"text": "إي طاوْلَة وْأَرْبَع كَراسي",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Yousif",
+					"phrase": {
+						"arabic": "إي طاولة وأربع كراسي",
+						"arabicTashkeel": "إي طاوْلَة وْأَرْبَع كَراسي",
+						"transliteration": "ee, taawla w-arba3 karaasi",
+						"english": "yes, a table and four chairs"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5f4907ce9732ac14",
+							"text": "How many chairs are there, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "إي طاولة وأربع كراسي",
+						"arabicTashkeel": "إي طاوْلَة وْأَرْبَع كَراسي",
+						"transliteration": "ee, taawla w-arba3 karaasi",
+						"english": "yes, a table and four chairs"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "إي طاولة وأربع كراسي",
+							"arabicTashkeel": "إي طاوْلَة وْأَرْبَع كَراسي",
+							"transliteration": "ee, taawla w-arba3 karaasi",
+							"english": "yes, a table and four chairs"
+						},
+						"accept": [
+							"four",
+							"4",
+							"four chairs"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b432e4422537a01f",
+							"text": "إي طاوْلَة وْأَرْبَع كَراسي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2c29e4bd67bab5be",
+							"text": "إي طاوْلَة وْأَرْبَع كَراسي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7e18882f9575e334",
+							"text": "It means: yes, a table and four chairs.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c1225e492c799084",
+							"text": "Now you want to know about the bedroom. Ask if there's a bed.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "في سرير؟",
+						"arabicTashkeel": "في سَرير؟",
+						"transliteration": "fee sareer?",
+						"english": "is there a bed?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "في سرير؟",
+							"arabicTashkeel": "في سَرير؟",
+							"transliteration": "fee sareer?",
+							"english": "is there a bed?"
+						},
+						"accept": [
+							"في سرير؟",
+							"في سرير",
+							"فيه سرير"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "edff04c50d2e8cb5",
+							"text": "في سَرير؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "764f6c1d9979120f",
+							"text": "في سَرير؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "94daf227e174622c",
+							"text": "It means: is there a bed?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c5e89daf7f86b8e6",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "13c9e965b170d12c",
+								"text": "سَرير؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f473f1787fcff2ce",
+								"text": "Is there, and then a bed.",
+								"lang": "en"
+							},
+							{
+								"clip": "de55784b62690e87",
+								"text": "سَرير",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "be606ae759f5a085",
+							"text": "إي سَرير وْكَبَت",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Yousif",
+					"phrase": {
+						"arabic": "إي سرير وكبت",
+						"arabicTashkeel": "إي سَرير وْكَبَت",
+						"transliteration": "ee, sareer w-kabat",
+						"english": "yes, a bed and a wardrobe"
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The tour",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "f38b9eb9d09fdfa5",
+							"text": "Let's do the whole visit.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "f6ec8ad82a103e29",
+							"text": "فيه ثَلاث غُرَف",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Yousif",
+					"phrase": {
+						"arabic": "فيه ثلاث غرف",
+						"arabicTashkeel": "فيه ثَلاث غُرَف",
+						"transliteration": "feeh thalaath ghuraf",
+						"english": "it has three rooms"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "be6ce68ef73fee9f",
+							"text": "How many rooms does it have, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "فيه ثلاث غرف",
+						"arabicTashkeel": "فيه ثَلاث غُرَف",
+						"transliteration": "feeh thalaath ghuraf",
+						"english": "it has three rooms"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "فيه ثلاث غرف",
+							"arabicTashkeel": "فيه ثَلاث غُرَف",
+							"transliteration": "feeh thalaath ghuraf",
+							"english": "it has three rooms"
+						},
+						"accept": [
+							"three",
+							"3",
+							"three rooms"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f6420f0a4853cefd",
+							"text": "فيه ثَلاث غُرَف",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "43af1e02840e8e72",
+							"text": "فيه ثَلاث غُرَف",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d1121a026b99a3db",
+							"text": "It means: it has three rooms.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8296fa1defef8631",
+							"text": "Ask where the bathroom is.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "وين الحمام؟",
+						"arabicTashkeel": "وين الْحَمّام؟",
+						"transliteration": "ween il-7ammaam?",
+						"english": "where's the bathroom?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "وين الحمام؟",
+							"arabicTashkeel": "وين الْحَمّام؟",
+							"transliteration": "ween il-7ammaam?",
+							"english": "where's the bathroom?"
+						},
+						"accept": [
+							"وين الحمام؟",
+							"وين الحمام"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "4228ed553c8b09c1",
+							"text": "وين الْحَمّام؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fb858aac4bee38c3",
+							"text": "وين الْحَمّام؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "87586ca496806db0",
+							"text": "It means: where's the bathroom?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "40f00813ca8a1c04",
+								"text": "وين",
+								"lang": "ar"
+							},
+							{
+								"clip": "436b9a341047a132",
+								"text": "الْحَمّام؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e2df77ea5864dca7",
+								"text": "Where, and then the bathroom.",
+								"lang": "en"
+							},
+							{
+								"clip": "fb858aac4bee38c3",
+								"text": "وين الْحَمّام؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "469a0e4a26ca2334",
+							"text": "هِني جَنْب الْمَطْبَخ",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Yousif",
+					"phrase": {
+						"arabic": "هني جنب المطبخ",
+						"arabicTashkeel": "هِني جَنْب الْمَطْبَخ",
+						"transliteration": "hini, yamb il-matbakh",
+						"english": "here, next to the kitchen"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "28406e49cc44d8d6",
+							"text": "Then he opens the curtains.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "05339523d929ee21",
+							"text": "الدَّريشَة عَالْبَحَر",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Yousif",
+					"phrase": {
+						"arabic": "الدريشة عالبحر",
+						"arabicTashkeel": "الدَّريشَة عَالْبَحَر",
+						"transliteration": "id-dareesha 3al-ba7ar",
+						"english": "the window looks onto the sea"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c4e63c17a3022a02",
+							"text": "The window looks onto the sea! Tell him the house is very nice.",
+							"lang": "en"
+						},
+						{
+							"clip": "565f74d3f108200f",
+							"text": "الْبيت حِلو وايِد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "البيت حلو وايد",
+						"arabicTashkeel": "الْبيت حِلو وايِد",
+						"transliteration": "il-beet 7ilu waayid",
+						"english": "the house is very nice"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "البيت حلو وايد",
+							"arabicTashkeel": "الْبيت حِلو وايِد",
+							"transliteration": "il-beet 7ilu waayid",
+							"english": "the house is very nice"
+						},
+						"accept": [
+							"البيت حلو وايد",
+							"البيت حلو وايد",
+							"البيت وايد حلو"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "565f74d3f108200f",
+							"text": "الْبيت حِلو وايِد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6309da28ad2da2e8",
+							"text": "الْبيت حِلو وايِد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "704cbbdf2be60683",
+							"text": "It means: the house is very nice.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "13dac92f7a306e5b",
+								"text": "الْبيت",
+								"lang": "ar"
+							},
+							{
+								"clip": "1984e336ce7bdb25",
+								"text": "حِلو",
+								"lang": "ar"
+							},
+							{
+								"clip": "96023c6dd2aa87a3",
+								"text": "وايِد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "bf7e89b0692d6b0b",
+								"text": "The house, nice, very.",
+								"lang": "en"
+							},
+							{
+								"clip": "6309da28ad2da2e8",
+								"text": "الْبيت حِلو وايِد",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2d251719a0525a74",
+							"text": "You take it. On moving day he helps carry the sofa, and asks where you want it. Say, in the living room.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "e1070a939433e942",
+							"text": "وين تَبي الْقَنَفَة؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Yousif",
+					"phrase": {
+						"arabic": "وين تبي القنفة؟",
+						"arabicTashkeel": "وين تَبي الْقَنَفَة؟",
+						"transliteration": "ween tabi il-ganafa?",
+						"english": "where do you want the sofa? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بالصالة",
+							"arabicTashkeel": "بِالصّالَة",
+							"transliteration": "bis-saala",
+							"english": "in the living room"
+						},
+						"accept": [
+							"بالصالة",
+							"بالصالة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "de720d414cfc6493",
+							"text": "بِالصّالَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "47845e84d36dbfe9",
+							"text": "بِالصّالَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "80b7d4addba808f4",
+							"text": "It means: in the living room.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "41884fb6cfbeecf2",
+								"text": "In, and then the living room.",
+								"lang": "en"
+							},
+							{
+								"clip": "47845e84d36dbfe9",
+								"text": "بِالصّالَة",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your visit with Abu Yousif",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "58493a2f5874cbd9",
+							"text": "Now view another flat by yourself. Abu Yousif loves to talk, so keep asking.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "fa61a2d8cb346c28",
+							"text": "You have two goals. Ask where a room is, and ask what furniture there is. Say \"help\" if you get stuck.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're viewing a flat to rent in Dubai. The landlord, Abu Yousif, is showing you around.",
+				"studentRole": "someone looking for a flat",
+				"otherRole": "Abu Yousif, a talkative landlord",
+				"partner": "Abu Yousif",
+				"partnerGender": "m",
+				"goalEnglish": "Ask about the rooms and furniture in the flat.",
+				"missions": [
+					{
+						"text": "Ask where a room is",
+						"phrase": {
+							"arabic": "وين غرفة النوم؟",
+							"arabicTashkeel": "وين غُرْفِة النّوم؟",
+							"transliteration": "ween ghurfat in-noom?",
+							"english": "where's the bedroom?"
+						},
+						"hint": {
+							"clip": "b7e8326eccf8f077",
+							"text": "وين غُرْفِة النّوم؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask what furniture there is",
+						"phrase": {
+							"arabic": "في طاولة بالمطبخ؟",
+							"arabicTashkeel": "في طاوْلَة بِالْمَطْبَخ؟",
+							"transliteration": "fee taawla bil-matbakh?",
+							"english": "is there a table in the kitchen?"
+						},
+						"hint": {
+							"clip": "1f508550d10d6cd1",
+							"text": "في طاوْلَة بِالْمَطْبَخ؟",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

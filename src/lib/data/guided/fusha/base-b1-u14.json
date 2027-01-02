@@ -1,0 +1,1758 @@
+{
+	"topicId": "base-b1-u14",
+	"dialect": "fusha",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Good evening, here is the news",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c3a6bf718218c84b",
+							"text": "This is the lesson where your hard work pays off, because Fusha is the language of the news, from Morocco to Oman. The news.",
+							"lang": "en"
+						},
+						{
+							"clip": "3170f7a8fb159d5d",
+							"text": "الْأَخْبَارْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الأخبار",
+						"arabicTashkeel": "الْأَخْبَارْ",
+						"transliteration": "al-akhbār",
+						"english": "the news"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الأخبار",
+							"arabicTashkeel": "الْأَخْبَارْ",
+							"transliteration": "al-akhbār",
+							"english": "the news"
+						},
+						"accept": [
+							"الأخبار",
+							"أخبار"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3170f7a8fb159d5d",
+							"text": "الْأَخْبَارْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2389a50fff4f2fa5",
+							"text": "الْأَخْبَارْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0e50d8186a3e1aca",
+							"text": "It means: the news.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "a173b97e35f5eea3",
+								"text": "The rough sound in the middle, and a long ending.",
+								"lang": "en"
+							},
+							{
+								"clip": "2389a50fff4f2fa5",
+								"text": "الْأَخْبَارْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "617c6067ea4b3dda",
+							"text": "The news bulletin. It means the spreading of the news.",
+							"lang": "en"
+						},
+						{
+							"clip": "1affd3b9156d78a5",
+							"text": "نَشْرَةُ الْأَخْبَارْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "نشرة الأخبار",
+						"arabicTashkeel": "نَشْرَةُ الْأَخْبَارْ",
+						"transliteration": "nashratu l-akhbār",
+						"english": "the news bulletin"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "نشرة الأخبار",
+							"arabicTashkeel": "نَشْرَةُ الْأَخْبَارْ",
+							"transliteration": "nashratu l-akhbār",
+							"english": "the news bulletin"
+						},
+						"accept": [
+							"نشرة الأخبار",
+							"نشرة أخبار"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1affd3b9156d78a5",
+							"text": "نَشْرَةُ الْأَخْبَارْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a569996e7dda1621",
+							"text": "نَشْرَةُ الْأَخْبَارْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e77819362aaa5985",
+							"text": "It means: the news bulletin.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "91cc601edd7fdf24",
+								"text": "نَشْرَةُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "3170f7a8fb159d5d",
+								"text": "الْأَخْبَارْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "51c9cf7df9347b83",
+								"text": "Bulletin, with a T, and then the news.",
+								"lang": "en"
+							},
+							{
+								"clip": "a569996e7dda1621",
+								"text": "نَشْرَةُ الْأَخْبَارْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0e812e660995f95a",
+							"text": "An event.",
+							"lang": "en"
+						},
+						{
+							"clip": "a2a5fedeb73aea6d",
+							"text": "حَدَثْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "حدث",
+						"arabicTashkeel": "حَدَثْ",
+						"transliteration": "ḥadath",
+						"english": "an event"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "حدث",
+							"arabicTashkeel": "حَدَثْ",
+							"transliteration": "ḥadath",
+							"english": "an event"
+						},
+						"accept": [
+							"حدث",
+							"الحدث"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a2a5fedeb73aea6d",
+							"text": "حَدَثْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8cbe3718c5bb5930",
+							"text": "حَدَثْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ca29197ea616ad0e",
+							"text": "It means: an event.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "63cf1c187e27fbb0",
+								"text": "Two short beats, from the breathy H to the TH of think.",
+								"lang": "en"
+							},
+							{
+								"clip": "8cbe3718c5bb5930",
+								"text": "حَدَثْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "95976d596acf9888",
+							"text": "And a reporter. It comes from the word for a message.",
+							"lang": "en"
+						},
+						{
+							"clip": "5b7642961e0d463e",
+							"text": "مُرَاسِلْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مراسل",
+						"arabicTashkeel": "مُرَاسِلْ",
+						"transliteration": "murāsil",
+						"english": "a reporter"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مراسل",
+							"arabicTashkeel": "مُرَاسِلْ",
+							"transliteration": "murāsil",
+							"english": "a reporter"
+						},
+						"accept": [
+							"مراسل",
+							"المراسل",
+							"صحفي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5b7642961e0d463e",
+							"text": "مُرَاسِلْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d9d78aa838df79e1",
+							"text": "مُرَاسِلْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e44b3bac7c1d67be",
+							"text": "It means: a reporter.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "725fb36bb9c8963b",
+								"text": "Three beats, and the middle one is long.",
+								"lang": "en"
+							},
+							{
+								"clip": "d9d78aa838df79e1",
+								"text": "مُرَاسِلْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "What happened?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "8d581af758107374",
+							"text": "The word for event is also the verb to happen. So, what happened?",
+							"lang": "en"
+						},
+						{
+							"clip": "b621931f4ea9f221",
+							"text": "مَاذَا حَدَثْ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ماذا حدث؟",
+						"arabicTashkeel": "مَاذَا حَدَثْ؟",
+						"transliteration": "mādhā ḥadath?",
+						"english": "what happened?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ماذا حدث؟",
+							"arabicTashkeel": "مَاذَا حَدَثْ؟",
+							"transliteration": "mādhā ḥadath?",
+							"english": "what happened?"
+						},
+						"accept": [
+							"ماذا حدث؟",
+							"ماذا حصل",
+							"ماذا جرى",
+							"ما الذي حدث"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b621931f4ea9f221",
+							"text": "مَاذَا حَدَثْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b59f59c606609d56",
+							"text": "مَاذَا حَدَثْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "08c4c7347c4b26b8",
+							"text": "It means: what happened?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8650eeb6d90346f1",
+								"text": "مَاذَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "09fcfe6d7f07df57",
+								"text": "حَدَثْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e55463d7065e0282",
+								"text": "What, and then it happened.",
+								"lang": "en"
+							},
+							{
+								"clip": "b59f59c606609d56",
+								"text": "مَاذَا حَدَثْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4c75f1f89fe6685d",
+							"text": "And where did that happen?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أين حدث ذلك؟",
+						"arabicTashkeel": "أَيْنَ حَدَثَ ذَلِكْ؟",
+						"transliteration": "ayna ḥadatha dhālik?",
+						"english": "where did that happen?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أين حدث ذلك؟",
+							"arabicTashkeel": "أَيْنَ حَدَثَ ذَلِكْ؟",
+							"transliteration": "ayna ḥadatha dhālik?",
+							"english": "where did that happen?"
+						},
+						"accept": [
+							"أين حدث ذلك؟",
+							"أين حدث هذا",
+							"أين"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "27a87f566f20767f",
+							"text": "أَيْنَ حَدَثَ ذَلِكْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "885c84a286cdc287",
+							"text": "أَيْنَ حَدَثَ ذَلِكْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5dc3baab28ec3688",
+							"text": "It means: where did that happen?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "98fe63132f56b6a5",
+								"text": "أَيْنَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "44b7c6fa8bde7320",
+								"text": "حَدَثَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "08334211ea2473f6",
+								"text": "ذَلِكْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "74543492b6ce95c4",
+								"text": "Where, it happened, that.",
+								"lang": "en"
+							},
+							{
+								"clip": "885c84a286cdc287",
+								"text": "أَيْنَ حَدَثَ ذَلِكْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1e1af51be4825424",
+							"text": "Did you hear the news?",
+							"lang": "en"
+						},
+						{
+							"clip": "17bf24fa68fe8549",
+							"text": "هَلْ سَمِعْتَ الْأَخْبَارْ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هل سمعت الأخبار؟",
+						"arabicTashkeel": "هَلْ سَمِعْتَ الْأَخْبَارْ؟",
+						"transliteration": "hal samiʿta l-akhbār?",
+						"english": "did you hear the news? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هل سمعت الأخبار؟",
+							"arabicTashkeel": "هَلْ سَمِعْتَ الْأَخْبَارْ؟",
+							"transliteration": "hal samiʿta l-akhbār?",
+							"english": "did you hear the news? (to a man)"
+						},
+						"accept": [
+							"هل سمعت الأخبار؟",
+							"هل سمعت الخبر",
+							"سمعت الأخبار"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "17bf24fa68fe8549",
+							"text": "هَلْ سَمِعْتَ الْأَخْبَارْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5f7a086d508a5e13",
+							"text": "هَلْ سَمِعْتَ الْأَخْبَارْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fb0e92e6d7e2b817",
+							"text": "It means: did you hear the news, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "26dc7fbf32466eda",
+								"text": "هَلْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "333299b55faba226",
+								"text": "سَمِعْتَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "20a7c61cc9705d7f",
+								"text": "الْأَخْبَارْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a5b681167f4b76e9",
+								"text": "The question word, you heard, the news.",
+								"lang": "en"
+							},
+							{
+								"clip": "5f7a086d508a5e13",
+								"text": "هَلْ سَمِعْتَ الْأَخْبَارْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Tonight's story",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c44112c8e1321915",
+							"text": "In the news, the verb nearly always comes first. Listen. A lot of snow fell in the mountains.",
+							"lang": "en"
+						},
+						{
+							"clip": "73bfc3acae55ae5f",
+							"text": "نَزَلَ ثَلْجٌ كَثِيرٌ فِي الْجِبَالْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "نزل ثلج كثير في الجبال",
+						"arabicTashkeel": "نَزَلَ ثَلْجٌ كَثِيرٌ فِي الْجِبَالْ",
+						"transliteration": "nazala thaljun kathīrun fi l-jibāl",
+						"english": "a lot of snow fell in the mountains"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ae3d91b69bad4769",
+							"text": "Fell, snow, a lot, in the mountains.",
+							"lang": "en"
+						},
+						{
+							"clip": "b77a309faea6341c",
+							"text": "نَزَلَ ثَلْجٌ كَثِيرٌ فِي الْجِبَالْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "نزل ثلج كثير في الجبال",
+						"arabicTashkeel": "نَزَلَ ثَلْجٌ كَثِيرٌ فِي الْجِبَالْ",
+						"transliteration": "nazala thaljun kathīrun fi l-jibāl",
+						"english": "a lot of snow fell in the mountains"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "نزل ثلج كثير في الجبال",
+							"arabicTashkeel": "نَزَلَ ثَلْجٌ كَثِيرٌ فِي الْجِبَالْ",
+							"transliteration": "nazala thaljun kathīrun fi l-jibāl",
+							"english": "a lot of snow fell in the mountains"
+						},
+						"accept": [
+							"نزل ثلج كثير في الجبال",
+							"نزل الثلج في الجبال",
+							"نزل ثلج كثير",
+							"هناك ثلج كثير في الجبال",
+							"نزل الكثير من الثلج في الجبال"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "73bfc3acae55ae5f",
+							"text": "نَزَلَ ثَلْجٌ كَثِيرٌ فِي الْجِبَالْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b77a309faea6341c",
+							"text": "نَزَلَ ثَلْجٌ كَثِيرٌ فِي الْجِبَالْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "14e9e8389ffc9a3b",
+							"text": "It means: a lot of snow fell in the mountains.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "caabd7a549a5c790",
+								"text": "نَزَلَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "c725b11a00416974",
+								"text": "ثَلْجٌ",
+								"lang": "ar"
+							},
+							{
+								"clip": "c8854c383f39986c",
+								"text": "كَثِيرٌ",
+								"lang": "ar"
+							},
+							{
+								"clip": "107b346d3b5164ec",
+								"text": "فِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "a80bcae78562e358",
+								"text": "الْجِبَالْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6b9e51ce31a37ee5",
+								"text": "It fell, snow, a lot, in, the mountains.",
+								"lang": "en"
+							},
+							{
+								"clip": "b77a309faea6341c",
+								"text": "نَزَلَ ثَلْجٌ كَثِيرٌ فِي الْجِبَالْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b66024d388c1a5ee",
+							"text": "The roads are closed.",
+							"lang": "en"
+						},
+						{
+							"clip": "ef2c2249f3a79744",
+							"text": "الطُّرُقُ مُغْلَقَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الطرق مغلقة",
+						"arabicTashkeel": "الطُّرُقُ مُغْلَقَةْ",
+						"transliteration": "aṭ-ṭuruqu mughlaqa",
+						"english": "the roads are closed"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الطرق مغلقة",
+							"arabicTashkeel": "الطُّرُقُ مُغْلَقَةْ",
+							"transliteration": "aṭ-ṭuruqu mughlaqa",
+							"english": "the roads are closed"
+						},
+						"accept": [
+							"الطرق مغلقة",
+							"الطرق مسدودة",
+							"الطريق مغلق"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ef2c2249f3a79744",
+							"text": "الطُّرُقُ مُغْلَقَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ea97a6c18961595d",
+							"text": "الطُّرُقُ مُغْلَقَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "950ea1c779c9ec4b",
+							"text": "It means: the roads are closed.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "95b1b045648ff1a8",
+								"text": "الطُّرُقُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "54e5d6b878da99c9",
+								"text": "مُغْلَقَةْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f1118eff55cb3ee1",
+								"text": "The roads, and then closed, with the gentle gargle.",
+								"lang": "en"
+							},
+							{
+								"clip": "ea97a6c18961595d",
+								"text": "الطُّرُقُ مُغْلَقَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4c524ba34e7ca377",
+							"text": "In the north of the country.",
+							"lang": "en"
+						},
+						{
+							"clip": "8ad6357967df62d2",
+							"text": "فِي شَمَالِ الْبَلَدْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "في شمال البلد",
+						"arabicTashkeel": "فِي شَمَالِ الْبَلَدْ",
+						"transliteration": "fī shamāli l-balad",
+						"english": "in the north of the country"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "في شمال البلد",
+							"arabicTashkeel": "فِي شَمَالِ الْبَلَدْ",
+							"transliteration": "fī shamāli l-balad",
+							"english": "in the north of the country"
+						},
+						"accept": [
+							"في شمال البلد",
+							"في الشمال",
+							"في شمال البلاد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "8ad6357967df62d2",
+							"text": "فِي شَمَالِ الْبَلَدْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9f3d90272afd1672",
+							"text": "فِي شَمَالِ الْبَلَدْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d010c6fed05b564f",
+							"text": "It means: in the north of the country.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "107b346d3b5164ec",
+								"text": "فِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "0e4ba2dfb785088b",
+								"text": "شَمَالِ",
+								"lang": "ar"
+							},
+							{
+								"clip": "cae5f77795826b89",
+								"text": "الْبَلَدْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "75229efc9ef38bc8",
+								"text": "In, the north of, the country.",
+								"lang": "en"
+							},
+							{
+								"clip": "9f3d90272afd1672",
+								"text": "فِي شَمَالِ الْبَلَدْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Who said so?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "982f16da045fafd5",
+							"text": "News needs a source. According to the reporter.",
+							"lang": "en"
+						},
+						{
+							"clip": "0142dbcf88ff0161",
+							"text": "وَفْقًا لِلْمُرَاسِلْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "وفقا للمراسل",
+						"arabicTashkeel": "وَفْقًا لِلْمُرَاسِلْ",
+						"transliteration": "wafqan li-l-murāsil",
+						"english": "according to the reporter"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "وفقا للمراسل",
+							"arabicTashkeel": "وَفْقًا لِلْمُرَاسِلْ",
+							"transliteration": "wafqan li-l-murāsil",
+							"english": "according to the reporter"
+						},
+						"accept": [
+							"وفقا للمراسل",
+							"حسب المراسل",
+							"بحسب المراسل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0142dbcf88ff0161",
+							"text": "وَفْقًا لِلْمُرَاسِلْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d70bd67345d139b7",
+							"text": "وَفْقًا لِلْمُرَاسِلْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1e7a92d93fd5f796",
+							"text": "It means: according to the reporter.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "293ff672c46269dc",
+								"text": "وَفْقًا",
+								"lang": "ar"
+							},
+							{
+								"clip": "16ca996972602aa4",
+								"text": "لِلْمُرَاسِلْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "482dd7ef2dec317c",
+								"text": "According, and then to the reporter.",
+								"lang": "en"
+							},
+							{
+								"clip": "d70bd67345d139b7",
+								"text": "وَفْقًا لِلْمُرَاسِلْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "790c501fa4c858ae",
+							"text": "Two verbs you'll hear every single evening. He stated.",
+							"lang": "en"
+						},
+						{
+							"clip": "8e5c879fb82d2f13",
+							"text": "صَرَّحَ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "صرح",
+						"arabicTashkeel": "صَرَّحَ",
+						"transliteration": "ṣarraḥa",
+						"english": "he stated"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "caaac9e79006c503",
+							"text": "And, he confirmed.",
+							"lang": "en"
+						},
+						{
+							"clip": "84dc489e248f0d76",
+							"text": "أَكَّدَ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أكد",
+						"arabicTashkeel": "أَكَّدَ",
+						"transliteration": "akkada",
+						"english": "he confirmed"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أكد",
+							"arabicTashkeel": "أَكَّدَ",
+							"transliteration": "akkada",
+							"english": "he confirmed"
+						},
+						"accept": [
+							"أكد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "84dc489e248f0d76",
+							"text": "أَكَّدَ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e66dbdc5e7d1b1b5",
+							"text": "أَكَّدَ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "82a3c6a649874d6c",
+							"text": "It means: he confirmed.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "7afe50bea6b79e10",
+								"text": "Three beats, with a strong K.",
+								"lang": "en"
+							},
+							{
+								"clip": "e66dbdc5e7d1b1b5",
+								"text": "أَكَّدَ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "dcca1b3daa913d35",
+							"text": "But the simple word he said is the one you'll use. The minister said that the roads are closed.",
+							"lang": "en"
+						},
+						{
+							"clip": "b780ca03eb1870aa",
+							"text": "قَالَ الْوَزِيرُ إِنَّ الطُّرُقَ مُغْلَقَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قال الوزير إن الطرق مغلقة",
+						"arabicTashkeel": "قَالَ الْوَزِيرُ إِنَّ الطُّرُقَ مُغْلَقَةْ",
+						"transliteration": "qāla l-wazīru inna ṭ-ṭuruqa mughlaqa",
+						"english": "the minister said that the roads are closed"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قال الوزير إن الطرق مغلقة",
+							"arabicTashkeel": "قَالَ الْوَزِيرُ إِنَّ الطُّرُقَ مُغْلَقَةْ",
+							"transliteration": "qāla l-wazīru inna ṭ-ṭuruqa mughlaqa",
+							"english": "the minister said that the roads are closed"
+						},
+						"accept": [
+							"قال الوزير إن الطرق مغلقة",
+							"قال الوزير أن الطرق مغلقة",
+							"الوزير قال إن الطرق مغلقة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b780ca03eb1870aa",
+							"text": "قَالَ الْوَزِيرُ إِنَّ الطُّرُقَ مُغْلَقَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "99b90d2377836b40",
+							"text": "قَالَ الْوَزِيرُ إِنَّ الطُّرُقَ مُغْلَقَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4264c8334abe10b9",
+							"text": "It means: the minister said that the roads are closed.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8c891ae2551804f6",
+								"text": "قَالَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "947f4d97c5a5bfd3",
+								"text": "الْوَزِيرُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "e2aee855f539b8ba",
+								"text": "إِنَّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "9a2aa3a8aba416d0",
+								"text": "الطُّرُقَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "54e5d6b878da99c9",
+								"text": "مُغْلَقَةْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "71f5c2cf86fe1b88",
+								"text": "He said, the minister, that, the roads, closed.",
+								"lang": "en"
+							},
+							{
+								"clip": "99b90d2377836b40",
+								"text": "قَالَ الْوَزِيرُ إِنَّ الطُّرُقَ مُغْلَقَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a918a41f991d0528",
+							"text": "And just before the break, they promise you more details.",
+							"lang": "en"
+						},
+						{
+							"clip": "d13ae27a5dc48684",
+							"text": "الْمَزِيدُ مِنَ التَّفَاصِيلْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "المزيد من التفاصيل",
+						"arabicTashkeel": "الْمَزِيدُ مِنَ التَّفَاصِيلْ",
+						"transliteration": "al-mazīdu mina t-tafāṣīl",
+						"english": "more details"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المزيد من التفاصيل",
+							"arabicTashkeel": "الْمَزِيدُ مِنَ التَّفَاصِيلْ",
+							"transliteration": "al-mazīdu mina t-tafāṣīl",
+							"english": "more details"
+						},
+						"accept": [
+							"المزيد من التفاصيل",
+							"مزيد من التفاصيل",
+							"تفاصيل أكثر"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d13ae27a5dc48684",
+							"text": "الْمَزِيدُ مِنَ التَّفَاصِيلْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b535cfa580290230",
+							"text": "الْمَزِيدُ مِنَ التَّفَاصِيلْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f0c2ccac7da6655f",
+							"text": "It means: more details.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d9f5c537adaa55d7",
+								"text": "الْمَزِيدُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "02c465afee41e399",
+								"text": "مِنَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "4e6ca26833b2d327",
+								"text": "التَّفَاصِيلْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c30aa81f161c7b7b",
+								"text": "The more, of, the details.",
+								"lang": "en"
+							},
+							{
+								"clip": "b535cfa580290230",
+								"text": "الْمَزِيدُ مِنَ التَّفَاصِيلْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Karim missed it",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "127d5c740897f2ce",
+							"text": "Karim fell asleep on the sofa at seven. Now it's ten, and he can see your face.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "0ce79ba078cbb167",
+							"text": "مَاذَا حَدَثْ؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Karim",
+					"phrase": {
+						"arabic": "ماذا حدث؟",
+						"arabicTashkeel": "مَاذَا حَدَثْ؟",
+						"transliteration": "mādhā ḥadath?",
+						"english": "what happened?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "02635aa423a85223",
+							"text": "Tell him a lot of snow fell in the mountains.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "نزل ثلج كثير في الجبال",
+						"arabicTashkeel": "نَزَلَ ثَلْجٌ كَثِيرٌ فِي الْجِبَالْ",
+						"transliteration": "nazala thaljun kathīrun fi l-jibāl",
+						"english": "a lot of snow fell in the mountains"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "نزل ثلج كثير في الجبال",
+							"arabicTashkeel": "نَزَلَ ثَلْجٌ كَثِيرٌ فِي الْجِبَالْ",
+							"transliteration": "nazala thaljun kathīrun fi l-jibāl",
+							"english": "a lot of snow fell in the mountains"
+						},
+						"accept": [
+							"نزل ثلج كثير في الجبال",
+							"نزل الثلج في الجبال",
+							"نزل ثلج كثير",
+							"هناك ثلج كثير في الجبال",
+							"نزل الكثير من الثلج في الجبال"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "73bfc3acae55ae5f",
+							"text": "نَزَلَ ثَلْجٌ كَثِيرٌ فِي الْجِبَالْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b77a309faea6341c",
+							"text": "نَزَلَ ثَلْجٌ كَثِيرٌ فِي الْجِبَالْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "14e9e8389ffc9a3b",
+							"text": "It means: a lot of snow fell in the mountains.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "caabd7a549a5c790",
+								"text": "نَزَلَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "c725b11a00416974",
+								"text": "ثَلْجٌ",
+								"lang": "ar"
+							},
+							{
+								"clip": "c8854c383f39986c",
+								"text": "كَثِيرٌ",
+								"lang": "ar"
+							},
+							{
+								"clip": "107b346d3b5164ec",
+								"text": "فِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "a80bcae78562e358",
+								"text": "الْجِبَالْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6b9e51ce31a37ee5",
+								"text": "It fell, snow, a lot, in, the mountains.",
+								"lang": "en"
+							},
+							{
+								"clip": "b77a309faea6341c",
+								"text": "نَزَلَ ثَلْجٌ كَثِيرٌ فِي الْجِبَالْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "897e6fefc16e86d2",
+							"text": "أَيْنَ حَدَثَ ذَلِكْ؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Karim",
+					"phrase": {
+						"arabic": "أين حدث ذلك؟",
+						"arabicTashkeel": "أَيْنَ حَدَثَ ذَلِكْ؟",
+						"transliteration": "ayna ḥadatha dhālik?",
+						"english": "where did that happen?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d435dedfee416012",
+							"text": "Say it was in the north of the country.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "في شمال البلد",
+						"arabicTashkeel": "فِي شَمَالِ الْبَلَدْ",
+						"transliteration": "fī shamāli l-balad",
+						"english": "in the north of the country"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "في شمال البلد",
+							"arabicTashkeel": "فِي شَمَالِ الْبَلَدْ",
+							"transliteration": "fī shamāli l-balad",
+							"english": "in the north of the country"
+						},
+						"accept": [
+							"في شمال البلد",
+							"في الشمال",
+							"في شمال البلاد"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "8ad6357967df62d2",
+							"text": "فِي شَمَالِ الْبَلَدْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9f3d90272afd1672",
+							"text": "فِي شَمَالِ الْبَلَدْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d010c6fed05b564f",
+							"text": "It means: in the north of the country.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "107b346d3b5164ec",
+								"text": "فِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "0e4ba2dfb785088b",
+								"text": "شَمَالِ",
+								"lang": "ar"
+							},
+							{
+								"clip": "cae5f77795826b89",
+								"text": "الْبَلَدْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "75229efc9ef38bc8",
+								"text": "In, the north of, the country.",
+								"lang": "en"
+							},
+							{
+								"clip": "9f3d90272afd1672",
+								"text": "فِي شَمَالِ الْبَلَدْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "163027807a37286d",
+							"text": "هَلِ النَّاسُ بِخَيْرْ؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Karim",
+					"phrase": {
+						"arabic": "هل الناس بخير؟",
+						"arabicTashkeel": "هَلِ النَّاسُ بِخَيْرْ؟",
+						"transliteration": "hali n-nāsu bi-khayr?",
+						"english": "are the people all right?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9e2093a1ec5ba789",
+							"text": "What is he worried about, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "هل الناس بخير؟",
+						"arabicTashkeel": "هَلِ النَّاسُ بِخَيْرْ؟",
+						"transliteration": "hali n-nāsu bi-khayr?",
+						"english": "are the people all right?"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "هل الناس بخير؟",
+							"arabicTashkeel": "هَلِ النَّاسُ بِخَيْرْ؟",
+							"transliteration": "hali n-nāsu bi-khayr?",
+							"english": "are the people all right?"
+						},
+						"accept": [
+							"the people",
+							"people",
+							"if the people are okay",
+							"are the people okay",
+							"if people are all right",
+							"are the people all right",
+							"if everyone is okay",
+							"whether the people are okay",
+							"if the people are fine",
+							"are the people fine"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "8e1837022905368b",
+							"text": "هَلِ النَّاسُ بِخَيْرْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "22f162e1cf765459",
+							"text": "هَلِ النَّاسُ بِخَيْرْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1670c3fdcabe2561",
+							"text": "It means: are the people all right?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b31e53ed51496e2a",
+							"text": "Good news. Everyone is fine. Listen first.",
+							"lang": "en"
+						},
+						{
+							"clip": "3d5a134e603639e7",
+							"text": "نَعَمْ، الْجَمِيعُ بِخَيْرْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "نعم، الجميع بخير",
+						"arabicTashkeel": "نَعَمْ، الْجَمِيعُ بِخَيْرْ",
+						"transliteration": "naʿam, al-jamīʿu bi-khayr",
+						"english": "yes, everyone is fine"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "نعم، الجميع بخير",
+							"arabicTashkeel": "نَعَمْ، الْجَمِيعُ بِخَيْرْ",
+							"transliteration": "naʿam, al-jamīʿu bi-khayr",
+							"english": "yes, everyone is fine"
+						},
+						"accept": [
+							"نعم، الجميع بخير",
+							"الجميع بخير",
+							"نعم الناس بخير",
+							"نعم كلهم بخير",
+							"كل الناس بخير"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3d5a134e603639e7",
+							"text": "نَعَمْ، الْجَمِيعُ بِخَيْرْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3b15e142b1a8fcb7",
+							"text": "نَعَمْ، الْجَمِيعُ بِخَيْرْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1f69578d2f63a5ee",
+							"text": "It means: yes, everyone is fine.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "31e83586bc9f5e16",
+								"text": "نَعَمْ،",
+								"lang": "ar"
+							},
+							{
+								"clip": "48683c36a5855460",
+								"text": "الْجَمِيعُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "75ef21caf6b6c24c",
+								"text": "بِخَيْرْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "319cbf494202d7bf",
+								"text": "Yes, everyone, in goodness.",
+								"lang": "en"
+							},
+							{
+								"clip": "3b15e142b1a8fcb7",
+								"text": "نَعَمْ، الْجَمِيعُ بِخَيْرْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "250d35b32f724a8d",
+							"text": "But he shouldn't drive tomorrow. The minister said the roads are closed.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "قال الوزير إن الطرق مغلقة",
+						"arabicTashkeel": "قَالَ الْوَزِيرُ إِنَّ الطُّرُقَ مُغْلَقَةْ",
+						"transliteration": "qāla l-wazīru inna ṭ-ṭuruqa mughlaqa",
+						"english": "the minister said that the roads are closed"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قال الوزير إن الطرق مغلقة",
+							"arabicTashkeel": "قَالَ الْوَزِيرُ إِنَّ الطُّرُقَ مُغْلَقَةْ",
+							"transliteration": "qāla l-wazīru inna ṭ-ṭuruqa mughlaqa",
+							"english": "the minister said that the roads are closed"
+						},
+						"accept": [
+							"قال الوزير إن الطرق مغلقة",
+							"قال الوزير أن الطرق مغلقة",
+							"الوزير قال إن الطرق مغلقة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b780ca03eb1870aa",
+							"text": "قَالَ الْوَزِيرُ إِنَّ الطُّرُقَ مُغْلَقَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "99b90d2377836b40",
+							"text": "قَالَ الْوَزِيرُ إِنَّ الطُّرُقَ مُغْلَقَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4264c8334abe10b9",
+							"text": "It means: the minister said that the roads are closed.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8c891ae2551804f6",
+								"text": "قَالَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "947f4d97c5a5bfd3",
+								"text": "الْوَزِيرُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "e2aee855f539b8ba",
+								"text": "إِنَّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "9a2aa3a8aba416d0",
+								"text": "الطُّرُقَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "54e5d6b878da99c9",
+								"text": "مُغْلَقَةْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "71f5c2cf86fe1b88",
+								"text": "He said, the minister, that, the roads, closed.",
+								"lang": "en"
+							},
+							{
+								"clip": "99b90d2377836b40",
+								"text": "قَالَ الْوَزِيرُ إِنَّ الطُّرُقَ مُغْلَقَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "24293db5e8ee3d92",
+							"text": "وَمَنْ فَازَ فِي الْمُبَارَاةْ؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Karim",
+					"phrase": {
+						"arabic": "ومن فاز في المباراة؟",
+						"arabicTashkeel": "وَمَنْ فَازَ فِي الْمُبَارَاةْ؟",
+						"transliteration": "wa-man fāza fi l-mubārā?",
+						"english": "and who won the match?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "24159f4e1bc42103",
+							"text": "Now he's wide awake. What does he want to know, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ومن فاز في المباراة؟",
+						"arabicTashkeel": "وَمَنْ فَازَ فِي الْمُبَارَاةْ؟",
+						"transliteration": "wa-man fāza fi l-mubārā?",
+						"english": "and who won the match?"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "ومن فاز في المباراة؟",
+							"arabicTashkeel": "وَمَنْ فَازَ فِي الْمُبَارَاةْ؟",
+							"transliteration": "wa-man fāza fi l-mubārā?",
+							"english": "and who won the match?"
+						},
+						"accept": [
+							"who won",
+							"who won the match",
+							"who won the game",
+							"the match",
+							"who won the soccer match",
+							"the score"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e327dd6c583d810b",
+							"text": "وَمَنْ فَازَ فِي الْمُبَارَاةْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3bb29993c3acf022",
+							"text": "وَمَنْ فَازَ فِي الْمُبَارَاةْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "69a11903a8be2a48",
+							"text": "It means: and who won the match?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d0b66bdf122f3f99",
+							"text": "His team did. Tell him, and cover your ears.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "فاز فريقك!",
+						"arabicTashkeel": "فَازَ فَرِيقُكْ!",
+						"transliteration": "fāza farīquk!",
+						"english": "your team won! (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فاز فريقك!",
+							"arabicTashkeel": "فَازَ فَرِيقُكْ!",
+							"transliteration": "fāza farīquk!",
+							"english": "your team won! (to a man)"
+						},
+						"accept": [
+							"فاز فريقك!",
+							"فريقك فاز",
+							"فاز فريقك تونس"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "0d52da13c55a294b",
+							"text": "فَازَ فَرِيقُكْ!",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5c7ea5562416d651",
+							"text": "فَازَ فَرِيقُكْ!",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ddd12de17613fe73",
+							"text": "It means: your team won!, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b116800044f4d984",
+								"text": "فَازَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "6983ffce9bde65e3",
+								"text": "فَرِيقُكْ!",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "872545fd7ff000b3",
+								"text": "It won, and then your team.",
+								"lang": "en"
+							},
+							{
+								"clip": "5c7ea5562416d651",
+								"text": "فَازَ فَرِيقُكْ!",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your conversation with Karim",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c0d7c3fb763f4644",
+							"text": "The next evening, he falls asleep again. You could swear he does it on purpose, just so you'll tell him the news.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "5c52e06d676670c7",
+							"text": "You have three goals. Say what happened, say where it happened, and say what the minister said. If you get stuck, just say \"help\".",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "Karim missed the evening news and asks the student what happened. There was heavy snow in the mountains and a big football match. Karim speaks natural spoken Fusha: short, simple sentences, no dialect, and no case endings at the end of a phrase.",
+				"studentRole": "a friend who watched the news",
+				"otherRole": "Karim, who missed the news",
+				"partner": "Karim",
+				"partnerGender": "m",
+				"goalEnglish": "Say what happened, say where it happened, and say who reported it or according to whom.",
+				"missions": [
+					{
+						"text": "Say what happened",
+						"phrase": {
+							"arabic": "نزل ثلج كثير في الجبال",
+							"arabicTashkeel": "نَزَلَ ثَلْجٌ كَثِيرٌ فِي الْجِبَالْ",
+							"transliteration": "nazala thaljun kathīrun fi l-jibāl",
+							"english": "a lot of snow fell in the mountains"
+						},
+						"hint": {
+							"clip": "73bfc3acae55ae5f",
+							"text": "نَزَلَ ثَلْجٌ كَثِيرٌ فِي الْجِبَالْ",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say where it happened",
+						"phrase": {
+							"arabic": "في شمال البلد",
+							"arabicTashkeel": "فِي شَمَالِ الْبَلَدْ",
+							"transliteration": "fī shamāli l-balad",
+							"english": "in the north of the country"
+						},
+						"hint": {
+							"clip": "8ad6357967df62d2",
+							"text": "فِي شَمَالِ الْبَلَدْ",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say what the minister said",
+						"phrase": {
+							"arabic": "قال الوزير إن الطرق مغلقة",
+							"arabicTashkeel": "قَالَ الْوَزِيرُ إِنَّ الطُّرُقَ مُغْلَقَةْ",
+							"transliteration": "qāla l-wazīru inna ṭ-ṭuruqa mughlaqa",
+							"english": "the minister said that the roads are closed"
+						},
+						"hint": {
+							"clip": "b780ca03eb1870aa",
+							"text": "قَالَ الْوَزِيرُ إِنَّ الطُّرُقَ مُغْلَقَةْ",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

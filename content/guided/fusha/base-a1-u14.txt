@@ -1,0 +1,110 @@
+# base-a1-u14 At School (A1), guided.
+@partner Karim | m
+
+@phrase madrasa | مَدْرَسَةْ | madrasa | a school | المدرسة
+@phrase saff | صَفْ | ṣaff | a classroom | الصف ; فصل ; الفصل
+@phrase muallim | مُعَلِّمْ | muʿallim | a teacher (a man) | أستاذ ; مدرس
+@phrase muallima | مُعَلِّمَةْ | muʿallima | a teacher (a woman) | أستاذة ; مدرسة
+@phrase muallimati | مُعَلِّمَتِي اسْمُهَا سَلْمَى | muʿallimatī smuhā Salmā | my teacher's name is Salma | اسم معلمتي سلمى
+@phrase kitab | كِتَابْ | kitāb | a book
+@phrase qalam | قَلَمْ | qalam | a pen
+@phrase daftar | دَفْتَرْ | daftar | a notebook
+@phrase sabbura | سَبُّورَةْ | sabbūra | a whiteboard | لوح ; السبورة
+@phrase adrus | أَدْرُسُ الْعَرَبِيَّةْ | adrusu l-ʿarabiyya | I study Arabic | أنا أدرس العربية ; أدرس اللغة العربية ; أنا أدرس اللغة العربية ; أدرس عربي
+@phrase adhhab | أَذْهَبُ إِلَى الْمَدْرَسَةْ | adhhabu ila l-madrasa | I go to school | أنا أذهب إلى المدرسة
+@phrase indi-qalam | عِنْدِي قَلَمْ | ʿindī qalam | I have a pen | لدي قلم ; معي قلم ; نعم عندي قلم
+@phrase hal-qalam | هَلْ عِنْدَكَ قَلَمْ؟ | hal ʿindaka qalam? | do you have a pen? (to a man) | هل لديك قلم ; هل معك قلم ; عندك قلم
+@phrase tafaddal | تَفَضَّلْ | tafaḍḍal | here you go (to a man) | تفضلي
+@phrase madha-tadrus | مَاذَا تَدْرُسْ؟ | mādhā tadrus? | what do you study? (to a man) | ما الذي تدرس ; ماذا تدرس أنت
+@phrase adrus-tarikh | أَدْرُسُ التَّارِيخْ | adrusu t-tārīkh | I study history
+@phrase kitab-jadid | الْكِتَابُ عَلَى الطَّاوِلَةْ | al-kitābu ʿala ṭ-ṭāwila | the book is on the table
+@phrase man-muallimuka | مَنْ مُعَلِّمُكَ؟ | man muʿallimuka? | who's your teacher? (to a man)
+
+@section School
+T: Today we go back to class. A school. {madrasa}
+T: Arabic builds families of words from three letters. This one means, a place for studying, and you'll meet its relatives in a minute. {madrasa:slow}
+YOU: madrasa
+HELP: Three beats, with the D and R close together. {madrasa:slow}
+T: A classroom. You asked Karim for this once. {saff}
+YOU: saff
+HELP: One beat, with a heavy S. {saff:slow}
+T: And on the wall at the front, a whiteboard. {sabbura}
+YOU: sabbura
+HELP: Three beats, with a strong B and a long OO. {sabbura:slow}
+
+@section In your bag
+T: What's in your bag? A book. {kitab}
+YOU: kitab
+HELP: Two beats, and the second one is long. {kitab:slow}
+T: A pen. It starts with the deep K. {qalam}
+YOU: qalam
+HELP: Two short beats, starting far back in the throat. {qalam:slow}
+T: And a notebook. {daftar}
+YOU: daftar
+HELP: Two short beats. {daftar:slow}
+T: Say that you have a pen. You used I have when you talked about your brother.
+YOU: indi-qalam recall
+HELP: I have, a pen. {indi-qalam:slow}
+T: To ask a man if he has one, say {hal-qalam}
+YOU: hal-qalam
+HELP: The question word, you have, a pen. {hal-qalam:slow}
+
+@section The teacher
+T: A teacher, if he's a man. {muallim}
+T: The deep throat sound is near the start, and then comes a strong L. {muallim:slow}
+YOU: muallim
+HELP: Three beats, with a squeeze after the first vowel. {muallim:slow}
+T: And how would you say a teacher who's a woman?
+YOU: muallima recall
+HELP: The same word, plus a short A. {muallima:slow}
+T: Here's how to talk about her. My teacher's name is Salma. {muallimati}
+YOU: muallimati
+HELP: My teacher, her name, Salma. {muallimati:slow}
+
+@section What do you study?
+T: Here's one of those relatives of the word for school. I study. And then, Arabic. {adrus}
+T: You don't need a separate word for I. It's already inside the verb, right at the start. {adrus:slow}
+YOU: adrus
+HELP: I study, then Arabic. {adrus:slow}
+T: To ask a man what he studies, the start of the verb changes. {madha-tadrus}
+YOU: madha-tadrus
+HELP: What, then you study. {madha-tadrus:slow}
+T: And, I go to school. Listen for the word from the beginning of the lesson. {adhhab}
+YOU: adhhab
+HELP: I go, to, the school. {adhhab:slow}
+
+@section Here you go
+T: When you hand something to a man, don't do it in silence. Say {tafaddal}
+T: It's one of the warmest words in Arabic. You use it to give something, to invite someone in, or to let someone go first. To a woman, it ends with a long E sound. {tafaddal:slow}
+YOU: tafaddal
+HELP: Three beats, with a strong, heavy D in the middle. {tafaddal:slow}
+
+@section Ten minutes before class
+T: It's the break, and Karim is digging through his bag. He looks worried.
+M: {hal-qalam}
+T: What does he need, in English?
+ENG: hal-qalam | pen ; a pen ; he needs a pen ; do you have a pen
+T: You do. Tell him you have a pen.
+YOU: indi-qalam recall
+HELP: I have, a pen. {indi-qalam:slow}
+T: Now hand it to him with the right word.
+YOU: tafaddal recall
+HELP: The heavy D is in the middle. {tafaddal:slow}
+T: He's relieved. Ask him what he studies.
+YOU: madha-tadrus recall
+HELP: What, you study. {madha-tadrus:slow}
+M: {adrus-tarikh}
+T: It's history. And he wants to hear about you. Tell him you study Arabic.
+YOU: adrus recall
+HELP: I study, Arabic. {adrus:slow}
+M: {man-muallimuka}
+T: He's asking who your teacher is. It's Salma.
+YOU: muallimati recall
+HELP: My teacher, her name, Salma. {muallimati:slow}
+
+@section Your conversation with Karim
+T: The bell hasn't rung yet, so you have time for a real talk with Karim.
+T: You have three goals. Tell him what you study, offer him a pen, and tell him your teacher's name. If you get stuck, just say "help".
+@mission adrus | Say what you study
+@mission indi-qalam | Say you have a pen
+@mission muallimati | Say your teacher's name

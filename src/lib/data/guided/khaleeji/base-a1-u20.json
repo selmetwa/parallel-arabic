@@ -1,0 +1,1961 @@
+{
+	"topicId": "base-a1-u20",
+	"dialect": "khaleeji",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Tall and short",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "a3a914db851c06e5",
+							"text": "Welcome to Dubai airport. Your cousins are landing, your friend Rashid is helping you look, and he's never seen them. So you'll have to describe them.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "f9facb4a6a43bc63",
+							"text": "Tall.",
+							"lang": "en"
+						},
+						{
+							"clip": "3f74e5d6c4e7e53e",
+							"text": "طْويل",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "طويل",
+						"arabicTashkeel": "طْويل",
+						"transliteration": "tweel",
+						"english": "tall, long"
+					},
+					"note": {
+						"letter": "ط",
+						"text": "A heavy t. It makes the vowel after it sound darker"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "طويل",
+							"arabicTashkeel": "طْويل",
+							"transliteration": "tweel",
+							"english": "tall, long"
+						},
+						"accept": [
+							"طويل",
+							"طويل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3f74e5d6c4e7e53e",
+							"text": "طْويل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "71b2ec283fa41c8d",
+							"text": "طْويل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "67f0320613aba52b",
+							"text": "It means: tall, long.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "6affcbaffadeceb2",
+								"text": "Start with the heavy T.",
+								"lang": "en"
+							},
+							{
+								"clip": "71b2ec283fa41c8d",
+								"text": "طْويل",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "186f05c769aa20fb",
+							"text": "Short.",
+							"lang": "en"
+						},
+						{
+							"clip": "9fdfda71cee9e523",
+							"text": "قْصَيِّر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قصير",
+						"arabicTashkeel": "قْصَيِّر",
+						"transliteration": "gsayyir",
+						"english": "short"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قصير",
+							"arabicTashkeel": "قْصَيِّر",
+							"transliteration": "gsayyir",
+							"english": "short"
+						},
+						"accept": [
+							"قصير",
+							"قصير",
+							"گصير"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9fdfda71cee9e523",
+							"text": "قْصَيِّر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "137e5dae9e2cb35f",
+							"text": "قْصَيِّر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9139fd4a966f2e17",
+							"text": "It means: short.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "12e53eebb98c8c63",
+								"text": "It begins with a hard G, straight into the S.",
+								"lang": "en"
+							},
+							{
+								"clip": "137e5dae9e2cb35f",
+								"text": "قْصَيِّر",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "daf2cc3fe747ad87",
+							"text": "He's tall. You know he, so this is easy.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "هو طويل",
+						"arabicTashkeel": "هو طْويل",
+						"transliteration": "huwa tweel",
+						"english": "he's tall"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هو طويل",
+							"arabicTashkeel": "هو طْويل",
+							"transliteration": "huwa tweel",
+							"english": "he's tall"
+						},
+						"accept": [
+							"هو طويل",
+							"هو طويل"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "0e0760d2a0bef928",
+							"text": "هو طْويل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8853df82ceeabf9f",
+							"text": "هو طْويل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6ea6908bac571492",
+							"text": "It means: he's tall.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "4f49f94f065d4871",
+								"text": "هو",
+								"lang": "ar"
+							},
+							{
+								"clip": "3f74e5d6c4e7e53e",
+								"text": "طْويل",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b1aef7cadc8e546b",
+								"text": "He, and then tall.",
+								"lang": "en"
+							},
+							{
+								"clip": "8853df82ceeabf9f",
+								"text": "هو طْويل",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c048a965f9a23961",
+							"text": "She's tall. Add the short A.",
+							"lang": "en"
+						},
+						{
+							"clip": "67067c4a0d86b906",
+							"text": "هي طْويلَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هي طويلة",
+						"arabicTashkeel": "هي طْويلَة",
+						"transliteration": "hiya tweela",
+						"english": "she's tall"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هي طويلة",
+							"arabicTashkeel": "هي طْويلَة",
+							"transliteration": "hiya tweela",
+							"english": "she's tall"
+						},
+						"accept": [
+							"هي طويلة",
+							"هي طويلة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "67067c4a0d86b906",
+							"text": "هي طْويلَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f66ee5eaf1d59f8f",
+							"text": "هي طْويلَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4f85f96459345e67",
+							"text": "It means: she's tall.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7a4465d38881e899",
+								"text": "هي",
+								"lang": "ar"
+							},
+							{
+								"clip": "53d2e50b96afd024",
+								"text": "طْويلَة",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "993860b849f5ecdc",
+							"text": "And how would you say, she's short?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "هي قصيرة",
+						"arabicTashkeel": "هي قْصَيِّرَة",
+						"transliteration": "hiya gsayyra",
+						"english": "she's short"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هي قصيرة",
+							"arabicTashkeel": "هي قْصَيِّرَة",
+							"transliteration": "hiya gsayyra",
+							"english": "she's short"
+						},
+						"accept": [
+							"هي قصيرة",
+							"هي قصيرة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "dae86df5ff11d749",
+							"text": "هي قْصَيِّرَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4476c44a1a176e70",
+							"text": "هي قْصَيِّرَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6a28213f5150403f",
+							"text": "It means: she's short.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7a4465d38881e899",
+								"text": "هي",
+								"lang": "ar"
+							},
+							{
+								"clip": "15e687f6b012ec63",
+								"text": "قْصَيِّرَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "0412f29993b5a0fa",
+								"text": "She, and then short, with the ending for a woman.",
+								"lang": "en"
+							},
+							{
+								"clip": "15e687f6b012ec63",
+								"text": "قْصَيِّرَة",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Slim and heavy",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "2734983ab26fb9c4",
+							"text": "Slim.",
+							"lang": "en"
+						},
+						{
+							"clip": "f565b3d1c86a7ce6",
+							"text": "ضْعيف",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ضعيف",
+						"arabicTashkeel": "ضْعيف",
+						"transliteration": "dh3eef",
+						"english": "slim"
+					},
+					"note": {
+						"letter": "ض",
+						"text": "A dark version of the th in \"this\""
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ضعيف",
+							"arabicTashkeel": "ضْعيف",
+							"transliteration": "dh3eef",
+							"english": "slim"
+						},
+						"accept": [
+							"ضعيف",
+							"ضعيف"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f565b3d1c86a7ce6",
+							"text": "ضْعيف",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "440ffd85499c999d",
+							"text": "ضْعيف",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9c834b4dc43667b9",
+							"text": "It means: slim.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "06cd935625979f00",
+								"text": "The dark TH first, and then a squeeze in the throat.",
+								"lang": "en"
+							},
+							{
+								"clip": "440ffd85499c999d",
+								"text": "ضْعيف",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5eb9c1b2bc5c0944",
+							"text": "Chubby. It's the friendly word, and it means, full.",
+							"lang": "en"
+						},
+						{
+							"clip": "907cd54380d161d3",
+							"text": "مَلْيان",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مليان",
+						"arabicTashkeel": "مَلْيان",
+						"transliteration": "malyaan",
+						"english": "chubby"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مليان",
+							"arabicTashkeel": "مَلْيان",
+							"transliteration": "malyaan",
+							"english": "chubby"
+						},
+						"accept": [
+							"مليان",
+							"مليان"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "907cd54380d161d3",
+							"text": "مَلْيان",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2f506b78475a77cb",
+							"text": "مَلْيان",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c5b5747bf62266da",
+							"text": "It means: chubby.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b528c0d936f1d829",
+							"text": "People here can be quite direct about weight, and an aunt may tell you that you've gained some. It's usually meant with love, but as a guest, soften it with, a little.",
+							"lang": "en"
+						},
+						{
+							"clip": "3a50af5ba544b768",
+							"text": "شْوَي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شوي",
+						"arabicTashkeel": "شْوَي",
+						"transliteration": "shway",
+						"english": "a little"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b1eebb673a379abb",
+							"text": "He's a little chubby.",
+							"lang": "en"
+						},
+						{
+							"clip": "3dfca11e608e4051",
+							"text": "هو مَلْيان شْوَي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هو مليان شوي",
+						"arabicTashkeel": "هو مَلْيان شْوَي",
+						"transliteration": "huwa malyaan shway",
+						"english": "he's a little chubby"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هو مليان شوي",
+							"arabicTashkeel": "هو مَلْيان شْوَي",
+							"transliteration": "huwa malyaan shway",
+							"english": "he's a little chubby"
+						},
+						"accept": [
+							"هو مليان شوي",
+							"هو مليان شوي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3dfca11e608e4051",
+							"text": "هو مَلْيان شْوَي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "669696c296b3f81d",
+							"text": "هو مَلْيان شْوَي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fac9b571acb9e784",
+							"text": "It means: he's a little chubby.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "4f49f94f065d4871",
+								"text": "هو",
+								"lang": "ar"
+							},
+							{
+								"clip": "907cd54380d161d3",
+								"text": "مَلْيان",
+								"lang": "ar"
+							},
+							{
+								"clip": "3a50af5ba544b768",
+								"text": "شْوَي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c6ceba30d9268a0e",
+								"text": "He, chubby, a little.",
+								"lang": "en"
+							},
+							{
+								"clip": "669696c296b3f81d",
+								"text": "هو مَلْيان شْوَي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "57c289c91ee4356a",
+							"text": "What does this mean, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "f565b3d1c86a7ce6",
+							"text": "ضْعيف",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ضعيف",
+						"arabicTashkeel": "ضْعيف",
+						"transliteration": "dh3eef",
+						"english": "slim"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "ضعيف",
+							"arabicTashkeel": "ضْعيف",
+							"transliteration": "dh3eef",
+							"english": "slim"
+						},
+						"accept": [
+							"slim",
+							"thin",
+							"skinny",
+							"slender"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f565b3d1c86a7ce6",
+							"text": "ضْعيف",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "440ffd85499c999d",
+							"text": "ضْعيف",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9c834b4dc43667b9",
+							"text": "It means: slim.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Hair",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "2dda30d38491a7b5",
+							"text": "Hair.",
+							"lang": "en"
+						},
+						{
+							"clip": "06cc9e2d0981da17",
+							"text": "شَعَر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شعر",
+						"arabicTashkeel": "شَعَر",
+						"transliteration": "sha3ar",
+						"english": "hair"
+					},
+					"note": {
+						"letter": "ع",
+						"text": "Squeeze low in your throat, in the middle of the word"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شعر",
+							"arabicTashkeel": "شَعَر",
+							"transliteration": "sha3ar",
+							"english": "hair"
+						},
+						"accept": [
+							"شعر",
+							"شعر"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "06cc9e2d0981da17",
+							"text": "شَعَر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3f456ed9b17aa35e",
+							"text": "شَعَر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fbbe01a962ae17fa",
+							"text": "It means: hair.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "e7fba9f5112a2745",
+								"text": "Two short beats, with a squeeze in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "3f456ed9b17aa35e",
+								"text": "شَعَر",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3b6b664350e40c22",
+							"text": "Her hair is long. Long is the same word as tall.",
+							"lang": "en"
+						},
+						{
+							"clip": "2a12ce1503e1c2dc",
+							"text": "شَعَرْها طْويل",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شعرها طويل",
+						"arabicTashkeel": "شَعَرْها طْويل",
+						"transliteration": "sha3arha tweel",
+						"english": "her hair is long"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شعرها طويل",
+							"arabicTashkeel": "شَعَرْها طْويل",
+							"transliteration": "sha3arha tweel",
+							"english": "her hair is long"
+						},
+						"accept": [
+							"شعرها طويل",
+							"شعرها طويل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2a12ce1503e1c2dc",
+							"text": "شَعَرْها طْويل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9d428f00ff9ea5cd",
+							"text": "شَعَرْها طْويل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ae914b17880d898d",
+							"text": "It means: her hair is long.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c2ba4c5bd59a956e",
+								"text": "شَعَرْها",
+								"lang": "ar"
+							},
+							{
+								"clip": "3f74e5d6c4e7e53e",
+								"text": "طْويل",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a8e713590b62f40b",
+							"text": "For her, the ending is a clear HA.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "39f6af52cfd0c049",
+							"text": "For his, the ending is just a short A. His hair is short.",
+							"lang": "en"
+						},
+						{
+							"clip": "24e0c6c4775eaf45",
+							"text": "شَعْرَه قْصَيِّر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شعره قصير",
+						"arabicTashkeel": "شَعْرَه قْصَيِّر",
+						"transliteration": "sha3ra gsayyir",
+						"english": "his hair is short"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شعره قصير",
+							"arabicTashkeel": "شَعْرَه قْصَيِّر",
+							"transliteration": "sha3ra gsayyir",
+							"english": "his hair is short"
+						},
+						"accept": [
+							"شعره قصير",
+							"شعره قصير",
+							"شعرة قصير"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "24e0c6c4775eaf45",
+							"text": "شَعْرَه قْصَيِّر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8fb8deff93857417",
+							"text": "شَعْرَه قْصَيِّر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a941a424f096b4ee",
+							"text": "It means: his hair is short.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7d688463baa10339",
+								"text": "شَعْرَه",
+								"lang": "ar"
+							},
+							{
+								"clip": "9fdfda71cee9e523",
+								"text": "قْصَيِّر",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e401c77eeb26d813",
+								"text": "His hair, and then short.",
+								"lang": "en"
+							},
+							{
+								"clip": "8fb8deff93857417",
+								"text": "شَعْرَه قْصَيِّر",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c66f77422dfa6cb0",
+							"text": "Whose hair is it, his or hers? Tell me in English.",
+							"lang": "en"
+						},
+						{
+							"clip": "2a12ce1503e1c2dc",
+							"text": "شَعَرْها طْويل",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شعرها طويل",
+						"arabicTashkeel": "شَعَرْها طْويل",
+						"transliteration": "sha3arha tweel",
+						"english": "her hair is long"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "شعرها طويل",
+							"arabicTashkeel": "شَعَرْها طْويل",
+							"transliteration": "sha3arha tweel",
+							"english": "her hair is long"
+						},
+						"accept": [
+							"hers",
+							"her",
+							"her hair",
+							"she"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2a12ce1503e1c2dc",
+							"text": "شَعَرْها طْويل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9d428f00ff9ea5cd",
+							"text": "شَعَرْها طْويل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ae914b17880d898d",
+							"text": "It means: her hair is long.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Eyes and face",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "a521df075cff18ac",
+							"text": "Eyes.",
+							"lang": "en"
+						},
+						{
+							"clip": "f57d6b4f44863b39",
+							"text": "عْيون",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عيون",
+						"arabicTashkeel": "عْيون",
+						"transliteration": "3yoon",
+						"english": "eyes"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عيون",
+							"arabicTashkeel": "عْيون",
+							"transliteration": "3yoon",
+							"english": "eyes"
+						},
+						"accept": [
+							"عيون",
+							"عيون"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f57d6b4f44863b39",
+							"text": "عْيون",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a27a55551640b30f",
+							"text": "عْيون",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4974740a0758eb0a",
+							"text": "It means: eyes.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "ae7bd84e65789321",
+								"text": "Start with the throat squeeze.",
+								"lang": "en"
+							},
+							{
+								"clip": "a27a55551640b30f",
+								"text": "عْيون",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "78b4e07b46eddd2c",
+							"text": "Her eyes are green.",
+							"lang": "en"
+						},
+						{
+							"clip": "e9f34bd268669b54",
+							"text": "عْيونْها خُضُر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عيونها خضر",
+						"arabicTashkeel": "عْيونْها خُضُر",
+						"transliteration": "3yoonha khudhur",
+						"english": "her eyes are green"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عيونها خضر",
+							"arabicTashkeel": "عْيونْها خُضُر",
+							"transliteration": "3yoonha khudhur",
+							"english": "her eyes are green"
+						},
+						"accept": [
+							"عيونها خضر",
+							"عيونها خضر",
+							"عيونها خضرا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e9f34bd268669b54",
+							"text": "عْيونْها خُضُر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0521ddaa9b2e90c6",
+							"text": "عْيونْها خُضُر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3b49dc79cec95f04",
+							"text": "It means: her eyes are green.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "207de7c394b3504e",
+								"text": "عْيونْها",
+								"lang": "ar"
+							},
+							{
+								"clip": "0274188976c820af",
+								"text": "خُضُر",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "2638c00ed63f9105",
+								"text": "Her eyes, and then green.",
+								"lang": "en"
+							},
+							{
+								"clip": "0521ddaa9b2e90c6",
+								"text": "عْيونْها خُضُر",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1187822b1c4c1e39",
+							"text": "You'll hear eyes in love songs, but also in the shop. To say, of course, my pleasure, people say, from my eyes.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "8aea079a46f49623",
+							"text": "A face. In the Gulf, the J in the middle turns into a Y.",
+							"lang": "en"
+						},
+						{
+							"clip": "256debdcf773f54c",
+							"text": "وَجْه",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "وجه",
+						"arabicTashkeel": "وَجْه",
+						"transliteration": "wayh",
+						"english": "a face"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "وجه",
+							"arabicTashkeel": "وَجْه",
+							"transliteration": "wayh",
+							"english": "a face"
+						},
+						"accept": [
+							"وجه",
+							"وجه",
+							"ويه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "256debdcf773f54c",
+							"text": "وَجْه",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ee9ebacb225f91ff",
+							"text": "وَجْه",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7014246f59d96eb7",
+							"text": "It means: a face.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6b1cdbf213d3393e",
+							"text": "He has a round face.",
+							"lang": "en"
+						},
+						{
+							"clip": "6b4a7c24e78cf6fa",
+							"text": "وَجْهَه مْدَوَّر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "وجهه مدور",
+						"arabicTashkeel": "وَجْهَه مْدَوَّر",
+						"transliteration": "wayha mdawwar",
+						"english": "he has a round face"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "وجهه مدور",
+							"arabicTashkeel": "وَجْهَه مْدَوَّر",
+							"transliteration": "wayha mdawwar",
+							"english": "he has a round face"
+						},
+						"accept": [
+							"وجهه مدور",
+							"وجهه مدور",
+							"ويهه مدور"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6b4a7c24e78cf6fa",
+							"text": "وَجْهَه مْدَوَّر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "281495a38b11b940",
+							"text": "وَجْهَه مْدَوَّر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "dfc336e66659e28c",
+							"text": "It means: he has a round face.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "afe8ebed4ff6853e",
+								"text": "وَجْهَه",
+								"lang": "ar"
+							},
+							{
+								"clip": "46b33d4c4440ab3c",
+								"text": "مْدَوَّر",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "099f42a07f4e977f",
+								"text": "His face, and then round.",
+								"lang": "en"
+							},
+							{
+								"clip": "f2dd0cab046234fa",
+								"text": "مْدَوَّر",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8a196eb628d4f9fc",
+							"text": "And he's wearing glasses.",
+							"lang": "en"
+						},
+						{
+							"clip": "e498539eb9571d8b",
+							"text": "لابِس نَظّارات",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "لابس نظارات",
+						"arabicTashkeel": "لابِس نَظّارات",
+						"transliteration": "laabis nadhdhaaraat",
+						"english": "he's wearing glasses"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لابس نظارات",
+							"arabicTashkeel": "لابِس نَظّارات",
+							"transliteration": "laabis nadhdhaaraat",
+							"english": "he's wearing glasses"
+						},
+						"accept": [
+							"لابس نظارات",
+							"لابس نظارات"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e498539eb9571d8b",
+							"text": "لابِس نَظّارات",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "238560b85b5bb67a",
+							"text": "لابِس نَظّارات",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "bf1e9bcbb1b448af",
+							"text": "It means: he's wearing glasses.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "4026369acd675b22",
+								"text": "لابِس",
+								"lang": "ar"
+							},
+							{
+								"clip": "2cbcee106ac6526a",
+								"text": "نَظّارات",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d5d729927d76fa81",
+								"text": "Wearing, and then glasses.",
+								"lang": "en"
+							},
+							{
+								"clip": "238560b85b5bb67a",
+								"text": "لابِس نَظّارات",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "What do they look like?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "84a7ebc594c1ffee",
+							"text": "Here's the question you'll hear. What does he look like?",
+							"lang": "en"
+						},
+						{
+							"clip": "d4d5689c411bb399",
+							"text": "شْلون شَكْلَه؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شلون شكله؟",
+						"arabicTashkeel": "شْلون شَكْلَه؟",
+						"transliteration": "shloon shakla?",
+						"english": "what does he look like?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شلون شكله؟",
+							"arabicTashkeel": "شْلون شَكْلَه؟",
+							"transliteration": "shloon shakla?",
+							"english": "what does he look like?"
+						},
+						"accept": [
+							"شلون شكله؟",
+							"شلون شكله",
+							"شلون شكلة",
+							"شلون شكلها"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d4d5689c411bb399",
+							"text": "شْلون شَكْلَه؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8fa0cd561c44a654",
+							"text": "شْلون شَكْلَه؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "dd868abd82c09c5a",
+							"text": "It means: what does he look like?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "75cf53b6da5dfbe7",
+								"text": "شْلون",
+								"lang": "ar"
+							},
+							{
+								"clip": "15f8cdea3bb84bd5",
+								"text": "شَكْلَه؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7968727b37655c5f",
+								"text": "How, and then, his shape.",
+								"lang": "en"
+							},
+							{
+								"clip": "8fa0cd561c44a654",
+								"text": "شْلون شَكْلَه؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3775f7d8f9d2cd42",
+							"text": "Your cousin Sami is tall. Tell Rashid.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "7a8e375d6a6acd3a",
+							"text": "شْلون شَكْلَه؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Rashid",
+					"phrase": {
+						"arabic": "شلون شكله؟",
+						"arabicTashkeel": "شْلون شَكْلَه؟",
+						"transliteration": "shloon shakla?",
+						"english": "what does he look like?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هو طويل",
+							"arabicTashkeel": "هو طْويل",
+							"transliteration": "huwa tweel",
+							"english": "he's tall"
+						},
+						"accept": [
+							"هو طويل",
+							"هو طويل"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "0e0760d2a0bef928",
+							"text": "هو طْويل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8853df82ceeabf9f",
+							"text": "هو طْويل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6ea6908bac571492",
+							"text": "It means: he's tall.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "4f49f94f065d4871",
+								"text": "هو",
+								"lang": "ar"
+							},
+							{
+								"clip": "3f74e5d6c4e7e53e",
+								"text": "طْويل",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b1aef7cadc8e546b",
+								"text": "He, and then tall.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3e5ba9cc9101a56d",
+							"text": "And your cousin Mariam. She's tall too.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "97820972a8e436c4",
+							"text": "شْلون شَكِلْها؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Rashid",
+					"phrase": {
+						"arabic": "شلون شكلها؟",
+						"arabicTashkeel": "شْلون شَكِلْها؟",
+						"transliteration": "shloon shakilha?",
+						"english": "what does she look like?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هي طويلة",
+							"arabicTashkeel": "هي طْويلَة",
+							"transliteration": "hiya tweela",
+							"english": "she's tall"
+						},
+						"accept": [
+							"هي طويلة",
+							"هي طويلة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "67067c4a0d86b906",
+							"text": "هي طْويلَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f66ee5eaf1d59f8f",
+							"text": "هي طْويلَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4f85f96459345e67",
+							"text": "It means: she's tall.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7a4465d38881e899",
+								"text": "هي",
+								"lang": "ar"
+							},
+							{
+								"clip": "53d2e50b96afd024",
+								"text": "طْويلَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "313204309f4f20c6",
+								"text": "She, and then tall.",
+								"lang": "en"
+							},
+							{
+								"clip": "53d2e50b96afd024",
+								"text": "طْويلَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "37454c3501b08d40",
+							"text": "Her hair is long and black.",
+							"lang": "en"
+						},
+						{
+							"clip": "068aed8caa3d4c18",
+							"text": "شَعَرْها طْويل وْأَسْوَد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شعرها طويل وأسود",
+						"arabicTashkeel": "شَعَرْها طْويل وْأَسْوَد",
+						"transliteration": "sha3arha tweel w-aswad",
+						"english": "her hair is long and black"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شعرها طويل وأسود",
+							"arabicTashkeel": "شَعَرْها طْويل وْأَسْوَد",
+							"transliteration": "sha3arha tweel w-aswad",
+							"english": "her hair is long and black"
+						},
+						"accept": [
+							"شعرها طويل وأسود",
+							"شعرها طويل واسود"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "068aed8caa3d4c18",
+							"text": "شَعَرْها طْويل وْأَسْوَد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "abfe5594c29c8eb8",
+							"text": "شَعَرْها طْويل وْأَسْوَد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a1ee83bc83a5a716",
+							"text": "It means: her hair is long and black.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c2ba4c5bd59a956e",
+								"text": "شَعَرْها",
+								"lang": "ar"
+							},
+							{
+								"clip": "3f74e5d6c4e7e53e",
+								"text": "طْويل",
+								"lang": "ar"
+							},
+							{
+								"clip": "5477ed943286c097",
+								"text": "وْأَسْوَد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ee5338c8d375a6f4",
+								"text": "Her hair, long, and black.",
+								"lang": "en"
+							},
+							{
+								"clip": "abfe5594c29c8eb8",
+								"text": "شَعَرْها طْويل وْأَسْوَد",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "At arrivals with Rashid",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "009b87c9557c14ff",
+							"text": "The doors open, and people pour out. Rashid points at someone small, and asks if Sami is short. Say no, he's tall.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "47259453d293752d",
+							"text": "هو قْصَيِّر؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Rashid",
+					"phrase": {
+						"arabic": "هو قصير؟",
+						"arabicTashkeel": "هو قْصَيِّر؟",
+						"transliteration": "huwa gsayyir?",
+						"english": "is he short?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لا هو طويل",
+							"arabicTashkeel": "لا هو طْويل",
+							"transliteration": "la, huwa tweel",
+							"english": "no, he's tall"
+						},
+						"accept": [
+							"لا هو طويل",
+							"لا هو طويل"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "a724fb77d0af5899",
+							"text": "لا هو طْويل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "dabfcde5e72d9795",
+							"text": "لا هو طْويل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "68f2a3b9abe8f326",
+							"text": "It means: no, he's tall.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a3b075e48b5f20d3",
+								"text": "لا",
+								"lang": "ar"
+							},
+							{
+								"clip": "4f49f94f065d4871",
+								"text": "هو",
+								"lang": "ar"
+							},
+							{
+								"clip": "3f74e5d6c4e7e53e",
+								"text": "طْويل",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ec482c7913f245a2",
+								"text": "No, and then, he's tall.",
+								"lang": "en"
+							},
+							{
+								"clip": "0e0760d2a0bef928",
+								"text": "هو طْويل",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d987d1cde282f0e5",
+							"text": "He's lost track of Mariam. Tell him about her hair again, long and black.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "407ec63b0f15254d",
+							"text": "وْشَعَرْها؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Rashid",
+					"phrase": {
+						"arabic": "وشعرها؟",
+						"arabicTashkeel": "وْشَعَرْها؟",
+						"transliteration": "w-sha3arha?",
+						"english": "and her hair?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شعرها طويل وأسود",
+							"arabicTashkeel": "شَعَرْها طْويل وْأَسْوَد",
+							"transliteration": "sha3arha tweel w-aswad",
+							"english": "her hair is long and black"
+						},
+						"accept": [
+							"شعرها طويل وأسود",
+							"شعرها طويل واسود"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "068aed8caa3d4c18",
+							"text": "شَعَرْها طْويل وْأَسْوَد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "abfe5594c29c8eb8",
+							"text": "شَعَرْها طْويل وْأَسْوَد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a1ee83bc83a5a716",
+							"text": "It means: her hair is long and black.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c2ba4c5bd59a956e",
+								"text": "شَعَرْها",
+								"lang": "ar"
+							},
+							{
+								"clip": "3f74e5d6c4e7e53e",
+								"text": "طْويل",
+								"lang": "ar"
+							},
+							{
+								"clip": "5477ed943286c097",
+								"text": "وْأَسْوَد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ee5338c8d375a6f4",
+								"text": "Her hair, long, and black.",
+								"lang": "en"
+							},
+							{
+								"clip": "2a12ce1503e1c2dc",
+								"text": "شَعَرْها طْويل",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "913fe26443378906",
+							"text": "There's a tall man with a round face, waving.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "2a5ab52c3a18951e",
+							"text": "ذاك هو؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Rashid",
+					"phrase": {
+						"arabic": "ذاك هو؟",
+						"arabicTashkeel": "ذاك هو؟",
+						"transliteration": "dhaak huwa?",
+						"english": "is that him?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "cc0633ef3f0fab12",
+							"text": "That's him! Say, yes, that's him.",
+							"lang": "en"
+						},
+						{
+							"clip": "8ff134ac787c3f01",
+							"text": "إي ذاك هو",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إي ذاك هو",
+						"arabicTashkeel": "إي ذاك هو",
+						"transliteration": "ee, dhaak huwa",
+						"english": "yes, that's him"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إي ذاك هو",
+							"arabicTashkeel": "إي ذاك هو",
+							"transliteration": "ee, dhaak huwa",
+							"english": "yes, that's him"
+						},
+						"accept": [
+							"إي ذاك هو",
+							"اي ذاك هو"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "8ff134ac787c3f01",
+							"text": "إي ذاك هو",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "46b66df39c6f0eba",
+							"text": "إي ذاك هو",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d29bf101e9d94ad3",
+							"text": "It means: yes, that's him.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "359f3aa619b2e95a",
+								"text": "إي",
+								"lang": "ar"
+							},
+							{
+								"clip": "f507bffb496c5a19",
+								"text": "ذاك",
+								"lang": "ar"
+							},
+							{
+								"clip": "4f49f94f065d4871",
+								"text": "هو",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "efab3f66ad9ecd66",
+								"text": "Yes, that one, he.",
+								"lang": "en"
+							},
+							{
+								"clip": "46b66df39c6f0eba",
+								"text": "إي ذاك هو",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1a3b5d9427458704",
+							"text": "But who's that next to him?",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "06ebe2b76857eb85",
+							"text": "هاذي حُرْمَتَه هي قْصَيِّرَة وْشَعَرْها أَحْمَر",
+							"lang": "ar"
+						}
+					],
+					"who": "Rashid",
+					"phrase": {
+						"arabic": "هاذي حرمته هي قصيرة وشعرها أحمر",
+						"arabicTashkeel": "هاذي حُرْمَتَه هي قْصَيِّرَة وْشَعَرْها أَحْمَر",
+						"transliteration": "haadhi 7urmata, hiya gsayyra w-sha3arha a7mar",
+						"english": "that's his wife, she's short with red hair"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b6b6b6d1f1684f6d",
+							"text": "That's his wife. What color is her hair, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "هاذي حرمته هي قصيرة وشعرها أحمر",
+						"arabicTashkeel": "هاذي حُرْمَتَه هي قْصَيِّرَة وْشَعَرْها أَحْمَر",
+						"transliteration": "haadhi 7urmata, hiya gsayyra w-sha3arha a7mar",
+						"english": "that's his wife, she's short with red hair"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "هاذي حرمته هي قصيرة وشعرها أحمر",
+							"arabicTashkeel": "هاذي حُرْمَتَه هي قْصَيِّرَة وْشَعَرْها أَحْمَر",
+							"transliteration": "haadhi 7urmata, hiya gsayyra w-sha3arha a7mar",
+							"english": "that's his wife, she's short with red hair"
+						},
+						"accept": [
+							"red",
+							"red hair",
+							"it's red"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "559a02f2fbc6a218",
+							"text": "هاذي حُرْمَتَه هي قْصَيِّرَة وْشَعَرْها أَحْمَر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9c06eef677286e56",
+							"text": "هاذي حُرْمَتَه هي قْصَيِّرَة وْشَعَرْها أَحْمَر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3eeaf9df90c31bf8",
+							"text": "It means: that's his wife, she's short with red hair.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your wait at the airport",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "1d452d01eee4c952",
+							"text": "Last one. You're back at the airport, waiting for someone new, and Rashid needs a good description. It can be anyone you like.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "a111251e5899b206",
+							"text": "You have two goals. Tell him if the person is tall or short, slim or heavy. Then describe their hair, eyes, or face. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're at Dubai airport with your friend Rashid, waiting for your cousins. Rashid has never met them, so you describe them.",
+				"studentRole": "someone waiting at arrivals",
+				"otherRole": "Rashid, a helpful friend scanning the crowd",
+				"partner": "Rashid",
+				"partnerGender": "m",
+				"goalEnglish": "Describe what people look like so your friend can find them.",
+				"missions": [
+					{
+						"text": "Describe someone's height or build",
+						"phrase": {
+							"arabic": "هو طويل",
+							"arabicTashkeel": "هو طْويل",
+							"transliteration": "huwa tweel",
+							"english": "he's tall"
+						},
+						"hint": {
+							"clip": "0e0760d2a0bef928",
+							"text": "هو طْويل",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Describe someone's hair, eyes or face",
+						"phrase": {
+							"arabic": "شعرها طويل وأسود",
+							"arabicTashkeel": "شَعَرْها طْويل وْأَسْوَد",
+							"transliteration": "sha3arha tweel w-aswad",
+							"english": "her hair is long and black"
+						},
+						"hint": {
+							"clip": "068aed8caa3d4c18",
+							"text": "شَعَرْها طْويل وْأَسْوَد",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

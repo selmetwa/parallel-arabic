@@ -1,0 +1,125 @@
+# base-b1-u14 The News Bulletin (B1), guided.
+@partner Abu Nabil | m
+
+@phrase news | الأَخْبار | il-akhbaar | the news | الاخبار ; اخبار
+@phrase what-happened | شْصار؟ | shsaar? | what happened? | شصار ; اشصار ; شنو صار
+@phrase where-happened | وين صار؟ | ween saar? | where did it happen? | وين صار
+@phrase when-happened | يَمْتى صار؟ | yamta saar? | when did it happen? | يمتى صار ; يمته صار ; شوكت صار
+@phrase storm | عاصِفَة | 3aasifa | a storm | عاصفة ; عاصفه
+@phrase big-storm | صارَت عاصِفَة كْبيرَة | saarat 3aasifa chbeera | there was a big storm | صارت عاصفة كبيرة ; صارت عاصفه كبيره ; صارت عاصفة جبيرة ; صارت عاصفة چبيرة
+@phrase nobody | ما صار شي لِأَحَد | ma saar shi l-a7ad | nothing happened to anyone | ما صار شي لأحد ; ما صار شي لاحد
+@phrase anyone-q | صار شي لِأَحَد؟ | saar shi l-a7ad? | did anything happen to anyone? | صار شي لأحد ; صار شي لاحد
+@phrase breaking | خَبَر عاجِل | khabar 3aajil | breaking news
+@phrase heard | سِمَعِت | sima3it | I heard | سمعت
+@phrase heard-storm | سِمَعِت أَكو عاصِفَة | sima3it aku 3aasifa | I heard that there's a storm | سمعت اكو عاصفة ; سمعت اكو عاصفه
+@phrase from-where | مْنين سِمَعِت؟ | mneen sima3it? | where did you hear that? (to a man) | منين سمعت ; من وين سمعت
+@phrase true-q | هَالْخَبَر صَحيح؟ | hal-khabar sa7ee7? | is this news true? | هالخبر صحيح ; هل خبر صحيح ; هذا الخبر صحيح
+@phrase source | مَصْدَر مَوْثوق | masdar mawthooq | a reliable source
+@phrase not-source | هَذا مو مَصْدَر مَوْثوق | haatha moo masdar mawthooq | that's not a reliable source | هذا مو مصدر موثوق
+@phrase follow | أَتابِع الأَخْبار | ataabi3 il-akhbaar | I follow the news | اتابع الاخبار
+@phrase follow-daily | أَتابِع الأَخْبار كُلّ يوم | ataabi3 il-akhbaar kull yoom | I follow the news every day | اتابع الاخبار كل يوم
+@phrase k-quiet | سُكوت الأَخْبار بِدَت | sukoot, il-akhbaar bidat | quiet, the news has started
+@phrase k-storm | عاصِفَة بِالْجُنوب الْبارْحَة بِالليل | 3aasifa bij-junoob, il-baar7a bil-leel | a storm in the south, last night
+@phrase k-thank | لا الْحَمْدُ لله بَسّ شَجَر وْسَيّارات | la, il-7amdu lillaah, bas shajar w-sayyaaraat | no, thank God, only trees and cars
+@phrase k-snow | خَبَر عاجِل! باكِر أَكو ثَلِج بِبَغْداد! | khabar 3aajil! baachir aku thalij b-baghdaad! | breaking news! tomorrow there's snow in Baghdad!
+@phrase k-barber | مِن الْحَلّاق | min il-7allaaq | from the barber
+@phrase k-knows | الْحَلّاق يُعْرُف كُلّ شي | il-7allaaq yu3ruf kull shi | the barber knows everything
+@phrase k-you | وْإِنْتَ تْتابِع الأَخْبار؟ | w-inta ttaabi3 il-akhbaar? | and you, do you follow the news? (to a man)
+
+@section Eight o'clock
+T: You're staying with a family in Baghdad. At eight every evening, the whole house goes silent, because your host father is watching. The news. {news}
+NOTE: خ | A raspy sound in the middle
+YOU: news
+T: What happened? You'll hear this one about the news, about a phone call, or about a broken plate. {what-happened}
+YOU: what-happened
+T: Where did it happen?
+YOU: where-happened recall
+HELP: Where, it happened. {where-happened:slow}
+T: And, when did it happen?
+YOU: when-happened recall
+HELP: When, it happened. {when-happened:slow}
+
+@section The storm
+T: A storm. {storm}
+NOTE: ع | Squeeze low in your throat, at the start
+YOU: storm
+HELP: Start with a squeeze, then a heavy S. {storm:slow}
+T: There was a big storm. {big-storm}
+YOU: big-storm
+HELP: It happened, a storm, big. {big-storm:slow}
+T: Did anything happen to anyone? This is the first thing people ask, long before the details. {anyone-q}
+YOU: anyone-q
+HELP: It happened, a thing, to anyone. {anyone-q:slow}
+T: And the answer you hope for. Nothing happened to anyone. {nobody}
+YOU: nobody
+
+@section I heard that
+T: I heard. {heard}
+YOU: heard
+T: To pass on news, just put it straight after, I heard. I heard that there's a storm. {heard-storm}
+YOU: heard-storm
+HELP: I heard, there is, a storm. {heard-storm:slow}
+T: Where did you hear that? To a man. {from-where}
+YOU: from-where
+HELP: From, where, you heard. {from-where:slow}
+
+@section Is it true?
+T: Breaking news. {breaking}
+YOU: breaking
+T: Is this news true? {true-q}
+YOU: true-q
+HELP: This news, correct. {true-q:slow}
+T: A reliable source. {source}
+YOU: source
+HELP: A source, trusted. {source:slow}
+T: That's not a reliable source.
+YOU: not-source recall
+HELP: This, not, a source, trusted. {not-source:slow}
+T: Family group chats move faster than any news channel. They're also wrong about once an hour.
+
+@section Every day
+T: I follow the news. {follow}
+YOU: follow
+T: I follow the news every day.
+YOU: follow-daily recall
+HELP: I follow, the news, every day. {follow-daily:slow}
+
+@section Abu Nabil's living room
+T: It's eight. Somebody turns up the volume.
+M: {k-quiet}
+T: You were in the kitchen and missed the start. Ask what happened.
+YOU: what-happened recall
+HELP: What, it happened. {what-happened:slow}
+M: {k-storm}
+T: When was the storm, in English?
+ENG: k-storm | last night ; yesterday ; yesterday night ; yesterday at night
+T: Ask if anything happened to anyone.
+YOU: anyone-q recall
+HELP: It happened, a thing, to anyone. {anyone-q:slow}
+M: {k-thank}
+T: Good. Now it's the adverts, and he has news of his own.
+M: {k-snow}
+T: What will there be in Baghdad tomorrow, in English?
+ENG: k-snow | snow ; there will be snow ; it will snow
+T: It has happened before, in 2020, but still. Ask him if this news is true.
+YOU: true-q recall
+HELP: This news, correct. {true-q:slow}
+T: And ask where he heard it.
+YOU: from-where recall
+HELP: From, where, you heard. {from-where:slow}
+M: {k-barber}
+T: From the barber. Tell him that's not a reliable source.
+YOU: not-source recall
+HELP: This, not, a source, trusted. {source}
+M: {k-knows}
+M: {k-you}
+T: Say you follow the news every day.
+YOU: follow-daily recall
+HELP: I follow, the news, every day. {follow}
+
+@section Tomorrow at eight
+T: There was no snow. Abu Nabil is in his chair again, and he'd rather not discuss the barber.
+T: You have two goals. Ask what happened today, and where or when. Then say if a source is reliable, or tell him something you heard. Say "help" if you need it.
+@mission what-happened | Ask what happened
+@mission anyone-q | Ask if everyone is all right
+@mission not-source | Talk about a source

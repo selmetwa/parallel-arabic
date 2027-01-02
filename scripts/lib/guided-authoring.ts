@@ -200,6 +200,9 @@ export function parseGuided(text: string, clips: ClipList, brief?: Brief): Guide
 /** Alphabet lessons (alphabet-1…) have no speaking source and no role-play. */
 export const isAlphabet = (topicId: string) => topicId.startsWith('alphabet-');
 
+/** The tutor page's voice-led scenarios (scenario-<id>). Their brief sits next to the draft: no course unit is behind them. */
+export const isScenario = (topicId: string) => topicId.startsWith('scenario-');
+
 /** Mistakes in a draft that would only show up while someone is playing it. */
 export function checkGuided({ topicId, steps, dialect }: GuidedScript): string[] {
 	const problems: string[] = [];

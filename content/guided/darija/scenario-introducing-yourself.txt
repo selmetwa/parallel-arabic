@@ -1,0 +1,44 @@
+# The tutor page's "introducing yourself" scenario, led by voice. Its brief is scenario-introducing-yourself.json, next to this file.
+@partner Omar | m
+
+@phrase hello | السَّلام | s-salam | hello | السلام ; السلام عليكم ; سلام
+@phrase name | سْمِيتي | smiti | my name is | سميتي ; أنا سميتي ; انا
+@phrase from | أَنا مَن | ana men | I'm from | انا من ; من
+@phrase wherefrom | مْنين نْتا؟ | mnin nta? | where are you from? (to a man) | منين نتا ; منين انت ; نتا منين ; منين
+@phrase meet | مْتْشَرّْفين | metsherrfin | nice to meet you | متشرفين ; تشرفنا
+
+@section What you'll need
+T: You're at a get-together in Casablanca, and you don't know anyone yet. Let's get you ready to introduce yourself. Then you'll meet someone for real.
+T: First, hello. {hello}
+YOU: hello
+HELP: Here it is again, slowly. {hello:slow}
+T: This means, my name is. {name}
+T: Say it, and finish with your own name.
+YOU: name
+HELP: Start with this, then add your name. {name:slow}
+T: Next, where you're from. {from}
+T: Say it, and then name your country or your city.
+YOU: from
+HELP: Start with this, then name the place. {from:slow}
+
+@section Ask them back
+T: Now turn it around. This asks a man where he's from. {wherefrom}
+YOU: wherefrom
+HELP: Listen once more, slowly. {wherefrom:slow}
+T: And when you've just met someone, say, nice to meet you. {meet}
+YOU: meet
+HELP: Take your time with it. {meet:slow}
+T: Here comes someone. Listen to what he asks you.
+M: {wherefrom}
+T: He's asking where you're from. Tell him.
+YOU: from recall
+HELP: Start with this, then name the place. {from:slow}
+T: And ask him the same thing.
+YOU: wherefrom recall
+HELP: Where are you from? {wherefrom:slow}
+
+@section Meeting Omar
+T: Now it's the real thing. His name is Omar, and you answer in your own words. Tell him your name, say where you're from, and ask where he's from. If you get stuck, say, help. Here he comes.
+@mission name | Say your name
+@mission from | Say where you are from
+@mission wherefrom | Ask where they are from

@@ -1,0 +1,105 @@
+# base-a2-u05 Sports (A2), guided.
+@partner Karim | m
+
+@phrase riyada | الرِّيَاضَةْ | ar-riyāḍa | sports | رياضة
+@phrase qadam | كُرَةُ الْقَدَمْ | kuratu l-qadam | soccer | كرة قدم
+@phrase salla | كُرَةُ السَّلَّةْ | kuratu s-salla | basketball | كرة سلة
+@phrase sibaha | السِّبَاحَةْ | as-sibāḥa | swimming | سباحة
+@phrase jary | الْجَرْيْ | al-jary | running | الركض ; جري
+@phrase uhibb-qadam | أُحِبُّ كُرَةَ الْقَدَمْ | uḥibbu kurata l-qadam | I love soccer | أنا أحب كرة القدم
+@phrase uhibb-sibaha | أُحِبُّ السِّبَاحَةْ | uḥibbu s-sibāḥa | I love swimming | أنا أحب السباحة
+@phrase la-uhibb-jary | لَا أُحِبُّ الْجَرْيْ | lā uḥibbu l-jary | I don't like running | أنا لا أحب الجري ; لا أحب الركض
+@phrase alab | أَلْعَبُ كُرَةَ السَّلَّةْ | alʿabu kurata s-salla | I play basketball | أنا ألعب كرة السلة
+@phrase hal-talab | هَلْ تَلْعَبُ كُرَةَ الْقَدَمْ؟ | hal talʿabu kurata l-qadam? | do you play soccer? (to a man) | تلعب كرة القدم
+@phrase mata-talab | مَتَى تَلْعَبْ؟ | matā talʿab? | when do you play? (to a man)
+@phrase fariq | فَرِيقْ | farīq | a team | الفريق
+@phrase fariqi | فَرِيقِي الْمُفَضَّلْ | farīqi l-mufaḍḍal | my favorite team | الفريق المفضل
+@phrase mubara | مُبَارَاةْ | mubārā | a match | المباراة ; مباراه
+@phrase malab | مَلْعَبْ | malʿab | a stadium, a field | الملعب
+@phrase urid-alab | أُرِيدُ أَنْ أَلْعَبَ مَعَكْ | urīdu an alʿaba maʿak | I want to play with you | أريد اللعب معك ; أنا أريد أن ألعب معك ; أريد أن ألعب
+@phrase ayy-riyada | أَيَّ رِيَاضَةٍ تُحِبْ؟ | ayya riyāḍatin tuḥibb? | which sport do you like? (to a man)
+@phrase alab-jumua | أَلْعَبُ كُلَّ يَوْمِ جُمُعَةْ | alʿabu kulla yawmi jumuʿa | I play every Friday
+@phrase hal-turid | هَلْ تُرِيدُ أَنْ تَلْعَبَ مَعَنَا؟ | hal turīdu an talʿaba maʿanā? | do you want to play with us? (to a man)
+@phrase naam-urid | نَعَمْ، أُرِيدُ أَنْ أَلْعَبْ | naʿam, urīdu an alʿab | yes, I want to play | نعم أريد ; نعم ; أريد أن ألعب ; نعم أريد أن ألعب معكم ; بالتأكيد ; نعم بالتأكيد
+
+@section What's your sport?
+T: If you want to make friends quickly almost anywhere in the Arab world, talk about sports. And above all, one of them. {qadam}
+T: That's soccer. Ball of the foot, word for word. {qadam:slow}
+YOU: qadam
+HELP: Ball, with a T, then the foot. {qadam:slow}
+T: Basketball is built the same way. Ball of the basket. {salla}
+YOU: salla
+HELP: Ball, with a T, then the basket. {salla:slow}
+T: Swimming. {sibaha}
+YOU: sibaha
+HELP: The breathy H comes near the end. {sibaha:slow}
+T: Running. {jary}
+YOU: jary
+HELP: One and a half beats, with a tapped R. {jary:slow}
+T: And sports in general. {riyada}
+YOU: riyada
+HELP: It has the heavy D near the end. {riyada:slow}
+
+@section I love, I don't like
+T: I love, or I like, is a single word. Here it is with soccer. {uhibb-qadam}
+T: It has the breathy H, and a strong B. {uhibb-qadam:slow}
+YOU: uhibb-qadam
+HELP: I love, and then soccer. {uhibb-qadam:slow}
+T: Now say that you love swimming.
+YOU: uhibb-sibaha recall
+HELP: I love, and then swimming. {uhibb-sibaha:slow}
+T: For I don't like, just start with no. Say that you don't like running.
+YOU: la-uhibb-jary recall
+HELP: No, I like, running. {la-uhibb-jary:slow}
+
+@section Do you play?
+T: I play basketball. {alab}
+YOU: alab
+HELP: I play has the deep throat sound in the middle. {alab:slow}
+T: To ask a man if he plays soccer, put the question word in front, and start the verb with a T. {hal-talab}
+YOU: hal-talab
+HELP: The question word, you play, soccer. {hal-talab:slow}
+T: And when do you play?
+YOU: mata-talab recall
+HELP: When, then you play. {mata-talab:slow}
+
+@section At the match
+T: A team. {fariq}
+YOU: fariq
+HELP: The second beat is long, and it ends with the deep K. {fariq:slow}
+T: My favorite team. Careful, this one starts arguments. {fariqi}
+YOU: fariqi
+HELP: My team, and then the favorite, with a heavy D. {fariqi:slow}
+T: A match. {mubara}
+YOU: mubara
+HELP: Three beats, and the last two are long. {mubara:slow}
+T: And the place where it happens comes from the verb to play. {malab}
+YOU: malab
+HELP: Two beats, with the deep throat sound in the middle. {malab:slow}
+
+@section Ninety minutes with Karim
+T: You and Karim have a table in front of the big screen, and the café is packed. At half time, he turns to you.
+M: {ayy-riyada}
+T: What does he want to know, in English?
+ENG: ayy-riyada | which sport i like ; which sport do you like ; what sport i like ; what sport do you like ; which sport ; my favorite sport ; what sport
+T: Tell him you love soccer.
+YOU: uhibb-qadam recall
+HELP: I love, and then soccer. {uhibb-qadam:slow}
+T: That was the right answer. Ask him when he plays.
+YOU: mata-talab recall
+HELP: When, you play. {mata-talab:slow}
+M: {alab-jumua}
+T: How often does he play, in English?
+ENG: alab-jumua | every friday ; fridays ; on fridays ; friday ; he plays every friday ; each friday
+M: {hal-turid}
+T: He's inviting you to join. Say, yes, I want to play.
+YOU: naam-urid recall
+HELP: Yes, I want, to, I play. {naam-urid:slow}
+T: Just make sure you have the right shoes.
+
+@section Your conversation with Karim
+T: The second half hasn't started yet, so keep talking with Karim about sports.
+T: You have three goals. Say which sport you love, ask him when he plays, and say you want to play with him. If you get stuck, just say "help".
+@mission uhibb-qadam | Say which sport you love
+@mission mata-talab | Ask him when he plays
+@mission urid-alab | Say you want to play with him

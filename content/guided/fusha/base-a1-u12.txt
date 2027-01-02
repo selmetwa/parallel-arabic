@@ -1,0 +1,110 @@
+# base-a1-u12 At Home (A1), guided.
+@partner Karim | m
+
+@phrase bayt | بَيْتْ | bayt | a house, a home
+@phrase shaqqa | شَقَّةْ | shaqqa | an apartment
+@phrase ghurfa | غُرْفَةْ | ghurfa | a room
+@phrase nawm | غُرْفَةُ النَّوْمْ | ghurfatu n-nawm | the bedroom | غرفة نوم
+@phrase julus | غُرْفَةُ الْجُلُوسْ | ghurfatu l-julūs | the living room | غرفة جلوس ; الصالة
+@phrase matbakh | مَطْبَخْ | maṭbakh | a kitchen | المطبخ
+@phrase hammam | حَمَّامْ | ḥammām | a bathroom | الحمام
+@phrase sarir | سَرِيرْ | sarīr | a bed | السرير
+@phrase kursi | كُرْسِيّ | kursiyy | a chair | الكرسي
+@phrase tawila | طَاوِلَةْ | ṭāwila | a table | الطاولة
+@phrase nafidha | نَافِذَةْ | nāfidha | a window | شباك ; النافذة
+@phrase bab | بَابْ | bāb | a door | الباب
+@phrase huna-matbakh | هُنَا الْمَطْبَخْ | huna l-maṭbakh | here's the kitchen | هذا المطبخ
+@phrase ayna-hammam | أَيْنَ الْحَمَّامْ؟ | ayna l-ḥammām? | where's the bathroom? | أين هو الحمام
+@phrase ayna-nawm | أَيْنَ غُرْفَةُ النَّوْمْ؟ | ayna ghurfatu n-nawm? | where's the bedroom? | أين غرفة نوم
+@phrase fi-ghurfa | فِي الْغُرْفَةِ سَرِيرْ | fi l-ghurfati sarīr | there's a bed in the room | في الغرفة سرير وطاولة ; هناك سرير في الغرفة
+@phrase hal-tawila | هَلْ فِي الْغُرْفَةِ طَاوِلَةْ؟ | hal fi l-ghurfati ṭāwila? | is there a table in the room? | هل هناك طاولة في الغرفة ; هل يوجد طاولة ; هل توجد طاولة في الغرفة
+@phrase naam-tawila | نَعَمْ، طَاوِلَةٌ وَكُرْسِيّ | naʿam, ṭāwilatun wa-kursiyy | yes, a table and a chair
+@phrase shaqqa-jamila | الشَّقَّةُ جَمِيلَةْ | ash-shaqqatu jamīla | the apartment is beautiful | شقة جميلة ; هذه الشقة جميلة ; الشقة جميلة جدا
+@phrase hammam-huna | الْحَمَّامُ هُنَاكْ | al-ḥammāmu hunāk | the bathroom is over there
+
+@section Home
+T: Today you're looking for a place to live. Let's start with the word for a house, or a home. {bayt}
+YOU: bayt
+HELP: One beat, and the middle sounds like the English word eye. {bayt:slow}
+T: In a city like Amman, most people live in an apartment. {shaqqa}
+T: The K is the deep one, and you hold it for a moment. {shaqqa:slow}
+YOU: shaqqa
+HELP: Hold that deep K in the middle. {shaqqa:slow}
+T: A room. It starts with the gentle gargle. {ghurfa}
+YOU: ghurfa
+HELP: Gargle first, then an R and an F close together. {ghurfa:slow}
+
+@section Room by room
+T: A bedroom is, the room of sleep. {nawm}
+T: When two words join like this, the first one gets a T sound at the end. {nawm:slow}
+YOU: nawm
+HELP: Room, with a T, then sleep. {nawm:slow}
+T: And the living room is, the room of sitting. {julus}
+YOU: julus
+HELP: Room, with a T, then sitting. {julus:slow}
+T: The kitchen has its own word. {matbakh}
+YOU: matbakh
+HELP: A heavy T in the middle, and the rough sound at the end. {matbakh:slow}
+T: And so does the bathroom. {hammam}
+YOU: hammam
+HELP: The breathy H first, and a strong M in the middle. {hammam:slow}
+T: Ask where the bathroom is. It may be the most useful question in this whole course.
+YOU: ayna-hammam recall
+HELP: Where, then the bathroom. {ayna-hammam:slow}
+
+@section Furniture
+T: Let's fill the rooms. A bed. {sarir}
+YOU: sarir
+HELP: Two beats, and the second one is long. {sarir:slow}
+T: A table. It starts with the heavy T. {tawila}
+YOU: tawila
+HELP: Three beats, and the first one is long. {tawila:slow}
+T: A chair. {kursi}
+YOU: kursi
+HELP: Two beats, ending in a long E sound. {kursi:slow}
+T: A door. {bab}
+YOU: bab
+T: And a window. {nafidha}
+YOU: nafidha
+HELP: Three beats, with the TH of this near the end. {nafidha:slow}
+
+@section What's in the room?
+T: Arabic doesn't need special words for there is. You just say, in the room, a bed. {fi-ghurfa}
+YOU: fi-ghurfa
+HELP: In, the room, a bed. {fi-ghurfa:slow}
+T: To make it a question, you know which little word goes first. Ask if there's a table in the room. {hal-tawila}
+YOU: hal-tawila
+HELP: The question word, in the room, a table. {hal-tawila:slow}
+T: And when you like what you see, say, the apartment is beautiful. {shaqqa-jamila}
+YOU: shaqqa-jamila
+HELP: The apartment, then beautiful, with a short A at the end. {shaqqa-jamila:slow}
+
+@section Karim's apartment
+T: Karim needs someone to share his apartment, and you need a room. He opens the door and shows you around.
+M: {huna-matbakh}
+T: Which room is this, in English?
+ENG: huna-matbakh | kitchen ; the kitchen ; a kitchen ; here's the kitchen ; this is the kitchen
+T: Ask him where the bedroom is.
+YOU: ayna-nawm recall
+HELP: Where, the room of sleep. {ayna-nawm:slow}
+M: {fi-ghurfa}
+T: What's in the room, in English?
+ENG: fi-ghurfa | bed ; a bed ; there's a bed ; there is a bed
+T: You'll need somewhere to study. Ask if there's a table in the room.
+YOU: hal-tawila recall
+HELP: The question word, in the room, a table. {hal-tawila:slow}
+M: {naam-tawila}
+T: Perfect, and there's a chair as well. Now ask where the bathroom is.
+YOU: ayna-hammam recall
+HELP: Where, the bathroom. {ayna-hammam:slow}
+M: {hammam-huna}
+T: You like this place. Tell Karim the apartment is beautiful.
+YOU: shaqqa-jamila recall
+HELP: The apartment, beautiful. {shaqqa-jamila:slow}
+
+@section Your conversation with Karim
+T: Take your time and look around the apartment again. Ask Karim about anything you want to see.
+T: You have three goals. Ask where a room is, ask if there's a table in the room, and say what you think of the apartment. If you get stuck, just say "help".
+@mission ayna-nawm | Ask where a room is
+@mission hal-tawila | Ask if there's a table
+@mission shaqqa-jamila | Say what you think of it

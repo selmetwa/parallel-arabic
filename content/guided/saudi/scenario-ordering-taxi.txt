@@ -1,0 +1,41 @@
+# The tutor page's "ordering taxi" scenario, led by voice. Its brief is scenario-ordering-taxi.json, next to this file.
+@partner Ahmed | m
+
+@phrase whereto | فين تِبْغى تْروح؟ | feen tibgha trooh? | where to?
+@phrase airport | الْمَطار | il-mataar | the airport
+@phrase toairport | الْمَطار لَوْ سَمَحْت | il-mataar, law sama7t | to the airport, please | المطار ; المطار لو سمحت ; أبغى أروح المطار
+@phrase howmuch | بِكَم؟ | bikam? | how much is it? | بكم ; كم
+@phrase cheaperq | مُمْكِن أَقَلّ؟ | mumkin agall? | can it be less? | أقل ; ممكن أرخص ; أرخص
+@phrase ok | طَيِّب | tayyib | OK | تمام ; اوكي ; ماشي ; أوكي
+
+@section What you'll need
+T: You're in Jeddah, and you need a taxi to the airport. Let's get you ready to talk to the driver. Then one will stop for you.
+T: This is the airport. {airport}
+T: And this tells him where you're going. {toairport}
+YOU: toairport
+HELP: Listen once more, slowly. {toairport:slow}
+T: Always ask the price before you get in. {howmuch}
+YOU: howmuch
+HELP: Here it is again, slowly. {howmuch:slow}
+
+@section Agreeing on a price
+T: If it sounds like too much, ask for less. {cheaperq}
+YOU: cheaperq
+HELP: Listen once more, slowly. {cheaperq:slow}
+T: And when you're happy with the price, just say, OK. {ok}
+YOU: ok
+HELP: Here it is again, slowly. {ok:slow}
+T: A taxi is stopping. Listen to the driver.
+M: {whereto}
+T: He's asking where you're going. Tell him.
+YOU: toairport recall
+HELP: You're going to the airport. {toairport:slow}
+T: Now ask how much it is.
+YOU: howmuch recall
+HELP: How much is it? {howmuch:slow}
+
+@section In the taxi
+T: Now it's the real thing. The driver is called Ahmed, and you talk to him in your own words. Tell him where you're going, ask the price, and agree, or ask for less. If you get stuck, say, help. Here's your taxi.
+@mission toairport | Say where you want to go
+@mission howmuch | Ask how much the ride costs
+@mission cheaperq | Agree on a price or ask for a lower one

@@ -1,0 +1,113 @@
+# base-b1-u16 Expressing a Simple Opinion (B1), guided.
+@partner Karim | m
+
+@phrase fi-rayi | فِي رَأْيِي | fī raʾyī | in my opinion | برأيي
+@phrase ataqid | أَعْتَقِدُ أَنَّ | aʿtaqidu anna | I think that | أظن أن ; أنا أعتقد أن
+@phrase sahih | هَذَا صَحِيحْ | hādhā ṣaḥīḥ | that's true | صحيح ; نعم صحيح ; هذا صحيح تماما
+@phrase khata | هَذَا خَطَأْ | hādhā khaṭaʾ | that's wrong | خطأ ; هذا غير صحيح ; هذا ليس صحيحا
+@phrase muhimm | مُهِمّ | muhimm | important | مهم جدا
+@phrase mufid | مُفِيدْ | mufīd | useful | مفيد جدا
+@phrase darr | ضَارّ | ḍārr | harmful | مضر
+@phrase attafiq | أَتَّفِقُ مَعَكْ | attafiqu maʿak | I agree with you | أنا أتفق معك ; أنا موافق ; أوافقك
+@phrase la-attafiq | لَا أَتَّفِقُ مَعَكْ | lā attafiqu maʿak | I don't agree with you | أنا لا أتفق معك ; لا أوافقك ; لست موافقا
+@phrase lianna | لِأَنَّ | li-anna | because | لأنه
+@phrase hatif-mufid | أَعْتَقِدُ أَنَّ الْهَاتِفَ مُفِيدْ | aʿtaqidu anna l-hātifa mufīd | I think the phone is useful | أنا أعتقد أن الهاتف مفيد ; أظن أن الهاتف مفيد ; في رأيي الهاتف مفيد
+@phrase hatif-darr | أَعْتَقِدُ أَنَّ الْهَاتِفَ ضَارّ | aʿtaqidu anna l-hātifa ḍārr | I think the phone is harmful | أنا أعتقد أن الهاتف ضار ; أظن أن الهاتف ضار ; في رأيي الهاتف ضار ; في رأيي الهاتف ضار للأطفال
+@phrase rayi-qiraa | فِي رَأْيِي، الْقِرَاءَةُ أَفْضَلْ | fī raʾyī, al-qirāʾatu afḍal | in my opinion, reading is better | في رأيي القراءة أحسن ; برأيي القراءة أفضل ; القراءة أفضل
+@phrase lianna-family | لِأَنَّهُمْ يَتَحَدَّثُونَ مَعَ الْعَائِلَةْ | li-annahum yataḥaddathūna maʿa l-ʿāʾila | because they talk with the family | لأنهم يتكلمون مع العائلة ; لأنهم يتحدثون مع عائلتهم
+@phrase ma-rayuka | مَا رَأْيُكْ؟ | mā raʾyuk? | what do you think? (to a man) | وما رأيك ; ما رأيك أنت ; وأنت ما رأيك
+@phrase karim-darr | فِي رَأْيِي، الْهَاتِفُ ضَارٌّ لِلْأَطْفَالْ | fī raʾyī, al-hātifu ḍārrun li-l-aṭfāl | in my opinion, the phone is harmful for children
+@phrase limadha | لِمَاذَا؟ | limādhā? | why?
+@phrase lakin-lub | وَلَكِنَّهُمْ لَا يَلْعَبُونَ فِي الشَّارِعْ | wa-lākinnahum lā yalʿabūna fi sh-shāriʿ | but they don't play in the street
+@phrase rubbama-sahih | رُبَّمَا أَنْتَ عَلَى حَقّ | rubbamā anta ʿalā ḥaqq | maybe you're right (to a man)
+
+@section In my opinion
+T: At some point, every friendship needs a good argument. Today you'll learn to have one, and still be friends afterwards. In my opinion. {fi-rayi}
+YOU: fi-rayi
+HELP: In, and then my opinion, with a catch in it. {fi-rayi:slow}
+T: I think that. {ataqid}
+T: The little word at the end is that, and your whole opinion comes after it. {ataqid:slow}
+YOU: ataqid
+HELP: I think, with the deep throat sound, and then that. {ataqid:slow}
+T: And to hear the other side, what do you think? {ma-rayuka}
+YOU: ma-rayuka
+HELP: What, and then your opinion. {ma-rayuka:slow}
+
+@section Right, wrong, important
+T: That's true. {sahih}
+YOU: sahih
+HELP: This, and then true, with a heavy S and two breathy Hs. {sahih:slow}
+T: That's wrong. {khata}
+YOU: khata
+HELP: This, and then a mistake, with a heavy T. {khata:slow}
+T: Important. {muhimm}
+YOU: muhimm
+HELP: Two beats, with a strong M at the end. {muhimm:slow}
+T: Useful. {mufid}
+YOU: mufid
+HELP: Two beats, and the second one is long. {mufid:slow}
+T: And harmful. {darr}
+YOU: darr
+HELP: A heavy D, a long A, and a buzzing R. {darr:slow}
+
+@section Taking a side
+T: Put it together. I think the phone is useful. {hatif-mufid}
+YOU: hatif-mufid
+HELP: I think that, the phone, useful. {hatif-mufid:slow}
+T: Now argue for the other side. I think the phone is harmful.
+YOU: hatif-darr recall
+HELP: I think that, the phone, harmful. {hatif-darr:slow}
+T: And with the other opening, say that in your opinion, reading is better. {rayi-qiraa}
+YOU: rayi-qiraa
+HELP: In my opinion, reading, better. {rayi-qiraa:slow}
+
+@section Because
+T: An opinion without a reason is just noise. Because. {lianna}
+YOU: lianna
+HELP: Three quick beats, with a strong N. {lianna:slow}
+T: Because they talk with the family. {lianna-family}
+T: They is hiding in the middle of because. {lianna-family:slow}
+YOU: lianna-family
+HELP: Because they, they talk, with, the family. {lianna-family:slow}
+
+@section Agree, disagree
+T: I agree with you. {attafiq}
+YOU: attafiq
+HELP: I agree, with a strong T, and then with you. {attafiq:slow}
+T: And when you don't?
+YOU: la-attafiq recall
+HELP: No, and then I agree with you. {la-attafiq:slow}
+T: There's also a graceful way to lose an argument. Maybe you're right. {rubbama-sahih}
+YOU: rubbama-sahih
+HELP: Maybe, and then you, on, truth. {rubbama-sahih:slow}
+
+@section The great phone debate
+T: You and Karim are in a café. At the next table, there's a family of five, and every one of them is looking at a screen. Karim puts down his tea.
+M: {karim-darr}
+T: What does he say about phones, in English?
+ENG: karim-darr | they're harmful for children ; harmful for children ; harmful to children ; phones are harmful for children ; they are harmful ; phones are bad for children ; bad for children ; harmful for kids ; they're bad for kids ; they're harmful
+M: {ma-rayuka}
+T: Take the other side. Say you don't agree with him.
+YOU: la-attafiq recall
+HELP: No, I agree, with you. {la-attafiq:slow}
+T: And say you think the phone is useful.
+YOU: hatif-mufid recall
+HELP: I think that, the phone, useful. {hatif-mufid:slow}
+M: {limadha}
+T: He wants a reason. Because they talk with the family.
+YOU: lianna-family recall
+HELP: Because they, they talk, with, the family. {lianna-family:slow}
+M: {lakin-lub}
+T: What's his reply, in English?
+ENG: lakin-lub | they don't play in the street ; but they don't play in the street ; they don't play outside ; they don't play ; kids don't play in the street ; they do not play in the street ; children don't play outside
+T: You remember the games you played outside until it was dark. Tell him that maybe he's right.
+YOU: rubbama-sahih recall
+HELP: Maybe, you, on, truth. {rubbama-sahih:slow}
+T: And then your phone buzzes, and you both laugh.
+
+@section Your conversation with Karim
+T: Karim has another strong opinion for you. Agree, disagree, or change your mind halfway through.
+T: You have three goals. Give your opinion, give a reason, and say if you agree with him. If you get stuck, just say "help".
+@mission hatif-mufid | Give your opinion
+@mission lianna-family | Give a reason
+@mission attafiq | Say if you agree with him

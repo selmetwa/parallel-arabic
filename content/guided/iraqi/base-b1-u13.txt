@@ -1,0 +1,120 @@
+# base-b1-u13 Drama (B1), guided.
+@partner Rafid | m
+
+@phrase film | فِلِم | filim | a film | فلم ; فيلم
+@phrase series | مُسَلْسَل | musalsal | a TV series
+@phrase story | الْقِصَّة | il-qissa | the story | القصة ; القصه ; قصة
+@phrase film-about | الْفِلِم عَن شِنو؟ | il-filim 3an shinu? | what's the film about? | الفلم عن شنو ; الفيلم عن شنو
+@phrase actor | الْمُمَثِّل | il-mumaththil | the actor | الممثل ; ممثل
+@phrase actress | الْمُمَثّْلَة | il-mumaththla | the actress
+@phrase who-actor | مِنو الْمُمَثِّل؟ | minu l-mumaththil? | who's the actor? | منو الممثل
+@phrase liked | عِجَبْني | 3ijabni | I liked it | عجبني
+@phrase liked-film | عِجَبْني الْفِلِم هْوايَة | 3ijabni l-filim hwaaya | I liked the film a lot | عجبني الفلم هواية ; عجبني الفيلم هواية ; عجبني الفلم هوايه ; عجبني الفيلم هوايه
+@phrase not-liked | ما عِجَبْني | ma 3ijabni | I didn't like it | ما عجبني
+@phrase boring | مُمِلّ | mumill | boring
+@phrase was-boring | كان مُمِلّ شْوَيَّة | chaan mumill shwayya | it was a bit boring | كان ممل شوية ; كان ممل شويه ; جان ممل شوية ; چان ممل شوية
+@phrase funny | يْضَحِّك | ydha77ik | it's funny, it makes you laugh | يضحك
+@phrase something-funny | أَريد شي يْضَحِّك | areed shi ydha77ik | I want something funny | اريد شي يضحك ; اريد شيء يضحك
+@phrase dont-tell | لا تْقولّي النِّهايَة! | la tgoolli n-nihaaya! | don't tell me the ending! (to a man) | لا تقولي النهاية ; لا تقول لي النهاية ; لا تكولي النهاية ; لا تگولي النهاية ; لا تقلي النهاية
+@phrase cried | بِكيت | bicheet | I cried | بكيت ; بجيت ; بچيت
+@phrase cried-end | بِكيت بِالنِّهايَة | bicheet bin-nihaaya | I cried at the end | بكيت بالنهاية ; بكيت بالنهايه ; بجيت بالنهاية ; بچيت بالنهاية
+@phrase c-tonight | شِنْشوف الليلَة فِلِم لَو مُسَلْسَل؟ | shinshoof il-leela, filim loo musalsal? | what shall we watch tonight, a film or a series?
+@phrase c-family | عَن عائِلَة تِتْرُك بيتْها | 3an 3aa2ila titruk beetha | about a family that leaves its home
+@phrase c-saw | شِفِت آخِر فِلِم لِنادين؟ | shifit aakhir filim l-naadeen? | have you seen Nadine's latest film? (to a man)
+@phrase c-really | صُدُق؟ آني نِمِت بِالنُّصّ | sudug? aani nimit bin-nuss | really? I fell asleep in the middle
+@phrase c-spoil | بِالنِّهايَة الْبَطَل | bin-nihaaya, il-batal | in the end, the hero
+@phrase c-ok | زين زين كوميدي | zeen zeen, koomeedi | all right, all right, a comedy
+@phrase c-popcorn | إِنْتَ جيب الشّامِيَّة | inta jeeb ish-shaamiyya | you bring the popcorn (to a man)
+
+@section Tonight's film
+T: Your friend Rafid has a big screen, and even bigger opinions. If you want a say tonight, you'll need some of your own. A film. {film}
+YOU: film
+T: A series. {series}
+YOU: series
+HELP: It sounds like a chain, one episode after another. {series:slow}
+T: The story. {story}
+NOTE: ق | A K from far back in the mouth, and then a heavy s
+YOU: story
+T: Now, what's the film about? {film-about}
+YOU: film-about
+HELP: The film, about, what. {film-about:slow}
+
+@section Who's in it?
+T: The actor. {actor} And the actress. {actress}
+YOU: actor
+T: Who's the actor?
+YOU: who-actor recall
+HELP: Who, and then, the actor. {who-actor:slow}
+
+@section Did you like it?
+T: I liked it. In Arabic, the film does the work, and you just receive it. It pleased me. {liked}
+NOTE: ع | Squeeze low in your throat, right at the start
+YOU: liked
+T: I liked the film a lot.
+YOU: liked-film recall
+HELP: It pleased me, the film, a lot. {liked-film:slow}
+T: And, I didn't like it. {not-liked}
+YOU: not-liked
+T: Which one is this? Tell me in English, did I like it, or not? {not-liked}
+ENG: not-liked | no ; not ; you didn't ; didn't like it ; you didn't like it ; i didn't like it ; you did not like it
+
+@section Being honest
+T: Boring. {boring}
+YOU: boring
+T: It was a bit boring. {was-boring}
+YOU: was-boring
+HELP: It was, boring, a little. {was-boring:slow}
+T: Funny. Literally, it makes you laugh. {funny}
+YOU: funny
+HELP: A dark TH, and a breathy H, held a little longer. {funny:slow}
+T: I want something funny.
+YOU: something-funny recall
+HELP: I want, a thing, it makes you laugh. {something-funny:slow}
+
+@section The ending
+T: I cried. {cried}
+YOU: cried
+T: I cried at the end. {cried-end}
+YOU: cried-end
+T: And here is a sentence that saves friendships. Don't tell me the ending! To a man. {dont-tell}
+YOU: dont-tell
+HELP: Don't, tell me, the end. {dont-tell:slow}
+T: Every Ramadan, new series start on the same evening, one episode a night for thirty nights. If you miss one, stay off your phone.
+
+@section Rafid's sofa
+T: He's holding the remote. That's a bad sign.
+M: {c-tonight}
+T: Say you want something funny.
+YOU: something-funny recall
+HELP: I want, a thing, it makes you laugh. {funny}
+T: He isn't listening. He's already asking about something else.
+M: {c-saw}
+T: You have, and you liked the film a lot.
+YOU: liked-film recall
+HELP: It pleased me, the film, a lot. {liked}
+M: {c-really}
+T: What did Rafid do in the middle of it, in English?
+ENG: c-really | he fell asleep ; fell asleep ; slept ; he slept ; sleep ; he was sleeping ; fall asleep ; he fell asleep in the middle
+T: Admit it. You cried at the end.
+YOU: cried-end recall
+HELP: I cried, in the end. {cried}
+T: He's found another one. Ask what it's about.
+YOU: film-about recall
+HELP: The film, about, what. {film-about:slow}
+M: {c-family}
+T: What is it about, in English? Is it about a school, or about a family?
+ENG: c-family | a family ; family ; about a family ; the family
+M: {c-spoil}
+T: Stop him, quickly! Don't tell me the ending!
+YOU: dont-tell recall
+HELP: Don't, tell me, the end. {dont-tell:slow}
+M: {c-ok}
+M: {c-popcorn}
+T: You won. It only cost you some popcorn.
+
+@section Next week's choice
+T: It's your turn to choose the film. Rafid has read all the reviews, naturally.
+T: You have two goals. Tell him about something you watched, and whether you liked it. Then agree on what to watch tonight. Say "help" if you need it.
+@mission liked-film | Say you liked something
+@mission was-boring | Say something was boring
+@mission something-funny | Say what you want to watch

@@ -1,0 +1,1677 @@
+{
+	"topicId": "base-a1-u08",
+	"dialect": "fusha",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Red and blue",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "7ae1a1fbd4309d49",
+							"text": "Today you'll describe things by color and size. And you'll need it, because later on you're going to lose your bag.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "2bd3c52e646b4cc6",
+							"text": "Most colors follow the same rhythm. Here's red.",
+							"lang": "en"
+						},
+						{
+							"clip": "81b15e8bca6000ab",
+							"text": "أَحْمَرْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أحمر",
+						"arabicTashkeel": "أَحْمَرْ",
+						"transliteration": "aḥmar",
+						"english": "red (he-word)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أحمر",
+							"arabicTashkeel": "أَحْمَرْ",
+							"transliteration": "aḥmar",
+							"english": "red (he-word)"
+						},
+						"accept": [
+							"أحمر"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "81b15e8bca6000ab",
+							"text": "أَحْمَرْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3300c58eb0ab155e",
+							"text": "أَحْمَرْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "806f081a1588e5d5",
+							"text": "It means: red, he-word.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "7c9cf7c43949937c",
+								"text": "Two beats, with the breathy H in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "3300c58eb0ab155e",
+								"text": "أَحْمَرْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a0aa261b5941e876",
+							"text": "Blue has the same rhythm.",
+							"lang": "en"
+						},
+						{
+							"clip": "d87e6e73500b66f8",
+							"text": "أَزْرَقْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أزرق",
+						"arabicTashkeel": "أَزْرَقْ",
+						"transliteration": "azraq",
+						"english": "blue (he-word)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4ca9e95ed71862a3",
+							"text": "The last letter is a K made far back in the throat.",
+							"lang": "en"
+						},
+						{
+							"clip": "bdefb7aaa1ff7adb",
+							"text": "أَزْرَقْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أزرق",
+						"arabicTashkeel": "أَزْرَقْ",
+						"transliteration": "azraq",
+						"english": "blue (he-word)"
+					},
+					"note": {
+						"letter": "ق",
+						"text": "Like a k, but made much further back in the throat"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أزرق",
+							"arabicTashkeel": "أَزْرَقْ",
+							"transliteration": "azraq",
+							"english": "blue (he-word)"
+						},
+						"accept": [
+							"أزرق"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d87e6e73500b66f8",
+							"text": "أَزْرَقْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bdefb7aaa1ff7adb",
+							"text": "أَزْرَقْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0bcde3582bc585cf",
+							"text": "It means: blue, he-word.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "af3d5a1349253b6d",
+								"text": "Finish with that deep K.",
+								"lang": "en"
+							},
+							{
+								"clip": "bdefb7aaa1ff7adb",
+								"text": "أَزْرَقْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b27e0f1b0e3f20bb",
+							"text": "The color comes after the thing. So, a blue shirt is a shirt, blue.",
+							"lang": "en"
+						},
+						{
+							"clip": "9a06993f22188297",
+							"text": "قَمِيصٌ أَزْرَقْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قميص أزرق",
+						"arabicTashkeel": "قَمِيصٌ أَزْرَقْ",
+						"transliteration": "qamīṣun azraq",
+						"english": "a blue shirt"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قميص أزرق",
+							"arabicTashkeel": "قَمِيصٌ أَزْرَقْ",
+							"transliteration": "qamīṣun azraq",
+							"english": "a blue shirt"
+						},
+						"accept": [
+							"قميص أزرق"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9a06993f22188297",
+							"text": "قَمِيصٌ أَزْرَقْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "730349e14fe41310",
+							"text": "قَمِيصٌ أَزْرَقْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f64ab84674e32544",
+							"text": "It means: a blue shirt.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8f0c3a62cb059abb",
+								"text": "قَمِيصٌ",
+								"lang": "ar"
+							},
+							{
+								"clip": "d87e6e73500b66f8",
+								"text": "أَزْرَقْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b5c0f2c29b026d3b",
+								"text": "Shirt first, then blue.",
+								"lang": "en"
+							},
+							{
+								"clip": "730349e14fe41310",
+								"text": "قَمِيصٌ أَزْرَقْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "More colors",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "8c5edb77d6d27fc7",
+							"text": "Green.",
+							"lang": "en"
+						},
+						{
+							"clip": "427f867426b1671b",
+							"text": "أَخْضَرْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أخضر",
+						"arabicTashkeel": "أَخْضَرْ",
+						"transliteration": "akhḍar",
+						"english": "green (he-word)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أخضر",
+							"arabicTashkeel": "أَخْضَرْ",
+							"transliteration": "akhḍar",
+							"english": "green (he-word)"
+						},
+						"accept": [
+							"أخضر"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "427f867426b1671b",
+							"text": "أَخْضَرْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7f93e42e5587173c",
+							"text": "أَخْضَرْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c7d53d5dc67fe29d",
+							"text": "It means: green, he-word.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "941a7030c994e8df",
+								"text": "The rough sound in the middle, then a heavy D.",
+								"lang": "en"
+							},
+							{
+								"clip": "7f93e42e5587173c",
+								"text": "أَخْضَرْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "faf74aaff30a8356",
+							"text": "Yellow.",
+							"lang": "en"
+						},
+						{
+							"clip": "9b93c07c45b97658",
+							"text": "أَصْفَرْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أصفر",
+						"arabicTashkeel": "أَصْفَرْ",
+						"transliteration": "aṣfar",
+						"english": "yellow (he-word)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أصفر",
+							"arabicTashkeel": "أَصْفَرْ",
+							"transliteration": "aṣfar",
+							"english": "yellow (he-word)"
+						},
+						"accept": [
+							"أصفر"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9b93c07c45b97658",
+							"text": "أَصْفَرْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8f0c57c01ea34eb0",
+							"text": "أَصْفَرْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f80e91bf19769c87",
+							"text": "It means: yellow, he-word.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "abdb770321633438",
+								"text": "The same rhythm as red and blue.",
+								"lang": "en"
+							},
+							{
+								"clip": "8f0c57c01ea34eb0",
+								"text": "أَصْفَرْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b152ab98e61203b9",
+							"text": "White.",
+							"lang": "en"
+						},
+						{
+							"clip": "f643246fe3e06618",
+							"text": "أَبْيَضْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أبيض",
+						"arabicTashkeel": "أَبْيَضْ",
+						"transliteration": "abyaḍ",
+						"english": "white (he-word)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أبيض",
+							"arabicTashkeel": "أَبْيَضْ",
+							"transliteration": "abyaḍ",
+							"english": "white (he-word)"
+						},
+						"accept": [
+							"أبيض"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f643246fe3e06618",
+							"text": "أَبْيَضْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e69fca8fa70ab601",
+							"text": "أَبْيَضْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "792692eb78739234",
+							"text": "It means: white, he-word.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "5274f00f5fa1bacb",
+								"text": "It ends with a heavy D.",
+								"lang": "en"
+							},
+							{
+								"clip": "e69fca8fa70ab601",
+								"text": "أَبْيَضْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "762eba71befeb31e",
+							"text": "And black.",
+							"lang": "en"
+						},
+						{
+							"clip": "f98b1a1de89f6e84",
+							"text": "أَسْوَدْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أسود",
+						"arabicTashkeel": "أَسْوَدْ",
+						"transliteration": "aswad",
+						"english": "black (he-word)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أسود",
+							"arabicTashkeel": "أَسْوَدْ",
+							"transliteration": "aswad",
+							"english": "black (he-word)"
+						},
+						"accept": [
+							"أسود"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f98b1a1de89f6e84",
+							"text": "أَسْوَدْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b07d093f1fbb0955",
+							"text": "أَسْوَدْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7e5ec00c391d2027",
+							"text": "It means: black, he-word.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "4f2982dea3b6ab4e",
+								"text": "Two beats, with a W in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "b07d093f1fbb0955",
+								"text": "أَسْوَدْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Colors for she-words",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "d6822146db29ff51",
+							"text": "You know that every thing is a he or a she. Colors change to match. A bag is a she.",
+							"lang": "en"
+						},
+						{
+							"clip": "015400765a6127a4",
+							"text": "حَقِيبَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "حقيبة",
+						"arabicTashkeel": "حَقِيبَةْ",
+						"transliteration": "ḥaqība",
+						"english": "a bag"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "حقيبة",
+							"arabicTashkeel": "حَقِيبَةْ",
+							"transliteration": "ḥaqība",
+							"english": "a bag"
+						},
+						"accept": [
+							"حقيبة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "015400765a6127a4",
+							"text": "حَقِيبَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "37a6de1a8b928f18",
+							"text": "حَقِيبَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4a6eb224e42b0b80",
+							"text": "It means: a bag.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "c5e9d4906d4b61bd",
+								"text": "The breathy H first, and the deep K in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "37a6de1a8b928f18",
+								"text": "حَقِيبَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d343217ed90c5cc0",
+							"text": "So a red bag uses a new word for red.",
+							"lang": "en"
+						},
+						{
+							"clip": "02604b9426fe71eb",
+							"text": "حَقِيبَةٌ حَمْرَاءْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "حقيبة حمراء",
+						"arabicTashkeel": "حَقِيبَةٌ حَمْرَاءْ",
+						"transliteration": "ḥaqībatun ḥamrāʾ",
+						"english": "a red bag"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9a7bfe9b5ace3de5",
+							"text": "Listen to red by itself. First for a he, then for a she.",
+							"lang": "en"
+						},
+						{
+							"clip": "81b15e8bca6000ab",
+							"text": "أَحْمَرْ",
+							"lang": "ar"
+						},
+						{
+							"clip": "520fc1d6d30467db",
+							"text": "حَمْرَاءْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "حمراء",
+						"arabicTashkeel": "حَمْرَاءْ",
+						"transliteration": "ḥamrāʾ",
+						"english": "red (she-word)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "حمراء",
+							"arabicTashkeel": "حَمْرَاءْ",
+							"transliteration": "ḥamrāʾ",
+							"english": "red (she-word)"
+						},
+						"accept": [
+							"حمراء",
+							"حمرا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "520fc1d6d30467db",
+							"text": "حَمْرَاءْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2996b4aabf42b17d",
+							"text": "حَمْرَاءْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "602a29a28290e33c",
+							"text": "It means: red, she-word.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "2898e3c4364cabdf",
+								"text": "It starts with the breathy H, and ends with a long A that stops short.",
+								"lang": "en"
+							},
+							{
+								"clip": "2996b4aabf42b17d",
+								"text": "حَمْرَاءْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2509c321ae34cf66",
+							"text": "Blue does exactly the same thing.",
+							"lang": "en"
+						},
+						{
+							"clip": "d87e6e73500b66f8",
+							"text": "أَزْرَقْ",
+							"lang": "ar"
+						},
+						{
+							"clip": "69e50fba6e9eefff",
+							"text": "زَرْقَاءْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "زرقاء",
+						"arabicTashkeel": "زَرْقَاءْ",
+						"transliteration": "zarqāʾ",
+						"english": "blue (she-word)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "زرقاء",
+							"arabicTashkeel": "زَرْقَاءْ",
+							"transliteration": "zarqāʾ",
+							"english": "blue (she-word)"
+						},
+						"accept": [
+							"زرقاء",
+							"زرقا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "69e50fba6e9eefff",
+							"text": "زَرْقَاءْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d605d854e9b0a2fb",
+							"text": "زَرْقَاءْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3a392440af1b4b1a",
+							"text": "It means: blue, she-word.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "acc6dccbca5cd8fd",
+								"text": "It starts with a Z, and ends with a long A.",
+								"lang": "en"
+							},
+							{
+								"clip": "d605d854e9b0a2fb",
+								"text": "زَرْقَاءْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6405a4280b1a8298",
+							"text": "Now try this one yourself. Black, for a he, is",
+							"lang": "en"
+						},
+						{
+							"clip": "f98b1a1de89f6e84",
+							"text": "أَسْوَدْ",
+							"lang": "ar"
+						},
+						{
+							"clip": "0c9ed4fece5b99b5",
+							"text": "So how would you say it for a she?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "سوداء",
+						"arabicTashkeel": "سَوْدَاءْ",
+						"transliteration": "sawdāʾ",
+						"english": "black (she-word)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "سوداء",
+							"arabicTashkeel": "سَوْدَاءْ",
+							"transliteration": "sawdāʾ",
+							"english": "black (she-word)"
+						},
+						"accept": [
+							"سوداء",
+							"سودا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "3a3fbb2e96cd2d32",
+							"text": "سَوْدَاءْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2395e186d24cde51",
+							"text": "سَوْدَاءْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c17b785cef457d36",
+							"text": "It means: black, she-word.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "b9f2fa3bd7c3f0c2",
+								"text": "Start with the S, and end with a long A.",
+								"lang": "en"
+							},
+							{
+								"clip": "2395e186d24cde51",
+								"text": "سَوْدَاءْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Big and small",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "be208a6badd2dc87",
+							"text": "Size words are simpler. Big.",
+							"lang": "en"
+						},
+						{
+							"clip": "02c5a1c2960643f6",
+							"text": "كَبِيرْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كبير",
+						"arabicTashkeel": "كَبِيرْ",
+						"transliteration": "kabīr",
+						"english": "big (he-word)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كبير",
+							"arabicTashkeel": "كَبِيرْ",
+							"transliteration": "kabīr",
+							"english": "big (he-word)"
+						},
+						"accept": [
+							"كبير"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "02c5a1c2960643f6",
+							"text": "كَبِيرْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "70835b36d7636a61",
+							"text": "كَبِيرْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9e72393fdf790ca0",
+							"text": "It means: big, he-word.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "a64892982590e1bc",
+								"text": "The second beat is the long one.",
+								"lang": "en"
+							},
+							{
+								"clip": "70835b36d7636a61",
+								"text": "كَبِيرْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "18b708ba86ba219c",
+							"text": "For a she-word, just add a short A.",
+							"lang": "en"
+						},
+						{
+							"clip": "876f09f416e86bc1",
+							"text": "كَبِيرَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كبيرة",
+						"arabicTashkeel": "كَبِيرَةْ",
+						"transliteration": "kabīra",
+						"english": "big (she-word)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كبيرة",
+							"arabicTashkeel": "كَبِيرَةْ",
+							"transliteration": "kabīra",
+							"english": "big (she-word)"
+						},
+						"accept": [
+							"كبيرة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "876f09f416e86bc1",
+							"text": "كَبِيرَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "237b171510e18d8e",
+							"text": "كَبِيرَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c10717eb9952d1a2",
+							"text": "It means: big, she-word.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "ff25bffe0e51462e",
+								"text": "Big, plus a short A.",
+								"lang": "en"
+							},
+							{
+								"clip": "237b171510e18d8e",
+								"text": "كَبِيرَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bb2d6986f37c394c",
+							"text": "Small. In the middle there's a sound like a gentle gargle.",
+							"lang": "en"
+						},
+						{
+							"clip": "f16b53227d7cc3d1",
+							"text": "صَغِيرْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "صغير",
+						"arabicTashkeel": "صَغِيرْ",
+						"transliteration": "ṣaghīr",
+						"english": "small (he-word)"
+					},
+					"note": {
+						"letter": "غ",
+						"text": "Like a gentle gargle, or a French r"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "صغير",
+							"arabicTashkeel": "صَغِيرْ",
+							"transliteration": "ṣaghīr",
+							"english": "small (he-word)"
+						},
+						"accept": [
+							"صغير"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f16b53227d7cc3d1",
+							"text": "صَغِيرْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c05a3a7b604e66b0",
+							"text": "صَغِيرْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6c7b88b32d6a6051",
+							"text": "It means: small, he-word.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "0b9bef5969fce46a",
+								"text": "The gargle comes just before the long vowel.",
+								"lang": "en"
+							},
+							{
+								"clip": "c05a3a7b604e66b0",
+								"text": "صَغِيرْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6f2e410fa661d0f4",
+							"text": "Now, small for a bag.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "صغيرة",
+						"arabicTashkeel": "صَغِيرَةْ",
+						"transliteration": "ṣaghīra",
+						"english": "small (she-word)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "صغيرة",
+							"arabicTashkeel": "صَغِيرَةْ",
+							"transliteration": "ṣaghīra",
+							"english": "small (she-word)"
+						},
+						"accept": [
+							"صغيرة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "dd2ac82f8c3d9602",
+							"text": "صَغِيرَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "19f191698b5ea7a4",
+							"text": "صَغِيرَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "55803b8a53716560",
+							"text": "It means: small, she-word.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "d720196bcf93cfac",
+								"text": "Small, plus a short A.",
+								"lang": "en"
+							},
+							{
+								"clip": "19f191698b5ea7a4",
+								"text": "صَغِيرَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5df9cbbfad8bb5bc",
+							"text": "And a word worth having for almost anything you like. Beautiful.",
+							"lang": "en"
+						},
+						{
+							"clip": "2ffda9c9e3d25d5d",
+							"text": "جَمِيلْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "جميل",
+						"arabicTashkeel": "جَمِيلْ",
+						"transliteration": "jamīl",
+						"english": "beautiful (he-word)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "جميل",
+							"arabicTashkeel": "جَمِيلْ",
+							"transliteration": "jamīl",
+							"english": "beautiful (he-word)"
+						},
+						"accept": [
+							"جميل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2ffda9c9e3d25d5d",
+							"text": "جَمِيلْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3f74dc7310bf5068",
+							"text": "جَمِيلْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e0cb61d039889e74",
+							"text": "It means: beautiful, he-word.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "fb37875b23560890",
+								"text": "Two beats, and the second one is long.",
+								"lang": "en"
+							},
+							{
+								"clip": "3f74dc7310bf5068",
+								"text": "جَمِيلْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "My bag",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "eab7c05b9f6d473c",
+							"text": "To ask for your own bag, say",
+							"lang": "en"
+						},
+						{
+							"clip": "09d41525048c63d5",
+							"text": "أُرِيدُ حَقِيبَتِي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أريد حقيبتي",
+						"arabicTashkeel": "أُرِيدُ حَقِيبَتِي",
+						"transliteration": "urīdu ḥaqībatī",
+						"english": "I want my bag"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4b99ac5e337e0a30",
+							"text": "It's I want, then my bag. You know the ending for my from talking about your family.",
+							"lang": "en"
+						},
+						{
+							"clip": "622e14e84f32ce92",
+							"text": "أُرِيدُ حَقِيبَتِي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أريد حقيبتي",
+						"arabicTashkeel": "أُرِيدُ حَقِيبَتِي",
+						"transliteration": "urīdu ḥaqībatī",
+						"english": "I want my bag"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أريد حقيبتي",
+							"arabicTashkeel": "أُرِيدُ حَقِيبَتِي",
+							"transliteration": "urīdu ḥaqībatī",
+							"english": "I want my bag"
+						},
+						"accept": [
+							"أريد حقيبتي",
+							"أريد حقيبتي من فضلك",
+							"حقيبتي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "09d41525048c63d5",
+							"text": "أُرِيدُ حَقِيبَتِي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "622e14e84f32ce92",
+							"text": "أُرِيدُ حَقِيبَتِي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "06ab46d4be77ce9f",
+							"text": "It means: I want my bag.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "4539b1ccc480370e",
+								"text": "أُرِيدُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "2615f8666a4f0469",
+								"text": "حَقِيبَتِي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "4355dfa1b687e868",
+								"text": "I want, and then my bag.",
+								"lang": "en"
+							},
+							{
+								"clip": "622e14e84f32ce92",
+								"text": "أُرِيدُ حَقِيبَتِي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3cb45b84fd85c055",
+							"text": "Someone may ask you what color it is.",
+							"lang": "en"
+						},
+						{
+							"clip": "ff986496db17f6f1",
+							"text": "مَا لَوْنُ الْحَقِيبَةْ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما لون الحقيبة؟",
+						"arabicTashkeel": "مَا لَوْنُ الْحَقِيبَةْ؟",
+						"transliteration": "mā lawnu l-ḥaqība?",
+						"english": "what color is the bag?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "66c38cace1a35a7a",
+							"text": "You don't need to repeat the word for bag. Just say she, blue.",
+							"lang": "en"
+						},
+						{
+							"clip": "3dbcab7c23f86e6b",
+							"text": "هِيَ زَرْقَاءْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هي زرقاء",
+						"arabicTashkeel": "هِيَ زَرْقَاءْ",
+						"transliteration": "hiya zarqāʾ",
+						"english": "it's blue (she-word)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هي زرقاء",
+							"arabicTashkeel": "هِيَ زَرْقَاءْ",
+							"transliteration": "hiya zarqāʾ",
+							"english": "it's blue (she-word)"
+						},
+						"accept": [
+							"هي زرقاء",
+							"زرقاء",
+							"حقيبتي زرقاء",
+							"لونها أزرق"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3dbcab7c23f86e6b",
+							"text": "هِيَ زَرْقَاءْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8814f91383379352",
+							"text": "هِيَ زَرْقَاءْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0989d5cf8d2e4cd5",
+							"text": "It means: it's blue, she-word.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "dc0dd753941a04b0",
+								"text": "هِيَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "69e50fba6e9eefff",
+								"text": "زَرْقَاءْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b23ad0fd21fe672d",
+								"text": "It, for a she-word, then blue.",
+								"lang": "en"
+							},
+							{
+								"clip": "8814f91383379352",
+								"text": "هِيَ زَرْقَاءْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Lost and found",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "bcb079c6015faecf",
+							"text": "You left your bag in the classroom, and it isn't there anymore. Karim is helping at the front desk, next to a big box of lost things. Tell him you want your bag.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أريد حقيبتي",
+						"arabicTashkeel": "أُرِيدُ حَقِيبَتِي",
+						"transliteration": "urīdu ḥaqībatī",
+						"english": "I want my bag"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أريد حقيبتي",
+							"arabicTashkeel": "أُرِيدُ حَقِيبَتِي",
+							"transliteration": "urīdu ḥaqībatī",
+							"english": "I want my bag"
+						},
+						"accept": [
+							"أريد حقيبتي",
+							"أريد حقيبتي من فضلك",
+							"حقيبتي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "09d41525048c63d5",
+							"text": "أُرِيدُ حَقِيبَتِي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "622e14e84f32ce92",
+							"text": "أُرِيدُ حَقِيبَتِي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "06ab46d4be77ce9f",
+							"text": "It means: I want my bag.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "4539b1ccc480370e",
+								"text": "أُرِيدُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "2615f8666a4f0469",
+								"text": "حَقِيبَتِي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "500f0a5a3c6f1795",
+								"text": "I want, my bag.",
+								"lang": "en"
+							},
+							{
+								"clip": "622e14e84f32ce92",
+								"text": "أُرِيدُ حَقِيبَتِي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "cf51c130cd6e0d69",
+							"text": "مَا لَوْنُ الْحَقِيبَةْ؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Karim",
+					"phrase": {
+						"arabic": "ما لون الحقيبة؟",
+						"arabicTashkeel": "مَا لَوْنُ الْحَقِيبَةْ؟",
+						"transliteration": "mā lawnu l-ḥaqība?",
+						"english": "what color is the bag?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2a17cbd7787d76ff",
+							"text": "What does he want to know, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ما لون الحقيبة؟",
+						"arabicTashkeel": "مَا لَوْنُ الْحَقِيبَةْ؟",
+						"transliteration": "mā lawnu l-ḥaqība?",
+						"english": "what color is the bag?"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "ما لون الحقيبة؟",
+							"arabicTashkeel": "مَا لَوْنُ الْحَقِيبَةْ؟",
+							"transliteration": "mā lawnu l-ḥaqība?",
+							"english": "what color is the bag?"
+						},
+						"accept": [
+							"color",
+							"the color",
+							"what color",
+							"what color is it",
+							"what color is the bag",
+							"what colour is it",
+							"the colour",
+							"what colour"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ff986496db17f6f1",
+							"text": "مَا لَوْنُ الْحَقِيبَةْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3e7293335799c535",
+							"text": "مَا لَوْنُ الْحَقِيبَةْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "166e496a0c59cf4b",
+							"text": "It means: what color is the bag?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "29f8749165b9e790",
+							"text": "Your bag is blue. Tell him.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "هي زرقاء",
+						"arabicTashkeel": "هِيَ زَرْقَاءْ",
+						"transliteration": "hiya zarqāʾ",
+						"english": "it's blue (she-word)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هي زرقاء",
+							"arabicTashkeel": "هِيَ زَرْقَاءْ",
+							"transliteration": "hiya zarqāʾ",
+							"english": "it's blue (she-word)"
+						},
+						"accept": [
+							"هي زرقاء",
+							"زرقاء",
+							"حقيبتي زرقاء",
+							"لونها أزرق"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "3dbcab7c23f86e6b",
+							"text": "هِيَ زَرْقَاءْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8814f91383379352",
+							"text": "هِيَ زَرْقَاءْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0989d5cf8d2e4cd5",
+							"text": "It means: it's blue, she-word.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "dc0dd753941a04b0",
+								"text": "هِيَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "69e50fba6e9eefff",
+								"text": "زَرْقَاءْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b23ad0fd21fe672d",
+								"text": "It, for a she-word, then blue.",
+								"lang": "en"
+							},
+							{
+								"clip": "8814f91383379352",
+								"text": "هِيَ زَرْقَاءْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3519db0db85dbc45",
+							"text": "هَلْ هِيَ كَبِيرَةْ؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Karim",
+					"phrase": {
+						"arabic": "هل هي كبيرة؟",
+						"arabicTashkeel": "هَلْ هِيَ كَبِيرَةْ؟",
+						"transliteration": "hal hiya kabīra?",
+						"english": "is it big? (she-word)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "eda8d026e76978a0",
+							"text": "Is it big, he asks. It's not. Say, no, it's small. This is no.",
+							"lang": "en"
+						},
+						{
+							"clip": "e9afd4ceaed054d7",
+							"text": "لَا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "لا، هي صغيرة",
+						"arabicTashkeel": "لَا، هِيَ صَغِيرَةْ",
+						"transliteration": "lā, hiya ṣaghīra",
+						"english": "no, it's small (she-word)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لا، هي صغيرة",
+							"arabicTashkeel": "لَا، هِيَ صَغِيرَةْ",
+							"transliteration": "lā, hiya ṣaghīra",
+							"english": "no, it's small (she-word)"
+						},
+						"accept": [
+							"لا، هي صغيرة",
+							"لا صغيرة",
+							"لا هي صغيرة",
+							"هي صغيرة",
+							"صغيرة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "6ec227574a313818",
+							"text": "لَا، هِيَ صَغِيرَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3ef8fedb512a60b3",
+							"text": "لَا، هِيَ صَغِيرَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f3f6a97c8cd440f4",
+							"text": "It means: no, it's small, she-word.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2f87e116d99b90fb",
+								"text": "لَا،",
+								"lang": "ar"
+							},
+							{
+								"clip": "dc0dd753941a04b0",
+								"text": "هِيَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "dd2ac82f8c3d9602",
+								"text": "صَغِيرَةْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a8f13b48a22f3f07",
+								"text": "No, and then, it's small.",
+								"lang": "en"
+							},
+							{
+								"clip": "3ef8fedb512a60b3",
+								"text": "لَا، هِيَ صَغِيرَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "16e10d745f020359",
+							"text": "And there it is, at the very bottom of the box.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your conversation with Karim",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "ab079aad0a197fbb",
+							"text": "This time, you've lost a different bag, and you get to decide what it looks like. Karim will ask you about it.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "94c9692d2614c686",
+							"text": "You have three goals. Say you want your bag, tell him its color, and tell him if it's big or small. If you get stuck, just say \"help\".",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "The student left a bag in the classroom and comes to the front desk, where Karim is helping out. There are several bags and shirts in the lost property box, in different colours and sizes. Karim speaks natural spoken Fusha: short, simple sentences, no dialect, and no case endings at the end of a phrase.",
+				"studentRole": "a student who has lost a bag",
+				"otherRole": "Karim, who is helping at the front desk",
+				"partner": "Karim",
+				"partnerGender": "m",
+				"goalEnglish": "Say you want your bag, say what colour it is, and say whether it is big or small.",
+				"missions": [
+					{
+						"text": "Say you want your bag",
+						"phrase": {
+							"arabic": "أريد حقيبتي",
+							"arabicTashkeel": "أُرِيدُ حَقِيبَتِي",
+							"transliteration": "urīdu ḥaqībatī",
+							"english": "I want my bag"
+						},
+						"hint": {
+							"clip": "09d41525048c63d5",
+							"text": "أُرِيدُ حَقِيبَتِي",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Tell him its color",
+						"phrase": {
+							"arabic": "هي حمراء",
+							"arabicTashkeel": "هِيَ حَمْرَاءْ",
+							"transliteration": "hiya ḥamrāʾ",
+							"english": "it's red (she-word)"
+						},
+						"hint": {
+							"clip": "dde045179210db4c",
+							"text": "هِيَ حَمْرَاءْ",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say if it's big or small",
+						"phrase": {
+							"arabic": "هي صغيرة",
+							"arabicTashkeel": "هِيَ صَغِيرَةْ",
+							"transliteration": "hiya ṣaghīra",
+							"english": "it's small (she-word)"
+						},
+						"hint": {
+							"clip": "69fe092e39822b07",
+							"text": "هِيَ صَغِيرَةْ",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

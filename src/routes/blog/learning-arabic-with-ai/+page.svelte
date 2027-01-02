@@ -419,7 +419,7 @@
 							href={resolve('/speak-arabic-with-ai')}
 						>
 							Speak Arabic with AI
-						</a> — lessons where the voice leads and you only answer, in Egyptian and Levantine. There's a
+						</a> — lessons where the voice leads and you only answer, in Egyptian, Levantine and MSA. There's a
 						short demo of each.
 					</li>
 				{/if}

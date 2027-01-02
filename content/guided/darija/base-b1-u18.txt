@@ -1,0 +1,127 @@
+# base-b1-u18 Eating Habits (B1), guided.
+@partner Doctor Salwa | f
+
+@phrase meal | وَجْبَة | wejba | a meal | وجبة ; الوجبة
+@phrase two-meals | جوج وَجْبات | juj wejbat | two meals | جوج وجبات ; جوج د الوجبات ; 2 وجبات
+@phrase eat-two | كَناكُل جوج وَجْبات في النّْهار | kan-akul juj wejbat f n-nhar | I eat two meals a day | كناكل جوج وجبات فالنهار ; كناكل جوج وجبات في النهار ; كناكل جوج د الوجبات فالنهار ; كناكل جوج وجبات النهار
+@phrase no-breakfast | ما كَنْفْطَرْش | ma kan-ftersh | I don't have breakfast | ما كنفطرش ; ماكنفطرش ; مكنفطرش
+@phrase dinner-late | كَنْتْعَشّى مْعَطَّل | kan-t'eshsha m'ettel | I have dinner late (said by a man) | كنتعشى معطل ; كنتعشا معطل ; كنتعشى معطلة
+@phrase healthy | ماكْلَة صِحِّيَّة | makla sihhiya | healthy food | ماكلة صحية ; الماكلة الصحية ; الماكلة صحية
+@phrase sugar | السُّكَّر | s-sukkar | sugar | السكر ; سكر
+@phrase too-sugar | كَناكُل السُّكَّر بْزّاف | kan-akul s-sukkar bezzaf | I eat a lot of sugar | كناكل السكر بزاف ; كناكل بزاف د السكر ; كناكل بزاف السكر
+@phrase vegetables | الْخُضْرَة | l-khedra | vegetables | الخضرة ; الخضرا ; خضرة
+@phrase hungry | كَيْجيني الْجوع | kay-jini j-ju' | I get hungry | كيجيني الجوع
+@phrase hungry-night | كَيْجيني الْجوع في اللّيل | kay-jini j-ju' f l-lil | I get hungry at night | كيجيني الجوع فالليل ; كيجيني الجوع في الليل ; كيجيني الجوع بالليل
+@phrase full | شْبَعْت | shbe't | I'm full | شبعت ; أنا شبعت
+@phrase less | قَلّ | qell | less | قل ; أقل
+@phrase more | كْثَر | kter | more | كتر ; كثر ; أكثر
+@phrase will-less | غادي نْقَّص مَن السُّكَّر | ghadi nneqqes men s-sukkar | I'll cut down on sugar | غادي نقص من السكر ; غادي ننقص من السكر ; نقص من السكر
+@phrase will-more | غادي نْشْرَب الْما كْثَر | ghadi nshreb l-ma kter | I'll drink more water | غادي نشرب الما كتر ; غادي نشرب الماء كثر ; غادي نشرب الما كثر ; غادي نشرب الماء أكثر ; غادي نشرب الماء كتر ; غادي نشرب الما أكثر
+@phrase slowly | شْوِيَّة بْ شْوِيَّة | shwiya b shwiya | bit by bit, slowly | شوية بشوية ; شوية ب شوية
+@phrase prefer-slow | كَنْفَضَّل نْبَدَّل شْوِيَّة بْ شْوِيَّة | kan-feddel nbeddel shwiya b shwiya | I prefer to change bit by bit | كنفضل نبدل شوية بشوية ; كنفضل نتبدل شوية بشوية
+@phrase d-how | گول لِيّا شْحال مَن وَجْبَة كَتاكُل في النّْهار؟ | gul liya, shhal men wejba kat-akul f n-nhar? | tell me, how many meals do you eat a day? (to a man)
+@phrase d-breakfast | وْ الْفْطور؟ | u l-ftur? | and breakfast?
+@phrase d-coffee | الْقَهْوَة ماشي وَجْبَة | l-qehwa mashi wejba | coffee isn't a meal
+@phrase d-evening | وْ في اللّيل؟ إيمْتى كَتْتْعَشّى؟ | u f l-lil? imta kat-t'eshsha? | and at night? when do you have dinner?
+@phrase d-knafe | الشَّبّاكِيَّة كُلّ نْهار؟! | sh-shebbakiya kull nhar?! | honey cookies every day?!
+@phrase d-change | خَصَّك تْبَدَّل شْوِيَّة السُّكَّر قَلّ وْ الْخُضْرَة كْثَر | khessek tbeddel shwiya, s-sukkar qell u l-khedra kter | you have to change a little, less sugar and more vegetables (to a man)
+@phrase d-week | مَزْيان رْجَع لْ عَنْدي مَن بَعْد شْهَر | mezyan, rje' l 'andi men be'd shher | well done, come and see me in a month (to a man)
+
+@section Two meals a day
+T: You've finally made an appointment with a nutritionist. Honesty will help. A meal. {meal}
+YOU: meal
+HELP: Two beats, with a soft J in the middle. {meal:slow}
+T: Two meals. {two-meals}
+YOU: two-meals
+HELP: Two, and then, meals. {two-meals:slow}
+T: I eat two meals a day. {eat-two}
+YOU: eat-two
+HELP: I eat, two meals, in the day. {eat-two:slow}
+
+@section Confessions
+T: I don't have breakfast. You know how to wrap a verb in the negative. {no-breakfast}
+YOU: no-breakfast
+HELP: Not, I have breakfast, and finish with sh. {no-breakfast:slow}
+T: I have dinner late. {dinner-late}
+NOTE: ط | A heavy t. It makes the vowel after it sound darker
+YOU: dinner-late
+HELP: I have dinner, late. {dinner-late:slow}
+T: I get hungry. Once again it isn't you, it's the hunger. It comes to me. {hungry}
+YOU: hungry
+HELP: It comes to me, and then, hunger. {hungry:slow}
+T: Now add, at night.
+YOU: hungry-night recall
+HELP: I get hungry, in the night. {hungry-night:slow}
+T: And after dinner, I'm full. {full}
+YOU: full
+T: Say it early. At a Moroccan table, the best pieces of meat are pushed to your side of the dish while you're looking away.
+
+@section Healthy or not?
+T: Healthy food. {healthy}
+NOTE: ص | A heavy s, followed by a breathy h
+YOU: healthy
+HELP: Food, healthy. {healthy:slow}
+T: Sugar. {sugar}
+YOU: sugar
+T: I eat a lot of sugar.
+YOU: too-sugar recall
+HELP: I eat, sugar, a lot. {too-sugar:slow}
+T: Vegetables. {vegetables}
+YOU: vegetables
+
+@section Small promises
+T: Less. {less} And more. {more}
+YOU: less
+HELP: The deep K, and hold the L. {less:slow}
+T: I'll drink more water. {will-more}
+YOU: will-more
+HELP: Going to, I drink, the water, more. {will-more:slow}
+T: There's a neat verb for cutting down. It's the one you used with the shopkeeper to lower the price. I'll cut down on sugar. {will-less}
+YOU: will-less
+HELP: Going to, I lower, from the sugar. {will-less:slow}
+T: Bit by bit. {slowly}
+YOU: slowly
+HELP: A little, by, a little. {slowly:slow}
+T: I prefer to change bit by bit. {prefer-slow}
+YOU: prefer-slow
+HELP: I prefer, I change, bit by bit. {prefer-slow:slow}
+
+@section The nutritionist
+T: Her office has a bowl of apples, and a poster about sugar. You try not to look at it.
+M: {d-how}
+T: You eat two meals a day.
+YOU: eat-two recall
+HELP: I eat, two meals, in the day. {two-meals}
+M: {d-breakfast}
+T: Admit it. You don't have breakfast. You only drink coffee.
+YOU: no-breakfast recall
+HELP: Not, I have breakfast, and finish with sh. {no-breakfast:slow}
+M: {d-coffee}
+T: What isn't a meal, in English?
+ENG: d-coffee | coffee ; the coffee ; coffee isn't a meal ; coffee is not a meal
+M: {d-evening}
+T: You have dinner late.
+YOU: dinner-late recall
+HELP: I have dinner, late. {dinner-late:slow}
+T: And you eat a lot of sugar. Tell her, quietly.
+YOU: too-sugar recall
+HELP: I eat, sugar, a lot. {sugar}
+M: {d-knafe}
+T: She's asking about those sesame cookies soaked in honey, every day. You don't deny it.
+M: {d-change}
+T: What does she want you to eat more of, in English?
+ENG: d-change | vegetables ; more vegetables ; veggies ; vegetable
+T: Tell her you prefer to change bit by bit.
+YOU: prefer-slow recall
+HELP: I prefer, I change, bit by bit. {slowly}
+T: And make one promise. You'll drink more water.
+YOU: will-more recall
+HELP: Going to, I drink, the water, more. {will-more:slow}
+M: {d-week}
+
+@section One month later
+T: You're back. There's a small stain of honey on your sleeve, and she has seen it.
+T: You have two goals. Describe when and what you eat in a day. Then say what you'll change. Say "help" if you get stuck.
+@mission eat-two | Describe your meals
+@mission dinner-late | Say when you eat
+@mission will-less | Say what you'll change

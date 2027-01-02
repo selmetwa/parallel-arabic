@@ -142,7 +142,7 @@
 			class:turn={phase === 'turn'}
 			bind:this={orb}
 			onclick={toggle}
-			aria-label={running ? 'Pause the demo' : `Play the ${demo.label} Arabic demo`}
+			aria-label={running ? 'Pause the demo' : `Play the ${demo.label} demo`}
 		>
 			<span class="halo"></span>
 			<span class="core">
@@ -199,7 +199,7 @@
 	}
 	.tabs {
 		display: grid;
-		grid-template-columns: 1fr 1fr;
+		grid-template-columns: repeat(3, 1fr);
 		gap: 0.375rem;
 	}
 	.tab {

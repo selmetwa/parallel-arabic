@@ -50,8 +50,9 @@
   );
 
   // The whole reply with tashkeel, split back into words for alignments that lack their own transliteration.
-  let vowelledWords = $derived(arabicFor(message.arabic || '', message.transliteration, dialect).split(/\s+/).filter(Boolean));
+  let vowelledWords = $derived(arabicFor(message.arabicTashkeel || message.arabic || '', message.transliteration, dialect).split(/\s+/).filter(Boolean));
   function shown(word: WordAlignment, i: number): string {
+    if (message.arabicTashkeel && vowelledWords.length === words.length) return vowelledWords[i];
     if (word.transliteration) return arabicFor(word.arabic, word.transliteration, dialect);
     return vowelledWords.length === words.length ? vowelledWords[i] : arabicFor(word.arabic);
   }

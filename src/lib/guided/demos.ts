@@ -23,7 +23,7 @@ export interface DemoLine {
 }
 
 export interface GuidedDemo {
-	dialect: 'egyptian-arabic' | 'levantine';
+	dialect: 'egyptian-arabic' | 'levantine' | 'fusha';
 	label: string;
 	/** The lesson the clips come from. */
 	lesson: string;
@@ -37,6 +37,10 @@ const IZZAYIK: DemoPhrase = { clip: '87b9931b6813e127', arabic: 'إِزَيِّ�
 const MARHABA = { arabic: 'مَرْحَبا', transliteration: 'marhaba', english: 'hello' };
 const KIFAK: DemoPhrase = { clip: '00d1566aed3a97f9', arabic: 'كِيفَك؟', transliteration: 'kifak?', english: 'how are you? (to a man)' };
 const KIFIK: DemoPhrase = { clip: '838ebe830e4f62a7', arabic: 'كِيفِك؟', transliteration: 'kifik?', english: 'how are you? (to a woman)' };
+
+const MARHABAN = { arabic: 'مَرْحَبًا', transliteration: 'marḥaban', english: 'hello' };
+const HALUKA: DemoPhrase = { clip: '85290b448d0ce45f', arabic: 'كَيْفَ حَالُكَ؟', transliteration: 'kayfa ḥāluka?', english: 'how are you? (to a man)' };
+const HALUKI: DemoPhrase = { clip: 'b02c68902bc69792', arabic: 'كَيْفَ حَالُكِ؟', transliteration: 'kayfa ḥāluki?', english: 'how are you? (to a woman)' };
 
 const YOUR_TURN: DemoLine = {
 	clip: '3a59edefae0d39ce',
@@ -119,6 +123,37 @@ export const GUIDED_DEMOS: GuidedDemo[] = [
 				recall: true
 			}
 		]
+	},
+	{
+		dialect: 'fusha',
+		label: 'Fusha (MSA)',
+		lesson: 'base-a1-u02',
+		lines: [
+			YOUR_TURN,
+			{
+				clip: 'c04ba74c7cd3bc1a',
+				text: "This is the Arabic of books, the news, and speeches. People use a dialect at home, but this is the one that every Arab country shares. Here's hello.",
+				phrases: [{ clip: '74d21b30ca4d5795', ...MARHABAN }]
+			},
+			{
+				clip: '8c4401558fc0a79a',
+				text: "In the middle there's a strong, breathy H, like fogging up a mirror. Listen to the end, too. There's an N sound.",
+				phrases: [{ clip: '25eb2e4d691223d1', ...MARHABAN }],
+				then: 'turn'
+			},
+			{ clip: '9bd31e35a2d79e25', text: "Now, how are you. To a man, it's", phrases: [HALUKA], then: 'turn' },
+			{
+				clip: 'c5b781e5c58580ab',
+				text: "Listen for what changes when you're talking to a woman.",
+				phrases: [HALUKI]
+			},
+			{
+				clip: '1863a7037d1dba7e',
+				text: 'Only the very last vowel. For a woman, it ends like the English word key.',
+				phrases: [HALUKA, HALUKI],
+				then: 'turn'
+			}
+		]
 	}
 ];
 
@@ -127,6 +162,5 @@ export const COMING_SOON = [
 	{ label: 'Moroccan Darija', href: '/darija' },
 	{ label: 'Iraqi', href: '/iraqi' },
 	{ label: 'Gulf', href: '/khaleeji' },
-	{ label: 'Saudi', href: '/saudi' },
-	{ label: 'Fusha (MSA)', href: '/fusha' }
+	{ label: 'Saudi', href: '/saudi' }
 ] as const;

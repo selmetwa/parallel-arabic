@@ -1,0 +1,107 @@
+# base-a2-u20 Directions and Transport in the City (A2), guided.
+@partner Driver | m
+@roleplayer Driver | m
+
+@phrase ila-ayna | إِلَى أَيْنَ تَذْهَبْ؟ | ilā ayna tadhhab? | where are you going? (to a man) | أين تذهب
+@phrase ila-mathaf | إِلَى الْمَتْحَفْ، مِنْ فَضْلِكْ | ila l-matḥaf, min faḍlik | to the museum, please | إلى المتحف ; أريد أن أذهب إلى المتحف ; أذهب إلى المتحف ; أريد الذهاب إلى المتحف
+@phrase istadir-yamin | اِسْتَدِرْ يَمِينًا | istadir yamīnan | turn right (to a man) | استدر إلى اليمين ; يمينا ; إلى اليمين
+@phrase istadir-yasar | اِسْتَدِرْ يَسَارًا | istadir yasāran | turn left (to a man) | استدر إلى اليسار ; يسارا ; إلى اليسار
+@phrase imshi | اِمْشِ مُبَاشَرَةً | imshi mubāsharatan | go straight (to a man) | مباشرة ; على طول ; اذهب مباشرة
+@phrase ishara | إِشَارَةُ الْمُرُورْ | ishāratu l-murūr | the traffic light | إشارة مرور ; الإشارة
+@phrase bada-ishara | بَعْدَ الْإِشَارَةْ | baʿda l-ishāra | after the traffic light | بعد إشارة المرور
+@phrase qabla-jisr | قَبْلَ الْجِسْرْ | qabla l-jisr | before the bridge
+@phrase tariq | هَلْ هَذَا الطَّرِيقُ صَحِيحْ؟ | hal hādha ṭ-ṭarīqu ṣaḥīḥ? | is this the right way? | هل هذا هو الطريق الصحيح ; هذا الطريق صحيح ; هل هذا الطريق الصحيح
+@phrase qif-huna | قِفْ هُنَا، مِنْ فَضْلِكْ | qif hunā, min faḍlik | stop here, please (to a man) | قف هنا ; توقف هنا من فضلك ; هنا من فضلك ; توقف هنا
+@phrase bilqurb | بِالْقُرْبِ مِنَ الْفُنْدُقْ | bi-l-qurbi mina l-funduq | near the hotel | قريب من الفندق ; قرب الفندق
+@phrase hafila-raqm | الْحَافِلَةُ رَقْمُ سَبْعَةْ | al-ḥāfilatu raqmu sabʿa | bus number seven | الحافلة رقم 7 ; حافلة رقم سبعة
+@phrase zaham | هُنَاكَ زِحَامْ | hunāka ziḥām | there's traffic | زحام ; يوجد زحام ; هناك ازدحام
+@phrase yamin-yasar | يَمِينًا أَمْ يَسَارًا؟ | yamīnan am yasāran? | right or left?
+@phrase nuqud | خَمْسَةُ دَنَانِيرْ، مِنْ فَضْلِكْ | khamsatu danānīr, min faḍlik | five dinars, please
+@phrase tafaddal | تَفَضَّلْ | tafaḍḍal | here you go (to a man) | تفضل شكرا
+
+@section Where to?
+T: This is the last lesson of level two, and you're in the back seat of a taxi. The driver's first question is always the same. {ila-ayna}
+T: To where are you going? {ila-ayna:slow}
+YOU: ila-ayna
+HELP: To, where, you go. {ila-ayna:slow}
+T: To the museum, please.
+YOU: ila-mathaf recall
+HELP: To, the museum, please. {ila-mathaf:slow}
+
+@section Turn here
+T: Maybe the driver is new, and you're the one with the map. Turn right. {istadir-yamin}
+T: The first word is turn. The second is right, with an N at the end. {istadir-yamin:slow}
+YOU: istadir-yamin
+HELP: Turn, and then right. {istadir-yamin:slow}
+T: So how would you say turn left?
+YOU: istadir-yasar recall
+HELP: Turn, and then left, with an N at the end. {istadir-yasar:slow}
+T: And go straight. {imshi}
+YOU: imshi
+HELP: Go, and then straight. {imshi:slow}
+
+@section Landmarks
+T: In many Arab cities, people don't give addresses. They give landmarks. The traffic light. {ishara}
+YOU: ishara
+HELP: Signal, with a T, and then traffic. {ishara:slow}
+T: After the traffic light. You can leave out the word for traffic.
+YOU: bada-ishara recall
+HELP: After, and then the signal. {bada-ishara:slow}
+T: Before the bridge. {qabla-jisr}
+YOU: qabla-jisr
+HELP: Before, and then the bridge. {qabla-jisr:slow}
+T: And near the hotel. {bilqurb}
+YOU: bilqurb
+HELP: In the nearness, of, the hotel. {bilqurb:slow}
+
+@section Traffic and buses
+T: There's traffic. In Amman, or Cairo, or Beirut, this sentence is never wrong. {zaham}
+YOU: zaham
+HELP: There is, and then a crowd, with the breathy H in it. {zaham:slow}
+T: Maybe the bus would be faster. Bus number seven. {hafila-raqm}
+YOU: hafila-raqm
+HELP: The bus, number, seven. {hafila-raqm:slow}
+
+@section Is this the right way?
+T: If the streets start to look strange, ask, is this the right way? {tariq}
+YOU: tariq
+HELP: The question word, this road, correct. {tariq:slow}
+T: And when you see your stop, say, stop here, please.
+YOU: qif-huna recall
+HELP: Stop, here, please. {qif-huna:slow}
+
+@section A taxi across Amman
+T: You wave, and a taxi pulls over. The driver is cheerful, and it's his very first week.
+M: {ila-ayna}
+T: Tell him. To the museum, please.
+YOU: ila-mathaf recall
+HELP: To, the museum, please. {ila-mathaf:slow}
+T: You reach a big crossroads.
+M: {yamin-yasar}
+T: What does he need to know, in English?
+ENG: yamin-yasar | right or left ; left or right ; which way ; whether to go right or left ; which way to turn ; if it's right or left
+T: Your map says left.
+YOU: istadir-yasar recall
+HELP: Turn, left. {istadir-yasar:slow}
+M: {zaham}
+T: What's the problem, in English?
+ENG: zaham | traffic ; there's traffic ; there is traffic ; crowded ; it's crowded ; there's a traffic jam ; traffic jam ; a traffic jam
+T: He takes a side street, and then another. You don't recognize anything. Ask if this is the right way.
+YOU: tariq recall
+HELP: The question word, this road, correct. {tariq:slow}
+T: And then, around the corner, there it is. Ask him to stop here.
+YOU: qif-huna recall
+HELP: Stop, here, please. {qif-huna:slow}
+M: {nuqud}
+T: How much is it, in English?
+ENG: nuqud | five ; 5 ; five dinars ; 5 dinars
+T: Hand him the money, with the right word.
+YOU: tafaddal recall
+HELP: You said this when you gave Karim a pen. {tafaddal:slow}
+
+@section Your conversation with the driver
+T: After the museum, you find the very same taxi waiting outside. This time, you decide where to go.
+T: You have three goals. Say where you're going, tell him where to turn, and tell him where to stop. If you get stuck, just say "help".
+@mission ila-mathaf | Say where you're going
+@mission istadir-yamin | Tell him where to turn
+@mission qif-huna | Tell him where to stop

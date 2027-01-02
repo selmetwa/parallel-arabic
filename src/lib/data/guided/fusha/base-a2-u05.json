@@ -1,0 +1,1583 @@
+{
+	"topicId": "base-a2-u05",
+	"dialect": "fusha",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "What's your sport?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "704f84ab15310774",
+							"text": "If you want to make friends quickly almost anywhere in the Arab world, talk about sports. And above all, one of them.",
+							"lang": "en"
+						},
+						{
+							"clip": "b40a0ba82cfd95aa",
+							"text": "كُرَةُ الْقَدَمْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كرة القدم",
+						"arabicTashkeel": "كُرَةُ الْقَدَمْ",
+						"transliteration": "kuratu l-qadam",
+						"english": "soccer"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c5d0ac92861b5097",
+							"text": "That's soccer. Ball of the foot, word for word.",
+							"lang": "en"
+						},
+						{
+							"clip": "75bdb684fff0177f",
+							"text": "كُرَةُ الْقَدَمْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كرة القدم",
+						"arabicTashkeel": "كُرَةُ الْقَدَمْ",
+						"transliteration": "kuratu l-qadam",
+						"english": "soccer"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كرة القدم",
+							"arabicTashkeel": "كُرَةُ الْقَدَمْ",
+							"transliteration": "kuratu l-qadam",
+							"english": "soccer"
+						},
+						"accept": [
+							"كرة القدم",
+							"كرة قدم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b40a0ba82cfd95aa",
+							"text": "كُرَةُ الْقَدَمْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "75bdb684fff0177f",
+							"text": "كُرَةُ الْقَدَمْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b29a4fd2e00ce339",
+							"text": "It means: soccer.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3b582c1fb78a6d9d",
+								"text": "كُرَةُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "a5c306504c17d72d",
+								"text": "الْقَدَمْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c48e353c40883e09",
+								"text": "Ball, with a T, then the foot.",
+								"lang": "en"
+							},
+							{
+								"clip": "75bdb684fff0177f",
+								"text": "كُرَةُ الْقَدَمْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1be7be266d1be9a6",
+							"text": "Basketball is built the same way. Ball of the basket.",
+							"lang": "en"
+						},
+						{
+							"clip": "8448bd8ae23bde1a",
+							"text": "كُرَةُ السَّلَّةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كرة السلة",
+						"arabicTashkeel": "كُرَةُ السَّلَّةْ",
+						"transliteration": "kuratu s-salla",
+						"english": "basketball"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كرة السلة",
+							"arabicTashkeel": "كُرَةُ السَّلَّةْ",
+							"transliteration": "kuratu s-salla",
+							"english": "basketball"
+						},
+						"accept": [
+							"كرة السلة",
+							"كرة سلة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "8448bd8ae23bde1a",
+							"text": "كُرَةُ السَّلَّةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9e50c987079abc58",
+							"text": "كُرَةُ السَّلَّةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5016e7df57d81706",
+							"text": "It means: basketball.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3b582c1fb78a6d9d",
+								"text": "كُرَةُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "5e8b615e9241b2f0",
+								"text": "السَّلَّةْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "3c3c30f5d0513019",
+								"text": "Ball, with a T, then the basket.",
+								"lang": "en"
+							},
+							{
+								"clip": "9e50c987079abc58",
+								"text": "كُرَةُ السَّلَّةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "927c34f6eb0a6597",
+							"text": "Swimming.",
+							"lang": "en"
+						},
+						{
+							"clip": "c1f7dc1f5c2116c7",
+							"text": "السِّبَاحَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "السباحة",
+						"arabicTashkeel": "السِّبَاحَةْ",
+						"transliteration": "as-sibāḥa",
+						"english": "swimming"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "السباحة",
+							"arabicTashkeel": "السِّبَاحَةْ",
+							"transliteration": "as-sibāḥa",
+							"english": "swimming"
+						},
+						"accept": [
+							"السباحة",
+							"سباحة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c1f7dc1f5c2116c7",
+							"text": "السِّبَاحَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f5e058f2b08b64dc",
+							"text": "السِّبَاحَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ff428e422981e590",
+							"text": "It means: swimming.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "be9a845b8b4592f3",
+								"text": "The breathy H comes near the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "f5e058f2b08b64dc",
+								"text": "السِّبَاحَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "54a38fc9f11adb1b",
+							"text": "Running.",
+							"lang": "en"
+						},
+						{
+							"clip": "3696775affcb971b",
+							"text": "الْجَرْيْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الجري",
+						"arabicTashkeel": "الْجَرْيْ",
+						"transliteration": "al-jary",
+						"english": "running"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الجري",
+							"arabicTashkeel": "الْجَرْيْ",
+							"transliteration": "al-jary",
+							"english": "running"
+						},
+						"accept": [
+							"الجري",
+							"الركض",
+							"جري"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3696775affcb971b",
+							"text": "الْجَرْيْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c342366c6195825a",
+							"text": "الْجَرْيْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "78b5679f1ff27523",
+							"text": "It means: running.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "d4f93f934c166fbf",
+								"text": "One and a half beats, with a tapped R.",
+								"lang": "en"
+							},
+							{
+								"clip": "c342366c6195825a",
+								"text": "الْجَرْيْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6227b19316375370",
+							"text": "And sports in general.",
+							"lang": "en"
+						},
+						{
+							"clip": "c4d417bb4a7ba7ec",
+							"text": "الرِّيَاضَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الرياضة",
+						"arabicTashkeel": "الرِّيَاضَةْ",
+						"transliteration": "ar-riyāḍa",
+						"english": "sports"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الرياضة",
+							"arabicTashkeel": "الرِّيَاضَةْ",
+							"transliteration": "ar-riyāḍa",
+							"english": "sports"
+						},
+						"accept": [
+							"الرياضة",
+							"رياضة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c4d417bb4a7ba7ec",
+							"text": "الرِّيَاضَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "28e636ec2fccede5",
+							"text": "الرِّيَاضَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5f251d7c492af1aa",
+							"text": "It means: sports.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "48c2d3c46e7c8a3b",
+								"text": "It has the heavy D near the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "28e636ec2fccede5",
+								"text": "الرِّيَاضَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "I love, I don't like",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "0b6260e43d68a842",
+							"text": "I love, or I like, is a single word. Here it is with soccer.",
+							"lang": "en"
+						},
+						{
+							"clip": "2cf3343b8c78a602",
+							"text": "أُحِبُّ كُرَةَ الْقَدَمْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أحب كرة القدم",
+						"arabicTashkeel": "أُحِبُّ كُرَةَ الْقَدَمْ",
+						"transliteration": "uḥibbu kurata l-qadam",
+						"english": "I love soccer"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "52d83508acd4fe60",
+							"text": "It has the breathy H, and a strong B.",
+							"lang": "en"
+						},
+						{
+							"clip": "3a64c2d42dd8be46",
+							"text": "أُحِبُّ كُرَةَ الْقَدَمْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أحب كرة القدم",
+						"arabicTashkeel": "أُحِبُّ كُرَةَ الْقَدَمْ",
+						"transliteration": "uḥibbu kurata l-qadam",
+						"english": "I love soccer"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أحب كرة القدم",
+							"arabicTashkeel": "أُحِبُّ كُرَةَ الْقَدَمْ",
+							"transliteration": "uḥibbu kurata l-qadam",
+							"english": "I love soccer"
+						},
+						"accept": [
+							"أحب كرة القدم",
+							"أنا أحب كرة القدم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2cf3343b8c78a602",
+							"text": "أُحِبُّ كُرَةَ الْقَدَمْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3a64c2d42dd8be46",
+							"text": "أُحِبُّ كُرَةَ الْقَدَمْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b5bb44dfe6f315cc",
+							"text": "It means: I love soccer.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "07b5cc4abdf525c1",
+								"text": "أُحِبُّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "3b582c1fb78a6d9d",
+								"text": "كُرَةَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "a5c306504c17d72d",
+								"text": "الْقَدَمْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "50aad8c2fd8b9aed",
+								"text": "I love, and then soccer.",
+								"lang": "en"
+							},
+							{
+								"clip": "3a64c2d42dd8be46",
+								"text": "أُحِبُّ كُرَةَ الْقَدَمْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "05fcdd736f647d80",
+							"text": "Now say that you love swimming.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أحب السباحة",
+						"arabicTashkeel": "أُحِبُّ السِّبَاحَةْ",
+						"transliteration": "uḥibbu s-sibāḥa",
+						"english": "I love swimming"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أحب السباحة",
+							"arabicTashkeel": "أُحِبُّ السِّبَاحَةْ",
+							"transliteration": "uḥibbu s-sibāḥa",
+							"english": "I love swimming"
+						},
+						"accept": [
+							"أحب السباحة",
+							"أنا أحب السباحة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "0f84484e79b9ff75",
+							"text": "أُحِبُّ السِّبَاحَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "72db0da7745906d6",
+							"text": "أُحِبُّ السِّبَاحَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "171d200d381ca11e",
+							"text": "It means: I love swimming.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "07b5cc4abdf525c1",
+								"text": "أُحِبُّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "c1f7dc1f5c2116c7",
+								"text": "السِّبَاحَةْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "dd510ecd99c5ae44",
+								"text": "I love, and then swimming.",
+								"lang": "en"
+							},
+							{
+								"clip": "72db0da7745906d6",
+								"text": "أُحِبُّ السِّبَاحَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3f765ee2354215e4",
+							"text": "For I don't like, just start with no. Say that you don't like running.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "لا أحب الجري",
+						"arabicTashkeel": "لَا أُحِبُّ الْجَرْيْ",
+						"transliteration": "lā uḥibbu l-jary",
+						"english": "I don't like running"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لا أحب الجري",
+							"arabicTashkeel": "لَا أُحِبُّ الْجَرْيْ",
+							"transliteration": "lā uḥibbu l-jary",
+							"english": "I don't like running"
+						},
+						"accept": [
+							"لا أحب الجري",
+							"أنا لا أحب الجري",
+							"لا أحب الركض"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "cffcc2579c701edf",
+							"text": "لَا أُحِبُّ الْجَرْيْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9bff88a2c1fb8019",
+							"text": "لَا أُحِبُّ الْجَرْيْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d8dfdf2c1e6765f9",
+							"text": "It means: I don't like running.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e9afd4ceaed054d7",
+								"text": "لَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "07b5cc4abdf525c1",
+								"text": "أُحِبُّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "3696775affcb971b",
+								"text": "الْجَرْيْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "dde052a155765773",
+								"text": "No, I like, running.",
+								"lang": "en"
+							},
+							{
+								"clip": "9bff88a2c1fb8019",
+								"text": "لَا أُحِبُّ الْجَرْيْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Do you play?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "7994a230baeae0a7",
+							"text": "I play basketball.",
+							"lang": "en"
+						},
+						{
+							"clip": "116a67ca8f813186",
+							"text": "أَلْعَبُ كُرَةَ السَّلَّةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ألعب كرة السلة",
+						"arabicTashkeel": "أَلْعَبُ كُرَةَ السَّلَّةْ",
+						"transliteration": "alʿabu kurata s-salla",
+						"english": "I play basketball"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ألعب كرة السلة",
+							"arabicTashkeel": "أَلْعَبُ كُرَةَ السَّلَّةْ",
+							"transliteration": "alʿabu kurata s-salla",
+							"english": "I play basketball"
+						},
+						"accept": [
+							"ألعب كرة السلة",
+							"أنا ألعب كرة السلة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "116a67ca8f813186",
+							"text": "أَلْعَبُ كُرَةَ السَّلَّةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bb70792a43fb49c0",
+							"text": "أَلْعَبُ كُرَةَ السَّلَّةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c979f7965c2495ad",
+							"text": "It means: I play basketball.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "60bb191bee86e91d",
+								"text": "أَلْعَبُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "3b582c1fb78a6d9d",
+								"text": "كُرَةَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "5e8b615e9241b2f0",
+								"text": "السَّلَّةْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e97bcb1d66f482c2",
+								"text": "I play has the deep throat sound in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "bb70792a43fb49c0",
+								"text": "أَلْعَبُ كُرَةَ السَّلَّةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "34bcfde7ad52277a",
+							"text": "To ask a man if he plays soccer, put the question word in front, and start the verb with a T.",
+							"lang": "en"
+						},
+						{
+							"clip": "ddff3563e1df7d50",
+							"text": "هَلْ تَلْعَبُ كُرَةَ الْقَدَمْ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هل تلعب كرة القدم؟",
+						"arabicTashkeel": "هَلْ تَلْعَبُ كُرَةَ الْقَدَمْ؟",
+						"transliteration": "hal talʿabu kurata l-qadam?",
+						"english": "do you play soccer? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هل تلعب كرة القدم؟",
+							"arabicTashkeel": "هَلْ تَلْعَبُ كُرَةَ الْقَدَمْ؟",
+							"transliteration": "hal talʿabu kurata l-qadam?",
+							"english": "do you play soccer? (to a man)"
+						},
+						"accept": [
+							"هل تلعب كرة القدم؟",
+							"تلعب كرة القدم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ddff3563e1df7d50",
+							"text": "هَلْ تَلْعَبُ كُرَةَ الْقَدَمْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "26c5caf8155aa551",
+							"text": "هَلْ تَلْعَبُ كُرَةَ الْقَدَمْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "205e9730d43086eb",
+							"text": "It means: do you play soccer, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "26dc7fbf32466eda",
+								"text": "هَلْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "af96699510353843",
+								"text": "تَلْعَبُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "3b582c1fb78a6d9d",
+								"text": "كُرَةَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "398eee6edda3b617",
+								"text": "الْقَدَمْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d99ad493301a7e72",
+								"text": "The question word, you play, soccer.",
+								"lang": "en"
+							},
+							{
+								"clip": "26c5caf8155aa551",
+								"text": "هَلْ تَلْعَبُ كُرَةَ الْقَدَمْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bd17c3705ea32a27",
+							"text": "And when do you play?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "متى تلعب؟",
+						"arabicTashkeel": "مَتَى تَلْعَبْ؟",
+						"transliteration": "matā talʿab?",
+						"english": "when do you play? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "متى تلعب؟",
+							"arabicTashkeel": "مَتَى تَلْعَبْ؟",
+							"transliteration": "matā talʿab?",
+							"english": "when do you play? (to a man)"
+						},
+						"accept": [
+							"متى تلعب؟"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "84bfcd72257008bd",
+							"text": "مَتَى تَلْعَبْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "66a9e1684bd53228",
+							"text": "مَتَى تَلْعَبْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "26364a24d1c112dc",
+							"text": "It means: when do you play, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "86ea611d49e1c034",
+								"text": "مَتَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "9ae0834f366b4d2a",
+								"text": "تَلْعَبْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ea81520d8827941d",
+								"text": "When, then you play.",
+								"lang": "en"
+							},
+							{
+								"clip": "66a9e1684bd53228",
+								"text": "مَتَى تَلْعَبْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "At the match",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "bb0f6a80a2c6a05f",
+							"text": "A team.",
+							"lang": "en"
+						},
+						{
+							"clip": "c9ac0044e10e997b",
+							"text": "فَرِيقْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "فريق",
+						"arabicTashkeel": "فَرِيقْ",
+						"transliteration": "farīq",
+						"english": "a team"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فريق",
+							"arabicTashkeel": "فَرِيقْ",
+							"transliteration": "farīq",
+							"english": "a team"
+						},
+						"accept": [
+							"فريق",
+							"الفريق"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c9ac0044e10e997b",
+							"text": "فَرِيقْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "20ad4ab9f0415884",
+							"text": "فَرِيقْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f047c988ab06784d",
+							"text": "It means: a team.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "48f2428cdd0a07f2",
+								"text": "The second beat is long, and it ends with the deep K.",
+								"lang": "en"
+							},
+							{
+								"clip": "20ad4ab9f0415884",
+								"text": "فَرِيقْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3129a1d1ca955ef4",
+							"text": "My favorite team. Careful, this one starts arguments.",
+							"lang": "en"
+						},
+						{
+							"clip": "fc923a0ad834ec77",
+							"text": "فَرِيقِي الْمُفَضَّلْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "فريقي المفضل",
+						"arabicTashkeel": "فَرِيقِي الْمُفَضَّلْ",
+						"transliteration": "farīqi l-mufaḍḍal",
+						"english": "my favorite team"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فريقي المفضل",
+							"arabicTashkeel": "فَرِيقِي الْمُفَضَّلْ",
+							"transliteration": "farīqi l-mufaḍḍal",
+							"english": "my favorite team"
+						},
+						"accept": [
+							"فريقي المفضل",
+							"الفريق المفضل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "fc923a0ad834ec77",
+							"text": "فَرِيقِي الْمُفَضَّلْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "55dd4339707e403d",
+							"text": "فَرِيقِي الْمُفَضَّلْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a7c68d407981ac10",
+							"text": "It means: my favorite team.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ebc8285799ec4b27",
+								"text": "فَرِيقِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "b95c717076a1382f",
+								"text": "الْمُفَضَّلْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a56d90102750fc3f",
+								"text": "My team, and then the favorite, with a heavy D.",
+								"lang": "en"
+							},
+							{
+								"clip": "55dd4339707e403d",
+								"text": "فَرِيقِي الْمُفَضَّلْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2facbe80eb3604e1",
+							"text": "A match.",
+							"lang": "en"
+						},
+						{
+							"clip": "d297d04518bd9bde",
+							"text": "مُبَارَاةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مباراة",
+						"arabicTashkeel": "مُبَارَاةْ",
+						"transliteration": "mubārā",
+						"english": "a match"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مباراة",
+							"arabicTashkeel": "مُبَارَاةْ",
+							"transliteration": "mubārā",
+							"english": "a match"
+						},
+						"accept": [
+							"مباراة",
+							"المباراة",
+							"مباراه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d297d04518bd9bde",
+							"text": "مُبَارَاةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f0119cd99a95559d",
+							"text": "مُبَارَاةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "401b7f36ba698377",
+							"text": "It means: a match.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "7008ccb860423c46",
+								"text": "Three beats, and the last two are long.",
+								"lang": "en"
+							},
+							{
+								"clip": "f0119cd99a95559d",
+								"text": "مُبَارَاةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3634263a5af08f47",
+							"text": "And the place where it happens comes from the verb to play.",
+							"lang": "en"
+						},
+						{
+							"clip": "c8951ecac7578278",
+							"text": "مَلْعَبْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ملعب",
+						"arabicTashkeel": "مَلْعَبْ",
+						"transliteration": "malʿab",
+						"english": "a stadium, a field"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ملعب",
+							"arabicTashkeel": "مَلْعَبْ",
+							"transliteration": "malʿab",
+							"english": "a stadium, a field"
+						},
+						"accept": [
+							"ملعب",
+							"الملعب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c8951ecac7578278",
+							"text": "مَلْعَبْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b9055c1b8164fd18",
+							"text": "مَلْعَبْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "847e79a1574e6a36",
+							"text": "It means: a stadium, a field.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "3e3ebfe0243770cd",
+								"text": "Two beats, with the deep throat sound in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "b9055c1b8164fd18",
+								"text": "مَلْعَبْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Ninety minutes with Karim",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "0325b0d042f9f686",
+							"text": "You and Karim have a table in front of the big screen, and the café is packed. At half time, he turns to you.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "888ff074eb9985a5",
+							"text": "أَيَّ رِيَاضَةٍ تُحِبْ؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Karim",
+					"phrase": {
+						"arabic": "أي رياضة تحب؟",
+						"arabicTashkeel": "أَيَّ رِيَاضَةٍ تُحِبْ؟",
+						"transliteration": "ayya riyāḍatin tuḥibb?",
+						"english": "which sport do you like? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2a17cbd7787d76ff",
+							"text": "What does he want to know, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أي رياضة تحب؟",
+						"arabicTashkeel": "أَيَّ رِيَاضَةٍ تُحِبْ؟",
+						"transliteration": "ayya riyāḍatin tuḥibb?",
+						"english": "which sport do you like? (to a man)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "أي رياضة تحب؟",
+							"arabicTashkeel": "أَيَّ رِيَاضَةٍ تُحِبْ؟",
+							"transliteration": "ayya riyāḍatin tuḥibb?",
+							"english": "which sport do you like? (to a man)"
+						},
+						"accept": [
+							"which sport i like",
+							"which sport do you like",
+							"what sport i like",
+							"what sport do you like",
+							"which sport",
+							"my favorite sport",
+							"what sport"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4c5e79a8270f5ce6",
+							"text": "أَيَّ رِيَاضَةٍ تُحِبْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5b377b33531bdd81",
+							"text": "أَيَّ رِيَاضَةٍ تُحِبْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "084c22876d8cd888",
+							"text": "It means: which sport do you like, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "85dc55b9934b2919",
+							"text": "Tell him you love soccer.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أحب كرة القدم",
+						"arabicTashkeel": "أُحِبُّ كُرَةَ الْقَدَمْ",
+						"transliteration": "uḥibbu kurata l-qadam",
+						"english": "I love soccer"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أحب كرة القدم",
+							"arabicTashkeel": "أُحِبُّ كُرَةَ الْقَدَمْ",
+							"transliteration": "uḥibbu kurata l-qadam",
+							"english": "I love soccer"
+						},
+						"accept": [
+							"أحب كرة القدم",
+							"أنا أحب كرة القدم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "2cf3343b8c78a602",
+							"text": "أُحِبُّ كُرَةَ الْقَدَمْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3a64c2d42dd8be46",
+							"text": "أُحِبُّ كُرَةَ الْقَدَمْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b5bb44dfe6f315cc",
+							"text": "It means: I love soccer.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "07b5cc4abdf525c1",
+								"text": "أُحِبُّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "3b582c1fb78a6d9d",
+								"text": "كُرَةَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "a5c306504c17d72d",
+								"text": "الْقَدَمْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "50aad8c2fd8b9aed",
+								"text": "I love, and then soccer.",
+								"lang": "en"
+							},
+							{
+								"clip": "3a64c2d42dd8be46",
+								"text": "أُحِبُّ كُرَةَ الْقَدَمْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "56311fc78803f84f",
+							"text": "That was the right answer. Ask him when he plays.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "متى تلعب؟",
+						"arabicTashkeel": "مَتَى تَلْعَبْ؟",
+						"transliteration": "matā talʿab?",
+						"english": "when do you play? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "متى تلعب؟",
+							"arabicTashkeel": "مَتَى تَلْعَبْ؟",
+							"transliteration": "matā talʿab?",
+							"english": "when do you play? (to a man)"
+						},
+						"accept": [
+							"متى تلعب؟"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "84bfcd72257008bd",
+							"text": "مَتَى تَلْعَبْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "66a9e1684bd53228",
+							"text": "مَتَى تَلْعَبْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "26364a24d1c112dc",
+							"text": "It means: when do you play, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "86ea611d49e1c034",
+								"text": "مَتَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "9ae0834f366b4d2a",
+								"text": "تَلْعَبْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "342ef4e7f755fc02",
+								"text": "When, you play.",
+								"lang": "en"
+							},
+							{
+								"clip": "66a9e1684bd53228",
+								"text": "مَتَى تَلْعَبْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "90d8182c1ae495dc",
+							"text": "أَلْعَبُ كُلَّ يَوْمِ جُمُعَةْ",
+							"lang": "ar"
+						}
+					],
+					"who": "Karim",
+					"phrase": {
+						"arabic": "ألعب كل يوم جمعة",
+						"arabicTashkeel": "أَلْعَبُ كُلَّ يَوْمِ جُمُعَةْ",
+						"transliteration": "alʿabu kulla yawmi jumuʿa",
+						"english": "I play every Friday"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "da0d811b663fc2e3",
+							"text": "How often does he play, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ألعب كل يوم جمعة",
+						"arabicTashkeel": "أَلْعَبُ كُلَّ يَوْمِ جُمُعَةْ",
+						"transliteration": "alʿabu kulla yawmi jumuʿa",
+						"english": "I play every Friday"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "ألعب كل يوم جمعة",
+							"arabicTashkeel": "أَلْعَبُ كُلَّ يَوْمِ جُمُعَةْ",
+							"transliteration": "alʿabu kulla yawmi jumuʿa",
+							"english": "I play every Friday"
+						},
+						"accept": [
+							"every friday",
+							"fridays",
+							"on fridays",
+							"friday",
+							"he plays every friday",
+							"each friday"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "645136b40d52e7ea",
+							"text": "أَلْعَبُ كُلَّ يَوْمِ جُمُعَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d60d52b9a6a4ad73",
+							"text": "أَلْعَبُ كُلَّ يَوْمِ جُمُعَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "10d74dd36f29190c",
+							"text": "It means: I play every Friday.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "dd07c16e613e16b1",
+							"text": "هَلْ تُرِيدُ أَنْ تَلْعَبَ مَعَنَا؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Karim",
+					"phrase": {
+						"arabic": "هل تريد أن تلعب معنا؟",
+						"arabicTashkeel": "هَلْ تُرِيدُ أَنْ تَلْعَبَ مَعَنَا؟",
+						"transliteration": "hal turīdu an talʿaba maʿanā?",
+						"english": "do you want to play with us? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "982a227d4cbb57ef",
+							"text": "He's inviting you to join. Say, yes, I want to play.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "نعم، أريد أن ألعب",
+						"arabicTashkeel": "نَعَمْ، أُرِيدُ أَنْ أَلْعَبْ",
+						"transliteration": "naʿam, urīdu an alʿab",
+						"english": "yes, I want to play"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "نعم، أريد أن ألعب",
+							"arabicTashkeel": "نَعَمْ، أُرِيدُ أَنْ أَلْعَبْ",
+							"transliteration": "naʿam, urīdu an alʿab",
+							"english": "yes, I want to play"
+						},
+						"accept": [
+							"نعم، أريد أن ألعب",
+							"نعم أريد",
+							"نعم",
+							"أريد أن ألعب",
+							"نعم أريد أن ألعب معكم",
+							"بالتأكيد",
+							"نعم بالتأكيد"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "e3bb6fe68c64ef79",
+							"text": "نَعَمْ، أُرِيدُ أَنْ أَلْعَبْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "34e13eae4fb134f4",
+							"text": "نَعَمْ، أُرِيدُ أَنْ أَلْعَبْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1158938b095596d1",
+							"text": "It means: yes, I want to play.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "31e83586bc9f5e16",
+								"text": "نَعَمْ،",
+								"lang": "ar"
+							},
+							{
+								"clip": "4539b1ccc480370e",
+								"text": "أُرِيدُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "dd35205d8ffb583e",
+								"text": "أَنْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "3d0b7016491f5c46",
+								"text": "أَلْعَبْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8a2ef4a9aea91a57",
+								"text": "Yes, I want, to, I play.",
+								"lang": "en"
+							},
+							{
+								"clip": "34e13eae4fb134f4",
+								"text": "نَعَمْ، أُرِيدُ أَنْ أَلْعَبْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "02bc0e24af25293e",
+							"text": "Just make sure you have the right shoes.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your conversation with Karim",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "468a20f5009288cc",
+							"text": "The second half hasn't started yet, so keep talking with Karim about sports.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "115fd8e836c02b37",
+							"text": "You have three goals. Say which sport you love, ask him when he plays, and say you want to play with him. If you get stuck, just say \"help\".",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "Karim and the student are watching a football match on television in a café in Amman. Karim supports a team from Tunis and plays football every Friday. Karim speaks natural spoken Fusha: short, simple sentences, no dialect, and no case endings at the end of a phrase.",
+				"studentRole": "a friend watching the match",
+				"otherRole": "Karim, a big football fan from Tunis",
+				"partner": "Karim",
+				"partnerGender": "m",
+				"goalEnglish": "Say which sport you like, ask Karim when he plays, and say whether you want to play with him.",
+				"missions": [
+					{
+						"text": "Say which sport you love",
+						"phrase": {
+							"arabic": "أحب كرة القدم",
+							"arabicTashkeel": "أُحِبُّ كُرَةَ الْقَدَمْ",
+							"transliteration": "uḥibbu kurata l-qadam",
+							"english": "I love soccer"
+						},
+						"hint": {
+							"clip": "2cf3343b8c78a602",
+							"text": "أُحِبُّ كُرَةَ الْقَدَمْ",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask him when he plays",
+						"phrase": {
+							"arabic": "متى تلعب؟",
+							"arabicTashkeel": "مَتَى تَلْعَبْ؟",
+							"transliteration": "matā talʿab?",
+							"english": "when do you play? (to a man)"
+						},
+						"hint": {
+							"clip": "84bfcd72257008bd",
+							"text": "مَتَى تَلْعَبْ؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say you want to play with him",
+						"phrase": {
+							"arabic": "أريد أن ألعب معك",
+							"arabicTashkeel": "أُرِيدُ أَنْ أَلْعَبَ مَعَكْ",
+							"transliteration": "urīdu an alʿaba maʿak",
+							"english": "I want to play with you"
+						},
+						"hint": {
+							"clip": "449289491fd864d1",
+							"text": "أُرِيدُ أَنْ أَلْعَبَ مَعَكْ",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

@@ -1,0 +1,42 @@
+# The tutor page's "ordering coffee" scenario, led by voice. Its brief is scenario-ordering-coffee.json, next to this file.
+@partner Hassan | m
+
+@phrase thanks | شُكْرًا | shukran | thank you | شكرا جزيلا
+@phrase coffee | قَهْوَةْ | qahwa | coffee
+@phrase wantcoffee | أُرِيدُ قَهْوَةْ | urīdu qahwa | I want coffee | قهوة
+@phrase ordercoffee | أُرِيدُ قَهْوَةْ، مِنْ فَضْلِكْ | urīdu qahwa, min faḍlik | I want coffee, please | قهوة من فضلك ; أريد قهوة
+@phrase please | مِنْ فَضْلِكْ | min faḍlik | please | لو سمحت
+@phrase drinkq | مَاذَا تُرِيدُ أَنْ تَشْرَبْ؟ | mādhā turīdu an tashrab? | what do you want to drink? (to a man)
+@phrase howmuch | بِكَمْ؟ | bi-kam? | how much is it? | كم ; كم السعر ; كم الأجرة
+
+@section What you'll need
+T: You're at a small café in Amman, and the waiter is on his way over. Let's get you ready to order. A few quick things, and then you'll talk to him.
+T: First, coffee. {coffee}
+T: To say you want one, say this. {wantcoffee}
+YOU: wantcoffee
+HELP: Two words. I want, then coffee. {wantcoffee:slow}
+T: And, please. {please}
+YOU: please
+HELP: Here it is again, slowly. {please:slow}
+T: Now put it together. Order a coffee, and say please.
+YOU: ordercoffee recall
+HELP: I want coffee, please. {ordercoffee:slow}
+
+@section Before you pay
+T: To ask the price, one word is enough. {howmuch}
+YOU: howmuch
+HELP: Listen once more, slowly. {howmuch:slow}
+T: And when he brings your coffee, thank him. {thanks}
+YOU: thanks
+HELP: Here it is again, slowly. {thanks:slow}
+T: Here comes the waiter. His name is Hassan. Listen to what he asks you.
+M: {drinkq}
+T: He's asking what you'd like to drink. Give him your order.
+YOU: ordercoffee recall
+HELP: I want coffee, please. {ordercoffee:slow}
+
+@section At the café
+T: Now it's the real thing. Hassan will talk to you, and you answer in your own words. Order your coffee, ask how much it is, and thank him. If you get stuck, say, help. Here he comes.
+@mission ordercoffee | Order a drink
+@mission howmuch | Ask how much it costs
+@mission thanks | Say thank you

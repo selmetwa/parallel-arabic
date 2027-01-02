@@ -1,0 +1,1665 @@
+{
+	"topicId": "base-b1-u01",
+	"dialect": "fusha",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Time off",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "3d8f8207465103db",
+							"text": "Welcome to level three. From here on, we'll tell stories, give opinions, and get into the details. Let's begin with something pleasant, a vacation.",
+							"lang": "en"
+						},
+						{
+							"clip": "81098390cc6972d6",
+							"text": "عُطْلَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عطلة",
+						"arabicTashkeel": "عُطْلَةْ",
+						"transliteration": "ʿuṭla",
+						"english": "a vacation"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عطلة",
+							"arabicTashkeel": "عُطْلَةْ",
+							"transliteration": "ʿuṭla",
+							"english": "a vacation"
+						},
+						"accept": [
+							"عطلة",
+							"إجازة",
+							"العطلة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "81098390cc6972d6",
+							"text": "عُطْلَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d1e8fb76df5852a5",
+							"text": "عُطْلَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c997ed97e2b82f1c",
+							"text": "It means: a vacation.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "d250b43384048dc3",
+								"text": "The deep throat sound, and then a heavy T.",
+								"lang": "en"
+							},
+							{
+								"clip": "d1e8fb76df5852a5",
+								"text": "عُطْلَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "06c67ba548159394",
+							"text": "A trip.",
+							"lang": "en"
+						},
+						{
+							"clip": "dd58cafcaf63535f",
+							"text": "رِحْلَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "رحلة",
+						"arabicTashkeel": "رِحْلَةْ",
+						"transliteration": "riḥla",
+						"english": "a trip"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "38e3b3b666473f73",
+							"text": "There's a famous type of old Arabic book with this name, where travelers described the world as they found it.",
+							"lang": "en"
+						},
+						{
+							"clip": "041b1ffeb92bb98e",
+							"text": "رِحْلَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "رحلة",
+						"arabicTashkeel": "رِحْلَةْ",
+						"transliteration": "riḥla",
+						"english": "a trip"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "رحلة",
+							"arabicTashkeel": "رِحْلَةْ",
+							"transliteration": "riḥla",
+							"english": "a trip"
+						},
+						"accept": [
+							"رحلة",
+							"الرحلة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "dd58cafcaf63535f",
+							"text": "رِحْلَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "041b1ffeb92bb98e",
+							"text": "رِحْلَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2adba2843863006c",
+							"text": "It means: a trip.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "7c9cf7c43949937c",
+								"text": "Two beats, with the breathy H in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "041b1ffeb92bb98e",
+								"text": "رِحْلَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3192e10b021d9929",
+							"text": "The beach.",
+							"lang": "en"
+						},
+						{
+							"clip": "1b6c71b616128a01",
+							"text": "شَاطِئْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شاطئ",
+						"arabicTashkeel": "شَاطِئْ",
+						"transliteration": "shāṭiʾ",
+						"english": "a beach"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شاطئ",
+							"arabicTashkeel": "شَاطِئْ",
+							"transliteration": "shāṭiʾ",
+							"english": "a beach"
+						},
+						"accept": [
+							"شاطئ",
+							"الشاطئ",
+							"بحر"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1b6c71b616128a01",
+							"text": "شَاطِئْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f3f58e88064b33cf",
+							"text": "شَاطِئْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2eeb429b560c1bfd",
+							"text": "It means: a beach.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "b9a479e55fc3767f",
+								"text": "A long A, a heavy T, and a catch at the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "f3f58e88064b33cf",
+								"text": "شَاطِئْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "862cbbd55f2ed3b3",
+							"text": "And a ticket. It comes from the word for remembering.",
+							"lang": "en"
+						},
+						{
+							"clip": "10822edd76cceb54",
+							"text": "تَذْكِرَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تذكرة",
+						"arabicTashkeel": "تَذْكِرَةْ",
+						"transliteration": "tadhkira",
+						"english": "a ticket"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تذكرة",
+							"arabicTashkeel": "تَذْكِرَةْ",
+							"transliteration": "tadhkira",
+							"english": "a ticket"
+						},
+						"accept": [
+							"تذكرة",
+							"التذكرة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "10822edd76cceb54",
+							"text": "تَذْكِرَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "38cc3952604a61da",
+							"text": "تَذْكِرَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8a1bc53e86472e3c",
+							"text": "It means: a ticket.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "3b7745db97da59ca",
+								"text": "The TH of this, right before the K.",
+								"lang": "en"
+							},
+							{
+								"clip": "38cc3952604a61da",
+								"text": "تَذْكِرَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Getting there",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "92772670a0dcb425",
+							"text": "I traveled to Aqaba.",
+							"lang": "en"
+						},
+						{
+							"clip": "d19b91776d01f6f4",
+							"text": "سَافَرْتُ إِلَى الْعَقَبَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "سافرت إلى العقبة",
+						"arabicTashkeel": "سَافَرْتُ إِلَى الْعَقَبَةْ",
+						"transliteration": "sāfartu ila l-ʿAqaba",
+						"english": "I traveled to Aqaba"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "76777db1197db51c",
+							"text": "You can hear traveling, the hobby, inside that verb.",
+							"lang": "en"
+						},
+						{
+							"clip": "b6329dfda652e744",
+							"text": "سَافَرْتُ إِلَى الْعَقَبَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "سافرت إلى العقبة",
+						"arabicTashkeel": "سَافَرْتُ إِلَى الْعَقَبَةْ",
+						"transliteration": "sāfartu ila l-ʿAqaba",
+						"english": "I traveled to Aqaba"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "سافرت إلى العقبة",
+							"arabicTashkeel": "سَافَرْتُ إِلَى الْعَقَبَةْ",
+							"transliteration": "sāfartu ila l-ʿAqaba",
+							"english": "I traveled to Aqaba"
+						},
+						"accept": [
+							"سافرت إلى العقبة",
+							"أنا سافرت إلى العقبة",
+							"سافرت إلى"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d19b91776d01f6f4",
+							"text": "سَافَرْتُ إِلَى الْعَقَبَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b6329dfda652e744",
+							"text": "سَافَرْتُ إِلَى الْعَقَبَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "55d237d2c94e0eaa",
+							"text": "It means: I traveled to Aqaba.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "dda9402cee780490",
+								"text": "سَافَرْتُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "d2551ac355358848",
+								"text": "إِلَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "e653c0f7db5b84a3",
+								"text": "الْعَقَبَةْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ffffa61c96ad1ba1",
+								"text": "I traveled, to, Aqaba.",
+								"lang": "en"
+							},
+							{
+								"clip": "b6329dfda652e744",
+								"text": "سَافَرْتُ إِلَى الْعَقَبَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2c9a8ed5e491e290",
+							"text": "I booked a hotel.",
+							"lang": "en"
+						},
+						{
+							"clip": "f7b963041f994730",
+							"text": "حَجَزْتُ فُنْدُقًا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "حجزت فندقا",
+						"arabicTashkeel": "حَجَزْتُ فُنْدُقًا",
+						"transliteration": "ḥajaztu funduqan",
+						"english": "I booked a hotel"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "حجزت فندقا",
+							"arabicTashkeel": "حَجَزْتُ فُنْدُقًا",
+							"transliteration": "ḥajaztu funduqan",
+							"english": "I booked a hotel"
+						},
+						"accept": [
+							"حجزت فندقا",
+							"حجزت فندق",
+							"أنا حجزت فندقا",
+							"حجزت غرفة في فندق"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f7b963041f994730",
+							"text": "حَجَزْتُ فُنْدُقًا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "32ab99d9332a0461",
+							"text": "حَجَزْتُ فُنْدُقًا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "42fdee302e66e3db",
+							"text": "It means: I booked a hotel.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7ec69e5b62237f9d",
+								"text": "حَجَزْتُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "caf998eed8d17985",
+								"text": "فُنْدُقًا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7fcb77dce9619e82",
+								"text": "I booked starts with the breathy H. Then a hotel.",
+								"lang": "en"
+							},
+							{
+								"clip": "32ab99d9332a0461",
+								"text": "حَجَزْتُ فُنْدُقًا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6b2905f8069936d0",
+							"text": "And who came along? I traveled with my friend.",
+							"lang": "en"
+						},
+						{
+							"clip": "0d1e0dd845bde972",
+							"text": "سَافَرْتُ مَعَ صَدِيقِي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "سافرت مع صديقي",
+						"arabicTashkeel": "سَافَرْتُ مَعَ صَدِيقِي",
+						"transliteration": "sāfartu maʿa ṣadīqī",
+						"english": "I traveled with my friend"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "سافرت مع صديقي",
+							"arabicTashkeel": "سَافَرْتُ مَعَ صَدِيقِي",
+							"transliteration": "sāfartu maʿa ṣadīqī",
+							"english": "I traveled with my friend"
+						},
+						"accept": [
+							"سافرت مع صديقي",
+							"مع صديقي",
+							"سافرت مع صديقتي",
+							"مع صديقتي",
+							"سافرت مع أصدقائي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0d1e0dd845bde972",
+							"text": "سَافَرْتُ مَعَ صَدِيقِي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1c2865398d9d4737",
+							"text": "سَافَرْتُ مَعَ صَدِيقِي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "711f643e59cbbef0",
+							"text": "It means: I traveled with my friend.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "dda9402cee780490",
+								"text": "سَافَرْتُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "de3cd9bd96512162",
+								"text": "مَعَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "a26c92d5aeb15696",
+								"text": "صَدِيقِي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e94869855ffbeb20",
+								"text": "I traveled, with, my friend.",
+								"lang": "en"
+							},
+							{
+								"clip": "1c2865398d9d4737",
+								"text": "سَافَرْتُ مَعَ صَدِيقِي",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "What you did",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c23105b40e329c00",
+							"text": "Next, two long verbs that sound impressive and are worth the effort. I explored the city.",
+							"lang": "en"
+						},
+						{
+							"clip": "e67bb7e9f0316fd8",
+							"text": "اِسْتَكْشَفْتُ الْمَدِينَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "استكشفت المدينة",
+						"arabicTashkeel": "اِسْتَكْشَفْتُ الْمَدِينَةْ",
+						"transliteration": "istakshaftu l-madīna",
+						"english": "I explored the city"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a38ea0bb6076192a",
+							"text": "Many formal verbs begin with this same hissing start. It often means going after something.",
+							"lang": "en"
+						},
+						{
+							"clip": "2c57f485f40e4121",
+							"text": "اِسْتَكْشَفْتُ الْمَدِينَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "استكشفت المدينة",
+						"arabicTashkeel": "اِسْتَكْشَفْتُ الْمَدِينَةْ",
+						"transliteration": "istakshaftu l-madīna",
+						"english": "I explored the city"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "استكشفت المدينة",
+							"arabicTashkeel": "اِسْتَكْشَفْتُ الْمَدِينَةْ",
+							"transliteration": "istakshaftu l-madīna",
+							"english": "I explored the city"
+						},
+						"accept": [
+							"استكشفت المدينة",
+							"أنا استكشفت المدينة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e67bb7e9f0316fd8",
+							"text": "اِسْتَكْشَفْتُ الْمَدِينَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2c57f485f40e4121",
+							"text": "اِسْتَكْشَفْتُ الْمَدِينَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8d2f8797bd5b31eb",
+							"text": "It means: I explored the city.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0087e7c54dd17f56",
+								"text": "اِسْتَكْشَفْتُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "587c99a371b7b4cc",
+								"text": "الْمَدِينَةْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "72b83a4ac9a615cf",
+								"text": "Take it in three pieces, and then the city.",
+								"lang": "en"
+							},
+							{
+								"clip": "2c57f485f40e4121",
+								"text": "اِسْتَكْشَفْتُ الْمَدِينَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "908ba07ed9bdd041",
+							"text": "And, I enjoyed the sea.",
+							"lang": "en"
+						},
+						{
+							"clip": "07ae415f3b8e23c9",
+							"text": "اِسْتَمْتَعْتُ بِالْبَحْرْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "استمتعت بالبحر",
+						"arabicTashkeel": "اِسْتَمْتَعْتُ بِالْبَحْرْ",
+						"transliteration": "istamtaʿtu bi-l-baḥr",
+						"english": "I enjoyed the sea"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0e3db233302d7765",
+							"text": "After I enjoyed, you need a small B sound, like with.",
+							"lang": "en"
+						},
+						{
+							"clip": "33bae80742aaba29",
+							"text": "اِسْتَمْتَعْتُ بِالْبَحْرْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "استمتعت بالبحر",
+						"arabicTashkeel": "اِسْتَمْتَعْتُ بِالْبَحْرْ",
+						"transliteration": "istamtaʿtu bi-l-baḥr",
+						"english": "I enjoyed the sea"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "استمتعت بالبحر",
+							"arabicTashkeel": "اِسْتَمْتَعْتُ بِالْبَحْرْ",
+							"transliteration": "istamtaʿtu bi-l-baḥr",
+							"english": "I enjoyed the sea"
+						},
+						"accept": [
+							"استمتعت بالبحر",
+							"أنا استمتعت بالبحر",
+							"استمتعت بالشاطئ"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "07ae415f3b8e23c9",
+							"text": "اِسْتَمْتَعْتُ بِالْبَحْرْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "33bae80742aaba29",
+							"text": "اِسْتَمْتَعْتُ بِالْبَحْرْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "24767735c7486946",
+							"text": "It means: I enjoyed the sea.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a2ed3f400b233282",
+								"text": "اِسْتَمْتَعْتُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "ff1a2729dfdf342c",
+								"text": "بِالْبَحْرْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b7bdd23ca22cbdec",
+								"text": "I enjoyed, with the sea.",
+								"lang": "en"
+							},
+							{
+								"clip": "33bae80742aaba29",
+								"text": "اِسْتَمْتَعْتُ بِالْبَحْرْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9a0e25eb746cd12a",
+							"text": "Use it again. Say that you enjoyed the trip.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "استمتعت بالرحلة",
+						"arabicTashkeel": "اِسْتَمْتَعْتُ بِالرِّحْلَةْ",
+						"transliteration": "istamtaʿtu bi-r-riḥla",
+						"english": "I enjoyed the trip"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "استمتعت بالرحلة",
+							"arabicTashkeel": "اِسْتَمْتَعْتُ بِالرِّحْلَةْ",
+							"transliteration": "istamtaʿtu bi-r-riḥla",
+							"english": "I enjoyed the trip"
+						},
+						"accept": [
+							"استمتعت بالرحلة",
+							"أنا استمتعت بالرحلة",
+							"استمتعت بالرحلة كثيرا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "f959b0cb5e17338a",
+							"text": "اِسْتَمْتَعْتُ بِالرِّحْلَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "89d10dc7f77d5c72",
+							"text": "اِسْتَمْتَعْتُ بِالرِّحْلَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a51f90b272577298",
+							"text": "It means: I enjoyed the trip.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a2ed3f400b233282",
+								"text": "اِسْتَمْتَعْتُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "23d4b69403369a2b",
+								"text": "بِالرِّحْلَةْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "9db98d4efa35b24d",
+								"text": "I enjoyed, with the trip.",
+								"lang": "en"
+							},
+							{
+								"clip": "89d10dc7f77d5c72",
+								"text": "اِسْتَمْتَعْتُ بِالرِّحْلَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "How was it?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "34d3071248e639da",
+							"text": "To talk about how something was, you need the word was. How was the trip?",
+							"lang": "en"
+						},
+						{
+							"clip": "88def7d49d92c693",
+							"text": "كَيْفَ كَانَتِ الرِّحْلَةْ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كيف كانت الرحلة؟",
+						"arabicTashkeel": "كَيْفَ كَانَتِ الرِّحْلَةْ؟",
+						"transliteration": "kayfa kānati r-riḥla?",
+						"english": "how was the trip?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كيف كانت الرحلة؟",
+							"arabicTashkeel": "كَيْفَ كَانَتِ الرِّحْلَةْ؟",
+							"transliteration": "kayfa kānati r-riḥla?",
+							"english": "how was the trip?"
+						},
+						"accept": [
+							"كيف كانت الرحلة؟",
+							"كيف كانت رحلتك",
+							"كيف الرحلة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "88def7d49d92c693",
+							"text": "كَيْفَ كَانَتِ الرِّحْلَةْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "39c8855288fb4a71",
+							"text": "كَيْفَ كَانَتِ الرِّحْلَةْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a3fd8129a141dea3",
+							"text": "It means: how was the trip?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1084c9d52f42e200",
+								"text": "كَيْفَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "441d2947d2c25cd3",
+								"text": "كَانَتِ",
+								"lang": "ar"
+							},
+							{
+								"clip": "aa9621ce57cd2af3",
+								"text": "الرِّحْلَةْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "99006063e967a308",
+								"text": "How, was, the trip.",
+								"lang": "en"
+							},
+							{
+								"clip": "39c8855288fb4a71",
+								"text": "كَيْفَ كَانَتِ الرِّحْلَةْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "68e1551f8e84cd32",
+							"text": "It was wonderful.",
+							"lang": "en"
+						},
+						{
+							"clip": "ea2d636acc3d8a19",
+							"text": "كَانَتْ رَائِعَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كانت رائعة",
+						"arabicTashkeel": "كَانَتْ رَائِعَةْ",
+						"transliteration": "kānat rāʾiʿa",
+						"english": "it was wonderful (a she-word)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كانت رائعة",
+							"arabicTashkeel": "كَانَتْ رَائِعَةْ",
+							"transliteration": "kānat rāʾiʿa",
+							"english": "it was wonderful (a she-word)"
+						},
+						"accept": [
+							"كانت رائعة",
+							"كانت جميلة",
+							"الرحلة كانت رائعة",
+							"كانت الرحلة رائعة",
+							"كانت ممتازة",
+							"كانت رائعة جدا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ea2d636acc3d8a19",
+							"text": "كَانَتْ رَائِعَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "99a3a85118aac455",
+							"text": "كَانَتْ رَائِعَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5d1d3d7ee19786b1",
+							"text": "It means: it was wonderful, a she-word.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3ce43e023463d971",
+								"text": "كَانَتْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "831e059b74df4a4d",
+								"text": "رَائِعَةْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1a521c0c1ca57991",
+								"text": "It was, and then wonderful, with the deep throat sound near the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "99a3a85118aac455",
+								"text": "كَانَتْ رَائِعَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "87e6f1e94ac71020",
+							"text": "And to ask a woman what she did, say",
+							"lang": "en"
+						},
+						{
+							"clip": "45bbefe8c916a240",
+							"text": "وَأَنْتِ، مَاذَا فَعَلْتِ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "وأنت، ماذا فعلت؟",
+						"arabicTashkeel": "وَأَنْتِ، مَاذَا فَعَلْتِ؟",
+						"transliteration": "wa-anti, mādhā faʿalti?",
+						"english": "and you, what did you do? (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "وأنت، ماذا فعلت؟",
+							"arabicTashkeel": "وَأَنْتِ، مَاذَا فَعَلْتِ؟",
+							"transliteration": "wa-anti, mādhā faʿalti?",
+							"english": "and you, what did you do? (to a woman)"
+						},
+						"accept": [
+							"وأنت، ماذا فعلت؟",
+							"ماذا فعلت",
+							"ماذا فعلت أنت",
+							"وماذا فعلت أنت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "45bbefe8c916a240",
+							"text": "وَأَنْتِ، مَاذَا فَعَلْتِ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f6cdcce7e681e0c7",
+							"text": "وَأَنْتِ، مَاذَا فَعَلْتِ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fb21a1ebe86e3fc0",
+							"text": "It means: and you, what did you do, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "19b13197ecf6ece4",
+								"text": "وَأَنْتِ،",
+								"lang": "ar"
+							},
+							{
+								"clip": "8650eeb6d90346f1",
+								"text": "مَاذَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "7242272a1e451b68",
+								"text": "فَعَلْتِ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "0f7ecec5edf706eb",
+								"text": "And you, what, did you do.",
+								"lang": "en"
+							},
+							{
+								"clip": "f6cdcce7e681e0c7",
+								"text": "وَأَنْتِ، مَاذَا فَعَلْتِ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Back from the sea",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "0d5efc3a0cacba39",
+							"text": "You've been away for a week, and you've come back with sand in your shoes. Layla wants the whole story.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "a5b296a016d3e802",
+							"text": "كَيْفَ كَانَتِ الرِّحْلَةْ؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Layla",
+					"phrase": {
+						"arabic": "كيف كانت الرحلة؟",
+						"arabicTashkeel": "كَيْفَ كَانَتِ الرِّحْلَةْ؟",
+						"transliteration": "kayfa kānati r-riḥla?",
+						"english": "how was the trip?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "17933f9d2057842e",
+							"text": "Tell her it was wonderful.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كانت رائعة",
+						"arabicTashkeel": "كَانَتْ رَائِعَةْ",
+						"transliteration": "kānat rāʾiʿa",
+						"english": "it was wonderful (a she-word)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كانت رائعة",
+							"arabicTashkeel": "كَانَتْ رَائِعَةْ",
+							"transliteration": "kānat rāʾiʿa",
+							"english": "it was wonderful (a she-word)"
+						},
+						"accept": [
+							"كانت رائعة",
+							"كانت جميلة",
+							"الرحلة كانت رائعة",
+							"كانت الرحلة رائعة",
+							"كانت ممتازة",
+							"كانت رائعة جدا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "ea2d636acc3d8a19",
+							"text": "كَانَتْ رَائِعَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "99a3a85118aac455",
+							"text": "كَانَتْ رَائِعَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5d1d3d7ee19786b1",
+							"text": "It means: it was wonderful, a she-word.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3ce43e023463d971",
+								"text": "كَانَتْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "831e059b74df4a4d",
+								"text": "رَائِعَةْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "073fda18e6578ab3",
+								"text": "It was, wonderful.",
+								"lang": "en"
+							},
+							{
+								"clip": "99a3a85118aac455",
+								"text": "كَانَتْ رَائِعَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "57fcb3ae6bd1a508",
+							"text": "مَعَ مَنْ سَافَرْتَ؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Layla",
+					"phrase": {
+						"arabic": "مع من سافرت؟",
+						"arabicTashkeel": "مَعَ مَنْ سَافَرْتَ؟",
+						"transliteration": "maʿa man sāfarta?",
+						"english": "who did you travel with? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0f8d50afca0e43e8",
+							"text": "What's her question, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "مع من سافرت؟",
+						"arabicTashkeel": "مَعَ مَنْ سَافَرْتَ؟",
+						"transliteration": "maʿa man sāfarta?",
+						"english": "who did you travel with? (to a man)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "مع من سافرت؟",
+							"arabicTashkeel": "مَعَ مَنْ سَافَرْتَ؟",
+							"transliteration": "maʿa man sāfarta?",
+							"english": "who did you travel with? (to a man)"
+						},
+						"accept": [
+							"who did you travel with",
+							"who i traveled with",
+							"who did i travel with",
+							"with whom",
+							"who i went with",
+							"who did you go with",
+							"with who"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5b3175d2e6b0ab22",
+							"text": "مَعَ مَنْ سَافَرْتَ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f4f82a1a37b12305",
+							"text": "مَعَ مَنْ سَافَرْتَ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d6bfe035f910ea13",
+							"text": "It means: who did you travel with, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3c8816eed6b5170c",
+							"text": "You went with your friend. Tell her.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "سافرت مع صديقي",
+						"arabicTashkeel": "سَافَرْتُ مَعَ صَدِيقِي",
+						"transliteration": "sāfartu maʿa ṣadīqī",
+						"english": "I traveled with my friend"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "سافرت مع صديقي",
+							"arabicTashkeel": "سَافَرْتُ مَعَ صَدِيقِي",
+							"transliteration": "sāfartu maʿa ṣadīqī",
+							"english": "I traveled with my friend"
+						},
+						"accept": [
+							"سافرت مع صديقي",
+							"مع صديقي",
+							"سافرت مع صديقتي",
+							"مع صديقتي",
+							"سافرت مع أصدقائي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "0d1e0dd845bde972",
+							"text": "سَافَرْتُ مَعَ صَدِيقِي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1c2865398d9d4737",
+							"text": "سَافَرْتُ مَعَ صَدِيقِي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "711f643e59cbbef0",
+							"text": "It means: I traveled with my friend.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "dda9402cee780490",
+								"text": "سَافَرْتُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "de3cd9bd96512162",
+								"text": "مَعَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "a26c92d5aeb15696",
+								"text": "صَدِيقِي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e94869855ffbeb20",
+								"text": "I traveled, with, my friend.",
+								"lang": "en"
+							},
+							{
+								"clip": "1c2865398d9d4737",
+								"text": "سَافَرْتُ مَعَ صَدِيقِي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "294238ea14743dc7",
+							"text": "أَيْنَ نِمْتَ؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Layla",
+					"phrase": {
+						"arabic": "أين نمت؟",
+						"arabicTashkeel": "أَيْنَ نِمْتَ؟",
+						"transliteration": "ayna nimta?",
+						"english": "where did you sleep? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a1f4974fe5f3125d",
+							"text": "She's asking where you slept. Say that you booked a hotel.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "حجزت فندقا",
+						"arabicTashkeel": "حَجَزْتُ فُنْدُقًا",
+						"transliteration": "ḥajaztu funduqan",
+						"english": "I booked a hotel"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "حجزت فندقا",
+							"arabicTashkeel": "حَجَزْتُ فُنْدُقًا",
+							"transliteration": "ḥajaztu funduqan",
+							"english": "I booked a hotel"
+						},
+						"accept": [
+							"حجزت فندقا",
+							"حجزت فندق",
+							"أنا حجزت فندقا",
+							"حجزت غرفة في فندق"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "f7b963041f994730",
+							"text": "حَجَزْتُ فُنْدُقًا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "32ab99d9332a0461",
+							"text": "حَجَزْتُ فُنْدُقًا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "42fdee302e66e3db",
+							"text": "It means: I booked a hotel.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7ec69e5b62237f9d",
+								"text": "حَجَزْتُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "caf998eed8d17985",
+								"text": "فُنْدُقًا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "9ea316203f524cbc",
+								"text": "I booked, a hotel.",
+								"lang": "en"
+							},
+							{
+								"clip": "32ab99d9332a0461",
+								"text": "حَجَزْتُ فُنْدُقًا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9edb52808f4cba1c",
+							"text": "She asks what the best part was. Tell her you enjoyed the sea.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "استمتعت بالبحر",
+						"arabicTashkeel": "اِسْتَمْتَعْتُ بِالْبَحْرْ",
+						"transliteration": "istamtaʿtu bi-l-baḥr",
+						"english": "I enjoyed the sea"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "استمتعت بالبحر",
+							"arabicTashkeel": "اِسْتَمْتَعْتُ بِالْبَحْرْ",
+							"transliteration": "istamtaʿtu bi-l-baḥr",
+							"english": "I enjoyed the sea"
+						},
+						"accept": [
+							"استمتعت بالبحر",
+							"أنا استمتعت بالبحر",
+							"استمتعت بالشاطئ"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "07ae415f3b8e23c9",
+							"text": "اِسْتَمْتَعْتُ بِالْبَحْرْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "33bae80742aaba29",
+							"text": "اِسْتَمْتَعْتُ بِالْبَحْرْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "24767735c7486946",
+							"text": "It means: I enjoyed the sea.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a2ed3f400b233282",
+								"text": "اِسْتَمْتَعْتُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "ff1a2729dfdf342c",
+								"text": "بِالْبَحْرْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b7bdd23ca22cbdec",
+								"text": "I enjoyed, with the sea.",
+								"lang": "en"
+							},
+							{
+								"clip": "33bae80742aaba29",
+								"text": "اِسْتَمْتَعْتُ بِالْبَحْرْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0d48a90e1724f8c8",
+							"text": "You've talked enough about yourself. Ask her what she did.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "وأنت، ماذا فعلت؟",
+						"arabicTashkeel": "وَأَنْتِ، مَاذَا فَعَلْتِ؟",
+						"transliteration": "wa-anti, mādhā faʿalti?",
+						"english": "and you, what did you do? (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "وأنت، ماذا فعلت؟",
+							"arabicTashkeel": "وَأَنْتِ، مَاذَا فَعَلْتِ؟",
+							"transliteration": "wa-anti, mādhā faʿalti?",
+							"english": "and you, what did you do? (to a woman)"
+						},
+						"accept": [
+							"وأنت، ماذا فعلت؟",
+							"ماذا فعلت",
+							"ماذا فعلت أنت",
+							"وماذا فعلت أنت"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "45bbefe8c916a240",
+							"text": "وَأَنْتِ، مَاذَا فَعَلْتِ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f6cdcce7e681e0c7",
+							"text": "وَأَنْتِ، مَاذَا فَعَلْتِ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fb21a1ebe86e3fc0",
+							"text": "It means: and you, what did you do, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "19b13197ecf6ece4",
+								"text": "وَأَنْتِ،",
+								"lang": "ar"
+							},
+							{
+								"clip": "8650eeb6d90346f1",
+								"text": "مَاذَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "7242272a1e451b68",
+								"text": "فَعَلْتِ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "0f7ecec5edf706eb",
+								"text": "And you, what, did you do.",
+								"lang": "en"
+							},
+							{
+								"clip": "f6cdcce7e681e0c7",
+								"text": "وَأَنْتِ، مَاذَا فَعَلْتِ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f06fec1ade6f875e",
+							"text": "زُرْتُ الْمَتْحَفْ",
+							"lang": "ar"
+						}
+					],
+					"who": "Layla",
+					"phrase": {
+						"arabic": "زرت المتحف",
+						"arabicTashkeel": "زُرْتُ الْمَتْحَفْ",
+						"transliteration": "zurtu l-matḥaf",
+						"english": "I visited the museum"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6980f75b501cdcd6",
+							"text": "Where did she go, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "زرت المتحف",
+						"arabicTashkeel": "زُرْتُ الْمَتْحَفْ",
+						"transliteration": "zurtu l-matḥaf",
+						"english": "I visited the museum"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "زرت المتحف",
+							"arabicTashkeel": "زُرْتُ الْمَتْحَفْ",
+							"transliteration": "zurtu l-matḥaf",
+							"english": "I visited the museum"
+						},
+						"accept": [
+							"museum",
+							"the museum",
+							"to the museum",
+							"she visited the museum",
+							"i visited the museum",
+							"a museum"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "58e6dc2b82d71b4b",
+							"text": "زُرْتُ الْمَتْحَفْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bc984d7b25177277",
+							"text": "زُرْتُ الْمَتْحَفْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "873ab0d2da3293a9",
+							"text": "It means: I visited the museum.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your conversation with Layla",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "8be02318ef149ade",
+							"text": "Now tell Layla about a trip of your own, a real one if you can. She'll want details.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "58fe8b1a0c96c644",
+							"text": "You have three goals. Say where you traveled, say what you enjoyed, and ask what she did. If you get stuck, just say \"help\".",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "The student has just come back from a holiday by the sea and Layla wants to hear about it. Layla stayed in Amman and visited a museum. Layla speaks natural spoken Fusha: short, simple sentences, no dialect, and no case endings at the end of a phrase.",
+				"studentRole": "a friend just back from a holiday",
+				"otherRole": "Layla, who stayed in Amman",
+				"partner": "Layla",
+				"partnerGender": "f",
+				"goalEnglish": "Say where you travelled, say what you enjoyed most, and ask Layla what she did.",
+				"missions": [
+					{
+						"text": "Say where you traveled",
+						"phrase": {
+							"arabic": "سافرت إلى العقبة",
+							"arabicTashkeel": "سَافَرْتُ إِلَى الْعَقَبَةْ",
+							"transliteration": "sāfartu ila l-ʿAqaba",
+							"english": "I traveled to Aqaba"
+						},
+						"hint": {
+							"clip": "d19b91776d01f6f4",
+							"text": "سَافَرْتُ إِلَى الْعَقَبَةْ",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say what you enjoyed",
+						"phrase": {
+							"arabic": "استمتعت بالرحلة",
+							"arabicTashkeel": "اِسْتَمْتَعْتُ بِالرِّحْلَةْ",
+							"transliteration": "istamtaʿtu bi-r-riḥla",
+							"english": "I enjoyed the trip"
+						},
+						"hint": {
+							"clip": "f959b0cb5e17338a",
+							"text": "اِسْتَمْتَعْتُ بِالرِّحْلَةْ",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask what she did",
+						"phrase": {
+							"arabic": "وأنت، ماذا فعلت؟",
+							"arabicTashkeel": "وَأَنْتِ، مَاذَا فَعَلْتِ؟",
+							"transliteration": "wa-anti, mādhā faʿalti?",
+							"english": "and you, what did you do? (to a woman)"
+						},
+						"hint": {
+							"clip": "45bbefe8c916a240",
+							"text": "وَأَنْتِ، مَاذَا فَعَلْتِ؟",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

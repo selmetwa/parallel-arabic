@@ -171,6 +171,7 @@ export type WordsSchema = z.infer<ReturnType<typeof createWordsSchema>['zodSchem
 export function createScenarioVocabSchema() {
 	const learnItem = z.object({
 		arabic: z.string(),
+		arabicTashkeel: z.string(),
 		transliteration: z.string(),
 		english: z.string(),
 		teachingLine: z.string()
@@ -212,6 +213,7 @@ export type TranslationResponseSchema = z.infer<ReturnType<typeof createTranslat
 export function createTutorReplySchema(opts: { missions: boolean; analyzeUser: boolean }) {
 	const shape: z.ZodRawShape = {
 		...textWithTranslationSchema.shape,
+		arabicTashkeel: z.string(),
 		wordAlignments: z.array(wordAlignmentSchema)
 	};
 	if (opts.missions) shape.missionsDone = z.array(z.number());

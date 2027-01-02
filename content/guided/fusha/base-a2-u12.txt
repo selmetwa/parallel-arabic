@@ -1,0 +1,107 @@
+# base-a2-u12 Animals (A2), guided.
+@partner Layla | f
+
+@phrase hayawan | حَيَوَانْ | ḥayawān | an animal | الحيوان
+@phrase hayawanat | حَيَوَانَاتْ | ḥayawānāt | animals | الحيوانات
+@phrase asad | أَسَدْ | asad | a lion | الأسد
+@phrase fil | فِيلْ | fīl | an elephant | الفيل
+@phrase zarafa | زَرَافَةْ | zarāfa | a giraffe | الزرافة
+@phrase qird | قِرْدْ | qird | a monkey | القرد
+@phrase dubb | دُبّ | dubb | a bear | الدب
+@phrase dhib | ذِئْبْ | dhiʾb | a wolf | الذئب
+@phrase timsah | تِمْسَاحْ | timsāḥ | a crocodile | التمساح
+@phrase ara-asad | أَرَى أَسَدًا | arā asadan | I see a lion | أنا أرى أسدا ; أرى أسد
+@phrase ara-fil | أَرَى فِيلًا كَبِيرًا | arā fīlan kabīran | I see a big elephant | أرى فيل كبير ; أنا أرى فيلا كبيرا ; أرى فيلا
+@phrase uhibb-zarafa | أُحِبُّ الزَّرَافَةْ | uḥibbu z-zarāfa | I love the giraffe | أنا أحب الزرافة ; أحب الزرافات
+@phrase ghaba | فِي الْغَابَةْ | fi l-ghāba | in the forest | الغابة
+@phrase hadiqa | حَدِيقَةُ الْحَيَوَانْ | ḥadīqatu l-ḥayawān | the zoo | حديقة الحيوانات ; في حديقة الحيوان
+@phrase ayna-yaish | أَيْنَ يَعِيشُ الدُّبّ؟ | ayna yaʿīshu d-dubb? | where does the bear live? | أين يعيش ; أين يسكن الدب
+@phrase yaish-ghaba | يَعِيشُ فِي الْغَابَةْ | yaʿīshu fi l-ghāba | it lives in the forest | الدب يعيش في الغابة ; في الغابة
+@phrase ayna-yaish-asad | أَيْنَ يَعِيشُ الْأَسَدْ؟ | ayna yaʿīshu l-asad? | where does the lion live? | أين الأسد ; أين يسكن الأسد
+@phrase madha-tara | مَاذَا تَرَى؟ | mādhā tarā? | what do you see? (to a man)
+@phrase afriqya | يَعِيشُ فِي أَفْرِيقْيَا | yaʿīshu fī Afrīqyā | it lives in Africa
+@phrase ayy-hayawan | أَيَّ حَيَوَانٍ تُحِبْ؟ | ayya ḥayawānin tuḥibb? | which animal do you like? (to a man)
+@phrase zarafa-tawila | الزَّرَافَةُ طَوِيلَةٌ جِدًّا | az-zarāfatu ṭawīlatun jiddan | the giraffe is very tall
+
+@section Big ones
+T: Today we're going to the zoo. The word for animal comes from the word for life. {hayawan}
+YOU: hayawan
+HELP: Three beats, with the breathy H first and a long ending. {hayawan:slow}
+T: And more than one is easy. {hayawanat}
+YOU: hayawanat
+HELP: Animal, with a long A and a T. {hayawanat:slow}
+T: A lion. In old Arabic poetry, there are hundreds of names for the lion. This is the everyday one. {asad}
+YOU: asad
+HELP: Two short beats. {asad:slow}
+T: An elephant. {fil}
+YOU: fil
+T: And this one gave English its word. {zarafa}
+YOU: zarafa
+HELP: Three beats, and the middle one is long. {zarafa:slow}
+
+@section And wild ones
+T: A monkey. {qird}
+YOU: qird
+HELP: One beat, with the deep K and a tapped R. {qird:slow}
+T: A bear. {dubb}
+YOU: dubb
+HELP: One short beat, with a strong B. {dubb:slow}
+T: A wolf. {dhib}
+YOU: dhib
+HELP: The TH of this, and a catch before the B. {dhib:slow}
+T: And a crocodile. {timsah}
+YOU: timsah
+HELP: Two beats, ending with the breathy H. {timsah:slow}
+
+@section What do you see?
+T: I see a lion. {ara-asad}
+T: I see is the first word, and the lion gets an N sound at the end. {ara-asad:slow}
+YOU: ara-asad
+HELP: I see, and then a lion. {ara-asad:slow}
+T: Add a description. I see a big elephant. {ara-fil}
+T: Both words get that N sound. They always match. {ara-fil:slow}
+YOU: ara-fil
+HELP: I see, an elephant, big. {ara-fil:slow}
+
+@section Where does it live?
+T: In the forest. {ghaba}
+YOU: ghaba
+HELP: In, and then the forest, with the gentle gargle. {ghaba:slow}
+T: Where does the bear live? {ayna-yaish}
+T: The verb is he lives, in the middle. {ayna-yaish:slow}
+YOU: ayna-yaish
+HELP: Where, he lives, the bear. {ayna-yaish:slow}
+T: Now answer it. It lives in the forest.
+YOU: yaish-ghaba recall
+HELP: He lives, in, the forest. {yaish-ghaba:slow}
+T: And the zoo is, the garden of the animal. {hadiqa}
+YOU: hadiqa
+HELP: Garden, with a T, and then the animal. {hadiqa:slow}
+
+@section At the zoo with Layla
+T: Layla has brought her little brother to the zoo, and you've come along to help. He's pulling you both toward something huge and gray.
+M: {madha-tara}
+T: Tell them you see a big elephant.
+YOU: ara-fil recall
+HELP: I see, an elephant, big. {ara-fil:slow}
+M: {ayy-hayawan}
+T: What does she want to know, in English?
+ENG: ayy-hayawan | which animal i like ; which animal do you like ; what animal i like ; what animal do you like ; my favorite animal ; which animal ; what's my favorite animal
+T: Say you love the giraffe.
+YOU: uhibb-zarafa recall
+HELP: I love, and then the giraffe. {uhibb-zarafa:slow}
+M: {zarafa-tawila}
+T: She has a point. Her brother wants to know everything about the lion, so help him out. Ask where the lion lives.
+YOU: ayna-yaish-asad recall
+HELP: Where, he lives, the lion. {ayna-yaish-asad:slow}
+M: {afriqya}
+T: Where does it live, in English?
+ENG: afriqya | africa ; in africa ; it lives in africa
+T: By the end of the day, he has asked about every single animal. And so have you, in Arabic.
+
+@section Your conversation with Layla
+T: There's one more path to explore before the zoo closes. Talk with Layla about what you find.
+T: You have three goals. Say which animal you see, say which one you love, and ask where an animal lives. If you get stuck, just say "help".
+@mission ara-asad | Say which animal you see
+@mission uhibb-zarafa | Say which animal you love
+@mission ayna-yaish | Ask where an animal lives

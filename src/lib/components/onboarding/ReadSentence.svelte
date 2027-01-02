@@ -2,6 +2,7 @@
 	import { fly } from 'svelte/transition';
 	import { cubicOut } from 'svelte/easing';
 	import AudioButton from '$lib/components/AudioButton.svelte';
+	import { arabicFor } from '$lib/stores/tashkeel.svelte';
 	import type { ScenarioDialog, ScenarioLine } from '$lib/constants/tutor-scenarios';
 	import type { Dialect } from '$lib/types';
 
@@ -36,12 +37,12 @@
 					{line.speaker === 'student' ? 'You' : dialog.otherRoleEnglish}
 				</span>
 				<p class="font-arabic mt-3 mb-2 text-3xl font-bold text-text-300" dir="rtl" lang="ar">
-					{line.arabic}
+					{arabicFor(line.arabicTashkeel)}
 				</p>
 				<p class="mb-1 text-lg text-text-200">{line.transliteration}</p>
 				<p class="text-sm text-text-300">{line.english}</p>
 				<div class="mt-4 flex justify-center">
-					<AudioButton text={line.arabic} {dialect} bypassPaywall>Hear Audio</AudioButton>
+					<AudioButton text={line.arabicTashkeel} {dialect} bypassPaywall>Hear Audio</AudioButton>
 				</div>
 			</div>
 		{/each}

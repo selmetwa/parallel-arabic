@@ -1,0 +1,1714 @@
+{
+	"topicId": "base-b2-u14",
+	"dialect": "fusha",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "From algebra to robots",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "15c3ab266e425ef6",
+							"text": "Algebra is an Arabic word, and algorithm is the name of a mathematician from Baghdad. So you're in good company today. Science.",
+							"lang": "en"
+						},
+						{
+							"clip": "4ba843de9e299693",
+							"text": "الْعِلْمْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "العلم",
+						"arabicTashkeel": "الْعِلْمْ",
+						"transliteration": "al-ʿilm",
+						"english": "science, knowledge"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8d6ad79dd9e66566",
+							"text": "It also means knowledge of any kind.",
+							"lang": "en"
+						},
+						{
+							"clip": "4a6ee81bfd78fb48",
+							"text": "الْعِلْمْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "العلم",
+						"arabicTashkeel": "الْعِلْمْ",
+						"transliteration": "al-ʿilm",
+						"english": "science, knowledge"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "العلم",
+							"arabicTashkeel": "الْعِلْمْ",
+							"transliteration": "al-ʿilm",
+							"english": "science, knowledge"
+						},
+						"accept": [
+							"العلم",
+							"علم",
+							"العلوم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4ba843de9e299693",
+							"text": "الْعِلْمْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4a6ee81bfd78fb48",
+							"text": "الْعِلْمْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "351c6bfe7e2f6fcd",
+							"text": "It means: science, knowledge.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "5ea76391dd67e7db",
+								"text": "One beat after the, starting with the deep throat sound.",
+								"lang": "en"
+							},
+							{
+								"clip": "4a6ee81bfd78fb48",
+								"text": "الْعِلْمْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b7ccfe39ca588c5c",
+							"text": "A scientist.",
+							"lang": "en"
+						},
+						{
+							"clip": "191c7dc5d96c2604",
+							"text": "عَالِمْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عالم",
+						"arabicTashkeel": "عَالِمْ",
+						"transliteration": "ʿālim",
+						"english": "a scientist (a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عالم",
+							"arabicTashkeel": "عَالِمْ",
+							"transliteration": "ʿālim",
+							"english": "a scientist (a man)"
+						},
+						"accept": [
+							"عالم",
+							"عالمة",
+							"العالم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "191c7dc5d96c2604",
+							"text": "عَالِمْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f478633d4fbc40de",
+							"text": "عَالِمْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c73c822240d43f9b",
+							"text": "It means: a scientist, a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "563d9c08c6665623",
+								"text": "The deep throat sound, and a long A.",
+								"lang": "en"
+							},
+							{
+								"clip": "f478633d4fbc40de",
+								"text": "عَالِمْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8780a90e4bdaa6f5",
+							"text": "Scientific research. The first word is from, I search for.",
+							"lang": "en"
+						},
+						{
+							"clip": "7ba2bd9c77208699",
+							"text": "الْبَحْثُ الْعِلْمِيّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "البحث العلمي",
+						"arabicTashkeel": "الْبَحْثُ الْعِلْمِيّ",
+						"transliteration": "al-baḥthu l-ʿilmiyy",
+						"english": "scientific research"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "البحث العلمي",
+							"arabicTashkeel": "الْبَحْثُ الْعِلْمِيّ",
+							"transliteration": "al-baḥthu l-ʿilmiyy",
+							"english": "scientific research"
+						},
+						"accept": [
+							"البحث العلمي",
+							"بحث علمي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7ba2bd9c77208699",
+							"text": "الْبَحْثُ الْعِلْمِيّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ec91990452994b46",
+							"text": "الْبَحْثُ الْعِلْمِيّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4d6f29e03e6ac761",
+							"text": "It means: scientific research.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0bc6908f3656f40c",
+								"text": "الْبَحْثُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "8a0e242a39609f32",
+								"text": "الْعِلْمِيّ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "4ac533753c73966b",
+								"text": "The search, with the breathy H and the TH of think, and then scientific.",
+								"lang": "en"
+							},
+							{
+								"clip": "ec91990452994b46",
+								"text": "الْبَحْثُ الْعِلْمِيّ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f2e805fb7c8c81d0",
+							"text": "And progress. It comes from the word for a foot. One step, and then another.",
+							"lang": "en"
+						},
+						{
+							"clip": "0c3bc2e46effb087",
+							"text": "التَّقَدُّمْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "التقدم",
+						"arabicTashkeel": "التَّقَدُّمْ",
+						"transliteration": "at-taqaddum",
+						"english": "progress"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "التقدم",
+							"arabicTashkeel": "التَّقَدُّمْ",
+							"transliteration": "at-taqaddum",
+							"english": "progress"
+						},
+						"accept": [
+							"التقدم",
+							"تقدم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0c3bc2e46effb087",
+							"text": "التَّقَدُّمْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e4b14aa7d6d3cc06",
+							"text": "التَّقَدُّمْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a06258bbadfc292a",
+							"text": "It means: progress.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "9c57eb416fe194c5",
+								"text": "Three beats after the, with the deep K and a strong D.",
+								"lang": "en"
+							},
+							{
+								"clip": "e4b14aa7d6d3cc06",
+								"text": "التَّقَدُّمْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Making something new",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "4d732984e5ea36b2",
+							"text": "An invention.",
+							"lang": "en"
+						},
+						{
+							"clip": "0675e31c28f11c74",
+							"text": "اِخْتِرَاعْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "اختراع",
+						"arabicTashkeel": "اِخْتِرَاعْ",
+						"transliteration": "ikhtirāʿ",
+						"english": "an invention"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "اختراع",
+							"arabicTashkeel": "اِخْتِرَاعْ",
+							"transliteration": "ikhtirāʿ",
+							"english": "an invention"
+						},
+						"accept": [
+							"اختراع",
+							"الاختراع"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0675e31c28f11c74",
+							"text": "اِخْتِرَاعْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "da4881a45cf46892",
+							"text": "اِخْتِرَاعْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fea45dfe5c1b3678",
+							"text": "It means: an invention.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "3066f5258a4736ce",
+								"text": "The rough sound, a long A, and the deep throat sound.",
+								"lang": "en"
+							},
+							{
+								"clip": "da4881a45cf46892",
+								"text": "اِخْتِرَاعْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4b2d3641512c316f",
+							"text": "An innovation.",
+							"lang": "en"
+						},
+						{
+							"clip": "085c4754d4f38a67",
+							"text": "اِبْتِكَارْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ابتكار",
+						"arabicTashkeel": "اِبْتِكَارْ",
+						"transliteration": "ibtikār",
+						"english": "an innovation"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ابتكار",
+							"arabicTashkeel": "اِبْتِكَارْ",
+							"transliteration": "ibtikār",
+							"english": "an innovation"
+						},
+						"accept": [
+							"ابتكار",
+							"الابتكار"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "085c4754d4f38a67",
+							"text": "اِبْتِكَارْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "076311bdac631415",
+							"text": "اِبْتِكَارْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "19873e32ae271ed3",
+							"text": "It means: an innovation.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "dfd975aeffb8175c",
+								"text": "Three beats, and the last one is long.",
+								"lang": "en"
+							},
+							{
+								"clip": "076311bdac631415",
+								"text": "اِبْتِكَارْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "39cdbd14d56e096b",
+							"text": "And a robot. No surprises here.",
+							"lang": "en"
+						},
+						{
+							"clip": "b14d99b4c035faa9",
+							"text": "رُوبُوتْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "روبوت",
+						"arabicTashkeel": "رُوبُوتْ",
+						"transliteration": "rūbūt",
+						"english": "a robot"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "روبوت",
+							"arabicTashkeel": "رُوبُوتْ",
+							"transliteration": "rūbūt",
+							"english": "a robot"
+						},
+						"accept": [
+							"روبوت",
+							"الروبوت",
+							"إنسان آلي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b14d99b4c035faa9",
+							"text": "رُوبُوتْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4dcc3e5117be751a",
+							"text": "رُوبُوتْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3cd66ad4aa231aa1",
+							"text": "It means: a robot.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Judging an idea",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "23a11f6b497e535f",
+							"text": "How does this device work?",
+							"lang": "en"
+						},
+						{
+							"clip": "47f40584b4d51c00",
+							"text": "كَيْفَ يَعْمَلُ هَذَا الْجِهَازْ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كيف يعمل هذا الجهاز؟",
+						"arabicTashkeel": "كَيْفَ يَعْمَلُ هَذَا الْجِهَازْ؟",
+						"transliteration": "kayfa yaʿmalu hādha l-jihāz?",
+						"english": "how does this device work?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كيف يعمل هذا الجهاز؟",
+							"arabicTashkeel": "كَيْفَ يَعْمَلُ هَذَا الْجِهَازْ؟",
+							"transliteration": "kayfa yaʿmalu hādha l-jihāz?",
+							"english": "how does this device work?"
+						},
+						"accept": [
+							"كيف يعمل هذا الجهاز؟",
+							"كيف يعمل هذا",
+							"كيف يعمل الجهاز"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "47f40584b4d51c00",
+							"text": "كَيْفَ يَعْمَلُ هَذَا الْجِهَازْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "192c107bacd803eb",
+							"text": "كَيْفَ يَعْمَلُ هَذَا الْجِهَازْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "288695d112b5e492",
+							"text": "It means: how does this device work?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1084c9d52f42e200",
+								"text": "كَيْفَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "e583cc2a3a0b52e1",
+								"text": "يَعْمَلُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "5529655e387efcba",
+								"text": "هَذَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "9238d1d2252dbc0c",
+								"text": "الْجِهَازْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7188323aa0b0d230",
+								"text": "How, it works, this, the device.",
+								"lang": "en"
+							},
+							{
+								"clip": "192c107bacd803eb",
+								"text": "كَيْفَ يَعْمَلُ هَذَا الْجِهَازْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b9db137befc322dd",
+							"text": "This invention will change the world.",
+							"lang": "en"
+						},
+						{
+							"clip": "0e00da7fcd8d46fb",
+							"text": "سَيُغَيِّرُ هَذَا الِاخْتِرَاعُ الْعَالَمْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "سيغير هذا الاختراع العالم",
+						"arabicTashkeel": "سَيُغَيِّرُ هَذَا الِاخْتِرَاعُ الْعَالَمْ",
+						"transliteration": "sa-yughayyiru hādha l-ikhtirāʿu l-ʿālam",
+						"english": "this invention will change the world"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "سيغير هذا الاختراع العالم",
+							"arabicTashkeel": "سَيُغَيِّرُ هَذَا الِاخْتِرَاعُ الْعَالَمْ",
+							"transliteration": "sa-yughayyiru hādha l-ikhtirāʿu l-ʿālam",
+							"english": "this invention will change the world"
+						},
+						"accept": [
+							"سيغير هذا الاختراع العالم",
+							"هذا الاختراع سيغير العالم",
+							"سوف يغير هذا الاختراع العالم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0e00da7fcd8d46fb",
+							"text": "سَيُغَيِّرُ هَذَا الِاخْتِرَاعُ الْعَالَمْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5fce32a4d0df7237",
+							"text": "سَيُغَيِّرُ هَذَا الِاخْتِرَاعُ الْعَالَمْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "59bd6c19fca0b55d",
+							"text": "It means: this invention will change the world.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8a388a103fe96211",
+								"text": "سَيُغَيِّرُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "5529655e387efcba",
+								"text": "هَذَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "49b108d667a9675b",
+								"text": "الِاخْتِرَاعُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "ff99a446ffc770cb",
+								"text": "الْعَالَمْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "05f368b284cb3e65",
+								"text": "It will change, this, the invention, the world.",
+								"lang": "en"
+							},
+							{
+								"clip": "5fce32a4d0df7237",
+								"text": "سَيُغَيِّرُ هَذَا الِاخْتِرَاعُ الْعَالَمْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "183587ec9a6491df",
+							"text": "And for a medical one, this invention will help sick people.",
+							"lang": "en"
+						},
+						{
+							"clip": "0924a32a00370c36",
+							"text": "سَيُسَاعِدُ هَذَا الِاخْتِرَاعُ الْمَرْضَى",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "سيساعد هذا الاختراع المرضى",
+						"arabicTashkeel": "سَيُسَاعِدُ هَذَا الِاخْتِرَاعُ الْمَرْضَى",
+						"transliteration": "sa-yusāʿidu hādha l-ikhtirāʿu l-marḍā",
+						"english": "this invention will help sick people"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "سيساعد هذا الاختراع المرضى",
+							"arabicTashkeel": "سَيُسَاعِدُ هَذَا الِاخْتِرَاعُ الْمَرْضَى",
+							"transliteration": "sa-yusāʿidu hādha l-ikhtirāʿu l-marḍā",
+							"english": "this invention will help sick people"
+						},
+						"accept": [
+							"سيساعد هذا الاختراع المرضى",
+							"هذا الاختراع سيساعد المرضى",
+							"سوف يساعد هذا الاختراع المرضى"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0924a32a00370c36",
+							"text": "سَيُسَاعِدُ هَذَا الِاخْتِرَاعُ الْمَرْضَى",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5dafc56956750709",
+							"text": "سَيُسَاعِدُ هَذَا الِاخْتِرَاعُ الْمَرْضَى",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "79836e791e0faf41",
+							"text": "It means: this invention will help sick people.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bfa326889d9e64f3",
+								"text": "سَيُسَاعِدُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "5529655e387efcba",
+								"text": "هَذَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "49b108d667a9675b",
+								"text": "الِاخْتِرَاعُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "b2ed3cbcfc702c1a",
+								"text": "الْمَرْضَى",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ca1866ff02e843a3",
+								"text": "It will help, this, the invention, the sick.",
+								"lang": "en"
+							},
+							{
+								"clip": "5dafc56956750709",
+								"text": "سَيُسَاعِدُ هَذَا الِاخْتِرَاعُ الْمَرْضَى",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "40ec7d5e2b3e0ff5",
+							"text": "And a good one for dinner parties. The most important invention, in my opinion, is the book.",
+							"lang": "en"
+						},
+						{
+							"clip": "a34e949344165f7c",
+							"text": "أَهَمُّ اخْتِرَاعٍ فِي رَأْيِي هُوَ الْكِتَابْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أهم اختراع في رأيي هو الكتاب",
+						"arabicTashkeel": "أَهَمُّ اخْتِرَاعٍ فِي رَأْيِي هُوَ الْكِتَابْ",
+						"transliteration": "ahammu khtirāʿin fī raʾyī huwa l-kitāb",
+						"english": "the most important invention, in my opinion, is the book"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أهم اختراع في رأيي هو الكتاب",
+							"arabicTashkeel": "أَهَمُّ اخْتِرَاعٍ فِي رَأْيِي هُوَ الْكِتَابْ",
+							"transliteration": "ahammu khtirāʿin fī raʾyī huwa l-kitāb",
+							"english": "the most important invention, in my opinion, is the book"
+						},
+						"accept": [
+							"أهم اختراع في رأيي هو الكتاب",
+							"في رأيي أهم اختراع هو الكتاب",
+							"أهم اختراع في رأيي الكتاب",
+							"أهم اختراع هو الكتاب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a34e949344165f7c",
+							"text": "أَهَمُّ اخْتِرَاعٍ فِي رَأْيِي هُوَ الْكِتَابْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a0bb549603a2ab49",
+							"text": "أَهَمُّ اخْتِرَاعٍ فِي رَأْيِي هُوَ الْكِتَابْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5a35776b370f9e10",
+							"text": "It means: the most important invention, in my opinion, is the book.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "9a388215d65ecb8e",
+								"text": "أَهَمُّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "efcf4987879a827a",
+								"text": "اخْتِرَاعٍ",
+								"lang": "ar"
+							},
+							{
+								"clip": "107b346d3b5164ec",
+								"text": "فِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "7ea78d783bba8c59",
+								"text": "رَأْيِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "7bdecb072ac4df3a",
+								"text": "هُوَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "d59d007806981c66",
+								"text": "الْكِتَابْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "46cbad7608bda45e",
+								"text": "The most important, invention, in my opinion, is, the book.",
+								"lang": "en"
+							},
+							{
+								"clip": "a0bb549603a2ab49",
+								"text": "أَهَمُّ اخْتِرَاعٍ فِي رَأْيِي هُوَ الْكِتَابْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Imagining tomorrow",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "2b74bb993ffea8e0",
+							"text": "The future. It's what's coming to meet you.",
+							"lang": "en"
+						},
+						{
+							"clip": "90f5feca0b341d2e",
+							"text": "الْمُسْتَقْبَلْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "المستقبل",
+						"arabicTashkeel": "الْمُسْتَقْبَلْ",
+						"transliteration": "al-mustaqbal",
+						"english": "the future"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المستقبل",
+							"arabicTashkeel": "الْمُسْتَقْبَلْ",
+							"transliteration": "al-mustaqbal",
+							"english": "the future"
+						},
+						"accept": [
+							"المستقبل",
+							"مستقبل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "90f5feca0b341d2e",
+							"text": "الْمُسْتَقْبَلْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2c07547d58b4ba20",
+							"text": "الْمُسْتَقْبَلْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5fa80fe8d4281549",
+							"text": "It means: the future.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "5008ee8916271428",
+								"text": "Three beats after the, with the deep K.",
+								"lang": "en"
+							},
+							{
+								"clip": "2c07547d58b4ba20",
+								"text": "الْمُسْتَقْبَلْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "edfff3f7f3e1a86d",
+							"text": "Within twenty years.",
+							"lang": "en"
+						},
+						{
+							"clip": "5ded413d5ac65441",
+							"text": "خِلَالَ عِشْرِينَ سَنَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خلال عشرين سنة",
+						"arabicTashkeel": "خِلَالَ عِشْرِينَ سَنَةْ",
+						"transliteration": "khilāla ʿishrīna sana",
+						"english": "within twenty years"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خلال عشرين سنة",
+							"arabicTashkeel": "خِلَالَ عِشْرِينَ سَنَةْ",
+							"transliteration": "khilāla ʿishrīna sana",
+							"english": "within twenty years"
+						},
+						"accept": [
+							"خلال عشرين سنة",
+							"في عشرين سنة",
+							"خلال عشرين عاما",
+							"خلال 20 سنة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5ded413d5ac65441",
+							"text": "خِلَالَ عِشْرِينَ سَنَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "918085cef9df10e3",
+							"text": "خِلَالَ عِشْرِينَ سَنَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1591a92f918b2424",
+							"text": "It means: within twenty years.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "13bea00617381758",
+								"text": "خِلَالَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "1266ee71709dc4f7",
+								"text": "عِشْرِينَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "91f67d1f5d044a4e",
+								"text": "سَنَةْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "39ec74d3498e3302",
+								"text": "Within, with the rough sound, and then twenty, years.",
+								"lang": "en"
+							},
+							{
+								"clip": "918085cef9df10e3",
+								"text": "خِلَالَ عِشْرِينَ سَنَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bc3a493dd0209f53",
+							"text": "I imagine cities without cars.",
+							"lang": "en"
+						},
+						{
+							"clip": "e8fd4c5a7345f135",
+							"text": "أَتَخَيَّلُ مُدُنًا بِلَا سَيَّارَاتْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أتخيل مدنا بلا سيارات",
+						"arabicTashkeel": "أَتَخَيَّلُ مُدُنًا بِلَا سَيَّارَاتْ",
+						"transliteration": "atakhayyalu mudunan bi-lā sayyārāt",
+						"english": "I imagine cities without cars"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أتخيل مدنا بلا سيارات",
+							"arabicTashkeel": "أَتَخَيَّلُ مُدُنًا بِلَا سَيَّارَاتْ",
+							"transliteration": "atakhayyalu mudunan bi-lā sayyārāt",
+							"english": "I imagine cities without cars"
+						},
+						"accept": [
+							"أتخيل مدنا بلا سيارات",
+							"أنا أتخيل مدنا بلا سيارات",
+							"أتخيل مدنا بدون سيارات",
+							"أتخيل مدن بلا سيارات"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e8fd4c5a7345f135",
+							"text": "أَتَخَيَّلُ مُدُنًا بِلَا سَيَّارَاتْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2b49072b51e1f4a2",
+							"text": "أَتَخَيَّلُ مُدُنًا بِلَا سَيَّارَاتْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "44620af6d3313532",
+							"text": "It means: I imagine cities without cars.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1b42d44eafc04952",
+								"text": "أَتَخَيَّلُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "de0b16672b4c4ed2",
+								"text": "مُدُنًا",
+								"lang": "ar"
+							},
+							{
+								"clip": "4dcc63f54c92c965",
+								"text": "بِلَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "14254071de57ce32",
+								"text": "سَيَّارَاتْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "da316ca0f542e89f",
+								"text": "I imagine, cities, without, cars.",
+								"lang": "en"
+							},
+							{
+								"clip": "2b49072b51e1f4a2",
+								"text": "أَتَخَيَّلُ مُدُنًا بِلَا سَيَّارَاتْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The science fair",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "f2e8431d7183967d",
+							"text": "The gym is full of wires, cardboard, and proud parents. Layla is on the jury, and she's pulled you over to a small table in the corner. Behind it stands a girl with very serious glasses.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "9e904d567ee97adb",
+							"text": "هَذِهِ الْبِنْتُ اخْتَرَعَتْ جِهَازًا يُنَظِّفُ الْمَاءْ",
+							"lang": "ar"
+						}
+					],
+					"who": "Layla",
+					"phrase": {
+						"arabic": "هذه البنت اخترعت جهازا ينظف الماء",
+						"arabicTashkeel": "هَذِهِ الْبِنْتُ اخْتَرَعَتْ جِهَازًا يُنَظِّفُ الْمَاءْ",
+						"transliteration": "hādhihi l-bintu khtaraʿat jihāzan yunaẓẓifu l-māʾ",
+						"english": "this girl invented a device that cleans water"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "708433f92aca9176",
+							"text": "What does the device do, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "هذه البنت اخترعت جهازا ينظف الماء",
+						"arabicTashkeel": "هَذِهِ الْبِنْتُ اخْتَرَعَتْ جِهَازًا يُنَظِّفُ الْمَاءْ",
+						"transliteration": "hādhihi l-bintu khtaraʿat jihāzan yunaẓẓifu l-māʾ",
+						"english": "this girl invented a device that cleans water"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "هذه البنت اخترعت جهازا ينظف الماء",
+							"arabicTashkeel": "هَذِهِ الْبِنْتُ اخْتَرَعَتْ جِهَازًا يُنَظِّفُ الْمَاءْ",
+							"transliteration": "hādhihi l-bintu khtaraʿat jihāzan yunaẓẓifu l-māʾ",
+							"english": "this girl invented a device that cleans water"
+						},
+						"accept": [
+							"cleans water",
+							"it cleans water",
+							"clean water",
+							"it cleans the water",
+							"cleans the water",
+							"cleaning water",
+							"clean the water",
+							"purifies water",
+							"it purifies water"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a2e6267507653fbf",
+							"text": "هَذِهِ الْبِنْتُ اخْتَرَعَتْ جِهَازًا يُنَظِّفُ الْمَاءْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a4e88315c7fc338e",
+							"text": "هَذِهِ الْبِنْتُ اخْتَرَعَتْ جِهَازًا يُنَظِّفُ الْمَاءْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "763a194f68e641f6",
+							"text": "It means: this girl invented a device that cleans water.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5ab8b81c6cf52965",
+							"text": "It's a box, a bottle, and a bit of glass. Ask how it works.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كيف يعمل هذا الجهاز؟",
+						"arabicTashkeel": "كَيْفَ يَعْمَلُ هَذَا الْجِهَازْ؟",
+						"transliteration": "kayfa yaʿmalu hādha l-jihāz?",
+						"english": "how does this device work?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كيف يعمل هذا الجهاز؟",
+							"arabicTashkeel": "كَيْفَ يَعْمَلُ هَذَا الْجِهَازْ؟",
+							"transliteration": "kayfa yaʿmalu hādha l-jihāz?",
+							"english": "how does this device work?"
+						},
+						"accept": [
+							"كيف يعمل هذا الجهاز؟",
+							"كيف يعمل هذا",
+							"كيف يعمل الجهاز"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "47f40584b4d51c00",
+							"text": "كَيْفَ يَعْمَلُ هَذَا الْجِهَازْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "192c107bacd803eb",
+							"text": "كَيْفَ يَعْمَلُ هَذَا الْجِهَازْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "288695d112b5e492",
+							"text": "It means: how does this device work?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1084c9d52f42e200",
+								"text": "كَيْفَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "e583cc2a3a0b52e1",
+								"text": "يَعْمَلُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "5529655e387efcba",
+								"text": "هَذَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "9238d1d2252dbc0c",
+								"text": "الْجِهَازْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7188323aa0b0d230",
+								"text": "How, it works, this, the device.",
+								"lang": "en"
+							},
+							{
+								"clip": "192c107bacd803eb",
+								"text": "كَيْفَ يَعْمَلُ هَذَا الْجِهَازْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4af00749136cd0b1",
+							"text": "يَعْمَلُ بِالشَّمْسِ فَقَطْ",
+							"lang": "ar"
+						}
+					],
+					"who": "Layla",
+					"phrase": {
+						"arabic": "يعمل بالشمس فقط",
+						"arabicTashkeel": "يَعْمَلُ بِالشَّمْسِ فَقَطْ",
+						"transliteration": "yaʿmalu bi-sh-shamsi faqaṭ",
+						"english": "it works only with the sun"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bb5e7b4a8e0b3ee5",
+							"text": "What does it run on, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "يعمل بالشمس فقط",
+						"arabicTashkeel": "يَعْمَلُ بِالشَّمْسِ فَقَطْ",
+						"transliteration": "yaʿmalu bi-sh-shamsi faqaṭ",
+						"english": "it works only with the sun"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "يعمل بالشمس فقط",
+							"arabicTashkeel": "يَعْمَلُ بِالشَّمْسِ فَقَطْ",
+							"transliteration": "yaʿmalu bi-sh-shamsi faqaṭ",
+							"english": "it works only with the sun"
+						},
+						"accept": [
+							"the sun",
+							"sun",
+							"only the sun",
+							"sunlight",
+							"solar power",
+							"just the sun",
+							"solar energy",
+							"the sun only",
+							"solar",
+							"only sun",
+							"sun only"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "19c642e0fab6fcba",
+							"text": "يَعْمَلُ بِالشَّمْسِ فَقَطْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a85f8f3a6b892413",
+							"text": "يَعْمَلُ بِالشَّمْسِ فَقَطْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "55ed7cdfffde1096",
+							"text": "It means: it works only with the sun.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "54e3e792e7a2770c",
+							"text": "عُمْرُهَا إِحْدَى عَشْرَةَ سَنَةْ!",
+							"lang": "ar"
+						}
+					],
+					"who": "Layla",
+					"phrase": {
+						"arabic": "عمرها إحدى عشرة سنة!",
+						"arabicTashkeel": "عُمْرُهَا إِحْدَى عَشْرَةَ سَنَةْ!",
+						"transliteration": "ʿumruhā iḥdā ʿashrata sana!",
+						"english": "she's eleven years old!"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "30fd5ea9406a5cb4",
+							"text": "Eleven years old. Tell Layla that this invention will change the world.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "سيغير هذا الاختراع العالم",
+						"arabicTashkeel": "سَيُغَيِّرُ هَذَا الِاخْتِرَاعُ الْعَالَمْ",
+						"transliteration": "sa-yughayyiru hādha l-ikhtirāʿu l-ʿālam",
+						"english": "this invention will change the world"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "سيغير هذا الاختراع العالم",
+							"arabicTashkeel": "سَيُغَيِّرُ هَذَا الِاخْتِرَاعُ الْعَالَمْ",
+							"transliteration": "sa-yughayyiru hādha l-ikhtirāʿu l-ʿālam",
+							"english": "this invention will change the world"
+						},
+						"accept": [
+							"سيغير هذا الاختراع العالم",
+							"هذا الاختراع سيغير العالم",
+							"سوف يغير هذا الاختراع العالم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "0e00da7fcd8d46fb",
+							"text": "سَيُغَيِّرُ هَذَا الِاخْتِرَاعُ الْعَالَمْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5fce32a4d0df7237",
+							"text": "سَيُغَيِّرُ هَذَا الِاخْتِرَاعُ الْعَالَمْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "59bd6c19fca0b55d",
+							"text": "It means: this invention will change the world.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8a388a103fe96211",
+								"text": "سَيُغَيِّرُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "5529655e387efcba",
+								"text": "هَذَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "49b108d667a9675b",
+								"text": "الِاخْتِرَاعُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "ff99a446ffc770cb",
+								"text": "الْعَالَمْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "05f368b284cb3e65",
+								"text": "It will change, this, the invention, the world.",
+								"lang": "en"
+							},
+							{
+								"clip": "5fce32a4d0df7237",
+								"text": "سَيُغَيِّرُ هَذَا الِاخْتِرَاعُ الْعَالَمْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a64593068fa70857",
+							"text": "كَيْفَ تَتَخَيَّلُ الْمُسْتَقْبَلْ؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Layla",
+					"phrase": {
+						"arabic": "كيف تتخيل المستقبل؟",
+						"arabicTashkeel": "كَيْفَ تَتَخَيَّلُ الْمُسْتَقْبَلْ؟",
+						"transliteration": "kayfa tatakhayyalu l-mustaqbal?",
+						"english": "how do you imagine the future? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a8098cdcded9ce9b",
+							"text": "She wants to know how you imagine the future. Tell her when, first. Within twenty years.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "خلال عشرين سنة",
+						"arabicTashkeel": "خِلَالَ عِشْرِينَ سَنَةْ",
+						"transliteration": "khilāla ʿishrīna sana",
+						"english": "within twenty years"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خلال عشرين سنة",
+							"arabicTashkeel": "خِلَالَ عِشْرِينَ سَنَةْ",
+							"transliteration": "khilāla ʿishrīna sana",
+							"english": "within twenty years"
+						},
+						"accept": [
+							"خلال عشرين سنة",
+							"في عشرين سنة",
+							"خلال عشرين عاما",
+							"خلال 20 سنة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "5ded413d5ac65441",
+							"text": "خِلَالَ عِشْرِينَ سَنَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "918085cef9df10e3",
+							"text": "خِلَالَ عِشْرِينَ سَنَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1591a92f918b2424",
+							"text": "It means: within twenty years.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "13bea00617381758",
+								"text": "خِلَالَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "1266ee71709dc4f7",
+								"text": "عِشْرِينَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "91f67d1f5d044a4e",
+								"text": "سَنَةْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "77cc10128f44c6d5",
+								"text": "Within, twenty, years.",
+								"lang": "en"
+							},
+							{
+								"clip": "918085cef9df10e3",
+								"text": "خِلَالَ عِشْرِينَ سَنَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ab78263ab6c4a034",
+							"text": "And what do you see? Cities without cars.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أتخيل مدنا بلا سيارات",
+						"arabicTashkeel": "أَتَخَيَّلُ مُدُنًا بِلَا سَيَّارَاتْ",
+						"transliteration": "atakhayyalu mudunan bi-lā sayyārāt",
+						"english": "I imagine cities without cars"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أتخيل مدنا بلا سيارات",
+							"arabicTashkeel": "أَتَخَيَّلُ مُدُنًا بِلَا سَيَّارَاتْ",
+							"transliteration": "atakhayyalu mudunan bi-lā sayyārāt",
+							"english": "I imagine cities without cars"
+						},
+						"accept": [
+							"أتخيل مدنا بلا سيارات",
+							"أنا أتخيل مدنا بلا سيارات",
+							"أتخيل مدنا بدون سيارات",
+							"أتخيل مدن بلا سيارات"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "e8fd4c5a7345f135",
+							"text": "أَتَخَيَّلُ مُدُنًا بِلَا سَيَّارَاتْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2b49072b51e1f4a2",
+							"text": "أَتَخَيَّلُ مُدُنًا بِلَا سَيَّارَاتْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "44620af6d3313532",
+							"text": "It means: I imagine cities without cars.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1b42d44eafc04952",
+								"text": "أَتَخَيَّلُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "de0b16672b4c4ed2",
+								"text": "مُدُنًا",
+								"lang": "ar"
+							},
+							{
+								"clip": "4dcc63f54c92c965",
+								"text": "بِلَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "14254071de57ce32",
+								"text": "سَيَّارَاتْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "da316ca0f542e89f",
+								"text": "I imagine, cities, without, cars.",
+								"lang": "en"
+							},
+							{
+								"clip": "2b49072b51e1f4a2",
+								"text": "أَتَخَيَّلُ مُدُنًا بِلَا سَيَّارَاتْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "963a0641c623a89a",
+							"text": "The girl with the glasses nods slowly, as if she's already working on that too.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "f64efc4bac566c1b",
+							"text": "إِذَنْ، الْجَائِزَةُ الْأُولَى لَهَا",
+							"lang": "ar"
+						}
+					],
+					"who": "Layla",
+					"phrase": {
+						"arabic": "إذن، الجائزة الأولى لها",
+						"arabicTashkeel": "إِذَنْ، الْجَائِزَةُ الْأُولَى لَهَا",
+						"transliteration": "idhan, al-jāʾizatu l-ūlā lahā",
+						"english": "so then, the first prize is hers"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "582db5ea2795fffb",
+							"text": "What does she win, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "إذن، الجائزة الأولى لها",
+						"arabicTashkeel": "إِذَنْ، الْجَائِزَةُ الْأُولَى لَهَا",
+						"transliteration": "idhan, al-jāʾizatu l-ūlā lahā",
+						"english": "so then, the first prize is hers"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "إذن، الجائزة الأولى لها",
+							"arabicTashkeel": "إِذَنْ، الْجَائِزَةُ الْأُولَى لَهَا",
+							"transliteration": "idhan, al-jāʾizatu l-ūlā lahā",
+							"english": "so then, the first prize is hers"
+						},
+						"accept": [
+							"first prize",
+							"the first prize",
+							"first place",
+							"the prize",
+							"a prize",
+							"1st prize",
+							"the first award",
+							"prize"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "942771337e6f0b92",
+							"text": "إِذَنْ، الْجَائِزَةُ الْأُولَى لَهَا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0501cf6a1846053e",
+							"text": "إِذَنْ، الْجَائِزَةُ الْأُولَى لَهَا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "eb9f1d333e08b09d",
+							"text": "It means: so then, the first prize is hers.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your conversation with Layla",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "717a774c8ac76301",
+							"text": "There's one more row of tables, and Layla can't decide. Help her.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "e8329c22abb55d60",
+							"text": "You have three goals. Name the most important invention, say what this one could do, and say how you imagine the future. If you get stuck, just say \"help\".",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "At a science fair for schoolchildren, Layla and the student look at the inventions and discuss which one could change the future. Layla speaks natural spoken Fusha: short, simple sentences, no dialect, and no case endings at the end of a phrase.",
+				"studentRole": "a visitor at a science fair",
+				"otherRole": "Layla, who is a member of the jury",
+				"partner": "Layla",
+				"partnerGender": "f",
+				"goalEnglish": "Say which invention you find most important, say what effect it could have, and say how you imagine the future.",
+				"missions": [
+					{
+						"text": "Name the most important invention",
+						"phrase": {
+							"arabic": "أهم اختراع في رأيي هو الكتاب",
+							"arabicTashkeel": "أَهَمُّ اخْتِرَاعٍ فِي رَأْيِي هُوَ الْكِتَابْ",
+							"transliteration": "ahammu khtirāʿin fī raʾyī huwa l-kitāb",
+							"english": "the most important invention, in my opinion, is the book"
+						},
+						"hint": {
+							"clip": "a34e949344165f7c",
+							"text": "أَهَمُّ اخْتِرَاعٍ فِي رَأْيِي هُوَ الْكِتَابْ",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say what this one will do",
+						"phrase": {
+							"arabic": "سيغير هذا الاختراع العالم",
+							"arabicTashkeel": "سَيُغَيِّرُ هَذَا الِاخْتِرَاعُ الْعَالَمْ",
+							"transliteration": "sa-yughayyiru hādha l-ikhtirāʿu l-ʿālam",
+							"english": "this invention will change the world"
+						},
+						"hint": {
+							"clip": "0e00da7fcd8d46fb",
+							"text": "سَيُغَيِّرُ هَذَا الِاخْتِرَاعُ الْعَالَمْ",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say how you imagine the future",
+						"phrase": {
+							"arabic": "أتخيل مدنا بلا سيارات",
+							"arabicTashkeel": "أَتَخَيَّلُ مُدُنًا بِلَا سَيَّارَاتْ",
+							"transliteration": "atakhayyalu mudunan bi-lā sayyārāt",
+							"english": "I imagine cities without cars"
+						},
+						"hint": {
+							"clip": "e8fd4c5a7345f135",
+							"text": "أَتَخَيَّلُ مُدُنًا بِلَا سَيَّارَاتْ",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

@@ -1,0 +1,37 @@
+# The tutor page's "asking price" scenario, led by voice. Its brief is scenario-asking-price.json, next to this file.
+@partner Karim | m
+
+@phrase thismuch | بْكَم هاذا؟ | b-cham haadha? | how much is this? | بكم هذا ; بكم هاذا ; هذا بكم ; بكم
+@phrase twenty | عِشْرين دِرْهَم | 3ishreen dirham | twenty dirhams
+@phrase expensive | غالي وايِد | ghaali waayid | very expensive | غالي وايد ; غالي ; وايد غالي ; هذا غالي
+@phrase take | باخِذ هاذا | baakhidh haadha | I'll take it | باخذ هذا ; باخذه ; آخذه ; باخذ هاذا
+
+@section What you'll need
+T: You're at a market in Dubai, and you've found something you like. Let's get you ready to buy it. Then you'll talk to the shopkeeper.
+T: Hold it up, and ask how much it is. {thismuch}
+YOU: thismuch
+HELP: Listen once more, slowly. {thismuch:slow}
+T: Whatever he says, you can say it's very expensive. That's how bargaining starts. {expensive}
+YOU: expensive
+HELP: Here it is again, slowly. {expensive:slow}
+
+@section Making the deal
+T: When you like the price, say, I'll take it. {take}
+YOU: take
+HELP: Listen once more, slowly. {take:slow}
+T: Let's practice. Ask him how much it is.
+YOU: thismuch recall
+HELP: How much is this? {thismuch:slow}
+M: {twenty}
+T: That was a number. He said twenty. Tell him it's very expensive.
+YOU: expensive recall
+HELP: Very expensive. {expensive:slow}
+T: He came down a little, and you like the new price. Tell him you'll take it.
+YOU: take recall
+HELP: I'll take it. {take:slow}
+
+@section At the market
+T: Now it's the real thing. The shopkeeper is called Karim, and you talk to him in your own words. Ask the price, tell him it's expensive, and then take it. If you get stuck, say, help. Here he is.
+@mission thismuch | Ask how much something costs
+@mission expensive | Say if it is too expensive
+@mission take | Say you will take it

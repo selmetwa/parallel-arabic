@@ -1,0 +1,122 @@
+# base-b2-u11 Education and Its Systems (B2), guided.
+@partner Doctor Salim | m
+
+@phrase continue | أَريد أَكَمِّل دِراسْتي | areed akammil diraasti | I want to continue my studies | اريد اكمل دراستي
+@phrase system | نِظام التَّعْليم | nidhaam it-ta3leem | the education system | نظام التعليم
+@phrase explain | تِقْدَر تِشْرَحْلي؟ | tigdar tishra7li? | can you explain to me? (to a man) | تقدر تشرحلي ; تقدر تشرح لي ; تكدر تشرحلي ; تگدر تشرحلي
+@phrase explain-system | تِقْدَر تِشْرَحْلي نِظام التَّعْليم هْنا؟ | tigdar tishra7li nidhaam it-ta3leem hnaa? | can you explain the education system here to me? (to a man) | تقدر تشرحلي نظام التعليم هنا ; تقدر تشرح لي نظام التعليم هنا ; تكدر تشرحلي نظام التعليم هنا ; تگدر تشرحلي نظام التعليم هنا
+@phrase major | إِخْتِصاص | ikhtisaas | a major, a field of study | اختصاص
+@phrase degree | الشَّهادَة | ish-shahaada | the degree | الشهادة ; الشهاده ; شهادة
+@phrase recognised | الشَّهادَة مُعْتَرَف بيها بَرَّه؟ | ish-shahaada mu3taraf beeha barra? | is the degree recognised abroad? | الشهادة معترف بيها بره ; الشهادة معترف بيها برة ; الشهاده معترف بيها بره ; الشهادة معترف بيها برا
+@phrase by-heart | حِفِظ | 7ifidh | learning by heart | حفظ
+@phrase at-ours | عِدْنا بِبَلَدي | 3idna b-baladi | in my country, where I'm from | عدنا ببلدي ; عندنا ببلدي
+@phrase we-discuss | نْناقِش هْوايَة بِالصَّفّ | nnaaqish hwaaya bis-saff | we discuss a lot in class | نناقش هواية بالصف ; نناقش هوايه بالصف
+@phrase ours-discuss | عِدْنا بِبَلَدي نْناقِش هْوايَة بِالصَّفّ | 3idna b-baladi nnaaqish hwaaya bis-saff | in my country, we discuss a lot in class | عدنا ببلدي نناقش هواية بالصف ; عندنا ببلدي نناقش هواية بالصف ; عدنا ببلدي نناقش هوايه بالصف
+@phrase online | الدِّراسَة أونْلايْن | id-diraasa onlaayn | studying online | الدراسة اونلاين ; الدراسه اونلاين ; الدراسة أونلاين
+@phrase prefer-class | أَفَضِّل أَكون بِالصَّفّ | afadhdhil akoon bis-saff | I prefer to be in the classroom | افضل اكون بالصف
+@phrase quality | أَهَمّ شي الأَساتِذَة | ahamm shi il-asaatitha | the most important thing is the teachers | اهم شي الاساتذة ; اهم شي الاساتذه ; اهم شي الأساتذة
+@phrase the-longer | كُلّ ما دِرَسِت أَكْثَر إِفْتِهَمِت أَكْثَر | kull ma dirasit akthar, iftihamit akthar | the more I studied, the more I understood | كل ما درست اكثر افتهمت اكثر ; كلما درست اكثر افتهمت اكثر ; كل ما درست اكثر فهمت اكثر
+@phrase g-hello | تْفَضَّل شْلون أَقْدَر أَساعْدَك؟ | tfadhdhal, shloon agdar asaa3dak? | please, how can I help you? (to a man)
+@phrase g-system | أَكو جامْعات حُكومِيَّة وْأَكو جامْعات أَهْلِيَّة | aku jaam3aat 7ukoomiyya, w-aku jaam3aat ahliyya | there are state universities, and there are private universities
+@phrase g-major | وْشِنو إِخْتِصاصَك؟ | w-shinu ikhtisaasak? | and what's your major? (to a man)
+@phrase literature | أَدَب عَرَبي | adab 3arabi | Arabic literature
+@phrase g-brave | أَدَب عَرَبي! إِنْتَ شُجاع | adab 3arabi! inta shujaa3 | Arabic literature! you're brave (to a man)
+@phrase g-yes | إي بِأوروبّا وْأَمْريكا وْكَنَدا | ee, b-orooppa w-amreeka w-kanada | yes, in Europe, America, and Canada
+@phrase g-how | وْشْلون الدِّراسَة عِدْكُم؟ | w-shloon id-diraasa 3idkum? | and how is studying in your country?
+@phrase g-form | إِمْلي هَالْوَرَقَة وْإِرْجَعْلي | imli hal-waraqa w-irja3li | fill in this paper and come back to me (to a man)
+
+@section Back to school
+T: You've decided to do a master's degree in Baghdad, and today you're meeting the university adviser. I want to continue my studies. {continue}
+YOU: continue
+HELP: I want, I complete, my studies. {continue:slow}
+T: The education system. {system}
+NOTE: ظ | A dark version of the th in "this", in the first word
+YOU: system
+T: Can you explain to me? {explain}
+NOTE: ح | A strong, breathy h in the middle
+YOU: explain
+T: Can you explain the education system here to me?
+YOU: explain-system recall
+HELP: Can you explain to me. {explain} The education system, here. {explain-system:slow}
+
+@section The degree
+T: A field of study. {major}
+YOU: major
+HELP: A raspy sound near the start, then a heavy S, twice. {major:slow}
+T: Arabic literature. {literature}
+YOU: literature
+T: The degree. The same word also means testimony. {degree}
+YOU: degree
+T: Is the degree recognised abroad? {recognised}
+YOU: recognised
+HELP: The degree, recognised, abroad. {recognised:slow}
+T: Many families here pay for education before anything else. A house can wait. School fees can't.
+
+@section In my country
+T: In my country. {at-ours}
+YOU: at-ours
+HELP: At ours, in my country. {at-ours:slow}
+T: We discuss a lot in class. {we-discuss}
+YOU: we-discuss
+HELP: We discuss, a lot, in class. {we-discuss:slow}
+T: Join them.
+YOU: ours-discuss recall
+HELP: At ours, in my country. And then, we discuss, a lot, in class. {ours-discuss:slow}
+T: And learning by heart is this. {by-heart}
+YOU: by-heart
+
+@section What I prefer
+T: Studying online. {online}
+YOU: online
+T: I prefer to be in the classroom. {prefer-class}
+YOU: prefer-class
+HELP: I prefer, I am, in the classroom. {prefer-class:slow}
+T: The most important thing is the teachers. {quality}
+YOU: quality
+
+@section The more, the more
+T: Here's a beautiful structure. The more I studied, the more I understood. {the-longer}
+YOU: the-longer
+HELP: Every time, I studied, more, I understood, more. {the-longer:slow}
+T: Say it once more. After all, it's about you.
+YOU: the-longer recall
+HELP: Every time, I studied, more, I understood, more. {the-longer:slow}
+
+@section Doctor Salim's office
+T: There are books up to the ceiling, and a small plant that has seen many students cry.
+M: {g-hello}
+T: Say you want to continue your studies.
+YOU: continue recall
+HELP: I want, I complete, my studies. {continue:slow}
+T: And ask him to explain the education system here.
+YOU: explain-system recall
+HELP: Can you explain to me, the education system, here. {explain}
+M: {g-system}
+T: Name one of the two kinds of university, in English.
+ENG: g-system | state ; private ; public ; government ; state universities ; private universities ; state and private ; public and private ; public universities ; government universities
+M: {g-major}
+T: Your major? Arabic literature.
+YOU: literature recall
+HELP: Literature, Arabic. {literature:slow}
+M: {g-brave}
+T: Take it as a compliment. Ask if the degree is recognised abroad.
+YOU: recognised recall
+HELP: The degree, recognised, abroad. {degree}
+M: {g-yes}
+M: {g-how}
+T: Tell him that in your country, you discuss a lot in class.
+YOU: ours-discuss recall
+HELP: At ours, in my country, we discuss, a lot, in class. {at-ours}
+T: He asks if you'd rather study from home. No. You prefer to be in the classroom.
+YOU: prefer-class recall
+HELP: I prefer, I am, in the classroom. {prefer-class:slow}
+M: {g-form}
+T: What do you have to fill in, in English?
+ENG: g-form | a form ; form ; a paper ; paper ; the paper ; the form ; this paper
+
+@section Second appointment
+T: The form had nine pages. You're back, and he's making tea for both of you.
+T: You have two goals. Ask about the system, or if the degree is recognised. Then compare studying here with studying in your country. Say "help" if you need it.
+@mission explain-system | Ask about the system
+@mission recognised | Ask about the degree
+@mission ours-discuss | Compare it with your country

@@ -39,7 +39,7 @@
 		'It won’t replace talking to people. It gets you ready to.'
 	];
 
-	function start(dialect: 'egyptian-arabic' | 'levantine') {
+	function start(dialect: (typeof GUIDED_DEMOS)[number]['dialect']) {
 		if (!data.session) saveVarietyHint(dialect, '');
 		trackEvent('speak_with_ai_cta_clicked', { dialect, signed_in: !!data.session });
 	}
@@ -96,13 +96,14 @@
 		<div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
 			<h2 class="title">Hear the dialects apart</h2>
 			<p class="body">
-				The same first lesson, in two dialects. Even “how are you?” is a different word in Cairo and in
-				Beirut, so each dialect has its own lessons, voice and explanations.
+				The same first lesson, in two dialects and in Fusha, the formal Arabic they share. Even “how are
+				you?” is a different word in Cairo and in Beirut, so each has its own lessons, voice and
+				explanations.
 			</p>
 			<div class="scripts">
 				{#each GUIDED_DEMOS as d (d.dialect)}
 					<section class="tile" aria-label="{d.label} demo transcript">
-						<h3>{d.label} Arabic demo, word for word</h3>
+						<h3>{d.label} demo, word for word</h3>
 						<dl>
 							{#each d.lines as l (l.clip)}
 								<div>

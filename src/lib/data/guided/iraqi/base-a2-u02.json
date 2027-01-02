@@ -1,0 +1,1787 @@
+{
+	"topicId": "base-a2-u02",
+	"dialect": "iraqi",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Shirt and trousers",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "a0fd315e3a63e0a8",
+							"text": "You have a wedding next week, and nothing to wear. So today, you're going shopping in Baghdad. The word for clothes is",
+							"lang": "en"
+						},
+						{
+							"clip": "da6690b6623c4ff6",
+							"text": "مَلابِس",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ملابس",
+						"arabicTashkeel": "مَلابِس",
+						"transliteration": "malaabis",
+						"english": "clothes"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ملابس",
+							"arabicTashkeel": "مَلابِس",
+							"transliteration": "malaabis",
+							"english": "clothes"
+						},
+						"accept": [
+							"ملابس"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "da6690b6623c4ff6",
+							"text": "مَلابِس",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2af3b18be7fc681e",
+							"text": "مَلابِس",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "bb2b6874b374abe5",
+							"text": "It means: clothes.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "3aa53606a9cc78c6",
+								"text": "Three beats, with the weight in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "2af3b18be7fc681e",
+								"text": "مَلابِس",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "43668ca41120d140",
+							"text": "A shirt.",
+							"lang": "en"
+						},
+						{
+							"clip": "1129e23651d55830",
+							"text": "قَميص",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قميص",
+						"arabicTashkeel": "قَميص",
+						"transliteration": "qamees",
+						"english": "a shirt"
+					},
+					"note": {
+						"letter": "ق",
+						"text": "A K from far back in the mouth, almost in the throat"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قميص",
+							"arabicTashkeel": "قَميص",
+							"transliteration": "qamees",
+							"english": "a shirt"
+						},
+						"accept": [
+							"قميص"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1129e23651d55830",
+							"text": "قَميص",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "18ee65c6ada4e54c",
+							"text": "قَميص",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fb0468e0bc26cd78",
+							"text": "It means: a shirt.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ea7912edb3d76865",
+							"text": "Trousers.",
+							"lang": "en"
+						},
+						{
+							"clip": "04114b247f3f0db8",
+							"text": "بَنْطَرون",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بنطرون",
+						"arabicTashkeel": "بَنْطَرون",
+						"transliteration": "bantaroon",
+						"english": "trousers"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بنطرون",
+							"arabicTashkeel": "بَنْطَرون",
+							"transliteration": "bantaroon",
+							"english": "trousers"
+						},
+						"accept": [
+							"بنطرون",
+							"بنطرون",
+							"بنطلون"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "04114b247f3f0db8",
+							"text": "بَنْطَرون",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8114e2565250a4a6",
+							"text": "بَنْطَرون",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "286aad36a7cbfacf",
+							"text": "It means: trousers.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "96515ee49cf184f1",
+								"text": "Three easy beats.",
+								"lang": "en"
+							},
+							{
+								"clip": "8114e2565250a4a6",
+								"text": "بَنْطَرون",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2645ca2df709625e",
+							"text": "If that reminds you of the old word pantaloons, you're right. They're cousins. Now say, a shirt and trousers.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "قميص وبنطرون",
+						"arabicTashkeel": "قَميص وْبَنْطَرون",
+						"transliteration": "qamees w-bantaroon",
+						"english": "a shirt and trousers"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قميص وبنطرون",
+							"arabicTashkeel": "قَميص وْبَنْطَرون",
+							"transliteration": "qamees w-bantaroon",
+							"english": "a shirt and trousers"
+						},
+						"accept": [
+							"قميص وبنطرون",
+							"قميص وبنطرون",
+							"قميص وبنطلون"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "457b891e661a147b",
+							"text": "قَميص وْبَنْطَرون",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0e7acc7564e53550",
+							"text": "قَميص وْبَنْطَرون",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7ad4941d45080dbe",
+							"text": "It means: a shirt and trousers.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1129e23651d55830",
+								"text": "قَميص",
+								"lang": "ar"
+							},
+							{
+								"clip": "c374b314b3a8967c",
+								"text": "وْبَنْطَرون",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "04147056836df231",
+								"text": "A shirt, and, trousers.",
+								"lang": "en"
+							},
+							{
+								"clip": "0e7acc7564e53550",
+								"text": "قَميص وْبَنْطَرون",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Dressing up",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "65cd0f049485b271",
+							"text": "A dress. You'll only hear this one in Iraq.",
+							"lang": "en"
+						},
+						{
+							"clip": "aaee4cf97c5c2660",
+							"text": "نَفْنوف",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "نفنوف",
+						"arabicTashkeel": "نَفْنوف",
+						"transliteration": "nafnoof",
+						"english": "a dress"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "نفنوف",
+							"arabicTashkeel": "نَفْنوف",
+							"transliteration": "nafnoof",
+							"english": "a dress"
+						},
+						"accept": [
+							"نفنوف",
+							"نفنوف",
+							"فستان"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "aaee4cf97c5c2660",
+							"text": "نَفْنوف",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fc4dbe0b2ed4c000",
+							"text": "نَفْنوف",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2c35068867cc756a",
+							"text": "It means: a dress.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6a68b8cb7753962e",
+							"text": "A skirt.",
+							"lang": "en"
+						},
+						{
+							"clip": "f559adb267fee600",
+							"text": "تَنّورَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تنورة",
+						"arabicTashkeel": "تَنّورَة",
+						"transliteration": "tannoora",
+						"english": "a skirt"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تنورة",
+							"arabicTashkeel": "تَنّورَة",
+							"transliteration": "tannoora",
+							"english": "a skirt"
+						},
+						"accept": [
+							"تنورة",
+							"تنورة",
+							"تنوره"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f559adb267fee600",
+							"text": "تَنّورَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4572cbf5e5660be2",
+							"text": "تَنّورَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f0256f1177e5a092",
+							"text": "It means: a skirt.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "15e7def9f7a305ee",
+								"text": "Hold the N, then a long O sound.",
+								"lang": "en"
+							},
+							{
+								"clip": "4572cbf5e5660be2",
+								"text": "تَنّورَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b5de112c1ff35132",
+							"text": "A jacket.",
+							"lang": "en"
+						},
+						{
+							"clip": "a37af7cc55cb6c1b",
+							"text": "جاكيت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "جاكيت",
+						"arabicTashkeel": "جاكيت",
+						"transliteration": "jaakeet",
+						"english": "a jacket"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "جاكيت",
+							"arabicTashkeel": "جاكيت",
+							"transliteration": "jaakeet",
+							"english": "a jacket"
+						},
+						"accept": [
+							"جاكيت",
+							"جاكيت",
+							"جاكت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a37af7cc55cb6c1b",
+							"text": "جاكيت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b22282df5a139423",
+							"text": "جاكيت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "889811115ee0a5b0",
+							"text": "It means: a jacket.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5f0582911ad37bfe",
+							"text": "Shoes. One word covers the whole pair.",
+							"lang": "en"
+						},
+						{
+							"clip": "4ef720381c60d892",
+							"text": "قُنْدَرَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قندرة",
+						"arabicTashkeel": "قُنْدَرَة",
+						"transliteration": "qundara",
+						"english": "a pair of shoes"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قندرة",
+							"arabicTashkeel": "قُنْدَرَة",
+							"transliteration": "qundara",
+							"english": "a pair of shoes"
+						},
+						"accept": [
+							"قندرة",
+							"قندرة",
+							"قندره",
+							"كندرة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4ef720381c60d892",
+							"text": "قُنْدَرَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "66c26c42d0deea3e",
+							"text": "قُنْدَرَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2be4fa67af1f9b4f",
+							"text": "It means: a pair of shoes.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "be02c5e37922c1ae",
+							"text": "Which piece of clothing is this, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "aaee4cf97c5c2660",
+							"text": "نَفْنوف",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "نفنوف",
+						"arabicTashkeel": "نَفْنوف",
+						"transliteration": "nafnoof",
+						"english": "a dress"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "نفنوف",
+							"arabicTashkeel": "نَفْنوف",
+							"transliteration": "nafnoof",
+							"english": "a dress"
+						},
+						"accept": [
+							"dress",
+							"a dress"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "aaee4cf97c5c2660",
+							"text": "نَفْنوف",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fc4dbe0b2ed4c000",
+							"text": "نَفْنوف",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2c35068867cc756a",
+							"text": "It means: a dress.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "I want to buy",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "04a89b855cc1f005",
+							"text": "I want to buy.",
+							"lang": "en"
+						},
+						{
+							"clip": "0bf13fb409d8e72e",
+							"text": "أَريد أَشْتِري",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أريد أشتري",
+						"arabicTashkeel": "أَريد أَشْتِري",
+						"transliteration": "areed ashtiri",
+						"english": "I want to buy"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أريد أشتري",
+							"arabicTashkeel": "أَريد أَشْتِري",
+							"transliteration": "areed ashtiri",
+							"english": "I want to buy"
+						},
+						"accept": [
+							"أريد أشتري",
+							"اريد اشتري"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0bf13fb409d8e72e",
+							"text": "أَريد أَشْتِري",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4fe67bb6f5242244",
+							"text": "أَريد أَشْتِري",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "05d79af37fb5ba24",
+							"text": "It means: I want to buy.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "678057612385616d",
+								"text": "أَريد",
+								"lang": "ar"
+							},
+							{
+								"clip": "a927e11d30d1543c",
+								"text": "أَشْتِري",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "184ecbb89fb13a1a",
+								"text": "I want, and then, I buy.",
+								"lang": "en"
+							},
+							{
+								"clip": "4fe67bb6f5242244",
+								"text": "أَريد أَشْتِري",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "40deaa9d9be4ca41",
+							"text": "Now add clothes. I want to buy clothes.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أريد أشتري ملابس",
+						"arabicTashkeel": "أَريد أَشْتِري مَلابِس",
+						"transliteration": "areed ashtiri malaabis",
+						"english": "I want to buy clothes"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أريد أشتري ملابس",
+							"arabicTashkeel": "أَريد أَشْتِري مَلابِس",
+							"transliteration": "areed ashtiri malaabis",
+							"english": "I want to buy clothes"
+						},
+						"accept": [
+							"أريد أشتري ملابس",
+							"اريد اشتري ملابس"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b9def258cb2ddd51",
+							"text": "أَريد أَشْتِري مَلابِس",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "69f9111692da1fa4",
+							"text": "أَريد أَشْتِري مَلابِس",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0990c8fb64e297bb",
+							"text": "It means: I want to buy clothes.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "678057612385616d",
+								"text": "أَريد",
+								"lang": "ar"
+							},
+							{
+								"clip": "a927e11d30d1543c",
+								"text": "أَشْتِري",
+								"lang": "ar"
+							},
+							{
+								"clip": "da6690b6623c4ff6",
+								"text": "مَلابِس",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "43b2659443e619cc",
+								"text": "I want to buy, and then, clothes.",
+								"lang": "en"
+							},
+							{
+								"clip": "da6690b6623c4ff6",
+								"text": "مَلابِس",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9563ad1a245ee458",
+							"text": "New clothes. The describing word goes second.",
+							"lang": "en"
+						},
+						{
+							"clip": "73f3718afffda506",
+							"text": "مَلابِس جِديدَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ملابس جديدة",
+						"arabicTashkeel": "مَلابِس جِديدَة",
+						"transliteration": "malaabis jideeda",
+						"english": "new clothes"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ملابس جديدة",
+							"arabicTashkeel": "مَلابِس جِديدَة",
+							"transliteration": "malaabis jideeda",
+							"english": "new clothes"
+						},
+						"accept": [
+							"ملابس جديدة",
+							"ملابس جديدة",
+							"ملابس جديده"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "73f3718afffda506",
+							"text": "مَلابِس جِديدَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e2afdbcdcd3a0b15",
+							"text": "مَلابِس جِديدَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "04a0d5e09039955b",
+							"text": "It means: new clothes.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "da6690b6623c4ff6",
+								"text": "مَلابِس",
+								"lang": "ar"
+							},
+							{
+								"clip": "9a8d8505b720e28f",
+								"text": "جِديدَة",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0624314b68db6815",
+							"text": "So, the whole sentence. I want to buy new clothes.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أريد أشتري ملابس جديدة",
+						"arabicTashkeel": "أَريد أَشْتِري مَلابِس جِديدَة",
+						"transliteration": "areed ashtiri malaabis jideeda",
+						"english": "I want to buy new clothes"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أريد أشتري ملابس جديدة",
+							"arabicTashkeel": "أَريد أَشْتِري مَلابِس جِديدَة",
+							"transliteration": "areed ashtiri malaabis jideeda",
+							"english": "I want to buy new clothes"
+						},
+						"accept": [
+							"أريد أشتري ملابس جديدة",
+							"اريد اشتري ملابس جديدة",
+							"اريد اشتري ملابس جديده"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "94db27bb4096129d",
+							"text": "أَريد أَشْتِري مَلابِس جِديدَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c78d0f4446c3dd87",
+							"text": "أَريد أَشْتِري مَلابِس جِديدَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4e0c42e416a97354",
+							"text": "It means: I want to buy new clothes.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "678057612385616d",
+								"text": "أَريد",
+								"lang": "ar"
+							},
+							{
+								"clip": "a927e11d30d1543c",
+								"text": "أَشْتِري",
+								"lang": "ar"
+							},
+							{
+								"clip": "da6690b6623c4ff6",
+								"text": "مَلابِس",
+								"lang": "ar"
+							},
+							{
+								"clip": "9a8d8505b720e28f",
+								"text": "جِديدَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6abab87ffceef652",
+								"text": "I want to buy, clothes, new.",
+								"lang": "en"
+							},
+							{
+								"clip": "c78d0f4446c3dd87",
+								"text": "أَريد أَشْتِري مَلابِس جِديدَة",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Small things",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "9d12bd24f5323029",
+							"text": "Socks.",
+							"lang": "en"
+						},
+						{
+							"clip": "d2c1ee2023061709",
+							"text": "جْواريب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "جواريب",
+						"arabicTashkeel": "جْواريب",
+						"transliteration": "jwaareeb",
+						"english": "socks"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "جواريب",
+							"arabicTashkeel": "جْواريب",
+							"transliteration": "jwaareeb",
+							"english": "socks"
+						},
+						"accept": [
+							"جواريب",
+							"جواريب",
+							"جوارب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d2c1ee2023061709",
+							"text": "جْواريب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "71388c4e00b8c207",
+							"text": "جْواريب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "14e73c7c8c5eca92",
+							"text": "It means: socks.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "026481140584590f",
+								"text": "Press the J and the W together, then a long A.",
+								"lang": "en"
+							},
+							{
+								"clip": "71388c4e00b8c207",
+								"text": "جْواريب",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "56aefd0224ef727f",
+							"text": "A belt.",
+							"lang": "en"
+						},
+						{
+							"clip": "3b5b9ed7320fac27",
+							"text": "حِزام",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "حزام",
+						"arabicTashkeel": "حِزام",
+						"transliteration": "7izaam",
+						"english": "a belt"
+					},
+					"note": {
+						"letter": "ح",
+						"text": "A strong, breathy h"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "حزام",
+							"arabicTashkeel": "حِزام",
+							"transliteration": "7izaam",
+							"english": "a belt"
+						},
+						"accept": [
+							"حزام"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3b5b9ed7320fac27",
+							"text": "حِزام",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "49919b09be00638c",
+							"text": "حِزام",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "80f4eb161c1ca36d",
+							"text": "It means: a belt.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "343686ac0e3555b1",
+								"text": "Breathe out, and then hum the Z.",
+								"lang": "en"
+							},
+							{
+								"clip": "49919b09be00638c",
+								"text": "حِزام",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "501e8d5a05ac6667",
+							"text": "A cap.",
+							"lang": "en"
+						},
+						{
+							"clip": "c0ed29f59a262074",
+							"text": "شَفْقَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شفقة",
+						"arabicTashkeel": "شَفْقَة",
+						"transliteration": "shafqa",
+						"english": "a cap"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شفقة",
+							"arabicTashkeel": "شَفْقَة",
+							"transliteration": "shafqa",
+							"english": "a cap"
+						},
+						"accept": [
+							"شفقة",
+							"شفقة",
+							"شفقه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c0ed29f59a262074",
+							"text": "شَفْقَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3fd0d9c61c06b037",
+							"text": "شَفْقَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6c14aecb9eb5e8c2",
+							"text": "It means: a cap.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "7dfe9c2fa145f716",
+								"text": "Two short beats, with that deep K in the second.",
+								"lang": "en"
+							},
+							{
+								"clip": "3fd0d9c61c06b037",
+								"text": "شَفْقَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "857b7ef7a1a81eb4",
+							"text": "What is this, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "d2c1ee2023061709",
+							"text": "جْواريب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "جواريب",
+						"arabicTashkeel": "جْواريب",
+						"transliteration": "jwaareeb",
+						"english": "socks"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "جواريب",
+							"arabicTashkeel": "جْواريب",
+							"transliteration": "jwaareeb",
+							"english": "socks"
+						},
+						"accept": [
+							"socks",
+							"a pair of socks"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d2c1ee2023061709",
+							"text": "جْواريب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "71388c4e00b8c207",
+							"text": "جْواريب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "14e73c7c8c5eca92",
+							"text": "It means: socks.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The wedding",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "6cc8d3b07ffb7a9b",
+							"text": "A wedding.",
+							"lang": "en"
+						},
+						{
+							"clip": "f76f4f9c49d84da1",
+							"text": "عِرِس",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عرس",
+						"arabicTashkeel": "عِرِس",
+						"transliteration": "3iris",
+						"english": "a wedding"
+					},
+					"note": {
+						"letter": "ع",
+						"text": "Squeeze low in your throat, right at the start"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عرس",
+							"arabicTashkeel": "عِرِس",
+							"transliteration": "3iris",
+							"english": "a wedding"
+						},
+						"accept": [
+							"عرس",
+							"عرس"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f76f4f9c49d84da1",
+							"text": "عِرِس",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f1bab2be77caea33",
+							"text": "عِرِس",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ce541031d7c0e6d1",
+							"text": "It means: a wedding.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b51173485ea850c4",
+							"text": "For the wedding.",
+							"lang": "en"
+						},
+						{
+							"clip": "a47205bcfd55de6b",
+							"text": "لِلْعِرِس",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "للعرس",
+						"arabicTashkeel": "لِلْعِرِس",
+						"transliteration": "lil-3iris",
+						"english": "for the wedding"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "للعرس",
+							"arabicTashkeel": "لِلْعِرِس",
+							"transliteration": "lil-3iris",
+							"english": "for the wedding"
+						},
+						"accept": [
+							"للعرس",
+							"للعرس"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a47205bcfd55de6b",
+							"text": "لِلْعِرِس",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4edede3e8f4f41c4",
+							"text": "لِلْعِرِس",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0a51744c11bdba41",
+							"text": "It means: for the wedding.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "5e41a3fdc11e1312",
+								"text": "Stick the word for, on the front.",
+								"lang": "en"
+							},
+							{
+								"clip": "4edede3e8f4f41c4",
+								"text": "لِلْعِرِس",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7e151bbc373e9828",
+							"text": "He wore. Remember, he is the simplest form in the past.",
+							"lang": "en"
+						},
+						{
+							"clip": "7b0b161ec4a8772c",
+							"text": "لِبَس",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "لبس",
+						"arabicTashkeel": "لِبَس",
+						"transliteration": "libas",
+						"english": "he wore"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لبس",
+							"arabicTashkeel": "لِبَس",
+							"transliteration": "libas",
+							"english": "he wore"
+						},
+						"accept": [
+							"لبس",
+							"لبس"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7b0b161ec4a8772c",
+							"text": "لِبَس",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "044d57fe53a29016",
+							"text": "لِبَس",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "59c98cb1abd875bf",
+							"text": "It means: he wore.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c9bfd83e5029b04d",
+							"text": "What did my brother wear? Tell me in English.",
+							"lang": "en"
+						},
+						{
+							"clip": "2b7086b3bc209b04",
+							"text": "أَخويا لِبَس جاكيت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أخويا لبس جاكيت",
+						"arabicTashkeel": "أَخويا لِبَس جاكيت",
+						"transliteration": "akhooya libas jaakeet",
+						"english": "my brother wore a jacket"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "أخويا لبس جاكيت",
+							"arabicTashkeel": "أَخويا لِبَس جاكيت",
+							"transliteration": "akhooya libas jaakeet",
+							"english": "my brother wore a jacket"
+						},
+						"accept": [
+							"a jacket",
+							"jacket",
+							"he wore a jacket",
+							"my brother wore a jacket"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2b7086b3bc209b04",
+							"text": "أَخويا لِبَس جاكيت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fc0e54810926850a",
+							"text": "أَخويا لِبَس جاكيت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9d8b3f2557d42a38",
+							"text": "It means: my brother wore a jacket.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Saif wants to help",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "ad0611513d68e008",
+							"text": "This is Saif. He works in the shop, and he'd like you to leave with a lot of bags.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "9faa3d89cc69bcca",
+							"text": "دا تْدَوِّر عَلى شي؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Saif",
+					"phrase": {
+						"arabic": "دا تدور على شي؟",
+						"arabicTashkeel": "دا تْدَوِّر عَلى شي؟",
+						"transliteration": "da-tdawwir 3ala shi?",
+						"english": "are you looking for something? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "23723c11fa85198e",
+							"text": "Tell him you want to buy clothes.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أريد أشتري ملابس",
+						"arabicTashkeel": "أَريد أَشْتِري مَلابِس",
+						"transliteration": "areed ashtiri malaabis",
+						"english": "I want to buy clothes"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أريد أشتري ملابس",
+							"arabicTashkeel": "أَريد أَشْتِري مَلابِس",
+							"transliteration": "areed ashtiri malaabis",
+							"english": "I want to buy clothes"
+						},
+						"accept": [
+							"أريد أشتري ملابس",
+							"اريد اشتري ملابس"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b9def258cb2ddd51",
+							"text": "أَريد أَشْتِري مَلابِس",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "69f9111692da1fa4",
+							"text": "أَريد أَشْتِري مَلابِس",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0990c8fb64e297bb",
+							"text": "It means: I want to buy clothes.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "678057612385616d",
+								"text": "أَريد",
+								"lang": "ar"
+							},
+							{
+								"clip": "a927e11d30d1543c",
+								"text": "أَشْتِري",
+								"lang": "ar"
+							},
+							{
+								"clip": "da6690b6623c4ff6",
+								"text": "مَلابِس",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "090cad6813e05af0",
+								"text": "I want to buy, clothes.",
+								"lang": "en"
+							},
+							{
+								"clip": "0bf13fb409d8e72e",
+								"text": "أَريد أَشْتِري",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8bca221abc5de53c",
+							"text": "عِنْدَك عِرِس؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Saif",
+					"phrase": {
+						"arabic": "عندك عرس؟",
+						"arabicTashkeel": "عِنْدَك عِرِس؟",
+						"transliteration": "3indak 3iris?",
+						"english": "do you have a wedding? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8447c02e966a822a",
+							"text": "Yes. Ask for a jacket and shoes.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أريد جاكيت وقندرة",
+						"arabicTashkeel": "أَريد جاكيت وْقُنْدَرَة",
+						"transliteration": "areed jaakeet w-qundara",
+						"english": "I want a jacket and shoes"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أريد جاكيت وقندرة",
+							"arabicTashkeel": "أَريد جاكيت وْقُنْدَرَة",
+							"transliteration": "areed jaakeet w-qundara",
+							"english": "I want a jacket and shoes"
+						},
+						"accept": [
+							"أريد جاكيت وقندرة",
+							"اريد جاكيت وقندرة",
+							"اريد جاكيت وقندره",
+							"اريد جاكيت وكندرة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b1bcf6bd26cfe206",
+							"text": "أَريد جاكيت وْقُنْدَرَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "dd4767682883de3b",
+							"text": "أَريد جاكيت وْقُنْدَرَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6b5506e06502d2bd",
+							"text": "It means: I want a jacket and shoes.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "678057612385616d",
+								"text": "أَريد",
+								"lang": "ar"
+							},
+							{
+								"clip": "a37af7cc55cb6c1b",
+								"text": "جاكيت",
+								"lang": "ar"
+							},
+							{
+								"clip": "1972638182d36668",
+								"text": "وْقُنْدَرَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "15207c962b1627e2",
+								"text": "I want, a jacket, and, shoes.",
+								"lang": "en"
+							},
+							{
+								"clip": "dd4767682883de3b",
+								"text": "أَريد جاكيت وْقُنْدَرَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2f4a3144b327d9e1",
+							"text": "وْنَعال لِلْمَسْبَح؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Saif",
+					"phrase": {
+						"arabic": "ونعال للمسبح؟",
+						"arabicTashkeel": "وْنَعال لِلْمَسْبَح؟",
+						"transliteration": "w-na3aal lil-masba7?",
+						"english": "and sandals for the pool?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "dd59579ddd35b098",
+							"text": "Sandals, at a wedding? Say you don't want sandals.",
+							"lang": "en"
+						},
+						{
+							"clip": "8036c3d879888e71",
+							"text": "ما أَريد نَعال",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما أريد نعال",
+						"arabicTashkeel": "ما أَريد نَعال",
+						"transliteration": "ma areed na3aal",
+						"english": "I don't want sandals"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما أريد نعال",
+							"arabicTashkeel": "ما أَريد نَعال",
+							"transliteration": "ma areed na3aal",
+							"english": "I don't want sandals"
+						},
+						"accept": [
+							"ما أريد نعال",
+							"ما اريد نعال",
+							"ماريد نعال"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "8036c3d879888e71",
+							"text": "ما أَريد نَعال",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6aa57c3bc30ab2e0",
+							"text": "ما أَريد نَعال",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b9382639557c2072",
+							"text": "It means: I don't want sandals.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b0136045b49f3571",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "678057612385616d",
+								"text": "أَريد",
+								"lang": "ar"
+							},
+							{
+								"clip": "a62d107a22d7840c",
+								"text": "نَعال",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f5a85cf47af14dd0",
+								"text": "I don't want, and then, sandals.",
+								"lang": "en"
+							},
+							{
+								"clip": "6aa57c3bc30ab2e0",
+								"text": "ما أَريد نَعال",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d6b411dadaf47ab9",
+							"text": "وْشَفْقَة لِلشَّمِس؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Saif",
+					"phrase": {
+						"arabic": "وشفقة للشمس؟",
+						"arabicTashkeel": "وْشَفْقَة لِلشَّمِس؟",
+						"transliteration": "w-shafqa lish-shamis?",
+						"english": "and a cap for the sun?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8653032b54febc80",
+							"text": "He won't give up. Say, no, I don't want it.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "لا ما أريد",
+						"arabicTashkeel": "لا ما أَريد",
+						"transliteration": "la, ma areed",
+						"english": "no, I don't want it"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لا ما أريد",
+							"arabicTashkeel": "لا ما أَريد",
+							"transliteration": "la, ma areed",
+							"english": "no, I don't want it"
+						},
+						"accept": [
+							"لا ما أريد",
+							"لا ما اريد",
+							"لا ماريد",
+							"ما اريد"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "2cbc2b2d1ccc9760",
+							"text": "لا ما أَريد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ba4a60e2d97947a6",
+							"text": "لا ما أَريد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ae58ac7490b62247",
+							"text": "It means: no, I don't want it.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "505b3c787391e516",
+								"text": "لا",
+								"lang": "ar"
+							},
+							{
+								"clip": "b0136045b49f3571",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "678057612385616d",
+								"text": "أَريد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c5f0a2325ca12731",
+								"text": "No. And then, I don't want.",
+								"lang": "en"
+							},
+							{
+								"clip": "ba4a60e2d97947a6",
+								"text": "لا ما أَريد",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9ea46960de6b577e",
+							"text": "مَبْروك",
+							"lang": "ar"
+						}
+					],
+					"who": "Saif",
+					"phrase": {
+						"arabic": "مبروك",
+						"arabicTashkeel": "مَبْروك",
+						"transliteration": "mabrook",
+						"english": "congratulations"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5bb228040cafca79",
+							"text": "That means congratulations. You'll hear it for weddings and babies, and also for a new pair of shoes.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Shopping with Saif",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "93c96254c1d2b431",
+							"text": "The wedding is getting closer, and Saif has just seen you come back in.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "6ac1c2dd7558262f",
+							"text": "You have two goals. Tell him which clothes you need. And when he offers you too much, say what you don't want. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're shopping in a clothes shop in a mall in Baghdad before a wedding. The shop assistant wants to sell you everything.",
+				"studentRole": "a shopper with a wedding next week",
+				"otherRole": "Saif, an enthusiastic shop assistant",
+				"partner": "Saif",
+				"partnerGender": "m",
+				"goalEnglish": "Buy the clothes you need for the wedding.",
+				"missions": [
+					{
+						"text": "Say you want to buy clothes",
+						"phrase": {
+							"arabic": "أريد أشتري ملابس",
+							"arabicTashkeel": "أَريد أَشْتِري مَلابِس",
+							"transliteration": "areed ashtiri malaabis",
+							"english": "I want to buy clothes"
+						},
+						"hint": {
+							"clip": "b9def258cb2ddd51",
+							"text": "أَريد أَشْتِري مَلابِس",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say which clothes you need",
+						"phrase": {
+							"arabic": "أريد جاكيت وقندرة",
+							"arabicTashkeel": "أَريد جاكيت وْقُنْدَرَة",
+							"transliteration": "areed jaakeet w-qundara",
+							"english": "I want a jacket and shoes"
+						},
+						"hint": {
+							"clip": "b1bcf6bd26cfe206",
+							"text": "أَريد جاكيت وْقُنْدَرَة",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say what you don't want",
+						"phrase": {
+							"arabic": "لا ما أريد",
+							"arabicTashkeel": "لا ما أَريد",
+							"transliteration": "la, ma areed",
+							"english": "no, I don't want it"
+						},
+						"hint": {
+							"clip": "2cbc2b2d1ccc9760",
+							"text": "لا ما أَريد",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

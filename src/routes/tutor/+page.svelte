@@ -16,6 +16,10 @@
 	import MessageBubble from '$lib/components/tutor/ConversationMessage.svelte';
 	import DiacriticsToggle from '$lib/components/DiacriticsToggle.svelte';
 	import TutorAbout from '$lib/components/tutor/TutorAbout.svelte';
+	import VoiceScenario from '$lib/components/tutor/VoiceScenario.svelte';
+	import type { GuidedScript } from '$lib/guided/types';
+	import type { ChatLine } from '$lib/guided/runner';
+	import { arabicFor } from '$lib/stores/tashkeel.svelte';
 	import PaywallModal from '$lib/components/PaywallModal.svelte';
 	import Modal from '$lib/components/Modal.svelte';
 	import DialectComparisonModal from '$lib/components/dialect-shared/sentences/DialectComparisonModal.svelte';
@@ -143,20 +147,7 @@
 
 		freeStepsUsed = Number(localStorage.getItem(FREE_TRIAL_KEY)) || 0;
 
-		// Preload the beginner scenario for a first-time visitor (typically landing
-		// here from search) so there is something to practice straight away instead
-		// of an empty conversation they can't use.
-		if (
-			!hasActiveSubscription &&
-			freeStepsUsed < FREE_TRIAL_STEPS &&
-			conversation.length === 0 &&
-			!activeScenarioContext
-		) {
-			const intro = TUTOR_SCENARIOS.find((s) => s.id === 'introducing-yourself');
-			if (intro?.dialogs[selectedDialect]) {
-				startScenario(intro);
-			}
-		}
+		freeScenario = localStorage.getItem(FREE_SCENARIO_KEY);
 	});
 
 	const dialectOptions = [
@@ -234,6 +225,7 @@
 	// Scenario picker state (beginner conversation starters)
 	interface HintData {
 		arabic: string;
+		arabicTashkeel?: string;
 		transliteration: string;
 		english: string;
 	}
@@ -281,6 +273,7 @@
 	// having them repeat each one aloud before the roleplay conversation begins.
 	interface ScenarioVocabItem {
 		arabic: string;
+		arabicTashkeel?: string;
 		transliteration: string;
 		english: string;
 		teachingLine: string;
@@ -397,9 +390,66 @@
 		startScenario(scenario);
 	}
 
-	function startScenario(scenario: TutorScenario) {
+	// Scenarios are led by voice wherever one is recorded (npm run build:guided --
+	// --record=<dialect>/scenario-<id>). Custom ones, and chats about a class, use the written flow.
+	const voiceScripts = import.meta.glob<GuidedScript>('../../lib/data/guided/*/scenario-*.json', { import: 'default' });
+	let voiceScenario = $state.raw<{ script: GuidedScript; title: string } | null>(null);
+
+	const voiceScript = (scenario: TutorScenario) =>
+		data.classSession ? undefined : voiceScripts[`../../lib/data/guided/${selectedDialect}/scenario-${scenario.id}.json`];
+
+	// Without a subscription, one voice-led scenario is free from start to finish, and can be
+	// repeated. It counts once they get past its first section, so a look at one doesn't use it up.
+	const FREE_SCENARIO_KEY = 'tutor-free-scenario';
+	let freeScenario = $state<string | null>(null);
+	const introScenario = TUTOR_SCENARIOS.find((s) => s.id === 'introducing-yourself');
+
+	function voiceScenarioStep(section: number) {
+		if (section === 0 || hasActiveSubscription || freeScenario || !voiceScenario) return;
+		const { dialect, topicId } = voiceScenario.script;
+		freeScenario = `${dialect}/${topicId}`;
+		localStorage.setItem(FREE_SCENARIO_KEY, freeScenario);
+	}
+
+	// What was said out loud joins the written conversation, so it's still here afterwards.
+	function closeVoiceScenario(lines: ChatLine[]) {
+		voiceScenario = null;
+		// They got as far as the conversation: the free one is done.
+		if (!hasActiveSubscription && lines.length) {
+			trackEvent('tutor_free_trial_exhausted', { dialect: selectedDialect, format: 'voice' });
+			openPaywallModal();
+		}
+		const now = Date.now();
+		conversation = [
+			...conversation,
+			...lines.map(({ role, ...line }, i): ConversationMessage => ({
+				...line,
+				id: `voice-${now}-${i}`,
+				type: role === 'user' ? 'user' : 'tutor',
+				originalLanguage: 'ar',
+				timestamp: new Date()
+			}))
+		];
+	}
+
+	async function startScenario(scenario: TutorScenario) {
 		const dialog = scenario.dialogs[selectedDialect];
 		if (!dialog) return;
+
+		const loadVoice = voiceScript(scenario);
+		if (loadVoice) {
+			if (!hasActiveSubscription && freeScenario && freeScenario !== `${selectedDialect}/scenario-${scenario.id}`) {
+				openPaywallModal();
+				return;
+			}
+			// If it can't be loaded, the written version still works.
+			const script = await loadVoice().catch(() => null);
+			if (script) {
+				trackEvent('tutor_scenario_started', { scenario_id: scenario.id, dialect: selectedDialect, format: 'voice' });
+				voiceScenario = { script, title: scenario.title };
+				return;
+			}
+		}
 
 		trackEvent('tutor_scenario_started', { scenario_id: scenario.id, dialect: selectedDialect });
 		activeScenarioContext = scenario;
@@ -521,6 +571,7 @@
 			currentHints = [
 				{
 					arabic: firstStudentLine.arabic,
+					arabicTashkeel: firstStudentLine.arabicTashkeel,
 					transliteration: firstStudentLine.transliteration,
 					english: firstStudentLine.english
 				}
@@ -535,6 +586,7 @@
 				id: 'scenario-seed-' + Date.now(),
 				type: 'tutor',
 				arabic: opening.arabic,
+				arabicTashkeel: opening.arabicTashkeel,
 				english: opening.english,
 				transliteration: opening.transliteration,
 				timestamp: new Date()
@@ -542,7 +594,7 @@
 			conversation = [...conversation, seededMsg];
 			if (autoPlayAudio) {
 				setTimeout(() => {
-					playTutorAudio(opening.arabic, selectedDialect, seededMsg.id);
+					playTutorAudio(opening.arabicTashkeel, selectedDialect, seededMsg.id);
 				}, 400);
 			}
 		}
@@ -1172,6 +1224,7 @@
 				id: (Date.now() + 1).toString(),
 				type: 'tutor',
 				arabic: tutorData.arabic,
+				arabicTashkeel: tutorData.arabicTashkeel,
 				english: tutorData.english,
 				transliteration: tutorData.transliteration,
 				wordAlignments: tutorData.wordAlignments || [],
@@ -1186,7 +1239,7 @@
 
 			if (tutorData.arabic && autoPlayAudio) {
 				setTimeout(async () => {
-					await playTutorAudio(tutorData.arabic, selectedDialect, tutorMsg.id);
+					await playTutorAudio(tutorData.arabicTashkeel || tutorData.arabic, selectedDialect, tutorMsg.id);
 				}, 300);
 			}
 		} catch (e) {
@@ -1660,6 +1713,10 @@
 		</div>
 	</div>
 </Modal>
+
+{#if voiceScenario}
+	<VoiceScenario {...voiceScenario} onStep={voiceScenarioStep} onClose={closeVoiceScenario} />
+{/if}
 
 <section class="min-h-screen bg-tile-200">
 	<!-- Compact header: title + dialect picker -->
@@ -2280,12 +2337,12 @@
 											: 'text-4xl'}"
 										dir="rtl"
 									>
-										{currentVocabItem.arabic}
+										{arabicFor(currentVocabItem.arabicTashkeel || currentVocabItem.arabic)}
 									</p>
 									<p class="mb-1 text-lg text-text-200">{currentVocabItem.transliteration}</p>
 									<p class="mb-5 text-sm text-text-200">{currentVocabItem.english}</p>
 									<div class="flex justify-center">
-										<AudioButton variety={selectedVariety} text={currentVocabItem.arabic} dialect={selectedDialect}
+										<AudioButton variety={selectedVariety} text={currentVocabItem.arabicTashkeel || currentVocabItem.arabic} dialect={selectedDialect}
 											>Hear it</AudioButton
 										>
 									</div>
@@ -2381,9 +2438,22 @@
 							<div class="wave-emoji" aria-hidden="true">👋</div>
 							<h3 class="mb-2 text-xl font-bold text-text-300">Start a Conversation</h3>
 							<p class="max-w-md leading-relaxed text-text-200">
-								Pick a beginner scenario below for guided practice, or tap the mic below to start a
-								free conversation with your AI tutor.
+								Pick a beginner scenario below and your tutor will lead you through it out loud, or tap
+								the mic below to start a free conversation with your AI tutor.
 							</p>
+
+							{#if !hasActiveSubscription && !freeScenario && introScenario && voiceScript(introScenario)}
+								<button
+									type="button"
+									onclick={() => startScenario(introScenario)}
+									class="mt-6 min-h-12 rounded-2xl bg-emerald-700 px-6 py-3 text-lg font-bold text-white shadow-md transition-colors hover:bg-emerald-800"
+								>
+									Introduce yourself in Arabic
+								</button>
+								<p class="mt-2 text-sm text-text-200">
+									Your first one is free. You listen and answer out loud, so you'll need your microphone.
+								</p>
+							{/if}
 
 							{#if !data.classSession}
 								<div class="mt-6 w-full max-w-4xl text-left">
@@ -2411,7 +2481,7 @@
 										<h4 class="flex items-center gap-2 text-sm font-bold text-text-300">
 											<span>🎯</span> Beginner Scenarios
 										</h4>
-										<span class="text-xs text-text-200">Tap a card to start guided practice</span>
+										<span class="text-xs text-text-200">Tap a card to start talking</span>
 									</div>
 									<div class="grid grid-cols-1 gap-3 text-left sm:grid-cols-2 lg:grid-cols-3">
 										{#each scenariosForDialect as scenario, si (scenario.id)}
@@ -2487,7 +2557,7 @@
 															class="text-base font-semibold leading-snug text-text-300 sm:text-lg"
 															dir="rtl"
 														>
-															{hint.arabic}
+															{arabicFor(hint.arabicTashkeel || hint.arabic)}
 														</p>
 														<p class="mt-0.5 text-xs italic text-text-200 sm:text-sm">
 															{hint.transliteration}
@@ -2497,7 +2567,7 @@
 													<div class="flex shrink-0 items-center gap-1.5">
 														<AudioButton
 															variety={selectedVariety}
-															text={hint.arabic}
+															text={hint.arabicTashkeel || hint.arabic}
 															dialect={selectedDialect}
 															className="!p-1.5 !rounded-md bg-tile-500 hover:bg-tile-600"
 														/>

@@ -1,0 +1,1644 @@
+{
+	"topicId": "base-a1-u18",
+	"dialect": "fusha",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "I go",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "cd0144adb6f2dcc2",
+							"text": "Today you get your first real verbs, so you can talk about what people do. In Arabic, the person is hidden at the very front of the verb.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "8e17e102dc7a0651",
+							"text": "I go.",
+							"lang": "en"
+						},
+						{
+							"clip": "12ef41c71cfd371a",
+							"text": "أَذْهَبْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أذهب",
+						"arabicTashkeel": "أَذْهَبْ",
+						"transliteration": "adhhab",
+						"english": "I go"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "329344d874633685",
+							"text": "That first A means I.",
+							"lang": "en"
+						},
+						{
+							"clip": "81a5cae10d32a9a3",
+							"text": "أَذْهَبْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أذهب",
+						"arabicTashkeel": "أَذْهَبْ",
+						"transliteration": "adhhab",
+						"english": "I go"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أذهب",
+							"arabicTashkeel": "أَذْهَبْ",
+							"transliteration": "adhhab",
+							"english": "I go"
+						},
+						"accept": [
+							"أذهب",
+							"أنا أذهب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "12ef41c71cfd371a",
+							"text": "أَذْهَبْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "81a5cae10d32a9a3",
+							"text": "أَذْهَبْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "57b599a8c3b40220",
+							"text": "It means: I go.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "8b2906d6587f8ba0",
+								"text": "The TH of this, and then a soft H.",
+								"lang": "en"
+							},
+							{
+								"clip": "81a5cae10d32a9a3",
+								"text": "أَذْهَبْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "37b99f678b7ee537",
+							"text": "You go, to a man. Listen to what happens at the front.",
+							"lang": "en"
+						},
+						{
+							"clip": "93be4f7a1ec3532a",
+							"text": "تَذْهَبْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تذهب",
+						"arabicTashkeel": "تَذْهَبْ",
+						"transliteration": "tadhhab",
+						"english": "you go (to a man), or she goes"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تذهب",
+							"arabicTashkeel": "تَذْهَبْ",
+							"transliteration": "tadhhab",
+							"english": "you go (to a man), or she goes"
+						},
+						"accept": [
+							"تذهب",
+							"أنت تذهب",
+							"هي تذهب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "93be4f7a1ec3532a",
+							"text": "تَذْهَبْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "720adc8c768873d5",
+							"text": "تَذْهَبْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3305bbd92873947c",
+							"text": "It means: you go, to a man, or she goes.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "e3bb648525b92d46",
+								"text": "The same word, starting with a T.",
+								"lang": "en"
+							},
+							{
+								"clip": "720adc8c768873d5",
+								"text": "تَذْهَبْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1639341c40f87cc6",
+							"text": "He goes.",
+							"lang": "en"
+						},
+						{
+							"clip": "1f3b229732b1ef0c",
+							"text": "يَذْهَبْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "يذهب",
+						"arabicTashkeel": "يَذْهَبْ",
+						"transliteration": "yadhhab",
+						"english": "he goes"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يذهب",
+							"arabicTashkeel": "يَذْهَبْ",
+							"transliteration": "yadhhab",
+							"english": "he goes"
+						},
+						"accept": [
+							"يذهب",
+							"هو يذهب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1f3b229732b1ef0c",
+							"text": "يَذْهَبْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5b77cf733b6e1b8c",
+							"text": "يَذْهَبْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1a95cfd6752ce5bb",
+							"text": "It means: he goes.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "a9ca2cd4fff3a728",
+								"text": "The same word, starting with a Y.",
+								"lang": "en"
+							},
+							{
+								"clip": "5b77cf733b6e1b8c",
+								"text": "يَذْهَبْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "edeb67cd41c2070c",
+							"text": "So A for I, T for you, and Y for he. She goes also starts with a T, just like you. That's really most of the system.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "12dbae037cfa93d0",
+							"text": "One extra. When you talk to a woman, there's an ending as well.",
+							"lang": "en"
+						},
+						{
+							"clip": "5baf0dd0f07e42d6",
+							"text": "تَذْهَبِينْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تذهبين",
+						"arabicTashkeel": "تَذْهَبِينْ",
+						"transliteration": "tadhhabīn",
+						"english": "you go (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تذهبين",
+							"arabicTashkeel": "تَذْهَبِينْ",
+							"transliteration": "tadhhabīn",
+							"english": "you go (to a woman)"
+						},
+						"accept": [
+							"تذهبين",
+							"أنت تذهبين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5baf0dd0f07e42d6",
+							"text": "تَذْهَبِينْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4c05ab73f0c654e6",
+							"text": "تَذْهَبِينْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "47b5ea9998bd95ea",
+							"text": "It means: you go, to a woman.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "4e61f4d685f9df33",
+								"text": "A T at the front, and a long ending that rhymes with seen.",
+								"lang": "en"
+							},
+							{
+								"clip": "4c05ab73f0c654e6",
+								"text": "تَذْهَبِينْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Everyday verbs",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c72c19e3b808cbfa",
+							"text": "Let's use the same pattern. I drink.",
+							"lang": "en"
+						},
+						{
+							"clip": "1b0905421ab2a421",
+							"text": "أَشْرَبْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أشرب",
+						"arabicTashkeel": "أَشْرَبْ",
+						"transliteration": "ashrab",
+						"english": "I drink"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أشرب",
+							"arabicTashkeel": "أَشْرَبْ",
+							"transliteration": "ashrab",
+							"english": "I drink"
+						},
+						"accept": [
+							"أشرب",
+							"أنا أشرب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1b0905421ab2a421",
+							"text": "أَشْرَبْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e4c78d0ded382087",
+							"text": "أَشْرَبْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c98564037e7cc275",
+							"text": "It means: I drink.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "81670bd57f77402b",
+								"text": "Two beats, starting with A for I.",
+								"lang": "en"
+							},
+							{
+								"clip": "e4c78d0ded382087",
+								"text": "أَشْرَبْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a2f1871e14671c3a",
+							"text": "I eat. Here, the A is long.",
+							"lang": "en"
+						},
+						{
+							"clip": "55952984e3c876a0",
+							"text": "آكُلْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "آكل",
+						"arabicTashkeel": "آكُلْ",
+						"transliteration": "ākul",
+						"english": "I eat"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "آكل",
+							"arabicTashkeel": "آكُلْ",
+							"transliteration": "ākul",
+							"english": "I eat"
+						},
+						"accept": [
+							"آكل",
+							"أنا آكل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "55952984e3c876a0",
+							"text": "آكُلْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cce32abdaf0149bb",
+							"text": "آكُلْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3475737781a272ec",
+							"text": "It means: I eat.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "8ddd1bbbd0d6ac7e",
+								"text": "A long A, then a short second beat.",
+								"lang": "en"
+							},
+							{
+								"clip": "cce32abdaf0149bb",
+								"text": "آكُلْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "20718db438efeb54",
+							"text": "I write. Do you hear the letters from the word for book?",
+							"lang": "en"
+						},
+						{
+							"clip": "b0f0b9d071f7d36e",
+							"text": "أَكْتُبْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أكتب",
+						"arabicTashkeel": "أَكْتُبْ",
+						"transliteration": "aktub",
+						"english": "I write"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أكتب",
+							"arabicTashkeel": "أَكْتُبْ",
+							"transliteration": "aktub",
+							"english": "I write"
+						},
+						"accept": [
+							"أكتب",
+							"أنا أكتب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b0f0b9d071f7d36e",
+							"text": "أَكْتُبْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "88d60c43e5ef352b",
+							"text": "أَكْتُبْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4584ef5a93d526dc",
+							"text": "It means: I write.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "4221e4c4c32f85a9",
+								"text": "A, then K and T close together.",
+								"lang": "en"
+							},
+							{
+								"clip": "88d60c43e5ef352b",
+								"text": "أَكْتُبْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5484d148554cdf45",
+							"text": "And I read.",
+							"lang": "en"
+						},
+						{
+							"clip": "a4a93a73680a2d29",
+							"text": "أَقْرَأْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أقرأ",
+						"arabicTashkeel": "أَقْرَأْ",
+						"transliteration": "aqraʾ",
+						"english": "I read"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أقرأ",
+							"arabicTashkeel": "أَقْرَأْ",
+							"transliteration": "aqraʾ",
+							"english": "I read"
+						},
+						"accept": [
+							"أقرأ",
+							"أنا أقرأ"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a4a93a73680a2d29",
+							"text": "أَقْرَأْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "21aeec2678582561",
+							"text": "أَقْرَأْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5697dd4a9bef5eb0",
+							"text": "It means: I read.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "de313edab41fe636",
+								"text": "The deep K is in the middle, and it ends with a little catch.",
+								"lang": "en"
+							},
+							{
+								"clip": "21aeec2678582561",
+								"text": "أَقْرَأْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "He writes, she reads",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c35488960e945d02",
+							"text": "Now you can build these yourself. I write is",
+							"lang": "en"
+						},
+						{
+							"clip": "b0f0b9d071f7d36e",
+							"text": "أَكْتُبْ",
+							"lang": "ar"
+						},
+						{
+							"clip": "154489ceea1418aa",
+							"text": "So how would you say he writes?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "يكتب",
+						"arabicTashkeel": "يَكْتُبْ",
+						"transliteration": "yaktub",
+						"english": "he writes"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يكتب",
+							"arabicTashkeel": "يَكْتُبْ",
+							"transliteration": "yaktub",
+							"english": "he writes"
+						},
+						"accept": [
+							"يكتب",
+							"هو يكتب"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "d7d139c21724e7e6",
+							"text": "يَكْتُبْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3965d1125a6b29a1",
+							"text": "يَكْتُبْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d8e2b6f905456324",
+							"text": "It means: he writes.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "976fb145b5d79673",
+								"text": "Put a Y at the front.",
+								"lang": "en"
+							},
+							{
+								"clip": "3965d1125a6b29a1",
+								"text": "يَكْتُبْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "03bcbac80de8a31f",
+							"text": "And I read is",
+							"lang": "en"
+						},
+						{
+							"clip": "a4a93a73680a2d29",
+							"text": "أَقْرَأْ",
+							"lang": "ar"
+						},
+						{
+							"clip": "f39058ad810ec8c2",
+							"text": "How would you say she reads? Start with the word for she.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "هي تقرأ",
+						"arabicTashkeel": "هِيَ تَقْرَأْ",
+						"transliteration": "hiya taqraʾ",
+						"english": "she reads"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هي تقرأ",
+							"arabicTashkeel": "هِيَ تَقْرَأْ",
+							"transliteration": "hiya taqraʾ",
+							"english": "she reads"
+						},
+						"accept": [
+							"هي تقرأ",
+							"تقرأ"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "c888827967f90475",
+							"text": "هِيَ تَقْرَأْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4e91be0a59dc2540",
+							"text": "هِيَ تَقْرَأْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a598d657a7d7da27",
+							"text": "It means: she reads.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "dc0dd753941a04b0",
+								"text": "هِيَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "ab62020c23b7b850",
+								"text": "تَقْرَأْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "63de533ea99cd916",
+								"text": "She, and then a T at the front of the verb.",
+								"lang": "en"
+							},
+							{
+								"clip": "4e91be0a59dc2540",
+								"text": "هِيَ تَقْرَأْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "I speak, I understand",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "dc04a1b6b338530f",
+							"text": "These two are about you. I speak Arabic.",
+							"lang": "en"
+						},
+						{
+							"clip": "1af4231751d53bf8",
+							"text": "أَتَكَلَّمُ الْعَرَبِيَّةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أتكلم العربية",
+						"arabicTashkeel": "أَتَكَلَّمُ الْعَرَبِيَّةْ",
+						"transliteration": "atakallamu l-ʿarabiyya",
+						"english": "I speak Arabic"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أتكلم العربية",
+							"arabicTashkeel": "أَتَكَلَّمُ الْعَرَبِيَّةْ",
+							"transliteration": "atakallamu l-ʿarabiyya",
+							"english": "I speak Arabic"
+						},
+						"accept": [
+							"أتكلم العربية",
+							"أنا أتكلم العربية",
+							"أتكلم عربي",
+							"أتكلم اللغة العربية",
+							"أتحدث العربية"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1af4231751d53bf8",
+							"text": "أَتَكَلَّمُ الْعَرَبِيَّةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "23f1aa10322aa10e",
+							"text": "أَتَكَلَّمُ الْعَرَبِيَّةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f8ac66c4b737ac22",
+							"text": "It means: I speak Arabic.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "58985e055b4be4b2",
+								"text": "أَتَكَلَّمُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "8eddea24bb67de27",
+								"text": "الْعَرَبِيَّةْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5576adc78f911880",
+								"text": "I speak, with a strong L in the middle, then Arabic.",
+								"lang": "en"
+							},
+							{
+								"clip": "23f1aa10322aa10e",
+								"text": "أَتَكَلَّمُ الْعَرَبِيَّةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7226f473b33ec614",
+							"text": "And it's true, you do. Next, I understand.",
+							"lang": "en"
+						},
+						{
+							"clip": "27410fbd07093191",
+							"text": "أَفْهَمْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أفهم",
+						"arabicTashkeel": "أَفْهَمْ",
+						"transliteration": "afham",
+						"english": "I understand"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أفهم",
+							"arabicTashkeel": "أَفْهَمْ",
+							"transliteration": "afham",
+							"english": "I understand"
+						},
+						"accept": [
+							"أفهم",
+							"أنا أفهم",
+							"نعم أفهم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "27410fbd07093191",
+							"text": "أَفْهَمْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "78360fa4eeed2965",
+							"text": "أَفْهَمْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "94a1b004ad4d8479",
+							"text": "It means: I understand.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "2d2a34cfcb6bc8eb",
+								"text": "Two beats, with a soft H in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "78360fa4eeed2965",
+								"text": "أَفْهَمْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0ed2e9b41200f887",
+							"text": "To make any of these negative, put no in front. So how would you say, I don't understand?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "لا أفهم",
+						"arabicTashkeel": "لَا أَفْهَمْ",
+						"transliteration": "lā afham",
+						"english": "I don't understand"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لا أفهم",
+							"arabicTashkeel": "لَا أَفْهَمْ",
+							"transliteration": "lā afham",
+							"english": "I don't understand"
+						},
+						"accept": [
+							"لا أفهم",
+							"أنا لا أفهم",
+							"لم أفهم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "6581db4f0c052f6d",
+							"text": "لَا أَفْهَمْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ffd43773f3fe4434",
+							"text": "لَا أَفْهَمْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2c50b5039d9d3350",
+							"text": "It means: I don't understand.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e9afd4ceaed054d7",
+								"text": "لَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "27410fbd07093191",
+								"text": "أَفْهَمْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e3633efed9a082da",
+								"text": "No, and then I understand.",
+								"lang": "en"
+							},
+							{
+								"clip": "ffd43773f3fe4434",
+								"text": "لَا أَفْهَمْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Every day",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "f23d3ec2a4afdaad",
+							"text": "I drink coffee.",
+							"lang": "en"
+						},
+						{
+							"clip": "1d681ead6c42f00e",
+							"text": "أَشْرَبُ الْقَهْوَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أشرب القهوة",
+						"arabicTashkeel": "أَشْرَبُ الْقَهْوَةْ",
+						"transliteration": "ashrabu l-qahwa",
+						"english": "I drink coffee"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1f54010aae5a7ac8",
+							"text": "When more words follow, the verb links to them with a small OO sound.",
+							"lang": "en"
+						},
+						{
+							"clip": "a4de77d201fafab6",
+							"text": "أَشْرَبُ الْقَهْوَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أشرب القهوة",
+						"arabicTashkeel": "أَشْرَبُ الْقَهْوَةْ",
+						"transliteration": "ashrabu l-qahwa",
+						"english": "I drink coffee"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أشرب القهوة",
+							"arabicTashkeel": "أَشْرَبُ الْقَهْوَةْ",
+							"transliteration": "ashrabu l-qahwa",
+							"english": "I drink coffee"
+						},
+						"accept": [
+							"أشرب القهوة",
+							"أنا أشرب القهوة",
+							"أشرب قهوة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1d681ead6c42f00e",
+							"text": "أَشْرَبُ الْقَهْوَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a4de77d201fafab6",
+							"text": "أَشْرَبُ الْقَهْوَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "194cba291a8b1804",
+							"text": "It means: I drink coffee.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "16eb075f014d3bf4",
+								"text": "أَشْرَبُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "4d69a02cabe4f957",
+								"text": "الْقَهْوَةْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "df5b746fc3edecbc",
+								"text": "I drink, the coffee.",
+								"lang": "en"
+							},
+							{
+								"clip": "a4de77d201fafab6",
+								"text": "أَشْرَبُ الْقَهْوَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "81364f1a5ccb397f",
+							"text": "To ask a man what he drinks, say",
+							"lang": "en"
+						},
+						{
+							"clip": "2aa2270aac24a997",
+							"text": "مَاذَا تَشْرَبْ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ماذا تشرب؟",
+						"arabicTashkeel": "مَاذَا تَشْرَبْ؟",
+						"transliteration": "mādhā tashrab?",
+						"english": "what do you drink? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ماذا تشرب؟",
+							"arabicTashkeel": "مَاذَا تَشْرَبْ؟",
+							"transliteration": "mādhā tashrab?",
+							"english": "what do you drink? (to a man)"
+						},
+						"accept": [
+							"ماذا تشرب؟",
+							"ماذا تشرب أنت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2aa2270aac24a997",
+							"text": "مَاذَا تَشْرَبْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7c4c286fd7a53554",
+							"text": "مَاذَا تَشْرَبْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "224abe3bb5b6cfe6",
+							"text": "It means: what do you drink, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8650eeb6d90346f1",
+								"text": "مَاذَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "4e2958f19c306f7b",
+								"text": "تَشْرَبْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "12f21878c23dbf39",
+								"text": "What, then you drink.",
+								"lang": "en"
+							},
+							{
+								"clip": "7c4c286fd7a53554",
+								"text": "مَاذَا تَشْرَبْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7039718bab180e86",
+							"text": "And a bigger question. What do you do every day?",
+							"lang": "en"
+						},
+						{
+							"clip": "979803b85bc5ce65",
+							"text": "مَاذَا تَفْعَلُ كُلَّ يَوْمْ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ماذا تفعل كل يوم؟",
+						"arabicTashkeel": "مَاذَا تَفْعَلُ كُلَّ يَوْمْ؟",
+						"transliteration": "mādhā tafʿalu kulla yawm?",
+						"english": "what do you do every day? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ماذا تفعل كل يوم؟",
+							"arabicTashkeel": "مَاذَا تَفْعَلُ كُلَّ يَوْمْ؟",
+							"transliteration": "mādhā tafʿalu kulla yawm?",
+							"english": "what do you do every day? (to a man)"
+						},
+						"accept": [
+							"ماذا تفعل كل يوم؟",
+							"ماذا تفعل",
+							"ماذا تعمل كل يوم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "979803b85bc5ce65",
+							"text": "مَاذَا تَفْعَلُ كُلَّ يَوْمْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "54d8f28324b3bb5b",
+							"text": "مَاذَا تَفْعَلُ كُلَّ يَوْمْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4f7e6ec822385328",
+							"text": "It means: what do you do every day, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8650eeb6d90346f1",
+								"text": "مَاذَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "06cb5d0ff758bd0a",
+								"text": "تَفْعَلُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "c3f593c48cf357c4",
+								"text": "كُلَّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "d641a713187169ed",
+								"text": "يَوْمْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "97d1f2ec989eddab",
+								"text": "What, you do, every, day.",
+								"lang": "en"
+							},
+							{
+								"clip": "54d8f28324b3bb5b",
+								"text": "مَاذَا تَفْعَلُ كُلَّ يَوْمْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Lunch with Karim",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "a914a6c8d65690af",
+							"text": "You and Karim are having lunch, and you'd like to know more about his life here. Ask him what he does every day.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ماذا تفعل كل يوم؟",
+						"arabicTashkeel": "مَاذَا تَفْعَلُ كُلَّ يَوْمْ؟",
+						"transliteration": "mādhā tafʿalu kulla yawm?",
+						"english": "what do you do every day? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ماذا تفعل كل يوم؟",
+							"arabicTashkeel": "مَاذَا تَفْعَلُ كُلَّ يَوْمْ؟",
+							"transliteration": "mādhā tafʿalu kulla yawm?",
+							"english": "what do you do every day? (to a man)"
+						},
+						"accept": [
+							"ماذا تفعل كل يوم؟",
+							"ماذا تفعل",
+							"ماذا تعمل كل يوم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "979803b85bc5ce65",
+							"text": "مَاذَا تَفْعَلُ كُلَّ يَوْمْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "54d8f28324b3bb5b",
+							"text": "مَاذَا تَفْعَلُ كُلَّ يَوْمْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4f7e6ec822385328",
+							"text": "It means: what do you do every day, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8650eeb6d90346f1",
+								"text": "مَاذَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "06cb5d0ff758bd0a",
+								"text": "تَفْعَلُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "c3f593c48cf357c4",
+								"text": "كُلَّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "d641a713187169ed",
+								"text": "يَوْمْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "97d1f2ec989eddab",
+								"text": "What, you do, every, day.",
+								"lang": "en"
+							},
+							{
+								"clip": "54d8f28324b3bb5b",
+								"text": "مَاذَا تَفْعَلُ كُلَّ يَوْمْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c333552e7a5fb373",
+							"text": "أَذْهَبُ إِلَى الْمَكْتَبَةْ",
+							"lang": "ar"
+						}
+					],
+					"who": "Karim",
+					"phrase": {
+						"arabic": "أذهب إلى المكتبة",
+						"arabicTashkeel": "أَذْهَبُ إِلَى الْمَكْتَبَةْ",
+						"transliteration": "adhhabu ila l-maktaba",
+						"english": "I go to the library"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3d588487b7973636",
+							"text": "The last word is a relative of book and write. Where does he go, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أذهب إلى المكتبة",
+						"arabicTashkeel": "أَذْهَبُ إِلَى الْمَكْتَبَةْ",
+						"transliteration": "adhhabu ila l-maktaba",
+						"english": "I go to the library"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "أذهب إلى المكتبة",
+							"arabicTashkeel": "أَذْهَبُ إِلَى الْمَكْتَبَةْ",
+							"transliteration": "adhhabu ila l-maktaba",
+							"english": "I go to the library"
+						},
+						"accept": [
+							"library",
+							"the library",
+							"to the library",
+							"he goes to the library",
+							"i go to the library"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f3ff00e54facf34f",
+							"text": "أَذْهَبُ إِلَى الْمَكْتَبَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "adec6ddbcb81f7f1",
+							"text": "أَذْهَبُ إِلَى الْمَكْتَبَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "626e27cfa0a107c0",
+							"text": "It means: I go to the library.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0b6c897bb2f4774f",
+							"text": "أَكْتُبُ إِلَى أُمِّي",
+							"lang": "ar"
+						}
+					],
+					"who": "Karim",
+					"phrase": {
+						"arabic": "أكتب إلى أمي",
+						"arabicTashkeel": "أَكْتُبُ إِلَى أُمِّي",
+						"transliteration": "aktubu ilā ummī",
+						"english": "I write to my mother"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "84d130002a8c4d2a",
+							"text": "And he writes to his mother. That's sweet. Ask him what he drinks.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ماذا تشرب؟",
+						"arabicTashkeel": "مَاذَا تَشْرَبْ؟",
+						"transliteration": "mādhā tashrab?",
+						"english": "what do you drink? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ماذا تشرب؟",
+							"arabicTashkeel": "مَاذَا تَشْرَبْ؟",
+							"transliteration": "mādhā tashrab?",
+							"english": "what do you drink? (to a man)"
+						},
+						"accept": [
+							"ماذا تشرب؟",
+							"ماذا تشرب أنت"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "2aa2270aac24a997",
+							"text": "مَاذَا تَشْرَبْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7c4c286fd7a53554",
+							"text": "مَاذَا تَشْرَبْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "224abe3bb5b6cfe6",
+							"text": "It means: what do you drink, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8650eeb6d90346f1",
+								"text": "مَاذَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "4e2958f19c306f7b",
+								"text": "تَشْرَبْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8fe579f0f2432354",
+								"text": "What, you drink.",
+								"lang": "en"
+							},
+							{
+								"clip": "7c4c286fd7a53554",
+								"text": "مَاذَا تَشْرَبْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "363a87420687f243",
+							"text": "أَشْرَبُ الشَّايْ",
+							"lang": "ar"
+						}
+					],
+					"who": "Karim",
+					"phrase": {
+						"arabic": "أشرب الشاي",
+						"arabicTashkeel": "أَشْرَبُ الشَّايْ",
+						"transliteration": "ashrabu sh-shāy",
+						"english": "I drink tea"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bcd0ce2c92fa92ec",
+							"text": "He's a tea person. Tell him you drink coffee.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أشرب القهوة",
+						"arabicTashkeel": "أَشْرَبُ الْقَهْوَةْ",
+						"transliteration": "ashrabu l-qahwa",
+						"english": "I drink coffee"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أشرب القهوة",
+							"arabicTashkeel": "أَشْرَبُ الْقَهْوَةْ",
+							"transliteration": "ashrabu l-qahwa",
+							"english": "I drink coffee"
+						},
+						"accept": [
+							"أشرب القهوة",
+							"أنا أشرب القهوة",
+							"أشرب قهوة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "1d681ead6c42f00e",
+							"text": "أَشْرَبُ الْقَهْوَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a4de77d201fafab6",
+							"text": "أَشْرَبُ الْقَهْوَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "194cba291a8b1804",
+							"text": "It means: I drink coffee.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "16eb075f014d3bf4",
+								"text": "أَشْرَبُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "4d69a02cabe4f957",
+								"text": "الْقَهْوَةْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "df5b746fc3edecbc",
+								"text": "I drink, the coffee.",
+								"lang": "en"
+							},
+							{
+								"clip": "a4de77d201fafab6",
+								"text": "أَشْرَبُ الْقَهْوَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "120411e897c67e33",
+							"text": "هَلْ تَفْهَمْ؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Karim",
+					"phrase": {
+						"arabic": "هل تفهم؟",
+						"arabicTashkeel": "هَلْ تَفْهَمْ؟",
+						"transliteration": "hal tafham?",
+						"english": "do you understand? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ab2e67993d2e3a32",
+							"text": "He just wants to make sure you're following. Tell him you understand.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أفهم",
+						"arabicTashkeel": "أَفْهَمْ",
+						"transliteration": "afham",
+						"english": "I understand"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أفهم",
+							"arabicTashkeel": "أَفْهَمْ",
+							"transliteration": "afham",
+							"english": "I understand"
+						},
+						"accept": [
+							"أفهم",
+							"أنا أفهم",
+							"نعم أفهم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "27410fbd07093191",
+							"text": "أَفْهَمْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "78360fa4eeed2965",
+							"text": "أَفْهَمْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "94a1b004ad4d8479",
+							"text": "It means: I understand.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "5620e2d6a9e5d4ae",
+								"text": "It starts with A, for I.",
+								"lang": "en"
+							},
+							{
+								"clip": "78360fa4eeed2965",
+								"text": "أَفْهَمْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your conversation with Karim",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "9c98ee80028566d6",
+							"text": "The coffee has arrived, and so has the tea. Tell Karim about your own days.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "b99d407a9e27b3ac",
+							"text": "You have three goals. Say something you do, ask him what he drinks, and say if you understand him. If you get stuck, just say \"help\".",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "Karim and the student are having lunch and talking about what they do every day. Karim goes to the library every day, drinks a lot of tea and writes letters to his mother. Karim speaks natural spoken Fusha: short, simple sentences, no dialect, and no case endings at the end of a phrase.",
+				"studentRole": "a student talking about everyday life",
+				"otherRole": "Karim, a classmate from Tunis",
+				"partner": "Karim",
+				"partnerGender": "m",
+				"goalEnglish": "Say something you do, ask Karim what he drinks or does, and say you understand or don't understand.",
+				"missions": [
+					{
+						"text": "Say something you do",
+						"phrase": {
+							"arabic": "أذهب إلى المدرسة",
+							"arabicTashkeel": "أَذْهَبُ إِلَى الْمَدْرَسَةْ",
+							"transliteration": "adhhabu ila l-madrasa",
+							"english": "I go to school"
+						},
+						"hint": {
+							"clip": "0c66e8ce7f45b009",
+							"text": "أَذْهَبُ إِلَى الْمَدْرَسَةْ",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask what he drinks",
+						"phrase": {
+							"arabic": "ماذا تشرب؟",
+							"arabicTashkeel": "مَاذَا تَشْرَبْ؟",
+							"transliteration": "mādhā tashrab?",
+							"english": "what do you drink? (to a man)"
+						},
+						"hint": {
+							"clip": "2aa2270aac24a997",
+							"text": "مَاذَا تَشْرَبْ؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say if you understand",
+						"phrase": {
+							"arabic": "أفهم",
+							"arabicTashkeel": "أَفْهَمْ",
+							"transliteration": "afham",
+							"english": "I understand"
+						},
+						"hint": {
+							"clip": "27410fbd07093191",
+							"text": "أَفْهَمْ",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

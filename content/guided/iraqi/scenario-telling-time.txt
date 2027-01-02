@@ -1,0 +1,37 @@
+# The tutor page's "telling time" scenario, led by voice. Its brief is scenario-telling-time.json, next to this file.
+@partner Ahmed | m
+
+@phrase timeq | شْكَد السّاعَة؟ | shgadd is-saa3a? | what time is it? | شكد الساعة ; الساعة بيش ; بيش الساعة ; شقد الساعة ; اشكد الساعة
+@phrase three | السّاعَة ثْلاثَة | is-saa3a thlaatha | it's three o'clock | الساعة ثلاثة ; ثلاثة ; الساعة 3 ; 3 ; 3:00 ; الساعة 3:00
+@phrase seven | أَقْعَد بِالسَّبْعَة | ag3ad bis-sab3a | I wake up at seven | اقعد بالسبعة ; اكعد بالسبعة ; أقعد الساعة سبعة ; أقعد الساعة 7
+
+@section What you'll need
+T: You're at a bus stop in Baghdad, and you don't know how long you've been waiting. Let's get you ready to talk about the time. Then you'll chat with someone.
+T: This asks what time it is. {timeq}
+YOU: timeq
+HELP: Listen once more, slowly. {timeq:slow}
+T: And this is three o'clock. {three}
+YOU: three
+HELP: Here it is again, slowly. {three:slow}
+
+@section Your day
+T: Now say when you do something. This means, I wake up at seven. {seven}
+YOU: seven
+HELP: I wake up, then, at seven. {seven:slow}
+T: Let's try it. Someone at the bus stop turns to you. Listen.
+M: {timeq}
+T: He wants to know the time. It's three o'clock. Tell him.
+YOU: three recall
+HELP: It's three o'clock. {three:slow}
+T: Now tell him when you wake up. It's seven.
+YOU: seven recall
+HELP: I wake up at seven. {seven:slow}
+T: And ask him for the time.
+YOU: timeq recall
+HELP: What time is it? {timeq:slow}
+
+@section At the bus stop
+T: Now it's the real thing. His name is Ahmed, and you talk to him in your own words. Ask him the time, tell him a time, and say what you do at some point in your day. If you get stuck, say, help. Here he is.
+@mission timeq | Ask what time it is
+@mission three | Say the time
+@mission seven | Say what you do at a time of day

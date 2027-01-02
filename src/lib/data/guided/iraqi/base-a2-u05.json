@@ -1,0 +1,1818 @@
+{
+	"topicId": "base-a2-u05",
+	"dialect": "iraqi",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Do you like sport?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c53b5ae3510d39a5",
+							"text": "Your colleague Hasan does every sport there is, and he'd love some company. Sport.",
+							"lang": "en"
+						},
+						{
+							"clip": "3ba930427bce0a09",
+							"text": "رِياضَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "رياضة",
+						"arabicTashkeel": "رِياضَة",
+						"transliteration": "riyaadha",
+						"english": "sport"
+					},
+					"note": {
+						"letter": "ض",
+						"text": "A dark version of the th in \"this\""
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "رياضة",
+							"arabicTashkeel": "رِياضَة",
+							"transliteration": "riyaadha",
+							"english": "sport"
+						},
+						"accept": [
+							"رياضة",
+							"رياضة",
+							"رياضه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3ba930427bce0a09",
+							"text": "رِياضَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7cf7ab3217fb9a83",
+							"text": "رِياضَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4a6652cd4fb16403",
+							"text": "It means: sport.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "27af0af6a13a570e",
+								"text": "End with that dark TH and an open A.",
+								"lang": "en"
+							},
+							{
+								"clip": "7cf7ab3217fb9a83",
+								"text": "رِياضَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a10dc979ff9f40c2",
+							"text": "I love sport.",
+							"lang": "en"
+						},
+						{
+							"clip": "bcdbf0aa488df109",
+							"text": "أَحِبّ الرِّياضَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أحب الرياضة",
+						"arabicTashkeel": "أَحِبّ الرِّياضَة",
+						"transliteration": "a7ibb ir-riyaadha",
+						"english": "I love sport"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أحب الرياضة",
+							"arabicTashkeel": "أَحِبّ الرِّياضَة",
+							"transliteration": "a7ibb ir-riyaadha",
+							"english": "I love sport"
+						},
+						"accept": [
+							"أحب الرياضة",
+							"احب الرياضة",
+							"احب الرياضه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "bcdbf0aa488df109",
+							"text": "أَحِبّ الرِّياضَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e3317c90dc5c3b2a",
+							"text": "أَحِبّ الرِّياضَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9a00a6ba735e02bd",
+							"text": "It means: I love sport.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d3ce4c87ed4648d4",
+								"text": "أَحِبّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "54b8df19b802a977",
+								"text": "الرِّياضَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "2127f72c89c0881d",
+								"text": "I love, and then, the sport.",
+								"lang": "en"
+							},
+							{
+								"clip": "e3317c90dc5c3b2a",
+								"text": "أَحِبّ الرِّياضَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e6571e6950d853c2",
+							"text": "Football. Iraqis just call it, ball.",
+							"lang": "en"
+						},
+						{
+							"clip": "f58c00294689b4b9",
+							"text": "طوبَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "طوبة",
+						"arabicTashkeel": "طوبَة",
+						"transliteration": "tooba",
+						"english": "football"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "طوبة",
+							"arabicTashkeel": "طوبَة",
+							"transliteration": "tooba",
+							"english": "football"
+						},
+						"accept": [
+							"طوبة",
+							"طوبة",
+							"طوبه",
+							"كرة قدم",
+							"كرة القدم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f58c00294689b4b9",
+							"text": "طوبَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e9566b3484e19c21",
+							"text": "طوبَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0ca811f35fe40f7b",
+							"text": "It means: football.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1a8b2adcfba74f38",
+							"text": "Iraq is football crazy. In 2007 the national team won the Asian Cup, and people still remember where they were that night.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "More sports",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "927c34f6eb0a6597",
+							"text": "Swimming.",
+							"lang": "en"
+						},
+						{
+							"clip": "15e761be1794b8e9",
+							"text": "سِباحَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "سباحة",
+						"arabicTashkeel": "سِباحَة",
+						"transliteration": "sibaa7a",
+						"english": "swimming"
+					},
+					"note": {
+						"letter": "ح",
+						"text": "A strong, breathy h"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "سباحة",
+							"arabicTashkeel": "سِباحَة",
+							"transliteration": "sibaa7a",
+							"english": "swimming"
+						},
+						"accept": [
+							"سباحة",
+							"سباحة",
+							"سباحه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "15e761be1794b8e9",
+							"text": "سِباحَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "35173f9437a0a453",
+							"text": "سِباحَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ff428e422981e590",
+							"text": "It means: swimming.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "54a38fc9f11adb1b",
+							"text": "Running.",
+							"lang": "en"
+						},
+						{
+							"clip": "1443d25ac1e76e57",
+							"text": "رَكُض",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ركض",
+						"arabicTashkeel": "رَكُض",
+						"transliteration": "rakudh",
+						"english": "running"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ركض",
+							"arabicTashkeel": "رَكُض",
+							"transliteration": "rakudh",
+							"english": "running"
+						},
+						"accept": [
+							"ركض",
+							"ركض"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1443d25ac1e76e57",
+							"text": "رَكُض",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cca7fd77ebfd513f",
+							"text": "رَكُض",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "78b5679f1ff27523",
+							"text": "It means: running.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "a39012a8969ccbf1",
+								"text": "It ends with that dark TH.",
+								"lang": "en"
+							},
+							{
+								"clip": "cca7fd77ebfd513f",
+								"text": "رَكُض",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ef869aa46f550a05",
+							"text": "Basketball. Arabic calls it, the ball of the basket.",
+							"lang": "en"
+						},
+						{
+							"clip": "e0943fcdce7c63b8",
+							"text": "كُرِة سَلَّة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كرة سلة",
+						"arabicTashkeel": "كُرِة سَلَّة",
+						"transliteration": "kurat salla",
+						"english": "basketball"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كرة سلة",
+							"arabicTashkeel": "كُرِة سَلَّة",
+							"transliteration": "kurat salla",
+							"english": "basketball"
+						},
+						"accept": [
+							"كرة سلة",
+							"كرة سلة",
+							"كرة السلة",
+							"كره سله"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e0943fcdce7c63b8",
+							"text": "كُرِة سَلَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5db5e60866e20641",
+							"text": "كُرِة سَلَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5016e7df57d81706",
+							"text": "It means: basketball.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ba83cdaee91b1bdd",
+								"text": "كُرِة",
+								"lang": "ar"
+							},
+							{
+								"clip": "a9f5f28a4484a6ea",
+								"text": "سَلَّة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "20b60760e6120cbe",
+								"text": "Ball, and then basket.",
+								"lang": "en"
+							},
+							{
+								"clip": "5db5e60866e20641",
+								"text": "كُرِة سَلَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7fba3da19b942143",
+							"text": "Which sport is this, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "1443d25ac1e76e57",
+							"text": "رَكُض",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ركض",
+						"arabicTashkeel": "رَكُض",
+						"transliteration": "rakudh",
+						"english": "running"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "ركض",
+							"arabicTashkeel": "رَكُض",
+							"transliteration": "rakudh",
+							"english": "running"
+						},
+						"accept": [
+							"running",
+							"run",
+							"jogging"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1443d25ac1e76e57",
+							"text": "رَكُض",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cca7fd77ebfd513f",
+							"text": "رَكُض",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "78b5679f1ff27523",
+							"text": "It means: running.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "I play",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "2c0a3d0a9337fa0f",
+							"text": "I play.",
+							"lang": "en"
+						},
+						{
+							"clip": "3e751a19030143ca",
+							"text": "أَلْعَب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ألعب",
+						"arabicTashkeel": "أَلْعَب",
+						"transliteration": "al3ab",
+						"english": "I play"
+					},
+					"note": {
+						"letter": "ع",
+						"text": "Squeeze low in your throat, in the middle"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ألعب",
+							"arabicTashkeel": "أَلْعَب",
+							"transliteration": "al3ab",
+							"english": "I play"
+						},
+						"accept": [
+							"ألعب",
+							"العب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3e751a19030143ca",
+							"text": "أَلْعَب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8c1d6b4141d53fe4",
+							"text": "أَلْعَب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d6cfa416dae46e19",
+							"text": "It means: I play.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "6f4e0a890f2504dc",
+								"text": "A squeeze right after the L.",
+								"lang": "en"
+							},
+							{
+								"clip": "8c1d6b4141d53fe4",
+								"text": "أَلْعَب",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0fea67dcf7ef5605",
+							"text": "Now try, I play football.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ألعب طوبة",
+						"arabicTashkeel": "أَلْعَب طوبَة",
+						"transliteration": "al3ab tooba",
+						"english": "I play football"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ألعب طوبة",
+							"arabicTashkeel": "أَلْعَب طوبَة",
+							"transliteration": "al3ab tooba",
+							"english": "I play football"
+						},
+						"accept": [
+							"ألعب طوبة",
+							"العب طوبة",
+							"العب طوبه",
+							"العب كرة قدم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "8d7071a9ace69b3a",
+							"text": "أَلْعَب طوبَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "087bbc936bc5e42f",
+							"text": "أَلْعَب طوبَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a39cf21a25a36aac",
+							"text": "It means: I play football.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3e751a19030143ca",
+								"text": "أَلْعَب",
+								"lang": "ar"
+							},
+							{
+								"clip": "f58c00294689b4b9",
+								"text": "طوبَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6846037e538f96f5",
+								"text": "I play, and then, football.",
+								"lang": "en"
+							},
+							{
+								"clip": "087bbc936bc5e42f",
+								"text": "أَلْعَب طوبَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c38c1cf9eb0407cc",
+							"text": "What do you play? There's that quick SH for what.",
+							"lang": "en"
+						},
+						{
+							"clip": "bb6a64d619bd15b3",
+							"text": "شْتِلْعَب؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شتلعب؟",
+						"arabicTashkeel": "شْتِلْعَب؟",
+						"transliteration": "shtil3ab?",
+						"english": "what do you play? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شتلعب؟",
+							"arabicTashkeel": "شْتِلْعَب؟",
+							"transliteration": "shtil3ab?",
+							"english": "what do you play? (to a man)"
+						},
+						"accept": [
+							"شتلعب؟",
+							"شتلعب",
+							"شنو تلعب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "bb6a64d619bd15b3",
+							"text": "شْتِلْعَب؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a8bf377555a75a92",
+							"text": "شْتِلْعَب؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "43630946ae3312df",
+							"text": "It means: what do you play, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "93fcea9aa213bdda",
+							"text": "And if the honest answer is nothing at all, say, I don't do any sport.",
+							"lang": "en"
+						},
+						{
+							"clip": "9c552c2aca50dab9",
+							"text": "ما أَلْعَب رِياضَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما ألعب رياضة",
+						"arabicTashkeel": "ما أَلْعَب رِياضَة",
+						"transliteration": "ma al3ab riyaadha",
+						"english": "I don't do any sport"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما ألعب رياضة",
+							"arabicTashkeel": "ما أَلْعَب رِياضَة",
+							"transliteration": "ma al3ab riyaadha",
+							"english": "I don't do any sport"
+						},
+						"accept": [
+							"ما ألعب رياضة",
+							"ما العب رياضة",
+							"ما العب رياضه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9c552c2aca50dab9",
+							"text": "ما أَلْعَب رِياضَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7c2563a5ba9fe1c1",
+							"text": "ما أَلْعَب رِياضَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fc86e7a1448200f3",
+							"text": "It means: I don't do any sport.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b0136045b49f3571",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "3e751a19030143ca",
+								"text": "أَلْعَب",
+								"lang": "ar"
+							},
+							{
+								"clip": "3ba930427bce0a09",
+								"text": "رِياضَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "980a5a7a62080963",
+								"text": "I don't play, and then, sport.",
+								"lang": "en"
+							},
+							{
+								"clip": "7c2563a5ba9fe1c1",
+								"text": "ما أَلْعَب رِياضَة",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "My favourite sport",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "a07a7f66ff031810",
+							"text": "My favourite sport.",
+							"lang": "en"
+						},
+						{
+							"clip": "0757cf776b0e21b2",
+							"text": "رِياضْتي الْمُفَضَّلَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "رياضتي المفضلة",
+						"arabicTashkeel": "رِياضْتي الْمُفَضَّلَة",
+						"transliteration": "riyaadhti l-mufadhdhala",
+						"english": "my favourite sport"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "رياضتي المفضلة",
+							"arabicTashkeel": "رِياضْتي الْمُفَضَّلَة",
+							"transliteration": "riyaadhti l-mufadhdhala",
+							"english": "my favourite sport"
+						},
+						"accept": [
+							"رياضتي المفضلة",
+							"رياضتي المفضلة",
+							"رياضتي المفضله"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0757cf776b0e21b2",
+							"text": "رِياضْتي الْمُفَضَّلَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0ecfbb854b0bf5b1",
+							"text": "رِياضْتي الْمُفَضَّلَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d6a840a5cdba14ec",
+							"text": "It means: my favourite sport.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1d9da23de24c0d29",
+								"text": "رِياضْتي",
+								"lang": "ar"
+							},
+							{
+								"clip": "90aea16a35f13143",
+								"text": "الْمُفَضَّلَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d71e23a3b79fb47d",
+								"text": "My sport, the preferred one.",
+								"lang": "en"
+							},
+							{
+								"clip": "0ecfbb854b0bf5b1",
+								"text": "رِياضْتي الْمُفَضَّلَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0b2d11592e050ce0",
+							"text": "Now just add the sport, and you have a full sentence. My favourite sport is swimming.",
+							"lang": "en"
+						},
+						{
+							"clip": "0f4c10b428022bfb",
+							"text": "رِياضْتي الْمُفَضَّلَة السِّباحَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "رياضتي المفضلة السباحة",
+						"arabicTashkeel": "رِياضْتي الْمُفَضَّلَة السِّباحَة",
+						"transliteration": "riyaadhti l-mufadhdhala s-sibaa7a",
+						"english": "my favourite sport is swimming"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "رياضتي المفضلة السباحة",
+							"arabicTashkeel": "رِياضْتي الْمُفَضَّلَة السِّباحَة",
+							"transliteration": "riyaadhti l-mufadhdhala s-sibaa7a",
+							"english": "my favourite sport is swimming"
+						},
+						"accept": [
+							"رياضتي المفضلة السباحة",
+							"رياضتي المفضلة السباحة",
+							"رياضتي المفضله السباحه",
+							"رياضتي المفضلة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0f4c10b428022bfb",
+							"text": "رِياضْتي الْمُفَضَّلَة السِّباحَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "584e71590354c852",
+							"text": "رِياضْتي الْمُفَضَّلَة السِّباحَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4561f7baef325fd0",
+							"text": "It means: my favourite sport is swimming.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1d9da23de24c0d29",
+								"text": "رِياضْتي",
+								"lang": "ar"
+							},
+							{
+								"clip": "90aea16a35f13143",
+								"text": "الْمُفَضَّلَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "671dfb74ce819c44",
+								"text": "السِّباحَة",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d01878eb1a70d254",
+							"text": "Now use your own favourite, or stay with swimming.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "رياضتي المفضلة السباحة",
+						"arabicTashkeel": "رِياضْتي الْمُفَضَّلَة السِّباحَة",
+						"transliteration": "riyaadhti l-mufadhdhala s-sibaa7a",
+						"english": "my favourite sport is swimming"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "رياضتي المفضلة السباحة",
+							"arabicTashkeel": "رِياضْتي الْمُفَضَّلَة السِّباحَة",
+							"transliteration": "riyaadhti l-mufadhdhala s-sibaa7a",
+							"english": "my favourite sport is swimming"
+						},
+						"accept": [
+							"رياضتي المفضلة السباحة",
+							"رياضتي المفضلة السباحة",
+							"رياضتي المفضله السباحه",
+							"رياضتي المفضلة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "0f4c10b428022bfb",
+							"text": "رِياضْتي الْمُفَضَّلَة السِّباحَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "584e71590354c852",
+							"text": "رِياضْتي الْمُفَضَّلَة السِّباحَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4561f7baef325fd0",
+							"text": "It means: my favourite sport is swimming.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1d9da23de24c0d29",
+								"text": "رِياضْتي",
+								"lang": "ar"
+							},
+							{
+								"clip": "90aea16a35f13143",
+								"text": "الْمُفَضَّلَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "671dfb74ce819c44",
+								"text": "السِّباحَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e6e56445b65bf459",
+								"text": "My favourite sport, and then the sport.",
+								"lang": "en"
+							},
+							{
+								"clip": "0757cf776b0e21b2",
+								"text": "رِياضْتي الْمُفَضَّلَة",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Training",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "04f94feee27342df",
+							"text": "I exercise.",
+							"lang": "en"
+						},
+						{
+							"clip": "400079ba24ab162f",
+							"text": "أَتْمَرَّن",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أتمرن",
+						"arabicTashkeel": "أَتْمَرَّن",
+						"transliteration": "atmarran",
+						"english": "I exercise"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أتمرن",
+							"arabicTashkeel": "أَتْمَرَّن",
+							"transliteration": "atmarran",
+							"english": "I exercise"
+						},
+						"accept": [
+							"أتمرن",
+							"اتمرن"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "400079ba24ab162f",
+							"text": "أَتْمَرَّن",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fef5972488aaa07a",
+							"text": "أَتْمَرَّن",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c2556120ae676b4e",
+							"text": "It means: I exercise.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "ab24ec38f4de23d7",
+								"text": "Double the R.",
+								"lang": "en"
+							},
+							{
+								"clip": "fef5972488aaa07a",
+								"text": "أَتْمَرَّن",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "686376ef8cd02ce4",
+							"text": "Every day.",
+							"lang": "en"
+						},
+						{
+							"clip": "8de32f2b9f4bd8eb",
+							"text": "كُلّ يوم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كل يوم",
+						"arabicTashkeel": "كُلّ يوم",
+						"transliteration": "kull yoom",
+						"english": "every day"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كل يوم",
+							"arabicTashkeel": "كُلّ يوم",
+							"transliteration": "kull yoom",
+							"english": "every day"
+						},
+						"accept": [
+							"كل يوم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "8de32f2b9f4bd8eb",
+							"text": "كُلّ يوم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3012c2b3366c8c83",
+							"text": "كُلّ يوم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4c694ec907b1011e",
+							"text": "It means: every day.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "81ef84066cccd3fa",
+								"text": "كُلّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "e29b83f7e7675be0",
+								"text": "يوم",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ac20ad5771638343",
+							"text": "So, I exercise every day?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أتمرن كل يوم",
+						"arabicTashkeel": "أَتْمَرَّن كُلّ يوم",
+						"transliteration": "atmarran kull yoom",
+						"english": "I exercise every day"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أتمرن كل يوم",
+							"arabicTashkeel": "أَتْمَرَّن كُلّ يوم",
+							"transliteration": "atmarran kull yoom",
+							"english": "I exercise every day"
+						},
+						"accept": [
+							"أتمرن كل يوم",
+							"اتمرن كل يوم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "02338f74e51243ee",
+							"text": "أَتْمَرَّن كُلّ يوم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "960d31f8eb75b717",
+							"text": "أَتْمَرَّن كُلّ يوم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0270d8ca94517f9e",
+							"text": "It means: I exercise every day.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "400079ba24ab162f",
+								"text": "أَتْمَرَّن",
+								"lang": "ar"
+							},
+							{
+								"clip": "81ef84066cccd3fa",
+								"text": "كُلّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "e29b83f7e7675be0",
+								"text": "يوم",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "909702bd14d76dad",
+								"text": "I exercise, every day.",
+								"lang": "en"
+							},
+							{
+								"clip": "960d31f8eb75b717",
+								"text": "أَتْمَرَّن كُلّ يوم",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5482cb6970cf25e5",
+							"text": "The gym. It's the same word as a club.",
+							"lang": "en"
+						},
+						{
+							"clip": "4704ee91f34f7d84",
+							"text": "النّادي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "النادي",
+						"arabicTashkeel": "النّادي",
+						"transliteration": "in-naadi",
+						"english": "the gym"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "النادي",
+							"arabicTashkeel": "النّادي",
+							"transliteration": "in-naadi",
+							"english": "the gym"
+						},
+						"accept": [
+							"النادي",
+							"النادي",
+							"نادي",
+							"الجم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4704ee91f34f7d84",
+							"text": "النّادي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "510333ec793b9e9e",
+							"text": "النّادي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "487b3d1565e49181",
+							"text": "It means: the gym.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2e56b86c0d228c1b",
+							"text": "I want to go to the gym.",
+							"lang": "en"
+						},
+						{
+							"clip": "687abb69b2dd57d9",
+							"text": "أَريد أَروح لِلنّادي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أريد أروح للنادي",
+						"arabicTashkeel": "أَريد أَروح لِلنّادي",
+						"transliteration": "areed aroo7 lin-naadi",
+						"english": "I want to go to the gym"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أريد أروح للنادي",
+							"arabicTashkeel": "أَريد أَروح لِلنّادي",
+							"transliteration": "areed aroo7 lin-naadi",
+							"english": "I want to go to the gym"
+						},
+						"accept": [
+							"أريد أروح للنادي",
+							"اريد اروح للنادي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "687abb69b2dd57d9",
+							"text": "أَريد أَروح لِلنّادي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1e24f22a257cde24",
+							"text": "أَريد أَروح لِلنّادي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f12196d7a1bb26ae",
+							"text": "It means: I want to go to the gym.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "678057612385616d",
+								"text": "أَريد",
+								"lang": "ar"
+							},
+							{
+								"clip": "2f6117c15722742c",
+								"text": "أَروح",
+								"lang": "ar"
+							},
+							{
+								"clip": "30b2218ced04ae46",
+								"text": "لِلنّادي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8bb6df2f6331b873",
+								"text": "I want, I go, to the gym.",
+								"lang": "en"
+							},
+							{
+								"clip": "1e24f22a257cde24",
+								"text": "أَريد أَروح لِلنّادي",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Hasan doesn't take no",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "5bc51d8adcfdd178",
+							"text": "You're at the coffee machine, and here he comes, in running shoes.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "3ea4c3011c90bab7",
+							"text": "تْحِبّ الرِّياضَة؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Hasan",
+					"phrase": {
+						"arabic": "تحب الرياضة؟",
+						"arabicTashkeel": "تْحِبّ الرِّياضَة؟",
+						"transliteration": "t7ibb ir-riyaadha?",
+						"english": "do you like sport? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أحب الرياضة",
+							"arabicTashkeel": "أَحِبّ الرِّياضَة",
+							"transliteration": "a7ibb ir-riyaadha",
+							"english": "I love sport"
+						},
+						"accept": [
+							"أحب الرياضة",
+							"احب الرياضة",
+							"احب الرياضه"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "bcdbf0aa488df109",
+							"text": "أَحِبّ الرِّياضَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e3317c90dc5c3b2a",
+							"text": "أَحِبّ الرِّياضَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9a00a6ba735e02bd",
+							"text": "It means: I love sport.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d3ce4c87ed4648d4",
+								"text": "أَحِبّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "54b8df19b802a977",
+								"text": "الرِّياضَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e8b0577b533c2514",
+								"text": "I love, the sport.",
+								"lang": "en"
+							},
+							{
+								"clip": "3ba930427bce0a09",
+								"text": "رِياضَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7343688df233393f",
+							"text": "أَلْعَب كُرِة سَلَّة وْأَتْمَرَّن كُلّ يوم",
+							"lang": "ar"
+						}
+					],
+					"who": "Hasan",
+					"phrase": {
+						"arabic": "ألعب كرة سلة وأتمرن كل يوم",
+						"arabicTashkeel": "أَلْعَب كُرِة سَلَّة وْأَتْمَرَّن كُلّ يوم",
+						"transliteration": "al3ab kurat salla w-atmarran kull yoom",
+						"english": "I play basketball and I exercise every day"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c833cfe567b2761c",
+							"text": "Which sport does he play, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ألعب كرة سلة وأتمرن كل يوم",
+						"arabicTashkeel": "أَلْعَب كُرِة سَلَّة وْأَتْمَرَّن كُلّ يوم",
+						"transliteration": "al3ab kurat salla w-atmarran kull yoom",
+						"english": "I play basketball and I exercise every day"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "ألعب كرة سلة وأتمرن كل يوم",
+							"arabicTashkeel": "أَلْعَب كُرِة سَلَّة وْأَتْمَرَّن كُلّ يوم",
+							"transliteration": "al3ab kurat salla w-atmarran kull yoom",
+							"english": "I play basketball and I exercise every day"
+						},
+						"accept": [
+							"basketball",
+							"he plays basketball",
+							"basket ball"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d952ac39f870facb",
+							"text": "أَلْعَب كُرِة سَلَّة وْأَتْمَرَّن كُلّ يوم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a9b4eacc7c34c7e2",
+							"text": "أَلْعَب كُرِة سَلَّة وْأَتْمَرَّن كُلّ يوم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "72f74136df42fbe1",
+							"text": "It means: I play basketball and I exercise every day.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "53e64df5984732f4",
+							"text": "The match.",
+							"lang": "en"
+						},
+						{
+							"clip": "02b1a7c0a7156e09",
+							"text": "الْمُباراة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "المباراة",
+						"arabicTashkeel": "الْمُباراة",
+						"transliteration": "il-mubaaraa",
+						"english": "the match"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المباراة",
+							"arabicTashkeel": "الْمُباراة",
+							"transliteration": "il-mubaaraa",
+							"english": "the match"
+						},
+						"accept": [
+							"المباراة",
+							"المباراة",
+							"المباراه",
+							"المبارا",
+							"مباراة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "02b1a7c0a7156e09",
+							"text": "الْمُباراة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "40bacbd2e7fd4635",
+							"text": "الْمُباراة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "02063dc88846c27f",
+							"text": "It means: the match.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "59bcdf7a03c00904",
+							"text": "تَعال لِلْمُباراة يوم السَّبِت",
+							"lang": "ar"
+						}
+					],
+					"who": "Hasan",
+					"phrase": {
+						"arabic": "تعال للمباراة يوم السبت",
+						"arabicTashkeel": "تَعال لِلْمُباراة يوم السَّبِت",
+						"transliteration": "ta3aal lil-mubaaraa yoom is-sabit",
+						"english": "come to the match on Saturday (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c7c24f076b9837ff",
+							"text": "What's he inviting you to, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "تعال للمباراة يوم السبت",
+						"arabicTashkeel": "تَعال لِلْمُباراة يوم السَّبِت",
+						"transliteration": "ta3aal lil-mubaaraa yoom is-sabit",
+						"english": "come to the match on Saturday (to a man)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "تعال للمباراة يوم السبت",
+							"arabicTashkeel": "تَعال لِلْمُباراة يوم السَّبِت",
+							"transliteration": "ta3aal lil-mubaaraa yoom is-sabit",
+							"english": "come to the match on Saturday (to a man)"
+						},
+						"accept": [
+							"the match",
+							"a match",
+							"match",
+							"the game",
+							"a game",
+							"a match on saturday",
+							"the match on saturday",
+							"saturday's match"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "717c15b107a7b54e",
+							"text": "تَعال لِلْمُباراة يوم السَّبِت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ecbb963a90dbeb7d",
+							"text": "تَعال لِلْمُباراة يوم السَّبِت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "dcf59a0bbe86fcfd",
+							"text": "It means: come to the match on Saturday, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bf5d9924d24c2e0d",
+							"text": "Be a good colleague. Say you'll come.",
+							"lang": "en"
+						},
+						{
+							"clip": "34780f5cf03cb4dc",
+							"text": "أَجي لِلْمُباراة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أجي للمباراة",
+						"arabicTashkeel": "أَجي لِلْمُباراة",
+						"transliteration": "aji lil-mubaaraa",
+						"english": "I'll come to the match"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أجي للمباراة",
+							"arabicTashkeel": "أَجي لِلْمُباراة",
+							"transliteration": "aji lil-mubaaraa",
+							"english": "I'll come to the match"
+						},
+						"accept": [
+							"أجي للمباراة",
+							"اجي للمباراة",
+							"اجي للمباراه",
+							"اجي للمبارا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "34780f5cf03cb4dc",
+							"text": "أَجي لِلْمُباراة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6e2e02b7b0eb6075",
+							"text": "أَجي لِلْمُباراة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "937f814475af6fe4",
+							"text": "It means: I'll come to the match.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f82ae0cec00de31b",
+								"text": "أَجي",
+								"lang": "ar"
+							},
+							{
+								"clip": "fb0b6bf168b79508",
+								"text": "لِلْمُباراة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f8be294c1f83838a",
+								"text": "I'll come, to the match.",
+								"lang": "en"
+							},
+							{
+								"clip": "6e2e02b7b0eb6075",
+								"text": "أَجي لِلْمُباراة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9817db6f1331b22c",
+							"text": "النّادي يِفْتَح السّاعَة سِتَّة الصُّبُح",
+							"lang": "ar"
+						}
+					],
+					"who": "Hasan",
+					"phrase": {
+						"arabic": "النادي يفتح الساعة ستة الصبح",
+						"arabicTashkeel": "النّادي يِفْتَح السّاعَة سِتَّة الصُّبُح",
+						"transliteration": "in-naadi yifta7 is-saa3a sitta s-subu7",
+						"english": "the gym opens at six in the morning"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "cbb0e8cf0af28cbd",
+							"text": "Six in the morning. No. Tell him you want to go in the evening.",
+							"lang": "en"
+						},
+						{
+							"clip": "10293825302a6ba8",
+							"text": "الْمَسا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أريد أروح للنادي المسا",
+						"arabicTashkeel": "أَريد أَروح لِلنّادي الْمَسا",
+						"transliteration": "areed aroo7 lin-naadi l-masa",
+						"english": "I want to go to the gym in the evening"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أريد أروح للنادي المسا",
+							"arabicTashkeel": "أَريد أَروح لِلنّادي الْمَسا",
+							"transliteration": "areed aroo7 lin-naadi l-masa",
+							"english": "I want to go to the gym in the evening"
+						},
+						"accept": [
+							"أريد أروح للنادي المسا",
+							"اريد اروح للنادي المسا",
+							"اريد اروح للنادي المساء"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "f2d05f9d7c067272",
+							"text": "أَريد أَروح لِلنّادي الْمَسا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ebad53638105d580",
+							"text": "أَريد أَروح لِلنّادي الْمَسا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "29a3396090d5e191",
+							"text": "It means: I want to go to the gym in the evening.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "678057612385616d",
+								"text": "أَريد",
+								"lang": "ar"
+							},
+							{
+								"clip": "2f6117c15722742c",
+								"text": "أَروح",
+								"lang": "ar"
+							},
+							{
+								"clip": "30b2218ced04ae46",
+								"text": "لِلنّادي",
+								"lang": "ar"
+							},
+							{
+								"clip": "10293825302a6ba8",
+								"text": "الْمَسا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "528ca8550b4b68d4",
+								"text": "I want to go to the gym, in the evening.",
+								"lang": "en"
+							},
+							{
+								"clip": "ebad53638105d580",
+								"text": "أَريد أَروح لِلنّادي الْمَسا",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Making a plan with Hasan",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "a7ceb27efbff0361",
+							"text": "Hasan has his calendar open. Talk to him about what you really like.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "4648180ae3dec05d",
+							"text": "You have two goals. Tell him your favourite sport, or what you play. Then agree to go to the gym or a match, or find a good excuse. Say \"help\" if you get stuck.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "Your colleague Hasan, who does every sport possible, is trying to convince you to join his gym in Baghdad.",
+				"studentRole": "a colleague who doesn't do much sport",
+				"otherRole": "Hasan, an energetic and very sporty colleague",
+				"partner": "Hasan",
+				"partnerGender": "m",
+				"goalEnglish": "Talk about the sports you like and agree on a plan to exercise.",
+				"missions": [
+					{
+						"text": "Say your favourite sport",
+						"phrase": {
+							"arabic": "رياضتي المفضلة السباحة",
+							"arabicTashkeel": "رِياضْتي الْمُفَضَّلَة السِّباحَة",
+							"transliteration": "riyaadhti l-mufadhdhala s-sibaa7a",
+							"english": "my favourite sport is swimming"
+						},
+						"hint": {
+							"clip": "0f4c10b428022bfb",
+							"text": "رِياضْتي الْمُفَضَّلَة السِّباحَة",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say what you play or do",
+						"phrase": {
+							"arabic": "ألعب طوبة",
+							"arabicTashkeel": "أَلْعَب طوبَة",
+							"transliteration": "al3ab tooba",
+							"english": "I play football"
+						},
+						"hint": {
+							"clip": "8d7071a9ace69b3a",
+							"text": "أَلْعَب طوبَة",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Agree on the gym or a match",
+						"phrase": {
+							"arabic": "أريد أروح للنادي",
+							"arabicTashkeel": "أَريد أَروح لِلنّادي",
+							"transliteration": "areed aroo7 lin-naadi",
+							"english": "I want to go to the gym"
+						},
+						"hint": {
+							"clip": "687abb69b2dd57d9",
+							"text": "أَريد أَروح لِلنّادي",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}
