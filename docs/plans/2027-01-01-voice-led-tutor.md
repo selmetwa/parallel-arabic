@@ -9,10 +9,10 @@ Success: more people who start a scenario speak, and more come back another day.
 
 ## Steps
 1. **Hands-free scenarios.** The tutor teaches the phrases, then a live partner with three goals. Replaces the flashcards and the tap-to-record chat.
-   - [x] Trial: Egyptian "Ordering at a Café", only with `/tutor?voice=1`
+   - [x] Trial: Egyptian "Ordering at a Café", at first only with `/tutor?voice=1`; the default since January 2
    - [x] User tried it on the computer: some of the partner's Arabic was mispronounced
    - [ ] User tries it on a phone
-   - [ ] Decide the free part (today: 3 practice steps, then the paywall; the trial has no paywall)
+   - [x] Free part: one scenario from start to finish (it can be repeated), then the paywall. Counted in the browser once they pass its first section
    - [x] All ten scenarios in Egyptian, Levantine, Fusha and Iraqi, and the three Darija ones: recorded, local only
    - [x] Gulf (Maryam teaches, Sultan is the partner) and Saudi (Sara, Jeddawi): all 20 recorded, local only
    - [ ] Re-record the phrases below that the lessons share
@@ -26,7 +26,7 @@ Typing and the transcript stay, behind a button. Class chats (`?session=`) keep 
 
 ## How the trial works
 - Draft and brief: `content/guided/egyptian-arabic/scenario-ordering-coffee.txt` and `.json`. Record with `npm run build:guided -- --record=egyptian-arabic/scenario-ordering-coffee`.
-- `VoiceScenario.svelte` plays it fullscreen with `GuidedLesson`. Any scenario with a recorded `scenario-<id>` script becomes hands-free when `?voice` is in the address.
+- `VoiceScenario.svelte` plays it fullscreen with `GuidedLesson`. Any scenario with a recorded `scenario-<id>` script is hands-free. Custom scenarios and class chats use the written flow.
 - Events: `tutor_scenario_started` with `format: 'voice'`, `tutor_voice_scenario_finished`, `tutor_voice_scenario_exited`, plus the `guided_*` events.
 - Measured locally: a live reply starts playing 1.5 to 2.2 seconds after the request. Waiting for the learner to finish (1.5 s) and speech recognition come on top.
 - Before it is live: upload the clips (`npm run upload:guided`).

@@ -15,10 +15,12 @@
 	interface Props {
 		script: GuidedScript;
 		title: string;
+		/** Each time a section starts, by number. */
+		onStep?: (section: number) => void;
 		/** Gets everything that was said, so the page can keep showing it. */
 		onClose: (lines: ChatLine[]) => void;
 	}
-	let { script, title, onClose }: Props = $props();
+	let { script, title, onStep, onClose }: Props = $props();
 
 	let dialog: HTMLDialogElement;
 	let current = $state(0);
@@ -103,7 +105,10 @@
 				level="A1"
 				showTransliteration
 				showTashkeel
-				onStep={(i) => (current = i)}
+				onStep={(i) => {
+					current = i;
+					onStep?.(i);
+				}}
 				onDone={finish}
 				onLines={(l) => (lines = l)}
 			/>

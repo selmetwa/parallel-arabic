@@ -1,7 +1,6 @@
 <script lang="ts">
 	import { fitVisualViewport } from '$lib/actions/fit-visual-viewport';
 	import { resolve } from '$app/paths';
-	import { page } from '$app/state';
 	import { onMount, untrack } from 'svelte';
 	import { get } from 'svelte/store';
 	import {
@@ -148,21 +147,7 @@
 
 		freeStepsUsed = Number(localStorage.getItem(FREE_TRIAL_KEY)) || 0;
 
-		// Preload the beginner scenario for a first-time visitor (typically landing
-		// here from search) so there is something to practice straight away instead
-		// of an empty conversation they can't use.
-		if (
-			!voiceTrial &&
-			!hasActiveSubscription &&
-			freeStepsUsed < FREE_TRIAL_STEPS &&
-			conversation.length === 0 &&
-			!activeScenarioContext
-		) {
-			const intro = TUTOR_SCENARIOS.find((s) => s.id === 'introducing-yourself');
-			if (intro?.dialogs[selectedDialect]) {
-				startScenario(intro);
-			}
-		}
+		freeScenario = localStorage.getItem(FREE_SCENARIO_KEY);
 	});
 
 	const dialectOptions = [
@@ -405,18 +390,35 @@
 		startScenario(scenario);
 	}
 
-	// Trying out voice-led scenarios: only with ?voice=1, and only where one is recorded
-	// (npm run build:guided -- --record=<dialect>/scenario-<id>).
+	// Scenarios are led by voice wherever one is recorded (npm run build:guided --
+	// --record=<dialect>/scenario-<id>). Custom ones, and chats about a class, use the written flow.
 	const voiceScripts = import.meta.glob<GuidedScript>('../../lib/data/guided/*/scenario-*.json', { import: 'default' });
-	const voiceTrial = page.url.searchParams.has('voice');
 	let voiceScenario = $state.raw<{ script: GuidedScript; title: string } | null>(null);
 
 	const voiceScript = (scenario: TutorScenario) =>
-		voiceTrial ? voiceScripts[`../../lib/data/guided/${selectedDialect}/scenario-${scenario.id}.json`] : undefined;
+		data.classSession ? undefined : voiceScripts[`../../lib/data/guided/${selectedDialect}/scenario-${scenario.id}.json`];
+
+	// Without a subscription, one voice-led scenario is free from start to finish, and can be
+	// repeated. It counts once they get past its first section, so a look at one doesn't use it up.
+	const FREE_SCENARIO_KEY = 'tutor-free-scenario';
+	let freeScenario = $state<string | null>(null);
+	const introScenario = TUTOR_SCENARIOS.find((s) => s.id === 'introducing-yourself');
+
+	function voiceScenarioStep(section: number) {
+		if (section === 0 || hasActiveSubscription || freeScenario || !voiceScenario) return;
+		const { dialect, topicId } = voiceScenario.script;
+		freeScenario = `${dialect}/${topicId}`;
+		localStorage.setItem(FREE_SCENARIO_KEY, freeScenario);
+	}
 
 	// What was said out loud joins the written conversation, so it's still here afterwards.
 	function closeVoiceScenario(lines: ChatLine[]) {
 		voiceScenario = null;
+		// They got as far as the conversation: the free one is done.
+		if (!hasActiveSubscription && lines.length) {
+			trackEvent('tutor_free_trial_exhausted', { dialect: selectedDialect, format: 'voice' });
+			openPaywallModal();
+		}
 		const now = Date.now();
 		conversation = [
 			...conversation,
@@ -436,9 +438,17 @@
 
 		const loadVoice = voiceScript(scenario);
 		if (loadVoice) {
-			trackEvent('tutor_scenario_started', { scenario_id: scenario.id, dialect: selectedDialect, format: 'voice' });
-			voiceScenario = { script: await loadVoice(), title: scenario.title };
-			return;
+			if (!hasActiveSubscription && freeScenario && freeScenario !== `${selectedDialect}/scenario-${scenario.id}`) {
+				openPaywallModal();
+				return;
+			}
+			// If it can't be loaded, the written version still works.
+			const script = await loadVoice().catch(() => null);
+			if (script) {
+				trackEvent('tutor_scenario_started', { scenario_id: scenario.id, dialect: selectedDialect, format: 'voice' });
+				voiceScenario = { script, title: scenario.title };
+				return;
+			}
 		}
 
 		trackEvent('tutor_scenario_started', { scenario_id: scenario.id, dialect: selectedDialect });
@@ -1705,7 +1715,7 @@
 </Modal>
 
 {#if voiceScenario}
-	<VoiceScenario {...voiceScenario} onClose={closeVoiceScenario} />
+	<VoiceScenario {...voiceScenario} onStep={voiceScenarioStep} onClose={closeVoiceScenario} />
 {/if}
 
 <section class="min-h-screen bg-tile-200">
@@ -2428,9 +2438,22 @@
 							<div class="wave-emoji" aria-hidden="true">👋</div>
 							<h3 class="mb-2 text-xl font-bold text-text-300">Start a Conversation</h3>
 							<p class="max-w-md leading-relaxed text-text-200">
-								Pick a beginner scenario below for guided practice, or tap the mic below to start a
-								free conversation with your AI tutor.
+								Pick a beginner scenario below and your tutor will lead you through it out loud, or tap
+								the mic below to start a free conversation with your AI tutor.
 							</p>
+
+							{#if !hasActiveSubscription && !freeScenario && introScenario && voiceScript(introScenario)}
+								<button
+									type="button"
+									onclick={() => startScenario(introScenario)}
+									class="mt-6 min-h-12 rounded-2xl bg-emerald-700 px-6 py-3 text-lg font-bold text-white shadow-md transition-colors hover:bg-emerald-800"
+								>
+									Introduce yourself in Arabic
+								</button>
+								<p class="mt-2 text-sm text-text-200">
+									Your first one is free. You listen and answer out loud, so you'll need your microphone.
+								</p>
+							{/if}
 
 							{#if !data.classSession}
 								<div class="mt-6 w-full max-w-4xl text-left">
@@ -2458,7 +2481,7 @@
 										<h4 class="flex items-center gap-2 text-sm font-bold text-text-300">
 											<span>🎯</span> Beginner Scenarios
 										</h4>
-										<span class="text-xs text-text-200">Tap a card to start guided practice</span>
+										<span class="text-xs text-text-200">Tap a card to start talking</span>
 									</div>
 									<div class="grid grid-cols-1 gap-3 text-left sm:grid-cols-2 lg:grid-cols-3">
 										{#each scenariosForDialect as scenario, si (scenario.id)}

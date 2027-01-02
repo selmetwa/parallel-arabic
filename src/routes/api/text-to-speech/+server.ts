@@ -6,12 +6,20 @@ import { spellForSpeech } from '$lib/utils/speech-spelling';
 import { getUserHasActiveSubscription } from '$lib/helpers/get-user-has-active-subscription';
 import { hasClassroomAccess } from '$lib/server/classroom/store';
 import { getUserTtsCount } from '$lib/helpers/get-user-tts-count';
+import { consumeRateLimit } from '$lib/server/redis';
 import { supabase } from '$lib/supabaseClient';
 
 /** When true: only strip Arabic ؟ from text, keep diacritics, no pronunciation mapping. Set in .env.local to test. */
 const STRIP_ARABIC_QM_ONLY = false;
 
 const FREE_TTS_LIMIT = 5;
+
+/**
+ * A scene partner's replies in a voice-led conversation don't use up those plays, or the
+ * free scenario on /tutor would go silent halfway. Enough for two conversations a day.
+ */
+const FREE_PARTNER_LINES = 20;
+const PARTNER_WINDOW_SECONDS = 24 * 60 * 60;
 
 /** How long after completing onboarding its scripted conversation can bypass the TTS paywall. */
 const ONBOARDING_BYPASS_WINDOW_MS = 60 * 60 * 1000;
@@ -73,6 +81,9 @@ export const POST: RequestHandler = async ({ request, locals, cookies }) => {
 		isOnboardingBypass = !!completedAt && Date.now() - completedAt < ONBOARDING_BYPASS_WINDOW_MS;
 	}
 
+	const isPartner = role === 'partner-f' || role === 'partner-m';
+	let isFreePartnerLine = false;
+
 	if (!isOnboardingBypass) {
 		if (userId) {
 			// Paywall check — parallelize for speed
@@ -85,7 +96,11 @@ export const POST: RequestHandler = async ({ request, locals, cookies }) => {
 			// Class work is free, audio included.
 			hasActiveSubscription ||= inClass;
 
-			if (!hasActiveSubscription && ttsCount >= FREE_TTS_LIMIT) {
+			if (!hasActiveSubscription && isPartner) {
+				({ allowed: isFreePartnerLine } = await consumeRateLimit(`tts-partner:user:${userId}`, FREE_PARTNER_LINES, PARTNER_WINDOW_SECONDS));
+			}
+
+			if (!hasActiveSubscription && !isFreePartnerLine && ttsCount >= FREE_TTS_LIMIT) {
 				return new Response(JSON.stringify({
 					error: 'Subscription required',
 					message: `You've reached the free limit of ${FREE_TTS_LIMIT} audio plays. Subscribe to continue.`,
@@ -129,14 +144,14 @@ export const POST: RequestHandler = async ({ request, locals, cookies }) => {
 			dialect,
 			variety: learnerVariety(locals, dialect, requestedVariety),
 			// Guided lessons: the scene partner has their own voice, the same one as in their recorded lines.
-			voice: role === 'partner-f' || role === 'partner-m' ? PARTNER_VOICE[dialect]?.[role === 'partner-m' ? 'm' : 'f'] : undefined
+			voice: isPartner ? PARTNER_VOICE[dialect]?.[role === 'partner-m' ? 'm' : 'f'] : undefined
 		});
 
 		// Increment counter for free users after successful generation (skipped
 		// entirely for the onboarding bypass — those plays don't count against
 		// the free quota).
 		if (!isOnboardingBypass) {
-			if (userId && !hasActiveSubscription) {
+			if (userId && !hasActiveSubscription && !isFreePartnerLine) {
 				await supabase
 					.from('user')
 					.update({ tts_calls_count: ttsCount + 1 })
