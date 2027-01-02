@@ -1,0 +1,551 @@
+{
+	"topicId": "scenario-asking-price",
+	"dialect": "khaleeji",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "What you'll need",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "504c293cfe1ecd04",
+							"text": "You're at a market in Dubai, and you've found something you like. Let's get you ready to buy it. Then you'll talk to the shopkeeper.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "7852c3bbfe465010",
+							"text": "Hold it up, and ask how much it is.",
+							"lang": "en"
+						},
+						{
+							"clip": "f88f2469382b4519",
+							"text": "بْكَم هاذا؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بكم هاذا؟",
+						"arabicTashkeel": "بْكَم هاذا؟",
+						"transliteration": "b-cham haadha?",
+						"english": "how much is this?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بكم هاذا؟",
+							"arabicTashkeel": "بْكَم هاذا؟",
+							"transliteration": "b-cham haadha?",
+							"english": "how much is this?"
+						},
+						"accept": [
+							"بكم هاذا؟",
+							"بكم هذا",
+							"بكم هاذا",
+							"هذا بكم",
+							"بكم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f88f2469382b4519",
+							"text": "بْكَم هاذا؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c679eeb7f82f00cc",
+							"text": "بْكَم هاذا؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "90b77a7235452f25",
+							"text": "It means: how much is this?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "894dac6b6560efad",
+								"text": "بْكَم",
+								"lang": "ar"
+							},
+							{
+								"clip": "1696901ddfe1e9fd",
+								"text": "هاذا؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d620129db678433e",
+								"text": "Listen once more, slowly.",
+								"lang": "en"
+							},
+							{
+								"clip": "c679eeb7f82f00cc",
+								"text": "بْكَم هاذا؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "52f7b5908388def3",
+							"text": "Whatever he says, you can say it's very expensive. That's how bargaining starts.",
+							"lang": "en"
+						},
+						{
+							"clip": "d6d55363ca7a9ab0",
+							"text": "غالي وايِد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "غالي وايد",
+						"arabicTashkeel": "غالي وايِد",
+						"transliteration": "ghaali waayid",
+						"english": "very expensive"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "غالي وايد",
+							"arabicTashkeel": "غالي وايِد",
+							"transliteration": "ghaali waayid",
+							"english": "very expensive"
+						},
+						"accept": [
+							"غالي وايد",
+							"غالي وايد",
+							"غالي",
+							"وايد غالي",
+							"هذا غالي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d6d55363ca7a9ab0",
+							"text": "غالي وايِد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fae87f27d461a235",
+							"text": "غالي وايِد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e310a70e3136fbe9",
+							"text": "It means: very expensive.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "043062cd82c45156",
+								"text": "غالي",
+								"lang": "ar"
+							},
+							{
+								"clip": "96023c6dd2aa87a3",
+								"text": "وايِد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d9079a5ffff23c6d",
+								"text": "Here it is again, slowly.",
+								"lang": "en"
+							},
+							{
+								"clip": "fae87f27d461a235",
+								"text": "غالي وايِد",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Making the deal",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "f9e6b7fae7391708",
+							"text": "When you like the price, say, I'll take it.",
+							"lang": "en"
+						},
+						{
+							"clip": "a4f3da849a215ef3",
+							"text": "باخِذ هاذا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "باخذ هاذا",
+						"arabicTashkeel": "باخِذ هاذا",
+						"transliteration": "baakhidh haadha",
+						"english": "I'll take it"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "باخذ هاذا",
+							"arabicTashkeel": "باخِذ هاذا",
+							"transliteration": "baakhidh haadha",
+							"english": "I'll take it"
+						},
+						"accept": [
+							"باخذ هاذا",
+							"باخذ هذا",
+							"باخذه",
+							"آخذه",
+							"باخذ هاذا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a4f3da849a215ef3",
+							"text": "باخِذ هاذا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b8c46e5b8dbb59cf",
+							"text": "باخِذ هاذا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5aabda067f69556c",
+							"text": "It means: I'll take it.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "88cbffa9b4798e8c",
+								"text": "باخِذ",
+								"lang": "ar"
+							},
+							{
+								"clip": "6bec190722118bea",
+								"text": "هاذا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d620129db678433e",
+								"text": "Listen once more, slowly.",
+								"lang": "en"
+							},
+							{
+								"clip": "b8c46e5b8dbb59cf",
+								"text": "باخِذ هاذا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2582b7993e9aeec2",
+							"text": "Let's practice. Ask him how much it is.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بكم هاذا؟",
+						"arabicTashkeel": "بْكَم هاذا؟",
+						"transliteration": "b-cham haadha?",
+						"english": "how much is this?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بكم هاذا؟",
+							"arabicTashkeel": "بْكَم هاذا؟",
+							"transliteration": "b-cham haadha?",
+							"english": "how much is this?"
+						},
+						"accept": [
+							"بكم هاذا؟",
+							"بكم هذا",
+							"بكم هاذا",
+							"هذا بكم",
+							"بكم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "f88f2469382b4519",
+							"text": "بْكَم هاذا؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c679eeb7f82f00cc",
+							"text": "بْكَم هاذا؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "90b77a7235452f25",
+							"text": "It means: how much is this?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "894dac6b6560efad",
+								"text": "بْكَم",
+								"lang": "ar"
+							},
+							{
+								"clip": "1696901ddfe1e9fd",
+								"text": "هاذا؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f0744b44206e4855",
+								"text": "How much is this?",
+								"lang": "en"
+							},
+							{
+								"clip": "c679eeb7f82f00cc",
+								"text": "بْكَم هاذا؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "93bfc508e8046ca6",
+							"text": "عِشْرين دِرْهَم",
+							"lang": "ar"
+						}
+					],
+					"who": "Karim",
+					"phrase": {
+						"arabic": "عشرين درهم",
+						"arabicTashkeel": "عِشْرين دِرْهَم",
+						"transliteration": "3ishreen dirham",
+						"english": "twenty dirhams"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7c32af59955139c3",
+							"text": "That was a number. He said twenty. Tell him it's very expensive.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "غالي وايد",
+						"arabicTashkeel": "غالي وايِد",
+						"transliteration": "ghaali waayid",
+						"english": "very expensive"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "غالي وايد",
+							"arabicTashkeel": "غالي وايِد",
+							"transliteration": "ghaali waayid",
+							"english": "very expensive"
+						},
+						"accept": [
+							"غالي وايد",
+							"غالي وايد",
+							"غالي",
+							"وايد غالي",
+							"هذا غالي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "d6d55363ca7a9ab0",
+							"text": "غالي وايِد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fae87f27d461a235",
+							"text": "غالي وايِد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e310a70e3136fbe9",
+							"text": "It means: very expensive.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "043062cd82c45156",
+								"text": "غالي",
+								"lang": "ar"
+							},
+							{
+								"clip": "96023c6dd2aa87a3",
+								"text": "وايِد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "4f4d89fc81d73aeb",
+								"text": "Very expensive.",
+								"lang": "en"
+							},
+							{
+								"clip": "fae87f27d461a235",
+								"text": "غالي وايِد",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7743cbe3fad1c0cc",
+							"text": "He came down a little, and you like the new price. Tell him you'll take it.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "باخذ هاذا",
+						"arabicTashkeel": "باخِذ هاذا",
+						"transliteration": "baakhidh haadha",
+						"english": "I'll take it"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "باخذ هاذا",
+							"arabicTashkeel": "باخِذ هاذا",
+							"transliteration": "baakhidh haadha",
+							"english": "I'll take it"
+						},
+						"accept": [
+							"باخذ هاذا",
+							"باخذ هذا",
+							"باخذه",
+							"آخذه",
+							"باخذ هاذا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "a4f3da849a215ef3",
+							"text": "باخِذ هاذا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b8c46e5b8dbb59cf",
+							"text": "باخِذ هاذا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5aabda067f69556c",
+							"text": "It means: I'll take it.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "88cbffa9b4798e8c",
+								"text": "باخِذ",
+								"lang": "ar"
+							},
+							{
+								"clip": "6bec190722118bea",
+								"text": "هاذا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "0874a654f4e89af3",
+								"text": "I'll take it.",
+								"lang": "en"
+							},
+							{
+								"clip": "b8c46e5b8dbb59cf",
+								"text": "باخِذ هاذا",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "At the market",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "53c164f558a29030",
+							"text": "Now it's the real thing. The shopkeeper is called Karim, and you talk to him in your own words. Ask the price, tell him it's expensive, and then take it. If you get stuck, say, help. Here he is.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "A market stall in Dubai with scarves, lamps and small gifts. The student has picked something up and wants to buy it.",
+				"studentRole": "a customer",
+				"otherRole": "Karim, the shopkeeper, who enjoys bargaining and will come down a little",
+				"partner": "Karim",
+				"partnerGender": "m",
+				"goalEnglish": "Ask how much it costs, say it is too expensive, and then say you will take it.",
+				"missions": [
+					{
+						"text": "Ask how much something costs",
+						"phrase": {
+							"arabic": "بكم هاذا؟",
+							"arabicTashkeel": "بْكَم هاذا؟",
+							"transliteration": "b-cham haadha?",
+							"english": "how much is this?"
+						},
+						"hint": {
+							"clip": "f88f2469382b4519",
+							"text": "بْكَم هاذا؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say if it is too expensive",
+						"phrase": {
+							"arabic": "غالي وايد",
+							"arabicTashkeel": "غالي وايِد",
+							"transliteration": "ghaali waayid",
+							"english": "very expensive"
+						},
+						"hint": {
+							"clip": "d6d55363ca7a9ab0",
+							"text": "غالي وايِد",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say you will take it",
+						"phrase": {
+							"arabic": "باخذ هاذا",
+							"arabicTashkeel": "باخِذ هاذا",
+							"transliteration": "baakhidh haadha",
+							"english": "I'll take it"
+						},
+						"hint": {
+							"clip": "a4f3da849a215ef3",
+							"text": "باخِذ هاذا",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

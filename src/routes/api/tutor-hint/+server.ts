@@ -1,4 +1,5 @@
 import { fixQafTransliterations } from '$lib/utils/qaf-transliteration';
+import { TASHKEEL_FIELD, withTashkeel } from '$lib/utils/tashkeel-from-translit';
 import { error, json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { env } from '$env/dynamic/private';
@@ -95,14 +96,16 @@ Rules:
 - If a name or place would be needed, leave a "___" blank for the student to fill in.
 - Calibrate to level ${level}: for A1/A2 keep it short (3-8 words) but still open-ended — usually a short question works best. For B1+ a fuller sentence with a follow-up is great.
 
+"arabicTashkeel" is ${TASHKEEL_FIELD}.
+
 Respond as JSON with this exact shape:
 {
   "suggestions": [
-    { "arabic": "...", "transliteration": "...", "english": "..." }
+    { "arabic": "...", "arabicTashkeel": "...", "transliteration": "...", "english": "..." }
   ]
 }`;
 
-    const hintSchema = z.object({ suggestions: z.array(textWithTranslationSchema) });
+    const hintSchema = z.object({ suggestions: z.array(textWithTranslationSchema.extend({ arabicTashkeel: z.string() })) });
     const schemaJson = zodToJsonSchema(hintSchema);
 
     const response = await generateContentWithRetry(ai, {
@@ -131,7 +134,7 @@ Respond as JSON with this exact shape:
       suggestions: parsed.suggestions
         .filter((s) => s.arabic)
         .slice(0, 3)
-        .map((s) => ({ arabic: s.arabic, transliteration: s.transliteration, english: s.english }))
+        .map((s) => ({ arabic: s.arabic, arabicTashkeel: withTashkeel(s.arabic, s.arabicTashkeel, s.transliteration), transliteration: s.transliteration, english: s.english }))
     });
   } catch (e) {
     console.error('Tutor hint error:', e);

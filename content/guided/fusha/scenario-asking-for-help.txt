@@ -1,0 +1,38 @@
+# The tutor page's "asking for help" scenario, led by voice. Its brief is scenario-asking-for-help.json, next to this file.
+@partner Omar | m
+
+@phrase needq | مَاذَا تُرِيدْ؟ | mādhā turīd? | what do you need? (to a man)
+@phrase notund | لَا أَفْهَمْ | lā afham | I don't understand | أنا لا أفهم ; لم أفهم
+@phrase slowly | بِبُطْءٍ مِنْ فَضْلِكْ | bi-buṭʾin min faḍlik | slowly, please | ببطء ; تكلم ببطء ; تكلم ببطء من فضلك
+@phrase helpq | هَلْ يُمْكِنُكَ مُسَاعَدَتِي؟ | hal yumkinuka musāʿadatī? | can you help me? (to a man) | ساعدني ; هل تساعدني ; ممكن تساعدني
+
+@section What you'll need
+T: You're lost in Amman, and people are talking fast. Three short phrases will get you out of trouble. Let's learn them, and then you'll use them.
+T: The most useful one first. I don't understand. {notund}
+YOU: notund
+HELP: Here it is again, slowly. {notund:slow}
+T: Then ask them to slow down. Slowly, please. {slowly}
+YOU: slowly
+HELP: Listen once more, slowly. {slowly:slow}
+
+@section Asking for help
+T: And this asks a man if he can help you. {helpq}
+YOU: helpq
+HELP: Take your time with it. {helpq:slow}
+T: Let's try it. Someone just said something very fast, and you missed it. Tell him you don't understand.
+YOU: notund recall
+HELP: I don't understand. {notund:slow}
+T: Ask him to slow down.
+YOU: slowly recall
+HELP: Slowly, please. {slowly:slow}
+T: Now he says this.
+M: {needq}
+T: He's asking what you need. Ask him if he can help you.
+YOU: helpq recall
+HELP: Can you help me? {helpq:slow}
+
+@section Outside the station
+T: Now it's the real thing. His name is Omar, and you talk to him in your own words. Tell him when you don't understand, ask him to slow down, and ask for his help. If you get stuck, say, help. Here he comes.
+@mission notund | Say you don't understand
+@mission slowly | Ask them to repeat or speak slowly
+@mission helpq | Ask for help with something

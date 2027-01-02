@@ -119,7 +119,10 @@ export const POST: RequestHandler = async ({ request, locals, cookies }) => {
 		const textForTTS = STRIP_ARABIC_QM_ONLY
 			? text.replace(/؟/g, '')
 			: // Exact-match fixes first; otherwise spell it the way the dialect says it (geneh, not jeneh).
-				spellForSpeech(applyPronunciationFixes(normalizeForTTS(text), dialect), dialect);
+				spellForSpeech(applyPronunciationFixes(normalizeForTTS(text), dialect), dialect)
+					// With its vowels marked, بيك (to a man) comes out "beeki" or "beeka". Here rather than in
+					// spellForSpeech, which names the recorded clips.
+					.replace(/(?<![ء-ْ])بِ?يك[َْ]?(?![ء-ْ])/g, dialect === 'egyptian-arabic' ? 'بيك' : '$&');
 
 		const { audio: content } = await synthesizeSpeech({
 			text: textForTTS,

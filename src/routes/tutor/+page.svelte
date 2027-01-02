@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { fitVisualViewport } from '$lib/actions/fit-visual-viewport';
 	import { resolve } from '$app/paths';
+	import { page } from '$app/state';
 	import { onMount, untrack } from 'svelte';
 	import { get } from 'svelte/store';
 	import {
@@ -16,6 +17,10 @@
 	import MessageBubble from '$lib/components/tutor/ConversationMessage.svelte';
 	import DiacriticsToggle from '$lib/components/DiacriticsToggle.svelte';
 	import TutorAbout from '$lib/components/tutor/TutorAbout.svelte';
+	import VoiceScenario from '$lib/components/tutor/VoiceScenario.svelte';
+	import type { GuidedScript } from '$lib/guided/types';
+	import type { ChatLine } from '$lib/guided/runner';
+	import { arabicFor } from '$lib/stores/tashkeel.svelte';
 	import PaywallModal from '$lib/components/PaywallModal.svelte';
 	import Modal from '$lib/components/Modal.svelte';
 	import DialectComparisonModal from '$lib/components/dialect-shared/sentences/DialectComparisonModal.svelte';
@@ -147,6 +152,7 @@
 		// here from search) so there is something to practice straight away instead
 		// of an empty conversation they can't use.
 		if (
+			!voiceTrial &&
 			!hasActiveSubscription &&
 			freeStepsUsed < FREE_TRIAL_STEPS &&
 			conversation.length === 0 &&
@@ -234,6 +240,7 @@
 	// Scenario picker state (beginner conversation starters)
 	interface HintData {
 		arabic: string;
+		arabicTashkeel?: string;
 		transliteration: string;
 		english: string;
 	}
@@ -281,6 +288,7 @@
 	// having them repeat each one aloud before the roleplay conversation begins.
 	interface ScenarioVocabItem {
 		arabic: string;
+		arabicTashkeel?: string;
 		transliteration: string;
 		english: string;
 		teachingLine: string;
@@ -397,9 +405,41 @@
 		startScenario(scenario);
 	}
 
-	function startScenario(scenario: TutorScenario) {
+	// Trying out voice-led scenarios: only with ?voice=1, and only where one is recorded
+	// (npm run build:guided -- --record=<dialect>/scenario-<id>).
+	const voiceScripts = import.meta.glob<GuidedScript>('../../lib/data/guided/*/scenario-*.json', { import: 'default' });
+	const voiceTrial = page.url.searchParams.has('voice');
+	let voiceScenario = $state.raw<{ script: GuidedScript; title: string } | null>(null);
+
+	const voiceScript = (scenario: TutorScenario) =>
+		voiceTrial ? voiceScripts[`../../lib/data/guided/${selectedDialect}/scenario-${scenario.id}.json`] : undefined;
+
+	// What was said out loud joins the written conversation, so it's still here afterwards.
+	function closeVoiceScenario(lines: ChatLine[]) {
+		voiceScenario = null;
+		const now = Date.now();
+		conversation = [
+			...conversation,
+			...lines.map(({ role, ...line }, i): ConversationMessage => ({
+				...line,
+				id: `voice-${now}-${i}`,
+				type: role === 'user' ? 'user' : 'tutor',
+				originalLanguage: 'ar',
+				timestamp: new Date()
+			}))
+		];
+	}
+
+	async function startScenario(scenario: TutorScenario) {
 		const dialog = scenario.dialogs[selectedDialect];
 		if (!dialog) return;
+
+		const loadVoice = voiceScript(scenario);
+		if (loadVoice) {
+			trackEvent('tutor_scenario_started', { scenario_id: scenario.id, dialect: selectedDialect, format: 'voice' });
+			voiceScenario = { script: await loadVoice(), title: scenario.title };
+			return;
+		}
 
 		trackEvent('tutor_scenario_started', { scenario_id: scenario.id, dialect: selectedDialect });
 		activeScenarioContext = scenario;
@@ -521,6 +561,7 @@
 			currentHints = [
 				{
 					arabic: firstStudentLine.arabic,
+					arabicTashkeel: firstStudentLine.arabicTashkeel,
 					transliteration: firstStudentLine.transliteration,
 					english: firstStudentLine.english
 				}
@@ -535,6 +576,7 @@
 				id: 'scenario-seed-' + Date.now(),
 				type: 'tutor',
 				arabic: opening.arabic,
+				arabicTashkeel: opening.arabicTashkeel,
 				english: opening.english,
 				transliteration: opening.transliteration,
 				timestamp: new Date()
@@ -542,7 +584,7 @@
 			conversation = [...conversation, seededMsg];
 			if (autoPlayAudio) {
 				setTimeout(() => {
-					playTutorAudio(opening.arabic, selectedDialect, seededMsg.id);
+					playTutorAudio(opening.arabicTashkeel, selectedDialect, seededMsg.id);
 				}, 400);
 			}
 		}
@@ -1172,6 +1214,7 @@
 				id: (Date.now() + 1).toString(),
 				type: 'tutor',
 				arabic: tutorData.arabic,
+				arabicTashkeel: tutorData.arabicTashkeel,
 				english: tutorData.english,
 				transliteration: tutorData.transliteration,
 				wordAlignments: tutorData.wordAlignments || [],
@@ -1186,7 +1229,7 @@
 
 			if (tutorData.arabic && autoPlayAudio) {
 				setTimeout(async () => {
-					await playTutorAudio(tutorData.arabic, selectedDialect, tutorMsg.id);
+					await playTutorAudio(tutorData.arabicTashkeel || tutorData.arabic, selectedDialect, tutorMsg.id);
 				}, 300);
 			}
 		} catch (e) {
@@ -1660,6 +1703,10 @@
 		</div>
 	</div>
 </Modal>
+
+{#if voiceScenario}
+	<VoiceScenario {...voiceScenario} onClose={closeVoiceScenario} />
+{/if}
 
 <section class="min-h-screen bg-tile-200">
 	<!-- Compact header: title + dialect picker -->
@@ -2280,12 +2327,12 @@
 											: 'text-4xl'}"
 										dir="rtl"
 									>
-										{currentVocabItem.arabic}
+										{arabicFor(currentVocabItem.arabicTashkeel || currentVocabItem.arabic)}
 									</p>
 									<p class="mb-1 text-lg text-text-200">{currentVocabItem.transliteration}</p>
 									<p class="mb-5 text-sm text-text-200">{currentVocabItem.english}</p>
 									<div class="flex justify-center">
-										<AudioButton variety={selectedVariety} text={currentVocabItem.arabic} dialect={selectedDialect}
+										<AudioButton variety={selectedVariety} text={currentVocabItem.arabicTashkeel || currentVocabItem.arabic} dialect={selectedDialect}
 											>Hear it</AudioButton
 										>
 									</div>
@@ -2487,7 +2534,7 @@
 															class="text-base font-semibold leading-snug text-text-300 sm:text-lg"
 															dir="rtl"
 														>
-															{hint.arabic}
+															{arabicFor(hint.arabicTashkeel || hint.arabic)}
 														</p>
 														<p class="mt-0.5 text-xs italic text-text-200 sm:text-sm">
 															{hint.transliteration}
@@ -2497,7 +2544,7 @@
 													<div class="flex shrink-0 items-center gap-1.5">
 														<AudioButton
 															variety={selectedVariety}
-															text={hint.arabic}
+															text={hint.arabicTashkeel || hint.arabic}
 															dialect={selectedDialect}
 															className="!p-1.5 !rounded-md bg-tile-500 hover:bg-tile-600"
 														/>

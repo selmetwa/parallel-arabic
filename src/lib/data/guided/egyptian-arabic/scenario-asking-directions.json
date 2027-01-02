@@ -1,0 +1,606 @@
+{
+	"topicId": "scenario-asking-directions",
+	"dialect": "egyptian-arabic",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "What you'll need",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "9913e410f91a3648",
+							"text": "You're out walking in Cairo, and you can't find the museum. Let's get you ready to ask someone. Then you'll stop a real person.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "de7e66548e27977e",
+							"text": "First, get his attention politely.",
+							"lang": "en"
+						},
+						{
+							"clip": "22ac4fd935a96bf5",
+							"text": "لَوْ سَمَحْت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "لو سمحت",
+						"arabicTashkeel": "لَوْ سَمَحْت",
+						"transliteration": "law samaht",
+						"english": "excuse me (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لو سمحت",
+							"arabicTashkeel": "لَوْ سَمَحْت",
+							"transliteration": "law samaht",
+							"english": "excuse me (to a man)"
+						},
+						"accept": [
+							"لو سمحت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "22ac4fd935a96bf5",
+							"text": "لَوْ سَمَحْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "749b05c25649c212",
+							"text": "لَوْ سَمَحْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "55a2e38a45fdb35e",
+							"text": "It means: excuse me, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "70b823b5ec75cb8c",
+								"text": "لَوْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "ce2e34061adb8ce8",
+								"text": "سَمَحْت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d9079a5ffff23c6d",
+								"text": "Here it is again, slowly.",
+								"lang": "en"
+							},
+							{
+								"clip": "749b05c25649c212",
+								"text": "لَوْ سَمَحْت",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fd85840676ec7d4c",
+							"text": "This is the museum.",
+							"lang": "en"
+						},
+						{
+							"clip": "360f02a9b3f2571a",
+							"text": "الْمَتْحَف",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "المتحف",
+						"arabicTashkeel": "الْمَتْحَف",
+						"transliteration": "il-mathaf",
+						"english": "the museum"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ddc1dd82c38bd9a3",
+							"text": "And this asks where it is.",
+							"lang": "en"
+						},
+						{
+							"clip": "a4b8ebf7fe2a6d68",
+							"text": "الْمَتْحَف فِين؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "المتحف فين؟",
+						"arabicTashkeel": "الْمَتْحَف فِين؟",
+						"transliteration": "il-mathaf feen?",
+						"english": "where's the museum?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المتحف فين؟",
+							"arabicTashkeel": "الْمَتْحَف فِين؟",
+							"transliteration": "il-mathaf feen?",
+							"english": "where's the museum?"
+						},
+						"accept": [
+							"المتحف فين؟",
+							"فين المتحف",
+							"لو سمحت المتحف فين",
+							"لو سمحت فين المتحف"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a4b8ebf7fe2a6d68",
+							"text": "الْمَتْحَف فِين؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3150ccdfc45c3b01",
+							"text": "الْمَتْحَف فِين؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "824eb19f137bc2bf",
+							"text": "It means: where's the museum?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "360f02a9b3f2571a",
+								"text": "الْمَتْحَف",
+								"lang": "ar"
+							},
+							{
+								"clip": "1ce1344ba6eeef6a",
+								"text": "فِين؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c24e7d49fcc4ee22",
+								"text": "Two words. You need, where, and, the museum.",
+								"lang": "en"
+							},
+							{
+								"clip": "3150ccdfc45c3b01",
+								"text": "الْمَتْحَف فِين؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Near or far",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "89240fc4023f3909",
+							"text": "Next, find out if you can walk. This asks if it's far.",
+							"lang": "en"
+						},
+						{
+							"clip": "312e1233fd56c6c0",
+							"text": "هُوَّ بِعِيد؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هو بعيد؟",
+						"arabicTashkeel": "هُوَّ بِعِيد؟",
+						"transliteration": "huwwa bi'eed?",
+						"english": "is it far?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هو بعيد؟",
+							"arabicTashkeel": "هُوَّ بِعِيد؟",
+							"transliteration": "huwwa bi'eed?",
+							"english": "is it far?"
+						},
+						"accept": [
+							"هو بعيد؟",
+							"بعيد",
+							"هو بعيد",
+							"بعيد من هنا",
+							"هو بعيد من هنا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "312e1233fd56c6c0",
+							"text": "هُوَّ بِعِيد؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e165ab6e265ea848",
+							"text": "هُوَّ بِعِيد؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fea31d45b1f1f8ed",
+							"text": "It means: is it far?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ff362f741c241320",
+								"text": "هُوَّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "e1562d360609e7ad",
+								"text": "بِعِيد؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d620129db678433e",
+								"text": "Listen once more, slowly.",
+								"lang": "en"
+							},
+							{
+								"clip": "e165ab6e265ea848",
+								"text": "هُوَّ بِعِيد؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4651a2078c3f95be",
+							"text": "And thank him for the help.",
+							"lang": "en"
+						},
+						{
+							"clip": "60fb6d356f39f81d",
+							"text": "شُكْرًا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شكرا",
+						"arabicTashkeel": "شُكْرًا",
+						"transliteration": "shukran",
+						"english": "thank you"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شكرا",
+							"arabicTashkeel": "شُكْرًا",
+							"transliteration": "shukran",
+							"english": "thank you"
+						},
+						"accept": [
+							"شكرا",
+							"متشكر",
+							"متشكرة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "60fb6d356f39f81d",
+							"text": "شُكْرًا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "413a179c133b3dcb",
+							"text": "شُكْرًا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e593696511b74bc4",
+							"text": "It means: thank you.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "d9079a5ffff23c6d",
+								"text": "Here it is again, slowly.",
+								"lang": "en"
+							},
+							{
+								"clip": "413a179c133b3dcb",
+								"text": "شُكْرًا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d9d2bc41de66ef66",
+							"text": "Let's try it. Stop this man, and ask where the museum is.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "المتحف فين؟",
+						"arabicTashkeel": "الْمَتْحَف فِين؟",
+						"transliteration": "il-mathaf feen?",
+						"english": "where's the museum?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المتحف فين؟",
+							"arabicTashkeel": "الْمَتْحَف فِين؟",
+							"transliteration": "il-mathaf feen?",
+							"english": "where's the museum?"
+						},
+						"accept": [
+							"المتحف فين؟",
+							"فين المتحف",
+							"لو سمحت المتحف فين",
+							"لو سمحت فين المتحف"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "a4b8ebf7fe2a6d68",
+							"text": "الْمَتْحَف فِين؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3150ccdfc45c3b01",
+							"text": "الْمَتْحَف فِين؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "824eb19f137bc2bf",
+							"text": "It means: where's the museum?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "360f02a9b3f2571a",
+								"text": "الْمَتْحَف",
+								"lang": "ar"
+							},
+							{
+								"clip": "1ce1344ba6eeef6a",
+								"text": "فِين؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "35aefe4f3dac0516",
+								"text": "Where's the museum?",
+								"lang": "en"
+							},
+							{
+								"clip": "3150ccdfc45c3b01",
+								"text": "الْمَتْحَف فِين؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "58510ae4f0295f8b",
+							"text": "Now ask him if it's far.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "هو بعيد؟",
+						"arabicTashkeel": "هُوَّ بِعِيد؟",
+						"transliteration": "huwwa bi'eed?",
+						"english": "is it far?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هو بعيد؟",
+							"arabicTashkeel": "هُوَّ بِعِيد؟",
+							"transliteration": "huwwa bi'eed?",
+							"english": "is it far?"
+						},
+						"accept": [
+							"هو بعيد؟",
+							"بعيد",
+							"هو بعيد",
+							"بعيد من هنا",
+							"هو بعيد من هنا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "312e1233fd56c6c0",
+							"text": "هُوَّ بِعِيد؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e165ab6e265ea848",
+							"text": "هُوَّ بِعِيد؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fea31d45b1f1f8ed",
+							"text": "It means: is it far?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ff362f741c241320",
+								"text": "هُوَّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "e1562d360609e7ad",
+								"text": "بِعِيد؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "015aa3a65272cbf6",
+								"text": "Is it far?",
+								"lang": "en"
+							},
+							{
+								"clip": "e165ab6e265ea848",
+								"text": "هُوَّ بِعِيد؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "619f148189e56661",
+							"text": "لَأ، قُرَيِّب",
+							"lang": "ar"
+						}
+					],
+					"who": "Youssef",
+					"phrase": {
+						"arabic": "لأ، قريب",
+						"arabicTashkeel": "لَأ، قُرَيِّب",
+						"transliteration": "la', 'urayyib",
+						"english": "no, it's near"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "314f853d7bacff07",
+							"text": "Did you catch that? Tell me in English. Is it near, or far?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "لأ، قريب",
+						"arabicTashkeel": "لَأ، قُرَيِّب",
+						"transliteration": "la', 'urayyib",
+						"english": "no, it's near"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "لأ، قريب",
+							"arabicTashkeel": "لَأ، قُرَيِّب",
+							"transliteration": "la', 'urayyib",
+							"english": "no, it's near"
+						},
+						"accept": [
+							"near",
+							"close",
+							"nearby",
+							"not far",
+							"no"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6b36b6df874465e0",
+							"text": "لَأ، قُرَيِّب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5111fef7ba122432",
+							"text": "لَأ، قُرَيِّب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "74a91a7414599211",
+							"text": "It means: no, it's near.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "On the street",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "873ab5687e42685b",
+							"text": "Now it's the real thing. His name is Youssef, and you talk to him in your own words. Ask where the museum is, ask if it's far, and thank him. If you get stuck, say, help. Here he is.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "A busy street in Cairo. The student is looking for the museum and stops someone to ask.",
+				"studentRole": "a visitor looking for the museum",
+				"otherRole": "Youssef, a helpful local who knows the area",
+				"partner": "Youssef",
+				"partnerGender": "m",
+				"goalEnglish": "Ask where the museum is, ask if it is far, and thank him.",
+				"missions": [
+					{
+						"text": "Ask where a place is",
+						"phrase": {
+							"arabic": "المتحف فين؟",
+							"arabicTashkeel": "الْمَتْحَف فِين؟",
+							"transliteration": "il-mathaf feen?",
+							"english": "where's the museum?"
+						},
+						"hint": {
+							"clip": "a4b8ebf7fe2a6d68",
+							"text": "الْمَتْحَف فِين؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask if it is near or far",
+						"phrase": {
+							"arabic": "هو بعيد؟",
+							"arabicTashkeel": "هُوَّ بِعِيد؟",
+							"transliteration": "huwwa bi'eed?",
+							"english": "is it far?"
+						},
+						"hint": {
+							"clip": "312e1233fd56c6c0",
+							"text": "هُوَّ بِعِيد؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Thank them for the help",
+						"phrase": {
+							"arabic": "شكرا",
+							"arabicTashkeel": "شُكْرًا",
+							"transliteration": "shukran",
+							"english": "thank you"
+						},
+						"hint": {
+							"clip": "60fb6d356f39f81d",
+							"text": "شُكْرًا",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

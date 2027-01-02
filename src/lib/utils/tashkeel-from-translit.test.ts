@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { tashkeelFromTranslit } from './tashkeel-from-translit';
+import { tashkeelFromTranslit, withTashkeel } from './tashkeel-from-translit';
 import { stripArabicDiacritics } from './arabic-normalization';
 
 describe('tashkeelFromTranslit', () => {
@@ -63,5 +63,25 @@ describe('conjugation coverage', () => {
 			if (out.split(/\s+/).every((w) => !/[\u0621-\u064A]/.test(w) || /[\u064B-\u0652]/.test(w))) full++;
 		}
 		expect(full / forms.length).toBeGreaterThan(0.95);
+	});
+});
+
+describe('withTashkeel', () => {
+	it("takes the spoken vowels from the transliteration, not the copy's formal ones", () => {
+		expect(withTashkeel('منين أنت؟', 'مِنَيْن أَنْتَ؟', 'mineen anta?')).toBe('مِنِينْ أَنْتَ؟');
+		expect(withTashkeel('ومنين أنت؟', 'وَمِنَيْن أَنْتَ؟', 'w mineen anta?')).toBe('وْمِنِينْ أَنْتَ؟');
+	});
+	it("uses the model's copy for words that don't line up, and for words with ال", () => {
+		expect(withTashkeel('أهلا بيك', 'أَهْلًا بِيكَ', 'ahlan beek')).toBe('أَهْلًا بِيكْ');
+		expect(withTashkeel('وإنت من الشام؟', 'وَإِنْتَ مِنِ الشَّام؟', 'we enta men el-sham?')).toBe('وَإِنْتَ مِنْ الشَّام؟');
+		expect(withTashkeel('يا سيدي', 'يَا سِيدِي', 'ya seedy')).toBe('يَا سِيدِي');
+	});
+	it('gives "you" its ending, unless it is said to a woman', () => {
+		expect(withTashkeel('إنت من وين؟', 'إِنت مِن وَين؟', '2inte min weyn?')).toBe('إِنْتَ مِنْ وَين؟');
+		expect(withTashkeel('إنت منين؟', 'إِنت مِنِين؟', 'inti mneen?')).not.toContain('إِنْتَ');
+		expect(withTashkeel('بنت', 'بِنْت', 'bint')).toBe('بِنْتْ');
+	});
+	it('falls back to the transliteration when the copy is respelled or missing', () => {
+		for (const copy of ['قَهْوَتَك', undefined]) expect(withTashkeel('قهوة', copy, '2ahwa')).toBe(tashkeelFromTranslit('قهوة', '2ahwa'));
 	});
 });

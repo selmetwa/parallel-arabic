@@ -1,0 +1,580 @@
+{
+	"topicId": "scenario-telling-time",
+	"dialect": "saudi",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "What you'll need",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c0ae0be7142767f9",
+							"text": "You're at a bus stop in Jeddah, and you don't know how long you've been waiting. Let's get you ready to talk about the time. Then you'll chat with someone.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "2d4a55f1f4403dd8",
+							"text": "This asks what time it is.",
+							"lang": "en"
+						},
+						{
+							"clip": "4e248679b1409431",
+							"text": "كَم السّاعَة؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كم الساعة؟",
+						"arabicTashkeel": "كَم السّاعَة؟",
+						"transliteration": "kam is-saa3a?",
+						"english": "what time is it?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كم الساعة؟",
+							"arabicTashkeel": "كَم السّاعَة؟",
+							"transliteration": "kam is-saa3a?",
+							"english": "what time is it?"
+						},
+						"accept": [
+							"كم الساعة؟",
+							"كم الساعة",
+							"الساعة كم",
+							"كم الساعة دحين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4e248679b1409431",
+							"text": "كَم السّاعَة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "90fc2285e1d7eae4",
+							"text": "كَم السّاعَة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d5ebac8b98a1b00b",
+							"text": "It means: what time is it?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "79e7d2f7d4da9689",
+								"text": "كَم",
+								"lang": "ar"
+							},
+							{
+								"clip": "ce4173bc2bfc64d4",
+								"text": "السّاعَة؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d620129db678433e",
+								"text": "Listen once more, slowly.",
+								"lang": "en"
+							},
+							{
+								"clip": "90fc2285e1d7eae4",
+								"text": "كَم السّاعَة؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bd9e694e583fcfbf",
+							"text": "And this is three o'clock.",
+							"lang": "en"
+						},
+						{
+							"clip": "83efc8b3cb4e26b9",
+							"text": "السّاعَة تَلاتَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الساعة تلاتة",
+						"arabicTashkeel": "السّاعَة تَلاتَة",
+						"transliteration": "is-saa3a talaata",
+						"english": "it's three o'clock"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الساعة تلاتة",
+							"arabicTashkeel": "السّاعَة تَلاتَة",
+							"transliteration": "is-saa3a talaata",
+							"english": "it's three o'clock"
+						},
+						"accept": [
+							"الساعة تلاتة",
+							"الساعة تلاتة",
+							"الساعة ثلاثة",
+							"تلاتة",
+							"ثلاثة",
+							"الساعة 3",
+							"3",
+							"3:00",
+							"الساعة 3:00"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "83efc8b3cb4e26b9",
+							"text": "السّاعَة تَلاتَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c8fd58c6a870354c",
+							"text": "السّاعَة تَلاتَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "307ef6ef5584f9e8",
+							"text": "It means: it's three o'clock.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3c3b346f260efea7",
+								"text": "السّاعَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "16ed50cba42fb698",
+								"text": "تَلاتَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d9079a5ffff23c6d",
+								"text": "Here it is again, slowly.",
+								"lang": "en"
+							},
+							{
+								"clip": "c8fd58c6a870354c",
+								"text": "السّاعَة تَلاتَة",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your day",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "4dc236efa488db8b",
+							"text": "Now say when you do something. This means, I wake up at seven.",
+							"lang": "en"
+						},
+						{
+							"clip": "f00097e08ab77342",
+							"text": "أَقوم السّاعَة سَبْعَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أقوم الساعة سبعة",
+						"arabicTashkeel": "أَقوم السّاعَة سَبْعَة",
+						"transliteration": "agoom is-saa3a sab3a",
+						"english": "I wake up at seven"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أقوم الساعة سبعة",
+							"arabicTashkeel": "أَقوم السّاعَة سَبْعَة",
+							"transliteration": "agoom is-saa3a sab3a",
+							"english": "I wake up at seven"
+						},
+						"accept": [
+							"أقوم الساعة سبعة",
+							"أقوم الساعة سبعة",
+							"اقوم الساعة سبعة",
+							"أصحى الساعة سبعة",
+							"أقوم الساعة 7",
+							"اقوم الساعة 7",
+							"أصحى الساعة 7"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f00097e08ab77342",
+							"text": "أَقوم السّاعَة سَبْعَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "444d1eb3bfd20a99",
+							"text": "أَقوم السّاعَة سَبْعَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a97d6f31943b3d2a",
+							"text": "It means: I wake up at seven.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2d5785633e98ef7b",
+								"text": "أَقوم",
+								"lang": "ar"
+							},
+							{
+								"clip": "3c3b346f260efea7",
+								"text": "السّاعَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "5d43bde139b5455a",
+								"text": "سَبْعَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b04870a2ebb974ef",
+								"text": "I wake up, then, at seven.",
+								"lang": "en"
+							},
+							{
+								"clip": "444d1eb3bfd20a99",
+								"text": "أَقوم السّاعَة سَبْعَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b0387f2b203bf4b2",
+							"text": "Let's try it. Someone at the bus stop turns to you. Listen.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "37f3d8456b2b0ad5",
+							"text": "كَم السّاعَة؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Ahmed",
+					"phrase": {
+						"arabic": "كم الساعة؟",
+						"arabicTashkeel": "كَم السّاعَة؟",
+						"transliteration": "kam is-saa3a?",
+						"english": "what time is it?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "25d9212184c6e877",
+							"text": "He wants to know the time. It's three o'clock. Tell him.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الساعة تلاتة",
+						"arabicTashkeel": "السّاعَة تَلاتَة",
+						"transliteration": "is-saa3a talaata",
+						"english": "it's three o'clock"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الساعة تلاتة",
+							"arabicTashkeel": "السّاعَة تَلاتَة",
+							"transliteration": "is-saa3a talaata",
+							"english": "it's three o'clock"
+						},
+						"accept": [
+							"الساعة تلاتة",
+							"الساعة تلاتة",
+							"الساعة ثلاثة",
+							"تلاتة",
+							"ثلاثة",
+							"الساعة 3",
+							"3",
+							"3:00",
+							"الساعة 3:00"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "83efc8b3cb4e26b9",
+							"text": "السّاعَة تَلاتَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c8fd58c6a870354c",
+							"text": "السّاعَة تَلاتَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "307ef6ef5584f9e8",
+							"text": "It means: it's three o'clock.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3c3b346f260efea7",
+								"text": "السّاعَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "16ed50cba42fb698",
+								"text": "تَلاتَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8176173b0399e34f",
+								"text": "It's three o'clock.",
+								"lang": "en"
+							},
+							{
+								"clip": "c8fd58c6a870354c",
+								"text": "السّاعَة تَلاتَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1eb78ac7d24ec747",
+							"text": "Now tell him when you wake up. It's seven.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أقوم الساعة سبعة",
+						"arabicTashkeel": "أَقوم السّاعَة سَبْعَة",
+						"transliteration": "agoom is-saa3a sab3a",
+						"english": "I wake up at seven"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أقوم الساعة سبعة",
+							"arabicTashkeel": "أَقوم السّاعَة سَبْعَة",
+							"transliteration": "agoom is-saa3a sab3a",
+							"english": "I wake up at seven"
+						},
+						"accept": [
+							"أقوم الساعة سبعة",
+							"أقوم الساعة سبعة",
+							"اقوم الساعة سبعة",
+							"أصحى الساعة سبعة",
+							"أقوم الساعة 7",
+							"اقوم الساعة 7",
+							"أصحى الساعة 7"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "f00097e08ab77342",
+							"text": "أَقوم السّاعَة سَبْعَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "444d1eb3bfd20a99",
+							"text": "أَقوم السّاعَة سَبْعَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a97d6f31943b3d2a",
+							"text": "It means: I wake up at seven.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2d5785633e98ef7b",
+								"text": "أَقوم",
+								"lang": "ar"
+							},
+							{
+								"clip": "3c3b346f260efea7",
+								"text": "السّاعَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "5d43bde139b5455a",
+								"text": "سَبْعَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "bf055fd19979f71f",
+								"text": "I wake up at seven.",
+								"lang": "en"
+							},
+							{
+								"clip": "444d1eb3bfd20a99",
+								"text": "أَقوم السّاعَة سَبْعَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b490ac09faa339af",
+							"text": "And ask him for the time.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كم الساعة؟",
+						"arabicTashkeel": "كَم السّاعَة؟",
+						"transliteration": "kam is-saa3a?",
+						"english": "what time is it?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كم الساعة؟",
+							"arabicTashkeel": "كَم السّاعَة؟",
+							"transliteration": "kam is-saa3a?",
+							"english": "what time is it?"
+						},
+						"accept": [
+							"كم الساعة؟",
+							"كم الساعة",
+							"الساعة كم",
+							"كم الساعة دحين"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "4e248679b1409431",
+							"text": "كَم السّاعَة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "90fc2285e1d7eae4",
+							"text": "كَم السّاعَة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d5ebac8b98a1b00b",
+							"text": "It means: what time is it?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "79e7d2f7d4da9689",
+								"text": "كَم",
+								"lang": "ar"
+							},
+							{
+								"clip": "ce4173bc2bfc64d4",
+								"text": "السّاعَة؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "88cb0f902d8814de",
+								"text": "What time is it?",
+								"lang": "en"
+							},
+							{
+								"clip": "90fc2285e1d7eae4",
+								"text": "كَم السّاعَة؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "At the bus stop",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "8a54afd34af2bf3c",
+							"text": "Now it's the real thing. His name is Ahmed, and you talk to him in your own words. Ask him the time, tell him a time, and say what you do at some point in your day. If you get stuck, say, help. Here he is.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "A bus stop in Jeddah in the afternoon. The student and another person are waiting, and they start chatting about the time and their day.",
+				"studentRole": "someone waiting for the bus",
+				"otherRole": "Ahmed, a chatty man waiting for the same bus, whose watch has stopped. He asks the student for the time and about their day",
+				"partner": "Ahmed",
+				"partnerGender": "m",
+				"goalEnglish": "Ask what time it is, say the time, and say what you do at a time of day.",
+				"missions": [
+					{
+						"text": "Ask what time it is",
+						"phrase": {
+							"arabic": "كم الساعة؟",
+							"arabicTashkeel": "كَم السّاعَة؟",
+							"transliteration": "kam is-saa3a?",
+							"english": "what time is it?"
+						},
+						"hint": {
+							"clip": "4e248679b1409431",
+							"text": "كَم السّاعَة؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say the time",
+						"phrase": {
+							"arabic": "الساعة تلاتة",
+							"arabicTashkeel": "السّاعَة تَلاتَة",
+							"transliteration": "is-saa3a talaata",
+							"english": "it's three o'clock"
+						},
+						"hint": {
+							"clip": "83efc8b3cb4e26b9",
+							"text": "السّاعَة تَلاتَة",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say what you do at a time of day",
+						"phrase": {
+							"arabic": "أقوم الساعة سبعة",
+							"arabicTashkeel": "أَقوم السّاعَة سَبْعَة",
+							"transliteration": "agoom is-saa3a sab3a",
+							"english": "I wake up at seven"
+						},
+						"hint": {
+							"clip": "f00097e08ab77342",
+							"text": "أَقوم السّاعَة سَبْعَة",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

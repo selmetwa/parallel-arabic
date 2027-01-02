@@ -61,6 +61,8 @@ export interface ConversationMessage {
   id: string;
   type: 'user' | 'tutor';
   arabic?: string;
+  /** `arabic` with its vowels marked, for showing and for the voice. */
+  arabicTashkeel?: string;
   english?: string;
   transliteration?: string;
   wordAlignments?: WordAlignment[];

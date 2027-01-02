@@ -1,0 +1,566 @@
+{
+	"topicId": "scenario-at-the-restaurant",
+	"dialect": "saudi",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "What you'll need",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "2e68a22cb9ed3beb",
+							"text": "You're at a restaurant in Jeddah, and you're hungry. Let's get you ready to order. Then the waiter will come over.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "3e8106e5a857df66",
+							"text": "Let's order something everyone has. I want chicken.",
+							"lang": "en"
+						},
+						{
+							"clip": "93cc89a3f5e420c6",
+							"text": "أَبْغى دَجاج",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أبغى دجاج",
+						"arabicTashkeel": "أَبْغى دَجاج",
+						"transliteration": "abgha dajaaj",
+						"english": "I want chicken"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أبغى دجاج",
+							"arabicTashkeel": "أَبْغى دَجاج",
+							"transliteration": "abgha dajaaj",
+							"english": "I want chicken"
+						},
+						"accept": [
+							"أبغى دجاج",
+							"أبغى دجاج",
+							"ابغى دجاج",
+							"ابغا دجاج",
+							"دجاج",
+							"دجاج لو سمحت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "93cc89a3f5e420c6",
+							"text": "أَبْغى دَجاج",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cce75f8623fa25cf",
+							"text": "أَبْغى دَجاج",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "afd6c99d13826cb5",
+							"text": "It means: I want chicken.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "29be49c81db7f2d0",
+								"text": "أَبْغى",
+								"lang": "ar"
+							},
+							{
+								"clip": "a42e9c70df982780",
+								"text": "دَجاج",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d4b154d27ef1ac0f",
+								"text": "I want, then chicken.",
+								"lang": "en"
+							},
+							{
+								"clip": "cce75f8623fa25cf",
+								"text": "أَبْغى دَجاج",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b9d2a254c8692f9f",
+							"text": "Not sure what to get? Ask the waiter what he recommends.",
+							"lang": "en"
+						},
+						{
+							"clip": "c8f29accaa49ad58",
+							"text": "إيش تِنْصَحْني؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إيش تنصحني؟",
+						"arabicTashkeel": "إيش تِنْصَحْني؟",
+						"transliteration": "eesh tinsa7ni?",
+						"english": "what do you recommend? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إيش تنصحني؟",
+							"arabicTashkeel": "إيش تِنْصَحْني؟",
+							"transliteration": "eesh tinsa7ni?",
+							"english": "what do you recommend? (to a man)"
+						},
+						"accept": [
+							"إيش تنصحني؟",
+							"إيش تنصحني",
+							"ايش تنصحني",
+							"بإيش تنصحني"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c8f29accaa49ad58",
+							"text": "إيش تِنْصَحْني؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e14cc12a20ac987e",
+							"text": "إيش تِنْصَحْني؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3bdca9cee80597f8",
+							"text": "It means: what do you recommend, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "9a5c3865ab01d222",
+								"text": "إيش",
+								"lang": "ar"
+							},
+							{
+								"clip": "7f94f74217b4f39d",
+								"text": "تِنْصَحْني؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d620129db678433e",
+								"text": "Listen once more, slowly.",
+								"lang": "en"
+							},
+							{
+								"clip": "e14cc12a20ac987e",
+								"text": "إيش تِنْصَحْني؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Before you leave",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "350cdc8a9f2c102c",
+							"text": "When you've finished, ask for the bill.",
+							"lang": "en"
+						},
+						{
+							"clip": "2d37538e8909e983",
+							"text": "الْحِساب لَوْ سَمَحْت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الحساب لو سمحت",
+						"arabicTashkeel": "الْحِساب لَوْ سَمَحْت",
+						"transliteration": "il-7isaab, law sama7t",
+						"english": "the bill, please"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الحساب لو سمحت",
+							"arabicTashkeel": "الْحِساب لَوْ سَمَحْت",
+							"transliteration": "il-7isaab, law sama7t",
+							"english": "the bill, please"
+						},
+						"accept": [
+							"الحساب لو سمحت",
+							"الحساب",
+							"الحساب لو سمحت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2d37538e8909e983",
+							"text": "الْحِساب لَوْ سَمَحْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cbbbe484ff6044cd",
+							"text": "الْحِساب لَوْ سَمَحْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "46b82cc4f0074603",
+							"text": "It means: the bill, please.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0a8ea6ae3eb8d583",
+								"text": "الْحِساب",
+								"lang": "ar"
+							},
+							{
+								"clip": "01ae902a4b47c12e",
+								"text": "لَوْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "29921f97f0bff72f",
+								"text": "سَمَحْت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c24de876079c58d3",
+								"text": "The bill, then please.",
+								"lang": "en"
+							},
+							{
+								"clip": "cbbbe484ff6044cd",
+								"text": "الْحِساب لَوْ سَمَحْت",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "404f84b66dab173f",
+							"text": "Here comes the waiter. Listen to what he asks you.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "6ccc257334e5e3b0",
+							"text": "إيش تِبْغى تاكُل؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Hassan",
+					"phrase": {
+						"arabic": "إيش تبغى تاكل؟",
+						"arabicTashkeel": "إيش تِبْغى تاكُل؟",
+						"transliteration": "eesh tibgha taakul?",
+						"english": "what do you want to eat? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d70ec95356155d7f",
+							"text": "He's asking what you want to eat. First, ask him what he recommends.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "إيش تنصحني؟",
+						"arabicTashkeel": "إيش تِنْصَحْني؟",
+						"transliteration": "eesh tinsa7ni?",
+						"english": "what do you recommend? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إيش تنصحني؟",
+							"arabicTashkeel": "إيش تِنْصَحْني؟",
+							"transliteration": "eesh tinsa7ni?",
+							"english": "what do you recommend? (to a man)"
+						},
+						"accept": [
+							"إيش تنصحني؟",
+							"إيش تنصحني",
+							"ايش تنصحني",
+							"بإيش تنصحني"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "c8f29accaa49ad58",
+							"text": "إيش تِنْصَحْني؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e14cc12a20ac987e",
+							"text": "إيش تِنْصَحْني؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3bdca9cee80597f8",
+							"text": "It means: what do you recommend, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "9a5c3865ab01d222",
+								"text": "إيش",
+								"lang": "ar"
+							},
+							{
+								"clip": "7f94f74217b4f39d",
+								"text": "تِنْصَحْني؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5eaeff0a3ee4d1f0",
+								"text": "What do you recommend?",
+								"lang": "en"
+							},
+							{
+								"clip": "e14cc12a20ac987e",
+								"text": "إيش تِنْصَحْني؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "08cad860150dabce",
+							"text": "Now order the chicken.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أبغى دجاج",
+						"arabicTashkeel": "أَبْغى دَجاج",
+						"transliteration": "abgha dajaaj",
+						"english": "I want chicken"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أبغى دجاج",
+							"arabicTashkeel": "أَبْغى دَجاج",
+							"transliteration": "abgha dajaaj",
+							"english": "I want chicken"
+						},
+						"accept": [
+							"أبغى دجاج",
+							"أبغى دجاج",
+							"ابغى دجاج",
+							"ابغا دجاج",
+							"دجاج",
+							"دجاج لو سمحت"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "93cc89a3f5e420c6",
+							"text": "أَبْغى دَجاج",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cce75f8623fa25cf",
+							"text": "أَبْغى دَجاج",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "afd6c99d13826cb5",
+							"text": "It means: I want chicken.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "29be49c81db7f2d0",
+								"text": "أَبْغى",
+								"lang": "ar"
+							},
+							{
+								"clip": "a42e9c70df982780",
+								"text": "دَجاج",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6a0e30873d49a6d4",
+								"text": "I want chicken.",
+								"lang": "en"
+							},
+							{
+								"clip": "cce75f8623fa25cf",
+								"text": "أَبْغى دَجاج",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c765a2e2f73829a2",
+							"text": "That was delicious. Ask for the bill.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الحساب لو سمحت",
+						"arabicTashkeel": "الْحِساب لَوْ سَمَحْت",
+						"transliteration": "il-7isaab, law sama7t",
+						"english": "the bill, please"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الحساب لو سمحت",
+							"arabicTashkeel": "الْحِساب لَوْ سَمَحْت",
+							"transliteration": "il-7isaab, law sama7t",
+							"english": "the bill, please"
+						},
+						"accept": [
+							"الحساب لو سمحت",
+							"الحساب",
+							"الحساب لو سمحت"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "2d37538e8909e983",
+							"text": "الْحِساب لَوْ سَمَحْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cbbbe484ff6044cd",
+							"text": "الْحِساب لَوْ سَمَحْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "46b82cc4f0074603",
+							"text": "It means: the bill, please.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0a8ea6ae3eb8d583",
+								"text": "الْحِساب",
+								"lang": "ar"
+							},
+							{
+								"clip": "01ae902a4b47c12e",
+								"text": "لَوْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "29921f97f0bff72f",
+								"text": "سَمَحْت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "4cdd821f78a0c9da",
+								"text": "The bill, please.",
+								"lang": "en"
+							},
+							{
+								"clip": "cbbbe484ff6044cd",
+								"text": "الْحِساب لَوْ سَمَحْت",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "At the restaurant",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "e0386265028a6b84",
+							"text": "Now it's the real thing. The waiter is called Hassan, and you talk to him in your own words. Order something, ask what he recommends, and ask for the bill. If you get stuck, say, help. Here he comes.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "A busy family restaurant in Jeddah at dinner time. The student has just sat down and is hungry.",
+				"studentRole": "a customer",
+				"otherRole": "Hassan, the waiter, who is proud of the food",
+				"partner": "Hassan",
+				"partnerGender": "m",
+				"goalEnglish": "Order a dish, ask what he recommends, and ask for the bill.",
+				"missions": [
+					{
+						"text": "Order a dish",
+						"phrase": {
+							"arabic": "أبغى دجاج",
+							"arabicTashkeel": "أَبْغى دَجاج",
+							"transliteration": "abgha dajaaj",
+							"english": "I want chicken"
+						},
+						"hint": {
+							"clip": "93cc89a3f5e420c6",
+							"text": "أَبْغى دَجاج",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask what they recommend",
+						"phrase": {
+							"arabic": "إيش تنصحني؟",
+							"arabicTashkeel": "إيش تِنْصَحْني؟",
+							"transliteration": "eesh tinsa7ni?",
+							"english": "what do you recommend? (to a man)"
+						},
+						"hint": {
+							"clip": "c8f29accaa49ad58",
+							"text": "إيش تِنْصَحْني؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask for the bill",
+						"phrase": {
+							"arabic": "الحساب لو سمحت",
+							"arabicTashkeel": "الْحِساب لَوْ سَمَحْت",
+							"transliteration": "il-7isaab, law sama7t",
+							"english": "the bill, please"
+						},
+						"hint": {
+							"clip": "2d37538e8909e983",
+							"text": "الْحِساب لَوْ سَمَحْت",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

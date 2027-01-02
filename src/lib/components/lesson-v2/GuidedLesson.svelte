@@ -2,11 +2,14 @@
 	import { onDestroy, untrack, type Snippet } from 'svelte';
 	import type { Dialect } from '$lib/types/index';
 	import commonLines from '$lib/data/guided/common.json';
+	import ConversationLines from './ConversationLines.svelte';
 	import { GuidedAudio } from '$lib/guided/audio';
 	import { clipUrl } from '$lib/guided/clips';
 	import { listenOnly, TURN, TURN_MS } from '$lib/guided/onboarding';
 	import {
 		EMPTY_VIEW,
+		roleplayOpener,
+		type ChatLine,
 		GuidedRunner,
 		HearingError,
 		lessonPhrases,
@@ -38,11 +41,13 @@
 		onDone: () => void;
 		/** Wrong answers before the tutor moves on; the runner's own limit when left out. */
 		maxTries?: number;
+		/** The role-play so far, each time a line is added. */
+		onLines?: (lines: ChatLine[]) => void;
 		/** Replaces the start screen. `start` must be called from a tap; `listen` plays it without the microphone. */
 		intro?: Snippet<[{ start: (o?: { listen: boolean }) => void; starting: boolean; error: string }]>;
 	}
 
-	let { steps: lessonSteps, current, topicId, dialect, level, showTransliteration, showTashkeel, onStep, onDone, maxTries, intro }: Props = $props();
+	let { steps: lessonSteps, current, topicId, dialect, level, showTransliteration, showTashkeel, onStep, onDone, maxTries, onLines, intro }: Props = $props();
 
 	let listening = $state(false);
 	let steps = $derived(listening ? lessonSteps.map(listenOnly) : lessonSteps);
@@ -52,6 +57,7 @@
 	let startError = $state('');
 	let view = $state<GuidedView>({ ...EMPTY_VIEW });
 	let orb = $state<HTMLButtonElement | null>(null);
+	let transcript = $state<HTMLElement | null>(null);
 
 	let roleplay = $derived(steps[current]?.roleplay);
 	let phase = $derived<keyof typeof STATUS>(paused ? 'paused' : view.phase);
@@ -154,12 +160,7 @@
 	};
 
 	async function converse(rp: Roleplay, history: ChatTurn[], signal: AbortSignal): Promise<TutorReply> {
-		const opener =
-			`Let's do a short roleplay for practice. Situation: ${rp.situation} ` +
-			`You play ${rp.otherRole}; I play ${rp.studentRole}. My goal: ${rp.goalEnglish} ` +
-			`Speak only the way people really talk, never Modern Standard Arabic. Keep every reply to one short sentence. ` +
-			`Gently steer me toward saying: ${rp.missions.map((m) => `${m.phrase.arabic} (${m.phrase.english})`).join(', ')}. ` +
-			`Begin now with one short, natural opening line.`;
+		const opener = roleplayOpener(rp, dialect);
 		const last = history[history.length - 1];
 		const res = await fetch('/api/tutor-chat', {
 			method: 'POST',
@@ -169,7 +170,8 @@
 				dialect,
 				conversation: last ? [{ role: 'user', content: opener }, ...history.slice(0, -1)] : [],
 				proficiencyLevel: level,
-				missions: rp.missions.map((m) => m.text)
+				missions: rp.missions.map((m) => m.text),
+				isSetup: !last
 			}),
 			signal
 		});
@@ -179,7 +181,10 @@
 	}
 
 	const runner = new GuidedRunner(io, common, untrack(() => dialect), {
-		onView: (patch) => Object.assign(view, patch),
+		onView: (patch) => {
+			Object.assign(view, patch);
+			if (patch.lines?.length) onLines?.(patch.lines);
+		},
 		onAttempt: (a) => trackEvent('guided_attempt', { topic_id: topicId, dialect, ...a }),
 		onCommand: (command) => trackEvent('guided_command', { topic_id: topicId, dialect, command, by: 'voice' })
 	}, phrases, untrack(() => maxTries));
@@ -292,6 +297,11 @@
 		if (started && !paused && current !== playing) untrack(() => play(0));
 	});
 
+	// The newest line of the role-play stays in sight.
+	$effect(() => {
+		if (view.lines.length && transcript) transcript.scrollTop = transcript.scrollHeight;
+	});
+
 	// The circle follows whoever is talking.
 	$effect(() => {
 		if (!started || !orb || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -338,6 +348,10 @@
 							<li><span class="form">{form.glyph}</span><span class="form-label" dir="ltr">{form.label}</span></li>
 						{/each}
 					</ul>
+				</div>
+			{:else if roleplay && view.lines.length}
+				<div class="transcript" bind:this={transcript}>
+					<ConversationLines lines={view.lines} partner={roleplay.partner} {showTashkeel} {showTransliteration} />
 				</div>
 			{:else if view.phrase}
 				<div class="phrase">
@@ -436,6 +450,12 @@
 		display: grid;
 		justify-items: center;
 		gap: 0.3rem;
+	}
+	.transcript {
+		width: 100%;
+		max-height: 42dvh;
+		overflow-y: auto;
+		overscroll-behavior: contain;
 	}
 	.who {
 		font-size: 0.8rem;

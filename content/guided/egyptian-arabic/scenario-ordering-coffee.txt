@@ -1,0 +1,47 @@
+# The tutor page's "Ordering at a Café" scenario, led by voice. Its brief is scenario-ordering-coffee.json, next to this file.
+@partner Hassan | m
+
+@phrase coffee | قَهْوَة | 'ahwa | coffee
+@phrase want-coffee | عَايِز قَهْوَة | 'aayiz 'ahwa | I want coffee | عايزة قهوة ; قهوة
+@phrase ayza | عَايْزَة | 'ayza | I want (said by a woman)
+@phrase mazboot | مَظْبُوط | mazboot | medium sweet | مزبوط ; مظبوطة ; مزبوطة
+@phrase please | لَوْ سَمَحْت | law samaht | please | من فضلك
+@phrase order | عَايِز قَهْوَة مَظْبُوط لَوْ سَمَحْت | 'aayiz 'ahwa mazboot, law samaht | I want a medium sweet coffee, please | عايزة قهوة مظبوط لو سمحت ; عايز قهوة مزبوط لو سمحت ; عايزة قهوة مزبوط لو سمحت ; قهوة مظبوط لو سمحت ; قهوة مزبوط لو سمحت ; عايز قهوة لو سمحت ; عايزة قهوة لو سمحت ; قهوة لو سمحت ; عايز قهوة مظبوط ; عايزة قهوة مظبوط ; قهوة مظبوط
+@phrase drink-q | تِشْرَب إِيه؟ | tishrab eh? | what will you drink? (to a man)
+@phrase bikaam | بِكَام؟ | bikaam? | how much is it? | بكم ; كام ; ده بكام ; بكام ده ; القهوة بكام ; بكام القهوة ; الحساب كام
+@phrase thanks | شُكْرًا | shukran | thank you
+
+@section What you'll need
+T: You're at a small café in Cairo, and the waiter is on his way over. Let's get you ready to order. Four quick things, and then you'll talk to him.
+T: First, coffee. In Cairo, it starts with just a little catch in the throat. {coffee}
+T: To say you want one, say this. {want-coffee}
+YOU: want-coffee
+HELP: Two words. I want, then coffee. {want-coffee:slow}
+T: If you're a woman, the first word changes a little. {ayza}
+T: Egyptians say how sweet they want it when they order. This is medium sweet, and it's the safe choice. {mazboot}
+YOU: mazboot
+HELP: Two beats, and the second one is long. {mazboot:slow}
+T: And, please. {please}
+YOU: please
+HELP: There's a breathy H near the end. {please:slow}
+T: Now put it all together. Order a medium sweet coffee, and say please.
+YOU: order recall
+HELP: I want coffee, medium sweet, please. {order:slow}
+
+@section Before you pay
+T: To ask the price, one word is enough. {bikaam}
+YOU: bikaam
+HELP: The second half is long. {bikaam:slow}
+T: And when he brings your coffee, thank him. {thanks}
+YOU: thanks
+T: Here comes the waiter. His name is Hassan. Listen to what he asks you.
+M: {drink-q}
+T: He's asking what you'll drink. Give him your order.
+YOU: order recall
+HELP: I want coffee, medium sweet, please. {order:slow}
+
+@section At the café
+T: Now it's the real thing. Hassan will talk to you, and you answer in your own words. Order your coffee, ask how much it is, and thank him. If you get stuck, say, help. Here he comes.
+@mission order | Order a drink
+@mission bikaam | Ask how much it costs
+@mission thanks | Say thank you

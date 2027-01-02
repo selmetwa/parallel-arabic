@@ -1,0 +1,41 @@
+# The tutor page's "greetings" scenario, led by voice. Its brief is scenario-greetings.json, next to this file.
+@partner Karim | m
+
+@phrase hello | هَلا | hala | hello | هلا والله ; مرحبا ; السلام عليكم
+@phrase how | شْلونَك؟ | shloonak? | how are you? (to a man) | شلونك ; اشلونك
+@phrase fine | زين الْحَمْدُ لله | zeen, il-7amdu lillaah | fine, thank God | زين الحمد لله ; الحمد لله ; زينة ; زين ; زينة الحمد لله
+@phrase bye | مَعَ السَّلامَة | ma3a s-salaama | goodbye | مع السلامة
+
+@section What you'll need
+T: It's morning in Baghdad, and your neighbor is coming down the street. Let's get you ready for a quick hello. Then you'll talk to him.
+T: First, hello. {hello}
+YOU: hello
+HELP: Here it is again, slowly. {hello:slow}
+T: Now ask a man how he is. {how}
+YOU: how
+HELP: Listen once more, slowly. {how:slow}
+T: When he asks you, say you're fine, and thank God. Everyone says it, religious or not. {fine}
+YOU: fine
+HELP: Take it in two parts, fine, and then, thank God. {fine:slow}
+
+@section Saying goodbye
+T: When it's time to go, you wish them safety. {bye}
+YOU: bye
+HELP: The words run together, with no gap. {bye:slow}
+T: Let's try it. Here's your neighbor. Listen.
+M: {how}
+T: He's asking how you are. Answer him.
+YOU: fine recall
+HELP: Say you're fine, thank God. {fine:slow}
+T: Now ask him how he is.
+YOU: how recall
+HELP: How are you? {how:slow}
+T: And say goodbye.
+YOU: bye recall
+HELP: You're wishing him safety. {bye:slow}
+
+@section On the street
+T: Now it's the real thing. Your neighbor is called Karim, and you answer in your own words. Say hello, ask how he is, and say goodbye. If you get stuck, say, help. Here he comes.
+@mission hello | Say hello
+@mission how | Ask how they are
+@mission bye | Say goodbye

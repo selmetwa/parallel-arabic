@@ -1,0 +1,38 @@
+# The tutor page's "at the restaurant" scenario, led by voice. Its brief is scenario-at-the-restaurant.json, next to this file.
+@partner Hassan | m
+
+@phrase eatq | شْتْريد تاكُل؟ | shitreed taakul? | what do you want to eat? (to a man)
+@phrase chicken | أَريد دِجاج | areed dijaaj | I want chicken | أريد دجاج ; دجاج ; دجاج بلا زحمة
+@phrase rec | شْتِنْصَحْني؟ | shtinsa7ni? | what do you recommend? (to a man) | شتنصحني ; بيش تنصحني ; شنو تنصحني
+@phrase bill | الْحْساب بَلا زَحْمَة | il-7saab, bala za7ma | the bill, please | الحساب ; الحساب بلا زحمة ; الحساب رجاء
+
+@section What you'll need
+T: You're at a restaurant in Baghdad, and you're hungry. Let's get you ready to order. Then the waiter will come over.
+T: Let's order something everyone has. I want chicken. {chicken}
+YOU: chicken
+HELP: I want, then chicken. {chicken:slow}
+T: Not sure what to get? Ask the waiter what he recommends. {rec}
+YOU: rec
+HELP: Listen once more, slowly. {rec:slow}
+
+@section Before you leave
+T: When you've finished, ask for the bill. {bill}
+YOU: bill
+HELP: The bill, then please. {bill:slow}
+T: Here comes the waiter. Listen to what he asks you.
+M: {eatq}
+T: He's asking what you want to eat. First, ask him what he recommends.
+YOU: rec recall
+HELP: What do you recommend? {rec:slow}
+T: Now order the chicken.
+YOU: chicken recall
+HELP: I want chicken. {chicken:slow}
+T: That was delicious. Ask for the bill.
+YOU: bill recall
+HELP: The bill, please. {bill:slow}
+
+@section At the restaurant
+T: Now it's the real thing. The waiter is called Hassan, and you talk to him in your own words. Order something, ask what he recommends, and ask for the bill. If you get stuck, say, help. Here he comes.
+@mission chicken | Order a dish
+@mission rec | Ask what they recommend
+@mission bill | Ask for the bill

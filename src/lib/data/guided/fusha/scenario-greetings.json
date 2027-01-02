@@ -1,0 +1,623 @@
+{
+	"topicId": "scenario-greetings",
+	"dialect": "fusha",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "What you'll need",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c588cf9e891e525e",
+							"text": "It's morning in Amman, and your neighbor is coming down the street. Let's get you ready for a quick hello. Then you'll talk to him.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "24fb54cb46cee48d",
+							"text": "First, hello.",
+							"lang": "en"
+						},
+						{
+							"clip": "74d21b30ca4d5795",
+							"text": "مَرْحَبًا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مرحبا",
+						"arabicTashkeel": "مَرْحَبًا",
+						"transliteration": "marḥaban",
+						"english": "hello"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مرحبا",
+							"arabicTashkeel": "مَرْحَبًا",
+							"transliteration": "marḥaban",
+							"english": "hello"
+						},
+						"accept": [
+							"مرحبا",
+							"السلام عليكم",
+							"أهلا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "74d21b30ca4d5795",
+							"text": "مَرْحَبًا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "25eb2e4d691223d1",
+							"text": "مَرْحَبًا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "775fcde440578203",
+							"text": "It means: hello.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "d9079a5ffff23c6d",
+								"text": "Here it is again, slowly.",
+								"lang": "en"
+							},
+							{
+								"clip": "25eb2e4d691223d1",
+								"text": "مَرْحَبًا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2fb62cf24d06aa41",
+							"text": "Now ask a man how he is.",
+							"lang": "en"
+						},
+						{
+							"clip": "85290b448d0ce45f",
+							"text": "كَيْفَ حَالُكَ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كيف حالك؟",
+						"arabicTashkeel": "كَيْفَ حَالُكَ؟",
+						"transliteration": "kayfa ḥāluka?",
+						"english": "how are you? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كيف حالك؟",
+							"arabicTashkeel": "كَيْفَ حَالُكَ؟",
+							"transliteration": "kayfa ḥāluka?",
+							"english": "how are you? (to a man)"
+						},
+						"accept": [
+							"كيف حالك؟",
+							"كيف الحال",
+							"كيف حالك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "85290b448d0ce45f",
+							"text": "كَيْفَ حَالُكَ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3dbd7b063dc63cd7",
+							"text": "كَيْفَ حَالُكَ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f622075fb3e05aac",
+							"text": "It means: how are you, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1084c9d52f42e200",
+								"text": "كَيْفَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "f080b62a6f52860f",
+								"text": "حَالُكَ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d620129db678433e",
+								"text": "Listen once more, slowly.",
+								"lang": "en"
+							},
+							{
+								"clip": "3dbd7b063dc63cd7",
+								"text": "كَيْفَ حَالُكَ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d7bffa2475d198e6",
+							"text": "When he asks you, say you're fine, and thank God. Everyone says it, religious or not.",
+							"lang": "en"
+						},
+						{
+							"clip": "cdf1a445cf32ce99",
+							"text": "بِخَيْرْ، الْحَمْدُ لِلَّهْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بخير، الحمد لله",
+						"arabicTashkeel": "بِخَيْرْ، الْحَمْدُ لِلَّهْ",
+						"transliteration": "bi-khayr, al-ḥamdu lillāh",
+						"english": "fine, thank God"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بخير، الحمد لله",
+							"arabicTashkeel": "بِخَيْرْ، الْحَمْدُ لِلَّهْ",
+							"transliteration": "bi-khayr, al-ḥamdu lillāh",
+							"english": "fine, thank God"
+						},
+						"accept": [
+							"بخير، الحمد لله",
+							"الحمد لله",
+							"بخير",
+							"أنا بخير",
+							"أنا بخير الحمد لله"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "cdf1a445cf32ce99",
+							"text": "بِخَيْرْ، الْحَمْدُ لِلَّهْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7ac413ac98f796a5",
+							"text": "بِخَيْرْ، الْحَمْدُ لِلَّهْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "12edf6d8e80418f7",
+							"text": "It means: fine, thank God.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b0d40a4c9348cc9b",
+								"text": "بِخَيْرْ،",
+								"lang": "ar"
+							},
+							{
+								"clip": "5614821c5a7bc229",
+								"text": "الْحَمْدُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "b0f1ddc40a6a02f1",
+								"text": "لِلَّهْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "bb71df74d712a836",
+								"text": "Take it in two parts, fine, and then, thank God.",
+								"lang": "en"
+							},
+							{
+								"clip": "7ac413ac98f796a5",
+								"text": "بِخَيْرْ، الْحَمْدُ لِلَّهْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Saying goodbye",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "ded79d84ff6e34c2",
+							"text": "When it's time to go, you wish them safety.",
+							"lang": "en"
+						},
+						{
+							"clip": "54c533d4b97efac6",
+							"text": "مَعَ السَّلَامَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مع السلامة",
+						"arabicTashkeel": "مَعَ السَّلَامَةْ",
+						"transliteration": "maʿa s-salāma",
+						"english": "goodbye"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مع السلامة",
+							"arabicTashkeel": "مَعَ السَّلَامَةْ",
+							"transliteration": "maʿa s-salāma",
+							"english": "goodbye"
+						},
+						"accept": [
+							"مع السلامة",
+							"إلى اللقاء"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "54c533d4b97efac6",
+							"text": "مَعَ السَّلَامَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "161180e0960c9a77",
+							"text": "مَعَ السَّلَامَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f7a2a1e63da1d033",
+							"text": "It means: goodbye.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "de3cd9bd96512162",
+								"text": "مَعَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "f6d96882b94fa84d",
+								"text": "السَّلَامَةْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "165de3e3c2a82f51",
+								"text": "The words run together, with no gap.",
+								"lang": "en"
+							},
+							{
+								"clip": "161180e0960c9a77",
+								"text": "مَعَ السَّلَامَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5dc40a6fe5852124",
+							"text": "Let's try it. Here's your neighbor. Listen.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "70b71755c9c5657c",
+							"text": "كَيْفَ حَالُكَ؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Karim",
+					"phrase": {
+						"arabic": "كيف حالك؟",
+						"arabicTashkeel": "كَيْفَ حَالُكَ؟",
+						"transliteration": "kayfa ḥāluka?",
+						"english": "how are you? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "436526d1d49e5459",
+							"text": "He's asking how you are. Answer him.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بخير، الحمد لله",
+						"arabicTashkeel": "بِخَيْرْ، الْحَمْدُ لِلَّهْ",
+						"transliteration": "bi-khayr, al-ḥamdu lillāh",
+						"english": "fine, thank God"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بخير، الحمد لله",
+							"arabicTashkeel": "بِخَيْرْ، الْحَمْدُ لِلَّهْ",
+							"transliteration": "bi-khayr, al-ḥamdu lillāh",
+							"english": "fine, thank God"
+						},
+						"accept": [
+							"بخير، الحمد لله",
+							"الحمد لله",
+							"بخير",
+							"أنا بخير",
+							"أنا بخير الحمد لله"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "cdf1a445cf32ce99",
+							"text": "بِخَيْرْ، الْحَمْدُ لِلَّهْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7ac413ac98f796a5",
+							"text": "بِخَيْرْ، الْحَمْدُ لِلَّهْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "12edf6d8e80418f7",
+							"text": "It means: fine, thank God.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b0d40a4c9348cc9b",
+								"text": "بِخَيْرْ،",
+								"lang": "ar"
+							},
+							{
+								"clip": "5614821c5a7bc229",
+								"text": "الْحَمْدُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "b0f1ddc40a6a02f1",
+								"text": "لِلَّهْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e0f8033b4ed9ee9a",
+								"text": "Say you're fine, thank God.",
+								"lang": "en"
+							},
+							{
+								"clip": "7ac413ac98f796a5",
+								"text": "بِخَيْرْ، الْحَمْدُ لِلَّهْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6f4631f0c70fcc50",
+							"text": "Now ask him how he is.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كيف حالك؟",
+						"arabicTashkeel": "كَيْفَ حَالُكَ؟",
+						"transliteration": "kayfa ḥāluka?",
+						"english": "how are you? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كيف حالك؟",
+							"arabicTashkeel": "كَيْفَ حَالُكَ؟",
+							"transliteration": "kayfa ḥāluka?",
+							"english": "how are you? (to a man)"
+						},
+						"accept": [
+							"كيف حالك؟",
+							"كيف الحال",
+							"كيف حالك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "85290b448d0ce45f",
+							"text": "كَيْفَ حَالُكَ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3dbd7b063dc63cd7",
+							"text": "كَيْفَ حَالُكَ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f622075fb3e05aac",
+							"text": "It means: how are you, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1084c9d52f42e200",
+								"text": "كَيْفَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "f080b62a6f52860f",
+								"text": "حَالُكَ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "2121eb57ce31fc1c",
+								"text": "How are you?",
+								"lang": "en"
+							},
+							{
+								"clip": "3dbd7b063dc63cd7",
+								"text": "كَيْفَ حَالُكَ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f45eba534a637b26",
+							"text": "And say goodbye.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "مع السلامة",
+						"arabicTashkeel": "مَعَ السَّلَامَةْ",
+						"transliteration": "maʿa s-salāma",
+						"english": "goodbye"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مع السلامة",
+							"arabicTashkeel": "مَعَ السَّلَامَةْ",
+							"transliteration": "maʿa s-salāma",
+							"english": "goodbye"
+						},
+						"accept": [
+							"مع السلامة",
+							"إلى اللقاء"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "54c533d4b97efac6",
+							"text": "مَعَ السَّلَامَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "161180e0960c9a77",
+							"text": "مَعَ السَّلَامَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f7a2a1e63da1d033",
+							"text": "It means: goodbye.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "de3cd9bd96512162",
+								"text": "مَعَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "f6d96882b94fa84d",
+								"text": "السَّلَامَةْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "830ef652e53a8cb0",
+								"text": "You're wishing him safety.",
+								"lang": "en"
+							},
+							{
+								"clip": "161180e0960c9a77",
+								"text": "مَعَ السَّلَامَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "On the street",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "cca6c72de6b077dc",
+							"text": "Now it's the real thing. Your neighbor is called Karim, and you answer in your own words. Say hello, ask how he is, and say goodbye. If you get stuck, say, help. Here he comes.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "A quiet street in Amman in the morning. The student runs into a neighbor, and they stop for a moment to say hello.",
+				"studentRole": "a neighbor",
+				"otherRole": "Karim, a friendly neighbor in a bit of a hurry",
+				"partner": "Karim",
+				"partnerGender": "m",
+				"goalEnglish": "Say hello, ask how Karim is, and say goodbye.",
+				"missions": [
+					{
+						"text": "Say hello",
+						"phrase": {
+							"arabic": "مرحبا",
+							"arabicTashkeel": "مَرْحَبًا",
+							"transliteration": "marḥaban",
+							"english": "hello"
+						},
+						"hint": {
+							"clip": "74d21b30ca4d5795",
+							"text": "مَرْحَبًا",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask how they are",
+						"phrase": {
+							"arabic": "كيف حالك؟",
+							"arabicTashkeel": "كَيْفَ حَالُكَ؟",
+							"transliteration": "kayfa ḥāluka?",
+							"english": "how are you? (to a man)"
+						},
+						"hint": {
+							"clip": "85290b448d0ce45f",
+							"text": "كَيْفَ حَالُكَ؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say goodbye",
+						"phrase": {
+							"arabic": "مع السلامة",
+							"arabicTashkeel": "مَعَ السَّلَامَةْ",
+							"transliteration": "maʿa s-salāma",
+							"english": "goodbye"
+						},
+						"hint": {
+							"clip": "54c533d4b97efac6",
+							"text": "مَعَ السَّلَامَةْ",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

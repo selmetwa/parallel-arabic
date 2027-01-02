@@ -1,0 +1,551 @@
+{
+	"topicId": "scenario-ordering-coffee",
+	"dialect": "darija",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "What you'll need",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "28a27903e943f8f3",
+							"text": "You're at a small café in Casablanca, and the waiter is on his way over. Let's get you ready to order. A few quick things, and then you'll talk to him.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "a533606ac3525be2",
+							"text": "First, coffee.",
+							"lang": "en"
+						},
+						{
+							"clip": "fe00b437448ddebe",
+							"text": "قَهْوَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قهوة",
+						"arabicTashkeel": "قَهْوَة",
+						"transliteration": "qehwa",
+						"english": "coffee"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fe7f25cf7591ac5f",
+							"text": "To say you want one, say this.",
+							"lang": "en"
+						},
+						{
+							"clip": "98759696356084b4",
+							"text": "بْغيت قَهْوَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بغيت قهوة",
+						"arabicTashkeel": "بْغيت قَهْوَة",
+						"transliteration": "bghit qehwa",
+						"english": "I want coffee"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بغيت قهوة",
+							"arabicTashkeel": "بْغيت قَهْوَة",
+							"transliteration": "bghit qehwa",
+							"english": "I want coffee"
+						},
+						"accept": [
+							"بغيت قهوة",
+							"بغيت قهوة",
+							"قهوة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "98759696356084b4",
+							"text": "بْغيت قَهْوَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c28fe048f76f81c8",
+							"text": "بْغيت قَهْوَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "329c5e8491b1649e",
+							"text": "It means: I want coffee.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bb8b34997f10eb0c",
+								"text": "بْغيت",
+								"lang": "ar"
+							},
+							{
+								"clip": "fe00b437448ddebe",
+								"text": "قَهْوَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c2a79c388a54d7fc",
+								"text": "Two words. I want, then coffee.",
+								"lang": "en"
+							},
+							{
+								"clip": "c28fe048f76f81c8",
+								"text": "بْغيت قَهْوَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7465cc23de50fec0",
+							"text": "And, please.",
+							"lang": "en"
+						},
+						{
+							"clip": "de2727774cb59c5d",
+							"text": "عافاك",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عافاك",
+						"arabicTashkeel": "عافاك",
+						"transliteration": "'afak",
+						"english": "please"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عافاك",
+							"arabicTashkeel": "عافاك",
+							"transliteration": "'afak",
+							"english": "please"
+						},
+						"accept": [
+							"عافاك",
+							"عفاك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "de2727774cb59c5d",
+							"text": "عافاك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8b9217ab76ef0042",
+							"text": "عافاك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b758c0996a6f3193",
+							"text": "It means: please.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "d9079a5ffff23c6d",
+								"text": "Here it is again, slowly.",
+								"lang": "en"
+							},
+							{
+								"clip": "8b9217ab76ef0042",
+								"text": "عافاك",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fac93d6942371eca",
+							"text": "Now put it together. Order a coffee, and say please.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بغيت قهوة عافاك",
+						"arabicTashkeel": "بْغيت قَهْوَة عافاك",
+						"transliteration": "bghit qehwa, 'afak",
+						"english": "I want coffee, please"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بغيت قهوة عافاك",
+							"arabicTashkeel": "بْغيت قَهْوَة عافاك",
+							"transliteration": "bghit qehwa, 'afak",
+							"english": "I want coffee, please"
+						},
+						"accept": [
+							"بغيت قهوة عافاك",
+							"بغيت قهوة عافاك",
+							"قهوة عافاك",
+							"بغيت قهوة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "ee6d1d6d22edd78b",
+							"text": "بْغيت قَهْوَة عافاك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "89389ec6ec8297af",
+							"text": "بْغيت قَهْوَة عافاك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d91dfd5072312e5d",
+							"text": "It means: I want coffee, please.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bb8b34997f10eb0c",
+								"text": "بْغيت",
+								"lang": "ar"
+							},
+							{
+								"clip": "fe00b437448ddebe",
+								"text": "قَهْوَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "de2727774cb59c5d",
+								"text": "عافاك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b4894145e8c65988",
+								"text": "I want coffee, please.",
+								"lang": "en"
+							},
+							{
+								"clip": "89389ec6ec8297af",
+								"text": "بْغيت قَهْوَة عافاك",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Before you pay",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "fd75c4068fa0e1c6",
+							"text": "To ask the price, one word is enough.",
+							"lang": "en"
+						},
+						{
+							"clip": "9e7b7d9c97a125fc",
+							"text": "بْشْحال؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بشحال؟",
+						"arabicTashkeel": "بْشْحال؟",
+						"transliteration": "bshhal?",
+						"english": "how much is it?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بشحال؟",
+							"arabicTashkeel": "بْشْحال؟",
+							"transliteration": "bshhal?",
+							"english": "how much is it?"
+						},
+						"accept": [
+							"بشحال؟",
+							"بشحال",
+							"شحال",
+							"بشحال القهوة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9e7b7d9c97a125fc",
+							"text": "بْشْحال؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8940eb7ee05c7284",
+							"text": "بْشْحال؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "59fe16537de22c49",
+							"text": "It means: how much is it?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "d620129db678433e",
+								"text": "Listen once more, slowly.",
+								"lang": "en"
+							},
+							{
+								"clip": "8940eb7ee05c7284",
+								"text": "بْشْحال؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9e18bcca77aee8ca",
+							"text": "And when he brings your coffee, thank him.",
+							"lang": "en"
+						},
+						{
+							"clip": "7d29cdc18ddcbb1c",
+							"text": "شُكْراً",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شكرا",
+						"arabicTashkeel": "شُكْراً",
+						"transliteration": "shukran",
+						"english": "thank you"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شكرا",
+							"arabicTashkeel": "شُكْراً",
+							"transliteration": "shukran",
+							"english": "thank you"
+						},
+						"accept": [
+							"شكرا",
+							"شكرا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7d29cdc18ddcbb1c",
+							"text": "شُكْراً",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5df0a55b8a31e697",
+							"text": "شُكْراً",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e593696511b74bc4",
+							"text": "It means: thank you.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "d9079a5ffff23c6d",
+								"text": "Here it is again, slowly.",
+								"lang": "en"
+							},
+							{
+								"clip": "5df0a55b8a31e697",
+								"text": "شُكْراً",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0d0ebb55dbb435fd",
+							"text": "Here comes the waiter. His name is Hassan. Listen to what he asks you.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "f9896c1c5dd84c82",
+							"text": "شْنو بْغيتي تْشْرَب؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Hassan",
+					"phrase": {
+						"arabic": "شنو بغيتي تشرب؟",
+						"arabicTashkeel": "شْنو بْغيتي تْشْرَب؟",
+						"transliteration": "shnu bghiti tshreb?",
+						"english": "what do you want to drink? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a792b497d83420dc",
+							"text": "He's asking what you'd like to drink. Give him your order.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بغيت قهوة عافاك",
+						"arabicTashkeel": "بْغيت قَهْوَة عافاك",
+						"transliteration": "bghit qehwa, 'afak",
+						"english": "I want coffee, please"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بغيت قهوة عافاك",
+							"arabicTashkeel": "بْغيت قَهْوَة عافاك",
+							"transliteration": "bghit qehwa, 'afak",
+							"english": "I want coffee, please"
+						},
+						"accept": [
+							"بغيت قهوة عافاك",
+							"بغيت قهوة عافاك",
+							"قهوة عافاك",
+							"بغيت قهوة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "ee6d1d6d22edd78b",
+							"text": "بْغيت قَهْوَة عافاك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "89389ec6ec8297af",
+							"text": "بْغيت قَهْوَة عافاك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d91dfd5072312e5d",
+							"text": "It means: I want coffee, please.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bb8b34997f10eb0c",
+								"text": "بْغيت",
+								"lang": "ar"
+							},
+							{
+								"clip": "fe00b437448ddebe",
+								"text": "قَهْوَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "de2727774cb59c5d",
+								"text": "عافاك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b4894145e8c65988",
+								"text": "I want coffee, please.",
+								"lang": "en"
+							},
+							{
+								"clip": "89389ec6ec8297af",
+								"text": "بْغيت قَهْوَة عافاك",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "At the café",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "bc74a2e199bbad7c",
+							"text": "Now it's the real thing. Hassan will talk to you, and you answer in your own words. Order your coffee, ask how much it is, and thank him. If you get stuck, say, help. Here he comes.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "A small, friendly café in Casablanca. The customer has just sat down and wants a coffee.",
+				"studentRole": "a customer",
+				"otherRole": "Hassan, the waiter",
+				"partner": "Hassan",
+				"partnerGender": "m",
+				"goalEnglish": "Order a drink, ask how much it costs, and thank the waiter.",
+				"missions": [
+					{
+						"text": "Order a drink",
+						"phrase": {
+							"arabic": "بغيت قهوة عافاك",
+							"arabicTashkeel": "بْغيت قَهْوَة عافاك",
+							"transliteration": "bghit qehwa, 'afak",
+							"english": "I want coffee, please"
+						},
+						"hint": {
+							"clip": "ee6d1d6d22edd78b",
+							"text": "بْغيت قَهْوَة عافاك",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask how much it costs",
+						"phrase": {
+							"arabic": "بشحال؟",
+							"arabicTashkeel": "بْشْحال؟",
+							"transliteration": "bshhal?",
+							"english": "how much is it?"
+						},
+						"hint": {
+							"clip": "9e7b7d9c97a125fc",
+							"text": "بْشْحال؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say thank you",
+						"phrase": {
+							"arabic": "شكرا",
+							"arabicTashkeel": "شُكْراً",
+							"transliteration": "shukran",
+							"english": "thank you"
+						},
+						"hint": {
+							"clip": "7d29cdc18ddcbb1c",
+							"text": "شُكْراً",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

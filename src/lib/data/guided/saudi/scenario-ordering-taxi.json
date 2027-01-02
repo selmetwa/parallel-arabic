@@ -1,0 +1,555 @@
+{
+	"topicId": "scenario-ordering-taxi",
+	"dialect": "saudi",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "What you'll need",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "a1ce7c16072e355c",
+							"text": "You're in Jeddah, and you need a taxi to the airport. Let's get you ready to talk to the driver. Then one will stop for you.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "8b08a4fb19813fba",
+							"text": "This is the airport.",
+							"lang": "en"
+						},
+						{
+							"clip": "a72b80c088c81771",
+							"text": "الْمَطار",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "المطار",
+						"arabicTashkeel": "الْمَطار",
+						"transliteration": "il-mataar",
+						"english": "the airport"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f9c2fc890e41c4aa",
+							"text": "And this tells him where you're going.",
+							"lang": "en"
+						},
+						{
+							"clip": "745788ba45bcb1e9",
+							"text": "الْمَطار لَوْ سَمَحْت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "المطار لو سمحت",
+						"arabicTashkeel": "الْمَطار لَوْ سَمَحْت",
+						"transliteration": "il-mataar, law sama7t",
+						"english": "to the airport, please"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المطار لو سمحت",
+							"arabicTashkeel": "الْمَطار لَوْ سَمَحْت",
+							"transliteration": "il-mataar, law sama7t",
+							"english": "to the airport, please"
+						},
+						"accept": [
+							"المطار لو سمحت",
+							"المطار",
+							"المطار لو سمحت",
+							"أبغى أروح المطار"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "745788ba45bcb1e9",
+							"text": "الْمَطار لَوْ سَمَحْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7e94cce6f06b8c29",
+							"text": "الْمَطار لَوْ سَمَحْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "17b22e14b7dc78da",
+							"text": "It means: to the airport, please.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a72b80c088c81771",
+								"text": "الْمَطار",
+								"lang": "ar"
+							},
+							{
+								"clip": "01ae902a4b47c12e",
+								"text": "لَوْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "29921f97f0bff72f",
+								"text": "سَمَحْت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d620129db678433e",
+								"text": "Listen once more, slowly.",
+								"lang": "en"
+							},
+							{
+								"clip": "7e94cce6f06b8c29",
+								"text": "الْمَطار لَوْ سَمَحْت",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d2226eb83e533f10",
+							"text": "Always ask the price before you get in.",
+							"lang": "en"
+						},
+						{
+							"clip": "4a8f17fa55debdb5",
+							"text": "بِكَم؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بكم؟",
+						"arabicTashkeel": "بِكَم؟",
+						"transliteration": "bikam?",
+						"english": "how much is it?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بكم؟",
+							"arabicTashkeel": "بِكَم؟",
+							"transliteration": "bikam?",
+							"english": "how much is it?"
+						},
+						"accept": [
+							"بكم؟",
+							"بكم",
+							"كم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4a8f17fa55debdb5",
+							"text": "بِكَم؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b52e24ada05a66ce",
+							"text": "بِكَم؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "59fe16537de22c49",
+							"text": "It means: how much is it?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "d9079a5ffff23c6d",
+								"text": "Here it is again, slowly.",
+								"lang": "en"
+							},
+							{
+								"clip": "b52e24ada05a66ce",
+								"text": "بِكَم؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Agreeing on a price",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "69bc7511a069caba",
+							"text": "If it sounds like too much, ask for less.",
+							"lang": "en"
+						},
+						{
+							"clip": "b89af7ebe2cdeeb4",
+							"text": "مُمْكِن أَقَلّ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ممكن أقل؟",
+						"arabicTashkeel": "مُمْكِن أَقَلّ؟",
+						"transliteration": "mumkin agall?",
+						"english": "can it be less?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ممكن أقل؟",
+							"arabicTashkeel": "مُمْكِن أَقَلّ؟",
+							"transliteration": "mumkin agall?",
+							"english": "can it be less?"
+						},
+						"accept": [
+							"ممكن أقل؟",
+							"أقل",
+							"ممكن أرخص",
+							"أرخص"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b89af7ebe2cdeeb4",
+							"text": "مُمْكِن أَقَلّ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "510ba7ba2bf6ce24",
+							"text": "مُمْكِن أَقَلّ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a9eac3f40762f25a",
+							"text": "It means: can it be less?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "4c31b8b8901f4b80",
+								"text": "مُمْكِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "4a4083107c2811b5",
+								"text": "أَقَلّ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d620129db678433e",
+								"text": "Listen once more, slowly.",
+								"lang": "en"
+							},
+							{
+								"clip": "510ba7ba2bf6ce24",
+								"text": "مُمْكِن أَقَلّ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fafcf37e8aa37eab",
+							"text": "And when you're happy with the price, just say, OK.",
+							"lang": "en"
+						},
+						{
+							"clip": "29276bf3bc4b90a2",
+							"text": "طَيِّب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "طيب",
+						"arabicTashkeel": "طَيِّب",
+						"transliteration": "tayyib",
+						"english": "OK"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "طيب",
+							"arabicTashkeel": "طَيِّب",
+							"transliteration": "tayyib",
+							"english": "OK"
+						},
+						"accept": [
+							"طيب",
+							"تمام",
+							"اوكي",
+							"ماشي",
+							"أوكي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "29276bf3bc4b90a2",
+							"text": "طَيِّب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4037d61328f76733",
+							"text": "طَيِّب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "aa697130c10db473",
+							"text": "It means: OK.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "d9079a5ffff23c6d",
+								"text": "Here it is again, slowly.",
+								"lang": "en"
+							},
+							{
+								"clip": "4037d61328f76733",
+								"text": "طَيِّب",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8eaddf0eba1dc155",
+							"text": "A taxi is stopping. Listen to the driver.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "f95b8248a2749138",
+							"text": "فين تِبْغى تْروح؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Ahmed",
+					"phrase": {
+						"arabic": "فين تبغى تروح؟",
+						"arabicTashkeel": "فين تِبْغى تْروح؟",
+						"transliteration": "feen tibgha trooh?",
+						"english": "where to?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9c4ee8ddecdbe5c0",
+							"text": "He's asking where you're going. Tell him.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "المطار لو سمحت",
+						"arabicTashkeel": "الْمَطار لَوْ سَمَحْت",
+						"transliteration": "il-mataar, law sama7t",
+						"english": "to the airport, please"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المطار لو سمحت",
+							"arabicTashkeel": "الْمَطار لَوْ سَمَحْت",
+							"transliteration": "il-mataar, law sama7t",
+							"english": "to the airport, please"
+						},
+						"accept": [
+							"المطار لو سمحت",
+							"المطار",
+							"المطار لو سمحت",
+							"أبغى أروح المطار"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "745788ba45bcb1e9",
+							"text": "الْمَطار لَوْ سَمَحْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7e94cce6f06b8c29",
+							"text": "الْمَطار لَوْ سَمَحْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "17b22e14b7dc78da",
+							"text": "It means: to the airport, please.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a72b80c088c81771",
+								"text": "الْمَطار",
+								"lang": "ar"
+							},
+							{
+								"clip": "01ae902a4b47c12e",
+								"text": "لَوْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "29921f97f0bff72f",
+								"text": "سَمَحْت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c75f9572a7ad9648",
+								"text": "You're going to the airport.",
+								"lang": "en"
+							},
+							{
+								"clip": "7e94cce6f06b8c29",
+								"text": "الْمَطار لَوْ سَمَحْت",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "57d16e93e286304b",
+							"text": "Now ask how much it is.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بكم؟",
+						"arabicTashkeel": "بِكَم؟",
+						"transliteration": "bikam?",
+						"english": "how much is it?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بكم؟",
+							"arabicTashkeel": "بِكَم؟",
+							"transliteration": "bikam?",
+							"english": "how much is it?"
+						},
+						"accept": [
+							"بكم؟",
+							"بكم",
+							"كم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "4a8f17fa55debdb5",
+							"text": "بِكَم؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b52e24ada05a66ce",
+							"text": "بِكَم؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "59fe16537de22c49",
+							"text": "It means: how much is it?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "6ad43ade3d4cb207",
+								"text": "How much is it?",
+								"lang": "en"
+							},
+							{
+								"clip": "b52e24ada05a66ce",
+								"text": "بِكَم؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "In the taxi",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "3b079862d3e900e9",
+							"text": "Now it's the real thing. The driver is called Ahmed, and you talk to him in your own words. Tell him where you're going, ask the price, and agree, or ask for less. If you get stuck, say, help. Here's your taxi.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "The side of a road in Jeddah. A taxi has just stopped for the student, who needs to get to the airport.",
+				"studentRole": "a passenger going to the airport",
+				"otherRole": "Ahmed, the taxi driver, who is happy to bargain a little",
+				"partner": "Ahmed",
+				"partnerGender": "m",
+				"goalEnglish": "Say you are going to the airport, ask how much the ride costs, and agree on the price or ask for a lower one.",
+				"missions": [
+					{
+						"text": "Say where you want to go",
+						"phrase": {
+							"arabic": "المطار لو سمحت",
+							"arabicTashkeel": "الْمَطار لَوْ سَمَحْت",
+							"transliteration": "il-mataar, law sama7t",
+							"english": "to the airport, please"
+						},
+						"hint": {
+							"clip": "745788ba45bcb1e9",
+							"text": "الْمَطار لَوْ سَمَحْت",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask how much the ride costs",
+						"phrase": {
+							"arabic": "بكم؟",
+							"arabicTashkeel": "بِكَم؟",
+							"transliteration": "bikam?",
+							"english": "how much is it?"
+						},
+						"hint": {
+							"clip": "4a8f17fa55debdb5",
+							"text": "بِكَم؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Agree on a price or ask for a lower one",
+						"phrase": {
+							"arabic": "ممكن أقل؟",
+							"arabicTashkeel": "مُمْكِن أَقَلّ؟",
+							"transliteration": "mumkin agall?",
+							"english": "can it be less?"
+						},
+						"hint": {
+							"clip": "b89af7ebe2cdeeb4",
+							"text": "مُمْكِن أَقَلّ؟",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}
