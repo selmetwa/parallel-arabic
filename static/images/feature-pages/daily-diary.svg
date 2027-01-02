@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2200 1520" width="2200" height="1520" role="img" aria-label="A diary entry in Egyptian Arabic with an English word mixed in, and its correction with transliteration, English and a short explanation">
+  <defs>
+    <filter id="lift" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#1f2a33" flood-opacity="0.16"/>
+    </filter>
+    <style>
+      .ui { font-family: -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .ar { font-family: 'Geeza Pro', 'Noto Naskh Arabic', 'Noto Sans Arabic', 'Arial', sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="2200" height="1520" fill="#dfe6ea"/>
+
+  <!-- The entry as written: Arabic, with one English word as a chip -->
+  <g filter="url(#lift)">
+    <rect x="120" y="170" width="880" height="1100" rx="40" fill="#fffdf6"/>
+  </g>
+  <text x="180" y="265" class="ui" font-size="34" fill="#7b8790">Tuesday · Egyptian Arabic</text>
+  <text x="180" y="335" class="ui" font-size="44" font-weight="700" fill="#1f2a33">What did you eat today?</text>
+  <line x1="180" y1="385" x2="940" y2="385" stroke="#e6e0cf" stroke-width="3"/>
+
+  <g class="ar" font-size="58" fill="#1f2a33" text-anchor="end">
+    <text x="940" y="500">النهارده كلت</text>
+    <text x="940" y="610">مع صحابي في وسط البلد</text>
+    <text x="940" y="720">و كان جميل جدا</text>
+  </g>
+  <!-- English chip, on the first line after the Arabic -->
+  <rect x="440" y="447" width="230" height="74" rx="37" fill="#e3effd" stroke="#8fb8ec" stroke-width="3"/>
+  <text x="555" y="497" class="ui" font-size="38" font-weight="600" fill="#24599b" text-anchor="middle">koshari</text>
+
+  <g class="ui" font-size="32" font-weight="600">
+    <rect x="180" y="1080" width="250" height="80" rx="40" fill="#ffffff" stroke="#d6dee4" stroke-width="3"/>
+    <text x="305" y="1131" fill="#1f2a33" text-anchor="middle">Speak</text>
+    <rect x="450" y="1080" width="290" height="80" rx="40" fill="#ffffff" stroke="#d6dee4" stroke-width="3"/>
+    <text x="595" y="1131" fill="#1f2a33" text-anchor="middle">Arabic keys</text>
+    <rect x="760" y="1080" width="180" height="80" rx="40" fill="#22c55e"/>
+    <text x="850" y="1131" fill="#ffffff" text-anchor="middle">Check</text>
+  </g>
+
+  <!-- Arrow -->
+  <g fill="none" stroke="#2f7a57" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1040 720 H1160"/>
+    <path d="M1110 660 L1170 720 L1110 780"/>
+  </g>
+
+  <!-- The correction -->
+  <g filter="url(#lift)">
+    <rect x="1210" y="120" width="870" height="1280" rx="40" fill="#f6f9fb"/>
+  </g>
+  <text x="1270" y="220" class="ui" font-size="40" font-weight="700" fill="#5b6770">Corrected</text>
+  <text x="1270" y="275" class="ui" font-size="32" fill="#7b8790">Said the way people say it in Cairo</text>
+
+  <g class="ui">
+    <rect x="1270" y="320" width="750" height="420" rx="26" fill="#ffffff" stroke="#d6dee4" stroke-width="3"/>
+    <text x="1990" y="405" class="ar" font-size="52" font-weight="700" fill="#1f2a33" text-anchor="end">النهارده أكلت كشري مع صحابي</text>
+    <text x="1990" y="480" class="ar" font-size="52" font-weight="700" fill="#1f2a33" text-anchor="end">في وسط البلد وكان حلو أوي</text>
+    <text x="1310" y="555" font-size="32" font-weight="600" fill="#1f2a33">ennaharda akalt koshari ma3 sa7aby</text>
+    <text x="1310" y="600" font-size="32" font-weight="600" fill="#1f2a33">fi wes6 el balad w kaan 7elw awi</text>
+    <text x="1310" y="665" font-size="30" fill="#6b7780">Today I ate koshari with my friends downtown,</text>
+    <text x="1310" y="705" font-size="30" fill="#6b7780">and it was really nice.</text>
+
+    <rect x="1270" y="770" width="750" height="230" rx="26" fill="#fff7e8" stroke="#f2c77a" stroke-width="3"/>
+    <text x="1310" y="835" font-size="32" font-weight="700" fill="#1f2a33">Why</text>
+    <text x="1310" y="890" font-size="30" fill="#4b5760">“I ate” is <tspan class="ar" font-size="40">أكلت</tspan>, with the alif.</text>
+    <text x="1310" y="950" font-size="30" fill="#4b5760"><tspan class="ar" font-size="40">حلو أوي</tspan> sounds more Egyptian than <tspan class="ar" font-size="40">جميل جدا</tspan>.</text>
+
+    <rect x="1270" y="1030" width="750" height="130" rx="26" fill="#ffffff" stroke="#d6dee4" stroke-width="3"/>
+    <text x="1310" y="1080" font-size="28" fill="#7b8790">New word</text>
+    <text x="1310" y="1130" font-size="34" font-weight="700" fill="#1f2a33">koshari</text>
+    <text x="1990" y="1122" class="ar" font-size="52" font-weight="700" fill="#1f2a33" text-anchor="end">كشري</text>
+  </g>
+
+  <g class="ui" font-size="34" font-weight="700">
+    <rect x="1270" y="1200" width="230" height="84" rx="42" fill="#1f2a33"/>
+    <text x="1385" y="1254" fill="#ffffff" text-anchor="middle">▶ Listen</text>
+    <rect x="1520" y="1200" width="340" height="84" rx="42" fill="#f59e0b"/>
+    <text x="1690" y="1254" fill="#1f2a33" text-anchor="middle">Save to review</text>
+  </g>
+  <text x="1270" y="1345" class="ui" font-size="30" fill="#7b8790">Egyptian · Levantine · Darija · Iraqi · Gulf · Saudi · MSA</text>
+</svg>
