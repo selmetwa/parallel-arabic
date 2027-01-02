@@ -1,0 +1,103 @@
+# base-a2-u09 Asking for Directions (A2), guided.
+@partner Passer-by | m
+@roleplayer Passer-by | m
+
+@phrase afwan | عَفْوًا | ʿafwan | excuse me | لو سمحت ; المعذرة ; من فضلك
+@phrase musaada | هَلْ يُمْكِنُكَ مُسَاعَدَتِي؟ | hal yumkinuka musāʿadatī? | can you help me? (to a man) | هل تساعدني ; هل يمكن أن تساعدني ; ساعدني من فضلك ; هل يمكنك أن تساعدني
+@phrase saydaliyya | صَيْدَلِيَّةْ | ṣaydaliyya | a pharmacy | الصيدلية
+@phrase mustashfa | مُسْتَشْفَى | mustashfā | a hospital | المستشفى
+@phrase funduq | فُنْدُقْ | funduq | a hotel | الفندق
+@phrase mathaf | مَتْحَفْ | matḥaf | a museum | المتحف
+@phrase maqha | مَقْهَى | maqhā | a café | المقهى
+@phrase barid | مَكْتَبُ الْبَرِيدْ | maktabu l-barīd | the post office | مكتب بريد ; البريد
+@phrase kayfa-asil | كَيْفَ أَصِلُ إِلَى الْمَتْحَفْ؟ | kayfa aṣilu ila l-matḥaf? | how do I get to the museum? | كيف أذهب إلى المتحف ; أين المتحف
+@phrase kayfa-asil-funduq | كَيْفَ أَصِلُ إِلَى الْفُنْدُقْ؟ | kayfa aṣilu ila l-funduq? | how do I get to the hotel? | كيف أذهب إلى الفندق ; أين الفندق
+@phrase ayna-saydaliyya | أَيْنَ الصَّيْدَلِيَّةْ؟ | ayna ṣ-ṣaydaliyya? | where's the pharmacy? | أين توجد الصيدلية ; أين هي الصيدلية
+@phrase mubashara | مُبَاشَرَةً | mubāsharatan | straight ahead | على طول ; إلى الأمام
+@phrase ila-yamin | إِلَى الْيَمِينْ | ila l-yamīn | to the right | يمين ; على اليمين
+@phrase ila-yasar | إِلَى الْيَسَارْ | ila l-yasār | to the left | يسار ; على اليسار
+@phrase hal-qarib | هَلْ هُوَ قَرِيبْ؟ | hal huwa qarīb? | is it near? | هل هو قريب من هنا ; قريب ; هل المتحف قريب
+@phrase hal-qariba | هَلْ هِيَ قَرِيبَةْ؟ | hal hiya qarība? | is it near? (a she-word) | هل هي قريبة من هنا
+@phrase imshi | اِمْشِ مُبَاشَرَةً | imshi mubāsharatan | walk straight ahead (to a man)
+@phrase bijanib-maqha | بِجَانِبِ الْمَقْهَى | bi-jānibi l-maqhā | next to the café
+@phrase five-daqaiq | خَمْسُ دَقَائِقْ مَشْيًا | khamsu daqāʾiq mashyan | five minutes on foot
+
+@section Excuse me
+T: Getting lost is the best speaking practice there is, as long as you know how to ask. First, get someone's attention. You know this one. {afwan}
+YOU: afwan
+T: Then ask, can you help me? This is to a man. {musaada}
+T: It's really, is my help possible for you. {musaada:slow}
+YOU: musaada
+HELP: The question word, it's possible for you, helping me. {musaada:slow}
+
+@section Places in the city
+T: A pharmacy. {saydaliyya}
+YOU: saydaliyya
+HELP: Heavy S first, and a strong Y near the end. {saydaliyya:slow}
+T: A hospital. {mustashfa}
+YOU: mustashfa
+HELP: Three beats, ending in a long A. {mustashfa:slow}
+T: A hotel. {funduq}
+YOU: funduq
+HELP: Two beats, with the deep K at the end. {funduq:slow}
+T: A museum. {mathaf}
+YOU: mathaf
+HELP: A T, then the breathy H. {mathaf:slow}
+T: And a café. It's the place of coffee. {maqha}
+YOU: maqha
+HELP: The deep K, a soft H, and a long A. {maqha:slow}
+
+@section How do I get there?
+T: How do I get to the museum? {kayfa-asil}
+T: How, I arrive, to, the museum. {kayfa-asil:slow}
+YOU: kayfa-asil
+HELP: How, I arrive, to, the museum. {kayfa-asil:slow}
+T: Now ask how to get to the hotel.
+YOU: kayfa-asil-funduq recall
+HELP: The start stays the same, and the last word is the hotel. {kayfa-asil-funduq:slow}
+T: For something simple, where is enough. Where's the pharmacy?
+YOU: ayna-saydaliyya recall
+HELP: Where, and then the pharmacy. {ayna-saydaliyya:slow}
+
+@section Understanding the answer
+T: Asking is the easy part. Now for the answers. Straight ahead. {mubashara}
+YOU: mubashara
+HELP: Five light beats, with an N at the end. {mubashara:slow}
+T: To the right. {ila-yamin}
+YOU: ila-yamin
+HELP: To, and then the right. {ila-yamin:slow}
+T: You know what left sounds like. So, to the left?
+YOU: ila-yasar recall
+HELP: To, and then the left. {ila-yasar:slow}
+T: And before you start walking, check. Is it near? {hal-qarib}
+YOU: hal-qarib
+HELP: The question word, it, near. {hal-qarib:slow}
+
+@section Downtown
+T: You're in downtown Amman with a headache, and you need a pharmacy before you do anything else. A man is waiting at the corner. Ask if he can help you.
+YOU: musaada recall
+HELP: The question word, possible for you, helping me. {musaada:slow}
+T: He smiles and nods. Ask where the pharmacy is.
+YOU: ayna-saydaliyya recall
+HELP: Where, the pharmacy. {ayna-saydaliyya:slow}
+M: {bijanib-maqha}
+T: Where is it, in English?
+ENG: bijanib-maqha | next to the cafe ; next to the café ; beside the cafe ; beside the café ; near the cafe ; by the cafe ; next to a cafe ; next to the coffee shop
+T: You can see it from here. Now that you're talking, ask how to get to the museum.
+YOU: kayfa-asil recall
+HELP: How, I arrive, to, the museum. {kayfa-asil:slow}
+M: {imshi}
+T: Which way should you walk, in English?
+ENG: imshi | straight ; straight ahead ; walk straight ; walk straight ahead ; go straight
+T: Ask him if it's near.
+YOU: hal-qarib recall
+HELP: The question word, it, near. {hal-qarib:slow}
+M: {five-daqaiq}
+T: Five minutes on foot. People in Amman say that about everything, so bring some water.
+
+@section Your conversation
+T: You're lost again, in a different part of the city. Someone friendly is coming toward you.
+T: You have three goals. Ask if he can help you, ask how to get somewhere, and ask if it's near. If you get stuck, just say "help".
+@mission musaada | Ask if he can help you
+@mission kayfa-asil | Ask how to get somewhere
+@mission hal-qarib | Ask if it's near

@@ -1,0 +1,1702 @@
+{
+	"topicId": "base-b1-u17",
+	"dialect": "fusha",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "I suggest",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c07895ba893ebf42",
+							"text": "It's a free day, nobody has any ideas, and everyone says, whatever you like. Today, you're the one who decides. I suggest we go to the market.",
+							"lang": "en"
+						},
+						{
+							"clip": "e9ff489bdf2ef349",
+							"text": "أَقْتَرِحُ أَنْ نَذْهَبَ إِلَى السُّوقْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أقترح أن نذهب إلى السوق",
+						"arabicTashkeel": "أَقْتَرِحُ أَنْ نَذْهَبَ إِلَى السُّوقْ",
+						"transliteration": "aqtariḥu an nadhhaba ila s-sūq",
+						"english": "I suggest we go to the market"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "de29b44894755fbe",
+							"text": "I suggest, that we go, to the market.",
+							"lang": "en"
+						},
+						{
+							"clip": "ed2dbf8b7fdc7e3c",
+							"text": "أَقْتَرِحُ أَنْ نَذْهَبَ إِلَى السُّوقْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أقترح أن نذهب إلى السوق",
+						"arabicTashkeel": "أَقْتَرِحُ أَنْ نَذْهَبَ إِلَى السُّوقْ",
+						"transliteration": "aqtariḥu an nadhhaba ila s-sūq",
+						"english": "I suggest we go to the market"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أقترح أن نذهب إلى السوق",
+							"arabicTashkeel": "أَقْتَرِحُ أَنْ نَذْهَبَ إِلَى السُّوقْ",
+							"transliteration": "aqtariḥu an nadhhaba ila s-sūq",
+							"english": "I suggest we go to the market"
+						},
+						"accept": [
+							"أقترح أن نذهب إلى السوق",
+							"أنا أقترح أن نذهب إلى السوق",
+							"لنذهب إلى السوق",
+							"لماذا لا نذهب إلى السوق"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e9ff489bdf2ef349",
+							"text": "أَقْتَرِحُ أَنْ نَذْهَبَ إِلَى السُّوقْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ed2dbf8b7fdc7e3c",
+							"text": "أَقْتَرِحُ أَنْ نَذْهَبَ إِلَى السُّوقْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9ec5bb20c704a95c",
+							"text": "It means: I suggest we go to the market.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d8aa20a2bbb8146e",
+								"text": "أَقْتَرِحُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "dd35205d8ffb583e",
+								"text": "أَنْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "8924b0de4c06e1ad",
+								"text": "نَذْهَبَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "d2551ac355358848",
+								"text": "إِلَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "15f6f154d2cb7d0d",
+								"text": "السُّوقْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ecc832064acacb84",
+								"text": "I suggest, to, we go, to the market.",
+								"lang": "en"
+							},
+							{
+								"clip": "ed2dbf8b7fdc7e3c",
+								"text": "أَقْتَرِحُ أَنْ نَذْهَبَ إِلَى السُّوقْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6734903cde302b81",
+							"text": "A lighter way is to ask, why don't we. Why don't we visit the museum?",
+							"lang": "en"
+						},
+						{
+							"clip": "599ea13cca0f1fc5",
+							"text": "لِمَاذَا لَا نَزُورُ الْمَتْحَفْ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "لماذا لا نزور المتحف؟",
+						"arabicTashkeel": "لِمَاذَا لَا نَزُورُ الْمَتْحَفْ؟",
+						"transliteration": "limādhā lā nazūru l-matḥaf?",
+						"english": "why don't we visit the museum?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لماذا لا نزور المتحف؟",
+							"arabicTashkeel": "لِمَاذَا لَا نَزُورُ الْمَتْحَفْ؟",
+							"transliteration": "limādhā lā nazūru l-matḥaf?",
+							"english": "why don't we visit the museum?"
+						},
+						"accept": [
+							"لماذا لا نزور المتحف؟",
+							"لماذا لا نذهب إلى المتحف",
+							"أقترح أن نزور المتحف",
+							"لنزر المتحف"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "599ea13cca0f1fc5",
+							"text": "لِمَاذَا لَا نَزُورُ الْمَتْحَفْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "40c6e653b2ffe24a",
+							"text": "لِمَاذَا لَا نَزُورُ الْمَتْحَفْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b4c1b21f5a1af3cc",
+							"text": "It means: why don't we visit the museum?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "17c660285ff816a6",
+								"text": "لِمَاذَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "e9afd4ceaed054d7",
+								"text": "لَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "f7f0d00bbb990678",
+								"text": "نَزُورُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "067420ec9df24f63",
+								"text": "الْمَتْحَفْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "03c2ced16dc07c9b",
+								"text": "Why, no, we visit, the museum.",
+								"lang": "en"
+							},
+							{
+								"clip": "40c6e653b2ffe24a",
+								"text": "لِمَاذَا لَا نَزُورُ الْمَتْحَفْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "87e029040085653a",
+							"text": "And another one. Why don't we walk in the park?",
+							"lang": "en"
+						},
+						{
+							"clip": "02a0f0994cc5032e",
+							"text": "لِمَاذَا لَا نَمْشِي فِي الْحَدِيقَةْ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "لماذا لا نمشي في الحديقة؟",
+						"arabicTashkeel": "لِمَاذَا لَا نَمْشِي فِي الْحَدِيقَةْ؟",
+						"transliteration": "limādhā lā namshī fi l-ḥadīqa?",
+						"english": "why don't we walk in the park?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لماذا لا نمشي في الحديقة؟",
+							"arabicTashkeel": "لِمَاذَا لَا نَمْشِي فِي الْحَدِيقَةْ؟",
+							"transliteration": "limādhā lā namshī fi l-ḥadīqa?",
+							"english": "why don't we walk in the park?"
+						},
+						"accept": [
+							"لماذا لا نمشي في الحديقة؟",
+							"لنمش في الحديقة",
+							"أقترح أن نمشي في الحديقة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "02a0f0994cc5032e",
+							"text": "لِمَاذَا لَا نَمْشِي فِي الْحَدِيقَةْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8b5f6365070f7080",
+							"text": "لِمَاذَا لَا نَمْشِي فِي الْحَدِيقَةْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2ebbc73627f755b2",
+							"text": "It means: why don't we walk in the park?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "17c660285ff816a6",
+								"text": "لِمَاذَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "e9afd4ceaed054d7",
+								"text": "لَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "e2b627b621f73dee",
+								"text": "نَمْشِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "107b346d3b5164ec",
+								"text": "فِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "4da455a18b2f4447",
+								"text": "الْحَدِيقَةْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5b2e43037d8426d9",
+								"text": "Why, no, we walk, in, the park.",
+								"lang": "en"
+							},
+							{
+								"clip": "8b5f6365070f7080",
+								"text": "لِمَاذَا لَا نَمْشِي فِي الْحَدِيقَةْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "What do you think?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "5b8a5054ab6a0ca0",
+							"text": "Throw the question to Layla. What do you think about the market?",
+							"lang": "en"
+						},
+						{
+							"clip": "7a23e49be2139689",
+							"text": "مَا رَأْيُكِ فِي السُّوقْ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما رأيك في السوق؟",
+						"arabicTashkeel": "مَا رَأْيُكِ فِي السُّوقْ؟",
+						"transliteration": "mā raʾyuki fi s-sūq?",
+						"english": "what do you think about the market? (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما رأيك في السوق؟",
+							"arabicTashkeel": "مَا رَأْيُكِ فِي السُّوقْ؟",
+							"transliteration": "mā raʾyuki fi s-sūq?",
+							"english": "what do you think about the market? (to a woman)"
+						},
+						"accept": [
+							"ما رأيك في السوق؟",
+							"ما رأيك بالسوق",
+							"ما رأيك أن نذهب إلى السوق"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7a23e49be2139689",
+							"text": "مَا رَأْيُكِ فِي السُّوقْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "799341caf0b4ff79",
+							"text": "مَا رَأْيُكِ فِي السُّوقْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "235c833620ce9513",
+							"text": "It means: what do you think about the market, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d606be0133716347",
+								"text": "مَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "f30fec62d6396b44",
+								"text": "رَأْيُكِ",
+								"lang": "ar"
+							},
+							{
+								"clip": "107b346d3b5164ec",
+								"text": "فِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "eddb89e765a867c7",
+								"text": "السُّوقْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "addedd0bc3028577",
+								"text": "What, your opinion, in, the market.",
+								"lang": "en"
+							},
+							{
+								"clip": "799341caf0b4ff79",
+								"text": "مَا رَأْيُكِ فِي السُّوقْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e7568a766a334bcb",
+							"text": "And about the museum?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ما رأيك في المتحف؟",
+						"arabicTashkeel": "مَا رَأْيُكِ فِي الْمَتْحَفْ؟",
+						"transliteration": "mā raʾyuki fi l-matḥaf?",
+						"english": "what do you think about the museum? (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما رأيك في المتحف؟",
+							"arabicTashkeel": "مَا رَأْيُكِ فِي الْمَتْحَفْ؟",
+							"transliteration": "mā raʾyuki fi l-matḥaf?",
+							"english": "what do you think about the museum? (to a woman)"
+						},
+						"accept": [
+							"ما رأيك في المتحف؟",
+							"ما رأيك بالمتحف",
+							"ما رأيك أن نذهب إلى المتحف",
+							"ما رأيك أن نزور المتحف"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "2d1e836cf0eca726",
+							"text": "مَا رَأْيُكِ فِي الْمَتْحَفْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d5ec49f6772fb4c5",
+							"text": "مَا رَأْيُكِ فِي الْمَتْحَفْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "db9d6ad2682d5f70",
+							"text": "It means: what do you think about the museum, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d606be0133716347",
+								"text": "مَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "f30fec62d6396b44",
+								"text": "رَأْيُكِ",
+								"lang": "ar"
+							},
+							{
+								"clip": "107b346d3b5164ec",
+								"text": "فِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "067420ec9df24f63",
+								"text": "الْمَتْحَفْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "db0499698075604b",
+								"text": "What, your opinion, in, the museum.",
+								"lang": "en"
+							},
+							{
+								"clip": "d5ec49f6772fb4c5",
+								"text": "مَا رَأْيُكِ فِي الْمَتْحَفْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "56daee0102659736",
+							"text": "If someone suggests something brilliant, say, good idea!",
+							"lang": "en"
+						},
+						{
+							"clip": "4d8a567ae35f9256",
+							"text": "فِكْرَةٌ جَيِّدَةْ!",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "فكرة جيدة!",
+						"arabicTashkeel": "فِكْرَةٌ جَيِّدَةْ!",
+						"transliteration": "fikratun jayyida!",
+						"english": "good idea!"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فكرة جيدة!",
+							"arabicTashkeel": "فِكْرَةٌ جَيِّدَةْ!",
+							"transliteration": "fikratun jayyida!",
+							"english": "good idea!"
+						},
+						"accept": [
+							"فكرة جيدة!",
+							"فكرة ممتازة",
+							"فكرة رائعة",
+							"هذه فكرة جيدة",
+							"فكرة جيدة جدا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4d8a567ae35f9256",
+							"text": "فِكْرَةٌ جَيِّدَةْ!",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4259d030a176826f",
+							"text": "فِكْرَةٌ جَيِّدَةْ!",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c78215deceb48443",
+							"text": "It means: good idea!.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "adca1321a88d3c11",
+								"text": "فِكْرَةٌ",
+								"lang": "ar"
+							},
+							{
+								"clip": "4be7036b2bc965e5",
+								"text": "جَيِّدَةْ!",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7c5122f48f05a54e",
+								"text": "An idea, and then good.",
+								"lang": "en"
+							},
+							{
+								"clip": "4259d030a176826f",
+								"text": "فِكْرَةٌ جَيِّدَةْ!",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Giving your reasons",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "552b0c3d6fda29a3",
+							"text": "Because it's near and cheap.",
+							"lang": "en"
+						},
+						{
+							"clip": "cfb54afac708262b",
+							"text": "لِأَنَّهُ قَرِيبٌ وَرَخِيصْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "لأنه قريب ورخيص",
+						"arabicTashkeel": "لِأَنَّهُ قَرِيبٌ وَرَخِيصْ",
+						"transliteration": "li-annahu qarībun wa-rakhīṣ",
+						"english": "because it's near and cheap"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لأنه قريب ورخيص",
+							"arabicTashkeel": "لِأَنَّهُ قَرِيبٌ وَرَخِيصْ",
+							"transliteration": "li-annahu qarībun wa-rakhīṣ",
+							"english": "because it's near and cheap"
+						},
+						"accept": [
+							"لأنه قريب ورخيص",
+							"لأنه قريب",
+							"لأنه رخيص وقريب",
+							"لأنه رخيص"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "cfb54afac708262b",
+							"text": "لِأَنَّهُ قَرِيبٌ وَرَخِيصْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3e52beec15e86755",
+							"text": "لِأَنَّهُ قَرِيبٌ وَرَخِيصْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f35152920371432d",
+							"text": "It means: because it's near and cheap.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1965861a0b07f277",
+								"text": "لِأَنَّهُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "65e67c051886982c",
+								"text": "قَرِيبٌ",
+								"lang": "ar"
+							},
+							{
+								"clip": "a1f43993239b0137",
+								"text": "وَرَخِيصْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a11b13ce41c56630",
+								"text": "Because it is, near, and cheap.",
+								"lang": "en"
+							},
+							{
+								"clip": "3e52beec15e86755",
+								"text": "لِأَنَّهُ قَرِيبٌ وَرَخِيصْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "921844a39c6d4469",
+							"text": "Because it's very crowded.",
+							"lang": "en"
+						},
+						{
+							"clip": "eef5a2a222792083",
+							"text": "لِأَنَّهُ مُزْدَحِمٌ جِدًّا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "لأنه مزدحم جدا",
+						"arabicTashkeel": "لِأَنَّهُ مُزْدَحِمٌ جِدًّا",
+						"transliteration": "li-annahu muzdaḥimun jiddan",
+						"english": "because it's very crowded"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لأنه مزدحم جدا",
+							"arabicTashkeel": "لِأَنَّهُ مُزْدَحِمٌ جِدًّا",
+							"transliteration": "li-annahu muzdaḥimun jiddan",
+							"english": "because it's very crowded"
+						},
+						"accept": [
+							"لأنه مزدحم جدا",
+							"لأنه مزدحم",
+							"لأنه مزدحم كثيرا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "eef5a2a222792083",
+							"text": "لِأَنَّهُ مُزْدَحِمٌ جِدًّا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "97eae1e293de249e",
+							"text": "لِأَنَّهُ مُزْدَحِمٌ جِدًّا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ab3f141a21c7f0d3",
+							"text": "It means: because it's very crowded.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1965861a0b07f277",
+								"text": "لِأَنَّهُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "e7db2ef91bc41ee9",
+								"text": "مُزْدَحِمٌ",
+								"lang": "ar"
+							},
+							{
+								"clip": "e8fffd96a96de63c",
+								"text": "جِدًّا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "bb289f93eb0fddfe",
+								"text": "Because it is, crowded, very.",
+								"lang": "en"
+							},
+							{
+								"clip": "97eae1e293de249e",
+								"text": "لِأَنَّهُ مُزْدَحِمٌ جِدًّا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5755d1b4f82fe44f",
+							"text": "And when the reason comes first, join it to the result with so.",
+							"lang": "en"
+						},
+						{
+							"clip": "c97c4604fc62eeed",
+							"text": "لِذَلِكْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "لذلك",
+						"arabicTashkeel": "لِذَلِكْ",
+						"transliteration": "li-dhālik",
+						"english": "so, that's why"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لذلك",
+							"arabicTashkeel": "لِذَلِكْ",
+							"transliteration": "li-dhālik",
+							"english": "so, that's why"
+						},
+						"accept": [
+							"لذلك",
+							"لهذا",
+							"ولذلك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c97c4604fc62eeed",
+							"text": "لِذَلِكْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3e384e86353b247c",
+							"text": "لِذَلِكْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6c5809885e7df655",
+							"text": "It means: so, that's why.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "659e4f00fe4c9e05",
+								"text": "For, and then that.",
+								"lang": "en"
+							},
+							{
+								"clip": "3e384e86353b247c",
+								"text": "لِذَلِكْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "We can, we have to",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "29f807b27077d8ef",
+							"text": "We can eat there.",
+							"lang": "en"
+						},
+						{
+							"clip": "b81b56df8ad777c7",
+							"text": "يُمْكِنُنَا أَنْ نَأْكُلَ هُنَاكْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "يمكننا أن نأكل هناك",
+						"arabicTashkeel": "يُمْكِنُنَا أَنْ نَأْكُلَ هُنَاكْ",
+						"transliteration": "yumkinunā an naʾkula hunāk",
+						"english": "we can eat there"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يمكننا أن نأكل هناك",
+							"arabicTashkeel": "يُمْكِنُنَا أَنْ نَأْكُلَ هُنَاكْ",
+							"transliteration": "yumkinunā an naʾkula hunāk",
+							"english": "we can eat there"
+						},
+						"accept": [
+							"يمكننا أن نأكل هناك",
+							"نستطيع أن نأكل هناك",
+							"يمكن أن نأكل هناك",
+							"يمكننا الأكل هناك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b81b56df8ad777c7",
+							"text": "يُمْكِنُنَا أَنْ نَأْكُلَ هُنَاكْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b612e0ec54eedda8",
+							"text": "يُمْكِنُنَا أَنْ نَأْكُلَ هُنَاكْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ba852595c46ef7ef",
+							"text": "It means: we can eat there.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3a9562e0182c710a",
+								"text": "يُمْكِنُنَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "dd35205d8ffb583e",
+								"text": "أَنْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "853506de24d550dd",
+								"text": "نَأْكُلَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "5f8a601be41de002",
+								"text": "هُنَاكْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "3d62c25d291cfde5",
+								"text": "It's possible for us, to, we eat, there.",
+								"lang": "en"
+							},
+							{
+								"clip": "b612e0ec54eedda8",
+								"text": "يُمْكِنُنَا أَنْ نَأْكُلَ هُنَاكْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "82effb3698a5e2ff",
+							"text": "We have to book a table.",
+							"lang": "en"
+						},
+						{
+							"clip": "c74249346ed7d367",
+							"text": "يَجِبُ أَنْ نَحْجِزَ طَاوِلَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "يجب أن نحجز طاولة",
+						"arabicTashkeel": "يَجِبُ أَنْ نَحْجِزَ طَاوِلَةْ",
+						"transliteration": "yajibu an naḥjiza ṭāwila",
+						"english": "we have to book a table"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b1513fd08c5d2bde",
+							"text": "The first word never changes, whoever has to do it.",
+							"lang": "en"
+						},
+						{
+							"clip": "4f9b975c29ac3439",
+							"text": "يَجِبُ أَنْ نَحْجِزَ طَاوِلَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "يجب أن نحجز طاولة",
+						"arabicTashkeel": "يَجِبُ أَنْ نَحْجِزَ طَاوِلَةْ",
+						"transliteration": "yajibu an naḥjiza ṭāwila",
+						"english": "we have to book a table"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يجب أن نحجز طاولة",
+							"arabicTashkeel": "يَجِبُ أَنْ نَحْجِزَ طَاوِلَةْ",
+							"transliteration": "yajibu an naḥjiza ṭāwila",
+							"english": "we have to book a table"
+						},
+						"accept": [
+							"يجب أن نحجز طاولة",
+							"يجب علينا أن نحجز طاولة",
+							"لازم نحجز طاولة",
+							"يجب أن نحجز"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c74249346ed7d367",
+							"text": "يَجِبُ أَنْ نَحْجِزَ طَاوِلَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4f9b975c29ac3439",
+							"text": "يَجِبُ أَنْ نَحْجِزَ طَاوِلَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "afb0914bf679986e",
+							"text": "It means: we have to book a table.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1c913a87ca9007aa",
+								"text": "يَجِبُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "dd35205d8ffb583e",
+								"text": "أَنْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "32430b9099b30378",
+								"text": "نَحْجِزَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "6a14ed1c31b97f97",
+								"text": "طَاوِلَةْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f7a3e56bfe128bb5",
+								"text": "It's necessary, to, we book, a table.",
+								"lang": "en"
+							},
+							{
+								"clip": "4f9b975c29ac3439",
+								"text": "يَجِبُ أَنْ نَحْجِزَ طَاوِلَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "85944c4b4ebf3d0c",
+							"text": "And for the lazy days, I'd rather we stay here.",
+							"lang": "en"
+						},
+						{
+							"clip": "27c2a9eab2a38028",
+							"text": "أُفَضِّلُ أَنْ نَبْقَى هُنَا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أفضل أن نبقى هنا",
+						"arabicTashkeel": "أُفَضِّلُ أَنْ نَبْقَى هُنَا",
+						"transliteration": "ufaḍḍilu an nabqā hunā",
+						"english": "I'd rather we stay here"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أفضل أن نبقى هنا",
+							"arabicTashkeel": "أُفَضِّلُ أَنْ نَبْقَى هُنَا",
+							"transliteration": "ufaḍḍilu an nabqā hunā",
+							"english": "I'd rather we stay here"
+						},
+						"accept": [
+							"أفضل أن نبقى هنا",
+							"أفضل البقاء هنا",
+							"أنا أفضل أن نبقى هنا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "27c2a9eab2a38028",
+							"text": "أُفَضِّلُ أَنْ نَبْقَى هُنَا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "091ccc8d27752375",
+							"text": "أُفَضِّلُ أَنْ نَبْقَى هُنَا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "df11bfe3848ed281",
+							"text": "It means: I'd rather we stay here.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2601b4d4df18eca5",
+								"text": "أُفَضِّلُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "dd35205d8ffb583e",
+								"text": "أَنْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "3a8a016bfbc4d238",
+								"text": "نَبْقَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "ef6d17bcf1ef4d47",
+								"text": "هُنَا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c8c7b65f38f23e53",
+								"text": "I prefer, to, we stay, here.",
+								"lang": "en"
+							},
+							{
+								"clip": "091ccc8d27752375",
+								"text": "أُفَضِّلُ أَنْ نَبْقَى هُنَا",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "A free Saturday",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "36b49b6f75a36d11",
+							"text": "It's ten in the morning. The dishes are done, the sun is out, and Layla is lying on the sofa with her feet in the air.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "8b731604a3f54dd8",
+							"text": "مَاذَا نَفْعَلُ الْيَوْمْ؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Layla",
+					"phrase": {
+						"arabic": "ماذا نفعل اليوم؟",
+						"arabicTashkeel": "مَاذَا نَفْعَلُ الْيَوْمْ؟",
+						"transliteration": "mādhā nafʿalu l-yawm?",
+						"english": "what shall we do today?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ac2b8453a85e6503",
+							"text": "Suggest going to the market.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أقترح أن نذهب إلى السوق",
+						"arabicTashkeel": "أَقْتَرِحُ أَنْ نَذْهَبَ إِلَى السُّوقْ",
+						"transliteration": "aqtariḥu an nadhhaba ila s-sūq",
+						"english": "I suggest we go to the market"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أقترح أن نذهب إلى السوق",
+							"arabicTashkeel": "أَقْتَرِحُ أَنْ نَذْهَبَ إِلَى السُّوقْ",
+							"transliteration": "aqtariḥu an nadhhaba ila s-sūq",
+							"english": "I suggest we go to the market"
+						},
+						"accept": [
+							"أقترح أن نذهب إلى السوق",
+							"أنا أقترح أن نذهب إلى السوق",
+							"لنذهب إلى السوق",
+							"لماذا لا نذهب إلى السوق"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "e9ff489bdf2ef349",
+							"text": "أَقْتَرِحُ أَنْ نَذْهَبَ إِلَى السُّوقْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ed2dbf8b7fdc7e3c",
+							"text": "أَقْتَرِحُ أَنْ نَذْهَبَ إِلَى السُّوقْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9ec5bb20c704a95c",
+							"text": "It means: I suggest we go to the market.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d8aa20a2bbb8146e",
+								"text": "أَقْتَرِحُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "dd35205d8ffb583e",
+								"text": "أَنْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "8924b0de4c06e1ad",
+								"text": "نَذْهَبَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "d2551ac355358848",
+								"text": "إِلَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "15f6f154d2cb7d0d",
+								"text": "السُّوقْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ecc832064acacb84",
+								"text": "I suggest, to, we go, to the market.",
+								"lang": "en"
+							},
+							{
+								"clip": "ed2dbf8b7fdc7e3c",
+								"text": "أَقْتَرِحُ أَنْ نَذْهَبَ إِلَى السُّوقْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "674cd2a666bf73f5",
+							"text": "لَا أُحِبُّ السُّوقَ يَوْمَ السَّبْتْ",
+							"lang": "ar"
+						}
+					],
+					"who": "Layla",
+					"phrase": {
+						"arabic": "لا أحب السوق يوم السبت",
+						"arabicTashkeel": "لَا أُحِبُّ السُّوقَ يَوْمَ السَّبْتْ",
+						"transliteration": "lā uḥibbu s-sūqa yawma s-sabt",
+						"english": "I don't like the market on Saturday"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6b4632260b4cf706",
+							"text": "When doesn't she like the market, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "لا أحب السوق يوم السبت",
+						"arabicTashkeel": "لَا أُحِبُّ السُّوقَ يَوْمَ السَّبْتْ",
+						"transliteration": "lā uḥibbu s-sūqa yawma s-sabt",
+						"english": "I don't like the market on Saturday"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "لا أحب السوق يوم السبت",
+							"arabicTashkeel": "لَا أُحِبُّ السُّوقَ يَوْمَ السَّبْتْ",
+							"transliteration": "lā uḥibbu s-sūqa yawma s-sabt",
+							"english": "I don't like the market on Saturday"
+						},
+						"accept": [
+							"saturday",
+							"on saturday",
+							"saturdays",
+							"on saturdays"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "74bb94b9e82a83ad",
+							"text": "لَا أُحِبُّ السُّوقَ يَوْمَ السَّبْتْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "920ec6d53b22dfc6",
+							"text": "لَا أُحِبُّ السُّوقَ يَوْمَ السَّبْتْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "16c099832b44d9d6",
+							"text": "It means: I don't like the market on Saturday.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5514ca420dcb7e5e",
+							"text": "You can guess the reason. Say it for her. Because it's very crowded.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "لأنه مزدحم جدا",
+						"arabicTashkeel": "لِأَنَّهُ مُزْدَحِمٌ جِدًّا",
+						"transliteration": "li-annahu muzdaḥimun jiddan",
+						"english": "because it's very crowded"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لأنه مزدحم جدا",
+							"arabicTashkeel": "لِأَنَّهُ مُزْدَحِمٌ جِدًّا",
+							"transliteration": "li-annahu muzdaḥimun jiddan",
+							"english": "because it's very crowded"
+						},
+						"accept": [
+							"لأنه مزدحم جدا",
+							"لأنه مزدحم",
+							"لأنه مزدحم كثيرا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "eef5a2a222792083",
+							"text": "لِأَنَّهُ مُزْدَحِمٌ جِدًّا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "97eae1e293de249e",
+							"text": "لِأَنَّهُ مُزْدَحِمٌ جِدًّا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ab3f141a21c7f0d3",
+							"text": "It means: because it's very crowded.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1965861a0b07f277",
+								"text": "لِأَنَّهُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "e7db2ef91bc41ee9",
+								"text": "مُزْدَحِمٌ",
+								"lang": "ar"
+							},
+							{
+								"clip": "e8fffd96a96de63c",
+								"text": "جِدًّا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "bb289f93eb0fddfe",
+								"text": "Because it is, crowded, very.",
+								"lang": "en"
+							},
+							{
+								"clip": "97eae1e293de249e",
+								"text": "لِأَنَّهُ مُزْدَحِمٌ جِدًّا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "78285e8772a7d176",
+							"text": "Try again. Why don't you both visit the museum?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "لماذا لا نزور المتحف؟",
+						"arabicTashkeel": "لِمَاذَا لَا نَزُورُ الْمَتْحَفْ؟",
+						"transliteration": "limādhā lā nazūru l-matḥaf?",
+						"english": "why don't we visit the museum?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لماذا لا نزور المتحف؟",
+							"arabicTashkeel": "لِمَاذَا لَا نَزُورُ الْمَتْحَفْ؟",
+							"transliteration": "limādhā lā nazūru l-matḥaf?",
+							"english": "why don't we visit the museum?"
+						},
+						"accept": [
+							"لماذا لا نزور المتحف؟",
+							"لماذا لا نذهب إلى المتحف",
+							"أقترح أن نزور المتحف",
+							"لنزر المتحف"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "599ea13cca0f1fc5",
+							"text": "لِمَاذَا لَا نَزُورُ الْمَتْحَفْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "40c6e653b2ffe24a",
+							"text": "لِمَاذَا لَا نَزُورُ الْمَتْحَفْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b4c1b21f5a1af3cc",
+							"text": "It means: why don't we visit the museum?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "17c660285ff816a6",
+								"text": "لِمَاذَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "e9afd4ceaed054d7",
+								"text": "لَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "f7f0d00bbb990678",
+								"text": "نَزُورُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "067420ec9df24f63",
+								"text": "الْمَتْحَفْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "03c2ced16dc07c9b",
+								"text": "Why, no, we visit, the museum.",
+								"lang": "en"
+							},
+							{
+								"clip": "40c6e653b2ffe24a",
+								"text": "لِمَاذَا لَا نَزُورُ الْمَتْحَفْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "925b115ee6b3346a",
+							"text": "فِكْرَةٌ جَيِّدَةْ!",
+							"lang": "ar"
+						}
+					],
+					"who": "Layla",
+					"phrase": {
+						"arabic": "فكرة جيدة!",
+						"arabicTashkeel": "فِكْرَةٌ جَيِّدَةْ!",
+						"transliteration": "fikratun jayyida!",
+						"english": "good idea!"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fff8818523537531",
+							"text": "وَفِيهِ مَطْعَمٌ جَمِيلْ",
+							"lang": "ar"
+						}
+					],
+					"who": "Layla",
+					"phrase": {
+						"arabic": "وفيه مطعم جميل",
+						"arabicTashkeel": "وَفِيهِ مَطْعَمٌ جَمِيلْ",
+						"transliteration": "wa-fīhi maṭʿamun jamīl",
+						"english": "and there's a nice restaurant in it"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "42ec707818f2a681",
+							"text": "What's inside the museum, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "وفيه مطعم جميل",
+						"arabicTashkeel": "وَفِيهِ مَطْعَمٌ جَمِيلْ",
+						"transliteration": "wa-fīhi maṭʿamun jamīl",
+						"english": "and there's a nice restaurant in it"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "وفيه مطعم جميل",
+							"arabicTashkeel": "وَفِيهِ مَطْعَمٌ جَمِيلْ",
+							"transliteration": "wa-fīhi maṭʿamun jamīl",
+							"english": "and there's a nice restaurant in it"
+						},
+						"accept": [
+							"a restaurant",
+							"restaurant",
+							"a nice restaurant",
+							"nice restaurant",
+							"a beautiful restaurant",
+							"a good restaurant"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b53e6951eea2ba48",
+							"text": "وَفِيهِ مَطْعَمٌ جَمِيلْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2b92dc93e11664f9",
+							"text": "وَفِيهِ مَطْعَمٌ جَمِيلْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "11e7ade0f7e1c091",
+							"text": "It means: and there's a nice restaurant in it.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6a73395ea2e8c007",
+							"text": "Then that settles lunch. Say that you can eat there.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "يمكننا أن نأكل هناك",
+						"arabicTashkeel": "يُمْكِنُنَا أَنْ نَأْكُلَ هُنَاكْ",
+						"transliteration": "yumkinunā an naʾkula hunāk",
+						"english": "we can eat there"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يمكننا أن نأكل هناك",
+							"arabicTashkeel": "يُمْكِنُنَا أَنْ نَأْكُلَ هُنَاكْ",
+							"transliteration": "yumkinunā an naʾkula hunāk",
+							"english": "we can eat there"
+						},
+						"accept": [
+							"يمكننا أن نأكل هناك",
+							"نستطيع أن نأكل هناك",
+							"يمكن أن نأكل هناك",
+							"يمكننا الأكل هناك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b81b56df8ad777c7",
+							"text": "يُمْكِنُنَا أَنْ نَأْكُلَ هُنَاكْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b612e0ec54eedda8",
+							"text": "يُمْكِنُنَا أَنْ نَأْكُلَ هُنَاكْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ba852595c46ef7ef",
+							"text": "It means: we can eat there.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3a9562e0182c710a",
+								"text": "يُمْكِنُنَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "dd35205d8ffb583e",
+								"text": "أَنْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "853506de24d550dd",
+								"text": "نَأْكُلَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "5f8a601be41de002",
+								"text": "هُنَاكْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "3d62c25d291cfde5",
+								"text": "It's possible for us, to, we eat, there.",
+								"lang": "en"
+							},
+							{
+								"clip": "b612e0ec54eedda8",
+								"text": "يُمْكِنُنَا أَنْ نَأْكُلَ هُنَاكْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a7a00c6bcc0e8ddd",
+							"text": "It's a popular place, though. You have to book a table.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "يجب أن نحجز طاولة",
+						"arabicTashkeel": "يَجِبُ أَنْ نَحْجِزَ طَاوِلَةْ",
+						"transliteration": "yajibu an naḥjiza ṭāwila",
+						"english": "we have to book a table"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يجب أن نحجز طاولة",
+							"arabicTashkeel": "يَجِبُ أَنْ نَحْجِزَ طَاوِلَةْ",
+							"transliteration": "yajibu an naḥjiza ṭāwila",
+							"english": "we have to book a table"
+						},
+						"accept": [
+							"يجب أن نحجز طاولة",
+							"يجب علينا أن نحجز طاولة",
+							"لازم نحجز طاولة",
+							"يجب أن نحجز"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "c74249346ed7d367",
+							"text": "يَجِبُ أَنْ نَحْجِزَ طَاوِلَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4f9b975c29ac3439",
+							"text": "يَجِبُ أَنْ نَحْجِزَ طَاوِلَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "afb0914bf679986e",
+							"text": "It means: we have to book a table.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1c913a87ca9007aa",
+								"text": "يَجِبُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "dd35205d8ffb583e",
+								"text": "أَنْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "32430b9099b30378",
+								"text": "نَحْجِزَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "6a14ed1c31b97f97",
+								"text": "طَاوِلَةْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f7a3e56bfe128bb5",
+								"text": "It's necessary, to, we book, a table.",
+								"lang": "en"
+							},
+							{
+								"clip": "4f9b975c29ac3439",
+								"text": "يَجِبُ أَنْ نَحْجِزَ طَاوِلَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your conversation with Layla",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "b80ad2cd4570d806",
+							"text": "Another Saturday, another sofa. See if you can get her to stand up this time.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "b947f302e25f0c2b",
+							"text": "You have three goals. Suggest something to do, give a reason, and ask what she thinks. If you get stuck, just say \"help\".",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "Layla and the student have a free Saturday in Amman and have to agree on what to do. The market is crowded, the museum is open, and it may rain in the afternoon. Layla speaks natural spoken Fusha: short, simple sentences, no dialect, and no case endings at the end of a phrase.",
+				"studentRole": "a friend making suggestions",
+				"otherRole": "Layla, who has a free Saturday",
+				"partner": "Layla",
+				"partnerGender": "f",
+				"goalEnglish": "Suggest something to do, give a reason, and say what you think of Layla's suggestion.",
+				"missions": [
+					{
+						"text": "Suggest something to do",
+						"phrase": {
+							"arabic": "لماذا لا نزور المتحف؟",
+							"arabicTashkeel": "لِمَاذَا لَا نَزُورُ الْمَتْحَفْ؟",
+							"transliteration": "limādhā lā nazūru l-matḥaf?",
+							"english": "why don't we visit the museum?"
+						},
+						"hint": {
+							"clip": "599ea13cca0f1fc5",
+							"text": "لِمَاذَا لَا نَزُورُ الْمَتْحَفْ؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Give a reason",
+						"phrase": {
+							"arabic": "لأنه قريب ورخيص",
+							"arabicTashkeel": "لِأَنَّهُ قَرِيبٌ وَرَخِيصْ",
+							"transliteration": "li-annahu qarībun wa-rakhīṣ",
+							"english": "because it's near and cheap"
+						},
+						"hint": {
+							"clip": "cfb54afac708262b",
+							"text": "لِأَنَّهُ قَرِيبٌ وَرَخِيصْ",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask what she thinks",
+						"phrase": {
+							"arabic": "ما رأيك في السوق؟",
+							"arabicTashkeel": "مَا رَأْيُكِ فِي السُّوقْ؟",
+							"transliteration": "mā raʾyuki fi s-sūq?",
+							"english": "what do you think about the market? (to a woman)"
+						},
+						"hint": {
+							"clip": "7a23e49be2139689",
+							"text": "مَا رَأْيُكِ فِي السُّوقْ؟",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

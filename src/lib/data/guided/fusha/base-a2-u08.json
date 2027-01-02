@@ -1,0 +1,1413 @@
+{
+	"topicId": "base-a2-u08",
+	"dialect": "fusha",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Wheels",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "7f0aaa93e9f3afa6",
+							"text": "How do you get around? Let's start with what you'll use most. A bus.",
+							"lang": "en"
+						},
+						{
+							"clip": "3abbb75fb60dbc43",
+							"text": "حَافِلَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "حافلة",
+						"arabicTashkeel": "حَافِلَةْ",
+						"transliteration": "ḥāfila",
+						"english": "a bus"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "حافلة",
+							"arabicTashkeel": "حَافِلَةْ",
+							"transliteration": "ḥāfila",
+							"english": "a bus"
+						},
+						"accept": [
+							"حافلة",
+							"باص",
+							"الحافلة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3abbb75fb60dbc43",
+							"text": "حَافِلَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "52da4a881911ad1c",
+							"text": "حَافِلَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8bed37a13f195711",
+							"text": "It means: a bus.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "631a1df8a79c1101",
+								"text": "Three beats, starting with the breathy H.",
+								"lang": "en"
+							},
+							{
+								"clip": "52da4a881911ad1c",
+								"text": "حَافِلَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fe0481695f4d3314",
+							"text": "A taxi is, a car of hire.",
+							"lang": "en"
+						},
+						{
+							"clip": "265880ba1a25dee1",
+							"text": "سَيَّارَةُ أُجْرَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "سيارة أجرة",
+						"arabicTashkeel": "سَيَّارَةُ أُجْرَةْ",
+						"transliteration": "sayyāratu ujra",
+						"english": "a taxi"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "سيارة أجرة",
+							"arabicTashkeel": "سَيَّارَةُ أُجْرَةْ",
+							"transliteration": "sayyāratu ujra",
+							"english": "a taxi"
+						},
+						"accept": [
+							"سيارة أجرة",
+							"تاكسي",
+							"سيارة الأجرة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "265880ba1a25dee1",
+							"text": "سَيَّارَةُ أُجْرَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "92705795d846db91",
+							"text": "سَيَّارَةُ أُجْرَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6c6aa60ca10fc615",
+							"text": "It means: a taxi.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "60a4339500040176",
+								"text": "سَيَّارَةُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "c388391e0ccb922a",
+								"text": "أُجْرَةْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ba06a79cedb863e6",
+								"text": "Car, with a T, and then hire.",
+								"lang": "en"
+							},
+							{
+								"clip": "92705795d846db91",
+								"text": "سَيَّارَةُ أُجْرَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7a0b23832741b16d",
+							"text": "In the street, most people will understand taxi too. You have the formal word now, for signs and news.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "62e17583890dabd7",
+							"text": "A bicycle.",
+							"lang": "en"
+						},
+						{
+							"clip": "95401640789b4128",
+							"text": "دَرَّاجَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "دراجة",
+						"arabicTashkeel": "دَرَّاجَةْ",
+						"transliteration": "darrāja",
+						"english": "a bicycle"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "دراجة",
+							"arabicTashkeel": "دَرَّاجَةْ",
+							"transliteration": "darrāja",
+							"english": "a bicycle"
+						},
+						"accept": [
+							"دراجة",
+							"الدراجة",
+							"دراجة هوائية"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "95401640789b4128",
+							"text": "دَرَّاجَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a54fe6431b5b8b91",
+							"text": "دَرَّاجَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b7b4f0e14aacadb7",
+							"text": "It means: a bicycle.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "c91b00c4bd7fd3bc",
+								"text": "Three beats, with a strong R in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "a54fe6431b5b8b91",
+								"text": "دَرَّاجَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Rails, air, and sea",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "1ab29b43705fb3da",
+							"text": "A train.",
+							"lang": "en"
+						},
+						{
+							"clip": "1dc011fca512c286",
+							"text": "قِطَارْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قطار",
+						"arabicTashkeel": "قِطَارْ",
+						"transliteration": "qiṭār",
+						"english": "a train"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قطار",
+							"arabicTashkeel": "قِطَارْ",
+							"transliteration": "qiṭār",
+							"english": "a train"
+						},
+						"accept": [
+							"قطار",
+							"القطار"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1dc011fca512c286",
+							"text": "قِطَارْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "16eb6a73faef0614",
+							"text": "قِطَارْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c9baed29db71d0a2",
+							"text": "It means: a train.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "0b1f1f2765c9a807",
+								"text": "The deep K, then a heavy T and a long A.",
+								"lang": "en"
+							},
+							{
+								"clip": "16eb6a73faef0614",
+								"text": "قِطَارْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0e3f99aa46311be1",
+							"text": "A plane. It comes from the word to fly, and so does bird.",
+							"lang": "en"
+						},
+						{
+							"clip": "5f47d06b41a35b66",
+							"text": "طَائِرَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "طائرة",
+						"arabicTashkeel": "طَائِرَةْ",
+						"transliteration": "ṭāʾira",
+						"english": "a plane"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "طائرة",
+							"arabicTashkeel": "طَائِرَةْ",
+							"transliteration": "ṭāʾira",
+							"english": "a plane"
+						},
+						"accept": [
+							"طائرة",
+							"الطائرة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5f47d06b41a35b66",
+							"text": "طَائِرَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1e813d2bde8393b9",
+							"text": "طَائِرَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c8f61f49231b1b9d",
+							"text": "It means: a plane.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "f1e9cfcc4369aaac",
+								"text": "Heavy T first, and a catch after the long A.",
+								"lang": "en"
+							},
+							{
+								"clip": "1e813d2bde8393b9",
+								"text": "طَائِرَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d36f01baeca4c393",
+							"text": "A ship.",
+							"lang": "en"
+						},
+						{
+							"clip": "dbb3be7d29fee525",
+							"text": "سَفِينَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "سفينة",
+						"arabicTashkeel": "سَفِينَةْ",
+						"transliteration": "safīna",
+						"english": "a ship"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "سفينة",
+							"arabicTashkeel": "سَفِينَةْ",
+							"transliteration": "safīna",
+							"english": "a ship"
+						},
+						"accept": [
+							"سفينة",
+							"السفينة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "dbb3be7d29fee525",
+							"text": "سَفِينَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8eb02830221ce8b1",
+							"text": "سَفِينَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ff6837750e1dd484",
+							"text": "It means: a ship.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "725fb36bb9c8963b",
+								"text": "Three beats, and the middle one is long.",
+								"lang": "en"
+							},
+							{
+								"clip": "8eb02830221ce8b1",
+								"text": "سَفِينَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Where you catch them",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "52f5608ad41e7460",
+							"text": "An airport is simply the place of flying.",
+							"lang": "en"
+						},
+						{
+							"clip": "7f73974471be9014",
+							"text": "مَطَارْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مطار",
+						"arabicTashkeel": "مَطَارْ",
+						"transliteration": "maṭār",
+						"english": "an airport"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مطار",
+							"arabicTashkeel": "مَطَارْ",
+							"transliteration": "maṭār",
+							"english": "an airport"
+						},
+						"accept": [
+							"مطار",
+							"المطار"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7f73974471be9014",
+							"text": "مَطَارْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bda363554e72e244",
+							"text": "مَطَارْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d7224013fbc9ef69",
+							"text": "It means: an airport.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "fb37875b23560890",
+								"text": "Two beats, and the second one is long.",
+								"lang": "en"
+							},
+							{
+								"clip": "bda363554e72e244",
+								"text": "مَطَارْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8768df0d7edee3bb",
+							"text": "And a station. Here's the train station.",
+							"lang": "en"
+						},
+						{
+							"clip": "69d0d0e7d130f3aa",
+							"text": "مَحَطَّةُ الْقِطَارْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "محطة القطار",
+						"arabicTashkeel": "مَحَطَّةُ الْقِطَارْ",
+						"transliteration": "maḥaṭṭatu l-qiṭār",
+						"english": "the train station"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "محطة القطار",
+							"arabicTashkeel": "مَحَطَّةُ الْقِطَارْ",
+							"transliteration": "maḥaṭṭatu l-qiṭār",
+							"english": "the train station"
+						},
+						"accept": [
+							"محطة القطار",
+							"محطة قطار"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "69d0d0e7d130f3aa",
+							"text": "مَحَطَّةُ الْقِطَارْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "257eb96a4a070cb5",
+							"text": "مَحَطَّةُ الْقِطَارْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "78b84727e8b4acc5",
+							"text": "It means: the train station.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "96a90f31a30c36d7",
+								"text": "مَحَطَّةُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "c919559494ffba28",
+								"text": "الْقِطَارْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "301157da7c53a70c",
+								"text": "Station, with a T, and then the train.",
+								"lang": "en"
+							},
+							{
+								"clip": "257eb96a4a070cb5",
+								"text": "مَحَطَّةُ الْقِطَارْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c4f96a67ca51f559",
+							"text": "So how would you say the bus station?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "محطة الحافلة",
+						"arabicTashkeel": "مَحَطَّةُ الْحَافِلَةْ",
+						"transliteration": "maḥaṭṭatu l-ḥāfila",
+						"english": "the bus station"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "محطة الحافلة",
+							"arabicTashkeel": "مَحَطَّةُ الْحَافِلَةْ",
+							"transliteration": "maḥaṭṭatu l-ḥāfila",
+							"english": "the bus station"
+						},
+						"accept": [
+							"محطة الحافلة",
+							"محطة الحافلات",
+							"محطة الباص",
+							"محطة حافلة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "963305dbe42632eb",
+							"text": "مَحَطَّةُ الْحَافِلَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "265391f66fe7f7d9",
+							"text": "مَحَطَّةُ الْحَافِلَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "42f8921e4be1bef6",
+							"text": "It means: the bus station.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "96a90f31a30c36d7",
+								"text": "مَحَطَّةُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "703c7cac8290dfab",
+								"text": "الْحَافِلَةْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "4afa89e119070360",
+								"text": "Station, with a T, and then the bus.",
+								"lang": "en"
+							},
+							{
+								"clip": "265391f66fe7f7d9",
+								"text": "مَحَطَّةُ الْحَافِلَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "I go by bus",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "5b23473901954d78",
+							"text": "By, as in by bus, is just a tiny B sound stuck to the front of the word.",
+							"lang": "en"
+						},
+						{
+							"clip": "dedae325f526f832",
+							"text": "أَذْهَبُ بِالْحَافِلَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أذهب بالحافلة",
+						"arabicTashkeel": "أَذْهَبُ بِالْحَافِلَةْ",
+						"transliteration": "adhhabu bi-l-ḥāfila",
+						"english": "I go by bus"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أذهب بالحافلة",
+							"arabicTashkeel": "أَذْهَبُ بِالْحَافِلَةْ",
+							"transliteration": "adhhabu bi-l-ḥāfila",
+							"english": "I go by bus"
+						},
+						"accept": [
+							"أذهب بالحافلة",
+							"أنا أذهب بالحافلة",
+							"بالحافلة",
+							"أذهب بالباص"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "dedae325f526f832",
+							"text": "أَذْهَبُ بِالْحَافِلَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9a31957f90afe5ab",
+							"text": "أَذْهَبُ بِالْحَافِلَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "156f31fbcd9d57a9",
+							"text": "It means: I go by bus.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1a017663dc7ed419",
+								"text": "أَذْهَبُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "e8222f5713aef54b",
+								"text": "بِالْحَافِلَةْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e709cfd403ea232c",
+								"text": "I go, and then by the bus.",
+								"lang": "en"
+							},
+							{
+								"clip": "9a31957f90afe5ab",
+								"text": "أَذْهَبُ بِالْحَافِلَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "af55ea66f0c75503",
+							"text": "Now say that you go by car.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أذهب بالسيارة",
+						"arabicTashkeel": "أَذْهَبُ بِالسَّيَّارَةْ",
+						"transliteration": "adhhabu bi-s-sayyāra",
+						"english": "I go by car"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أذهب بالسيارة",
+							"arabicTashkeel": "أَذْهَبُ بِالسَّيَّارَةْ",
+							"transliteration": "adhhabu bi-s-sayyāra",
+							"english": "I go by car"
+						},
+						"accept": [
+							"أذهب بالسيارة",
+							"أنا أذهب بالسيارة",
+							"بالسيارة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "84236228768a1444",
+							"text": "أَذْهَبُ بِالسَّيَّارَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c950ecc13013cd9f",
+							"text": "أَذْهَبُ بِالسَّيَّارَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "be23e4e2a16da75b",
+							"text": "It means: I go by car.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1a017663dc7ed419",
+								"text": "أَذْهَبُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "1bd6bfdfdf7ac9f7",
+								"text": "بِالسَّيَّارَةْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "0e329f3953542cbe",
+								"text": "I go, and then by the car.",
+								"lang": "en"
+							},
+							{
+								"clip": "c950ecc13013cd9f",
+								"text": "أَذْهَبُ بِالسَّيَّارَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7479c219260d7fe2",
+							"text": "And if you walk?",
+							"lang": "en"
+						},
+						{
+							"clip": "bd1e8c6950bf2dd8",
+							"text": "أَذْهَبُ مَشْيًا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أذهب مشيا",
+						"arabicTashkeel": "أَذْهَبُ مَشْيًا",
+						"transliteration": "adhhabu mashyan",
+						"english": "I walk there"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أذهب مشيا",
+							"arabicTashkeel": "أَذْهَبُ مَشْيًا",
+							"transliteration": "adhhabu mashyan",
+							"english": "I walk there"
+						},
+						"accept": [
+							"أذهب مشيا",
+							"أذهب مشيا على الأقدام",
+							"أنا أذهب مشيا",
+							"مشيا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "bd1e8c6950bf2dd8",
+							"text": "أَذْهَبُ مَشْيًا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7733b273f8de02aa",
+							"text": "أَذْهَبُ مَشْيًا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "46f60ca8c05be409",
+							"text": "It means: I walk there.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1a017663dc7ed419",
+								"text": "أَذْهَبُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "23214a9d130f3a75",
+								"text": "مَشْيًا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "eb59b49040249f75",
+								"text": "I go, and then walking, which ends in an N.",
+								"lang": "en"
+							},
+							{
+								"clip": "7733b273f8de02aa",
+								"text": "أَذْهَبُ مَشْيًا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "847be13d3d327ae2",
+							"text": "Ask Layla how she gets to work. Listen first.",
+							"lang": "en"
+						},
+						{
+							"clip": "6d6c39814f114a6d",
+							"text": "كَيْفَ تَذْهَبِينَ إِلَى الْعَمَلْ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كيف تذهبين إلى العمل؟",
+						"arabicTashkeel": "كَيْفَ تَذْهَبِينَ إِلَى الْعَمَلْ؟",
+						"transliteration": "kayfa tadhhabīna ila l-ʿamal?",
+						"english": "how do you get to work? (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كيف تذهبين إلى العمل؟",
+							"arabicTashkeel": "كَيْفَ تَذْهَبِينَ إِلَى الْعَمَلْ؟",
+							"transliteration": "kayfa tadhhabīna ila l-ʿamal?",
+							"english": "how do you get to work? (to a woman)"
+						},
+						"accept": [
+							"كيف تذهبين إلى العمل؟",
+							"كيف تذهب إلى العمل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6d6c39814f114a6d",
+							"text": "كَيْفَ تَذْهَبِينَ إِلَى الْعَمَلْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7dd14cce157606f2",
+							"text": "كَيْفَ تَذْهَبِينَ إِلَى الْعَمَلْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3dc2208cb25fc06f",
+							"text": "It means: how do you get to work, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1084c9d52f42e200",
+								"text": "كَيْفَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "e1ce1f0afd68dd3f",
+								"text": "تَذْهَبِينَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "d2551ac355358848",
+								"text": "إِلَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "51131c6a53e8afce",
+								"text": "الْعَمَلْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a5b4e5595981918c",
+								"text": "How, you go, to, work.",
+								"lang": "en"
+							},
+							{
+								"clip": "7dd14cce157606f2",
+								"text": "كَيْفَ تَذْهَبِينَ إِلَى الْعَمَلْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "A day by the Red Sea",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "a6144e1bd96859c5",
+							"text": "Layla has a wonderful idea. A day in Aqaba, in the very south of Jordan, with warm water and bright fish. There's just one question.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "a527b43177295e82",
+							"text": "كَيْفَ نَذْهَبُ إِلَى الْعَقَبَةْ؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Layla",
+					"phrase": {
+						"arabic": "كيف نذهب إلى العقبة؟",
+						"arabicTashkeel": "كَيْفَ نَذْهَبُ إِلَى الْعَقَبَةْ؟",
+						"transliteration": "kayfa nadhhabu ila l-ʿAqaba?",
+						"english": "how shall we go to Aqaba?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7cc6cea4014608cd",
+							"text": "She starts with the plane, but then she checks the price.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "6a1b086ade48c300",
+							"text": "الطَّائِرَةُ غَالِيَةْ",
+							"lang": "ar"
+						}
+					],
+					"who": "Layla",
+					"phrase": {
+						"arabic": "الطائرة غالية",
+						"arabicTashkeel": "الطَّائِرَةُ غَالِيَةْ",
+						"transliteration": "aṭ-ṭāʾiratu ghāliya",
+						"english": "the plane is expensive"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "de00b7923f95bb6a",
+							"text": "What's wrong with the plane, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الطائرة غالية",
+						"arabicTashkeel": "الطَّائِرَةُ غَالِيَةْ",
+						"transliteration": "aṭ-ṭāʾiratu ghāliya",
+						"english": "the plane is expensive"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "الطائرة غالية",
+							"arabicTashkeel": "الطَّائِرَةُ غَالِيَةْ",
+							"transliteration": "aṭ-ṭāʾiratu ghāliya",
+							"english": "the plane is expensive"
+						},
+						"accept": [
+							"expensive",
+							"it's expensive",
+							"the plane is expensive",
+							"too expensive",
+							"price",
+							"the price"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c7cdc3bdfb9cf259",
+							"text": "الطَّائِرَةُ غَالِيَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7f7831263379e45b",
+							"text": "الطَّائِرَةُ غَالِيَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "472d8b83e2f3f7d4",
+							"text": "It means: the plane is expensive.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ec469166767d385c",
+							"text": "We go starts with an N sound. So, let's go by bus, is",
+							"lang": "en"
+						},
+						{
+							"clip": "e7ae279308c7f117",
+							"text": "نَذْهَبُ بِالْحَافِلَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "نذهب بالحافلة",
+						"arabicTashkeel": "نَذْهَبُ بِالْحَافِلَةْ",
+						"transliteration": "nadhhabu bi-l-ḥāfila",
+						"english": "let's go by bus"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "نذهب بالحافلة",
+							"arabicTashkeel": "نَذْهَبُ بِالْحَافِلَةْ",
+							"transliteration": "nadhhabu bi-l-ḥāfila",
+							"english": "let's go by bus"
+						},
+						"accept": [
+							"نذهب بالحافلة",
+							"بالحافلة",
+							"هل نذهب بالحافلة",
+							"سنذهب بالحافلة",
+							"نذهب بالباص"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e7ae279308c7f117",
+							"text": "نَذْهَبُ بِالْحَافِلَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "538f8e11737c91a9",
+							"text": "نَذْهَبُ بِالْحَافِلَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "84c61299dadebd0a",
+							"text": "It means: let's go by bus.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "243b32bead5395d4",
+								"text": "نَذْهَبُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "e8222f5713aef54b",
+								"text": "بِالْحَافِلَةْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6f87af88ffe90599",
+								"text": "We go, and then by the bus.",
+								"lang": "en"
+							},
+							{
+								"clip": "538f8e11737c91a9",
+								"text": "نَذْهَبُ بِالْحَافِلَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e48a919f34b7a8b2",
+							"text": "She likes it. Now, ask her when the bus leaves.",
+							"lang": "en"
+						},
+						{
+							"clip": "1feb098335e9252a",
+							"text": "مَتَى تُغَادِرُ الْحَافِلَةْ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "متى تغادر الحافلة؟",
+						"arabicTashkeel": "مَتَى تُغَادِرُ الْحَافِلَةْ؟",
+						"transliteration": "matā tughādiru l-ḥāfila?",
+						"english": "when does the bus leave?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "متى تغادر الحافلة؟",
+							"arabicTashkeel": "مَتَى تُغَادِرُ الْحَافِلَةْ؟",
+							"transliteration": "matā tughādiru l-ḥāfila?",
+							"english": "when does the bus leave?"
+						},
+						"accept": [
+							"متى تغادر الحافلة؟",
+							"متى الحافلة",
+							"متى تذهب الحافلة",
+							"متى تغادر الباص"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1feb098335e9252a",
+							"text": "مَتَى تُغَادِرُ الْحَافِلَةْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "07f4c5a720ed0db1",
+							"text": "مَتَى تُغَادِرُ الْحَافِلَةْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "899b1ab4a5468564",
+							"text": "It means: when does the bus leave?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "86ea611d49e1c034",
+								"text": "مَتَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "34cfb71d631fc400",
+								"text": "تُغَادِرُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "930acd393ea14af1",
+								"text": "الْحَافِلَةْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a6e99705093fc26a",
+								"text": "When, it leaves, the bus.",
+								"lang": "en"
+							},
+							{
+								"clip": "07f4c5a720ed0db1",
+								"text": "مَتَى تُغَادِرُ الْحَافِلَةْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "59fe5f757c3a7f92",
+							"text": "تُغَادِرُ فِي الثَّامِنَةِ صَبَاحًا",
+							"lang": "ar"
+						}
+					],
+					"who": "Layla",
+					"phrase": {
+						"arabic": "تغادر في الثامنة صباحا",
+						"arabicTashkeel": "تُغَادِرُ فِي الثَّامِنَةِ صَبَاحًا",
+						"transliteration": "tughādiru fi th-thāminati ṣabāḥan",
+						"english": "it leaves at eight in the morning"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "876660103bfc37a2",
+							"text": "When does it leave, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "تغادر في الثامنة صباحا",
+						"arabicTashkeel": "تُغَادِرُ فِي الثَّامِنَةِ صَبَاحًا",
+						"transliteration": "tughādiru fi th-thāminati ṣabāḥan",
+						"english": "it leaves at eight in the morning"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "تغادر في الثامنة صباحا",
+							"arabicTashkeel": "تُغَادِرُ فِي الثَّامِنَةِ صَبَاحًا",
+							"transliteration": "tughādiru fi th-thāminati ṣabāḥan",
+							"english": "it leaves at eight in the morning"
+						},
+						"accept": [
+							"eight",
+							"at eight",
+							"8",
+							"eight in the morning",
+							"at eight in the morning",
+							"8 am",
+							"8 in the morning",
+							"eight am"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e75a144f9cad3063",
+							"text": "تُغَادِرُ فِي الثَّامِنَةِ صَبَاحًا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2ba45b7e0364e4ff",
+							"text": "تُغَادِرُ فِي الثَّامِنَةِ صَبَاحًا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f0ff3d841f370ecf",
+							"text": "It means: it leaves at eight in the morning.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4d9c222182a4f1c3",
+							"text": "You missed it, because someone forgot their sunglasses. Ask when the next bus leaves. It's the same question.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "متى تغادر الحافلة؟",
+						"arabicTashkeel": "مَتَى تُغَادِرُ الْحَافِلَةْ؟",
+						"transliteration": "matā tughādiru l-ḥāfila?",
+						"english": "when does the bus leave?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "متى تغادر الحافلة؟",
+							"arabicTashkeel": "مَتَى تُغَادِرُ الْحَافِلَةْ؟",
+							"transliteration": "matā tughādiru l-ḥāfila?",
+							"english": "when does the bus leave?"
+						},
+						"accept": [
+							"متى تغادر الحافلة؟",
+							"متى الحافلة",
+							"متى تذهب الحافلة",
+							"متى تغادر الباص"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "1feb098335e9252a",
+							"text": "مَتَى تُغَادِرُ الْحَافِلَةْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "07f4c5a720ed0db1",
+							"text": "مَتَى تُغَادِرُ الْحَافِلَةْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "899b1ab4a5468564",
+							"text": "It means: when does the bus leave?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "86ea611d49e1c034",
+								"text": "مَتَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "34cfb71d631fc400",
+								"text": "تُغَادِرُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "930acd393ea14af1",
+								"text": "الْحَافِلَةْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a6e99705093fc26a",
+								"text": "When, it leaves, the bus.",
+								"lang": "en"
+							},
+							{
+								"clip": "07f4c5a720ed0db1",
+								"text": "مَتَى تُغَادِرُ الْحَافِلَةْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your conversation with Layla",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "a44302f279561790",
+							"text": "You had such a good time that you want to go again. Plan the next trip with Layla.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "6723d30f62b5b9b8",
+							"text": "You have three goals. Suggest how to travel, ask when the bus leaves, and ask Layla how she gets to work. If you get stuck, just say \"help\".",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "Layla and the student are planning a day trip from Amman to the city of Aqaba on the Red Sea. They can go by bus, by car or by plane, and nobody wants to get up too early. Layla speaks natural spoken Fusha: short, simple sentences, no dialect, and no case endings at the end of a phrase.",
+				"studentRole": "a friend planning a trip",
+				"otherRole": "Layla, who wants to go to Aqaba",
+				"partner": "Layla",
+				"partnerGender": "f",
+				"goalEnglish": "Suggest how to travel, ask when the bus leaves, and say how you go to school or work.",
+				"missions": [
+					{
+						"text": "Suggest how to travel",
+						"phrase": {
+							"arabic": "نذهب بالحافلة",
+							"arabicTashkeel": "نَذْهَبُ بِالْحَافِلَةْ",
+							"transliteration": "nadhhabu bi-l-ḥāfila",
+							"english": "let's go by bus"
+						},
+						"hint": {
+							"clip": "e7ae279308c7f117",
+							"text": "نَذْهَبُ بِالْحَافِلَةْ",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask when the bus leaves",
+						"phrase": {
+							"arabic": "متى تغادر الحافلة؟",
+							"arabicTashkeel": "مَتَى تُغَادِرُ الْحَافِلَةْ؟",
+							"transliteration": "matā tughādiru l-ḥāfila?",
+							"english": "when does the bus leave?"
+						},
+						"hint": {
+							"clip": "1feb098335e9252a",
+							"text": "مَتَى تُغَادِرُ الْحَافِلَةْ؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask how she gets to work",
+						"phrase": {
+							"arabic": "كيف تذهبين إلى العمل؟",
+							"arabicTashkeel": "كَيْفَ تَذْهَبِينَ إِلَى الْعَمَلْ؟",
+							"transliteration": "kayfa tadhhabīna ila l-ʿamal?",
+							"english": "how do you get to work? (to a woman)"
+						},
+						"hint": {
+							"clip": "6d6c39814f114a6d",
+							"text": "كَيْفَ تَذْهَبِينَ إِلَى الْعَمَلْ؟",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

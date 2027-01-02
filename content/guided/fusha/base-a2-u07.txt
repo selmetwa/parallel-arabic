@@ -1,0 +1,104 @@
+# base-a2-u07 Weather and Seasons (A2), guided.
+@partner Karim | m
+
+@phrase taqs | الطَّقْسْ | aṭ-ṭaqs | the weather | الجو ; طقس
+@phrase kayfa-taqs | كَيْفَ الطَّقْسْ؟ | kayfa ṭ-ṭaqs? | how's the weather? | كيف الجو ; كيف حال الطقس ; كيف الطقس اليوم
+@phrase kayfa-tunis | كَيْفَ الطَّقْسُ فِي تُونِسْ؟ | kayfa ṭ-ṭaqsu fī Tūnis? | how's the weather in Tunis? | كيف الجو في تونس ; وكيف الطقس في تونس ; كيف الطقس عندك
+@phrase harr | الطَّقْسُ حَارّ | aṭ-ṭaqsu ḥārr | it's hot | الجو حار ; حار ; الطقس حار جدا
+@phrase barid | الطَّقْسُ بَارِدْ | aṭ-ṭaqsu bārid | it's cold | الجو بارد ; بارد ; الطقس بارد جدا
+@phrase mushmis | مُشْمِسْ | mushmis | sunny
+@phrase ghaim | غَائِمْ | ghāʾim | cloudy
+@phrase mumtir | مُمْطِرْ | mumṭir | rainy | ماطر
+@phrase thalj | ثَلْجْ | thalj | snow | الثلج
+@phrase rih | رِيَاحْ | riyāḥ | wind | ريح ; الرياح
+@phrase sayf | الصَّيْفْ | aṣ-ṣayf | summer | صيف
+@phrase shita | الشِّتَاءْ | ash-shitāʾ | winter | شتاء
+@phrase rabi | الرَّبِيعْ | ar-rabīʿ | spring | ربيع
+@phrase kharif | الْخَرِيفْ | al-kharīf | fall | خريف
+@phrase barid-mumtir | الطَّقْسُ بَارِدٌ وَمُمْطِرْ | aṭ-ṭaqsu bāridun wa-mumṭir | it's cold and rainy | الجو بارد وممطر ; الطقس بارد وممطر ; بارد وممطر
+@phrase harr-mushmis | الطَّقْسُ حَارٌّ وَمُشْمِسْ | aṭ-ṭaqsu ḥārrun wa-mushmis | it's hot and sunny | الطقس حار ومشمس
+@phrase uhibb-rabi | أُحِبُّ الرَّبِيعْ | uḥibbu r-rabīʿ | I love spring | أنا أحب الربيع ; أحب فصل الربيع
+@phrase ayy-fasl | أَيَّ فَصْلٍ تُحِبْ؟ | ayya faṣlin tuḥibb? | which season do you like? (to a man)
+@phrase uhibb-sayf | أُحِبُّ الصَّيْفَ وَالْبَحْرْ | uḥibbu ṣ-ṣayfa wa-l-baḥr | I love summer and the sea
+
+@section Hot and cold
+T: The weather is a safe topic in any language, so let's get you talking about it. The weather. {taqs}
+YOU: taqs
+HELP: A heavy T, then a deep K and an S at the end. {taqs:slow}
+T: To ask about it, you already have the first word. How's the weather?
+YOU: kayfa-taqs recall
+HELP: How, and then the weather. {kayfa-taqs:slow}
+T: It's hot. In Arabic, you say the weather is hot. {harr}
+YOU: harr
+HELP: The weather, hot. Breathy H, and a long buzzing R. {harr:slow}
+T: And it's cold. {barid}
+YOU: barid
+HELP: The weather, cold. {barid:slow}
+
+@section Look at the sky
+T: Sunny. It comes from the word for sun. {mushmis}
+YOU: mushmis
+HELP: Two beats, with SH in the middle. {mushmis:slow}
+T: Cloudy. {ghaim}
+YOU: ghaim
+HELP: The gentle gargle, a long A, and a catch. {ghaim:slow}
+T: And rainy. {mumtir}
+YOU: mumtir
+HELP: Two beats, with a heavy T. {mumtir:slow}
+T: Rain is precious in a dry country, so many people will happily tell you that rainy weather is beautiful weather.
+
+@section Snow and wind
+T: Snow. You heard this word inside the word for fridge. {thalj}
+YOU: thalj
+HELP: One beat, starting with the TH of think. {thalj:slow}
+T: And wind. {rih}
+YOU: rih
+HELP: Two beats, ending with the breathy H. {rih:slow}
+T: Now join two descriptions. Say that it's cold and rainy. {barid-mumtir}
+YOU: barid-mumtir
+HELP: The weather, cold, and rainy. {barid-mumtir:slow}
+
+@section Four seasons
+T: Summer. {sayf}
+YOU: sayf
+HELP: A heavy S. The middle sounds like the word eye. {sayf:slow}
+T: Winter. {shita}
+YOU: shita
+HELP: SH, and a long A that stops short. {shita:slow}
+T: Spring. {rabi}
+YOU: rabi
+HELP: A long E sound, and then the deep throat sound. {rabi:slow}
+T: And fall. {kharif}
+YOU: kharif
+HELP: The rough sound first, and a long second beat. {kharif:slow}
+T: In spring, the hills around Amman turn green and fill with red flowers, for just a few weeks. Say that you love spring.
+YOU: uhibb-rabi recall
+HELP: I love, and then spring. {uhibb-rabi:slow}
+
+@section A call from Tunis
+T: It's January, and Karim is spending the break with his family in Tunis. You're still in Amman, under a blanket. He calls you.
+M: {kayfa-taqs}
+T: Tell him it's cold and rainy.
+YOU: barid-mumtir recall
+HELP: The weather, cold, and rainy. {barid-mumtir:slow}
+T: You can hear the sea behind him. Ask how the weather is in Tunis. Here's the start of it. {kayfa-taqs}
+YOU: kayfa-tunis recall
+HELP: How, the weather, in, Tunis. {kayfa-tunis:slow}
+M: {harr-mushmis}
+T: What's it like there, in English?
+ENG: harr-mushmis | hot and sunny ; sunny and hot ; it's hot and sunny ; hot ; sunny ; the weather is hot and sunny
+T: In January? He might be teasing you.
+M: {ayy-fasl}
+T: He's asking which season you like. Say that you love spring.
+YOU: uhibb-rabi recall
+HELP: I love, and then spring. {uhibb-rabi:slow}
+M: {uhibb-sayf}
+T: What does he love, in English?
+ENG: uhibb-sayf | summer and the sea ; the summer and the sea ; summer ; the sea and summer ; he loves summer and the sea ; i love summer and the sea
+
+@section Your conversation with Karim
+T: Karim calls again a few days later. Look out of your real window this time, and tell him what you see.
+T: You have three goals. Say what the weather is like, ask about the weather in Tunis, and say which season you love. If you get stuck, just say "help".
+@mission barid | Say what the weather is like
+@mission kayfa-tunis | Ask about the weather in Tunis
+@mission uhibb-rabi | Say which season you love

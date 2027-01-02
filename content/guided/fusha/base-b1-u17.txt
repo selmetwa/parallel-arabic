@@ -1,0 +1,97 @@
+# base-b1-u17 Suggestions and Reasons (B1), guided.
+@partner Layla | f
+
+@phrase aqtarih | أَقْتَرِحُ أَنْ نَذْهَبَ إِلَى السُّوقْ | aqtariḥu an nadhhaba ila s-sūq | I suggest we go to the market | أنا أقترح أن نذهب إلى السوق ; لنذهب إلى السوق ; لماذا لا نذهب إلى السوق
+@phrase limadha-la | لِمَاذَا لَا نَزُورُ الْمَتْحَفْ؟ | limādhā lā nazūru l-matḥaf? | why don't we visit the museum? | لماذا لا نذهب إلى المتحف ; أقترح أن نزور المتحف ; لنزر المتحف
+@phrase limadha-la-nasir | لِمَاذَا لَا نَمْشِي فِي الْحَدِيقَةْ؟ | limādhā lā namshī fi l-ḥadīqa? | why don't we walk in the park? | لنمش في الحديقة ; أقترح أن نمشي في الحديقة
+@phrase yumkinuna | يُمْكِنُنَا أَنْ نَأْكُلَ هُنَاكْ | yumkinunā an naʾkula hunāk | we can eat there | نستطيع أن نأكل هناك ; يمكن أن نأكل هناك ; يمكننا الأكل هناك
+@phrase fikra | فِكْرَةٌ جَيِّدَةْ! | fikratun jayyida! | good idea! | فكرة ممتازة ; فكرة رائعة ; هذه فكرة جيدة ; فكرة جيدة جدا
+@phrase ma-rayuki | مَا رَأْيُكِ فِي السُّوقْ؟ | mā raʾyuki fi s-sūq? | what do you think about the market? (to a woman) | ما رأيك بالسوق ; ما رأيك أن نذهب إلى السوق
+@phrase ma-rayuki-mathaf | مَا رَأْيُكِ فِي الْمَتْحَفْ؟ | mā raʾyuki fi l-matḥaf? | what do you think about the museum? (to a woman) | ما رأيك بالمتحف ; ما رأيك أن نذهب إلى المتحف ; ما رأيك أن نزور المتحف
+@phrase liannahu-muzdahim | لِأَنَّهُ مُزْدَحِمٌ جِدًّا | li-annahu muzdaḥimun jiddan | because it's very crowded | لأنه مزدحم ; لأنه مزدحم كثيرا
+@phrase liannahu-qarib | لِأَنَّهُ قَرِيبٌ وَرَخِيصْ | li-annahu qarībun wa-rakhīṣ | because it's near and cheap | لأنه قريب ; لأنه رخيص وقريب ; لأنه رخيص
+@phrase li-dhalik | لِذَلِكْ | li-dhālik | so, that's why | لهذا ; ولذلك
+@phrase yajib | يَجِبُ أَنْ نَحْجِزَ طَاوِلَةْ | yajibu an naḥjiza ṭāwila | we have to book a table | يجب علينا أن نحجز طاولة ; لازم نحجز طاولة ; يجب أن نحجز
+@phrase ufaddil-an | أُفَضِّلُ أَنْ نَبْقَى هُنَا | ufaḍḍilu an nabqā hunā | I'd rather we stay here | أفضل البقاء هنا ; أنا أفضل أن نبقى هنا
+@phrase madha-nafal | مَاذَا نَفْعَلُ الْيَوْمْ؟ | mādhā nafʿalu l-yawm? | what shall we do today?
+@phrase la-uhibb-suq | لَا أُحِبُّ السُّوقَ يَوْمَ السَّبْتْ | lā uḥibbu s-sūqa yawma s-sabt | I don't like the market on Saturday
+@phrase matam-mathaf | وَفِيهِ مَطْعَمٌ جَمِيلْ | wa-fīhi maṭʿamun jamīl | and there's a nice restaurant in it
+
+@section I suggest
+T: It's a free day, nobody has any ideas, and everyone says, whatever you like. Today, you're the one who decides. I suggest we go to the market. {aqtarih}
+T: I suggest, that we go, to the market. {aqtarih:slow}
+YOU: aqtarih
+HELP: I suggest, to, we go, to the market. {aqtarih:slow}
+T: A lighter way is to ask, why don't we. Why don't we visit the museum? {limadha-la}
+YOU: limadha-la
+HELP: Why, no, we visit, the museum. {limadha-la:slow}
+T: And another one. Why don't we walk in the park? {limadha-la-nasir}
+YOU: limadha-la-nasir
+HELP: Why, no, we walk, in, the park. {limadha-la-nasir:slow}
+
+@section What do you think?
+T: Throw the question to Layla. What do you think about the market? {ma-rayuki}
+YOU: ma-rayuki
+HELP: What, your opinion, in, the market. {ma-rayuki:slow}
+T: And about the museum?
+YOU: ma-rayuki-mathaf recall
+HELP: What, your opinion, in, the museum. {ma-rayuki-mathaf:slow}
+T: If someone suggests something brilliant, say, good idea! {fikra}
+YOU: fikra
+HELP: An idea, and then good. {fikra:slow}
+
+@section Giving your reasons
+T: Because it's near and cheap. {liannahu-qarib}
+YOU: liannahu-qarib
+HELP: Because it is, near, and cheap. {liannahu-qarib:slow}
+T: Because it's very crowded. {liannahu-muzdahim}
+YOU: liannahu-muzdahim
+HELP: Because it is, crowded, very. {liannahu-muzdahim:slow}
+T: And when the reason comes first, join it to the result with so. {li-dhalik}
+YOU: li-dhalik
+HELP: For, and then that. {li-dhalik:slow}
+
+@section We can, we have to
+T: We can eat there. {yumkinuna}
+YOU: yumkinuna
+HELP: It's possible for us, to, we eat, there. {yumkinuna:slow}
+T: We have to book a table. {yajib}
+T: The first word never changes, whoever has to do it. {yajib:slow}
+YOU: yajib
+HELP: It's necessary, to, we book, a table. {yajib:slow}
+T: And for the lazy days, I'd rather we stay here. {ufaddil-an}
+YOU: ufaddil-an
+HELP: I prefer, to, we stay, here. {ufaddil-an:slow}
+
+@section A free Saturday
+T: It's ten in the morning. The dishes are done, the sun is out, and Layla is lying on the sofa with her feet in the air.
+M: {madha-nafal}
+T: Suggest going to the market.
+YOU: aqtarih recall
+HELP: I suggest, to, we go, to the market. {aqtarih:slow}
+M: {la-uhibb-suq}
+T: When doesn't she like the market, in English?
+ENG: la-uhibb-suq | saturday ; on saturday ; saturdays ; on saturdays
+T: You can guess the reason. Say it for her. Because it's very crowded.
+YOU: liannahu-muzdahim recall
+HELP: Because it is, crowded, very. {liannahu-muzdahim:slow}
+T: Try again. Why don't you both visit the museum?
+YOU: limadha-la recall
+HELP: Why, no, we visit, the museum. {limadha-la:slow}
+M: {fikra}
+M: {matam-mathaf}
+T: What's inside the museum, in English?
+ENG: matam-mathaf | a restaurant ; restaurant ; a nice restaurant ; nice restaurant ; a beautiful restaurant ; a good restaurant
+T: Then that settles lunch. Say that you can eat there.
+YOU: yumkinuna recall
+HELP: It's possible for us, to, we eat, there. {yumkinuna:slow}
+T: It's a popular place, though. You have to book a table.
+YOU: yajib recall
+HELP: It's necessary, to, we book, a table. {yajib:slow}
+
+@section Your conversation with Layla
+T: Another Saturday, another sofa. See if you can get her to stand up this time.
+T: You have three goals. Suggest something to do, give a reason, and ask what she thinks. If you get stuck, just say "help".
+@mission limadha-la | Suggest something to do
+@mission liannahu-qarib | Give a reason
+@mission ma-rayuki | Ask what she thinks

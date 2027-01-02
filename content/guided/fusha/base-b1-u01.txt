@@ -1,0 +1,104 @@
+# base-b1-u01 Trips and Entertainment (B1), guided.
+@partner Layla | f
+
+@phrase rihla | رِحْلَةْ | riḥla | a trip | الرحلة
+@phrase utla | عُطْلَةْ | ʿuṭla | a vacation | إجازة ; العطلة
+@phrase shati | شَاطِئْ | shāṭiʾ | a beach | الشاطئ ; بحر
+@phrase tadhkira | تَذْكِرَةْ | tadhkira | a ticket | التذكرة
+@phrase jawla | جَوْلَةْ | jawla | a tour, a stroll | الجولة
+@phrase safartu | سَافَرْتُ إِلَى الْعَقَبَةْ | sāfartu ila l-ʿAqaba | I traveled to Aqaba | أنا سافرت إلى العقبة ; سافرت إلى
+@phrase hajaztu | حَجَزْتُ فُنْدُقًا | ḥajaztu funduqan | I booked a hotel | حجزت فندق ; أنا حجزت فندقا ; حجزت غرفة في فندق
+@phrase istamtatu | اِسْتَمْتَعْتُ بِالْبَحْرْ | istamtaʿtu bi-l-baḥr | I enjoyed the sea | أنا استمتعت بالبحر ; استمتعت بالشاطئ
+@phrase istamtatu-rihla | اِسْتَمْتَعْتُ بِالرِّحْلَةْ | istamtaʿtu bi-r-riḥla | I enjoyed the trip | أنا استمتعت بالرحلة ; استمتعت بالرحلة كثيرا
+@phrase istakshaftu | اِسْتَكْشَفْتُ الْمَدِينَةْ | istakshaftu l-madīna | I explored the city | أنا استكشفت المدينة
+@phrase zurtu | زُرْتُ الْمَتْحَفْ | zurtu l-matḥaf | I visited the museum
+@phrase kayfa-kanat | كَيْفَ كَانَتِ الرِّحْلَةْ؟ | kayfa kānati r-riḥla? | how was the trip? | كيف كانت رحلتك ; كيف الرحلة
+@phrase kanat-raia | كَانَتْ رَائِعَةْ | kānat rāʾiʿa | it was wonderful (a she-word) | كانت جميلة ; الرحلة كانت رائعة ; كانت الرحلة رائعة ; كانت ممتازة ; كانت رائعة جدا
+@phrase madha-faalti | وَأَنْتِ، مَاذَا فَعَلْتِ؟ | wa-anti, mādhā faʿalti? | and you, what did you do? (to a woman) | ماذا فعلت ; ماذا فعلت أنت ; وماذا فعلت أنت
+@phrase ayna-nimta | أَيْنَ نِمْتَ؟ | ayna nimta? | where did you sleep? (to a man)
+@phrase maa-man | مَعَ مَنْ سَافَرْتَ؟ | maʿa man sāfarta? | who did you travel with? (to a man)
+@phrase maa-sadiq | سَافَرْتُ مَعَ صَدِيقِي | sāfartu maʿa ṣadīqī | I traveled with my friend | مع صديقي ; سافرت مع صديقتي ; مع صديقتي ; سافرت مع أصدقائي
+
+@section Time off
+T: Welcome to level three. From here on, we'll tell stories, give opinions, and get into the details. Let's begin with something pleasant, a vacation. {utla}
+YOU: utla
+HELP: The deep throat sound, and then a heavy T. {utla:slow}
+T: A trip. {rihla}
+T: There's a famous type of old Arabic book with this name, where travelers described the world as they found it. {rihla:slow}
+YOU: rihla
+HELP: Two beats, with the breathy H in the middle. {rihla:slow}
+T: The beach. {shati}
+YOU: shati
+HELP: A long A, a heavy T, and a catch at the end. {shati:slow}
+T: And a ticket. It comes from the word for remembering. {tadhkira}
+YOU: tadhkira
+HELP: The TH of this, right before the K. {tadhkira:slow}
+
+@section Getting there
+T: I traveled to Aqaba. {safartu}
+T: You can hear traveling, the hobby, inside that verb. {safartu:slow}
+YOU: safartu
+HELP: I traveled, to, Aqaba. {safartu:slow}
+T: I booked a hotel. {hajaztu}
+YOU: hajaztu
+HELP: I booked starts with the breathy H. Then a hotel. {hajaztu:slow}
+T: And who came along? I traveled with my friend. {maa-sadiq}
+YOU: maa-sadiq
+HELP: I traveled, with, my friend. {maa-sadiq:slow}
+
+@section What you did
+T: Next, two long verbs that sound impressive and are worth the effort. I explored the city. {istakshaftu}
+T: Many formal verbs begin with this same hissing start. It often means going after something. {istakshaftu:slow}
+YOU: istakshaftu
+HELP: Take it in three pieces, and then the city. {istakshaftu:slow}
+T: And, I enjoyed the sea. {istamtatu}
+T: After I enjoyed, you need a small B sound, like with. {istamtatu:slow}
+YOU: istamtatu
+HELP: I enjoyed, with the sea. {istamtatu:slow}
+T: Use it again. Say that you enjoyed the trip.
+YOU: istamtatu-rihla recall
+HELP: I enjoyed, with the trip. {istamtatu-rihla:slow}
+
+@section How was it?
+T: To talk about how something was, you need the word was. How was the trip? {kayfa-kanat}
+YOU: kayfa-kanat
+HELP: How, was, the trip. {kayfa-kanat:slow}
+T: It was wonderful. {kanat-raia}
+YOU: kanat-raia
+HELP: It was, and then wonderful, with the deep throat sound near the end. {kanat-raia:slow}
+T: And to ask a woman what she did, say {madha-faalti}
+YOU: madha-faalti
+HELP: And you, what, did you do. {madha-faalti:slow}
+
+@section Back from the sea
+T: You've been away for a week, and you've come back with sand in your shoes. Layla wants the whole story.
+M: {kayfa-kanat}
+T: Tell her it was wonderful.
+YOU: kanat-raia recall
+HELP: It was, wonderful. {kanat-raia:slow}
+M: {maa-man}
+T: What's her question, in English?
+ENG: maa-man | who did you travel with ; who i traveled with ; who did i travel with ; with whom ; who i went with ; who did you go with ; with who
+T: You went with your friend. Tell her.
+YOU: maa-sadiq recall
+HELP: I traveled, with, my friend. {maa-sadiq:slow}
+M: {ayna-nimta}
+T: She's asking where you slept. Say that you booked a hotel.
+YOU: hajaztu recall
+HELP: I booked, a hotel. {hajaztu:slow}
+T: She asks what the best part was. Tell her you enjoyed the sea.
+YOU: istamtatu recall
+HELP: I enjoyed, with the sea. {istamtatu:slow}
+T: You've talked enough about yourself. Ask her what she did.
+YOU: madha-faalti recall
+HELP: And you, what, did you do. {madha-faalti:slow}
+M: {zurtu}
+T: Where did she go, in English?
+ENG: zurtu | museum ; the museum ; to the museum ; she visited the museum ; i visited the museum ; a museum
+
+@section Your conversation with Layla
+T: Now tell Layla about a trip of your own, a real one if you can. She'll want details.
+T: You have three goals. Say where you traveled, say what you enjoyed, and ask what she did. If you get stuck, just say "help".
+@mission safartu | Say where you traveled
+@mission istamtatu-rihla | Say what you enjoyed
+@mission madha-faalti | Ask what she did

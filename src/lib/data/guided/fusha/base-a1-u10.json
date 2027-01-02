@@ -1,0 +1,1756 @@
+{
+	"topicId": "base-a1-u10",
+	"dialect": "fusha",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "What and who",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "6b1b04c5199ba20c",
+							"text": "Questions are the most useful thing you can learn, because they get other people talking. You already know some of them, so let's collect the whole set.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "1eebcee526b4b257",
+							"text": "What.",
+							"lang": "en"
+						},
+						{
+							"clip": "d606be0133716347",
+							"text": "مَا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما",
+						"arabicTashkeel": "مَا",
+						"transliteration": "mā",
+						"english": "what"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما",
+							"arabicTashkeel": "مَا",
+							"transliteration": "mā",
+							"english": "what"
+						},
+						"accept": [
+							"ما"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d606be0133716347",
+							"text": "مَا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bcdb2046c942ef3e",
+							"text": "مَا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ad23f7217901e537",
+							"text": "It means: what.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0757e7310602b70f",
+							"text": "Who.",
+							"lang": "en"
+						},
+						{
+							"clip": "d17bf7b4812197dd",
+							"text": "مَنْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "من",
+						"arabicTashkeel": "مَنْ",
+						"transliteration": "man",
+						"english": "who"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "من",
+							"arabicTashkeel": "مَنْ",
+							"transliteration": "man",
+							"english": "who"
+						},
+						"accept": [
+							"من"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d17bf7b4812197dd",
+							"text": "مَنْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "57c8a8063aa39469",
+							"text": "مَنْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4d4f2926306a3a95",
+							"text": "It means: who.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c89bf051a79b508e",
+							"text": "Say them one after the other and you'll hear how close they are.",
+							"lang": "en"
+						},
+						{
+							"clip": "d606be0133716347",
+							"text": "مَا",
+							"lang": "ar"
+						},
+						{
+							"clip": "d17bf7b4812197dd",
+							"text": "مَنْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "من",
+						"arabicTashkeel": "مَنْ",
+						"transliteration": "man",
+						"english": "who"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fa48a3b521833bce",
+							"text": "Now, who's the teacher?",
+							"lang": "en"
+						},
+						{
+							"clip": "8dc6b654da0a36b8",
+							"text": "مَنِ الْمُعَلِّمْ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "من المعلم؟",
+						"arabicTashkeel": "مَنِ الْمُعَلِّمْ؟",
+						"transliteration": "mani l-muʿallim?",
+						"english": "who's the teacher?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5e3bcfb3f1d28003",
+							"text": "The N links to the next word with a little E sound.",
+							"lang": "en"
+						},
+						{
+							"clip": "e7e01dbf7e012572",
+							"text": "مَنِ الْمُعَلِّمْ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "من المعلم؟",
+						"arabicTashkeel": "مَنِ الْمُعَلِّمْ؟",
+						"transliteration": "mani l-muʿallim?",
+						"english": "who's the teacher?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "من المعلم؟",
+							"arabicTashkeel": "مَنِ الْمُعَلِّمْ؟",
+							"transliteration": "mani l-muʿallim?",
+							"english": "who's the teacher?"
+						},
+						"accept": [
+							"من المعلم؟",
+							"من هو المعلم",
+							"من المعلمة",
+							"من هي المعلمة",
+							"من الأستاذ"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "8dc6b654da0a36b8",
+							"text": "مَنِ الْمُعَلِّمْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e7e01dbf7e012572",
+							"text": "مَنِ الْمُعَلِّمْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cb831584a2859919",
+							"text": "It means: who's the teacher?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f09e249f5d085b53",
+								"text": "مَنِ",
+								"lang": "ar"
+							},
+							{
+								"clip": "7f32392df7976e44",
+								"text": "الْمُعَلِّمْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a6d58aae0dab41d2",
+								"text": "Who, then the teacher, linked together.",
+								"lang": "en"
+							},
+							{
+								"clip": "e7e01dbf7e012572",
+								"text": "مَنِ الْمُعَلِّمْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Where and when",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "b2c7c1f4bd7b7f8a",
+							"text": "Where. You've used this one to ask where people are from.",
+							"lang": "en"
+						},
+						{
+							"clip": "98fe63132f56b6a5",
+							"text": "أَيْنَ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أين",
+						"arabicTashkeel": "أَيْنَ",
+						"transliteration": "ayna",
+						"english": "where"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أين",
+							"arabicTashkeel": "أَيْنَ",
+							"transliteration": "ayna",
+							"english": "where"
+						},
+						"accept": [
+							"أين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "98fe63132f56b6a5",
+							"text": "أَيْنَ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2a9cf9ed7431b563",
+							"text": "أَيْنَ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3671625fa6abf272",
+							"text": "It means: where.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "8fdd76cd6fe8af08",
+								"text": "It starts like the English word eye.",
+								"lang": "en"
+							},
+							{
+								"clip": "2a9cf9ed7431b563",
+								"text": "أَيْنَ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "001cb4a9dbc39cfb",
+							"text": "Put a place after it, and you can find anything. Where's the classroom?",
+							"lang": "en"
+						},
+						{
+							"clip": "75937d37a41afcc8",
+							"text": "أَيْنَ الصَّفْ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أين الصف؟",
+						"arabicTashkeel": "أَيْنَ الصَّفْ؟",
+						"transliteration": "ayna ṣ-ṣaff?",
+						"english": "where's the classroom?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "368ddbdce6684c51",
+							"text": "The word for classroom starts with a heavy S, and it runs straight on from where.",
+							"lang": "en"
+						},
+						{
+							"clip": "bb517d6f232fad13",
+							"text": "أَيْنَ الصَّفْ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أين الصف؟",
+						"arabicTashkeel": "أَيْنَ الصَّفْ؟",
+						"transliteration": "ayna ṣ-ṣaff?",
+						"english": "where's the classroom?"
+					},
+					"note": {
+						"letter": "ص",
+						"text": "A heavy s. Keep the tongue low, and the vowel after it sounds deeper"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أين الصف؟",
+							"arabicTashkeel": "أَيْنَ الصَّفْ؟",
+							"transliteration": "ayna ṣ-ṣaff?",
+							"english": "where's the classroom?"
+						},
+						"accept": [
+							"أين الصف؟",
+							"أين الفصل",
+							"أين هو الصف"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "75937d37a41afcc8",
+							"text": "أَيْنَ الصَّفْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bb517d6f232fad13",
+							"text": "أَيْنَ الصَّفْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f60c99f3b7ee773f",
+							"text": "It means: where's the classroom?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "98fe63132f56b6a5",
+								"text": "أَيْنَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "b51af81d404de508",
+								"text": "الصَّفْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5150705fbd94aebd",
+								"text": "Where, then the classroom, with a heavy S.",
+								"lang": "en"
+							},
+							{
+								"clip": "bb517d6f232fad13",
+								"text": "أَيْنَ الصَّفْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "474672224c767915",
+							"text": "When.",
+							"lang": "en"
+						},
+						{
+							"clip": "86ea611d49e1c034",
+							"text": "مَتَى",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "متى",
+						"arabicTashkeel": "مَتَى",
+						"transliteration": "matā",
+						"english": "when"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "متى",
+							"arabicTashkeel": "مَتَى",
+							"transliteration": "matā",
+							"english": "when"
+						},
+						"accept": [
+							"متى"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "86ea611d49e1c034",
+							"text": "مَتَى",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f25ae84f9938ee49",
+							"text": "مَتَى",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "22173a424af7ad89",
+							"text": "It means: when.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "fb37875b23560890",
+								"text": "Two beats, and the second one is long.",
+								"lang": "en"
+							},
+							{
+								"clip": "f25ae84f9938ee49",
+								"text": "مَتَى",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "78a5753ad84953de",
+							"text": "When is the lesson?",
+							"lang": "en"
+						},
+						{
+							"clip": "900d7b0fd26a7924",
+							"text": "مَتَى الدَّرْسْ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "متى الدرس؟",
+						"arabicTashkeel": "مَتَى الدَّرْسْ؟",
+						"transliteration": "matā d-dars?",
+						"english": "when is the lesson?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "متى الدرس؟",
+							"arabicTashkeel": "مَتَى الدَّرْسْ؟",
+							"transliteration": "matā d-dars?",
+							"english": "when is the lesson?"
+						},
+						"accept": [
+							"متى الدرس؟",
+							"متى درس",
+							"متى يبدأ الدرس"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "900d7b0fd26a7924",
+							"text": "مَتَى الدَّرْسْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ba425a9506c3d05d",
+							"text": "مَتَى الدَّرْسْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7420b2ff1f37d8e7",
+							"text": "It means: when is the lesson?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "86ea611d49e1c034",
+								"text": "مَتَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "6ceaf7f9f0220ea5",
+								"text": "الدَّرْسْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "0c0170852b30063a",
+								"text": "When, then the lesson.",
+								"lang": "en"
+							},
+							{
+								"clip": "ba425a9506c3d05d",
+								"text": "مَتَى الدَّرْسْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "How and why",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "469f7c979a114cd5",
+							"text": "How. It's the first half of how are you.",
+							"lang": "en"
+						},
+						{
+							"clip": "1084c9d52f42e200",
+							"text": "كَيْفَ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كيف",
+						"arabicTashkeel": "كَيْفَ",
+						"transliteration": "kayfa",
+						"english": "how"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كيف",
+							"arabicTashkeel": "كَيْفَ",
+							"transliteration": "kayfa",
+							"english": "how"
+						},
+						"accept": [
+							"كيف"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1084c9d52f42e200",
+							"text": "كَيْفَ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d736f86163838195",
+							"text": "كَيْفَ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "231749b432801d94",
+							"text": "It means: how.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "62a4da800cb2452c",
+							"text": "So you can ask how anything is. How's the lesson?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كيف الدرس؟",
+						"arabicTashkeel": "كَيْفَ الدَّرْسْ؟",
+						"transliteration": "kayfa d-dars?",
+						"english": "how's the lesson?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كيف الدرس؟",
+							"arabicTashkeel": "كَيْفَ الدَّرْسْ؟",
+							"transliteration": "kayfa d-dars?",
+							"english": "how's the lesson?"
+						},
+						"accept": [
+							"كيف الدرس؟",
+							"كيف كان الدرس"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "299384050136484e",
+							"text": "كَيْفَ الدَّرْسْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0b410c9f4ebcff1f",
+							"text": "كَيْفَ الدَّرْسْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "538bb03736ad4f4f",
+							"text": "It means: how's the lesson?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1084c9d52f42e200",
+								"text": "كَيْفَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "6ceaf7f9f0220ea5",
+								"text": "الدَّرْسْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "23797e330fd3465f",
+								"text": "How, then the lesson.",
+								"lang": "en"
+							},
+							{
+								"clip": "0b410c9f4ebcff1f",
+								"text": "كَيْفَ الدَّرْسْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4b33debf4b5ed101",
+							"text": "And the one that small children love the most. Why.",
+							"lang": "en"
+						},
+						{
+							"clip": "17c660285ff816a6",
+							"text": "لِمَاذَا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "لماذا",
+						"arabicTashkeel": "لِمَاذَا",
+						"transliteration": "limādhā",
+						"english": "why"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "86d94f76000e690b",
+							"text": "It's built from two words, for and what, with a little extra on the end.",
+							"lang": "en"
+						},
+						{
+							"clip": "ac239a7e3a540773",
+							"text": "لِمَاذَا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "لماذا",
+						"arabicTashkeel": "لِمَاذَا",
+						"transliteration": "limādhā",
+						"english": "why"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لماذا",
+							"arabicTashkeel": "لِمَاذَا",
+							"transliteration": "limādhā",
+							"english": "why"
+						},
+						"accept": [
+							"لماذا",
+							"لما",
+							"لم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "17c660285ff816a6",
+							"text": "لِمَاذَا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ac239a7e3a540773",
+							"text": "لِمَاذَا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "97e7b1be018fa1a9",
+							"text": "It means: why.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "7008ccb860423c46",
+								"text": "Three beats, and the last two are long.",
+								"lang": "en"
+							},
+							{
+								"clip": "ac239a7e3a540773",
+								"text": "لِمَاذَا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "df50b9ffc4be7b0f",
+							"text": "Why are you here? To a man.",
+							"lang": "en"
+						},
+						{
+							"clip": "a06cdadfe401e7d9",
+							"text": "لِمَاذَا أَنْتَ هُنَا؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "لماذا أنت هنا؟",
+						"arabicTashkeel": "لِمَاذَا أَنْتَ هُنَا؟",
+						"transliteration": "limādhā anta hunā?",
+						"english": "why are you here? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لماذا أنت هنا؟",
+							"arabicTashkeel": "لِمَاذَا أَنْتَ هُنَا؟",
+							"transliteration": "limādhā anta hunā?",
+							"english": "why are you here? (to a man)"
+						},
+						"accept": [
+							"لماذا أنت هنا؟"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a06cdadfe401e7d9",
+							"text": "لِمَاذَا أَنْتَ هُنَا؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c4181e5ac5bf27f6",
+							"text": "لِمَاذَا أَنْتَ هُنَا؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a05d2e5b1b388dfd",
+							"text": "It means: why are you here, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "17c660285ff816a6",
+								"text": "لِمَاذَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "a986cb49b0f67e14",
+								"text": "أَنْتَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "11f04ff76ad97098",
+								"text": "هُنَا؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a0fda316e4f3f3f4",
+								"text": "Why, you, here.",
+								"lang": "en"
+							},
+							{
+								"clip": "c4181e5ac5bf27f6",
+								"text": "لِمَاذَا أَنْتَ هُنَا؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Yes or no",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "7ccbb5fed5cdb553",
+							"text": "Some questions only need a yes or a no. Yes.",
+							"lang": "en"
+						},
+						{
+							"clip": "537919ca077ed91d",
+							"text": "نَعَمْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "نعم",
+						"arabicTashkeel": "نَعَمْ",
+						"transliteration": "naʿam",
+						"english": "yes"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1d1d1986bb7962b5",
+							"text": "The deep throat sound is right in the middle.",
+							"lang": "en"
+						},
+						{
+							"clip": "79a03e87780b20c2",
+							"text": "نَعَمْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "نعم",
+						"arabicTashkeel": "نَعَمْ",
+						"transliteration": "naʿam",
+						"english": "yes"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "نعم",
+							"arabicTashkeel": "نَعَمْ",
+							"transliteration": "naʿam",
+							"english": "yes"
+						},
+						"accept": [
+							"نعم",
+							"أجل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "537919ca077ed91d",
+							"text": "نَعَمْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "79a03e87780b20c2",
+							"text": "نَعَمْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c0ebee5521742427",
+							"text": "It means: yes.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "c0dfbeb06dde6d89",
+								"text": "Two beats, with a squeeze in between.",
+								"lang": "en"
+							},
+							{
+								"clip": "79a03e87780b20c2",
+								"text": "نَعَمْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c7b204ba98d1d56a",
+							"text": "No.",
+							"lang": "en"
+						},
+						{
+							"clip": "e9afd4ceaed054d7",
+							"text": "لَا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "لا",
+						"arabicTashkeel": "لَا",
+						"transliteration": "lā",
+						"english": "no"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لا",
+							"arabicTashkeel": "لَا",
+							"transliteration": "lā",
+							"english": "no"
+						},
+						"accept": [
+							"لا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e9afd4ceaed054d7",
+							"text": "لَا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ecf6ec11d9b68b59",
+							"text": "لَا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "aaae14bb30d086b5",
+							"text": "It means: no.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5c98060dabee7daf",
+							"text": "And you know the tiny word that turns a sentence into a yes or no question. Listen for it here.",
+							"lang": "en"
+						},
+						{
+							"clip": "e694052c0c9b1adb",
+							"text": "هَلِ الدَّرْسُ الْيَوْمْ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هل الدرس اليوم؟",
+						"arabicTashkeel": "هَلِ الدَّرْسُ الْيَوْمْ؟",
+						"transliteration": "hali d-darsu l-yawm?",
+						"english": "is the lesson today?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "eabed796c10aa8ba",
+							"text": "That was, is the lesson today?",
+							"lang": "en"
+						},
+						{
+							"clip": "2b3638fc320be9a2",
+							"text": "هَلِ الدَّرْسُ الْيَوْمْ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هل الدرس اليوم؟",
+						"arabicTashkeel": "هَلِ الدَّرْسُ الْيَوْمْ؟",
+						"transliteration": "hali d-darsu l-yawm?",
+						"english": "is the lesson today?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هل الدرس اليوم؟",
+							"arabicTashkeel": "هَلِ الدَّرْسُ الْيَوْمْ؟",
+							"transliteration": "hali d-darsu l-yawm?",
+							"english": "is the lesson today?"
+						},
+						"accept": [
+							"هل الدرس اليوم؟",
+							"الدرس اليوم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e694052c0c9b1adb",
+							"text": "هَلِ الدَّرْسُ الْيَوْمْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2b3638fc320be9a2",
+							"text": "هَلِ الدَّرْسُ الْيَوْمْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0d8f97be631f15ae",
+							"text": "It means: is the lesson today?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "074e3d8879fc49e8",
+								"text": "هَلِ",
+								"lang": "ar"
+							},
+							{
+								"clip": "ca006192dcce7e42",
+								"text": "الدَّرْسُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "df724f4d7c6892cd",
+								"text": "الْيَوْمْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "506880ce2a4f0a0c",
+								"text": "The question word, the lesson, today.",
+								"lang": "en"
+							},
+							{
+								"clip": "2b3638fc320be9a2",
+								"text": "هَلِ الدَّرْسُ الْيَوْمْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "On the phone",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c5df2422af4e0aa9",
+							"text": "Here's how these sound in real life. Your friend isn't where he said he'd be, so you call him. Ask, where are you?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أين أنت؟",
+						"arabicTashkeel": "أَيْنَ أَنْتَ؟",
+						"transliteration": "ayna anta?",
+						"english": "where are you? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أين أنت؟",
+							"arabicTashkeel": "أَيْنَ أَنْتَ؟",
+							"transliteration": "ayna anta?",
+							"english": "where are you? (to a man)"
+						},
+						"accept": [
+							"أين أنت؟",
+							"أنت أين"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "075823be4048fe00",
+							"text": "أَيْنَ أَنْتَ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2fd06be9d923aabb",
+							"text": "أَيْنَ أَنْتَ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "baac2c3e45ca4221",
+							"text": "It means: where are you, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "98fe63132f56b6a5",
+								"text": "أَيْنَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "75f096d36522573b",
+								"text": "أَنْتَ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7c3bbdc19c97ad95",
+								"text": "Where, then you, for a man.",
+								"lang": "en"
+							},
+							{
+								"clip": "2fd06be9d923aabb",
+								"text": "أَيْنَ أَنْتَ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7d2dfb70b12f946e",
+							"text": "And to ask a man when he's going, say",
+							"lang": "en"
+						},
+						{
+							"clip": "acf5d2ec91eb2df0",
+							"text": "مَتَى تَذْهَبْ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "متى تذهب؟",
+						"arabicTashkeel": "مَتَى تَذْهَبْ؟",
+						"transliteration": "matā tadhhab?",
+						"english": "when are you going? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c3138ce8a0b4948b",
+							"text": "The second word means, you go.",
+							"lang": "en"
+						},
+						{
+							"clip": "5bb164fe55412522",
+							"text": "مَتَى تَذْهَبْ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "متى تذهب؟",
+						"arabicTashkeel": "مَتَى تَذْهَبْ؟",
+						"transliteration": "matā tadhhab?",
+						"english": "when are you going? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "متى تذهب؟",
+							"arabicTashkeel": "مَتَى تَذْهَبْ؟",
+							"transliteration": "matā tadhhab?",
+							"english": "when are you going? (to a man)"
+						},
+						"accept": [
+							"متى تذهب؟",
+							"متى ستذهب",
+							"متى تذهب أنت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "acf5d2ec91eb2df0",
+							"text": "مَتَى تَذْهَبْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5bb164fe55412522",
+							"text": "مَتَى تَذْهَبْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "dbd9c399cebeed2c",
+							"text": "It means: when are you going, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "86ea611d49e1c034",
+								"text": "مَتَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "8411797af0735d33",
+								"text": "تَذْهَبْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "050163411867b4ef",
+								"text": "When, then you go.",
+								"lang": "en"
+							},
+							{
+								"clip": "5bb164fe55412522",
+								"text": "مَتَى تَذْهَبْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Lost in the corridor",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "757a395139c685ef",
+							"text": "It's Sunday morning, and you can't find your class. Luckily, Karim is walking down the corridor. First, check that the lesson is really today.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "هل الدرس اليوم؟",
+						"arabicTashkeel": "هَلِ الدَّرْسُ الْيَوْمْ؟",
+						"transliteration": "hali d-darsu l-yawm?",
+						"english": "is the lesson today?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هل الدرس اليوم؟",
+							"arabicTashkeel": "هَلِ الدَّرْسُ الْيَوْمْ؟",
+							"transliteration": "hali d-darsu l-yawm?",
+							"english": "is the lesson today?"
+						},
+						"accept": [
+							"هل الدرس اليوم؟",
+							"الدرس اليوم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "e694052c0c9b1adb",
+							"text": "هَلِ الدَّرْسُ الْيَوْمْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2b3638fc320be9a2",
+							"text": "هَلِ الدَّرْسُ الْيَوْمْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0d8f97be631f15ae",
+							"text": "It means: is the lesson today?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "074e3d8879fc49e8",
+								"text": "هَلِ",
+								"lang": "ar"
+							},
+							{
+								"clip": "ca006192dcce7e42",
+								"text": "الدَّرْسُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "df724f4d7c6892cd",
+								"text": "الْيَوْمْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "506880ce2a4f0a0c",
+								"text": "The question word, the lesson, today.",
+								"lang": "en"
+							},
+							{
+								"clip": "2b3638fc320be9a2",
+								"text": "هَلِ الدَّرْسُ الْيَوْمْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bf2d371a361a65c0",
+							"text": "نَعَمْ، الدَّرْسُ الْيَوْمْ",
+							"lang": "ar"
+						}
+					],
+					"who": "Karim",
+					"phrase": {
+						"arabic": "نعم، الدرس اليوم",
+						"arabicTashkeel": "نَعَمْ، الدَّرْسُ الْيَوْمْ",
+						"transliteration": "naʿam, ad-darsu l-yawm",
+						"english": "yes, the lesson is today"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "edd17e1f0f34c9ae",
+							"text": "Ask him when it is.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "متى الدرس؟",
+						"arabicTashkeel": "مَتَى الدَّرْسْ؟",
+						"transliteration": "matā d-dars?",
+						"english": "when is the lesson?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "متى الدرس؟",
+							"arabicTashkeel": "مَتَى الدَّرْسْ؟",
+							"transliteration": "matā d-dars?",
+							"english": "when is the lesson?"
+						},
+						"accept": [
+							"متى الدرس؟",
+							"متى درس",
+							"متى يبدأ الدرس"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "900d7b0fd26a7924",
+							"text": "مَتَى الدَّرْسْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ba425a9506c3d05d",
+							"text": "مَتَى الدَّرْسْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7420b2ff1f37d8e7",
+							"text": "It means: when is the lesson?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "86ea611d49e1c034",
+								"text": "مَتَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "6ceaf7f9f0220ea5",
+								"text": "الدَّرْسْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a8454b9ef7e1bf76",
+								"text": "When, the lesson.",
+								"lang": "en"
+							},
+							{
+								"clip": "ba425a9506c3d05d",
+								"text": "مَتَى الدَّرْسْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "eb70f61981783b94",
+							"text": "الدَّرْسُ الْآنْ",
+							"lang": "ar"
+						}
+					],
+					"who": "Karim",
+					"phrase": {
+						"arabic": "الدرس الآن",
+						"arabicTashkeel": "الدَّرْسُ الْآنْ",
+						"transliteration": "ad-darsu l-ān",
+						"english": "the lesson is now"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "029d7d373cc2bee1",
+							"text": "When is it, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الدرس الآن",
+						"arabicTashkeel": "الدَّرْسُ الْآنْ",
+						"transliteration": "ad-darsu l-ān",
+						"english": "the lesson is now"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "الدرس الآن",
+							"arabicTashkeel": "الدَّرْسُ الْآنْ",
+							"transliteration": "ad-darsu l-ān",
+							"english": "the lesson is now"
+						},
+						"accept": [
+							"now",
+							"right now",
+							"it's now",
+							"the lesson is now"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "21b7841fcf876788",
+							"text": "الدَّرْسُ الْآنْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "85acf3528736f185",
+							"text": "الدَّرْسُ الْآنْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7fc5d86344cf5932",
+							"text": "It means: the lesson is now.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c28b7194d5f841b6",
+							"text": "You'd better hurry. Ask him where the classroom is.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أين الصف؟",
+						"arabicTashkeel": "أَيْنَ الصَّفْ؟",
+						"transliteration": "ayna ṣ-ṣaff?",
+						"english": "where's the classroom?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أين الصف؟",
+							"arabicTashkeel": "أَيْنَ الصَّفْ؟",
+							"transliteration": "ayna ṣ-ṣaff?",
+							"english": "where's the classroom?"
+						},
+						"accept": [
+							"أين الصف؟",
+							"أين الفصل",
+							"أين هو الصف"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "75937d37a41afcc8",
+							"text": "أَيْنَ الصَّفْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bb517d6f232fad13",
+							"text": "أَيْنَ الصَّفْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f60c99f3b7ee773f",
+							"text": "It means: where's the classroom?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "98fe63132f56b6a5",
+								"text": "أَيْنَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "b51af81d404de508",
+								"text": "الصَّفْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f7ef4a9483570f9f",
+								"text": "Where, the classroom.",
+								"lang": "en"
+							},
+							{
+								"clip": "bb517d6f232fad13",
+								"text": "أَيْنَ الصَّفْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "212f9508865e07cd",
+							"text": "الصَّفْ رَقْمُ خَمْسَةْ",
+							"lang": "ar"
+						}
+					],
+					"who": "Karim",
+					"phrase": {
+						"arabic": "الصف رقم خمسة",
+						"arabicTashkeel": "الصَّفْ رَقْمُ خَمْسَةْ",
+						"transliteration": "aṣ-ṣaff raqmu khamsa",
+						"english": "classroom number five"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a188faa7930979cb",
+							"text": "Which number is it, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الصف رقم خمسة",
+						"arabicTashkeel": "الصَّفْ رَقْمُ خَمْسَةْ",
+						"transliteration": "aṣ-ṣaff raqmu khamsa",
+						"english": "classroom number five"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "الصف رقم خمسة",
+							"arabicTashkeel": "الصَّفْ رَقْمُ خَمْسَةْ",
+							"transliteration": "aṣ-ṣaff raqmu khamsa",
+							"english": "classroom number five"
+						},
+						"accept": [
+							"five",
+							"5",
+							"number five",
+							"number 5",
+							"room five",
+							"classroom five"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a3c50b02a5ae4fed",
+							"text": "الصَّفْ رَقْمُ خَمْسَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7c412249a2a1826f",
+							"text": "الصَّفْ رَقْمُ خَمْسَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "566a2abd63666e07",
+							"text": "It means: classroom number five.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3a451d5bd3815900",
+							"text": "As you run together, ask who the teacher is.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "من المعلم؟",
+						"arabicTashkeel": "مَنِ الْمُعَلِّمْ؟",
+						"transliteration": "mani l-muʿallim?",
+						"english": "who's the teacher?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "من المعلم؟",
+							"arabicTashkeel": "مَنِ الْمُعَلِّمْ؟",
+							"transliteration": "mani l-muʿallim?",
+							"english": "who's the teacher?"
+						},
+						"accept": [
+							"من المعلم؟",
+							"من هو المعلم",
+							"من المعلمة",
+							"من هي المعلمة",
+							"من الأستاذ"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "8dc6b654da0a36b8",
+							"text": "مَنِ الْمُعَلِّمْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e7e01dbf7e012572",
+							"text": "مَنِ الْمُعَلِّمْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cb831584a2859919",
+							"text": "It means: who's the teacher?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f09e249f5d085b53",
+								"text": "مَنِ",
+								"lang": "ar"
+							},
+							{
+								"clip": "7f32392df7976e44",
+								"text": "الْمُعَلِّمْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8b6f05e71e88cc31",
+								"text": "Who, the teacher.",
+								"lang": "en"
+							},
+							{
+								"clip": "e7e01dbf7e012572",
+								"text": "مَنِ الْمُعَلِّمْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9b9e6703b1aba1b6",
+							"text": "الْمُعَلِّمَةُ اسْمُهَا سَلْمَى",
+							"lang": "ar"
+						}
+					],
+					"who": "Karim",
+					"phrase": {
+						"arabic": "المعلمة اسمها سلمى",
+						"arabicTashkeel": "الْمُعَلِّمَةُ اسْمُهَا سَلْمَى",
+						"transliteration": "al-muʿallimatu smuhā Salmā",
+						"english": "the teacher's name is Salma"
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your conversation with Karim",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "b1dc2afbe9cdf930",
+							"text": "It's a new week, and you're lost again. This time, find out everything from Karim in your own way.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "c473b866a7477795",
+							"text": "You have three goals. Ask where the classroom is, when the lesson is, and who the teacher is. If you get stuck, just say \"help\".",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "It is the start of the week at the course in Amman. The student cannot find the classroom. Karim knows the building: the lesson is now, in room five, and the teacher is called Salma. Karim speaks natural spoken Fusha: short, simple sentences, no dialect, and no case endings at the end of a phrase.",
+				"studentRole": "a student looking for the classroom",
+				"otherRole": "Karim, a classmate who knows the building",
+				"partner": "Karim",
+				"partnerGender": "m",
+				"goalEnglish": "Ask where the classroom is, ask when the lesson is, and ask who the teacher is.",
+				"missions": [
+					{
+						"text": "Ask where the classroom is",
+						"phrase": {
+							"arabic": "أين الصف؟",
+							"arabicTashkeel": "أَيْنَ الصَّفْ؟",
+							"transliteration": "ayna ṣ-ṣaff?",
+							"english": "where's the classroom?"
+						},
+						"hint": {
+							"clip": "75937d37a41afcc8",
+							"text": "أَيْنَ الصَّفْ؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask when the lesson is",
+						"phrase": {
+							"arabic": "متى الدرس؟",
+							"arabicTashkeel": "مَتَى الدَّرْسْ؟",
+							"transliteration": "matā d-dars?",
+							"english": "when is the lesson?"
+						},
+						"hint": {
+							"clip": "900d7b0fd26a7924",
+							"text": "مَتَى الدَّرْسْ؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask who the teacher is",
+						"phrase": {
+							"arabic": "من المعلم؟",
+							"arabicTashkeel": "مَنِ الْمُعَلِّمْ؟",
+							"transliteration": "mani l-muʿallim?",
+							"english": "who's the teacher?"
+						},
+						"hint": {
+							"clip": "8dc6b654da0a36b8",
+							"text": "مَنِ الْمُعَلِّمْ؟",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

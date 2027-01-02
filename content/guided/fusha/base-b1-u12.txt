@@ -1,0 +1,112 @@
+# base-b1-u12 Electrical and Household Appliances (B1), guided.
+@partner Repairman | m
+@roleplayer Repairman | m
+
+@phrase ghassala | غَسَّالَةْ | ghassāla | a washing machine | الغسالة
+@phrase mukayyif | مُكَيِّفْ | mukayyif | an air conditioner | المكيف ; مكيف هواء ; تكييف
+@phrase midfaa | مِدْفَأَةْ | midfaʾa | a heater | المدفأة ; دفاية
+@phrase mikwa | مِكْوَاةْ | mikwā | an iron | المكواة
+@phrase miknasa | مِكْنَسَةٌ كَهْرَبَائِيَّةْ | miknasatun kahrabāʾiyya | a vacuum cleaner | المكنسة الكهربائية ; مكنسة
+@phrase misbah | مِصْبَاحْ | miṣbāḥ | a lamp | المصباح
+@phrase kahraba | الْكَهْرَبَاءْ | al-kahrabāʾ | electricity | كهرباء
+@phrase la-yamal | الْمُكَيِّفُ لَا يَعْمَلْ | al-mukayyifu lā yaʿmal | the air conditioner doesn't work | مكيف الهواء لا يعمل ; المكيف لا يعمل ; المكيف معطل ; المكيف خربان
+@phrase ghassala-la | الْغَسَّالَةُ لَا تَعْمَلْ | al-ghassālatu lā taʿmal | the washing machine doesn't work | غسالتي لا تعمل ; الغسالة معطلة
+@phrase hal-islah | هَلْ يُمْكِنُكَ إِصْلَاحُهُ؟ | hal yumkinuka iṣlāḥuh? | can you fix it? (to a man) | هل يمكنك إصلاح المكيف ; هل تستطيع إصلاحه ; هل يمكن إصلاحه
+@phrase mata-tati | مَتَى يُمْكِنُكَ أَنْ تَأْتِي؟ | matā yumkinuka an taʾtī? | when can you come? (to a man) | متى ستأتي ; متى تأتي ; متى تستطيع أن تأتي ; متى يمكنك الحضور
+@phrase mundhu-sabah | مُنْذُ هَذَا الصَّبَاحْ | mundhu hādha ṣ-ṣabāḥ | since this morning | منذ الصباح ; من الصباح ; من هذا الصباح
+@phrase shaghghil | شَغِّلِ الْمُكَيِّفْ | shaghghili l-mukayyif | turn on the air conditioner (to a man) | شغل المكيف من فضلك
+@phrase atfi | أَطْفِئِ الْمِصْبَاحْ | aṭfiʾi l-miṣbāḥ | turn off the lamp (to a man) | أطفئ المصباح من فضلك ; اطفئ المصباح ; أطفئ الضوء
+@phrase ma-mushkila | مَرْحَبًا، مَا الْمُشْكِلَةْ؟ | marḥaban, ma l-mushkila? | hello, what's the problem?
+@phrase mundhu-mata | مُنْذُ مَتَى لَا يَعْمَلْ؟ | mundhu matā lā yaʿmal? | since when hasn't it been working?
+@phrase hal-kahraba | هَلِ الْكَهْرَبَاءُ تَعْمَلْ؟ | hali l-kahrabāʾu taʿmal? | is the electricity working?
+@phrase naam-kahraba | نَعَمْ، الْكَهْرَبَاءُ تَعْمَلْ | naʿam, al-kahrabāʾu taʿmal | yes, the electricity is working | الكهرباء تعمل ; نعم تعمل ; نعم
+@phrase ghadan-zuhran | غَدًا ظُهْرًا، إِنْ شَاءَ اللّٰهْ | ghadan ẓuhran, in shāʾa llāh | tomorrow at noon, God willing
+@phrase al-yawm | هَلْ يُمْكِنُكَ أَنْ تَأْتِيَ الْيَوْمْ؟ | hal yumkinuka an taʾtiya l-yawm? | can you come today? (to a man) | هل تأتي اليوم ; هل تستطيع أن تأتي اليوم ; هل يمكنك الحضور اليوم
+
+@section Machines that help
+T: You never think about the machines in your home until one of them stops. A washing machine. {ghassala}
+T: Once again, a doubled middle letter. It's a thing that washes all day. {ghassala:slow}
+YOU: ghassala
+HELP: The gentle gargle, a strong S, and a long A. {ghassala:slow}
+T: The fridge was made the same way, from snow. Next, an air conditioner. {mukayyif}
+YOU: mukayyif
+HELP: Three beats, with a strong Y. {mukayyif:slow}
+T: And for winter, a heater. {midfaa}
+YOU: midfaa
+HELP: Three beats, with a catch before the last vowel. {midfaa:slow}
+
+@section Tools with an M
+T: Many tools in Arabic start with an M sound, like the word for key. An iron. {mikwa}
+YOU: mikwa
+HELP: Two beats, and the second one is long. {mikwa:slow}
+T: A lamp. {misbah}
+T: Do you hear the word for morning in it? It's the thing that brings the morning. {misbah:slow}
+YOU: misbah
+HELP: A heavy S, and the breathy H at the end. {misbah:slow}
+T: A vacuum cleaner is an electric broom, and that's rather fun to say. {miknasa}
+YOU: miknasa
+HELP: Broom, and then electric. {miknasa:slow}
+T: And what they all need is electricity. Long ago, this was a word for amber, which sparks when you rub it. {kahraba}
+YOU: kahraba
+HELP: Three beats, with a soft H, and a long ending. {kahraba:slow}
+
+@section On and off
+T: Turn on the air conditioner. {shaghghil}
+YOU: shaghghil
+HELP: Turn on, with a strong gargle in the middle, and then the machine. {shaghghil:slow}
+T: Turn off the lamp. {atfi}
+YOU: atfi
+HELP: Turn off, with a heavy T, and then the lamp. {atfi:slow}
+
+@section It doesn't work
+T: Machines and people share a verb in Arabic. To work. So, the air conditioner doesn't work. {la-yamal}
+YOU: la-yamal
+HELP: The air conditioner, no, it works. {la-yamal:slow}
+T: A washing machine is a she. So how does that change things?
+YOU: ghassala-la recall
+HELP: The washing machine, no, and then she works, starting with a T. {ghassala-la:slow}
+
+@section Calling for help
+T: Can you fix it? {hal-islah}
+YOU: hal-islah
+HELP: Is it possible for you, fixing it. {hal-islah:slow}
+T: When can you come? {mata-tati}
+YOU: mata-tati
+HELP: When, is it possible for you, to, you come. {mata-tati:slow}
+T: And when it's urgent, can you come today? {al-yawm}
+YOU: al-yawm
+HELP: Is it possible for you, to, you come, today. {al-yawm:slow}
+
+@section The hottest day of July
+T: It's thirty-nine degrees outside, and the air conditioner has just made a small, sad noise, and stopped. You find a number on the fridge, and a man answers.
+M: {ma-mushkila}
+T: Tell him the air conditioner doesn't work.
+YOU: la-yamal recall
+HELP: The air conditioner, no, it works. {la-yamal:slow}
+M: {mundhu-mata}
+T: What does he ask, in English?
+ENG: mundhu-mata | since when ; how long ; how long hasn't it worked ; since when has it not been working ; when did it stop working ; since when doesn't it work ; when it stopped working ; when did it stop
+T: Since this morning. Listen first. {mundhu-sabah}
+YOU: mundhu-sabah
+HELP: Since, this, morning. {mundhu-sabah:slow}
+M: {hal-kahraba}
+T: He's checking the simple things first. Yes, the electricity is working.
+YOU: naam-kahraba recall
+HELP: Yes, the electricity, she works. {naam-kahraba:slow}
+T: Now ask him when he can come.
+YOU: mata-tati recall
+HELP: When, is it possible for you, to, you come. {mata-tati:slow}
+M: {ghadan-zuhran}
+T: When is he coming, in English?
+ENG: ghadan-zuhran | tomorrow at noon ; tomorrow ; tomorrow noon ; noon tomorrow ; at noon tomorrow ; tomorrow at midday ; tomorrow at noon god willing
+T: You'll melt before then. Ask if he can come today.
+YOU: al-yawm recall
+HELP: Is it possible for you, to, you come, today. {al-yawm:slow}
+T: There's a long pause. And then he tells you to put the kettle on. He's already in your street.
+
+@section Your conversation with the repairman
+T: He fixed it in five minutes, and he wouldn't take money for the tea. Now it's winter, and something else has broken.
+T: You have three goals. Say what isn't working, say since when, and ask when he can come. If you get stuck, just say "help".
+@mission ghassala-la | Say what isn't working
+@mission mundhu-sabah | Say since when
+@mission mata-tati | Ask when he can come

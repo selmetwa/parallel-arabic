@@ -1,0 +1,96 @@
+# base-a2-u08 Means of Transportation (A2), guided.
+@partner Layla | f
+
+@phrase hafila | حَافِلَةْ | ḥāfila | a bus | باص ; الحافلة
+@phrase qitar | قِطَارْ | qiṭār | a train | القطار
+@phrase taira | طَائِرَةْ | ṭāʾira | a plane | الطائرة
+@phrase darraja | دَرَّاجَةْ | darrāja | a bicycle | الدراجة ; دراجة هوائية
+@phrase ujra | سَيَّارَةُ أُجْرَةْ | sayyāratu ujra | a taxi | تاكسي ; سيارة الأجرة
+@phrase safina | سَفِينَةْ | safīna | a ship | السفينة
+@phrase matar | مَطَارْ | maṭār | an airport | المطار
+@phrase mahatta | مَحَطَّةُ الْقِطَارْ | maḥaṭṭatu l-qiṭār | the train station | محطة قطار
+@phrase mahatta-hafila | مَحَطَّةُ الْحَافِلَةْ | maḥaṭṭatu l-ḥāfila | the bus station | محطة الحافلات ; محطة الباص ; محطة حافلة
+@phrase bil-hafila | أَذْهَبُ بِالْحَافِلَةْ | adhhabu bi-l-ḥāfila | I go by bus | أنا أذهب بالحافلة ; بالحافلة ; أذهب بالباص
+@phrase bis-sayyara | أَذْهَبُ بِالسَّيَّارَةْ | adhhabu bi-s-sayyāra | I go by car | أنا أذهب بالسيارة ; بالسيارة
+@phrase mashyan | أَذْهَبُ مَشْيًا | adhhabu mashyan | I walk there | أذهب مشيا على الأقدام ; أنا أذهب مشيا ; مشيا
+@phrase kayfa-tadhhabin | كَيْفَ تَذْهَبِينَ إِلَى الْعَمَلْ؟ | kayfa tadhhabīna ila l-ʿamal? | how do you get to work? (to a woman) | كيف تذهب إلى العمل
+@phrase kayfa-nadhhab | كَيْفَ نَذْهَبُ إِلَى الْعَقَبَةْ؟ | kayfa nadhhabu ila l-ʿAqaba? | how shall we go to Aqaba?
+@phrase nadhhab-hafila | نَذْهَبُ بِالْحَافِلَةْ | nadhhabu bi-l-ḥāfila | let's go by bus | بالحافلة ; هل نذهب بالحافلة ; سنذهب بالحافلة ; نذهب بالباص
+@phrase mata-hafila | مَتَى تُغَادِرُ الْحَافِلَةْ؟ | matā tughādiru l-ḥāfila? | when does the bus leave? | متى الحافلة ; متى تذهب الحافلة ; متى تغادر الباص
+@phrase tughadir-eight | تُغَادِرُ فِي الثَّامِنَةِ صَبَاحًا | tughādiru fi th-thāminati ṣabāḥan | it leaves at eight in the morning
+@phrase taira-ghaliya | الطَّائِرَةُ غَالِيَةْ | aṭ-ṭāʾiratu ghāliya | the plane is expensive
+
+@section Wheels
+T: How do you get around? Let's start with what you'll use most. A bus. {hafila}
+YOU: hafila
+HELP: Three beats, starting with the breathy H. {hafila:slow}
+T: A taxi is, a car of hire. {ujra}
+YOU: ujra
+HELP: Car, with a T, and then hire. {ujra:slow}
+T: In the street, most people will understand taxi too. You have the formal word now, for signs and news.
+T: A bicycle. {darraja}
+YOU: darraja
+HELP: Three beats, with a strong R in the middle. {darraja:slow}
+
+@section Rails, air, and sea
+T: A train. {qitar}
+YOU: qitar
+HELP: The deep K, then a heavy T and a long A. {qitar:slow}
+T: A plane. It comes from the word to fly, and so does bird. {taira}
+YOU: taira
+HELP: Heavy T first, and a catch after the long A. {taira:slow}
+T: A ship. {safina}
+YOU: safina
+HELP: Three beats, and the middle one is long. {safina:slow}
+
+@section Where you catch them
+T: An airport is simply the place of flying. {matar}
+YOU: matar
+HELP: Two beats, and the second one is long. {matar:slow}
+T: And a station. Here's the train station. {mahatta}
+YOU: mahatta
+HELP: Station, with a T, and then the train. {mahatta:slow}
+T: So how would you say the bus station?
+YOU: mahatta-hafila recall
+HELP: Station, with a T, and then the bus. {mahatta-hafila:slow}
+
+@section I go by bus
+T: By, as in by bus, is just a tiny B sound stuck to the front of the word. {bil-hafila}
+YOU: bil-hafila
+HELP: I go, and then by the bus. {bil-hafila:slow}
+T: Now say that you go by car.
+YOU: bis-sayyara recall
+HELP: I go, and then by the car. {bis-sayyara:slow}
+T: And if you walk? {mashyan}
+YOU: mashyan
+HELP: I go, and then walking, which ends in an N. {mashyan:slow}
+T: Ask Layla how she gets to work. Listen first. {kayfa-tadhhabin}
+YOU: kayfa-tadhhabin
+HELP: How, you go, to, work. {kayfa-tadhhabin:slow}
+
+@section A day by the Red Sea
+T: Layla has a wonderful idea. A day in Aqaba, in the very south of Jordan, with warm water and bright fish. There's just one question.
+M: {kayfa-nadhhab}
+T: She starts with the plane, but then she checks the price.
+M: {taira-ghaliya}
+T: What's wrong with the plane, in English?
+ENG: taira-ghaliya | expensive ; it's expensive ; the plane is expensive ; too expensive ; price ; the price
+T: We go starts with an N sound. So, let's go by bus, is {nadhhab-hafila}
+YOU: nadhhab-hafila
+HELP: We go, and then by the bus. {nadhhab-hafila:slow}
+T: She likes it. Now, ask her when the bus leaves. {mata-hafila}
+YOU: mata-hafila
+HELP: When, it leaves, the bus. {mata-hafila:slow}
+M: {tughadir-eight}
+T: When does it leave, in English?
+ENG: tughadir-eight | eight ; at eight ; 8 ; eight in the morning ; at eight in the morning ; 8 am ; 8 in the morning ; eight am
+T: You missed it, because someone forgot their sunglasses. Ask when the next bus leaves. It's the same question.
+YOU: mata-hafila recall
+HELP: When, it leaves, the bus. {mata-hafila:slow}
+
+@section Your conversation with Layla
+T: You had such a good time that you want to go again. Plan the next trip with Layla.
+T: You have three goals. Suggest how to travel, ask when the bus leaves, and ask Layla how she gets to work. If you get stuck, just say "help".
+@mission nadhhab-hafila | Suggest how to travel
+@mission mata-hafila | Ask when the bus leaves
+@mission kayfa-tadhhabin | Ask how she gets to work

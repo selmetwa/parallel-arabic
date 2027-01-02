@@ -361,9 +361,9 @@ export function getPageMeta(page: string, data?: any): PageMeta {
 			type: 'website'
 		},
 		'speak-arabic-with-ai': {
-			title: 'Speak Arabic with AI: Voice-Led Egyptian & Levantine Lessons',
+			title: 'Speak Arabic with AI: Voice-Led Dialect & MSA Lessons',
 			description:
-				'Speak Arabic with AI that leads the lesson. A voice explains each phrase in English, waits while you say it and checks what it heard. Try the Egyptian and Levantine demos.',
+				'Speak Arabic with AI that leads the lesson. A voice explains each phrase in English, waits while you say it and checks what it heard. Try it in Egyptian, Levantine or MSA.',
 			url: `${baseUrl}/speak-arabic-with-ai`,
 			type: 'website'
 		},

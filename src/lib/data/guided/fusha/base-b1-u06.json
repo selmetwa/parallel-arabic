@@ -1,0 +1,1600 @@
+{
+	"topicId": "base-b1-u06",
+	"dialect": "fusha",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Yesterday morning",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "990e4c1b0122ce34",
+							"text": "You've described a normal day before. Now you'll tell a story, with a beginning, a middle, and an end. It starts with the alarm clock. I woke up early.",
+							"lang": "en"
+						},
+						{
+							"clip": "822f55fd9fd04aac",
+							"text": "اِسْتَيْقَظْتُ مُبَكِّرًا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "استيقظت مبكرا",
+						"arabicTashkeel": "اِسْتَيْقَظْتُ مُبَكِّرًا",
+						"transliteration": "istayqaẓtu mubakkiran",
+						"english": "I woke up early"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "استيقظت مبكرا",
+							"arabicTashkeel": "اِسْتَيْقَظْتُ مُبَكِّرًا",
+							"transliteration": "istayqaẓtu mubakkiran",
+							"english": "I woke up early"
+						},
+						"accept": [
+							"استيقظت مبكرا",
+							"استيقظت مبكرا",
+							"استيقظت باكرا",
+							"أنا استيقظت مبكرا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "822f55fd9fd04aac",
+							"text": "اِسْتَيْقَظْتُ مُبَكِّرًا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cdf8225f41a8d9a7",
+							"text": "اِسْتَيْقَظْتُ مُبَكِّرًا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5ddcdd683c069577",
+							"text": "It means: I woke up early.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "019fb7ca27f6088a",
+								"text": "اِسْتَيْقَظْتُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "bbfc6daddc32fccd",
+								"text": "مُبَكِّرًا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f21d8e56b8670e67",
+								"text": "I woke up, in three pieces, and then early.",
+								"lang": "en"
+							},
+							{
+								"clip": "cdf8225f41a8d9a7",
+								"text": "اِسْتَيْقَظْتُ مُبَكِّرًا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b6790fb038636d5d",
+							"text": "I had breakfast.",
+							"lang": "en"
+						},
+						{
+							"clip": "89176f749b391472",
+							"text": "تَنَاوَلْتُ الْفُطُورْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تناولت الفطور",
+						"arabicTashkeel": "تَنَاوَلْتُ الْفُطُورْ",
+						"transliteration": "tanāwaltu l-fuṭūr",
+						"english": "I had breakfast"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تناولت الفطور",
+							"arabicTashkeel": "تَنَاوَلْتُ الْفُطُورْ",
+							"transliteration": "tanāwaltu l-fuṭūr",
+							"english": "I had breakfast"
+						},
+						"accept": [
+							"تناولت الفطور",
+							"أكلت الفطور",
+							"أنا تناولت الفطور",
+							"تناولت الإفطار"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "89176f749b391472",
+							"text": "تَنَاوَلْتُ الْفُطُورْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a9a592993d6d49a4",
+							"text": "تَنَاوَلْتُ الْفُطُورْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "44ace9148dc4b05c",
+							"text": "It means: I had breakfast.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "dcd230221fe4df2f",
+								"text": "تَنَاوَلْتُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "ebeb4c5e133f40c7",
+								"text": "الْفُطُورْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "dd6f75e0cc8ff416",
+								"text": "I had, and then breakfast.",
+								"lang": "en"
+							},
+							{
+								"clip": "a9a592993d6d49a4",
+								"text": "تَنَاوَلْتُ الْفُطُورْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a5de44ceda9002d5",
+							"text": "I came back home. The past of this verb is shorter than you might expect.",
+							"lang": "en"
+						},
+						{
+							"clip": "f7c81d18247a59f3",
+							"text": "عُدْتُ إِلَى الْبَيْتْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عدت إلى البيت",
+						"arabicTashkeel": "عُدْتُ إِلَى الْبَيْتْ",
+						"transliteration": "ʿudtu ila l-bayt",
+						"english": "I came back home"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عدت إلى البيت",
+							"arabicTashkeel": "عُدْتُ إِلَى الْبَيْتْ",
+							"transliteration": "ʿudtu ila l-bayt",
+							"english": "I came back home"
+						},
+						"accept": [
+							"عدت إلى البيت",
+							"رجعت إلى البيت",
+							"عدت إلى المنزل",
+							"أنا عدت إلى البيت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f7c81d18247a59f3",
+							"text": "عُدْتُ إِلَى الْبَيْتْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "599f0df84550cfd3",
+							"text": "عُدْتُ إِلَى الْبَيْتْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "84dc55af63b144f8",
+							"text": "It means: I came back home.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "18fcff6bd618e176",
+								"text": "عُدْتُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "d2551ac355358848",
+								"text": "إِلَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "c7037071161a2cb3",
+								"text": "الْبَيْتْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "32efee90c5d175ef",
+								"text": "I returned, to, the house.",
+								"lang": "en"
+							},
+							{
+								"clip": "599f0df84550cfd3",
+								"text": "عُدْتُ إِلَى الْبَيْتْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Putting it in order",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "4e38ac0bb3db6d68",
+							"text": "A story needs glue. First.",
+							"lang": "en"
+						},
+						{
+							"clip": "2b923aefe24a82b2",
+							"text": "أَوَّلًا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أولا",
+						"arabicTashkeel": "أَوَّلًا",
+						"transliteration": "awwalan",
+						"english": "first"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أولا",
+							"arabicTashkeel": "أَوَّلًا",
+							"transliteration": "awwalan",
+							"english": "first"
+						},
+						"accept": [
+							"أولا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2b923aefe24a82b2",
+							"text": "أَوَّلًا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "373627cc2737ea45",
+							"text": "أَوَّلًا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e368224bf80bd021",
+							"text": "It means: first.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "ec7c6d1df4278417",
+								"text": "Three beats, with a strong W, and an N at the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "373627cc2737ea45",
+								"text": "أَوَّلًا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0e9d7d174a3498bb",
+							"text": "Then.",
+							"lang": "en"
+						},
+						{
+							"clip": "d3478603341bddc2",
+							"text": "ثُمَّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ثم",
+						"arabicTashkeel": "ثُمَّ",
+						"transliteration": "thumma",
+						"english": "then"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ثم",
+							"arabicTashkeel": "ثُمَّ",
+							"transliteration": "thumma",
+							"english": "then"
+						},
+						"accept": [
+							"ثم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d3478603341bddc2",
+							"text": "ثُمَّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2285cbbe01025dad",
+							"text": "ثُمَّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cdccc71e56721797",
+							"text": "It means: then.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "f5dc7742a0979825",
+								"text": "The TH of think, and a strong M.",
+								"lang": "en"
+							},
+							{
+								"clip": "2285cbbe01025dad",
+								"text": "ثُمَّ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fcecc8a67545f8b1",
+							"text": "After that.",
+							"lang": "en"
+						},
+						{
+							"clip": "4ed496973895fc94",
+							"text": "بَعْدَ ذَلِكْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بعد ذلك",
+						"arabicTashkeel": "بَعْدَ ذَلِكْ",
+						"transliteration": "baʿda dhālik",
+						"english": "after that"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بعد ذلك",
+							"arabicTashkeel": "بَعْدَ ذَلِكْ",
+							"transliteration": "baʿda dhālik",
+							"english": "after that"
+						},
+						"accept": [
+							"بعد ذلك",
+							"وبعد ذلك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4ed496973895fc94",
+							"text": "بَعْدَ ذَلِكْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "08b46714a5ce5c34",
+							"text": "بَعْدَ ذَلِكْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "90a29a21e70afb74",
+							"text": "It means: after that.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "804d88da56e22923",
+								"text": "بَعْدَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "2efd9803149f268b",
+								"text": "ذَلِكْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "73c8ef0525aab53d",
+								"text": "After, and then that.",
+								"lang": "en"
+							},
+							{
+								"clip": "08b46714a5ce5c34",
+								"text": "بَعْدَ ذَلِكْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3b902539101fc8f3",
+							"text": "And finally.",
+							"lang": "en"
+						},
+						{
+							"clip": "cd2a1bcc8e967bfd",
+							"text": "أَخِيرًا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أخيرا",
+						"arabicTashkeel": "أَخِيرًا",
+						"transliteration": "akhīran",
+						"english": "finally"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أخيرا",
+							"arabicTashkeel": "أَخِيرًا",
+							"transliteration": "akhīran",
+							"english": "finally"
+						},
+						"accept": [
+							"أخيرا",
+							"وأخيرا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "cd2a1bcc8e967bfd",
+							"text": "أَخِيرًا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d18dfada38f40fdb",
+							"text": "أَخِيرًا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f73d708f98126511",
+							"text": "It means: finally.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "5a6a7300bcf0b9c4",
+								"text": "The rough sound, a long E, and an N at the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "d18dfada38f40fdb",
+								"text": "أَخِيرًا",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The rest of the day",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "aaa127411f772407",
+							"text": "I exercised.",
+							"lang": "en"
+						},
+						{
+							"clip": "8b3cf3de61bf2da2",
+							"text": "مَارَسْتُ الرِّيَاضَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مارست الرياضة",
+						"arabicTashkeel": "مَارَسْتُ الرِّيَاضَةْ",
+						"transliteration": "mārastu r-riyāḍa",
+						"english": "I exercised"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مارست الرياضة",
+							"arabicTashkeel": "مَارَسْتُ الرِّيَاضَةْ",
+							"transliteration": "mārastu r-riyāḍa",
+							"english": "I exercised"
+						},
+						"accept": [
+							"مارست الرياضة",
+							"أنا مارست الرياضة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "8b3cf3de61bf2da2",
+							"text": "مَارَسْتُ الرِّيَاضَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ee78ec9ffba7180d",
+							"text": "مَارَسْتُ الرِّيَاضَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d9e9b3faafaa0821",
+							"text": "It means: I exercised.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "27f23eb66b334860",
+								"text": "مَارَسْتُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "c4d417bb4a7ba7ec",
+								"text": "الرِّيَاضَةْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "cb5fc450d50630af",
+								"text": "I practiced, and then sports.",
+								"lang": "en"
+							},
+							{
+								"clip": "ee78ec9ffba7180d",
+								"text": "مَارَسْتُ الرِّيَاضَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1f20884aa42c1276",
+							"text": "I cook dinner has a past too. You know the pattern. I cooked dinner.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "طبخت العشاء",
+						"arabicTashkeel": "طَبَخْتُ الْعَشَاءْ",
+						"transliteration": "ṭabakhtu l-ʿashāʾ",
+						"english": "I cooked dinner"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "طبخت العشاء",
+							"arabicTashkeel": "طَبَخْتُ الْعَشَاءْ",
+							"transliteration": "ṭabakhtu l-ʿashāʾ",
+							"english": "I cooked dinner"
+						},
+						"accept": [
+							"طبخت العشاء",
+							"أنا طبخت العشاء"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "e9b78a8feb424c2d",
+							"text": "طَبَخْتُ الْعَشَاءْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7937ddf05006bd7a",
+							"text": "طَبَخْتُ الْعَشَاءْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "43e39081704078fe",
+							"text": "It means: I cooked dinner.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "00aa5dc173261678",
+								"text": "طَبَخْتُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "f20ec9a7a301b312",
+								"text": "الْعَشَاءْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "4676f1fd65412783",
+								"text": "It starts with a heavy T, and has the I ending.",
+								"lang": "en"
+							},
+							{
+								"clip": "7937ddf05006bd7a",
+								"text": "طَبَخْتُ الْعَشَاءْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "43356882e7403c6a",
+							"text": "And, I read a book.",
+							"lang": "en"
+						},
+						{
+							"clip": "014a24e56f1fc4a9",
+							"text": "قَرَأْتُ كِتَابًا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قرأت كتابا",
+						"arabicTashkeel": "قَرَأْتُ كِتَابًا",
+						"transliteration": "qaraʾtu kitāban",
+						"english": "I read a book"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قرأت كتابا",
+							"arabicTashkeel": "قَرَأْتُ كِتَابًا",
+							"transliteration": "qaraʾtu kitāban",
+							"english": "I read a book"
+						},
+						"accept": [
+							"قرأت كتابا",
+							"قرأت كتاب",
+							"أنا قرأت كتابا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "014a24e56f1fc4a9",
+							"text": "قَرَأْتُ كِتَابًا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e8f6a6f0827cda80",
+							"text": "قَرَأْتُ كِتَابًا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b80806fca8c7357c",
+							"text": "It means: I read a book.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3fab9ec61dc87105",
+								"text": "قَرَأْتُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "a8ccb1f82d799341",
+								"text": "كِتَابًا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "25f07c1f9d1b1ffd",
+								"text": "I read has a catch in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "e8f6a6f0827cda80",
+								"text": "قَرَأْتُ كِتَابًا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "aae5b2cc23bd49a6",
+							"text": "Now use the glue. Say, then I went to work.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ثم ذهبت إلى العمل",
+						"arabicTashkeel": "ثُمَّ ذَهَبْتُ إِلَى الْعَمَلْ",
+						"transliteration": "thumma dhahabtu ila l-ʿamal",
+						"english": "then I went to work"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ثم ذهبت إلى العمل",
+							"arabicTashkeel": "ثُمَّ ذَهَبْتُ إِلَى الْعَمَلْ",
+							"transliteration": "thumma dhahabtu ila l-ʿamal",
+							"english": "then I went to work"
+						},
+						"accept": [
+							"ثم ذهبت إلى العمل",
+							"ثم ذهبت إلى العمل",
+							"وذهبت إلى العمل",
+							"بعد ذلك ذهبت إلى العمل"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "eb520a34f12fd6c6",
+							"text": "ثُمَّ ذَهَبْتُ إِلَى الْعَمَلْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5a92b44efb4d86de",
+							"text": "ثُمَّ ذَهَبْتُ إِلَى الْعَمَلْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2b889e4c831b5b03",
+							"text": "It means: then I went to work.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d3478603341bddc2",
+								"text": "ثُمَّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "68d8e1b309c3637b",
+								"text": "ذَهَبْتُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "d2551ac355358848",
+								"text": "إِلَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "77ba8da43b174b5a",
+								"text": "الْعَمَلْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "32482f61ea9cf410",
+								"text": "Then, I went, to, work.",
+								"lang": "en"
+							},
+							{
+								"clip": "5a92b44efb4d86de",
+								"text": "ثُمَّ ذَهَبْتُ إِلَى الْعَمَلْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "What you didn't do",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "50cbecbf3c6fd76f",
+							"text": "To say what didn't happen, formal Arabic does something neat. It uses one small word, and then the present verb. I didn't sleep well.",
+							"lang": "en"
+						},
+						{
+							"clip": "f82849dba4b12f70",
+							"text": "لَمْ أَنَمْ جَيِّدًا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "لم أنم جيدا",
+						"arabicTashkeel": "لَمْ أَنَمْ جَيِّدًا",
+						"transliteration": "lam anam jayyidan",
+						"english": "I didn't sleep well"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ea2cacd924c54334",
+							"text": "So it's, did not, I sleep, well.",
+							"lang": "en"
+						},
+						{
+							"clip": "219c0efcc999bbd9",
+							"text": "لَمْ أَنَمْ جَيِّدًا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "لم أنم جيدا",
+						"arabicTashkeel": "لَمْ أَنَمْ جَيِّدًا",
+						"transliteration": "lam anam jayyidan",
+						"english": "I didn't sleep well"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لم أنم جيدا",
+							"arabicTashkeel": "لَمْ أَنَمْ جَيِّدًا",
+							"transliteration": "lam anam jayyidan",
+							"english": "I didn't sleep well"
+						},
+						"accept": [
+							"لم أنم جيدا",
+							"لم أنم جيدا",
+							"أنا لم أنم جيدا",
+							"ما نمت جيدا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f82849dba4b12f70",
+							"text": "لَمْ أَنَمْ جَيِّدًا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "219c0efcc999bbd9",
+							"text": "لَمْ أَنَمْ جَيِّدًا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0c4574a47faf2179",
+							"text": "It means: I didn't sleep well.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f889cb813ea38aca",
+								"text": "لَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "bf921f7cb8716147",
+								"text": "أَنَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "14cf502226e88648",
+								"text": "جَيِّدًا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ad00813821fe5f3b",
+								"text": "Did not, I sleep, and then well, with an N at the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "219c0efcc999bbd9",
+								"text": "لَمْ أَنَمْ جَيِّدًا",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Every evening",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "cf3446c69e29e0db",
+							"text": "Yesterday is the past, but habits stay in the present. Every evening, I read a book.",
+							"lang": "en"
+						},
+						{
+							"clip": "0ebebca8c02ae58f",
+							"text": "كُلَّ مَسَاءٍ أَقْرَأُ كِتَابًا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كل مساء أقرأ كتابا",
+						"arabicTashkeel": "كُلَّ مَسَاءٍ أَقْرَأُ كِتَابًا",
+						"transliteration": "kulla masāʾin aqraʾu kitāban",
+						"english": "every evening, I read a book"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كل مساء أقرأ كتابا",
+							"arabicTashkeel": "كُلَّ مَسَاءٍ أَقْرَأُ كِتَابًا",
+							"transliteration": "kulla masāʾin aqraʾu kitāban",
+							"english": "every evening, I read a book"
+						},
+						"accept": [
+							"كل مساء أقرأ كتابا",
+							"أقرأ كتابا كل مساء",
+							"كل مساء أقرأ كتاب",
+							"في المساء أقرأ كتابا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0ebebca8c02ae58f",
+							"text": "كُلَّ مَسَاءٍ أَقْرَأُ كِتَابًا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "04532de983816a53",
+							"text": "كُلَّ مَسَاءٍ أَقْرَأُ كِتَابًا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e141d0b547eb3049",
+							"text": "It means: every evening, I read a book.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c3f593c48cf357c4",
+								"text": "كُلَّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "4f01988f3b3d82cb",
+								"text": "مَسَاءٍ",
+								"lang": "ar"
+							},
+							{
+								"clip": "f3f9864114a32c7d",
+								"text": "أَقْرَأُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "a8ccb1f82d799341",
+								"text": "كِتَابًا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "4fc1c30f0e128295",
+								"text": "Every, evening, I read, a book.",
+								"lang": "en"
+							},
+							{
+								"clip": "04532de983816a53",
+								"text": "كُلَّ مَسَاءٍ أَقْرَأُ كِتَابًا",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The interview",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "10337d9e342e8e62",
+							"text": "Layla's cousin writes for her school newspaper, and she's chosen you as the most interesting person she knows. Layla is asking the questions. First one.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "701533907f0e3d0c",
+							"text": "هَلْ نِمْتَ جَيِّدًا؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Layla",
+					"phrase": {
+						"arabic": "هل نمت جيدا؟",
+						"arabicTashkeel": "هَلْ نِمْتَ جَيِّدًا؟",
+						"transliteration": "hal nimta jayyidan?",
+						"english": "did you sleep well? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "16fb24e6b980ed1c",
+							"text": "You didn't. Be honest.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "لم أنم جيدا",
+						"arabicTashkeel": "لَمْ أَنَمْ جَيِّدًا",
+						"transliteration": "lam anam jayyidan",
+						"english": "I didn't sleep well"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لم أنم جيدا",
+							"arabicTashkeel": "لَمْ أَنَمْ جَيِّدًا",
+							"transliteration": "lam anam jayyidan",
+							"english": "I didn't sleep well"
+						},
+						"accept": [
+							"لم أنم جيدا",
+							"لم أنم جيدا",
+							"أنا لم أنم جيدا",
+							"ما نمت جيدا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "f82849dba4b12f70",
+							"text": "لَمْ أَنَمْ جَيِّدًا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "219c0efcc999bbd9",
+							"text": "لَمْ أَنَمْ جَيِّدًا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0c4574a47faf2179",
+							"text": "It means: I didn't sleep well.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f889cb813ea38aca",
+								"text": "لَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "bf921f7cb8716147",
+								"text": "أَنَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "14cf502226e88648",
+								"text": "جَيِّدًا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "406c321dd5fcf28d",
+								"text": "Did not, I sleep, well.",
+								"lang": "en"
+							},
+							{
+								"clip": "219c0efcc999bbd9",
+								"text": "لَمْ أَنَمْ جَيِّدًا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b3b7fcda6d80842e",
+							"text": "مَاذَا فَعَلْتَ صَبَاحَ أَمْسْ؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Layla",
+					"phrase": {
+						"arabic": "ماذا فعلت صباح أمس؟",
+						"arabicTashkeel": "مَاذَا فَعَلْتَ صَبَاحَ أَمْسْ؟",
+						"transliteration": "mādhā faʿalta ṣabāḥa ams?",
+						"english": "what did you do yesterday morning? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b958dd17ca37d524",
+							"text": "What's the question, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ماذا فعلت صباح أمس؟",
+						"arabicTashkeel": "مَاذَا فَعَلْتَ صَبَاحَ أَمْسْ؟",
+						"transliteration": "mādhā faʿalta ṣabāḥa ams?",
+						"english": "what did you do yesterday morning? (to a man)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "ماذا فعلت صباح أمس؟",
+							"arabicTashkeel": "مَاذَا فَعَلْتَ صَبَاحَ أَمْسْ؟",
+							"transliteration": "mādhā faʿalta ṣabāḥa ams?",
+							"english": "what did you do yesterday morning? (to a man)"
+						},
+						"accept": [
+							"what did you do yesterday morning",
+							"what i did yesterday morning",
+							"what did i do yesterday morning",
+							"what did you do yesterday",
+							"yesterday morning"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "271fb828ad719925",
+							"text": "مَاذَا فَعَلْتَ صَبَاحَ أَمْسْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7a9ce4ecc3fe6cd6",
+							"text": "مَاذَا فَعَلْتَ صَبَاحَ أَمْسْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4c788a552fad3f77",
+							"text": "It means: what did you do yesterday morning, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "450f9489e7de4546",
+							"text": "Say you woke up early.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "استيقظت مبكرا",
+						"arabicTashkeel": "اِسْتَيْقَظْتُ مُبَكِّرًا",
+						"transliteration": "istayqaẓtu mubakkiran",
+						"english": "I woke up early"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "استيقظت مبكرا",
+							"arabicTashkeel": "اِسْتَيْقَظْتُ مُبَكِّرًا",
+							"transliteration": "istayqaẓtu mubakkiran",
+							"english": "I woke up early"
+						},
+						"accept": [
+							"استيقظت مبكرا",
+							"استيقظت مبكرا",
+							"استيقظت باكرا",
+							"أنا استيقظت مبكرا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "822f55fd9fd04aac",
+							"text": "اِسْتَيْقَظْتُ مُبَكِّرًا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cdf8225f41a8d9a7",
+							"text": "اِسْتَيْقَظْتُ مُبَكِّرًا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5ddcdd683c069577",
+							"text": "It means: I woke up early.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "019fb7ca27f6088a",
+								"text": "اِسْتَيْقَظْتُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "bbfc6daddc32fccd",
+								"text": "مُبَكِّرًا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e6476ab223ea1fd9",
+								"text": "I woke up, early.",
+								"lang": "en"
+							},
+							{
+								"clip": "cdf8225f41a8d9a7",
+								"text": "اِسْتَيْقَظْتُ مُبَكِّرًا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7d38831aa757407e",
+							"text": "وَبَعْدَ ذَلِكْ؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Layla",
+					"phrase": {
+						"arabic": "وبعد ذلك؟",
+						"arabicTashkeel": "وَبَعْدَ ذَلِكْ؟",
+						"transliteration": "wa-baʿda dhālik?",
+						"english": "and after that?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ac36e2b2d266ece2",
+							"text": "And after that? Say, then I went to work.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ثم ذهبت إلى العمل",
+						"arabicTashkeel": "ثُمَّ ذَهَبْتُ إِلَى الْعَمَلْ",
+						"transliteration": "thumma dhahabtu ila l-ʿamal",
+						"english": "then I went to work"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ثم ذهبت إلى العمل",
+							"arabicTashkeel": "ثُمَّ ذَهَبْتُ إِلَى الْعَمَلْ",
+							"transliteration": "thumma dhahabtu ila l-ʿamal",
+							"english": "then I went to work"
+						},
+						"accept": [
+							"ثم ذهبت إلى العمل",
+							"ثم ذهبت إلى العمل",
+							"وذهبت إلى العمل",
+							"بعد ذلك ذهبت إلى العمل"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "eb520a34f12fd6c6",
+							"text": "ثُمَّ ذَهَبْتُ إِلَى الْعَمَلْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5a92b44efb4d86de",
+							"text": "ثُمَّ ذَهَبْتُ إِلَى الْعَمَلْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2b889e4c831b5b03",
+							"text": "It means: then I went to work.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d3478603341bddc2",
+								"text": "ثُمَّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "68d8e1b309c3637b",
+								"text": "ذَهَبْتُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "d2551ac355358848",
+								"text": "إِلَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "77ba8da43b174b5a",
+								"text": "الْعَمَلْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "32482f61ea9cf410",
+								"text": "Then, I went, to, work.",
+								"lang": "en"
+							},
+							{
+								"clip": "5a92b44efb4d86de",
+								"text": "ثُمَّ ذَهَبْتُ إِلَى الْعَمَلْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6c3ceb3662a59bd4",
+							"text": "The pencil is moving fast. Add one more thing. After that, I exercised.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بعد ذلك مارست الرياضة",
+						"arabicTashkeel": "بَعْدَ ذَلِكَ مَارَسْتُ الرِّيَاضَةْ",
+						"transliteration": "baʿda dhālika mārastu r-riyāḍa",
+						"english": "after that, I exercised"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بعد ذلك مارست الرياضة",
+							"arabicTashkeel": "بَعْدَ ذَلِكَ مَارَسْتُ الرِّيَاضَةْ",
+							"transliteration": "baʿda dhālika mārastu r-riyāḍa",
+							"english": "after that, I exercised"
+						},
+						"accept": [
+							"بعد ذلك مارست الرياضة",
+							"ثم مارست الرياضة",
+							"وبعد ذلك مارست الرياضة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "950e721eaa98edc8",
+							"text": "بَعْدَ ذَلِكَ مَارَسْتُ الرِّيَاضَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9899dfec079d3a4d",
+							"text": "بَعْدَ ذَلِكَ مَارَسْتُ الرِّيَاضَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3e24e66890dd9d19",
+							"text": "It means: after that, I exercised.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "804d88da56e22923",
+								"text": "بَعْدَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "38a080642dbb53fa",
+								"text": "ذَلِكَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "27f23eb66b334860",
+								"text": "مَارَسْتُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "c4d417bb4a7ba7ec",
+								"text": "الرِّيَاضَةْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "11dc0ffa3be85dcd",
+								"text": "After that, I practiced, sports.",
+								"lang": "en"
+							},
+							{
+								"clip": "9899dfec079d3a4d",
+								"text": "بَعْدَ ذَلِكَ مَارَسْتُ الرِّيَاضَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "196638d07bffd05f",
+							"text": "وَمَاذَا تَفْعَلُ كُلَّ مَسَاءْ؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Layla",
+					"phrase": {
+						"arabic": "وماذا تفعل كل مساء؟",
+						"arabicTashkeel": "وَمَاذَا تَفْعَلُ كُلَّ مَسَاءْ؟",
+						"transliteration": "wa-mādhā tafʿalu kulla masāʾ?",
+						"english": "and what do you do every evening? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "20f9c8b87737ce06",
+							"text": "She wants to know about all your evenings now. Every evening, you read a book.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كل مساء أقرأ كتابا",
+						"arabicTashkeel": "كُلَّ مَسَاءٍ أَقْرَأُ كِتَابًا",
+						"transliteration": "kulla masāʾin aqraʾu kitāban",
+						"english": "every evening, I read a book"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كل مساء أقرأ كتابا",
+							"arabicTashkeel": "كُلَّ مَسَاءٍ أَقْرَأُ كِتَابًا",
+							"transliteration": "kulla masāʾin aqraʾu kitāban",
+							"english": "every evening, I read a book"
+						},
+						"accept": [
+							"كل مساء أقرأ كتابا",
+							"أقرأ كتابا كل مساء",
+							"كل مساء أقرأ كتاب",
+							"في المساء أقرأ كتابا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "0ebebca8c02ae58f",
+							"text": "كُلَّ مَسَاءٍ أَقْرَأُ كِتَابًا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "04532de983816a53",
+							"text": "كُلَّ مَسَاءٍ أَقْرَأُ كِتَابًا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e141d0b547eb3049",
+							"text": "It means: every evening, I read a book.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c3f593c48cf357c4",
+								"text": "كُلَّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "4f01988f3b3d82cb",
+								"text": "مَسَاءٍ",
+								"lang": "ar"
+							},
+							{
+								"clip": "f3f9864114a32c7d",
+								"text": "أَقْرَأُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "a8ccb1f82d799341",
+								"text": "كِتَابًا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "4fc1c30f0e128295",
+								"text": "Every, evening, I read, a book.",
+								"lang": "en"
+							},
+							{
+								"clip": "04532de983816a53",
+								"text": "كُلَّ مَسَاءٍ أَقْرَأُ كِتَابًا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c4e3c3be281e404a",
+							"text": "The article comes out on Thursday, with the title, an extraordinary life.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your conversation with Layla",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "7323d2f0433f5859",
+							"text": "The article was so popular that they want a second part. This time, tell it your own way.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "180b1cb6e2016105",
+							"text": "You have three goals. Say what you did yesterday morning, say what you did after that, and say what you do every evening. If you get stuck, just say \"help\".",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "Layla's younger cousin is writing an article for the school newspaper about a day in the life of the student, and interviews them. Layla speaks natural spoken Fusha: short, simple sentences, no dialect, and no case endings at the end of a phrase.",
+				"studentRole": "a person being interviewed about their day",
+				"otherRole": "Layla, who is helping her cousin with the interview",
+				"partner": "Layla",
+				"partnerGender": "f",
+				"goalEnglish": "Say what you did yesterday morning, say what you did after that, and say what you do every evening.",
+				"missions": [
+					{
+						"text": "Say what you did yesterday morning",
+						"phrase": {
+							"arabic": "استيقظت مبكرا",
+							"arabicTashkeel": "اِسْتَيْقَظْتُ مُبَكِّرًا",
+							"transliteration": "istayqaẓtu mubakkiran",
+							"english": "I woke up early"
+						},
+						"hint": {
+							"clip": "822f55fd9fd04aac",
+							"text": "اِسْتَيْقَظْتُ مُبَكِّرًا",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say what you did after that",
+						"phrase": {
+							"arabic": "بعد ذلك مارست الرياضة",
+							"arabicTashkeel": "بَعْدَ ذَلِكَ مَارَسْتُ الرِّيَاضَةْ",
+							"transliteration": "baʿda dhālika mārastu r-riyāḍa",
+							"english": "after that, I exercised"
+						},
+						"hint": {
+							"clip": "950e721eaa98edc8",
+							"text": "بَعْدَ ذَلِكَ مَارَسْتُ الرِّيَاضَةْ",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say what you do every evening",
+						"phrase": {
+							"arabic": "كل مساء أقرأ كتابا",
+							"arabicTashkeel": "كُلَّ مَسَاءٍ أَقْرَأُ كِتَابًا",
+							"transliteration": "kulla masāʾin aqraʾu kitāban",
+							"english": "every evening, I read a book"
+						},
+						"hint": {
+							"clip": "0ebebca8c02ae58f",
+							"text": "كُلَّ مَسَاءٍ أَقْرَأُ كِتَابًا",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

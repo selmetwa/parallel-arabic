@@ -1,0 +1,1742 @@
+{
+	"topicId": "base-a2-u15",
+	"dialect": "fusha",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "What's wrong?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "ffc8df936a678479",
+							"text": "You know how to say that something hurts. Today you'll learn to get some help. A doctor.",
+							"lang": "en"
+						},
+						{
+							"clip": "21393b26b7b71154",
+							"text": "طَبِيبْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "طبيب",
+						"arabicTashkeel": "طَبِيبْ",
+						"transliteration": "ṭabīb",
+						"english": "a doctor"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "طبيب",
+							"arabicTashkeel": "طَبِيبْ",
+							"transliteration": "ṭabīb",
+							"english": "a doctor"
+						},
+						"accept": [
+							"طبيب",
+							"دكتور",
+							"الطبيب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "21393b26b7b71154",
+							"text": "طَبِيبْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "33664381d5d431ef",
+							"text": "طَبِيبْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "aeac0bbf88bb0e6a",
+							"text": "It means: a doctor.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "04f7b06bd264470c",
+								"text": "A heavy T, and a long second beat.",
+								"lang": "en"
+							},
+							{
+								"clip": "33664381d5d431ef",
+								"text": "طَبِيبْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e74220ec2413417f",
+							"text": "Medicine.",
+							"lang": "en"
+						},
+						{
+							"clip": "4a13f5c05451e1ff",
+							"text": "دَوَاءْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "دواء",
+						"arabicTashkeel": "دَوَاءْ",
+						"transliteration": "dawāʾ",
+						"english": "medicine"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "دواء",
+							"arabicTashkeel": "دَوَاءْ",
+							"transliteration": "dawāʾ",
+							"english": "medicine"
+						},
+						"accept": [
+							"دواء",
+							"الدواء"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4a13f5c05451e1ff",
+							"text": "دَوَاءْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cc1088a716ac947a",
+							"text": "دَوَاءْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8e5d32913cce2e84",
+							"text": "It means: medicine.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "d5d896895bd54d85",
+								"text": "Two beats. The second one is long and stops short.",
+								"lang": "en"
+							},
+							{
+								"clip": "cc1088a716ac947a",
+								"text": "دَوَاءْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "35c361ec5163f9d2",
+							"text": "The most common complaint of all. I have a cold.",
+							"lang": "en"
+						},
+						{
+							"clip": "65ef0d8da728d195",
+							"text": "عِنْدِي زُكَامْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عندي زكام",
+						"arabicTashkeel": "عِنْدِي زُكَامْ",
+						"transliteration": "ʿindī zukām",
+						"english": "I have a cold"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عندي زكام",
+							"arabicTashkeel": "عِنْدِي زُكَامْ",
+							"transliteration": "ʿindī zukām",
+							"english": "I have a cold"
+						},
+						"accept": [
+							"عندي زكام",
+							"لدي زكام",
+							"أنا عندي زكام",
+							"عندي رشح"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "65ef0d8da728d195",
+							"text": "عِنْدِي زُكَامْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8a01adaa876aded2",
+							"text": "عِنْدِي زُكَامْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "70361771287eeb47",
+							"text": "It means: I have a cold.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "51b595c8078441fc",
+								"text": "عِنْدِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "1d470dbfd406be01",
+								"text": "زُكَامْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f292ba883534b729",
+								"text": "I have, and then a cold, with a long A.",
+								"lang": "en"
+							},
+							{
+								"clip": "8a01adaa876aded2",
+								"text": "عِنْدِي زُكَامْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "20654695d0dfb178",
+							"text": "And its best friend, a cough.",
+							"lang": "en"
+						},
+						{
+							"clip": "d654737b0f6f34e8",
+							"text": "عِنْدِي سُعَالْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عندي سعال",
+						"arabicTashkeel": "عِنْدِي سُعَالْ",
+						"transliteration": "ʿindī suʿāl",
+						"english": "I have a cough"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عندي سعال",
+							"arabicTashkeel": "عِنْدِي سُعَالْ",
+							"transliteration": "ʿindī suʿāl",
+							"english": "I have a cough"
+						},
+						"accept": [
+							"عندي سعال",
+							"لدي سعال",
+							"عندي كحة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d654737b0f6f34e8",
+							"text": "عِنْدِي سُعَالْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "78022bd4d7f63da6",
+							"text": "عِنْدِي سُعَالْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7dfb89ac7e65cf73",
+							"text": "It means: I have a cough.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "51b595c8078441fc",
+								"text": "عِنْدِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "0c590d48de4fe8ac",
+								"text": "سُعَالْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ff2db056c348db7e",
+								"text": "I have, and then a cough, with the deep throat sound in it.",
+								"lang": "en"
+							},
+							{
+								"clip": "78022bd4d7f63da6",
+								"text": "عِنْدِي سُعَالْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Hot and cold",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "6f4ab963fbb2460a",
+							"text": "I have a fever. Arabic says, my temperature is high.",
+							"lang": "en"
+						},
+						{
+							"clip": "fdc5365fe5fd6df5",
+							"text": "حَرَارَتِي مُرْتَفِعَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "حرارتي مرتفعة",
+						"arabicTashkeel": "حَرَارَتِي مُرْتَفِعَةْ",
+						"transliteration": "ḥarāratī murtafiʿa",
+						"english": "I have a fever"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "حرارتي مرتفعة",
+							"arabicTashkeel": "حَرَارَتِي مُرْتَفِعَةْ",
+							"transliteration": "ḥarāratī murtafiʿa",
+							"english": "I have a fever"
+						},
+						"accept": [
+							"حرارتي مرتفعة",
+							"عندي حرارة",
+							"درجة حرارتي مرتفعة",
+							"عندي حمى"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "fdc5365fe5fd6df5",
+							"text": "حَرَارَتِي مُرْتَفِعَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "10f69baa9d18786f",
+							"text": "حَرَارَتِي مُرْتَفِعَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a57fb6571ac05d4e",
+							"text": "It means: I have a fever.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a177378f4134d4dd",
+								"text": "حَرَارَتِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "07693a2d0e967354",
+								"text": "مُرْتَفِعَةْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "3eb822141023becf",
+								"text": "My temperature, and then high.",
+								"lang": "en"
+							},
+							{
+								"clip": "10f69baa9d18786f",
+								"text": "حَرَارَتِي مُرْتَفِعَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f5baf075fcca52a3",
+							"text": "You learned another one in the lesson about the body. Say, I have a headache.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عندي صداع",
+						"arabicTashkeel": "عِنْدِي صُدَاعْ",
+						"transliteration": "ʿindī ṣudāʿ",
+						"english": "I have a headache"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عندي صداع",
+							"arabicTashkeel": "عِنْدِي صُدَاعْ",
+							"transliteration": "ʿindī ṣudāʿ",
+							"english": "I have a headache"
+						},
+						"accept": [
+							"عندي صداع",
+							"لدي صداع",
+							"رأسي يؤلمني"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "c4a592ef1f770539",
+							"text": "عِنْدِي صُدَاعْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7ac269a4173d031b",
+							"text": "عِنْدِي صُدَاعْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "efa59fb2c694bf5a",
+							"text": "It means: I have a headache.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "51b595c8078441fc",
+								"text": "عِنْدِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "7710410080833beb",
+								"text": "صُدَاعْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "412a9d4aa9dcd8fa",
+								"text": "I have, and then headache.",
+								"lang": "en"
+							},
+							{
+								"clip": "7ac269a4173d031b",
+								"text": "عِنْدِي صُدَاعْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a42132a0f55344aa",
+							"text": "A pharmacist will want to know when it began. Since when?",
+							"lang": "en"
+						},
+						{
+							"clip": "6d0d7ccc36f2c72a",
+							"text": "مُنْذُ مَتَى؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "منذ متى؟",
+						"arabicTashkeel": "مُنْذُ مَتَى؟",
+						"transliteration": "mundhu matā?",
+						"english": "since when?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "منذ متى؟",
+							"arabicTashkeel": "مُنْذُ مَتَى؟",
+							"transliteration": "mundhu matā?",
+							"english": "since when?"
+						},
+						"accept": [
+							"منذ متى؟"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6d0d7ccc36f2c72a",
+							"text": "مُنْذُ مَتَى؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f159bb2f1529b41e",
+							"text": "مُنْذُ مَتَى؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4735f755f94423f1",
+							"text": "It means: since when?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "63d56c4586b16965",
+								"text": "مُنْذُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "62a99167db50df78",
+								"text": "مَتَى؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a35ccd56f4ef17d7",
+								"text": "Since, and then when.",
+								"lang": "en"
+							},
+							{
+								"clip": "f159bb2f1529b41e",
+								"text": "مُنْذُ مَتَى؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "87860e92cae3a544",
+							"text": "It started yesterday. So how do you answer?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "منذ أمس",
+						"arabicTashkeel": "مُنْذُ أَمْسْ",
+						"transliteration": "mundhu ams",
+						"english": "since yesterday"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "منذ أمس",
+							"arabicTashkeel": "مُنْذُ أَمْسْ",
+							"transliteration": "mundhu ams",
+							"english": "since yesterday"
+						},
+						"accept": [
+							"منذ أمس",
+							"من أمس",
+							"منذ البارحة",
+							"منذ يوم أمس"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "330181ca1d00550b",
+							"text": "مُنْذُ أَمْسْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e393212820a2649c",
+							"text": "مُنْذُ أَمْسْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f0644a70262f590f",
+							"text": "It means: since yesterday.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "63d56c4586b16965",
+								"text": "مُنْذُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "a74e54a7450eabd2",
+								"text": "أَمْسْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c42d409919cd3ae1",
+								"text": "Since, and then yesterday.",
+								"lang": "en"
+							},
+							{
+								"clip": "e393212820a2649c",
+								"text": "مُنْذُ أَمْسْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "I need medicine",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "cef3ac8c477d9be0",
+							"text": "You used I need in the kitchen. Now, I need medicine.",
+							"lang": "en"
+						},
+						{
+							"clip": "f09dae2695d5bff3",
+							"text": "أَحْتَاجُ إِلَى دَوَاءْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أحتاج إلى دواء",
+						"arabicTashkeel": "أَحْتَاجُ إِلَى دَوَاءْ",
+						"transliteration": "aḥtāju ilā dawāʾ",
+						"english": "I need medicine"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أحتاج إلى دواء",
+							"arabicTashkeel": "أَحْتَاجُ إِلَى دَوَاءْ",
+							"transliteration": "aḥtāju ilā dawāʾ",
+							"english": "I need medicine"
+						},
+						"accept": [
+							"أحتاج إلى دواء",
+							"أنا أحتاج إلى دواء",
+							"أريد دواء",
+							"أحتاج دواء"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f09dae2695d5bff3",
+							"text": "أَحْتَاجُ إِلَى دَوَاءْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ccce8e6de555d47c",
+							"text": "أَحْتَاجُ إِلَى دَوَاءْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e511590f63f0dd54",
+							"text": "It means: I need medicine.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "158b5984f52fac8e",
+								"text": "أَحْتَاجُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "d2551ac355358848",
+								"text": "إِلَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "4a13f5c05451e1ff",
+								"text": "دَوَاءْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "58b3da0fd01c9919",
+								"text": "I need, to, medicine.",
+								"lang": "en"
+							},
+							{
+								"clip": "ccce8e6de555d47c",
+								"text": "أَحْتَاجُ إِلَى دَوَاءْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "121f2141e098d7fa",
+							"text": "And if it's serious, say that you need a doctor.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أحتاج إلى طبيب",
+						"arabicTashkeel": "أَحْتَاجُ إِلَى طَبِيبْ",
+						"transliteration": "aḥtāju ilā ṭabīb",
+						"english": "I need a doctor"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أحتاج إلى طبيب",
+							"arabicTashkeel": "أَحْتَاجُ إِلَى طَبِيبْ",
+							"transliteration": "aḥtāju ilā ṭabīb",
+							"english": "I need a doctor"
+						},
+						"accept": [
+							"أحتاج إلى طبيب",
+							"أنا أحتاج إلى طبيب",
+							"أريد طبيبا",
+							"أحتاج طبيب"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "6147d96317e07775",
+							"text": "أَحْتَاجُ إِلَى طَبِيبْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "075f1bc09805d00d",
+							"text": "أَحْتَاجُ إِلَى طَبِيبْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3afd9fec01e1d12c",
+							"text": "It means: I need a doctor.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "158b5984f52fac8e",
+								"text": "أَحْتَاجُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "d2551ac355358848",
+								"text": "إِلَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "21393b26b7b71154",
+								"text": "طَبِيبْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c72928b816e7304e",
+								"text": "I need, to, a doctor.",
+								"lang": "en"
+							},
+							{
+								"clip": "075f1bc09805d00d",
+								"text": "أَحْتَاجُ إِلَى طَبِيبْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a6e3652d3ec21d08",
+							"text": "To ask for something specific, say what it's for. Do you have medicine for a headache?",
+							"lang": "en"
+						},
+						{
+							"clip": "bbe0fef588c1e831",
+							"text": "هَلْ عِنْدَكِ دَوَاءٌ لِلصُّدَاعْ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هل عندك دواء للصداع؟",
+						"arabicTashkeel": "هَلْ عِنْدَكِ دَوَاءٌ لِلصُّدَاعْ؟",
+						"transliteration": "hal ʿindaki dawāʾun li-ṣ-ṣudāʿ?",
+						"english": "do you have medicine for a headache? (to a woman)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "dd4a52d40593b7bc",
+							"text": "For is just a small L sound, stuck to the next word.",
+							"lang": "en"
+						},
+						{
+							"clip": "43d205f2af657fe8",
+							"text": "هَلْ عِنْدَكِ دَوَاءٌ لِلصُّدَاعْ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هل عندك دواء للصداع؟",
+						"arabicTashkeel": "هَلْ عِنْدَكِ دَوَاءٌ لِلصُّدَاعْ؟",
+						"transliteration": "hal ʿindaki dawāʾun li-ṣ-ṣudāʿ?",
+						"english": "do you have medicine for a headache? (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هل عندك دواء للصداع؟",
+							"arabicTashkeel": "هَلْ عِنْدَكِ دَوَاءٌ لِلصُّدَاعْ؟",
+							"transliteration": "hal ʿindaki dawāʾun li-ṣ-ṣudāʿ?",
+							"english": "do you have medicine for a headache? (to a woman)"
+						},
+						"accept": [
+							"هل عندك دواء للصداع؟",
+							"هل لديك دواء للصداع",
+							"هل عندكم دواء للصداع",
+							"أريد دواء للصداع"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "bbe0fef588c1e831",
+							"text": "هَلْ عِنْدَكِ دَوَاءٌ لِلصُّدَاعْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "43d205f2af657fe8",
+							"text": "هَلْ عِنْدَكِ دَوَاءٌ لِلصُّدَاعْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9059e48994b4adae",
+							"text": "It means: do you have medicine for a headache, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "26dc7fbf32466eda",
+								"text": "هَلْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "a7ea3441434dc5bc",
+								"text": "عِنْدَكِ",
+								"lang": "ar"
+							},
+							{
+								"clip": "431289189f3b3930",
+								"text": "دَوَاءٌ",
+								"lang": "ar"
+							},
+							{
+								"clip": "03272784f8f21e50",
+								"text": "لِلصُّدَاعْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "acd8d88ab17cf1cd",
+								"text": "The question word, you have, medicine, for headache.",
+								"lang": "en"
+							},
+							{
+								"clip": "43d205f2af657fe8",
+								"text": "هَلْ عِنْدَكِ دَوَاءٌ لِلصُّدَاعْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "How many times?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "22458f12829cd599",
+							"text": "How many times a day?",
+							"lang": "en"
+						},
+						{
+							"clip": "636a0820f42f9bb9",
+							"text": "كَمْ مَرَّةً فِي الْيَوْمْ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كم مرة في اليوم؟",
+						"arabicTashkeel": "كَمْ مَرَّةً فِي الْيَوْمْ؟",
+						"transliteration": "kam marratan fi l-yawm?",
+						"english": "how many times a day?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كم مرة في اليوم؟",
+							"arabicTashkeel": "كَمْ مَرَّةً فِي الْيَوْمْ؟",
+							"transliteration": "kam marratan fi l-yawm?",
+							"english": "how many times a day?"
+						},
+						"accept": [
+							"كم مرة في اليوم؟",
+							"كم مرة في اليوم",
+							"كم مرة",
+							"كم مرة كل يوم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "636a0820f42f9bb9",
+							"text": "كَمْ مَرَّةً فِي الْيَوْمْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9ab1d8ef413a7d70",
+							"text": "كَمْ مَرَّةً فِي الْيَوْمْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b7781fe1b8e3f242",
+							"text": "It means: how many times a day?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7272bf43fbfbf8d2",
+								"text": "كَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "e511de2731445188",
+								"text": "مَرَّةً",
+								"lang": "ar"
+							},
+							{
+								"clip": "107b346d3b5164ec",
+								"text": "فِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "df724f4d7c6892cd",
+								"text": "الْيَوْمْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "3abba2de2f2ca505",
+								"text": "How many, time, in the day.",
+								"lang": "en"
+							},
+							{
+								"clip": "9ab1d8ef413a7d70",
+								"text": "كَمْ مَرَّةً فِي الْيَوْمْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c0aed728ed9ee77d",
+							"text": "Three times a day.",
+							"lang": "en"
+						},
+						{
+							"clip": "51ec248e1c02d1d2",
+							"text": "ثَلَاثَ مَرَّاتٍ فِي الْيَوْمْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ثلاث مرات في اليوم",
+						"arabicTashkeel": "ثَلَاثَ مَرَّاتٍ فِي الْيَوْمْ",
+						"transliteration": "thalātha marrātin fi l-yawm",
+						"english": "three times a day"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ثلاث مرات في اليوم",
+							"arabicTashkeel": "ثَلَاثَ مَرَّاتٍ فِي الْيَوْمْ",
+							"transliteration": "thalātha marrātin fi l-yawm",
+							"english": "three times a day"
+						},
+						"accept": [
+							"ثلاث مرات في اليوم",
+							"ثلاث مرات في اليوم",
+							"3 مرات في اليوم",
+							"ثلاث مرات"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "51ec248e1c02d1d2",
+							"text": "ثَلَاثَ مَرَّاتٍ فِي الْيَوْمْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1154a7f72375bcd6",
+							"text": "ثَلَاثَ مَرَّاتٍ فِي الْيَوْمْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "71e7ed586d8d8cbe",
+							"text": "It means: three times a day.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f454a36130e5d2c7",
+								"text": "ثَلَاثَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "c820cb4ea4fabbc2",
+								"text": "مَرَّاتٍ",
+								"lang": "ar"
+							},
+							{
+								"clip": "107b346d3b5164ec",
+								"text": "فِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "956a57baf7d7bcbf",
+								"text": "الْيَوْمْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "dee47f4901a7b08f",
+								"text": "Three, times, in the day.",
+								"lang": "en"
+							},
+							{
+								"clip": "1154a7f72375bcd6",
+								"text": "ثَلَاثَ مَرَّاتٍ فِي الْيَوْمْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b52ccdd9f86ef147",
+							"text": "After food.",
+							"lang": "en"
+						},
+						{
+							"clip": "ca98b81b7cf6fe13",
+							"text": "بَعْدَ الطَّعَامْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بعد الطعام",
+						"arabicTashkeel": "بَعْدَ الطَّعَامْ",
+						"transliteration": "baʿda ṭ-ṭaʿām",
+						"english": "after food"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بعد الطعام",
+							"arabicTashkeel": "بَعْدَ الطَّعَامْ",
+							"transliteration": "baʿda ṭ-ṭaʿām",
+							"english": "after food"
+						},
+						"accept": [
+							"بعد الطعام",
+							"بعد الأكل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ca98b81b7cf6fe13",
+							"text": "بَعْدَ الطَّعَامْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0f4920042f292392",
+							"text": "بَعْدَ الطَّعَامْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3da0844ee962ee1d",
+							"text": "It means: after food.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "804d88da56e22923",
+								"text": "بَعْدَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "1521aa404afd6930",
+								"text": "الطَّعَامْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "3b945a26911a7311",
+								"text": "After, and then the food.",
+								"lang": "en"
+							},
+							{
+								"clip": "0f4920042f292392",
+								"text": "بَعْدَ الطَّعَامْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "78df9e5e82e3dadd",
+							"text": "Listen for this one too. Before bed.",
+							"lang": "en"
+						},
+						{
+							"clip": "0fc7169cf067173a",
+							"text": "قَبْلَ النَّوْمْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قبل النوم",
+						"arabicTashkeel": "قَبْلَ النَّوْمْ",
+						"transliteration": "qabla n-nawm",
+						"english": "before bed"
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "At the pharmacy",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "a58441007f28b669",
+							"text": "It's late, your nose is red, and the green light of the pharmacy has never looked so beautiful. The pharmacist looks up.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "8432862be0c98fed",
+							"text": "مَا الْمُشْكِلَةْ؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Pharmacist",
+					"phrase": {
+						"arabic": "ما المشكلة؟",
+						"arabicTashkeel": "مَا الْمُشْكِلَةْ؟",
+						"transliteration": "ma l-mushkila?",
+						"english": "what's the problem?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d61cbf40c2bfa7ce",
+							"text": "Tell her you have a cold.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عندي زكام",
+						"arabicTashkeel": "عِنْدِي زُكَامْ",
+						"transliteration": "ʿindī zukām",
+						"english": "I have a cold"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عندي زكام",
+							"arabicTashkeel": "عِنْدِي زُكَامْ",
+							"transliteration": "ʿindī zukām",
+							"english": "I have a cold"
+						},
+						"accept": [
+							"عندي زكام",
+							"لدي زكام",
+							"أنا عندي زكام",
+							"عندي رشح"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "65ef0d8da728d195",
+							"text": "عِنْدِي زُكَامْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8a01adaa876aded2",
+							"text": "عِنْدِي زُكَامْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "70361771287eeb47",
+							"text": "It means: I have a cold.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "51b595c8078441fc",
+								"text": "عِنْدِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "1d470dbfd406be01",
+								"text": "زُكَامْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e4049b76a7b365d8",
+								"text": "I have, a cold.",
+								"lang": "en"
+							},
+							{
+								"clip": "8a01adaa876aded2",
+								"text": "عِنْدِي زُكَامْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "05f3883a2f5b2318",
+							"text": "مُنْذُ مَتَى؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Pharmacist",
+					"phrase": {
+						"arabic": "منذ متى؟",
+						"arabicTashkeel": "مُنْذُ مَتَى؟",
+						"transliteration": "mundhu matā?",
+						"english": "since when?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1cb580dd5d7c18b6",
+							"text": "What does she want to know, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "منذ متى؟",
+						"arabicTashkeel": "مُنْذُ مَتَى؟",
+						"transliteration": "mundhu matā?",
+						"english": "since when?"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "منذ متى؟",
+							"arabicTashkeel": "مُنْذُ مَتَى؟",
+							"transliteration": "mundhu matā?",
+							"english": "since when?"
+						},
+						"accept": [
+							"since when",
+							"when did it start",
+							"how long",
+							"for how long",
+							"since when i have a cold",
+							"when it started"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6d0d7ccc36f2c72a",
+							"text": "مُنْذُ مَتَى؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f159bb2f1529b41e",
+							"text": "مُنْذُ مَتَى؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4735f755f94423f1",
+							"text": "It means: since when?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d7b72959a32c979a",
+							"text": "It started yesterday. Tell her.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "منذ أمس",
+						"arabicTashkeel": "مُنْذُ أَمْسْ",
+						"transliteration": "mundhu ams",
+						"english": "since yesterday"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "منذ أمس",
+							"arabicTashkeel": "مُنْذُ أَمْسْ",
+							"transliteration": "mundhu ams",
+							"english": "since yesterday"
+						},
+						"accept": [
+							"منذ أمس",
+							"من أمس",
+							"منذ البارحة",
+							"منذ يوم أمس"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "330181ca1d00550b",
+							"text": "مُنْذُ أَمْسْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e393212820a2649c",
+							"text": "مُنْذُ أَمْسْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f0644a70262f590f",
+							"text": "It means: since yesterday.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "63d56c4586b16965",
+								"text": "مُنْذُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "a74e54a7450eabd2",
+								"text": "أَمْسْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1adf1f8c7b98d3ee",
+								"text": "Since, yesterday.",
+								"lang": "en"
+							},
+							{
+								"clip": "e393212820a2649c",
+								"text": "مُنْذُ أَمْسْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b184281c565bb9e6",
+							"text": "Your head is pounding too. Ask if she has medicine for a headache.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "هل عندك دواء للصداع؟",
+						"arabicTashkeel": "هَلْ عِنْدَكِ دَوَاءٌ لِلصُّدَاعْ؟",
+						"transliteration": "hal ʿindaki dawāʾun li-ṣ-ṣudāʿ?",
+						"english": "do you have medicine for a headache? (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هل عندك دواء للصداع؟",
+							"arabicTashkeel": "هَلْ عِنْدَكِ دَوَاءٌ لِلصُّدَاعْ؟",
+							"transliteration": "hal ʿindaki dawāʾun li-ṣ-ṣudāʿ?",
+							"english": "do you have medicine for a headache? (to a woman)"
+						},
+						"accept": [
+							"هل عندك دواء للصداع؟",
+							"هل لديك دواء للصداع",
+							"هل عندكم دواء للصداع",
+							"أريد دواء للصداع"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "bbe0fef588c1e831",
+							"text": "هَلْ عِنْدَكِ دَوَاءٌ لِلصُّدَاعْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "43d205f2af657fe8",
+							"text": "هَلْ عِنْدَكِ دَوَاءٌ لِلصُّدَاعْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9059e48994b4adae",
+							"text": "It means: do you have medicine for a headache, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "26dc7fbf32466eda",
+								"text": "هَلْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "a7ea3441434dc5bc",
+								"text": "عِنْدَكِ",
+								"lang": "ar"
+							},
+							{
+								"clip": "431289189f3b3930",
+								"text": "دَوَاءٌ",
+								"lang": "ar"
+							},
+							{
+								"clip": "03272784f8f21e50",
+								"text": "لِلصُّدَاعْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "acd8d88ab17cf1cd",
+								"text": "The question word, you have, medicine, for headache.",
+								"lang": "en"
+							},
+							{
+								"clip": "43d205f2af657fe8",
+								"text": "هَلْ عِنْدَكِ دَوَاءٌ لِلصُّدَاعْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "67eb73af5704d0d9",
+							"text": "She puts a small box on the counter. Ask how many times a day.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كم مرة في اليوم؟",
+						"arabicTashkeel": "كَمْ مَرَّةً فِي الْيَوْمْ؟",
+						"transliteration": "kam marratan fi l-yawm?",
+						"english": "how many times a day?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كم مرة في اليوم؟",
+							"arabicTashkeel": "كَمْ مَرَّةً فِي الْيَوْمْ؟",
+							"transliteration": "kam marratan fi l-yawm?",
+							"english": "how many times a day?"
+						},
+						"accept": [
+							"كم مرة في اليوم؟",
+							"كم مرة في اليوم",
+							"كم مرة",
+							"كم مرة كل يوم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "636a0820f42f9bb9",
+							"text": "كَمْ مَرَّةً فِي الْيَوْمْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9ab1d8ef413a7d70",
+							"text": "كَمْ مَرَّةً فِي الْيَوْمْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b7781fe1b8e3f242",
+							"text": "It means: how many times a day?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7272bf43fbfbf8d2",
+								"text": "كَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "e511de2731445188",
+								"text": "مَرَّةً",
+								"lang": "ar"
+							},
+							{
+								"clip": "107b346d3b5164ec",
+								"text": "فِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "df724f4d7c6892cd",
+								"text": "الْيَوْمْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "3abba2de2f2ca505",
+								"text": "How many, time, in the day.",
+								"lang": "en"
+							},
+							{
+								"clip": "9ab1d8ef413a7d70",
+								"text": "كَمْ مَرَّةً فِي الْيَوْمْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d830599eb7cfdb5e",
+							"text": "مَرَّتَيْنِ فِي الْيَوْمْ",
+							"lang": "ar"
+						}
+					],
+					"who": "Pharmacist",
+					"phrase": {
+						"arabic": "مرتين في اليوم",
+						"arabicTashkeel": "مَرَّتَيْنِ فِي الْيَوْمْ",
+						"transliteration": "marratayni fi l-yawm",
+						"english": "twice a day"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "42ff66711bd9933e",
+							"text": "Listen for the special ending that means two. How often, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "مرتين في اليوم",
+						"arabicTashkeel": "مَرَّتَيْنِ فِي الْيَوْمْ",
+						"transliteration": "marratayni fi l-yawm",
+						"english": "twice a day"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "مرتين في اليوم",
+							"arabicTashkeel": "مَرَّتَيْنِ فِي الْيَوْمْ",
+							"transliteration": "marratayni fi l-yawm",
+							"english": "twice a day"
+						},
+						"accept": [
+							"twice",
+							"twice a day",
+							"two times",
+							"two times a day",
+							"2 times a day",
+							"2 times"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3597903c8858680c",
+							"text": "مَرَّتَيْنِ فِي الْيَوْمْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4e4ded723766ff26",
+							"text": "مَرَّتَيْنِ فِي الْيَوْمْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2297251238caec05",
+							"text": "It means: twice a day.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c959be2d11d3ae3b",
+							"text": "بَعْدَ الطَّعَامْ",
+							"lang": "ar"
+						}
+					],
+					"who": "Pharmacist",
+					"phrase": {
+						"arabic": "بعد الطعام",
+						"arabicTashkeel": "بَعْدَ الطَّعَامْ",
+						"transliteration": "baʿda ṭ-ṭaʿām",
+						"english": "after food"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e17f41407eba28c1",
+							"text": "And when, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بعد الطعام",
+						"arabicTashkeel": "بَعْدَ الطَّعَامْ",
+						"transliteration": "baʿda ṭ-ṭaʿām",
+						"english": "after food"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "بعد الطعام",
+							"arabicTashkeel": "بَعْدَ الطَّعَامْ",
+							"transliteration": "baʿda ṭ-ṭaʿām",
+							"english": "after food"
+						},
+						"accept": [
+							"after food",
+							"after eating",
+							"after meals",
+							"after the food",
+							"after a meal"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ca98b81b7cf6fe13",
+							"text": "بَعْدَ الطَّعَامْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0f4920042f292392",
+							"text": "بَعْدَ الطَّعَامْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3da0844ee962ee1d",
+							"text": "It means: after food.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d0a31400d41ecc3a",
+							"text": "عَافَاكَ اللّٰهْ",
+							"lang": "ar"
+						}
+					],
+					"who": "Pharmacist",
+					"phrase": {
+						"arabic": "عافاك الله",
+						"arabicTashkeel": "عَافَاكَ اللّٰهْ",
+						"transliteration": "ʿāfāka llāh",
+						"english": "may God give you health (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "51ac99061d0a0dcf",
+							"text": "She's wishing you good health. You'll sleep well tonight.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your conversation with the pharmacist",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c3afa7dc635c1d87",
+							"text": "A month later, you're back at the same pharmacy. She remembers you. What is it this time?",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "9228ec17473ac2c1",
+							"text": "You have three goals. Say what's wrong, say you need medicine, and ask how many times a day. If you get stuck, just say \"help\".",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "A small pharmacy in Amman in the evening. The student has a cold and a headache and needs medicine. The pharmacist speaks natural spoken Fusha: short, simple sentences, no dialect, and no case endings at the end of a phrase.",
+				"studentRole": "a customer who feels ill",
+				"otherRole": "a kind pharmacist",
+				"partner": "Pharmacist",
+				"partnerGender": "f",
+				"goalEnglish": "Say what is wrong, ask for medicine, and ask how many times a day to take it.",
+				"missions": [
+					{
+						"text": "Say what's wrong",
+						"phrase": {
+							"arabic": "عندي سعال",
+							"arabicTashkeel": "عِنْدِي سُعَالْ",
+							"transliteration": "ʿindī suʿāl",
+							"english": "I have a cough"
+						},
+						"hint": {
+							"clip": "d654737b0f6f34e8",
+							"text": "عِنْدِي سُعَالْ",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say you need medicine",
+						"phrase": {
+							"arabic": "أحتاج إلى دواء",
+							"arabicTashkeel": "أَحْتَاجُ إِلَى دَوَاءْ",
+							"transliteration": "aḥtāju ilā dawāʾ",
+							"english": "I need medicine"
+						},
+						"hint": {
+							"clip": "f09dae2695d5bff3",
+							"text": "أَحْتَاجُ إِلَى دَوَاءْ",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask how many times a day",
+						"phrase": {
+							"arabic": "كم مرة في اليوم؟",
+							"arabicTashkeel": "كَمْ مَرَّةً فِي الْيَوْمْ؟",
+							"transliteration": "kam marratan fi l-yawm?",
+							"english": "how many times a day?"
+						},
+						"hint": {
+							"clip": "636a0820f42f9bb9",
+							"text": "كَمْ مَرَّةً فِي الْيَوْمْ؟",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

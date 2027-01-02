@@ -1,0 +1,103 @@
+# base-a1-u20 Describing Personal Appearance (A1), guided.
+@partner Karim | m
+
+@phrase tawil | طَوِيلْ | ṭawīl | tall (a man) | هو طويل
+@phrase tawila | طَوِيلَةْ | ṭawīla | tall (a woman) | هي طويلة
+@phrase qasir | قَصِيرْ | qaṣīr | short (a man) | هو قصير
+@phrase qasira | قَصِيرَةْ | qaṣīra | short (a woman) | هي قصيرة
+@phrase huwa-tawil | هُوَ طَوِيلْ | huwa ṭawīl | he's tall | أخي طويل ; طويل ; هو طويل جدا
+@phrase hiya-qasira | هِيَ قَصِيرَةْ | hiya qaṣīra | she's short | أختي قصيرة ; قصيرة
+@phrase nahif | نَحِيفْ | naḥīf | slim (a man) | هو نحيف
+@phrase jamila | جَمِيلَةْ | jamīla | beautiful (a woman) | هي جميلة
+@phrase shar | شَعْرْ | shaʿr | hair | الشعر
+@phrase uyun | عُيُونْ | ʿuyūn | eyes | العيون ; عينان
+@phrase wajh | وَجْهْ | wajh | a face | الوجه
+@phrase shar-aswad | شَعْرُهُ أَسْوَدْ | shaʿruhu aswad | his hair is black | شعره أسود ; له شعر أسود ; عنده شعر أسود ; لديه شعر أسود
+@phrase sharuha-aswad | شَعْرُهَا أَسْوَدْ | shaʿruhā aswad | her hair is black | لها شعر أسود ; عندها شعر أسود ; لديها شعر أسود
+@phrase sharuha-tawil | شَعْرُهَا طَوِيلْ | shaʿruhā ṭawīl | her hair is long | لها شعر طويل ; عندها شعر طويل
+@phrase uyunuhu | عُيُونُهُ خَضْرَاءْ | ʿuyūnuhu khaḍrāʾ | his eyes are green | عيونه خضراء ; له عيون خضراء ; عنده عيون خضراء ; عيناه خضراوان
+@phrase uyunuha | عُيُونُهَا زَرْقَاءْ | ʿuyūnuhā zarqāʾ | her eyes are blue | عيونها زرقاء ; لها عيون زرقاء ; عندها عيون زرقاء
+@phrase kayfa-shakl | كَيْفَ شَكْلُهُ؟ | kayfa shakluh? | what does he look like? | ما شكله
+@phrase hal-tawil | هَلْ هُوَ طَوِيلْ؟ | hal huwa ṭawīl? | is he tall?
+@phrase ma-lawn-shar | مَا لَوْنُ شَعْرِهِ؟ | mā lawnu shaʿrih? | what color is his hair?
+@phrase wa-uyunuhu | وَعُيُونُهُ؟ | wa-ʿuyūnuh? | and his eyes?
+
+@section Tall and short
+T: This is the last lesson of the first level, and it's a fun one. You'll learn to describe people so well that someone could find them in a crowd.
+T: Tall. {tawil}
+YOU: tawil
+HELP: The heavy T first, and a long second beat. {tawil:slow}
+T: The opposite is short. {qasir}
+YOU: qasir
+HELP: The deep K, then a heavy S, and a long second beat. {qasir:slow}
+T: You know what to add for a woman. Say that she's short.
+YOU: hiya-qasira recall
+HELP: She, and then short, with a short A at the end. {hiya-qasira:slow}
+T: And now, he's tall.
+YOU: huwa-tawil recall
+HELP: He, tall. {huwa-tawil:slow}
+
+@section Being kind
+T: Slim. {nahif}
+YOU: nahif
+HELP: The breathy H is in the middle. {nahif:slow}
+T: And for a woman, beautiful. {jamila}
+YOU: jamila
+HELP: Three beats, and the second one is long. {jamila:slow}
+T: You can use that same word, without the last A, for a handsome man.
+
+@section The face
+T: Let's look closer. A face. {wajh}
+YOU: wajh
+HELP: One beat, ending in a soft H. {wajh:slow}
+T: Hair. {shar}
+YOU: shar
+HELP: The deep throat sound sits between the vowel and the R. {shar:slow}
+T: And eyes. {uyun}
+YOU: uyun
+HELP: Two beats, and the second one is a long OO. {uyun:slow}
+
+@section His hair, her hair
+T: For his and her, Arabic adds a small ending to the thing. His hair is black. {shar-aswad}
+YOU: shar-aswad
+HELP: His hair, black. {shar-aswad:slow}
+T: And for her, the ending is a long A. Her hair is black. {sharuha-aswad}
+YOU: sharuha-aswad
+HELP: Her hair, black. {sharuha-aswad:slow}
+T: The word for tall also means long. So how would you say, her hair is long?
+YOU: sharuha-tawil recall
+HELP: Her hair, and then the word for tall. {sharuha-tawil:slow}
+
+@section Eye color
+T: Her eyes are blue. {uyunuha}
+T: Groups of things are treated as one she, so blue is in its she form. {uyunuha:slow}
+YOU: uyunuha
+HELP: Her eyes, blue. {uyunuha:slow}
+T: And his eyes are green. {uyunuhu}
+YOU: uyunuhu
+HELP: His eyes, green. {uyunuhu:slow}
+
+@section Karim goes to the airport
+T: Your brother is flying in today, but you have a test. Karim offers to pick him up, and they've never met. He has a few questions.
+M: {kayfa-shakl}
+T: That means, what does he look like? Start by saying he's tall.
+YOU: huwa-tawil recall
+HELP: He, tall. {huwa-tawil:slow}
+M: {ma-lawn-shar}
+T: What does he want to know, in English?
+ENG: ma-lawn-shar | hair color ; his hair color ; the color of his hair ; what color is his hair ; hair colour ; what colour is his hair ; his hair
+T: It's black. Tell him.
+YOU: shar-aswad recall
+HELP: His hair, black. {shar-aswad:slow}
+M: {wa-uyunuhu}
+T: And his eyes? They're green.
+YOU: uyunuhu recall
+HELP: His eyes, green. {uyunuhu:slow}
+T: An hour later, a photo arrives on your phone. It's the two of them, smiling.
+
+@section Your conversation with Karim
+T: Next week your sister is coming too, and Karim has offered again. Describe her, or anyone else you like.
+T: You have three goals. Say if the person is tall or short, describe their hair, and describe their eyes. If you get stuck, just say "help".
+@mission hiya-qasira | Say if they're tall or short
+@mission sharuha-aswad | Describe their hair
+@mission uyunuha | Describe their eyes

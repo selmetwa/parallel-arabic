@@ -1,0 +1,104 @@
+# base-a2-u10 Shopping (A2), guided.
+@partner Shopkeeper | m
+@roleplayer Shopkeeper | m
+
+@phrase suq | سُوقْ | sūq | a market | السوق
+@phrase matjar | مَتْجَرْ | matjar | a store | محل ; دكان ; المتجر
+@phrase qaima | قَائِمَةْ | qāʾima | a list | القائمة
+@phrase urid-khubz | أُرِيدُ خُبْزًا وَحَلِيبًا | urīdu khubzan wa-ḥalīban | I want bread and milk | أريد خبز وحليب ; أريد الخبز والحليب ; أريد أن أشتري خبزا وحليبا ; خبز وحليب
+@phrase urid-tuffah | أُرِيدُ كِيلُو تُفَّاحْ | urīdu kīlū tuffāḥ | I want a kilo of apples | أريد كيلو من التفاح ; كيلو تفاح ; أريد كيلو تفاح من فضلك
+@phrase kam-siir | كَمْ سِعْرُ هَذَا؟ | kam siʿru hādhā? | what's the price of this? | بكم هذا ; كم السعر ; ما سعر هذا
+@phrase ghali | هَذَا غَالٍ جِدًّا | hādhā ghālin jiddan | this is very expensive | هذا غالي جدا ; غالي ; غال جدا ; هذا غالي
+@phrase rakhis | رَخِيصْ | rakhīṣ | cheap | هذا رخيص
+@phrase naqdan | أَدْفَعُ نَقْدًا | adfaʿu naqdan | I'll pay in cash | نقدا ; سأدفع نقدا ; أدفع كاش ; أريد أن أدفع نقدا
+@phrase bitaqa | أَدْفَعُ بِالْبِطَاقَةْ | adfaʿu bi-l-biṭāqa | I'll pay by card | بالبطاقة ; سأدفع بالبطاقة ; أدفع ببطاقة ; أريد أن أدفع بالبطاقة
+@phrase hal-bitaqa | هَلْ يُمْكِنُ الدَّفْعُ بِالْبِطَاقَةْ؟ | hal yumkinu d-dafʿu bi-l-biṭāqa? | can I pay by card? | هل أدفع بالبطاقة ; هل يمكنني الدفع بالبطاقة ; هل يمكن أن أدفع بالبطاقة
+@phrase fatura | فَاتُورَةْ | fātūra | a receipt, a bill | الفاتورة
+@phrase takhfid | تَخْفِيضَاتْ | takhfīḍāt | sales, discounts | تخفيض ; خصم ; تنزيلات
+@phrase madha-turid | مَاذَا تُرِيدْ؟ | mādhā turīd? | what would you like? (to a man)
+@phrase shay-akhar | هَلْ تُرِيدُ شَيْئًا آخَرْ؟ | hal turīdu shayʾan ākhar? | would you like anything else? (to a man)
+@phrase bi-six | بِسِتَّةِ دَنَانِيرْ | bi-sittati danānīr | six dinars
+@phrase nakdan-faqat | نَقْدًا فَقَطْ، مِنْ فَضْلِكْ | naqdan faqaṭ, min faḍlik | cash only, please
+
+@section Where to shop
+T: Let's go shopping for the week. There are two kinds of places to do it. A market, full of noise and color. {suq}
+YOU: suq
+HELP: One long beat, ending with the deep K. {suq:slow}
+T: And a store. {matjar}
+YOU: matjar
+HELP: Two beats, with a T and a J side by side. {matjar:slow}
+T: Before you leave, write a list. {qaima}
+YOU: qaima
+HELP: The deep K, a long A, and a catch. {qaima:slow}
+
+@section What you need
+T: I want bread and milk. {urid-khubz}
+T: After I want, each thing gets a little N sound at the end. {urid-khubz:slow}
+YOU: urid-khubz
+HELP: I want, bread, and milk. {urid-khubz:slow}
+T: Fruit is sold by the kilo. I want a kilo of apples. {urid-tuffah}
+YOU: urid-tuffah
+HELP: I want, a kilo, apples. {urid-tuffah:slow}
+
+@section What does it cost?
+T: You know one way to ask the price. Here's another, a little more exact. {kam-siir}
+YOU: kam-siir
+HELP: How much, the price of, this. {kam-siir:slow}
+T: If it makes your eyes water, say {ghali}
+T: This, expensive, very. {ghali:slow}
+YOU: ghali
+HELP: This, expensive, very. {ghali:slow}
+T: In a market, that sentence is the start of a friendly game. In a supermarket, it's just sad.
+T: The opposite is cheap. {rakhis}
+YOU: rakhis
+HELP: The rough sound in the middle, and a heavy S at the end. {rakhis:slow}
+T: And here's a word to look for in shop windows. Discounts. {takhfid}
+YOU: takhfid
+HELP: Three beats, and the last two are long. {takhfid:slow}
+
+@section Paying
+T: I'll pay in cash. {naqdan}
+YOU: naqdan
+HELP: I pay, and then in cash, which ends in an N. {naqdan:slow}
+T: I'll pay by card. {bitaqa}
+YOU: bitaqa
+HELP: I pay, and then by the card. {bitaqa:slow}
+T: Small shops don't always take cards, so ask first. {hal-bitaqa}
+YOU: hal-bitaqa
+HELP: Is it possible, paying, by the card. {hal-bitaqa:slow}
+T: And for your receipt, ask for this. {fatura}
+YOU: fatura
+HELP: Three beats, and the first two are long. {fatura:slow}
+
+@section Five minutes to closing
+T: Guests are coming, your kitchen is empty, and the little shop downstairs is about to close. The shopkeeper looks at his watch.
+M: {madha-turid}
+T: Tell him you want bread and milk.
+YOU: urid-khubz recall
+HELP: I want, bread, and milk. {urid-khubz:slow}
+M: {shay-akhar}
+T: What is he asking, in English?
+ENG: shay-akhar | anything else ; something else ; do you want anything else ; do you want something else ; would you like anything else ; if i want anything else
+T: You do. Ask for a kilo of apples.
+YOU: urid-tuffah recall
+HELP: I want, a kilo, apples. {urid-tuffah:slow}
+T: You see a box of sweets on the counter. Ask its price.
+YOU: kam-siir recall
+HELP: How much, the price of, this. {kam-siir:slow}
+M: {bi-six}
+T: Six dinars, for a small box. Tell him it's very expensive.
+YOU: ghali recall
+HELP: This, expensive, very. {ghali:slow}
+T: He shrugs, and puts one in your bag for free. Now ask if you can pay by card.
+YOU: hal-bitaqa recall
+HELP: Is it possible, paying, by the card. {hal-bitaqa:slow}
+M: {nakdan-faqat}
+T: How do you have to pay, in English?
+ENG: nakdan-faqat | cash ; in cash ; cash only ; only cash ; with cash ; by cash
+
+@section Your conversation with the shopkeeper
+T: You're back the next evening, just before closing time. He's starting to recognize you.
+T: You have three goals. Say what you want, ask the price of something, and say how you'll pay. If you get stuck, just say "help".
+@mission urid-khubz | Say what you want
+@mission kam-siir | Ask the price of something
+@mission naqdan | Say how you'll pay

@@ -1,0 +1,1465 @@
+{
+	"topicId": "base-a1-u16",
+	"dialect": "fusha",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "One book, many books",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "728056650f224077",
+							"text": "In English, you add an S and you're done. Arabic is more playful. Often, the vowels inside the word change, a bit like foot and feet.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "153cdcd4ecc06916",
+							"text": "A book.",
+							"lang": "en"
+						},
+						{
+							"clip": "80b033dc77f80256",
+							"text": "كِتَابْ",
+							"lang": "ar"
+						},
+						{
+							"clip": "8a572db18f60e36c",
+							"text": "And books.",
+							"lang": "en"
+						},
+						{
+							"clip": "628daab100691da9",
+							"text": "كُتُبْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كتب",
+						"arabicTashkeel": "كُتُبْ",
+						"transliteration": "kutub",
+						"english": "books"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7b82550b546cd8a3",
+							"text": "The K, the T, and the B stay where they are. Only the vowels move.",
+							"lang": "en"
+						},
+						{
+							"clip": "42ca0e8276f7c935",
+							"text": "كُتُبْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كتب",
+						"arabicTashkeel": "كُتُبْ",
+						"transliteration": "kutub",
+						"english": "books"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كتب",
+							"arabicTashkeel": "كُتُبْ",
+							"transliteration": "kutub",
+							"english": "books"
+						},
+						"accept": [
+							"كتب",
+							"الكتب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "628daab100691da9",
+							"text": "كُتُبْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "42ca0e8276f7c935",
+							"text": "كُتُبْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f4aec9d5afeda25d",
+							"text": "It means: books.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "80fc84810a1f1c4c",
+								"text": "Two short beats, both with an OO sound.",
+								"lang": "en"
+							},
+							{
+								"clip": "42ca0e8276f7c935",
+								"text": "كُتُبْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7cc6aab3292e72b7",
+							"text": "A pen, and pens.",
+							"lang": "en"
+						},
+						{
+							"clip": "9990b147bd5d23b4",
+							"text": "قَلَمْ",
+							"lang": "ar"
+						},
+						{
+							"clip": "076f07a1e996cdff",
+							"text": "أَقْلَامْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أقلام",
+						"arabicTashkeel": "أَقْلَامْ",
+						"transliteration": "aqlām",
+						"english": "pens"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أقلام",
+							"arabicTashkeel": "أَقْلَامْ",
+							"transliteration": "aqlām",
+							"english": "pens"
+						},
+						"accept": [
+							"أقلام",
+							"الأقلام"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "076f07a1e996cdff",
+							"text": "أَقْلَامْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5b87dc59f0837fd9",
+							"text": "أَقْلَامْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2fb24e29b768ecb9",
+							"text": "It means: pens.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "c97387bb67396543",
+								"text": "It opens with a short A, and ends with a long one.",
+								"lang": "en"
+							},
+							{
+								"clip": "5b87dc59f0837fd9",
+								"text": "أَقْلَامْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "27b2a1cb6e797850",
+							"text": "This is why it's good to learn the two together, as a pair.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Two more pairs",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "d234bd1e8f6e1d15",
+							"text": "These two pairs share one melody. A house, and houses.",
+							"lang": "en"
+						},
+						{
+							"clip": "a01ab63adca8be26",
+							"text": "بَيْتْ",
+							"lang": "ar"
+						},
+						{
+							"clip": "738076066cac95a4",
+							"text": "بُيُوتْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بيوت",
+						"arabicTashkeel": "بُيُوتْ",
+						"transliteration": "buyūt",
+						"english": "houses"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بيوت",
+							"arabicTashkeel": "بُيُوتْ",
+							"transliteration": "buyūt",
+							"english": "houses"
+						},
+						"accept": [
+							"بيوت",
+							"البيوت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "738076066cac95a4",
+							"text": "بُيُوتْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "da6951436d0af556",
+							"text": "بُيُوتْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "490d01a03ce2f163",
+							"text": "It means: houses.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "d1bfe1c1f04442f0",
+								"text": "The second beat is a long OO.",
+								"lang": "en"
+							},
+							{
+								"clip": "da6951436d0af556",
+								"text": "بُيُوتْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "26455760d6ea8d03",
+							"text": "A lesson, and lessons.",
+							"lang": "en"
+						},
+						{
+							"clip": "666496149ac66b1e",
+							"text": "دَرْسْ",
+							"lang": "ar"
+						},
+						{
+							"clip": "1fb2aa7a3f8c89e7",
+							"text": "دُرُوسْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "دروس",
+						"arabicTashkeel": "دُرُوسْ",
+						"transliteration": "durūs",
+						"english": "lessons"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "دروس",
+							"arabicTashkeel": "دُرُوسْ",
+							"transliteration": "durūs",
+							"english": "lessons"
+						},
+						"accept": [
+							"دروس",
+							"الدروس"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1fb2aa7a3f8c89e7",
+							"text": "دُرُوسْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6495d480d1cd4ffe",
+							"text": "دُرُوسْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "43c8571de17dde13",
+							"text": "It means: lessons.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "b0569474a78aab32",
+								"text": "The same melody as houses.",
+								"lang": "en"
+							},
+							{
+								"clip": "6495d480d1cd4ffe",
+								"text": "دُرُوسْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c17421b02ad75584",
+							"text": "And you've already met this one. A student, and students.",
+							"lang": "en"
+						},
+						{
+							"clip": "8097c8febcbf07c7",
+							"text": "طَالِبْ",
+							"lang": "ar"
+						},
+						{
+							"clip": "20fcb1bd320164a9",
+							"text": "طُلَّابْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "طلاب",
+						"arabicTashkeel": "طُلَّابْ",
+						"transliteration": "ṭullāb",
+						"english": "students"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "طلاب",
+							"arabicTashkeel": "طُلَّابْ",
+							"transliteration": "ṭullāb",
+							"english": "students"
+						},
+						"accept": [
+							"طلاب",
+							"الطلاب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "20fcb1bd320164a9",
+							"text": "طُلَّابْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7476d5e221c87397",
+							"text": "طُلَّابْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5ab76b8e1563cf9c",
+							"text": "It means: students.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "aa7d74d09f1bf420",
+								"text": "A heavy T, and a strong L in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "7476d5e221c87397",
+								"text": "طُلَّابْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The easy plural",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "731bfc52eeb94a70",
+							"text": "Now some good news. Many she-words have a simple plural. A car.",
+							"lang": "en"
+						},
+						{
+							"clip": "60a4339500040176",
+							"text": "سَيَّارَةْ",
+							"lang": "ar"
+						},
+						{
+							"clip": "91cecaa6d9b67ac5",
+							"text": "And cars.",
+							"lang": "en"
+						},
+						{
+							"clip": "14254071de57ce32",
+							"text": "سَيَّارَاتْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "سيارات",
+						"arabicTashkeel": "سَيَّارَاتْ",
+						"transliteration": "sayyārāt",
+						"english": "cars"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d130169eb62b73e2",
+							"text": "The short A at the end becomes a long A, with a T.",
+							"lang": "en"
+						},
+						{
+							"clip": "a81f0aba470d3e4b",
+							"text": "سَيَّارَاتْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "سيارات",
+						"arabicTashkeel": "سَيَّارَاتْ",
+						"transliteration": "sayyārāt",
+						"english": "cars"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "سيارات",
+							"arabicTashkeel": "سَيَّارَاتْ",
+							"transliteration": "sayyārāt",
+							"english": "cars"
+						},
+						"accept": [
+							"سيارات",
+							"السيارات"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "14254071de57ce32",
+							"text": "سَيَّارَاتْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a81f0aba470d3e4b",
+							"text": "سَيَّارَاتْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8e4b7a231c1d123c",
+							"text": "It means: cars.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "5511c16f533a211d",
+								"text": "Car, with a long ending and a T.",
+								"lang": "en"
+							},
+							{
+								"clip": "a81f0aba470d3e4b",
+								"text": "سَيَّارَاتْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "36bdbf4b187fe4d7",
+							"text": "Now you try. A student who's a woman is",
+							"lang": "en"
+						},
+						{
+							"clip": "afbdde0703e112eb",
+							"text": "طَالِبَةْ",
+							"lang": "ar"
+						},
+						{
+							"clip": "b2c32c52e5238434",
+							"text": "So how would you say several of them?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "طالبات",
+						"arabicTashkeel": "طَالِبَاتْ",
+						"transliteration": "ṭālibāt",
+						"english": "students (women)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "طالبات",
+							"arabicTashkeel": "طَالِبَاتْ",
+							"transliteration": "ṭālibāt",
+							"english": "students (women)"
+						},
+						"accept": [
+							"طالبات",
+							"الطالبات"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "3db5cea03b6e3d7b",
+							"text": "طَالِبَاتْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0baaa59eb72874b2",
+							"text": "طَالِبَاتْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0707ef36d5c89d5b",
+							"text": "It means: students, women.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "d371e9d92831ba28",
+								"text": "Give it a long A, and a T.",
+								"lang": "en"
+							},
+							{
+								"clip": "0baaa59eb72874b2",
+								"text": "طَالِبَاتْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Exactly two",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "1d78127908a07254",
+							"text": "Here's something English doesn't have at all. A special ending that means exactly two. Two books.",
+							"lang": "en"
+						},
+						{
+							"clip": "8fa0088c521fe06f",
+							"text": "كِتَابَانْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كتابان",
+						"arabicTashkeel": "كِتَابَانْ",
+						"transliteration": "kitābān",
+						"english": "two books"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "efea24ad44921cae",
+							"text": "There's no separate word for two. It's all in the ending.",
+							"lang": "en"
+						},
+						{
+							"clip": "d617e66e7647d1c9",
+							"text": "كِتَابَانْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كتابان",
+						"arabicTashkeel": "كِتَابَانْ",
+						"transliteration": "kitābān",
+						"english": "two books"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كتابان",
+							"arabicTashkeel": "كِتَابَانْ",
+							"transliteration": "kitābān",
+							"english": "two books"
+						},
+						"accept": [
+							"كتابان",
+							"كتابين",
+							"2 كتاب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "8fa0088c521fe06f",
+							"text": "كِتَابَانْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d617e66e7647d1c9",
+							"text": "كِتَابَانْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "30247cd1a66b1b50",
+							"text": "It means: two books.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "7954d339c7639483",
+								"text": "Book, and then a long A with an N.",
+								"lang": "en"
+							},
+							{
+								"clip": "d617e66e7647d1c9",
+								"text": "كِتَابَانْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e535347dfd502538",
+							"text": "Two cars.",
+							"lang": "en"
+						},
+						{
+							"clip": "651c72f272da19d7",
+							"text": "سَيَّارَتَانْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "سيارتان",
+						"arabicTashkeel": "سَيَّارَتَانْ",
+						"transliteration": "sayyāratān",
+						"english": "two cars"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "سيارتان",
+							"arabicTashkeel": "سَيَّارَتَانْ",
+							"transliteration": "sayyāratān",
+							"english": "two cars"
+						},
+						"accept": [
+							"سيارتان",
+							"سيارتين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "651c72f272da19d7",
+							"text": "سَيَّارَتَانْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1076b590a15870ee",
+							"text": "سَيَّارَتَانْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cd5c76bcded502b2",
+							"text": "It means: two cars.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "65bf0e985567c0db",
+								"text": "Car, with a T, and then the ending for two.",
+								"lang": "en"
+							},
+							{
+								"clip": "1076b590a15870ee",
+								"text": "سَيَّارَتَانْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "de6cb28c8db08188",
+							"text": "You have two books in your bag. Say, I have two books.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عندي كتابان",
+						"arabicTashkeel": "عِنْدِي كِتَابَانْ",
+						"transliteration": "ʿindī kitābān",
+						"english": "I have two books"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عندي كتابان",
+							"arabicTashkeel": "عِنْدِي كِتَابَانْ",
+							"transliteration": "ʿindī kitābān",
+							"english": "I have two books"
+						},
+						"accept": [
+							"عندي كتابان",
+							"لدي كتابان",
+							"عندي كتابين",
+							"كتابان"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "6df72b4e852f69e4",
+							"text": "عِنْدِي كِتَابَانْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f5721829eec48e49",
+							"text": "عِنْدِي كِتَابَانْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0875e0c76159312b",
+							"text": "It means: I have two books.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "51b595c8078441fc",
+								"text": "عِنْدِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "8fa0088c521fe06f",
+								"text": "كِتَابَانْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c99bf758ca68196e",
+								"text": "I have, two books.",
+								"lang": "en"
+							},
+							{
+								"clip": "f5721829eec48e49",
+								"text": "عِنْدِي كِتَابَانْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "How many?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "b2df47610aa99110",
+							"text": "To ask how many, use the word from how much is this. Here's the twist. After it, Arabic uses just one. So you ask, how many book?",
+							"lang": "en"
+						},
+						{
+							"clip": "ad63541c16121a25",
+							"text": "كَمْ كِتَابًا؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كم كتابا؟",
+						"arabicTashkeel": "كَمْ كِتَابًا؟",
+						"transliteration": "kam kitāban?",
+						"english": "how many books?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كم كتابا؟",
+							"arabicTashkeel": "كَمْ كِتَابًا؟",
+							"transliteration": "kam kitāban?",
+							"english": "how many books?"
+						},
+						"accept": [
+							"كم كتابا؟",
+							"كم كتاب",
+							"كم كتابا عندك",
+							"كم كتابا هنا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ad63541c16121a25",
+							"text": "كَمْ كِتَابًا؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a6a4999fc204f465",
+							"text": "كَمْ كِتَابًا؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b729e19f72d3f765",
+							"text": "It means: how many books?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7272bf43fbfbf8d2",
+								"text": "كَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "94917005204f5be5",
+								"text": "كِتَابًا؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "03a93d8d4c793340",
+								"text": "How many, then book, with an N sound at the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "a6a4999fc204f465",
+								"text": "كَمْ كِتَابًا؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "76bcbfe6622691bc",
+							"text": "But from three to ten, you use the plural again. Five books.",
+							"lang": "en"
+						},
+						{
+							"clip": "7c3c654897663358",
+							"text": "خَمْسَةُ كُتُبْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خمسة كتب",
+						"arabicTashkeel": "خَمْسَةُ كُتُبْ",
+						"transliteration": "khamsatu kutub",
+						"english": "five books"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خمسة كتب",
+							"arabicTashkeel": "خَمْسَةُ كُتُبْ",
+							"transliteration": "khamsatu kutub",
+							"english": "five books"
+						},
+						"accept": [
+							"خمسة كتب",
+							"5 كتب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7c3c654897663358",
+							"text": "خَمْسَةُ كُتُبْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c795a0f94fd9a94d",
+							"text": "خَمْسَةُ كُتُبْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "44828f280317167d",
+							"text": "It means: five books.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "956c8faa2905bb3c",
+								"text": "خَمْسَةُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "628daab100691da9",
+								"text": "كُتُبْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "0d5c80e53187e99a",
+								"text": "Five, linked with a T, then books.",
+								"lang": "en"
+							},
+							{
+								"clip": "c795a0f94fd9a94d",
+								"text": "خَمْسَةُ كُتُبْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e854a422ab08aa78",
+							"text": "Put it together. I have five books.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عندي خمسة كتب",
+						"arabicTashkeel": "عِنْدِي خَمْسَةُ كُتُبْ",
+						"transliteration": "ʿindī khamsatu kutub",
+						"english": "I have five books"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عندي خمسة كتب",
+							"arabicTashkeel": "عِنْدِي خَمْسَةُ كُتُبْ",
+							"transliteration": "ʿindī khamsatu kutub",
+							"english": "I have five books"
+						},
+						"accept": [
+							"عندي خمسة كتب",
+							"لدي خمسة كتب",
+							"عندي 5 كتب",
+							"خمسة كتب"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "58fa3197c64eeadb",
+							"text": "عِنْدِي خَمْسَةُ كُتُبْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "39657b5355e29c50",
+							"text": "عِنْدِي خَمْسَةُ كُتُبْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2cdcf479afe62f35",
+							"text": "It means: I have five books.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "51b595c8078441fc",
+								"text": "عِنْدِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "956c8faa2905bb3c",
+								"text": "خَمْسَةُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "628daab100691da9",
+								"text": "كُتُبْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7ed7e280304cb0b7",
+								"text": "I have, five, books.",
+								"lang": "en"
+							},
+							{
+								"clip": "39657b5355e29c50",
+								"text": "عِنْدِي خَمْسَةُ كُتُبْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Counting with Karim",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "9f6776fd56e112b1",
+							"text": "It's the first week of term, and Karim has to count everything in the school library. You offer to help. He looks at your pile.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "42d1cb48aa9b6645",
+							"text": "كَمْ كِتَابًا؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Karim",
+					"phrase": {
+						"arabic": "كم كتابا؟",
+						"arabicTashkeel": "كَمْ كِتَابًا؟",
+						"transliteration": "kam kitāban?",
+						"english": "how many books?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2a17cbd7787d76ff",
+							"text": "What does he want to know, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كم كتابا؟",
+						"arabicTashkeel": "كَمْ كِتَابًا؟",
+						"transliteration": "kam kitāban?",
+						"english": "how many books?"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "كم كتابا؟",
+							"arabicTashkeel": "كَمْ كِتَابًا؟",
+							"transliteration": "kam kitāban?",
+							"english": "how many books?"
+						},
+						"accept": [
+							"how many books",
+							"how many book",
+							"the number of books",
+							"how many books i have",
+							"how many books do you have"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ad63541c16121a25",
+							"text": "كَمْ كِتَابًا؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a6a4999fc204f465",
+							"text": "كَمْ كِتَابًا؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b729e19f72d3f765",
+							"text": "It means: how many books?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c4e97c485266f3ca",
+							"text": "You have five. Tell him.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عندي خمسة كتب",
+						"arabicTashkeel": "عِنْدِي خَمْسَةُ كُتُبْ",
+						"transliteration": "ʿindī khamsatu kutub",
+						"english": "I have five books"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عندي خمسة كتب",
+							"arabicTashkeel": "عِنْدِي خَمْسَةُ كُتُبْ",
+							"transliteration": "ʿindī khamsatu kutub",
+							"english": "I have five books"
+						},
+						"accept": [
+							"عندي خمسة كتب",
+							"لدي خمسة كتب",
+							"عندي 5 كتب",
+							"خمسة كتب"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "58fa3197c64eeadb",
+							"text": "عِنْدِي خَمْسَةُ كُتُبْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "39657b5355e29c50",
+							"text": "عِنْدِي خَمْسَةُ كُتُبْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2cdcf479afe62f35",
+							"text": "It means: I have five books.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "51b595c8078441fc",
+								"text": "عِنْدِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "956c8faa2905bb3c",
+								"text": "خَمْسَةُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "628daab100691da9",
+								"text": "كُتُبْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7ed7e280304cb0b7",
+								"text": "I have, five, books.",
+								"lang": "en"
+							},
+							{
+								"clip": "39657b5355e29c50",
+								"text": "عِنْدِي خَمْسَةُ كُتُبْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f45bc4e039cef85c",
+							"text": "Next, he needs chairs for the students. Ask him how many students are in the classroom. Listen first.",
+							"lang": "en"
+						},
+						{
+							"clip": "6f8b0a46123998c3",
+							"text": "كَمْ طَالِبًا فِي الصَّفْ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كم طالبا في الصف؟",
+						"arabicTashkeel": "كَمْ طَالِبًا فِي الصَّفْ؟",
+						"transliteration": "kam ṭāliban fi ṣ-ṣaff?",
+						"english": "how many students are in the classroom?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كم طالبا في الصف؟",
+							"arabicTashkeel": "كَمْ طَالِبًا فِي الصَّفْ؟",
+							"transliteration": "kam ṭāliban fi ṣ-ṣaff?",
+							"english": "how many students are in the classroom?"
+						},
+						"accept": [
+							"كم طالبا في الصف؟",
+							"كم طالب في الصف",
+							"كم طالبا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6f8b0a46123998c3",
+							"text": "كَمْ طَالِبًا فِي الصَّفْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ebc6e74a4c53ad7d",
+							"text": "كَمْ طَالِبًا فِي الصَّفْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "bac3b0f5c5ca291e",
+							"text": "It means: how many students are in the classroom?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7272bf43fbfbf8d2",
+								"text": "كَمْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "ce723ea05e0806f1",
+								"text": "طَالِبًا",
+								"lang": "ar"
+							},
+							{
+								"clip": "107b346d3b5164ec",
+								"text": "فِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "b51af81d404de508",
+								"text": "الصَّفْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a8ffb655201024f8",
+								"text": "How many, student, in the classroom.",
+								"lang": "en"
+							},
+							{
+								"clip": "ebc6e74a4c53ad7d",
+								"text": "كَمْ طَالِبًا فِي الصَّفْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0f3eb0b09e1e21ab",
+							"text": "عَشَرَةُ طُلَّابْ",
+							"lang": "ar"
+						}
+					],
+					"who": "Karim",
+					"phrase": {
+						"arabic": "عشرة طلاب",
+						"arabicTashkeel": "عَشَرَةُ طُلَّابْ",
+						"transliteration": "ʿasharatu ṭullāb",
+						"english": "ten students"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "14551c76fc6df1cd",
+							"text": "How many students, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عشرة طلاب",
+						"arabicTashkeel": "عَشَرَةُ طُلَّابْ",
+						"transliteration": "ʿasharatu ṭullāb",
+						"english": "ten students"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "عشرة طلاب",
+							"arabicTashkeel": "عَشَرَةُ طُلَّابْ",
+							"transliteration": "ʿasharatu ṭullāb",
+							"english": "ten students"
+						},
+						"accept": [
+							"ten",
+							"10",
+							"ten students",
+							"10 students"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9af273a08241404c",
+							"text": "عَشَرَةُ طُلَّابْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bdfde7d238b6023d",
+							"text": "عَشَرَةُ طُلَّابْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ef9c53eba98007f4",
+							"text": "It means: ten students.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3d1ec77ccbb50580",
+							"text": "The phone rings, and someone asks if the classroom is free. It isn't. Say, there are students in the classroom.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "في الصف طلاب",
+						"arabicTashkeel": "فِي الصَّفِّ طُلَّابْ",
+						"transliteration": "fi ṣ-ṣaffi ṭullāb",
+						"english": "there are students in the classroom"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "في الصف طلاب",
+							"arabicTashkeel": "فِي الصَّفِّ طُلَّابْ",
+							"transliteration": "fi ṣ-ṣaffi ṭullāb",
+							"english": "there are students in the classroom"
+						},
+						"accept": [
+							"في الصف طلاب",
+							"هناك طلاب في الصف",
+							"الطلاب في الصف",
+							"في الصف عشرة طلاب"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "499ea6535ca3d1bf",
+							"text": "فِي الصَّفِّ طُلَّابْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0c184114be0ef0e4",
+							"text": "فِي الصَّفِّ طُلَّابْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4cf5d7870018d91f",
+							"text": "It means: there are students in the classroom.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "107b346d3b5164ec",
+								"text": "فِي",
+								"lang": "ar"
+							},
+							{
+								"clip": "8348769da4d8d261",
+								"text": "الصَّفِّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "20fcb1bd320164a9",
+								"text": "طُلَّابْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e66cfdb33e6a5a62",
+								"text": "In, the classroom, students.",
+								"lang": "en"
+							},
+							{
+								"clip": "0c184114be0ef0e4",
+								"text": "فِي الصَّفِّ طُلَّابْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your conversation with Karim",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "a4dcbe9ffbf0694e",
+							"text": "There's still a lot to count, so stay and help Karim a little longer. You can count anything you like.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "9f2586e13dd3d609",
+							"text": "You have three goals. Ask how many books there are, say how many you have, and say there are students in the classroom. If you get stuck, just say \"help\".",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "The school library in Amman. Karim is counting books, pens and chairs for the new term and the student is helping him. Karim speaks natural spoken Fusha: short, simple sentences, no dialect, and no case endings at the end of a phrase.",
+				"studentRole": "a student helping in the library",
+				"otherRole": "Karim, who is counting things for the new term",
+				"partner": "Karim",
+				"partnerGender": "m",
+				"goalEnglish": "Ask how many of something there are, say how many books you have, and say that there are students in the classroom.",
+				"missions": [
+					{
+						"text": "Ask how many books",
+						"phrase": {
+							"arabic": "كم كتابا؟",
+							"arabicTashkeel": "كَمْ كِتَابًا؟",
+							"transliteration": "kam kitāban?",
+							"english": "how many books?"
+						},
+						"hint": {
+							"clip": "ad63541c16121a25",
+							"text": "كَمْ كِتَابًا؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say how many you have",
+						"phrase": {
+							"arabic": "عندي خمسة كتب",
+							"arabicTashkeel": "عِنْدِي خَمْسَةُ كُتُبْ",
+							"transliteration": "ʿindī khamsatu kutub",
+							"english": "I have five books"
+						},
+						"hint": {
+							"clip": "58fa3197c64eeadb",
+							"text": "عِنْدِي خَمْسَةُ كُتُبْ",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say there are students in the classroom",
+						"phrase": {
+							"arabic": "في الصف طلاب",
+							"arabicTashkeel": "فِي الصَّفِّ طُلَّابْ",
+							"transliteration": "fi ṣ-ṣaffi ṭullāb",
+							"english": "there are students in the classroom"
+						},
+						"hint": {
+							"clip": "499ea6535ca3d1bf",
+							"text": "فِي الصَّفِّ طُلَّابْ",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

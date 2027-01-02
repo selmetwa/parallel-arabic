@@ -1,0 +1,103 @@
+# base-b1-u04 Travel and Booking Tickets (B1), guided.
+@partner Clerk | m
+@roleplayer Clerk | m
+
+@phrase hajz | حَجْزْ | ḥajz | a reservation | الحجز
+@phrase tayaran | رِحْلَةُ طَيَرَانْ | riḥlatu ṭayarān | a flight | رحلة جوية ; رحلة الطيران
+@phrase dhahab-awda | ذَهَابٌ وَعَوْدَةْ | dhahābun wa-ʿawda | round trip | ذهاب وإياب ; ذهابا وعودة ; ذهابا وإيابا
+@phrase ittijah | اِتِّجَاهٌ وَاحِدْ | ittijāhun wāḥid | one way | ذهاب فقط ; باتجاه واحد
+@phrase siyahiyya | الدَّرَجَةُ السِّيَاحِيَّةْ | ad-darajatu s-siyāḥiyya | economy class | درجة سياحية ; السياحية
+@phrase bawwaba | بَوَّابَةْ | bawwāba | a gate | البوابة ; بوابة الصعود
+@phrase yumkinuni | هَلْ يُمْكِنُنِي حَجْزُ تَذْكِرَةْ؟ | hal yumkinunī ḥajzu tadhkira? | can I book a ticket? | هل يمكن حجز تذكرة ; هل أستطيع حجز تذكرة ; أريد حجز تذكرة ; هل يمكنني أن أحجز تذكرة
+@phrase urid-tadhkira | أُرِيدُ تَذْكِرَةً إِلَى تُونِسْ | urīdu tadhkiratan ilā Tūnis | I want a ticket to Tunis | أريد تذكرة إلى تونس من فضلك ; تذكرة إلى تونس ; أريد حجز تذكرة إلى تونس ; أريد أن أحجز تذكرة إلى تونس
+@phrase mata-tuqli | مَتَى تُقْلِعُ الطَّائِرَةْ؟ | matā tuqliʿu ṭ-ṭāʾira? | when does the plane take off? | متى تغادر الطائرة ; متى الرحلة ; متى موعد الطائرة
+@phrase mata-tasil | مَتَى تَصِلُ الطَّائِرَةْ؟ | matā taṣilu ṭ-ṭāʾira? | when does the plane arrive? | متى الوصول ; متى نصل ; متى تصل
+@phrase kam-siir | كَمْ سِعْرُ التَّذْكِرَةْ؟ | kam siʿru t-tadhkira? | how much is the ticket? | بكم التذكرة ; ما سعر التذكرة
+@phrase nafidha | أُرِيدُ مَقْعَدًا قُرْبَ النَّافِذَةْ | urīdu maqʿadan qurba n-nāfidha | I want a seat near the window | أريد مقعد بجانب النافذة ; مقعد بجانب النافذة ; أريد مقعدا بجانب النافذة ; أريد مقعدا عند النافذة
+@phrase ayna-bawwaba | أَيْنَ الْبَوَّابَةُ رَقْمُ تِسْعَةْ؟ | ayna l-bawwābatu raqmu tisʿa? | where's gate number nine? | أين بوابة رقم تسعة ; أين البوابة رقم 9 ; أين البوابة 9 ; أين البوابة
+@phrase dhahab-am-awda | ذَهَابٌ فَقَطْ، أَمْ ذَهَابٌ وَعَوْدَةْ؟ | dhahābun faqaṭ, am dhahābun wa-ʿawda? | one way only, or round trip?
+@phrase ila-ayna | إِلَى أَيْنَ تُرِيدُ السَّفَرْ؟ | ilā ayna turīdu s-safar? | where do you want to travel? (to a man)
+@phrase thulatha-ten | يَوْمَ الثُّلَاثَاءِ، فِي الْعَاشِرَةِ صَبَاحًا | yawma th-thulāthāʾi, fi l-ʿāshirati ṣabāḥan | on Tuesday, at ten in the morning
+@phrase jawaz | جَوَازُ السَّفَرْ، مِنْ فَضْلِكْ | jawāzu s-safar, min faḍlik | your passport, please
+@phrase two-saat | نَصِلُ بَعْدَ خَمْسِ سَاعَاتْ | naṣilu baʿda khamsi sāʿāt | we arrive after five hours
+
+@section At the counter
+T: Karim has gone home to Tunis for the summer, and he's told you to come and visit. So today, you're buying a plane ticket. A flight is, a trip of flying. {tayaran}
+YOU: tayaran
+HELP: Trip, with a T, and then flying. {tayaran:slow}
+T: A reservation. {hajz}
+YOU: hajz
+HELP: One beat, with the breathy H, a J, and a Z. {hajz:slow}
+T: Can I book a ticket? {yumkinuni}
+T: It begins with, is it possible for me. {yumkinuni:slow}
+YOU: yumkinuni
+HELP: Is it possible for me, booking, a ticket. {yumkinuni:slow}
+T: Or go straight to the point. I want a ticket to Tunis. {urid-tadhkira}
+YOU: urid-tadhkira
+HELP: I want, a ticket, to, Tunis. {urid-tadhkira:slow}
+
+@section There and back
+T: Round trip. Word for word, going and returning. {dhahab-awda}
+YOU: dhahab-awda
+HELP: Going, and, returning. {dhahab-awda:slow}
+T: One way is, one direction. {ittijah}
+YOU: ittijah
+HELP: Direction, with a strong T, and then one. {ittijah:slow}
+T: And unless you've won some money, economy class. {siyahiyya}
+T: It means the tourist class. {siyahiyya:slow}
+YOU: siyahiyya
+HELP: The class, and then tourist, with the breathy H. {siyahiyya:slow}
+
+@section When does it leave?
+T: Planes have their own verb for leaving the ground. When does the plane take off? {mata-tuqli}
+YOU: mata-tuqli
+HELP: When, it takes off, the plane. {mata-tuqli:slow}
+T: To ask when it arrives, you'll use a verb you know from, how do I get to. {mata-tasil}
+YOU: mata-tasil
+HELP: When, it arrives, the plane. {mata-tasil:slow}
+T: And how much is the ticket? You've asked the price of other things in just this way.
+YOU: kam-siir recall
+HELP: How much, the price of, the ticket. {kam-siir:slow}
+
+@section A good seat
+T: I want a seat near the window. {nafidha}
+YOU: nafidha
+HELP: I want, a seat, near, the window. {nafidha:slow}
+T: A gate. It's a big relative of the word for door. {bawwaba}
+YOU: bawwaba
+HELP: Three beats, with a strong W. {bawwaba:slow}
+T: So how would you ask where gate number nine is?
+YOU: ayna-bawwaba recall
+HELP: Where, the gate, number, nine. {ayna-bawwaba:slow}
+
+@section The last ticket
+T: You're at the ticket counter, with your bag on your shoulder. The clerk looks up from his screen.
+M: {ila-ayna}
+T: Tell him you want a ticket to Tunis.
+YOU: urid-tadhkira recall
+HELP: I want, a ticket, to, Tunis. {urid-tadhkira:slow}
+M: {dhahab-am-awda}
+T: What are the two choices, in English?
+ENG: dhahab-am-awda | one way or round trip ; one way only or round trip ; round trip or one way ; one way and round trip ; single or return ; one-way or round-trip ; one way or return
+T: You do want to come back. Tell him.
+YOU: dhahab-awda recall
+HELP: Going, and, returning. {dhahab-awda:slow}
+T: Now ask when the plane takes off.
+YOU: mata-tuqli recall
+HELP: When, it takes off, the plane. {mata-tuqli:slow}
+M: {thulatha-ten}
+T: Which day, and what time, in English?
+ENG: thulatha-ten | tuesday at ten ; tuesday at ten in the morning ; tuesday at 10 ; tuesday ten in the morning ; tuesday at 10 am ; on tuesday at ten in the morning ; tuesday at ten am ; tuesday 10 am
+T: Perfect. And you'd love to see the sea from above. Ask for a seat near the window.
+YOU: nafidha recall
+HELP: I want, a seat, near, the window. {nafidha:slow}
+M: {jawaz}
+T: What does he need from you, in English?
+ENG: jawaz | passport ; my passport ; the passport ; your passport ; a passport
+
+@section Your conversation with the clerk
+T: The visit was such a success that you're booking another one. Fly anywhere you like this time.
+T: You have three goals. Say you want to book a ticket, say if it's round trip or one way, and ask when the plane takes off. If you get stuck, just say "help".
+@mission urid-tadhkira | Say you want a ticket
+@mission dhahab-awda | Say if it's round trip or one way
+@mission mata-tuqli | Ask when the plane takes off

@@ -1,0 +1,1441 @@
+{
+	"topicId": "base-a2-u19",
+	"dialect": "fusha",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "How often?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c77fd522b6cb0ba6",
+							"text": "Today's words are small, but they tell people who you really are. What do you always do, and what would you never do? Always.",
+							"lang": "en"
+						},
+						{
+							"clip": "308750309b601d7e",
+							"text": "دَائِمًا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "دائما",
+						"arabicTashkeel": "دَائِمًا",
+						"transliteration": "dāʾiman",
+						"english": "always"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "دائما",
+							"arabicTashkeel": "دَائِمًا",
+							"transliteration": "dāʾiman",
+							"english": "always"
+						},
+						"accept": [
+							"دائما"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "308750309b601d7e",
+							"text": "دَائِمًا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5d129d8944e756f3",
+							"text": "دَائِمًا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1359fb0288ca551e",
+							"text": "It means: always.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "5b83f45fd7949746",
+								"text": "A long A, a catch, and an N at the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "5d129d8944e756f3",
+								"text": "دَائِمًا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b4db4f7762f02cbc",
+							"text": "Sometimes.",
+							"lang": "en"
+						},
+						{
+							"clip": "be541dbeefd8e1b5",
+							"text": "أَحْيَانًا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أحيانا",
+						"arabicTashkeel": "أَحْيَانًا",
+						"transliteration": "aḥyānan",
+						"english": "sometimes"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أحيانا",
+							"arabicTashkeel": "أَحْيَانًا",
+							"transliteration": "aḥyānan",
+							"english": "sometimes"
+						},
+						"accept": [
+							"أحيانا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "be541dbeefd8e1b5",
+							"text": "أَحْيَانًا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8f722fdfa12f0052",
+							"text": "أَحْيَانًا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "47b8cc028dd69c09",
+							"text": "It means: sometimes.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "9a3bae83706af915",
+								"text": "Three beats, with the breathy H near the start.",
+								"lang": "en"
+							},
+							{
+								"clip": "8f722fdfa12f0052",
+								"text": "أَحْيَانًا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "96af0516c4744b93",
+							"text": "And never.",
+							"lang": "en"
+						},
+						{
+							"clip": "bbf219c3055600fa",
+							"text": "أَبَدًا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أبدا",
+						"arabicTashkeel": "أَبَدًا",
+						"transliteration": "abadan",
+						"english": "never"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أبدا",
+							"arabicTashkeel": "أَبَدًا",
+							"transliteration": "abadan",
+							"english": "never"
+						},
+						"accept": [
+							"أبدا",
+							"ابدا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "bbf219c3055600fa",
+							"text": "أَبَدًا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b0827cc0f21470f7",
+							"text": "أَبَدًا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3d80f0548c271196",
+							"text": "It means: never.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "af28e4ecbc2aacb6",
+								"text": "Three short beats, ending in an N.",
+								"lang": "en"
+							},
+							{
+								"clip": "b0827cc0f21470f7",
+								"text": "أَبَدًا",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Always and sometimes",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "cb012e7f9080c62c",
+							"text": "These words are free to move around. I always drink coffee.",
+							"lang": "en"
+						},
+						{
+							"clip": "e09742e739b37bca",
+							"text": "أَشْرَبُ الْقَهْوَةَ دَائِمًا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أشرب القهوة دائما",
+						"arabicTashkeel": "أَشْرَبُ الْقَهْوَةَ دَائِمًا",
+						"transliteration": "ashrabu l-qahwata dāʾiman",
+						"english": "I always drink coffee"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أشرب القهوة دائما",
+							"arabicTashkeel": "أَشْرَبُ الْقَهْوَةَ دَائِمًا",
+							"transliteration": "ashrabu l-qahwata dāʾiman",
+							"english": "I always drink coffee"
+						},
+						"accept": [
+							"أشرب القهوة دائما",
+							"دائما أشرب القهوة",
+							"أنا أشرب القهوة دائما"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e09742e739b37bca",
+							"text": "أَشْرَبُ الْقَهْوَةَ دَائِمًا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5167942c6dd1b0ff",
+							"text": "أَشْرَبُ الْقَهْوَةَ دَائِمًا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6801c697da68a94e",
+							"text": "It means: I always drink coffee.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "16eb075f014d3bf4",
+								"text": "أَشْرَبُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "4d69a02cabe4f957",
+								"text": "الْقَهْوَةَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "308750309b601d7e",
+								"text": "دَائِمًا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c4fd5098579a248d",
+								"text": "I drink, coffee, always.",
+								"lang": "en"
+							},
+							{
+								"clip": "5167942c6dd1b0ff",
+								"text": "أَشْرَبُ الْقَهْوَةَ دَائِمًا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5739de56166303d5",
+							"text": "Sometimes I read at night.",
+							"lang": "en"
+						},
+						{
+							"clip": "a44bd3409859a51e",
+							"text": "أَقْرَأُ لَيْلًا أَحْيَانًا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أقرأ ليلا أحيانا",
+						"arabicTashkeel": "أَقْرَأُ لَيْلًا أَحْيَانًا",
+						"transliteration": "aqraʾu laylan aḥyānan",
+						"english": "sometimes I read at night"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أقرأ ليلا أحيانا",
+							"arabicTashkeel": "أَقْرَأُ لَيْلًا أَحْيَانًا",
+							"transliteration": "aqraʾu laylan aḥyānan",
+							"english": "sometimes I read at night"
+						},
+						"accept": [
+							"أقرأ ليلا أحيانا",
+							"أحيانا أقرأ ليلا",
+							"أحيانا أقرأ في الليل",
+							"أقرأ أحيانا ليلا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a44bd3409859a51e",
+							"text": "أَقْرَأُ لَيْلًا أَحْيَانًا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6ca85e8bfc67f5d2",
+							"text": "أَقْرَأُ لَيْلًا أَحْيَانًا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "22d004c9d301e92d",
+							"text": "It means: sometimes I read at night.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f3f9864114a32c7d",
+								"text": "أَقْرَأُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "c456165635844e40",
+								"text": "لَيْلًا",
+								"lang": "ar"
+							},
+							{
+								"clip": "be541dbeefd8e1b5",
+								"text": "أَحْيَانًا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "771ca59c8fee769a",
+								"text": "I read, at night, sometimes.",
+								"lang": "en"
+							},
+							{
+								"clip": "6ca85e8bfc67f5d2",
+								"text": "أَقْرَأُ لَيْلًا أَحْيَانًا",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Never",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "6b0c79f656cb03dc",
+							"text": "For never, Arabic uses two pieces, no at the beginning and never at the end. I never watch TV.",
+							"lang": "en"
+						},
+						{
+							"clip": "803ffba6b7f93379",
+							"text": "لَا أُشَاهِدُ التِّلْفَازَ أَبَدًا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "لا أشاهد التلفاز أبدا",
+						"arabicTashkeel": "لَا أُشَاهِدُ التِّلْفَازَ أَبَدًا",
+						"transliteration": "lā ushāhidu t-tilfāza abadan",
+						"english": "I never watch TV"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لا أشاهد التلفاز أبدا",
+							"arabicTashkeel": "لَا أُشَاهِدُ التِّلْفَازَ أَبَدًا",
+							"transliteration": "lā ushāhidu t-tilfāza abadan",
+							"english": "I never watch TV"
+						},
+						"accept": [
+							"لا أشاهد التلفاز أبدا",
+							"لا أشاهد التلفاز",
+							"أبدا لا أشاهد التلفاز",
+							"أنا لا أشاهد التلفاز أبدا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "803ffba6b7f93379",
+							"text": "لَا أُشَاهِدُ التِّلْفَازَ أَبَدًا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b2fc53c1dbfbabf2",
+							"text": "لَا أُشَاهِدُ التِّلْفَازَ أَبَدًا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cd735853a0c8f0fb",
+							"text": "It means: I never watch TV.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e9afd4ceaed054d7",
+								"text": "لَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "a73ceebc4e9a4543",
+								"text": "أُشَاهِدُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "a370d0fdcd784761",
+								"text": "التِّلْفَازَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "bbf219c3055600fa",
+								"text": "أَبَدًا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "4b1d3c655533c718",
+								"text": "No, I watch, TV, never.",
+								"lang": "en"
+							},
+							{
+								"clip": "b2fc53c1dbfbabf2",
+								"text": "لَا أُشَاهِدُ التِّلْفَازَ أَبَدًا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f1fcde34ba960db6",
+							"text": "Now make one. Say that you never eat meat.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "لا آكل اللحم أبدا",
+						"arabicTashkeel": "لَا آكُلُ اللَّحْمَ أَبَدًا",
+						"transliteration": "lā ākulu l-laḥma abadan",
+						"english": "I never eat meat"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لا آكل اللحم أبدا",
+							"arabicTashkeel": "لَا آكُلُ اللَّحْمَ أَبَدًا",
+							"transliteration": "lā ākulu l-laḥma abadan",
+							"english": "I never eat meat"
+						},
+						"accept": [
+							"لا آكل اللحم أبدا",
+							"لا آكل اللحم",
+							"أنا لا آكل اللحم أبدا",
+							"أبدا لا آكل اللحم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "992bd1a90eb4d372",
+							"text": "لَا آكُلُ اللَّحْمَ أَبَدًا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "22a61651d8cc11e8",
+							"text": "لَا آكُلُ اللَّحْمَ أَبَدًا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ca12f93cace11be7",
+							"text": "It means: I never eat meat.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e9afd4ceaed054d7",
+								"text": "لَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "d733f785b73fc587",
+								"text": "آكُلُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "95d2117510d3e77e",
+								"text": "اللَّحْمَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "bbf219c3055600fa",
+								"text": "أَبَدًا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a3dde0b0dc31cb1c",
+								"text": "No, I eat, meat, never.",
+								"lang": "en"
+							},
+							{
+								"clip": "22a61651d8cc11e8",
+								"text": "لَا آكُلُ اللَّحْمَ أَبَدًا",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Before and after",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "e594f9277d15c43c",
+							"text": "Before work.",
+							"lang": "en"
+						},
+						{
+							"clip": "53d6a08c06367af2",
+							"text": "قَبْلَ الْعَمَلْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قبل العمل",
+						"arabicTashkeel": "قَبْلَ الْعَمَلْ",
+						"transliteration": "qabla l-ʿamal",
+						"english": "before work"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قبل العمل",
+							"arabicTashkeel": "قَبْلَ الْعَمَلْ",
+							"transliteration": "qabla l-ʿamal",
+							"english": "before work"
+						},
+						"accept": [
+							"قبل العمل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "53d6a08c06367af2",
+							"text": "قَبْلَ الْعَمَلْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ccd6c6c19c4356dc",
+							"text": "قَبْلَ الْعَمَلْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9ed694b540f23b59",
+							"text": "It means: before work.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "6e3507213b6f5f00",
+								"text": "قَبْلَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "77ba8da43b174b5a",
+								"text": "الْعَمَلْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "fd11e758fd7ff3c3",
+								"text": "Before starts with the deep K.",
+								"lang": "en"
+							},
+							{
+								"clip": "ccd6c6c19c4356dc",
+								"text": "قَبْلَ الْعَمَلْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f94ff7eb441165a1",
+							"text": "After work.",
+							"lang": "en"
+						},
+						{
+							"clip": "fea9949c014695cd",
+							"text": "بَعْدَ الْعَمَلْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بعد العمل",
+						"arabicTashkeel": "بَعْدَ الْعَمَلْ",
+						"transliteration": "baʿda l-ʿamal",
+						"english": "after work"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بعد العمل",
+							"arabicTashkeel": "بَعْدَ الْعَمَلْ",
+							"transliteration": "baʿda l-ʿamal",
+							"english": "after work"
+						},
+						"accept": [
+							"بعد العمل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "fea9949c014695cd",
+							"text": "بَعْدَ الْعَمَلْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "32d112f544de4595",
+							"text": "بَعْدَ الْعَمَلْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8f13aad858a76f4c",
+							"text": "It means: after work.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "804d88da56e22923",
+								"text": "بَعْدَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "77ba8da43b174b5a",
+								"text": "الْعَمَلْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c7f2088f2e0d51a4",
+								"text": "After has the deep throat sound in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "32d112f544de4595",
+								"text": "بَعْدَ الْعَمَلْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "884403361a654766",
+							"text": "So how would you say after class?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بعد الدرس",
+						"arabicTashkeel": "بَعْدَ الدَّرْسْ",
+						"transliteration": "baʿda d-dars",
+						"english": "after class"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بعد الدرس",
+							"arabicTashkeel": "بَعْدَ الدَّرْسْ",
+							"transliteration": "baʿda d-dars",
+							"english": "after class"
+						},
+						"accept": [
+							"بعد الدرس"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "de93416c16105a08",
+							"text": "بَعْدَ الدَّرْسْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5e8c20280cac56ba",
+							"text": "بَعْدَ الدَّرْسْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6f0486915e856c21",
+							"text": "It means: after class.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "804d88da56e22923",
+								"text": "بَعْدَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "d2919b2953a4d70c",
+								"text": "الدَّرْسْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1d4ba6b9f63cd94d",
+								"text": "After, and then the lesson.",
+								"lang": "en"
+							},
+							{
+								"clip": "5e8c20280cac56ba",
+								"text": "بَعْدَ الدَّرْسْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c69fa39fc69fd9dc",
+							"text": "And at noon.",
+							"lang": "en"
+						},
+						{
+							"clip": "7d4669f8785d1c02",
+							"text": "ظُهْرًا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ظهرا",
+						"arabicTashkeel": "ظُهْرًا",
+						"transliteration": "ẓuhran",
+						"english": "at noon"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ظهرا",
+							"arabicTashkeel": "ظُهْرًا",
+							"transliteration": "ẓuhran",
+							"english": "at noon"
+						},
+						"accept": [
+							"ظهرا",
+							"ظهرا",
+							"في الظهر"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7d4669f8785d1c02",
+							"text": "ظُهْرًا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8694782f51f8dcfc",
+							"text": "ظُهْرًا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "62c5aba0f0ec7b8e",
+							"text": "It means: at noon.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "2ed3bae1dd34acb2",
+								"text": "The heavy TH sound, a soft H, and an N at the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "8694782f51f8dcfc",
+								"text": "ظُهْرًا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2b16da36a1034ecf",
+							"text": "Put it into a sentence. After work, I cook.",
+							"lang": "en"
+						},
+						{
+							"clip": "1d5c834d69c7dad1",
+							"text": "بَعْدَ الْعَمَلِ أَطْبُخْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بعد العمل أطبخ",
+						"arabicTashkeel": "بَعْدَ الْعَمَلِ أَطْبُخْ",
+						"transliteration": "baʿda l-ʿamali aṭbukh",
+						"english": "after work, I cook"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بعد العمل أطبخ",
+							"arabicTashkeel": "بَعْدَ الْعَمَلِ أَطْبُخْ",
+							"transliteration": "baʿda l-ʿamali aṭbukh",
+							"english": "after work, I cook"
+						},
+						"accept": [
+							"بعد العمل أطبخ",
+							"أطبخ بعد العمل",
+							"بعد العمل أنا أطبخ"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1d5c834d69c7dad1",
+							"text": "بَعْدَ الْعَمَلِ أَطْبُخْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d7c22487204eef05",
+							"text": "بَعْدَ الْعَمَلِ أَطْبُخْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b381fc49884378d2",
+							"text": "It means: after work, I cook.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "804d88da56e22923",
+								"text": "بَعْدَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "f497f553fa706630",
+								"text": "الْعَمَلِ",
+								"lang": "ar"
+							},
+							{
+								"clip": "b0fb83539c113644",
+								"text": "أَطْبُخْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b682966b3c184c92",
+								"text": "After, work, I cook.",
+								"lang": "en"
+							},
+							{
+								"clip": "d7c22487204eef05",
+								"text": "بَعْدَ الْعَمَلِ أَطْبُخْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "How well do you know each other?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "b2c30a864421dd91",
+							"text": "Layla has a theory that you can understand anyone with four questions. She begins with the mornings.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "cf02dccfa62ce1ab",
+							"text": "مَاذَا تَشْرَبُ صَبَاحًا؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Layla",
+					"phrase": {
+						"arabic": "ماذا تشرب صباحا؟",
+						"arabicTashkeel": "مَاذَا تَشْرَبُ صَبَاحًا؟",
+						"transliteration": "mādhā tashrabu ṣabāḥan?",
+						"english": "what do you drink in the morning? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0f8d50afca0e43e8",
+							"text": "What's her question, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ماذا تشرب صباحا؟",
+						"arabicTashkeel": "مَاذَا تَشْرَبُ صَبَاحًا؟",
+						"transliteration": "mādhā tashrabu ṣabāḥan?",
+						"english": "what do you drink in the morning? (to a man)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "ماذا تشرب صباحا؟",
+							"arabicTashkeel": "مَاذَا تَشْرَبُ صَبَاحًا؟",
+							"transliteration": "mādhā tashrabu ṣabāḥan?",
+							"english": "what do you drink in the morning? (to a man)"
+						},
+						"accept": [
+							"what do you drink in the morning",
+							"what i drink in the morning",
+							"what do i drink in the morning",
+							"what do you drink",
+							"what i drink"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1ed59f92d027e2a4",
+							"text": "مَاذَا تَشْرَبُ صَبَاحًا؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c91b083c078c4176",
+							"text": "مَاذَا تَشْرَبُ صَبَاحًا؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f24b0efdd6409afe",
+							"text": "It means: what do you drink in the morning, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "54f402e61f544ffd",
+							"text": "Tell her you always drink coffee.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أشرب القهوة دائما",
+						"arabicTashkeel": "أَشْرَبُ الْقَهْوَةَ دَائِمًا",
+						"transliteration": "ashrabu l-qahwata dāʾiman",
+						"english": "I always drink coffee"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أشرب القهوة دائما",
+							"arabicTashkeel": "أَشْرَبُ الْقَهْوَةَ دَائِمًا",
+							"transliteration": "ashrabu l-qahwata dāʾiman",
+							"english": "I always drink coffee"
+						},
+						"accept": [
+							"أشرب القهوة دائما",
+							"دائما أشرب القهوة",
+							"أنا أشرب القهوة دائما"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "e09742e739b37bca",
+							"text": "أَشْرَبُ الْقَهْوَةَ دَائِمًا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5167942c6dd1b0ff",
+							"text": "أَشْرَبُ الْقَهْوَةَ دَائِمًا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6801c697da68a94e",
+							"text": "It means: I always drink coffee.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "16eb075f014d3bf4",
+								"text": "أَشْرَبُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "4d69a02cabe4f957",
+								"text": "الْقَهْوَةَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "308750309b601d7e",
+								"text": "دَائِمًا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c4fd5098579a248d",
+								"text": "I drink, coffee, always.",
+								"lang": "en"
+							},
+							{
+								"clip": "5167942c6dd1b0ff",
+								"text": "أَشْرَبُ الْقَهْوَةَ دَائِمًا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ef13faee9d0f31b7",
+							"text": "هَلْ تُمَارِسُ الرِّيَاضَةْ؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Layla",
+					"phrase": {
+						"arabic": "هل تمارس الرياضة؟",
+						"arabicTashkeel": "هَلْ تُمَارِسُ الرِّيَاضَةْ؟",
+						"transliteration": "hal tumārisu r-riyāḍa?",
+						"english": "do you exercise? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ba031c65d960a935",
+							"text": "She's asking if you exercise. Say, sometimes, in the morning.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أحيانا، صباحا",
+						"arabicTashkeel": "أَحْيَانًا، صَبَاحًا",
+						"transliteration": "aḥyānan, ṣabāḥan",
+						"english": "sometimes, in the morning"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أحيانا، صباحا",
+							"arabicTashkeel": "أَحْيَانًا، صَبَاحًا",
+							"transliteration": "aḥyānan, ṣabāḥan",
+							"english": "sometimes, in the morning"
+						},
+						"accept": [
+							"أحيانا، صباحا",
+							"أحيانا في الصباح",
+							"أحيانا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "687f720b950fe203",
+							"text": "أَحْيَانًا، صَبَاحًا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e42e50fdb439dd25",
+							"text": "أَحْيَانًا، صَبَاحًا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "93c9080d4c4f8ff1",
+							"text": "It means: sometimes, in the morning.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "fce3801b8afe9212",
+								"text": "أَحْيَانًا،",
+								"lang": "ar"
+							},
+							{
+								"clip": "2a1e1506811e7916",
+								"text": "صَبَاحًا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "9fba0901d035dbda",
+								"text": "Sometimes, and then in the morning.",
+								"lang": "en"
+							},
+							{
+								"clip": "e42e50fdb439dd25",
+								"text": "أَحْيَانًا، صَبَاحًا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ed35192a501302d6",
+							"text": "She looks doubtful. Tell her that, at least, you never watch TV.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "لا أشاهد التلفاز أبدا",
+						"arabicTashkeel": "لَا أُشَاهِدُ التِّلْفَازَ أَبَدًا",
+						"transliteration": "lā ushāhidu t-tilfāza abadan",
+						"english": "I never watch TV"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لا أشاهد التلفاز أبدا",
+							"arabicTashkeel": "لَا أُشَاهِدُ التِّلْفَازَ أَبَدًا",
+							"transliteration": "lā ushāhidu t-tilfāza abadan",
+							"english": "I never watch TV"
+						},
+						"accept": [
+							"لا أشاهد التلفاز أبدا",
+							"لا أشاهد التلفاز",
+							"أبدا لا أشاهد التلفاز",
+							"أنا لا أشاهد التلفاز أبدا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "803ffba6b7f93379",
+							"text": "لَا أُشَاهِدُ التِّلْفَازَ أَبَدًا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b2fc53c1dbfbabf2",
+							"text": "لَا أُشَاهِدُ التِّلْفَازَ أَبَدًا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cd735853a0c8f0fb",
+							"text": "It means: I never watch TV.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e9afd4ceaed054d7",
+								"text": "لَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "a73ceebc4e9a4543",
+								"text": "أُشَاهِدُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "a370d0fdcd784761",
+								"text": "التِّلْفَازَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "bbf219c3055600fa",
+								"text": "أَبَدًا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "4b1d3c655533c718",
+								"text": "No, I watch, TV, never.",
+								"lang": "en"
+							},
+							{
+								"clip": "b2fc53c1dbfbabf2",
+								"text": "لَا أُشَاهِدُ التِّلْفَازَ أَبَدًا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b0b356ce001d6499",
+							"text": "Now you ask one. What does she do in the evening?",
+							"lang": "en"
+						},
+						{
+							"clip": "932456ca6a065eb3",
+							"text": "مَاذَا تَفْعَلِينَ مَسَاءً؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ماذا تفعلين مساء؟",
+						"arabicTashkeel": "مَاذَا تَفْعَلِينَ مَسَاءً؟",
+						"transliteration": "mādhā tafʿalīna masāʾan?",
+						"english": "what do you do in the evening? (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ماذا تفعلين مساء؟",
+							"arabicTashkeel": "مَاذَا تَفْعَلِينَ مَسَاءً؟",
+							"transliteration": "mādhā tafʿalīna masāʾan?",
+							"english": "what do you do in the evening? (to a woman)"
+						},
+						"accept": [
+							"ماذا تفعلين مساء؟",
+							"ماذا تفعلين في المساء",
+							"ماذا تفعل مساء",
+							"وماذا تفعلين مساء"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "932456ca6a065eb3",
+							"text": "مَاذَا تَفْعَلِينَ مَسَاءً؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d895c2b842f0e009",
+							"text": "مَاذَا تَفْعَلِينَ مَسَاءً؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "75389b7c2596fef0",
+							"text": "It means: what do you do in the evening, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8650eeb6d90346f1",
+								"text": "مَاذَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "53109f6cdeb31140",
+								"text": "تَفْعَلِينَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "043eac3f9f4647ce",
+								"text": "مَسَاءً؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b594f266338de5f5",
+								"text": "What, you do, in the evening.",
+								"lang": "en"
+							},
+							{
+								"clip": "d895c2b842f0e009",
+								"text": "مَاذَا تَفْعَلِينَ مَسَاءً؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "314137a80bc720fb",
+							"text": "بَعْدَ الْعَشَاءِ أَمْشِي مَعَ أُمِّي",
+							"lang": "ar"
+						}
+					],
+					"who": "Layla",
+					"phrase": {
+						"arabic": "بعد العشاء أمشي مع أمي",
+						"arabicTashkeel": "بَعْدَ الْعَشَاءِ أَمْشِي مَعَ أُمِّي",
+						"transliteration": "baʿda l-ʿashāʾi amshī maʿa ummī",
+						"english": "after dinner, I walk with my mother"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e386e845271c76c5",
+							"text": "Who does she walk with after dinner, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بعد العشاء أمشي مع أمي",
+						"arabicTashkeel": "بَعْدَ الْعَشَاءِ أَمْشِي مَعَ أُمِّي",
+						"transliteration": "baʿda l-ʿashāʾi amshī maʿa ummī",
+						"english": "after dinner, I walk with my mother"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "بعد العشاء أمشي مع أمي",
+							"arabicTashkeel": "بَعْدَ الْعَشَاءِ أَمْشِي مَعَ أُمِّي",
+							"transliteration": "baʿda l-ʿashāʾi amshī maʿa ummī",
+							"english": "after dinner, I walk with my mother"
+						},
+						"accept": [
+							"her mother",
+							"with her mother",
+							"my mother",
+							"her mom",
+							"mother",
+							"with my mother"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4714d6dad9e3b5fd",
+							"text": "بَعْدَ الْعَشَاءِ أَمْشِي مَعَ أُمِّي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b6500c7ddcae6a60",
+							"text": "بَعْدَ الْعَشَاءِ أَمْشِي مَعَ أُمِّي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "766ef1386051f3bd",
+							"text": "It means: after dinner, I walk with my mother.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8dec7c05c9becd23",
+							"text": "Four questions, and she's right. You do know each other a little better.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your conversation with Layla",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "6b4e3514c8cefe01",
+							"text": "Now it's your turn to test her theory. Talk about your habits, and be honest.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "ae0848510c069af6",
+							"text": "You have three goals. Say something you always do, say something you never do, and ask what she does in the evening. If you get stuck, just say \"help\".",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "Layla and the student talk about their habits: what they always do, sometimes do and never do, in the morning and at night. Layla speaks natural spoken Fusha: short, simple sentences, no dialect, and no case endings at the end of a phrase.",
+				"studentRole": "a friend talking about habits",
+				"otherRole": "Layla, a classmate from Amman",
+				"partner": "Layla",
+				"partnerGender": "f",
+				"goalEnglish": "Say something you always do, say something you never do, and ask Layla what she does in the evening.",
+				"missions": [
+					{
+						"text": "Say something you always do",
+						"phrase": {
+							"arabic": "أشرب القهوة دائما",
+							"arabicTashkeel": "أَشْرَبُ الْقَهْوَةَ دَائِمًا",
+							"transliteration": "ashrabu l-qahwata dāʾiman",
+							"english": "I always drink coffee"
+						},
+						"hint": {
+							"clip": "e09742e739b37bca",
+							"text": "أَشْرَبُ الْقَهْوَةَ دَائِمًا",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say something you never do",
+						"phrase": {
+							"arabic": "لا أشاهد التلفاز أبدا",
+							"arabicTashkeel": "لَا أُشَاهِدُ التِّلْفَازَ أَبَدًا",
+							"transliteration": "lā ushāhidu t-tilfāza abadan",
+							"english": "I never watch TV"
+						},
+						"hint": {
+							"clip": "803ffba6b7f93379",
+							"text": "لَا أُشَاهِدُ التِّلْفَازَ أَبَدًا",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask what she does in the evening",
+						"phrase": {
+							"arabic": "ماذا تفعلين مساء؟",
+							"arabicTashkeel": "مَاذَا تَفْعَلِينَ مَسَاءً؟",
+							"transliteration": "mādhā tafʿalīna masāʾan?",
+							"english": "what do you do in the evening? (to a woman)"
+						},
+						"hint": {
+							"clip": "932456ca6a065eb3",
+							"text": "مَاذَا تَفْعَلِينَ مَسَاءً؟",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

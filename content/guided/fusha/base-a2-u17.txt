@@ -1,0 +1,100 @@
+# base-a2-u17 At the Restaurant (A2), guided.
+@partner Waiter | m
+@roleplayer Waiter | m
+
+@phrase min-fadlik | مِنْ فَضْلِكْ | min faḍlik | please | لو سمحت
+@phrase tawila-two | طَاوِلَةٌ لِشَخْصَيْنْ، مِنْ فَضْلِكْ | ṭāwilatun li-shakhṣayn, min faḍlik | a table for two, please | طاولة لشخصين ; أريد طاولة لشخصين ; طاولة لاثنين ; أريد طاولة لشخصين من فضلك
+@phrase qaima | قَائِمَةُ الطَّعَامْ، مِنْ فَضْلِكْ | qāʾimatu ṭ-ṭaʿām, min faḍlik | the menu, please | قائمة الطعام ; أريد قائمة الطعام ; المنيو من فضلك ; أريد قائمة الطعام من فضلك ; القائمة من فضلك
+@phrase hal-hisa | هَلْ لَدَيْكُمْ حَسَاءْ؟ | hal ladaykum ḥasāʾ? | do you have soup? | هل عندكم حساء ; هل لديكم شوربة ; هل عندكم شوربة ; لديكم حساء
+@phrase hal-salata | هَلْ لَدَيْكُمْ سَلَطَةْ؟ | hal ladaykum salaṭa? | do you have salad? | هل عندكم سلطة ; لديكم سلطة
+@phrase sa-akhudh | سَآخُذُ السَّمَكْ | sa-ākhudhu s-samak | I'll have the fish | أريد السمك ; سآخذ سمك ; سآخذ السمك من فضلك ; آخذ السمك
+@phrase sa-akhudh-dajaj | سَآخُذُ الدَّجَاجْ | sa-ākhudhu d-dajāj | I'll have the chicken | أريد الدجاج ; سآخذ دجاج ; آخذ الدجاج ; سآخذ الدجاج من فضلك
+@phrase asir | عَصِيرُ بُرْتُقَالْ | ʿaṣīru burtuqāl | orange juice | عصير البرتقال ; أريد عصير برتقال ; عصير برتقال من فضلك
+@phrase bidun | قَهْوَةٌ بِدُونِ سُكَّرْ | qahwatun bi-dūni sukkar | coffee without sugar | قهوة بلا سكر ; قهوة من دون سكر ; أريد قهوة بدون سكر ; قهوة سادة
+@phrase ladhidh | السَّمَكُ لَذِيذْ | as-samaku ladhīdh | the fish is delicious | السمك لذيذ جدا ; سمك لذيذ ; لذيذ
+@phrase hisab | الْحِسَابْ، مِنْ فَضْلِكْ | al-ḥisāb, min faḍlik | the check, please | الحساب ; الفاتورة من فضلك ; أريد الحساب ; أريد الحساب من فضلك ; الحساب لو سمحت
+@phrase kam-shakhs | كَمْ شَخْصًا؟ | kam shakhṣan? | how many people?
+@phrase madha-tashrab | وَمَاذَا تَشْرَبْ؟ | wa-mādhā tashrab? | and to drink? (to a man)
+@phrase naam-hasa | نَعَمْ، حَسَاءُ الْعَدَسْ | naʿam, ḥasāʾu l-ʿadas | yes, lentil soup
+@phrase hal-ajabak | هَلْ أَعْجَبَكَ الطَّعَامْ؟ | hal aʿjabaka ṭ-ṭaʿām? | did you like the food? (to a man)
+
+@section A table for two
+T: Tonight we're going out. You've ordered lunch at a tiny family place, but this is a real restaurant, with candles. When you walk in, say {tawila-two}
+T: For two people is one word, thanks to that special ending for two. {tawila-two:slow}
+YOU: tawila-two
+HELP: A table, for two people, please. {tawila-two:slow}
+T: Then ask for the menu. It's the list of food. {qaima}
+YOU: qaima
+HELP: List, with a T, the food, please. {qaima:slow}
+
+@section What do you have?
+T: Formal Arabic has another way to say have, and you'll hear it in restaurants and hotels. Do you have soup? {hal-hisa}
+YOU: hal-hisa
+HELP: The question word, you all have, soup. {hal-hisa:slow}
+T: Now ask if they have salad.
+YOU: hal-salata recall
+HELP: The start is the same, and the last word is salad. {hal-salata:slow}
+
+@section I'll have
+T: When you've made up your mind, say, I'll have the fish. {sa-akhudh}
+T: The S at the very front is what makes it the future. That's all it takes, one little sound. {sa-akhudh:slow}
+YOU: sa-akhudh
+HELP: I will take, and then the fish. {sa-akhudh:slow}
+T: Your friend would rather have chicken. Order it.
+YOU: sa-akhudh-dajaj recall
+HELP: I will take, and then the chicken. {sa-akhudh-dajaj:slow}
+
+@section Something to drink
+T: Orange juice. {asir}
+YOU: asir
+HELP: Juice, and then orange. {asir:slow}
+T: And for later, coffee without sugar. {bidun}
+T: The word for sugar traveled from Arabic into half the languages of Europe. {bidun:slow}
+YOU: bidun
+HELP: Coffee, without, sugar. {bidun:slow}
+
+@section The end of the meal
+T: Say something nice about the food. The fish is delicious.
+YOU: ladhidh recall
+HELP: The fish, and then delicious. {ladhidh:slow}
+T: And when you're ready to leave, ask for the check. {hisab}
+YOU: hisab
+HELP: The check, please. It has the breathy H near the start. {hisab:slow}
+T: If you're with Arab friends, be quick. Everyone at the table will fight to pay.
+
+@section Dinner by candlelight
+T: You and a friend are standing at the door of the restaurant. A waiter comes over.
+M: {kam-shakhs}
+T: What does he want to know, in English?
+ENG: kam-shakhs | how many people ; how many ; how many persons ; how many of us ; number of people ; how many people are we
+T: Ask for a table for two, please.
+YOU: tawila-two recall
+HELP: A table, for two people, please. {tawila-two:slow}
+T: He seats you by the window. It's cold outside, so ask if they have soup.
+YOU: hal-hisa recall
+HELP: The question word, you all have, soup. {hal-hisa:slow}
+M: {naam-hasa}
+T: Lentil soup, perfect for winter. Now order the fish.
+YOU: sa-akhudh recall
+HELP: I will take, the fish. {sa-akhudh:slow}
+M: {madha-tashrab}
+T: Ask for orange juice.
+YOU: asir recall
+HELP: Juice, orange. {asir:slow}
+T: An hour goes by, and the plates are empty.
+M: {hal-ajabak}
+T: What does he ask, in English?
+ENG: hal-ajabak | did you like the food ; did i like the food ; if i liked the food ; how was the food ; did you like it ; if i liked it ; was the food good
+T: Tell him the fish is delicious.
+YOU: ladhidh recall
+HELP: The fish, delicious. {ladhidh:slow}
+T: Now, quickly, before your friend does it. Ask for the check.
+YOU: hisab recall
+HELP: The check, please. {hisab:slow}
+
+@section Your conversation with the waiter
+T: It was so good that you're back on your own. Order whatever you feel like tonight.
+T: You have three goals. Ask for the menu, order something, and ask for the check. If you get stuck, just say "help".
+@mission qaima | Ask for the menu
+@mission sa-akhudh | Order something
+@mission hisab | Ask for the check

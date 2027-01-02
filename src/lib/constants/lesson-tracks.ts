@@ -7,7 +7,7 @@ import { GUIDED_OPEN, guidedEnabledFor } from '$lib/constants/feature-flags';
  */
 export const SPEAK_PREFIX = 'speak:';
 
-/** Dialects with written speaking-track units uploaded. Darija's, Iraqi's and Khaleeji's are voice-led only: see GUIDED_LESSONS. */
+/** Dialects with written speaking-track units uploaded. Fusha's, Darija's, Iraqi's and Khaleeji's are voice-led only: see GUIDED_LESSONS. */
 export const SPEAKING_DIALECTS = ['egyptian-arabic', 'levantine'];
 
 export const supportsSpeaking = (dialect: string | null | undefined) =>
@@ -30,7 +30,10 @@ export const GUIDED_LESSONS: Record<string, { count: number; first: Partial<Reco
 		count: 79,
 		first: { A1: 'base-a1-u02', A2: 'base-a2-u01', B1: 'base-b1-u01', B2: 'base-b2-u01' }
 	},
-
+	fusha: {
+		count: 79,
+		first: { A1: 'base-a1-u02', A2: 'base-a2-u01', B1: 'base-b1-u01', B2: 'base-b2-u01' }
+	},
 	darija: {
 		count: 79,
 		first: { A1: 'base-a1-u02', A2: 'base-a2-u01', B1: 'base-b1-u01', B2: 'base-b2-u01' }

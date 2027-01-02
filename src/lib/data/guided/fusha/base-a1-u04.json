@@ -1,0 +1,1781 @@
+{
+	"topicId": "base-a1-u04",
+	"dialect": "fusha",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "This",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "f8d87c3c0b8cda69",
+							"text": "Today you'll learn to point at things and say what they are. It's the fastest way to pick up new words, because you can always ask, what's this?",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "0777298e9e6392a9",
+							"text": "Here's the word for this.",
+							"lang": "en"
+						},
+						{
+							"clip": "5529655e387efcba",
+							"text": "هَذَا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هذا",
+						"arabicTashkeel": "هَذَا",
+						"transliteration": "hādhā",
+						"english": "this (for a he-word)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b06e229d1f1e5e86",
+							"text": "The sound in the middle is the TH in the English word this, not the one in think.",
+							"lang": "en"
+						},
+						{
+							"clip": "ce5223d12c4d1b74",
+							"text": "هَذَا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هذا",
+						"arabicTashkeel": "هَذَا",
+						"transliteration": "hādhā",
+						"english": "this (for a he-word)"
+					},
+					"note": {
+						"letter": "ذ",
+						"text": "Like the th in \"this\""
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هذا",
+							"arabicTashkeel": "هَذَا",
+							"transliteration": "hādhā",
+							"english": "this (for a he-word)"
+						},
+						"accept": [
+							"هذا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5529655e387efcba",
+							"text": "هَذَا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ce5223d12c4d1b74",
+							"text": "هَذَا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d51de66b35181bc8",
+							"text": "It means: this, for a he-word.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "4cb573353383aebe",
+								"text": "Two long vowels, with the TH of this in between.",
+								"lang": "en"
+							},
+							{
+								"clip": "ce5223d12c4d1b74",
+								"text": "هَذَا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b3ac861752c17de2",
+							"text": "A book, in Arabic, is a he. So, this is a book.",
+							"lang": "en"
+						},
+						{
+							"clip": "7f9d88c9734d9a21",
+							"text": "هَذَا كِتَابْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هذا كتاب",
+						"arabicTashkeel": "هَذَا كِتَابْ",
+						"transliteration": "hādhā kitāb",
+						"english": "this is a book"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هذا كتاب",
+							"arabicTashkeel": "هَذَا كِتَابْ",
+							"transliteration": "hādhā kitāb",
+							"english": "this is a book"
+						},
+						"accept": [
+							"هذا كتاب",
+							"كتاب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7f9d88c9734d9a21",
+							"text": "هَذَا كِتَابْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d6e550509a59084f",
+							"text": "هَذَا كِتَابْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9f2b40c5e11857a4",
+							"text": "It means: this is a book.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "5529655e387efcba",
+								"text": "هَذَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "80b033dc77f80256",
+								"text": "كِتَابْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "4cedb93a8109ac90",
+								"text": "This, then book. The end of book has a long vowel.",
+								"lang": "en"
+							},
+							{
+								"clip": "d6e550509a59084f",
+								"text": "هَذَا كِتَابْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f2da5df45ec1f834",
+							"text": "A car is a she. You can usually tell, because the word ends in a short A. So the word for this has to change.",
+							"lang": "en"
+						},
+						{
+							"clip": "56efbaf432985463",
+							"text": "هَذِهِ سَيَّارَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هذه سيارة",
+						"arabicTashkeel": "هَذِهِ سَيَّارَةْ",
+						"transliteration": "hādhihi sayyāra",
+						"english": "this is a car"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5c447f4fc06c9165",
+							"text": "Here's that word by itself.",
+							"lang": "en"
+						},
+						{
+							"clip": "af1bf06aa17f7055",
+							"text": "هَذِهِ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هذه",
+						"arabicTashkeel": "هَذِهِ",
+						"transliteration": "hādhihi",
+						"english": "this (for a she-word)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هذه",
+							"arabicTashkeel": "هَذِهِ",
+							"transliteration": "hādhihi",
+							"english": "this (for a she-word)"
+						},
+						"accept": [
+							"هذه",
+							"هذي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3175ab3a609bbf9d",
+							"text": "هَذِهِ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "af1bf06aa17f7055",
+							"text": "هَذِهِ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3537c804e0391d3d",
+							"text": "It means: this, for a she-word.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "e3642408a6042490",
+								"text": "It starts the same way, and ends in two short E sounds.",
+								"lang": "en"
+							},
+							{
+								"clip": "af1bf06aa17f7055",
+								"text": "هَذِهِ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [],
+					"phrase": {
+						"arabic": "هذه سيارة",
+						"arabicTashkeel": "هَذِهِ سَيَّارَةْ",
+						"transliteration": "hādhihi sayyāra",
+						"english": "this is a car"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هذه سيارة",
+							"arabicTashkeel": "هَذِهِ سَيَّارَةْ",
+							"transliteration": "hādhihi sayyāra",
+							"english": "this is a car"
+						},
+						"accept": [
+							"هذه سيارة",
+							"سيارة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "56efbaf432985463",
+							"text": "هَذِهِ سَيَّارَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ffb62d09af88d029",
+							"text": "هَذِهِ سَيَّارَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9e4a23e76bc40b41",
+							"text": "It means: this is a car.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3175ab3a609bbf9d",
+								"text": "هَذِهِ",
+								"lang": "ar"
+							},
+							{
+								"clip": "60a4339500040176",
+								"text": "سَيَّارَةْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "70ae0a7575cb1148",
+								"text": "This, then car, with a strong Y in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "ffb62d09af88d029",
+								"text": "هَذِهِ سَيَّارَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "What's this?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "145bc4ddaca7b1c2",
+							"text": "Now the question that will teach you hundreds of words. What's this?",
+							"lang": "en"
+						},
+						{
+							"clip": "b08a37dd76828d66",
+							"text": "مَا هَذَا؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما هذا؟",
+						"arabicTashkeel": "مَا هَذَا؟",
+						"transliteration": "mā hādhā?",
+						"english": "what's this?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما هذا؟",
+							"arabicTashkeel": "مَا هَذَا؟",
+							"transliteration": "mā hādhā?",
+							"english": "what's this?"
+						},
+						"accept": [
+							"ما هذا؟",
+							"ما هذه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b08a37dd76828d66",
+							"text": "مَا هَذَا؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "47811254fca50b4b",
+							"text": "مَا هَذَا؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "769e2c37d522c1e3",
+							"text": "It means: what's this?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d606be0133716347",
+								"text": "مَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "1cf037c25ca67bc9",
+								"text": "هَذَا؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "10c113e019e521c1",
+								"text": "A long ma, then this.",
+								"lang": "en"
+							},
+							{
+								"clip": "47811254fca50b4b",
+								"text": "مَا هَذَا؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4f32bc0a205fca80",
+							"text": "Karim is holding something behind his back. Ask him what it is.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ما هذا؟",
+						"arabicTashkeel": "مَا هَذَا؟",
+						"transliteration": "mā hādhā?",
+						"english": "what's this?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما هذا؟",
+							"arabicTashkeel": "مَا هَذَا؟",
+							"transliteration": "mā hādhā?",
+							"english": "what's this?"
+						},
+						"accept": [
+							"ما هذا؟",
+							"ما هذه"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b08a37dd76828d66",
+							"text": "مَا هَذَا؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "47811254fca50b4b",
+							"text": "مَا هَذَا؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "769e2c37d522c1e3",
+							"text": "It means: what's this?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d606be0133716347",
+								"text": "مَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "1cf037c25ca67bc9",
+								"text": "هَذَا؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "cc50000df9038acc",
+								"text": "What, this.",
+								"lang": "en"
+							},
+							{
+								"clip": "47811254fca50b4b",
+								"text": "مَا هَذَا؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b8c30cf17895efaf",
+							"text": "هَذَا كِتَابْ",
+							"lang": "ar"
+						}
+					],
+					"who": "Karim",
+					"phrase": {
+						"arabic": "هذا كتاب",
+						"arabicTashkeel": "هَذَا كِتَابْ",
+						"transliteration": "hādhā kitāb",
+						"english": "this is a book"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f850da3f78d8ef68",
+							"text": "What was he hiding, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "هذا كتاب",
+						"arabicTashkeel": "هَذَا كِتَابْ",
+						"transliteration": "hādhā kitāb",
+						"english": "this is a book"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "هذا كتاب",
+							"arabicTashkeel": "هَذَا كِتَابْ",
+							"transliteration": "hādhā kitāb",
+							"english": "this is a book"
+						},
+						"accept": [
+							"book",
+							"a book",
+							"this is a book",
+							"it's a book"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7f9d88c9734d9a21",
+							"text": "هَذَا كِتَابْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d6e550509a59084f",
+							"text": "هَذَا كِتَابْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9f2b40c5e11857a4",
+							"text": "It means: this is a book.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d32f7d1f96d8c504",
+							"text": "For a person, you need who instead of what. Who's this?",
+							"lang": "en"
+						},
+						{
+							"clip": "0c1171ca17715834",
+							"text": "مَنْ هَذَا؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "من هذا؟",
+						"arabicTashkeel": "مَنْ هَذَا؟",
+						"transliteration": "man hādhā?",
+						"english": "who's this?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c3e340b439e63ac6",
+							"text": "It sounds almost like the English word man, but a little shorter.",
+							"lang": "en"
+						},
+						{
+							"clip": "d29472de6289bb15",
+							"text": "مَنْ هَذَا؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "من هذا؟",
+						"arabicTashkeel": "مَنْ هَذَا؟",
+						"transliteration": "man hādhā?",
+						"english": "who's this?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "من هذا؟",
+							"arabicTashkeel": "مَنْ هَذَا؟",
+							"transliteration": "man hādhā?",
+							"english": "who's this?"
+						},
+						"accept": [
+							"من هذا؟",
+							"من هذه",
+							"من هو"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0c1171ca17715834",
+							"text": "مَنْ هَذَا؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d29472de6289bb15",
+							"text": "مَنْ هَذَا؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "06968bd9628f9bbb",
+							"text": "It means: who's this?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d17bf7b4812197dd",
+								"text": "مَنْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "1cf037c25ca67bc9",
+								"text": "هَذَا؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "58929c63bb54025f",
+								"text": "Who, this.",
+								"lang": "en"
+							},
+							{
+								"clip": "d29472de6289bb15",
+								"text": "مَنْ هَذَا؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0e4cdbcb95766eb2",
+							"text": "This is also how you introduce people. This is Karim.",
+							"lang": "en"
+						},
+						{
+							"clip": "a888e5acd6d64897",
+							"text": "هَذَا كَرِيمْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هذا كريم",
+						"arabicTashkeel": "هَذَا كَرِيمْ",
+						"transliteration": "hādhā Karīm",
+						"english": "this is Karim"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هذا كريم",
+							"arabicTashkeel": "هَذَا كَرِيمْ",
+							"transliteration": "hādhā Karīm",
+							"english": "this is Karim"
+						},
+						"accept": [
+							"هذا كريم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a888e5acd6d64897",
+							"text": "هَذَا كَرِيمْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "724c30c1ced830bf",
+							"text": "هَذَا كَرِيمْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a1c44d942f9f03f4",
+							"text": "It means: this is Karim.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "5529655e387efcba",
+								"text": "هَذَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "5372348009ddc871",
+								"text": "كَرِيمْ",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "That",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "e8576c42973b9a35",
+							"text": "For something further away, you need that. For a he-word, it's",
+							"lang": "en"
+						},
+						{
+							"clip": "38a080642dbb53fa",
+							"text": "ذَلِكَ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ذلك",
+						"arabicTashkeel": "ذَلِكَ",
+						"transliteration": "dhālika",
+						"english": "that (for a he-word)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e09bb832b5c1be4d",
+							"text": "It starts with the same TH sound.",
+							"lang": "en"
+						},
+						{
+							"clip": "d0bf98d7034ad0b3",
+							"text": "ذَلِكَ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ذلك",
+						"arabicTashkeel": "ذَلِكَ",
+						"transliteration": "dhālika",
+						"english": "that (for a he-word)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ذلك",
+							"arabicTashkeel": "ذَلِكَ",
+							"transliteration": "dhālika",
+							"english": "that (for a he-word)"
+						},
+						"accept": [
+							"ذلك",
+							"ذاك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "38a080642dbb53fa",
+							"text": "ذَلِكَ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d0bf98d7034ad0b3",
+							"text": "ذَلِكَ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a3b8b5a62f53e9d2",
+							"text": "It means: that, for a he-word.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "d752fa6974c95a3a",
+								"text": "Three beats, and the first one is long.",
+								"lang": "en"
+							},
+							{
+								"clip": "d0bf98d7034ad0b3",
+								"text": "ذَلِكَ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4607bc8ac0040315",
+							"text": "That's a man.",
+							"lang": "en"
+						},
+						{
+							"clip": "c5904cfa0e1d3d84",
+							"text": "ذَلِكَ رَجُلْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ذلك رجل",
+						"arabicTashkeel": "ذَلِكَ رَجُلْ",
+						"transliteration": "dhālika rajul",
+						"english": "that's a man"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ذلك رجل",
+							"arabicTashkeel": "ذَلِكَ رَجُلْ",
+							"transliteration": "dhālika rajul",
+							"english": "that's a man"
+						},
+						"accept": [
+							"ذلك رجل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c5904cfa0e1d3d84",
+							"text": "ذَلِكَ رَجُلْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e7403a5e5495d753",
+							"text": "ذَلِكَ رَجُلْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d630024e925b4fda",
+							"text": "It means: that's a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "38a080642dbb53fa",
+								"text": "ذَلِكَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "7f81baf841da5b70",
+								"text": "رَجُلْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c1bb4926626a0e41",
+								"text": "That, then man.",
+								"lang": "en"
+							},
+							{
+								"clip": "e7403a5e5495d753",
+								"text": "ذَلِكَ رَجُلْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "94443384d53eb5a1",
+							"text": "And for a she-word, it's",
+							"lang": "en"
+						},
+						{
+							"clip": "79df6ed3ce912701",
+							"text": "تِلْكَ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تلك",
+						"arabicTashkeel": "تِلْكَ",
+						"transliteration": "tilka",
+						"english": "that (for a she-word)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تلك",
+							"arabicTashkeel": "تِلْكَ",
+							"transliteration": "tilka",
+							"english": "that (for a she-word)"
+						},
+						"accept": [
+							"تلك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "79df6ed3ce912701",
+							"text": "تِلْكَ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "34a9e849d7c75353",
+							"text": "تِلْكَ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "192405792eb827b7",
+							"text": "It means: that, for a she-word.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "1e0e723adc75716f",
+								"text": "Two short beats.",
+								"lang": "en"
+							},
+							{
+								"clip": "34a9e849d7c75353",
+								"text": "تِلْكَ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fb4812df14ed7383",
+							"text": "That's a woman. The two words slide into each other.",
+							"lang": "en"
+						},
+						{
+							"clip": "c872c3506f0eefdf",
+							"text": "تِلْكَ امْرَأَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تلك امرأة",
+						"arabicTashkeel": "تِلْكَ امْرَأَةْ",
+						"transliteration": "tilka mraʾa",
+						"english": "that's a woman"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8286ab86d42a64c8",
+							"text": "In the middle of the word for woman, there's a tiny catch in the throat, like the break in uh-oh.",
+							"lang": "en"
+						},
+						{
+							"clip": "37611942165bfcc0",
+							"text": "تِلْكَ امْرَأَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تلك امرأة",
+						"arabicTashkeel": "تِلْكَ امْرَأَةْ",
+						"transliteration": "tilka mraʾa",
+						"english": "that's a woman"
+					},
+					"note": {
+						"letter": "ء",
+						"text": "A tiny catch in the throat, like the break in \"uh-oh\""
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تلك امرأة",
+							"arabicTashkeel": "تِلْكَ امْرَأَةْ",
+							"transliteration": "tilka mraʾa",
+							"english": "that's a woman"
+						},
+						"accept": [
+							"تلك امرأة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c872c3506f0eefdf",
+							"text": "تِلْكَ امْرَأَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "37611942165bfcc0",
+							"text": "تِلْكَ امْرَأَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5a86b27a15bc3568",
+							"text": "It means: that's a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "79df6ed3ce912701",
+								"text": "تِلْكَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "1c6c42ea161231c2",
+								"text": "امْرَأَةْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "750be7399651cbf0",
+								"text": "That, then woman, with a catch near the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "37611942165bfcc0",
+								"text": "تِلْكَ امْرَأَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e7411d47363ae746",
+							"text": "There's a car on the other side of the street. Say, that's a car.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "تلك سيارة",
+						"arabicTashkeel": "تِلْكَ سَيَّارَةْ",
+						"transliteration": "tilka sayyāra",
+						"english": "that's a car"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تلك سيارة",
+							"arabicTashkeel": "تِلْكَ سَيَّارَةْ",
+							"transliteration": "tilka sayyāra",
+							"english": "that's a car"
+						},
+						"accept": [
+							"تلك سيارة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "18c3093074b64d14",
+							"text": "تِلْكَ سَيَّارَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "34ea841c0b1b0e98",
+							"text": "تِلْكَ سَيَّارَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e77adfbba0f88a2d",
+							"text": "It means: that's a car.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "79df6ed3ce912701",
+								"text": "تِلْكَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "60a4339500040176",
+								"text": "سَيَّارَةْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "06de725937070f08",
+								"text": "A car is a she, so start with the word you used for the woman.",
+								"lang": "en"
+							},
+							{
+								"clip": "34ea841c0b1b0e98",
+								"text": "تِلْكَ سَيَّارَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "These and those",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "6b5e4c97ce5542e8",
+							"text": "For a group of people, he or she doesn't matter. These.",
+							"lang": "en"
+						},
+						{
+							"clip": "4e8c2ec534b27bf7",
+							"text": "هَؤُلَاءِ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هؤلاء",
+						"arabicTashkeel": "هَؤُلَاءِ",
+						"transliteration": "hāʾulāʾi",
+						"english": "these (people)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7f8c4131a6d4d1a3",
+							"text": "There are two of those catches in the throat. Take your time.",
+							"lang": "en"
+						},
+						{
+							"clip": "28312e715436e312",
+							"text": "هَؤُلَاءِ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هؤلاء",
+						"arabicTashkeel": "هَؤُلَاءِ",
+						"transliteration": "hāʾulāʾi",
+						"english": "these (people)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هؤلاء",
+							"arabicTashkeel": "هَؤُلَاءِ",
+							"transliteration": "hāʾulāʾi",
+							"english": "these (people)"
+						},
+						"accept": [
+							"هؤلاء"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4e8c2ec534b27bf7",
+							"text": "هَؤُلَاءِ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "28312e715436e312",
+							"text": "هَؤُلَاءِ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9515eed6cace6cbc",
+							"text": "It means: these, people.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "a789e1ebac5decf8",
+								"text": "Three parts, with a small catch between them.",
+								"lang": "en"
+							},
+							{
+								"clip": "28312e715436e312",
+								"text": "هَؤُلَاءِ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7245ddd97a92f7d1",
+							"text": "These are students.",
+							"lang": "en"
+						},
+						{
+							"clip": "138fae9556e0f79b",
+							"text": "هَؤُلَاءِ طُلَّابْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هؤلاء طلاب",
+						"arabicTashkeel": "هَؤُلَاءِ طُلَّابْ",
+						"transliteration": "hāʾulāʾi ṭullāb",
+						"english": "these are students"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هؤلاء طلاب",
+							"arabicTashkeel": "هَؤُلَاءِ طُلَّابْ",
+							"transliteration": "hāʾulāʾi ṭullāb",
+							"english": "these are students"
+						},
+						"accept": [
+							"هؤلاء طلاب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "138fae9556e0f79b",
+							"text": "هَؤُلَاءِ طُلَّابْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bd9253ad1c10cba1",
+							"text": "هَؤُلَاءِ طُلَّابْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8427cbd3c17c4958",
+							"text": "It means: these are students.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "4e8c2ec534b27bf7",
+								"text": "هَؤُلَاءِ",
+								"lang": "ar"
+							},
+							{
+								"clip": "20fcb1bd320164a9",
+								"text": "طُلَّابْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d340abeca7a2f3a6",
+								"text": "These, then students.",
+								"lang": "en"
+							},
+							{
+								"clip": "bd9253ad1c10cba1",
+								"text": "هَؤُلَاءِ طُلَّابْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a6d6dbbf7367abbf",
+							"text": "And those.",
+							"lang": "en"
+						},
+						{
+							"clip": "62c009201a60d71c",
+							"text": "أُولَئِكَ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أولئك",
+						"arabicTashkeel": "أُولَئِكَ",
+						"transliteration": "ulāʾika",
+						"english": "those (people)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أولئك",
+							"arabicTashkeel": "أُولَئِكَ",
+							"transliteration": "ulāʾika",
+							"english": "those (people)"
+						},
+						"accept": [
+							"أولئك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "62c009201a60d71c",
+							"text": "أُولَئِكَ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "822b50c24cfaebf0",
+							"text": "أُولَئِكَ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fe5a889fb3fe6a2d",
+							"text": "It means: those, people.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "416674c9a5e14a2c",
+								"text": "It starts with a short OO sound, then a long A.",
+								"lang": "en"
+							},
+							{
+								"clip": "822b50c24cfaebf0",
+								"text": "أُولَئِكَ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8fbbc130fbefcb98",
+							"text": "Those are teachers.",
+							"lang": "en"
+						},
+						{
+							"clip": "7408ae6048fbe678",
+							"text": "أُولَئِكَ مُعَلِّمُونْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أولئك معلمون",
+						"arabicTashkeel": "أُولَئِكَ مُعَلِّمُونْ",
+						"transliteration": "ulāʾika muʿallimūn",
+						"english": "those are teachers"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أولئك معلمون",
+							"arabicTashkeel": "أُولَئِكَ مُعَلِّمُونْ",
+							"transliteration": "ulāʾika muʿallimūn",
+							"english": "those are teachers"
+						},
+						"accept": [
+							"أولئك معلمون"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7408ae6048fbe678",
+							"text": "أُولَئِكَ مُعَلِّمُونْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d0f42820da081398",
+							"text": "أُولَئِكَ مُعَلِّمُونْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "08976744bc4a344d",
+							"text": "It means: those are teachers.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "62c009201a60d71c",
+								"text": "أُولَئِكَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "2031ce843ef5704e",
+								"text": "مُعَلِّمُونْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6f22e4fff39f80c4",
+								"text": "Those, then teachers.",
+								"lang": "en"
+							},
+							{
+								"clip": "d0f42820da081398",
+								"text": "أُولَئِكَ مُعَلِّمُونْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "At the window with Karim",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "bb49801be851e2ae",
+							"text": "You and Karim are at the classroom window, watching the street. He points down at something.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "e291efd3e560986c",
+							"text": "تِلْكَ سَيَّارَةْ",
+							"lang": "ar"
+						}
+					],
+					"who": "Karim",
+					"phrase": {
+						"arabic": "تلك سيارة",
+						"arabicTashkeel": "تِلْكَ سَيَّارَةْ",
+						"transliteration": "tilka sayyāra",
+						"english": "that's a car"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1e4e08760d893e46",
+							"text": "What does he see, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "تلك سيارة",
+						"arabicTashkeel": "تِلْكَ سَيَّارَةْ",
+						"transliteration": "tilka sayyāra",
+						"english": "that's a car"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "تلك سيارة",
+							"arabicTashkeel": "تِلْكَ سَيَّارَةْ",
+							"transliteration": "tilka sayyāra",
+							"english": "that's a car"
+						},
+						"accept": [
+							"car",
+							"a car",
+							"that's a car",
+							"that is a car"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "18c3093074b64d14",
+							"text": "تِلْكَ سَيَّارَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "34ea841c0b1b0e98",
+							"text": "تِلْكَ سَيَّارَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e77adfbba0f88a2d",
+							"text": "It means: that's a car.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2c5b82e7228f4ce9",
+							"text": "Behind you, the door opens and a man walks in. Ask Karim who this is.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "من هذا؟",
+						"arabicTashkeel": "مَنْ هَذَا؟",
+						"transliteration": "man hādhā?",
+						"english": "who's this?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "من هذا؟",
+							"arabicTashkeel": "مَنْ هَذَا؟",
+							"transliteration": "man hādhā?",
+							"english": "who's this?"
+						},
+						"accept": [
+							"من هذا؟",
+							"من هذه",
+							"من هو"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "0c1171ca17715834",
+							"text": "مَنْ هَذَا؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d29472de6289bb15",
+							"text": "مَنْ هَذَا؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "06968bd9628f9bbb",
+							"text": "It means: who's this?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d17bf7b4812197dd",
+								"text": "مَنْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "1cf037c25ca67bc9",
+								"text": "هَذَا؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "58929c63bb54025f",
+								"text": "Who, this.",
+								"lang": "en"
+							},
+							{
+								"clip": "d29472de6289bb15",
+								"text": "مَنْ هَذَا؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5b69836e697f17c1",
+							"text": "هَذَا مُعَلِّمْ",
+							"lang": "ar"
+						}
+					],
+					"who": "Karim",
+					"phrase": {
+						"arabic": "هذا معلم",
+						"arabicTashkeel": "هَذَا مُعَلِّمْ",
+						"transliteration": "hādhā muʿallim",
+						"english": "this is a teacher"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "588f1327cbb29217",
+							"text": "He's a teacher. Then Karim points to a group near the door.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "d211f94a6dcbe806",
+							"text": "هَؤُلَاءِ طُلَّابْ",
+							"lang": "ar"
+						}
+					],
+					"who": "Karim",
+					"phrase": {
+						"arabic": "هؤلاء طلاب",
+						"arabicTashkeel": "هَؤُلَاءِ طُلَّابْ",
+						"transliteration": "hāʾulāʾi ṭullāb",
+						"english": "these are students"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d2ef506224f538ce",
+							"text": "Now there's a strange thing on the table. Ask Karim what it is.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ما هذا؟",
+						"arabicTashkeel": "مَا هَذَا؟",
+						"transliteration": "mā hādhā?",
+						"english": "what's this?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما هذا؟",
+							"arabicTashkeel": "مَا هَذَا؟",
+							"transliteration": "mā hādhā?",
+							"english": "what's this?"
+						},
+						"accept": [
+							"ما هذا؟",
+							"ما هذه"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b08a37dd76828d66",
+							"text": "مَا هَذَا؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "47811254fca50b4b",
+							"text": "مَا هَذَا؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "769e2c37d522c1e3",
+							"text": "It means: what's this?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d606be0133716347",
+								"text": "مَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "1cf037c25ca67bc9",
+								"text": "هَذَا؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "cc50000df9038acc",
+								"text": "What, this.",
+								"lang": "en"
+							},
+							{
+								"clip": "47811254fca50b4b",
+								"text": "مَا هَذَا؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b8c30cf17895efaf",
+							"text": "هَذَا كِتَابْ",
+							"lang": "ar"
+						}
+					],
+					"who": "Karim",
+					"phrase": {
+						"arabic": "هذا كتاب",
+						"arabicTashkeel": "هَذَا كِتَابْ",
+						"transliteration": "hādhā kitāb",
+						"english": "this is a book"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c472ef9d3977918a",
+							"text": "A very old one. Point to the man across the street, and tell Karim, that's a man.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ذلك رجل",
+						"arabicTashkeel": "ذَلِكَ رَجُلْ",
+						"transliteration": "dhālika rajul",
+						"english": "that's a man"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ذلك رجل",
+							"arabicTashkeel": "ذَلِكَ رَجُلْ",
+							"transliteration": "dhālika rajul",
+							"english": "that's a man"
+						},
+						"accept": [
+							"ذلك رجل"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "c5904cfa0e1d3d84",
+							"text": "ذَلِكَ رَجُلْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e7403a5e5495d753",
+							"text": "ذَلِكَ رَجُلْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d630024e925b4fda",
+							"text": "It means: that's a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "38a080642dbb53fa",
+								"text": "ذَلِكَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "7f81baf841da5b70",
+								"text": "رَجُلْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c1bb4926626a0e41",
+								"text": "That, then man.",
+								"lang": "en"
+							},
+							{
+								"clip": "e7403a5e5495d753",
+								"text": "ذَلِكَ رَجُلْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your conversation with Karim",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "548dce7ea6b3c692",
+							"text": "Your turn to explore. You and Karim are still at the window, and there's plenty to point at.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "d8b9e9196f7dcdda",
+							"text": "You have three goals. Ask what something is, ask who someone is, and tell him that something is a car. If you get stuck, just say \"help\".",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "Karim and the student are at a classroom window in Amman. There are books on the table, people coming in, and cars in the street. They point at things and people and say what they are. Karim speaks natural spoken Fusha: short, simple sentences, no dialect, and no case endings at the end of a phrase.",
+				"studentRole": "a student who is learning new words",
+				"otherRole": "Karim, a patient classmate from Tunis",
+				"partner": "Karim",
+				"partnerGender": "m",
+				"goalEnglish": "Ask what something is, ask who someone is, and say that something is a car.",
+				"missions": [
+					{
+						"text": "Ask what something is",
+						"phrase": {
+							"arabic": "ما هذا؟",
+							"arabicTashkeel": "مَا هَذَا؟",
+							"transliteration": "mā hādhā?",
+							"english": "what's this?"
+						},
+						"hint": {
+							"clip": "b08a37dd76828d66",
+							"text": "مَا هَذَا؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask who someone is",
+						"phrase": {
+							"arabic": "من هذا؟",
+							"arabicTashkeel": "مَنْ هَذَا؟",
+							"transliteration": "man hādhā?",
+							"english": "who's this?"
+						},
+						"hint": {
+							"clip": "0c1171ca17715834",
+							"text": "مَنْ هَذَا؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say that something is a car",
+						"phrase": {
+							"arabic": "هذه سيارة",
+							"arabicTashkeel": "هَذِهِ سَيَّارَةْ",
+							"transliteration": "hādhihi sayyāra",
+							"english": "this is a car"
+						},
+						"hint": {
+							"clip": "56efbaf432985463",
+							"text": "هَذِهِ سَيَّارَةْ",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

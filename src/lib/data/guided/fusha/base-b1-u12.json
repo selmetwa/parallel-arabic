@@ -1,0 +1,1748 @@
+{
+	"topicId": "base-b1-u12",
+	"dialect": "fusha",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Machines that help",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "e33028b04f1627ff",
+							"text": "You never think about the machines in your home until one of them stops. A washing machine.",
+							"lang": "en"
+						},
+						{
+							"clip": "4fb65e817e36f76e",
+							"text": "غَسَّالَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "غسالة",
+						"arabicTashkeel": "غَسَّالَةْ",
+						"transliteration": "ghassāla",
+						"english": "a washing machine"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "16913d6112a971cc",
+							"text": "Once again, a doubled middle letter. It's a thing that washes all day.",
+							"lang": "en"
+						},
+						{
+							"clip": "799c7f62d28e6333",
+							"text": "غَسَّالَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "غسالة",
+						"arabicTashkeel": "غَسَّالَةْ",
+						"transliteration": "ghassāla",
+						"english": "a washing machine"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "غسالة",
+							"arabicTashkeel": "غَسَّالَةْ",
+							"transliteration": "ghassāla",
+							"english": "a washing machine"
+						},
+						"accept": [
+							"غسالة",
+							"الغسالة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4fb65e817e36f76e",
+							"text": "غَسَّالَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "799c7f62d28e6333",
+							"text": "غَسَّالَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d0353a821692510e",
+							"text": "It means: a washing machine.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "122df0f815796604",
+								"text": "The gentle gargle, a strong S, and a long A.",
+								"lang": "en"
+							},
+							{
+								"clip": "799c7f62d28e6333",
+								"text": "غَسَّالَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e4f1b388b7843c36",
+							"text": "The fridge was made the same way, from snow. Next, an air conditioner.",
+							"lang": "en"
+						},
+						{
+							"clip": "ecc45d6a5e321758",
+							"text": "مُكَيِّفْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مكيف",
+						"arabicTashkeel": "مُكَيِّفْ",
+						"transliteration": "mukayyif",
+						"english": "an air conditioner"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مكيف",
+							"arabicTashkeel": "مُكَيِّفْ",
+							"transliteration": "mukayyif",
+							"english": "an air conditioner"
+						},
+						"accept": [
+							"مكيف",
+							"المكيف",
+							"مكيف هواء",
+							"تكييف"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ecc45d6a5e321758",
+							"text": "مُكَيِّفْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c74a21fed588a938",
+							"text": "مُكَيِّفْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4cd25c785dd5a30e",
+							"text": "It means: an air conditioner.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "a6388de5b11badae",
+								"text": "Three beats, with a strong Y.",
+								"lang": "en"
+							},
+							{
+								"clip": "c74a21fed588a938",
+								"text": "مُكَيِّفْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3d8e48a33c2727a6",
+							"text": "And for winter, a heater.",
+							"lang": "en"
+						},
+						{
+							"clip": "30be8407c28149b0",
+							"text": "مِدْفَأَةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مدفأة",
+						"arabicTashkeel": "مِدْفَأَةْ",
+						"transliteration": "midfaʾa",
+						"english": "a heater"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مدفأة",
+							"arabicTashkeel": "مِدْفَأَةْ",
+							"transliteration": "midfaʾa",
+							"english": "a heater"
+						},
+						"accept": [
+							"مدفأة",
+							"المدفأة",
+							"دفاية"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "30be8407c28149b0",
+							"text": "مِدْفَأَةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0a50e74885fc9c03",
+							"text": "مِدْفَأَةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3758a25ff5f415ba",
+							"text": "It means: a heater.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "42b73eab52391b0c",
+								"text": "Three beats, with a catch before the last vowel.",
+								"lang": "en"
+							},
+							{
+								"clip": "0a50e74885fc9c03",
+								"text": "مِدْفَأَةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Tools with an M",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "04cda1b5f2c77779",
+							"text": "Many tools in Arabic start with an M sound, like the word for key. An iron.",
+							"lang": "en"
+						},
+						{
+							"clip": "e724b09b90c69c5e",
+							"text": "مِكْوَاةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مكواة",
+						"arabicTashkeel": "مِكْوَاةْ",
+						"transliteration": "mikwā",
+						"english": "an iron"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مكواة",
+							"arabicTashkeel": "مِكْوَاةْ",
+							"transliteration": "mikwā",
+							"english": "an iron"
+						},
+						"accept": [
+							"مكواة",
+							"المكواة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e724b09b90c69c5e",
+							"text": "مِكْوَاةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "aaf58eab58707e53",
+							"text": "مِكْوَاةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5a2854cb098ce9cc",
+							"text": "It means: an iron.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "fb37875b23560890",
+								"text": "Two beats, and the second one is long.",
+								"lang": "en"
+							},
+							{
+								"clip": "aaf58eab58707e53",
+								"text": "مِكْوَاةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3a85381a1888e4f0",
+							"text": "A lamp.",
+							"lang": "en"
+						},
+						{
+							"clip": "66769f8eaf50a368",
+							"text": "مِصْبَاحْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مصباح",
+						"arabicTashkeel": "مِصْبَاحْ",
+						"transliteration": "miṣbāḥ",
+						"english": "a lamp"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "09b1543469289908",
+							"text": "Do you hear the word for morning in it? It's the thing that brings the morning.",
+							"lang": "en"
+						},
+						{
+							"clip": "90ad72e828c3bb6d",
+							"text": "مِصْبَاحْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مصباح",
+						"arabicTashkeel": "مِصْبَاحْ",
+						"transliteration": "miṣbāḥ",
+						"english": "a lamp"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مصباح",
+							"arabicTashkeel": "مِصْبَاحْ",
+							"transliteration": "miṣbāḥ",
+							"english": "a lamp"
+						},
+						"accept": [
+							"مصباح",
+							"المصباح"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "66769f8eaf50a368",
+							"text": "مِصْبَاحْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "90ad72e828c3bb6d",
+							"text": "مِصْبَاحْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b589db3fa6806aa1",
+							"text": "It means: a lamp.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "90499139b39b8b71",
+								"text": "A heavy S, and the breathy H at the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "90ad72e828c3bb6d",
+								"text": "مِصْبَاحْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "360502b9c667b834",
+							"text": "A vacuum cleaner is an electric broom, and that's rather fun to say.",
+							"lang": "en"
+						},
+						{
+							"clip": "939f284f5ce8049a",
+							"text": "مِكْنَسَةٌ كَهْرَبَائِيَّةْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مكنسة كهربائية",
+						"arabicTashkeel": "مِكْنَسَةٌ كَهْرَبَائِيَّةْ",
+						"transliteration": "miknasatun kahrabāʾiyya",
+						"english": "a vacuum cleaner"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مكنسة كهربائية",
+							"arabicTashkeel": "مِكْنَسَةٌ كَهْرَبَائِيَّةْ",
+							"transliteration": "miknasatun kahrabāʾiyya",
+							"english": "a vacuum cleaner"
+						},
+						"accept": [
+							"مكنسة كهربائية",
+							"المكنسة الكهربائية",
+							"مكنسة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "939f284f5ce8049a",
+							"text": "مِكْنَسَةٌ كَهْرَبَائِيَّةْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "edc38a50bea62dfb",
+							"text": "مِكْنَسَةٌ كَهْرَبَائِيَّةْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "07f2a41b5a13173b",
+							"text": "It means: a vacuum cleaner.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "6353f483ac21b0f1",
+								"text": "مِكْنَسَةٌ",
+								"lang": "ar"
+							},
+							{
+								"clip": "77702b44f8122ab7",
+								"text": "كَهْرَبَائِيَّةْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "796c68784dd2d79b",
+								"text": "Broom, and then electric.",
+								"lang": "en"
+							},
+							{
+								"clip": "edc38a50bea62dfb",
+								"text": "مِكْنَسَةٌ كَهْرَبَائِيَّةْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "881ba7d91e241c11",
+							"text": "And what they all need is electricity. Long ago, this was a word for amber, which sparks when you rub it.",
+							"lang": "en"
+						},
+						{
+							"clip": "57f169e2bff492dd",
+							"text": "الْكَهْرَبَاءْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الكهرباء",
+						"arabicTashkeel": "الْكَهْرَبَاءْ",
+						"transliteration": "al-kahrabāʾ",
+						"english": "electricity"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الكهرباء",
+							"arabicTashkeel": "الْكَهْرَبَاءْ",
+							"transliteration": "al-kahrabāʾ",
+							"english": "electricity"
+						},
+						"accept": [
+							"الكهرباء",
+							"كهرباء"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "57f169e2bff492dd",
+							"text": "الْكَهْرَبَاءْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7307f84445c785fa",
+							"text": "الْكَهْرَبَاءْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d91ca7ea29e3be31",
+							"text": "It means: electricity.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "e317530748ec7a4e",
+								"text": "Three beats, with a soft H, and a long ending.",
+								"lang": "en"
+							},
+							{
+								"clip": "7307f84445c785fa",
+								"text": "الْكَهْرَبَاءْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "On and off",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "0cc23016ca129541",
+							"text": "Turn on the air conditioner.",
+							"lang": "en"
+						},
+						{
+							"clip": "2c87e1829a82d183",
+							"text": "شَغِّلِ الْمُكَيِّفْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شغل المكيف",
+						"arabicTashkeel": "شَغِّلِ الْمُكَيِّفْ",
+						"transliteration": "shaghghili l-mukayyif",
+						"english": "turn on the air conditioner (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شغل المكيف",
+							"arabicTashkeel": "شَغِّلِ الْمُكَيِّفْ",
+							"transliteration": "shaghghili l-mukayyif",
+							"english": "turn on the air conditioner (to a man)"
+						},
+						"accept": [
+							"شغل المكيف",
+							"شغل المكيف من فضلك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2c87e1829a82d183",
+							"text": "شَغِّلِ الْمُكَيِّفْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "50f67b255cfef8c9",
+							"text": "شَغِّلِ الْمُكَيِّفْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "49289a3d135c2e95",
+							"text": "It means: turn on the air conditioner, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f4f4a07f995093f5",
+								"text": "شَغِّلِ",
+								"lang": "ar"
+							},
+							{
+								"clip": "a9693666d2aa8128",
+								"text": "الْمُكَيِّفْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "26e0c303922bf833",
+								"text": "Turn on, with a strong gargle in the middle, and then the machine.",
+								"lang": "en"
+							},
+							{
+								"clip": "50f67b255cfef8c9",
+								"text": "شَغِّلِ الْمُكَيِّفْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6163af2867eec1b3",
+							"text": "Turn off the lamp.",
+							"lang": "en"
+						},
+						{
+							"clip": "9609ef51eb3d87e0",
+							"text": "أَطْفِئِ الْمِصْبَاحْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أطفئ المصباح",
+						"arabicTashkeel": "أَطْفِئِ الْمِصْبَاحْ",
+						"transliteration": "aṭfiʾi l-miṣbāḥ",
+						"english": "turn off the lamp (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أطفئ المصباح",
+							"arabicTashkeel": "أَطْفِئِ الْمِصْبَاحْ",
+							"transliteration": "aṭfiʾi l-miṣbāḥ",
+							"english": "turn off the lamp (to a man)"
+						},
+						"accept": [
+							"أطفئ المصباح",
+							"أطفئ المصباح من فضلك",
+							"اطفئ المصباح",
+							"أطفئ الضوء"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9609ef51eb3d87e0",
+							"text": "أَطْفِئِ الْمِصْبَاحْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5e138f6e379d4cd0",
+							"text": "أَطْفِئِ الْمِصْبَاحْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ef3b01ab6a089094",
+							"text": "It means: turn off the lamp, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2ae13ae04e403db2",
+								"text": "أَطْفِئِ",
+								"lang": "ar"
+							},
+							{
+								"clip": "3cae7a60c8c93081",
+								"text": "الْمِصْبَاحْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d98726afe1c25ea9",
+								"text": "Turn off, with a heavy T, and then the lamp.",
+								"lang": "en"
+							},
+							{
+								"clip": "5e138f6e379d4cd0",
+								"text": "أَطْفِئِ الْمِصْبَاحْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "It doesn't work",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "2e3b00728e391db2",
+							"text": "Machines and people share a verb in Arabic. To work. So, the air conditioner doesn't work.",
+							"lang": "en"
+						},
+						{
+							"clip": "3ffe03bba5aa8bd4",
+							"text": "الْمُكَيِّفُ لَا يَعْمَلْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "المكيف لا يعمل",
+						"arabicTashkeel": "الْمُكَيِّفُ لَا يَعْمَلْ",
+						"transliteration": "al-mukayyifu lā yaʿmal",
+						"english": "the air conditioner doesn't work"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المكيف لا يعمل",
+							"arabicTashkeel": "الْمُكَيِّفُ لَا يَعْمَلْ",
+							"transliteration": "al-mukayyifu lā yaʿmal",
+							"english": "the air conditioner doesn't work"
+						},
+						"accept": [
+							"المكيف لا يعمل",
+							"مكيف الهواء لا يعمل",
+							"المكيف لا يعمل",
+							"المكيف معطل",
+							"المكيف خربان"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3ffe03bba5aa8bd4",
+							"text": "الْمُكَيِّفُ لَا يَعْمَلْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ee8152cff6aeadfa",
+							"text": "الْمُكَيِّفُ لَا يَعْمَلْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d6618d4c87f31e5a",
+							"text": "It means: the air conditioner doesn't work.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ee2b78dfeb7687d4",
+								"text": "الْمُكَيِّفُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "e9afd4ceaed054d7",
+								"text": "لَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "e3d10c8882ad8de8",
+								"text": "يَعْمَلْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f089d413f02b0e21",
+								"text": "The air conditioner, no, it works.",
+								"lang": "en"
+							},
+							{
+								"clip": "ee8152cff6aeadfa",
+								"text": "الْمُكَيِّفُ لَا يَعْمَلْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2d18ac13d62282e1",
+							"text": "A washing machine is a she. So how does that change things?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الغسالة لا تعمل",
+						"arabicTashkeel": "الْغَسَّالَةُ لَا تَعْمَلْ",
+						"transliteration": "al-ghassālatu lā taʿmal",
+						"english": "the washing machine doesn't work"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الغسالة لا تعمل",
+							"arabicTashkeel": "الْغَسَّالَةُ لَا تَعْمَلْ",
+							"transliteration": "al-ghassālatu lā taʿmal",
+							"english": "the washing machine doesn't work"
+						},
+						"accept": [
+							"الغسالة لا تعمل",
+							"غسالتي لا تعمل",
+							"الغسالة معطلة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "493c00c5790321bc",
+							"text": "الْغَسَّالَةُ لَا تَعْمَلْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "69c3083373d82fd9",
+							"text": "الْغَسَّالَةُ لَا تَعْمَلْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "afaa7fcef39ba0e6",
+							"text": "It means: the washing machine doesn't work.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ccb6900cd26232e8",
+								"text": "الْغَسَّالَةُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "e9afd4ceaed054d7",
+								"text": "لَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "391a3d146425a643",
+								"text": "تَعْمَلْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8d707cdd48b2aa09",
+								"text": "The washing machine, no, and then she works, starting with a T.",
+								"lang": "en"
+							},
+							{
+								"clip": "69c3083373d82fd9",
+								"text": "الْغَسَّالَةُ لَا تَعْمَلْ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Calling for help",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "1029cc95485d8d1c",
+							"text": "Can you fix it?",
+							"lang": "en"
+						},
+						{
+							"clip": "38142791fbbb977b",
+							"text": "هَلْ يُمْكِنُكَ إِصْلَاحُهُ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هل يمكنك إصلاحه؟",
+						"arabicTashkeel": "هَلْ يُمْكِنُكَ إِصْلَاحُهُ؟",
+						"transliteration": "hal yumkinuka iṣlāḥuh?",
+						"english": "can you fix it? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هل يمكنك إصلاحه؟",
+							"arabicTashkeel": "هَلْ يُمْكِنُكَ إِصْلَاحُهُ؟",
+							"transliteration": "hal yumkinuka iṣlāḥuh?",
+							"english": "can you fix it? (to a man)"
+						},
+						"accept": [
+							"هل يمكنك إصلاحه؟",
+							"هل يمكنك إصلاح المكيف",
+							"هل تستطيع إصلاحه",
+							"هل يمكن إصلاحه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "38142791fbbb977b",
+							"text": "هَلْ يُمْكِنُكَ إِصْلَاحُهُ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f422acc333c9ad42",
+							"text": "هَلْ يُمْكِنُكَ إِصْلَاحُهُ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9f5fe656ed90753c",
+							"text": "It means: can you fix it, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "26dc7fbf32466eda",
+								"text": "هَلْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "d9f338a9571942ae",
+								"text": "يُمْكِنُكَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "17fdc9aaffbdcd1c",
+								"text": "إِصْلَاحُهُ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "0336ccc3569fca92",
+								"text": "Is it possible for you, fixing it.",
+								"lang": "en"
+							},
+							{
+								"clip": "f422acc333c9ad42",
+								"text": "هَلْ يُمْكِنُكَ إِصْلَاحُهُ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f896eaa8171320f4",
+							"text": "When can you come?",
+							"lang": "en"
+						},
+						{
+							"clip": "e7dd22c3680d7ce0",
+							"text": "مَتَى يُمْكِنُكَ أَنْ تَأْتِي؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "متى يمكنك أن تأتي؟",
+						"arabicTashkeel": "مَتَى يُمْكِنُكَ أَنْ تَأْتِي؟",
+						"transliteration": "matā yumkinuka an taʾtī?",
+						"english": "when can you come? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "متى يمكنك أن تأتي؟",
+							"arabicTashkeel": "مَتَى يُمْكِنُكَ أَنْ تَأْتِي؟",
+							"transliteration": "matā yumkinuka an taʾtī?",
+							"english": "when can you come? (to a man)"
+						},
+						"accept": [
+							"متى يمكنك أن تأتي؟",
+							"متى ستأتي",
+							"متى تأتي",
+							"متى تستطيع أن تأتي",
+							"متى يمكنك الحضور"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e7dd22c3680d7ce0",
+							"text": "مَتَى يُمْكِنُكَ أَنْ تَأْتِي؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f2230761e27cfb39",
+							"text": "مَتَى يُمْكِنُكَ أَنْ تَأْتِي؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c2f2325ad42fa0f4",
+							"text": "It means: when can you come, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "86ea611d49e1c034",
+								"text": "مَتَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "d9f338a9571942ae",
+								"text": "يُمْكِنُكَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "dd35205d8ffb583e",
+								"text": "أَنْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "59957080086a07f3",
+								"text": "تَأْتِي؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f9df366fbc098090",
+								"text": "When, is it possible for you, to, you come.",
+								"lang": "en"
+							},
+							{
+								"clip": "f2230761e27cfb39",
+								"text": "مَتَى يُمْكِنُكَ أَنْ تَأْتِي؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "865c26b8c6f7baf8",
+							"text": "And when it's urgent, can you come today?",
+							"lang": "en"
+						},
+						{
+							"clip": "fa8c26e31af996ae",
+							"text": "هَلْ يُمْكِنُكَ أَنْ تَأْتِيَ الْيَوْمْ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هل يمكنك أن تأتي اليوم؟",
+						"arabicTashkeel": "هَلْ يُمْكِنُكَ أَنْ تَأْتِيَ الْيَوْمْ؟",
+						"transliteration": "hal yumkinuka an taʾtiya l-yawm?",
+						"english": "can you come today? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هل يمكنك أن تأتي اليوم؟",
+							"arabicTashkeel": "هَلْ يُمْكِنُكَ أَنْ تَأْتِيَ الْيَوْمْ؟",
+							"transliteration": "hal yumkinuka an taʾtiya l-yawm?",
+							"english": "can you come today? (to a man)"
+						},
+						"accept": [
+							"هل يمكنك أن تأتي اليوم؟",
+							"هل تأتي اليوم",
+							"هل تستطيع أن تأتي اليوم",
+							"هل يمكنك الحضور اليوم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "fa8c26e31af996ae",
+							"text": "هَلْ يُمْكِنُكَ أَنْ تَأْتِيَ الْيَوْمْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d25070c596e2804c",
+							"text": "هَلْ يُمْكِنُكَ أَنْ تَأْتِيَ الْيَوْمْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9c2615fc95146e23",
+							"text": "It means: can you come today, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "26dc7fbf32466eda",
+								"text": "هَلْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "d9f338a9571942ae",
+								"text": "يُمْكِنُكَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "dd35205d8ffb583e",
+								"text": "أَنْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "bceb2330c09c0c57",
+								"text": "تَأْتِيَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "df724f4d7c6892cd",
+								"text": "الْيَوْمْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d524417e8788286e",
+								"text": "Is it possible for you, to, you come, today.",
+								"lang": "en"
+							},
+							{
+								"clip": "d25070c596e2804c",
+								"text": "هَلْ يُمْكِنُكَ أَنْ تَأْتِيَ الْيَوْمْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The hottest day of July",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "54efc82f7e50c6f5",
+							"text": "It's thirty-nine degrees outside, and the air conditioner has just made a small, sad noise, and stopped. You find a number on the fridge, and a man answers.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "40188f854964959e",
+							"text": "مَرْحَبًا، مَا الْمُشْكِلَةْ؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Repairman",
+					"phrase": {
+						"arabic": "مرحبا، ما المشكلة؟",
+						"arabicTashkeel": "مَرْحَبًا، مَا الْمُشْكِلَةْ؟",
+						"transliteration": "marḥaban, ma l-mushkila?",
+						"english": "hello, what's the problem?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e7649906b0d0aa4b",
+							"text": "Tell him the air conditioner doesn't work.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "المكيف لا يعمل",
+						"arabicTashkeel": "الْمُكَيِّفُ لَا يَعْمَلْ",
+						"transliteration": "al-mukayyifu lā yaʿmal",
+						"english": "the air conditioner doesn't work"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المكيف لا يعمل",
+							"arabicTashkeel": "الْمُكَيِّفُ لَا يَعْمَلْ",
+							"transliteration": "al-mukayyifu lā yaʿmal",
+							"english": "the air conditioner doesn't work"
+						},
+						"accept": [
+							"المكيف لا يعمل",
+							"مكيف الهواء لا يعمل",
+							"المكيف لا يعمل",
+							"المكيف معطل",
+							"المكيف خربان"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "3ffe03bba5aa8bd4",
+							"text": "الْمُكَيِّفُ لَا يَعْمَلْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ee8152cff6aeadfa",
+							"text": "الْمُكَيِّفُ لَا يَعْمَلْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d6618d4c87f31e5a",
+							"text": "It means: the air conditioner doesn't work.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ee2b78dfeb7687d4",
+								"text": "الْمُكَيِّفُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "e9afd4ceaed054d7",
+								"text": "لَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "e3d10c8882ad8de8",
+								"text": "يَعْمَلْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f089d413f02b0e21",
+								"text": "The air conditioner, no, it works.",
+								"lang": "en"
+							},
+							{
+								"clip": "ee8152cff6aeadfa",
+								"text": "الْمُكَيِّفُ لَا يَعْمَلْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d94e27fab61a5b7c",
+							"text": "مُنْذُ مَتَى لَا يَعْمَلْ؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Repairman",
+					"phrase": {
+						"arabic": "منذ متى لا يعمل؟",
+						"arabicTashkeel": "مُنْذُ مَتَى لَا يَعْمَلْ؟",
+						"transliteration": "mundhu matā lā yaʿmal?",
+						"english": "since when hasn't it been working?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "021ba496982394dd",
+							"text": "What does he ask, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "منذ متى لا يعمل؟",
+						"arabicTashkeel": "مُنْذُ مَتَى لَا يَعْمَلْ؟",
+						"transliteration": "mundhu matā lā yaʿmal?",
+						"english": "since when hasn't it been working?"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "منذ متى لا يعمل؟",
+							"arabicTashkeel": "مُنْذُ مَتَى لَا يَعْمَلْ؟",
+							"transliteration": "mundhu matā lā yaʿmal?",
+							"english": "since when hasn't it been working?"
+						},
+						"accept": [
+							"since when",
+							"how long",
+							"how long hasn't it worked",
+							"since when has it not been working",
+							"when did it stop working",
+							"since when doesn't it work",
+							"when it stopped working",
+							"when did it stop"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "45c92cd9133e25f8",
+							"text": "مُنْذُ مَتَى لَا يَعْمَلْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "08ace75cf1374e79",
+							"text": "مُنْذُ مَتَى لَا يَعْمَلْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9d3e02b018acf53f",
+							"text": "It means: since when hasn't it been working?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1b2f97450fda7017",
+							"text": "Since this morning. Listen first.",
+							"lang": "en"
+						},
+						{
+							"clip": "4b693dfe3d5622de",
+							"text": "مُنْذُ هَذَا الصَّبَاحْ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "منذ هذا الصباح",
+						"arabicTashkeel": "مُنْذُ هَذَا الصَّبَاحْ",
+						"transliteration": "mundhu hādha ṣ-ṣabāḥ",
+						"english": "since this morning"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "منذ هذا الصباح",
+							"arabicTashkeel": "مُنْذُ هَذَا الصَّبَاحْ",
+							"transliteration": "mundhu hādha ṣ-ṣabāḥ",
+							"english": "since this morning"
+						},
+						"accept": [
+							"منذ هذا الصباح",
+							"منذ الصباح",
+							"من الصباح",
+							"من هذا الصباح"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4b693dfe3d5622de",
+							"text": "مُنْذُ هَذَا الصَّبَاحْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "51ce14bae9658fa1",
+							"text": "مُنْذُ هَذَا الصَّبَاحْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "18fa1caaa181c0a9",
+							"text": "It means: since this morning.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "63d56c4586b16965",
+								"text": "مُنْذُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "5529655e387efcba",
+								"text": "هَذَا",
+								"lang": "ar"
+							},
+							{
+								"clip": "e164eee9beb9e2a1",
+								"text": "الصَّبَاحْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "65b03f91d77659b1",
+								"text": "Since, this, morning.",
+								"lang": "en"
+							},
+							{
+								"clip": "51ce14bae9658fa1",
+								"text": "مُنْذُ هَذَا الصَّبَاحْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c2db317a21180483",
+							"text": "هَلِ الْكَهْرَبَاءُ تَعْمَلْ؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Repairman",
+					"phrase": {
+						"arabic": "هل الكهرباء تعمل؟",
+						"arabicTashkeel": "هَلِ الْكَهْرَبَاءُ تَعْمَلْ؟",
+						"transliteration": "hali l-kahrabāʾu taʿmal?",
+						"english": "is the electricity working?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c4cf3846cf24f0e8",
+							"text": "He's checking the simple things first. Yes, the electricity is working.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "نعم، الكهرباء تعمل",
+						"arabicTashkeel": "نَعَمْ، الْكَهْرَبَاءُ تَعْمَلْ",
+						"transliteration": "naʿam, al-kahrabāʾu taʿmal",
+						"english": "yes, the electricity is working"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "نعم، الكهرباء تعمل",
+							"arabicTashkeel": "نَعَمْ، الْكَهْرَبَاءُ تَعْمَلْ",
+							"transliteration": "naʿam, al-kahrabāʾu taʿmal",
+							"english": "yes, the electricity is working"
+						},
+						"accept": [
+							"نعم، الكهرباء تعمل",
+							"الكهرباء تعمل",
+							"نعم تعمل",
+							"نعم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "7ecf24ba2a61504c",
+							"text": "نَعَمْ، الْكَهْرَبَاءُ تَعْمَلْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2c82ad7f3db2163d",
+							"text": "نَعَمْ، الْكَهْرَبَاءُ تَعْمَلْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1a9c78c96cec279f",
+							"text": "It means: yes, the electricity is working.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "31e83586bc9f5e16",
+								"text": "نَعَمْ،",
+								"lang": "ar"
+							},
+							{
+								"clip": "bd0257677b393778",
+								"text": "الْكَهْرَبَاءُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "391a3d146425a643",
+								"text": "تَعْمَلْ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "327345547b104f89",
+								"text": "Yes, the electricity, she works.",
+								"lang": "en"
+							},
+							{
+								"clip": "2c82ad7f3db2163d",
+								"text": "نَعَمْ، الْكَهْرَبَاءُ تَعْمَلْ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "56a4554fe39d301e",
+							"text": "Now ask him when he can come.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "متى يمكنك أن تأتي؟",
+						"arabicTashkeel": "مَتَى يُمْكِنُكَ أَنْ تَأْتِي؟",
+						"transliteration": "matā yumkinuka an taʾtī?",
+						"english": "when can you come? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "متى يمكنك أن تأتي؟",
+							"arabicTashkeel": "مَتَى يُمْكِنُكَ أَنْ تَأْتِي؟",
+							"transliteration": "matā yumkinuka an taʾtī?",
+							"english": "when can you come? (to a man)"
+						},
+						"accept": [
+							"متى يمكنك أن تأتي؟",
+							"متى ستأتي",
+							"متى تأتي",
+							"متى تستطيع أن تأتي",
+							"متى يمكنك الحضور"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "e7dd22c3680d7ce0",
+							"text": "مَتَى يُمْكِنُكَ أَنْ تَأْتِي؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f2230761e27cfb39",
+							"text": "مَتَى يُمْكِنُكَ أَنْ تَأْتِي؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c2f2325ad42fa0f4",
+							"text": "It means: when can you come, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "86ea611d49e1c034",
+								"text": "مَتَى",
+								"lang": "ar"
+							},
+							{
+								"clip": "d9f338a9571942ae",
+								"text": "يُمْكِنُكَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "dd35205d8ffb583e",
+								"text": "أَنْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "59957080086a07f3",
+								"text": "تَأْتِي؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f9df366fbc098090",
+								"text": "When, is it possible for you, to, you come.",
+								"lang": "en"
+							},
+							{
+								"clip": "f2230761e27cfb39",
+								"text": "مَتَى يُمْكِنُكَ أَنْ تَأْتِي؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5218ee26026f55ab",
+							"text": "غَدًا ظُهْرًا، إِنْ شَاءَ اللّٰهْ",
+							"lang": "ar"
+						}
+					],
+					"who": "Repairman",
+					"phrase": {
+						"arabic": "غدا ظهرا، إن شاء الله",
+						"arabicTashkeel": "غَدًا ظُهْرًا، إِنْ شَاءَ اللّٰهْ",
+						"transliteration": "ghadan ẓuhran, in shāʾa llāh",
+						"english": "tomorrow at noon, God willing"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a502bb4f1452f2a2",
+							"text": "When is he coming, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "غدا ظهرا، إن شاء الله",
+						"arabicTashkeel": "غَدًا ظُهْرًا، إِنْ شَاءَ اللّٰهْ",
+						"transliteration": "ghadan ẓuhran, in shāʾa llāh",
+						"english": "tomorrow at noon, God willing"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "غدا ظهرا، إن شاء الله",
+							"arabicTashkeel": "غَدًا ظُهْرًا، إِنْ شَاءَ اللّٰهْ",
+							"transliteration": "ghadan ẓuhran, in shāʾa llāh",
+							"english": "tomorrow at noon, God willing"
+						},
+						"accept": [
+							"tomorrow at noon",
+							"tomorrow",
+							"tomorrow noon",
+							"noon tomorrow",
+							"at noon tomorrow",
+							"tomorrow at midday",
+							"tomorrow at noon god willing"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "cb624d2c85deb7de",
+							"text": "غَدًا ظُهْرًا، إِنْ شَاءَ اللّٰهْ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d27a6f3840499415",
+							"text": "غَدًا ظُهْرًا، إِنْ شَاءَ اللّٰهْ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3446e99dc947170f",
+							"text": "It means: tomorrow at noon, God willing.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c9a027287339044d",
+							"text": "You'll melt before then. Ask if he can come today.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "هل يمكنك أن تأتي اليوم؟",
+						"arabicTashkeel": "هَلْ يُمْكِنُكَ أَنْ تَأْتِيَ الْيَوْمْ؟",
+						"transliteration": "hal yumkinuka an taʾtiya l-yawm?",
+						"english": "can you come today? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هل يمكنك أن تأتي اليوم؟",
+							"arabicTashkeel": "هَلْ يُمْكِنُكَ أَنْ تَأْتِيَ الْيَوْمْ؟",
+							"transliteration": "hal yumkinuka an taʾtiya l-yawm?",
+							"english": "can you come today? (to a man)"
+						},
+						"accept": [
+							"هل يمكنك أن تأتي اليوم؟",
+							"هل تأتي اليوم",
+							"هل تستطيع أن تأتي اليوم",
+							"هل يمكنك الحضور اليوم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "fa8c26e31af996ae",
+							"text": "هَلْ يُمْكِنُكَ أَنْ تَأْتِيَ الْيَوْمْ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d25070c596e2804c",
+							"text": "هَلْ يُمْكِنُكَ أَنْ تَأْتِيَ الْيَوْمْ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9c2615fc95146e23",
+							"text": "It means: can you come today, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "26dc7fbf32466eda",
+								"text": "هَلْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "d9f338a9571942ae",
+								"text": "يُمْكِنُكَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "dd35205d8ffb583e",
+								"text": "أَنْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "bceb2330c09c0c57",
+								"text": "تَأْتِيَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "df724f4d7c6892cd",
+								"text": "الْيَوْمْ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d524417e8788286e",
+								"text": "Is it possible for you, to, you come, today.",
+								"lang": "en"
+							},
+							{
+								"clip": "d25070c596e2804c",
+								"text": "هَلْ يُمْكِنُكَ أَنْ تَأْتِيَ الْيَوْمْ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fa2d9e9563576191",
+							"text": "There's a long pause. And then he tells you to put the kettle on. He's already in your street.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your conversation with the repairman",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "5b24e3c4000bb63c",
+							"text": "He fixed it in five minutes, and he wouldn't take money for the tea. Now it's winter, and something else has broken.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "b6e57d7e537bdf4d",
+							"text": "You have three goals. Say what isn't working, say since when, and ask when he can come. If you get stuck, just say \"help\".",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "The air conditioner in the apartment has stopped working in the middle of July. The student calls a repair man on the phone. The repair man speaks natural spoken Fusha: short, simple sentences, no dialect, and no case endings at the end of a phrase.",
+				"studentRole": "a person with a broken appliance",
+				"otherRole": "a busy repair man on the phone",
+				"partner": "Repairman",
+				"partnerGender": "m",
+				"goalEnglish": "Say which appliance is not working, say since when, and ask when he can come.",
+				"missions": [
+					{
+						"text": "Say what isn't working",
+						"phrase": {
+							"arabic": "الغسالة لا تعمل",
+							"arabicTashkeel": "الْغَسَّالَةُ لَا تَعْمَلْ",
+							"transliteration": "al-ghassālatu lā taʿmal",
+							"english": "the washing machine doesn't work"
+						},
+						"hint": {
+							"clip": "493c00c5790321bc",
+							"text": "الْغَسَّالَةُ لَا تَعْمَلْ",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say since when",
+						"phrase": {
+							"arabic": "منذ هذا الصباح",
+							"arabicTashkeel": "مُنْذُ هَذَا الصَّبَاحْ",
+							"transliteration": "mundhu hādha ṣ-ṣabāḥ",
+							"english": "since this morning"
+						},
+						"hint": {
+							"clip": "4b693dfe3d5622de",
+							"text": "مُنْذُ هَذَا الصَّبَاحْ",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask when he can come",
+						"phrase": {
+							"arabic": "متى يمكنك أن تأتي؟",
+							"arabicTashkeel": "مَتَى يُمْكِنُكَ أَنْ تَأْتِي؟",
+							"transliteration": "matā yumkinuka an taʾtī?",
+							"english": "when can you come? (to a man)"
+						},
+						"hint": {
+							"clip": "e7dd22c3680d7ce0",
+							"text": "مَتَى يُمْكِنُكَ أَنْ تَأْتِي؟",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}
