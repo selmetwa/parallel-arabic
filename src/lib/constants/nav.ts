@@ -76,6 +76,7 @@ export function getNavSections(session: unknown, dialect: string): NavSection[] 
 					items: [
 						{ label: 'Custom Lessons', href: '/lessons/custom', icon: '🧩' },
 						{ label: 'Tutor Notes', href: '/notes', icon: '📒' },
+						{ label: 'Daily Diary', href: '/daily-diary', icon: '📔' },
 						{ label: 'My words', href: '/review/all-words', icon: '🗂️' },
 						{ label: 'History', href: '/history', icon: '📜' }
 					]

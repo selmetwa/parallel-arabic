@@ -861,6 +861,71 @@ export const FEATURES: FeatureInfo[] = [
 		]
 	},
 	{
+		// /sentences has "Arabic writing practice"; this page goes after "Arabic journal" and "diary".
+		slug: 'arabic-journal',
+		name: 'Daily Diary',
+		emoji: '📓',
+		heading: 'Keep a daily diary in Arabic',
+		lede: 'Write a few sentences about your day in your dialect, then check them. Each sentence comes back corrected and said the way people really say it, with transliteration, English and a short note on what changed.',
+		blurb: 'Write about your day in your dialect and get every sentence corrected.',
+		seo: {
+			title: 'Arabic Journal: Keep a Daily Diary with Corrections',
+			description:
+				'Write a daily diary in Egyptian, Levantine, Darija, Iraqi, Gulf, Saudi Arabic or MSA. Type, use Arabic keys or speak, and get each sentence corrected and explained.'
+		},
+		hero: shot(
+			'daily-diary',
+			2200,
+			1520,
+			'A diary entry in Egyptian Arabic with the English word koshari mixed in, and its correction with transliteration, English, a short explanation and the new word'
+		),
+		sections: [
+			{
+				title: 'A prompt a day, or write about anything',
+				body: 'Each day has a prompt, like "What did you eat today?" or "Describe your morning." Pick another one from the list, or skip it and write about whatever happened.'
+			},
+			{
+				title: 'Stuck on a word? Write it in English',
+				body: 'Write the English word and keep going; the correction puts it into Arabic for you. Type in Arabic script or in Franco (3/7/2), use the on-screen Arabic keys, or speak your entry and take your time, since it keeps listening until you stop it.'
+			},
+			{
+				title: 'Corrections you can keep',
+				body: 'Every sentence comes back in natural dialect with transliteration and English, and a short note on what changed and why. Listen to it, and save the sentences and new words to your review deck so they come back.'
+			},
+			{
+				title: 'Grammar from your lessons',
+				body: 'If you use Tutor Notes, the grammar points from your latest lessons sit above the diary, so you can try them out in your own sentences.'
+			}
+		],
+		app: { href: '/daily-diary', label: 'Start your diary' },
+		faqs: [
+			{
+				question: 'Why keep a diary in Arabic?',
+				answer:
+					'Writing about your own day makes you say the things you actually want to say, and shows you exactly which words you are missing. Sentences about your own life are also the easiest ones to remember.'
+			},
+			{
+				question: 'I am a beginner. Can I still write a diary?',
+				answer:
+					'Yes. Start with one or two short sentences, and write any word you do not know yet in English. You can also write in Franco (3/7/2) if you do not type Arabic script yet.'
+			},
+			{
+				question: 'Who can see my diary?',
+				answer: 'Only you. Diary entries are private and are not shared with anyone.'
+			},
+			{
+				question: 'How often can I write?',
+				answer:
+					'One entry a day. You can come back to it during the day, add more and check it again as often as you like.'
+			},
+			{
+				question: 'Is it free?',
+				answer:
+					'The Daily Diary is part of Parallel Arabic Pro, which is $10 a month. You can create a free account and try the rest of the app first.'
+			}
+		]
+	},
+	{
 		// /learn/game ranks for "Arabic games"; this page stays off those words.
 		slug: 'learn-arabic-by-playing',
 		group: 'games',
