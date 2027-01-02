@@ -1,0 +1,108 @@
+# base-b2-u02 Geography and Regions (B2), guided.
+@partner Mister Anwar | m
+
+@phrase coast | الْجُنوب | ij-junoob | the south | الجنوب ; جنوب
+@phrase between | بين النَّهْرين | been in-nahreen | between the two rivers | بين النهرين
+@phrase region | الْمَنْطَقَة | il-mantaqa | the region, the area | المنطقة ; المنطقه ; منطقة
+@phrase villages | الْقُرى | il-qura | the villages | القرى ; قرى
+@phrase calmer | أَهْدى | ahda | calmer | اهدى ; اهدأ ; اهدا
+@phrase village-calmer | الْحَياة بِالْقَرْيَة أَهْدى | il-7ayaa bil-qarya ahda | life in the village is calmer | الحياة بالقرية اهدى ; الحياه بالقريه اهدى ; الحياة بالقرية اهدأ ; الحياة بالقرية اهدا
+@phrase than-city | الْحَياة بِالْقَرْيَة أَهْدى مِن الْمَدينَة | il-7ayaa bil-qarya ahda min il-madeena | life in the village is calmer than in the city | الحياة بالقرية اهدى من المدينة ; الحياه بالقريه اهدى من المدينه ; الحياة بالقرية اهدأ من المدينة ; الحياة بالقرية اهدا من المدينة
+@phrase although | مَعَ إِنَّه | ma3a inna | although (it) | مع انه ; مع إنه ; مع ان
+@phrase small-everything | الْعِراق حارّ بَسّ بي كُلّ شي | il-3iraaq 7aarr bas bee kull shi | Iraq is hot, but it has everything | العراق حار بس بي كل شي ; العراق حار بس بيه كل شي
+@phrase although-small | مَعَ إِنَّه حارّ بي كُلّ شي | ma3a inna 7aarr, bee kull shi | although it's hot, it has everything | مع انه حار بي كل شي ; مع إنه حار بي كل شي ; مع انه حار بيه كل شي
+@phrase crowded | مِزْدَحْمَة | mizda7ma | crowded (about a city) | مزدحمة ; مزدحمه
+@phrase beirut-crowded | بَغْداد صارَت كُلِّش مِزْدَحْمَة | baghdaad saarat kullish mizda7ma | Baghdad has become very crowded | بغداد صارت كلش مزدحمة ; بغداد صارت كلش مزدحمه
+@phrase biggest-problem | أَكْبَر مُشْكِلَة هِيَّ الْكَهْرَباء | akbar mushkila hiyya il-kahrabaa2 | the biggest problem is electricity | اكبر مشكلة هي الكهرباء ; اكبر مشكله هي الكهرباء ; اكبر مشكلة هي الكهربا
+@phrase difference-q | شِنو الْفَرِق بين الشِّمال وْالْجُنوب؟ | shinu l-fariq been ish-shimaal wij-junoob? | what's the difference between the north and the south? | شنو الفرق بين الشمال والجنوب
+@phrase a-welcome | أَهْلاً شْتْريد تُعْرُف عَن الْعِراق؟ | ahlan, shitreed tu3ruf 3an il-3iraaq? | hello, what do you want to know about Iraq? (to a man)
+@phrase a-coast | بِالشِّمال أَكو جِبال وْبِالْجُنوب أَكو زِراعَة | bish-shimaal aku jibaal, w-bij-junoob aku ziraa3a | in the north there are mountains, and in the south there's farming
+@phrase a-ski | تِقْدَر تْشوف الثَّلِج الصُّبُح وْالصَّحْراء الْعَصِر | tigdar tshoof ith-thalij is-subu7 wis-sa7raa2 il-3asir | you can see snow in the morning and the desert in the afternoon (to a man)
+@phrase a-where | وْإِنْتَ وين تْحِبّ تْعيش؟ | w-inta ween t7ibb t3eesh? | and you, where would you like to live? (to a man)
+@phrase a-problem | وْبْرَأْيَك شِنو أَكْبَر مُشْكِلَة؟ | w-b-ra2yak shinu akbar mushkila? | and in your opinion, what's the biggest problem? (to a man)
+@phrase a-candles | صَحيح كِتَبِت كِتابي عَلى الشَّمِع | sa7ee7, kitabit kitaabi 3ala sh-shami3 | right, I wrote my book by candlelight
+
+@section The land of two rivers
+T: You're preparing a talk about Iraq, and a retired geography teacher has agreed to help. Let's get you ready for him. The south. {coast}
+YOU: coast
+T: Between the two rivers, the Tigris and the Euphrates. That's what the old name, Mesopotamia, means. {between}
+YOU: between
+T: The region, or the area. {region}
+YOU: region
+T: Put two things after between, and you can ask for a comparison. What's the difference between the north and the south? {difference-q}
+YOU: difference-q
+HELP: What, the difference, between, the north, and the south. {difference-q:slow}
+T: The north has mountains and cold winters. The south is flat and hot, and some families there still live in houses made of reeds, on the water.
+
+@section Although
+T: Iraq is hot, but it has everything. {small-everything}
+YOU: small-everything
+HELP: Iraq, hot, but, in it, everything. {small-everything:slow}
+T: Now an upgrade. Although. {although}
+YOU: although
+T: Although it's hot, it has everything. {although-small}
+YOU: although-small
+HELP: Although it, hot, in it, everything. {although-small:slow}
+T: Once more, without me.
+YOU: although-small recall
+HELP: Although it, hot. {although} In it, everything. {although-small:slow}
+
+@section City and village
+T: The villages. {villages}
+NOTE: ق | A K from far back in the mouth
+YOU: villages
+T: Calmer. {calmer}
+YOU: calmer
+T: Life in the village is calmer. {village-calmer}
+YOU: village-calmer
+T: To say calmer than the city, use the little word that also means from.
+YOU: than-city recall
+HELP: Life in the village is calmer. {village-calmer} From, the city. {than-city:slow}
+T: Ask people in Baghdad where they're from, and many will name the town their grandfather left. They may have never lived there, but that's still the answer.
+
+@section What's the problem?
+T: Crowded. {crowded}
+NOTE: ح | A strong, breathy h, straight after the d
+YOU: crowded
+T: Baghdad has become very crowded. {beirut-crowded}
+YOU: beirut-crowded
+HELP: Baghdad, became, crowded, very. {beirut-crowded:slow}
+T: The biggest problem is electricity. {biggest-problem}
+YOU: biggest-problem
+HELP: The biggest, problem, it is, the electricity. {biggest-problem:slow}
+
+@section Mister Anwar's balcony
+T: There's a map on his table, held down by four coffee cups.
+M: {a-welcome}
+T: Start with a clever remark. Although it's hot, it has everything.
+YOU: although-small recall
+HELP: Although it, hot, in it, everything. {although-small:slow}
+M: {a-ski}
+T: What can you see in the afternoon, in English?
+ENG: a-ski | the desert ; desert ; a desert ; sand
+T: Next, ask about the difference between the north and the south.
+YOU: difference-q recall
+HELP: What, the difference, between, the north, and the south. {difference-q:slow}
+M: {a-coast}
+T: What is there in the south, in English? Farming, or mountains?
+ENG: a-coast | farming ; agriculture ; farms ; farm
+M: {a-where}
+T: He's asking where you'd like to live. Say life in the village is calmer than in the city.
+YOU: than-city recall
+HELP: Life in the village, calmer, from, the city. {than-city:slow}
+T: And say Baghdad has become very crowded.
+YOU: beirut-crowded recall
+HELP: Baghdad, became, crowded, very. {crowded}
+M: {a-problem}
+T: The biggest problem is electricity.
+YOU: biggest-problem recall
+HELP: The biggest, problem, it is, the electricity. {biggest-problem:slow}
+M: {a-candles}
+T: He says he wrote his book by candlelight. You decide to stop complaining about your homework.
+
+@section Your talk
+T: It's the evening before your talk, and Mister Anwar wants to hear you practise.
+T: You have two goals. Compare two regions, or ask him how they differ. Then talk about one problem, and what you think of it. Say "help" if you need it.
+@mission difference-q | Ask how two regions differ
+@mission than-city | Compare the city and the village
+@mission biggest-problem | Talk about a problem

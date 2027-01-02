@@ -1,0 +1,122 @@
+# base-b1-u11 Professions and Jobs (B1), guided.
+@partner Nabil | m
+
+@phrase what-work | فاش كَتْخْدَم؟ | fash kat-khdem? | what do you do for work? | فاش كتخدم ; شنو كتخدم ; في اش كتخدم
+@phrase translator | مْتَرْجَم | mterjem | a translator (a man)
+@phrase work-as | كَنْخْدَم مْتَرْجَم | kan-khdem mterjem | I work as a translator (said by a man) | كنخدم مترجم ; كنخدم مترجمة
+@phrase company | شَرِكَة | sharika | a company | شركة ; الشركة
+@phrase at-company | كَنْخْدَم في شَرِكَة كْبيرَة | kan-khdem f sharika kbira | I work at a big company | كنخدم فشركة كبيرة ; كنخدم في شركة كبيرة ; كنخدم فواحد الشركة كبيرة
+@phrase love-job | كَنْبْغي الْخَدْمَة ديالي | kan-bghi l-khedma dyali | I love my job | كنبغي الخدمة ديالي ; كنبغي خدمتي ; كتعجبني الخدمة ديالي
+@phrase engineer | مُهَنْدِس | muhendis | an engineer (a man) | مهندس ; مهندسة
+@phrase engineer-f | مُهَنْدِسَة | muhendisa | an engineer (a woman)
+@phrase lawyer | مُحامي | muhami | a lawyer (a man) | محامي ; محامية
+@phrase manager-f | مُديرَة | mudira | a manager (a woman) | مديرة
+@phrase became | وَلّى | wella | he became | ولى ; ولا
+@phrase became-law | صاحْبي سامي وَلّى مُحامي | sahbi sami wella muhami | my friend Sami became a lawyer | صاحبي سامي ولى محامي ; صاحبي سامي ولا محامي
+@phrase became-man | خْتو وَلّات مُديرَة | khtu wellat mudira | his sister became a manager | ختو ولات مديرة ; خته ولات مديرة ; أختو ولات مديرة
+@phrase own | عَنْدو مَكْتَب | 'andu mekteb | he has an office | عندو مكتب ; عنده مكتب ; عندو المكتب
+@phrase since-years | هادي خَمْس سْنين | hadi khems snin | for five years, since five years ago | هادي خمس سنين ; هادي خمسة سنين ; هادي خمس سنوات ; هادي 5 سنين ; هذه خمس سنين
+@phrase work-since | هادي خَمْس سْنين وْ أَنا خَدّام تَمّا | hadi khems snin u ana kheddam temma | I've worked there for five years | هادي خمس سنين وأنا خدام تما ; هادي خمس سنين وانا خدام تما ; هادي خمس سنين وأنا خدامة تما ; هادي خمس سنين أنا خدام تما ; هادي خمس سنين وأنا خدام تمة ; هادي 5 سنين وأنا خدام تما
+@phrase salary | الصّالير مَزْيان | s-salir mezyan | the salary is good | الصالير مزيان ; السالير مزيان
+@phrase b-hi | ما يْمْكَنْش! عْشَر سْنين! فاش كَتْخْدَم؟ | ma yemkensh! 'sher snin! fash kat-khdem? | unbelievable! ten years! what do you do for work?
+@phrase b-where | زْوين فين؟ | zwin, fin? | nice, where?
+@phrase b-pharma | أَنا صَيْدَلي وَلاكِن كَنْبْغي الْمَسْرَح | ana saydali, walakin kan-bghi l-mesreh | I'm a pharmacist, but I love the theatre
+@phrase b-sami | وْ سامي شْنو وْقَع لِيه؟ | u sami, shnu wqe' lih? | and Sami, what happened to him?
+@phrase b-lazy | سامي؟! كان كَيْنْعَس في الْقِسْم! | sami?! kan kay-n'es f l-qism! | Sami?! he used to sleep in class!
+@phrase b-teacher | وْ الْأُسْتاد ناجي باقي في الْمَدْرَسَة | u l-ustad naji baqi f l-medrasa | and Mr. Naji is still at the school
+
+@section What do you do?
+T: It's ten years since you left school, and there's a reunion tonight. Everyone will ask the same question. What do you do for work? Literally, in what do you work? {what-work}
+YOU: what-work
+HELP: In what, and then, you work. {what-work:slow}
+T: The answer is just as short. I work, plus the job. I work as a translator. A woman adds an A at the end. {work-as}
+YOU: work-as
+HELP: I work, translator. There's no word for as. {work-as:slow}
+T: I love my job.
+YOU: love-job recall
+HELP: I love, my work. {love-job:slow}
+
+@section Where?
+T: A company. {company}
+YOU: company
+T: I work at a big company.
+YOU: at-company recall
+HELP: I work, in a company, big. {at-company:slow}
+T: For five years. Just as you said you'd been ill, these are three days, now you say, these are five years. {since-years}
+YOU: since-years
+HELP: These are, five, years. {since-years:slow}
+T: I've worked there for five years. The time comes first, and then, and I, working, there. {work-since}
+YOU: work-since
+HELP: These are five years. {since-years} And I, working, there. {work-since:slow}
+
+@section Everyone's job
+T: An engineer. {engineer} And if it's a woman, {engineer-f}
+YOU: engineer
+HELP: Three beats, with a light H. {engineer:slow}
+T: A lawyer. {lawyer}
+NOTE: ح | A strong, breathy h in the middle
+YOU: lawyer
+HELP: Three beats, ending in a long E. {lawyer:slow}
+T: And a manager, a woman. {manager-f}
+YOU: manager-f
+T: Is this a man or a woman? Tell me in English. {engineer-f}
+ENG: engineer-f | a woman ; woman ; female ; a female ; it's a woman
+T: Engineers and doctors are treated like royalty. You'll hear people use the job as a title, even at the grocer's. He'll shout, hello engineer!
+
+@section What became of him?
+T: He became. {became}
+YOU: became
+HELP: Hold the L. {became:slow}
+T: My friend Sami became a lawyer. {became-law}
+YOU: became-law
+HELP: My friend, Sami, became, a lawyer. {became-law:slow}
+T: He has an office.
+YOU: own recall
+HELP: He has, and then, an office. {own:slow}
+T: And his sister became a manager. The verb gets a T at the end, for her. {became-man}
+YOU: became-man
+HELP: His sister, became, a manager. {became-man:slow}
+
+@section A little boast
+T: The salary is good. {salary}
+YOU: salary
+HELP: The salary, good. {salary:slow}
+T: Asking a near stranger what they earn is less rude here than you might expect. A smile, and thank God, is a complete answer.
+
+@section The reunion
+T: The music is too loud, and somebody is waving at you. It's Nabil, from the back row.
+M: {b-hi}
+T: Tell him you work as a translator.
+YOU: work-as recall
+HELP: I work, translator. {translator}
+M: {b-where}
+T: At a big company.
+YOU: at-company recall
+HELP: I work, in a company, big. {company}
+T: And how long? You've worked there for five years.
+YOU: work-since recall
+HELP: These are five years. {since-years} And I, working, there. {work-since:slow}
+T: Your turn to ask him. What does he do?
+YOU: what-work recall
+HELP: In what, you work. {what-work:slow}
+M: {b-pharma}
+T: What does he love, in English?
+ENG: b-pharma | theatre ; the theatre ; theater ; the theater ; he loves the theatre ; he loves the theater
+M: {b-sami}
+T: Tell him. Your friend Sami became a lawyer.
+YOU: became-law recall
+HELP: My friend, Sami, became, a lawyer. {became-law:slow}
+M: {b-lazy}
+T: What did Sami use to do in class, in English?
+ENG: b-lazy | sleep ; he used to sleep ; he slept ; sleeping ; sleep in class ; he used to sleep in class
+T: Well, now he has an office. Tell him.
+YOU: own recall
+HELP: He has, an office. {own:slow}
+M: {b-teacher}
+
+@section By the dessert table
+T: Nabil finds you again, with two plates of cake. This time, use your real job, if you can.
+T: You have two goals. Say what you do for work, and where. Then say what somebody else became. Say "help" if you get stuck.
+@mission work-as | Say what you do
+@mission at-company | Say where you work
+@mission became-law | Say what someone else became

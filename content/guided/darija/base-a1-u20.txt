@@ -1,0 +1,139 @@
+# base-a1-u20 Describing Personal Appearance (A1), guided.
+@partner Anas | m
+
+@phrase tall | طْويل | twil | tall, long | طويل
+@phrase tall-f | طْويلَة | twila | tall (a woman)
+@phrase short | قْصير | qsir | short | قصير
+@phrase short-f | قْصيرَة | qsira | short (a woman)
+@phrase he-tall | هُوَ طْويل | huwa twil | he's tall | هو طويل ; طويل
+@phrase she-tall | هِيَ طْويلَة | hiya twila | she's tall | هي طويلة ; طويلة
+@phrase she-short | هِيَ قْصيرَة | hiya qsira | she's short | هي قصيرة ; قصيرة
+@phrase slim | ضْعيف | d'if | slim | ضعيف ; رقيق
+@phrase heavy | غْليظ | ghlid | heavy | غليظ ; غليض
+@phrase shwayy | شْوِيَّة | shwiya | a little
+@phrase he-heavy | هُوَ غْليظ شْوِيَّة | huwa ghlid shwiya | he's a little heavy | هو غليظ شوية ; غليظ شوية ; هو غليض شوية ; هو شوية غليظ
+@phrase hair | الشّْعَر | sh-sh'er | hair | الشعر ; شعر
+@phrase her-hair | شْعَرْها طْويل | sh'erha twil | her hair is long | شعرها طويل
+@phrase her-hair-black | شْعَرْها طْويل وْ كْحَل | sh'erha twil u khel | her hair is long and black | شعرها طويل وكحل ; شعرها طويل واكحل ; شعرها طويل وأكحل ; شعرها كحل وطويل ; شعرها طويل كحل
+@phrase his-hair | شْعْرو قْصير | sh'ru qsir | his hair is short | شعرو قصير ; شعره قصير
+@phrase eyes | الْعينين | l-'inin | eyes | العينين ; عينين ; عيون
+@phrase her-eyes | عينيها خَضْرين | 'iniha khedrin | her eyes are green | عينيها خضرين ; عينيها خضر ; عينيها خضرا
+@phrase face | الْوْجَه | l-wjeh | a face | الوجه ; وجه
+@phrase his-face | وْجْهو مْدَوَّر | wejhu mdewwer | he has a round face | وجهو مدور ; وجهه مدور
+@phrase round | مْدَوَّر | mdewwer | round
+@phrase glasses | دايَر النّْضاضَر | dayer n-ndader | he's wearing glasses | داير النضاضر ; داير النظاظر ; داير نضاضر ; لابس النضاضر ; داير النظارات
+@phrase no-tall | لا هُوَ طْويل | la, huwa twil | no, he's tall | لا هو طويل ; لا طويل ; هو طويل
+@phrase he-short-q | واش هُوَ قْصير؟ | wash huwa qsir? | is he short?
+@phrase kif-shaklo | كي دايَر؟ | ki dayer? | what does he look like? | كي داير ; كيداير ; كيف داير
+@phrase kif-shakla | كي دايْرَة؟ | ki dayra? | what does she look like?
+@phrase hair-q | وْ شْعَرْها؟ | u sh'erha? | and her hair?
+@phrase is-that-him | واش هاداك هُوَ؟ | wash hadak huwa? | is that him?
+@phrase yes-him | إِيِّه هاداك هُوَ | iyyeh, hadak huwa | yes, that's him | ايه هاداك هو ; اه هاداك هو ; هاداك هو ; ايه هداك هو ; نعم هاداك هو ; ايه هذاك هو ; هداك هو
+@phrase his-wife | هادي مْراتو قْصيرَة وْ شْعَرْها حْمَر | hadi mratu, qsira u sh'erha hmer | that's his wife, she's short and her hair is red
+
+@section Tall and short
+T: Welcome to Casablanca airport. Your cousins are landing, your friend Anas is helping you look, and he's never seen them. So you'll have to describe them.
+T: Tall. {tall}
+NOTE: ط | A heavy t. It makes the vowel after it sound darker
+YOU: tall
+HELP: The heavy T runs straight into the W. {tall:slow}
+T: Short. {short}
+YOU: short
+HELP: It begins with the deep K. {short:slow}
+T: He's tall. You know he, so this is easy.
+YOU: he-tall recall
+HELP: He, and then tall. {he-tall:slow}
+T: She's tall. Add an A. {she-tall}
+YOU: she-tall
+T: And how would you say, she's short?
+YOU: she-short recall
+HELP: She, and then short, with the ending for a woman. {short-f}
+
+@section Slim and heavy
+T: Slim. {slim}
+NOTE: ض | A heavy d. It makes the vowel after it sound darker
+YOU: slim
+HELP: Start with a heavy D, then squeeze in your throat. {slim:slow}
+T: Heavy. {heavy}
+YOU: heavy
+HELP: It starts with the gargle, and ends with a heavy D. {heavy:slow}
+T: People here can be quite direct about weight, and an aunt may tell you that you've gained some. It's usually meant with love, but as a guest, soften it with, a little. {shwayy}
+T: He's a little heavy. {he-heavy}
+YOU: he-heavy
+HELP: He, heavy, a little. {he-heavy:slow}
+T: What does this mean, in English? {slim}
+ENG: slim | slim ; thin ; skinny ; slender
+
+@section Hair
+T: Hair. {hair}
+NOTE: ع | Squeeze low in your throat, in the middle of the word
+YOU: hair
+HELP: One short word, with a squeeze in the middle. {hair:slow}
+T: Her hair is long. Long is the same word as tall. {her-hair}
+YOU: her-hair
+HELP: Her hair, and then long. {her-hair:slow}
+T: To say her, add an H and an A to the end of the word.
+T: For his, the ending is an oo sound. His hair is short. {his-hair}
+YOU: his-hair
+HELP: His hair, and then short. {his-hair:slow}
+T: Whose hair is it, his or hers? Tell me in English. {her-hair}
+ENG: her-hair | hers ; her ; her hair ; she
+
+@section Eyes and face
+T: Eyes. {eyes}
+YOU: eyes
+HELP: Start with the throat squeeze. {eyes:slow}
+T: Her eyes are green. {her-eyes}
+YOU: her-eyes
+HELP: Her eyes, and then green. {her-eyes:slow}
+T: Eyes come up in everyday talk too. To say, of course, with pleasure, Moroccans say, on my head and my eyes.
+T: A face. {face}
+YOU: face
+HELP: W and J together, and a light H at the end. {face:slow}
+T: He has a round face. {his-face}
+YOU: his-face
+HELP: His face, and then round. {round:slow}
+T: And he's wearing glasses. {glasses}
+YOU: glasses
+HELP: Wearing, and then the glasses. {glasses:slow}
+
+@section What do they look like?
+T: Here's the question you'll hear. What does he look like? It really means, how is he made? {kif-shaklo}
+YOU: kif-shaklo
+HELP: How, and then, made. {kif-shaklo:slow}
+T: Your cousin Sami is tall. Tell Anas.
+M: {kif-shaklo}
+YOU: he-tall recall
+HELP: He, and then tall.
+T: And your cousin Salma. She's tall too.
+M: {kif-shakla}
+YOU: she-tall recall
+HELP: She, and then tall. {tall-f}
+T: Her hair is long and black. {her-hair-black}
+YOU: her-hair-black
+HELP: Her hair, long, and black. {her-hair-black:slow}
+
+@section At arrivals with Anas
+T: The doors open, and people pour out. Anas points at someone small, and asks if Sami is short. Say no, he's tall.
+M: {he-short-q}
+YOU: no-tall recall
+HELP: No, and then, he's tall. {he-tall}
+T: He's lost track of Salma. Tell him about her hair again, long and black.
+M: {hair-q}
+YOU: her-hair-black recall
+HELP: Her hair, long, and black. {her-hair}
+T: There's a tall man with a round face, waving.
+M: {is-that-him}
+T: That's him! Say, yes, that's him. {yes-him}
+YOU: yes-him
+HELP: Yes, that one, he. {yes-him:slow}
+T: But who's that next to him?
+M: {his-wife}
+T: That's his wife. What color is her hair, in English?
+ENG: his-wife | red ; red hair ; it's red
+
+@section Your wait at the airport
+T: Last one. You're back at the airport, waiting for someone new, and Anas needs a good description. It can be anyone you like.
+T: You have two goals. Tell him if the person is tall or short, slim or heavy. Then describe their hair, eyes, or face. Say "help" if you need it.
+@mission he-tall | Describe someone's height or build
+@mission her-hair-black | Describe someone's hair, eyes or face

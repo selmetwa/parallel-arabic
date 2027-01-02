@@ -1,0 +1,1698 @@
+{
+	"topicId": "base-b1-u12",
+	"dialect": "iraqi",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "The flat",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "a7aa54389ef5846c",
+							"text": "You rented a furnished flat in Baghdad. The photos were lovely. Then you turned things on. The fridge.",
+							"lang": "en"
+						},
+						{
+							"clip": "e2f24a449b10b253",
+							"text": "الثَّلّاجَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الثلاجة",
+						"arabicTashkeel": "الثَّلّاجَة",
+						"transliteration": "ith-thallaaja",
+						"english": "the fridge"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الثلاجة",
+							"arabicTashkeel": "الثَّلّاجَة",
+							"transliteration": "ith-thallaaja",
+							"english": "the fridge"
+						},
+						"accept": [
+							"الثلاجة",
+							"الثلاجة",
+							"الثلاجه",
+							"ثلاجة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e2f24a449b10b253",
+							"text": "الثَّلّاجَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "36724512fa561fec",
+							"text": "الثَّلّاجَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "862cf0aae8a615c6",
+							"text": "It means: the fridge.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f9a89be113daf255",
+							"text": "The washing machine.",
+							"lang": "en"
+						},
+						{
+							"clip": "f448fa9936012e74",
+							"text": "الْغَسّالَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الغسالة",
+						"arabicTashkeel": "الْغَسّالَة",
+						"transliteration": "il-ghassaala",
+						"english": "the washing machine"
+					},
+					"note": {
+						"letter": "غ",
+						"text": "A raspy sound, like a light gargle"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الغسالة",
+							"arabicTashkeel": "الْغَسّالَة",
+							"transliteration": "il-ghassaala",
+							"english": "the washing machine"
+						},
+						"accept": [
+							"الغسالة",
+							"الغسالة",
+							"الغساله",
+							"غسالة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f448fa9936012e74",
+							"text": "الْغَسّالَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5415e7e6e1c418cd",
+							"text": "الْغَسّالَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "545966b55a73cb2a",
+							"text": "It means: the washing machine.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "fc4d107256417f43",
+								"text": "A light gargle, and then a double S.",
+								"lang": "en"
+							},
+							{
+								"clip": "5415e7e6e1c418cd",
+								"text": "الْغَسّالَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "038e314f3153d9ae",
+							"text": "And the oven.",
+							"lang": "en"
+						},
+						{
+							"clip": "e11d2760bb3380a5",
+							"text": "الْفِرِن",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الفرن",
+						"arabicTashkeel": "الْفِرِن",
+						"transliteration": "il-firin",
+						"english": "the oven"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الفرن",
+							"arabicTashkeel": "الْفِرِن",
+							"transliteration": "il-firin",
+							"english": "the oven"
+						},
+						"accept": [
+							"الفرن",
+							"الفرن",
+							"فرن"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e11d2760bb3380a5",
+							"text": "الْفِرِن",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "948d40ccf94ae05b",
+							"text": "الْفِرِن",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "73e9486a6c17ea58",
+							"text": "It means: the oven.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "It's broken",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "5effaa65e1d71473",
+							"text": "Broken.",
+							"lang": "en"
+						},
+						{
+							"clip": "979f58558e8e7a7f",
+							"text": "خَرْبان",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خربان",
+						"arabicTashkeel": "خَرْبان",
+						"transliteration": "kharbaan",
+						"english": "broken"
+					},
+					"note": {
+						"letter": "خ",
+						"text": "A raspy sound at the start"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خربان",
+							"arabicTashkeel": "خَرْبان",
+							"transliteration": "kharbaan",
+							"english": "broken"
+						},
+						"accept": [
+							"خربان"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "979f58558e8e7a7f",
+							"text": "خَرْبان",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "29d9e98cbefc8438",
+							"text": "خَرْبان",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "238dfce79f75bfcb",
+							"text": "It means: broken.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b2894ebe6c6897b3",
+							"text": "The oven is broken.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الفرن خربان",
+						"arabicTashkeel": "الْفِرِن خَرْبان",
+						"transliteration": "il-firin kharbaan",
+						"english": "the oven is broken"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الفرن خربان",
+							"arabicTashkeel": "الْفِرِن خَرْبان",
+							"transliteration": "il-firin kharbaan",
+							"english": "the oven is broken"
+						},
+						"accept": [
+							"الفرن خربان",
+							"الفرن خربان"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "36e561b047666821",
+							"text": "الْفِرِن خَرْبان",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c7cad526141251a9",
+							"text": "الْفِرِن خَرْبان",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7c2ecea221a87811",
+							"text": "It means: the oven is broken.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e11d2760bb3380a5",
+								"text": "الْفِرِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "979f58558e8e7a7f",
+								"text": "خَرْبان",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "954411bad0fba808",
+								"text": "The oven, broken.",
+								"lang": "en"
+							},
+							{
+								"clip": "c7cad526141251a9",
+								"text": "الْفِرِن خَرْبان",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6a5a1fd2a6ab9b5c",
+							"text": "The washing machine is feminine, so the word gets a longer ending. The washing machine is broken.",
+							"lang": "en"
+						},
+						{
+							"clip": "fcee36dce300490f",
+							"text": "الْغَسّالَة خَرْبانَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الغسالة خربانة",
+						"arabicTashkeel": "الْغَسّالَة خَرْبانَة",
+						"transliteration": "il-ghassaala kharbaana",
+						"english": "the washing machine is broken"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الغسالة خربانة",
+							"arabicTashkeel": "الْغَسّالَة خَرْبانَة",
+							"transliteration": "il-ghassaala kharbaana",
+							"english": "the washing machine is broken"
+						},
+						"accept": [
+							"الغسالة خربانة",
+							"الغسالة خربانة",
+							"الغساله خربانه",
+							"الغسالة خربانه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "fcee36dce300490f",
+							"text": "الْغَسّالَة خَرْبانَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9bd4aa2c56fd1f56",
+							"text": "الْغَسّالَة خَرْبانَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d4c41003f252214c",
+							"text": "It means: the washing machine is broken.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f448fa9936012e74",
+								"text": "الْغَسّالَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "3b18f5c79a5ce469",
+								"text": "خَرْبانَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d37168540d1bc3b8",
+								"text": "The washing machine, broken, with an extra ending.",
+								"lang": "en"
+							},
+							{
+								"clip": "9bd4aa2c56fd1f56",
+								"text": "الْغَسّالَة خَرْبانَة",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "What exactly is wrong?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "109c4fc7ba52cd53",
+							"text": "A repairman will want details. A noise.",
+							"lang": "en"
+						},
+						{
+							"clip": "27909964faa8fa9e",
+							"text": "صوت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "صوت",
+						"arabicTashkeel": "صوت",
+						"transliteration": "soot",
+						"english": "a noise, a sound"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "صوت",
+							"arabicTashkeel": "صوت",
+							"transliteration": "soot",
+							"english": "a noise, a sound"
+						},
+						"accept": [
+							"صوت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "27909964faa8fa9e",
+							"text": "صوت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c5368c90ebb55489",
+							"text": "صوت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c34ae0495130fb3f",
+							"text": "It means: a noise, a sound.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "358de4f8238f70ca",
+							"text": "The washing machine makes a strange noise.",
+							"lang": "en"
+						},
+						{
+							"clip": "0f82c3dceb123158",
+							"text": "الْغَسّالَة تْطَلِّع صوت غَريب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الغسالة تطلع صوت غريب",
+						"arabicTashkeel": "الْغَسّالَة تْطَلِّع صوت غَريب",
+						"transliteration": "il-ghassaala ttalli3 soot ghareeb",
+						"english": "the washing machine makes a strange noise"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الغسالة تطلع صوت غريب",
+							"arabicTashkeel": "الْغَسّالَة تْطَلِّع صوت غَريب",
+							"transliteration": "il-ghassaala ttalli3 soot ghareeb",
+							"english": "the washing machine makes a strange noise"
+						},
+						"accept": [
+							"الغسالة تطلع صوت غريب",
+							"الغسالة تطلع صوت غريب",
+							"الغساله تطلع صوت غريب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0f82c3dceb123158",
+							"text": "الْغَسّالَة تْطَلِّع صوت غَريب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fb5ff2cff88c2542",
+							"text": "الْغَسّالَة تْطَلِّع صوت غَريب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4c899aeec12138c0",
+							"text": "It means: the washing machine makes a strange noise.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f448fa9936012e74",
+								"text": "الْغَسّالَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "d9db5ca7391dd561",
+								"text": "تْطَلِّع",
+								"lang": "ar"
+							},
+							{
+								"clip": "27909964faa8fa9e",
+								"text": "صوت",
+								"lang": "ar"
+							},
+							{
+								"clip": "d9b2e3d2536aae54",
+								"text": "غَريب",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "4405a0b618a98422",
+								"text": "The washing machine, it makes, a noise, strange.",
+								"lang": "en"
+							},
+							{
+								"clip": "fb5ff2cff88c2542",
+								"text": "الْغَسّالَة تْطَلِّع صوت غَريب",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4721b0118c314d4b",
+							"text": "The fridge isn't cooling.",
+							"lang": "en"
+						},
+						{
+							"clip": "8d572924aab9c678",
+							"text": "الثَّلّاجَة ما دا تْبَرِّد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الثلاجة ما دا تبرد",
+						"arabicTashkeel": "الثَّلّاجَة ما دا تْبَرِّد",
+						"transliteration": "ith-thallaaja ma da-tbarrid",
+						"english": "the fridge isn't cooling"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الثلاجة ما دا تبرد",
+							"arabicTashkeel": "الثَّلّاجَة ما دا تْبَرِّد",
+							"transliteration": "ith-thallaaja ma da-tbarrid",
+							"english": "the fridge isn't cooling"
+						},
+						"accept": [
+							"الثلاجة ما دا تبرد",
+							"الثلاجة ما دا تبرد",
+							"الثلاجه ما دا تبرد",
+							"الثلاجة ما دتبرد",
+							"الثلاجة ما تبرد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "8d572924aab9c678",
+							"text": "الثَّلّاجَة ما دا تْبَرِّد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "37f97af123270c40",
+							"text": "الثَّلّاجَة ما دا تْبَرِّد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8211f4fc9dbb4730",
+							"text": "It means: the fridge isn't cooling.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e2f24a449b10b253",
+								"text": "الثَّلّاجَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "b0136045b49f3571",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "b804855895a3b55a",
+								"text": "دا",
+								"lang": "ar"
+							},
+							{
+								"clip": "4d3a9b880438d498",
+								"text": "تْبَرِّد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "adf9ed1b95aa6e4c",
+								"text": "The fridge, not, now, it cools.",
+								"lang": "en"
+							},
+							{
+								"clip": "37f97af123270c40",
+								"text": "الثَّلّاجَة ما دا تْبَرِّد",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "19270c2cf77e3d95",
+							"text": "Try that one from memory.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الثلاجة ما دا تبرد",
+						"arabicTashkeel": "الثَّلّاجَة ما دا تْبَرِّد",
+						"transliteration": "ith-thallaaja ma da-tbarrid",
+						"english": "the fridge isn't cooling"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الثلاجة ما دا تبرد",
+							"arabicTashkeel": "الثَّلّاجَة ما دا تْبَرِّد",
+							"transliteration": "ith-thallaaja ma da-tbarrid",
+							"english": "the fridge isn't cooling"
+						},
+						"accept": [
+							"الثلاجة ما دا تبرد",
+							"الثلاجة ما دا تبرد",
+							"الثلاجه ما دا تبرد",
+							"الثلاجة ما دتبرد",
+							"الثلاجة ما تبرد"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "8d572924aab9c678",
+							"text": "الثَّلّاجَة ما دا تْبَرِّد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "37f97af123270c40",
+							"text": "الثَّلّاجَة ما دا تْبَرِّد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8211f4fc9dbb4730",
+							"text": "It means: the fridge isn't cooling.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e2f24a449b10b253",
+								"text": "الثَّلّاجَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "b0136045b49f3571",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "b804855895a3b55a",
+								"text": "دا",
+								"lang": "ar"
+							},
+							{
+								"clip": "4d3a9b880438d498",
+								"text": "تْبَرِّد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "eda5d9c087bb5500",
+								"text": "The fridge, and then, it isn't cooling.",
+								"lang": "en"
+							},
+							{
+								"clip": "37f97af123270c40",
+								"text": "الثَّلّاجَة ما دا تْبَرِّد",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "No electricity",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "bc2f5bf50999ca79",
+							"text": "The electricity is off. Literally, the electricity is cut.",
+							"lang": "en"
+						},
+						{
+							"clip": "db4a2ddb64ec1077",
+							"text": "الْكَهْرَباء مَقْطوعَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الكهرباء مقطوعة",
+						"arabicTashkeel": "الْكَهْرَباء مَقْطوعَة",
+						"transliteration": "il-kahrabaa2 magtoo3a",
+						"english": "the electricity is off"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الكهرباء مقطوعة",
+							"arabicTashkeel": "الْكَهْرَباء مَقْطوعَة",
+							"transliteration": "il-kahrabaa2 magtoo3a",
+							"english": "the electricity is off"
+						},
+						"accept": [
+							"الكهرباء مقطوعة",
+							"الكهرباء مقطوعة",
+							"الكهرباء مقطوعه",
+							"الكهربا مقطوعة",
+							"الكهرباء مكطوعة",
+							"الكهرباء مگطوعة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "db4a2ddb64ec1077",
+							"text": "الْكَهْرَباء مَقْطوعَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fb9094affdfdda2a",
+							"text": "الْكَهْرَباء مَقْطوعَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "00e0b740e674744d",
+							"text": "It means: the electricity is off.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "03138ac5bb3ce96b",
+								"text": "الْكَهْرَباء",
+								"lang": "ar"
+							},
+							{
+								"clip": "7a9b669f72652f0e",
+								"text": "مَقْطوعَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a6b3cb4c30fabdce",
+								"text": "The electricity, cut.",
+								"lang": "en"
+							},
+							{
+								"clip": "fb9094affdfdda2a",
+								"text": "الْكَهْرَباء مَقْطوعَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a82c5579d64d67f2",
+							"text": "In Baghdad, this sentence can be about any day of the week. Every street has its own generator, and people plan their laundry around it.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Can you fix it?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "1f8c90b0db5c13e0",
+							"text": "Can you fix it? To a man.",
+							"lang": "en"
+						},
+						{
+							"clip": "440d3dbbb6c20a95",
+							"text": "تِقْدَر تْصَلِّحْها؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تقدر تصلحها؟",
+						"arabicTashkeel": "تِقْدَر تْصَلِّحْها؟",
+						"transliteration": "tigdar tsalli7ha?",
+						"english": "can you fix it? (to a man)"
+					},
+					"note": {
+						"letter": "ص",
+						"text": "A heavy s, and then a breathy h"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تقدر تصلحها؟",
+							"arabicTashkeel": "تِقْدَر تْصَلِّحْها؟",
+							"transliteration": "tigdar tsalli7ha?",
+							"english": "can you fix it? (to a man)"
+						},
+						"accept": [
+							"تقدر تصلحها؟",
+							"تقدر تصلحها",
+							"تكدر تصلحها",
+							"تگدر تصلحها"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "440d3dbbb6c20a95",
+							"text": "تِقْدَر تْصَلِّحْها؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "132822c2989cb6a1",
+							"text": "تِقْدَر تْصَلِّحْها؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9f5fe656ed90753c",
+							"text": "It means: can you fix it, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "9205d94b2ad15a07",
+								"text": "تِقْدَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "05b609b660da023b",
+								"text": "تْصَلِّحْها؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "849dfd9ee5196ff0",
+								"text": "You can, you fix it.",
+								"lang": "en"
+							},
+							{
+								"clip": "132822c2989cb6a1",
+								"text": "تِقْدَر تْصَلِّحْها؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c0eb4a177e7868bd",
+							"text": "How much does it cost?",
+							"lang": "en"
+						},
+						{
+							"clip": "7617c19749d3089b",
+							"text": "شْكَد تْكَلِّف؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شكد تكلف؟",
+						"arabicTashkeel": "شْكَد تْكَلِّف؟",
+						"transliteration": "shgadd tkallif?",
+						"english": "how much does it cost?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شكد تكلف؟",
+							"arabicTashkeel": "شْكَد تْكَلِّف؟",
+							"transliteration": "shgadd tkallif?",
+							"english": "how much does it cost?"
+						},
+						"accept": [
+							"شكد تكلف؟",
+							"شكد تكلف",
+							"شقد تكلف",
+							"اشكد تكلف",
+							"شكد يكلف"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7617c19749d3089b",
+							"text": "شْكَد تْكَلِّف؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "31dcb5bd0868336f",
+							"text": "شْكَد تْكَلِّف؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "df3aa5772066f0d2",
+							"text": "It means: how much does it cost?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "55b124f23cd6c00b",
+								"text": "شْكَد",
+								"lang": "ar"
+							},
+							{
+								"clip": "1a866136b7a6b0e4",
+								"text": "تْكَلِّف؟",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0c134d3607667357",
+							"text": "When will it be finished?",
+							"lang": "en"
+						},
+						{
+							"clip": "642120c9773ce056",
+							"text": "يَمْتى تِخْلَص؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "يمتى تخلص؟",
+						"arabicTashkeel": "يَمْتى تِخْلَص؟",
+						"transliteration": "yamta tikhlas?",
+						"english": "when will it be finished?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يمتى تخلص؟",
+							"arabicTashkeel": "يَمْتى تِخْلَص؟",
+							"transliteration": "yamta tikhlas?",
+							"english": "when will it be finished?"
+						},
+						"accept": [
+							"يمتى تخلص؟",
+							"يمتى تخلص",
+							"يمته تخلص",
+							"شوكت تخلص"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "642120c9773ce056",
+							"text": "يَمْتى تِخْلَص؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1a0b3ce3f928d55c",
+							"text": "يَمْتى تِخْلَص؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "50f2f004692b4ae6",
+							"text": "It means: when will it be finished?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ff5e120bdd35e27e",
+								"text": "يَمْتى",
+								"lang": "ar"
+							},
+							{
+								"clip": "e08442db6bfed9a8",
+								"text": "تِخْلَص؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e9aa7482b66936f6",
+								"text": "When, and then, it finishes.",
+								"lang": "en"
+							},
+							{
+								"clip": "1a0b3ce3f928d55c",
+								"text": "يَمْتى تِخْلَص؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Abu Hussein",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "74c3b4e2407ac82c",
+							"text": "The bell rings. It's a man with a toolbox, and he's already shaking his head.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "08a51f506beef575",
+							"text": "يَلّا شِنو الْمُشْكِلَة؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Hussein",
+					"phrase": {
+						"arabic": "يلا شنو المشكلة؟",
+						"arabicTashkeel": "يَلّا شِنو الْمُشْكِلَة؟",
+						"transliteration": "yalla, shinu l-mushkila?",
+						"english": "right, what's the problem?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fe77f64c87ca6159",
+							"text": "Start with the fridge. It isn't cooling.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الثلاجة ما دا تبرد",
+						"arabicTashkeel": "الثَّلّاجَة ما دا تْبَرِّد",
+						"transliteration": "ith-thallaaja ma da-tbarrid",
+						"english": "the fridge isn't cooling"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الثلاجة ما دا تبرد",
+							"arabicTashkeel": "الثَّلّاجَة ما دا تْبَرِّد",
+							"transliteration": "ith-thallaaja ma da-tbarrid",
+							"english": "the fridge isn't cooling"
+						},
+						"accept": [
+							"الثلاجة ما دا تبرد",
+							"الثلاجة ما دا تبرد",
+							"الثلاجه ما دا تبرد",
+							"الثلاجة ما دتبرد",
+							"الثلاجة ما تبرد"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "8d572924aab9c678",
+							"text": "الثَّلّاجَة ما دا تْبَرِّد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "37f97af123270c40",
+							"text": "الثَّلّاجَة ما دا تْبَرِّد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8211f4fc9dbb4730",
+							"text": "It means: the fridge isn't cooling.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e2f24a449b10b253",
+								"text": "الثَّلّاجَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "b0136045b49f3571",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "b804855895a3b55a",
+								"text": "دا",
+								"lang": "ar"
+							},
+							{
+								"clip": "4d3a9b880438d498",
+								"text": "تْبَرِّد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "160897fa65aacb5a",
+								"text": "The fridge, not, right now, it cools.",
+								"lang": "en"
+							},
+							{
+								"clip": "e2f24a449b10b253",
+								"text": "الثَّلّاجَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "11bf9e53616c4b6f",
+							"text": "هَالثَّلّاجَة أَكْبَر مِنّي",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Hussein",
+					"phrase": {
+						"arabic": "هالثلاجة أكبر مني",
+						"arabicTashkeel": "هَالثَّلّاجَة أَكْبَر مِنّي",
+						"transliteration": "hath-thallaaja akbar minni",
+						"english": "this fridge is older than me"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "aa2cd814e4354bac",
+							"text": "He says the fridge is older than him. Ask if he can fix it.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "تقدر تصلحها؟",
+						"arabicTashkeel": "تِقْدَر تْصَلِّحْها؟",
+						"transliteration": "tigdar tsalli7ha?",
+						"english": "can you fix it? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تقدر تصلحها؟",
+							"arabicTashkeel": "تِقْدَر تْصَلِّحْها؟",
+							"transliteration": "tigdar tsalli7ha?",
+							"english": "can you fix it? (to a man)"
+						},
+						"accept": [
+							"تقدر تصلحها؟",
+							"تقدر تصلحها",
+							"تكدر تصلحها",
+							"تگدر تصلحها"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "440d3dbbb6c20a95",
+							"text": "تِقْدَر تْصَلِّحْها؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "132822c2989cb6a1",
+							"text": "تِقْدَر تْصَلِّحْها؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9f5fe656ed90753c",
+							"text": "It means: can you fix it, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "9205d94b2ad15a07",
+								"text": "تِقْدَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "05b609b660da023b",
+								"text": "تْصَلِّحْها؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "849dfd9ee5196ff0",
+								"text": "You can, you fix it.",
+								"lang": "en"
+							},
+							{
+								"clip": "132822c2989cb6a1",
+								"text": "تِقْدَر تْصَلِّحْها؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "24d1e934a0dceaeb",
+							"text": "أَكيد أَصَلِّحْها",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Hussein",
+					"phrase": {
+						"arabic": "أكيد أصلحها",
+						"arabicTashkeel": "أَكيد أَصَلِّحْها",
+						"transliteration": "akeed asalli7ha",
+						"english": "of course I can fix it"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3fa012ba8c51bd4f",
+							"text": "وْبَعَد شِنو؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Hussein",
+					"phrase": {
+						"arabic": "وبعد شنو؟",
+						"arabicTashkeel": "وْبَعَد شِنو؟",
+						"transliteration": "w-ba3ad shinu?",
+						"english": "and what else?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f95596462022a2e5",
+							"text": "Tell him about the strange noise in the washing machine.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الغسالة تطلع صوت غريب",
+						"arabicTashkeel": "الْغَسّالَة تْطَلِّع صوت غَريب",
+						"transliteration": "il-ghassaala ttalli3 soot ghareeb",
+						"english": "the washing machine makes a strange noise"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الغسالة تطلع صوت غريب",
+							"arabicTashkeel": "الْغَسّالَة تْطَلِّع صوت غَريب",
+							"transliteration": "il-ghassaala ttalli3 soot ghareeb",
+							"english": "the washing machine makes a strange noise"
+						},
+						"accept": [
+							"الغسالة تطلع صوت غريب",
+							"الغسالة تطلع صوت غريب",
+							"الغساله تطلع صوت غريب"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "0f82c3dceb123158",
+							"text": "الْغَسّالَة تْطَلِّع صوت غَريب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fb5ff2cff88c2542",
+							"text": "الْغَسّالَة تْطَلِّع صوت غَريب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4c899aeec12138c0",
+							"text": "It means: the washing machine makes a strange noise.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f448fa9936012e74",
+								"text": "الْغَسّالَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "d9db5ca7391dd561",
+								"text": "تْطَلِّع",
+								"lang": "ar"
+							},
+							{
+								"clip": "27909964faa8fa9e",
+								"text": "صوت",
+								"lang": "ar"
+							},
+							{
+								"clip": "d9b2e3d2536aae54",
+								"text": "غَريب",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "4405a0b618a98422",
+								"text": "The washing machine, it makes, a noise, strange.",
+								"lang": "en"
+							},
+							{
+								"clip": "f448fa9936012e74",
+								"text": "الْغَسّالَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b43cd49f088ff243",
+							"text": "He puts his whole arm inside.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "3e9b052641e00362",
+							"text": "لِقيت مِفْتاح وْجْواريب بِالْغَسّالَة",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Hussein",
+					"phrase": {
+						"arabic": "لقيت مفتاح وجواريب بالغسالة",
+						"arabicTashkeel": "لِقيت مِفْتاح وْجْواريب بِالْغَسّالَة",
+						"transliteration": "ligeet miftaa7 w-jwaareeb bil-ghassaala",
+						"english": "I found a key and socks in the washing machine"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "505b236016f5787f",
+							"text": "Name one thing he found, in English.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "لقيت مفتاح وجواريب بالغسالة",
+						"arabicTashkeel": "لِقيت مِفْتاح وْجْواريب بِالْغَسّالَة",
+						"transliteration": "ligeet miftaa7 w-jwaareeb bil-ghassaala",
+						"english": "I found a key and socks in the washing machine"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "لقيت مفتاح وجواريب بالغسالة",
+							"arabicTashkeel": "لِقيت مِفْتاح وْجْواريب بِالْغَسّالَة",
+							"transliteration": "ligeet miftaa7 w-jwaareeb bil-ghassaala",
+							"english": "I found a key and socks in the washing machine"
+						},
+						"accept": [
+							"a key",
+							"key",
+							"the key",
+							"socks",
+							"a key and socks",
+							"sock",
+							"a sock",
+							"keys"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "cc43fd72f2631736",
+							"text": "لِقيت مِفْتاح وْجْواريب بِالْغَسّالَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cb05d6de5ec59bef",
+							"text": "لِقيت مِفْتاح وْجْواريب بِالْغَسّالَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5e2b8df10c00e417",
+							"text": "It means: I found a key and socks in the washing machine.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "10881a220ce6ff41",
+							"text": "So that's where they went. Ask how much it costs.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شكد تكلف؟",
+						"arabicTashkeel": "شْكَد تْكَلِّف؟",
+						"transliteration": "shgadd tkallif?",
+						"english": "how much does it cost?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شكد تكلف؟",
+							"arabicTashkeel": "شْكَد تْكَلِّف؟",
+							"transliteration": "shgadd tkallif?",
+							"english": "how much does it cost?"
+						},
+						"accept": [
+							"شكد تكلف؟",
+							"شكد تكلف",
+							"شقد تكلف",
+							"اشكد تكلف",
+							"شكد يكلف"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "7617c19749d3089b",
+							"text": "شْكَد تْكَلِّف؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "31dcb5bd0868336f",
+							"text": "شْكَد تْكَلِّف؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "df3aa5772066f0d2",
+							"text": "It means: how much does it cost?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "55b124f23cd6c00b",
+								"text": "شْكَد",
+								"lang": "ar"
+							},
+							{
+								"clip": "1a866136b7a6b0e4",
+								"text": "تْكَلِّف؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "68159f3a35fe0727",
+								"text": "How much, it costs.",
+								"lang": "en"
+							},
+							{
+								"clip": "31dcb5bd0868336f",
+								"text": "شْكَد تْكَلِّف؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a7ce6d2d1b9572c0",
+							"text": "خَمْسين أَلِف وْإِسْتِكان شاي",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Hussein",
+					"phrase": {
+						"arabic": "خمسين ألف وإستكان شاي",
+						"arabicTashkeel": "خَمْسين أَلِف وْإِسْتِكان شاي",
+						"transliteration": "khamseen alif w-istikaan chaay",
+						"english": "fifty thousand dinars and a small glass of tea"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a9f282c821eae8d1",
+							"text": "Besides the fifty thousand dinars, what does he want, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "خمسين ألف وإستكان شاي",
+						"arabicTashkeel": "خَمْسين أَلِف وْإِسْتِكان شاي",
+						"transliteration": "khamseen alif w-istikaan chaay",
+						"english": "fifty thousand dinars and a small glass of tea"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "خمسين ألف وإستكان شاي",
+							"arabicTashkeel": "خَمْسين أَلِف وْإِسْتِكان شاي",
+							"transliteration": "khamseen alif w-istikaan chaay",
+							"english": "fifty thousand dinars and a small glass of tea"
+						},
+						"accept": [
+							"tea",
+							"a glass of tea",
+							"a tea",
+							"a cup of tea",
+							"glass of tea",
+							"cup of tea",
+							"he wants tea"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f1ef400699fa410e",
+							"text": "خَمْسين أَلِف وْإِسْتِكان شاي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "19f7aeb76a3a3dd9",
+							"text": "خَمْسين أَلِف وْإِسْتِكان شاي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "52c78cbb2500bbd8",
+							"text": "It means: fifty thousand dinars and a small glass of tea.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "40d200a7f127edc5",
+							"text": "Fair enough. Ask when it will be finished.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "يمتى تخلص؟",
+						"arabicTashkeel": "يَمْتى تِخْلَص؟",
+						"transliteration": "yamta tikhlas?",
+						"english": "when will it be finished?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يمتى تخلص؟",
+							"arabicTashkeel": "يَمْتى تِخْلَص؟",
+							"transliteration": "yamta tikhlas?",
+							"english": "when will it be finished?"
+						},
+						"accept": [
+							"يمتى تخلص؟",
+							"يمتى تخلص",
+							"يمته تخلص",
+							"شوكت تخلص"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "642120c9773ce056",
+							"text": "يَمْتى تِخْلَص؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1a0b3ce3f928d55c",
+							"text": "يَمْتى تِخْلَص؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "50f2f004692b4ae6",
+							"text": "It means: when will it be finished?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ff5e120bdd35e27e",
+								"text": "يَمْتى",
+								"lang": "ar"
+							},
+							{
+								"clip": "e08442db6bfed9a8",
+								"text": "تِخْلَص؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "74cf0feb64ddc8aa",
+								"text": "When, it finishes.",
+								"lang": "en"
+							},
+							{
+								"clip": "1a0b3ce3f928d55c",
+								"text": "يَمْتى تِخْلَص؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6cdd4e72dbc3efa2",
+							"text": "بَعَد ساعَة إِن شاء الله",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Hussein",
+					"phrase": {
+						"arabic": "بعد ساعة إن شاء الله",
+						"arabicTashkeel": "بَعَد ساعَة إِن شاء الله",
+						"transliteration": "ba3ad saa3a, in shaa2 allah",
+						"english": "in an hour, hopefully"
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Of course it broke again",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "28a16e3e6ffd01c8",
+							"text": "It's a week later, and he's back. This time, you choose what's broken.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "048963f24e3ea282",
+							"text": "You have two goals. Name at least two broken things, and say what's wrong. Then ask if he can fix them, or how much it costs. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "Many appliances in your rented flat in Baghdad have stopped working. Abu Hussein, a repairman, comes to check them.",
+				"studentRole": "a tenant with a lot of problems",
+				"otherRole": "Abu Hussein, an experienced and funny repairman",
+				"partner": "Abu Hussein",
+				"partnerGender": "m",
+				"goalEnglish": "Explain which appliances are broken and what's wrong with them.",
+				"missions": [
+					{
+						"text": "Say what's wrong with something",
+						"phrase": {
+							"arabic": "الثلاجة ما دا تبرد",
+							"arabicTashkeel": "الثَّلّاجَة ما دا تْبَرِّد",
+							"transliteration": "ith-thallaaja ma da-tbarrid",
+							"english": "the fridge isn't cooling"
+						},
+						"hint": {
+							"clip": "8d572924aab9c678",
+							"text": "الثَّلّاجَة ما دا تْبَرِّد",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Name a second problem",
+						"phrase": {
+							"arabic": "الغسالة تطلع صوت غريب",
+							"arabicTashkeel": "الْغَسّالَة تْطَلِّع صوت غَريب",
+							"transliteration": "il-ghassaala ttalli3 soot ghareeb",
+							"english": "the washing machine makes a strange noise"
+						},
+						"hint": {
+							"clip": "0f82c3dceb123158",
+							"text": "الْغَسّالَة تْطَلِّع صوت غَريب",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask what it costs",
+						"phrase": {
+							"arabic": "شكد تكلف؟",
+							"arabicTashkeel": "شْكَد تْكَلِّف؟",
+							"transliteration": "shgadd tkallif?",
+							"english": "how much does it cost?"
+						},
+						"hint": {
+							"clip": "7617c19749d3089b",
+							"text": "شْكَد تْكَلِّف؟",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

@@ -1,0 +1,126 @@
+# base-b1-u13 Drama (B1), guided.
+@partner Kawtar | f
+
+@phrase film | فيلْم | film | a film | فيلم ; الفيلم
+@phrase series | مُسَلْسَل | musalsal | a TV series | مسلسل ; المسلسل
+@phrase story | الْقِصَّة | l-qissa | the story | القصة ; قصة
+@phrase film-about | عْلاش كَيْهْضَر الْفيلْم؟ | 'lash kay-hder l-film? | what's the film about? | علاش كيهضر الفيلم ; علاش كيهدر الفيلم ; على شنو كيهضر الفيلم ; على اش كيهضر الفيلم
+@phrase actor | الْمُمَثِّل | l-mumettil | the actor | الممثل ; ممثل
+@phrase actress | الْمُمَثِّلَة | l-mumettila | the actress
+@phrase who-actor | شْكون الْمُمَثِّل؟ | shkun l-mumettil? | who's the actor? | شكون الممثل ; شكون هو الممثل
+@phrase liked | عْجَبْني | 'jebni | I liked it | عجبني
+@phrase liked-film | عْجَبْني الْفيلْم بْزّاف | 'jebni l-film bezzaf | I liked the film a lot | عجبني الفيلم بزاف ; عجبني بزاف الفيلم
+@phrase not-liked | ما عْجَبْنيش | ma 'jebnish | I didn't like it | ما عجبنيش ; ماعجبنيش ; معجبنيش
+@phrase boring | مُمِلّ | mumill | boring | ممل
+@phrase was-boring | كان مُمِلّ شْوِيَّة | kan mumill shwiya | it was a bit boring | كان ممل شوية ; كان شوية ممل
+@phrase funny | كَيْضَحَّك | kay-dehhek | it's funny, it makes you laugh | كيضحك
+@phrase something-funny | بْغيت شي حاجَة كَتْضَحَّك | bghit shi haja kat-dehhek | I want something funny | بغيت شي حاجة كتضحك ; بغيت شي حاجة كضحك
+@phrase dont-tell | ما تْگوليش لِيّا الْآخِر! | ma tgulish liya l-akhir! | don't tell me the ending! (to a woman) | ما تقوليش ليا الآخر ; ما تگوليش ليا الآخر ; ماتقوليش ليا الاخر ; ما تقوليش ليا الاخر ; متقوليش ليا الآخر ; ما تكوليش ليا الآخر
+@phrase cried | بْكيت | bkit | I cried | بكيت
+@phrase cried-end | بْكيت في الْآخِر | bkit f l-akhir | I cried at the end | بكيت فالآخر ; بكيت في الآخر ; بكيت فالاخر ; بكيت في الأخير ; بكيت فالأخير
+@phrase c-tonight | شْنو نْتْفَرّْجو اللِّيلَة فيلْم وَلّا مُسَلْسَل؟ | shnu ntferrju l-lila, film wlla musalsal? | what shall we watch tonight, a film or a series?
+@phrase c-family | عْلى عائِلَة خَلّات الدّار دْيالْها | 'la 'a'ila khellat d-dar dyalha | about a family that left its home
+@phrase c-saw | واش شَفْتي الْفيلْم الْجْديد دْ لَيْلى؟ | wash shefti l-film j-jdid d layla? | have you seen Layla's new film?
+@phrase c-really | بْ الصَّحّ؟ أَنا نْعَسْت في النُّصّ | b-sseh? ana n'est f n-noss | really? I fell asleep in the middle
+@phrase c-spoil | في الْآخِر الْبَطَل | f l-akhir, l-batal | in the end, the hero
+@phrase c-ok | واخّا واخّا كوميدْيا | wakha, wakha, komidya | all right, all right, a comedy
+@phrase c-popcorn | نْتا جيب الْپوپْكورْن | nta jib l-popkorn | you bring the popcorn (to a man)
+
+@section Tonight's film
+T: Your friend Kawtar has a big screen, and even bigger opinions. If you want a say tonight, you'll need some of your own. A film. {film}
+YOU: film
+T: A series. {series}
+YOU: series
+HELP: It sounds like a chain, one episode after another. {series:slow}
+T: The story. {story}
+NOTE: ق | Like a k, but further back in your throat
+YOU: story
+HELP: The deep K, a short vowel, and a heavy S. {story:slow}
+T: Now, what's the film about? You ask, about what does the film speak? {film-about}
+YOU: film-about
+HELP: About what, it speaks, the film. {film-about:slow}
+
+@section Who's in it?
+T: The actor. {actor} And the actress. {actress}
+YOU: actor
+HELP: Four beats, counting the word for the. {actor:slow}
+T: Who's the actor?
+YOU: who-actor recall
+HELP: Who, and then, the actor. {who-actor:slow}
+
+@section Did you like it?
+T: I liked it. In Arabic, the film does the work, and you just receive it. It pleased me. {liked}
+NOTE: ع | Squeeze low in your throat, right at the start
+YOU: liked
+T: I liked the film a lot.
+YOU: liked-film recall
+HELP: It pleased me, the film, a lot. {liked-film:slow}
+T: And, I didn't like it. You said this about a phone once. {not-liked}
+YOU: not-liked
+HELP: Not, it pleased me, and finish with sh. {not-liked:slow}
+T: Which one is this? Tell me in English, did I like it, or not? {not-liked}
+ENG: not-liked | no ; not ; you didn't ; didn't like it ; you didn't like it ; i didn't like it ; you did not like it
+
+@section Being honest
+T: Boring. {boring}
+YOU: boring
+HELP: Two beats, and hold the L. {boring:slow}
+T: It was a bit boring. {was-boring}
+YOU: was-boring
+HELP: It was, boring, a little. {was-boring:slow}
+T: Funny. Literally, it makes you laugh. {funny}
+YOU: funny
+HELP: A heavy D, and a breathy H, held a little longer. {funny:slow}
+T: I want something funny.
+YOU: something-funny recall
+HELP: I want, some thing, it makes you laugh. {something-funny:slow}
+
+@section The ending
+T: I cried. {cried}
+YOU: cried
+HELP: B and a light K together, and then a long E sound. {cried:slow}
+T: I cried at the end. {cried-end}
+YOU: cried-end
+HELP: I cried, and then, in the end. {cried-end:slow}
+T: And here is a sentence that saves friendships. Don't tell me the ending! To a woman. {dont-tell}
+YOU: dont-tell
+HELP: Not, you tell, sh. Then, to me, the end. {dont-tell:slow}
+T: Every Ramadan, new series start on the same evening, one episode a night for thirty nights. If you miss one, stay off your phone.
+
+@section Kawtar's sofa
+T: She's holding the remote. That's a bad sign.
+M: {c-tonight}
+T: Say you want something funny.
+YOU: something-funny recall
+HELP: I want, some thing, it makes you laugh. {funny}
+T: She isn't listening. She's already asking about something else.
+M: {c-saw}
+T: You have, and you liked the film a lot.
+YOU: liked-film recall
+HELP: It pleased me, the film, a lot. {liked}
+M: {c-really}
+T: What did Kawtar do in the middle of it, in English?
+ENG: c-really | she fell asleep ; fell asleep ; slept ; she slept ; sleep ; she was sleeping ; fall asleep ; she fell asleep in the middle
+T: Admit it. You cried at the end.
+YOU: cried-end recall
+HELP: I cried, in the end. {cried}
+T: She's found another one. Ask what it's about.
+YOU: film-about recall
+HELP: About what, it speaks, the film. {film-about:slow}
+M: {c-family}
+T: What is it about, in English? Is it about a school, or about a family?
+ENG: c-family | a family ; family ; about a family ; the family
+M: {c-spoil}
+T: Stop her, quickly! Don't tell me the ending!
+YOU: dont-tell recall
+HELP: Not, you tell, sh. Then, to me, the end. {dont-tell:slow}
+M: {c-ok}
+M: {c-popcorn}
+T: You won. It only cost you some popcorn.
+
+@section Next week's choice
+T: It's your turn to choose the film. Kawtar has read all the reviews, naturally.
+T: You have two goals. Tell her about something you watched, and whether you liked it. Then agree on what to watch tonight. Say "help" if you need it.
+@mission liked-film | Say you liked something
+@mission was-boring | Say something was boring
+@mission something-funny | Say what you want to watch

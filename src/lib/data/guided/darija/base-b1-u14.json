@@ -1,0 +1,2162 @@
+{
+	"topicId": "base-b1-u14",
+	"dialect": "darija",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Eight o'clock",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "4d5abafff854cc09",
+							"text": "You're staying with a family in Fes. At eight every evening, the whole house goes silent, because your host father is watching. The news.",
+							"lang": "en"
+						},
+						{
+							"clip": "d8f765258691e796",
+							"text": "الْأَخْبار",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الأخبار",
+						"arabicTashkeel": "الْأَخْبار",
+						"transliteration": "l-akhbar",
+						"english": "the news"
+					},
+					"note": {
+						"letter": "خ",
+						"text": "A raspy sound in the middle"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الأخبار",
+							"arabicTashkeel": "الْأَخْبار",
+							"transliteration": "l-akhbar",
+							"english": "the news"
+						},
+						"accept": [
+							"الأخبار",
+							"الأخبار",
+							"الاخبار",
+							"أخبار"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d8f765258691e796",
+							"text": "الْأَخْبار",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "820f15a2b85939ed",
+							"text": "الْأَخْبار",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0e50d8186a3e1aca",
+							"text": "It means: the news.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ffb4fc4e926bab91",
+							"text": "What happened? You'll hear this one about the news, about a phone call, or about a broken plate.",
+							"lang": "en"
+						},
+						{
+							"clip": "1f63661575c8f9e0",
+							"text": "شْنو وْقَع؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شنو وقع؟",
+						"arabicTashkeel": "شْنو وْقَع؟",
+						"transliteration": "shnu wqe'?",
+						"english": "what happened?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شنو وقع؟",
+							"arabicTashkeel": "شْنو وْقَع؟",
+							"transliteration": "shnu wqe'?",
+							"english": "what happened?"
+						},
+						"accept": [
+							"شنو وقع؟",
+							"شنو وقع",
+							"اشنو وقع",
+							"أشنو وقع",
+							"آش وقع"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1f63661575c8f9e0",
+							"text": "شْنو وْقَع؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "52d915bcd5653ded",
+							"text": "شْنو وْقَع؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "08c4c7347c4b26b8",
+							"text": "It means: what happened?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "fa769842943cd4cf",
+								"text": "شْنو",
+								"lang": "ar"
+							},
+							{
+								"clip": "c9c5205edd1182df",
+								"text": "وْقَع؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ced4236b3a2c461c",
+								"text": "What, and then, it happened.",
+								"lang": "en"
+							},
+							{
+								"clip": "52d915bcd5653ded",
+								"text": "شْنو وْقَع؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fbbcae78bc796916",
+							"text": "Where did it happen?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "فين وقع؟",
+						"arabicTashkeel": "فين وْقَع؟",
+						"transliteration": "fin wqe'?",
+						"english": "where did it happen?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فين وقع؟",
+							"arabicTashkeel": "فين وْقَع؟",
+							"transliteration": "fin wqe'?",
+							"english": "where did it happen?"
+						},
+						"accept": [
+							"فين وقع؟",
+							"فين وقع"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "dd30f4b008b915a9",
+							"text": "فين وْقَع؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c0fb55965e9581d0",
+							"text": "فين وْقَع؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6a6c4e53a243fc26",
+							"text": "It means: where did it happen?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1bdd058e39367477",
+								"text": "فين",
+								"lang": "ar"
+							},
+							{
+								"clip": "c9c5205edd1182df",
+								"text": "وْقَع؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8c1f8c919e47165e",
+								"text": "Where, it happened.",
+								"lang": "en"
+							},
+							{
+								"clip": "c0fb55965e9581d0",
+								"text": "فين وْقَع؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "88c980eea2f08f1f",
+							"text": "And, when did it happen?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "إيمتى وقع؟",
+						"arabicTashkeel": "إيمْتى وْقَع؟",
+						"transliteration": "imta wqe'?",
+						"english": "when did it happen?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إيمتى وقع؟",
+							"arabicTashkeel": "إيمْتى وْقَع؟",
+							"transliteration": "imta wqe'?",
+							"english": "when did it happen?"
+						},
+						"accept": [
+							"إيمتى وقع؟",
+							"امتى وقع",
+							"إمتى وقع",
+							"إيمتى وقع",
+							"فوقاش وقع",
+							"وقتاش وقع"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "1fc880fd4c7df9af",
+							"text": "إيمْتى وْقَع؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b27f83f84c77e37d",
+							"text": "إيمْتى وْقَع؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fcc452efc4fe2885",
+							"text": "It means: when did it happen?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "983e2de55e4209fd",
+								"text": "إيمْتى",
+								"lang": "ar"
+							},
+							{
+								"clip": "c9c5205edd1182df",
+								"text": "وْقَع؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a8b2f9b61d059a78",
+								"text": "When, it happened.",
+								"lang": "en"
+							},
+							{
+								"clip": "b27f83f84c77e37d",
+								"text": "إيمْتى وْقَع؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The storm",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "70bc6801903edb07",
+							"text": "A storm.",
+							"lang": "en"
+						},
+						{
+							"clip": "dd5d3df11a231f3e",
+							"text": "عاصِفَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عاصفة",
+						"arabicTashkeel": "عاصِفَة",
+						"transliteration": "'asifa",
+						"english": "a storm"
+					},
+					"note": {
+						"letter": "ع",
+						"text": "Squeeze low in your throat, at the start"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عاصفة",
+							"arabicTashkeel": "عاصِفَة",
+							"transliteration": "'asifa",
+							"english": "a storm"
+						},
+						"accept": [
+							"عاصفة",
+							"عاصفة",
+							"العاصفة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "dd5d3df11a231f3e",
+							"text": "عاصِفَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cff7d8e98cf0c279",
+							"text": "عاصِفَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "70f42812c1783052",
+							"text": "It means: a storm.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "474c6e79c8049f4e",
+								"text": "Start with a squeeze and a long A, then a heavy S.",
+								"lang": "en"
+							},
+							{
+								"clip": "cff7d8e98cf0c279",
+								"text": "عاصِفَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "65b20af6cb11067f",
+							"text": "There was a big storm.",
+							"lang": "en"
+						},
+						{
+							"clip": "7ec8fa6da6bb3c2f",
+							"text": "كانَت واحَد الْعاصِفَة كْبيرَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كانت واحد العاصفة كبيرة",
+						"arabicTashkeel": "كانَت واحَد الْعاصِفَة كْبيرَة",
+						"transliteration": "kanet wahed l-'asifa kbira",
+						"english": "there was a big storm"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كانت واحد العاصفة كبيرة",
+							"arabicTashkeel": "كانَت واحَد الْعاصِفَة كْبيرَة",
+							"transliteration": "kanet wahed l-'asifa kbira",
+							"english": "there was a big storm"
+						},
+						"accept": [
+							"كانت واحد العاصفة كبيرة",
+							"كانت واحد العاصفة كبيرة",
+							"كانت عاصفة كبيرة",
+							"كانت واحد العاصفة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7ec8fa6da6bb3c2f",
+							"text": "كانَت واحَد الْعاصِفَة كْبيرَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5b79d013c244f66c",
+							"text": "كانَت واحَد الْعاصِفَة كْبيرَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e5b5066ff54d574b",
+							"text": "It means: there was a big storm.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "30e6adff947e479d",
+								"text": "كانَت",
+								"lang": "ar"
+							},
+							{
+								"clip": "e244b9c0c7e9a368",
+								"text": "واحَد",
+								"lang": "ar"
+							},
+							{
+								"clip": "dc6cc556191fd993",
+								"text": "الْعاصِفَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "c7472c0d21df0957",
+								"text": "كْبيرَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "dc186ba8669f98e5",
+								"text": "There was, a storm, big.",
+								"lang": "en"
+							},
+							{
+								"clip": "5b79d013c244f66c",
+								"text": "كانَت واحَد الْعاصِفَة كْبيرَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "46fca86cf588c651",
+							"text": "Did anything happen to anyone? This is the first thing people ask, long before the details.",
+							"lang": "en"
+						},
+						{
+							"clip": "a2e638fe013c78a2",
+							"text": "واش وَقْعات شي حاجَة لْ شي واحَد؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "واش وقعات شي حاجة ل شي واحد؟",
+						"arabicTashkeel": "واش وَقْعات شي حاجَة لْ شي واحَد؟",
+						"transliteration": "wash weq'at shi haja l shi wahed?",
+						"english": "did anything happen to anyone?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "واش وقعات شي حاجة ل شي واحد؟",
+							"arabicTashkeel": "واش وَقْعات شي حاجَة لْ شي واحَد؟",
+							"transliteration": "wash weq'at shi haja l shi wahed?",
+							"english": "did anything happen to anyone?"
+						},
+						"accept": [
+							"واش وقعات شي حاجة ل شي واحد؟",
+							"واش وقعات شي حاجة لشي واحد",
+							"وقعات شي حاجة لشي واحد",
+							"واش وقعت شي حاجة لشي واحد",
+							"واش وقع شي حاجة لشي واحد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a2e638fe013c78a2",
+							"text": "واش وَقْعات شي حاجَة لْ شي واحَد؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9479d070f1d14d76",
+							"text": "واش وَقْعات شي حاجَة لْ شي واحَد؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e2ef2c3a9f263a4e",
+							"text": "It means: did anything happen to anyone?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2d4d0c24335f2010",
+								"text": "واش",
+								"lang": "ar"
+							},
+							{
+								"clip": "46c0cd997de0b561",
+								"text": "وَقْعات",
+								"lang": "ar"
+							},
+							{
+								"clip": "38370f9cb03ba7c7",
+								"text": "شي",
+								"lang": "ar"
+							},
+							{
+								"clip": "64eea5cd68cfd53e",
+								"text": "حاجَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "e256b144fd5da293",
+								"text": "لْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "38370f9cb03ba7c7",
+								"text": "شي",
+								"lang": "ar"
+							},
+							{
+								"clip": "b7d05fe2ea217430",
+								"text": "واحَد؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "94f4842a77b1b986",
+								"text": "The question word, it happened, something, to someone.",
+								"lang": "en"
+							},
+							{
+								"clip": "9479d070f1d14d76",
+								"text": "واش وَقْعات شي حاجَة لْ شي واحَد؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f828616e84ed85b9",
+							"text": "And the answer you hope for. Nothing happened to anyone.",
+							"lang": "en"
+						},
+						{
+							"clip": "cd935564fe0b9c6f",
+							"text": "ما وْقَع والو لْ حَتّى واحَد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما وقع والو ل حتى واحد",
+						"arabicTashkeel": "ما وْقَع والو لْ حَتّى واحَد",
+						"transliteration": "ma wqe' walu l hetta wahed",
+						"english": "nothing happened to anyone"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما وقع والو ل حتى واحد",
+							"arabicTashkeel": "ما وْقَع والو لْ حَتّى واحَد",
+							"transliteration": "ma wqe' walu l hetta wahed",
+							"english": "nothing happened to anyone"
+						},
+						"accept": [
+							"ما وقع والو ل حتى واحد",
+							"ما وقع والو لحتى واحد",
+							"ماوقع والو لحتى واحد",
+							"ما وقع والو حتى لواحد",
+							"ما وقع والو"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "cd935564fe0b9c6f",
+							"text": "ما وْقَع والو لْ حَتّى واحَد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "184d50899b0fa6a8",
+							"text": "ما وْقَع والو لْ حَتّى واحَد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1786e71e2c197785",
+							"text": "It means: nothing happened to anyone.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3cc8f5677e794ebd",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "74fed23248427866",
+								"text": "وْقَع",
+								"lang": "ar"
+							},
+							{
+								"clip": "7aba14b9f2dc4257",
+								"text": "والو",
+								"lang": "ar"
+							},
+							{
+								"clip": "e256b144fd5da293",
+								"text": "لْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "1cd89faa52bedfcf",
+								"text": "حَتّى",
+								"lang": "ar"
+							},
+							{
+								"clip": "e244b9c0c7e9a368",
+								"text": "واحَد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6985f9930d76b919",
+								"text": "Not, it happened, nothing, to anyone.",
+								"lang": "en"
+							},
+							{
+								"clip": "184d50899b0fa6a8",
+								"text": "ما وْقَع والو لْ حَتّى واحَد",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "I heard that",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "4d6f30ac4103629d",
+							"text": "I heard.",
+							"lang": "en"
+						},
+						{
+							"clip": "30bb428918e37b10",
+							"text": "سْمَعْت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "سمعت",
+						"arabicTashkeel": "سْمَعْت",
+						"transliteration": "sme't",
+						"english": "I heard"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "سمعت",
+							"arabicTashkeel": "سْمَعْت",
+							"transliteration": "sme't",
+							"english": "I heard"
+						},
+						"accept": [
+							"سمعت",
+							"سمعت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "30bb428918e37b10",
+							"text": "سْمَعْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f6de0c53241e8382",
+							"text": "سْمَعْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3887d8edae5fbf8d",
+							"text": "It means: I heard.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "d41753a005f6c5b6",
+								"text": "One beat. S and M, a squeeze, and a T.",
+								"lang": "en"
+							},
+							{
+								"clip": "f6de0c53241e8382",
+								"text": "سْمَعْت",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7baaa9a5f7d06885",
+							"text": "To pass on news, add a word that means that. I heard that there's a storm.",
+							"lang": "en"
+						},
+						{
+							"clip": "caf2fcd232b60566",
+							"text": "سْمَعْت بَلّي كايْنَة عاصِفَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "سمعت بلي كاينة عاصفة",
+						"arabicTashkeel": "سْمَعْت بَلّي كايْنَة عاصِفَة",
+						"transliteration": "sme't belli kayna 'asifa",
+						"english": "I heard that there's a storm"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "سمعت بلي كاينة عاصفة",
+							"arabicTashkeel": "سْمَعْت بَلّي كايْنَة عاصِفَة",
+							"transliteration": "sme't belli kayna 'asifa",
+							"english": "I heard that there's a storm"
+						},
+						"accept": [
+							"سمعت بلي كاينة عاصفة",
+							"سمعت بلي كاينة عاصفة",
+							"سمعت باللي كاينة عاصفة",
+							"سمعت كاينة عاصفة",
+							"سمعت بللي كاينة عاصفة",
+							"سمعت بلي كاينة العاصفة",
+							"سمعت بلي كاينة شي عاصفة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "caf2fcd232b60566",
+							"text": "سْمَعْت بَلّي كايْنَة عاصِفَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "68c84659394abdc5",
+							"text": "سْمَعْت بَلّي كايْنَة عاصِفَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f48041ba3fb42f9d",
+							"text": "It means: I heard that there's a storm.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "30bb428918e37b10",
+								"text": "سْمَعْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "8b7f85369d796e18",
+								"text": "بَلّي",
+								"lang": "ar"
+							},
+							{
+								"clip": "147871354f49cda7",
+								"text": "كايْنَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "dd5d3df11a231f3e",
+								"text": "عاصِفَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "3740c355df49f478",
+								"text": "I heard, that, there is, a storm.",
+								"lang": "en"
+							},
+							{
+								"clip": "68c84659394abdc5",
+								"text": "سْمَعْت بَلّي كايْنَة عاصِفَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6395bd93ac353f9f",
+							"text": "Where did you hear that?",
+							"lang": "en"
+						},
+						{
+							"clip": "fc7588fc916efe03",
+							"text": "مْنين سْمَعْتي هاد الشّي؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "منين سمعتي هاد الشي؟",
+						"arabicTashkeel": "مْنين سْمَعْتي هاد الشّي؟",
+						"transliteration": "mnin sme'ti had sh-shi?",
+						"english": "where did you hear that?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "منين سمعتي هاد الشي؟",
+							"arabicTashkeel": "مْنين سْمَعْتي هاد الشّي؟",
+							"transliteration": "mnin sme'ti had sh-shi?",
+							"english": "where did you hear that?"
+						},
+						"accept": [
+							"منين سمعتي هاد الشي؟",
+							"منين سمعتي هاد الشي",
+							"منين سمعتي هادشي",
+							"من فين سمعتي هاد الشي",
+							"منين سمعتيها"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "fc7588fc916efe03",
+							"text": "مْنين سْمَعْتي هاد الشّي؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d2d0cc9d432657d3",
+							"text": "مْنين سْمَعْتي هاد الشّي؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fc1b903a192973a9",
+							"text": "It means: where did you hear that?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8aaeb05291619f0a",
+								"text": "مْنين",
+								"lang": "ar"
+							},
+							{
+								"clip": "5ad1d14a5aea2866",
+								"text": "سْمَعْتي",
+								"lang": "ar"
+							},
+							{
+								"clip": "fd1bb71ed8fafd91",
+								"text": "هاد",
+								"lang": "ar"
+							},
+							{
+								"clip": "0082295d05ddd53b",
+								"text": "الشّي؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "79bb800dbda106ea",
+								"text": "From where, you heard, this thing.",
+								"lang": "en"
+							},
+							{
+								"clip": "d2d0cc9d432657d3",
+								"text": "مْنين سْمَعْتي هاد الشّي؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Is it true?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "2f759e958f7b139d",
+							"text": "Breaking news.",
+							"lang": "en"
+						},
+						{
+							"clip": "88253d423b176383",
+							"text": "خَبَر عاجِل",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خبر عاجل",
+						"arabicTashkeel": "خَبَر عاجِل",
+						"transliteration": "khabar 'ajil",
+						"english": "breaking news"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خبر عاجل",
+							"arabicTashkeel": "خَبَر عاجِل",
+							"transliteration": "khabar 'ajil",
+							"english": "breaking news"
+						},
+						"accept": [
+							"خبر عاجل",
+							"خبر عاجل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "88253d423b176383",
+							"text": "خَبَر عاجِل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d2ae52b44abc5143",
+							"text": "خَبَر عاجِل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "329826101933fb27",
+							"text": "It means: breaking news.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "46b60983b94a915a",
+								"text": "خَبَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "a9a3582f94aa5741",
+								"text": "عاجِل",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b86255dc3972a736",
+							"text": "Is this news true?",
+							"lang": "en"
+						},
+						{
+							"clip": "c1332b083278abb5",
+							"text": "واش هاد الْخْبار صْحيح؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "واش هاد الخبار صحيح؟",
+						"arabicTashkeel": "واش هاد الْخْبار صْحيح؟",
+						"transliteration": "wash had l-khbar shih?",
+						"english": "is this news true?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "واش هاد الخبار صحيح؟",
+							"arabicTashkeel": "واش هاد الْخْبار صْحيح؟",
+							"transliteration": "wash had l-khbar shih?",
+							"english": "is this news true?"
+						},
+						"accept": [
+							"واش هاد الخبار صحيح؟",
+							"واش هاد الخبار صحيح",
+							"واش هاد الخبر صحيح",
+							"هاد الخبار صحيح",
+							"واش هذا الخبر صحيح",
+							"هاد الخبر صحيح"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c1332b083278abb5",
+							"text": "واش هاد الْخْبار صْحيح؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9601b5a4ab5c2bae",
+							"text": "واش هاد الْخْبار صْحيح؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0ebbd55dcc350496",
+							"text": "It means: is this news true?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2d4d0c24335f2010",
+								"text": "واش",
+								"lang": "ar"
+							},
+							{
+								"clip": "fd1bb71ed8fafd91",
+								"text": "هاد",
+								"lang": "ar"
+							},
+							{
+								"clip": "98f2903bf74725ae",
+								"text": "الْخْبار",
+								"lang": "ar"
+							},
+							{
+								"clip": "cf0ed838da2a02f3",
+								"text": "صْحيح؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c2daa7cbf63aecf1",
+								"text": "The question word, this news, correct.",
+								"lang": "en"
+							},
+							{
+								"clip": "9601b5a4ab5c2bae",
+								"text": "واش هاد الْخْبار صْحيح؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6499319c65eaf1ee",
+							"text": "A reliable source.",
+							"lang": "en"
+						},
+						{
+							"clip": "daaf9fc8c9eeeecd",
+							"text": "مَصْدَر مَوْثوق",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مصدر موثوق",
+						"arabicTashkeel": "مَصْدَر مَوْثوق",
+						"transliteration": "mesder mewtuq",
+						"english": "a reliable source"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مصدر موثوق",
+							"arabicTashkeel": "مَصْدَر مَوْثوق",
+							"transliteration": "mesder mewtuq",
+							"english": "a reliable source"
+						},
+						"accept": [
+							"مصدر موثوق",
+							"مصدر موثوق",
+							"مصدر موتوق"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "daaf9fc8c9eeeecd",
+							"text": "مَصْدَر مَوْثوق",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f660f5ae35c25c61",
+							"text": "مَصْدَر مَوْثوق",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "89aa00b5e4f04d05",
+							"text": "It means: a reliable source.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "558863b29c9110da",
+								"text": "مَصْدَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "a3cbcf154383207d",
+								"text": "مَوْثوق",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "cefb770b522e443d",
+								"text": "A source, trusted.",
+								"lang": "en"
+							},
+							{
+								"clip": "f660f5ae35c25c61",
+								"text": "مَصْدَر مَوْثوق",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ca2fd6f9b0f47731",
+							"text": "That's not a reliable source.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "هادا ماشي مصدر موثوق",
+						"arabicTashkeel": "هادا ماشي مَصْدَر مَوْثوق",
+						"transliteration": "hada mashi mesder mewtuq",
+						"english": "that's not a reliable source"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هادا ماشي مصدر موثوق",
+							"arabicTashkeel": "هادا ماشي مَصْدَر مَوْثوق",
+							"transliteration": "hada mashi mesder mewtuq",
+							"english": "that's not a reliable source"
+						},
+						"accept": [
+							"هادا ماشي مصدر موثوق",
+							"هادا ماشي مصدر موثوق",
+							"هذا ماشي مصدر موثوق",
+							"هدا ماشي مصدر موثوق",
+							"هذا ماشي مصدر موتوق"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "0f92148349e469bb",
+							"text": "هادا ماشي مَصْدَر مَوْثوق",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "815505a9f68939bf",
+							"text": "هادا ماشي مَصْدَر مَوْثوق",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7f44129770e92a22",
+							"text": "It means: that's not a reliable source.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "94e1fa87798eff86",
+								"text": "هادا",
+								"lang": "ar"
+							},
+							{
+								"clip": "161bb469ff601076",
+								"text": "ماشي",
+								"lang": "ar"
+							},
+							{
+								"clip": "558863b29c9110da",
+								"text": "مَصْدَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "a3cbcf154383207d",
+								"text": "مَوْثوق",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6b28ee32c8df7ca2",
+								"text": "That, not, a source, trusted.",
+								"lang": "en"
+							},
+							{
+								"clip": "815505a9f68939bf",
+								"text": "هادا ماشي مَصْدَر مَوْثوق",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d2f86a5008bbd7a2",
+							"text": "Family group chats move faster than any news channel. They're also wrong about once an hour.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Every day",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "e21011ed4c90882e",
+							"text": "I follow the news.",
+							"lang": "en"
+						},
+						{
+							"clip": "e696c4894948bd04",
+							"text": "كَنْتْبَع الْأَخْبار",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كنتبع الأخبار",
+						"arabicTashkeel": "كَنْتْبَع الْأَخْبار",
+						"transliteration": "kan-tbe' l-akhbar",
+						"english": "I follow the news"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كنتبع الأخبار",
+							"arabicTashkeel": "كَنْتْبَع الْأَخْبار",
+							"transliteration": "kan-tbe' l-akhbar",
+							"english": "I follow the news"
+						},
+						"accept": [
+							"كنتبع الأخبار",
+							"كنتبع الأخبار",
+							"كنتبع الاخبار",
+							"كنتابع الأخبار"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e696c4894948bd04",
+							"text": "كَنْتْبَع الْأَخْبار",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fd9672f1437e9418",
+							"text": "كَنْتْبَع الْأَخْبار",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "469171a9b2afe387",
+							"text": "It means: I follow the news.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ff125d73b9d59267",
+								"text": "كَنْتْبَع",
+								"lang": "ar"
+							},
+							{
+								"clip": "d8f765258691e796",
+								"text": "الْأَخْبار",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7b78a0b3bb7a9ced",
+								"text": "I follow, and then, the news.",
+								"lang": "en"
+							},
+							{
+								"clip": "fd9672f1437e9418",
+								"text": "كَنْتْبَع الْأَخْبار",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a0cbfd4259de2f3c",
+							"text": "I follow the news every day.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كنتبع الأخبار كل نهار",
+						"arabicTashkeel": "كَنْتْبَع الْأَخْبار كُلّ نْهار",
+						"transliteration": "kan-tbe' l-akhbar kull nhar",
+						"english": "I follow the news every day"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كنتبع الأخبار كل نهار",
+							"arabicTashkeel": "كَنْتْبَع الْأَخْبار كُلّ نْهار",
+							"transliteration": "kan-tbe' l-akhbar kull nhar",
+							"english": "I follow the news every day"
+						},
+						"accept": [
+							"كنتبع الأخبار كل نهار",
+							"كنتبع الأخبار كل نهار",
+							"كنتبع الاخبار كل نهار",
+							"كنتابع الأخبار كل نهار",
+							"كنتبع الأخبار كل يوم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "e5e1f39a46e135af",
+							"text": "كَنْتْبَع الْأَخْبار كُلّ نْهار",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f3f40832e29b1658",
+							"text": "كَنْتْبَع الْأَخْبار كُلّ نْهار",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c6f28eeae312e203",
+							"text": "It means: I follow the news every day.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ff125d73b9d59267",
+								"text": "كَنْتْبَع",
+								"lang": "ar"
+							},
+							{
+								"clip": "d8f765258691e796",
+								"text": "الْأَخْبار",
+								"lang": "ar"
+							},
+							{
+								"clip": "1895232054f91a34",
+								"text": "كُلّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "0a6c5343317d6502",
+								"text": "نْهار",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e4b87d992296e998",
+								"text": "I follow, the news, every day.",
+								"lang": "en"
+							},
+							{
+								"clip": "f3f40832e29b1658",
+								"text": "كَنْتْبَع الْأَخْبار كُلّ نْهار",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Abdelkader's living room",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "e9c9588ff9168587",
+							"text": "It's eight. Somebody turns up the volume.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "f2c9451a58f005c9",
+							"text": "سَكْتو بْداوْ الْأَخْبار",
+							"lang": "ar"
+						}
+					],
+					"who": "Abdelkader",
+					"phrase": {
+						"arabic": "سكتو بداو الأخبار",
+						"arabicTashkeel": "سَكْتو بْداوْ الْأَخْبار",
+						"transliteration": "sektu, bdaw l-akhbar",
+						"english": "quiet, the news has started"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "144e436ab5281940",
+							"text": "You were in the kitchen and missed the start. Ask what happened.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شنو وقع؟",
+						"arabicTashkeel": "شْنو وْقَع؟",
+						"transliteration": "shnu wqe'?",
+						"english": "what happened?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شنو وقع؟",
+							"arabicTashkeel": "شْنو وْقَع؟",
+							"transliteration": "shnu wqe'?",
+							"english": "what happened?"
+						},
+						"accept": [
+							"شنو وقع؟",
+							"شنو وقع",
+							"اشنو وقع",
+							"أشنو وقع",
+							"آش وقع"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "1f63661575c8f9e0",
+							"text": "شْنو وْقَع؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "52d915bcd5653ded",
+							"text": "شْنو وْقَع؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "08c4c7347c4b26b8",
+							"text": "It means: what happened?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "fa769842943cd4cf",
+								"text": "شْنو",
+								"lang": "ar"
+							},
+							{
+								"clip": "c9c5205edd1182df",
+								"text": "وْقَع؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "9cb482505b3e2907",
+								"text": "What, it happened.",
+								"lang": "en"
+							},
+							{
+								"clip": "52d915bcd5653ded",
+								"text": "شْنو وْقَع؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ecb164c320bfdfdd",
+							"text": "عاصِفَة في الْجَنوب الْبارْح في اللّيل",
+							"lang": "ar"
+						}
+					],
+					"who": "Abdelkader",
+					"phrase": {
+						"arabic": "عاصفة في الجنوب البارح في الليل",
+						"arabicTashkeel": "عاصِفَة في الْجَنوب الْبارْح في اللّيل",
+						"transliteration": "'asifa f l-janub l-bareh f l-lil",
+						"english": "a storm in the south, last night"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a3d2b36749e3b6ef",
+							"text": "When was the storm, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عاصفة في الجنوب البارح في الليل",
+						"arabicTashkeel": "عاصِفَة في الْجَنوب الْبارْح في اللّيل",
+						"transliteration": "'asifa f l-janub l-bareh f l-lil",
+						"english": "a storm in the south, last night"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "عاصفة في الجنوب البارح في الليل",
+							"arabicTashkeel": "عاصِفَة في الْجَنوب الْبارْح في اللّيل",
+							"transliteration": "'asifa f l-janub l-bareh f l-lil",
+							"english": "a storm in the south, last night"
+						},
+						"accept": [
+							"last night",
+							"yesterday",
+							"yesterday night",
+							"yesterday at night"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "25d5ffe68918d63d",
+							"text": "عاصِفَة في الْجَنوب الْبارْح في اللّيل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e9dc31c4092f279c",
+							"text": "عاصِفَة في الْجَنوب الْبارْح في اللّيل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d6689883db6ba9bc",
+							"text": "It means: a storm in the south, last night.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "64e98cb6620b1c73",
+							"text": "Ask if anything happened to anyone.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "واش وقعات شي حاجة ل شي واحد؟",
+						"arabicTashkeel": "واش وَقْعات شي حاجَة لْ شي واحَد؟",
+						"transliteration": "wash weq'at shi haja l shi wahed?",
+						"english": "did anything happen to anyone?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "واش وقعات شي حاجة ل شي واحد؟",
+							"arabicTashkeel": "واش وَقْعات شي حاجَة لْ شي واحَد؟",
+							"transliteration": "wash weq'at shi haja l shi wahed?",
+							"english": "did anything happen to anyone?"
+						},
+						"accept": [
+							"واش وقعات شي حاجة ل شي واحد؟",
+							"واش وقعات شي حاجة لشي واحد",
+							"وقعات شي حاجة لشي واحد",
+							"واش وقعت شي حاجة لشي واحد",
+							"واش وقع شي حاجة لشي واحد"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "a2e638fe013c78a2",
+							"text": "واش وَقْعات شي حاجَة لْ شي واحَد؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9479d070f1d14d76",
+							"text": "واش وَقْعات شي حاجَة لْ شي واحَد؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e2ef2c3a9f263a4e",
+							"text": "It means: did anything happen to anyone?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2d4d0c24335f2010",
+								"text": "واش",
+								"lang": "ar"
+							},
+							{
+								"clip": "46c0cd997de0b561",
+								"text": "وَقْعات",
+								"lang": "ar"
+							},
+							{
+								"clip": "38370f9cb03ba7c7",
+								"text": "شي",
+								"lang": "ar"
+							},
+							{
+								"clip": "64eea5cd68cfd53e",
+								"text": "حاجَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "e256b144fd5da293",
+								"text": "لْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "38370f9cb03ba7c7",
+								"text": "شي",
+								"lang": "ar"
+							},
+							{
+								"clip": "b7d05fe2ea217430",
+								"text": "واحَد؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "94f4842a77b1b986",
+								"text": "The question word, it happened, something, to someone.",
+								"lang": "en"
+							},
+							{
+								"clip": "9479d070f1d14d76",
+								"text": "واش وَقْعات شي حاجَة لْ شي واحَد؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a0e58aadfe41ab37",
+							"text": "لا الْحَمْد لله غير الشّْجَر وْ الطّوموبيلات",
+							"lang": "ar"
+						}
+					],
+					"who": "Abdelkader",
+					"phrase": {
+						"arabic": "لا الحمد لله غير الشجر و الطوموبيلات",
+						"arabicTashkeel": "لا الْحَمْد لله غير الشّْجَر وْ الطّوموبيلات",
+						"transliteration": "la, l-hemdu llah, ghir sh-shjer u t-tomobilat",
+						"english": "no, thank God, only trees and cars"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e50b89f9ec8bf740",
+							"text": "Good. Now it's the adverts, and he has news of his own.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "e39ab2e2f873e6df",
+							"text": "خَبَر عاجِل! غَدّا غادي يْطيح التَّلْج في أَگادير!",
+							"lang": "ar"
+						}
+					],
+					"who": "Abdelkader",
+					"phrase": {
+						"arabic": "خبر عاجل! غدا غادي يطيح التلج في أگادير!",
+						"arabicTashkeel": "خَبَر عاجِل! غَدّا غادي يْطيح التَّلْج في أَگادير!",
+						"transliteration": "khabar 'ajil! ghedda ghadi ytih t-telj f agadir!",
+						"english": "breaking news! tomorrow it's going to snow in Agadir!"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b4b23d8fb5a885de",
+							"text": "What will there be in Agadir tomorrow, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "خبر عاجل! غدا غادي يطيح التلج في أگادير!",
+						"arabicTashkeel": "خَبَر عاجِل! غَدّا غادي يْطيح التَّلْج في أَگادير!",
+						"transliteration": "khabar 'ajil! ghedda ghadi ytih t-telj f agadir!",
+						"english": "breaking news! tomorrow it's going to snow in Agadir!"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "خبر عاجل! غدا غادي يطيح التلج في أگادير!",
+							"arabicTashkeel": "خَبَر عاجِل! غَدّا غادي يْطيح التَّلْج في أَگادير!",
+							"transliteration": "khabar 'ajil! ghedda ghadi ytih t-telj f agadir!",
+							"english": "breaking news! tomorrow it's going to snow in Agadir!"
+						},
+						"accept": [
+							"snow",
+							"there will be snow",
+							"it will snow"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a3c7a29f21df920d",
+							"text": "خَبَر عاجِل! غَدّا غادي يْطيح التَّلْج في أَگادير!",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fbf9fa6129466438",
+							"text": "خَبَر عاجِل! غَدّا غادي يْطيح التَّلْج في أَگادير!",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "bb126ff3bf57e8dc",
+							"text": "It means: breaking news! tomorrow it's going to snow in Agadir!.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8aa3be82b2c6f53d",
+							"text": "Snow, at the beach? Ask him if this news is true.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "واش هاد الخبار صحيح؟",
+						"arabicTashkeel": "واش هاد الْخْبار صْحيح؟",
+						"transliteration": "wash had l-khbar shih?",
+						"english": "is this news true?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "واش هاد الخبار صحيح؟",
+							"arabicTashkeel": "واش هاد الْخْبار صْحيح؟",
+							"transliteration": "wash had l-khbar shih?",
+							"english": "is this news true?"
+						},
+						"accept": [
+							"واش هاد الخبار صحيح؟",
+							"واش هاد الخبار صحيح",
+							"واش هاد الخبر صحيح",
+							"هاد الخبار صحيح",
+							"واش هذا الخبر صحيح",
+							"هاد الخبر صحيح"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "c1332b083278abb5",
+							"text": "واش هاد الْخْبار صْحيح؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9601b5a4ab5c2bae",
+							"text": "واش هاد الْخْبار صْحيح؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0ebbd55dcc350496",
+							"text": "It means: is this news true?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2d4d0c24335f2010",
+								"text": "واش",
+								"lang": "ar"
+							},
+							{
+								"clip": "fd1bb71ed8fafd91",
+								"text": "هاد",
+								"lang": "ar"
+							},
+							{
+								"clip": "98f2903bf74725ae",
+								"text": "الْخْبار",
+								"lang": "ar"
+							},
+							{
+								"clip": "cf0ed838da2a02f3",
+								"text": "صْحيح؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c2daa7cbf63aecf1",
+								"text": "The question word, this news, correct.",
+								"lang": "en"
+							},
+							{
+								"clip": "9601b5a4ab5c2bae",
+								"text": "واش هاد الْخْبار صْحيح؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1c17baca60fde972",
+							"text": "And ask where he heard it.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "منين سمعتي هاد الشي؟",
+						"arabicTashkeel": "مْنين سْمَعْتي هاد الشّي؟",
+						"transliteration": "mnin sme'ti had sh-shi?",
+						"english": "where did you hear that?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "منين سمعتي هاد الشي؟",
+							"arabicTashkeel": "مْنين سْمَعْتي هاد الشّي؟",
+							"transliteration": "mnin sme'ti had sh-shi?",
+							"english": "where did you hear that?"
+						},
+						"accept": [
+							"منين سمعتي هاد الشي؟",
+							"منين سمعتي هاد الشي",
+							"منين سمعتي هادشي",
+							"من فين سمعتي هاد الشي",
+							"منين سمعتيها"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "fc7588fc916efe03",
+							"text": "مْنين سْمَعْتي هاد الشّي؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d2d0cc9d432657d3",
+							"text": "مْنين سْمَعْتي هاد الشّي؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fc1b903a192973a9",
+							"text": "It means: where did you hear that?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8aaeb05291619f0a",
+								"text": "مْنين",
+								"lang": "ar"
+							},
+							{
+								"clip": "5ad1d14a5aea2866",
+								"text": "سْمَعْتي",
+								"lang": "ar"
+							},
+							{
+								"clip": "fd1bb71ed8fafd91",
+								"text": "هاد",
+								"lang": "ar"
+							},
+							{
+								"clip": "0082295d05ddd53b",
+								"text": "الشّي؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "79bb800dbda106ea",
+								"text": "From where, you heard, this thing.",
+								"lang": "en"
+							},
+							{
+								"clip": "d2d0cc9d432657d3",
+								"text": "مْنين سْمَعْتي هاد الشّي؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9c7f8cfed1e1cabf",
+							"text": "مَن عَنْد الْحَلّاق",
+							"lang": "ar"
+						}
+					],
+					"who": "Abdelkader",
+					"phrase": {
+						"arabic": "من عند الحلاق",
+						"arabicTashkeel": "مَن عَنْد الْحَلّاق",
+						"transliteration": "men 'end l-hellaq",
+						"english": "from the barber"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2839779e206e8033",
+							"text": "From the barber. Tell him that's not a reliable source.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "هادا ماشي مصدر موثوق",
+						"arabicTashkeel": "هادا ماشي مَصْدَر مَوْثوق",
+						"transliteration": "hada mashi mesder mewtuq",
+						"english": "that's not a reliable source"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هادا ماشي مصدر موثوق",
+							"arabicTashkeel": "هادا ماشي مَصْدَر مَوْثوق",
+							"transliteration": "hada mashi mesder mewtuq",
+							"english": "that's not a reliable source"
+						},
+						"accept": [
+							"هادا ماشي مصدر موثوق",
+							"هادا ماشي مصدر موثوق",
+							"هذا ماشي مصدر موثوق",
+							"هدا ماشي مصدر موثوق",
+							"هذا ماشي مصدر موتوق"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "0f92148349e469bb",
+							"text": "هادا ماشي مَصْدَر مَوْثوق",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "815505a9f68939bf",
+							"text": "هادا ماشي مَصْدَر مَوْثوق",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7f44129770e92a22",
+							"text": "It means: that's not a reliable source.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "94e1fa87798eff86",
+								"text": "هادا",
+								"lang": "ar"
+							},
+							{
+								"clip": "161bb469ff601076",
+								"text": "ماشي",
+								"lang": "ar"
+							},
+							{
+								"clip": "558863b29c9110da",
+								"text": "مَصْدَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "a3cbcf154383207d",
+								"text": "مَوْثوق",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6b28ee32c8df7ca2",
+								"text": "That, not, a source, trusted.",
+								"lang": "en"
+							},
+							{
+								"clip": "daaf9fc8c9eeeecd",
+								"text": "مَصْدَر مَوْثوق",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "409ca20a0a32f18e",
+							"text": "الْحَلّاق كَيْعْرَف كُلّْشي",
+							"lang": "ar"
+						}
+					],
+					"who": "Abdelkader",
+					"phrase": {
+						"arabic": "الحلاق كيعرف كلشي",
+						"arabicTashkeel": "الْحَلّاق كَيْعْرَف كُلّْشي",
+						"transliteration": "l-hellaq kay-'ref kullshi",
+						"english": "the barber knows everything"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b970fb0231c87a57",
+							"text": "وْ نْتا واش كَتْتْبَع الْأَخْبار؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Abdelkader",
+					"phrase": {
+						"arabic": "و نتا واش كتتبع الأخبار؟",
+						"arabicTashkeel": "وْ نْتا واش كَتْتْبَع الْأَخْبار؟",
+						"transliteration": "u nta, wash kat-tbe' l-akhbar?",
+						"english": "and you, do you follow the news? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d0003b61d9e558c9",
+							"text": "Say you follow the news every day.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كنتبع الأخبار كل نهار",
+						"arabicTashkeel": "كَنْتْبَع الْأَخْبار كُلّ نْهار",
+						"transliteration": "kan-tbe' l-akhbar kull nhar",
+						"english": "I follow the news every day"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كنتبع الأخبار كل نهار",
+							"arabicTashkeel": "كَنْتْبَع الْأَخْبار كُلّ نْهار",
+							"transliteration": "kan-tbe' l-akhbar kull nhar",
+							"english": "I follow the news every day"
+						},
+						"accept": [
+							"كنتبع الأخبار كل نهار",
+							"كنتبع الأخبار كل نهار",
+							"كنتبع الاخبار كل نهار",
+							"كنتابع الأخبار كل نهار",
+							"كنتبع الأخبار كل يوم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "e5e1f39a46e135af",
+							"text": "كَنْتْبَع الْأَخْبار كُلّ نْهار",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f3f40832e29b1658",
+							"text": "كَنْتْبَع الْأَخْبار كُلّ نْهار",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c6f28eeae312e203",
+							"text": "It means: I follow the news every day.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ff125d73b9d59267",
+								"text": "كَنْتْبَع",
+								"lang": "ar"
+							},
+							{
+								"clip": "d8f765258691e796",
+								"text": "الْأَخْبار",
+								"lang": "ar"
+							},
+							{
+								"clip": "1895232054f91a34",
+								"text": "كُلّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "0a6c5343317d6502",
+								"text": "نْهار",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e4b87d992296e998",
+								"text": "I follow, the news, every day.",
+								"lang": "en"
+							},
+							{
+								"clip": "e696c4894948bd04",
+								"text": "كَنْتْبَع الْأَخْبار",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Tomorrow at eight",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "dbec4b2bbc6f93ac",
+							"text": "There was no snow. Abdelkader is in his chair again, and he'd rather not discuss the barber.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "9e946a9b27a9a465",
+							"text": "You have two goals. Ask what happened today, and where or when. Then say if a source is reliable, or tell him something you heard. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're living with a host family in Fes. Every evening at eight, Abdelkader watches the news and comments on everything.",
+				"studentRole": "a student living with a host family",
+				"otherRole": "Abdelkader, a host father who loves the news",
+				"partner": "Abdelkader",
+				"partnerGender": "m",
+				"goalEnglish": "Talk about the day's news: what happened and where it comes from.",
+				"missions": [
+					{
+						"text": "Ask what happened",
+						"phrase": {
+							"arabic": "شنو وقع؟",
+							"arabicTashkeel": "شْنو وْقَع؟",
+							"transliteration": "shnu wqe'?",
+							"english": "what happened?"
+						},
+						"hint": {
+							"clip": "1f63661575c8f9e0",
+							"text": "شْنو وْقَع؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask if everyone is all right",
+						"phrase": {
+							"arabic": "واش وقعات شي حاجة ل شي واحد؟",
+							"arabicTashkeel": "واش وَقْعات شي حاجَة لْ شي واحَد؟",
+							"transliteration": "wash weq'at shi haja l shi wahed?",
+							"english": "did anything happen to anyone?"
+						},
+						"hint": {
+							"clip": "a2e638fe013c78a2",
+							"text": "واش وَقْعات شي حاجَة لْ شي واحَد؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Talk about a source",
+						"phrase": {
+							"arabic": "هادا ماشي مصدر موثوق",
+							"arabicTashkeel": "هادا ماشي مَصْدَر مَوْثوق",
+							"transliteration": "hada mashi mesder mewtuq",
+							"english": "that's not a reliable source"
+						},
+						"hint": {
+							"clip": "0f92148349e469bb",
+							"text": "هادا ماشي مَصْدَر مَوْثوق",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

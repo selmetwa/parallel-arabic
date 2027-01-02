@@ -1,0 +1,1934 @@
+{
+	"topicId": "base-b1-u13",
+	"dialect": "darija",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Tonight's film",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "635b8ba6dccd34cd",
+							"text": "Your friend Kawtar has a big screen, and even bigger opinions. If you want a say tonight, you'll need some of your own. A film.",
+							"lang": "en"
+						},
+						{
+							"clip": "2e2c7f07cd6748a8",
+							"text": "فيلْم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "فيلم",
+						"arabicTashkeel": "فيلْم",
+						"transliteration": "film",
+						"english": "a film"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فيلم",
+							"arabicTashkeel": "فيلْم",
+							"transliteration": "film",
+							"english": "a film"
+						},
+						"accept": [
+							"فيلم",
+							"فيلم",
+							"الفيلم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2e2c7f07cd6748a8",
+							"text": "فيلْم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "925f2e7468f8fa13",
+							"text": "فيلْم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "34e602e488efc79d",
+							"text": "It means: a film.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "58ee2304e91c6dec",
+							"text": "A series.",
+							"lang": "en"
+						},
+						{
+							"clip": "f525e842f05b5f66",
+							"text": "مُسَلْسَل",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مسلسل",
+						"arabicTashkeel": "مُسَلْسَل",
+						"transliteration": "musalsal",
+						"english": "a TV series"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مسلسل",
+							"arabicTashkeel": "مُسَلْسَل",
+							"transliteration": "musalsal",
+							"english": "a TV series"
+						},
+						"accept": [
+							"مسلسل",
+							"مسلسل",
+							"المسلسل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f525e842f05b5f66",
+							"text": "مُسَلْسَل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fabdb0e301f2b658",
+							"text": "مُسَلْسَل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ff36d39055cd0a3a",
+							"text": "It means: a TV series.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "5e9c5730cd9b02bb",
+								"text": "It sounds like a chain, one episode after another.",
+								"lang": "en"
+							},
+							{
+								"clip": "fabdb0e301f2b658",
+								"text": "مُسَلْسَل",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "95a4d23bb5cf6bc2",
+							"text": "The story.",
+							"lang": "en"
+						},
+						{
+							"clip": "4b2bef564c16feae",
+							"text": "الْقِصَّة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "القصة",
+						"arabicTashkeel": "الْقِصَّة",
+						"transliteration": "l-qissa",
+						"english": "the story"
+					},
+					"note": {
+						"letter": "ق",
+						"text": "Like a k, but further back in your throat"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "القصة",
+							"arabicTashkeel": "الْقِصَّة",
+							"transliteration": "l-qissa",
+							"english": "the story"
+						},
+						"accept": [
+							"القصة",
+							"القصة",
+							"قصة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4b2bef564c16feae",
+							"text": "الْقِصَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cfbeee37b09bc607",
+							"text": "الْقِصَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "243aaec60831e785",
+							"text": "It means: the story.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "321270125863fdcc",
+								"text": "The deep K, a short vowel, and a heavy S.",
+								"lang": "en"
+							},
+							{
+								"clip": "cfbeee37b09bc607",
+								"text": "الْقِصَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ccf7938b0122ad35",
+							"text": "Now, what's the film about? You ask, about what does the film speak?",
+							"lang": "en"
+						},
+						{
+							"clip": "791cb71c67c63328",
+							"text": "عْلاش كَيْهْضَر الْفيلْم؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "علاش كيهضر الفيلم؟",
+						"arabicTashkeel": "عْلاش كَيْهْضَر الْفيلْم؟",
+						"transliteration": "'lash kay-hder l-film?",
+						"english": "what's the film about?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "علاش كيهضر الفيلم؟",
+							"arabicTashkeel": "عْلاش كَيْهْضَر الْفيلْم؟",
+							"transliteration": "'lash kay-hder l-film?",
+							"english": "what's the film about?"
+						},
+						"accept": [
+							"علاش كيهضر الفيلم؟",
+							"علاش كيهضر الفيلم",
+							"علاش كيهدر الفيلم",
+							"على شنو كيهضر الفيلم",
+							"على اش كيهضر الفيلم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "791cb71c67c63328",
+							"text": "عْلاش كَيْهْضَر الْفيلْم؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d19a21e9d666d9b4",
+							"text": "عْلاش كَيْهْضَر الْفيلْم؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "275353b7a54d5867",
+							"text": "It means: what's the film about?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d17e733f7aecffc8",
+								"text": "عْلاش",
+								"lang": "ar"
+							},
+							{
+								"clip": "e997142f55aed7e4",
+								"text": "كَيْهْضَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "da6d592a8b4e11c8",
+								"text": "الْفيلْم؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f5cd51947a189a47",
+								"text": "About what, it speaks, the film.",
+								"lang": "en"
+							},
+							{
+								"clip": "d19a21e9d666d9b4",
+								"text": "عْلاش كَيْهْضَر الْفيلْم؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Who's in it?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "7fb63bce77195348",
+							"text": "The actor.",
+							"lang": "en"
+						},
+						{
+							"clip": "7962f56ab9d0bdba",
+							"text": "الْمُمَثِّل",
+							"lang": "ar"
+						},
+						{
+							"clip": "35389ed12e4d237f",
+							"text": "And the actress.",
+							"lang": "en"
+						},
+						{
+							"clip": "790dd0dc000e6b8c",
+							"text": "الْمُمَثِّلَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الممثل",
+						"arabicTashkeel": "الْمُمَثِّل",
+						"transliteration": "l-mumettil",
+						"english": "the actor"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الممثل",
+							"arabicTashkeel": "الْمُمَثِّل",
+							"transliteration": "l-mumettil",
+							"english": "the actor"
+						},
+						"accept": [
+							"الممثل",
+							"الممثل",
+							"ممثل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7962f56ab9d0bdba",
+							"text": "الْمُمَثِّل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "43c76a904dee95f6",
+							"text": "الْمُمَثِّل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d208cc068b278fa4",
+							"text": "It means: the actor.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "d8870adace41b28c",
+								"text": "Four beats, counting the word for the.",
+								"lang": "en"
+							},
+							{
+								"clip": "43c76a904dee95f6",
+								"text": "الْمُمَثِّل",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f41749d8e15f2fef",
+							"text": "Who's the actor?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شكون الممثل؟",
+						"arabicTashkeel": "شْكون الْمُمَثِّل؟",
+						"transliteration": "shkun l-mumettil?",
+						"english": "who's the actor?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شكون الممثل؟",
+							"arabicTashkeel": "شْكون الْمُمَثِّل؟",
+							"transliteration": "shkun l-mumettil?",
+							"english": "who's the actor?"
+						},
+						"accept": [
+							"شكون الممثل؟",
+							"شكون الممثل",
+							"شكون هو الممثل"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "4b04b6501b4a59f4",
+							"text": "شْكون الْمُمَثِّل؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a874dc4a15567dfd",
+							"text": "شْكون الْمُمَثِّل؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "15306c506e4539db",
+							"text": "It means: who's the actor?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "52aff6b8648739b9",
+								"text": "شْكون",
+								"lang": "ar"
+							},
+							{
+								"clip": "47b9d87447ea8449",
+								"text": "الْمُمَثِّل؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f0a01dbbcf404612",
+								"text": "Who, and then, the actor.",
+								"lang": "en"
+							},
+							{
+								"clip": "a874dc4a15567dfd",
+								"text": "شْكون الْمُمَثِّل؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Did you like it?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "9a2326e833c4addf",
+							"text": "I liked it. In Arabic, the film does the work, and you just receive it. It pleased me.",
+							"lang": "en"
+						},
+						{
+							"clip": "fe12298985cb8979",
+							"text": "عْجَبْني",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عجبني",
+						"arabicTashkeel": "عْجَبْني",
+						"transliteration": "'jebni",
+						"english": "I liked it"
+					},
+					"note": {
+						"letter": "ع",
+						"text": "Squeeze low in your throat, right at the start"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عجبني",
+							"arabicTashkeel": "عْجَبْني",
+							"transliteration": "'jebni",
+							"english": "I liked it"
+						},
+						"accept": [
+							"عجبني",
+							"عجبني"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "fe12298985cb8979",
+							"text": "عْجَبْني",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a94df221fd68fc5c",
+							"text": "عْجَبْني",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7ef1f73a2c439b63",
+							"text": "It means: I liked it.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7388691d4985ee20",
+							"text": "I liked the film a lot.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عجبني الفيلم بزاف",
+						"arabicTashkeel": "عْجَبْني الْفيلْم بْزّاف",
+						"transliteration": "'jebni l-film bezzaf",
+						"english": "I liked the film a lot"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عجبني الفيلم بزاف",
+							"arabicTashkeel": "عْجَبْني الْفيلْم بْزّاف",
+							"transliteration": "'jebni l-film bezzaf",
+							"english": "I liked the film a lot"
+						},
+						"accept": [
+							"عجبني الفيلم بزاف",
+							"عجبني الفيلم بزاف",
+							"عجبني بزاف الفيلم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "258cb654b643525b",
+							"text": "عْجَبْني الْفيلْم بْزّاف",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "84ca1fd3e01e2f7e",
+							"text": "عْجَبْني الْفيلْم بْزّاف",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "38f9348113614923",
+							"text": "It means: I liked the film a lot.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "fe12298985cb8979",
+								"text": "عْجَبْني",
+								"lang": "ar"
+							},
+							{
+								"clip": "ef1de05f8196bd10",
+								"text": "الْفيلْم",
+								"lang": "ar"
+							},
+							{
+								"clip": "313f327f9e3b7dd6",
+								"text": "بْزّاف",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "461ee271a89d60cf",
+								"text": "It pleased me, the film, a lot.",
+								"lang": "en"
+							},
+							{
+								"clip": "84ca1fd3e01e2f7e",
+								"text": "عْجَبْني الْفيلْم بْزّاف",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ba162926e694ffd1",
+							"text": "And, I didn't like it. You said this about a phone once.",
+							"lang": "en"
+						},
+						{
+							"clip": "3faf40801264983a",
+							"text": "ما عْجَبْنيش",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما عجبنيش",
+						"arabicTashkeel": "ما عْجَبْنيش",
+						"transliteration": "ma 'jebnish",
+						"english": "I didn't like it"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما عجبنيش",
+							"arabicTashkeel": "ما عْجَبْنيش",
+							"transliteration": "ma 'jebnish",
+							"english": "I didn't like it"
+						},
+						"accept": [
+							"ما عجبنيش",
+							"ما عجبنيش",
+							"ماعجبنيش",
+							"معجبنيش"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3faf40801264983a",
+							"text": "ما عْجَبْنيش",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6fde1c72804a141d",
+							"text": "ما عْجَبْنيش",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "872cc42a018ab2ef",
+							"text": "It means: I didn't like it.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3cc8f5677e794ebd",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "b4130445f24b26d4",
+								"text": "عْجَبْنيش",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "547437118370ad62",
+								"text": "Not, it pleased me, and finish with sh.",
+								"lang": "en"
+							},
+							{
+								"clip": "6fde1c72804a141d",
+								"text": "ما عْجَبْنيش",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4e4b241f43ca4f5f",
+							"text": "Which one is this? Tell me in English, did I like it, or not?",
+							"lang": "en"
+						},
+						{
+							"clip": "3faf40801264983a",
+							"text": "ما عْجَبْنيش",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما عجبنيش",
+						"arabicTashkeel": "ما عْجَبْنيش",
+						"transliteration": "ma 'jebnish",
+						"english": "I didn't like it"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "ما عجبنيش",
+							"arabicTashkeel": "ما عْجَبْنيش",
+							"transliteration": "ma 'jebnish",
+							"english": "I didn't like it"
+						},
+						"accept": [
+							"no",
+							"not",
+							"you didn't",
+							"didn't like it",
+							"you didn't like it",
+							"i didn't like it",
+							"you did not like it"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3faf40801264983a",
+							"text": "ما عْجَبْنيش",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6fde1c72804a141d",
+							"text": "ما عْجَبْنيش",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "872cc42a018ab2ef",
+							"text": "It means: I didn't like it.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Being honest",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "a37e0556bb36c027",
+							"text": "Boring.",
+							"lang": "en"
+						},
+						{
+							"clip": "140f8389e2a095de",
+							"text": "مُمِلّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ممل",
+						"arabicTashkeel": "مُمِلّ",
+						"transliteration": "mumill",
+						"english": "boring"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ممل",
+							"arabicTashkeel": "مُمِلّ",
+							"transliteration": "mumill",
+							"english": "boring"
+						},
+						"accept": [
+							"ممل",
+							"ممل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "140f8389e2a095de",
+							"text": "مُمِلّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "81b3309cdb889b4e",
+							"text": "مُمِلّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "42fdf94126cfa160",
+							"text": "It means: boring.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "cf988bdaafb51e96",
+								"text": "Two beats, and hold the L.",
+								"lang": "en"
+							},
+							{
+								"clip": "81b3309cdb889b4e",
+								"text": "مُمِلّ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "63ec216d4a471857",
+							"text": "It was a bit boring.",
+							"lang": "en"
+						},
+						{
+							"clip": "8a0117738d96873c",
+							"text": "كان مُمِلّ شْوِيَّة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كان ممل شوية",
+						"arabicTashkeel": "كان مُمِلّ شْوِيَّة",
+						"transliteration": "kan mumill shwiya",
+						"english": "it was a bit boring"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كان ممل شوية",
+							"arabicTashkeel": "كان مُمِلّ شْوِيَّة",
+							"transliteration": "kan mumill shwiya",
+							"english": "it was a bit boring"
+						},
+						"accept": [
+							"كان ممل شوية",
+							"كان ممل شوية",
+							"كان شوية ممل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "8a0117738d96873c",
+							"text": "كان مُمِلّ شْوِيَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d3015fc8eb9b2626",
+							"text": "كان مُمِلّ شْوِيَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9c5b86b6ed4897de",
+							"text": "It means: it was a bit boring.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c06641441da475b3",
+								"text": "كان",
+								"lang": "ar"
+							},
+							{
+								"clip": "140f8389e2a095de",
+								"text": "مُمِلّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "38f7dd7d3dbccfb0",
+								"text": "شْوِيَّة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "dc9dace8758c63c0",
+								"text": "It was, boring, a little.",
+								"lang": "en"
+							},
+							{
+								"clip": "d3015fc8eb9b2626",
+								"text": "كان مُمِلّ شْوِيَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bfc8487e4f079322",
+							"text": "Funny. Literally, it makes you laugh.",
+							"lang": "en"
+						},
+						{
+							"clip": "fba0957291004797",
+							"text": "كَيْضَحَّك",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كيضحك",
+						"arabicTashkeel": "كَيْضَحَّك",
+						"transliteration": "kay-dehhek",
+						"english": "it's funny, it makes you laugh"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كيضحك",
+							"arabicTashkeel": "كَيْضَحَّك",
+							"transliteration": "kay-dehhek",
+							"english": "it's funny, it makes you laugh"
+						},
+						"accept": [
+							"كيضحك",
+							"كيضحك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "fba0957291004797",
+							"text": "كَيْضَحَّك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2de54162457a3ce6",
+							"text": "كَيْضَحَّك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6bf7cec6d62b2d78",
+							"text": "It means: it's funny, it makes you laugh.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "cc5f1b54be63cb23",
+								"text": "A heavy D, and a breathy H, held a little longer.",
+								"lang": "en"
+							},
+							{
+								"clip": "2de54162457a3ce6",
+								"text": "كَيْضَحَّك",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d40d1e423ea55734",
+							"text": "I want something funny.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بغيت شي حاجة كتضحك",
+						"arabicTashkeel": "بْغيت شي حاجَة كَتْضَحَّك",
+						"transliteration": "bghit shi haja kat-dehhek",
+						"english": "I want something funny"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بغيت شي حاجة كتضحك",
+							"arabicTashkeel": "بْغيت شي حاجَة كَتْضَحَّك",
+							"transliteration": "bghit shi haja kat-dehhek",
+							"english": "I want something funny"
+						},
+						"accept": [
+							"بغيت شي حاجة كتضحك",
+							"بغيت شي حاجة كتضحك",
+							"بغيت شي حاجة كضحك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "9ec253af7afcbe0d",
+							"text": "بْغيت شي حاجَة كَتْضَحَّك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e5967916ef578c9a",
+							"text": "بْغيت شي حاجَة كَتْضَحَّك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "96bea6afd331ca22",
+							"text": "It means: I want something funny.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bb8b34997f10eb0c",
+								"text": "بْغيت",
+								"lang": "ar"
+							},
+							{
+								"clip": "38370f9cb03ba7c7",
+								"text": "شي",
+								"lang": "ar"
+							},
+							{
+								"clip": "64eea5cd68cfd53e",
+								"text": "حاجَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "495c2dc5eb37461a",
+								"text": "كَتْضَحَّك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ac9d4b7c8242cae5",
+								"text": "I want, some thing, it makes you laugh.",
+								"lang": "en"
+							},
+							{
+								"clip": "e5967916ef578c9a",
+								"text": "بْغيت شي حاجَة كَتْضَحَّك",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The ending",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c183cfea565f3988",
+							"text": "I cried.",
+							"lang": "en"
+						},
+						{
+							"clip": "99621c80d350575e",
+							"text": "بْكيت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بكيت",
+						"arabicTashkeel": "بْكيت",
+						"transliteration": "bkit",
+						"english": "I cried"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بكيت",
+							"arabicTashkeel": "بْكيت",
+							"transliteration": "bkit",
+							"english": "I cried"
+						},
+						"accept": [
+							"بكيت",
+							"بكيت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "99621c80d350575e",
+							"text": "بْكيت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4cc00d3b34005ed4",
+							"text": "بْكيت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3a3b374958ab3c62",
+							"text": "It means: I cried.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "81ac731f7dbad4fe",
+								"text": "B and a light K together, and then a long E sound.",
+								"lang": "en"
+							},
+							{
+								"clip": "4cc00d3b34005ed4",
+								"text": "بْكيت",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d5532744a069447f",
+							"text": "I cried at the end.",
+							"lang": "en"
+						},
+						{
+							"clip": "dc739672b85afe8f",
+							"text": "بْكيت في الْآخِر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بكيت في الآخر",
+						"arabicTashkeel": "بْكيت في الْآخِر",
+						"transliteration": "bkit f l-akhir",
+						"english": "I cried at the end"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بكيت في الآخر",
+							"arabicTashkeel": "بْكيت في الْآخِر",
+							"transliteration": "bkit f l-akhir",
+							"english": "I cried at the end"
+						},
+						"accept": [
+							"بكيت في الآخر",
+							"بكيت فالآخر",
+							"بكيت في الآخر",
+							"بكيت فالاخر",
+							"بكيت في الأخير",
+							"بكيت فالأخير"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "dc739672b85afe8f",
+							"text": "بْكيت في الْآخِر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2c6e3ba5032b7d26",
+							"text": "بْكيت في الْآخِر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f91e5d0dbd7a5e77",
+							"text": "It means: I cried at the end.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "99621c80d350575e",
+								"text": "بْكيت",
+								"lang": "ar"
+							},
+							{
+								"clip": "319b5708a0db5947",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "1790bb23e52be140",
+								"text": "الْآخِر",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "892d9643ef5adfaa",
+								"text": "I cried, and then, in the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "2c6e3ba5032b7d26",
+								"text": "بْكيت في الْآخِر",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3950723c45e8219f",
+							"text": "And here is a sentence that saves friendships. Don't tell me the ending! To a woman.",
+							"lang": "en"
+						},
+						{
+							"clip": "3c12b755afeca018",
+							"text": "ما تْگوليش لِيّا الْآخِر!",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما تگوليش ليا الآخر!",
+						"arabicTashkeel": "ما تْگوليش لِيّا الْآخِر!",
+						"transliteration": "ma tgulish liya l-akhir!",
+						"english": "don't tell me the ending! (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما تگوليش ليا الآخر!",
+							"arabicTashkeel": "ما تْگوليش لِيّا الْآخِر!",
+							"transliteration": "ma tgulish liya l-akhir!",
+							"english": "don't tell me the ending! (to a woman)"
+						},
+						"accept": [
+							"ما تگوليش ليا الآخر!",
+							"ما تقوليش ليا الآخر",
+							"ما تگوليش ليا الآخر",
+							"ماتقوليش ليا الاخر",
+							"ما تقوليش ليا الاخر",
+							"متقوليش ليا الآخر",
+							"ما تكوليش ليا الآخر"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3c12b755afeca018",
+							"text": "ما تْگوليش لِيّا الْآخِر!",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cb2ef4d61957bbad",
+							"text": "ما تْگوليش لِيّا الْآخِر!",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "472de7e71164faee",
+							"text": "It means: don't tell me the ending!, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3cc8f5677e794ebd",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "12b2abe5b877ead5",
+								"text": "تْگوليش",
+								"lang": "ar"
+							},
+							{
+								"clip": "6a56b00200b7ed18",
+								"text": "لِيّا",
+								"lang": "ar"
+							},
+							{
+								"clip": "2dabb36b284cc18b",
+								"text": "الْآخِر!",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "966e08c68dccc575",
+								"text": "Not, you tell, sh. Then, to me, the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "cb2ef4d61957bbad",
+								"text": "ما تْگوليش لِيّا الْآخِر!",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "06511bf6c9f287d0",
+							"text": "Every Ramadan, new series start on the same evening, one episode a night for thirty nights. If you miss one, stay off your phone.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Kawtar's sofa",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "3d38528237443d6f",
+							"text": "She's holding the remote. That's a bad sign.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "506645872e072e3f",
+							"text": "شْنو نْتْفَرّْجو اللِّيلَة فيلْم وَلّا مُسَلْسَل؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Kawtar",
+					"phrase": {
+						"arabic": "شنو نتفرجو الليلة فيلم ولا مسلسل؟",
+						"arabicTashkeel": "شْنو نْتْفَرّْجو اللِّيلَة فيلْم وَلّا مُسَلْسَل؟",
+						"transliteration": "shnu ntferrju l-lila, film wlla musalsal?",
+						"english": "what shall we watch tonight, a film or a series?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ae86d77b092456b1",
+							"text": "Say you want something funny.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بغيت شي حاجة كتضحك",
+						"arabicTashkeel": "بْغيت شي حاجَة كَتْضَحَّك",
+						"transliteration": "bghit shi haja kat-dehhek",
+						"english": "I want something funny"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بغيت شي حاجة كتضحك",
+							"arabicTashkeel": "بْغيت شي حاجَة كَتْضَحَّك",
+							"transliteration": "bghit shi haja kat-dehhek",
+							"english": "I want something funny"
+						},
+						"accept": [
+							"بغيت شي حاجة كتضحك",
+							"بغيت شي حاجة كتضحك",
+							"بغيت شي حاجة كضحك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "9ec253af7afcbe0d",
+							"text": "بْغيت شي حاجَة كَتْضَحَّك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e5967916ef578c9a",
+							"text": "بْغيت شي حاجَة كَتْضَحَّك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "96bea6afd331ca22",
+							"text": "It means: I want something funny.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bb8b34997f10eb0c",
+								"text": "بْغيت",
+								"lang": "ar"
+							},
+							{
+								"clip": "38370f9cb03ba7c7",
+								"text": "شي",
+								"lang": "ar"
+							},
+							{
+								"clip": "64eea5cd68cfd53e",
+								"text": "حاجَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "495c2dc5eb37461a",
+								"text": "كَتْضَحَّك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ac9d4b7c8242cae5",
+								"text": "I want, some thing, it makes you laugh.",
+								"lang": "en"
+							},
+							{
+								"clip": "fba0957291004797",
+								"text": "كَيْضَحَّك",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bca3f5c594a6ed3e",
+							"text": "She isn't listening. She's already asking about something else.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "9cd61814b6f8e7d9",
+							"text": "واش شَفْتي الْفيلْم الْجْديد دْ لَيْلى؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Kawtar",
+					"phrase": {
+						"arabic": "واش شفتي الفيلم الجديد د ليلى؟",
+						"arabicTashkeel": "واش شَفْتي الْفيلْم الْجْديد دْ لَيْلى؟",
+						"transliteration": "wash shefti l-film j-jdid d layla?",
+						"english": "have you seen Layla's new film?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d618d7061f4c58fc",
+							"text": "You have, and you liked the film a lot.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عجبني الفيلم بزاف",
+						"arabicTashkeel": "عْجَبْني الْفيلْم بْزّاف",
+						"transliteration": "'jebni l-film bezzaf",
+						"english": "I liked the film a lot"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عجبني الفيلم بزاف",
+							"arabicTashkeel": "عْجَبْني الْفيلْم بْزّاف",
+							"transliteration": "'jebni l-film bezzaf",
+							"english": "I liked the film a lot"
+						},
+						"accept": [
+							"عجبني الفيلم بزاف",
+							"عجبني الفيلم بزاف",
+							"عجبني بزاف الفيلم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "258cb654b643525b",
+							"text": "عْجَبْني الْفيلْم بْزّاف",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "84ca1fd3e01e2f7e",
+							"text": "عْجَبْني الْفيلْم بْزّاف",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "38f9348113614923",
+							"text": "It means: I liked the film a lot.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "fe12298985cb8979",
+								"text": "عْجَبْني",
+								"lang": "ar"
+							},
+							{
+								"clip": "ef1de05f8196bd10",
+								"text": "الْفيلْم",
+								"lang": "ar"
+							},
+							{
+								"clip": "313f327f9e3b7dd6",
+								"text": "بْزّاف",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "461ee271a89d60cf",
+								"text": "It pleased me, the film, a lot.",
+								"lang": "en"
+							},
+							{
+								"clip": "fe12298985cb8979",
+								"text": "عْجَبْني",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b8ffe52a8ba7bb4e",
+							"text": "بْ الصَّحّ؟ أَنا نْعَسْت في النُّصّ",
+							"lang": "ar"
+						}
+					],
+					"who": "Kawtar",
+					"phrase": {
+						"arabic": "ب الصح؟ أنا نعست في النص",
+						"arabicTashkeel": "بْ الصَّحّ؟ أَنا نْعَسْت في النُّصّ",
+						"transliteration": "b-sseh? ana n'est f n-noss",
+						"english": "really? I fell asleep in the middle"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a29614b2f4355533",
+							"text": "What did Kawtar do in the middle of it, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ب الصح؟ أنا نعست في النص",
+						"arabicTashkeel": "بْ الصَّحّ؟ أَنا نْعَسْت في النُّصّ",
+						"transliteration": "b-sseh? ana n'est f n-noss",
+						"english": "really? I fell asleep in the middle"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "ب الصح؟ أنا نعست في النص",
+							"arabicTashkeel": "بْ الصَّحّ؟ أَنا نْعَسْت في النُّصّ",
+							"transliteration": "b-sseh? ana n'est f n-noss",
+							"english": "really? I fell asleep in the middle"
+						},
+						"accept": [
+							"she fell asleep",
+							"fell asleep",
+							"slept",
+							"she slept",
+							"sleep",
+							"she was sleeping",
+							"fall asleep",
+							"she fell asleep in the middle"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0b2d3dc726f19b14",
+							"text": "بْ الصَّحّ؟ أَنا نْعَسْت في النُّصّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4b08c38c2459d5a1",
+							"text": "بْ الصَّحّ؟ أَنا نْعَسْت في النُّصّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2cbfcfb40e1839c2",
+							"text": "It means: really? I fell asleep in the middle.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "03ff11e4f54c1d5b",
+							"text": "Admit it. You cried at the end.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بكيت في الآخر",
+						"arabicTashkeel": "بْكيت في الْآخِر",
+						"transliteration": "bkit f l-akhir",
+						"english": "I cried at the end"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بكيت في الآخر",
+							"arabicTashkeel": "بْكيت في الْآخِر",
+							"transliteration": "bkit f l-akhir",
+							"english": "I cried at the end"
+						},
+						"accept": [
+							"بكيت في الآخر",
+							"بكيت فالآخر",
+							"بكيت في الآخر",
+							"بكيت فالاخر",
+							"بكيت في الأخير",
+							"بكيت فالأخير"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "dc739672b85afe8f",
+							"text": "بْكيت في الْآخِر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2c6e3ba5032b7d26",
+							"text": "بْكيت في الْآخِر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f91e5d0dbd7a5e77",
+							"text": "It means: I cried at the end.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "99621c80d350575e",
+								"text": "بْكيت",
+								"lang": "ar"
+							},
+							{
+								"clip": "319b5708a0db5947",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "1790bb23e52be140",
+								"text": "الْآخِر",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a5177c05484b1d3f",
+								"text": "I cried, in the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "99621c80d350575e",
+								"text": "بْكيت",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5eeb30e1f3d359ef",
+							"text": "She's found another one. Ask what it's about.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "علاش كيهضر الفيلم؟",
+						"arabicTashkeel": "عْلاش كَيْهْضَر الْفيلْم؟",
+						"transliteration": "'lash kay-hder l-film?",
+						"english": "what's the film about?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "علاش كيهضر الفيلم؟",
+							"arabicTashkeel": "عْلاش كَيْهْضَر الْفيلْم؟",
+							"transliteration": "'lash kay-hder l-film?",
+							"english": "what's the film about?"
+						},
+						"accept": [
+							"علاش كيهضر الفيلم؟",
+							"علاش كيهضر الفيلم",
+							"علاش كيهدر الفيلم",
+							"على شنو كيهضر الفيلم",
+							"على اش كيهضر الفيلم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "791cb71c67c63328",
+							"text": "عْلاش كَيْهْضَر الْفيلْم؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d19a21e9d666d9b4",
+							"text": "عْلاش كَيْهْضَر الْفيلْم؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "275353b7a54d5867",
+							"text": "It means: what's the film about?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d17e733f7aecffc8",
+								"text": "عْلاش",
+								"lang": "ar"
+							},
+							{
+								"clip": "e997142f55aed7e4",
+								"text": "كَيْهْضَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "da6d592a8b4e11c8",
+								"text": "الْفيلْم؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f5cd51947a189a47",
+								"text": "About what, it speaks, the film.",
+								"lang": "en"
+							},
+							{
+								"clip": "d19a21e9d666d9b4",
+								"text": "عْلاش كَيْهْضَر الْفيلْم؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "be7891b3f437de1b",
+							"text": "عْلى عائِلَة خَلّات الدّار دْيالْها",
+							"lang": "ar"
+						}
+					],
+					"who": "Kawtar",
+					"phrase": {
+						"arabic": "على عائلة خلات الدار ديالها",
+						"arabicTashkeel": "عْلى عائِلَة خَلّات الدّار دْيالْها",
+						"transliteration": "'la 'a'ila khellat d-dar dyalha",
+						"english": "about a family that left its home"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "260a75aebedfe587",
+							"text": "What is it about, in English? Is it about a school, or about a family?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "على عائلة خلات الدار ديالها",
+						"arabicTashkeel": "عْلى عائِلَة خَلّات الدّار دْيالْها",
+						"transliteration": "'la 'a'ila khellat d-dar dyalha",
+						"english": "about a family that left its home"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "على عائلة خلات الدار ديالها",
+							"arabicTashkeel": "عْلى عائِلَة خَلّات الدّار دْيالْها",
+							"transliteration": "'la 'a'ila khellat d-dar dyalha",
+							"english": "about a family that left its home"
+						},
+						"accept": [
+							"a family",
+							"family",
+							"about a family",
+							"the family"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2a867ccb90138a73",
+							"text": "عْلى عائِلَة خَلّات الدّار دْيالْها",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d6384c70a4bbf0b4",
+							"text": "عْلى عائِلَة خَلّات الدّار دْيالْها",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b977a7d2cbd37038",
+							"text": "It means: about a family that left its home.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1e36a477486f0d7e",
+							"text": "في الْآخِر الْبَطَل",
+							"lang": "ar"
+						}
+					],
+					"who": "Kawtar",
+					"phrase": {
+						"arabic": "في الآخر البطل",
+						"arabicTashkeel": "في الْآخِر الْبَطَل",
+						"transliteration": "f l-akhir, l-batal",
+						"english": "in the end, the hero"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2442e5e676880ea3",
+							"text": "Stop her, quickly! Don't tell me the ending!",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ما تگوليش ليا الآخر!",
+						"arabicTashkeel": "ما تْگوليش لِيّا الْآخِر!",
+						"transliteration": "ma tgulish liya l-akhir!",
+						"english": "don't tell me the ending! (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما تگوليش ليا الآخر!",
+							"arabicTashkeel": "ما تْگوليش لِيّا الْآخِر!",
+							"transliteration": "ma tgulish liya l-akhir!",
+							"english": "don't tell me the ending! (to a woman)"
+						},
+						"accept": [
+							"ما تگوليش ليا الآخر!",
+							"ما تقوليش ليا الآخر",
+							"ما تگوليش ليا الآخر",
+							"ماتقوليش ليا الاخر",
+							"ما تقوليش ليا الاخر",
+							"متقوليش ليا الآخر",
+							"ما تكوليش ليا الآخر"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "3c12b755afeca018",
+							"text": "ما تْگوليش لِيّا الْآخِر!",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cb2ef4d61957bbad",
+							"text": "ما تْگوليش لِيّا الْآخِر!",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "472de7e71164faee",
+							"text": "It means: don't tell me the ending!, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3cc8f5677e794ebd",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "12b2abe5b877ead5",
+								"text": "تْگوليش",
+								"lang": "ar"
+							},
+							{
+								"clip": "6a56b00200b7ed18",
+								"text": "لِيّا",
+								"lang": "ar"
+							},
+							{
+								"clip": "2dabb36b284cc18b",
+								"text": "الْآخِر!",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "966e08c68dccc575",
+								"text": "Not, you tell, sh. Then, to me, the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "cb2ef4d61957bbad",
+								"text": "ما تْگوليش لِيّا الْآخِر!",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "37cf730cbd336022",
+							"text": "واخّا واخّا كوميدْيا",
+							"lang": "ar"
+						}
+					],
+					"who": "Kawtar",
+					"phrase": {
+						"arabic": "واخا واخا كوميديا",
+						"arabicTashkeel": "واخّا واخّا كوميدْيا",
+						"transliteration": "wakha, wakha, komidya",
+						"english": "all right, all right, a comedy"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5d066c1e3551fa64",
+							"text": "نْتا جيب الْپوپْكورْن",
+							"lang": "ar"
+						}
+					],
+					"who": "Kawtar",
+					"phrase": {
+						"arabic": "نتا جيب الپوپكورن",
+						"arabicTashkeel": "نْتا جيب الْپوپْكورْن",
+						"transliteration": "nta jib l-popkorn",
+						"english": "you bring the popcorn (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "857876803995bc31",
+							"text": "You won. It only cost you some popcorn.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Next week's choice",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "406aaf9a19c4e063",
+							"text": "It's your turn to choose the film. Kawtar has read all the reviews, naturally.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "ff8ea6c1cde11d49",
+							"text": "You have two goals. Tell her about something you watched, and whether you liked it. Then agree on what to watch tonight. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You and your friend Kawtar are deciding what to watch tonight in Casablanca. You both have strong opinions about films and series.",
+				"studentRole": "a friend choosing a film",
+				"otherRole": "Kawtar, a film lover with strong opinions",
+				"partner": "Kawtar",
+				"partnerGender": "f",
+				"goalEnglish": "Talk about films and series you've seen and agree on what to watch.",
+				"missions": [
+					{
+						"text": "Say you liked something",
+						"phrase": {
+							"arabic": "عجبني الفيلم بزاف",
+							"arabicTashkeel": "عْجَبْني الْفيلْم بْزّاف",
+							"transliteration": "'jebni l-film bezzaf",
+							"english": "I liked the film a lot"
+						},
+						"hint": {
+							"clip": "258cb654b643525b",
+							"text": "عْجَبْني الْفيلْم بْزّاف",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say something was boring",
+						"phrase": {
+							"arabic": "كان ممل شوية",
+							"arabicTashkeel": "كان مُمِلّ شْوِيَّة",
+							"transliteration": "kan mumill shwiya",
+							"english": "it was a bit boring"
+						},
+						"hint": {
+							"clip": "8a0117738d96873c",
+							"text": "كان مُمِلّ شْوِيَّة",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say what you want to watch",
+						"phrase": {
+							"arabic": "بغيت شي حاجة كتضحك",
+							"arabicTashkeel": "بْغيت شي حاجَة كَتْضَحَّك",
+							"transliteration": "bghit shi haja kat-dehhek",
+							"english": "I want something funny"
+						},
+						"hint": {
+							"clip": "9ec253af7afcbe0d",
+							"text": "بْغيت شي حاجَة كَتْضَحَّك",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

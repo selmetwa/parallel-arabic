@@ -1,0 +1,2047 @@
+{
+	"topicId": "base-a2-u09",
+	"dialect": "iraqi",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Excuse me",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "a9d03d4b9b5f7373",
+							"text": "You're lost in Baghdad, and your phone is dead. Luckily, people here love giving directions, even when they aren't sure. Start politely. Excuse me, to a man.",
+							"lang": "en"
+						},
+						{
+							"clip": "053767ebeb3e38d7",
+							"text": "مِن رُخُصْتَك",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "من رخصتك",
+						"arabicTashkeel": "مِن رُخُصْتَك",
+						"transliteration": "min rukhustak",
+						"english": "excuse me (to a man)"
+					},
+					"note": {
+						"letter": "خ",
+						"text": "A raspy kh, like the end of \"loch\""
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "من رخصتك",
+							"arabicTashkeel": "مِن رُخُصْتَك",
+							"transliteration": "min rukhustak",
+							"english": "excuse me (to a man)"
+						},
+						"accept": [
+							"من رخصتك",
+							"من رخصتك",
+							"عفوا",
+							"لو سمحت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "053767ebeb3e38d7",
+							"text": "مِن رُخُصْتَك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "83cc64bb41f45744",
+							"text": "مِن رُخُصْتَك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "55a2e38a45fdb35e",
+							"text": "It means: excuse me, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bc963a818ce50796",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "f306bfb8b90b4483",
+								"text": "رُخُصْتَك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ecde8319d3dd96e8",
+								"text": "Literally, with your permission.",
+								"lang": "en"
+							},
+							{
+								"clip": "83cc64bb41f45744",
+								"text": "مِن رُخُصْتَك",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e7f3a724243af6c6",
+							"text": "To a woman, it ends in our Iraqi C H.",
+							"lang": "en"
+						},
+						{
+							"clip": "9a228c9f098aac54",
+							"text": "مِن رُخُصْتِك",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "من رخصتك",
+						"arabicTashkeel": "مِن رُخُصْتِك",
+						"transliteration": "min rukhustich",
+						"english": "excuse me (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "من رخصتك",
+							"arabicTashkeel": "مِن رُخُصْتِك",
+							"transliteration": "min rukhustich",
+							"english": "excuse me (to a woman)"
+						},
+						"accept": [
+							"من رخصتك",
+							"من رخصتك",
+							"من رخصتج",
+							"من رخصتچ"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9a228c9f098aac54",
+							"text": "مِن رُخُصْتِك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f46dbe4b2f4f4a11",
+							"text": "مِن رُخُصْتِك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8bac1ecbeecf351b",
+							"text": "It means: excuse me, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bc963a818ce50796",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "232d981ebb09359d",
+								"text": "رُخُصْتِك",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "626655700cb557fc",
+							"text": "I'm lost. A man says",
+							"lang": "en"
+						},
+						{
+							"clip": "326c5c8218927f80",
+							"text": "آني ضايِع",
+							"lang": "ar"
+						},
+						{
+							"clip": "dc6773fd6233ba85",
+							"text": "And a woman says",
+							"lang": "en"
+						},
+						{
+							"clip": "8d793de7912f4969",
+							"text": "آني ضايْعَة",
+							"lang": "ar"
+						},
+						{
+							"clip": "7d69543b9abe8feb",
+							"text": "Say the one that fits you.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "آني ضايع",
+						"arabicTashkeel": "آني ضايِع",
+						"transliteration": "aani dhaayi3",
+						"english": "I'm lost (said by a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "آني ضايع",
+							"arabicTashkeel": "آني ضايِع",
+							"transliteration": "aani dhaayi3",
+							"english": "I'm lost (said by a man)"
+						},
+						"accept": [
+							"آني ضايع",
+							"اني ضايع",
+							"انا ضايع",
+							"اني ضايعة",
+							"انا ضايعة",
+							"آني ضايعة",
+							"ضايع"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "326c5c8218927f80",
+							"text": "آني ضايِع",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b038d74fb0d91cdb",
+							"text": "آني ضايِع",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "129a75a691afd48f",
+							"text": "It means: I'm lost, said by a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d35d0658b975b0d4",
+								"text": "آني",
+								"lang": "ar"
+							},
+							{
+								"clip": "87d828524db4bef6",
+								"text": "ضايِع",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7a854cc509f3c1b7",
+								"text": "Begin the second word with a dark TH.",
+								"lang": "en"
+							},
+							{
+								"clip": "b038d74fb0d91cdb",
+								"text": "آني ضايِع",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c70e25b1f4defcac",
+							"text": "Can you help me?",
+							"lang": "en"
+						},
+						{
+							"clip": "ec4e7a7ca1bb34cf",
+							"text": "تِقْدَر تْساعِدْني؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تقدر تساعدني؟",
+						"arabicTashkeel": "تِقْدَر تْساعِدْني؟",
+						"transliteration": "tigdar tsaa3idni?",
+						"english": "can you help me? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تقدر تساعدني؟",
+							"arabicTashkeel": "تِقْدَر تْساعِدْني؟",
+							"transliteration": "tigdar tsaa3idni?",
+							"english": "can you help me? (to a man)"
+						},
+						"accept": [
+							"تقدر تساعدني؟",
+							"تقدر تساعدني",
+							"تكدر تساعدني",
+							"تگدر تساعدني"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ec4e7a7ca1bb34cf",
+							"text": "تِقْدَر تْساعِدْني؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ed3bb28ea5bcaceb",
+							"text": "تِقْدَر تْساعِدْني؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e0e9f018df29ecf4",
+							"text": "It means: can you help me, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "9205d94b2ad15a07",
+								"text": "تِقْدَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "4dbdae06649f613b",
+								"text": "تْساعِدْني؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6d3f4359d2552334",
+								"text": "Can you, and then, you help me.",
+								"lang": "en"
+							},
+							{
+								"clip": "ed3bb28ea5bcaceb",
+								"text": "تِقْدَر تْساعِدْني؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "How do I get to Mansour?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "1b8f6f087c4f5a31",
+							"text": "Mansour is a busy district in the west of Baghdad, full of shops and restaurants. To Mansour.",
+							"lang": "en"
+						},
+						{
+							"clip": "1ce923d5c5afa088",
+							"text": "لِلْمَنْصور",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "للمنصور",
+						"arabicTashkeel": "لِلْمَنْصور",
+						"transliteration": "lil-mansoor",
+						"english": "to Mansour"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "للمنصور",
+							"arabicTashkeel": "لِلْمَنْصور",
+							"transliteration": "lil-mansoor",
+							"english": "to Mansour"
+						},
+						"accept": [
+							"للمنصور",
+							"للمنصور",
+							"المنصور"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1ce923d5c5afa088",
+							"text": "لِلْمَنْصور",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d137893a4428cd27",
+							"text": "لِلْمَنْصور",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "bc7e2f9688619d3f",
+							"text": "It means: to Mansour.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3e9ff40152af45e1",
+							"text": "How do I get to Mansour?",
+							"lang": "en"
+						},
+						{
+							"clip": "4668b6e6efd2989b",
+							"text": "شْلون أَوصَل لِلْمَنْصور؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شلون أوصل للمنصور؟",
+						"arabicTashkeel": "شْلون أَوصَل لِلْمَنْصور؟",
+						"transliteration": "shloon awsal lil-mansoor?",
+						"english": "how do I get to Mansour?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شلون أوصل للمنصور؟",
+							"arabicTashkeel": "شْلون أَوصَل لِلْمَنْصور؟",
+							"transliteration": "shloon awsal lil-mansoor?",
+							"english": "how do I get to Mansour?"
+						},
+						"accept": [
+							"شلون أوصل للمنصور؟",
+							"شلون اوصل للمنصور",
+							"شلون اوصل المنصور"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4668b6e6efd2989b",
+							"text": "شْلون أَوصَل لِلْمَنْصور؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "88619957ca482ec4",
+							"text": "شْلون أَوصَل لِلْمَنْصور؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6862c3634ed325c1",
+							"text": "It means: how do I get to Mansour?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1c33ac3e1cadbb3f",
+								"text": "شْلون",
+								"lang": "ar"
+							},
+							{
+								"clip": "f83d755f82076e9b",
+								"text": "أَوصَل",
+								"lang": "ar"
+							},
+							{
+								"clip": "c6ee83e3bbbf5685",
+								"text": "لِلْمَنْصور؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "18c2892ef4127cbd",
+								"text": "How, I arrive, to Mansour.",
+								"lang": "en"
+							},
+							{
+								"clip": "88619957ca482ec4",
+								"text": "شْلون أَوصَل لِلْمَنْصور؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "414669bca676f5a7",
+							"text": "Now stop a stranger, and ask. It's all yours.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شلون أوصل للمنصور؟",
+						"arabicTashkeel": "شْلون أَوصَل لِلْمَنْصور؟",
+						"transliteration": "shloon awsal lil-mansoor?",
+						"english": "how do I get to Mansour?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شلون أوصل للمنصور؟",
+							"arabicTashkeel": "شْلون أَوصَل لِلْمَنْصور؟",
+							"transliteration": "shloon awsal lil-mansoor?",
+							"english": "how do I get to Mansour?"
+						},
+						"accept": [
+							"شلون أوصل للمنصور؟",
+							"شلون اوصل للمنصور",
+							"شلون اوصل المنصور"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "4668b6e6efd2989b",
+							"text": "شْلون أَوصَل لِلْمَنْصور؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "88619957ca482ec4",
+							"text": "شْلون أَوصَل لِلْمَنْصور؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6862c3634ed325c1",
+							"text": "It means: how do I get to Mansour?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1c33ac3e1cadbb3f",
+								"text": "شْلون",
+								"lang": "ar"
+							},
+							{
+								"clip": "f83d755f82076e9b",
+								"text": "أَوصَل",
+								"lang": "ar"
+							},
+							{
+								"clip": "c6ee83e3bbbf5685",
+								"text": "لِلْمَنْصور؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "18c2892ef4127cbd",
+								"text": "How, I arrive, to Mansour.",
+								"lang": "en"
+							},
+							{
+								"clip": "40afcd25c0dab439",
+								"text": "شْلون أَوصَل",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Left, right, straight",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "1c0a4e2328762bca",
+							"text": "Straight ahead. You'll hear it from every taxi driver in Iraq.",
+							"lang": "en"
+						},
+						{
+							"clip": "e23ca3d6456bd546",
+							"text": "سيدا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "سيدا",
+						"arabicTashkeel": "سيدا",
+						"transliteration": "seeda",
+						"english": "straight ahead"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "سيدا",
+							"arabicTashkeel": "سيدا",
+							"transliteration": "seeda",
+							"english": "straight ahead"
+						},
+						"accept": [
+							"سيدا",
+							"سيدة",
+							"سيده",
+							"سيدا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e23ca3d6456bd546",
+							"text": "سيدا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f1a2951c27eaece2",
+							"text": "سيدا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "396ba3551f09b082",
+							"text": "It means: straight ahead.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "a63d3ea57dda9839",
+								"text": "A long E, and a short A.",
+								"lang": "en"
+							},
+							{
+								"clip": "f1a2951c27eaece2",
+								"text": "سيدا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "df5e32f0a637cad5",
+							"text": "To the right.",
+							"lang": "en"
+						},
+						{
+							"clip": "2aa52b665ea5a526",
+							"text": "عَالْيِمين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عاليمين",
+						"arabicTashkeel": "عَالْيِمين",
+						"transliteration": "3al-yimeen",
+						"english": "to the right"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عاليمين",
+							"arabicTashkeel": "عَالْيِمين",
+							"transliteration": "3al-yimeen",
+							"english": "to the right"
+						},
+						"accept": [
+							"عاليمين",
+							"عاليمين",
+							"على اليمين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2aa52b665ea5a526",
+							"text": "عَالْيِمين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "aae4fd2903fd3021",
+							"text": "عَالْيِمين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a39142359016d476",
+							"text": "It means: to the right.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e181840c4e3155da",
+							"text": "To the left.",
+							"lang": "en"
+						},
+						{
+							"clip": "a320b94554112771",
+							"text": "عَالْيِسار",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عاليسار",
+						"arabicTashkeel": "عَالْيِسار",
+						"transliteration": "3al-yisaar",
+						"english": "to the left"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عاليسار",
+							"arabicTashkeel": "عَالْيِسار",
+							"transliteration": "3al-yisaar",
+							"english": "to the left"
+						},
+						"accept": [
+							"عاليسار",
+							"عاليسار",
+							"على اليسار"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a320b94554112771",
+							"text": "عَالْيِسار",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cbdcbe867efed331",
+							"text": "عَالْيِسار",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1dd36e873649c9e4",
+							"text": "It means: to the left.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "eeec8f2d95d35c0a",
+							"text": "Which way is this, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "a320b94554112771",
+							"text": "عَالْيِسار",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عاليسار",
+						"arabicTashkeel": "عَالْيِسار",
+						"transliteration": "3al-yisaar",
+						"english": "to the left"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "عاليسار",
+							"arabicTashkeel": "عَالْيِسار",
+							"transliteration": "3al-yisaar",
+							"english": "to the left"
+						},
+						"accept": [
+							"left",
+							"to the left",
+							"on the left",
+							"go left"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a320b94554112771",
+							"text": "عَالْيِسار",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cbdcbe867efed331",
+							"text": "عَالْيِسار",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1dd36e873649c9e4",
+							"text": "It means: to the left.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e66fccd0f5fac85c",
+							"text": "Straight, and then right.",
+							"lang": "en"
+						},
+						{
+							"clip": "c1a14a7d8bd2eaef",
+							"text": "سيدا وْبَعْدين عَالْيِمين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "سيدا وبعدين عاليمين",
+						"arabicTashkeel": "سيدا وْبَعْدين عَالْيِمين",
+						"transliteration": "seeda w-ba3deen 3al-yimeen",
+						"english": "straight, and then right"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "سيدا وبعدين عاليمين",
+							"arabicTashkeel": "سيدا وْبَعْدين عَالْيِمين",
+							"transliteration": "seeda w-ba3deen 3al-yimeen",
+							"english": "straight, and then right"
+						},
+						"accept": [
+							"سيدا وبعدين عاليمين",
+							"سيدا وبعدين عاليمين",
+							"سيدة وبعدين عاليمين",
+							"سيده وبعدين على اليمين",
+							"سيدا وبعدين على اليمين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c1a14a7d8bd2eaef",
+							"text": "سيدا وْبَعْدين عَالْيِمين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0a90336b66dc0506",
+							"text": "سيدا وْبَعْدين عَالْيِمين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3af85c0f4dc5c0b2",
+							"text": "It means: straight, and then right.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e23ca3d6456bd546",
+								"text": "سيدا",
+								"lang": "ar"
+							},
+							{
+								"clip": "5e53b4484f71b6fd",
+								"text": "وْبَعْدين",
+								"lang": "ar"
+							},
+							{
+								"clip": "2aa52b665ea5a526",
+								"text": "عَالْيِمين",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a38137a13b29ba90",
+								"text": "Straight, and then, to the right.",
+								"lang": "en"
+							},
+							{
+								"clip": "0a90336b66dc0506",
+								"text": "سيدا وْبَعْدين عَالْيِمين",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ddfa43790cbeb2a7",
+							"text": "Now change it. Straight, and then left.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "سيدا وبعدين عاليسار",
+						"arabicTashkeel": "سيدا وْبَعْدين عَالْيِسار",
+						"transliteration": "seeda w-ba3deen 3al-yisaar",
+						"english": "straight, and then left"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "سيدا وبعدين عاليسار",
+							"arabicTashkeel": "سيدا وْبَعْدين عَالْيِسار",
+							"transliteration": "seeda w-ba3deen 3al-yisaar",
+							"english": "straight, and then left"
+						},
+						"accept": [
+							"سيدا وبعدين عاليسار",
+							"سيدا وبعدين عاليسار",
+							"سيدة وبعدين عاليسار",
+							"سيده وبعدين على اليسار",
+							"سيدا وبعدين على اليسار"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "c3561899329db6be",
+							"text": "سيدا وْبَعْدين عَالْيِسار",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f69c7bd2bc3d09d1",
+							"text": "سيدا وْبَعْدين عَالْيِسار",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9fb02e685e78a1ad",
+							"text": "It means: straight, and then left.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e23ca3d6456bd546",
+								"text": "سيدا",
+								"lang": "ar"
+							},
+							{
+								"clip": "5e53b4484f71b6fd",
+								"text": "وْبَعْدين",
+								"lang": "ar"
+							},
+							{
+								"clip": "a320b94554112771",
+								"text": "عَالْيِسار",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d5d59562aa71de04",
+								"text": "The same start, and then, to the left.",
+								"lang": "en"
+							},
+							{
+								"clip": "f69c7bd2bc3d09d1",
+								"text": "سيدا وْبَعْدين عَالْيِسار",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Places to look for",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "e929b4f499e101d4",
+							"text": "Few people here use street names. They'll send you by the hospital, the bakery, or the big tree. The hospital.",
+							"lang": "en"
+						},
+						{
+							"clip": "593d98d95c312a85",
+							"text": "الْمُسْتَشْفى",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "المستشفى",
+						"arabicTashkeel": "الْمُسْتَشْفى",
+						"transliteration": "il-mustashfa",
+						"english": "the hospital"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المستشفى",
+							"arabicTashkeel": "الْمُسْتَشْفى",
+							"transliteration": "il-mustashfa",
+							"english": "the hospital"
+						},
+						"accept": [
+							"المستشفى"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "593d98d95c312a85",
+							"text": "الْمُسْتَشْفى",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9740f4a28d5677e8",
+							"text": "الْمُسْتَشْفى",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d80d4e5bb5465b3e",
+							"text": "It means: the hospital.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "e3acb4406ac778ba",
+								"text": "Four beats. Go slowly.",
+								"lang": "en"
+							},
+							{
+								"clip": "9740f4a28d5677e8",
+								"text": "الْمُسْتَشْفى",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "896ed1633efedf3a",
+							"text": "The pharmacy.",
+							"lang": "en"
+						},
+						{
+							"clip": "f9ecbd3db05e192b",
+							"text": "الصَّيْدَلِيَّة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الصيدلية",
+						"arabicTashkeel": "الصَّيْدَلِيَّة",
+						"transliteration": "is-saydaliyya",
+						"english": "the pharmacy"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الصيدلية",
+							"arabicTashkeel": "الصَّيْدَلِيَّة",
+							"transliteration": "is-saydaliyya",
+							"english": "the pharmacy"
+						},
+						"accept": [
+							"الصيدلية",
+							"الصيدلية",
+							"الصيدليه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f9ecbd3db05e192b",
+							"text": "الصَّيْدَلِيَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6a20f273904b4270",
+							"text": "الصَّيْدَلِيَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3b3f3c35be81c9cc",
+							"text": "It means: the pharmacy.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "f4586497e4babf22",
+								"text": "A heavy S at the start.",
+								"lang": "en"
+							},
+							{
+								"clip": "6a20f273904b4270",
+								"text": "الصَّيْدَلِيَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "67d104e7c05bbbe4",
+							"text": "Where's the pharmacy?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "وين الصيدلية؟",
+						"arabicTashkeel": "وين الصَّيْدَلِيَّة؟",
+						"transliteration": "ween is-saydaliyya?",
+						"english": "where's the pharmacy?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "وين الصيدلية؟",
+							"arabicTashkeel": "وين الصَّيْدَلِيَّة؟",
+							"transliteration": "ween is-saydaliyya?",
+							"english": "where's the pharmacy?"
+						},
+						"accept": [
+							"وين الصيدلية؟",
+							"وين الصيدلية",
+							"وين الصيدليه"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "302acb9cd0cfa5c4",
+							"text": "وين الصَّيْدَلِيَّة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1ac707b104ecbc9d",
+							"text": "وين الصَّيْدَلِيَّة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "68d164412eadf517",
+							"text": "It means: where's the pharmacy?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1f192ddc5dffaa06",
+								"text": "وين",
+								"lang": "ar"
+							},
+							{
+								"clip": "f1b2856d6b6e2866",
+								"text": "الصَّيْدَلِيَّة؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5a3401b7c8512fa9",
+								"text": "Where, and then, the pharmacy.",
+								"lang": "en"
+							},
+							{
+								"clip": "1ac707b104ecbc9d",
+								"text": "وين الصَّيْدَلِيَّة؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "228330770b2c6db3",
+							"text": "Next to the hospital.",
+							"lang": "en"
+						},
+						{
+							"clip": "c40f414cbc99d130",
+							"text": "يَمّ الْمُسْتَشْفى",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "يم المستشفى",
+						"arabicTashkeel": "يَمّ الْمُسْتَشْفى",
+						"transliteration": "yamm il-mustashfa",
+						"english": "next to the hospital"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يم المستشفى",
+							"arabicTashkeel": "يَمّ الْمُسْتَشْفى",
+							"transliteration": "yamm il-mustashfa",
+							"english": "next to the hospital"
+						},
+						"accept": [
+							"يم المستشفى"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c40f414cbc99d130",
+							"text": "يَمّ الْمُسْتَشْفى",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b8a621bc033094ee",
+							"text": "يَمّ الْمُسْتَشْفى",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "70fcc894076cc9d9",
+							"text": "It means: next to the hospital.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d3b7bfdce0c820f4",
+								"text": "يَمّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "593d98d95c312a85",
+								"text": "الْمُسْتَشْفى",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3fa65668a633d9bb",
+							"text": "The bus stop.",
+							"lang": "en"
+						},
+						{
+							"clip": "44fdd480aee94171",
+							"text": "مَوْقِف الْباص",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "موقف الباص",
+						"arabicTashkeel": "مَوْقِف الْباص",
+						"transliteration": "mawqif il-baas",
+						"english": "the bus stop"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "موقف الباص",
+							"arabicTashkeel": "مَوْقِف الْباص",
+							"transliteration": "mawqif il-baas",
+							"english": "the bus stop"
+						},
+						"accept": [
+							"موقف الباص"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "44fdd480aee94171",
+							"text": "مَوْقِف الْباص",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4c161d4e0f0eba31",
+							"text": "مَوْقِف الْباص",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3ba3be247428f02c",
+							"text": "It means: the bus stop.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a17c4d00112ea665",
+								"text": "مَوْقِف",
+								"lang": "ar"
+							},
+							{
+								"clip": "f5088d4f9f9fe832",
+								"text": "الْباص",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "cf2e924b355a8a66",
+								"text": "The stopping place, the bus.",
+								"lang": "en"
+							},
+							{
+								"clip": "4c161d4e0f0eba31",
+								"text": "مَوْقِف الْباص",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The first street",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "168a1a335a0847fc",
+							"text": "The first side street. People count streets instead of naming them.",
+							"lang": "en"
+						},
+						{
+							"clip": "988af8a52079ebc1",
+							"text": "أَوَّل فَرِع",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أول فرع",
+						"arabicTashkeel": "أَوَّل فَرِع",
+						"transliteration": "awwal fari3",
+						"english": "the first side street"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أول فرع",
+							"arabicTashkeel": "أَوَّل فَرِع",
+							"transliteration": "awwal fari3",
+							"english": "the first side street"
+						},
+						"accept": [
+							"أول فرع",
+							"اول فرع"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "988af8a52079ebc1",
+							"text": "أَوَّل فَرِع",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "09ac8d795140207b",
+							"text": "أَوَّل فَرِع",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "85ebf236d63a2638",
+							"text": "It means: the first side street.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3957cf17fda70e57",
+								"text": "أَوَّل",
+								"lang": "ar"
+							},
+							{
+								"clip": "5614688e68a11a0a",
+								"text": "فَرِع",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7af34c47c8d7202f",
+							"text": "And the first side street on the right?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أول فرع عاليمين",
+						"arabicTashkeel": "أَوَّل فَرِع عَالْيِمين",
+						"transliteration": "awwal fari3 3al-yimeen",
+						"english": "the first side street on the right"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أول فرع عاليمين",
+							"arabicTashkeel": "أَوَّل فَرِع عَالْيِمين",
+							"transliteration": "awwal fari3 3al-yimeen",
+							"english": "the first side street on the right"
+						},
+						"accept": [
+							"أول فرع عاليمين",
+							"اول فرع عاليمين",
+							"اول فرع على اليمين"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "9eae3686ec111e88",
+							"text": "أَوَّل فَرِع عَالْيِمين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1eff775574bfaf77",
+							"text": "أَوَّل فَرِع عَالْيِمين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9b211ced1721b863",
+							"text": "It means: the first side street on the right.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3957cf17fda70e57",
+								"text": "أَوَّل",
+								"lang": "ar"
+							},
+							{
+								"clip": "5614688e68a11a0a",
+								"text": "فَرِع",
+								"lang": "ar"
+							},
+							{
+								"clip": "2aa52b665ea5a526",
+								"text": "عَالْيِمين",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "cc656b3724a9decb",
+								"text": "The first street, and then, to the right.",
+								"lang": "en"
+							},
+							{
+								"clip": "1eff775574bfaf77",
+								"text": "أَوَّل فَرِع عَالْيِمين",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "23b272452dcb785e",
+							"text": "I don't know. It's a brave and useful thing to say, and this is how Iraqis say it.",
+							"lang": "en"
+						},
+						{
+							"clip": "dd3da8e87c3dd430",
+							"text": "ما أَدْري",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما أدري",
+						"arabicTashkeel": "ما أَدْري",
+						"transliteration": "ma adri",
+						"english": "I don't know"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما أدري",
+							"arabicTashkeel": "ما أَدْري",
+							"transliteration": "ma adri",
+							"english": "I don't know"
+						},
+						"accept": [
+							"ما أدري",
+							"ما ادري",
+							"مادري",
+							"ما اعرف"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "dd3da8e87c3dd430",
+							"text": "ما أَدْري",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f971ac694027bda5",
+							"text": "ما أَدْري",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "01b896d68c03e2e2",
+							"text": "It means: I don't know.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b0136045b49f3571",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "08d2db4ba30a72b7",
+								"text": "أَدْري",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Outside the shop",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "247b4562b0e70e02",
+							"text": "An older man is sitting in front of his shop with a coffee. His name is Abu Ahmad. Ask him for help.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "تقدر تساعدني؟",
+						"arabicTashkeel": "تِقْدَر تْساعِدْني؟",
+						"transliteration": "tigdar tsaa3idni?",
+						"english": "can you help me? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تقدر تساعدني؟",
+							"arabicTashkeel": "تِقْدَر تْساعِدْني؟",
+							"transliteration": "tigdar tsaa3idni?",
+							"english": "can you help me? (to a man)"
+						},
+						"accept": [
+							"تقدر تساعدني؟",
+							"تقدر تساعدني",
+							"تكدر تساعدني",
+							"تگدر تساعدني"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "ec4e7a7ca1bb34cf",
+							"text": "تِقْدَر تْساعِدْني؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ed3bb28ea5bcaceb",
+							"text": "تِقْدَر تْساعِدْني؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e0e9f018df29ecf4",
+							"text": "It means: can you help me, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "9205d94b2ad15a07",
+								"text": "تِقْدَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "4dbdae06649f613b",
+								"text": "تْساعِدْني؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "fd46b982ae74c255",
+								"text": "Can you, you help me.",
+								"lang": "en"
+							},
+							{
+								"clip": "ed3bb28ea5bcaceb",
+								"text": "تِقْدَر تْساعِدْني؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "eaa539c110ccbc41",
+							"text": "تْدَلَّل",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Ahmad",
+					"phrase": {
+						"arabic": "تدلل",
+						"arabicTashkeel": "تْدَلَّل",
+						"transliteration": "tdallal",
+						"english": "with pleasure, anything you like (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bd436e4a367f38e1",
+							"text": "With pleasure. He actually told you to be as spoiled as you like, which is even nicer.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "6036d2caee62e468",
+							"text": "وينَك هَسَّه؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Ahmad",
+					"phrase": {
+						"arabic": "وينك هسه؟",
+						"arabicTashkeel": "وينَك هَسَّه؟",
+						"transliteration": "weenak hassa?",
+						"english": "where are you now? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "18cd8ad2542a53b4",
+							"text": "He asked where you are now. You have no idea.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ما أدري",
+						"arabicTashkeel": "ما أَدْري",
+						"transliteration": "ma adri",
+						"english": "I don't know"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما أدري",
+							"arabicTashkeel": "ما أَدْري",
+							"transliteration": "ma adri",
+							"english": "I don't know"
+						},
+						"accept": [
+							"ما أدري",
+							"ما ادري",
+							"مادري",
+							"ما اعرف"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "dd3da8e87c3dd430",
+							"text": "ما أَدْري",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f971ac694027bda5",
+							"text": "ما أَدْري",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "01b896d68c03e2e2",
+							"text": "It means: I don't know.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b0136045b49f3571",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "08d2db4ba30a72b7",
+								"text": "أَدْري",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6e3c7ae98378b7a9",
+								"text": "Not, and then, I know.",
+								"lang": "en"
+							},
+							{
+								"clip": "f971ac694027bda5",
+								"text": "ما أَدْري",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "041ffe64be2cd3c9",
+							"text": "إِنْتَ بِالْكَرّادَة",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Ahmad",
+					"phrase": {
+						"arabic": "إنت بالكرادة",
+						"arabicTashkeel": "إِنْتَ بِالْكَرّادَة",
+						"transliteration": "inta bil-karraada",
+						"english": "you're in Karrada (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "52f7768cc0d6b2ab",
+							"text": "That's the other side of the river. Ask how to get to Mansour.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شلون أوصل للمنصور؟",
+						"arabicTashkeel": "شْلون أَوصَل لِلْمَنْصور؟",
+						"transliteration": "shloon awsal lil-mansoor?",
+						"english": "how do I get to Mansour?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شلون أوصل للمنصور؟",
+							"arabicTashkeel": "شْلون أَوصَل لِلْمَنْصور؟",
+							"transliteration": "shloon awsal lil-mansoor?",
+							"english": "how do I get to Mansour?"
+						},
+						"accept": [
+							"شلون أوصل للمنصور؟",
+							"شلون اوصل للمنصور",
+							"شلون اوصل المنصور"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "4668b6e6efd2989b",
+							"text": "شْلون أَوصَل لِلْمَنْصور؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "88619957ca482ec4",
+							"text": "شْلون أَوصَل لِلْمَنْصور؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6862c3634ed325c1",
+							"text": "It means: how do I get to Mansour?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1c33ac3e1cadbb3f",
+								"text": "شْلون",
+								"lang": "ar"
+							},
+							{
+								"clip": "f83d755f82076e9b",
+								"text": "أَوصَل",
+								"lang": "ar"
+							},
+							{
+								"clip": "c6ee83e3bbbf5685",
+								"text": "لِلْمَنْصور؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "18c2892ef4127cbd",
+								"text": "How, I arrive, to Mansour.",
+								"lang": "en"
+							},
+							{
+								"clip": "88619957ca482ec4",
+								"text": "شْلون أَوصَل لِلْمَنْصور؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ec85db9a99231a2d",
+							"text": "سيدا وْبَعْدين عَالْيِمين",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Ahmad",
+					"phrase": {
+						"arabic": "سيدا وبعدين عاليمين",
+						"arabicTashkeel": "سيدا وْبَعْدين عَالْيِمين",
+						"transliteration": "seeda w-ba3deen 3al-yimeen",
+						"english": "straight, and then right"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "567b89b42ec93f94",
+							"text": "Repeat it back to him, so you're sure.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "سيدا وبعدين عاليمين",
+						"arabicTashkeel": "سيدا وْبَعْدين عَالْيِمين",
+						"transliteration": "seeda w-ba3deen 3al-yimeen",
+						"english": "straight, and then right"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "سيدا وبعدين عاليمين",
+							"arabicTashkeel": "سيدا وْبَعْدين عَالْيِمين",
+							"transliteration": "seeda w-ba3deen 3al-yimeen",
+							"english": "straight, and then right"
+						},
+						"accept": [
+							"سيدا وبعدين عاليمين",
+							"سيدا وبعدين عاليمين",
+							"سيدة وبعدين عاليمين",
+							"سيده وبعدين على اليمين",
+							"سيدا وبعدين على اليمين"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "c1a14a7d8bd2eaef",
+							"text": "سيدا وْبَعْدين عَالْيِمين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0a90336b66dc0506",
+							"text": "سيدا وْبَعْدين عَالْيِمين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3af85c0f4dc5c0b2",
+							"text": "It means: straight, and then right.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e23ca3d6456bd546",
+								"text": "سيدا",
+								"lang": "ar"
+							},
+							{
+								"clip": "5e53b4484f71b6fd",
+								"text": "وْبَعْدين",
+								"lang": "ar"
+							},
+							{
+								"clip": "2aa52b665ea5a526",
+								"text": "عَالْيِمين",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "588c3e6918cd5690",
+								"text": "Straight.",
+								"lang": "en"
+							},
+							{
+								"clip": "e23ca3d6456bd546",
+								"text": "سيدا",
+								"lang": "ar"
+							},
+							{
+								"clip": "2d25388d875b62fa",
+								"text": "And then, to the right.",
+								"lang": "en"
+							},
+							{
+								"clip": "2aa52b665ea5a526",
+								"text": "عَالْيِمين",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "23c3d1795864de54",
+							"text": "You also have a headache. Where's the pharmacy?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "وين الصيدلية؟",
+						"arabicTashkeel": "وين الصَّيْدَلِيَّة؟",
+						"transliteration": "ween is-saydaliyya?",
+						"english": "where's the pharmacy?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "وين الصيدلية؟",
+							"arabicTashkeel": "وين الصَّيْدَلِيَّة؟",
+							"transliteration": "ween is-saydaliyya?",
+							"english": "where's the pharmacy?"
+						},
+						"accept": [
+							"وين الصيدلية؟",
+							"وين الصيدلية",
+							"وين الصيدليه"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "302acb9cd0cfa5c4",
+							"text": "وين الصَّيْدَلِيَّة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1ac707b104ecbc9d",
+							"text": "وين الصَّيْدَلِيَّة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "68d164412eadf517",
+							"text": "It means: where's the pharmacy?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1f192ddc5dffaa06",
+								"text": "وين",
+								"lang": "ar"
+							},
+							{
+								"clip": "f1b2856d6b6e2866",
+								"text": "الصَّيْدَلِيَّة؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "72dc8dd486cacd0d",
+								"text": "Where, the pharmacy.",
+								"lang": "en"
+							},
+							{
+								"clip": "f9ecbd3db05e192b",
+								"text": "الصَّيْدَلِيَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3ffd7bdd15e7725e",
+							"text": "الصَّيْدَلِيَّة قِدّام الْمُسْتَشْفى",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Ahmad",
+					"phrase": {
+						"arabic": "الصيدلية قدام المستشفى",
+						"arabicTashkeel": "الصَّيْدَلِيَّة قِدّام الْمُسْتَشْفى",
+						"transliteration": "is-saydaliyya giddaam il-mustashfa",
+						"english": "the pharmacy is in front of the hospital"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6be258e147bf9026",
+							"text": "Where is it, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الصيدلية قدام المستشفى",
+						"arabicTashkeel": "الصَّيْدَلِيَّة قِدّام الْمُسْتَشْفى",
+						"transliteration": "is-saydaliyya giddaam il-mustashfa",
+						"english": "the pharmacy is in front of the hospital"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "الصيدلية قدام المستشفى",
+							"arabicTashkeel": "الصَّيْدَلِيَّة قِدّام الْمُسْتَشْفى",
+							"transliteration": "is-saydaliyya giddaam il-mustashfa",
+							"english": "the pharmacy is in front of the hospital"
+						},
+						"accept": [
+							"in front of the hospital",
+							"by the hospital",
+							"at the hospital",
+							"opposite the hospital",
+							"near the hospital",
+							"hospital",
+							"the hospital"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "8c52125c0341855d",
+							"text": "الصَّيْدَلِيَّة قِدّام الْمُسْتَشْفى",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "09a2837d9ca17843",
+							"text": "الصَّيْدَلِيَّة قِدّام الْمُسْتَشْفى",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1704dda27e7e65cb",
+							"text": "It means: the pharmacy is in front of the hospital.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Finding your way",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "334bad66d95526b1",
+							"text": "You walked for ten minutes, and you've somehow come back to Abu Ahmad's shop. He's delighted.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "3d6ad96b95c1c47d",
+							"text": "You have two goals. Politely ask him how to get somewhere. Then repeat his directions, to check that you understood. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're lost in Karrada, Baghdad. Your phone is dead, so you ask a shop owner how to get to your hotel in Mansour.",
+				"studentRole": "a lost tourist",
+				"otherRole": "Abu Ahmad, a friendly shop owner who gives very detailed directions",
+				"partner": "Abu Ahmad",
+				"partnerGender": "m",
+				"goalEnglish": "Ask for directions and repeat them to check you understood.",
+				"missions": [
+					{
+						"text": "Politely ask for help",
+						"phrase": {
+							"arabic": "تقدر تساعدني؟",
+							"arabicTashkeel": "تِقْدَر تْساعِدْني؟",
+							"transliteration": "tigdar tsaa3idni?",
+							"english": "can you help me? (to a man)"
+						},
+						"hint": {
+							"clip": "ec4e7a7ca1bb34cf",
+							"text": "تِقْدَر تْساعِدْني؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask how to get somewhere",
+						"phrase": {
+							"arabic": "شلون أوصل للمنصور؟",
+							"arabicTashkeel": "شْلون أَوصَل لِلْمَنْصور؟",
+							"transliteration": "shloon awsal lil-mansoor?",
+							"english": "how do I get to Mansour?"
+						},
+						"hint": {
+							"clip": "4668b6e6efd2989b",
+							"text": "شْلون أَوصَل لِلْمَنْصور؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Repeat the directions",
+						"phrase": {
+							"arabic": "سيدا وبعدين عاليمين",
+							"arabicTashkeel": "سيدا وْبَعْدين عَالْيِمين",
+							"transliteration": "seeda w-ba3deen 3al-yimeen",
+							"english": "straight, and then right"
+						},
+						"hint": {
+							"clip": "c1a14a7d8bd2eaef",
+							"text": "سيدا وْبَعْدين عَالْيِمين",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

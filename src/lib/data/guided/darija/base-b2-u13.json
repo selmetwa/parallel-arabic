@@ -1,0 +1,1950 @@
+{
+	"topicId": "base-b2-u13",
+	"dialect": "darija",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "What you see",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "f1147959590f8dd3",
+							"text": "It's seven on a Sunday morning, on a beach near Casablanca. You're here to clean it up. Pollution.",
+							"lang": "en"
+						},
+						{
+							"clip": "11cf0bb60b33b49f",
+							"text": "التَّلَوُّث",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "التلوث",
+						"arabicTashkeel": "التَّلَوُّث",
+						"transliteration": "t-talewwut",
+						"english": "pollution"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "التلوث",
+							"arabicTashkeel": "التَّلَوُّث",
+							"transliteration": "t-talewwut",
+							"english": "pollution"
+						},
+						"accept": [
+							"التلوث",
+							"التلوث",
+							"تلوث"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "11cf0bb60b33b49f",
+							"text": "التَّلَوُّث",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b129d152d2190229",
+							"text": "التَّلَوُّث",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ba0f5bc30579f91f",
+							"text": "It means: pollution.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "f280862ff19d3460",
+								"text": "The W is held a little longer.",
+								"lang": "en"
+							},
+							{
+								"clip": "b129d152d2190229",
+								"text": "التَّلَوُّث",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b427f922e40fd449",
+							"text": "The rubbish.",
+							"lang": "en"
+						},
+						{
+							"clip": "95cd2d947e3a05ac",
+							"text": "الزّْبَل",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الزبل",
+						"arabicTashkeel": "الزّْبَل",
+						"transliteration": "z-zbel",
+						"english": "the rubbish"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الزبل",
+							"arabicTashkeel": "الزّْبَل",
+							"transliteration": "z-zbel",
+							"english": "the rubbish"
+						},
+						"accept": [
+							"الزبل",
+							"الزبل",
+							"زبل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "95cd2d947e3a05ac",
+							"text": "الزّْبَل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "357b91da6cb6d874",
+							"text": "الزّْبَل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "87285c8aacfdcbbd",
+							"text": "It means: the rubbish.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "aebe4cce87765584",
+								"text": "Z and B together, and a short vowel before the L.",
+								"lang": "en"
+							},
+							{
+								"clip": "357b91da6cb6d874",
+								"text": "الزّْبَل",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ae8d38a9e1ce4b4b",
+							"text": "How would you say, the rubbish is everywhere?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الزبل في كل بلاصة",
+						"arabicTashkeel": "الزّْبَل في كُلّ بْلاصَة",
+						"transliteration": "z-zbel f kull blasa",
+						"english": "the rubbish is everywhere"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الزبل في كل بلاصة",
+							"arabicTashkeel": "الزّْبَل في كُلّ بْلاصَة",
+							"transliteration": "z-zbel f kull blasa",
+							"english": "the rubbish is everywhere"
+						},
+						"accept": [
+							"الزبل في كل بلاصة",
+							"الزبل فكل بلاصة",
+							"الزبل في كل بلاصة",
+							"الزبل في كل بلاسة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "519a80e5e0e6c50d",
+							"text": "الزّْبَل في كُلّ بْلاصَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "29e7b0336d976428",
+							"text": "الزّْبَل في كُلّ بْلاصَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d9f41a2570921126",
+							"text": "It means: the rubbish is everywhere.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "95cd2d947e3a05ac",
+								"text": "الزّْبَل",
+								"lang": "ar"
+							},
+							{
+								"clip": "319b5708a0db5947",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "1895232054f91a34",
+								"text": "كُلّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "ba31c00eea13b31e",
+								"text": "بْلاصَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ee543252b978dfa6",
+								"text": "The rubbish, in every, place.",
+								"lang": "en"
+							},
+							{
+								"clip": "29e7b0336d976428",
+								"text": "الزّْبَل في كُلّ بْلاصَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "409b22d635e28f47",
+							"text": "Most of the rubbish is plastic.",
+							"lang": "en"
+						},
+						{
+							"clip": "46bf9c464a23e879",
+							"text": "أَغْلَب الزّْبَل پْلاسْتيك",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أغلب الزبل پلاستيك",
+						"arabicTashkeel": "أَغْلَب الزّْبَل پْلاسْتيك",
+						"transliteration": "aghleb z-zbel plastik",
+						"english": "most of the rubbish is plastic"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أغلب الزبل پلاستيك",
+							"arabicTashkeel": "أَغْلَب الزّْبَل پْلاسْتيك",
+							"transliteration": "aghleb z-zbel plastik",
+							"english": "most of the rubbish is plastic"
+						},
+						"accept": [
+							"أغلب الزبل پلاستيك",
+							"أغلب الزبل بلاستيك",
+							"اغلب الزبل بلاستيك",
+							"أغلب الزبل ميكا",
+							"أغلبية الزبل بلاستيك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "46bf9c464a23e879",
+							"text": "أَغْلَب الزّْبَل پْلاسْتيك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "56908b5f37b2ea28",
+							"text": "أَغْلَب الزّْبَل پْلاسْتيك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4f7d46a4e0803ce7",
+							"text": "It means: most of the rubbish is plastic.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b130fd53ce8f8d5d",
+								"text": "أَغْلَب",
+								"lang": "ar"
+							},
+							{
+								"clip": "95cd2d947e3a05ac",
+								"text": "الزّْبَل",
+								"lang": "ar"
+							},
+							{
+								"clip": "1bb79e1380770994",
+								"text": "پْلاسْتيك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e2b872aefdde09f4",
+								"text": "Most of, the rubbish, plastic.",
+								"lang": "en"
+							},
+							{
+								"clip": "56908b5f37b2ea28",
+								"text": "أَغْلَب الزّْبَل پْلاسْتيك",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Because of",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "71a9413de4f5df24",
+							"text": "Because of. This one comes before a thing, not before a sentence.",
+							"lang": "en"
+						},
+						{
+							"clip": "b85d9f7b1a079f6f",
+							"text": "بْ سْباب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ب سباب",
+						"arabicTashkeel": "بْ سْباب",
+						"transliteration": "b sbab",
+						"english": "because of"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ب سباب",
+							"arabicTashkeel": "بْ سْباب",
+							"transliteration": "b sbab",
+							"english": "because of"
+						},
+						"accept": [
+							"ب سباب",
+							"بسباب",
+							"بسبب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b85d9f7b1a079f6f",
+							"text": "بْ سْباب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f4c148124db38d0b",
+							"text": "بْ سْباب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "80a3570c8a12b9cd",
+							"text": "It means: because of.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ace1cf41923d7eab",
+								"text": "بْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "21e64db75b1cf1f5",
+								"text": "سْباب",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "847ea4d764c79876",
+								"text": "With, and then, the reason of.",
+								"lang": "en"
+							},
+							{
+								"clip": "f4c148124db38d0b",
+								"text": "بْ سْباب",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "19378a23f84f94a8",
+							"text": "The fish are dying because of the pollution.",
+							"lang": "en"
+						},
+						{
+							"clip": "bed5b66141f25d36",
+							"text": "الْحوت كَيْموت بْ سْباب التَّلَوُّث",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الحوت كيموت ب سباب التلوث",
+						"arabicTashkeel": "الْحوت كَيْموت بْ سْباب التَّلَوُّث",
+						"transliteration": "l-hut kay-mut b sbab t-talewwut",
+						"english": "the fish are dying because of the pollution"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الحوت كيموت ب سباب التلوث",
+							"arabicTashkeel": "الْحوت كَيْموت بْ سْباب التَّلَوُّث",
+							"transliteration": "l-hut kay-mut b sbab t-talewwut",
+							"english": "the fish are dying because of the pollution"
+						},
+						"accept": [
+							"الحوت كيموت ب سباب التلوث",
+							"الحوت كيموت بسباب التلوث",
+							"الحوت كيموت بسبب التلوث"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "bed5b66141f25d36",
+							"text": "الْحوت كَيْموت بْ سْباب التَّلَوُّث",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fe703ce664e4f09e",
+							"text": "الْحوت كَيْموت بْ سْباب التَّلَوُّث",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "27c47a95626ef55b",
+							"text": "It means: the fish are dying because of the pollution.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "5f40b515fa4c9ea0",
+								"text": "الْحوت",
+								"lang": "ar"
+							},
+							{
+								"clip": "ee5160b6a1237600",
+								"text": "كَيْموت",
+								"lang": "ar"
+							},
+							{
+								"clip": "ace1cf41923d7eab",
+								"text": "بْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "21e64db75b1cf1f5",
+								"text": "سْباب",
+								"lang": "ar"
+							},
+							{
+								"clip": "11cf0bb60b33b49f",
+								"text": "التَّلَوُّث",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1de99359cb8abb37",
+								"text": "The fish, it dies, because of, the pollution.",
+								"lang": "en"
+							},
+							{
+								"clip": "fe703ce664e4f09e",
+								"text": "الْحوت كَيْموت بْ سْباب التَّلَوُّث",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f3560faafb9865f9",
+							"text": "Now say it without me.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الحوت كيموت ب سباب التلوث",
+						"arabicTashkeel": "الْحوت كَيْموت بْ سْباب التَّلَوُّث",
+						"transliteration": "l-hut kay-mut b sbab t-talewwut",
+						"english": "the fish are dying because of the pollution"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الحوت كيموت ب سباب التلوث",
+							"arabicTashkeel": "الْحوت كَيْموت بْ سْباب التَّلَوُّث",
+							"transliteration": "l-hut kay-mut b sbab t-talewwut",
+							"english": "the fish are dying because of the pollution"
+						},
+						"accept": [
+							"الحوت كيموت ب سباب التلوث",
+							"الحوت كيموت بسباب التلوث",
+							"الحوت كيموت بسبب التلوث"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "bed5b66141f25d36",
+							"text": "الْحوت كَيْموت بْ سْباب التَّلَوُّث",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fe703ce664e4f09e",
+							"text": "الْحوت كَيْموت بْ سْباب التَّلَوُّث",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "27c47a95626ef55b",
+							"text": "It means: the fish are dying because of the pollution.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "5f40b515fa4c9ea0",
+								"text": "الْحوت",
+								"lang": "ar"
+							},
+							{
+								"clip": "ee5160b6a1237600",
+								"text": "كَيْموت",
+								"lang": "ar"
+							},
+							{
+								"clip": "ace1cf41923d7eab",
+								"text": "بْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "21e64db75b1cf1f5",
+								"text": "سْباب",
+								"lang": "ar"
+							},
+							{
+								"clip": "11cf0bb60b33b49f",
+								"text": "التَّلَوُّث",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a7680f7281318af1",
+								"text": "The fish, it dies. Because of, the pollution.",
+								"lang": "en"
+							},
+							{
+								"clip": "fe703ce664e4f09e",
+								"text": "الْحوت كَيْموت بْ سْباب التَّلَوُّث",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Hotter and hotter",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "2be4001afabd6213",
+							"text": "Summer has become hotter. Hotter has the same shape as cheaper.",
+							"lang": "en"
+						},
+						{
+							"clip": "834641f9d96956c6",
+							"text": "الصّيف وَلّى سْخَن",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الصيف ولى سخن",
+						"arabicTashkeel": "الصّيف وَلّى سْخَن",
+						"transliteration": "s-sif wella skhen",
+						"english": "summer has become hotter"
+					},
+					"note": {
+						"letter": "خ",
+						"text": "A raspy sound, right after the s"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الصيف ولى سخن",
+							"arabicTashkeel": "الصّيف وَلّى سْخَن",
+							"transliteration": "s-sif wella skhen",
+							"english": "summer has become hotter"
+						},
+						"accept": [
+							"الصيف ولى سخن",
+							"الصيف ولى سخن",
+							"الصيف ولا سخن",
+							"الصيف ولى سخون",
+							"الصيف ولا سخون"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "834641f9d96956c6",
+							"text": "الصّيف وَلّى سْخَن",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e5e04a2ab5470efa",
+							"text": "الصّيف وَلّى سْخَن",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "82762a208d5cae3c",
+							"text": "It means: summer has become hotter.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "476ca1526cd57298",
+								"text": "الصّيف",
+								"lang": "ar"
+							},
+							{
+								"clip": "6f4ceddeb7260dfb",
+								"text": "وَلّى",
+								"lang": "ar"
+							},
+							{
+								"clip": "0561f3b05e18606c",
+								"text": "سْخَن",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6f96a9e564c1806f",
+								"text": "Summer, became, hotter.",
+								"lang": "en"
+							},
+							{
+								"clip": "e5e04a2ab5470efa",
+								"text": "الصّيف وَلّى سْخَن",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2c607b6911755de1",
+							"text": "To show it's still happening, put become in the present. Summer is getting hotter every year.",
+							"lang": "en"
+						},
+						{
+							"clip": "135dcc2e8538bcdf",
+							"text": "الصّيف كَيْوَلّي سْخَن كُلّ عام",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الصيف كيولي سخن كل عام",
+						"arabicTashkeel": "الصّيف كَيْوَلّي سْخَن كُلّ عام",
+						"transliteration": "s-sif kay-welli skhen kull 'am",
+						"english": "summer is getting hotter every year"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الصيف كيولي سخن كل عام",
+							"arabicTashkeel": "الصّيف كَيْوَلّي سْخَن كُلّ عام",
+							"transliteration": "s-sif kay-welli skhen kull 'am",
+							"english": "summer is getting hotter every year"
+						},
+						"accept": [
+							"الصيف كيولي سخن كل عام",
+							"الصيف كيولي سخن كل عام",
+							"الصيف كيولي سخون كل عام"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "135dcc2e8538bcdf",
+							"text": "الصّيف كَيْوَلّي سْخَن كُلّ عام",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ad10ccbff68c8c55",
+							"text": "الصّيف كَيْوَلّي سْخَن كُلّ عام",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7a15746324065672",
+							"text": "It means: summer is getting hotter every year.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "476ca1526cd57298",
+								"text": "الصّيف",
+								"lang": "ar"
+							},
+							{
+								"clip": "be504a743576538d",
+								"text": "كَيْوَلّي",
+								"lang": "ar"
+							},
+							{
+								"clip": "0561f3b05e18606c",
+								"text": "سْخَن",
+								"lang": "ar"
+							},
+							{
+								"clip": "1895232054f91a34",
+								"text": "كُلّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "38f8e065b7159eb5",
+								"text": "عام",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7a4fd849dc828e29",
+								"text": "Summer, it becomes, hotter, every year.",
+								"lang": "en"
+							},
+							{
+								"clip": "ad10ccbff68c8c55",
+								"text": "الصّيف كَيْوَلّي سْخَن كُلّ عام",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ba1f3d3eca7d5715",
+							"text": "Farmers notice first. In some oases in the south, palm trees that fed families for centuries are drying out.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The solution",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "57345986827a1d98",
+							"text": "The solution.",
+							"lang": "en"
+						},
+						{
+							"clip": "9443301046f8a7e5",
+							"text": "الْحَلّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الحل",
+						"arabicTashkeel": "الْحَلّ",
+						"transliteration": "l-hell",
+						"english": "the solution"
+					},
+					"note": {
+						"letter": "ح",
+						"text": "A strong, breathy h"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الحل",
+							"arabicTashkeel": "الْحَلّ",
+							"transliteration": "l-hell",
+							"english": "the solution"
+						},
+						"accept": [
+							"الحل",
+							"الحل",
+							"حل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9443301046f8a7e5",
+							"text": "الْحَلّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "11caea7bb435cdd9",
+							"text": "الْحَلّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f16e9bbefd876645",
+							"text": "It means: the solution.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "23fd635f629cc517",
+								"text": "The strong H, a short vowel, and hold the L.",
+								"lang": "en"
+							},
+							{
+								"clip": "11caea7bb435cdd9",
+								"text": "الْحَلّ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6007290b62db4046",
+							"text": "We use less plastic.",
+							"lang": "en"
+						},
+						{
+							"clip": "491f228b1f72f789",
+							"text": "نْسْتَعْمْلو الْپْلاسْتيك قَلّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "نستعملو الپلاستيك قل",
+						"arabicTashkeel": "نْسْتَعْمْلو الْپْلاسْتيك قَلّ",
+						"transliteration": "nste'mlu l-plastik qell",
+						"english": "we use less plastic"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "نستعملو الپلاستيك قل",
+							"arabicTashkeel": "نْسْتَعْمْلو الْپْلاسْتيك قَلّ",
+							"transliteration": "nste'mlu l-plastik qell",
+							"english": "we use less plastic"
+						},
+						"accept": [
+							"نستعملو الپلاستيك قل",
+							"نستعملو البلاستيك قل",
+							"نستعملو البلاستيك أقل",
+							"نستعملوا البلاستيك أقل",
+							"نستعملو البلاستيك اقل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "491f228b1f72f789",
+							"text": "نْسْتَعْمْلو الْپْلاسْتيك قَلّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0deb167b77dc6d9e",
+							"text": "نْسْتَعْمْلو الْپْلاسْتيك قَلّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7cc5e1fdd7b92bae",
+							"text": "It means: we use less plastic.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2a03084c6718c43e",
+								"text": "نْسْتَعْمْلو",
+								"lang": "ar"
+							},
+							{
+								"clip": "578959d82f1040c9",
+								"text": "الْپْلاسْتيك",
+								"lang": "ar"
+							},
+							{
+								"clip": "0444f84d5bd344d6",
+								"text": "قَلّ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "3a8a47373a2aec6f",
+								"text": "We use, the plastic, less.",
+								"lang": "en"
+							},
+							{
+								"clip": "0deb167b77dc6d9e",
+								"text": "نْسْتَعْمْلو الْپْلاسْتيك قَلّ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8616fc207c6219e6",
+							"text": "The solution is that we use less plastic.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الحل هو نستعملو الپلاستيك قل",
+						"arabicTashkeel": "الْحَلّ هُوَ نْسْتَعْمْلو الْپْلاسْتيك قَلّ",
+						"transliteration": "l-hell huwa nste'mlu l-plastik qell",
+						"english": "the solution is that we use less plastic"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الحل هو نستعملو الپلاستيك قل",
+							"arabicTashkeel": "الْحَلّ هُوَ نْسْتَعْمْلو الْپْلاسْتيك قَلّ",
+							"transliteration": "l-hell huwa nste'mlu l-plastik qell",
+							"english": "the solution is that we use less plastic"
+						},
+						"accept": [
+							"الحل هو نستعملو الپلاستيك قل",
+							"الحل هو نستعملو البلاستيك قل",
+							"الحل هو نستعملو البلاستيك أقل",
+							"الحل هو نستعملوا البلاستيك أقل",
+							"الحل هو نستعملو البلاستيك اقل",
+							"الحل هو نستعملوا البلاستيك قل"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "558429ae3d2690a6",
+							"text": "الْحَلّ هُوَ نْسْتَعْمْلو الْپْلاسْتيك قَلّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "814bdad509bca4cc",
+							"text": "الْحَلّ هُوَ نْسْتَعْمْلو الْپْلاسْتيك قَلّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "edfc2ee95b4ef9d6",
+							"text": "It means: the solution is that we use less plastic.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "9443301046f8a7e5",
+								"text": "الْحَلّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "dafa20191a6d1ad8",
+								"text": "هُوَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "2a03084c6718c43e",
+								"text": "نْسْتَعْمْلو",
+								"lang": "ar"
+							},
+							{
+								"clip": "578959d82f1040c9",
+								"text": "الْپْلاسْتيك",
+								"lang": "ar"
+							},
+							{
+								"clip": "0444f84d5bd344d6",
+								"text": "قَلّ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1157ed376593c074",
+								"text": "The solution, it is, we use, the plastic, less.",
+								"lang": "en"
+							},
+							{
+								"clip": "814bdad509bca4cc",
+								"text": "الْحَلّ هُوَ نْسْتَعْمْلو الْپْلاسْتيك قَلّ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "It starts with us",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "6fae3508e467e055",
+							"text": "Everyone should start with themselves. Literally, with their head.",
+							"lang": "en"
+						},
+						{
+							"clip": "82c786738583598e",
+							"text": "كُلّ واحَد خَصّو يْبْدا بْ راسو",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كل واحد خصو يبدا ب راسو",
+						"arabicTashkeel": "كُلّ واحَد خَصّو يْبْدا بْ راسو",
+						"transliteration": "kull wahed khessu yebda b rasu",
+						"english": "everyone should start with themselves"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كل واحد خصو يبدا ب راسو",
+							"arabicTashkeel": "كُلّ واحَد خَصّو يْبْدا بْ راسو",
+							"transliteration": "kull wahed khessu yebda b rasu",
+							"english": "everyone should start with themselves"
+						},
+						"accept": [
+							"كل واحد خصو يبدا ب راسو",
+							"كل واحد خصو يبدا براسو",
+							"كل واحد خاصو يبدا براسو",
+							"كل واحد خصه يبدا براسه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "82c786738583598e",
+							"text": "كُلّ واحَد خَصّو يْبْدا بْ راسو",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8801a9bd94830461",
+							"text": "كُلّ واحَد خَصّو يْبْدا بْ راسو",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0cebb8b2f4d574e6",
+							"text": "It means: everyone should start with themselves.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1895232054f91a34",
+								"text": "كُلّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "e244b9c0c7e9a368",
+								"text": "واحَد",
+								"lang": "ar"
+							},
+							{
+								"clip": "7823cce33f7c5072",
+								"text": "خَصّو",
+								"lang": "ar"
+							},
+							{
+								"clip": "e6ed8d7b92036a9c",
+								"text": "يْبْدا",
+								"lang": "ar"
+							},
+							{
+								"clip": "ace1cf41923d7eab",
+								"text": "بْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "6bf75f56a1430aaa",
+								"text": "راسو",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "22f256a6aa160686",
+								"text": "Every, one, needs, he starts, with his head.",
+								"lang": "en"
+							},
+							{
+								"clip": "8801a9bd94830461",
+								"text": "كُلّ واحَد خَصّو يْبْدا بْ راسو",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "172ded55033dac31",
+							"text": "If we work together, we can make a change.",
+							"lang": "en"
+						},
+						{
+							"clip": "f0cd63ee4ce4ec65",
+							"text": "إيلا خْدَمْنا مَجْموعين نْقَدْرو نْبَدّْلو",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إيلا خدمنا مجموعين نقدرو نبدلو",
+						"arabicTashkeel": "إيلا خْدَمْنا مَجْموعين نْقَدْرو نْبَدّْلو",
+						"transliteration": "ila khdemna mejmu'in, neqedru nbeddlu",
+						"english": "if we work together, we can make a change"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إيلا خدمنا مجموعين نقدرو نبدلو",
+							"arabicTashkeel": "إيلا خْدَمْنا مَجْموعين نْقَدْرو نْبَدّْلو",
+							"transliteration": "ila khdemna mejmu'in, neqedru nbeddlu",
+							"english": "if we work together, we can make a change"
+						},
+						"accept": [
+							"إيلا خدمنا مجموعين نقدرو نبدلو",
+							"إيلا خدمنا مجموعين نقدرو نبدلو",
+							"الا خدمنا مجموعين نقدرو نبدلو",
+							"إلا خدمنا مجموعين نقدرو نبدلو",
+							"إلى خدمنا مجموعين نقدرو نبدلو",
+							"إذا خدمنا مجموعين نقدرو نبدلو",
+							"إيلا خدمنا مجموعين نقدروا نبدلوا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f0cd63ee4ce4ec65",
+							"text": "إيلا خْدَمْنا مَجْموعين نْقَدْرو نْبَدّْلو",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ad237233c228d6f2",
+							"text": "إيلا خْدَمْنا مَجْموعين نْقَدْرو نْبَدّْلو",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f8d8f7ffc10f36ea",
+							"text": "It means: if we work together, we can make a change.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0bf749c49808fbdb",
+								"text": "إيلا",
+								"lang": "ar"
+							},
+							{
+								"clip": "b8294af4657c7010",
+								"text": "خْدَمْنا",
+								"lang": "ar"
+							},
+							{
+								"clip": "dd69bcaa89742c2c",
+								"text": "مَجْموعين",
+								"lang": "ar"
+							},
+							{
+								"clip": "0ab9e214ecf2ff45",
+								"text": "نْقَدْرو",
+								"lang": "ar"
+							},
+							{
+								"clip": "4bc373278c65bda7",
+								"text": "نْبَدّْلو",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "9c203e9a1578f7cc",
+								"text": "If, we worked, together, we can, we change.",
+								"lang": "en"
+							},
+							{
+								"clip": "ad237233c228d6f2",
+								"text": "إيلا خْدَمْنا مَجْموعين نْقَدْرو نْبَدّْلو",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "On the sand",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "795115b61e589fee",
+							"text": "Karima is handing out bags. She's been awake since four, and she's far too cheerful.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "193af3c93a6e5440",
+							"text": "صْباح الْخير ها الليگات وْ ها الْميكَة",
+							"lang": "ar"
+						}
+					],
+					"who": "Karima",
+					"phrase": {
+						"arabic": "صباح الخير ها الليگات و ها الميكة",
+						"arabicTashkeel": "صْباح الْخير ها الليگات وْ ها الْميكَة",
+						"transliteration": "sbah l-khir, ha l-ligat u ha l-mika",
+						"english": "good morning, here are gloves and here's a bag"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fdf56913ab3bd761",
+							"text": "What did he give you with the bag, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "صباح الخير ها الليگات و ها الميكة",
+						"arabicTashkeel": "صْباح الْخير ها الليگات وْ ها الْميكَة",
+						"transliteration": "sbah l-khir, ha l-ligat u ha l-mika",
+						"english": "good morning, here are gloves and here's a bag"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "صباح الخير ها الليگات و ها الميكة",
+							"arabicTashkeel": "صْباح الْخير ها الليگات وْ ها الْميكَة",
+							"transliteration": "sbah l-khir, ha l-ligat u ha l-mika",
+							"english": "good morning, here are gloves and here's a bag"
+						},
+						"accept": [
+							"gloves",
+							"a pair of gloves",
+							"glove"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4e451b375d001bcb",
+							"text": "صْباح الْخير ها الليگات وْ ها الْميكَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b7a5188bb1b1ad63",
+							"text": "صْباح الْخير ها الليگات وْ ها الْميكَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cf16fab56142b027",
+							"text": "It means: good morning, here are gloves and here's a bag.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f7609574fd0f25d5",
+							"text": "Look around, and tell her the rubbish is everywhere.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الزبل في كل بلاصة",
+						"arabicTashkeel": "الزّْبَل في كُلّ بْلاصَة",
+						"transliteration": "z-zbel f kull blasa",
+						"english": "the rubbish is everywhere"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الزبل في كل بلاصة",
+							"arabicTashkeel": "الزّْبَل في كُلّ بْلاصَة",
+							"transliteration": "z-zbel f kull blasa",
+							"english": "the rubbish is everywhere"
+						},
+						"accept": [
+							"الزبل في كل بلاصة",
+							"الزبل فكل بلاصة",
+							"الزبل في كل بلاصة",
+							"الزبل في كل بلاسة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "519a80e5e0e6c50d",
+							"text": "الزّْبَل في كُلّ بْلاصَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "29e7b0336d976428",
+							"text": "الزّْبَل في كُلّ بْلاصَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d9f41a2570921126",
+							"text": "It means: the rubbish is everywhere.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "95cd2d947e3a05ac",
+								"text": "الزّْبَل",
+								"lang": "ar"
+							},
+							{
+								"clip": "319b5708a0db5947",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "1895232054f91a34",
+								"text": "كُلّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "ba31c00eea13b31e",
+								"text": "بْلاصَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ee543252b978dfa6",
+								"text": "The rubbish, in every, place.",
+								"lang": "en"
+							},
+							{
+								"clip": "95cd2d947e3a05ac",
+								"text": "الزّْبَل",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "db1ffa38b2a7b1e1",
+							"text": "مَلّي كَنْت صْغيرَة كان الْبْحَر نْقي بْزّاف",
+							"lang": "ar"
+						}
+					],
+					"who": "Karima",
+					"phrase": {
+						"arabic": "ملي كنت صغيرة كان البحر نقي بزاف",
+						"arabicTashkeel": "مَلّي كَنْت صْغيرَة كان الْبْحَر نْقي بْزّاف",
+						"transliteration": "melli kent sghira, kan l-bher nqi bezzaf",
+						"english": "when I was little, the sea was very clean"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "dbaf4e11f9aac2f9",
+							"text": "How was the sea when she was little, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ملي كنت صغيرة كان البحر نقي بزاف",
+						"arabicTashkeel": "مَلّي كَنْت صْغيرَة كان الْبْحَر نْقي بْزّاف",
+						"transliteration": "melli kent sghira, kan l-bher nqi bezzaf",
+						"english": "when I was little, the sea was very clean"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "ملي كنت صغيرة كان البحر نقي بزاف",
+							"arabicTashkeel": "مَلّي كَنْت صْغيرَة كان الْبْحَر نْقي بْزّاف",
+							"transliteration": "melli kent sghira, kan l-bher nqi bezzaf",
+							"english": "when I was little, the sea was very clean"
+						},
+						"accept": [
+							"clean",
+							"very clean",
+							"it was clean",
+							"it was very clean",
+							"the sea was clean"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a7789bba8c5987cf",
+							"text": "مَلّي كَنْت صْغيرَة كان الْبْحَر نْقي بْزّاف",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3905c68e27737a57",
+							"text": "مَلّي كَنْت صْغيرَة كان الْبْحَر نْقي بْزّاف",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fb289b7c6efa0c19",
+							"text": "It means: when I was little, the sea was very clean.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2aeb7d1af5322ef5",
+							"text": "And now, the fish are dying because of the pollution.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الحوت كيموت ب سباب التلوث",
+						"arabicTashkeel": "الْحوت كَيْموت بْ سْباب التَّلَوُّث",
+						"transliteration": "l-hut kay-mut b sbab t-talewwut",
+						"english": "the fish are dying because of the pollution"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الحوت كيموت ب سباب التلوث",
+							"arabicTashkeel": "الْحوت كَيْموت بْ سْباب التَّلَوُّث",
+							"transliteration": "l-hut kay-mut b sbab t-talewwut",
+							"english": "the fish are dying because of the pollution"
+						},
+						"accept": [
+							"الحوت كيموت ب سباب التلوث",
+							"الحوت كيموت بسباب التلوث",
+							"الحوت كيموت بسبب التلوث"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "bed5b66141f25d36",
+							"text": "الْحوت كَيْموت بْ سْباب التَّلَوُّث",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fe703ce664e4f09e",
+							"text": "الْحوت كَيْموت بْ سْباب التَّلَوُّث",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "27c47a95626ef55b",
+							"text": "It means: the fish are dying because of the pollution.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "5f40b515fa4c9ea0",
+								"text": "الْحوت",
+								"lang": "ar"
+							},
+							{
+								"clip": "ee5160b6a1237600",
+								"text": "كَيْموت",
+								"lang": "ar"
+							},
+							{
+								"clip": "ace1cf41923d7eab",
+								"text": "بْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "21e64db75b1cf1f5",
+								"text": "سْباب",
+								"lang": "ar"
+							},
+							{
+								"clip": "11cf0bb60b33b49f",
+								"text": "التَّلَوُّث",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1de99359cb8abb37",
+								"text": "The fish, it dies, because of, the pollution.",
+								"lang": "en"
+							},
+							{
+								"clip": "fe703ce664e4f09e",
+								"text": "الْحوت كَيْموت بْ سْباب التَّلَوُّث",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0aec97919811c963",
+							"text": "شوف! لْقيت صْبّاط وْ تَلْفازَة",
+							"lang": "ar"
+						}
+					],
+					"who": "Karima",
+					"phrase": {
+						"arabic": "شوف! لقيت صباط و تلفازة",
+						"arabicTashkeel": "شوف! لْقيت صْبّاط وْ تَلْفازَة",
+						"transliteration": "shuf! lqit sebbat u telfaza",
+						"english": "look! I found a shoe and a television"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1da923488d7de6d5",
+							"text": "Name one thing she found, in English.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شوف! لقيت صباط و تلفازة",
+						"arabicTashkeel": "شوف! لْقيت صْبّاط وْ تَلْفازَة",
+						"transliteration": "shuf! lqit sebbat u telfaza",
+						"english": "look! I found a shoe and a television"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "شوف! لقيت صباط و تلفازة",
+							"arabicTashkeel": "شوف! لْقيت صْبّاط وْ تَلْفازَة",
+							"transliteration": "shuf! lqit sebbat u telfaza",
+							"english": "look! I found a shoe and a television"
+						},
+						"accept": [
+							"a shoe",
+							"a television",
+							"shoe",
+							"tv",
+							"television",
+							"a tv",
+							"a shoe and a television",
+							"shoes",
+							"a shoe and a tv"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9d0f60040b17bc2d",
+							"text": "شوف! لْقيت صْبّاط وْ تَلْفازَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ece921fa6adbb99a",
+							"text": "شوف! لْقيت صْبّاط وْ تَلْفازَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f3db2f2691da421a",
+							"text": "It means: look! I found a shoe and a television.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "39cc402efd96f747",
+							"text": "في رايَك شْنو هُوَ الْحَلّ؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Karima",
+					"phrase": {
+						"arabic": "في رايك شنو هو الحل؟",
+						"arabicTashkeel": "في رايَك شْنو هُوَ الْحَلّ؟",
+						"transliteration": "f rayek, shnu huwa l-hell?",
+						"english": "in your opinion, what's the solution?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8616fc207c6219e6",
+							"text": "The solution is that we use less plastic.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الحل هو نستعملو الپلاستيك قل",
+						"arabicTashkeel": "الْحَلّ هُوَ نْسْتَعْمْلو الْپْلاسْتيك قَلّ",
+						"transliteration": "l-hell huwa nste'mlu l-plastik qell",
+						"english": "the solution is that we use less plastic"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الحل هو نستعملو الپلاستيك قل",
+							"arabicTashkeel": "الْحَلّ هُوَ نْسْتَعْمْلو الْپْلاسْتيك قَلّ",
+							"transliteration": "l-hell huwa nste'mlu l-plastik qell",
+							"english": "the solution is that we use less plastic"
+						},
+						"accept": [
+							"الحل هو نستعملو الپلاستيك قل",
+							"الحل هو نستعملو البلاستيك قل",
+							"الحل هو نستعملو البلاستيك أقل",
+							"الحل هو نستعملوا البلاستيك أقل",
+							"الحل هو نستعملو البلاستيك اقل",
+							"الحل هو نستعملوا البلاستيك قل"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "558429ae3d2690a6",
+							"text": "الْحَلّ هُوَ نْسْتَعْمْلو الْپْلاسْتيك قَلّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "814bdad509bca4cc",
+							"text": "الْحَلّ هُوَ نْسْتَعْمْلو الْپْلاسْتيك قَلّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "edfc2ee95b4ef9d6",
+							"text": "It means: the solution is that we use less plastic.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "9443301046f8a7e5",
+								"text": "الْحَلّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "dafa20191a6d1ad8",
+								"text": "هُوَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "2a03084c6718c43e",
+								"text": "نْسْتَعْمْلو",
+								"lang": "ar"
+							},
+							{
+								"clip": "578959d82f1040c9",
+								"text": "الْپْلاسْتيك",
+								"lang": "ar"
+							},
+							{
+								"clip": "0444f84d5bd344d6",
+								"text": "قَلّ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1157ed376593c074",
+								"text": "The solution, it is, we use, the plastic, less.",
+								"lang": "en"
+							},
+							{
+								"clip": "9443301046f8a7e5",
+								"text": "الْحَلّ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "beb72a88fd99a9d5",
+							"text": "وَلاكِن النّاس ما كَيْتْبَدّْلوش",
+							"lang": "ar"
+						}
+					],
+					"who": "Karima",
+					"phrase": {
+						"arabic": "ولاكن الناس ما كيتبدلوش",
+						"arabicTashkeel": "وَلاكِن النّاس ما كَيْتْبَدّْلوش",
+						"transliteration": "walakin n-nas ma kay-tbeddlush",
+						"english": "but people don't change"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7f6a3c3922c9330e",
+							"text": "She says people don't change. Don't accept that. Everyone should start with themselves.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كل واحد خصو يبدا ب راسو",
+						"arabicTashkeel": "كُلّ واحَد خَصّو يْبْدا بْ راسو",
+						"transliteration": "kull wahed khessu yebda b rasu",
+						"english": "everyone should start with themselves"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كل واحد خصو يبدا ب راسو",
+							"arabicTashkeel": "كُلّ واحَد خَصّو يْبْدا بْ راسو",
+							"transliteration": "kull wahed khessu yebda b rasu",
+							"english": "everyone should start with themselves"
+						},
+						"accept": [
+							"كل واحد خصو يبدا ب راسو",
+							"كل واحد خصو يبدا براسو",
+							"كل واحد خاصو يبدا براسو",
+							"كل واحد خصه يبدا براسه"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "82c786738583598e",
+							"text": "كُلّ واحَد خَصّو يْبْدا بْ راسو",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8801a9bd94830461",
+							"text": "كُلّ واحَد خَصّو يْبْدا بْ راسو",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0cebb8b2f4d574e6",
+							"text": "It means: everyone should start with themselves.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1895232054f91a34",
+								"text": "كُلّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "e244b9c0c7e9a368",
+								"text": "واحَد",
+								"lang": "ar"
+							},
+							{
+								"clip": "7823cce33f7c5072",
+								"text": "خَصّو",
+								"lang": "ar"
+							},
+							{
+								"clip": "e6ed8d7b92036a9c",
+								"text": "يْبْدا",
+								"lang": "ar"
+							},
+							{
+								"clip": "ace1cf41923d7eab",
+								"text": "بْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "6bf75f56a1430aaa",
+								"text": "راسو",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "22f256a6aa160686",
+								"text": "Every, one, needs, he starts, with his head.",
+								"lang": "en"
+							},
+							{
+								"clip": "8801a9bd94830461",
+								"text": "كُلّ واحَد خَصّو يْبْدا بْ راسو",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9607058cdecedd4f",
+							"text": "And if we work together, we can make a change.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "إيلا خدمنا مجموعين نقدرو نبدلو",
+						"arabicTashkeel": "إيلا خْدَمْنا مَجْموعين نْقَدْرو نْبَدّْلو",
+						"transliteration": "ila khdemna mejmu'in, neqedru nbeddlu",
+						"english": "if we work together, we can make a change"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إيلا خدمنا مجموعين نقدرو نبدلو",
+							"arabicTashkeel": "إيلا خْدَمْنا مَجْموعين نْقَدْرو نْبَدّْلو",
+							"transliteration": "ila khdemna mejmu'in, neqedru nbeddlu",
+							"english": "if we work together, we can make a change"
+						},
+						"accept": [
+							"إيلا خدمنا مجموعين نقدرو نبدلو",
+							"إيلا خدمنا مجموعين نقدرو نبدلو",
+							"الا خدمنا مجموعين نقدرو نبدلو",
+							"إلا خدمنا مجموعين نقدرو نبدلو",
+							"إلى خدمنا مجموعين نقدرو نبدلو",
+							"إذا خدمنا مجموعين نقدرو نبدلو",
+							"إيلا خدمنا مجموعين نقدروا نبدلوا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "f0cd63ee4ce4ec65",
+							"text": "إيلا خْدَمْنا مَجْموعين نْقَدْرو نْبَدّْلو",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ad237233c228d6f2",
+							"text": "إيلا خْدَمْنا مَجْموعين نْقَدْرو نْبَدّْلو",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f8d8f7ffc10f36ea",
+							"text": "It means: if we work together, we can make a change.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0bf749c49808fbdb",
+								"text": "إيلا",
+								"lang": "ar"
+							},
+							{
+								"clip": "b8294af4657c7010",
+								"text": "خْدَمْنا",
+								"lang": "ar"
+							},
+							{
+								"clip": "dd69bcaa89742c2c",
+								"text": "مَجْموعين",
+								"lang": "ar"
+							},
+							{
+								"clip": "0ab9e214ecf2ff45",
+								"text": "نْقَدْرو",
+								"lang": "ar"
+							},
+							{
+								"clip": "4bc373278c65bda7",
+								"text": "نْبَدّْلو",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "9c203e9a1578f7cc",
+								"text": "If, we worked, together, we can, we change.",
+								"lang": "en"
+							},
+							{
+								"clip": "ad237233c228d6f2",
+								"text": "إيلا خْدَمْنا مَجْموعين نْقَدْرو نْبَدّْلو",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "88685bf261dd7c7d",
+							"text": "Two hours later, there are ninety bags by the road, and a lot of clean sand.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "a393a1842c850431",
+							"text": "سالينا! يالّاه لْ الْما",
+							"lang": "ar"
+						}
+					],
+					"who": "Karima",
+					"phrase": {
+						"arabic": "سالينا! يالاه ل الما",
+						"arabicTashkeel": "سالينا! يالّاه لْ الْما",
+						"transliteration": "salina! yallah l l-ma",
+						"english": "we're done! come on, into the water"
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Breakfast on the beach",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "1437ddab5c2ac142",
+							"text": "Someone brought pancakes and honey for forty people. Karima sits down beside you, still planning.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "c0d950b95665e846",
+							"text": "You have two goals. Describe one problem you saw today. Then suggest a solution, and say why it would help. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're volunteering at a beach clean-up near Casablanca. Karima, an environmental activist, organises the event.",
+				"studentRole": "a volunteer",
+				"otherRole": "Karima, a passionate environmental activist",
+				"partner": "Karima",
+				"partnerGender": "f",
+				"goalEnglish": "Discuss environmental problems in Morocco and possible solutions.",
+				"missions": [
+					{
+						"text": "Describe a problem",
+						"phrase": {
+							"arabic": "الحوت كيموت ب سباب التلوث",
+							"arabicTashkeel": "الْحوت كَيْموت بْ سْباب التَّلَوُّث",
+							"transliteration": "l-hut kay-mut b sbab t-talewwut",
+							"english": "the fish are dying because of the pollution"
+						},
+						"hint": {
+							"clip": "bed5b66141f25d36",
+							"text": "الْحوت كَيْموت بْ سْباب التَّلَوُّث",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Suggest a solution",
+						"phrase": {
+							"arabic": "الحل هو نستعملو الپلاستيك قل",
+							"arabicTashkeel": "الْحَلّ هُوَ نْسْتَعْمْلو الْپْلاسْتيك قَلّ",
+							"transliteration": "l-hell huwa nste'mlu l-plastik qell",
+							"english": "the solution is that we use less plastic"
+						},
+						"hint": {
+							"clip": "558429ae3d2690a6",
+							"text": "الْحَلّ هُوَ نْسْتَعْمْلو الْپْلاسْتيك قَلّ",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say why it would help",
+						"phrase": {
+							"arabic": "إيلا خدمنا مجموعين نقدرو نبدلو",
+							"arabicTashkeel": "إيلا خْدَمْنا مَجْموعين نْقَدْرو نْبَدّْلو",
+							"transliteration": "ila khdemna mejmu'in, neqedru nbeddlu",
+							"english": "if we work together, we can make a change"
+						},
+						"hint": {
+							"clip": "f0cd63ee4ce4ec65",
+							"text": "إيلا خْدَمْنا مَجْموعين نْقَدْرو نْبَدّْلو",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

@@ -1,0 +1,134 @@
+# base-b1-u09 At the Hotel (B1), guided.
+@partner Mustapha | m
+
+@phrase room | بيت | bit | a room | بيت
+@phrase book-room | بْغيت نْحْجَز بيت | bghit nehjez bit | I want to book a room | بغيت نحجز بيت ; بغيت نحجز شي بيت ; بغيت نحجز واحد البيت
+@phrase double | بيت لْ جوج دْ النّاس | bit l juj d n-nas | a room for two people | بيت لجوج د الناس ; بيت لجوج الناس ; بيت لجوج ديال الناس ; بيت جوج د الناس
+@phrase two-nights | جوج لْيالي | juj lyali | two nights | جوج ليالي ; جوج اليالي ; جوج د الليالي
+@phrase room-two-nights | بيت لْ جوج دْ النّاس جوج لْيالي | bit l juj d n-nas, juj lyali | a room for two people, for two nights | بيت لجوج د الناس جوج ليالي ; بيت لجوج الناس جوج ليالي ; بيت لجوج ديال الناس جوج ليالي ; بيت جوج د الناس جوج ليالي
+@phrase with-breakfast | مْعَ الْفْطور؟ | m'a l-ftur? | with breakfast? | مع الفطور ; واش مع الفطور
+@phrase see-room | واش نْقْدَر نْشوف الْبيت؟ | wash neqder nshuf l-bit? | can I see the room? | واش نقدر نشوف البيت ; نقدر نشوف البيت
+@phrase wifi | كايْن الْويفي؟ | kayn l-wifi? | is there Wi-Fi? | كاين الويفي ; واش كاين الويفي ; كاين ويفي ; كاين الوي في ; كاين الواي فاي
+@phrase not-working | ما خَدّامْش | ma kheddamsh | it's not working | ما خدامش ; ماخدامش ; مخدامش
+@phrase ac | الْكْليماتيزور | l-klimatizur | the air conditioner | الكليماتيزور ; كليماتيزور ; الكليماتيزر ; لكليماتيزور
+@phrase ac-not | الْكْليماتيزور ما خَدّامْش | l-klimatizur ma kheddamsh | the air conditioner isn't working | الكليماتيزور ما خدامش ; الكليماتيزور ماخدامش ; الكليماتيزور مخدامش ; لكليماتيزور ما خدامش
+@phrase bathroom-dirty | بيت الْما ماشي نْقي | bit l-ma mashi nqi | the bathroom isn't clean | بيت الما ماشي نقي ; بيت الماء ماشي نقي ; بيت الما مشي نقي
+@phrase problem | كايْن مُشْكِل | kayn mushkil | there's a problem | كاين مشكل ; كاين واحد المشكل ; كاين شي مشكل
+@phrase problem-room | كايْن مُشْكِل في الْبيت | kayn mushkil f l-bit | there's a problem in the room | كاين مشكل فالبيت ; كاين مشكل في البيت ; كاين واحد المشكل فالبيت
+@phrase change-room | واش نْقْدَر نْبَدَّل الْبيت؟ | wash neqder nbeddel l-bit? | can I change the room? | واش نقدر نبدل البيت ; نقدر نبدل البيت
+@phrase key | السّاروت | s-sarut | the key | الساروت ; ساروت
+@phrase here-key | ها السّاروت | ha s-sarut | here's the key | ها الساروت ; هاد الساروت ; هالساروت
+@phrase welcome-hotel | مْسا الْخير مَرْحْبا بيك في الْأوطيل | msa l-khir, merhba bik f l-util | good evening, welcome to the hotel
+@phrase how-many-n | شْحال مَن لِيلَة؟ | shhal men lila? | for how many nights?
+@phrase price-150 | رَبْعْمْيَة دَرْهَم لْ اللِّيلَة | reb'emya derhem l l-lila | four hundred dirhams a night
+@phrase yes-breakfast | إِيِّه الْفْطور مَن السَّبْعَة حَتّى لْ الْعَشْرَة | iyyeh, l-ftur men s-seb'a hetta l l-'ashra | yes, breakfast is from seven to ten
+@phrase wifi-lobby | كايْن غير هْنا ماشي في الْبْيوت | kayn ghir hna, mashi f l-byut | there is, but only here, not in the rooms
+@phrase sorry-room | سْمَح لِيّا غادي نْعْطيك بيت آخُر عْلى الْبْحَر | smeh liya, ghadi ne'tik bit akhur 'la l-bher | I'm sorry, I'll give you another room, facing the sea
+@phrase come-back | مَرْحْبا بيكُم ديما رَجْعو لْ عَنْدْنا | merhba bikum dima, rej'u l 'andna | you're always welcome, come back to us
+
+@section A room for the night
+T: It's eleven at night, you've just reached Essaouira, and there's one light on by the harbour. It's a small hotel. A room. {room}
+YOU: room
+T: You booked a ticket and a tent already. So how do you say, I want to book a room?
+YOU: book-room recall
+HELP: I want, I book, a room. {book-room:slow}
+T: A room for two people. {double}
+YOU: double
+HELP: A room, for two, of people. {double:slow}
+T: Two nights. {two-nights}
+YOU: two-nights
+HELP: Two, and then, nights. {two-nights:slow}
+T: Now the whole order. A room for two people, for two nights.
+YOU: room-two-nights recall
+HELP: A room for two people. {double} Two nights. {two-nights}
+
+@section Before you say yes
+T: With breakfast? {with-breakfast}
+YOU: with-breakfast
+HELP: With, and then, the breakfast. {with-breakfast:slow}
+T: Can I see the room? {see-room}
+YOU: see-room
+HELP: The question word, I can, I see, the room. {see-room:slow}
+T: And Wi-Fi is just Wi-Fi. Is there Wi-Fi? {wifi}
+YOU: wifi
+HELP: There is, and then, the Wi-Fi. {wifi:slow}
+
+@section Something's wrong
+T: There's a problem. {problem}
+YOU: problem
+T: There's a problem in the room.
+YOU: problem-room recall
+HELP: There is, a problem, in the room. {problem-room:slow}
+T: It's not working. It's the word for working, wrapped up in the negative. {not-working}
+YOU: not-working
+HELP: Not, working, and finish with sh. {not-working:slow}
+T: The air conditioner. {ac}
+YOU: ac
+HELP: It's the French word. Five beats, with a light K at the start. {ac:slow}
+T: The air conditioner isn't working.
+YOU: ac-not recall
+HELP: The air conditioner, and then, it's not working. {ac-not:slow}
+T: The bathroom isn't clean. {bathroom-dirty}
+YOU: bathroom-dirty
+HELP: The bathroom, not, clean. {bathroom-dirty:slow}
+
+@section Fixing it
+T: Can I change the room? {change-room}
+YOU: change-room
+HELP: The question word, I can, I change, the room. {change-room:slow}
+T: The key. You lost this one in an earlier lesson. {key}
+NOTE: ر | A light tap, like the tt in the American butter
+YOU: key
+HELP: A long A, and then a long oo sound, as in moon. {key:slow}
+T: Hand it over. Here's the key. {here-key}
+YOU: here-key
+HELP: Here is, and then, the key. {here-key:slow}
+
+@section The front desk
+T: A man with reading glasses looks up from his crossword. That's Mustapha.
+M: {welcome-hotel}
+T: Say you want to book a room.
+YOU: book-room recall
+HELP: I want, I book, a room. {room}
+M: {how-many-n}
+T: For how many nights. A room for two people, for two nights.
+YOU: room-two-nights recall
+HELP: A room for two people. {double} Two nights. {two-nights}
+M: {price-150}
+T: How much is it for one night, in English?
+ENG: price-150 | 400 ; four hundred ; 400 dirhams ; four hundred dirhams ; 400 dirham ; four hundred dirham
+T: For that money, ask if breakfast is included.
+YOU: with-breakfast recall
+HELP: With, the breakfast. {with-breakfast:slow}
+M: {yes-breakfast}
+T: Now ask about the Wi-Fi.
+YOU: wifi recall
+HELP: There is, Wi-Fi. {wifi:slow}
+M: {wifi-lobby}
+T: Is there Wi-Fi in the rooms? Tell me in English, yes or no.
+ENG: wifi-lobby | no ; no there isn't ; not in the rooms ; no only here
+
+@section Ten minutes later
+T: You're back at the desk. It's thirty degrees upstairs. Tell him there's a problem in the room.
+YOU: problem-room recall
+HELP: There is, a problem, in the room. {problem}
+T: The air conditioner isn't working.
+YOU: ac-not recall
+HELP: The air conditioner, not, working. {ac}
+T: Ask if you can change the room.
+YOU: change-room recall
+HELP: The question word, I can, I change, the room. {change-room:slow}
+M: {sorry-room}
+T: What will you see from the new room, in English?
+ENG: sorry-room | the sea ; sea ; the ocean ; the beach
+T: Two days later, you're checking out. Give him the key.
+YOU: here-key recall
+HELP: Here is, the key. {key}
+M: {come-back}
+
+@section Another hotel
+T: Next stop, a different town and a different hotel. Funny, the man at the desk looks just like Mustapha.
+T: You have two goals. Book a room, and ask about the price or the breakfast. Then report a problem politely, and ask for help. Say "help" if you need it.
+@mission book-room | Book a room
+@mission with-breakfast | Ask about breakfast
+@mission ac-not | Report a problem

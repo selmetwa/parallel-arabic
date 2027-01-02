@@ -1,0 +1,114 @@
+# base-b2-u18 Secondary and University Study (B2), guided.
+@partner Yasmin | f
+
+@phrase applied | قَدَّمْت عَلى الْجامْعَة | gaddamt 3ala l-jaam3a | I applied to the university | قدمت على الجامعة ; قدمت على الجامعه ; كدمت على الجامعة ; قدمت في الجامعة
+@phrase applied-three | قَدَّمْت عَلى ثَلاث جامْعات | gaddamt 3ala thalaath jaam3aat | I applied to three universities | قدمت على ثلاث جامعات ; قدمت على 3 جامعات ; كدمت على ثلاث جامعات
+@phrase waiting | أَنْطِر الرَّدّ | antir ir-radd | I'm waiting for the answer | انطر الرد ; أنطر الرد ; انتظر الرد
+@phrase applied-wait | قَدَّمْت وْقاعِد أَنْطِر الرَّدّ | gaddamt w-gaa3id antir ir-radd | I applied, and I'm waiting for the answer (said by a man) | قدمت وقاعد انطر الرد ; قدمت وقاعدة انطر الرد ; قدمت وانطر الرد ; كدمت وكاعد انطر الرد ; قدمت وقاعد انتظر الرد
+@phrase admission | الْقُبول | il-gubool | admission | القبول ; الكبول
+@phrase admission-hard | الْقُبول صَعْب؟ | il-gubool sa3b? | is admission hard? | القبول صعب ; الكبول صعب
+@phrase exam-entry | إِمْتِحان الْقُبول | imti7aan il-gubool | the entrance exam | امتحان القبول ; إمتحان القبول ; امتحان الكبول
+@phrase what-exam | شو يِجي في إِمْتِحان الْقُبول؟ | shu yiyi fi imti7aan il-gubool? | what comes in the entrance exam? | شو يجي في امتحان القبول ; شو ييي في امتحان القبول ; شو يي في امتحان القبول ; شو في امتحان القبول ; شو ايي في امتحان القبول
+@phrase scholarship | مِنْحَة | min7a | a scholarship | منحة ; منحه
+@phrase get-scholar | شْلون أَقْدَر آخِذ مِنْحَة؟ | shloon agdar aakhidh min7a? | how can I get a scholarship? | شلون اقدر اخذ منحة ; شلون اقدر آخذ منحة ; شلون اقدر اخذ منحه ; كيف اقدر اخذ منحة ; شلون اكدر اخذ منحة
+@phrase good-marks | دَرَجاتي زينَة | darajaati zeena | my marks are good | درجاتي زينة
+@phrase if-accepted | إِذا قِبَلوني | idha gibalooni | if they accept me | اذا قبلوني ; إذا قبلوني ; اذا كبلوني
+@phrase accepted-party | إِذا قِبَلوني بَسَوّي حَفْلَة | idha gibalooni basawwi 7afla | if they accept me, I'll throw a party | اذا قبلوني بسوي حفلة ; إذا قبلوني بسوي حفلة ; اذا قبلوني بسوي حفله ; اذا كبلوني بسوي حفلة
+@phrase what-studying | شو تَدْرِسين؟ | shu tadriseen? | what are you studying? (to a woman) | شو تدرسين
+@phrase y-queue | الطّابور طَويل إِنْتَ جْديد هِني؟ | it-taaboor taweel, inta ydeed hini? | the queue is long, are you new here? (to a man) | الطابور طويل انت جديد هني
+@phrase y-master | ماجِسْتير أَكْتِب عَن الكّاي | maajisteer, aktib 3an ich-chaay | a master's, I'm writing about tea | ماجستير اكتب عن الكاي
+@phrase y-serious | صِدْق! تاريخ الكّاي في الْخَليج | sidg! taareekh ich-chaay fi l-khaleej | seriously! the history of tea in the Gulf | صدق تاريخ الكاي في الخليج
+@phrase y-exam | رِياضِيّات وْإِنْجليزي إِدْرِس زين | riyaadhiyyaat w-injleezi, idris zeen | maths and English, study well (to a man) | رياضيات وانجليزي ادرس زين
+@phrase y-marks | لازِم دَرَجاتَك تْكون عالْيَة | laazim darajaatak tkoon 3aalya | your marks have to be high (to a man)
+@phrase y-form | قَدِّم عَلى الْمِنْحَة قَبِل آخِر الشَّهَر | gaddim 3ala l-min7a gabil aakhir ish-shahar | apply for the scholarship before the end of the month (to a man) | قدم على المنحة قبل اخر الشهر
+@phrase y-invite | وْأَنا مَعْزومَة؟ | w-ana ma3zooma? | and am I invited? | وانا معزومة
+
+@section I applied
+T: There's a long queue outside the admissions office, and you're number seventy-two. Let's use the time. I applied to the university. {applied}
+YOU: applied
+T: I applied to three universities.
+YOU: applied-three recall
+HELP: I applied, to three, universities. {applied-three:slow}
+T: I'm waiting for the answer. {waiting}
+NOTE: ط | A heavy t
+YOU: waiting
+HELP: I wait for, the answer. {waiting:slow}
+T: Remember the word for sitting, for something that's happening right now? A woman adds an A to it. I applied, and I'm waiting for the answer. {applied-wait}
+YOU: applied-wait
+HELP: I applied, and, sitting, I wait for, the answer. {applied-wait:slow}
+
+@section Getting in
+T: Admission. {admission}
+YOU: admission
+T: Is admission hard? {admission-hard}
+NOTE: ع | Squeeze low in your throat
+YOU: admission-hard
+T: The entrance exam. {exam-entry}
+NOTE: ح | A strong, breathy h
+YOU: exam-entry
+HELP: The exam of, admission. {exam-entry:slow}
+T: What's in the entrance exam? {what-exam}
+YOU: what-exam
+HELP: What, comes, in the exam, of admission. {what-exam:slow}
+
+@section Paying for it
+T: A scholarship. {scholarship}
+YOU: scholarship
+T: How can I get a scholarship? {get-scholar}
+YOU: get-scholar
+HELP: How, I can, I take, a scholarship. {get-scholar:slow}
+T: My marks are good. {good-marks}
+YOU: good-marks
+T: In the last year of school, everything stops for the final exams. When the results come out, whole streets hear about it, and some families set off fireworks before the student has even seen the marks.
+
+@section If they accept me
+T: If they accept me. {if-accepted}
+YOU: if-accepted
+T: If they accept me, I'll throw a party. {accepted-party}
+YOU: accepted-party
+HELP: If, they accepted me, I will make, a party. {accepted-party:slow}
+T: Now ask the person next to you. What are you studying? To a woman. {what-studying}
+YOU: what-studying
+HELP: What, and then, you study, with that long ending. {what-studying:slow}
+
+@section Number seventy-two
+T: The number on the screen is thirty-one. The woman in front of you turns round.
+M: {y-queue}
+T: She asked if you're new. Tell her you applied, and you're waiting for the answer.
+YOU: applied-wait recall
+HELP: I applied, and, sitting, I wait for, the answer. {waiting}
+T: And ask what she's studying.
+YOU: what-studying recall
+HELP: What, and then, you study. {what-studying:slow}
+M: {y-master}
+T: What is she writing about, in English?
+ENG: y-master | tea ; about tea ; the tea
+M: {y-serious}
+T: That's the best subject you've ever heard. Ask her what's in the entrance exam.
+YOU: what-exam recall
+HELP: What, comes, in the exam, of admission. {exam-entry}
+M: {y-exam}
+T: Name one of the subjects, in English.
+ENG: y-exam | maths ; math ; english ; maths and english ; math and english ; mathematics
+T: Now the money. How can you get a scholarship?
+YOU: get-scholar recall
+HELP: How, I can, I take, a scholarship. {scholarship}
+M: {y-marks}
+T: Your marks have to be high. Tell her that they're good.
+YOU: good-marks recall
+HELP: My marks, good. {good-marks:slow}
+M: {y-form}
+T: When do you have to apply, in English? Before the end of the week, or the end of the month?
+ENG: y-form | month ; the month ; end of the month ; the end of the month ; before the end of the month
+T: Say what you'll do if they accept you.
+YOU: accepted-party recall
+HELP: If, they accepted me, I will make, a party. {if-accepted}
+M: {y-invite}
+T: Naturally. And she can bring the tea.
+
+@section The letter
+T: Two weeks later, you meet her in the same hallway. There's an envelope in your hand, and you haven't opened it.
+T: You have two goals. Say what you want to study, and what you've done so far. Then ask about admission, exams, or scholarships. Say "help" if you need it.
+@mission applied-wait | Say what you've done so far
+@mission what-exam | Ask about the exam
+@mission get-scholar | Ask about a scholarship

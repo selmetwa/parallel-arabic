@@ -1,0 +1,2003 @@
+{
+	"topicId": "base-b2-u05",
+	"dialect": "darija",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Older than you think",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "6b8596a4f45b920d",
+							"text": "An hour from Fes, in the middle of the olive groves, stands a whole Roman city. You're going with a man who has walked there every day of his life. The ruins.",
+							"lang": "en"
+						},
+						{
+							"clip": "aea5e3e2e13136f7",
+							"text": "الْآثار",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الآثار",
+						"arabicTashkeel": "الْآثار",
+						"transliteration": "l-atar",
+						"english": "the ruins"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الآثار",
+							"arabicTashkeel": "الْآثار",
+							"transliteration": "l-atar",
+							"english": "the ruins"
+						},
+						"accept": [
+							"الآثار",
+							"الآثار",
+							"الاثار",
+							"آثار"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "aea5e3e2e13136f7",
+							"text": "الْآثار",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "229a176247111bc1",
+							"text": "الْآثار",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d3650bc7fc009815",
+							"text": "It means: the ruins.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "a72b3a676fd3db79",
+								"text": "A long A at the start, and another one at the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "229a176247111bc1",
+								"text": "الْآثار",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0f72b86d0de62397",
+							"text": "The temple.",
+							"lang": "en"
+						},
+						{
+							"clip": "1c12fa1e888cc1bb",
+							"text": "الْمَعْبَد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "المعبد",
+						"arabicTashkeel": "الْمَعْبَد",
+						"transliteration": "l-me'bed",
+						"english": "the temple"
+					},
+					"note": {
+						"letter": "ع",
+						"text": "Squeeze low in your throat, in the middle"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المعبد",
+							"arabicTashkeel": "الْمَعْبَد",
+							"transliteration": "l-me'bed",
+							"english": "the temple"
+						},
+						"accept": [
+							"المعبد",
+							"المعبد",
+							"معبد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1c12fa1e888cc1bb",
+							"text": "الْمَعْبَد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "545ae844f4f40260",
+							"text": "الْمَعْبَد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a01f186722014407",
+							"text": "It means: the temple.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "561d5af64acaa875",
+								"text": "Two beats, with a squeeze between them.",
+								"lang": "en"
+							},
+							{
+								"clip": "545ae844f4f40260",
+								"text": "الْمَعْبَد",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "77a940bc9f2c1f55",
+							"text": "Darija has a neat way to say something was built, without saying who did it. Add a T sound to the front of the verb. When was it built?",
+							"lang": "en"
+						},
+						{
+							"clip": "552442350ca00893",
+							"text": "إيمْتى تْبْنى؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إيمتى تبنى؟",
+						"arabicTashkeel": "إيمْتى تْبْنى؟",
+						"transliteration": "imta tebna?",
+						"english": "when was it built?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إيمتى تبنى؟",
+							"arabicTashkeel": "إيمْتى تْبْنى؟",
+							"transliteration": "imta tebna?",
+							"english": "when was it built?"
+						},
+						"accept": [
+							"إيمتى تبنى؟",
+							"امتى تبنى",
+							"إمتى تبنى",
+							"إيمتى تبنى",
+							"فوقاش تبنى",
+							"وقتاش تبنى",
+							"إيمتى تبنا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "552442350ca00893",
+							"text": "إيمْتى تْبْنى؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "87e8dbebe4d77ecc",
+							"text": "إيمْتى تْبْنى؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "bdd6d70bec3a1dc0",
+							"text": "It means: when was it built?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "983e2de55e4209fd",
+								"text": "إيمْتى",
+								"lang": "ar"
+							},
+							{
+								"clip": "dc6e8d64d68b698e",
+								"text": "تْبْنى؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "02c25a92122192bf",
+								"text": "When, and then, it was built.",
+								"lang": "en"
+							},
+							{
+								"clip": "87e8dbebe4d77ecc",
+								"text": "إيمْتى تْبْنى؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c6d5333f1565118e",
+							"text": "When was this temple built?",
+							"lang": "en"
+						},
+						{
+							"clip": "be115c01b612a4b6",
+							"text": "إيمْتى تْبْنى هاد الْمَعْبَد؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إيمتى تبنى هاد المعبد؟",
+						"arabicTashkeel": "إيمْتى تْبْنى هاد الْمَعْبَد؟",
+						"transliteration": "imta tebna had l-me'bed?",
+						"english": "when was this temple built?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إيمتى تبنى هاد المعبد؟",
+							"arabicTashkeel": "إيمْتى تْبْنى هاد الْمَعْبَد؟",
+							"transliteration": "imta tebna had l-me'bed?",
+							"english": "when was this temple built?"
+						},
+						"accept": [
+							"إيمتى تبنى هاد المعبد؟",
+							"امتى تبنى هاد المعبد",
+							"إمتى تبنى هاد المعبد",
+							"إيمتى تبنى هاد المعبد",
+							"فوقاش تبنى هاد المعبد",
+							"وقتاش تبنى هاد المعبد",
+							"إيمتى تبنا هاد المعبد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "be115c01b612a4b6",
+							"text": "إيمْتى تْبْنى هاد الْمَعْبَد؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cd59f0cd46e65b75",
+							"text": "إيمْتى تْبْنى هاد الْمَعْبَد؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "dd8685aa73397c98",
+							"text": "It means: when was this temple built?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "983e2de55e4209fd",
+								"text": "إيمْتى",
+								"lang": "ar"
+							},
+							{
+								"clip": "89390b16bab433f1",
+								"text": "تْبْنى",
+								"lang": "ar"
+							},
+							{
+								"clip": "fd1bb71ed8fafd91",
+								"text": "هاد",
+								"lang": "ar"
+							},
+							{
+								"clip": "926a86f02471860d",
+								"text": "الْمَعْبَد؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1b8e5d3b96ab64b0",
+								"text": "When, it was built, this temple.",
+								"lang": "en"
+							},
+							{
+								"clip": "cd59f0cd46e65b75",
+								"text": "إيمْتى تْبْنى هاد الْمَعْبَد؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Two thousand years",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "9aec70ec14d110f0",
+							"text": "For a person or a building, you say, it has. It's two thousand years old.",
+							"lang": "en"
+						},
+						{
+							"clip": "e8c12fef627e0999",
+							"text": "عَنْدو أَلْفايْن عام",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عندو ألفاين عام",
+						"arabicTashkeel": "عَنْدو أَلْفايْن عام",
+						"transliteration": "'andu alfayn 'am",
+						"english": "it's two thousand years old"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عندو ألفاين عام",
+							"arabicTashkeel": "عَنْدو أَلْفايْن عام",
+							"transliteration": "'andu alfayn 'am",
+							"english": "it's two thousand years old"
+						},
+						"accept": [
+							"عندو ألفاين عام",
+							"عندو ألفين عام",
+							"عندو الفين عام",
+							"عندو 2000 عام",
+							"عنده ألفين عام",
+							"عندو ألفاين عام"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e8c12fef627e0999",
+							"text": "عَنْدو أَلْفايْن عام",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e4da52cca5d5c3cb",
+							"text": "عَنْدو أَلْفايْن عام",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2ce2cf7ef5413efd",
+							"text": "It means: it's two thousand years old.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "39633ff966a6a42b",
+								"text": "عَنْدو",
+								"lang": "ar"
+							},
+							{
+								"clip": "eecce0e2e7f31f7d",
+								"text": "أَلْفايْن",
+								"lang": "ar"
+							},
+							{
+								"clip": "38f8e065b7159eb5",
+								"text": "عام",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "79ec5e98b868fbc0",
+								"text": "It has, two thousand, year.",
+								"lang": "en"
+							},
+							{
+								"clip": "e4da52cca5d5c3cb",
+								"text": "عَنْدو أَلْفايْن عام",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "619c706fd04b2156",
+							"text": "I can't believe it.",
+							"lang": "en"
+						},
+						{
+							"clip": "478a73b1aa3bc5e8",
+							"text": "ما كَنْتيقْش",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما كنتيقش",
+						"arabicTashkeel": "ما كَنْتيقْش",
+						"transliteration": "ma kan-tiqsh",
+						"english": "I can't believe it"
+					},
+					"note": {
+						"letter": "ق",
+						"text": "Like a k, but further back in your throat"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما كنتيقش",
+							"arabicTashkeel": "ما كَنْتيقْش",
+							"transliteration": "ma kan-tiqsh",
+							"english": "I can't believe it"
+						},
+						"accept": [
+							"ما كنتيقش",
+							"ما كنتيقش",
+							"ماكنتيقش",
+							"مكنتيقش",
+							"ما كنثيقش"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "478a73b1aa3bc5e8",
+							"text": "ما كَنْتيقْش",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9bf7941e1cfa5d7c",
+							"text": "ما كَنْتيقْش",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "60bbbe8a35d05586",
+							"text": "It means: I can't believe it.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3cc8f5677e794ebd",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "9300b1df3747ee06",
+								"text": "كَنْتيقْش",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "2101d334c2364068",
+								"text": "Not, I believe, and finish with sh.",
+								"lang": "en"
+							},
+							{
+								"clip": "9bf7941e1cfa5d7c",
+								"text": "ما كَنْتيقْش",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "28589e2cc4dccafb",
+							"text": "Before the Romans.",
+							"lang": "en"
+						},
+						{
+							"clip": "285877f852968f89",
+							"text": "قْبَل الرّومان",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قبل الرومان",
+						"arabicTashkeel": "قْبَل الرّومان",
+						"transliteration": "qbel r-ruman",
+						"english": "before the Romans"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قبل الرومان",
+							"arabicTashkeel": "قْبَل الرّومان",
+							"transliteration": "qbel r-ruman",
+							"english": "before the Romans"
+						},
+						"accept": [
+							"قبل الرومان",
+							"قبل الرومان",
+							"قبل من الرومان"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "285877f852968f89",
+							"text": "قْبَل الرّومان",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8c5c7d32c2213152",
+							"text": "قْبَل الرّومان",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6ea2eff2dbf3e3a6",
+							"text": "It means: before the Romans.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e9f06f4d82b97a4d",
+								"text": "قْبَل",
+								"lang": "ar"
+							},
+							{
+								"clip": "3604ba02b75b255c",
+								"text": "الرّومان",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b076eed1e26f133b",
+								"text": "Before, and then, the Romans.",
+								"lang": "en"
+							},
+							{
+								"clip": "8c5c7d32c2213152",
+								"text": "قْبَل الرّومان",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9965d4a115f424ed",
+							"text": "Who was here before the Romans?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شكون كان هنا قبل الرومان؟",
+						"arabicTashkeel": "شْكون كان هْنا قْبَل الرّومان؟",
+						"transliteration": "shkun kan hna qbel r-ruman?",
+						"english": "who was here before the Romans?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شكون كان هنا قبل الرومان؟",
+							"arabicTashkeel": "شْكون كان هْنا قْبَل الرّومان؟",
+							"transliteration": "shkun kan hna qbel r-ruman?",
+							"english": "who was here before the Romans?"
+						},
+						"accept": [
+							"شكون كان هنا قبل الرومان؟",
+							"شكون كان هنا قبل الرومان",
+							"شكون كان هنا قبل من الرومان"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "d13addc83f0d4b50",
+							"text": "شْكون كان هْنا قْبَل الرّومان؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "642d2aa8297fc832",
+							"text": "شْكون كان هْنا قْبَل الرّومان؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "27b3a5a22fef3f61",
+							"text": "It means: who was here before the Romans?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "52aff6b8648739b9",
+								"text": "شْكون",
+								"lang": "ar"
+							},
+							{
+								"clip": "c06641441da475b3",
+								"text": "كان",
+								"lang": "ar"
+							},
+							{
+								"clip": "6914f94856f47ef8",
+								"text": "هْنا",
+								"lang": "ar"
+							},
+							{
+								"clip": "e9f06f4d82b97a4d",
+								"text": "قْبَل",
+								"lang": "ar"
+							},
+							{
+								"clip": "bb21e871654478d7",
+								"text": "الرّومان؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f73991849fd3ae76",
+								"text": "Who, was, here. And then, before the Romans.",
+								"lang": "en"
+							},
+							{
+								"clip": "642d2aa8297fc832",
+								"text": "شْكون كان هْنا قْبَل الرّومان؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "If stones could talk",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "ec6d8e91c05c7b2f",
+							"text": "A stone.",
+							"lang": "en"
+						},
+						{
+							"clip": "56a6093d15f5442a",
+							"text": "حَجْرَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "حجرة",
+						"arabicTashkeel": "حَجْرَة",
+						"transliteration": "hejra",
+						"english": "a stone"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "حجرة",
+							"arabicTashkeel": "حَجْرَة",
+							"transliteration": "hejra",
+							"english": "a stone"
+						},
+						"accept": [
+							"حجرة",
+							"حجرة",
+							"الحجرة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "56a6093d15f5442a",
+							"text": "حَجْرَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f4b83cd45cdb6699",
+							"text": "حَجْرَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0ef39520fdfc4a88",
+							"text": "It means: a stone.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "ec6cb53b59512230",
+								"text": "A breathy H, a soft J, and a light R.",
+								"lang": "en"
+							},
+							{
+								"clip": "f4b83cd45cdb6699",
+								"text": "حَجْرَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ccf4dd1f74c5b6ef",
+							"text": "Every stone has a story.",
+							"lang": "en"
+						},
+						{
+							"clip": "a5dd5b4f25d35bbe",
+							"text": "كُلّ حَجْرَة عَنْدْها قِصَّة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كل حجرة عندها قصة",
+						"arabicTashkeel": "كُلّ حَجْرَة عَنْدْها قِصَّة",
+						"transliteration": "kull hejra 'andha qissa",
+						"english": "every stone has a story"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كل حجرة عندها قصة",
+							"arabicTashkeel": "كُلّ حَجْرَة عَنْدْها قِصَّة",
+							"transliteration": "kull hejra 'andha qissa",
+							"english": "every stone has a story"
+						},
+						"accept": [
+							"كل حجرة عندها قصة",
+							"كل حجرة عندها قصة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a5dd5b4f25d35bbe",
+							"text": "كُلّ حَجْرَة عَنْدْها قِصَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "25037174f523b16d",
+							"text": "كُلّ حَجْرَة عَنْدْها قِصَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "123f59e81f87a290",
+							"text": "It means: every stone has a story.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1895232054f91a34",
+								"text": "كُلّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "56a6093d15f5442a",
+								"text": "حَجْرَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "867aeac884f44551",
+								"text": "عَنْدْها",
+								"lang": "ar"
+							},
+							{
+								"clip": "eebd729f4c8b3796",
+								"text": "قِصَّة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "85b8deb34d097f5d",
+								"text": "Every, stone, it has, a story.",
+								"lang": "en"
+							},
+							{
+								"clip": "25037174f523b16d",
+								"text": "كُلّ حَجْرَة عَنْدْها قِصَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "eb6f218c2ae2cf8e",
+							"text": "Remember if only, from your talk with Aya about dreams? It works for stones, too. If only this stone could talk.",
+							"lang": "en"
+						},
+						{
+							"clip": "5dfdb859b4b36853",
+							"text": "كون غير هاد الْحَجْرَة كَتْهْضَر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كون غير هاد الحجرة كتهضر",
+						"arabicTashkeel": "كون غير هاد الْحَجْرَة كَتْهْضَر",
+						"transliteration": "kun ghir had l-hejra kat-hder",
+						"english": "if only this stone could talk"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كون غير هاد الحجرة كتهضر",
+							"arabicTashkeel": "كون غير هاد الْحَجْرَة كَتْهْضَر",
+							"transliteration": "kun ghir had l-hejra kat-hder",
+							"english": "if only this stone could talk"
+						},
+						"accept": [
+							"كون غير هاد الحجرة كتهضر",
+							"كون غير هاد الحجرة كتهضر",
+							"كن غير هاد الحجرة كتهضر",
+							"كون غير هاد الحجرة كتهدر",
+							"كون غير هاد الحجرة تهضر"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5dfdb859b4b36853",
+							"text": "كون غير هاد الْحَجْرَة كَتْهْضَر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "941c7519e4d5f5a4",
+							"text": "كون غير هاد الْحَجْرَة كَتْهْضَر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2557c7e177cd7c42",
+							"text": "It means: if only this stone could talk.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e9d73fe3249e7699",
+								"text": "كون",
+								"lang": "ar"
+							},
+							{
+								"clip": "beff40bd0c37f1dd",
+								"text": "غير",
+								"lang": "ar"
+							},
+							{
+								"clip": "fd1bb71ed8fafd91",
+								"text": "هاد",
+								"lang": "ar"
+							},
+							{
+								"clip": "be67d4d9fee792af",
+								"text": "الْحَجْرَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "3ced95560f5ac4f1",
+								"text": "كَتْهْضَر",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d0e615c181bc2283",
+								"text": "If only, this stone, it talks.",
+								"lang": "en"
+							},
+							{
+								"clip": "941c7519e4d5f5a4",
+								"text": "كون غير هاد الْحَجْرَة كَتْهْضَر",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Taking care of it",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "63aca1a1e1fe07c7",
+							"text": "To preserve something, or take care of it, you need this verb, plus a word that means on. We have to preserve the ruins.",
+							"lang": "en"
+						},
+						{
+							"clip": "e78a3b5cd1b4884a",
+							"text": "خَصّْنا نْحافْظو عْلى الْآثار",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خصنا نحافظو على الآثار",
+						"arabicTashkeel": "خَصّْنا نْحافْظو عْلى الْآثار",
+						"transliteration": "khessna nhafdu 'la l-atar",
+						"english": "we have to preserve the ruins"
+					},
+					"note": {
+						"letter": "ح",
+						"text": "A strong, breathy h"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خصنا نحافظو على الآثار",
+							"arabicTashkeel": "خَصّْنا نْحافْظو عْلى الْآثار",
+							"transliteration": "khessna nhafdu 'la l-atar",
+							"english": "we have to preserve the ruins"
+						},
+						"accept": [
+							"خصنا نحافظو على الآثار",
+							"خصنا نحافظو على الآثار",
+							"خصنا نحافظوا على الآثار",
+							"خاصنا نحافظو على الآثار",
+							"خصنا نحافظو على الاثار",
+							"خصنا نحافضو على الآثار"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e78a3b5cd1b4884a",
+							"text": "خَصّْنا نْحافْظو عْلى الْآثار",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5776cbf0402d2173",
+							"text": "خَصّْنا نْحافْظو عْلى الْآثار",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fb499d338e29c7d4",
+							"text": "It means: we have to preserve the ruins.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e34eca2a19c25cc3",
+								"text": "خَصّْنا",
+								"lang": "ar"
+							},
+							{
+								"clip": "69d280fa0ddba2ce",
+								"text": "نْحافْظو",
+								"lang": "ar"
+							},
+							{
+								"clip": "196a0149792f6ce1",
+								"text": "عْلى",
+								"lang": "ar"
+							},
+							{
+								"clip": "aea5e3e2e13136f7",
+								"text": "الْآثار",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b11ccc58ed9f2c65",
+								"text": "We need, we preserve, on, the ruins.",
+								"lang": "en"
+							},
+							{
+								"clip": "5776cbf0402d2173",
+								"text": "خَصّْنا نْحافْظو عْلى الْآثار",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8048483a575d6fd8",
+							"text": "Part of our history.",
+							"lang": "en"
+						},
+						{
+							"clip": "b1b09c414189b054",
+							"text": "جُزْء مَن التّاريخ دْيالْنا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "جزء من التاريخ ديالنا",
+						"arabicTashkeel": "جُزْء مَن التّاريخ دْيالْنا",
+						"transliteration": "juz' men t-tarikh dyalna",
+						"english": "part of our history"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "جزء من التاريخ ديالنا",
+							"arabicTashkeel": "جُزْء مَن التّاريخ دْيالْنا",
+							"transliteration": "juz' men t-tarikh dyalna",
+							"english": "part of our history"
+						},
+						"accept": [
+							"جزء من التاريخ ديالنا",
+							"جزء من التاريخ ديالنا",
+							"جزء من تاريخنا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b1b09c414189b054",
+							"text": "جُزْء مَن التّاريخ دْيالْنا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6d2084c52c7019d2",
+							"text": "جُزْء مَن التّاريخ دْيالْنا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c79a6904dc9cc5a6",
+							"text": "It means: part of our history.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0644e64d2aa0ca6c",
+								"text": "جُزْء",
+								"lang": "ar"
+							},
+							{
+								"clip": "742389863743ab3f",
+								"text": "مَن",
+								"lang": "ar"
+							},
+							{
+								"clip": "518f8572d8316db5",
+								"text": "التّاريخ",
+								"lang": "ar"
+							},
+							{
+								"clip": "d5df63b00d572701",
+								"text": "دْيالْنا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b0981b499fa0af71",
+								"text": "A part, of the history, of ours.",
+								"lang": "en"
+							},
+							{
+								"clip": "6d2084c52c7019d2",
+								"text": "جُزْء مَن التّاريخ دْيالْنا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "aaab2e58943ba89b",
+							"text": "Now give the reason. We have to preserve the ruins, because they're part of our history.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "خصنا نحافظو على الآثار حيت جزء من التاريخ ديالنا",
+						"arabicTashkeel": "خَصّْنا نْحافْظو عْلى الْآثار حيت جُزْء مَن التّاريخ دْيالْنا",
+						"transliteration": "khessna nhafdu 'la l-atar hit juz' men t-tarikh dyalna",
+						"english": "we have to preserve the ruins, because they're part of our history"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خصنا نحافظو على الآثار حيت جزء من التاريخ ديالنا",
+							"arabicTashkeel": "خَصّْنا نْحافْظو عْلى الْآثار حيت جُزْء مَن التّاريخ دْيالْنا",
+							"transliteration": "khessna nhafdu 'la l-atar hit juz' men t-tarikh dyalna",
+							"english": "we have to preserve the ruins, because they're part of our history"
+						},
+						"accept": [
+							"خصنا نحافظو على الآثار حيت جزء من التاريخ ديالنا",
+							"خصنا نحافظو على الآثار حيت جزء من التاريخ ديالنا",
+							"خصنا نحافظوا على الآثار حيت جزء من التاريخ ديالنا",
+							"خصنا نحافظو على الآثار حيت هي جزء من التاريخ ديالنا",
+							"خصنا نحافظو على الآثار حيث جزء من التاريخ ديالنا",
+							"خصنا نحافضو على الآثار حيت جزء من التاريخ ديالنا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "31f622eb8da2872e",
+							"text": "خَصّْنا نْحافْظو عْلى الْآثار حيت جُزْء مَن التّاريخ دْيالْنا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9fa4fb09a61cb232",
+							"text": "خَصّْنا نْحافْظو عْلى الْآثار حيت جُزْء مَن التّاريخ دْيالْنا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2fc2a996c24ed2ac",
+							"text": "It means: we have to preserve the ruins, because they're part of our history.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e34eca2a19c25cc3",
+								"text": "خَصّْنا",
+								"lang": "ar"
+							},
+							{
+								"clip": "69d280fa0ddba2ce",
+								"text": "نْحافْظو",
+								"lang": "ar"
+							},
+							{
+								"clip": "196a0149792f6ce1",
+								"text": "عْلى",
+								"lang": "ar"
+							},
+							{
+								"clip": "aea5e3e2e13136f7",
+								"text": "الْآثار",
+								"lang": "ar"
+							},
+							{
+								"clip": "5d3fd3c7e1578f0e",
+								"text": "حيت",
+								"lang": "ar"
+							},
+							{
+								"clip": "0644e64d2aa0ca6c",
+								"text": "جُزْء",
+								"lang": "ar"
+							},
+							{
+								"clip": "742389863743ab3f",
+								"text": "مَن",
+								"lang": "ar"
+							},
+							{
+								"clip": "518f8572d8316db5",
+								"text": "التّاريخ",
+								"lang": "ar"
+							},
+							{
+								"clip": "d5df63b00d572701",
+								"text": "دْيالْنا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "097ef201877ea738",
+								"text": "We have to preserve the ruins.",
+								"lang": "en"
+							},
+							{
+								"clip": "e78a3b5cd1b4884a",
+								"text": "خَصّْنا نْحافْظو عْلى الْآثار",
+								"lang": "ar"
+							},
+							{
+								"clip": "3d9a3320e99278b1",
+								"text": "Because, part of our history.",
+								"lang": "en"
+							},
+							{
+								"clip": "b1b09c414189b054",
+								"text": "جُزْء مَن التّاريخ دْيالْنا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9fd340c0e40c6dbf",
+							"text": "A sultan once carried off much of the marble to decorate his palace in Meknes. So part of this city is still standing. It's just standing somewhere else.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Storks on the columns",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "365a484e1c21dff5",
+							"text": "Ahmed is waiting by the gate, in a straw hat. He doesn't own a watch. Above him, a stork is building a nest on a Roman column.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "6ab609632cafaaaa",
+							"text": "مَرْحْبا بيك في وَليلي رَدّ بالَك مَن الدّْروج",
+							"lang": "ar"
+						}
+					],
+					"who": "Ahmed",
+					"phrase": {
+						"arabic": "مرحبا بيك في وليلي رد بالك من الدروج",
+						"arabicTashkeel": "مَرْحْبا بيك في وَليلي رَدّ بالَك مَن الدّْروج",
+						"transliteration": "merhba bik f walili, redd balek men d-druj",
+						"english": "welcome to Volubilis, watch the steps"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "764249284d8538eb",
+							"text": "The steps are very worn. Ask when this temple was built.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "إيمتى تبنى هاد المعبد؟",
+						"arabicTashkeel": "إيمْتى تْبْنى هاد الْمَعْبَد؟",
+						"transliteration": "imta tebna had l-me'bed?",
+						"english": "when was this temple built?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إيمتى تبنى هاد المعبد؟",
+							"arabicTashkeel": "إيمْتى تْبْنى هاد الْمَعْبَد؟",
+							"transliteration": "imta tebna had l-me'bed?",
+							"english": "when was this temple built?"
+						},
+						"accept": [
+							"إيمتى تبنى هاد المعبد؟",
+							"امتى تبنى هاد المعبد",
+							"إمتى تبنى هاد المعبد",
+							"إيمتى تبنى هاد المعبد",
+							"فوقاش تبنى هاد المعبد",
+							"وقتاش تبنى هاد المعبد",
+							"إيمتى تبنا هاد المعبد"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "be115c01b612a4b6",
+							"text": "إيمْتى تْبْنى هاد الْمَعْبَد؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cd59f0cd46e65b75",
+							"text": "إيمْتى تْبْنى هاد الْمَعْبَد؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "dd8685aa73397c98",
+							"text": "It means: when was this temple built?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "983e2de55e4209fd",
+								"text": "إيمْتى",
+								"lang": "ar"
+							},
+							{
+								"clip": "89390b16bab433f1",
+								"text": "تْبْنى",
+								"lang": "ar"
+							},
+							{
+								"clip": "fd1bb71ed8fafd91",
+								"text": "هاد",
+								"lang": "ar"
+							},
+							{
+								"clip": "926a86f02471860d",
+								"text": "الْمَعْبَد؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1b8e5d3b96ab64b0",
+								"text": "When, it was built, this temple.",
+								"lang": "en"
+							},
+							{
+								"clip": "cd59f0cd46e65b75",
+								"text": "إيمْتى تْبْنى هاد الْمَعْبَد؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1583cbfb985f74e5",
+							"text": "في الْقَرْن الثّالِث يَعْني عَنْدو تَقْريباً أَلْفايْن عام",
+							"lang": "ar"
+						}
+					],
+					"who": "Ahmed",
+					"phrase": {
+						"arabic": "في القرن الثالث يعني عندو تقريبا ألفاين عام",
+						"arabicTashkeel": "في الْقَرْن الثّالِث يَعْني عَنْدو تَقْريباً أَلْفايْن عام",
+						"transliteration": "f l-qern t-talit, ye'ni 'andu teqriban alfayn 'am",
+						"english": "in the third century, so it's almost two thousand years old"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "384e48c5fe8a35fd",
+							"text": "How old is it, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "في القرن الثالث يعني عندو تقريبا ألفاين عام",
+						"arabicTashkeel": "في الْقَرْن الثّالِث يَعْني عَنْدو تَقْريباً أَلْفايْن عام",
+						"transliteration": "f l-qern t-talit, ye'ni 'andu teqriban alfayn 'am",
+						"english": "in the third century, so it's almost two thousand years old"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "في القرن الثالث يعني عندو تقريبا ألفاين عام",
+							"arabicTashkeel": "في الْقَرْن الثّالِث يَعْني عَنْدو تَقْريباً أَلْفايْن عام",
+							"transliteration": "f l-qern t-talit, ye'ni 'andu teqriban alfayn 'am",
+							"english": "in the third century, so it's almost two thousand years old"
+						},
+						"accept": [
+							"two thousand years",
+							"2000 years",
+							"two thousand",
+							"2000",
+							"about two thousand years",
+							"almost two thousand years",
+							"two thousand years old",
+							"2000 years old",
+							"almost 2000 years",
+							"about 2000 years"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e5f17b9187e43e12",
+							"text": "في الْقَرْن الثّالِث يَعْني عَنْدو تَقْريباً أَلْفايْن عام",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f0b81616a054962a",
+							"text": "في الْقَرْن الثّالِث يَعْني عَنْدو تَقْريباً أَلْفايْن عام",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "99037e0a32ef38c1",
+							"text": "It means: in the third century, so it's almost two thousand years old.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c863241bd7bcc1fd",
+							"text": "Say you can't believe it.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ما كنتيقش",
+						"arabicTashkeel": "ما كَنْتيقْش",
+						"transliteration": "ma kan-tiqsh",
+						"english": "I can't believe it"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما كنتيقش",
+							"arabicTashkeel": "ما كَنْتيقْش",
+							"transliteration": "ma kan-tiqsh",
+							"english": "I can't believe it"
+						},
+						"accept": [
+							"ما كنتيقش",
+							"ما كنتيقش",
+							"ماكنتيقش",
+							"مكنتيقش",
+							"ما كنثيقش"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "478a73b1aa3bc5e8",
+							"text": "ما كَنْتيقْش",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9bf7941e1cfa5d7c",
+							"text": "ما كَنْتيقْش",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "60bbbe8a35d05586",
+							"text": "It means: I can't believe it.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3cc8f5677e794ebd",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "9300b1df3747ee06",
+								"text": "كَنْتيقْش",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "2101d334c2364068",
+								"text": "Not, I believe, and finish with sh.",
+								"lang": "en"
+							},
+							{
+								"clip": "9bf7941e1cfa5d7c",
+								"text": "ما كَنْتيقْش",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2145e93fe77400f4",
+							"text": "Now ask who was here before the Romans.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شكون كان هنا قبل الرومان؟",
+						"arabicTashkeel": "شْكون كان هْنا قْبَل الرّومان؟",
+						"transliteration": "shkun kan hna qbel r-ruman?",
+						"english": "who was here before the Romans?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شكون كان هنا قبل الرومان؟",
+							"arabicTashkeel": "شْكون كان هْنا قْبَل الرّومان؟",
+							"transliteration": "shkun kan hna qbel r-ruman?",
+							"english": "who was here before the Romans?"
+						},
+						"accept": [
+							"شكون كان هنا قبل الرومان؟",
+							"شكون كان هنا قبل الرومان",
+							"شكون كان هنا قبل من الرومان"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "d13addc83f0d4b50",
+							"text": "شْكون كان هْنا قْبَل الرّومان؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "642d2aa8297fc832",
+							"text": "شْكون كان هْنا قْبَل الرّومان؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "27b3a5a22fef3f61",
+							"text": "It means: who was here before the Romans?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "52aff6b8648739b9",
+								"text": "شْكون",
+								"lang": "ar"
+							},
+							{
+								"clip": "c06641441da475b3",
+								"text": "كان",
+								"lang": "ar"
+							},
+							{
+								"clip": "6914f94856f47ef8",
+								"text": "هْنا",
+								"lang": "ar"
+							},
+							{
+								"clip": "e9f06f4d82b97a4d",
+								"text": "قْبَل",
+								"lang": "ar"
+							},
+							{
+								"clip": "bb21e871654478d7",
+								"text": "الرّومان؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "dfa160a7838373f6",
+								"text": "Who, was, here, before the Romans.",
+								"lang": "en"
+							},
+							{
+								"clip": "285877f852968f89",
+								"text": "قْبَل الرّومان",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "196c0d6eefec4b49",
+							"text": "الْأَمازيغ وْ مازالين هْنا",
+							"lang": "ar"
+						}
+					],
+					"who": "Ahmed",
+					"phrase": {
+						"arabic": "الأمازيغ و مازالين هنا",
+						"arabicTashkeel": "الْأَمازيغ وْ مازالين هْنا",
+						"transliteration": "l-amazigh, u mazalin hna",
+						"english": "the Amazigh, and they're still here"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "711ea6b810d66506",
+							"text": "They were here long before the Romans, and he's proud to be one of them.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "fbc57c58a4cd3350",
+							"text": "Then he stops beside a big, round stone.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "da385245cf3a188b",
+							"text": "هاد الْحَجْرَة كَتْوْزَن طُنّ",
+							"lang": "ar"
+						}
+					],
+					"who": "Ahmed",
+					"phrase": {
+						"arabic": "هاد الحجرة كتوزن طن",
+						"arabicTashkeel": "هاد الْحَجْرَة كَتْوْزَن طُنّ",
+						"transliteration": "had l-hejra kat-wzen tunn",
+						"english": "this stone weighs a ton"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3c82cb18ea5714a7",
+							"text": "How heavy is it, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "هاد الحجرة كتوزن طن",
+						"arabicTashkeel": "هاد الْحَجْرَة كَتْوْزَن طُنّ",
+						"transliteration": "had l-hejra kat-wzen tunn",
+						"english": "this stone weighs a ton"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "هاد الحجرة كتوزن طن",
+							"arabicTashkeel": "هاد الْحَجْرَة كَتْوْزَن طُنّ",
+							"transliteration": "had l-hejra kat-wzen tunn",
+							"english": "this stone weighs a ton"
+						},
+						"accept": [
+							"a ton",
+							"one ton",
+							"ton",
+							"1 ton",
+							"a tonne",
+							"one tonne"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f667bcaf8f231202",
+							"text": "هاد الْحَجْرَة كَتْوْزَن طُنّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6e67734a35200a95",
+							"text": "هاد الْحَجْرَة كَتْوْزَن طُنّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9e6f3a13b8693170",
+							"text": "It means: this stone weighs a ton.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "de63d3bd6cf41f50",
+							"text": "كانو كَيْعَصْرو بيها الزّيتون",
+							"lang": "ar"
+						}
+					],
+					"who": "Ahmed",
+					"phrase": {
+						"arabic": "كانو كيعصرو بيها الزيتون",
+						"arabicTashkeel": "كانو كَيْعَصْرو بيها الزّيتون",
+						"transliteration": "kanu kay-'esru biha z-zitun",
+						"english": "they used to press olives with it"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "973e0c966b8552d0",
+							"text": "They pressed olives with it. If only this stone could talk.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كون غير هاد الحجرة كتهضر",
+						"arabicTashkeel": "كون غير هاد الْحَجْرَة كَتْهْضَر",
+						"transliteration": "kun ghir had l-hejra kat-hder",
+						"english": "if only this stone could talk"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كون غير هاد الحجرة كتهضر",
+							"arabicTashkeel": "كون غير هاد الْحَجْرَة كَتْهْضَر",
+							"transliteration": "kun ghir had l-hejra kat-hder",
+							"english": "if only this stone could talk"
+						},
+						"accept": [
+							"كون غير هاد الحجرة كتهضر",
+							"كون غير هاد الحجرة كتهضر",
+							"كن غير هاد الحجرة كتهضر",
+							"كون غير هاد الحجرة كتهدر",
+							"كون غير هاد الحجرة تهضر"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "5dfdb859b4b36853",
+							"text": "كون غير هاد الْحَجْرَة كَتْهْضَر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "941c7519e4d5f5a4",
+							"text": "كون غير هاد الْحَجْرَة كَتْهْضَر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2557c7e177cd7c42",
+							"text": "It means: if only this stone could talk.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e9d73fe3249e7699",
+								"text": "كون",
+								"lang": "ar"
+							},
+							{
+								"clip": "beff40bd0c37f1dd",
+								"text": "غير",
+								"lang": "ar"
+							},
+							{
+								"clip": "fd1bb71ed8fafd91",
+								"text": "هاد",
+								"lang": "ar"
+							},
+							{
+								"clip": "be67d4d9fee792af",
+								"text": "الْحَجْرَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "3ced95560f5ac4f1",
+								"text": "كَتْهْضَر",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d0e615c181bc2283",
+								"text": "If only, this stone, it talks.",
+								"lang": "en"
+							},
+							{
+								"clip": "56a6093d15f5442a",
+								"text": "حَجْرَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "09700e7f1bf46513",
+							"text": "جَدّي كان كَيْسْرَح الْمْعيز هْنا",
+							"lang": "ar"
+						}
+					],
+					"who": "Ahmed",
+					"phrase": {
+						"arabic": "جدي كان كيسرح المعيز هنا",
+						"arabicTashkeel": "جَدّي كان كَيْسْرَح الْمْعيز هْنا",
+						"transliteration": "jeddi kan kay-sreh l-m'iz hna",
+						"english": "my grandfather used to graze his goats here"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0f5769d8eec77756",
+							"text": "His grandfather kept goats among the columns. Tell him every stone has a story.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كل حجرة عندها قصة",
+						"arabicTashkeel": "كُلّ حَجْرَة عَنْدْها قِصَّة",
+						"transliteration": "kull hejra 'andha qissa",
+						"english": "every stone has a story"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كل حجرة عندها قصة",
+							"arabicTashkeel": "كُلّ حَجْرَة عَنْدْها قِصَّة",
+							"transliteration": "kull hejra 'andha qissa",
+							"english": "every stone has a story"
+						},
+						"accept": [
+							"كل حجرة عندها قصة",
+							"كل حجرة عندها قصة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "a5dd5b4f25d35bbe",
+							"text": "كُلّ حَجْرَة عَنْدْها قِصَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "25037174f523b16d",
+							"text": "كُلّ حَجْرَة عَنْدْها قِصَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "123f59e81f87a290",
+							"text": "It means: every stone has a story.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1895232054f91a34",
+								"text": "كُلّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "56a6093d15f5442a",
+								"text": "حَجْرَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "867aeac884f44551",
+								"text": "عَنْدْها",
+								"lang": "ar"
+							},
+							{
+								"clip": "eebd729f4c8b3796",
+								"text": "قِصَّة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "85b8deb34d097f5d",
+								"text": "Every, stone, it has, a story.",
+								"lang": "en"
+							},
+							{
+								"clip": "25037174f523b16d",
+								"text": "كُلّ حَجْرَة عَنْدْها قِصَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d51b23336171cca4",
+							"text": "And say why this place matters. We have to preserve it, because it's part of our history.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "خصنا نحافظو على الآثار حيت جزء من التاريخ ديالنا",
+						"arabicTashkeel": "خَصّْنا نْحافْظو عْلى الْآثار حيت جُزْء مَن التّاريخ دْيالْنا",
+						"transliteration": "khessna nhafdu 'la l-atar hit juz' men t-tarikh dyalna",
+						"english": "we have to preserve the ruins, because they're part of our history"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خصنا نحافظو على الآثار حيت جزء من التاريخ ديالنا",
+							"arabicTashkeel": "خَصّْنا نْحافْظو عْلى الْآثار حيت جُزْء مَن التّاريخ دْيالْنا",
+							"transliteration": "khessna nhafdu 'la l-atar hit juz' men t-tarikh dyalna",
+							"english": "we have to preserve the ruins, because they're part of our history"
+						},
+						"accept": [
+							"خصنا نحافظو على الآثار حيت جزء من التاريخ ديالنا",
+							"خصنا نحافظو على الآثار حيت جزء من التاريخ ديالنا",
+							"خصنا نحافظوا على الآثار حيت جزء من التاريخ ديالنا",
+							"خصنا نحافظو على الآثار حيت هي جزء من التاريخ ديالنا",
+							"خصنا نحافظو على الآثار حيث جزء من التاريخ ديالنا",
+							"خصنا نحافضو على الآثار حيت جزء من التاريخ ديالنا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "31f622eb8da2872e",
+							"text": "خَصّْنا نْحافْظو عْلى الْآثار حيت جُزْء مَن التّاريخ دْيالْنا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9fa4fb09a61cb232",
+							"text": "خَصّْنا نْحافْظو عْلى الْآثار حيت جُزْء مَن التّاريخ دْيالْنا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2fc2a996c24ed2ac",
+							"text": "It means: we have to preserve the ruins, because they're part of our history.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e34eca2a19c25cc3",
+								"text": "خَصّْنا",
+								"lang": "ar"
+							},
+							{
+								"clip": "69d280fa0ddba2ce",
+								"text": "نْحافْظو",
+								"lang": "ar"
+							},
+							{
+								"clip": "196a0149792f6ce1",
+								"text": "عْلى",
+								"lang": "ar"
+							},
+							{
+								"clip": "aea5e3e2e13136f7",
+								"text": "الْآثار",
+								"lang": "ar"
+							},
+							{
+								"clip": "5d3fd3c7e1578f0e",
+								"text": "حيت",
+								"lang": "ar"
+							},
+							{
+								"clip": "0644e64d2aa0ca6c",
+								"text": "جُزْء",
+								"lang": "ar"
+							},
+							{
+								"clip": "742389863743ab3f",
+								"text": "مَن",
+								"lang": "ar"
+							},
+							{
+								"clip": "518f8572d8316db5",
+								"text": "التّاريخ",
+								"lang": "ar"
+							},
+							{
+								"clip": "d5df63b00d572701",
+								"text": "دْيالْنا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "81dbf7f43ff2d15f",
+								"text": "We have to preserve the ruins, because, part of our history.",
+								"lang": "en"
+							},
+							{
+								"clip": "9fa4fb09a61cb232",
+								"text": "خَصّْنا نْحافْظو عْلى الْآثار حيت جُزْء مَن التّاريخ دْيالْنا",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Tea by the gate",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "a2bd77b3e3a92d18",
+							"text": "The site is closing. Joseph has a kettle, two chairs, and all the time in the world.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "58a068dee19c3d9c",
+							"text": "You have two goals. Ask about the history of the place. Then tell him why you think we should preserve it. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're visiting the Roman ruins of Volubilis, near Meknes, with Ahmed, a local guide who is passionate about Moroccan heritage.",
+				"studentRole": "a visitor interested in history",
+				"otherRole": "Ahmed, a passionate heritage guide",
+				"partner": "Ahmed",
+				"partnerGender": "m",
+				"goalEnglish": "Discuss the history of the site and why heritage must be preserved.",
+				"missions": [
+					{
+						"text": "Ask when it was built",
+						"phrase": {
+							"arabic": "إيمتى تبنى هاد المعبد؟",
+							"arabicTashkeel": "إيمْتى تْبْنى هاد الْمَعْبَد؟",
+							"transliteration": "imta tebna had l-me'bed?",
+							"english": "when was this temple built?"
+						},
+						"hint": {
+							"clip": "be115c01b612a4b6",
+							"text": "إيمْتى تْبْنى هاد الْمَعْبَد؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask about the people who lived here",
+						"phrase": {
+							"arabic": "شكون كان هنا قبل الرومان؟",
+							"arabicTashkeel": "شْكون كان هْنا قْبَل الرّومان؟",
+							"transliteration": "shkun kan hna qbel r-ruman?",
+							"english": "who was here before the Romans?"
+						},
+						"hint": {
+							"clip": "d13addc83f0d4b50",
+							"text": "شْكون كان هْنا قْبَل الرّومان؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say why it matters",
+						"phrase": {
+							"arabic": "خصنا نحافظو على الآثار حيت جزء من التاريخ ديالنا",
+							"arabicTashkeel": "خَصّْنا نْحافْظو عْلى الْآثار حيت جُزْء مَن التّاريخ دْيالْنا",
+							"transliteration": "khessna nhafdu 'la l-atar hit juz' men t-tarikh dyalna",
+							"english": "we have to preserve the ruins, because they're part of our history"
+						},
+						"hint": {
+							"clip": "31f622eb8da2872e",
+							"text": "خَصّْنا نْحافْظو عْلى الْآثار حيت جُزْء مَن التّاريخ دْيالْنا",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

@@ -1,0 +1,1866 @@
+{
+	"topicId": "base-b2-u10",
+	"dialect": "iraqi",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Inside the station",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "25a6cae5fd18eed8",
+							"text": "It's your first day at a radio station in Baghdad. It has one studio, four people, and a lot of cables. The radio.",
+							"lang": "en"
+						},
+						{
+							"clip": "a2341c3a26d6316d",
+							"text": "الرّاديو",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الراديو",
+						"arabicTashkeel": "الرّاديو",
+						"transliteration": "ir-raadyo",
+						"english": "the radio"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الراديو",
+							"arabicTashkeel": "الرّاديو",
+							"transliteration": "ir-raadyo",
+							"english": "the radio"
+						},
+						"accept": [
+							"الراديو",
+							"الراديو",
+							"راديو"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a2341c3a26d6316d",
+							"text": "الرّاديو",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9aa2605cd3a0071c",
+							"text": "الرّاديو",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d018c67f22278ad0",
+							"text": "It means: the radio.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "80a8734bbfdd6688",
+							"text": "A journalist.",
+							"lang": "en"
+						},
+						{
+							"clip": "e7da37feeebe41de",
+							"text": "صَحَفي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "صحفي",
+						"arabicTashkeel": "صَحَفي",
+						"transliteration": "sa7afi",
+						"english": "a journalist (a man)"
+					},
+					"note": {
+						"letter": "ص",
+						"text": "A heavy s, followed by a breathy h"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "صحفي",
+							"arabicTashkeel": "صَحَفي",
+							"transliteration": "sa7afi",
+							"english": "a journalist (a man)"
+						},
+						"accept": [
+							"صحفي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e7da37feeebe41de",
+							"text": "صَحَفي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d16839545188ef1a",
+							"text": "صَحَفي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "216be92152dde82a",
+							"text": "It means: a journalist, a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "aa527dd0c0f45236",
+							"text": "A report.",
+							"lang": "en"
+						},
+						{
+							"clip": "0b0d79a0fabd8366",
+							"text": "تَقْرير",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تقرير",
+						"arabicTashkeel": "تَقْرير",
+						"transliteration": "taqreer",
+						"english": "a report"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تقرير",
+							"arabicTashkeel": "تَقْرير",
+							"transliteration": "taqreer",
+							"english": "a report"
+						},
+						"accept": [
+							"تقرير"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0b0d79a0fabd8366",
+							"text": "تَقْرير",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "feaca5caca3950be",
+							"text": "تَقْرير",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "26e2521b4abac2ea",
+							"text": "It means: a report.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Who does what?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "8928417d7f134e65",
+							"text": "Who writes the news?",
+							"lang": "en"
+						},
+						{
+							"clip": "2425218b04f630de",
+							"text": "مِنو يِكْتِب الأَخْبار؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "منو يكتب الأخبار؟",
+						"arabicTashkeel": "مِنو يِكْتِب الأَخْبار؟",
+						"transliteration": "minu yiktib il-akhbaar?",
+						"english": "who writes the news?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "منو يكتب الأخبار؟",
+							"arabicTashkeel": "مِنو يِكْتِب الأَخْبار؟",
+							"transliteration": "minu yiktib il-akhbaar?",
+							"english": "who writes the news?"
+						},
+						"accept": [
+							"منو يكتب الأخبار؟",
+							"منو يكتب الاخبار"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2425218b04f630de",
+							"text": "مِنو يِكْتِب الأَخْبار؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "27461139a43302b8",
+							"text": "مِنو يِكْتِب الأَخْبار؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4cf9860094e6e762",
+							"text": "It means: who writes the news?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "918c98d05d274d20",
+								"text": "مِنو",
+								"lang": "ar"
+							},
+							{
+								"clip": "2acb19c9e7df4e85",
+								"text": "يِكْتِب",
+								"lang": "ar"
+							},
+							{
+								"clip": "6390d5d36e5687a8",
+								"text": "الأَخْبار؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c52b741e35dd4ee7",
+								"text": "Who, he writes, the news.",
+								"lang": "en"
+							},
+							{
+								"clip": "27461139a43302b8",
+								"text": "مِنو يِكْتِب الأَخْبار؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d85691b50d0cbed7",
+							"text": "And who reads it?",
+							"lang": "en"
+						},
+						{
+							"clip": "112b3b5750507bad",
+							"text": "وْمِنو يِقْراها؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ومنو يقراها؟",
+						"arabicTashkeel": "وْمِنو يِقْراها؟",
+						"transliteration": "w-minu yiqraaha?",
+						"english": "and who reads it?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ومنو يقراها؟",
+							"arabicTashkeel": "وْمِنو يِقْراها؟",
+							"transliteration": "w-minu yiqraaha?",
+							"english": "and who reads it?"
+						},
+						"accept": [
+							"ومنو يقراها؟",
+							"ومنو يقراها",
+							"منو يقراها",
+							"ومنو يقرأها"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "112b3b5750507bad",
+							"text": "وْمِنو يِقْراها؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9fb2aab0b5e948c5",
+							"text": "وْمِنو يِقْراها؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b50682be980bc326",
+							"text": "It means: and who reads it?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1c09c5e735a0c239",
+								"text": "وْمِنو",
+								"lang": "ar"
+							},
+							{
+								"clip": "9acd3b17c7e5bcb0",
+								"text": "يِقْراها؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8b6133731c8abfe0",
+								"text": "And who, he reads it.",
+								"lang": "en"
+							},
+							{
+								"clip": "9fb2aab0b5e948c5",
+								"text": "وْمِنو يِقْراها؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c80fadd1d5784895",
+							"text": "Who's responsible for the news?",
+							"lang": "en"
+						},
+						{
+							"clip": "c9e3a602f5bb2382",
+							"text": "مِنو الْمَسْؤول عَن الأَخْبار؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "منو المسؤول عن الأخبار؟",
+						"arabicTashkeel": "مِنو الْمَسْؤول عَن الأَخْبار؟",
+						"transliteration": "minu l-mas2ool 3an il-akhbaar?",
+						"english": "who's responsible for the news?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "منو المسؤول عن الأخبار؟",
+							"arabicTashkeel": "مِنو الْمَسْؤول عَن الأَخْبار؟",
+							"transliteration": "minu l-mas2ool 3an il-akhbaar?",
+							"english": "who's responsible for the news?"
+						},
+						"accept": [
+							"منو المسؤول عن الأخبار؟",
+							"منو المسؤول عن الاخبار",
+							"منو المسئول عن الاخبار"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c9e3a602f5bb2382",
+							"text": "مِنو الْمَسْؤول عَن الأَخْبار؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9dfe8075ce0be18d",
+							"text": "مِنو الْمَسْؤول عَن الأَخْبار؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e32dde67597f0b03",
+							"text": "It means: who's responsible for the news?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "918c98d05d274d20",
+								"text": "مِنو",
+								"lang": "ar"
+							},
+							{
+								"clip": "4c6687beb2ded67d",
+								"text": "الْمَسْؤول",
+								"lang": "ar"
+							},
+							{
+								"clip": "f9a68422309794d2",
+								"text": "عَن",
+								"lang": "ar"
+							},
+							{
+								"clip": "6390d5d36e5687a8",
+								"text": "الأَخْبار؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "9571a80a9106e7de",
+								"text": "Who, the responsible, about, the news.",
+								"lang": "en"
+							},
+							{
+								"clip": "9dfe8075ce0be18d",
+								"text": "مِنو الْمَسْؤول عَن الأَخْبار؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Before we publish",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "97b8823a305ca443",
+							"text": "To check something, Arabic says, we make ourselves sure of it. We have to check the story.",
+							"lang": "en"
+						},
+						{
+							"clip": "7c937fb506b17ddf",
+							"text": "لازِم نِتْأَكَّد مِن الْخَبَر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "لازم نتأكد من الخبر",
+						"arabicTashkeel": "لازِم نِتْأَكَّد مِن الْخَبَر",
+						"transliteration": "laazim nit2akkad min il-khabar",
+						"english": "we have to check the story"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لازم نتأكد من الخبر",
+							"arabicTashkeel": "لازِم نِتْأَكَّد مِن الْخَبَر",
+							"transliteration": "laazim nit2akkad min il-khabar",
+							"english": "we have to check the story"
+						},
+						"accept": [
+							"لازم نتأكد من الخبر",
+							"لازم نتأكد من الخبر",
+							"لازم نتاكد من الخبر"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7c937fb506b17ddf",
+							"text": "لازِم نِتْأَكَّد مِن الْخَبَر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2a5799442f2a0fdc",
+							"text": "لازِم نِتْأَكَّد مِن الْخَبَر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7f99e06826f6bf4f",
+							"text": "It means: we have to check the story.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "fb060fd9277451d8",
+								"text": "لازِم",
+								"lang": "ar"
+							},
+							{
+								"clip": "7e962c84a58aea20",
+								"text": "نِتْأَكَّد",
+								"lang": "ar"
+							},
+							{
+								"clip": "bc963a818ce50796",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "1fabc620a581101b",
+								"text": "الْخَبَر",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e9d0f96e894b9617",
+								"text": "We must, we make sure, of, the story.",
+								"lang": "en"
+							},
+							{
+								"clip": "2a5799442f2a0fdc",
+								"text": "لازِم نِتْأَكَّد مِن الْخَبَر",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "66d785f58ddd1bac",
+							"text": "Before we publish it. You know that small sound after before.",
+							"lang": "en"
+						},
+						{
+							"clip": "3ef8bd38dbb7489c",
+							"text": "قَبُل ما نِنْشُرَه",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قبل ما ننشره",
+						"arabicTashkeel": "قَبُل ما نِنْشُرَه",
+						"transliteration": "gabul ma ninshura",
+						"english": "before we publish it"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قبل ما ننشره",
+							"arabicTashkeel": "قَبُل ما نِنْشُرَه",
+							"transliteration": "gabul ma ninshura",
+							"english": "before we publish it"
+						},
+						"accept": [
+							"قبل ما ننشره",
+							"قبل ما ننشره",
+							"كبل ما ننشره",
+							"گبل ما ننشره",
+							"قبل ما ننشرة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3ef8bd38dbb7489c",
+							"text": "قَبُل ما نِنْشُرَه",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "eff6e41b11192b99",
+							"text": "قَبُل ما نِنْشُرَه",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ce8229d122a777cb",
+							"text": "It means: before we publish it.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "5f5615a7dd73b95c",
+								"text": "قَبُل",
+								"lang": "ar"
+							},
+							{
+								"clip": "b0136045b49f3571",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "8c9aff3c31c71293",
+								"text": "نِنْشُرَه",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "549bf6e1997f8d9a",
+							"text": "Say the whole rule. We have to check the story before we publish it.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "لازم نتأكد من الخبر قبل ما ننشره",
+						"arabicTashkeel": "لازِم نِتْأَكَّد مِن الْخَبَر قَبُل ما نِنْشُرَه",
+						"transliteration": "laazim nit2akkad min il-khabar gabul ma ninshura",
+						"english": "we have to check the story before we publish it"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لازم نتأكد من الخبر قبل ما ننشره",
+							"arabicTashkeel": "لازِم نِتْأَكَّد مِن الْخَبَر قَبُل ما نِنْشُرَه",
+							"transliteration": "laazim nit2akkad min il-khabar gabul ma ninshura",
+							"english": "we have to check the story before we publish it"
+						},
+						"accept": [
+							"لازم نتأكد من الخبر قبل ما ننشره",
+							"لازم نتأكد من الخبر قبل ما ننشره",
+							"لازم نتاكد من الخبر قبل ما ننشره",
+							"لازم نتأكد من الخبر گبل ما ننشره",
+							"لازم نتأكد من الخبر كبل ما ننشره"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "f3b28385625886d2",
+							"text": "لازِم نِتْأَكَّد مِن الْخَبَر قَبُل ما نِنْشُرَه",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e7c4f0d711ef4d85",
+							"text": "لازِم نِتْأَكَّد مِن الْخَبَر قَبُل ما نِنْشُرَه",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1b0b1b53a8fb1ffb",
+							"text": "It means: we have to check the story before we publish it.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "fb060fd9277451d8",
+								"text": "لازِم",
+								"lang": "ar"
+							},
+							{
+								"clip": "7e962c84a58aea20",
+								"text": "نِتْأَكَّد",
+								"lang": "ar"
+							},
+							{
+								"clip": "bc963a818ce50796",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "1fabc620a581101b",
+								"text": "الْخَبَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "5f5615a7dd73b95c",
+								"text": "قَبُل",
+								"lang": "ar"
+							},
+							{
+								"clip": "b0136045b49f3571",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "8c9aff3c31c71293",
+								"text": "نِنْشُرَه",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8c684b2e80eee59a",
+								"text": "We have to check the story.",
+								"lang": "en"
+							},
+							{
+								"clip": "7c937fb506b17ddf",
+								"text": "لازِم نِتْأَكَّد مِن الْخَبَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "fce867c6e3bcc1f4",
+								"text": "Before we publish it.",
+								"lang": "en"
+							},
+							{
+								"clip": "3ef8bd38dbb7489c",
+								"text": "قَبُل ما نِنْشُرَه",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e65b242c7acf6e59",
+							"text": "Two sources.",
+							"lang": "en"
+						},
+						{
+							"clip": "b8f923e63e6a63ad",
+							"text": "مَصْدَرين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مصدرين",
+						"arabicTashkeel": "مَصْدَرين",
+						"transliteration": "masdareen",
+						"english": "two sources"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مصدرين",
+							"arabicTashkeel": "مَصْدَرين",
+							"transliteration": "masdareen",
+							"english": "two sources"
+						},
+						"accept": [
+							"مصدرين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b8f923e63e6a63ad",
+							"text": "مَصْدَرين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8e85d8743f4eee9e",
+							"text": "مَصْدَرين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "97f661ff79b93f8a",
+							"text": "It means: two sources.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "What matters most",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "489040feddbbe0e9",
+							"text": "The truth.",
+							"lang": "en"
+						},
+						{
+							"clip": "dc7d627054fe8986",
+							"text": "الْحَقيقَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الحقيقة",
+						"arabicTashkeel": "الْحَقيقَة",
+						"transliteration": "il-7aqeeqa",
+						"english": "the truth"
+					},
+					"note": {
+						"letter": "ح",
+						"text": "A strong, breathy h, then two deep Ks"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الحقيقة",
+							"arabicTashkeel": "الْحَقيقَة",
+							"transliteration": "il-7aqeeqa",
+							"english": "the truth"
+						},
+						"accept": [
+							"الحقيقة",
+							"الحقيقة",
+							"الحقيقه",
+							"حقيقة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "dc7d627054fe8986",
+							"text": "الْحَقيقَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c3674cb09a0f827e",
+							"text": "الْحَقيقَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "17a565db44294663",
+							"text": "It means: the truth.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "72a64a865a9455f5",
+								"text": "Breathe out first. The long E sits between the two deep Ks.",
+								"lang": "en"
+							},
+							{
+								"clip": "c3674cb09a0f827e",
+								"text": "الْحَقيقَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "afcf9142dfbba556",
+							"text": "The truth is more important than speed.",
+							"lang": "en"
+						},
+						{
+							"clip": "504e96fd831aaa69",
+							"text": "الْحَقيقَة أَهَمّ مِن السُّرْعَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الحقيقة أهم من السرعة",
+						"arabicTashkeel": "الْحَقيقَة أَهَمّ مِن السُّرْعَة",
+						"transliteration": "il-7aqeeqa ahamm min is-sur3a",
+						"english": "the truth is more important than speed"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الحقيقة أهم من السرعة",
+							"arabicTashkeel": "الْحَقيقَة أَهَمّ مِن السُّرْعَة",
+							"transliteration": "il-7aqeeqa ahamm min is-sur3a",
+							"english": "the truth is more important than speed"
+						},
+						"accept": [
+							"الحقيقة أهم من السرعة",
+							"الحقيقة اهم من السرعة",
+							"الحقيقه اهم من السرعه",
+							"الحقيقة أهم من السرعة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "504e96fd831aaa69",
+							"text": "الْحَقيقَة أَهَمّ مِن السُّرْعَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d85a64408603ea7d",
+							"text": "الْحَقيقَة أَهَمّ مِن السُّرْعَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b60964b949193d08",
+							"text": "It means: the truth is more important than speed.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "dc7d627054fe8986",
+								"text": "الْحَقيقَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "6e938e2098b2f5a6",
+								"text": "أَهَمّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "bc963a818ce50796",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "31e90e9dae44bcd5",
+								"text": "السُّرْعَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "097d0c33c819544b",
+								"text": "The truth, more important, than, speed.",
+								"lang": "en"
+							},
+							{
+								"clip": "d85a64408603ea7d",
+								"text": "الْحَقيقَة أَهَمّ مِن السُّرْعَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1d12678a59c3b610",
+							"text": "A good journalist asks a lot.",
+							"lang": "en"
+						},
+						{
+							"clip": "7536001e25a4189b",
+							"text": "الصَّحَفي الزّين يِسْأَل هْوايَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الصحفي الزين يسأل هواية",
+						"arabicTashkeel": "الصَّحَفي الزّين يِسْأَل هْوايَة",
+						"transliteration": "is-sa7afi z-zeen yis2al hwaaya",
+						"english": "a good journalist asks a lot"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الصحفي الزين يسأل هواية",
+							"arabicTashkeel": "الصَّحَفي الزّين يِسْأَل هْوايَة",
+							"transliteration": "is-sa7afi z-zeen yis2al hwaaya",
+							"english": "a good journalist asks a lot"
+						},
+						"accept": [
+							"الصحفي الزين يسأل هواية",
+							"الصحفي الزين يسأل هواية",
+							"الصحفي الزين يسال هواية",
+							"الصحفي الزين يسأل هوايه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7536001e25a4189b",
+							"text": "الصَّحَفي الزّين يِسْأَل هْوايَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "362ed72b09cff239",
+							"text": "الصَّحَفي الزّين يِسْأَل هْوايَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "723cd71e5a597723",
+							"text": "It means: a good journalist asks a lot.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ee850159874e2c68",
+								"text": "الصَّحَفي",
+								"lang": "ar"
+							},
+							{
+								"clip": "5add0306b3f6e989",
+								"text": "الزّين",
+								"lang": "ar"
+							},
+							{
+								"clip": "f2e69b952c1c8afa",
+								"text": "يِسْأَل",
+								"lang": "ar"
+							},
+							{
+								"clip": "61208b6af5407ad6",
+								"text": "هْوايَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c7ba881b14292305",
+								"text": "The journalist, the good, he asks, a lot.",
+								"lang": "en"
+							},
+							{
+								"clip": "362ed72b09cff239",
+								"text": "الصَّحَفي الزّين يِسْأَل هْوايَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "268e9284521701f3",
+							"text": "In old Baghdad there's a whole street of booksellers. They leave their books outside overnight, because, they say, readers don't steal, and thieves don't read.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "On air",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "b5c11c3ee0a6b7fd",
+							"text": "On air. Literally, on the air, just like in English.",
+							"lang": "en"
+						},
+						{
+							"clip": "438077c2958fdc57",
+							"text": "عَالْهَوا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عالهوا",
+						"arabicTashkeel": "عَالْهَوا",
+						"transliteration": "3al-hawa",
+						"english": "on air, live"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عالهوا",
+							"arabicTashkeel": "عَالْهَوا",
+							"transliteration": "3al-hawa",
+							"english": "on air, live"
+						},
+						"accept": [
+							"عالهوا",
+							"عالهوا",
+							"على الهوا",
+							"عالهواء",
+							"على الهواء"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "438077c2958fdc57",
+							"text": "عَالْهَوا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "eccda5eb97d6ec76",
+							"text": "عَالْهَوا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "00e48ab7b093d18d",
+							"text": "It means: on air, live.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "766fe21111b400ba",
+							"text": "A bit nervous.",
+							"lang": "en"
+						},
+						{
+							"clip": "b7f43d522988cdf2",
+							"text": "مِتْوَتِّر شْوَيَّة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "متوتر شوية",
+						"arabicTashkeel": "مِتْوَتِّر شْوَيَّة",
+						"transliteration": "mitwattir shwayya",
+						"english": "a bit nervous (said by a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "متوتر شوية",
+							"arabicTashkeel": "مِتْوَتِّر شْوَيَّة",
+							"transliteration": "mitwattir shwayya",
+							"english": "a bit nervous (said by a man)"
+						},
+						"accept": [
+							"متوتر شوية",
+							"متوتر شوية",
+							"متوتر شويه",
+							"متوترة شوية"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b7f43d522988cdf2",
+							"text": "مِتْوَتِّر شْوَيَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bddfc824a748e8a0",
+							"text": "مِتْوَتِّر شْوَيَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "358ddb9de3aad3fe",
+							"text": "It means: a bit nervous, said by a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c09ec11ba12771ad",
+								"text": "مِتْوَتِّر",
+								"lang": "ar"
+							},
+							{
+								"clip": "ce514c5feedb79cf",
+								"text": "شْوَيَّة",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Ten to eight",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "94ad0305e533d765",
+							"text": "The bulletin starts in ten minutes. Qais is wearing headphones around his neck, and holding three phones.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "b6e61fa4ec3f241a",
+							"text": "أَهْلاً بيك بِالرّاديو أَوَّل يوم؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Qais",
+					"phrase": {
+						"arabic": "أهلا بيك بالراديو أول يوم؟",
+						"arabicTashkeel": "أَهْلاً بيك بِالرّاديو أَوَّل يوم؟",
+						"transliteration": "ahlan beek bir-raadyo, awwal yoom?",
+						"english": "welcome to the radio, first day? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3e487f77cb6c79a8",
+							"text": "Tell him you're a bit nervous.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "متوتر شوية",
+						"arabicTashkeel": "مِتْوَتِّر شْوَيَّة",
+						"transliteration": "mitwattir shwayya",
+						"english": "a bit nervous (said by a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "متوتر شوية",
+							"arabicTashkeel": "مِتْوَتِّر شْوَيَّة",
+							"transliteration": "mitwattir shwayya",
+							"english": "a bit nervous (said by a man)"
+						},
+						"accept": [
+							"متوتر شوية",
+							"متوتر شوية",
+							"متوتر شويه",
+							"متوترة شوية"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b7f43d522988cdf2",
+							"text": "مِتْوَتِّر شْوَيَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bddfc824a748e8a0",
+							"text": "مِتْوَتِّر شْوَيَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "358ddb9de3aad3fe",
+							"text": "It means: a bit nervous, said by a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c09ec11ba12771ad",
+								"text": "مِتْوَتِّر",
+								"lang": "ar"
+							},
+							{
+								"clip": "ce514c5feedb79cf",
+								"text": "شْوَيَّة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "988332a4577b5a19",
+								"text": "Stressed, a little.",
+								"lang": "en"
+							},
+							{
+								"clip": "bddfc824a748e8a0",
+								"text": "مِتْوَتِّر شْوَيَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ab4e6ab6bad47513",
+							"text": "Now show some interest. Ask who writes the news.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "منو يكتب الأخبار؟",
+						"arabicTashkeel": "مِنو يِكْتِب الأَخْبار؟",
+						"transliteration": "minu yiktib il-akhbaar?",
+						"english": "who writes the news?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "منو يكتب الأخبار؟",
+							"arabicTashkeel": "مِنو يِكْتِب الأَخْبار؟",
+							"transliteration": "minu yiktib il-akhbaar?",
+							"english": "who writes the news?"
+						},
+						"accept": [
+							"منو يكتب الأخبار؟",
+							"منو يكتب الاخبار"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "2425218b04f630de",
+							"text": "مِنو يِكْتِب الأَخْبار؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "27461139a43302b8",
+							"text": "مِنو يِكْتِب الأَخْبار؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4cf9860094e6e762",
+							"text": "It means: who writes the news?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "918c98d05d274d20",
+								"text": "مِنو",
+								"lang": "ar"
+							},
+							{
+								"clip": "2acb19c9e7df4e85",
+								"text": "يِكْتِب",
+								"lang": "ar"
+							},
+							{
+								"clip": "6390d5d36e5687a8",
+								"text": "الأَخْبار؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c52b741e35dd4ee7",
+								"text": "Who, he writes, the news.",
+								"lang": "en"
+							},
+							{
+								"clip": "27461139a43302b8",
+								"text": "مِنو يِكْتِب الأَخْبار؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "20462fb342b3a676",
+							"text": "سَمير يِكْتِب وْآني أَقْرا وْإِنْتَ تْجيب الشّاي",
+							"lang": "ar"
+						}
+					],
+					"who": "Qais",
+					"phrase": {
+						"arabic": "سمير يكتب وآني أقرا وإنت تجيب الشاي",
+						"arabicTashkeel": "سَمير يِكْتِب وْآني أَقْرا وْإِنْتَ تْجيب الشّاي",
+						"transliteration": "sameer yiktib, w-aani aqra, w-inta tjeeb ich-chaay",
+						"english": "Samir writes, I read, and you bring the tea (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bce91023967559d8",
+							"text": "What's your job, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "سمير يكتب وآني أقرا وإنت تجيب الشاي",
+						"arabicTashkeel": "سَمير يِكْتِب وْآني أَقْرا وْإِنْتَ تْجيب الشّاي",
+						"transliteration": "sameer yiktib, w-aani aqra, w-inta tjeeb ich-chaay",
+						"english": "Samir writes, I read, and you bring the tea (to a man)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "سمير يكتب وآني أقرا وإنت تجيب الشاي",
+							"arabicTashkeel": "سَمير يِكْتِب وْآني أَقْرا وْإِنْتَ تْجيب الشّاي",
+							"transliteration": "sameer yiktib, w-aani aqra, w-inta tjeeb ich-chaay",
+							"english": "Samir writes, I read, and you bring the tea (to a man)"
+						},
+						"accept": [
+							"tea",
+							"bring the tea",
+							"the tea",
+							"bringing tea",
+							"i bring the tea",
+							"bring tea",
+							"getting the tea",
+							"making tea",
+							"make tea"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2914d00ce2332e8e",
+							"text": "سَمير يِكْتِب وْآني أَقْرا وْإِنْتَ تْجيب الشّاي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1ff0034fc1a51852",
+							"text": "سَمير يِكْتِب وْآني أَقْرا وْإِنْتَ تْجيب الشّاي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9876f19cc3689542",
+							"text": "It means: Samir writes, I read, and you bring the tea, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "aa4d98df9a4f315a",
+							"text": "Everyone starts somewhere. Then all three phones ring.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "d62a4baa5255e0e4",
+							"text": "خَبَر! يْقولون سَدَّوا الْمَطار",
+							"lang": "ar"
+						}
+					],
+					"who": "Qais",
+					"phrase": {
+						"arabic": "خبر! يقولون سدوا المطار",
+						"arabicTashkeel": "خَبَر! يْقولون سَدَّوا الْمَطار",
+						"transliteration": "khabar! ygooloon saddaw il-mataar",
+						"english": "news! they're saying the airport has closed"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "908f0d8ff223a6af",
+							"text": "What do they say has closed, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "خبر! يقولون سدوا المطار",
+						"arabicTashkeel": "خَبَر! يْقولون سَدَّوا الْمَطار",
+						"transliteration": "khabar! ygooloon saddaw il-mataar",
+						"english": "news! they're saying the airport has closed"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "خبر! يقولون سدوا المطار",
+							"arabicTashkeel": "خَبَر! يْقولون سَدَّوا الْمَطار",
+							"transliteration": "khabar! ygooloon saddaw il-mataar",
+							"english": "news! they're saying the airport has closed"
+						},
+						"accept": [
+							"the airport",
+							"airport",
+							"baghdad airport"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "181ce61083a9cd67",
+							"text": "خَبَر! يْقولون سَدَّوا الْمَطار",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fd299bedaa9ff45c",
+							"text": "خَبَر! يْقولون سَدَّوا الْمَطار",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "dedd06f25de4f0e7",
+							"text": "It means: news! they're saying the airport has closed.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8eaea032a90bbaf2",
+							"text": "يَلّا عَالْهَوا قَبُل غيرْنا!",
+							"lang": "ar"
+						}
+					],
+					"who": "Qais",
+					"phrase": {
+						"arabic": "يلا عالهوا قبل غيرنا!",
+						"arabicTashkeel": "يَلّا عَالْهَوا قَبُل غيرْنا!",
+						"transliteration": "yalla 3al-hawa, gabul gheerna!",
+						"english": "come on, on air, before the others!"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "be6478b578591da6",
+							"text": "He wants to be first. Stop him. We have to check the story before we publish it.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "لازم نتأكد من الخبر قبل ما ننشره",
+						"arabicTashkeel": "لازِم نِتْأَكَّد مِن الْخَبَر قَبُل ما نِنْشُرَه",
+						"transliteration": "laazim nit2akkad min il-khabar gabul ma ninshura",
+						"english": "we have to check the story before we publish it"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لازم نتأكد من الخبر قبل ما ننشره",
+							"arabicTashkeel": "لازِم نِتْأَكَّد مِن الْخَبَر قَبُل ما نِنْشُرَه",
+							"transliteration": "laazim nit2akkad min il-khabar gabul ma ninshura",
+							"english": "we have to check the story before we publish it"
+						},
+						"accept": [
+							"لازم نتأكد من الخبر قبل ما ننشره",
+							"لازم نتأكد من الخبر قبل ما ننشره",
+							"لازم نتاكد من الخبر قبل ما ننشره",
+							"لازم نتأكد من الخبر گبل ما ننشره",
+							"لازم نتأكد من الخبر كبل ما ننشره"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "f3b28385625886d2",
+							"text": "لازِم نِتْأَكَّد مِن الْخَبَر قَبُل ما نِنْشُرَه",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e7c4f0d711ef4d85",
+							"text": "لازِم نِتْأَكَّد مِن الْخَبَر قَبُل ما نِنْشُرَه",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1b0b1b53a8fb1ffb",
+							"text": "It means: we have to check the story before we publish it.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "fb060fd9277451d8",
+								"text": "لازِم",
+								"lang": "ar"
+							},
+							{
+								"clip": "7e962c84a58aea20",
+								"text": "نِتْأَكَّد",
+								"lang": "ar"
+							},
+							{
+								"clip": "bc963a818ce50796",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "1fabc620a581101b",
+								"text": "الْخَبَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "5f5615a7dd73b95c",
+								"text": "قَبُل",
+								"lang": "ar"
+							},
+							{
+								"clip": "b0136045b49f3571",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "8c9aff3c31c71293",
+								"text": "نِنْشُرَه",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5dcc092602c9a54f",
+								"text": "We must, we make sure, of, the story, before, we publish it.",
+								"lang": "en"
+							},
+							{
+								"clip": "e7c4f0d711ef4d85",
+								"text": "لازِم نِتْأَكَّد مِن الْخَبَر قَبُل ما نِنْشُرَه",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "232b652b1100e03c",
+							"text": "And tell him the truth is more important than speed.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الحقيقة أهم من السرعة",
+						"arabicTashkeel": "الْحَقيقَة أَهَمّ مِن السُّرْعَة",
+						"transliteration": "il-7aqeeqa ahamm min is-sur3a",
+						"english": "the truth is more important than speed"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الحقيقة أهم من السرعة",
+							"arabicTashkeel": "الْحَقيقَة أَهَمّ مِن السُّرْعَة",
+							"transliteration": "il-7aqeeqa ahamm min is-sur3a",
+							"english": "the truth is more important than speed"
+						},
+						"accept": [
+							"الحقيقة أهم من السرعة",
+							"الحقيقة اهم من السرعة",
+							"الحقيقه اهم من السرعه",
+							"الحقيقة أهم من السرعة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "504e96fd831aaa69",
+							"text": "الْحَقيقَة أَهَمّ مِن السُّرْعَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d85a64408603ea7d",
+							"text": "الْحَقيقَة أَهَمّ مِن السُّرْعَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b60964b949193d08",
+							"text": "It means: the truth is more important than speed.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "dc7d627054fe8986",
+								"text": "الْحَقيقَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "6e938e2098b2f5a6",
+								"text": "أَهَمّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "bc963a818ce50796",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "31e90e9dae44bcd5",
+								"text": "السُّرْعَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "097d0c33c819544b",
+								"text": "The truth, more important, than, speed.",
+								"lang": "en"
+							},
+							{
+								"clip": "dc7d627054fe8986",
+								"text": "الْحَقيقَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b3b69bfc101913d5",
+							"text": "He looks at you for a moment. Then he calls the airport.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "116247ca0b7dfe60",
+							"text": "الْحَقّ وِيّاك الْمَطار مَفْتوح بَسّ الْكافِتيرْيا سَدَّوْها",
+							"lang": "ar"
+						}
+					],
+					"who": "Qais",
+					"phrase": {
+						"arabic": "الحق وياك المطار مفتوح بس الكافتيريا سدوها",
+						"arabicTashkeel": "الْحَقّ وِيّاك الْمَطار مَفْتوح بَسّ الْكافِتيرْيا سَدَّوْها",
+						"transliteration": "il-7aqq wiyyaak, il-mataar maftoo7, bas il-kaafiteerya saddawha",
+						"english": "you're right, the airport is open, they only closed the cafeteria (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b044a79a87765d42",
+							"text": "What really closed, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الحق وياك المطار مفتوح بس الكافتيريا سدوها",
+						"arabicTashkeel": "الْحَقّ وِيّاك الْمَطار مَفْتوح بَسّ الْكافِتيرْيا سَدَّوْها",
+						"transliteration": "il-7aqq wiyyaak, il-mataar maftoo7, bas il-kaafiteerya saddawha",
+						"english": "you're right, the airport is open, they only closed the cafeteria (to a man)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "الحق وياك المطار مفتوح بس الكافتيريا سدوها",
+							"arabicTashkeel": "الْحَقّ وِيّاك الْمَطار مَفْتوح بَسّ الْكافِتيرْيا سَدَّوْها",
+							"transliteration": "il-7aqq wiyyaak, il-mataar maftoo7, bas il-kaafiteerya saddawha",
+							"english": "you're right, the airport is open, they only closed the cafeteria (to a man)"
+						},
+						"accept": [
+							"the cafeteria",
+							"cafeteria",
+							"only the cafeteria",
+							"the cafe",
+							"just the cafeteria"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c8368a865d671b34",
+							"text": "الْحَقّ وِيّاك الْمَطار مَفْتوح بَسّ الْكافِتيرْيا سَدَّوْها",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4607d7b568809c18",
+							"text": "الْحَقّ وِيّاك الْمَطار مَفْتوح بَسّ الْكافِتيرْيا سَدَّوْها",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "aa8c756f11f34df8",
+							"text": "It means: you're right, the airport is open, they only closed the cafeteria, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3d4c5ffc230c5241",
+							"text": "You just saved the station. Say, a good journalist asks a lot.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الصحفي الزين يسأل هواية",
+						"arabicTashkeel": "الصَّحَفي الزّين يِسْأَل هْوايَة",
+						"transliteration": "is-sa7afi z-zeen yis2al hwaaya",
+						"english": "a good journalist asks a lot"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الصحفي الزين يسأل هواية",
+							"arabicTashkeel": "الصَّحَفي الزّين يِسْأَل هْوايَة",
+							"transliteration": "is-sa7afi z-zeen yis2al hwaaya",
+							"english": "a good journalist asks a lot"
+						},
+						"accept": [
+							"الصحفي الزين يسأل هواية",
+							"الصحفي الزين يسأل هواية",
+							"الصحفي الزين يسال هواية",
+							"الصحفي الزين يسأل هوايه"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "7536001e25a4189b",
+							"text": "الصَّحَفي الزّين يِسْأَل هْوايَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "362ed72b09cff239",
+							"text": "الصَّحَفي الزّين يِسْأَل هْوايَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "723cd71e5a597723",
+							"text": "It means: a good journalist asks a lot.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ee850159874e2c68",
+								"text": "الصَّحَفي",
+								"lang": "ar"
+							},
+							{
+								"clip": "5add0306b3f6e989",
+								"text": "الزّين",
+								"lang": "ar"
+							},
+							{
+								"clip": "f2e69b952c1c8afa",
+								"text": "يِسْأَل",
+								"lang": "ar"
+							},
+							{
+								"clip": "61208b6af5407ad6",
+								"text": "هْوايَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c7ba881b14292305",
+								"text": "The journalist, the good, he asks, a lot.",
+								"lang": "en"
+							},
+							{
+								"clip": "e7da37feeebe41de",
+								"text": "صَحَفي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e6b75a362b033fbe",
+							"text": "باكِر إِنْتَ تْسَوّي التَّقْرير",
+							"lang": "ar"
+						}
+					],
+					"who": "Qais",
+					"phrase": {
+						"arabic": "باكر إنت تسوي التقرير",
+						"arabicTashkeel": "باكِر إِنْتَ تْسَوّي التَّقْرير",
+						"transliteration": "baachir inta tsawwi t-taqreer",
+						"english": "tomorrow you're making the report (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1333a1b774e96a96",
+							"text": "From tea to reports, in one evening.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "After the bulletin",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "84ce608e9a028a45",
+							"text": "The red light is off, and Qais opens a bag of pistachios. Now he has time for your questions.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "d6a548cf16448128",
+							"text": "You have two goals. Ask who does what at the station. Then say what makes a good journalist, or a good source. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "It's your first week as an intern at a radio station in Baghdad. Qais, the producer, explains how the newsroom works.",
+				"studentRole": "a new intern",
+				"otherRole": "Qais, an experienced radio producer",
+				"partner": "Qais",
+				"partnerGender": "m",
+				"goalEnglish": "Learn how the newsroom works and discuss the role of the media.",
+				"missions": [
+					{
+						"text": "Ask who's responsible for something",
+						"phrase": {
+							"arabic": "منو المسؤول عن الأخبار؟",
+							"arabicTashkeel": "مِنو الْمَسْؤول عَن الأَخْبار؟",
+							"transliteration": "minu l-mas2ool 3an il-akhbaar?",
+							"english": "who's responsible for the news?"
+						},
+						"hint": {
+							"clip": "c9e3a602f5bb2382",
+							"text": "مِنو الْمَسْؤول عَن الأَخْبار؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say what journalists have to do",
+						"phrase": {
+							"arabic": "لازم نتأكد من الخبر قبل ما ننشره",
+							"arabicTashkeel": "لازِم نِتْأَكَّد مِن الْخَبَر قَبُل ما نِنْشُرَه",
+							"transliteration": "laazim nit2akkad min il-khabar gabul ma ninshura",
+							"english": "we have to check the story before we publish it"
+						},
+						"hint": {
+							"clip": "f3b28385625886d2",
+							"text": "لازِم نِتْأَكَّد مِن الْخَبَر قَبُل ما نِنْشُرَه",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say what makes a good journalist",
+						"phrase": {
+							"arabic": "الصحفي الزين يسأل هواية",
+							"arabicTashkeel": "الصَّحَفي الزّين يِسْأَل هْوايَة",
+							"transliteration": "is-sa7afi z-zeen yis2al hwaaya",
+							"english": "a good journalist asks a lot"
+						},
+						"hint": {
+							"clip": "7536001e25a4189b",
+							"text": "الصَّحَفي الزّين يِسْأَل هْوايَة",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

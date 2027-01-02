@@ -1,0 +1,1806 @@
+{
+	"topicId": "base-a2-u15",
+	"dialect": "khaleeji",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "How do you feel?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "bcccbe5476b5bafa",
+							"text": "You're at work in Dubai, and your head is full of cotton. Everyone can see it. First, I'm sick. A man says",
+							"lang": "en"
+						},
+						{
+							"clip": "05e97fe09bd764a1",
+							"text": "أَنا مَريض",
+							"lang": "ar"
+						},
+						{
+							"clip": "dc6773fd6233ba85",
+							"text": "And a woman says",
+							"lang": "en"
+						},
+						{
+							"clip": "9bddc830d70da27c",
+							"text": "أَنا مَريضَة",
+							"lang": "ar"
+						},
+						{
+							"clip": "7d69543b9abe8feb",
+							"text": "Say the one that fits you.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أنا مريض",
+						"arabicTashkeel": "أَنا مَريض",
+						"transliteration": "ana mareedh",
+						"english": "I'm sick (said by a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أنا مريض",
+							"arabicTashkeel": "أَنا مَريض",
+							"transliteration": "ana mareedh",
+							"english": "I'm sick (said by a man)"
+						},
+						"accept": [
+							"أنا مريض",
+							"انا مريض"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "05e97fe09bd764a1",
+							"text": "أَنا مَريض",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "49ffc9524fcdf992",
+							"text": "أَنا مَريض",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "409bd169681236b9",
+							"text": "It means: I'm sick, said by a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "aa6543e7f738f3b0",
+								"text": "أَنا",
+								"lang": "ar"
+							},
+							{
+								"clip": "bbb4d14e88ba7978",
+								"text": "مَريض",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c2f3e90f1c5c2780",
+								"text": "It ends with a dark TH.",
+								"lang": "en"
+							},
+							{
+								"clip": "49ffc9524fcdf992",
+								"text": "أَنا مَريض",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fab23852d01d385e",
+							"text": "A fever. It comes from the word for hot.",
+							"lang": "en"
+						},
+						{
+							"clip": "300a1da35aa082ff",
+							"text": "صْخونَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "صخونة",
+						"arabicTashkeel": "صْخونَة",
+						"transliteration": "skhoona",
+						"english": "a fever"
+					},
+					"note": {
+						"letter": "خ",
+						"text": "A raspy kh, like the end of \"loch\""
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "صخونة",
+							"arabicTashkeel": "صْخونَة",
+							"transliteration": "skhoona",
+							"english": "a fever"
+						},
+						"accept": [
+							"صخونة",
+							"صخونة",
+							"سخونة",
+							"حرارة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "300a1da35aa082ff",
+							"text": "صْخونَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ad3b6316e2ce01b5",
+							"text": "صْخونَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c94b63379ae9126b",
+							"text": "It means: a fever.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "4510ab4ff331a88f",
+								"text": "A heavy S, straight into the raspy sound, and then a long O.",
+								"lang": "en"
+							},
+							{
+								"clip": "ad3b6316e2ce01b5",
+								"text": "صْخونَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5420fe8e6513d1c1",
+							"text": "So, I have a fever?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عندي صخونة",
+						"arabicTashkeel": "عِنْدي صْخونَة",
+						"transliteration": "3indi skhoona",
+						"english": "I have a fever"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عندي صخونة",
+							"arabicTashkeel": "عِنْدي صْخونَة",
+							"transliteration": "3indi skhoona",
+							"english": "I have a fever"
+						},
+						"accept": [
+							"عندي صخونة",
+							"عندي صخونة",
+							"عندي سخونة",
+							"عندي حرارة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "c7f1082deee6f0c3",
+							"text": "عِنْدي صْخونَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8279fff6f5bda2fd",
+							"text": "عِنْدي صْخونَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a57fb6571ac05d4e",
+							"text": "It means: I have a fever.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8f2d412d6f7fccf7",
+								"text": "عِنْدي",
+								"lang": "ar"
+							},
+							{
+								"clip": "300a1da35aa082ff",
+								"text": "صْخونَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "db8fcae21ad6a98e",
+								"text": "I have, and then, a fever.",
+								"lang": "en"
+							},
+							{
+								"clip": "8279fff6f5bda2fd",
+								"text": "عِنْدي صْخونَة",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "A sore throat",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "19b54a088e8a9d99",
+							"text": "My throat. Fittingly, it starts deep in the throat.",
+							"lang": "en"
+						},
+						{
+							"clip": "5ee3ec10ca581341",
+							"text": "حَلْقي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "حلقي",
+						"arabicTashkeel": "حَلْقي",
+						"transliteration": "7algi",
+						"english": "my throat"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "حلقي",
+							"arabicTashkeel": "حَلْقي",
+							"transliteration": "7algi",
+							"english": "my throat"
+						},
+						"accept": [
+							"حلقي",
+							"حلقي",
+							"حلجي",
+							"حلكي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5ee3ec10ca581341",
+							"text": "حَلْقي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "38fafc36163383b1",
+							"text": "حَلْقي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ce5be52ffd7ffc43",
+							"text": "It means: my throat.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ccf902b1b045e89d",
+							"text": "My throat hurts. You know the second word from the doctor's office.",
+							"lang": "en"
+						},
+						{
+							"clip": "cb3d79fe38f57fd1",
+							"text": "حَلْقي يْعَوِّرْني",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "حلقي يعورني",
+						"arabicTashkeel": "حَلْقي يْعَوِّرْني",
+						"transliteration": "7algi y3awwirni",
+						"english": "my throat hurts"
+					},
+					"note": {
+						"letter": "ع",
+						"text": "A squeeze near the start of the second word"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "حلقي يعورني",
+							"arabicTashkeel": "حَلْقي يْعَوِّرْني",
+							"transliteration": "7algi y3awwirni",
+							"english": "my throat hurts"
+						},
+						"accept": [
+							"حلقي يعورني",
+							"حلقي يعورني",
+							"حلجي يعورني",
+							"حلقي يوجعني"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "cb3d79fe38f57fd1",
+							"text": "حَلْقي يْعَوِّرْني",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7aa004c593ec54ba",
+							"text": "حَلْقي يْعَوِّرْني",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1d026faf90ddfa57",
+							"text": "It means: my throat hurts.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "5ee3ec10ca581341",
+								"text": "حَلْقي",
+								"lang": "ar"
+							},
+							{
+								"clip": "77ddc6d7416af7ba",
+								"text": "يْعَوِّرْني",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8686e23b54bb43a2",
+								"text": "My throat, and then, it hurts me.",
+								"lang": "en"
+							},
+							{
+								"clip": "7aa004c593ec54ba",
+								"text": "حَلْقي يْعَوِّرْني",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b5d7a290ba27ebe0",
+							"text": "I have a cough. The word even sounds a bit like a cough.",
+							"lang": "en"
+						},
+						{
+							"clip": "f447e8c6673409fc",
+							"text": "عِنْدي كَحَّة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عندي كحة",
+						"arabicTashkeel": "عِنْدي كَحَّة",
+						"transliteration": "3indi ka77a",
+						"english": "I have a cough"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عندي كحة",
+							"arabicTashkeel": "عِنْدي كَحَّة",
+							"transliteration": "3indi ka77a",
+							"english": "I have a cough"
+						},
+						"accept": [
+							"عندي كحة",
+							"عندي كحة",
+							"عندي كحه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f447e8c6673409fc",
+							"text": "عِنْدي كَحَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "602bde648b9a13af",
+							"text": "عِنْدي كَحَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7dfb89ac7e65cf73",
+							"text": "It means: I have a cough.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8f2d412d6f7fccf7",
+								"text": "عِنْدي",
+								"lang": "ar"
+							},
+							{
+								"clip": "4bf5d58d21e6b799",
+								"text": "كَحَّة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "bd15aeeeb768ce42",
+								"text": "I have, and then a K, a short A, and a strong breathy H.",
+								"lang": "en"
+							},
+							{
+								"clip": "602bde648b9a13af",
+								"text": "عِنْدي كَحَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "57c289c91ee4356a",
+							"text": "What does this mean, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "c7f1082deee6f0c3",
+							"text": "عِنْدي صْخونَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عندي صخونة",
+						"arabicTashkeel": "عِنْدي صْخونَة",
+						"transliteration": "3indi skhoona",
+						"english": "I have a fever"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "عندي صخونة",
+							"arabicTashkeel": "عِنْدي صْخونَة",
+							"transliteration": "3indi skhoona",
+							"english": "I have a fever"
+						},
+						"accept": [
+							"i have a fever",
+							"a fever",
+							"fever",
+							"i have fever",
+							"i've got a fever",
+							"temperature",
+							"i have a temperature"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c7f1082deee6f0c3",
+							"text": "عِنْدي صْخونَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8279fff6f5bda2fd",
+							"text": "عِنْدي صْخونَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a57fb6571ac05d4e",
+							"text": "It means: I have a fever.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Since when?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "6e3d710fbad52b9a",
+							"text": "Since yesterday.",
+							"lang": "en"
+						},
+						{
+							"clip": "86cc94efd50eb163",
+							"text": "مِن أَمْس",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "من أمس",
+						"arabicTashkeel": "مِن أَمْس",
+						"transliteration": "min ams",
+						"english": "since yesterday"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "من أمس",
+							"arabicTashkeel": "مِن أَمْس",
+							"transliteration": "min ams",
+							"english": "since yesterday"
+						},
+						"accept": [
+							"من أمس",
+							"من امس"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "86cc94efd50eb163",
+							"text": "مِن أَمْس",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2b8a6eef3abefed7",
+							"text": "مِن أَمْس",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f0644a70262f590f",
+							"text": "It means: since yesterday.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "6a557fd28aba0729",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "ce4f8cff98e032bb",
+								"text": "أَمْس",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "53bf5507c2527fef",
+								"text": "From, yesterday.",
+								"lang": "en"
+							},
+							{
+								"clip": "2b8a6eef3abefed7",
+								"text": "مِن أَمْس",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "97f1437d8ff28618",
+							"text": "In Arabic, you say, I have a fever from yesterday. No special tense.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عندي صخونة من أمس",
+						"arabicTashkeel": "عِنْدي صْخونَة مِن أَمْس",
+						"transliteration": "3indi skhoona min ams",
+						"english": "I've had a fever since yesterday"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عندي صخونة من أمس",
+							"arabicTashkeel": "عِنْدي صْخونَة مِن أَمْس",
+							"transliteration": "3indi skhoona min ams",
+							"english": "I've had a fever since yesterday"
+						},
+						"accept": [
+							"عندي صخونة من أمس",
+							"عندي صخونة من امس",
+							"عندي سخونة من امس",
+							"عندي حرارة من امس"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "4b0cff56c52764d3",
+							"text": "عِنْدي صْخونَة مِن أَمْس",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0c175982385489b0",
+							"text": "عِنْدي صْخونَة مِن أَمْس",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "40e75758463cdcdd",
+							"text": "It means: I've had a fever since yesterday.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8f2d412d6f7fccf7",
+								"text": "عِنْدي",
+								"lang": "ar"
+							},
+							{
+								"clip": "300a1da35aa082ff",
+								"text": "صْخونَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "6a557fd28aba0729",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "ce4f8cff98e032bb",
+								"text": "أَمْس",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "302dca204ef79fa9",
+								"text": "I have a fever, and then, from yesterday.",
+								"lang": "en"
+							},
+							{
+								"clip": "0c175982385489b0",
+								"text": "عِنْدي صْخونَة مِن أَمْس",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "184275d3092725ab",
+							"text": "Since when? You'll hear this from every doctor and every aunt.",
+							"lang": "en"
+						},
+						{
+							"clip": "d3f7e2bfb549a257",
+							"text": "مِن مِتى؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "من متى؟",
+						"arabicTashkeel": "مِن مِتى؟",
+						"transliteration": "min mita?",
+						"english": "since when?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "من متى؟",
+							"arabicTashkeel": "مِن مِتى؟",
+							"transliteration": "min mita?",
+							"english": "since when?"
+						},
+						"accept": [
+							"من متى؟",
+							"من متى"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d3f7e2bfb549a257",
+							"text": "مِن مِتى؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "dcd1c79add0bdef1",
+							"text": "مِن مِتى؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4735f755f94423f1",
+							"text": "It means: since when?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "6a557fd28aba0729",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "a774a6e9b946e6a2",
+								"text": "مِتى؟",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Medicine",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "e74220ec2413417f",
+							"text": "Medicine.",
+							"lang": "en"
+						},
+						{
+							"clip": "714800b2fab808cb",
+							"text": "دَوا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "دوا",
+						"arabicTashkeel": "دَوا",
+						"transliteration": "dawa",
+						"english": "medicine"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "دوا",
+							"arabicTashkeel": "دَوا",
+							"transliteration": "dawa",
+							"english": "medicine"
+						},
+						"accept": [
+							"دوا",
+							"دوا",
+							"دواء",
+							"دوه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "714800b2fab808cb",
+							"text": "دَوا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1c526031f01932b8",
+							"text": "دَوا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8e5d32913cce2e84",
+							"text": "It means: medicine.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4b1e4bb22de6cf98",
+							"text": "I want medicine.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أبي دوا",
+						"arabicTashkeel": "أَبي دَوا",
+						"transliteration": "abi dawa",
+						"english": "I want medicine"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أبي دوا",
+							"arabicTashkeel": "أَبي دَوا",
+							"transliteration": "abi dawa",
+							"english": "I want medicine"
+						},
+						"accept": [
+							"أبي دوا",
+							"ابي دوا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "eb49e8d59e988b92",
+							"text": "أَبي دَوا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "307ae28dfe1feca4",
+							"text": "أَبي دَوا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "93966c56b3047fd5",
+							"text": "It means: I want medicine.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c97f99f639764e19",
+								"text": "أَبي",
+								"lang": "ar"
+							},
+							{
+								"clip": "714800b2fab808cb",
+								"text": "دَوا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "9db6e8311279f6b1",
+								"text": "I want, and then, medicine.",
+								"lang": "en"
+							},
+							{
+								"clip": "307ae28dfe1feca4",
+								"text": "أَبي دَوا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "10ab713ebe8466d8",
+							"text": "From the pharmacy.",
+							"lang": "en"
+						},
+						{
+							"clip": "cd7544f66bb6a18f",
+							"text": "مِن الصَّيْدَلِيَّة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "من الصيدلية",
+						"arabicTashkeel": "مِن الصَّيْدَلِيَّة",
+						"transliteration": "min is-saydaliyya",
+						"english": "from the pharmacy"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "من الصيدلية",
+							"arabicTashkeel": "مِن الصَّيْدَلِيَّة",
+							"transliteration": "min is-saydaliyya",
+							"english": "from the pharmacy"
+						},
+						"accept": [
+							"من الصيدلية",
+							"من الصيدلية",
+							"من الصيدليه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "cd7544f66bb6a18f",
+							"text": "مِن الصَّيْدَلِيَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "dc79a2b33fe36f35",
+							"text": "مِن الصَّيْدَلِيَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "90587728a6c41dad",
+							"text": "It means: from the pharmacy.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "6a557fd28aba0729",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "917565c036ffe83b",
+								"text": "الصَّيْدَلِيَّة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "58f87ff972d77c31",
+								"text": "From, the pharmacy.",
+								"lang": "en"
+							},
+							{
+								"clip": "dc79a2b33fe36f35",
+								"text": "مِن الصَّيْدَلِيَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "45c38c3a45ef5aa3",
+							"text": "Pharmacists here do a lot more than sell pills. Many people ask them first, and only see a doctor if it gets worse.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "c0f2bbafd7bfc124",
+							"text": "And before the medicine, somebody will tell you to drink hot lemon tea. It's not a suggestion.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "See a doctor",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "5c1449e51eefa1a5",
+							"text": "A doctor. This is the old Gulf way to say it, and you can hear the English inside.",
+							"lang": "en"
+						},
+						{
+							"clip": "62609dbe7cf4f623",
+							"text": "دَخْتَر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "دختر",
+						"arabicTashkeel": "دَخْتَر",
+						"transliteration": "dakhtar",
+						"english": "a doctor"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "دختر",
+							"arabicTashkeel": "دَخْتَر",
+							"transliteration": "dakhtar",
+							"english": "a doctor"
+						},
+						"accept": [
+							"دختر",
+							"دختر",
+							"دكتور",
+							"طبيب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "62609dbe7cf4f623",
+							"text": "دَخْتَر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f8fdc0ab696c61f4",
+							"text": "دَخْتَر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "aeac0bbf88bb0e6a",
+							"text": "It means: a doctor.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "50c6f36b9a868fda",
+							"text": "I have to see a doctor.",
+							"lang": "en"
+						},
+						{
+							"clip": "a49dc070094544f2",
+							"text": "لازِم أَشوف دَخْتَر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "لازم أشوف دختر",
+						"arabicTashkeel": "لازِم أَشوف دَخْتَر",
+						"transliteration": "laazim ashoof dakhtar",
+						"english": "I have to see a doctor"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لازم أشوف دختر",
+							"arabicTashkeel": "لازِم أَشوف دَخْتَر",
+							"transliteration": "laazim ashoof dakhtar",
+							"english": "I have to see a doctor"
+						},
+						"accept": [
+							"لازم أشوف دختر",
+							"لازم اشوف دختر",
+							"لازم اشوف دكتور",
+							"لازم اشوف الدختر",
+							"لازم اشوف الدكتور"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a49dc070094544f2",
+							"text": "لازِم أَشوف دَخْتَر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "58680d7276d4e3f1",
+							"text": "لازِم أَشوف دَخْتَر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "624abc2f85741ac9",
+							"text": "It means: I have to see a doctor.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "4c2ee2445f5b800f",
+								"text": "لازِم",
+								"lang": "ar"
+							},
+							{
+								"clip": "c5f1338444fd0e6e",
+								"text": "أَشوف",
+								"lang": "ar"
+							},
+							{
+								"clip": "62609dbe7cf4f623",
+								"text": "دَخْتَر",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "9ea4fd7d0f9f4134",
+								"text": "Must, I see, a doctor.",
+								"lang": "en"
+							},
+							{
+								"clip": "58680d7276d4e3f1",
+								"text": "لازِم أَشوف دَخْتَر",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "14ab7e4153ada8ab",
+							"text": "Say it again, from memory.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "لازم أشوف دختر",
+						"arabicTashkeel": "لازِم أَشوف دَخْتَر",
+						"transliteration": "laazim ashoof dakhtar",
+						"english": "I have to see a doctor"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لازم أشوف دختر",
+							"arabicTashkeel": "لازِم أَشوف دَخْتَر",
+							"transliteration": "laazim ashoof dakhtar",
+							"english": "I have to see a doctor"
+						},
+						"accept": [
+							"لازم أشوف دختر",
+							"لازم اشوف دختر",
+							"لازم اشوف دكتور",
+							"لازم اشوف الدختر",
+							"لازم اشوف الدكتور"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "a49dc070094544f2",
+							"text": "لازِم أَشوف دَخْتَر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "58680d7276d4e3f1",
+							"text": "لازِم أَشوف دَخْتَر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "624abc2f85741ac9",
+							"text": "It means: I have to see a doctor.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "4c2ee2445f5b800f",
+								"text": "لازِم",
+								"lang": "ar"
+							},
+							{
+								"clip": "c5f1338444fd0e6e",
+								"text": "أَشوف",
+								"lang": "ar"
+							},
+							{
+								"clip": "62609dbe7cf4f623",
+								"text": "دَخْتَر",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "9ea4fd7d0f9f4134",
+								"text": "Must, I see, a doctor.",
+								"lang": "en"
+							},
+							{
+								"clip": "62609dbe7cf4f623",
+								"text": "دَخْتَر",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Sarah notices",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "7828321549526f21",
+							"text": "Sarah sits at the desk next to yours. She has stopped typing, and she's looking at you.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "a66d3be697987ecb",
+							"text": "شَكْلَك تَعْبان",
+							"lang": "ar"
+						}
+					],
+					"who": "Sarah",
+					"phrase": {
+						"arabic": "شكلك تعبان",
+						"arabicTashkeel": "شَكْلَك تَعْبان",
+						"transliteration": "shaklak ta3baan",
+						"english": "you look tired (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d71a7194e3dc1e5c",
+							"text": "Tell her you're sick.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أنا مريض",
+						"arabicTashkeel": "أَنا مَريض",
+						"transliteration": "ana mareedh",
+						"english": "I'm sick (said by a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أنا مريض",
+							"arabicTashkeel": "أَنا مَريض",
+							"transliteration": "ana mareedh",
+							"english": "I'm sick (said by a man)"
+						},
+						"accept": [
+							"أنا مريض",
+							"انا مريض"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "05e97fe09bd764a1",
+							"text": "أَنا مَريض",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "49ffc9524fcdf992",
+							"text": "أَنا مَريض",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "409bd169681236b9",
+							"text": "It means: I'm sick, said by a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "aa6543e7f738f3b0",
+								"text": "أَنا",
+								"lang": "ar"
+							},
+							{
+								"clip": "bbb4d14e88ba7978",
+								"text": "مَريض",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f8ae63d10c0f66b6",
+								"text": "I, and then, sick.",
+								"lang": "en"
+							},
+							{
+								"clip": "49ffc9524fcdf992",
+								"text": "أَنا مَريض",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "94e6bebc3aff396d",
+							"text": "شو فيك؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Sarah",
+					"phrase": {
+						"arabic": "شو فيك؟",
+						"arabicTashkeel": "شو فيك؟",
+						"transliteration": "shu feek?",
+						"english": "what's wrong? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "05033d0d256b3863",
+							"text": "Say you have a fever.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عندي صخونة",
+						"arabicTashkeel": "عِنْدي صْخونَة",
+						"transliteration": "3indi skhoona",
+						"english": "I have a fever"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عندي صخونة",
+							"arabicTashkeel": "عِنْدي صْخونَة",
+							"transliteration": "3indi skhoona",
+							"english": "I have a fever"
+						},
+						"accept": [
+							"عندي صخونة",
+							"عندي صخونة",
+							"عندي سخونة",
+							"عندي حرارة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "c7f1082deee6f0c3",
+							"text": "عِنْدي صْخونَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8279fff6f5bda2fd",
+							"text": "عِنْدي صْخونَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a57fb6571ac05d4e",
+							"text": "It means: I have a fever.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8f2d412d6f7fccf7",
+								"text": "عِنْدي",
+								"lang": "ar"
+							},
+							{
+								"clip": "300a1da35aa082ff",
+								"text": "صْخونَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c1442cd6a641f1e7",
+								"text": "I have, a fever.",
+								"lang": "en"
+							},
+							{
+								"clip": "300a1da35aa082ff",
+								"text": "صْخونَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3e53bc703566e27e",
+							"text": "مِن مِتى؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Sarah",
+					"phrase": {
+						"arabic": "من متى؟",
+						"arabicTashkeel": "مِن مِتى؟",
+						"transliteration": "min mita?",
+						"english": "since when?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "690b5636eae048fd",
+							"text": "Tell her, since yesterday.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "من أمس",
+						"arabicTashkeel": "مِن أَمْس",
+						"transliteration": "min ams",
+						"english": "since yesterday"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "من أمس",
+							"arabicTashkeel": "مِن أَمْس",
+							"transliteration": "min ams",
+							"english": "since yesterday"
+						},
+						"accept": [
+							"من أمس",
+							"من امس"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "86cc94efd50eb163",
+							"text": "مِن أَمْس",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2b8a6eef3abefed7",
+							"text": "مِن أَمْس",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f0644a70262f590f",
+							"text": "It means: since yesterday.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "6a557fd28aba0729",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "ce4f8cff98e032bb",
+								"text": "أَمْس",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "53bf5507c2527fef",
+								"text": "From, yesterday.",
+								"lang": "en"
+							},
+							{
+								"clip": "2b8a6eef3abefed7",
+								"text": "مِن أَمْس",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4ab06b20f0ca1f33",
+							"text": "في صَيدَلِيَّة تَحْت",
+							"lang": "ar"
+						}
+					],
+					"who": "Sarah",
+					"phrase": {
+						"arabic": "في صيدلية تحت",
+						"arabicTashkeel": "في صَيدَلِيَّة تَحْت",
+						"transliteration": "fee saydaliyya ta7t",
+						"english": "there's a pharmacy downstairs"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5012a6d94dc0f2be",
+							"text": "Where's the pharmacy, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "في صيدلية تحت",
+						"arabicTashkeel": "في صَيدَلِيَّة تَحْت",
+						"transliteration": "fee saydaliyya ta7t",
+						"english": "there's a pharmacy downstairs"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "في صيدلية تحت",
+							"arabicTashkeel": "في صَيدَلِيَّة تَحْت",
+							"transliteration": "fee saydaliyya ta7t",
+							"english": "there's a pharmacy downstairs"
+						},
+						"accept": [
+							"downstairs",
+							"down",
+							"below",
+							"it's downstairs",
+							"there's a pharmacy downstairs",
+							"under",
+							"down stairs"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "8e9a72cfaf04793e",
+							"text": "في صَيدَلِيَّة تَحْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7b9e1ed067800237",
+							"text": "في صَيدَلِيَّة تَحْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1596132f8d2758f4",
+							"text": "It means: there's a pharmacy downstairs.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c03c38479bda5dca",
+							"text": "You feel really bad. Say you have to see a doctor.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "لازم أشوف دختر",
+						"arabicTashkeel": "لازِم أَشوف دَخْتَر",
+						"transliteration": "laazim ashoof dakhtar",
+						"english": "I have to see a doctor"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لازم أشوف دختر",
+							"arabicTashkeel": "لازِم أَشوف دَخْتَر",
+							"transliteration": "laazim ashoof dakhtar",
+							"english": "I have to see a doctor"
+						},
+						"accept": [
+							"لازم أشوف دختر",
+							"لازم اشوف دختر",
+							"لازم اشوف دكتور",
+							"لازم اشوف الدختر",
+							"لازم اشوف الدكتور"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "a49dc070094544f2",
+							"text": "لازِم أَشوف دَخْتَر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "58680d7276d4e3f1",
+							"text": "لازِم أَشوف دَخْتَر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "624abc2f85741ac9",
+							"text": "It means: I have to see a doctor.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "4c2ee2445f5b800f",
+								"text": "لازِم",
+								"lang": "ar"
+							},
+							{
+								"clip": "c5f1338444fd0e6e",
+								"text": "أَشوف",
+								"lang": "ar"
+							},
+							{
+								"clip": "62609dbe7cf4f623",
+								"text": "دَخْتَر",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "9ea4fd7d0f9f4134",
+								"text": "Must, I see, a doctor.",
+								"lang": "en"
+							},
+							{
+								"clip": "58680d7276d4e3f1",
+								"text": "لازِم أَشوف دَخْتَر",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3727492ac4eda3f1",
+							"text": "روح الْبيت وْإِرْتاح",
+							"lang": "ar"
+						}
+					],
+					"who": "Sarah",
+					"phrase": {
+						"arabic": "روح البيت وإرتاح",
+						"arabicTashkeel": "روح الْبيت وْإِرْتاح",
+						"transliteration": "roo7 il-beet w-irtaa7",
+						"english": "go home and rest (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bbc2c2bfeb6ca052",
+							"text": "She gave you two orders. Name one of them, in English.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "روح البيت وإرتاح",
+						"arabicTashkeel": "روح الْبيت وْإِرْتاح",
+						"transliteration": "roo7 il-beet w-irtaa7",
+						"english": "go home and rest (to a man)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "روح البيت وإرتاح",
+							"arabicTashkeel": "روح الْبيت وْإِرْتاح",
+							"transliteration": "roo7 il-beet w-irtaa7",
+							"english": "go home and rest (to a man)"
+						},
+						"accept": [
+							"go home",
+							"rest",
+							"home",
+							"go home and rest",
+							"relax"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "202d199501e06279",
+							"text": "روح الْبيت وْإِرْتاح",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "233433bcdad0c834",
+							"text": "روح الْبيت وْإِرْتاح",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ba0b45d25af61fbd",
+							"text": "It means: go home and rest, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "54f386d37025ab46",
+							"text": "سَلامْتَك",
+							"lang": "ar"
+						}
+					],
+					"who": "Sarah",
+					"phrase": {
+						"arabic": "سلامتك",
+						"arabicTashkeel": "سَلامْتَك",
+						"transliteration": "salaamtak",
+						"english": "get well soon (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9a1310943bf08f01",
+							"text": "She wished you good health. Answer her.",
+							"lang": "en"
+						},
+						{
+							"clip": "67a0072fc7493414",
+							"text": "الله يْسَلّْمِك",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الله يسلمك",
+						"arabicTashkeel": "الله يْسَلّْمِك",
+						"transliteration": "allah ysallmich",
+						"english": "God keep you safe (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الله يسلمك",
+							"arabicTashkeel": "الله يْسَلّْمِك",
+							"transliteration": "allah ysallmich",
+							"english": "God keep you safe (to a woman)"
+						},
+						"accept": [
+							"الله يسلمك",
+							"الله يسلمك",
+							"الله يسلمج",
+							"الله يسلمچ"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "67a0072fc7493414",
+							"text": "الله يْسَلّْمِك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7dba3cab551d366c",
+							"text": "الله يْسَلّْمِك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "583ae1206e087bfd",
+							"text": "It means: God keep you safe, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "88c271952750e189",
+								"text": "الله",
+								"lang": "ar"
+							},
+							{
+								"clip": "125158e560a4db52",
+								"text": "يْسَلّْمِك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8164f1cc08a906fa",
+								"text": "God, keep you safe. It ends in our C H.",
+								"lang": "en"
+							},
+							{
+								"clip": "7dba3cab551d366c",
+								"text": "الله يْسَلّْمِك",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The next morning",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "b9bc0a0e4dfc0146",
+							"text": "You came back to work too early, and Sarah isn't happy about it. Tell her how you really feel.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "835262945ce0e0a3",
+							"text": "You have two goals. Say what hurts, and since when. Then ask about a doctor, a pharmacy, or medicine. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You feel ill at work in Dubai. Your colleague Sarah notices and helps you get to a doctor.",
+				"studentRole": "a sick employee",
+				"otherRole": "Sarah, a caring colleague",
+				"partner": "Sarah",
+				"partnerGender": "f",
+				"goalEnglish": "Explain how you feel and decide what to do.",
+				"missions": [
+					{
+						"text": "Say what hurts",
+						"phrase": {
+							"arabic": "حلقي يعورني",
+							"arabicTashkeel": "حَلْقي يْعَوِّرْني",
+							"transliteration": "7algi y3awwirni",
+							"english": "my throat hurts"
+						},
+						"hint": {
+							"clip": "cb3d79fe38f57fd1",
+							"text": "حَلْقي يْعَوِّرْني",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say how long you've been ill",
+						"phrase": {
+							"arabic": "عندي صخونة من أمس",
+							"arabicTashkeel": "عِنْدي صْخونَة مِن أَمْس",
+							"transliteration": "3indi skhoona min ams",
+							"english": "I've had a fever since yesterday"
+						},
+						"hint": {
+							"clip": "4b0cff56c52764d3",
+							"text": "عِنْدي صْخونَة مِن أَمْس",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask about medicine or a doctor",
+						"phrase": {
+							"arabic": "أبي دوا",
+							"arabicTashkeel": "أَبي دَوا",
+							"transliteration": "abi dawa",
+							"english": "I want medicine"
+						},
+						"hint": {
+							"clip": "eb49e8d59e988b92",
+							"text": "أَبي دَوا",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

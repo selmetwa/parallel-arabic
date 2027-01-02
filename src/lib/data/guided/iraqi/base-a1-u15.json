@@ -1,0 +1,2113 @@
+{
+	"topicId": "base-a1-u15",
+	"dialect": "iraqi",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Bread, water, coffee",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "5d513af03261f68b",
+							"text": "You're staying with a family in Baghdad, and your host father believes that nobody has ever eaten enough. Today you'll learn to ask for more, and, much harder, to say no.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "4ea4b994bdd7de2a",
+							"text": "Water.",
+							"lang": "en"
+						},
+						{
+							"clip": "11b976d5fe8c11da",
+							"text": "ماي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ماي",
+						"arabicTashkeel": "ماي",
+						"transliteration": "maay",
+						"english": "water"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ماي",
+							"arabicTashkeel": "ماي",
+							"transliteration": "maay",
+							"english": "water"
+						},
+						"accept": [
+							"ماي",
+							"ماي",
+							"مي",
+							"ماء"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "11b976d5fe8c11da",
+							"text": "ماي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8c6a8d0f52e289cc",
+							"text": "ماي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "de057ea418900f19",
+							"text": "It means: water.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "6bc850e160d48e3f",
+								"text": "One long vowel, and it ends in a Y.",
+								"lang": "en"
+							},
+							{
+								"clip": "8c6a8d0f52e289cc",
+								"text": "ماي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9c1ce14ec5f602d8",
+							"text": "Bread.",
+							"lang": "en"
+						},
+						{
+							"clip": "b05c703ba61ff19c",
+							"text": "خُبُز",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خبز",
+						"arabicTashkeel": "خُبُز",
+						"transliteration": "khubuz",
+						"english": "bread"
+					},
+					"note": {
+						"letter": "خ",
+						"text": "A raspy kh, like the end of \"loch\""
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خبز",
+							"arabicTashkeel": "خُبُز",
+							"transliteration": "khubuz",
+							"english": "bread"
+						},
+						"accept": [
+							"خبز"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b05c703ba61ff19c",
+							"text": "خُبُز",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ac65d509e60f4355",
+							"text": "خُبُز",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3c43738f6646ef03",
+							"text": "It means: bread.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fe15c9f36f2fb1db",
+							"text": "Tea, the fuel of Iraq. It starts with a C H, as in chai.",
+							"lang": "en"
+						},
+						{
+							"clip": "214795a2d4fe59d8",
+							"text": "شاي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شاي",
+						"arabicTashkeel": "شاي",
+						"transliteration": "chaay",
+						"english": "tea"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شاي",
+							"arabicTashkeel": "شاي",
+							"transliteration": "chaay",
+							"english": "tea"
+						},
+						"accept": [
+							"شاي",
+							"شاي",
+							"جاي",
+							"چاي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "214795a2d4fe59d8",
+							"text": "شاي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1c92ed38bc678d0c",
+							"text": "شاي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "27c3e3ba52e48276",
+							"text": "It means: tea.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "47d2876e8a249e0d",
+							"text": "Coffee.",
+							"lang": "en"
+						},
+						{
+							"clip": "e0ba4965ab14294c",
+							"text": "قَهْوَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قهوة",
+						"arabicTashkeel": "قَهْوَة",
+						"transliteration": "gahwa",
+						"english": "coffee"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قهوة",
+							"arabicTashkeel": "قَهْوَة",
+							"transliteration": "gahwa",
+							"english": "coffee"
+						},
+						"accept": [
+							"قهوة",
+							"قهوة",
+							"قهوه",
+							"گهوة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e0ba4965ab14294c",
+							"text": "قَهْوَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "526db9db5a89e007",
+							"text": "قَهْوَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0480bf231e251fe9",
+							"text": "It means: coffee.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "3956843e4b940574",
+								"text": "A hard G first, with an H in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "526db9db5a89e007",
+								"text": "قَهْوَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2eafa84a8893d4a0",
+							"text": "And juice.",
+							"lang": "en"
+						},
+						{
+							"clip": "2f3e3bc0378b8a3d",
+							"text": "عَصير",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عصير",
+						"arabicTashkeel": "عَصير",
+						"transliteration": "3aseer",
+						"english": "juice"
+					},
+					"note": {
+						"letter": "ع",
+						"text": "Squeeze low in your throat, at the very start"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عصير",
+							"arabicTashkeel": "عَصير",
+							"transliteration": "3aseer",
+							"english": "juice"
+						},
+						"accept": [
+							"عصير"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2f3e3bc0378b8a3d",
+							"text": "عَصير",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ac22850ac250a30a",
+							"text": "عَصير",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c7314101264bc360",
+							"text": "It means: juice.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "702e4e69b347fbec",
+								"text": "Squeeze, and then a heavy S.",
+								"lang": "en"
+							},
+							{
+								"clip": "ac22850ac250a30a",
+								"text": "عَصير",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "95835c5d9a87c100",
+							"text": "Which one is this, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "b05c703ba61ff19c",
+							"text": "خُبُز",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خبز",
+						"arabicTashkeel": "خُبُز",
+						"transliteration": "khubuz",
+						"english": "bread"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "خبز",
+							"arabicTashkeel": "خُبُز",
+							"transliteration": "khubuz",
+							"english": "bread"
+						},
+						"accept": [
+							"bread"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b05c703ba61ff19c",
+							"text": "خُبُز",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ac65d509e60f4355",
+							"text": "خُبُز",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3c43738f6646ef03",
+							"text": "It means: bread.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "I want",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "cab0ca0d9ecd99c3",
+							"text": "I want coffee. You already have both words.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أريد قهوة",
+						"arabicTashkeel": "أَريد قَهْوَة",
+						"transliteration": "areed gahwa",
+						"english": "I want coffee"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أريد قهوة",
+							"arabicTashkeel": "أَريد قَهْوَة",
+							"transliteration": "areed gahwa",
+							"english": "I want coffee"
+						},
+						"accept": [
+							"أريد قهوة",
+							"اريد قهوة",
+							"اريد قهوه"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "98fa751ba9464f15",
+							"text": "أَريد قَهْوَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f3fdf6a0822903dc",
+							"text": "أَريد قَهْوَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "329c5e8491b1649e",
+							"text": "It means: I want coffee.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "678057612385616d",
+								"text": "أَريد",
+								"lang": "ar"
+							},
+							{
+								"clip": "e0ba4965ab14294c",
+								"text": "قَهْوَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "63bef33adfafd9a2",
+								"text": "I want.",
+								"lang": "en"
+							},
+							{
+								"clip": "678057612385616d",
+								"text": "أَريد",
+								"lang": "ar"
+							},
+							{
+								"clip": "47d2876e8a249e0d",
+								"text": "Coffee.",
+								"lang": "en"
+							},
+							{
+								"clip": "e0ba4965ab14294c",
+								"text": "قَهْوَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "73dff86da978e2e5",
+							"text": "And I want water?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أريد ماي",
+						"arabicTashkeel": "أَريد ماي",
+						"transliteration": "areed maay",
+						"english": "I want water"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أريد ماي",
+							"arabicTashkeel": "أَريد ماي",
+							"transliteration": "areed maay",
+							"english": "I want water"
+						},
+						"accept": [
+							"أريد ماي",
+							"اريد ماي",
+							"اريد مي",
+							"اريد ماء"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "142c034b451761c7",
+							"text": "أَريد ماي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "206ea740d76b39b0",
+							"text": "أَريد ماي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9bad4427edbff36c",
+							"text": "It means: I want water.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "678057612385616d",
+								"text": "أَريد",
+								"lang": "ar"
+							},
+							{
+								"clip": "11b976d5fe8c11da",
+								"text": "ماي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7987af70144b0c7b",
+								"text": "I want, and then water.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7441ecf532b802a9",
+							"text": "And our lovely Iraqi please.",
+							"lang": "en"
+						},
+						{
+							"clip": "6e4b88d8bc4a3838",
+							"text": "بَلا زَحْمَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بلا زحمة",
+						"arabicTashkeel": "بَلا زَحْمَة",
+						"transliteration": "bala za7ma",
+						"english": "please"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بلا زحمة",
+							"arabicTashkeel": "بَلا زَحْمَة",
+							"transliteration": "bala za7ma",
+							"english": "please"
+						},
+						"accept": [
+							"بلا زحمة",
+							"بلا زحمة",
+							"بلا زحمه",
+							"من فضلك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6e4b88d8bc4a3838",
+							"text": "بَلا زَحْمَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "eb00cc713efe93f3",
+							"text": "بَلا زَحْمَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b758c0996a6f3193",
+							"text": "It means: please.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3095abed4635de7f",
+								"text": "بَلا",
+								"lang": "ar"
+							},
+							{
+								"clip": "37a9a6d69f12fcbe",
+								"text": "زَحْمَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "990ead204636d1e6",
+								"text": "Without, and then trouble.",
+								"lang": "en"
+							},
+							{
+								"clip": "eb00cc713efe93f3",
+								"text": "بَلا زَحْمَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7553fdccebc3e7c3",
+							"text": "It's breakfast time, and this is Abu Khalid, your host father. His name means Khalid's dad. Parents are often called after their oldest son. Ask him for coffee, please.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "185cd0a40ea813fc",
+							"text": "قَهْوَة لَو شاي؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Khalid",
+					"phrase": {
+						"arabic": "قهوة لو شاي؟",
+						"arabicTashkeel": "قَهْوَة لَو شاي؟",
+						"transliteration": "gahwa loo chaay?",
+						"english": "coffee or tea?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قهوة بلا زحمة",
+							"arabicTashkeel": "قَهْوَة بَلا زَحْمَة",
+							"transliteration": "gahwa, bala za7ma",
+							"english": "coffee, please"
+						},
+						"accept": [
+							"قهوة بلا زحمة",
+							"قهوة بلا زحمه",
+							"قهوه بلا زحمة",
+							"قهوه بلا زحمه",
+							"قهوة من فضلك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "2ad6e507746ab259",
+							"text": "قَهْوَة بَلا زَحْمَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "85be2550567dc567",
+							"text": "قَهْوَة بَلا زَحْمَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6cc46fe133d978a8",
+							"text": "It means: coffee, please.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e0ba4965ab14294c",
+								"text": "قَهْوَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "3095abed4635de7f",
+								"text": "بَلا",
+								"lang": "ar"
+							},
+							{
+								"clip": "37a9a6d69f12fcbe",
+								"text": "زَحْمَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "33bcfcd04631e15f",
+								"text": "Coffee, and then please.",
+								"lang": "en"
+							},
+							{
+								"clip": "85be2550567dc567",
+								"text": "قَهْوَة بَلا زَحْمَة",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Hungry and thirsty",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "02671af766d0c03c",
+							"text": "I'm hungry. A man says",
+							"lang": "en"
+						},
+						{
+							"clip": "4acf413a35e98228",
+							"text": "آني جوعان",
+							"lang": "ar"
+						},
+						{
+							"clip": "dc6773fd6233ba85",
+							"text": "And a woman says",
+							"lang": "en"
+						},
+						{
+							"clip": "d22c503b304402bb",
+							"text": "آني جوعانَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "آني جوعانة",
+						"arabicTashkeel": "آني جوعانَة",
+						"transliteration": "aani joo3aana",
+						"english": "I'm hungry (said by a woman)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7d69543b9abe8feb",
+							"text": "Say the one that fits you.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "آني جوعان",
+						"arabicTashkeel": "آني جوعان",
+						"transliteration": "aani joo3aan",
+						"english": "I'm hungry (said by a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "آني جوعان",
+							"arabicTashkeel": "آني جوعان",
+							"transliteration": "aani joo3aan",
+							"english": "I'm hungry (said by a man)"
+						},
+						"accept": [
+							"آني جوعان",
+							"اني جوعان",
+							"انا جوعان",
+							"اني جوعانة",
+							"انا جوعانة",
+							"آني جوعانة",
+							"جوعان",
+							"جوعانة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4acf413a35e98228",
+							"text": "آني جوعان",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "566d4f4555952c0d",
+							"text": "آني جوعان",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e8609c2d453417a6",
+							"text": "It means: I'm hungry, said by a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d35d0658b975b0d4",
+								"text": "آني",
+								"lang": "ar"
+							},
+							{
+								"clip": "9ff4ce474e309303",
+								"text": "جوعان",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c9b74c93a7f5d37e",
+								"text": "There's a throat letter in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "566d4f4555952c0d",
+								"text": "آني جوعان",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "46a5e11a663da462",
+							"text": "I'm thirsty. It works the same way, with an extra A at the end if you're a woman.",
+							"lang": "en"
+						},
+						{
+							"clip": "643ef4fa4a4d093d",
+							"text": "آني عَطْشان",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "آني عطشان",
+						"arabicTashkeel": "آني عَطْشان",
+						"transliteration": "aani 3atshaan",
+						"english": "I'm thirsty (said by a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "آني عطشان",
+							"arabicTashkeel": "آني عَطْشان",
+							"transliteration": "aani 3atshaan",
+							"english": "I'm thirsty (said by a man)"
+						},
+						"accept": [
+							"آني عطشان",
+							"اني عطشان",
+							"انا عطشان",
+							"اني عطشانة",
+							"انا عطشانة",
+							"آني عطشانة",
+							"عطشان",
+							"عطشانة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "643ef4fa4a4d093d",
+							"text": "آني عَطْشان",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2fa7b41f4f77521c",
+							"text": "آني عَطْشان",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "05b93b807db1ce26",
+							"text": "It means: I'm thirsty, said by a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d35d0658b975b0d4",
+								"text": "آني",
+								"lang": "ar"
+							},
+							{
+								"clip": "debe2c048d1fc89a",
+								"text": "عَطْشان",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ea463cdb5e286a05",
+								"text": "The throat letter comes first.",
+								"lang": "en"
+							},
+							{
+								"clip": "2fa7b41f4f77521c",
+								"text": "آني عَطْشان",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "57c289c91ee4356a",
+							"text": "What does this mean, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "4acf413a35e98228",
+							"text": "آني جوعان",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "آني جوعان",
+						"arabicTashkeel": "آني جوعان",
+						"transliteration": "aani joo3aan",
+						"english": "I'm hungry (said by a man)"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "آني جوعان",
+							"arabicTashkeel": "آني جوعان",
+							"transliteration": "aani joo3aan",
+							"english": "I'm hungry (said by a man)"
+						},
+						"accept": [
+							"hungry",
+							"i'm hungry",
+							"i am hungry"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4acf413a35e98228",
+							"text": "آني جوعان",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "566d4f4555952c0d",
+							"text": "آني جوعان",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e8609c2d453417a6",
+							"text": "It means: I'm hungry, said by a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2c2e08076fd79170",
+							"text": "Abu Khalid can hear your stomach from the kitchen.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "6f1d55954f83b239",
+							"text": "جوعان؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Khalid",
+					"phrase": {
+						"arabic": "جوعان؟",
+						"arabicTashkeel": "جوعان؟",
+						"transliteration": "joo3aan?",
+						"english": "are you hungry? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "آني جوعان",
+							"arabicTashkeel": "آني جوعان",
+							"transliteration": "aani joo3aan",
+							"english": "I'm hungry (said by a man)"
+						},
+						"accept": [
+							"آني جوعان",
+							"اني جوعان",
+							"انا جوعان",
+							"اني جوعانة",
+							"انا جوعانة",
+							"آني جوعانة",
+							"جوعان",
+							"جوعانة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "4acf413a35e98228",
+							"text": "آني جوعان",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "566d4f4555952c0d",
+							"text": "آني جوعان",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e8609c2d453417a6",
+							"text": "It means: I'm hungry, said by a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d35d0658b975b0d4",
+								"text": "آني",
+								"lang": "ar"
+							},
+							{
+								"clip": "9ff4ce474e309303",
+								"text": "جوعان",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "0114ed070c5f246a",
+								"text": "I, and then hungry.",
+								"lang": "en"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Delicious!",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "2309162b70854377",
+							"text": "Food.",
+							"lang": "en"
+						},
+						{
+							"clip": "b3ed05f26a59d712",
+							"text": "أَكِل",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أكل",
+						"arabicTashkeel": "أَكِل",
+						"transliteration": "akil",
+						"english": "food"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أكل",
+							"arabicTashkeel": "أَكِل",
+							"transliteration": "akil",
+							"english": "food"
+						},
+						"accept": [
+							"أكل",
+							"اكل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b3ed05f26a59d712",
+							"text": "أَكِل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "63ac2d41f8f04cad",
+							"text": "أَكِل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8770f4108138a4a9",
+							"text": "It means: food.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6bd5b7e411aabccd",
+							"text": "Delicious. It's the same word as good, or kind.",
+							"lang": "en"
+						},
+						{
+							"clip": "9d871e5f3e48c4cd",
+							"text": "طَيِّب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "طيب",
+						"arabicTashkeel": "طَيِّب",
+						"transliteration": "tayyib",
+						"english": "delicious"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "طيب",
+							"arabicTashkeel": "طَيِّب",
+							"transliteration": "tayyib",
+							"english": "delicious"
+						},
+						"accept": [
+							"طيب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9d871e5f3e48c4cd",
+							"text": "طَيِّب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "49cd64821389877c",
+							"text": "طَيِّب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "25e886a99027ad43",
+							"text": "It means: delicious.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "dab37bcfdda0866d",
+								"text": "Start with a heavy T, and lean on the Y.",
+								"lang": "en"
+							},
+							{
+								"clip": "49cd64821389877c",
+								"text": "طَيِّب",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8085644239436390",
+							"text": "The food is really delicious.",
+							"lang": "en"
+						},
+						{
+							"clip": "464a2bb9ea3324a4",
+							"text": "الأَكِل كُلِّش طَيِّب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الأكل كلش طيب",
+						"arabicTashkeel": "الأَكِل كُلِّش طَيِّب",
+						"transliteration": "il-akil kullish tayyib",
+						"english": "the food is really delicious"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الأكل كلش طيب",
+							"arabicTashkeel": "الأَكِل كُلِّش طَيِّب",
+							"transliteration": "il-akil kullish tayyib",
+							"english": "the food is really delicious"
+						},
+						"accept": [
+							"الأكل كلش طيب",
+							"الاكل كلش طيب",
+							"الأكل كلش طيب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "464a2bb9ea3324a4",
+							"text": "الأَكِل كُلِّش طَيِّب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0953573097b81451",
+							"text": "الأَكِل كُلِّش طَيِّب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9a3f8468193c944e",
+							"text": "It means: the food is really delicious.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0493194956328f05",
+								"text": "الأَكِل",
+								"lang": "ar"
+							},
+							{
+								"clip": "52ff768c0c11e6f4",
+								"text": "كُلِّش",
+								"lang": "ar"
+							},
+							{
+								"clip": "9d871e5f3e48c4cd",
+								"text": "طَيِّب",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "001940d364243a4c",
+								"text": "The food, very, delicious.",
+								"lang": "en"
+							},
+							{
+								"clip": "0953573097b81451",
+								"text": "الأَكِل كُلِّش طَيِّب",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6e9d7ee554c99f80",
+							"text": "When people see you eating, they'll wish you health.",
+							"lang": "en"
+						},
+						{
+							"clip": "88e3b66512c921da",
+							"text": "بِالْعافْيَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بالعافية",
+						"arabicTashkeel": "بِالْعافْيَة",
+						"transliteration": "bil-3aafya",
+						"english": "enjoy! (with health)"
+					},
+					"note": {
+						"letter": "ع",
+						"text": "Squeeze low in your throat, in the middle"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بالعافية",
+							"arabicTashkeel": "بِالْعافْيَة",
+							"transliteration": "bil-3aafya",
+							"english": "enjoy! (with health)"
+						},
+						"accept": [
+							"بالعافية",
+							"بالعافية",
+							"بالعافيه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "88e3b66512c921da",
+							"text": "بِالْعافْيَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "239c8ee5fe82351c",
+							"text": "بِالْعافْيَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e17a7fbb7c0adfd5",
+							"text": "It means: enjoy!, with health.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "9b3e4be44d9fac24",
+								"text": "With, and then health.",
+								"lang": "en"
+							},
+							{
+								"clip": "239c8ee5fe82351c",
+								"text": "بِالْعافْيَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "40ee40576625d851",
+							"text": "And you answer, God give you health too.",
+							"lang": "en"
+						},
+						{
+							"clip": "396d0bd1e17e2683",
+							"text": "الله يْعافيك",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الله يعافيك",
+						"arabicTashkeel": "الله يْعافيك",
+						"transliteration": "allah y3aafeek",
+						"english": "God give you health (the reply, to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الله يعافيك",
+							"arabicTashkeel": "الله يْعافيك",
+							"transliteration": "allah y3aafeek",
+							"english": "God give you health (the reply, to a man)"
+						},
+						"accept": [
+							"الله يعافيك",
+							"الله يعافيك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "396d0bd1e17e2683",
+							"text": "الله يْعافيك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "929ac0f2a1466437",
+							"text": "الله يْعافيك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4ba10c3704790253",
+							"text": "It means: God give you health, the reply, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "71d0c8cbf212860d",
+								"text": "الله",
+								"lang": "ar"
+							},
+							{
+								"clip": "a19c5e95ad6a67ed",
+								"text": "يْعافيك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1a4597890dd1ff6f",
+								"text": "God, and then, gives you health.",
+								"lang": "en"
+							},
+							{
+								"clip": "929ac0f2a1466437",
+								"text": "الله يْعافيك",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Saying no",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "462e8c9798972fb9",
+							"text": "I don't want. Just put one little word in front.",
+							"lang": "en"
+						},
+						{
+							"clip": "5cea1d45e39fbd58",
+							"text": "ما أَريد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما أريد",
+						"arabicTashkeel": "ما أَريد",
+						"transliteration": "ma areed",
+						"english": "I don't want"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما أريد",
+							"arabicTashkeel": "ما أَريد",
+							"transliteration": "ma areed",
+							"english": "I don't want"
+						},
+						"accept": [
+							"ما أريد",
+							"ما اريد",
+							"ماريد",
+							"مااريد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5cea1d45e39fbd58",
+							"text": "ما أَريد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0049f4a3b20465de",
+							"text": "ما أَريد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3d3ddae775a108e1",
+							"text": "It means: I don't want.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b0136045b49f3571",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "678057612385616d",
+								"text": "أَريد",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ae70b547b4b570a7",
+							"text": "More, or still.",
+							"lang": "en"
+						},
+						{
+							"clip": "ae6f7803f9d5af5f",
+							"text": "بَعَد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بعد",
+						"arabicTashkeel": "بَعَد",
+						"transliteration": "ba3ad",
+						"english": "more, still"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بعد",
+							"arabicTashkeel": "بَعَد",
+							"transliteration": "ba3ad",
+							"english": "more, still"
+						},
+						"accept": [
+							"بعد",
+							"بعد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ae6f7803f9d5af5f",
+							"text": "بَعَد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "71358a0b374499da",
+							"text": "بَعَد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e3d99866b1554072",
+							"text": "It means: more, still.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1b702e88bfa71183",
+							"text": "Now the full escape plan. No thank you, I don't want any more.",
+							"lang": "en"
+						},
+						{
+							"clip": "cae5d29c0d3fb976",
+							"text": "لا شُكْراً ما أَريد بَعَد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "لا شكرا ما أريد بعد",
+						"arabicTashkeel": "لا شُكْراً ما أَريد بَعَد",
+						"transliteration": "la shukran, ma areed ba3ad",
+						"english": "no thank you, I don't want any more"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لا شكرا ما أريد بعد",
+							"arabicTashkeel": "لا شُكْراً ما أَريد بَعَد",
+							"transliteration": "la shukran, ma areed ba3ad",
+							"english": "no thank you, I don't want any more"
+						},
+						"accept": [
+							"لا شكرا ما أريد بعد",
+							"لا شكرا ما اريد بعد",
+							"لا شكرا",
+							"لا شكرا ما اريد",
+							"لا شكرا ماريد بعد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b583caf790a74559",
+							"text": "لا شُكْراً ما أَريد بَعَد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cae5d29c0d3fb976",
+							"text": "لا شُكْراً ما أَريد بَعَد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3d02f1793a5cf72f",
+							"text": "It means: no thank you, I don't want any more.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "505b3c787391e516",
+								"text": "لا",
+								"lang": "ar"
+							},
+							{
+								"clip": "c4c276095bb1d8b3",
+								"text": "شُكْراً",
+								"lang": "ar"
+							},
+							{
+								"clip": "b0136045b49f3571",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "678057612385616d",
+								"text": "أَريد",
+								"lang": "ar"
+							},
+							{
+								"clip": "ae6f7803f9d5af5f",
+								"text": "بَعَد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "aa0616a51f27dd6a",
+								"text": "No, thank you, I don't want, more.",
+								"lang": "en"
+							},
+							{
+								"clip": "cae5d29c0d3fb976",
+								"text": "لا شُكْراً ما أَريد بَعَد",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5da03aeb4b02ef3f",
+							"text": "A warning. The first no doesn't count. Your host will offer again, because it's good manners, and you may have to refuse two or three times.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "46a6bed7f7f2b020",
+							"text": "Here it comes.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "b63033ed77f018bd",
+							"text": "تْريد بَعَد؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Khalid",
+					"phrase": {
+						"arabic": "تريد بعد؟",
+						"arabicTashkeel": "تْريد بَعَد؟",
+						"transliteration": "treed ba3ad?",
+						"english": "do you want more? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لا شكرا ما أريد بعد",
+							"arabicTashkeel": "لا شُكْراً ما أَريد بَعَد",
+							"transliteration": "la shukran, ma areed ba3ad",
+							"english": "no thank you, I don't want any more"
+						},
+						"accept": [
+							"لا شكرا ما أريد بعد",
+							"لا شكرا ما اريد بعد",
+							"لا شكرا",
+							"لا شكرا ما اريد",
+							"لا شكرا ماريد بعد"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b583caf790a74559",
+							"text": "لا شُكْراً ما أَريد بَعَد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cae5d29c0d3fb976",
+							"text": "لا شُكْراً ما أَريد بَعَد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3d02f1793a5cf72f",
+							"text": "It means: no thank you, I don't want any more.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "505b3c787391e516",
+								"text": "لا",
+								"lang": "ar"
+							},
+							{
+								"clip": "c4c276095bb1d8b3",
+								"text": "شُكْراً",
+								"lang": "ar"
+							},
+							{
+								"clip": "b0136045b49f3571",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "678057612385616d",
+								"text": "أَريد",
+								"lang": "ar"
+							},
+							{
+								"clip": "ae6f7803f9d5af5f",
+								"text": "بَعَد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "abfa91b66d551b44",
+								"text": "You can keep it short. No, thank you.",
+								"lang": "en"
+							},
+							{
+								"clip": "cae5d29c0d3fb976",
+								"text": "لا شُكْراً ما أَريد بَعَد",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Lunch at Abu Khalid's",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "8b51f60f7299903b",
+							"text": "It's lunchtime. He asks what you want to drink. Say you want water.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "f5dfcf593b24f24b",
+							"text": "شْتْريد تِشْرَب؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Khalid",
+					"phrase": {
+						"arabic": "شتريد تشرب؟",
+						"arabicTashkeel": "شْتْريد تِشْرَب؟",
+						"transliteration": "shitreed tishrab?",
+						"english": "what do you want to drink? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أريد ماي",
+							"arabicTashkeel": "أَريد ماي",
+							"transliteration": "areed maay",
+							"english": "I want water"
+						},
+						"accept": [
+							"أريد ماي",
+							"اريد ماي",
+							"اريد مي",
+							"اريد ماء"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "142c034b451761c7",
+							"text": "أَريد ماي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "206ea740d76b39b0",
+							"text": "أَريد ماي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9bad4427edbff36c",
+							"text": "It means: I want water.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "678057612385616d",
+								"text": "أَريد",
+								"lang": "ar"
+							},
+							{
+								"clip": "11b976d5fe8c11da",
+								"text": "ماي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7987af70144b0c7b",
+								"text": "I want, and then water.",
+								"lang": "en"
+							},
+							{
+								"clip": "11b976d5fe8c11da",
+								"text": "ماي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2f75b8085df04a1a",
+							"text": "سَوّيت عَصير بُرْتُقال",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Khalid",
+					"phrase": {
+						"arabic": "سويت عصير برتقال",
+						"arabicTashkeel": "سَوّيت عَصير بُرْتُقال",
+						"transliteration": "sawweet 3aseer burtuqaal",
+						"english": "I made orange juice"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "33b798b63780ea6c",
+							"text": "What did he make, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "سويت عصير برتقال",
+						"arabicTashkeel": "سَوّيت عَصير بُرْتُقال",
+						"transliteration": "sawweet 3aseer burtuqaal",
+						"english": "I made orange juice"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "سويت عصير برتقال",
+							"arabicTashkeel": "سَوّيت عَصير بُرْتُقال",
+							"transliteration": "sawweet 3aseer burtuqaal",
+							"english": "I made orange juice"
+						},
+						"accept": [
+							"orange juice",
+							"juice"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "abd3b285f882a205",
+							"text": "سَوّيت عَصير بُرْتُقال",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ce2be1172a484091",
+							"text": "سَوّيت عَصير بُرْتُقال",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e89b4d4836cc9c45",
+							"text": "It means: I made orange juice.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a48bc925be6bbe2e",
+							"text": "Now he's watching your face, and waiting.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "4eabb321730c6118",
+							"text": "شْلون الأَكِل؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Khalid",
+					"phrase": {
+						"arabic": "شلون الأكل؟",
+						"arabicTashkeel": "شْلون الأَكِل؟",
+						"transliteration": "shloon il-akil?",
+						"english": "how's the food?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الأكل كلش طيب",
+							"arabicTashkeel": "الأَكِل كُلِّش طَيِّب",
+							"transliteration": "il-akil kullish tayyib",
+							"english": "the food is really delicious"
+						},
+						"accept": [
+							"الأكل كلش طيب",
+							"الاكل كلش طيب",
+							"الأكل كلش طيب"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "464a2bb9ea3324a4",
+							"text": "الأَكِل كُلِّش طَيِّب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0953573097b81451",
+							"text": "الأَكِل كُلِّش طَيِّب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9a3f8468193c944e",
+							"text": "It means: the food is really delicious.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0493194956328f05",
+								"text": "الأَكِل",
+								"lang": "ar"
+							},
+							{
+								"clip": "52ff768c0c11e6f4",
+								"text": "كُلِّش",
+								"lang": "ar"
+							},
+							{
+								"clip": "9d871e5f3e48c4cd",
+								"text": "طَيِّب",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "001940d364243a4c",
+								"text": "The food, very, delicious.",
+								"lang": "en"
+							},
+							{
+								"clip": "9d871e5f3e48c4cd",
+								"text": "طَيِّب",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e540e4cca2c05ce4",
+							"text": "بِالْعافْيَة",
+							"lang": "ar"
+						}
+					],
+					"who": "Abu Khalid",
+					"phrase": {
+						"arabic": "بالعافية",
+						"arabicTashkeel": "بِالْعافْيَة",
+						"transliteration": "bil-3aafya",
+						"english": "enjoy! (with health)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f768ccefa7510009",
+							"text": "Give him the answer.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الله يعافيك",
+						"arabicTashkeel": "الله يْعافيك",
+						"transliteration": "allah y3aafeek",
+						"english": "God give you health (the reply, to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الله يعافيك",
+							"arabicTashkeel": "الله يْعافيك",
+							"transliteration": "allah y3aafeek",
+							"english": "God give you health (the reply, to a man)"
+						},
+						"accept": [
+							"الله يعافيك",
+							"الله يعافيك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "396d0bd1e17e2683",
+							"text": "الله يْعافيك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "929ac0f2a1466437",
+							"text": "الله يْعافيك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4ba10c3704790253",
+							"text": "It means: God give you health, the reply, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "71d0c8cbf212860d",
+								"text": "الله",
+								"lang": "ar"
+							},
+							{
+								"clip": "a19c5e95ad6a67ed",
+								"text": "يْعافيك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "00d2485a08c38da5",
+								"text": "It starts with God.",
+								"lang": "en"
+							},
+							{
+								"clip": "929ac0f2a1466437",
+								"text": "الله يْعافيك",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a1a29401e48e8e0e",
+							"text": "When you finish, there's one more lovely thing to say to whoever cooked. Long live your hand.",
+							"lang": "en"
+						},
+						{
+							"clip": "f131cf18b069f391",
+							"text": "عاشَت إيدَك",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عاشت إيدك",
+						"arabicTashkeel": "عاشَت إيدَك",
+						"transliteration": "3aashat eedak",
+						"english": "bless your hands (said to the cook, a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عاشت إيدك",
+							"arabicTashkeel": "عاشَت إيدَك",
+							"transliteration": "3aashat eedak",
+							"english": "bless your hands (said to the cook, a man)"
+						},
+						"accept": [
+							"عاشت إيدك",
+							"عاشت ايدك",
+							"عاشت إيدك",
+							"عاشت ايديك",
+							"تسلم ايدك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f131cf18b069f391",
+							"text": "عاشَت إيدَك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d418033ae59de82c",
+							"text": "عاشَت إيدَك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e9578ea2c2fff98f",
+							"text": "It means: bless your hands, said to the cook, a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8024c8d00864db96",
+								"text": "عاشَت",
+								"lang": "ar"
+							},
+							{
+								"clip": "21b085efad63fbce",
+								"text": "إيدَك",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your meal with Abu Khalid",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "f7bdbe587ca64085",
+							"text": "Now it's dinner, and you're on your own. He has cooked for ten people, and there are three of you.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "503e56d614a4f889",
+							"text": "You have two goals. Ask for something to eat or drink. Then politely say no to something, and tell him the food is delicious. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're staying with a host family in Baghdad. Your host father, Abu Khalid, wants to make sure you eat and drink enough.",
+				"studentRole": "a guest",
+				"otherRole": "Abu Khalid, a very generous host father",
+				"partner": "Abu Khalid",
+				"partnerGender": "m",
+				"goalEnglish": "Say what you want and don't want to eat and drink.",
+				"missions": [
+					{
+						"text": "Ask for a drink or some food",
+						"phrase": {
+							"arabic": "أريد ماي",
+							"arabicTashkeel": "أَريد ماي",
+							"transliteration": "areed maay",
+							"english": "I want water"
+						},
+						"hint": {
+							"clip": "142c034b451761c7",
+							"text": "أَريد ماي",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Politely refuse something",
+						"phrase": {
+							"arabic": "لا شكرا ما أريد بعد",
+							"arabicTashkeel": "لا شُكْراً ما أَريد بَعَد",
+							"transliteration": "la shukran, ma areed ba3ad",
+							"english": "no thank you, I don't want any more"
+						},
+						"hint": {
+							"clip": "b583caf790a74559",
+							"text": "لا شُكْراً ما أَريد بَعَد",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say the food is delicious",
+						"phrase": {
+							"arabic": "الأكل كلش طيب",
+							"arabicTashkeel": "الأَكِل كُلِّش طَيِّب",
+							"transliteration": "il-akil kullish tayyib",
+							"english": "the food is really delicious"
+						},
+						"hint": {
+							"clip": "464a2bb9ea3324a4",
+							"text": "الأَكِل كُلِّش طَيِّب",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

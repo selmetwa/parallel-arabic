@@ -1,0 +1,116 @@
+# base-b1-u03 Travel and Camping (B1), guided.
+@partner Sultan | m
+
+@phrase camping | التَّخْييم | it-takhyeem | camping | التخييم ; تخييم
+@phrase tent | خيمَة | kheema | a tent | خيمة ; خيمه
+@phrase never-slept | عُمْري ما نِمْت في خيمَة | 3umri ma nimt fi kheema | I've never slept in a tent | عمري ما نمت في خيمة ; عمري ما نمت بخيمة
+@phrase never | عُمْري ما | 3umri ma | I've never | عمري ما
+@phrase fire | ضَوّ | dhaww | a fire | ضو ; ظو ; نار
+@phrase make-fire | بِنْسَوّي ضَوّ | binsawwi dhaww | we'll make a fire | بنسوي ضو ; بنسوي نار ; بنشب ضو
+@phrase where-will | وين بِنْروح؟ | ween binroo7? | where will we go? | وين بنروح
+@phrase nature | الطَّبيعَة | it-tabee3a | nature | الطبيعة ; الطبيعه ; طبيعة
+@phrase forest | وادي | waadi | a valley | وادي
+@phrase love-nature | أَحِبّ الطَّبيعَة وْالْجِبال | a7ibb it-tabee3a w-il-yibaal | I love nature and the mountains | احب الطبيعة والجبال ; احب الطبيعه والجبال
+@phrase amazing | تْهَبِّل | t-habbil | it's amazing, it drives you crazy | تهبل
+@phrase nature-amazing | الطَّبيعَة هْناك تْهَبِّل | it-tabee3a hnaak t-habbil | nature there is amazing | الطبيعة هناك تهبل
+@phrase book | أَبي أَحْجِز | abi a7jiz | I want to book | ابي احجز
+@phrase book-place | أَبي أَحْجِز مَكان | abi a7jiz makaan | I want to book a place | ابي احجز مكان
+@phrase what-need | شو لازِم أَجيب وِيّاي؟ | shu laazim ayeeb wiyyaay? | what should I bring with me? | شو لازم اجيب وياي ; شو لازم اييب وياي ; شو لازم اجيب معاي
+@phrase packed | جَهَّزْت الشَّنْطَة | jahhazt ish-shanta | I packed the bag | جهزت الشنطة ; جهزت الشنطه
+@phrase idea-q | شو رايَك بِالتَّخْييم؟ | shu raayak bit-takhyeem? | how about camping? (to a man) | شو رايك بالتخييم
+@phrase have-tent | لا تْحاتي عِنْدي خيمَة كْبيرَة | la t7aati, 3indi kheema chbeera | don't worry, I have a big tent (to a man) | لا تحاتي عندي خيمة كبيرة
+@phrase shouf | في وادي في حَتّا جَنْب السَّدّ | fee waadi fi 7atta yamb is-sadd | there's a valley in Hatta, next to the dam | في وادي في حتا جنب السد
+@phrase bring-jacket | جيب جاكيت وْبَطّانِيَّة بِالليل بَرْد | yeeb jaakeet w-battaaniyya, bil-leel bard | bring a jacket and a blanket, it's cold at night (to a man) | جيب جاكيت وبطانية بالليل برد
+@phrase must-book | بَسّ لازِم نِحْجِز الْيوم | bas laazim ni7jiz il-yoom | but we have to book today | بس لازم نحجز اليوم
+@phrase no-bears | لا تْخاف ما في عَقارِب | la tkhaaf, ma fee 3agaarib | don't be afraid, there are no scorpions (to a man) | لا تخاف ما في عقارب
+
+@section Under the stars
+T: Your friend Sultan wants to take you to the mountains for the weekend, and there's no hotel. Camping. {camping}
+NOTE: خ | A raspy sound, like clearing your throat gently
+YOU: camping
+HELP: A raspy sound, then a long E. {camping:slow}
+T: A tent. You can hear it's from the same family. {tent}
+YOU: tent
+T: Now a very useful pattern. For, I've never, you say, my life, not. {never}
+YOU: never
+T: I've never slept in a tent. {never-slept}
+YOU: never-slept
+HELP: My life, I didn't sleep, in a tent. {never-slept:slow}
+T: Now you, from memory. I've never slept in a tent.
+YOU: never-slept recall
+HELP: I've never. {never} And then, I slept in a tent. {never-slept:slow}
+
+@section Up in the mountains
+T: Nature. {nature}
+YOU: nature
+HELP: A heavy T, and a squeeze near the end. {nature:slow}
+T: A valley. In this region, it's usually a dry river bed between mountains, until it rains. {forest}
+YOU: forest
+T: I love nature and the mountains. {love-nature}
+YOU: love-nature
+HELP: I love, nature, and the mountains. {love-nature:slow}
+T: Here's a word young people use all day long. It's amazing. Literally, it drives you crazy. {amazing}
+YOU: amazing
+T: How would you say, nature there is amazing?
+YOU: nature-amazing recall
+HELP: Nature, there, drives you crazy. {nature-amazing:slow}
+
+@section Where will we go?
+T: Where will we go? {where-will}
+YOU: where-will
+T: A fire. In the Gulf, it's the same word as light. {fire}
+YOU: fire
+T: We'll make a fire.
+YOU: make-fire recall
+HELP: We will make, and then, a fire. {make-fire:slow}
+T: The Hajar mountains run through the Emirates and Oman, with old forts, green pools, and cool nights. In winter, when the weather is perfect, half of Dubai seems to be up there.
+
+@section Getting ready
+T: What should I bring with me? {what-need}
+YOU: what-need
+HELP: What, must, I bring, with me. {what-need:slow}
+T: I packed the bag. {packed}
+YOU: packed
+HELP: I prepared, and then, the bag. {packed:slow}
+T: I want to book. {book}
+NOTE: ح | A strong, breathy h, just before a J
+YOU: book
+T: Now add, a place. {book-place}
+YOU: book-place
+HELP: I want, I book, a place. {book-place:slow}
+
+@section Sultan has an idea
+T: Sultan is wearing hiking boots, in a cafe. You can guess what's coming.
+M: {idea-q}
+T: Be honest. You've never slept in a tent.
+YOU: never-slept recall
+HELP: My life, I didn't sleep, in a tent. {tent}
+M: {have-tent}
+T: What does he have, in English?
+ENG: have-tent | a tent ; a big tent ; big tent ; tent ; he has a big tent
+T: Ask him where you'll go.
+YOU: where-will recall
+HELP: Where, and then, we will go. {where-will:slow}
+M: {shouf}
+T: Tell him you love nature and the mountains.
+YOU: love-nature recall
+HELP: I love, nature, and the mountains. {nature}
+T: Then ask what you should bring.
+YOU: what-need recall
+HELP: What, must, I bring, with me. {what-need:slow}
+M: {bring-jacket}
+T: Name one thing he told you to bring, in English.
+ENG: bring-jacket | a jacket ; jacket ; a blanket ; blanket ; jacket and blanket ; a jacket and a blanket
+M: {must-book}
+T: Say you want to book a place.
+YOU: book-place recall
+HELP: I want, I book, a place. {book}
+M: {no-bears}
+T: He says not to be afraid, because there are no scorpions. You hadn't thought about scorpions until now.
+
+@section The night before
+T: It's the evening before the trip. Call Sultan, and go through everything one last time.
+T: You have two goals. Ask where you'll go, and what you need. Then tell him what you've packed, or what you want to book. Say "help" if you need it.
+@mission where-will | Ask where you'll go
+@mission what-need | Ask what to bring
+@mission packed | Say what you've prepared

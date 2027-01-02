@@ -1,0 +1,1919 @@
+{
+	"topicId": "base-a1-u11",
+	"dialect": "khaleeji",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Yes, no, maybe",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c7e3f72c9af7b037",
+							"text": "A good conversation isn't just questions. It's all the little words in between: sure, maybe, never mind, well done. Today you'll collect a dozen of them.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "5f0ca1c565e170bd",
+							"text": "Yes.",
+							"lang": "en"
+						},
+						{
+							"clip": "359f3aa619b2e95a",
+							"text": "إي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إي",
+						"arabicTashkeel": "إي",
+						"transliteration": "ee",
+						"english": "yes"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إي",
+							"arabicTashkeel": "إي",
+							"transliteration": "ee",
+							"english": "yes"
+						},
+						"accept": [
+							"إي",
+							"اي",
+							"ايه",
+							"نعم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "359f3aa619b2e95a",
+							"text": "إي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7a243721c6457aaf",
+							"text": "إي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c0ebee5521742427",
+							"text": "It means: yes.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "98d349ed784d58a5",
+								"text": "One long vowel, as in see.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d49bea376530ac69",
+							"text": "No. One open vowel, short and clear.",
+							"lang": "en"
+						},
+						{
+							"clip": "a3b075e48b5f20d3",
+							"text": "لا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "لا",
+						"arabicTashkeel": "لا",
+						"transliteration": "la",
+						"english": "no"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لا",
+							"arabicTashkeel": "لا",
+							"transliteration": "la",
+							"english": "no"
+						},
+						"accept": [
+							"لا",
+							"لا",
+							"لأ"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a3b075e48b5f20d3",
+							"text": "لا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "63b30cd65e3de430",
+							"text": "لا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "aaae14bb30d086b5",
+							"text": "It means: no.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e518656c37942c24",
+							"text": "Maybe.",
+							"lang": "en"
+						},
+						{
+							"clip": "ac41d25574dd55bf",
+							"text": "يِمْكِن",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "يمكن",
+						"arabicTashkeel": "يِمْكِن",
+						"transliteration": "yimkin",
+						"english": "maybe"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يمكن",
+							"arabicTashkeel": "يِمْكِن",
+							"transliteration": "yimkin",
+							"english": "maybe"
+						},
+						"accept": [
+							"يمكن",
+							"يمكن",
+							"ممكن"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ac41d25574dd55bf",
+							"text": "يِمْكِن",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "877e2eb742d98b50",
+							"text": "يِمْكِن",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7e16d1ab48312375",
+							"text": "It means: maybe.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a974ce94a6c17911",
+							"text": "And sure, or of course.",
+							"lang": "en"
+						},
+						{
+							"clip": "ce81091a48dbd7b6",
+							"text": "أَكيد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أكيد",
+						"arabicTashkeel": "أَكيد",
+						"transliteration": "akeed",
+						"english": "sure, of course"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أكيد",
+							"arabicTashkeel": "أَكيد",
+							"transliteration": "akeed",
+							"english": "sure, of course"
+						},
+						"accept": [
+							"أكيد",
+							"اكيد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ce81091a48dbd7b6",
+							"text": "أَكيد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cc8cd3c52f46b6c5",
+							"text": "أَكيد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4495d3b149247faf",
+							"text": "It means: sure, of course.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "e8d656b46088b5a7",
+								"text": "The second half is long.",
+								"lang": "en"
+							},
+							{
+								"clip": "cc8cd3c52f46b6c5",
+								"text": "أَكيد",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "836412a39a4a4d74",
+							"text": "Latifa is your flatmate, and she's having a party. Say, sure!",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "49309c817a4d3be2",
+							"text": "جاي الْحَفْلَة؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Latifa",
+					"phrase": {
+						"arabic": "جاي الحفلة؟",
+						"arabicTashkeel": "جاي الْحَفْلَة؟",
+						"transliteration": "yaay il-7afla?",
+						"english": "are you coming to the party? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أكيد",
+							"arabicTashkeel": "أَكيد",
+							"transliteration": "akeed",
+							"english": "sure, of course"
+						},
+						"accept": [
+							"أكيد",
+							"اكيد"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "ce81091a48dbd7b6",
+							"text": "أَكيد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cc8cd3c52f46b6c5",
+							"text": "أَكيد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4495d3b149247faf",
+							"text": "It means: sure, of course.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "55eb14afcc031f74",
+								"text": "It starts with an A, and the second half is long.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e4be3294c5c2e6cf",
+							"text": "She asks about Karim. You're not certain. Say maybe.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "4ad5e94d17d8ef62",
+							"text": "كَريم جاي؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Latifa",
+					"phrase": {
+						"arabic": "كريم جاي؟",
+						"arabicTashkeel": "كَريم جاي؟",
+						"transliteration": "kareem yaay?",
+						"english": "is Karim coming?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يمكن",
+							"arabicTashkeel": "يِمْكِن",
+							"transliteration": "yimkin",
+							"english": "maybe"
+						},
+						"accept": [
+							"يمكن",
+							"يمكن",
+							"ممكن"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "ac41d25574dd55bf",
+							"text": "يِمْكِن",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "877e2eb742d98b50",
+							"text": "يِمْكِن",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7e16d1ab48312375",
+							"text": "It means: maybe.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "cb38171847b07ef9",
+								"text": "It starts with a Y.",
+								"lang": "en"
+							},
+							{
+								"clip": "877e2eb742d98b50",
+								"text": "يِمْكِن",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Thank you",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "37706a2fc5b1d4f4",
+							"text": "Thank you.",
+							"lang": "en"
+						},
+						{
+							"clip": "7aeb653116f82da2",
+							"text": "شُكْراً",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شكرا",
+						"arabicTashkeel": "شُكْراً",
+						"transliteration": "shukran",
+						"english": "thank you"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شكرا",
+							"arabicTashkeel": "شُكْراً",
+							"transliteration": "shukran",
+							"english": "thank you"
+						},
+						"accept": [
+							"شكرا",
+							"شكرا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7aeb653116f82da2",
+							"text": "شُكْراً",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c2f0fad136ef1334",
+							"text": "شُكْراً",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e593696511b74bc4",
+							"text": "It means: thank you.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "42ce502e11afd8a1",
+							"text": "And you're welcome.",
+							"lang": "en"
+						},
+						{
+							"clip": "d4c7cfc9c2c23de6",
+							"text": "عَفْواً",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عفوا",
+						"arabicTashkeel": "عَفْواً",
+						"transliteration": "3afwan",
+						"english": "you're welcome"
+					},
+					"note": {
+						"letter": "ع",
+						"text": "Squeeze low in your throat, at the very start"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عفوا",
+							"arabicTashkeel": "عَفْواً",
+							"transliteration": "3afwan",
+							"english": "you're welcome"
+						},
+						"accept": [
+							"عفوا",
+							"عفوا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d4c7cfc9c2c23de6",
+							"text": "عَفْواً",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "17bda9d8f1f367fd",
+							"text": "عَفْواً",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a4ee9bb064af7a87",
+							"text": "It means: you're welcome.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "97539312fafc7464",
+								"text": "Start in the throat, then say the F.",
+								"lang": "en"
+							},
+							{
+								"clip": "17bda9d8f1f367fd",
+								"text": "عَفْواً",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0741e9f890bb7223",
+							"text": "That one also means excuse me, if you didn't hear someone.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "5df12aeb4b68765c",
+							"text": "Latifa is making tea. Say yes, thank you.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "28f5bacaa46b95a5",
+							"text": "تَبي شاي؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Latifa",
+					"phrase": {
+						"arabic": "تبي شاي؟",
+						"arabicTashkeel": "تَبي شاي؟",
+						"transliteration": "tabi chaay?",
+						"english": "do you want tea? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إي شكرا",
+							"arabicTashkeel": "إي شُكْراً",
+							"transliteration": "ee, shukran",
+							"english": "yes, thank you"
+						},
+						"accept": [
+							"إي شكرا",
+							"اي شكرا",
+							"ايه شكرا",
+							"نعم شكرا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "a536f3a5c4e66efc",
+							"text": "إي شُكْراً",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "57d2489aaecca661",
+							"text": "إي شُكْراً",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3c54524f83e33e1e",
+							"text": "It means: yes, thank you.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "359f3aa619b2e95a",
+								"text": "إي",
+								"lang": "ar"
+							},
+							{
+								"clip": "7aeb653116f82da2",
+								"text": "شُكْراً",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1dac426c18a468bd",
+								"text": "Yes, and then thank you.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "67617a9fc8f0eab1",
+							"text": "Then you hand her the sugar.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "8391bee43cb5a4f0",
+							"text": "مَشْكور وايِد",
+							"lang": "ar"
+						}
+					],
+					"who": "Latifa",
+					"phrase": {
+						"arabic": "مشكور وايد",
+						"arabicTashkeel": "مَشْكور وايِد",
+						"transliteration": "mashkoor waayid",
+						"english": "thank you very much (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عفوا",
+							"arabicTashkeel": "عَفْواً",
+							"transliteration": "3afwan",
+							"english": "you're welcome"
+						},
+						"accept": [
+							"عفوا",
+							"عفوا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "d4c7cfc9c2c23de6",
+							"text": "عَفْواً",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "17bda9d8f1f367fd",
+							"text": "عَفْواً",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a4ee9bb064af7a87",
+							"text": "It means: you're welcome.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "1fe459f2e4138407",
+								"text": "You're welcome. It starts with the throat squeeze.",
+								"lang": "en"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "God willing",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "25d723d871fbf8cf",
+							"text": "Now the most famous word in the Middle East. God willing.",
+							"lang": "en"
+						},
+						{
+							"clip": "6ae900040953a3be",
+							"text": "إِن شاء الله",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إن شاء الله",
+						"arabicTashkeel": "إِن شاء الله",
+						"transliteration": "in shaa2 allah",
+						"english": "God willing"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إن شاء الله",
+							"arabicTashkeel": "إِن شاء الله",
+							"transliteration": "in shaa2 allah",
+							"english": "God willing"
+						},
+						"accept": [
+							"إن شاء الله",
+							"ان شاء الله",
+							"انشاء الله",
+							"انشالله"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6ae900040953a3be",
+							"text": "إِن شاء الله",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cf5e7a5edba06428",
+							"text": "إِن شاء الله",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f03390684aa8794f",
+							"text": "It means: God willing.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "cdd95360c83590ab",
+								"text": "إِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "df034738ecacdf01",
+								"text": "شاء",
+								"lang": "ar"
+							},
+							{
+								"clip": "88c271952750e189",
+								"text": "الله",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "3199feca8645839f",
+								"text": "Three words, run together into one.",
+								"lang": "en"
+							},
+							{
+								"clip": "cf5e7a5edba06428",
+								"text": "إِن شاء الله",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "32a907647e4186e2",
+							"text": "People of every religion say it about the future: see you tomorrow, God willing. It can be a warm yes, or a very gentle no.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "ed48a1f217f7c4c2",
+							"text": "And for the past and the present, there's, thank God.",
+							"lang": "en"
+						},
+						{
+							"clip": "a838213830efd297",
+							"text": "الْحَمْدُ لله",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الحمد لله",
+						"arabicTashkeel": "الْحَمْدُ لله",
+						"transliteration": "il-7amdu lillaah",
+						"english": "thank God"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الحمد لله",
+							"arabicTashkeel": "الْحَمْدُ لله",
+							"transliteration": "il-7amdu lillaah",
+							"english": "thank God"
+						},
+						"accept": [
+							"الحمد لله",
+							"الحمد لله"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a838213830efd297",
+							"text": "الْحَمْدُ لله",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6816105d8ffeb2c8",
+							"text": "الْحَمْدُ لله",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3a380510a2566689",
+							"text": "It means: thank God.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "193cf088e95f5973",
+								"text": "الْحَمْدُ",
+								"lang": "ar"
+							},
+							{
+								"clip": "303eda50b4974697",
+								"text": "لله",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a4a93ffcf59ef705",
+							"text": "Latifa has a big day tomorrow.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "7ce4b696f938533e",
+							"text": "عِنْدي إِمْتِحان باكِر",
+							"lang": "ar"
+						}
+					],
+					"who": "Latifa",
+					"phrase": {
+						"arabic": "عندي إمتحان باكر",
+						"arabicTashkeel": "عِنْدي إِمْتِحان باكِر",
+						"transliteration": "3indi imti7aan baachir",
+						"english": "I have an exam tomorrow"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9aff6dcc1c3f6eaa",
+							"text": "What does she have tomorrow, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عندي إمتحان باكر",
+						"arabicTashkeel": "عِنْدي إِمْتِحان باكِر",
+						"transliteration": "3indi imti7aan baachir",
+						"english": "I have an exam tomorrow"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "عندي إمتحان باكر",
+							"arabicTashkeel": "عِنْدي إِمْتِحان باكِر",
+							"transliteration": "3indi imti7aan baachir",
+							"english": "I have an exam tomorrow"
+						},
+						"accept": [
+							"exam",
+							"an exam",
+							"a test",
+							"test",
+							"she has an exam"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e791212a9cd256a0",
+							"text": "عِنْدي إِمْتِحان باكِر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "aadc9d36055b45a5",
+							"text": "عِنْدي إِمْتِحان باكِر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f03f1207f51c7261",
+							"text": "It means: I have an exam tomorrow.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e8fe4000b78bc1bf",
+							"text": "She's hoping it goes well. What do you say?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "إن شاء الله",
+						"arabicTashkeel": "إِن شاء الله",
+						"transliteration": "in shaa2 allah",
+						"english": "God willing"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إن شاء الله",
+							"arabicTashkeel": "إِن شاء الله",
+							"transliteration": "in shaa2 allah",
+							"english": "God willing"
+						},
+						"accept": [
+							"إن شاء الله",
+							"ان شاء الله",
+							"انشاء الله",
+							"انشالله"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "6ae900040953a3be",
+							"text": "إِن شاء الله",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cf5e7a5edba06428",
+							"text": "إِن شاء الله",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f03390684aa8794f",
+							"text": "It means: God willing.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "cdd95360c83590ab",
+								"text": "إِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "df034738ecacdf01",
+								"text": "شاء",
+								"lang": "ar"
+							},
+							{
+								"clip": "88c271952750e189",
+								"text": "الله",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "02ede80938e90a1e",
+								"text": "God willing.",
+								"lang": "en"
+							},
+							{
+								"clip": "cf5e7a5edba06428",
+								"text": "إِن شاء الله",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Never mind",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "8a0103cdedf57657",
+							"text": "Never mind, or, it's OK. This one is pure Gulf.",
+							"lang": "en"
+						},
+						{
+							"clip": "e33ad5e2e23826b6",
+							"text": "ما عَلَيه",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما عليه",
+						"arabicTashkeel": "ما عَلَيه",
+						"transliteration": "ma 3alee",
+						"english": "never mind, it's OK"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a58d6b5de071d442",
+							"text": "You can use it to comfort someone, to forgive them, or to say it doesn't matter.",
+							"lang": "en"
+						},
+						{
+							"clip": "deff5cdbc572a2b3",
+							"text": "ما عَلَيه",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما عليه",
+						"arabicTashkeel": "ما عَلَيه",
+						"transliteration": "ma 3alee",
+						"english": "never mind, it's OK"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما عليه",
+							"arabicTashkeel": "ما عَلَيه",
+							"transliteration": "ma 3alee",
+							"english": "never mind, it's OK"
+						},
+						"accept": [
+							"ما عليه",
+							"ما عليه",
+							"معليه",
+							"ما عليه شي",
+							"معليش"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e33ad5e2e23826b6",
+							"text": "ما عَلَيه",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "deff5cdbc572a2b3",
+							"text": "ما عَلَيه",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1c023bb776cef1ae",
+							"text": "It means: never mind, it's OK.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a08d8c13e8d6d0b6",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "9f9c01f74d6c190c",
+								"text": "عَلَيه",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "946ad17c8caf06b7",
+								"text": "The throat squeeze is in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "deff5cdbc572a2b3",
+								"text": "ما عَلَيه",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ce0abf44fa7c24c9",
+							"text": "No problem.",
+							"lang": "en"
+						},
+						{
+							"clip": "37da0680887d2dc9",
+							"text": "ما في مُشْكِلَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما في مشكلة",
+						"arabicTashkeel": "ما في مُشْكِلَة",
+						"transliteration": "ma fee mushkila",
+						"english": "no problem"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما في مشكلة",
+							"arabicTashkeel": "ما في مُشْكِلَة",
+							"transliteration": "ma fee mushkila",
+							"english": "no problem"
+						},
+						"accept": [
+							"ما في مشكلة",
+							"ما في مشكلة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "37da0680887d2dc9",
+							"text": "ما في مُشْكِلَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3df0e8f59a0ce4db",
+							"text": "ما في مُشْكِلَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "323a27ad0fabfef7",
+							"text": "It means: no problem.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a08d8c13e8d6d0b6",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "c5e89daf7f86b8e6",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "44623d4a930b6dbd",
+								"text": "مُشْكِلَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a40e33bd915dd5e3",
+								"text": "There isn't, a problem.",
+								"lang": "en"
+							},
+							{
+								"clip": "3df0e8f59a0ce4db",
+								"text": "ما في مُشْكِلَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "80922969e4489223",
+							"text": "There's a crash in the kitchen, and Latifa comes out looking guilty.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "9c871f4131e1aa4e",
+							"text": "كِسَرْت كوبَك آسْفَة",
+							"lang": "ar"
+						}
+					],
+					"who": "Latifa",
+					"phrase": {
+						"arabic": "كسرت كوبك آسفة",
+						"arabicTashkeel": "كِسَرْت كوبَك آسْفَة",
+						"transliteration": "kisart koobak, aasfa",
+						"english": "I broke your cup, sorry"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "49c0e5f00cfec7e5",
+							"text": "She broke your cup. Tell her, never mind, no problem.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ما عليه ما في مشكلة",
+						"arabicTashkeel": "ما عَلَيه ما في مُشْكِلَة",
+						"transliteration": "ma 3alee, ma fee mushkila",
+						"english": "never mind, no problem"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما عليه ما في مشكلة",
+							"arabicTashkeel": "ما عَلَيه ما في مُشْكِلَة",
+							"transliteration": "ma 3alee, ma fee mushkila",
+							"english": "never mind, no problem"
+						},
+						"accept": [
+							"ما عليه ما في مشكلة",
+							"ما عليه ما في مشكلة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b5200cabe69b8446",
+							"text": "ما عَلَيه ما في مُشْكِلَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6c3f6b0936b06e8a",
+							"text": "ما عَلَيه ما في مُشْكِلَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8b6a70dfc86c72ef",
+							"text": "It means: never mind, no problem.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a08d8c13e8d6d0b6",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "9f9c01f74d6c190c",
+								"text": "عَلَيه",
+								"lang": "ar"
+							},
+							{
+								"clip": "a08d8c13e8d6d0b6",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "c5e89daf7f86b8e6",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "44623d4a930b6dbd",
+								"text": "مُشْكِلَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "75b2b58eec372bae",
+								"text": "Never mind.",
+								"lang": "en"
+							},
+							{
+								"clip": "e33ad5e2e23826b6",
+								"text": "ما عَلَيه",
+								"lang": "ar"
+							},
+							{
+								"clip": "ce0abf44fa7c24c9",
+								"text": "No problem.",
+								"lang": "en"
+							},
+							{
+								"clip": "37da0680887d2dc9",
+								"text": "ما في مُشْكِلَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ce83a3666dc67893",
+							"text": "But it was your favorite cup. If only! I wish!",
+							"lang": "en"
+						},
+						{
+							"clip": "5e2c9ff04eb3056e",
+							"text": "يا ريت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "يا ريت",
+						"arabicTashkeel": "يا ريت",
+						"transliteration": "yaa reet",
+						"english": "I wish"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يا ريت",
+							"arabicTashkeel": "يا ريت",
+							"transliteration": "yaa reet",
+							"english": "I wish"
+						},
+						"accept": [
+							"يا ريت",
+							"يا ريت",
+							"ياريت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5e2c9ff04eb3056e",
+							"text": "يا ريت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b482c75bea2b4deb",
+							"text": "يا ريت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1b963cde3dd9e30b",
+							"text": "It means: I wish.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "03f20bad5ce7b0d5",
+								"text": "يا",
+								"lang": "ar"
+							},
+							{
+								"clip": "84f1ca2b297da55a",
+								"text": "ريت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b9765f77a34e9c19",
+								"text": "The second word rhymes with late.",
+								"lang": "en"
+							},
+							{
+								"clip": "b482c75bea2b4deb",
+								"text": "يا ريت",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Well done!",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "bcf1ded6e27e6ab2",
+							"text": "Well done. This one is pure Gulf. It tells someone they're worthy of it.",
+							"lang": "en"
+						},
+						{
+							"clip": "7d8fc3c44f0659a8",
+							"text": "كَفو",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كفو",
+						"arabicTashkeel": "كَفو",
+						"transliteration": "kafu",
+						"english": "well done"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كفو",
+							"arabicTashkeel": "كَفو",
+							"transliteration": "kafu",
+							"english": "well done"
+						},
+						"accept": [
+							"كفو",
+							"كفو",
+							"كفوا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7d8fc3c44f0659a8",
+							"text": "كَفو",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d4f186cf894984de",
+							"text": "كَفو",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9dd25a7cddcc87bd",
+							"text": "It means: well done.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "61e381140fa66c13",
+								"text": "Two short beats, and it ends like the word who.",
+								"lang": "en"
+							},
+							{
+								"clip": "d4f186cf894984de",
+								"text": "كَفو",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4d1ad4963a7eae15",
+							"text": "Very nice.",
+							"lang": "en"
+						},
+						{
+							"clip": "785a3b73cbc7584d",
+							"text": "حِلو وايِد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "حلو وايد",
+						"arabicTashkeel": "حِلو وايِد",
+						"transliteration": "7ilu waayid",
+						"english": "very nice"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "حلو وايد",
+							"arabicTashkeel": "حِلو وايِد",
+							"transliteration": "7ilu waayid",
+							"english": "very nice"
+						},
+						"accept": [
+							"حلو وايد",
+							"حلو وايد",
+							"وايد حلو"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "785a3b73cbc7584d",
+							"text": "حِلو وايِد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "846aae5aa7bd5131",
+							"text": "حِلو وايِد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8ecc70ea83bf1906",
+							"text": "It means: very nice.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1984e336ce7bdb25",
+								"text": "حِلو",
+								"lang": "ar"
+							},
+							{
+								"clip": "96023c6dd2aa87a3",
+								"text": "وايِد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a68924cb410d071b",
+								"text": "Nice comes first, and then very.",
+								"lang": "en"
+							},
+							{
+								"clip": "846aae5aa7bd5131",
+								"text": "حِلو وايِد",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "387b4fcad06f7982",
+							"text": "Done, finished, that's enough!",
+							"lang": "en"
+						},
+						{
+							"clip": "c1b28914f2ab11c4",
+							"text": "خَلاص",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خلاص",
+						"arabicTashkeel": "خَلاص",
+						"transliteration": "khalaas",
+						"english": "done, that's it"
+					},
+					"note": {
+						"letter": "خ",
+						"text": "A raspy kh, like the end of \"loch\""
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خلاص",
+							"arabicTashkeel": "خَلاص",
+							"transliteration": "khalaas",
+							"english": "done, that's it"
+						},
+						"accept": [
+							"خلاص",
+							"خلاص",
+							"خلص"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c1b28914f2ab11c4",
+							"text": "خَلاص",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d8923cae9ba8e0a3",
+							"text": "خَلاص",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e8aea7896ca2a4e8",
+							"text": "It means: done, that's it.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "bef70c6440123c3e",
+								"text": "Start with the raspy sound.",
+								"lang": "en"
+							},
+							{
+								"clip": "d8923cae9ba8e0a3",
+								"text": "خَلاص",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6e4a83f50bc5f0b0",
+							"text": "It works for everything: the meal is over, the argument is over, please stop filling my plate.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "57c289c91ee4356a",
+							"text": "What does this mean, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "c1b28914f2ab11c4",
+							"text": "خَلاص",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خلاص",
+						"arabicTashkeel": "خَلاص",
+						"transliteration": "khalaas",
+						"english": "done, that's it"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "خلاص",
+							"arabicTashkeel": "خَلاص",
+							"transliteration": "khalaas",
+							"english": "done, that's it"
+						},
+						"accept": [
+							"done",
+							"finished",
+							"enough",
+							"that's it",
+							"stop",
+							"it's over",
+							"it's done"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c1b28914f2ab11c4",
+							"text": "خَلاص",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d8923cae9ba8e0a3",
+							"text": "خَلاص",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e8aea7896ca2a4e8",
+							"text": "It means: done, that's it.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Saturday morning with Latifa",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "2893d92c5bc7fd59",
+							"text": "It's Saturday, and Latifa has news. Listen, and react.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "3ed1ad857cc7dbf6",
+							"text": "نَجَحْت بِالإِمْتِحان",
+							"lang": "ar"
+						}
+					],
+					"who": "Latifa",
+					"phrase": {
+						"arabic": "نجحت بالإمتحان",
+						"arabicTashkeel": "نَجَحْت بِالإِمْتِحان",
+						"transliteration": "naja7t bil-imti7aan",
+						"english": "I passed the exam"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "aa8c7fa1e1d565fd",
+							"text": "She passed her exam! Congratulate her.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كفو",
+						"arabicTashkeel": "كَفو",
+						"transliteration": "kafu",
+						"english": "well done"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كفو",
+							"arabicTashkeel": "كَفو",
+							"transliteration": "kafu",
+							"english": "well done"
+						},
+						"accept": [
+							"كفو",
+							"كفو",
+							"كفوا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "7d8fc3c44f0659a8",
+							"text": "كَفو",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d4f186cf894984de",
+							"text": "كَفو",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9dd25a7cddcc87bd",
+							"text": "It means: well done.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "f00cb29fa0b412cc",
+								"text": "Well done. It starts with a K.",
+								"lang": "en"
+							},
+							{
+								"clip": "7d8fc3c44f0659a8",
+								"text": "كَفو",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0b8e3fc94515ba35",
+							"text": "نَظَّفْت الْمَطْبَخ",
+							"lang": "ar"
+						}
+					],
+					"who": "Latifa",
+					"phrase": {
+						"arabic": "نظفت المطبخ",
+						"arabicTashkeel": "نَظَّفْت الْمَطْبَخ",
+						"transliteration": "nadhdhaft il-matbakh",
+						"english": "I cleaned the kitchen"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b7092c677c1d9082",
+							"text": "And she cleaned the kitchen. It looks very nice. Tell her.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "حلو وايد",
+						"arabicTashkeel": "حِلو وايِد",
+						"transliteration": "7ilu waayid",
+						"english": "very nice"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "حلو وايد",
+							"arabicTashkeel": "حِلو وايِد",
+							"transliteration": "7ilu waayid",
+							"english": "very nice"
+						},
+						"accept": [
+							"حلو وايد",
+							"حلو وايد",
+							"وايد حلو"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "785a3b73cbc7584d",
+							"text": "حِلو وايِد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "846aae5aa7bd5131",
+							"text": "حِلو وايِد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8ecc70ea83bf1906",
+							"text": "It means: very nice.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1984e336ce7bdb25",
+								"text": "حِلو",
+								"lang": "ar"
+							},
+							{
+								"clip": "96023c6dd2aa87a3",
+								"text": "وايِد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "2dee5ddd29155f80",
+								"text": "Nice, and then very.",
+								"lang": "en"
+							},
+							{
+								"clip": "96023c6dd2aa87a3",
+								"text": "وايِد",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9a6f1d68e33faed6",
+							"text": "One more. She wants to drive to the mountains in Oman next week. You'd love to, so say, God willing.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "99061592d505e761",
+							"text": "تَبي تْسافِر وِيّانا لِعُمان؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Latifa",
+					"phrase": {
+						"arabic": "تبي تسافر ويانا لعمان؟",
+						"arabicTashkeel": "تَبي تْسافِر وِيّانا لِعُمان؟",
+						"transliteration": "tabi tsaafir wiyyaana li-3umaan?",
+						"english": "do you want to travel to Oman with us? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إن شاء الله",
+							"arabicTashkeel": "إِن شاء الله",
+							"transliteration": "in shaa2 allah",
+							"english": "God willing"
+						},
+						"accept": [
+							"إن شاء الله",
+							"ان شاء الله",
+							"انشاء الله",
+							"انشالله"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "6ae900040953a3be",
+							"text": "إِن شاء الله",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cf5e7a5edba06428",
+							"text": "إِن شاء الله",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f03390684aa8794f",
+							"text": "It means: God willing.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "cdd95360c83590ab",
+								"text": "إِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "df034738ecacdf01",
+								"text": "شاء",
+								"lang": "ar"
+							},
+							{
+								"clip": "88c271952750e189",
+								"text": "الله",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "02ede80938e90a1e",
+								"text": "God willing.",
+								"lang": "en"
+							},
+							{
+								"clip": "cf5e7a5edba06428",
+								"text": "إِن شاء الله",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your morning with Latifa",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "20fc916ced617050",
+							"text": "Now it's a new morning in your flat in Dubai, and Latifa is in the mood to talk.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "5c2d4a3184cb4e82",
+							"text": "You have two goals. Answer her questions with yes, no, maybe, or sure. And react to her news with well done, never mind, or God willing. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "It's Saturday morning in your shared flat in Dubai. Your flatmate Latifa has lots of news and questions.",
+				"studentRole": "a flatmate",
+				"otherRole": "Latifa, a lively flatmate",
+				"partner": "Latifa",
+				"partnerGender": "f",
+				"goalEnglish": "React naturally to what your flatmate says.",
+				"missions": [
+					{
+						"text": "Answer with yes, no, maybe or sure",
+						"phrase": {
+							"arabic": "أكيد",
+							"arabicTashkeel": "أَكيد",
+							"transliteration": "akeed",
+							"english": "sure, of course"
+						},
+						"hint": {
+							"clip": "ce81091a48dbd7b6",
+							"text": "أَكيد",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "React to news with \"well done\", \"never mind\" or \"God willing\"",
+						"phrase": {
+							"arabic": "كفو",
+							"arabicTashkeel": "كَفو",
+							"transliteration": "kafu",
+							"english": "well done"
+						},
+						"hint": {
+							"clip": "7d8fc3c44f0659a8",
+							"text": "كَفو",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

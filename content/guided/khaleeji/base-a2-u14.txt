@@ -1,0 +1,125 @@
+# base-a2-u14 Vegetables, Fruits, and Dishes (A2), guided.
+@partner Abu Nasser | m
+
+@phrase vegetables | خُضْرَة | khudhra | vegetables | خضرة ; خضره ; خضروات
+@phrase fruit | فَواكِه | fawaakih | fruit | فواكه
+@phrase tomatoes | طَماط | tamaat | tomatoes | طماط ; طماطم
+@phrase cucumber | خْيار | khyaar | cucumbers | خيار
+@phrase potatoes | بَطاط | bataat | potatoes | بطاط ; بطاطس
+@phrase apples | تُفّاح | tuffaa7 | apples | تفاح
+@phrase oranges | بُرْتُقال | burtugaal | oranges | برتقال ; برتكال
+@phrase grapes | عِنَب | 3inab | grapes | عنب
+@phrase kilo-tomatoes | كيلو طَماط | keelo tamaat | a kilo of tomatoes | كيلو طماط ; كيلو طماطم
+@phrase two-kilo | كيلوين | keeloween | two kilos | كيلوين ; اثنين كيلو ; ثنين كيلو
+@phrase want-kilo | أَبي كيلو طَماط | abi keelo tamaat | I want a kilo of tomatoes | ابي كيلو طماط ; ابي كيلو طماطم
+@phrase want-grapes | أَبي عِنَب وْتُفّاح | abi 3inab w-tuffaa7 | I want grapes and apples | ابي عنب وتفاح
+@phrase have-apples-q | عِنْدَك تُفّاح؟ | 3indak tuffaa7? | do you have apples? (to a man) | عندك تفاح
+@phrase fresh | طازَة | taaza | fresh | طازة ; طازه ; تازة ; طازج
+@phrase i-make | أَسَوّي | asawwi | I make, I'm making | اسوي ; قاعد اسوي
+@phrase fattoush | مَكْبوس | machboos | machboos, spiced rice with meat or fish | مكبوس ; مجبوس ; مچبوس
+@phrase mutabbal | ثَريد | thareed | thareed, stew over thin bread | ثريد
+@phrase make-fattoush | أَسَوّي مَكْبوس | asawwi machboos | I'm making machboos | اسوي مكبوس ; اسوي مجبوس ; بسوي مكبوس ; بسوي مجبوس
+@phrase guests | عِنْدي ضْيوف | 3indi dhyoof | I have guests | عندي ضيوف ; عندي خطار
+@phrase no-potato | ما أَبي بَطاط | ma abi bataat | I don't want potatoes | ما ابي بطاط ; ما ابي بطاطس
+@phrase veg-fruit-q | خُضْرَة وَلّا فَواكِه الْيوم؟ | khudhra walla fawaakih il-yoom? | vegetables or fruit today?
+@phrase cook-what-q | شو تَطْبَخ الْيوم؟ | shu tatbakh il-yoom? | what are you cooking today? (to a man) | شو تطبخ اليوم
+@phrase potato-q | وْبَطاط؟ | w-bataat? | and potatoes? | وبطاط
+@phrase from-zahle | تُفّاح وْعِنَب مِن لُبْنان | tuffaa7 w-3inab min lubnaan | apples and grapes from Lebanon | تفاح وعنب من لبنان
+@phrase best-food | أَحْسَن أَكْل | a7san akl | the best food
+@phrase taste | ذوق | dhoog | taste it (to a man) | ذوق
+
+@section Vegetables
+T: You've invited friends for a Gulf dinner, and your kitchen is empty. The greengrocer is around the corner. Vegetables. {vegetables}
+NOTE: خ | A raspy sound, like clearing your throat gently
+YOU: vegetables
+HELP: It comes from the word for green. {vegetables:slow}
+T: Tomatoes. It's close to the English. {tomatoes}
+YOU: tomatoes
+T: Cucumbers. {cucumber}
+YOU: cucumber
+HELP: A raspy sound, straight into a Y. {cucumber:slow}
+T: Potatoes. {potatoes}
+YOU: potatoes
+HELP: Two beats, and the second one is long. {potatoes:slow}
+T: Which one is this, in English? {cucumber}
+ENG: cucumber | cucumber ; cucumbers ; a cucumber
+
+@section Fruit
+T: Fruit. {fruit}
+YOU: fruit
+T: Apples. {apples}
+NOTE: ح | A strong, breathy h at the end
+YOU: apples
+T: Oranges. The word comes from Portugal, because Portuguese traders brought the sweet ones. {oranges}
+YOU: oranges
+HELP: There's a hard G in the middle, and then a long A. {oranges:slow}
+T: Grapes. {grapes}
+YOU: grapes
+HELP: Begin with the squeeze. {grapes:slow}
+T: Which one is this, in English? {oranges}
+ENG: oranges | oranges ; orange ; an orange
+
+@section A kilo, please
+T: A kilo of tomatoes. {kilo-tomatoes}
+YOU: kilo-tomatoes
+T: Now ask for it. I want a kilo of tomatoes.
+YOU: want-kilo recall
+HELP: I want, a kilo, tomatoes. {want-kilo:slow}
+T: Two kilos. Remember the special ending for pairs? {two-kilo}
+YOU: two-kilo
+T: Do you have apples?
+YOU: have-apples-q recall
+HELP: You have, and then, apples. {have-apples-q:slow}
+T: Fresh. {fresh}
+YOU: fresh
+
+@section What's for dinner?
+T: I'm making. It's the same as, I make. {i-make}
+YOU: i-make
+HELP: Start with a short A, and hold the W. {i-make:slow}
+T: This is the dish people in the Gulf miss most when they're abroad. Rice, slowly cooked in the broth of the meat, with dried lime and spices. {fattoush}
+YOU: fattoush
+HELP: There's a C H in the middle. {fattoush:slow}
+T: And this one is meat and vegetable stew, poured over thin bread. In Ramadan, it's on every table. {mutabbal}
+YOU: mutabbal
+HELP: It starts with a TH, as in think. {mutabbal:slow}
+T: Tell me you're making the first one, with the spiced rice.
+YOU: make-fattoush recall
+HELP: I'm making, and then the rice dish. {make-fattoush:slow}
+T: I have guests. {guests}
+YOU: guests
+HELP: I have, and then, guests. {guests:slow}
+
+@section At the greengrocer's
+T: Abu Nasser has been here since five in the morning, stacking tomatoes like little towers.
+M: {veg-fruit-q}
+T: Say you want a kilo of tomatoes.
+YOU: want-kilo recall
+HELP: I want, a kilo, tomatoes. {tomatoes}
+M: {potato-q}
+T: No. Say you don't want potatoes.
+YOU: no-potato recall
+HELP: I don't want, and then, potatoes. {no-potato:slow}
+T: Now ask if he has apples.
+YOU: have-apples-q recall
+HELP: You have, apples. {apples}
+M: {from-zahle}
+T: What does he have besides apples, in English?
+ENG: from-zahle | grapes ; grape ; apples and grapes ; grapes from lebanon
+T: Lovely. Say you want grapes and apples. {want-grapes}
+YOU: want-grapes
+HELP: I want, grapes, and apples. {want-grapes:slow}
+M: {cook-what-q}
+T: He's asking what you're cooking. Tell him about the spiced rice.
+YOU: make-fattoush recall
+HELP: I'm making, and then the dish. {fattoush}
+M: {best-food}
+T: The best food, he says. And now he's holding out a grape.
+M: {taste}
+
+@section Shopping for dinner
+T: Your friends just called. Two more people are coming, so you need more of everything.
+T: You have two goals. Ask Abu Nasser for some vegetables or fruit. Then tell him which dish you're making. Say "help" if you need it.
+@mission want-kilo | Ask for vegetables
+@mission want-grapes | Ask for some fruit
+@mission make-fattoush | Say what you're cooking

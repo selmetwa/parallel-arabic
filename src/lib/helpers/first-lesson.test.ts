@@ -38,7 +38,7 @@ describe('firstLesson', () => {
 	});
 
 	it('falls back to the lesson path for dialects without a v2 curriculum', () => {
-		expect(firstLesson('darija', 'A2').href).toBe('/lessons/structured/darija');
+		expect(firstLesson('tunisian', 'A2').href).toBe('/lessons/structured/tunisian');
 	});
 });
 
@@ -79,8 +79,8 @@ describe('welcomeLessonHref', () => {
 	});
 
 	it('starts the query string for a dialect without v2 lessons', () => {
-		expect(welcomeLessonHref('darija', 'A1', 'subscribed')).toBe(
-			'/lessons/structured/darija?welcome=subscribed'
+		expect(welcomeLessonHref('tunisian', 'A1', 'subscribed')).toBe(
+			'/lessons/structured/tunisian?welcome=subscribed'
 		);
 	});
 });

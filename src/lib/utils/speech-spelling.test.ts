@@ -152,18 +152,123 @@ describe('spellForSpeech, Darija', () => {
 	const ma = (text: string) => spellForSpeech(text, 'darija');
 
 	it('has no "th" sounds: ث as t, ذ as d, ظ as ḍ', () => {
-		expect(ma('ثْلَاثَة')).toBe('تْلَاتَة');
-		expect(ma('ذْهَب')).toBe('دْهَب');
-		expect(ma('ظْهَر')).toBe('ضْهَر');
+		expect(ma('ثْلَاثَة')).toBe('تْلَاتَا');
+		expect(ma('ذْهَب')).toBe('دْهَبْ');
+		expect(ma('ظْهَر')).toBe('ضْهَرْ');
 	});
 
 	it('keeps ق and ج', () => {
-		expect(ma('قَهْوَة جْمَل')).toBe('قَهْوَة جْمَل');
+		expect(ma('قَهْوَة جْمَل')).toBe('قَهْوَا جْمَلْ');
+	});
+
+	it('says ة as "a", and as "t" only when a kasra links it to the next word', () => {
+		expect(ma('الدَّرَجَة السِّياحِيَّة')).toBe('الدَّرَجَا السِّياحِيَّا');
+		expect(ma('بْلاصِة النّاس')).toBe('بْلاصَتْ النّاسْ');
+		expect(ma('الْحَياة في الدُّوّار')).toBe('الْحَيا في الدُّوّارْ');
+	});
+
+	it('respells the words the voice gets wrong', () => {
+		expect(ma('قاميجَة حَمْرا')).toBe('قاميجَا حَمْرَا');
+		expect(ma('شْنو نْديرو الْيوم؟')).toBe('شْنو نْديرو لْيومْ؟');
+		expect(ma('جيت')).toBe('جِيتْ');
+	});
+
+	it('closes every word of a line that has tashkeel, and leaves plain text alone', () => {
+		expect(ma('واش هاد الْبيت؟')).toBe('واشْ هادْ الْبيتْ؟');
+		expect(ma('إِن شاء الله')).toBe('إِنْ شاء الله');
+		expect(ma('واش هاد البيت')).toBe('واش هاد البيت');
 	});
 });
 
 describe('spellForSpeech, Fusha', () => {
 	it('leaves it as written', () => {
 		expect(spellForSpeech('جِنِيه قَهْوَة ثَلَّاجَة ذَهَب', 'fusha')).toBe('جِنِيه قَهْوَة ثَلَّاجَة ذَهَب');
+	});
+
+	it('writes out the final vowel of "your" to a woman, and only there', () => {
+		expect(spellForSpeech('كَيْفَ حَالُكِ؟', 'fusha')).toBe('كَيْفَ حَالُكِي؟');
+		expect(spellForSpeech('كَيْفَ حَالُكَ؟', 'fusha')).toBe('كَيْفَ حَالُكَ؟');
+		expect(spellForSpeech('هَلْ بَيْتُكِ كَبِيرْ؟', 'fusha')).toBe('هَلْ بَيْتُكِ كَبِيرْ؟');
+	});
+
+	it('keeps a silent ة silent, and the vowels of "this" and "these"', () => {
+		expect(spellForSpeech('هَذِهِ سَيَّارَةْ', 'fusha')).toBe('هَاذِهِي سَيَّارَهْ');
+		expect(spellForSpeech('خَمْسَةُ أَقْلَامْ', 'fusha')).toBe('خَمْسَةُ أَقْلَامْ');
+		// The same word on its own, as it is when tapped.
+		expect(spellForSpeech('خَمْسَةُ', 'fusha')).toBe('خَمْسَهْ');
+		expect(spellForSpeech('مُبَاشَرَةً', 'fusha')).toBe('مُبَاشَرَةً');
+		expect(spellForSpeech('هَؤُلَاءِ طُلَّابْ', 'fusha')).toBe('هَؤُلَائِي طُلَّابْ');
+	});
+
+	it('runs "to" and "on" into a following "the"', () => {
+		expect(spellForSpeech('أَذْهَبُ إِلَى الْعَمَلْ', 'fusha')).toBe('أَذْهَبُ إِلَ الْعَمَلْ');
+		expect(spellForSpeech('أَكْتُبُ إِلَى أُمِّي', 'fusha')).toBe('أَكْتُبُ إِلَى أُمِّي');
+	});
+});
+
+describe('spellForSpeech: Iraqi', () => {
+	const iq = (text: string) => spellForSpeech(text, 'iraqi');
+
+	it('says g and ch in the words that have them, and q in the others', () => {
+		expect(iq('ما أَقْدَر')).toBe('ما أَگْدَرْ');
+		expect(iq('كان عِنْدي شاي')).toBe('چانْ عِنْدي چاي');
+		expect(iq('شاي')).toBe('چاي');
+		expect(iq('قِصَّة')).toBe('قِصَّا');
+	});
+
+	it('keeps "th", and says ض like ظ', () => {
+		expect(iq('ثَلِج')).toBe('ثَلِجْ');
+		expect(iq('ضِعِت')).toBe('ظِعِتْ');
+	});
+
+	it('says ة and a final ـَه as "a", and ة as "t" only when a kasra links it', () => {
+		expect(iq('كُرِة سَلَّة')).toBe('كُرَتْ سَلَّا');
+		expect(iq('هَسَّه الْحَياة')).toBe('هَسَّا إِلْحَيا');
+		expect(iq('وْأَكْرَه')).toBe('وْأَكْرَهْ');
+	});
+
+	it('says "the" as il, joined to the letters it joins in speech', () => {
+		expect(iq('وين الْبَنْك؟')).toBe('وينْ إِلْبَنْكْ؟');
+		expect(iq('الشّاي وْالْماي')).toBe('إِچّاي وِلْماي');
+		expect(iq('الْجُمْعَة').normalize()).toBe('إِجُّمْعَا'.normalize());
+		expect(iq('وْالسَّبِت عَالشَّطّ')).toBe('وِسَّبِتْ عَشَّطْ');
+		expect(iq('بِالْمَطْبَخ')).toBe('بِالْمَطْبَخْ');
+		expect(iq('الْحَمْدُ لله')).toBe('إِلْحَمْدُ لله');
+	});
+
+	it('writes a doubled last letter once', () => {
+		expect(iq('كُلّ يوم')).toBe('كُلْ يومْ');
+	});
+
+	it('leaves text without tashkeel alone', () => {
+		expect(iq('اريد قهوة')).toBe('اريد قهوة');
+	});
+});
+
+describe('spellForSpeech: Khaleeji', () => {
+	const kh = (text: string) => spellForSpeech(text, 'khaleeji');
+
+	it('says g, ch and y in the words that have them, and j in the others', () => {
+		expect(kh('ما أَقْدَر')).toBe('ما أَگْدَرْ');
+		expect(kh('بْكَم؟')).toBe('بْچَمْ؟');
+		expect(kh('جيت')).toBe('ييت');
+		expect(kh('الْجامْعَة')).toBe('إِلْجامْعَا');
+	});
+
+	it('keeps كان as "kaan", except where it means "would", written كانْ', () => {
+		expect(kh('مِنو كان؟')).toBe('مِنو كانْ؟');
+		expect(kh('كانْ رِحْت')).toBe('چانْ رِحْتْ');
+	});
+
+	it('leaves Iraqi as it was', () => {
+		expect(spellForSpeech('كان عِنْدي', 'iraqi')).toBe('چانْ عِنْدي');
+		expect(spellForSpeech('حَمْرا', 'iraqi')).toBe('حَمْرَا');
+	});
+});
+
+describe('spellForSpeech: Saudi', () => {
+	it('says ق as g, "the" as il-, and drops formal endings', () => {
+		expect(spellForSpeech('أَبْغى قَهْوَة لَوْ سَمَحْت', 'saudi')).toBe('أَبْغى گَهْوَا لَوْ سَمَحْتْ');
+		expect(spellForSpeech('فين الْمَتْحَف؟', 'saudi')).toBe('فينْ إِلْمَتْحَفْ؟');
 	});
 });

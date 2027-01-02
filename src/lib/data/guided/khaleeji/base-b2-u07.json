@@ -1,0 +1,1862 @@
+{
+	"topicId": "base-b2-u07",
+	"dialect": "khaleeji",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Once",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "089804f4ced84f06",
+							"text": "A good story has bones. A beginning, a turn, and an end. In this lesson you'll build one, piece by piece, and then you'll tell it. Once.",
+							"lang": "en"
+						},
+						{
+							"clip": "3117d380213e9ba6",
+							"text": "مَرَّة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مرة",
+						"arabicTashkeel": "مَرَّة",
+						"transliteration": "marra",
+						"english": "once, one time"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مرة",
+							"arabicTashkeel": "مَرَّة",
+							"transliteration": "marra",
+							"english": "once, one time"
+						},
+						"accept": [
+							"مرة",
+							"مرة",
+							"مره"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3117d380213e9ba6",
+							"text": "مَرَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2cdfc728b7b42b96",
+							"text": "مَرَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5c3137e98c9b0527",
+							"text": "It means: once, one time.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "652e433fd1bbe209",
+							"text": "I got lost in Istanbul.",
+							"lang": "en"
+						},
+						{
+							"clip": "cf58979029a9539e",
+							"text": "ضِعْت في إِسْطَنْبول",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ضعت في إسطنبول",
+						"arabicTashkeel": "ضِعْت في إِسْطَنْبول",
+						"transliteration": "dhi3t fi istanbool",
+						"english": "I got lost in Istanbul"
+					},
+					"note": {
+						"letter": "ض",
+						"text": "A dark version of the th in \"this\", right at the start"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ضعت في إسطنبول",
+							"arabicTashkeel": "ضِعْت في إِسْطَنْبول",
+							"transliteration": "dhi3t fi istanbool",
+							"english": "I got lost in Istanbul"
+						},
+						"accept": [
+							"ضعت في إسطنبول",
+							"ضعت في اسطنبول",
+							"ضعت باسطنبول",
+							"ظعت في اسطنبول"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "cf58979029a9539e",
+							"text": "ضِعْت في إِسْطَنْبول",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b0ac78b104f697c9",
+							"text": "ضِعْت في إِسْطَنْبول",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3698652b498769de",
+							"text": "It means: I got lost in Istanbul.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "31ab30edc6dc62bc",
+								"text": "ضِعْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "c5e89daf7f86b8e6",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "93bf269ea6060f93",
+								"text": "إِسْطَنْبول",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1f218563ba183e7f",
+								"text": "A dark TH, and then a squeeze.",
+								"lang": "en"
+							},
+							{
+								"clip": "b0ac78b104f697c9",
+								"text": "ضِعْت في إِسْطَنْبول",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "90a57074cfb0a0b8",
+							"text": "Open the story. Once, I got lost in Istanbul.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "مرة ضعت في إسطنبول",
+						"arabicTashkeel": "مَرَّة ضِعْت في إِسْطَنْبول",
+						"transliteration": "marra dhi3t fi istanbool",
+						"english": "once, I got lost in Istanbul"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مرة ضعت في إسطنبول",
+							"arabicTashkeel": "مَرَّة ضِعْت في إِسْطَنْبول",
+							"transliteration": "marra dhi3t fi istanbool",
+							"english": "once, I got lost in Istanbul"
+						},
+						"accept": [
+							"مرة ضعت في إسطنبول",
+							"مرة ضعت في اسطنبول",
+							"مره ضعت في اسطنبول",
+							"مرة ظعت في اسطنبول"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "31c25898ae2c0985",
+							"text": "مَرَّة ضِعْت في إِسْطَنْبول",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "919e7a55b725a1e2",
+							"text": "مَرَّة ضِعْت في إِسْطَنْبول",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1baa5aac7688e132",
+							"text": "It means: once, I got lost in Istanbul.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3117d380213e9ba6",
+								"text": "مَرَّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "31ab30edc6dc62bc",
+								"text": "ضِعْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "c5e89daf7f86b8e6",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "93bf269ea6060f93",
+								"text": "إِسْطَنْبول",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "9903c7704877a252",
+								"text": "Once.",
+								"lang": "en"
+							},
+							{
+								"clip": "3117d380213e9ba6",
+								"text": "مَرَّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "652e433fd1bbe209",
+								"text": "I got lost in Istanbul.",
+								"lang": "en"
+							},
+							{
+								"clip": "cf58979029a9539e",
+								"text": "ضِعْت في إِسْطَنْبول",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Things go wrong",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c1c7c8605055d43a",
+							"text": "And then.",
+							"lang": "en"
+						},
+						{
+							"clip": "e8506c73f0107a46",
+							"text": "وْبَعْدين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "وبعدين",
+						"arabicTashkeel": "وْبَعْدين",
+						"transliteration": "w-ba3dain",
+						"english": "and then"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "وبعدين",
+							"arabicTashkeel": "وْبَعْدين",
+							"transliteration": "w-ba3dain",
+							"english": "and then"
+						},
+						"accept": [
+							"وبعدين",
+							"وبعدين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e8506c73f0107a46",
+							"text": "وْبَعْدين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "759ce895d7b6da93",
+							"text": "وْبَعْدين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b71b104d1e6714b8",
+							"text": "It means: and then.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e03956e49394fb80",
+							"text": "The battery died. In Arabic, it finished.",
+							"lang": "en"
+						},
+						{
+							"clip": "0e4edabba2ec7e8b",
+							"text": "خَلَّصَت الْبَطّارِيَّة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خلصت البطارية",
+						"arabicTashkeel": "خَلَّصَت الْبَطّارِيَّة",
+						"transliteration": "khallasat il-battaariyya",
+						"english": "the battery died"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خلصت البطارية",
+							"arabicTashkeel": "خَلَّصَت الْبَطّارِيَّة",
+							"transliteration": "khallasat il-battaariyya",
+							"english": "the battery died"
+						},
+						"accept": [
+							"خلصت البطارية",
+							"خلصت البطارية",
+							"خلصت البطاريه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0e4edabba2ec7e8b",
+							"text": "خَلَّصَت الْبَطّارِيَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a7fcf4b73a1c2267",
+							"text": "خَلَّصَت الْبَطّارِيَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fc1a11680e43cc0d",
+							"text": "It means: the battery died.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f938bb068f9f9bef",
+								"text": "خَلَّصَت",
+								"lang": "ar"
+							},
+							{
+								"clip": "99d332ecdbb4fac3",
+								"text": "الْبَطّارِيَّة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ba6e04a7cf92eabd",
+								"text": "It finished, and then, the battery.",
+								"lang": "en"
+							},
+							{
+								"clip": "a7fcf4b73a1c2267",
+								"text": "خَلَّصَت الْبَطّارِيَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "368d22f972a89549",
+							"text": "I was a little scared.",
+							"lang": "en"
+						},
+						{
+							"clip": "13e3eb642d9b293d",
+							"text": "خِفْت شْوَي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خفت شوي",
+						"arabicTashkeel": "خِفْت شْوَي",
+						"transliteration": "khift shway",
+						"english": "I was a little scared"
+					},
+					"note": {
+						"letter": "خ",
+						"text": "A raspy sound at the start"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خفت شوي",
+							"arabicTashkeel": "خِفْت شْوَي",
+							"transliteration": "khift shway",
+							"english": "I was a little scared"
+						},
+						"accept": [
+							"خفت شوي",
+							"خفت شوي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "13e3eb642d9b293d",
+							"text": "خِفْت شْوَي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "07616c0cd2997805",
+							"text": "خِفْت شْوَي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e0501833dca5086e",
+							"text": "It means: I was a little scared.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c552828af8084938",
+								"text": "خِفْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "3a50af5ba544b768",
+								"text": "شْوَي",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "86068be8ce912223",
+							"text": "Good storytellers slow down here. In a Dubai cafe, the pause before the next part can last a whole glass of tea.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Suddenly",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "ac3cf06c94569315",
+							"text": "Suddenly.",
+							"lang": "en"
+						},
+						{
+							"clip": "7014013ac1680701",
+							"text": "فَجْأَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "فجأة",
+						"arabicTashkeel": "فَجْأَة",
+						"transliteration": "faj2a",
+						"english": "suddenly"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فجأة",
+							"arabicTashkeel": "فَجْأَة",
+							"transliteration": "faj2a",
+							"english": "suddenly"
+						},
+						"accept": [
+							"فجأة",
+							"فجاة",
+							"فجأة",
+							"فجأه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7014013ac1680701",
+							"text": "فَجْأَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d5472f8f4f8cdcbe",
+							"text": "فَجْأَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0a8608395cf4c69c",
+							"text": "It means: suddenly.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "dd66822bc66674ee",
+								"text": "There's a tiny stop in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "d5472f8f4f8cdcbe",
+								"text": "فَجْأَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4e33a836150fa635",
+							"text": "Suddenly, someone asked me in Arabic, are you lost? The word for one also means some man.",
+							"lang": "en"
+						},
+						{
+							"clip": "0e265c969e3d8983",
+							"text": "فَجْأَة واحِد سَأَلْني بِالْعَرَبي إِنْتَ ضايِع؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "فجأة واحد سألني بالعربي إنت ضايع؟",
+						"arabicTashkeel": "فَجْأَة واحِد سَأَلْني بِالْعَرَبي إِنْتَ ضايِع؟",
+						"transliteration": "faj2a waa7id sa2alni bil-3arabi, inta dhaayi3?",
+						"english": "suddenly, someone asked me in Arabic, are you lost?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فجأة واحد سألني بالعربي إنت ضايع؟",
+							"arabicTashkeel": "فَجْأَة واحِد سَأَلْني بِالْعَرَبي إِنْتَ ضايِع؟",
+							"transliteration": "faj2a waa7id sa2alni bil-3arabi, inta dhaayi3?",
+							"english": "suddenly, someone asked me in Arabic, are you lost?"
+						},
+						"accept": [
+							"فجأة واحد سألني بالعربي إنت ضايع؟",
+							"فجاة واحد سالني بالعربي انت ضايع",
+							"فجأة واحد سألني بالعربي انت ضايع",
+							"فجأة واحد سالني بالعربي انت ضايع"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0e265c969e3d8983",
+							"text": "فَجْأَة واحِد سَأَلْني بِالْعَرَبي إِنْتَ ضايِع؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e9dbf827136b432c",
+							"text": "فَجْأَة واحِد سَأَلْني بِالْعَرَبي إِنْتَ ضايِع؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d46a7e8f309b1838",
+							"text": "It means: suddenly, someone asked me in Arabic, are you lost?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7014013ac1680701",
+								"text": "فَجْأَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "69fd0b0fafe17f52",
+								"text": "واحِد",
+								"lang": "ar"
+							},
+							{
+								"clip": "6664c45d513db357",
+								"text": "سَأَلْني",
+								"lang": "ar"
+							},
+							{
+								"clip": "353a4b5b7ae6ba48",
+								"text": "بِالْعَرَبي",
+								"lang": "ar"
+							},
+							{
+								"clip": "736bbf3c2a524035",
+								"text": "إِنْتَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "bf5ec31cf5a7bbda",
+								"text": "ضايِع؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a1e296630d0bde1b",
+								"text": "Suddenly, someone, asked me, in Arabic, you, lost.",
+								"lang": "en"
+							},
+							{
+								"clip": "e9dbf827136b432c",
+								"text": "فَجْأَة واحِد سَأَلْني بِالْعَرَبي إِنْتَ ضايِع؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "225ce98cc4a5c64f",
+							"text": "I didn't expect to hear Arabic there.",
+							"lang": "en"
+						},
+						{
+							"clip": "4ac899b3c8664b6c",
+							"text": "ما تْوَقَّعْت أَسْمَع عَرَبي هْناك",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما توقعت أسمع عربي هناك",
+						"arabicTashkeel": "ما تْوَقَّعْت أَسْمَع عَرَبي هْناك",
+						"transliteration": "ma twagga3t asma3 3arabi hnaak",
+						"english": "I didn't expect to hear Arabic there"
+					},
+					"note": {
+						"letter": "ع",
+						"text": "Squeeze low in your throat"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما توقعت أسمع عربي هناك",
+							"arabicTashkeel": "ما تْوَقَّعْت أَسْمَع عَرَبي هْناك",
+							"transliteration": "ma twagga3t asma3 3arabi hnaak",
+							"english": "I didn't expect to hear Arabic there"
+						},
+						"accept": [
+							"ما توقعت أسمع عربي هناك",
+							"ما توقعت اسمع عربي هناك",
+							"ما توكعت اسمع عربي هناك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4ac899b3c8664b6c",
+							"text": "ما تْوَقَّعْت أَسْمَع عَرَبي هْناك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f84b469d979125cb",
+							"text": "ما تْوَقَّعْت أَسْمَع عَرَبي هْناك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b6ea524c411f41ef",
+							"text": "It means: I didn't expect to hear Arabic there.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a08d8c13e8d6d0b6",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "7c6c40f160ef94ba",
+								"text": "تْوَقَّعْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "0dc91cb2c900789e",
+								"text": "أَسْمَع",
+								"lang": "ar"
+							},
+							{
+								"clip": "fdea8e93f6c33661",
+								"text": "عَرَبي",
+								"lang": "ar"
+							},
+							{
+								"clip": "7321d279d813b6fd",
+								"text": "هْناك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "cd02bb654283aeb5",
+								"text": "I didn't expect, I hear, Arabic, there.",
+								"lang": "en"
+							},
+							{
+								"clip": "f84b469d979125cb",
+								"text": "ما تْوَقَّعْت أَسْمَع عَرَبي هْناك",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "In the end",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "5afe429ffc2ff12d",
+							"text": "In the end.",
+							"lang": "en"
+						},
+						{
+							"clip": "7db23e01bd092b89",
+							"text": "في النِّهايَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "في النهاية",
+						"arabicTashkeel": "في النِّهايَة",
+						"transliteration": "fi n-nihaaya",
+						"english": "in the end"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "في النهاية",
+							"arabicTashkeel": "في النِّهايَة",
+							"transliteration": "fi n-nihaaya",
+							"english": "in the end"
+						},
+						"accept": [
+							"في النهاية",
+							"في النهاية",
+							"بالنهاية",
+							"في النهايه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7db23e01bd092b89",
+							"text": "في النِّهايَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6bdf9d4dfefffc50",
+							"text": "في النِّهايَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "202c472a73d591e0",
+							"text": "It means: in the end.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c5e89daf7f86b8e6",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "29a16841bb694865",
+								"text": "النِّهايَة",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f34aff9b1979b900",
+							"text": "He took me to the hotel.",
+							"lang": "en"
+						},
+						{
+							"clip": "d034f4b9deb922ca",
+							"text": "وَصَّلْني الْفُنْدُق",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "وصلني الفندق",
+						"arabicTashkeel": "وَصَّلْني الْفُنْدُق",
+						"transliteration": "wassalni il-fundug",
+						"english": "he took me to the hotel"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "وصلني الفندق",
+							"arabicTashkeel": "وَصَّلْني الْفُنْدُق",
+							"transliteration": "wassalni il-fundug",
+							"english": "he took me to the hotel"
+						},
+						"accept": [
+							"وصلني الفندق",
+							"وصلني الفندق",
+							"وصلني للفندق",
+							"وصلني الفندك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d034f4b9deb922ca",
+							"text": "وَصَّلْني الْفُنْدُق",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "67cbb70b38423182",
+							"text": "وَصَّلْني الْفُنْدُق",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2c331474ed4aa430",
+							"text": "It means: he took me to the hotel.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "293129579ef97ebc",
+								"text": "وَصَّلْني",
+								"lang": "ar"
+							},
+							{
+								"clip": "5f7fda593ee539d1",
+								"text": "الْفُنْدُق",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5c4729dc128b7457",
+							"text": "In the end, he took me to the hotel.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "في النهاية وصلني الفندق",
+						"arabicTashkeel": "في النِّهايَة وَصَّلْني الْفُنْدُق",
+						"transliteration": "fi n-nihaaya wassalni il-fundug",
+						"english": "in the end, he took me to the hotel"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "في النهاية وصلني الفندق",
+							"arabicTashkeel": "في النِّهايَة وَصَّلْني الْفُنْدُق",
+							"transliteration": "fi n-nihaaya wassalni il-fundug",
+							"english": "in the end, he took me to the hotel"
+						},
+						"accept": [
+							"في النهاية وصلني الفندق",
+							"في النهاية وصلني الفندق",
+							"في النهاية وصلني للفندق",
+							"بالنهاية وصلني الفندق",
+							"في النهاية وصلني الفندك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "8934389de2e67b04",
+							"text": "في النِّهايَة وَصَّلْني الْفُنْدُق",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b92f71a32753ad9b",
+							"text": "في النِّهايَة وَصَّلْني الْفُنْدُق",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "24931fc7076ff4d4",
+							"text": "It means: in the end, he took me to the hotel.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c5e89daf7f86b8e6",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "29a16841bb694865",
+								"text": "النِّهايَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "293129579ef97ebc",
+								"text": "وَصَّلْني",
+								"lang": "ar"
+							},
+							{
+								"clip": "5f7fda593ee539d1",
+								"text": "الْفُنْدُق",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5afe429ffc2ff12d",
+								"text": "In the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "7db23e01bd092b89",
+								"text": "في النِّهايَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "f34aff9b1979b900",
+								"text": "He took me to the hotel.",
+								"lang": "en"
+							},
+							{
+								"clip": "d034f4b9deb922ca",
+								"text": "وَصَّلْني الْفُنْدُق",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "I should have",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "00745b67d6b672c2",
+							"text": "To regret something, take, must, and put, was, in front of it. I should have.",
+							"lang": "en"
+						},
+						{
+							"clip": "abf4046fec91ffb5",
+							"text": "كان لازِم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كان لازم",
+						"arabicTashkeel": "كان لازِم",
+						"transliteration": "kaan laazim",
+						"english": "I should have"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كان لازم",
+							"arabicTashkeel": "كان لازِم",
+							"transliteration": "kaan laazim",
+							"english": "I should have"
+						},
+						"accept": [
+							"كان لازم",
+							"كان لازم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "abf4046fec91ffb5",
+							"text": "كان لازِم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8aa192243a1c91ac",
+							"text": "كان لازِم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7d4f8bdcca7e78a9",
+							"text": "It means: I should have.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bcfcdb299d693a77",
+								"text": "كان",
+								"lang": "ar"
+							},
+							{
+								"clip": "4c2ee2445f5b800f",
+								"text": "لازِم",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "405c7b5aab04a339",
+							"text": "I should have charged the phone.",
+							"lang": "en"
+						},
+						{
+							"clip": "0ee17b32dfda2d44",
+							"text": "كان لازِم أَشْحَن التِّلِفون",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كان لازم أشحن التلفون",
+						"arabicTashkeel": "كان لازِم أَشْحَن التِّلِفون",
+						"transliteration": "kaan laazim ash7an it-tilifoon",
+						"english": "I should have charged the phone"
+					},
+					"note": {
+						"letter": "ح",
+						"text": "A strong, breathy h"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كان لازم أشحن التلفون",
+							"arabicTashkeel": "كان لازِم أَشْحَن التِّلِفون",
+							"transliteration": "kaan laazim ash7an it-tilifoon",
+							"english": "I should have charged the phone"
+						},
+						"accept": [
+							"كان لازم أشحن التلفون",
+							"كان لازم اشحن التلفون",
+							"كان لازم اشحن التليفون"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0ee17b32dfda2d44",
+							"text": "كان لازِم أَشْحَن التِّلِفون",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "419d53521b85b14c",
+							"text": "كان لازِم أَشْحَن التِّلِفون",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c4e69ab1cfe1474a",
+							"text": "It means: I should have charged the phone.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bcfcdb299d693a77",
+								"text": "كان",
+								"lang": "ar"
+							},
+							{
+								"clip": "4c2ee2445f5b800f",
+								"text": "لازِم",
+								"lang": "ar"
+							},
+							{
+								"clip": "fb30526f5b558e97",
+								"text": "أَشْحَن",
+								"lang": "ar"
+							},
+							{
+								"clip": "686698b8bfaec60f",
+								"text": "التِّلِفون",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5330d3b40806050e",
+								"text": "It was, must, I charge, the phone.",
+								"lang": "en"
+							},
+							{
+								"clip": "419d53521b85b14c",
+								"text": "كان لازِم أَشْحَن التِّلِفون",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Before the food arrives",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c71aa39117a21c96",
+							"text": "You're with Marwan, in a small restaurant full of plants. He's hungry, so he needs distraction.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "3620cf3fad33d183",
+							"text": "أَبي قِصَّة قَبِل ما يوصَل الأَكِل",
+							"lang": "ar"
+						}
+					],
+					"who": "Marwan",
+					"phrase": {
+						"arabic": "أبي قصة قبل ما يوصل الأكل",
+						"arabicTashkeel": "أَبي قِصَّة قَبِل ما يوصَل الأَكِل",
+						"transliteration": "abi gissa gabil ma yoosal il-akil",
+						"english": "I want a story before the food arrives"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "328f4a92699065ae",
+							"text": "What does he want, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أبي قصة قبل ما يوصل الأكل",
+						"arabicTashkeel": "أَبي قِصَّة قَبِل ما يوصَل الأَكِل",
+						"transliteration": "abi gissa gabil ma yoosal il-akil",
+						"english": "I want a story before the food arrives"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "أبي قصة قبل ما يوصل الأكل",
+							"arabicTashkeel": "أَبي قِصَّة قَبِل ما يوصَل الأَكِل",
+							"transliteration": "abi gissa gabil ma yoosal il-akil",
+							"english": "I want a story before the food arrives"
+						},
+						"accept": [
+							"a story",
+							"story",
+							"he wants a story"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e9e41eb8b7850d89",
+							"text": "أَبي قِصَّة قَبِل ما يوصَل الأَكِل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3f393a253e840672",
+							"text": "أَبي قِصَّة قَبِل ما يوصَل الأَكِل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "87f530688a2e60cd",
+							"text": "It means: I want a story before the food arrives.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8a924aaa33e12fc3",
+							"text": "Begin. Once, you got lost in Istanbul.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "مرة ضعت في إسطنبول",
+						"arabicTashkeel": "مَرَّة ضِعْت في إِسْطَنْبول",
+						"transliteration": "marra dhi3t fi istanbool",
+						"english": "once, I got lost in Istanbul"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مرة ضعت في إسطنبول",
+							"arabicTashkeel": "مَرَّة ضِعْت في إِسْطَنْبول",
+							"transliteration": "marra dhi3t fi istanbool",
+							"english": "once, I got lost in Istanbul"
+						},
+						"accept": [
+							"مرة ضعت في إسطنبول",
+							"مرة ضعت في اسطنبول",
+							"مره ضعت في اسطنبول",
+							"مرة ظعت في اسطنبول"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "31c25898ae2c0985",
+							"text": "مَرَّة ضِعْت في إِسْطَنْبول",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "919e7a55b725a1e2",
+							"text": "مَرَّة ضِعْت في إِسْطَنْبول",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1baa5aac7688e132",
+							"text": "It means: once, I got lost in Istanbul.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3117d380213e9ba6",
+								"text": "مَرَّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "31ab30edc6dc62bc",
+								"text": "ضِعْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "c5e89daf7f86b8e6",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "93bf269ea6060f93",
+								"text": "إِسْطَنْبول",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "0945ff3468747f89",
+								"text": "Once, I got lost, in Istanbul.",
+								"lang": "en"
+							},
+							{
+								"clip": "919e7a55b725a1e2",
+								"text": "مَرَّة ضِعْت في إِسْطَنْبول",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f307426ee6c535f5",
+							"text": "وْتِلِفونَك؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Marwan",
+					"phrase": {
+						"arabic": "وتلفونك؟",
+						"arabicTashkeel": "وْتِلِفونَك؟",
+						"transliteration": "w-tilifoonak?",
+						"english": "and your phone? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "22bf735f8c166c9f",
+							"text": "The battery died.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "خلصت البطارية",
+						"arabicTashkeel": "خَلَّصَت الْبَطّارِيَّة",
+						"transliteration": "khallasat il-battaariyya",
+						"english": "the battery died"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خلصت البطارية",
+							"arabicTashkeel": "خَلَّصَت الْبَطّارِيَّة",
+							"transliteration": "khallasat il-battaariyya",
+							"english": "the battery died"
+						},
+						"accept": [
+							"خلصت البطارية",
+							"خلصت البطارية",
+							"خلصت البطاريه"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "0e4edabba2ec7e8b",
+							"text": "خَلَّصَت الْبَطّارِيَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a7fcf4b73a1c2267",
+							"text": "خَلَّصَت الْبَطّارِيَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fc1a11680e43cc0d",
+							"text": "It means: the battery died.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f938bb068f9f9bef",
+								"text": "خَلَّصَت",
+								"lang": "ar"
+							},
+							{
+								"clip": "99d332ecdbb4fac3",
+								"text": "الْبَطّارِيَّة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f6e163ea3214f398",
+								"text": "It finished, the battery.",
+								"lang": "en"
+							},
+							{
+								"clip": "a7fcf4b73a1c2267",
+								"text": "خَلَّصَت الْبَطّارِيَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7ad56b4dcec70bab",
+							"text": "لا! وْبَعْدين؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Marwan",
+					"phrase": {
+						"arabic": "لا! وبعدين؟",
+						"arabicTashkeel": "لا! وْبَعْدين؟",
+						"transliteration": "la! w-ba3dain?",
+						"english": "no! and then?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f77fa5036e8c0ef3",
+							"text": "He's leaning in. Suddenly, someone asked you in Arabic if you were lost.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "فجأة واحد سألني بالعربي إنت ضايع؟",
+						"arabicTashkeel": "فَجْأَة واحِد سَأَلْني بِالْعَرَبي إِنْتَ ضايِع؟",
+						"transliteration": "faj2a waa7id sa2alni bil-3arabi, inta dhaayi3?",
+						"english": "suddenly, someone asked me in Arabic, are you lost?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فجأة واحد سألني بالعربي إنت ضايع؟",
+							"arabicTashkeel": "فَجْأَة واحِد سَأَلْني بِالْعَرَبي إِنْتَ ضايِع؟",
+							"transliteration": "faj2a waa7id sa2alni bil-3arabi, inta dhaayi3?",
+							"english": "suddenly, someone asked me in Arabic, are you lost?"
+						},
+						"accept": [
+							"فجأة واحد سألني بالعربي إنت ضايع؟",
+							"فجاة واحد سالني بالعربي انت ضايع",
+							"فجأة واحد سألني بالعربي انت ضايع",
+							"فجأة واحد سالني بالعربي انت ضايع"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "0e265c969e3d8983",
+							"text": "فَجْأَة واحِد سَأَلْني بِالْعَرَبي إِنْتَ ضايِع؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e9dbf827136b432c",
+							"text": "فَجْأَة واحِد سَأَلْني بِالْعَرَبي إِنْتَ ضايِع؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d46a7e8f309b1838",
+							"text": "It means: suddenly, someone asked me in Arabic, are you lost?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7014013ac1680701",
+								"text": "فَجْأَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "69fd0b0fafe17f52",
+								"text": "واحِد",
+								"lang": "ar"
+							},
+							{
+								"clip": "6664c45d513db357",
+								"text": "سَأَلْني",
+								"lang": "ar"
+							},
+							{
+								"clip": "353a4b5b7ae6ba48",
+								"text": "بِالْعَرَبي",
+								"lang": "ar"
+							},
+							{
+								"clip": "736bbf3c2a524035",
+								"text": "إِنْتَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "bf5ec31cf5a7bbda",
+								"text": "ضايِع؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a1e296630d0bde1b",
+								"text": "Suddenly, someone, asked me, in Arabic, you, lost.",
+								"lang": "en"
+							},
+							{
+								"clip": "7014013ac1680701",
+								"text": "فَجْأَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b148611181aacfd4",
+							"text": "Say you didn't expect to hear Arabic there.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ما توقعت أسمع عربي هناك",
+						"arabicTashkeel": "ما تْوَقَّعْت أَسْمَع عَرَبي هْناك",
+						"transliteration": "ma twagga3t asma3 3arabi hnaak",
+						"english": "I didn't expect to hear Arabic there"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما توقعت أسمع عربي هناك",
+							"arabicTashkeel": "ما تْوَقَّعْت أَسْمَع عَرَبي هْناك",
+							"transliteration": "ma twagga3t asma3 3arabi hnaak",
+							"english": "I didn't expect to hear Arabic there"
+						},
+						"accept": [
+							"ما توقعت أسمع عربي هناك",
+							"ما توقعت اسمع عربي هناك",
+							"ما توكعت اسمع عربي هناك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "4ac899b3c8664b6c",
+							"text": "ما تْوَقَّعْت أَسْمَع عَرَبي هْناك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f84b469d979125cb",
+							"text": "ما تْوَقَّعْت أَسْمَع عَرَبي هْناك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b6ea524c411f41ef",
+							"text": "It means: I didn't expect to hear Arabic there.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a08d8c13e8d6d0b6",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "7c6c40f160ef94ba",
+								"text": "تْوَقَّعْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "0dc91cb2c900789e",
+								"text": "أَسْمَع",
+								"lang": "ar"
+							},
+							{
+								"clip": "fdea8e93f6c33661",
+								"text": "عَرَبي",
+								"lang": "ar"
+							},
+							{
+								"clip": "7321d279d813b6fd",
+								"text": "هْناك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d23b4bf07052d6c9",
+								"text": "I didn't expect.",
+								"lang": "en"
+							},
+							{
+								"clip": "8f3e7c0caf476541",
+								"text": "ما تْوَقَّعْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "16a52868ed9d2a65",
+								"text": "I hear, Arabic, there.",
+								"lang": "en"
+							},
+							{
+								"clip": "f84b469d979125cb",
+								"text": "ما تْوَقَّعْت أَسْمَع عَرَبي هْناك",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0a971ccb1afdcdff",
+							"text": "مِنو كان؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Marwan",
+					"phrase": {
+						"arabic": "منو كان؟",
+						"arabicTashkeel": "مِنو كان؟",
+						"transliteration": "minu kaan?",
+						"english": "who was it?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2da727573a298f9b",
+							"text": "A cook from Sharjah, on his way home. Finish the story. In the end, he took you to the hotel.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "في النهاية وصلني الفندق",
+						"arabicTashkeel": "في النِّهايَة وَصَّلْني الْفُنْدُق",
+						"transliteration": "fi n-nihaaya wassalni il-fundug",
+						"english": "in the end, he took me to the hotel"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "في النهاية وصلني الفندق",
+							"arabicTashkeel": "في النِّهايَة وَصَّلْني الْفُنْدُق",
+							"transliteration": "fi n-nihaaya wassalni il-fundug",
+							"english": "in the end, he took me to the hotel"
+						},
+						"accept": [
+							"في النهاية وصلني الفندق",
+							"في النهاية وصلني الفندق",
+							"في النهاية وصلني للفندق",
+							"بالنهاية وصلني الفندق",
+							"في النهاية وصلني الفندك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "8934389de2e67b04",
+							"text": "في النِّهايَة وَصَّلْني الْفُنْدُق",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b92f71a32753ad9b",
+							"text": "في النِّهايَة وَصَّلْني الْفُنْدُق",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "24931fc7076ff4d4",
+							"text": "It means: in the end, he took me to the hotel.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c5e89daf7f86b8e6",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "29a16841bb694865",
+								"text": "النِّهايَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "293129579ef97ebc",
+								"text": "وَصَّلْني",
+								"lang": "ar"
+							},
+							{
+								"clip": "5f7fda593ee539d1",
+								"text": "الْفُنْدُق",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ffef1022b3e1f884",
+								"text": "In the end, he took me, to the hotel.",
+								"lang": "en"
+							},
+							{
+								"clip": "b92f71a32753ad9b",
+								"text": "في النِّهايَة وَصَّلْني الْفُنْدُق",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "98fac33add75570d",
+							"text": "زين شو تْعَلَّمْت؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Marwan",
+					"phrase": {
+						"arabic": "زين شو تعلمت؟",
+						"arabicTashkeel": "زين شو تْعَلَّمْت؟",
+						"transliteration": "zeen, shu t3allamt?",
+						"english": "so, what did you learn? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a166fa9a01d833db",
+							"text": "You should have charged the phone.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كان لازم أشحن التلفون",
+						"arabicTashkeel": "كان لازِم أَشْحَن التِّلِفون",
+						"transliteration": "kaan laazim ash7an it-tilifoon",
+						"english": "I should have charged the phone"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كان لازم أشحن التلفون",
+							"arabicTashkeel": "كان لازِم أَشْحَن التِّلِفون",
+							"transliteration": "kaan laazim ash7an it-tilifoon",
+							"english": "I should have charged the phone"
+						},
+						"accept": [
+							"كان لازم أشحن التلفون",
+							"كان لازم اشحن التلفون",
+							"كان لازم اشحن التليفون"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "0ee17b32dfda2d44",
+							"text": "كان لازِم أَشْحَن التِّلِفون",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "419d53521b85b14c",
+							"text": "كان لازِم أَشْحَن التِّلِفون",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c4e69ab1cfe1474a",
+							"text": "It means: I should have charged the phone.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "bcfcdb299d693a77",
+								"text": "كان",
+								"lang": "ar"
+							},
+							{
+								"clip": "4c2ee2445f5b800f",
+								"text": "لازِم",
+								"lang": "ar"
+							},
+							{
+								"clip": "fb30526f5b558e97",
+								"text": "أَشْحَن",
+								"lang": "ar"
+							},
+							{
+								"clip": "686698b8bfaec60f",
+								"text": "التِّلِفون",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5330d3b40806050e",
+								"text": "It was, must, I charge, the phone.",
+								"lang": "en"
+							},
+							{
+								"clip": "abf4046fec91ffb5",
+								"text": "كان لازِم",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "243e6061dd49a139",
+							"text": "أَنا مَرَّة ضِعْت في بِنايْتي",
+							"lang": "ar"
+						}
+					],
+					"who": "Marwan",
+					"phrase": {
+						"arabic": "أنا مرة ضعت في بنايتي",
+						"arabicTashkeel": "أَنا مَرَّة ضِعْت في بِنايْتي",
+						"transliteration": "ana marra dhi3t fi binaayti",
+						"english": "I once got lost in my own building"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "24765851937fbc06",
+							"text": "Where did Marwan get lost, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أنا مرة ضعت في بنايتي",
+						"arabicTashkeel": "أَنا مَرَّة ضِعْت في بِنايْتي",
+						"transliteration": "ana marra dhi3t fi binaayti",
+						"english": "I once got lost in my own building"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "أنا مرة ضعت في بنايتي",
+							"arabicTashkeel": "أَنا مَرَّة ضِعْت في بِنايْتي",
+							"transliteration": "ana marra dhi3t fi binaayti",
+							"english": "I once got lost in my own building"
+						},
+						"accept": [
+							"his building",
+							"in his building",
+							"his own building",
+							"in his own building",
+							"at home",
+							"my building",
+							"building",
+							"in my building"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "008eb59e885b5021",
+							"text": "أَنا مَرَّة ضِعْت في بِنايْتي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "afed3f9745f76a0e",
+							"text": "أَنا مَرَّة ضِعْت في بِنايْتي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6f41e8f45e32243e",
+							"text": "It means: I once got lost in my own building.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your own story",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c0469f50c3aef9f9",
+							"text": "The food still hasn't come. This time, tell him something that really happened to you.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "4d7b2c4ae2a73603",
+							"text": "You have two goals. Tell a story in order, with words like once, then, suddenly, and in the end. And say how you felt, or what you didn't expect. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You and your friend Marwan are sitting in a restaurant in Dubai, swapping travel stories.",
+				"studentRole": "a friend telling a story",
+				"otherRole": "Marwan, a friend who loves stories",
+				"partner": "Marwan",
+				"partnerGender": "m",
+				"goalEnglish": "Tell a personal story in order, with details and feelings.",
+				"missions": [
+					{
+						"text": "Start a story",
+						"phrase": {
+							"arabic": "مرة ضعت في إسطنبول",
+							"arabicTashkeel": "مَرَّة ضِعْت في إِسْطَنْبول",
+							"transliteration": "marra dhi3t fi istanbool",
+							"english": "once, I got lost in Istanbul"
+						},
+						"hint": {
+							"clip": "31c25898ae2c0985",
+							"text": "مَرَّة ضِعْت في إِسْطَنْبول",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say what you didn't expect",
+						"phrase": {
+							"arabic": "ما توقعت أسمع عربي هناك",
+							"arabicTashkeel": "ما تْوَقَّعْت أَسْمَع عَرَبي هْناك",
+							"transliteration": "ma twagga3t asma3 3arabi hnaak",
+							"english": "I didn't expect to hear Arabic there"
+						},
+						"hint": {
+							"clip": "4ac899b3c8664b6c",
+							"text": "ما تْوَقَّعْت أَسْمَع عَرَبي هْناك",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say how it ended",
+						"phrase": {
+							"arabic": "في النهاية وصلني الفندق",
+							"arabicTashkeel": "في النِّهايَة وَصَّلْني الْفُنْدُق",
+							"transliteration": "fi n-nihaaya wassalni il-fundug",
+							"english": "in the end, he took me to the hotel"
+						},
+						"hint": {
+							"clip": "8934389de2e67b04",
+							"text": "في النِّهايَة وَصَّلْني الْفُنْدُق",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

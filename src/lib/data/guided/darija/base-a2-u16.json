@@ -1,0 +1,2151 @@
+{
+	"topicId": "base-a2-u16",
+	"dialect": "darija",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "What do you do?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "43a6a6c5c2734181",
+							"text": "Today you have a job interview in Casablanca. Straighten your collar. An interview.",
+							"lang": "en"
+						},
+						{
+							"clip": "e3b27a8763a933bc",
+							"text": "مُقابَلَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مقابلة",
+						"arabicTashkeel": "مُقابَلَة",
+						"transliteration": "muqabala",
+						"english": "an interview"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مقابلة",
+							"arabicTashkeel": "مُقابَلَة",
+							"transliteration": "muqabala",
+							"english": "an interview"
+						},
+						"accept": [
+							"مقابلة",
+							"مقابلة",
+							"المقابلة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e3b27a8763a933bc",
+							"text": "مُقابَلَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "de5208db73fe533c",
+							"text": "مُقابَلَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f3098b4c16efd448",
+							"text": "It means: an interview.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "77b4ae92e3746814",
+								"text": "Four beats, with a deep K in the second.",
+								"lang": "en"
+							},
+							{
+								"clip": "de5208db73fe533c",
+								"text": "مُقابَلَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7292d4baccc18b70",
+							"text": "Work.",
+							"lang": "en"
+						},
+						{
+							"clip": "e8545f873036e8ac",
+							"text": "الْخَدْمَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الخدمة",
+						"arabicTashkeel": "الْخَدْمَة",
+						"transliteration": "l-khedma",
+						"english": "work"
+					},
+					"note": {
+						"letter": "خ",
+						"text": "A raspy sound, like clearing your throat gently"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الخدمة",
+							"arabicTashkeel": "الْخَدْمَة",
+							"transliteration": "l-khedma",
+							"english": "work"
+						},
+						"accept": [
+							"الخدمة",
+							"الخدمة",
+							"خدمة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e8545f873036e8ac",
+							"text": "الْخَدْمَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "428443e359c9a4de",
+							"text": "الْخَدْمَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f89ca15aa890db7e",
+							"text": "It means: work.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "9a30f7e589bd93a7",
+								"text": "Start with the raspy sound, and finish with an open A.",
+								"lang": "en"
+							},
+							{
+								"clip": "428443e359c9a4de",
+								"text": "الْخَدْمَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "18f70b07efc1148c",
+							"text": "I work.",
+							"lang": "en"
+						},
+						{
+							"clip": "9b395854269dd6ae",
+							"text": "كَنْخْدَم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كنخدم",
+						"arabicTashkeel": "كَنْخْدَم",
+						"transliteration": "kan-khdem",
+						"english": "I work"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كنخدم",
+							"arabicTashkeel": "كَنْخْدَم",
+							"transliteration": "kan-khdem",
+							"english": "I work"
+						},
+						"accept": [
+							"كنخدم",
+							"كنخدم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9b395854269dd6ae",
+							"text": "كَنْخْدَم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0607d110c0725c49",
+							"text": "كَنْخْدَم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "590b79d02959daf4",
+							"text": "It means: I work.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "ee3b65614b62ef1c",
+								"text": "The piece for I do, then the raspy sound.",
+								"lang": "en"
+							},
+							{
+								"clip": "0607d110c0725c49",
+								"text": "كَنْخْدَم",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ea38947ab44ac33d",
+							"text": "To say, I work as something, just add the job. No extra word. A man who teaches says",
+							"lang": "en"
+						},
+						{
+							"clip": "a7de54d24b652049",
+							"text": "كَنْخْدَم أُسْتاد",
+							"lang": "ar"
+						},
+						{
+							"clip": "dc6773fd6233ba85",
+							"text": "And a woman says",
+							"lang": "en"
+						},
+						{
+							"clip": "cc681e5bc5eb8f13",
+							"text": "كَنْخْدَم أُسْتادَة",
+							"lang": "ar"
+						},
+						{
+							"clip": "7d69543b9abe8feb",
+							"text": "Say the one that fits you.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كنخدم أستاد",
+						"arabicTashkeel": "كَنْخْدَم أُسْتاد",
+						"transliteration": "kan-khdem ustad",
+						"english": "I work as a teacher (said by a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كنخدم أستاد",
+							"arabicTashkeel": "كَنْخْدَم أُسْتاد",
+							"transliteration": "kan-khdem ustad",
+							"english": "I work as a teacher (said by a man)"
+						},
+						"accept": [
+							"كنخدم أستاد",
+							"كنخدم أستاذ",
+							"كنخدم استاذ",
+							"كنخدم أستاذة",
+							"كنخدم استاذة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a7de54d24b652049",
+							"text": "كَنْخْدَم أُسْتاد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "40550c86ab690446",
+							"text": "كَنْخْدَم أُسْتاد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "483d3c622d57f041",
+							"text": "It means: I work as a teacher, said by a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "9b395854269dd6ae",
+								"text": "كَنْخْدَم",
+								"lang": "ar"
+							},
+							{
+								"clip": "23914969cff034b8",
+								"text": "أُسْتاد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "68148b61aad8a02e",
+								"text": "I work, teacher.",
+								"lang": "en"
+							},
+							{
+								"clip": "40550c86ab690446",
+								"text": "كَنْخْدَم أُسْتاد",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2b0421fb01c59e10",
+							"text": "What do you do?",
+							"lang": "en"
+						},
+						{
+							"clip": "ba0017a903623f47",
+							"text": "فاش كَتْخْدَم؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "فاش كتخدم؟",
+						"arabicTashkeel": "فاش كَتْخْدَم؟",
+						"transliteration": "fash kat-khdem?",
+						"english": "what do you do? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فاش كتخدم؟",
+							"arabicTashkeel": "فاش كَتْخْدَم؟",
+							"transliteration": "fash kat-khdem?",
+							"english": "what do you do? (to a man)"
+						},
+						"accept": [
+							"فاش كتخدم؟",
+							"فاش كتخدم",
+							"شنو كتخدم",
+							"في اش كتخدم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ba0017a903623f47",
+							"text": "فاش كَتْخْدَم؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "13c21b2956868e4d",
+							"text": "فاش كَتْخْدَم؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3480368d03bdeb0a",
+							"text": "It means: what do you do, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b12b6b3943174e8d",
+								"text": "فاش",
+								"lang": "ar"
+							},
+							{
+								"clip": "9734b1836f9d3fa1",
+								"text": "كَتْخْدَم؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c6d162135cfc9c98",
+								"text": "In what, and then, you work.",
+								"lang": "en"
+							},
+							{
+								"clip": "13c21b2956868e4d",
+								"text": "فاش كَتْخْدَم؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "At a company",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "693bfbafa40fbffe",
+							"text": "A company.",
+							"lang": "en"
+						},
+						{
+							"clip": "0217fd925e6f939e",
+							"text": "شَرِكَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شركة",
+						"arabicTashkeel": "شَرِكَة",
+						"transliteration": "sharika",
+						"english": "a company"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شركة",
+							"arabicTashkeel": "شَرِكَة",
+							"transliteration": "sharika",
+							"english": "a company"
+						},
+						"accept": [
+							"شركة",
+							"شركة",
+							"الشركة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0217fd925e6f939e",
+							"text": "شَرِكَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d405125b0269a5ea",
+							"text": "شَرِكَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "06901e938b794b30",
+							"text": "It means: a company.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "41245db87cf0eb34",
+								"text": "Three quick beats.",
+								"lang": "en"
+							},
+							{
+								"clip": "d405125b0269a5ea",
+								"text": "شَرِكَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "af289ec840d3e01f",
+							"text": "I work at a company.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كنخدم في شركة",
+						"arabicTashkeel": "كَنْخْدَم في شَرِكَة",
+						"transliteration": "kan-khdem f sharika",
+						"english": "I work at a company"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كنخدم في شركة",
+							"arabicTashkeel": "كَنْخْدَم في شَرِكَة",
+							"transliteration": "kan-khdem f sharika",
+							"english": "I work at a company"
+						},
+						"accept": [
+							"كنخدم في شركة",
+							"كنخدم فشركة",
+							"كنخدم في شركة",
+							"كنخدم فواحد الشركة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "4d16989e9c386db7",
+							"text": "كَنْخْدَم في شَرِكَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "849340309eb11c35",
+							"text": "كَنْخْدَم في شَرِكَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "57a462a713f8d71e",
+							"text": "It means: I work at a company.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "9b395854269dd6ae",
+								"text": "كَنْخْدَم",
+								"lang": "ar"
+							},
+							{
+								"clip": "319b5708a0db5947",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "0217fd925e6f939e",
+								"text": "شَرِكَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6c601151adc32de4",
+								"text": "I work, and then, in a company.",
+								"lang": "en"
+							},
+							{
+								"clip": "849340309eb11c35",
+								"text": "كَنْخْدَم في شَرِكَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "37d727966b60f469",
+							"text": "The manager.",
+							"lang": "en"
+						},
+						{
+							"clip": "ca532cf4757c8e66",
+							"text": "الْمُدير",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "المدير",
+						"arabicTashkeel": "الْمُدير",
+						"transliteration": "l-mudir",
+						"english": "the manager"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المدير",
+							"arabicTashkeel": "الْمُدير",
+							"transliteration": "l-mudir",
+							"english": "the manager"
+						},
+						"accept": [
+							"المدير",
+							"المدير",
+							"مدير"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ca532cf4757c8e66",
+							"text": "الْمُدير",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "984057e16d26887c",
+							"text": "الْمُدير",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e1ccac6e1587fc2f",
+							"text": "It means: the manager.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8bb66d2cde0a754e",
+							"text": "Now ask, who's the manager?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شكون هو المدير؟",
+						"arabicTashkeel": "شْكون هُوَ الْمُدير؟",
+						"transliteration": "shkun huwa l-mudir?",
+						"english": "who's the manager?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شكون هو المدير؟",
+							"arabicTashkeel": "شْكون هُوَ الْمُدير؟",
+							"transliteration": "shkun huwa l-mudir?",
+							"english": "who's the manager?"
+						},
+						"accept": [
+							"شكون هو المدير؟",
+							"شكون هو المدير",
+							"شكون المدير"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "fe7c2547d6f0d573",
+							"text": "شْكون هُوَ الْمُدير؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "62773baac2063a3b",
+							"text": "شْكون هُوَ الْمُدير؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f66661c366a0f42f",
+							"text": "It means: who's the manager?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "52aff6b8648739b9",
+								"text": "شْكون",
+								"lang": "ar"
+							},
+							{
+								"clip": "dafa20191a6d1ad8",
+								"text": "هُوَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "93fdd1f2995e4ca5",
+								"text": "الْمُدير؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "edbcfd1ca024480b",
+								"text": "Who, he, the manager.",
+								"lang": "en"
+							},
+							{
+								"clip": "62773baac2063a3b",
+								"text": "شْكون هُوَ الْمُدير؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your experience",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "45299f3f44160550",
+							"text": "Experience.",
+							"lang": "en"
+						},
+						{
+							"clip": "baa709cec595e012",
+							"text": "تَجْرِبَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تجربة",
+						"arabicTashkeel": "تَجْرِبَة",
+						"transliteration": "tejriba",
+						"english": "experience"
+					},
+					"note": {
+						"letter": "ج",
+						"text": "Soft, like the s in measure"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تجربة",
+							"arabicTashkeel": "تَجْرِبَة",
+							"transliteration": "tejriba",
+							"english": "experience"
+						},
+						"accept": [
+							"تجربة",
+							"تجربة",
+							"التجربة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "baa709cec595e012",
+							"text": "تَجْرِبَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "94a567f38cf3a722",
+							"text": "تَجْرِبَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7f303069b2bed1c5",
+							"text": "It means: experience.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "f83db1d8cbef6090",
+								"text": "Three beats, with a soft J in the first.",
+								"lang": "en"
+							},
+							{
+								"clip": "94a567f38cf3a722",
+								"text": "تَجْرِبَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fd9e7e74149e731c",
+							"text": "I have experience.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عندي تجربة",
+						"arabicTashkeel": "عَنْدي تَجْرِبَة",
+						"transliteration": "'andi tejriba",
+						"english": "I have experience"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عندي تجربة",
+							"arabicTashkeel": "عَنْدي تَجْرِبَة",
+							"transliteration": "'andi tejriba",
+							"english": "I have experience"
+						},
+						"accept": [
+							"عندي تجربة",
+							"عندي تجربة",
+							"عندي التجربة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "c789def1d9341f0b",
+							"text": "عَنْدي تَجْرِبَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "46b805c45880680a",
+							"text": "عَنْدي تَجْرِبَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "179f1d5e56ba7779",
+							"text": "It means: I have experience.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "035849b5e860ad87",
+								"text": "عَنْدي",
+								"lang": "ar"
+							},
+							{
+								"clip": "baa709cec595e012",
+								"text": "تَجْرِبَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e9c0f4ff9c7a1173",
+								"text": "I have, and then, experience.",
+								"lang": "en"
+							},
+							{
+								"clip": "46b805c45880680a",
+								"text": "عَنْدي تَجْرِبَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7ef4715e5f8db7b2",
+							"text": "Five years.",
+							"lang": "en"
+						},
+						{
+							"clip": "728df3e0f866126f",
+							"text": "خَمْس سْنين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خمس سنين",
+						"arabicTashkeel": "خَمْس سْنين",
+						"transliteration": "khems snin",
+						"english": "five years"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خمس سنين",
+							"arabicTashkeel": "خَمْس سْنين",
+							"transliteration": "khems snin",
+							"english": "five years"
+						},
+						"accept": [
+							"خمس سنين",
+							"خمس سنين",
+							"خمسة سنين",
+							"خمس سنوات",
+							"5 سنين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "728df3e0f866126f",
+							"text": "خَمْس سْنين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "df8029ad380a0fe7",
+							"text": "خَمْس سْنين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "21fb7571d42dfc95",
+							"text": "It means: five years.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "310914c7f1276ba2",
+								"text": "خَمْس",
+								"lang": "ar"
+							},
+							{
+								"clip": "6bc0ad85d7ad1819",
+								"text": "سْنين",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6d041f85ad101a18",
+								"text": "Five, and then, years.",
+								"lang": "en"
+							},
+							{
+								"clip": "df8029ad380a0fe7",
+								"text": "خَمْس سْنين",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6e4ddcf7b701f00e",
+							"text": "And all together. I have five years of experience.",
+							"lang": "en"
+						},
+						{
+							"clip": "339845a8c76fc24c",
+							"text": "عَنْدي خَمْس سْنين دْ التَّجْرِبَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عندي خمس سنين د التجربة",
+						"arabicTashkeel": "عَنْدي خَمْس سْنين دْ التَّجْرِبَة",
+						"transliteration": "'andi khems snin d t-tejriba",
+						"english": "I have five years' experience"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عندي خمس سنين د التجربة",
+							"arabicTashkeel": "عَنْدي خَمْس سْنين دْ التَّجْرِبَة",
+							"transliteration": "'andi khems snin d t-tejriba",
+							"english": "I have five years' experience"
+						},
+						"accept": [
+							"عندي خمس سنين د التجربة",
+							"عندي خمس سنين د التجربة",
+							"عندي خمس سنين ديال التجربة",
+							"عندي خمس سنين التجربة",
+							"عندي خمس سنين تجربة",
+							"عندي 5 سنين د التجربة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "339845a8c76fc24c",
+							"text": "عَنْدي خَمْس سْنين دْ التَّجْرِبَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "82375b53c2cd0e32",
+							"text": "عَنْدي خَمْس سْنين دْ التَّجْرِبَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c28ae2f02f3c3a3b",
+							"text": "It means: I have five years' experience.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "035849b5e860ad87",
+								"text": "عَنْدي",
+								"lang": "ar"
+							},
+							{
+								"clip": "310914c7f1276ba2",
+								"text": "خَمْس",
+								"lang": "ar"
+							},
+							{
+								"clip": "6bc0ad85d7ad1819",
+								"text": "سْنين",
+								"lang": "ar"
+							},
+							{
+								"clip": "cea2fc20f8bc614c",
+								"text": "دْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "bc378844c50af538",
+								"text": "التَّجْرِبَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c31a3b011485c184",
+								"text": "I have, five years, of experience.",
+								"lang": "en"
+							},
+							{
+								"clip": "82375b53c2cd0e32",
+								"text": "عَنْدي خَمْس سْنين دْ التَّجْرِبَة",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Before this",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "b4ea96503278470c",
+							"text": "Before.",
+							"lang": "en"
+						},
+						{
+							"clip": "e9f06f4d82b97a4d",
+							"text": "قْبَل",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قبل",
+						"arabicTashkeel": "قْبَل",
+						"transliteration": "qbel",
+						"english": "before"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قبل",
+							"arabicTashkeel": "قْبَل",
+							"transliteration": "qbel",
+							"english": "before"
+						},
+						"accept": [
+							"قبل",
+							"قبل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e9f06f4d82b97a4d",
+							"text": "قْبَل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d74c8fbb246f677e",
+							"text": "قْبَل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9fb4e293cd933960",
+							"text": "It means: before.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "465707c6dfea8c11",
+								"text": "One beat. The deep K, straight into a B.",
+								"lang": "en"
+							},
+							{
+								"clip": "d74c8fbb246f677e",
+								"text": "قْبَل",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ffb34820056ab136",
+							"text": "I worked.",
+							"lang": "en"
+						},
+						{
+							"clip": "99448af3f2b2de08",
+							"text": "خْدَمْت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خدمت",
+						"arabicTashkeel": "خْدَمْت",
+						"transliteration": "khdemt",
+						"english": "I worked"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خدمت",
+							"arabicTashkeel": "خْدَمْت",
+							"transliteration": "khdemt",
+							"english": "I worked"
+						},
+						"accept": [
+							"خدمت",
+							"خدمت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "99448af3f2b2de08",
+							"text": "خْدَمْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4d1bbe6b0e23b8b6",
+							"text": "خْدَمْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d3f6a376d327d6f3",
+							"text": "It means: I worked.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "8b41a373d92b86ac",
+								"text": "It ends in a T, like all the I forms in the past.",
+								"lang": "en"
+							},
+							{
+								"clip": "4d1bbe6b0e23b8b6",
+								"text": "خْدَمْت",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f5bd754f3500779a",
+							"text": "I worked at a bank.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "خدمت في بنكة",
+						"arabicTashkeel": "خْدَمْت في بَنْكَة",
+						"transliteration": "khdemt f banka",
+						"english": "I worked at a bank"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خدمت في بنكة",
+							"arabicTashkeel": "خْدَمْت في بَنْكَة",
+							"transliteration": "khdemt f banka",
+							"english": "I worked at a bank"
+						},
+						"accept": [
+							"خدمت في بنكة",
+							"خدمت فبنكة",
+							"خدمت في بنكة",
+							"خدمت فالبنكة",
+							"خدمت في بنك",
+							"خدمت فواحد البنكة",
+							"خدمت فبانكة",
+							"خدمت فبنك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "7689371d75650f3b",
+							"text": "خْدَمْت في بَنْكَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c2cdb4b7fd4b6c33",
+							"text": "خْدَمْت في بَنْكَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f65499a4d89e32e2",
+							"text": "It means: I worked at a bank.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "99448af3f2b2de08",
+								"text": "خْدَمْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "319b5708a0db5947",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "9c945d2eea5f11d3",
+								"text": "بَنْكَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "60d4f0d3a4ad0382",
+								"text": "I worked, and then, in a bank.",
+								"lang": "en"
+							},
+							{
+								"clip": "c2cdb4b7fd4b6c33",
+								"text": "خْدَمْت في بَنْكَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ed8f7398d5a94cdd",
+							"text": "What is he asking, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "3964514068f27c81",
+							"text": "فين خْدَمْتي قْبَل؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "فين خدمتي قبل؟",
+						"arabicTashkeel": "فين خْدَمْتي قْبَل؟",
+						"transliteration": "fin khdemti qbel?",
+						"english": "where did you work before?"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "فين خدمتي قبل؟",
+							"arabicTashkeel": "فين خْدَمْتي قْبَل؟",
+							"transliteration": "fin khdemti qbel?",
+							"english": "where did you work before?"
+						},
+						"accept": [
+							"where did you work before",
+							"where did you work",
+							"where did i work",
+							"where did i work before",
+							"where you worked before",
+							"where i worked before",
+							"where i worked"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3964514068f27c81",
+							"text": "فين خْدَمْتي قْبَل؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6ff056c3351229bc",
+							"text": "فين خْدَمْتي قْبَل؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4943305b28dfca66",
+							"text": "It means: where did you work before?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your questions",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "465b177851812be2",
+							"text": "Can I ask something?",
+							"lang": "en"
+						},
+						{
+							"clip": "1120b36f2f998b6c",
+							"text": "واش نْقْدَر نْسَوَّل؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "واش نقدر نسول؟",
+						"arabicTashkeel": "واش نْقْدَر نْسَوَّل؟",
+						"transliteration": "wash neqder nsewwel?",
+						"english": "can I ask something?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "واش نقدر نسول؟",
+							"arabicTashkeel": "واش نْقْدَر نْسَوَّل؟",
+							"transliteration": "wash neqder nsewwel?",
+							"english": "can I ask something?"
+						},
+						"accept": [
+							"واش نقدر نسول؟",
+							"واش نقدر نسول",
+							"نقدر نسول",
+							"واش نقدر نسولك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1120b36f2f998b6c",
+							"text": "واش نْقْدَر نْسَوَّل؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e81fea910ec7119f",
+							"text": "واش نْقْدَر نْسَوَّل؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2738ea3a90c8c01f",
+							"text": "It means: can I ask something?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2d4d0c24335f2010",
+								"text": "واش",
+								"lang": "ar"
+							},
+							{
+								"clip": "f3cbe6e023f9d68b",
+								"text": "نْقْدَر",
+								"lang": "ar"
+							},
+							{
+								"clip": "ba20a29385550ae0",
+								"text": "نْسَوَّل؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "bf6cb3cfbfcd9f4e",
+								"text": "The question word, I can, I ask.",
+								"lang": "en"
+							},
+							{
+								"clip": "e81fea910ec7119f",
+								"text": "واش نْقْدَر نْسَوَّل؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "71901e60e8df6512",
+							"text": "The salary. Here's the French again.",
+							"lang": "en"
+						},
+						{
+							"clip": "a39bc4adfaaac9bc",
+							"text": "الصّالير",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الصالير",
+						"arabicTashkeel": "الصّالير",
+						"transliteration": "s-salir",
+						"english": "the salary"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الصالير",
+							"arabicTashkeel": "الصّالير",
+							"transliteration": "s-salir",
+							"english": "the salary"
+						},
+						"accept": [
+							"الصالير",
+							"الصالير",
+							"صالير",
+							"السالير"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a39bc4adfaaac9bc",
+							"text": "الصّالير",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8c0f4dc0a35a4fa3",
+							"text": "الصّالير",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "63c06da4fe23fcc0",
+							"text": "It means: the salary.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "1792e19e52282669",
+								"text": "Two beats, with a long E sound in the second.",
+								"lang": "en"
+							},
+							{
+								"clip": "8c0f4dc0a35a4fa3",
+								"text": "الصّالير",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3db412b34b88a3b7",
+							"text": "How much is the salary?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شحال الصالير؟",
+						"arabicTashkeel": "شْحال الصّالير؟",
+						"transliteration": "shhal s-salir?",
+						"english": "how much is the salary?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شحال الصالير؟",
+							"arabicTashkeel": "شْحال الصّالير؟",
+							"transliteration": "shhal s-salir?",
+							"english": "how much is the salary?"
+						},
+						"accept": [
+							"شحال الصالير؟",
+							"شحال الصالير",
+							"بشحال الصالير",
+							"شحال السالير",
+							"شحال هو الصالير"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "9e8ff4fbe1e85308",
+							"text": "شْحال الصّالير؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5ff9d4010a89feb7",
+							"text": "شْحال الصّالير؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6b9634d83654caa0",
+							"text": "It means: how much is the salary?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1660e2ca7fb82ee4",
+								"text": "شْحال",
+								"lang": "ar"
+							},
+							{
+								"clip": "b490431e8c4b0d82",
+								"text": "الصّالير؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6e9bb5494e5f0eb8",
+								"text": "How much, and then, the salary.",
+								"lang": "en"
+							},
+							{
+								"clip": "5ff9d4010a89feb7",
+								"text": "شْحال الصّالير؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "152be2c7c3f0808a",
+							"text": "Don't be shy about it. But let him ask his questions first.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Face to face",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "bc1568cdd1fe06a3",
+							"text": "The door opens. A man in a grey suit shakes your hand, and points to a chair.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "6978d47004812da0",
+							"text": "تْفَضَّل گْلَس",
+							"lang": "ar"
+						}
+					],
+					"who": "Mr. Alami",
+					"phrase": {
+						"arabic": "تفضل گلس",
+						"arabicTashkeel": "تْفَضَّل گْلَس",
+						"transliteration": "tfeddel, gles",
+						"english": "please, sit down (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fd42882452b16f5b",
+							"text": "Nice to meet you.",
+							"lang": "en"
+						},
+						{
+							"clip": "370eb711365d4edb",
+							"text": "مْتْشَرّْفين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "متشرفين",
+						"arabicTashkeel": "مْتْشَرّْفين",
+						"transliteration": "metsherrfin",
+						"english": "nice to meet you"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "متشرفين",
+							"arabicTashkeel": "مْتْشَرّْفين",
+							"transliteration": "metsherrfin",
+							"english": "nice to meet you"
+						},
+						"accept": [
+							"متشرفين",
+							"متشرفين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "370eb711365d4edb",
+							"text": "مْتْشَرّْفين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ca37db9e833d6d87",
+							"text": "مْتْشَرّْفين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4db718971479afc7",
+							"text": "It means: nice to meet you.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "0819a39d9bcd73ef",
+								"text": "It means, we're honoured.",
+								"lang": "en"
+							},
+							{
+								"clip": "ca37db9e833d6d87",
+								"text": "مْتْشَرّْفين",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8db88ee21adac7a9",
+							"text": "فاش كَتْخْدَم؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Mr. Alami",
+					"phrase": {
+						"arabic": "فاش كتخدم؟",
+						"arabicTashkeel": "فاش كَتْخْدَم؟",
+						"transliteration": "fash kat-khdem?",
+						"english": "what do you do? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f146e27566594773",
+							"text": "Tell him you work at a company.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كنخدم في شركة",
+						"arabicTashkeel": "كَنْخْدَم في شَرِكَة",
+						"transliteration": "kan-khdem f sharika",
+						"english": "I work at a company"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كنخدم في شركة",
+							"arabicTashkeel": "كَنْخْدَم في شَرِكَة",
+							"transliteration": "kan-khdem f sharika",
+							"english": "I work at a company"
+						},
+						"accept": [
+							"كنخدم في شركة",
+							"كنخدم فشركة",
+							"كنخدم في شركة",
+							"كنخدم فواحد الشركة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "4d16989e9c386db7",
+							"text": "كَنْخْدَم في شَرِكَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "849340309eb11c35",
+							"text": "كَنْخْدَم في شَرِكَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "57a462a713f8d71e",
+							"text": "It means: I work at a company.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "9b395854269dd6ae",
+								"text": "كَنْخْدَم",
+								"lang": "ar"
+							},
+							{
+								"clip": "319b5708a0db5947",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "0217fd925e6f939e",
+								"text": "شَرِكَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "cfed39d79ba7c578",
+								"text": "I work, in a company.",
+								"lang": "en"
+							},
+							{
+								"clip": "0217fd925e6f939e",
+								"text": "شَرِكَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "144c58164cb17570",
+							"text": "واش عَنْدَك تَجْرِبَة؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Mr. Alami",
+					"phrase": {
+						"arabic": "واش عندك تجربة؟",
+						"arabicTashkeel": "واش عَنْدَك تَجْرِبَة؟",
+						"transliteration": "wash 'andek tejriba?",
+						"english": "do you have experience?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4cebf0224e1b538b",
+							"text": "Yes. Five years of it.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عندي خمس سنين د التجربة",
+						"arabicTashkeel": "عَنْدي خَمْس سْنين دْ التَّجْرِبَة",
+						"transliteration": "'andi khems snin d t-tejriba",
+						"english": "I have five years' experience"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عندي خمس سنين د التجربة",
+							"arabicTashkeel": "عَنْدي خَمْس سْنين دْ التَّجْرِبَة",
+							"transliteration": "'andi khems snin d t-tejriba",
+							"english": "I have five years' experience"
+						},
+						"accept": [
+							"عندي خمس سنين د التجربة",
+							"عندي خمس سنين د التجربة",
+							"عندي خمس سنين ديال التجربة",
+							"عندي خمس سنين التجربة",
+							"عندي خمس سنين تجربة",
+							"عندي 5 سنين د التجربة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "339845a8c76fc24c",
+							"text": "عَنْدي خَمْس سْنين دْ التَّجْرِبَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "82375b53c2cd0e32",
+							"text": "عَنْدي خَمْس سْنين دْ التَّجْرِبَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c28ae2f02f3c3a3b",
+							"text": "It means: I have five years' experience.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "035849b5e860ad87",
+								"text": "عَنْدي",
+								"lang": "ar"
+							},
+							{
+								"clip": "310914c7f1276ba2",
+								"text": "خَمْس",
+								"lang": "ar"
+							},
+							{
+								"clip": "6bc0ad85d7ad1819",
+								"text": "سْنين",
+								"lang": "ar"
+							},
+							{
+								"clip": "cea2fc20f8bc614c",
+								"text": "دْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "bc378844c50af538",
+								"text": "التَّجْرِبَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c31a3b011485c184",
+								"text": "I have, five years, of experience.",
+								"lang": "en"
+							},
+							{
+								"clip": "728df3e0f866126f",
+								"text": "خَمْس سْنين",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "27050ef3da1f4e26",
+							"text": "فين خْدَمْتي قْبَل؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Mr. Alami",
+					"phrase": {
+						"arabic": "فين خدمتي قبل؟",
+						"arabicTashkeel": "فين خْدَمْتي قْبَل؟",
+						"transliteration": "fin khdemti qbel?",
+						"english": "where did you work before?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "490d05aded3de0b9",
+							"text": "Say you worked at a bank.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "خدمت في بنكة",
+						"arabicTashkeel": "خْدَمْت في بَنْكَة",
+						"transliteration": "khdemt f banka",
+						"english": "I worked at a bank"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خدمت في بنكة",
+							"arabicTashkeel": "خْدَمْت في بَنْكَة",
+							"transliteration": "khdemt f banka",
+							"english": "I worked at a bank"
+						},
+						"accept": [
+							"خدمت في بنكة",
+							"خدمت فبنكة",
+							"خدمت في بنكة",
+							"خدمت فالبنكة",
+							"خدمت في بنك",
+							"خدمت فواحد البنكة",
+							"خدمت فبانكة",
+							"خدمت فبنك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "7689371d75650f3b",
+							"text": "خْدَمْت في بَنْكَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c2cdb4b7fd4b6c33",
+							"text": "خْدَمْت في بَنْكَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f65499a4d89e32e2",
+							"text": "It means: I worked at a bank.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "99448af3f2b2de08",
+								"text": "خْدَمْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "319b5708a0db5947",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "9c945d2eea5f11d3",
+								"text": "بَنْكَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "2016568525736d3c",
+								"text": "I worked, in a bank.",
+								"lang": "en"
+							},
+							{
+								"clip": "99448af3f2b2de08",
+								"text": "خْدَمْت",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "10857fa7716f1f45",
+							"text": "واش عَنْدَك شي سُؤال؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Mr. Alami",
+					"phrase": {
+						"arabic": "واش عندك شي سؤال؟",
+						"arabicTashkeel": "واش عَنْدَك شي سُؤال؟",
+						"transliteration": "wash 'andek shi su'al?",
+						"english": "do you have any questions?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "065cb2c75b8452fa",
+							"text": "You certainly do. How much is the salary?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شحال الصالير؟",
+						"arabicTashkeel": "شْحال الصّالير؟",
+						"transliteration": "shhal s-salir?",
+						"english": "how much is the salary?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شحال الصالير؟",
+							"arabicTashkeel": "شْحال الصّالير؟",
+							"transliteration": "shhal s-salir?",
+							"english": "how much is the salary?"
+						},
+						"accept": [
+							"شحال الصالير؟",
+							"شحال الصالير",
+							"بشحال الصالير",
+							"شحال السالير",
+							"شحال هو الصالير"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "9e8ff4fbe1e85308",
+							"text": "شْحال الصّالير؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5ff9d4010a89feb7",
+							"text": "شْحال الصّالير؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6b9634d83654caa0",
+							"text": "It means: how much is the salary?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1660e2ca7fb82ee4",
+								"text": "شْحال",
+								"lang": "ar"
+							},
+							{
+								"clip": "b490431e8c4b0d82",
+								"text": "الصّالير؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "fe6be78047f9b7c5",
+								"text": "How much, the salary.",
+								"lang": "en"
+							},
+							{
+								"clip": "a39bc4adfaaac9bc",
+								"text": "الصّالير",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "03ec1e9837464ab3",
+							"text": "الصّالير مَزْيان بْزّاف",
+							"lang": "ar"
+						}
+					],
+					"who": "Mr. Alami",
+					"phrase": {
+						"arabic": "الصالير مزيان بزاف",
+						"arabicTashkeel": "الصّالير مَزْيان بْزّاف",
+						"transliteration": "s-salir mezyan bezzaf",
+						"english": "the salary is very good"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1b0ab5e7b9bb0321",
+							"text": "Now ask who the manager is.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شكون هو المدير؟",
+						"arabicTashkeel": "شْكون هُوَ الْمُدير؟",
+						"transliteration": "shkun huwa l-mudir?",
+						"english": "who's the manager?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شكون هو المدير؟",
+							"arabicTashkeel": "شْكون هُوَ الْمُدير؟",
+							"transliteration": "shkun huwa l-mudir?",
+							"english": "who's the manager?"
+						},
+						"accept": [
+							"شكون هو المدير؟",
+							"شكون هو المدير",
+							"شكون المدير"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "fe7c2547d6f0d573",
+							"text": "شْكون هُوَ الْمُدير؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "62773baac2063a3b",
+							"text": "شْكون هُوَ الْمُدير؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f66661c366a0f42f",
+							"text": "It means: who's the manager?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "52aff6b8648739b9",
+								"text": "شْكون",
+								"lang": "ar"
+							},
+							{
+								"clip": "dafa20191a6d1ad8",
+								"text": "هُوَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "93fdd1f2995e4ca5",
+								"text": "الْمُدير؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "edbcfd1ca024480b",
+								"text": "Who, he, the manager.",
+								"lang": "en"
+							},
+							{
+								"clip": "ca532cf4757c8e66",
+								"text": "الْمُدير",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5f7714c517232555",
+							"text": "أَنا هُوَ الْمُدير",
+							"lang": "ar"
+						}
+					],
+					"who": "Mr. Alami",
+					"phrase": {
+						"arabic": "أنا هو المدير",
+						"arabicTashkeel": "أَنا هُوَ الْمُدير",
+						"transliteration": "ana huwa l-mudir",
+						"english": "I'm the manager"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0ddfb088eef07eb7",
+							"text": "Who is it, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أنا هو المدير",
+						"arabicTashkeel": "أَنا هُوَ الْمُدير",
+						"transliteration": "ana huwa l-mudir",
+						"english": "I'm the manager"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "أنا هو المدير",
+							"arabicTashkeel": "أَنا هُوَ الْمُدير",
+							"transliteration": "ana huwa l-mudir",
+							"english": "I'm the manager"
+						},
+						"accept": [
+							"him",
+							"he is",
+							"he's the manager",
+							"he is the manager",
+							"it's him",
+							"mr alami",
+							"alami",
+							"i'm the manager",
+							"i am the manager",
+							"me",
+							"himself"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "67c8076fdb21c5da",
+							"text": "أَنا هُوَ الْمُدير",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "dd5679d17b0d036e",
+							"text": "أَنا هُوَ الْمُدير",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "074b94993e2933c6",
+							"text": "It means: I'm the manager.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The second interview",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "26d40e785659a8b2",
+							"text": "Good news. They want to see you again, and this time, it's just the two of you and a coffee.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "5da62300a85fb5bb",
+							"text": "You have two goals. Tell him what you do, and where you worked before. Then ask a question about the job. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're at a job interview at a company in Casablanca. Mr. Alami is interviewing you.",
+				"studentRole": "a job candidate",
+				"otherRole": "Mr. Alami, a polite but serious interviewer",
+				"partner": "Mr. Alami",
+				"partnerGender": "m",
+				"goalEnglish": "Present your work, experience and ask about the job.",
+				"missions": [
+					{
+						"text": "Say what you do",
+						"phrase": {
+							"arabic": "كنخدم",
+							"arabicTashkeel": "كَنْخْدَم",
+							"transliteration": "kan-khdem",
+							"english": "I work"
+						},
+						"hint": {
+							"clip": "9b395854269dd6ae",
+							"text": "كَنْخْدَم",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say where you worked before",
+						"phrase": {
+							"arabic": "خدمت في بنكة",
+							"arabicTashkeel": "خْدَمْت في بَنْكَة",
+							"transliteration": "khdemt f banka",
+							"english": "I worked at a bank"
+						},
+						"hint": {
+							"clip": "7689371d75650f3b",
+							"text": "خْدَمْت في بَنْكَة",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask a question about the job",
+						"phrase": {
+							"arabic": "شحال الصالير؟",
+							"arabicTashkeel": "شْحال الصّالير؟",
+							"transliteration": "shhal s-salir?",
+							"english": "how much is the salary?"
+						},
+						"hint": {
+							"clip": "9e8ff4fbe1e85308",
+							"text": "شْحال الصّالير؟",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

@@ -1,0 +1,2035 @@
+{
+	"topicId": "base-a1-u06",
+	"dialect": "khaleeji",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Eleven and twelve",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "f9bd45ce85d4a5f1",
+							"text": "Your friend's grandmother, Moza, loves numbers: ages, prices, bus routes. Everyone at home calls her grandma.",
+							"lang": "en"
+						},
+						{
+							"clip": "5fdbb861134046ae",
+							"text": "جَدّوه",
+							"lang": "ar"
+						},
+						{
+							"clip": "63e460e0e3ff6970",
+							"text": "Let's get you ready for her.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "جدوه",
+						"arabicTashkeel": "جَدّوه",
+						"transliteration": "yadduh",
+						"english": "grandma"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fa39a546005851e2",
+							"text": "Eleven.",
+							"lang": "en"
+						},
+						{
+							"clip": "e53c557a6cde7522",
+							"text": "إِحْدَعَش",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إحدعش",
+						"arabicTashkeel": "إِحْدَعَش",
+						"transliteration": "i7da3ash",
+						"english": "eleven"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "427b4b0f4097305a",
+							"text": "The ending is the one you'll hear all the way up to nineteen. It means, plus ten.",
+							"lang": "en"
+						},
+						{
+							"clip": "301040d0210d1cd9",
+							"text": "إِحْدَعَش",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إحدعش",
+						"arabicTashkeel": "إِحْدَعَش",
+						"transliteration": "i7da3ash",
+						"english": "eleven"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إحدعش",
+							"arabicTashkeel": "إِحْدَعَش",
+							"transliteration": "i7da3ash",
+							"english": "eleven"
+						},
+						"accept": [
+							"إحدعش",
+							"احدعش",
+							"احد عشر",
+							"11",
+							"حداعش",
+							"إحدعش"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e53c557a6cde7522",
+							"text": "إِحْدَعَش",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "301040d0210d1cd9",
+							"text": "إِحْدَعَش",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1d3863bd74df25c9",
+							"text": "It means: eleven.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "a31a85c2a4301de0",
+								"text": "Take it in three beats.",
+								"lang": "en"
+							},
+							{
+								"clip": "301040d0210d1cd9",
+								"text": "إِحْدَعَش",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6afca72112244459",
+							"text": "Twelve.",
+							"lang": "en"
+						},
+						{
+							"clip": "d537ade19895ec2b",
+							"text": "ثْنَعَش",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ثنعش",
+						"arabicTashkeel": "ثْنَعَش",
+						"transliteration": "thna3ash",
+						"english": "twelve"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ثنعش",
+							"arabicTashkeel": "ثْنَعَش",
+							"transliteration": "thna3ash",
+							"english": "twelve"
+						},
+						"accept": [
+							"ثنعش",
+							"ثنعش",
+							"اثنعش",
+							"اثنا عشر",
+							"12",
+							"اثنعشر"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d537ade19895ec2b",
+							"text": "ثْنَعَش",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "13c7ab62bfe2c4b4",
+							"text": "ثْنَعَش",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a431e3356744cec9",
+							"text": "It means: twelve.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "2c598fccbae31cd9",
+								"text": "It starts with a TH and an N, stuck together.",
+								"lang": "en"
+							},
+							{
+								"clip": "13c7ab62bfe2c4b4",
+								"text": "ثْنَعَش",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "611f9bff9480d981",
+							"text": "Moza wants to know which bus you're taking. It's number twelve.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "4753853ab245c5f9",
+							"text": "أَيّ باص؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Moza",
+					"phrase": {
+						"arabic": "أي باص؟",
+						"arabicTashkeel": "أَيّ باص؟",
+						"transliteration": "ayy baas?",
+						"english": "which bus?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ثنعش",
+							"arabicTashkeel": "ثْنَعَش",
+							"transliteration": "thna3ash",
+							"english": "twelve"
+						},
+						"accept": [
+							"ثنعش",
+							"ثنعش",
+							"اثنعش",
+							"اثنا عشر",
+							"12",
+							"اثنعشر"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "d537ade19895ec2b",
+							"text": "ثْنَعَش",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "13c7ab62bfe2c4b4",
+							"text": "ثْنَعَش",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a431e3356744cec9",
+							"text": "It means: twelve.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "a9bd43fb949faf7f",
+								"text": "It starts like two.",
+								"lang": "en"
+							},
+							{
+								"clip": "13c7ab62bfe2c4b4",
+								"text": "ثْنَعَش",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "95835c5d9a87c100",
+							"text": "Which one is this, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "e53c557a6cde7522",
+							"text": "إِحْدَعَش",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إحدعش",
+						"arabicTashkeel": "إِحْدَعَش",
+						"transliteration": "i7da3ash",
+						"english": "eleven"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "إحدعش",
+							"arabicTashkeel": "إِحْدَعَش",
+							"transliteration": "i7da3ash",
+							"english": "eleven"
+						},
+						"accept": [
+							"eleven",
+							"11"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e53c557a6cde7522",
+							"text": "إِحْدَعَش",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "301040d0210d1cd9",
+							"text": "إِحْدَعَش",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1d3863bd74df25c9",
+							"text": "It means: eleven.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Twenty to fifty",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "cd564e7275e4eb5f",
+							"text": "Twenty.",
+							"lang": "en"
+						},
+						{
+							"clip": "0dd794bbbffe8d87",
+							"text": "عِشْرين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عشرين",
+						"arabicTashkeel": "عِشْرين",
+						"transliteration": "3ishreen",
+						"english": "twenty"
+					},
+					"note": {
+						"letter": "ع",
+						"text": "Squeeze low in your throat, at the very start"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عشرين",
+							"arabicTashkeel": "عِشْرين",
+							"transliteration": "3ishreen",
+							"english": "twenty"
+						},
+						"accept": [
+							"عشرين",
+							"عشرين",
+							"20"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0dd794bbbffe8d87",
+							"text": "عِشْرين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8a46c009f808bbfd",
+							"text": "عِشْرين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d4b1e18fcd414a86",
+							"text": "It means: twenty.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "2744b7c13c6e3095",
+								"text": "It ends with a long E sound, as in seen.",
+								"lang": "en"
+							},
+							{
+								"clip": "8a46c009f808bbfd",
+								"text": "عِشْرين",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "670bc744adae0ccd",
+							"text": "From here on, take the small number and add that same ending. Three becomes thirty.",
+							"lang": "en"
+						},
+						{
+							"clip": "6705d206bacbee26",
+							"text": "ثَلاثين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ثلاثين",
+						"arabicTashkeel": "ثَلاثين",
+						"transliteration": "thalaatheen",
+						"english": "thirty"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ثلاثين",
+							"arabicTashkeel": "ثَلاثين",
+							"transliteration": "thalaatheen",
+							"english": "thirty"
+						},
+						"accept": [
+							"ثلاثين",
+							"ثلاثين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6705d206bacbee26",
+							"text": "ثَلاثين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "76457d38723347e9",
+							"text": "ثَلاثين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b2a9df0977b46c69",
+							"text": "It means: thirty.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "069113575cb7b2d8",
+							"text": "Forty.",
+							"lang": "en"
+						},
+						{
+							"clip": "6541a276beddaf87",
+							"text": "أَرْبَعين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أربعين",
+						"arabicTashkeel": "أَرْبَعين",
+						"transliteration": "arba3een",
+						"english": "forty"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أربعين",
+							"arabicTashkeel": "أَرْبَعين",
+							"transliteration": "arba3een",
+							"english": "forty"
+						},
+						"accept": [
+							"أربعين",
+							"اربعين",
+							"40"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6541a276beddaf87",
+							"text": "أَرْبَعين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "18725dbecd83f18e",
+							"text": "أَرْبَعين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "12b0b036724039a6",
+							"text": "It means: forty.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "080299c3adb5061e",
+								"text": "Don't lose the throat letter in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "18725dbecd83f18e",
+								"text": "أَرْبَعين",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6b46f995ce2d8e23",
+							"text": "And you know five.",
+							"lang": "en"
+						},
+						{
+							"clip": "8e3d2eb4cc6338a7",
+							"text": "خَمْسَة",
+							"lang": "ar"
+						},
+						{
+							"clip": "a9e644b97e1af41f",
+							"text": "So what's fifty?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "خمسين",
+						"arabicTashkeel": "خَمْسين",
+						"transliteration": "khamseen",
+						"english": "fifty"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خمسين",
+							"arabicTashkeel": "خَمْسين",
+							"transliteration": "khamseen",
+							"english": "fifty"
+						},
+						"accept": [
+							"خمسين",
+							"خمسين",
+							"50"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "7ff6df68f9c586dd",
+							"text": "خَمْسين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "63433c33b2d32598",
+							"text": "خَمْسين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9655532addd69368",
+							"text": "It means: fifty.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "6044696919ee962b",
+								"text": "Five, with the new ending.",
+								"lang": "en"
+							},
+							{
+								"clip": "63433c33b2d32598",
+								"text": "خَمْسين",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3637ab248669e769",
+							"text": "Which number is this, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "6705d206bacbee26",
+							"text": "ثَلاثين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ثلاثين",
+						"arabicTashkeel": "ثَلاثين",
+						"transliteration": "thalaatheen",
+						"english": "thirty"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "ثلاثين",
+							"arabicTashkeel": "ثَلاثين",
+							"transliteration": "thalaatheen",
+							"english": "thirty"
+						},
+						"accept": [
+							"thirty",
+							"30"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6705d206bacbee26",
+							"text": "ثَلاثين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "76457d38723347e9",
+							"text": "ثَلاثين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b2a9df0977b46c69",
+							"text": "It means: thirty.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "793b5b3ff532f221",
+							"text": "And this?",
+							"lang": "en"
+						},
+						{
+							"clip": "6541a276beddaf87",
+							"text": "أَرْبَعين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أربعين",
+						"arabicTashkeel": "أَرْبَعين",
+						"transliteration": "arba3een",
+						"english": "forty"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "أربعين",
+							"arabicTashkeel": "أَرْبَعين",
+							"transliteration": "arba3een",
+							"english": "forty"
+						},
+						"accept": [
+							"forty",
+							"40"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6541a276beddaf87",
+							"text": "أَرْبَعين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "18725dbecd83f18e",
+							"text": "أَرْبَعين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "12b0b036724039a6",
+							"text": "It means: forty.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Sixty to a hundred",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "03f5c2213bafaeb2",
+							"text": "Sixty.",
+							"lang": "en"
+						},
+						{
+							"clip": "2e82920645112e42",
+							"text": "سِتّين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ستين",
+						"arabicTashkeel": "سِتّين",
+						"transliteration": "sitteen",
+						"english": "sixty"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ستين",
+							"arabicTashkeel": "سِتّين",
+							"transliteration": "sitteen",
+							"english": "sixty"
+						},
+						"accept": [
+							"ستين",
+							"ستين",
+							"60"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2e82920645112e42",
+							"text": "سِتّين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ad2443d2741958e2",
+							"text": "سِتّين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1cd06d4cd4f2cc3a",
+							"text": "It means: sixty.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "eac50368a5895d25",
+							"text": "Seventy.",
+							"lang": "en"
+						},
+						{
+							"clip": "238975d684841e81",
+							"text": "سَبْعين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "سبعين",
+						"arabicTashkeel": "سَبْعين",
+						"transliteration": "sab3een",
+						"english": "seventy"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "سبعين",
+							"arabicTashkeel": "سَبْعين",
+							"transliteration": "sab3een",
+							"english": "seventy"
+						},
+						"accept": [
+							"سبعين",
+							"سبعين",
+							"70"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "238975d684841e81",
+							"text": "سَبْعين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bad2b6d188ee0cdb",
+							"text": "سَبْعين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5a05309d9c57a2ed",
+							"text": "It means: seventy.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "9756bc407a38794a",
+								"text": "There's a squeeze before the ending.",
+								"lang": "en"
+							},
+							{
+								"clip": "bad2b6d188ee0cdb",
+								"text": "سَبْعين",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6cbe95499e63ba98",
+							"text": "Eighty.",
+							"lang": "en"
+						},
+						{
+							"clip": "d4a9262508290aaf",
+							"text": "ثَمانين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ثمانين",
+						"arabicTashkeel": "ثَمانين",
+						"transliteration": "thamaaneen",
+						"english": "eighty"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ثمانين",
+							"arabicTashkeel": "ثَمانين",
+							"transliteration": "thamaaneen",
+							"english": "eighty"
+						},
+						"accept": [
+							"ثمانين",
+							"ثمانين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d4a9262508290aaf",
+							"text": "ثَمانين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "99615bc864bf3156",
+							"text": "ثَمانين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "48f53f6f9ade0285",
+							"text": "It means: eighty.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "52e9d53e00995709",
+							"text": "Ninety.",
+							"lang": "en"
+						},
+						{
+							"clip": "2862f546105d3df0",
+							"text": "تِسْعين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تسعين",
+						"arabicTashkeel": "تِسْعين",
+						"transliteration": "tis3een",
+						"english": "ninety"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تسعين",
+							"arabicTashkeel": "تِسْعين",
+							"transliteration": "tis3een",
+							"english": "ninety"
+						},
+						"accept": [
+							"تسعين",
+							"تسعين",
+							"90"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2862f546105d3df0",
+							"text": "تِسْعين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8312df85b761e200",
+							"text": "تِسْعين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ce8f2ac5cd4fecaa",
+							"text": "It means: ninety.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b019f1369c0b8937",
+							"text": "Seventy and ninety are easy to confuse on the phone. Listen to the first letters.",
+							"lang": "en"
+						},
+						{
+							"clip": "238975d684841e81",
+							"text": "سَبْعين",
+							"lang": "ar"
+						},
+						{
+							"clip": "2862f546105d3df0",
+							"text": "تِسْعين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تسعين",
+						"arabicTashkeel": "تِسْعين",
+						"transliteration": "tis3een",
+						"english": "ninety"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "08ba48095ea568f7",
+							"text": "Which one is this?",
+							"lang": "en"
+						},
+						{
+							"clip": "2862f546105d3df0",
+							"text": "تِسْعين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تسعين",
+						"arabicTashkeel": "تِسْعين",
+						"transliteration": "tis3een",
+						"english": "ninety"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "تسعين",
+							"arabicTashkeel": "تِسْعين",
+							"transliteration": "tis3een",
+							"english": "ninety"
+						},
+						"accept": [
+							"ninety",
+							"90"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2862f546105d3df0",
+							"text": "تِسْعين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8312df85b761e200",
+							"text": "تِسْعين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ce8f2ac5cd4fecaa",
+							"text": "It means: ninety.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9bb5072566a91966",
+							"text": "And a hundred.",
+							"lang": "en"
+						},
+						{
+							"clip": "bc6ef7ee9f4e786b",
+							"text": "مِيَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مية",
+						"arabicTashkeel": "مِيَة",
+						"transliteration": "miya",
+						"english": "a hundred"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مية",
+							"arabicTashkeel": "مِيَة",
+							"transliteration": "miya",
+							"english": "a hundred"
+						},
+						"accept": [
+							"مية",
+							"مية"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "bc6ef7ee9f4e786b",
+							"text": "مِيَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4d8202ab23c27bd7",
+							"text": "مِيَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b658426cffe30049",
+							"text": "It means: a hundred.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "1c1410a0e5d6f13c",
+								"text": "Two quick, light beats.",
+								"lang": "en"
+							},
+							{
+								"clip": "4d8202ab23c27bd7",
+								"text": "مِيَة",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Twenty-five",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "545173c741112c3d",
+							"text": "Now, the numbers in between. Arabic says the small one first. Twenty-five is, five and twenty.",
+							"lang": "en"
+						},
+						{
+							"clip": "668afa56e394c088",
+							"text": "خَمْسَة وْعِشْرين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خمسة وعشرين",
+						"arabicTashkeel": "خَمْسَة وْعِشْرين",
+						"transliteration": "khamsa w-3ishreen",
+						"english": "twenty-five"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "907b31646e775a84",
+							"text": "English did that too, once. Remember, four and twenty blackbirds?",
+							"lang": "en"
+						},
+						{
+							"clip": "af8ac48ce6c1d67b",
+							"text": "خَمْسَة وْعِشْرين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خمسة وعشرين",
+						"arabicTashkeel": "خَمْسَة وْعِشْرين",
+						"transliteration": "khamsa w-3ishreen",
+						"english": "twenty-five"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خمسة وعشرين",
+							"arabicTashkeel": "خَمْسَة وْعِشْرين",
+							"transliteration": "khamsa w-3ishreen",
+							"english": "twenty-five"
+						},
+						"accept": [
+							"خمسة وعشرين",
+							"خمسة وعشرين",
+							"خمسه وعشرين",
+							"25"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "668afa56e394c088",
+							"text": "خَمْسَة وْعِشْرين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "af8ac48ce6c1d67b",
+							"text": "خَمْسَة وْعِشْرين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "75e68e6c29c13c77",
+							"text": "It means: twenty-five.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8e3d2eb4cc6338a7",
+								"text": "خَمْسَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "7ff1aef1d650c258",
+								"text": "وْعِشْرين",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b20ea5d77658f1c6",
+								"text": "Five, and twenty.",
+								"lang": "en"
+							},
+							{
+								"clip": "8e3d2eb4cc6338a7",
+								"text": "خَمْسَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "7ff1aef1d650c258",
+								"text": "وْعِشْرين",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d715b2edd8cd2f4f",
+							"text": "So, how would you say thirty-five?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "خمسة وثلاثين",
+						"arabicTashkeel": "خَمْسَة وْثَلاثين",
+						"transliteration": "khamsa w-thalaatheen",
+						"english": "thirty-five"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خمسة وثلاثين",
+							"arabicTashkeel": "خَمْسَة وْثَلاثين",
+							"transliteration": "khamsa w-thalaatheen",
+							"english": "thirty-five"
+						},
+						"accept": [
+							"خمسة وثلاثين",
+							"خمسة وثلاثين"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "31122c6b2475e78e",
+							"text": "خَمْسَة وْثَلاثين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b0b37a9e9f88960b",
+							"text": "خَمْسَة وْثَلاثين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2ae0a101864ac644",
+							"text": "It means: thirty-five.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8e3d2eb4cc6338a7",
+								"text": "خَمْسَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "da127e2bc84ebbe4",
+								"text": "وْثَلاثين",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f36b382829145aad",
+								"text": "Five, and thirty.",
+								"lang": "en"
+							},
+							{
+								"clip": "b0b37a9e9f88960b",
+								"text": "خَمْسَة وْثَلاثين",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e2f800d9768dfaf4",
+							"text": "One more, in English.",
+							"lang": "en"
+						},
+						{
+							"clip": "668afa56e394c088",
+							"text": "خَمْسَة وْعِشْرين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خمسة وعشرين",
+						"arabicTashkeel": "خَمْسَة وْعِشْرين",
+						"transliteration": "khamsa w-3ishreen",
+						"english": "twenty-five"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "خمسة وعشرين",
+							"arabicTashkeel": "خَمْسَة وْعِشْرين",
+							"transliteration": "khamsa w-3ishreen",
+							"english": "twenty-five"
+						},
+						"accept": [
+							"twenty five",
+							"twenty-five",
+							"25"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "668afa56e394c088",
+							"text": "خَمْسَة وْعِشْرين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "af8ac48ce6c1d67b",
+							"text": "خَمْسَة وْعِشْرين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "75e68e6c29c13c77",
+							"text": "It means: twenty-five.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "How old are you?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c82f2522cb15b6b1",
+							"text": "To ask someone's age, you say, how many is your life? To a man.",
+							"lang": "en"
+						},
+						{
+							"clip": "79ba33a783087b6e",
+							"text": "كَم عُمْرَك؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كم عمرك؟",
+						"arabicTashkeel": "كَم عُمْرَك؟",
+						"transliteration": "cham 3umrak?",
+						"english": "how old are you? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كم عمرك؟",
+							"arabicTashkeel": "كَم عُمْرَك؟",
+							"transliteration": "cham 3umrak?",
+							"english": "how old are you? (to a man)"
+						},
+						"accept": [
+							"كم عمرك؟",
+							"كم عمرك",
+							"جم عمرك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "79ba33a783087b6e",
+							"text": "كَم عُمْرَك؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e70f10d52b2471fb",
+							"text": "كَم عُمْرَك؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c70217f491113fd5",
+							"text": "It means: how old are you, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "fcba445a50d8f240",
+								"text": "كَم",
+								"lang": "ar"
+							},
+							{
+								"clip": "b6c446999c597341",
+								"text": "عُمْرَك؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8c8d9c5a5bbea0c2",
+								"text": "It starts with that C H.",
+								"lang": "en"
+							},
+							{
+								"clip": "e70f10d52b2471fb",
+								"text": "كَم عُمْرَك؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "170e3fedf4ea2953",
+							"text": "And to a woman, the K at the end becomes a C H, as always.",
+							"lang": "en"
+						},
+						{
+							"clip": "c7e41301d0236b4e",
+							"text": "كَم عُمْرِك؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كم عمرك؟",
+						"arabicTashkeel": "كَم عُمْرِك؟",
+						"transliteration": "cham 3umrich?",
+						"english": "how old are you? (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كم عمرك؟",
+							"arabicTashkeel": "كَم عُمْرِك؟",
+							"transliteration": "cham 3umrich?",
+							"english": "how old are you? (to a woman)"
+						},
+						"accept": [
+							"كم عمرك؟",
+							"كم عمرك",
+							"جم عمرج",
+							"كم عمرج"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c7e41301d0236b4e",
+							"text": "كَم عُمْرِك؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "637c8f0ce1c6920d",
+							"text": "كَم عُمْرِك؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "723f469a90ea84a9",
+							"text": "It means: how old are you, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "fcba445a50d8f240",
+								"text": "كَم",
+								"lang": "ar"
+							},
+							{
+								"clip": "b7cd0206d50300a0",
+								"text": "عُمْرِك؟",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3c348c7cdfda3082",
+							"text": "To answer, say, my life, then the number, then year. I'm thirty years old.",
+							"lang": "en"
+						},
+						{
+							"clip": "18667b51c243c05d",
+							"text": "عُمْري ثَلاثين سَنَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عمري ثلاثين سنة",
+						"arabicTashkeel": "عُمْري ثَلاثين سَنَة",
+						"transliteration": "3umri thalaatheen sana",
+						"english": "I'm thirty years old"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عمري ثلاثين سنة",
+							"arabicTashkeel": "عُمْري ثَلاثين سَنَة",
+							"transliteration": "3umri thalaatheen sana",
+							"english": "I'm thirty years old"
+						},
+						"accept": [
+							"عمري ثلاثين سنة",
+							"عمري ثلاثين سنة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "18667b51c243c05d",
+							"text": "عُمْري ثَلاثين سَنَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cf9648122ea6ed78",
+							"text": "عُمْري ثَلاثين سَنَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7f2a5853b5a0ad0a",
+							"text": "It means: I'm thirty years old.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "85a7c3a5793e8416",
+								"text": "عُمْري",
+								"lang": "ar"
+							},
+							{
+								"clip": "6705d206bacbee26",
+								"text": "ثَلاثين",
+								"lang": "ar"
+							},
+							{
+								"clip": "6f2ff175d40cebad",
+								"text": "سَنَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "68649922945c8ff3",
+								"text": "My life, thirty, year.",
+								"lang": "en"
+							},
+							{
+								"clip": "cf9648122ea6ed78",
+								"text": "عُمْري ثَلاثين سَنَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0c805e6cfa525ba7",
+							"text": "Now your real age. Start with this, and add your number.",
+							"lang": "en"
+						},
+						{
+							"clip": "85a7c3a5793e8416",
+							"text": "عُمْري",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عمري",
+						"arabicTashkeel": "عُمْري",
+						"transliteration": "3umri",
+						"english": "my age"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عمري",
+							"arabicTashkeel": "عُمْري",
+							"transliteration": "3umri",
+							"english": "my age"
+						},
+						"accept": [
+							"عمري",
+							"عمري"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "85a7c3a5793e8416",
+							"text": "عُمْري",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "86a2b9fc750f900b",
+							"text": "عُمْري",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "71716c0bc7add248",
+							"text": "It means: my age.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "9ad7ae65be3a0813",
+								"text": "Start with this, then say any number you like.",
+								"lang": "en"
+							},
+							{
+								"clip": "85a7c3a5793e8416",
+								"text": "عُمْري",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Coffee with Moza",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "a1d7bc52ac771827",
+							"text": "You're sitting with Moza in the family room, with coffee, dates, and far too many sweets. She gets straight to the point. Here she's asking a man. To a woman, it ends in a C H.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "ceb338109b1c7aca",
+							"text": "كَم عُمْرَك؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Moza",
+					"phrase": {
+						"arabic": "كم عمرك؟",
+						"arabicTashkeel": "كَم عُمْرَك؟",
+						"transliteration": "cham 3umrak?",
+						"english": "how old are you? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عمري",
+							"arabicTashkeel": "عُمْري",
+							"transliteration": "3umri",
+							"english": "my age"
+						},
+						"accept": [
+							"عمري",
+							"عمري"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "85a7c3a5793e8416",
+							"text": "عُمْري",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "86a2b9fc750f900b",
+							"text": "عُمْري",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "71716c0bc7add248",
+							"text": "It means: my age.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "bae58c47cffd9a77",
+								"text": "Start with this, then your number.",
+								"lang": "en"
+							},
+							{
+								"clip": "85a7c3a5793e8416",
+								"text": "عُمْري",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5bc0084dc47412a0",
+							"text": "She won't mind if you ask her the same.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "كم عمرك؟",
+						"arabicTashkeel": "كَم عُمْرِك؟",
+						"transliteration": "cham 3umrich?",
+						"english": "how old are you? (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كم عمرك؟",
+							"arabicTashkeel": "كَم عُمْرِك؟",
+							"transliteration": "cham 3umrich?",
+							"english": "how old are you? (to a woman)"
+						},
+						"accept": [
+							"كم عمرك؟",
+							"كم عمرك",
+							"جم عمرج",
+							"كم عمرج"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "c7e41301d0236b4e",
+							"text": "كَم عُمْرِك؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "637c8f0ce1c6920d",
+							"text": "كَم عُمْرِك؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "723f469a90ea84a9",
+							"text": "It means: how old are you, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "fcba445a50d8f240",
+								"text": "كَم",
+								"lang": "ar"
+							},
+							{
+								"clip": "b7cd0206d50300a0",
+								"text": "عُمْرِك؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8781f82ca874481c",
+								"text": "How many, your life. She's a woman, so it ends in a C H.",
+								"lang": "en"
+							},
+							{
+								"clip": "637c8f0ce1c6920d",
+								"text": "كَم عُمْرِك؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "274512c94c0c6c4d",
+							"text": "عُمْري ثَمانين سَنَة",
+							"lang": "ar"
+						}
+					],
+					"who": "Moza",
+					"phrase": {
+						"arabic": "عمري ثمانين سنة",
+						"arabicTashkeel": "عُمْري ثَمانين سَنَة",
+						"transliteration": "3umri thamaaneen sana",
+						"english": "I'm eighty years old"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "76815729b987b0ff",
+							"text": "How old is she, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عمري ثمانين سنة",
+						"arabicTashkeel": "عُمْري ثَمانين سَنَة",
+						"transliteration": "3umri thamaaneen sana",
+						"english": "I'm eighty years old"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "عمري ثمانين سنة",
+							"arabicTashkeel": "عُمْري ثَمانين سَنَة",
+							"transliteration": "3umri thamaaneen sana",
+							"english": "I'm eighty years old"
+						},
+						"accept": [
+							"eighty",
+							"80",
+							"eighty years old",
+							"she's eighty"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "919a03ca7ccce1ad",
+							"text": "عُمْري ثَمانين سَنَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0747324493807e82",
+							"text": "عُمْري ثَمانين سَنَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b4c405a373b9374f",
+							"text": "It means: I'm eighty years old.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c165aba5640421aa",
+							"text": "أُخْتي عُمُرْها تِسْعين",
+							"lang": "ar"
+						}
+					],
+					"who": "Moza",
+					"phrase": {
+						"arabic": "أختي عمرها تسعين",
+						"arabicTashkeel": "أُخْتي عُمُرْها تِسْعين",
+						"transliteration": "ukhti 3umurha tis3een",
+						"english": "my sister is ninety"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7d1e32c219ec49a9",
+							"text": "And her sister is ninety. Next, the news from the market. Ask her, how much are the apples?",
+							"lang": "en"
+						},
+						{
+							"clip": "7b66bea4215754e6",
+							"text": "بْكَم التُّفّاح؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بكم التفاح؟",
+						"arabicTashkeel": "بْكَم التُّفّاح؟",
+						"transliteration": "b-cham it-tuffaa7?",
+						"english": "how much are the apples?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بكم التفاح؟",
+							"arabicTashkeel": "بْكَم التُّفّاح؟",
+							"transliteration": "b-cham it-tuffaa7?",
+							"english": "how much are the apples?"
+						},
+						"accept": [
+							"بكم التفاح؟",
+							"بكم التفاح",
+							"بجم التفاح",
+							"كم التفاح"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7b66bea4215754e6",
+							"text": "بْكَم التُّفّاح؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1fc3dcb5d662a38e",
+							"text": "بْكَم التُّفّاح؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3650455d1ea6e8e0",
+							"text": "It means: how much are the apples?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "894dac6b6560efad",
+								"text": "بْكَم",
+								"lang": "ar"
+							},
+							{
+								"clip": "c5fcc53271f4a137",
+								"text": "التُّفّاح؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "0af8c9fdf9261aa4",
+								"text": "How much, and then the apples.",
+								"lang": "en"
+							},
+							{
+								"clip": "1fc3dcb5d662a38e",
+								"text": "بْكَم التُّفّاح؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fc1437c6f930b081",
+							"text": "التُّفّاح بِسَبْعين",
+							"lang": "ar"
+						}
+					],
+					"who": "Moza",
+					"phrase": {
+						"arabic": "التفاح بسبعين",
+						"arabicTashkeel": "التُّفّاح بِسَبْعين",
+						"transliteration": "it-tuffaa7 b-sab3een",
+						"english": "the apples are seventy"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "33cff6072bbc92bc",
+							"text": "How much are they, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "التفاح بسبعين",
+						"arabicTashkeel": "التُّفّاح بِسَبْعين",
+						"transliteration": "it-tuffaa7 b-sab3een",
+						"english": "the apples are seventy"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "التفاح بسبعين",
+							"arabicTashkeel": "التُّفّاح بِسَبْعين",
+							"transliteration": "it-tuffaa7 b-sab3een",
+							"english": "the apples are seventy"
+						},
+						"accept": [
+							"seventy",
+							"70"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "461a968c67f7cded",
+							"text": "التُّفّاح بِسَبْعين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d07818f07e6e3544",
+							"text": "التُّفّاح بِسَبْعين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8ab33f87a0117218",
+							"text": "It means: the apples are seventy.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "63969aeb75840f11",
+							"text": "That's a lot. People here say, oh God! As in, heaven help us.",
+							"lang": "en"
+						},
+						{
+							"clip": "8736744857d9e48e",
+							"text": "يا الله",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "يا الله",
+						"arabicTashkeel": "يا الله",
+						"transliteration": "ya allah",
+						"english": "oh my God!"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يا الله",
+							"arabicTashkeel": "يا الله",
+							"transliteration": "ya allah",
+							"english": "oh my God!"
+						},
+						"accept": [
+							"يا الله",
+							"يا الله"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "8736744857d9e48e",
+							"text": "يا الله",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4cf826d08b3f4ee0",
+							"text": "يا الله",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "312235f5d5e141f4",
+							"text": "It means: oh my God!.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "03f20bad5ce7b0d5",
+								"text": "يا",
+								"lang": "ar"
+							},
+							{
+								"clip": "88c271952750e189",
+								"text": "الله",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "dbc4c421b41c7f4c",
+								"text": "It's two words, said like a sigh.",
+								"lang": "en"
+							},
+							{
+								"clip": "4cf826d08b3f4ee0",
+								"text": "يا الله",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your visit with Moza",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "e176adee8b7a676b",
+							"text": "Now it's a real visit. Moza will ask about you, and she has opinions about prices.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "8d41aab30ecc7466",
+							"text": "You have two goals. Tell her how old you are, then ask her age, or the price of something. Say \"help\" if you get stuck.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're visiting your friend's grandmother, Moza, in Dubai. She loves numbers: ages, prices, bus routes.",
+				"studentRole": "a visiting friend",
+				"otherRole": "Moza, a sharp and curious grandmother",
+				"partner": "Moza",
+				"partnerGender": "f",
+				"goalEnglish": "Talk about ages and prices using big numbers.",
+				"missions": [
+					{
+						"text": "Say how old you are",
+						"phrase": {
+							"arabic": "عمري ثلاثين سنة",
+							"arabicTashkeel": "عُمْري ثَلاثين سَنَة",
+							"transliteration": "3umri thalaatheen sana",
+							"english": "I'm thirty years old"
+						},
+						"hint": {
+							"clip": "18667b51c243c05d",
+							"text": "عُمْري ثَلاثين سَنَة",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask her age, or the price of something",
+						"phrase": {
+							"arabic": "كم عمرك؟",
+							"arabicTashkeel": "كَم عُمْرِك؟",
+							"transliteration": "cham 3umrich?",
+							"english": "how old are you? (to a woman)"
+						},
+						"hint": {
+							"clip": "c7e41301d0236b4e",
+							"text": "كَم عُمْرِك؟",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

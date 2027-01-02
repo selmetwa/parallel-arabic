@@ -1,0 +1,1940 @@
+{
+	"topicId": "base-b1-u04",
+	"dialect": "iraqi",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "I'd like to book",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "c8ec0af04fce02e6",
+							"text": "You're off to Istanbul for a week, and you're doing it the old way, with a real travel agent. A ticket.",
+							"lang": "en"
+						},
+						{
+							"clip": "2bb04759868c945b",
+							"text": "تَذْكِرَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تذكرة",
+						"arabicTashkeel": "تَذْكِرَة",
+						"transliteration": "tathkira",
+						"english": "a ticket"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تذكرة",
+							"arabicTashkeel": "تَذْكِرَة",
+							"transliteration": "tathkira",
+							"english": "a ticket"
+						},
+						"accept": [
+							"تذكرة",
+							"تذكرة",
+							"تذكره",
+							"بطاقة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2bb04759868c945b",
+							"text": "تَذْكِرَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bd88ed1754ec09d3",
+							"text": "تَذْكِرَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8a1bc53e86472e3c",
+							"text": "It means: a ticket.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7c76120ce377708e",
+							"text": "Two of anything gets a special ending, so you don't need the number. Two tickets.",
+							"lang": "en"
+						},
+						{
+							"clip": "193bc8c88d1aee52",
+							"text": "تَذْكِرْتين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تذكرتين",
+						"arabicTashkeel": "تَذْكِرْتين",
+						"transliteration": "tathkirteen",
+						"english": "two tickets"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تذكرتين",
+							"arabicTashkeel": "تَذْكِرْتين",
+							"transliteration": "tathkirteen",
+							"english": "two tickets"
+						},
+						"accept": [
+							"تذكرتين",
+							"تذكرتين",
+							"بطاقتين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "193bc8c88d1aee52",
+							"text": "تَذْكِرْتين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1767f7f67fc656af",
+							"text": "تَذْكِرْتين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8c75ef35b5d58587",
+							"text": "It means: two tickets.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fd9ed58df1b33b92",
+							"text": "You know, I want to book. Now add a ticket.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أريد أحجز تذكرة",
+						"arabicTashkeel": "أَريد أَحْجِز تَذْكِرَة",
+						"transliteration": "areed a7jiz tathkira",
+						"english": "I want to book a ticket"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أريد أحجز تذكرة",
+							"arabicTashkeel": "أَريد أَحْجِز تَذْكِرَة",
+							"transliteration": "areed a7jiz tathkira",
+							"english": "I want to book a ticket"
+						},
+						"accept": [
+							"أريد أحجز تذكرة",
+							"اريد احجز تذكرة",
+							"اريد احجز تذكره",
+							"اريد احجز بطاقة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "dcd5a78a1d0f7552",
+							"text": "أَريد أَحْجِز تَذْكِرَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5c8dc7275e42f390",
+							"text": "أَريد أَحْجِز تَذْكِرَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e9a55ac18dc1d331",
+							"text": "It means: I want to book a ticket.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "678057612385616d",
+								"text": "أَريد",
+								"lang": "ar"
+							},
+							{
+								"clip": "023ccc235429e86b",
+								"text": "أَحْجِز",
+								"lang": "ar"
+							},
+							{
+								"clip": "2bb04759868c945b",
+								"text": "تَذْكِرَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e8dd05a26f2c60a7",
+								"text": "I want, I book, a ticket.",
+								"lang": "en"
+							},
+							{
+								"clip": "5c8dc7275e42f390",
+								"text": "أَريد أَحْجِز تَذْكِرَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "62514e87c013dded",
+							"text": "And say where to. I want to book a ticket to Istanbul.",
+							"lang": "en"
+						},
+						{
+							"clip": "db5bded1b0ba572e",
+							"text": "أَريد أَحْجِز تَذْكِرَة لِإِسْطَنْبول",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أريد أحجز تذكرة لإسطنبول",
+						"arabicTashkeel": "أَريد أَحْجِز تَذْكِرَة لِإِسْطَنْبول",
+						"transliteration": "areed a7jiz tathkira l-istanbool",
+						"english": "I want to book a ticket to Istanbul"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أريد أحجز تذكرة لإسطنبول",
+							"arabicTashkeel": "أَريد أَحْجِز تَذْكِرَة لِإِسْطَنْبول",
+							"transliteration": "areed a7jiz tathkira l-istanbool",
+							"english": "I want to book a ticket to Istanbul"
+						},
+						"accept": [
+							"أريد أحجز تذكرة لإسطنبول",
+							"اريد احجز تذكرة لاسطنبول",
+							"اريد احجز تذكره لاسطنبول",
+							"اريد احجز تذكرة لإسطنبول",
+							"اريد احجز تذكرة الى اسطنبول"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "db5bded1b0ba572e",
+							"text": "أَريد أَحْجِز تَذْكِرَة لِإِسْطَنْبول",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ce56fcc09618972c",
+							"text": "أَريد أَحْجِز تَذْكِرَة لِإِسْطَنْبول",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6e929d089f0ea574",
+							"text": "It means: I want to book a ticket to Istanbul.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "678057612385616d",
+								"text": "أَريد",
+								"lang": "ar"
+							},
+							{
+								"clip": "023ccc235429e86b",
+								"text": "أَحْجِز",
+								"lang": "ar"
+							},
+							{
+								"clip": "2bb04759868c945b",
+								"text": "تَذْكِرَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "8d104d60fba116a1",
+								"text": "لِإِسْطَنْبول",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6f787ad9d168eb03",
+								"text": "I want to book a ticket.",
+								"lang": "en"
+							},
+							{
+								"clip": "dcd5a78a1d0f7552",
+								"text": "أَريد أَحْجِز تَذْكِرَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "9145bba5234f4ed3",
+								"text": "To Istanbul.",
+								"lang": "en"
+							},
+							{
+								"clip": "8d104d60fba116a1",
+								"text": "لِإِسْطَنْبول",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Morning or evening?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "6fbbbe4de3efa63b",
+							"text": "A flight. It's the same word as a trip. Is there a flight in the morning?",
+							"lang": "en"
+						},
+						{
+							"clip": "2607091373cbff6b",
+							"text": "أَكو رِحْلَة الصُّبُح؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أكو رحلة الصبح؟",
+						"arabicTashkeel": "أَكو رِحْلَة الصُّبُح؟",
+						"transliteration": "aku ri7la s-subu7?",
+						"english": "is there a flight in the morning?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أكو رحلة الصبح؟",
+							"arabicTashkeel": "أَكو رِحْلَة الصُّبُح؟",
+							"transliteration": "aku ri7la s-subu7?",
+							"english": "is there a flight in the morning?"
+						},
+						"accept": [
+							"أكو رحلة الصبح؟",
+							"اكو رحلة الصبح",
+							"اكو رحله الصبح"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2607091373cbff6b",
+							"text": "أَكو رِحْلَة الصُّبُح؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "482c880fc5999e1e",
+							"text": "أَكو رِحْلَة الصُّبُح؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0771f9951a35ff41",
+							"text": "It means: is there a flight in the morning?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "941e30b20fdf0c9c",
+								"text": "أَكو",
+								"lang": "ar"
+							},
+							{
+								"clip": "1a398af3e6581556",
+								"text": "رِحْلَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "93faa8f7b3388b01",
+								"text": "الصُّبُح؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "14cfe89b4b312f67",
+								"text": "There is, a flight, the morning.",
+								"lang": "en"
+							},
+							{
+								"clip": "482c880fc5999e1e",
+								"text": "أَكو رِحْلَة الصُّبُح؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1e6854969f26cb8b",
+							"text": "When does the plane leave?",
+							"lang": "en"
+						},
+						{
+							"clip": "a6bfcf182e60a7f6",
+							"text": "يَمْتى تِطْلَع الطَّيّارَة؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "يمتى تطلع الطيارة؟",
+						"arabicTashkeel": "يَمْتى تِطْلَع الطَّيّارَة؟",
+						"transliteration": "yamta titla3 it-tayyaara?",
+						"english": "when does the plane leave?"
+					},
+					"note": {
+						"letter": "ط",
+						"text": "A heavy t, twice in this sentence"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يمتى تطلع الطيارة؟",
+							"arabicTashkeel": "يَمْتى تِطْلَع الطَّيّارَة؟",
+							"transliteration": "yamta titla3 it-tayyaara?",
+							"english": "when does the plane leave?"
+						},
+						"accept": [
+							"يمتى تطلع الطيارة؟",
+							"يمتى تطلع الطيارة",
+							"يمته تطلع الطيارة",
+							"شوكت تطلع الطيارة",
+							"يمتى تطلع الطياره"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a6bfcf182e60a7f6",
+							"text": "يَمْتى تِطْلَع الطَّيّارَة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ec50f1b5ef7a6872",
+							"text": "يَمْتى تِطْلَع الطَّيّارَة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "45d34fd9b736490c",
+							"text": "It means: when does the plane leave?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ff5e120bdd35e27e",
+								"text": "يَمْتى",
+								"lang": "ar"
+							},
+							{
+								"clip": "b8501808c9ea3aa8",
+								"text": "تِطْلَع",
+								"lang": "ar"
+							},
+							{
+								"clip": "3e27cd8d79f9f21f",
+								"text": "الطَّيّارَة؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "996c9509b1bc4907",
+								"text": "When, it goes out, the plane.",
+								"lang": "en"
+							},
+							{
+								"clip": "ec50f1b5ef7a6872",
+								"text": "يَمْتى تِطْلَع الطَّيّارَة؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1ac02f1a55c344ab",
+							"text": "And when does it arrive?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ويمتى توصل؟",
+						"arabicTashkeel": "وْيَمْتى توصَل؟",
+						"transliteration": "w-yamta toosal?",
+						"english": "and when does it arrive?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ويمتى توصل؟",
+							"arabicTashkeel": "وْيَمْتى توصَل؟",
+							"transliteration": "w-yamta toosal?",
+							"english": "and when does it arrive?"
+						},
+						"accept": [
+							"ويمتى توصل؟",
+							"ويمتى توصل",
+							"يمتى توصل",
+							"ويمته توصل",
+							"وشوكت توصل"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "1d87a63c607c37f8",
+							"text": "وْيَمْتى توصَل؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f9dab8dfe1d19614",
+							"text": "وْيَمْتى توصَل؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9efbe44f5e879c4b",
+							"text": "It means: and when does it arrive?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a966bc838fc5eac8",
+								"text": "وْيَمْتى",
+								"lang": "ar"
+							},
+							{
+								"clip": "4c5443bbf75d576a",
+								"text": "توصَل؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "cb06b96d44bc41a8",
+								"text": "And when, and then, it arrives.",
+								"lang": "en"
+							},
+							{
+								"clip": "f9dab8dfe1d19614",
+								"text": "وْيَمْتى توصَل؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Which class?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "a6039b16f79b7459",
+							"text": "Economy class. In Arabic it's called tourist class.",
+							"lang": "en"
+						},
+						{
+							"clip": "ef1dd1a0ceef0206",
+							"text": "دَرَجَة سِياحِيَّة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "درجة سياحية",
+						"arabicTashkeel": "دَرَجَة سِياحِيَّة",
+						"transliteration": "daraja siyaa7iyya",
+						"english": "economy class"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "درجة سياحية",
+							"arabicTashkeel": "دَرَجَة سِياحِيَّة",
+							"transliteration": "daraja siyaa7iyya",
+							"english": "economy class"
+						},
+						"accept": [
+							"درجة سياحية",
+							"درجة سياحية",
+							"درجه سياحيه",
+							"سياحية"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ef1dd1a0ceef0206",
+							"text": "دَرَجَة سِياحِيَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c2973271966a42bc",
+							"text": "دَرَجَة سِياحِيَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4e35e61689ccce54",
+							"text": "It means: economy class.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "4f6aacd183419710",
+								"text": "دَرَجَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "1ae95914692d78b9",
+								"text": "سِياحِيَّة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "0e3ecfeaeecc5a73",
+								"text": "Class, and then, of tourists.",
+								"lang": "en"
+							},
+							{
+								"clip": "c2973271966a42bc",
+								"text": "دَرَجَة سِياحِيَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "dfce1ff45c3c1a85",
+							"text": "First class.",
+							"lang": "en"
+						},
+						{
+							"clip": "5434af0819752dbc",
+							"text": "دَرَجَة أولى",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "درجة أولى",
+						"arabicTashkeel": "دَرَجَة أولى",
+						"transliteration": "daraja oola",
+						"english": "first class"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "درجة أولى",
+							"arabicTashkeel": "دَرَجَة أولى",
+							"transliteration": "daraja oola",
+							"english": "first class"
+						},
+						"accept": [
+							"درجة أولى",
+							"درجة اولى",
+							"درجه اولى",
+							"درجة أولى"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5434af0819752dbc",
+							"text": "دَرَجَة أولى",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6af46fe9f05b252b",
+							"text": "دَرَجَة أولى",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b4d9562cccf5aa70",
+							"text": "It means: first class.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "4f6aacd183419710",
+								"text": "دَرَجَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "d91741492a316510",
+								"text": "أولى",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "95835c5d9a87c100",
+							"text": "Which one is this, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "ef1dd1a0ceef0206",
+							"text": "دَرَجَة سِياحِيَّة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "درجة سياحية",
+						"arabicTashkeel": "دَرَجَة سِياحِيَّة",
+						"transliteration": "daraja siyaa7iyya",
+						"english": "economy class"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "درجة سياحية",
+							"arabicTashkeel": "دَرَجَة سِياحِيَّة",
+							"transliteration": "daraja siyaa7iyya",
+							"english": "economy class"
+						},
+						"accept": [
+							"economy",
+							"economy class",
+							"tourist class",
+							"tourist"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ef1dd1a0ceef0206",
+							"text": "دَرَجَة سِياحِيَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c2973271966a42bc",
+							"text": "دَرَجَة سِياحِيَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4e35e61689ccce54",
+							"text": "It means: economy class.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "74f167e4fd9f55f9",
+							"text": "Is there anything cheaper?",
+							"lang": "en"
+						},
+						{
+							"clip": "0d42bdcfd707d63b",
+							"text": "أَكو شي أَرْخَص؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أكو شي أرخص؟",
+						"arabicTashkeel": "أَكو شي أَرْخَص؟",
+						"transliteration": "aku shi arkhas?",
+						"english": "is there anything cheaper?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أكو شي أرخص؟",
+							"arabicTashkeel": "أَكو شي أَرْخَص؟",
+							"transliteration": "aku shi arkhas?",
+							"english": "is there anything cheaper?"
+						},
+						"accept": [
+							"أكو شي أرخص؟",
+							"اكو شي ارخص"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0d42bdcfd707d63b",
+							"text": "أَكو شي أَرْخَص؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "777f21dcf6c1702c",
+							"text": "أَكو شي أَرْخَص؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f94ad5acde861825",
+							"text": "It means: is there anything cheaper?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "941e30b20fdf0c9c",
+								"text": "أَكو",
+								"lang": "ar"
+							},
+							{
+								"clip": "c2df692b609070c3",
+								"text": "شي",
+								"lang": "ar"
+							},
+							{
+								"clip": "143c4cc3d87c3add",
+								"text": "أَرْخَص؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7c2cd2db98b11c04",
+								"text": "There is, a thing, cheaper.",
+								"lang": "en"
+							},
+							{
+								"clip": "777f21dcf6c1702c",
+								"text": "أَكو شي أَرْخَص؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "There and back",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "26264da393250f98",
+							"text": "On the website, you'll read a very formal word for a round trip. But people simply say, a going, a return.",
+							"lang": "en"
+						},
+						{
+							"clip": "c3c0e20bc41fa2e6",
+							"text": "روحَة رَجْعَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "روحة رجعة",
+						"arabicTashkeel": "روحَة رَجْعَة",
+						"transliteration": "roo7a raj3a",
+						"english": "a round trip"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "روحة رجعة",
+							"arabicTashkeel": "روحَة رَجْعَة",
+							"transliteration": "roo7a raj3a",
+							"english": "a round trip"
+						},
+						"accept": [
+							"روحة رجعة",
+							"روحة رجعة",
+							"روحه رجعه",
+							"روحة ورجعة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c3c0e20bc41fa2e6",
+							"text": "روحَة رَجْعَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "623249caa020e381",
+							"text": "روحَة رَجْعَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0c4909010aa02e97",
+							"text": "It means: a round trip.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ce37455a23b19b6a",
+								"text": "روحَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "67b95ec38eeba893",
+								"text": "رَجْعَة",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "999b873b71562808",
+							"text": "And one way is, only a going.",
+							"lang": "en"
+						},
+						{
+							"clip": "6586631b02004868",
+							"text": "بَسّ روحَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بس روحة",
+						"arabicTashkeel": "بَسّ روحَة",
+						"transliteration": "bas roo7a",
+						"english": "one way only"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بس روحة",
+							"arabicTashkeel": "بَسّ روحَة",
+							"transliteration": "bas roo7a",
+							"english": "one way only"
+						},
+						"accept": [
+							"بس روحة",
+							"بس روحة",
+							"بس روحه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6586631b02004868",
+							"text": "بَسّ روحَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "76418746f2c67674",
+							"text": "بَسّ روحَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "918627ecb48a32c1",
+							"text": "It means: one way only.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d9d0da0430413641",
+								"text": "بَسّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "ce37455a23b19b6a",
+								"text": "روحَة",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c60091bcf035b8f3",
+							"text": "Ask politely. A round trip, please.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "روحة رجعة بلا زحمة",
+						"arabicTashkeel": "روحَة رَجْعَة بَلا زَحْمَة",
+						"transliteration": "roo7a raj3a, bala za7ma",
+						"english": "a round trip, please"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "روحة رجعة بلا زحمة",
+							"arabicTashkeel": "روحَة رَجْعَة بَلا زَحْمَة",
+							"transliteration": "roo7a raj3a, bala za7ma",
+							"english": "a round trip, please"
+						},
+						"accept": [
+							"روحة رجعة بلا زحمة",
+							"روحة رجعة بلا زحمة",
+							"روحه رجعه بلا زحمه",
+							"روحة ورجعة بلا زحمة",
+							"روحة رجعة من فضلك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "a95a43717e1ac22f",
+							"text": "روحَة رَجْعَة بَلا زَحْمَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a8340f1caf624064",
+							"text": "روحَة رَجْعَة بَلا زَحْمَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d97a11b3e206f95e",
+							"text": "It means: a round trip, please.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ce37455a23b19b6a",
+								"text": "روحَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "67b95ec38eeba893",
+								"text": "رَجْعَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "3095abed4635de7f",
+								"text": "بَلا",
+								"lang": "ar"
+							},
+							{
+								"clip": "37a9a6d69f12fcbe",
+								"text": "زَحْمَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c302eb832b438ede",
+								"text": "A going, a return, and then, please.",
+								"lang": "en"
+							},
+							{
+								"clip": "a8340f1caf624064",
+								"text": "روحَة رَجْعَة بَلا زَحْمَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6b426a945f983a1f",
+							"text": "I'm coming back after a week.",
+							"lang": "en"
+						},
+						{
+							"clip": "c90539bd25eb1906",
+							"text": "أَرْجَع بَعَد إِسْبوع",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أرجع بعد إسبوع",
+						"arabicTashkeel": "أَرْجَع بَعَد إِسْبوع",
+						"transliteration": "arja3 ba3ad isboo3",
+						"english": "I'm coming back after a week"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أرجع بعد إسبوع",
+							"arabicTashkeel": "أَرْجَع بَعَد إِسْبوع",
+							"transliteration": "arja3 ba3ad isboo3",
+							"english": "I'm coming back after a week"
+						},
+						"accept": [
+							"أرجع بعد إسبوع",
+							"ارجع بعد اسبوع",
+							"ارجع بعد أسبوع"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c90539bd25eb1906",
+							"text": "أَرْجَع بَعَد إِسْبوع",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a41762096ec5634d",
+							"text": "أَرْجَع بَعَد إِسْبوع",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e8f996dd51a879a8",
+							"text": "It means: I'm coming back after a week.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "aabe411806972a40",
+								"text": "أَرْجَع",
+								"lang": "ar"
+							},
+							{
+								"clip": "ae6f7803f9d5af5f",
+								"text": "بَعَد",
+								"lang": "ar"
+							},
+							{
+								"clip": "6df73d504f66fb6d",
+								"text": "إِسْبوع",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "0493464bb695116e",
+								"text": "I return, after, a week.",
+								"lang": "en"
+							},
+							{
+								"clip": "a41762096ec5634d",
+								"text": "أَرْجَع بَعَد إِسْبوع",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The passport",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "5c536b717c2d0520",
+							"text": "The passport.",
+							"lang": "en"
+						},
+						{
+							"clip": "0150a140210bc1a8",
+							"text": "الْجَواز",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الجواز",
+						"arabicTashkeel": "الْجَواز",
+						"transliteration": "ij-jawaaz",
+						"english": "the passport"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الجواز",
+							"arabicTashkeel": "الْجَواز",
+							"transliteration": "ij-jawaaz",
+							"english": "the passport"
+						},
+						"accept": [
+							"الجواز",
+							"الجواز",
+							"جواز"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0150a140210bc1a8",
+							"text": "الْجَواز",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "302d111e3081b759",
+							"text": "الْجَواز",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1e111aafba5300f2",
+							"text": "It means: the passport.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e0819b70362ac8a4",
+							"text": "When you hand something over, you say the same word as, here you go. To a man. Here's the passport.",
+							"lang": "en"
+						},
+						{
+							"clip": "2815a6e73416e81e",
+							"text": "تْفَضَّل الْجَواز",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تفضل الجواز",
+						"arabicTashkeel": "تْفَضَّل الْجَواز",
+						"transliteration": "tfadhdhal ij-jawaaz",
+						"english": "here's the passport (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تفضل الجواز",
+							"arabicTashkeel": "تْفَضَّل الْجَواز",
+							"transliteration": "tfadhdhal ij-jawaaz",
+							"english": "here's the passport (to a man)"
+						},
+						"accept": [
+							"تفضل الجواز",
+							"تفضل الجواز"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2815a6e73416e81e",
+							"text": "تْفَضَّل الْجَواز",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "996e408bcd093080",
+							"text": "تْفَضَّل الْجَواز",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7bb2f28693af24dc",
+							"text": "It means: here's the passport, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b45a0ac2d1314374",
+								"text": "تْفَضَّل",
+								"lang": "ar"
+							},
+							{
+								"clip": "0150a140210bc1a8",
+								"text": "الْجَواز",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a1e2e4665ae954c7",
+								"text": "Here you go, and then, the passport.",
+								"lang": "en"
+							},
+							{
+								"clip": "996e408bcd093080",
+								"text": "تْفَضَّل الْجَواز",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "At Wisam's desk",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "da1e460c67cbd39f",
+							"text": "The office has a fan, a map of the world, and a very fast typist. That's Wisam.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "1189903b1f71bf0a",
+							"text": "أَهْلاً شْلون أَقْدَر أَساعْدَك؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Wisam",
+					"phrase": {
+						"arabic": "أهلا شلون أقدر أساعدك؟",
+						"arabicTashkeel": "أَهْلاً شْلون أَقْدَر أَساعْدَك؟",
+						"transliteration": "ahlan, shloon agdar asaa3dak?",
+						"english": "hello, how can I help you? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d5aaebcfee11b8b6",
+							"text": "Say you want to book a ticket to Istanbul.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أريد أحجز تذكرة لإسطنبول",
+						"arabicTashkeel": "أَريد أَحْجِز تَذْكِرَة لِإِسْطَنْبول",
+						"transliteration": "areed a7jiz tathkira l-istanbool",
+						"english": "I want to book a ticket to Istanbul"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أريد أحجز تذكرة لإسطنبول",
+							"arabicTashkeel": "أَريد أَحْجِز تَذْكِرَة لِإِسْطَنْبول",
+							"transliteration": "areed a7jiz tathkira l-istanbool",
+							"english": "I want to book a ticket to Istanbul"
+						},
+						"accept": [
+							"أريد أحجز تذكرة لإسطنبول",
+							"اريد احجز تذكرة لاسطنبول",
+							"اريد احجز تذكره لاسطنبول",
+							"اريد احجز تذكرة لإسطنبول",
+							"اريد احجز تذكرة الى اسطنبول"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "db5bded1b0ba572e",
+							"text": "أَريد أَحْجِز تَذْكِرَة لِإِسْطَنْبول",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ce56fcc09618972c",
+							"text": "أَريد أَحْجِز تَذْكِرَة لِإِسْطَنْبول",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6e929d089f0ea574",
+							"text": "It means: I want to book a ticket to Istanbul.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "678057612385616d",
+								"text": "أَريد",
+								"lang": "ar"
+							},
+							{
+								"clip": "023ccc235429e86b",
+								"text": "أَحْجِز",
+								"lang": "ar"
+							},
+							{
+								"clip": "2bb04759868c945b",
+								"text": "تَذْكِرَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "8d104d60fba116a1",
+								"text": "لِإِسْطَنْبول",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7419c67ffaf092e0",
+								"text": "I want, I book, a ticket, to Istanbul.",
+								"lang": "en"
+							},
+							{
+								"clip": "ce56fcc09618972c",
+								"text": "أَريد أَحْجِز تَذْكِرَة لِإِسْطَنْبول",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d789f5623fc888c2",
+							"text": "And ask if there's a flight in the morning.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أكو رحلة الصبح؟",
+						"arabicTashkeel": "أَكو رِحْلَة الصُّبُح؟",
+						"transliteration": "aku ri7la s-subu7?",
+						"english": "is there a flight in the morning?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أكو رحلة الصبح؟",
+							"arabicTashkeel": "أَكو رِحْلَة الصُّبُح؟",
+							"transliteration": "aku ri7la s-subu7?",
+							"english": "is there a flight in the morning?"
+						},
+						"accept": [
+							"أكو رحلة الصبح؟",
+							"اكو رحلة الصبح",
+							"اكو رحله الصبح"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "2607091373cbff6b",
+							"text": "أَكو رِحْلَة الصُّبُح؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "482c880fc5999e1e",
+							"text": "أَكو رِحْلَة الصُّبُح؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0771f9951a35ff41",
+							"text": "It means: is there a flight in the morning?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "941e30b20fdf0c9c",
+								"text": "أَكو",
+								"lang": "ar"
+							},
+							{
+								"clip": "1a398af3e6581556",
+								"text": "رِحْلَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "93faa8f7b3388b01",
+								"text": "الصُّبُح؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "14cfe89b4b312f67",
+								"text": "There is, a flight, the morning.",
+								"lang": "en"
+							},
+							{
+								"clip": "1a398af3e6581556",
+								"text": "رِحْلَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a97511b6c0832717",
+							"text": "أَكو رِحْلَة السّاعَة ثْمانْيَة وْرِحْلَة السّاعَة عَشْرَة",
+							"lang": "ar"
+						}
+					],
+					"who": "Wisam",
+					"phrase": {
+						"arabic": "أكو رحلة الساعة ثمانية ورحلة الساعة عشرة",
+						"arabicTashkeel": "أَكو رِحْلَة السّاعَة ثْمانْيَة وْرِحْلَة السّاعَة عَشْرَة",
+						"transliteration": "aku ri7la s-saa3a thmaanya w-ri7la s-saa3a 3ashra",
+						"english": "there's a flight at eight and a flight at ten"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "937f74b6dceac29c",
+							"text": "Name one of the two times, in English.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أكو رحلة الساعة ثمانية ورحلة الساعة عشرة",
+						"arabicTashkeel": "أَكو رِحْلَة السّاعَة ثْمانْيَة وْرِحْلَة السّاعَة عَشْرَة",
+						"transliteration": "aku ri7la s-saa3a thmaanya w-ri7la s-saa3a 3ashra",
+						"english": "there's a flight at eight and a flight at ten"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "أكو رحلة الساعة ثمانية ورحلة الساعة عشرة",
+							"arabicTashkeel": "أَكو رِحْلَة السّاعَة ثْمانْيَة وْرِحْلَة السّاعَة عَشْرَة",
+							"transliteration": "aku ri7la s-saa3a thmaanya w-ri7la s-saa3a 3ashra",
+							"english": "there's a flight at eight and a flight at ten"
+						},
+						"accept": [
+							"eight",
+							"ten",
+							"8",
+							"10",
+							"eight and ten",
+							"at eight",
+							"at ten",
+							"8 and 10",
+							"eight o'clock",
+							"ten o'clock"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "de891246f62a8e35",
+							"text": "أَكو رِحْلَة السّاعَة ثْمانْيَة وْرِحْلَة السّاعَة عَشْرَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3c2a3ea91e7b567c",
+							"text": "أَكو رِحْلَة السّاعَة ثْمانْيَة وْرِحْلَة السّاعَة عَشْرَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ef20ce02b571bf0f",
+							"text": "It means: there's a flight at eight and a flight at ten.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a47baa2734e67aaf",
+							"text": "For the first one, ask when it arrives.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ويمتى توصل؟",
+						"arabicTashkeel": "وْيَمْتى توصَل؟",
+						"transliteration": "w-yamta toosal?",
+						"english": "and when does it arrive?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ويمتى توصل؟",
+							"arabicTashkeel": "وْيَمْتى توصَل؟",
+							"transliteration": "w-yamta toosal?",
+							"english": "and when does it arrive?"
+						},
+						"accept": [
+							"ويمتى توصل؟",
+							"ويمتى توصل",
+							"يمتى توصل",
+							"ويمته توصل",
+							"وشوكت توصل"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "1d87a63c607c37f8",
+							"text": "وْيَمْتى توصَل؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f9dab8dfe1d19614",
+							"text": "وْيَمْتى توصَل؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9efbe44f5e879c4b",
+							"text": "It means: and when does it arrive?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a966bc838fc5eac8",
+								"text": "وْيَمْتى",
+								"lang": "ar"
+							},
+							{
+								"clip": "4c5443bbf75d576a",
+								"text": "توصَل؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6046860823c1cd2d",
+								"text": "And when, it arrives.",
+								"lang": "en"
+							},
+							{
+								"clip": "f9dab8dfe1d19614",
+								"text": "وْيَمْتى توصَل؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c0b74ffe19df8b7e",
+							"text": "توصَل السّاعَة عَشْرَة",
+							"lang": "ar"
+						}
+					],
+					"who": "Wisam",
+					"phrase": {
+						"arabic": "توصل الساعة عشرة",
+						"arabicTashkeel": "توصَل السّاعَة عَشْرَة",
+						"transliteration": "toosal is-saa3a 3ashra",
+						"english": "it arrives at ten"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "62e6c54f19a7a7ad",
+							"text": "دَرَجَة سِياحِيَّة لَو أولى؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Wisam",
+					"phrase": {
+						"arabic": "درجة سياحية لو أولى؟",
+						"arabicTashkeel": "دَرَجَة سِياحِيَّة لَو أولى؟",
+						"transliteration": "daraja siyaa7iyya loo oola?",
+						"english": "economy class or first?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9aa36f514c05ed7b",
+							"text": "Economy class.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "درجة سياحية",
+						"arabicTashkeel": "دَرَجَة سِياحِيَّة",
+						"transliteration": "daraja siyaa7iyya",
+						"english": "economy class"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "درجة سياحية",
+							"arabicTashkeel": "دَرَجَة سِياحِيَّة",
+							"transliteration": "daraja siyaa7iyya",
+							"english": "economy class"
+						},
+						"accept": [
+							"درجة سياحية",
+							"درجة سياحية",
+							"درجه سياحيه",
+							"سياحية"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "ef1dd1a0ceef0206",
+							"text": "دَرَجَة سِياحِيَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c2973271966a42bc",
+							"text": "دَرَجَة سِياحِيَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4e35e61689ccce54",
+							"text": "It means: economy class.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "4f6aacd183419710",
+								"text": "دَرَجَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "1ae95914692d78b9",
+								"text": "سِياحِيَّة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d5e4ced3339e70ee",
+								"text": "Class, of tourists.",
+								"lang": "en"
+							},
+							{
+								"clip": "c2973271966a42bc",
+								"text": "دَرَجَة سِياحِيَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e2df3d059ab2ef58",
+							"text": "روحَة رَجْعَة لَو بَسّ روحَة؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Wisam",
+					"phrase": {
+						"arabic": "روحة رجعة لو بس روحة؟",
+						"arabicTashkeel": "روحَة رَجْعَة لَو بَسّ روحَة؟",
+						"transliteration": "roo7a raj3a loo bas roo7a?",
+						"english": "round trip or one way?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "979e40386bd313c3",
+							"text": "You do want to come home. A round trip, please.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "روحة رجعة بلا زحمة",
+						"arabicTashkeel": "روحَة رَجْعَة بَلا زَحْمَة",
+						"transliteration": "roo7a raj3a, bala za7ma",
+						"english": "a round trip, please"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "روحة رجعة بلا زحمة",
+							"arabicTashkeel": "روحَة رَجْعَة بَلا زَحْمَة",
+							"transliteration": "roo7a raj3a, bala za7ma",
+							"english": "a round trip, please"
+						},
+						"accept": [
+							"روحة رجعة بلا زحمة",
+							"روحة رجعة بلا زحمة",
+							"روحه رجعه بلا زحمه",
+							"روحة ورجعة بلا زحمة",
+							"روحة رجعة من فضلك"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "a95a43717e1ac22f",
+							"text": "روحَة رَجْعَة بَلا زَحْمَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a8340f1caf624064",
+							"text": "روحَة رَجْعَة بَلا زَحْمَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d97a11b3e206f95e",
+							"text": "It means: a round trip, please.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ce37455a23b19b6a",
+								"text": "روحَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "67b95ec38eeba893",
+								"text": "رَجْعَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "3095abed4635de7f",
+								"text": "بَلا",
+								"lang": "ar"
+							},
+							{
+								"clip": "37a9a6d69f12fcbe",
+								"text": "زَحْمَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "af2869ee201a5405",
+								"text": "A going, a return, please.",
+								"lang": "en"
+							},
+							{
+								"clip": "c3c0e20bc41fa2e6",
+								"text": "روحَة رَجْعَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6561de261b1f7e93",
+							"text": "مُمْكِن الْجَواز؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Wisam",
+					"phrase": {
+						"arabic": "ممكن الجواز؟",
+						"arabicTashkeel": "مُمْكِن الْجَواز؟",
+						"transliteration": "mumkin ij-jawaaz?",
+						"english": "can I have the passport?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "36d4065d42fe17c9",
+							"text": "Hand it to him.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "تفضل الجواز",
+						"arabicTashkeel": "تْفَضَّل الْجَواز",
+						"transliteration": "tfadhdhal ij-jawaaz",
+						"english": "here's the passport (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تفضل الجواز",
+							"arabicTashkeel": "تْفَضَّل الْجَواز",
+							"transliteration": "tfadhdhal ij-jawaaz",
+							"english": "here's the passport (to a man)"
+						},
+						"accept": [
+							"تفضل الجواز",
+							"تفضل الجواز"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "2815a6e73416e81e",
+							"text": "تْفَضَّل الْجَواز",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "996e408bcd093080",
+							"text": "تْفَضَّل الْجَواز",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7bb2f28693af24dc",
+							"text": "It means: here's the passport, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b45a0ac2d1314374",
+								"text": "تْفَضَّل",
+								"lang": "ar"
+							},
+							{
+								"clip": "0150a140210bc1a8",
+								"text": "الْجَواز",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8186a1f6e284540d",
+								"text": "Here you go, the passport.",
+								"lang": "en"
+							},
+							{
+								"clip": "0150a140210bc1a8",
+								"text": "الْجَواز",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "24bf307d1e460d70",
+							"text": "توصَل بِالسَّلامَة",
+							"lang": "ar"
+						}
+					],
+					"who": "Wisam",
+					"phrase": {
+						"arabic": "توصل بالسلامة",
+						"arabicTashkeel": "توصَل بِالسَّلامَة",
+						"transliteration": "toosal bis-salaama",
+						"english": "have a safe trip (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "027e61e9d084e803",
+							"text": "It means, may you arrive safely. Say it to anyone with a suitcase.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Another trip",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "da9bc9645d4bc3ae",
+							"text": "You had such a good time that you're back, two months later. This time, choose your own city.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "d5d5de8781912837",
+							"text": "You have two goals. Tell him where you want to go, and ask about the flight times. Then choose a class, and round trip or one way. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're at a travel agency in Baghdad booking a trip abroad. Wisam, the agent, helps you.",
+				"studentRole": "a traveller booking a trip",
+				"otherRole": "Wisam, an efficient travel agent",
+				"partner": "Wisam",
+				"partnerGender": "m",
+				"goalEnglish": "Book flight tickets that suit your plans and budget.",
+				"missions": [
+					{
+						"text": "Say you want to book a ticket",
+						"phrase": {
+							"arabic": "أريد أحجز تذكرة",
+							"arabicTashkeel": "أَريد أَحْجِز تَذْكِرَة",
+							"transliteration": "areed a7jiz tathkira",
+							"english": "I want to book a ticket"
+						},
+						"hint": {
+							"clip": "dcd5a78a1d0f7552",
+							"text": "أَريد أَحْجِز تَذْكِرَة",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask about the flight times",
+						"phrase": {
+							"arabic": "يمتى تطلع الطيارة؟",
+							"arabicTashkeel": "يَمْتى تِطْلَع الطَّيّارَة؟",
+							"transliteration": "yamta titla3 it-tayyaara?",
+							"english": "when does the plane leave?"
+						},
+						"hint": {
+							"clip": "a6bfcf182e60a7f6",
+							"text": "يَمْتى تِطْلَع الطَّيّارَة؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Choose round trip or one way",
+						"phrase": {
+							"arabic": "روحة رجعة بلا زحمة",
+							"arabicTashkeel": "روحَة رَجْعَة بَلا زَحْمَة",
+							"transliteration": "roo7a raj3a, bala za7ma",
+							"english": "a round trip, please"
+						},
+						"hint": {
+							"clip": "a95a43717e1ac22f",
+							"text": "روحَة رَجْعَة بَلا زَحْمَة",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

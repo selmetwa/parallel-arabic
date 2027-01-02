@@ -1,0 +1,134 @@
+# base-a1-u14 At School (A1), guided.
+@partner Zineb | f
+
+@phrase school | الْمَدْرَسَة | l-medrasa | the school | المدرسة
+@phrase class | الْقِسْم | l-qism | the classroom | القسم
+@phrase teacher-m | أُسْتاد | ustad | a teacher (a man) | أستاذ
+@phrase teacher-f | أُسْتادَة | ustada | a teacher (a woman) | أستاذة ; استاذة
+@phrase im-student | أَنا طالِب | ana talib | I'm a student (said by a man) | أنا طالب ; أنا طالبة ; طالب ; طالبة
+@phrase im-student-f | أَنا طالِبَة | ana taliba | I'm a student (said by a woman)
+@phrase ktab | كْتاب | ktab | a book | كتاب
+@phrase daftar | كُنّاش | kunnash | a notebook | كناش ; دفتر
+@phrase alam | سْتيلو | stilu | a pen | ستيلو
+@phrase shanta | صاك | sak | a bag | ساك ; صاك
+@phrase my-book | كْتابي | ktabi | my book | كتابي ; الكتاب ديالي
+@phrase have-pen-q | واش عَنْدَك سْتيلو؟ | wash 'andek stilu? | do you have a pen? | واش عندك ستيلو ; عندك ستيلو ; واش عندك شي ستيلو ; عندك شي ستيلو
+@phrase have-pen | إِيِّه عَنْدي سْتيلو | iyyeh, 'andi stilu | yes, I have a pen | ايه عندي ستيلو ; اه عندي ستيلو ; عندي ستيلو ; نعم عندي ستيلو ; اييه عندي ستيلو
+@phrase indi | عَنْدي | 'andi | I have
+@phrase forgot | نْسيت كْتابي | nsit ktabi | I forgot my book
+@phrase shu-study | شْنو كَتْقْرا؟ | shnu kat-qra? | what do you study? (to a man)
+@phrase shu-study-f | شْنو كَتْقْراي؟ | shnu kat-qray? | what do you study? (to a woman) | شنو كتقراي ; شنو كتقرا ; شنو كتقري ; اشنو كتقراي ; أشنو كتقراي
+@phrase i-study | كَنْقْرا الدّارِجَة | kan-qra d-darija | I study Darija | كنقرا الدارجة ; كنقرا الداريجة ; كنقرا العربية ; كنقرا دارجة
+@phrase study | كَنْقْرا | kan-qra | I study
+@phrase i-go | كَنْمْشي لْ الْمَدْرَسَة | kan-mshi l l-medrasa | I go to school | كنمشي للمدرسة ; كنمشي المدرسة ; كنمشي لمدرسة
+@phrase every-day | كُلّ نْهار | kull nhar | every day | كل نهار ; كل يوم ; كلنهار
+@phrase i-go-daily | كَنْمْشي لْ الْمَدْرَسَة كُلّ نْهار | kan-mshi l l-medrasa kull nhar | I go to school every day | كنمشي للمدرسة كل نهار ; كنمشي للمدرسة كل يوم ; كل نهار كنمشي للمدرسة ; كنمشي لمدرسة كل نهار
+@phrase where-class | فين الْقِسْم؟ | fin l-qism? | where's the classroom? | فين القسم ; فين كاين القسم
+@phrase upstairs | الْفوق عْلى الْيْمَن | l-fuq, 'la limen | upstairs, on the right
+@phrase min-teacher | شْكون الْأُسْتاد؟ | shkun l-ustad? | who's the teacher? | شكون الأستاذ ; شكون الاستاذ ; شكون الأستاذة ; شكون هو الأستاذ
+@phrase rana | سْمِيتْها حَنان | smitha hanan | her name is Hanan
+@phrase medicine | كَنْقْرا الطِّبّ | kan-qra t-tibb | I study medicine
+@phrase you-student | واش نْتا طالِب هْنا؟ | wash nta talib hna? | are you a student here? (to a man)
+
+@section School and people
+T: It's the first day at your Darija school in Rabat. You're a little early, and a little nervous. Let's get you ready.
+T: The school. {school}
+YOU: school
+T: The classroom. {class}
+NOTE: ق | Like a k, but further back in your throat
+YOU: class
+HELP: A deep K, and then it ends with an S and an M. {class:slow}
+T: A teacher. {teacher-m} And if she's a woman. {teacher-f}
+YOU: teacher-f
+HELP: It ends with an A. {teacher-f:slow}
+T: Students call their teacher by this word, usually with the first name after it. It's friendly and respectful at the same time.
+T: I'm a student. A man says {im-student} A woman says {im-student-f}
+YOU: im-student
+HELP: I, and then student. {im-student:slow}
+T: Someone at the door has a question for you.
+M: {you-student}
+YOU: im-student recall
+HELP: I, and then student.
+
+@section What's in your bag?
+T: A book. {ktab}
+YOU: ktab
+T: A notebook. This one is very Moroccan. {daftar}
+YOU: daftar
+HELP: Lean on the N in the middle. {daftar:slow}
+T: A pen. You've heard a cousin of this word in English: stylus. {alam}
+YOU: alam
+T: Listen to these two. {alam} {ktab} Which one is a pen? Tell me in English, the first or the second?
+ENG: alam | first ; the first ; the first one ; one ; 1 ; 1st
+T: And a bag, from when you went shopping. {shanta}
+YOU: shanta
+T: To say my, add that E sound at the end. So how would you say, my book?
+YOU: my-book recall
+HELP: A book, with a long E at the end. {my-book:slow}
+
+@section Do you have a pen?
+T: Do you remember, I have? {indi}
+T: To ask, do you have a pen, start with the little question word. {have-pen-q}
+T: It's the same for a man or a woman.
+YOU: have-pen-q
+HELP: The question word, you have, and then a pen. {have-pen-q:slow}
+T: Zineb is new here too. She's forgotten something.
+M: {forgot}
+T: What did she forget, in English?
+ENG: forgot | her book ; book ; the book ; my book ; a book
+T: And now she needs a pen. Say yes, I have a pen.
+M: {have-pen-q}
+YOU: have-pen recall
+HELP: Yes, I have, a pen. {indi} {alam}
+
+@section What do you study?
+T: What do you study? To a man. {shu-study}
+T: And to a woman, there's an extra E sound at the end. {shu-study-f}
+YOU: shu-study-f
+HELP: What, and then, you study. {shu-study-f:slow}
+T: I study Darija. {i-study}
+YOU: i-study
+HELP: I study, and then Darija. {i-study:slow}
+T: The verb for study is also the verb for read. And that little piece at the front, with a K and an N, tells you that I do this regularly, or right now.
+T: Zineb is curious.
+M: {shu-study}
+YOU: i-study recall
+HELP: I study, Darija. {study}
+T: Ask her the same thing.
+YOU: shu-study-f recall
+HELP: What, you study. She's a woman, so there's an extra E at the end.
+M: {medicine}
+T: Any guess what she studies, in English? It's the word a doctor would use.
+ENG: medicine | medicine ; doctor ; medical ; to be a doctor
+
+@section I go to school
+T: I go to school. {i-go}
+YOU: i-go
+HELP: I go, and then, to the school. {i-go:slow}
+T: Every day. {every-day}
+YOU: every-day
+HELP: Every, and then day. {every-day:slow}
+T: Put them together. I go to school every day.
+YOU: i-go-daily recall
+HELP: I go, to the school, every day. {i-go-daily:slow}
+
+@section In the corridor
+T: The bell has rung, and you're lost. Where's the classroom? {where-class}
+YOU: where-class
+HELP: Where, and then the classroom. {where-class:slow}
+M: {upstairs}
+T: Where is it, in English?
+ENG: upstairs | upstairs ; upstairs on the right ; on the right ; up ; right ; above
+T: Now ask, who's the teacher? {min-teacher}
+YOU: min-teacher
+HELP: Who, and then the teacher. {min-teacher:slow}
+M: {rana}
+T: You run upstairs, and there's nobody there. Wrong floor. Ask again.
+YOU: where-class recall
+HELP: Where, and then the classroom. {class}
+
+@section Your first day with Zineb
+T: Now your real first day. You meet Zineb in the corridor, and she's just as lost as you are.
+T: You have two goals. Tell her what you study, and ask where the classroom is. Say "help" if you get stuck.
+@mission i-study | Say what you study
+@mission where-class | Ask where the classroom is

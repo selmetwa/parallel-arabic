@@ -1,0 +1,1942 @@
+{
+	"topicId": "base-a1-u03",
+	"dialect": "iraqi",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "I and you",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "89f83276aa05060b",
+							"text": "Welcome back. Today you'll learn to point people out: he, she, we, they. By the end, you'll be able to walk into a classroom and ask who everyone is.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "691533e83524e115",
+							"text": "You already know I.",
+							"lang": "en"
+						},
+						{
+							"clip": "d35d0658b975b0d4",
+							"text": "آني",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "آني",
+						"arabicTashkeel": "آني",
+						"transliteration": "aani",
+						"english": "I, me"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "آني",
+							"arabicTashkeel": "آني",
+							"transliteration": "aani",
+							"english": "I, me"
+						},
+						"accept": [
+							"آني",
+							"اني",
+							"انا",
+							"أنا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d35d0658b975b0d4",
+							"text": "آني",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "002d1c78769c7308",
+							"text": "آني",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "07f3d2538218c7c6",
+							"text": "It means: I, me.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "46ce2aec768b6e93",
+							"text": "And you know that you depends on who you're talking to. A man.",
+							"lang": "en"
+						},
+						{
+							"clip": "0d9a2567576a615c",
+							"text": "إِنْتَ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إنت",
+						"arabicTashkeel": "إِنْتَ",
+						"transliteration": "inta",
+						"english": "you (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إنت",
+							"arabicTashkeel": "إِنْتَ",
+							"transliteration": "inta",
+							"english": "you (to a man)"
+						},
+						"accept": [
+							"إنت",
+							"انت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0d9a2567576a615c",
+							"text": "إِنْتَ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "35b126dd3619a182",
+							"text": "إِنْتَ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e0b63a5202b431a8",
+							"text": "It means: you, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1d0ec5ea6654c475",
+							"text": "A woman.",
+							"lang": "en"
+						},
+						{
+							"clip": "75bcb7bbecb595ff",
+							"text": "إِنْتي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إنتي",
+						"arabicTashkeel": "إِنْتي",
+						"transliteration": "inti",
+						"english": "you (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إنتي",
+							"arabicTashkeel": "إِنْتي",
+							"transliteration": "inti",
+							"english": "you (to a woman)"
+						},
+						"accept": [
+							"إنتي",
+							"انتي",
+							"انت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "75bcb7bbecb595ff",
+							"text": "إِنْتي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "605b87e234882230",
+							"text": "إِنْتي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3563591c50b5375b",
+							"text": "It means: you, to a woman.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "02d6135b20f0a770",
+								"text": "Only the ending changes.",
+								"lang": "en"
+							},
+							{
+								"clip": "605b87e234882230",
+								"text": "إِنْتي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6d38401fcf791372",
+							"text": "Arabic has no word for am, is, or are. So, I'm Sam, is just, I Sam. That makes today's sentences very short.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "f399253b0b2847d2",
+							"text": "The man next to you wants to know your name. Tell him.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "16844587ad886e74",
+							"text": "شِنو إِسْمَك؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Mustafa",
+					"phrase": {
+						"arabic": "شنو إسمك؟",
+						"arabicTashkeel": "شِنو إِسْمَك؟",
+						"transliteration": "shinu ismak?",
+						"english": "what's your name? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "آني إسمي",
+							"arabicTashkeel": "آني إِسْمي",
+							"transliteration": "aani ismi",
+							"english": "my name is"
+						},
+						"accept": [
+							"آني إسمي",
+							"اني اسمي",
+							"انا اسمي",
+							"اسمي",
+							"اني",
+							"انا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "548a052f3e0fef36",
+							"text": "آني إِسْمي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7c9c1054e2f6afca",
+							"text": "آني إِسْمي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0cfcec74710d16ca",
+							"text": "It means: my name is.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d35d0658b975b0d4",
+								"text": "آني",
+								"lang": "ar"
+							},
+							{
+								"clip": "2ed5537d53001a2c",
+								"text": "إِسْمي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e18a31a768ad6e57",
+								"text": "Start with this, then add your name.",
+								"lang": "en"
+							},
+							{
+								"clip": "548a052f3e0fef36",
+								"text": "آني إِسْمي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ccc02eff2979f946",
+							"text": "آني مُصْطَفى",
+							"lang": "ar"
+						}
+					],
+					"who": "Mustafa",
+					"phrase": {
+						"arabic": "آني مصطفى",
+						"arabicTashkeel": "آني مُصْطَفى",
+						"transliteration": "aani mustafa",
+						"english": "I'm Mustafa"
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "He and she",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "06866f8ff9a3defb",
+							"text": "He.",
+							"lang": "en"
+						},
+						{
+							"clip": "b59cf44072b746c6",
+							"text": "هُوَّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هو",
+						"arabicTashkeel": "هُوَّ",
+						"transliteration": "huwwa",
+						"english": "he"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b7cee4b3da5bb6a3",
+							"text": "Lean on the W for a moment.",
+							"lang": "en"
+						},
+						{
+							"clip": "fc6ad1b8637cabf7",
+							"text": "هُوَّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هو",
+						"arabicTashkeel": "هُوَّ",
+						"transliteration": "huwwa",
+						"english": "he"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هو",
+							"arabicTashkeel": "هُوَّ",
+							"transliteration": "huwwa",
+							"english": "he"
+						},
+						"accept": [
+							"هو",
+							"هو",
+							"هوه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b59cf44072b746c6",
+							"text": "هُوَّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fc6ad1b8637cabf7",
+							"text": "هُوَّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c17ca5e69e938ec8",
+							"text": "It means: he.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "5024bd004d4d67bd",
+								"text": "Two beats, with the weight in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "fc6ad1b8637cabf7",
+								"text": "هُوَّ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "de98385923c17828",
+							"text": "And she.",
+							"lang": "en"
+						},
+						{
+							"clip": "2b5f9d4982b1e6bf",
+							"text": "هِيَّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هي",
+						"arabicTashkeel": "هِيَّ",
+						"transliteration": "hiyya",
+						"english": "she"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هي",
+							"arabicTashkeel": "هِيَّ",
+							"transliteration": "hiyya",
+							"english": "she"
+						},
+						"accept": [
+							"هي",
+							"هي",
+							"هيه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2b5f9d4982b1e6bf",
+							"text": "هِيَّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f54b227fc420da07",
+							"text": "هِيَّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "309faad98725d58d",
+							"text": "It means: she.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "e0998ff2846bbb7d",
+								"text": "It starts like the English word he, and you lean on the Y.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6b8dd3212a7d48e7",
+							"text": "To ask who someone is, start with who. It sounds a lot like the Iraqi word for what, but with an M. Who is he?",
+							"lang": "en"
+						},
+						{
+							"clip": "602a3e984fda1111",
+							"text": "مِنو هُوَّ؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "منو هو؟",
+						"arabicTashkeel": "مِنو هُوَّ؟",
+						"transliteration": "minu huwwa?",
+						"english": "who is he?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "منو هو؟",
+							"arabicTashkeel": "مِنو هُوَّ؟",
+							"transliteration": "minu huwwa?",
+							"english": "who is he?"
+						},
+						"accept": [
+							"منو هو؟",
+							"منو هو",
+							"من هو",
+							"منو هوه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "602a3e984fda1111",
+							"text": "مِنو هُوَّ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5ed7b1a6f4cdc044",
+							"text": "مِنو هُوَّ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4ddf16d5f2f37ec3",
+							"text": "It means: who is he?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "918c98d05d274d20",
+								"text": "مِنو",
+								"lang": "ar"
+							},
+							{
+								"clip": "d154c0499ce49c8d",
+								"text": "هُوَّ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "fc1d566b4d2b4ce2",
+								"text": "Who, and then he.",
+								"lang": "en"
+							},
+							{
+								"clip": "5ed7b1a6f4cdc044",
+								"text": "مِنو هُوَّ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e4f63d52bdce4a52",
+							"text": "So how would you ask, who is she?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "منو هي؟",
+						"arabicTashkeel": "مِنو هِيَّ؟",
+						"transliteration": "minu hiyya?",
+						"english": "who is she?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "منو هي؟",
+							"arabicTashkeel": "مِنو هِيَّ؟",
+							"transliteration": "minu hiyya?",
+							"english": "who is she?"
+						},
+						"accept": [
+							"منو هي؟",
+							"منو هي",
+							"من هي",
+							"منو هيه"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "5112d2a0b0a38bff",
+							"text": "مِنو هِيَّ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b3a6a898552e245c",
+							"text": "مِنو هِيَّ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "24094849507e36a1",
+							"text": "It means: who is she?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "918c98d05d274d20",
+								"text": "مِنو",
+								"lang": "ar"
+							},
+							{
+								"clip": "68dfe0e3504029f1",
+								"text": "هِيَّ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "57fc546db2e29ad8",
+								"text": "Who, and then she.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "44a69defc8f1577b",
+							"text": "He's Karim.",
+							"lang": "en"
+						},
+						{
+							"clip": "5bbbc60c4e5306ee",
+							"text": "هُوَّ كَريم",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هو كريم",
+						"arabicTashkeel": "هُوَّ كَريم",
+						"transliteration": "huwwa kareem",
+						"english": "he's Karim"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5a014bb2f0f94c39",
+							"text": "Now Mustafa points at someone you know. That's Karim. Tell him.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "356771c0f17e083f",
+							"text": "مِنو هُوَّ؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Mustafa",
+					"phrase": {
+						"arabic": "منو هو؟",
+						"arabicTashkeel": "مِنو هُوَّ؟",
+						"transliteration": "minu huwwa?",
+						"english": "who is he?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هو كريم",
+							"arabicTashkeel": "هُوَّ كَريم",
+							"transliteration": "huwwa kareem",
+							"english": "he's Karim"
+						},
+						"accept": [
+							"هو كريم",
+							"هو كريم"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "5bbbc60c4e5306ee",
+							"text": "هُوَّ كَريم",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e07a5c7e3975f8a3",
+							"text": "هُوَّ كَريم",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9fa8843229189704",
+							"text": "It means: he's Karim.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b59cf44072b746c6",
+								"text": "هُوَّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "14ab019c68cace85",
+								"text": "كَريم",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ffd0c4b10886fbd8",
+								"text": "He, and then the name.",
+								"lang": "en"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Student or teacher?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "4ff9e76a05fb648a",
+							"text": "He's a student.",
+							"lang": "en"
+						},
+						{
+							"clip": "cf94248edc08d54b",
+							"text": "هُوَّ طالِب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هو طالب",
+						"arabicTashkeel": "هُوَّ طالِب",
+						"transliteration": "huwwa taalib",
+						"english": "he's a student"
+					},
+					"note": {
+						"letter": "ط",
+						"text": "A heavy t. It makes the vowel after it sound darker"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هو طالب",
+							"arabicTashkeel": "هُوَّ طالِب",
+							"transliteration": "huwwa taalib",
+							"english": "he's a student"
+						},
+						"accept": [
+							"هو طالب",
+							"هو طالب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "cf94248edc08d54b",
+							"text": "هُوَّ طالِب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b3db3c8ac231f27f",
+							"text": "هُوَّ طالِب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a73a0571757364a3",
+							"text": "It means: he's a student.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b59cf44072b746c6",
+								"text": "هُوَّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "1a9ab341117698e5",
+								"text": "طالِب",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "211954e9f3301458",
+								"text": "Flatten your tongue for that heavy T.",
+								"lang": "en"
+							},
+							{
+								"clip": "b3db3c8ac231f27f",
+								"text": "هُوَّ طالِب",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "740a4080ef8851e2",
+							"text": "And she's a student. Listen to the end.",
+							"lang": "en"
+						},
+						{
+							"clip": "b642c42cebb6892b",
+							"text": "هِيَّ طالْبَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هي طالبة",
+						"arabicTashkeel": "هِيَّ طالْبَة",
+						"transliteration": "hiyya taalba",
+						"english": "she's a student"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "196e4ffc3208ccab",
+							"text": "When a word describes a woman, it usually gets an extra ending. In Baghdad, that ending is a short A.",
+							"lang": "en"
+						},
+						{
+							"clip": "f39b5ba5a0b4f3f8",
+							"text": "هِيَّ طالْبَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هي طالبة",
+						"arabicTashkeel": "هِيَّ طالْبَة",
+						"transliteration": "hiyya taalba",
+						"english": "she's a student"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هي طالبة",
+							"arabicTashkeel": "هِيَّ طالْبَة",
+							"transliteration": "hiyya taalba",
+							"english": "she's a student"
+						},
+						"accept": [
+							"هي طالبة",
+							"هي طالبة",
+							"هي طالبه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b642c42cebb6892b",
+							"text": "هِيَّ طالْبَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f39b5ba5a0b4f3f8",
+							"text": "هِيَّ طالْبَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b9076f5138e4031a",
+							"text": "It means: she's a student.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2b5f9d4982b1e6bf",
+								"text": "هِيَّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "2085a2e8cf3bf012",
+								"text": "طالْبَة",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a048e549977b461a",
+							"text": "Is she a teacher? You don't change the order, you just let your voice rise.",
+							"lang": "en"
+						},
+						{
+							"clip": "28fc968aaf3c0faa",
+							"text": "هِيَّ مُدَرِّسَة؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هي مدرسة؟",
+						"arabicTashkeel": "هِيَّ مُدَرِّسَة؟",
+						"transliteration": "hiyya mudarrisa?",
+						"english": "is she a teacher?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هي مدرسة؟",
+							"arabicTashkeel": "هِيَّ مُدَرِّسَة؟",
+							"transliteration": "hiyya mudarrisa?",
+							"english": "is she a teacher?"
+						},
+						"accept": [
+							"هي مدرسة؟",
+							"هي مدرسة",
+							"هي مدرسه",
+							"هي معلمة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "28fc968aaf3c0faa",
+							"text": "هِيَّ مُدَرِّسَة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "00112c5f0da25456",
+							"text": "هِيَّ مُدَرِّسَة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9c0f700baa70f366",
+							"text": "It means: is she a teacher?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2b5f9d4982b1e6bf",
+								"text": "هِيَّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "4d2333604878d64f",
+								"text": "مُدَرِّسَة؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "9b53934dba256a50",
+								"text": "Same as a statement, but it goes up at the end.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a42ad14e8aa4528c",
+							"text": "And no. It's short and easy.",
+							"lang": "en"
+						},
+						{
+							"clip": "505b3c787391e516",
+							"text": "لا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "لا",
+						"arabicTashkeel": "لا",
+						"transliteration": "la",
+						"english": "no"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لا",
+							"arabicTashkeel": "لا",
+							"transliteration": "la",
+							"english": "no"
+						},
+						"accept": [
+							"لا",
+							"لا",
+							"لأ",
+							"لاء"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "505b3c787391e516",
+							"text": "لا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1ab8f1f855f9cc28",
+							"text": "لا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "aaae14bb30d086b5",
+							"text": "It means: no.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "be397d4d79fe3712",
+							"text": "Mustafa has mixed someone up. Tell him, no, she's a student.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "46946d4f623d44f4",
+							"text": "هِيَّ مُدَرِّسَة؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Mustafa",
+					"phrase": {
+						"arabic": "هي مدرسة؟",
+						"arabicTashkeel": "هِيَّ مُدَرِّسَة؟",
+						"transliteration": "hiyya mudarrisa?",
+						"english": "is she a teacher?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لا هي طالبة",
+							"arabicTashkeel": "لا هِيَّ طالْبَة",
+							"transliteration": "la, hiyya taalba",
+							"english": "no, she's a student"
+						},
+						"accept": [
+							"لا هي طالبة",
+							"لا هي طالبة",
+							"لا هي طالبه",
+							"هي طالبة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "8b78fa2d234b6aca",
+							"text": "لا هِيَّ طالْبَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "de1b4a2f7c1087b3",
+							"text": "لا هِيَّ طالْبَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b6c14440401f24a3",
+							"text": "It means: no, she's a student.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "505b3c787391e516",
+								"text": "لا",
+								"lang": "ar"
+							},
+							{
+								"clip": "2b5f9d4982b1e6bf",
+								"text": "هِيَّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "2085a2e8cf3bf012",
+								"text": "طالْبَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5f47a450a836adc3",
+								"text": "No, and then, she's a student.",
+								"lang": "en"
+							},
+							{
+								"clip": "b642c42cebb6892b",
+								"text": "هِيَّ طالْبَة",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "We and they",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "6ef3c309f8d994bf",
+							"text": "We.",
+							"lang": "en"
+						},
+						{
+							"clip": "2ef191a494f6de4a",
+							"text": "إِحْنا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إحنا",
+						"arabicTashkeel": "إِحْنا",
+						"transliteration": "i7na",
+						"english": "we"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bec1a392a25f6a94",
+							"text": "There's the breathy H, right in the middle.",
+							"lang": "en"
+						},
+						{
+							"clip": "cc0fe40afbf56e2a",
+							"text": "إِحْنا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إحنا",
+						"arabicTashkeel": "إِحْنا",
+						"transliteration": "i7na",
+						"english": "we"
+					},
+					"note": {
+						"letter": "ح",
+						"text": "The strong, breathy h, in the middle of the word"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إحنا",
+							"arabicTashkeel": "إِحْنا",
+							"transliteration": "i7na",
+							"english": "we"
+						},
+						"accept": [
+							"إحنا",
+							"احنا",
+							"حنا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2ef191a494f6de4a",
+							"text": "إِحْنا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cc0fe40afbf56e2a",
+							"text": "إِحْنا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e8bd8a148a94bfa2",
+							"text": "It means: we.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "1491e394128b7308",
+								"text": "Breathe out before the second N.",
+								"lang": "en"
+							},
+							{
+								"clip": "cc0fe40afbf56e2a",
+								"text": "إِحْنا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "45fa9ff39e42af6a",
+							"text": "They. It works for men, women, or a mixed group.",
+							"lang": "en"
+						},
+						{
+							"clip": "ec94d2f2c7931b7f",
+							"text": "هُمَّة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "همة",
+						"arabicTashkeel": "هُمَّة",
+						"transliteration": "humma",
+						"english": "they"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "همة",
+							"arabicTashkeel": "هُمَّة",
+							"transliteration": "humma",
+							"english": "they"
+						},
+						"accept": [
+							"همة",
+							"همه",
+							"هم",
+							"هما"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ec94d2f2c7931b7f",
+							"text": "هُمَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bf09953d20f29a72",
+							"text": "هُمَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "09e63a553aab0540",
+							"text": "It means: they.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "276a216ac6093ce5",
+								"text": "Lean on the N in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "bf09953d20f29a72",
+								"text": "هُمَّة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "94b82e611fd11b01",
+							"text": "Now ask, who are they?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "منو همة؟",
+						"arabicTashkeel": "مِنو هُمَّة؟",
+						"transliteration": "minu humma?",
+						"english": "who are they?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "منو همة؟",
+							"arabicTashkeel": "مِنو هُمَّة؟",
+							"transliteration": "minu humma?",
+							"english": "who are they?"
+						},
+						"accept": [
+							"منو همة؟",
+							"منو همه",
+							"منو هم",
+							"من هم",
+							"منو هما"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "746f633c3fb2abad",
+							"text": "مِنو هُمَّة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "40a4da284feb41aa",
+							"text": "مِنو هُمَّة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ad8b430daa241de9",
+							"text": "It means: who are they?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "918c98d05d274d20",
+								"text": "مِنو",
+								"lang": "ar"
+							},
+							{
+								"clip": "66b97eab66962ea5",
+								"text": "هُمَّة؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "41807ed68393b317",
+								"text": "Who, and then they.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c673db70180c62c7",
+							"text": "One more. When you talk to a whole group, you becomes this.",
+							"lang": "en"
+						},
+						{
+							"clip": "f13c48e9898e3e2a",
+							"text": "إِنْتو",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إنتو",
+						"arabicTashkeel": "إِنْتو",
+						"transliteration": "intu",
+						"english": "you (to a group)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إنتو",
+							"arabicTashkeel": "إِنْتو",
+							"transliteration": "intu",
+							"english": "you (to a group)"
+						},
+						"accept": [
+							"إنتو",
+							"انتو",
+							"انتم",
+							"انتوا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f13c48e9898e3e2a",
+							"text": "إِنْتو",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b90586f70cdc3216",
+							"text": "إِنْتو",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "30ab1c1644f552a9",
+							"text": "It means: you, to a group.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "17b28068240b6a16",
+							"text": "We're friends.",
+							"lang": "en"
+						},
+						{
+							"clip": "759436410a7dfefa",
+							"text": "إِحْنا أَصْدِقاء",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إحنا أصدقاء",
+						"arabicTashkeel": "إِحْنا أَصْدِقاء",
+						"transliteration": "i7na asdiqaa2",
+						"english": "we're friends"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إحنا أصدقاء",
+							"arabicTashkeel": "إِحْنا أَصْدِقاء",
+							"transliteration": "i7na asdiqaa2",
+							"english": "we're friends"
+						},
+						"accept": [
+							"إحنا أصدقاء",
+							"احنا اصدقاء",
+							"احنا أصدقاء",
+							"احنا اصدقا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "759436410a7dfefa",
+							"text": "إِحْنا أَصْدِقاء",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "420f54c0e898b5d9",
+							"text": "إِحْنا أَصْدِقاء",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6434c0e609de66cd",
+							"text": "It means: we're friends.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2ef191a494f6de4a",
+								"text": "إِحْنا",
+								"lang": "ar"
+							},
+							{
+								"clip": "d7a1c4255ddabae8",
+								"text": "أَصْدِقاء",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "3c9676e48f96a4e3",
+								"text": "The second word has a deep K in the middle, far back in the throat, and a long A after it.",
+								"lang": "en"
+							},
+							{
+								"clip": "420f54c0e898b5d9",
+								"text": "إِحْنا أَصْدِقاء",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "cfe44ec9c2d89941",
+							"text": "And yes, in Iraq, is just this.",
+							"lang": "en"
+						},
+						{
+							"clip": "46ed89ac172f2d14",
+							"text": "إي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إي",
+						"arabicTashkeel": "إي",
+						"transliteration": "ee",
+						"english": "yes"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إي",
+							"arabicTashkeel": "إي",
+							"transliteration": "ee",
+							"english": "yes"
+						},
+						"accept": [
+							"إي",
+							"اي",
+							"ايه",
+							"نعم",
+							"إيه",
+							"ايي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "46ed89ac172f2d14",
+							"text": "إي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "42ce20544537bd60",
+							"text": "إي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c0ebee5521742427",
+							"text": "It means: yes.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "68fd7197deb4c6c1",
+								"text": "It's one long vowel, as in see.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ad5e646a3665e492",
+							"text": "Someone asks if you two are friends. Say yes, we're friends.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "d67e2613b140c3fd",
+							"text": "إِنْتو أَصْدِقاء؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Mustafa",
+					"phrase": {
+						"arabic": "إنتو أصدقاء؟",
+						"arabicTashkeel": "إِنْتو أَصْدِقاء؟",
+						"transliteration": "intu asdiqaa2?",
+						"english": "are you two friends?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إي إحنا أصدقاء",
+							"arabicTashkeel": "إي إِحْنا أَصْدِقاء",
+							"transliteration": "ee, i7na asdiqaa2",
+							"english": "yes, we're friends"
+						},
+						"accept": [
+							"إي إحنا أصدقاء",
+							"اي احنا اصدقاء",
+							"ايه احنا اصدقاء",
+							"نعم احنا اصدقاء",
+							"احنا اصدقاء"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "6261819830803562",
+							"text": "إي إِحْنا أَصْدِقاء",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6997ffd9b674d0be",
+							"text": "إي إِحْنا أَصْدِقاء",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "78683ab752ebd70c",
+							"text": "It means: yes, we're friends.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "46ed89ac172f2d14",
+								"text": "إي",
+								"lang": "ar"
+							},
+							{
+								"clip": "2ef191a494f6de4a",
+								"text": "إِحْنا",
+								"lang": "ar"
+							},
+							{
+								"clip": "d7a1c4255ddabae8",
+								"text": "أَصْدِقاء",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "3c5d7e3b6660604a",
+								"text": "Yes, and then, we're friends.",
+								"lang": "en"
+							},
+							{
+								"clip": "759436410a7dfefa",
+								"text": "إِحْنا أَصْدِقاء",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The first day of class",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "ffa6e5bab3928968",
+							"text": "Mustafa is telling you about the class. Listen first.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "9371c3170d2e2af7",
+							"text": "إِحْنا مِن بَغْداد",
+							"lang": "ar"
+						}
+					],
+					"who": "Mustafa",
+					"phrase": {
+						"arabic": "إحنا من بغداد",
+						"arabicTashkeel": "إِحْنا مِن بَغْداد",
+						"transliteration": "i7na min baghdaad",
+						"english": "we're from Baghdad"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2cbc2fac611d5a10",
+							"text": "He said, we're from Baghdad. Now, what about the others?",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "b34703ce424a4f5d",
+							"text": "هُمَّة مِن الْبَصْرَة",
+							"lang": "ar"
+						}
+					],
+					"who": "Mustafa",
+					"phrase": {
+						"arabic": "همة من البصرة",
+						"arabicTashkeel": "هُمَّة مِن الْبَصْرَة",
+						"transliteration": "humma min il-basra",
+						"english": "they're from Basra"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "87bb8487e4225372",
+							"text": "Tell me in English, where are they from?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "همة من البصرة",
+						"arabicTashkeel": "هُمَّة مِن الْبَصْرَة",
+						"transliteration": "humma min il-basra",
+						"english": "they're from Basra"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "همة من البصرة",
+							"arabicTashkeel": "هُمَّة مِن الْبَصْرَة",
+							"transliteration": "humma min il-basra",
+							"english": "they're from Basra"
+						},
+						"accept": [
+							"basra",
+							"from basra",
+							"they're from basra"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "501bb4ce642fb803",
+							"text": "هُمَّة مِن الْبَصْرَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e92d09e1337840dc",
+							"text": "هُمَّة مِن الْبَصْرَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "589c9ef9ec2ad136",
+							"text": "It means: they're from Basra.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f6a3ca08807e4009",
+							"text": "A woman walks in. Ask who she is.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "منو هي؟",
+						"arabicTashkeel": "مِنو هِيَّ؟",
+						"transliteration": "minu hiyya?",
+						"english": "who is she?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "منو هي؟",
+							"arabicTashkeel": "مِنو هِيَّ؟",
+							"transliteration": "minu hiyya?",
+							"english": "who is she?"
+						},
+						"accept": [
+							"منو هي؟",
+							"منو هي",
+							"من هي",
+							"منو هيه"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "5112d2a0b0a38bff",
+							"text": "مِنو هِيَّ؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b3a6a898552e245c",
+							"text": "مِنو هِيَّ؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "24094849507e36a1",
+							"text": "It means: who is she?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "918c98d05d274d20",
+								"text": "مِنو",
+								"lang": "ar"
+							},
+							{
+								"clip": "68dfe0e3504029f1",
+								"text": "هِيَّ؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "57fc546db2e29ad8",
+								"text": "Who, and then she.",
+								"lang": "en"
+							},
+							{
+								"clip": "b3a6a898552e245c",
+								"text": "مِنو هِيَّ؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8bea029344f7e7d0",
+							"text": "هِيَّ زَيْنَب",
+							"lang": "ar"
+						}
+					],
+					"who": "Mustafa",
+					"phrase": {
+						"arabic": "هي زينب",
+						"arabicTashkeel": "هِيَّ زَيْنَب",
+						"transliteration": "hiyya zaynab",
+						"english": "she's Zainab"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fb8646b56c26bc26",
+							"text": "They're here.",
+							"lang": "en"
+						},
+						{
+							"clip": "d384b5b477b82980",
+							"text": "هُمَّة هْنا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "همة هنا",
+						"arabicTashkeel": "هُمَّة هْنا",
+						"transliteration": "humma hnaa",
+						"english": "they're here"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "همة هنا",
+							"arabicTashkeel": "هُمَّة هْنا",
+							"transliteration": "humma hnaa",
+							"english": "they're here"
+						},
+						"accept": [
+							"همة هنا",
+							"همه هنا",
+							"هم هنا",
+							"هما هنا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d384b5b477b82980",
+							"text": "هُمَّة هْنا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6e56b731c5cc2266",
+							"text": "هُمَّة هْنا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7aa444a84b9f848a",
+							"text": "It means: they're here.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ec94d2f2c7931b7f",
+								"text": "هُمَّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "353e9ae74931fc05",
+								"text": "هْنا",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "00550fc82ac26e50",
+							"text": "The teacher is looking for your friends, and they've just arrived. Tell him.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "fd22e157a9269de0",
+							"text": "وين كَريم وْزَيْنَب؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Mustafa",
+					"phrase": {
+						"arabic": "وين كريم وزينب؟",
+						"arabicTashkeel": "وين كَريم وْزَيْنَب؟",
+						"transliteration": "ween kareem w-zaynab?",
+						"english": "where are Karim and Zainab?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "همة هنا",
+							"arabicTashkeel": "هُمَّة هْنا",
+							"transliteration": "humma hnaa",
+							"english": "they're here"
+						},
+						"accept": [
+							"همة هنا",
+							"همه هنا",
+							"هم هنا",
+							"هما هنا"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "d384b5b477b82980",
+							"text": "هُمَّة هْنا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6e56b731c5cc2266",
+							"text": "هُمَّة هْنا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7aa444a84b9f848a",
+							"text": "It means: they're here.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ec94d2f2c7931b7f",
+								"text": "هُمَّة",
+								"lang": "ar"
+							},
+							{
+								"clip": "353e9ae74931fc05",
+								"text": "هْنا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b85c5fe8526db646",
+								"text": "They, and then here.",
+								"lang": "en"
+							},
+							{
+								"clip": "353e9ae74931fc05",
+								"text": "هْنا",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your chat with Mustafa",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "e932a02bd5003115",
+							"text": "Now a real conversation. It's the first day of an Arabic class in Baghdad, and Mustafa wants to know who everyone is.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "f732e3cca48ad67b",
+							"text": "You have two goals. Tell him who you are and where you're from. Then ask who someone is, or say who they are. Say \"help\" if you get stuck.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "It's the first day of an Arabic class in Baghdad. Your classmate Mustafa wants to know who everyone is.",
+				"studentRole": "a new student",
+				"otherRole": "Mustafa, a chatty classmate",
+				"partner": "Mustafa",
+				"partnerGender": "m",
+				"goalEnglish": "Introduce yourself and the people around you.",
+				"missions": [
+					{
+						"text": "Say who you are and where you're from",
+						"phrase": {
+							"arabic": "آني إسمي",
+							"arabicTashkeel": "آني إِسْمي",
+							"transliteration": "aani ismi",
+							"english": "my name is"
+						},
+						"hint": {
+							"clip": "548a052f3e0fef36",
+							"text": "آني إِسْمي",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask who someone is, or say who they are",
+						"phrase": {
+							"arabic": "منو هي؟",
+							"arabicTashkeel": "مِنو هِيَّ؟",
+							"transliteration": "minu hiyya?",
+							"english": "who is she?"
+						},
+						"hint": {
+							"clip": "5112d2a0b0a38bff",
+							"text": "مِنو هِيَّ؟",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

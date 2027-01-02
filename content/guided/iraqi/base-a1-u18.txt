@@ -1,0 +1,134 @@
+# base-a1-u18 The Present Tense (A1), guided.
+@partner Ahmad | m
+
+@phrase i-speak | أَحْكي | a7chi | I speak | احكي ; احجي ; أحچي ; اتكلم
+@phrase arabic | عَرَبي | 3arabi | Arabic
+@phrase english | إِنْكْليزي | ingleezi | English | انكليزي ; انجليزي ; انقليزي ; إنجليزي
+@phrase french | فْرَنْسي | fransi | French | فرنسي ; فرنساوي
+@phrase speak-english | أَحْكي إِنْكْليزي | a7chi ingleezi | I speak English | احكي انكليزي ; احجي انكليزي ; احكي انجليزي ; احجي انجليزي
+@phrase a-little | شْوَيَّة | shwayya | a little | شوية ; شويه ; شوي
+@phrase little-arabic | أَحْكي عَرَبي شْوَيَّة | a7chi 3arabi shwayya | I speak a little Arabic | احكي عربي شوية ; احجي عربي شوية ; احكي عربي شويه ; احجي عربي شويه ; احكي عربي شوي
+@phrase you-speak-m | تِحْكي عَرَبي؟ | ti7chi 3arabi? | do you speak Arabic?
+@phrase you-speak-eng | تِحْكي إِنْكْليزي؟ | ti7chi ingleezi? | do you speak English? | تحكي انكليزي ; تحجي انكليزي ; تحكي انجليزي ; تحجي انجليزي
+@phrase you-speak | تِحْكي | ti7chi | you speak | تحكي ; تحجي ; تحچي
+@phrase he-speaks | يِحْكي | yi7chi | he speaks | يحكي ; يحجي ; يحچي
+@phrase she-speaks | هِيَّ تِحْكي | hiyya ti7chi | she speaks | هي تحكي ; هي تحجي
+@phrase karim-english | كَريم يِحْكي إِنْكْليزي | kareem yi7chi ingleezi | Karim speaks English | كريم يحكي انكليزي ; كريم يحجي انكليزي ; كريم يحكي انجليزي ; كريم يحجي انجليزي
+@phrase karim-q | شْيِحْكي كَريم؟ | shyi7chi kareem? | what does Karim speak?
+@phrase understand | أَفْتِهِم | aftihim | I understand | افتهم ; افهم
+@phrase dont-understand | ما أَفْتِهِم | ma aftihim | I don't understand | ما افتهم ; ما افهم ; مافتهم
+@phrase understand-q | تِفْتِهِم عَلَيّا؟ | tiftihim 3alayya? | do you understand me? (to a man)
+@phrase slowly | عَلى كيفَك | 3ala keefak | slowly, take your time (to a man) | على كيفك ; ع كيفك
+@phrase understand-little | أَفْتِهِم شْوَيَّة | aftihim shwayya | I understand a little | افتهم شوية ; افتهم شويه ; افهم شوية ; افهم شوي
+@phrase baddi | أَريد | areed | I want
+@phrase baddo | يْريد | yreed | he wants
+@phrase badda | تْريد | treed | she wants | تريد
+@phrase to-learn | أَتْعَلَّم | at3allam | (to) learn (I)
+@phrase want-learn | أَريد أَتْعَلَّم عَرَبي | areed at3allam 3arabi | I want to learn Arabic | اريد اتعلم عربي
+@phrase what-want | شْتْريد تِتْعَلَّم؟ | shitreed tit3allam? | what do you want to learn? (to a man)
+@phrase sister-wants | أُخْتي تْريد تِتْعَلَّم إِنْكْليزي | ukhti treed tit3allam ingleezi | my sister wants to learn English
+@phrase rana-speaks | آني أَحْكي عَرَبي وْفْرَنْسي | aani a7chi 3arabi w-fransi | I speak Arabic and French
+@phrase fast | الأَخْبار كُلِّش سَريعَة | il-akhbaar kullish saree3a | the news is very fast
+@phrase bravo | تِحْكي كُلِّش زين | ti7chi kullish zeen | you speak very well (to a man)
+
+@section I speak
+T: You're at a language exchange night in a café in Baghdad. Everyone is mixing three languages at once, and today you'll join in.
+T: I speak. {i-speak}
+NOTE: ح | A strong, breathy h, in the middle of the word
+YOU: i-speak
+HELP: Breathe out, and then the C H. {i-speak:slow}
+T: Arabic. {arabic}
+YOU: arabic
+T: English. {english}
+YOU: english
+T: And French. {french}
+YOU: french
+T: I speak English. You have the pieces now.
+YOU: speak-english recall
+HELP: I speak, and then English. {i-speak} {english}
+T: A little. {a-little}
+YOU: a-little
+HELP: It starts with an SH and a W together. {a-little:slow}
+T: I speak a little Arabic. The little goes at the end. {little-arabic}
+YOU: little-arabic
+HELP: I speak, Arabic, a little. {little-arabic:slow}
+
+@section Do you speak English?
+T: You speak, to a man. A T takes the place of that first A. {you-speak}
+YOU: you-speak
+T: To a woman, you'd add an N at the end. Ahmad is a man, so you don't need it today.
+T: Do you speak English? {you-speak-eng}
+YOU: you-speak-eng
+HELP: You speak, and then English. {you-speak-eng:slow}
+T: This is Ahmad. He has a question for you. Say, I speak a little Arabic.
+M: {you-speak-m}
+YOU: little-arabic recall
+HELP: I speak, Arabic, a little. {a-little}
+M: {rana-speaks}
+T: Which languages does Ahmad speak, in English?
+ENG: rana-speaks | arabic and french ; french and arabic ; arabic french ; french
+
+@section He and she
+T: He speaks. Now it starts with a Y. {he-speaks}
+YOU: he-speaks
+HELP: The Y first, then the breathy H. {he-speaks:slow}
+T: She speaks. It sounds the same as you speak, so people often add she. {she-speaks}
+YOU: she-speaks
+T: So the start of the word tells you who. {i-speak} {you-speak} {he-speaks}
+T: Was this about me, you, or him? {he-speaks}
+ENG: he-speaks | him ; he ; he speaks
+T: Ahmad wants to know about your friend Karim. He speaks English.
+M: {karim-q}
+YOU: karim-english recall
+HELP: Karim, he speaks, English. {he-speaks}
+
+@section I understand
+T: I understand. {understand}
+YOU: understand
+HELP: Three quick beats, with a clear H near the end. {understand:slow}
+T: And I don't understand. You know how to make things negative. {dont-understand}
+YOU: dont-understand
+T: The most useful sentence in this lesson may be the next one. Slowly, take your time. {slowly}
+YOU: slowly
+HELP: On, and then, your ease. {slowly:slow}
+T: What does this mean, in English? {dont-understand}
+ENG: dont-understand | i don't understand ; don't understand ; i do not understand ; not understand
+T: Ahmad checks if you're following. Say, I understand a little.
+M: {understand-q}
+YOU: understand-little recall
+HELP: I understand, and then, a little. {understand} {a-little}
+
+@section I want to learn
+T: You know, I want. {baddi} He wants. {baddo} She wants. {badda} This time, the front of the word tells you who.
+YOU: badda
+HELP: It starts with a T and an R together. {badda:slow}
+T: I want to learn Arabic. There's no word for to. The two verbs just stand next to each other. {want-learn}
+YOU: want-learn
+HELP: I want, I learn, Arabic. {want-learn:slow}
+M: {sister-wants}
+T: What does Ahmad's sister want to learn, in English?
+ENG: sister-wants | english ; to learn english ; learn english
+T: Now he asks you.
+M: {what-want}
+YOU: want-learn recall
+HELP: I want, I learn, Arabic. {to-learn}
+
+@section At the café with Ahmad
+T: The café gets louder, and Ahmad gets faster. Ask him if he speaks English.
+YOU: you-speak-eng recall
+HELP: You speak, English. {you-speak}
+M: {fast}
+T: That was quick, and you missed all of it. Tell him you don't understand.
+YOU: dont-understand recall
+HELP: Not, and then, I understand.
+T: And ask him to take it slowly.
+YOU: slowly recall
+HELP: On, your ease. {slowly:slow}
+M: {bravo}
+T: That was, you speak very well. And you do.
+
+@section Your language exchange
+T: Now it's a real exchange. Ahmad wants to hear all about your languages.
+T: You have two goals. Tell him which languages you speak, and what you want to learn. Say "help" if you need it.
+@mission little-arabic | Say which languages you speak
+@mission want-learn | Say what you want to learn or practise

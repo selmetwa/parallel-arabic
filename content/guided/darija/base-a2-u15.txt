@@ -1,0 +1,120 @@
+# base-a2-u15 Health and Illness (A2), guided.
+@partner Soukaina | f
+
+@phrase sick | أَنا مْريض | ana mrid | I'm sick (said by a man) | أنا مريض ; انا مريض ; مريض ; أنا مريضة ; مريضة
+@phrase sick-f | أَنا مْريضَة | ana mrida | I'm sick (said by a woman)
+@phrase fever | السّْخانَة | s-skhana | a fever | السخانة ; سخانة
+@phrase have-fever | فِيّا السّْخانَة | fiya s-skhana | I have a fever | فيا السخانة ; في السخانة ; فيّ السخانة
+@phrase throat | حَلْقي | helqi | my throat | حلقي
+@phrase pain-throat | حَلْقي كَيْضَرّْني | helqi kay-derrni | my throat hurts | حلقي كيضرني ; حلقي كيدرني
+@phrase cough | كَنْكَحّ | kan-kehh | I'm coughing | كنكح
+@phrase since-yesterday | مَن الْبارْح | men l-bareh | since yesterday | من البارح
+@phrase fever-yesterday | فِيّا السّْخانَة مَن الْبارْح | fiya s-skhana men l-bareh | I've had a fever since yesterday | فيا السخانة من البارح ; في السخانة من البارح ; فيّ السخانة من البارح
+@phrase since-when | مَن إيمْتى؟ | men imta? | since when? | من امتى ; من إمتى ; من إيمتى ; من وقتاش ; من فوقاش
+@phrase medicine | الدّْوا | d-dwa | medicine | الدوا ; الدواء ; دوا
+@phrase need-medicine | خَصّْني الدّْوا | khessni d-dwa | I need medicine | خصني الدوا ; خاصني الدوا ; خصني الدواء ; بغيت الدوا
+@phrase from-pharmacy | مَن الْفَرْمَسْيان | men l-fermasyan | from the pharmacy | من الفرمسيان ; من الفارماسيان ; من الصيدلية
+@phrase doctor | طْبيب | tbib | a doctor | طبيب ; الطبيب
+@phrase must-doctor | خَصّْني نْشوف طْبيب | khessni nshuf tbib | I have to see a doctor | خصني نشوف طبيب ; خاصني نشوف طبيب ; خصني نشوف الطبيب ; خصني نشوف شي طبيب ; خاصني نشوف الطبيب
+@phrase look-tired | بايْن عْليك عْيّان | bayn 'lik 'eyyan | you look tired (to a man)
+@phrase wrong-q | شْنو عَنْدَك؟ | shnu 'andek? | what's wrong? (what do you have?)
+@phrase pharm-down | كايْنَة فَرْمَسْيان لْتَحْت | kayna fermasyan l-teht | there's a pharmacy downstairs
+@phrase go-home | سير لْ الدّار وْ رْتاح | sir l d-dar u rtah | go home and rest (to a man)
+@phrase salamtak | الله يْشافيك | llah yshafik | may God heal you
+@phrase allah-salmik | الله يْحَفْظَك | llah yhefdek | God keep you safe | الله يحفظك ; الله يحفضك
+
+@section How do you feel?
+T: You're at work in Casablanca, and your head is full of cotton. Everyone can see it. First, I'm sick. A man says {sick} And a woman says {sick-f} Say the one that fits you.
+YOU: sick
+HELP: It ends with a heavy D. {sick:slow}
+T: A fever. It comes from the word for hot. {fever}
+NOTE: خ | A raspy sound, like clearing your throat gently
+YOU: fever
+HELP: An S, the raspy sound, and then a long A. {fever:slow}
+T: A fever is in you, just like hunger. So, I have a fever?
+YOU: have-fever recall
+HELP: In me, and then, the fever. {have-fever:slow}
+
+@section A sore throat
+T: My throat. {throat}
+YOU: throat
+HELP: A breathy H, and then a deep K after the L. {throat:slow}
+T: My throat hurts. {pain-throat}
+NOTE: ض | A heavy d. It makes the vowel after it sound darker
+YOU: pain-throat
+HELP: My throat, it hurts me. {pain-throat:slow}
+T: I'm coughing. The word even sounds a bit like a cough. {cough}
+YOU: cough
+HELP: It ends on a long, breathy H, like a cough with no voice. {cough:slow}
+T: What does this mean, in English? {have-fever}
+ENG: have-fever | i have a fever ; a fever ; fever ; i have fever ; i've got a fever ; temperature ; i have a temperature
+
+@section Since when?
+T: Since yesterday. {since-yesterday}
+YOU: since-yesterday
+HELP: From, yesterday. {since-yesterday:slow}
+T: In Arabic, you say, I have a fever from yesterday. No special tense.
+YOU: fever-yesterday recall
+HELP: I have a fever, and then, from yesterday. {fever-yesterday:slow}
+T: Since when? You'll hear this from every doctor and every aunt. {since-when}
+YOU: since-when
+HELP: From, and then, when. {since-when:slow}
+
+@section Medicine
+T: Medicine. {medicine}
+YOU: medicine
+HELP: D and W together, and an open A. {medicine:slow}
+T: I need medicine. {need-medicine}
+YOU: need-medicine
+HELP: I need, and then, medicine. {need-medicine:slow}
+T: From the pharmacy. {from-pharmacy}
+YOU: from-pharmacy
+HELP: From, the pharmacy. {from-pharmacy:slow}
+T: Pharmacists here do a lot more than sell pills. Many people ask them first, and only see a doctor if it gets worse.
+T: And before the medicine, somebody will make you drink a hot herbal tea with honey. It's not a suggestion.
+
+@section See a doctor
+T: A doctor. {doctor}
+YOU: doctor
+HELP: One beat. A heavy T, a B, and a long E sound. {doctor:slow}
+T: I have to see a doctor. {must-doctor}
+YOU: must-doctor
+HELP: I need, I see, a doctor. {must-doctor:slow}
+T: Say it again, from memory.
+YOU: must-doctor recall
+HELP: I need, I see, a doctor. {doctor}
+
+@section Soukaina notices
+T: Soukaina sits at the desk next to yours. She has stopped typing, and she's looking at you.
+M: {look-tired}
+T: Tell her you're sick.
+YOU: sick recall
+HELP: I, and then, sick. {sick:slow}
+M: {wrong-q}
+T: Say you have a fever.
+YOU: have-fever recall
+HELP: In me, a fever. {fever}
+M: {since-when}
+T: Tell her, since yesterday.
+YOU: since-yesterday recall
+HELP: From, yesterday. {since-yesterday:slow}
+M: {pharm-down}
+T: Where's the pharmacy, in English?
+ENG: pharm-down | downstairs ; down ; below ; it's downstairs ; there's a pharmacy downstairs ; under ; down stairs
+T: You feel really bad. Say you have to see a doctor.
+YOU: must-doctor recall
+HELP: I need, I see, a doctor. {must-doctor:slow}
+M: {go-home}
+T: She gave you two orders. Name one of them, in English.
+ENG: go-home | go home ; rest ; home ; go home and rest ; relax
+M: {salamtak}
+T: She asked God to heal you. Answer her. {allah-salmik}
+YOU: allah-salmik
+HELP: God, keep you safe. {allah-salmik:slow}
+
+@section The next morning
+T: You came back to work too early, and Soukaina isn't happy about it. Tell her how you really feel.
+T: You have two goals. Say what hurts, and since when. Then ask about a doctor, a pharmacy, or medicine. Say "help" if you need it.
+@mission pain-throat | Say what hurts
+@mission fever-yesterday | Say how long you've been ill
+@mission need-medicine | Ask about medicine or a doctor

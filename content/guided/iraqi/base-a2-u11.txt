@@ -1,0 +1,119 @@
+# base-a2-u11 Favorite Hobbies (A2), guided.
+@partner Laith | m
+
+@phrase hobby | هِوايَة | hiwaaya | a hobby | هواية ; هوايه
+@phrase hobbies | هِوايات | hiwaayaat | hobbies | هوايات
+@phrase my-hobby | هِوايْتي | hiwaayti | my hobby | هوايتي
+@phrase many-hobbies | عِنْدي هِوايات كْثيرَة | 3indi hiwaayaat chtheera | I have a lot of hobbies | عندي هوايات كثيرة ; عندي هوايات كثيره ; عندي هوايات هواية ; عندي هوايات جثيرة
+@phrase i-like | أَحِبّ | a7ibb | I like, I love | احب
+@phrase dont-like | ما أَحِبّ | ma a7ibb | I don't like | ما احب
+@phrase reading | الْقِرايَة | il-qiraaya | reading | القراية ; القرايه ; القراءة
+@phrase like-reading | أَحِبّ الْقِرايَة | a7ibb il-qiraaya | I like reading | احب القراية ; احب القرايه ; احب القراءة
+@phrase cooking | الطَّبُخ | it-tabukh | cooking | الطبخ
+@phrase like-cooking | أَحِبّ الطَّبُخ | a7ibb it-tabukh | I like cooking | احب الطبخ
+@phrase no-cooking | ما أَحِبّ الطَّبُخ | ma a7ibb it-tabukh | I don't like cooking | ما احب الطبخ
+@phrase drawing | الرَّسِم | ir-rasim | drawing | الرسم
+@phrase music | الْموسيقى | il-mooseeqa | music | الموسيقى ; الموسيقا
+@phrase love-music | أَموت بِالْموسيقى | amoot bil-mooseeqa | I'm crazy about music | اموت بالموسيقى ; اموت بالموسيقا
+@phrase travel | السَّفَر | is-safar | travelling
+@phrase like-travel | أَحِبّ السَّفَر | a7ibb is-safar | I like travelling | احب السفر
+@phrase photos | التَّصْوير | it-tasweer | photography
+@phrase hobby-photos | هِوايْتي التَّصْوير | hiwaayti t-tasweer | my hobby is photography | هوايتي التصوير ; هوايتي الطبخ ; هوايتي القراءة ; هوايتي الرسم ; هوايتي السفر ; هوايتي الموسيقى
+@phrase fav-q-m | شِنو هِوايْتَك الْمُفَضَّلَة؟ | shinu hiwaaytak il-mufadhdhala? | what's your favourite hobby? (to a man) | شنو هوايتك المفضلة ; شنو هوايتك المفضله ; شنو هوايتك
+@phrase me-too | آني هَم | aani hamm | me too | اني هم ; انا هم ; وآني هم ; واني هم
+@phrase yara-reading | أَحِبّ الْقِرايَة بَسّ ما أَحِبّ الْكِتابَة | a7ibb il-qiraaya bas ma a7ibb il-kitaaba | I like reading, but I don't like writing
+@phrase cook-q | تْحِبّ الطَّبُخ؟ | t7ibb it-tabukh? | do you like cooking? (to a man)
+@phrase yara-travel | آني أَموت بِالسَّفَر | aani amoot bis-safar | I'm crazy about travelling
+@phrase but | بَسّ | bas | but, only | بس
+
+@section What do you do for fun?
+T: You're at a birthday party in Baghdad, and you only know the person whose birthday it is. Time to make a friend. A hobby. {hobby}
+YOU: hobby
+HELP: Three light beats, with a long A in the middle. {hobby:slow}
+T: And more than one. {hobbies}
+YOU: hobbies
+T: Say, I have a lot of hobbies.
+YOU: many-hobbies recall
+HELP: I have, hobbies, many. That last word starts with a C H. {many-hobbies:slow}
+
+@section I like reading
+T: I like, and I love, are the same word. {i-like}
+NOTE: ح | A strong, breathy h
+YOU: i-like
+HELP: Breathe out in the middle, then close your lips on the last sound. {i-like:slow}
+T: Reading. {reading}
+YOU: reading
+HELP: It starts with a K from far back in the mouth. {reading:slow}
+T: So, I like reading.
+YOU: like-reading recall
+HELP: I like, and then, reading. {like-reading:slow}
+T: Cooking. {cooking}
+NOTE: خ | A raspy sound at the end, like clearing your throat gently
+YOU: cooking
+T: Which hobby is this, in English? {reading}
+ENG: reading | reading ; read ; books
+
+@section And I don't like it
+T: I don't like. One small word does it. {dont-like}
+YOU: dont-like
+T: Now, I don't like cooking.
+YOU: no-cooking recall
+HELP: I don't like, and then, cooking. {no-cooking:slow}
+T: But. Use it to join two sides of the story. {but}
+YOU: but
+T: Listen to this. What does he not like, in English? {yara-reading}
+ENG: yara-reading | writing ; write ; he doesn't like writing ; to write
+
+@section Art and music
+T: Drawing. {drawing}
+YOU: drawing
+T: Photography. It's related to the word for a picture. {photos}
+NOTE: ص | A heavy s, further back in the mouth
+YOU: photos
+HELP: A heavy S in the middle, then a long E. {photos:slow}
+T: Music. {music}
+YOU: music
+T: When you like something a whole lot, you can say you die for it. I'm crazy about music. {love-music}
+YOU: love-music
+HELP: I die, in music. {love-music:slow}
+T: Travelling. {travel}
+YOU: travel
+
+@section My hobby
+T: My hobby. {my-hobby}
+YOU: my-hobby
+T: My hobby is photography. There's no word for is, so just put them together.
+YOU: hobby-photos recall
+HELP: My hobby, and then, photography. {hobby-photos:slow}
+T: What's your favourite hobby? To a man. {fav-q-m}
+YOU: fav-q-m
+HELP: What, your hobby, the favourite. {fav-q-m:slow}
+T: Me too. Iraqis use one tiny word for also, and it ends with your lips closed. {me-too}
+YOU: me-too
+
+@section Next to the cake
+T: Someone is standing by the cake, looking friendly. His name is Laith.
+M: {fav-q-m}
+T: Tell him your hobby is photography, or pick another one.
+YOU: hobby-photos recall
+HELP: My hobby, and then the hobby. {my-hobby}
+M: {cook-q}
+T: Say you like cooking.
+YOU: like-cooking recall
+HELP: I like, and then, cooking. {cooking}
+T: Now ask him. What's your favourite hobby?
+YOU: fav-q-m recall
+HELP: What, your hobby, the favourite. {fav-q-m:slow}
+M: {yara-travel}
+T: What is he crazy about, in English?
+ENG: yara-travel | travelling ; traveling ; travel ; he loves travelling ; to travel
+T: Tell him you like travelling as well.
+YOU: like-travel recall
+HELP: I like, and then, travelling. {like-travel:slow}
+
+@section Getting to know Laith
+T: The music is quieter now, and you can really talk. Tell him about yourself, honestly.
+T: You have two goals. Tell him what you like, and what you don't like. And ask about his favourite hobby. Say "help" if you get stuck.
+@mission like-reading | Say what you like
+@mission no-cooking | Say what you don't like
+@mission fav-q-m | Ask about his favourite hobby

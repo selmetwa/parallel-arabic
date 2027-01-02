@@ -1,0 +1,112 @@
+# base-b1-u10 Expressing Wishes and Hopes (B1), guided.
+@partner Karam | m
+
+@phrase wish | يا ريت | ya reet | I wish, if only | يا ريت ; ياريت
+@phrase wish-fly | يا ريت أَقْدَر أَطير | ya reet agdar ateer | I wish I could fly | يا ريت اقدر اطير ; ياريت اقدر اطير ; ياريت اكدر اطير ; يا ريت اگدر اطير
+@phrase wish-time | يا ريت عِنْدي وَكِت | ya reet 3indi wakit | I wish I had time | يا ريت عندي وكت ; ياريت عندي وقت ; يا ريت عندي وقت ; ياريت عندي وكت
+@phrase hope | أَتْمَنّى | atmanna | I hope, I wish | اتمنى
+@phrase hope-travel | أَتْمَنّى أَسافِر هْوايَة | atmanna asaafir hwaaya | I hope to travel a lot | اتمنى اسافر هواية ; اتمنى اسافر هوايه ; اتمنى اسافر
+@phrase inshalla | إِن شاء الله | in shaa2 allah | hopefully, if God wills | ان شاء الله ; انشاء الله ; إن شاء الله ; انشالله
+@phrase when-was | لَمَّن كِنِت زْغَيِّر | lamman chinit zghayyir | when I was little (said by a man) | لمن كنت زغير ; لمن كنت صغير ; لمن جنت زغير ; لمن چنت زغير ; لما كنت صغير ; لمن كنت زغيرة ; لمن جنت زغيرة
+@phrase become-doc | كِنِت أَريد أَصير دِكْتور | chinit areed aseer diktoor | I wanted to become a doctor (said by a man) | كنت اريد اصير دكتور ; جنت اريد اصير دكتور ; چنت اريد اصير دكتور ; كنت اريد اصير دكتورة
+@phrase little-doc | لَمَّن كِنِت زْغَيِّر كِنِت أَريد أَصير دِكْتور | lamman chinit zghayyir chinit areed aseer diktoor | when I was little I wanted to become a doctor (said by a man) | لمن كنت زغير كنت اريد اصير دكتور ; لمن جنت زغير جنت اريد اصير دكتور ; لما كنت صغير كنت اريد اصير دكتور ; لمن كنت زغيرة كنت اريد اصير دكتورة
+@phrase what-become | شْتْريد تْصير؟ | shitreed tseer? | what do you want to become? (to a boy) | شتريد تصير ; شنو تريد تصير
+@phrase what-grow | شْتْريد تْصير لَمَّن تِكْبَر؟ | shitreed tseer lamman tikbar? | what do you want to be when you grow up? (to a boy) | شتريد تصير لمن تكبر ; شتريد تصير لما تكبر ; شنو تريد تصير لمن تكبر
+@phrase learn-lang | أَريد أَتْعَلَّم لُغَة جِديدَة | areed at3allam lugha jideeda | I want to learn a new language | اريد اتعلم لغة جديدة ; اريد اتعلم لغه جديده
+@phrase house-sea | بيت عَلى الْبَحَر | beet 3ala l-ba7ar | a house by the sea | بيت على البحر ; بيت عالبحر
+@phrase wish-house | يا ريت عِنْدي بيت عَلى الْبَحَر | ya reet 3indi beet 3ala l-ba7ar | I wish I had a house by the sea | يا ريت عندي بيت على البحر ; ياريت عندي بيت على البحر ; ياريت عندي بيت عالبحر
+@phrase future | الْمُسْتَقْبَل | il-mustaqbal | the future | المستقبل ; مستقبل
+@phrase n-fly | آني أَريد أَطير فوق الْبَحَر | aani areed ateer foog il-ba7ar | I want to fly over the sea
+@phrase n-you | وْإِنْتَ شْتِتْمَنّى؟ | w-inta shtitmanna? | and you, what do you wish for? (to a man)
+@phrase n-engineer | مُهَنْدِس وْأَريد أَسافِر لِلْيابان | muhandis, w-areed asaafir lil-yaabaan | an engineer, and I want to travel to Japan
+@phrase n-little | وْلَمَّن كِنِت زْغَيِّر؟ | w-lamman chinit zghayyir? | and when you were little? (to a man)
+@phrase n-notdoc | بَسّ إِنْتَ مو دِكْتور! | bas inta moo diktoor! | but you're not a doctor! (to a man)
+@phrase n-cat | وْآني أَريد بَزّونَة بِالْبيت | w-aani areed bazzoona bil-beet | and I want a cat in the house
+@phrase n-sleepy | نِعَسِت تِصْبَح عَلى خير | ni3asit, tisba7 3ala kheer | I'm sleepy, good night (to a man)
+
+@section If only
+T: You're babysitting your nephew Karam. He's ten, it's bedtime, and he has no plans to sleep. He wants to talk about dreams. I wish, or, if only. {wish}
+YOU: wish
+T: I wish I had time. {wish-time}
+YOU: wish-time
+HELP: If only, I have, time. {wish-time:slow}
+T: To fly is a short word with a heavy T. I wish I could fly. {wish-fly}
+YOU: wish-fly
+HELP: If only, I can, I fly. {wish-fly:slow}
+
+@section By the sea
+T: A house by the sea. In Arabic it's a house on the sea. {house-sea}
+YOU: house-sea
+T: So how would you say, I wish I had a house by the sea?
+YOU: wish-house recall
+HELP: If only, I have, a house, on the sea. {wish-house:slow}
+
+@section Hopes
+T: That was for daydreams. For things that could really happen, say, I hope. {hope}
+YOU: hope
+T: I hope to travel a lot. {hope-travel}
+YOU: hope-travel
+HELP: I hope, I travel, a lot. {hope-travel:slow}
+T: And any sentence about tomorrow sounds better with this at the end. Hopefully. {inshalla}
+YOU: inshalla
+T: Said brightly, it means I really hope so. Said slowly, with a sigh, it can mean, probably not. Children learn the difference very early.
+T: The future. {future}
+YOU: future
+HELP: It has four short beats. {future:slow}
+
+@section When I was little
+T: When I was little. A woman adds an A to the last word. {when-was}
+YOU: when-was
+T: I wanted to become a doctor. It starts with, I was. {become-doc}
+YOU: become-doc
+HELP: I was, I want, I become, a doctor. {become-doc:slow}
+T: Now join them. When I was little, I wanted to become a doctor.
+YOU: little-doc recall
+HELP: When I was little. {when-was} I wanted to become a doctor. {become-doc:slow}
+
+@section And you, Karam?
+T: What do you want to become? To a boy. {what-become}
+YOU: what-become
+T: Add, when you grow up. {what-grow}
+YOU: what-grow
+HELP: What do you want to become, when, you grow. {what-grow:slow}
+T: And one more plan of your own. I want to learn a new language. {learn-lang}
+YOU: learn-lang
+HELP: I want, I learn, a language, new. {learn-lang:slow}
+
+@section Not sleeping yet
+T: The light is off. A small voice comes out of the dark.
+M: {n-fly}
+T: Play along. Say you wish you could fly.
+YOU: wish-fly recall
+HELP: If only, I can, I fly. {wish-fly:slow}
+M: {n-you}
+T: What do you wish for? Say you wish you had a house by the sea.
+YOU: wish-house recall
+HELP: If only, I have, a house by the sea. {house-sea}
+M: {n-cat}
+T: What does he want in the house, in English?
+ENG: n-cat | a cat ; cat ; he wants a cat
+T: Change the subject. Ask what he wants to be when he grows up.
+YOU: what-grow recall
+HELP: What do you want to become. {what-become} When, you grow. {what-grow:slow}
+M: {n-engineer}
+T: What job does he want, in English?
+ENG: n-engineer | engineer ; an engineer ; he wants to be an engineer
+M: {n-little}
+T: Now he's asking about you. When you were little, you wanted to become a doctor.
+YOU: little-doc recall
+HELP: When I was little, I wanted to become a doctor. {little-doc:slow}
+M: {n-notdoc}
+T: Thanks, Karam. Tell him that you hope to travel a lot.
+YOU: hope-travel recall
+HELP: I hope, I travel, a lot. {hope}
+M: {n-sleepy}
+T: Well done. He's out.
+
+@section Breakfast questions
+T: It's morning. Karam is eating cereal, and he's still thinking about your future.
+T: You have two goals. Tell him one thing you wish for. Then tell him what you really hope for, or what you wanted to be as a child. Say "help" if you get stuck.
+@mission wish-house | Say something you wish for
+@mission hope-travel | Say what you hope for
+@mission little-doc | Say what you wanted to become

@@ -1,0 +1,131 @@
+# base-a2-u17 At the Restaurant (A2), guided.
+@partner Anouar | m
+
+@phrase table | طَبْلَة | tebla | a table | طبلة ; طابلة
+@phrase table-two | طَبْلَة لْ جوج | tebla l juj | a table for two | طبلة لجوج ; طابلة لجوج ; طبلة ديال جوج ; طبلة جوج
+@phrase menu | الْمينو | l-minu | the menu | المينو ; مينو
+@phrase menu-please | الْمينو عافاك | l-minu, 'afak | the menu, please | المينو عافاك ; المينو عفاك
+@phrase hummus | طاجين | tajin | tagine | طاجين ; الطاجين ; طجين
+@phrase want-hummus | بْغيت طاجين | bghit tajin | I want a tagine | بغيت طاجين ; بغيت الطاجين ; بغيت طجين ; بغيت واحد الطاجين
+@phrase hummus-please | بْغيت طاجين عافاك | bghit tajin, 'afak | I want a tagine, please | بغيت طاجين عافاك ; بغيت طاجين عفاك ; بغيت الطاجين عفاك ; بغيت طجين عفاك ; بغيت الطاجين عافاك
+@phrase drinks | الْمَشْروبات | l-meshrubat | drinks | المشروبات ; مشروبات
+@phrase drinks-q | شْنو عَنْدْكُم دْ الْمَشْروبات؟ | shnu 'andkum d l-meshrubat? | what drinks do you have? | شنو عندكم د المشروبات ; شنو عندكم المشروبات ; شنو عندكم ديال المشروبات ; اشنو عندكم د المشروبات ; شنو عندكم مشروبات ; شنو عندكم من المشروبات
+@phrase lemonade | عَصير اللّيمون | 'asir l-limun | orange juice | عصير الليمون ; عصير ليمون
+@phrase want-lemonade | بْغيت عَصير اللّيمون | bghit 'asir l-limun | I want orange juice | بغيت عصير الليمون ; بغيت عصير ليمون
+@phrase delicious | بْنين | bnin | delicious, tasty | بنين ; بنينة
+@phrase very-del | بْنين بْزّاف | bnin bezzaf | really delicious | بنين بزاف ; بنينة بزاف
+@phrase bill | الْحْساب | l-hsab | the bill | الحساب ; حساب
+@phrase bill-please | الْحْساب عافاك | l-hsab, 'afak | the bill, please | الحساب عافاك ; الحساب عفاك
+@phrase without-meat | بْلا لْحَم | bla lhem | without meat | بلا لحم ; بلا اللحم
+@phrase another | واحَد آخُر | wahed akhur | another one | واحد اخر ; واحد آخر ; واحد أخر
+@phrase on-me | هادي عْلِيّا | hadi 'liya | it's on me | هادي عليا ; هادي علي ; هذه عليا ; عليا ; هادي عليّ
+@phrase welcome | مَرْحْبا بيكُم | merhba bikum | welcome
+@phrase order-q | شْنو بْغيتي تاكُل؟ | shnu bghiti takul? | what would you like to eat?
+@phrase drink-q | وْ شْنو بْغيتي تْشْرَب؟ | u shnu bghiti tshreb? | and what would you like to drink?
+@phrase drinks-list | عَنْدْنا أَتاي وْ قَهْوَة وْ عَصير اللّيمون | 'andna atay u qehwa u 'asir l-limun | we have tea, coffee, and orange juice
+@phrase food-q | كي جاتَك الْماكْلَة؟ | ki jatek l-makla? | how's the food?
+@phrase anything-q | شي حاجَة أُخْرى؟ | shi haja ukhra? | anything else?
+@phrase sahtein | بْ الصَّحَّة | b-ssehha | with health
+
+@section A table for two
+T: You're taking your friend Lina to dinner in Fes, and you're doing the talking. A table. {table}
+NOTE: ط | A heavy t. The tongue is wide, and the vowel sounds darker
+YOU: table
+T: A table for two. {table-two}
+YOU: table-two
+HELP: A table, and then, for two. {table-two:slow}
+T: The menu. It's close to the English. {menu}
+YOU: menu
+HELP: A long E sound, and then oo, as in moon. {menu:slow}
+T: Now ask the waiter for it. The menu, please.
+YOU: menu-please recall
+HELP: The menu, and then, please. {menu-please:slow}
+
+@section I'd like the tagine
+T: You know this dish, but listen to how it's really said. {hummus}
+NOTE: ج | Soft, like the s in measure
+YOU: hummus
+HELP: A heavy T, and a long E sound at the end. {hummus:slow}
+T: It's the name of the food, and of the clay pot with the pointed lid. How would you say, I want a tagine?
+YOU: want-hummus recall
+HELP: I want, and then, the dish. {want-hummus:slow}
+T: Polite version. I want a tagine, please.
+YOU: hummus-please recall
+HELP: Add please at the end. {hummus-please:slow}
+T: Without meat. This is useful, because almost every pot has some hiding under the vegetables. {without-meat}
+YOU: without-meat
+HELP: Without, and then, meat, with a breathy H. {without-meat:slow}
+
+@section Something to drink
+T: Drinks. {drinks}
+YOU: drinks
+HELP: It comes from the verb for drinking. {drinks:slow}
+T: What drinks do you have? {drinks-q}
+YOU: drinks-q
+HELP: What, you have, of drinks. {drinks-q:slow}
+T: Orange juice. It's squeezed in front of you, all over the country. {lemonade}
+YOU: lemonade
+HELP: Juice, and then, the oranges. {lemonade:slow}
+T: I want orange juice.
+YOU: want-lemonade recall
+HELP: I want, and then, the juice. {want-lemonade:slow}
+
+@section How is it?
+T: Delicious. You know this one from your host family. {delicious}
+YOU: delicious
+T: Very delicious.
+YOU: very-del recall
+HELP: Delicious, and then, very. {very-del:slow}
+T: Another one. For when the plate is suddenly empty. {another}
+YOU: another
+HELP: One, and then, other. {another:slow}
+T: What does this mean, in English? {without-meat}
+ENG: without-meat | without meat ; no meat ; meatless
+
+@section Paying
+T: The bill. {bill}
+YOU: bill
+HELP: A breathy H, straight into an S. {bill:slow}
+T: The bill, please.
+YOU: bill-please recall
+HELP: The bill, and then, please. {bill-please:slow}
+T: Now, a warning. When the bill arrives, there may be a small fight. Everyone wants to pay, and nobody splits. If you want to win, say, this is on me. {on-me}
+YOU: on-me
+HELP: This, and then, on me. {on-me:slow}
+
+@section Dinner with Lina
+T: The place is full, and it smells of saffron and charcoal. Anouar is your waiter.
+M: {welcome}
+T: Ask for a table for two.
+YOU: table-two recall
+HELP: A table, for two. {table}
+M: {order-q}
+T: Order a tagine. Be polite.
+YOU: hummus-please recall
+HELP: I want, a tagine, please. {hummus}
+M: {drink-q}
+T: Ask what drinks they have.
+YOU: drinks-q recall
+HELP: What, you have, of drinks. {drinks}
+M: {drinks-list}
+T: Name one of them, in English.
+ENG: drinks-list | tea ; coffee ; juice ; orange juice ; tea and coffee ; tea coffee and orange juice ; tea and coffee and orange juice
+T: Have the orange juice.
+YOU: want-lemonade recall
+HELP: I want, the orange juice. {lemonade}
+M: {food-q}
+T: Tell him it's very delicious.
+YOU: very-del recall
+HELP: Delicious, very. {delicious}
+M: {sahtein}
+M: {anything-q}
+T: No, you're full. Ask for the bill.
+YOU: bill-please recall
+HELP: The bill, please. {bill}
+
+@section Back for more
+T: A week later you're back at the same table. Anouar remembers you, and he's already smiling.
+T: You have two goals. Order something to eat and something to drink. Then ask for the bill. Say "help" if you need it.
+@mission hummus-please | Order a dish politely
+@mission want-lemonade | Order a drink
+@mission bill-please | Ask for the bill

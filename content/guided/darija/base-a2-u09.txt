@@ -1,0 +1,125 @@
+# base-a2-u09 Asking for Directions (A2), guided.
+@partner Brahim | m
+
+@phrase excuse-m | سْمَح لِيّا | smeh liya | excuse me (to a man) | سمح ليا ; اسمح ليا ; سمحلي ; اسمح لي ; سمح لي
+@phrase excuse-f | سَمْحي لِيّا | semhi liya | excuse me (to a woman) | سمحي ليا ; اسمحي ليا ; سمحي لي ; سمحيلي
+@phrase how-reach | كيفاش نْوْصَل | kifash nwsel | how do I get
+@phrase to-hamra | لْ جامَع الْفْنا | l jame' l-fna | to Jemaa el-Fna | لجامع الفنا ; جامع الفنا ; لجامع الفناء ; جامع الفناء
+@phrase how-hamra | كيفاش نْوْصَل لْ جامَع الْفْنا؟ | kifash nwsel l jame' l-fna? | how do I get to Jemaa el-Fna? | كيفاش نوصل لجامع الفنا ; كيفاش نوصل جامع الفنا ; كفاش نوصل لجامع الفنا ; كيفاش نوصل لجامع الفناء
+@phrase help-me | واش تْقْدَر تْعاوَنّي؟ | wash teqder t'awenni? | can you help me? (to a man) | واش تقدر تعاوني ; واش تقدر تعاونني ; تقدر تعاوني ; تقدر تعاونني
+@phrase lost | تْلَفْت | tleft | I got lost | تلفت ; أنا تلفت
+@phrase straight | نيشان | nishan | straight ahead | نيشان
+@phrase right | عْلى الْيْمَن | 'la limen | to the right | على ليمن ; على اليمن ; على اليمين ; عليمن ; على ليمين
+@phrase left | عْلى الْيْسَر | 'la liser | to the left | على ليسر ; على اليسر ; على اليسار ; عليسر ; على ليسار
+@phrase straight-right | نيشان وْ مَن بَعْد عْلى الْيْمَن | nishan u men be'd 'la limen | straight, and then right | نيشان ومن بعد على ليمن ; نيشان ومن بعد على اليمن ; نيشان ومن بعد على اليمين ; نيشان من بعد على اليمن ; نيشان ومن بعد على ليمين ; نيشان ومن بعد عليمن
+@phrase straight-left | نيشان وْ مَن بَعْد عْلى الْيْسَر | nishan u men be'd 'la liser | straight, and then left | نيشان ومن بعد على ليسر ; نيشان ومن بعد على اليسر ; نيشان ومن بعد على اليسار ; نيشان من بعد على اليسر ; نيشان ومن بعد على ليسار ; نيشان ومن بعد عليسر
+@phrase pharmacy | الْفَرْمَسْيان | l-fermasyan | the pharmacy | الفرمسيان ; فرمسيان ; الفارماسيان ; الصيدلية
+@phrase hospital | السّْبيطار | s-sbitar | the hospital | السبيطار ; سبيطار ; الصبيطار
+@phrase where-pharmacy | فين الْفَرْمَسْيان؟ | fin l-fermasyan? | where's the pharmacy? | فين الفرمسيان ; فين كاينة الفرمسيان ; فين كاين الفرمسيان ; فين الصيدلية ; فين الفارماسيان
+@phrase next-hospital | حْدا السّْبيطار | hda s-sbitar | next to the hospital | حدا السبيطار ; حدا الصبيطار
+@phrase first-turn | أَوَّل زَنْقَة | ewwel zenqa | the first street | أول زنقة ; اول زنقة
+@phrase first-right | أَوَّل زَنْقَة عْلى الْيْمَن | ewwel zenqa 'la limen | the first street on the right | أول زنقة على ليمن ; أول زنقة على اليمن ; اول زنقة على اليمن ; أول زنقة على اليمين ; أول زنقة على ليمين ; اول زنقة على ليمن ; أول زنقة عليمن
+@phrase where-now-q | فين نْتا دابا؟ | fin nta daba? | where are you now? (to a man)
+@phrase you-achrafieh | نْتا في باب دُكّالَة | nta f bab dukkala | you're at Bab Doukkala (to a man)
+@phrase dont-know | ما عْرَفْتْش | ma 'reftsh | I don't know | ما عرفتش ; ماعرفتش ; معرفتش ; ما كنعرفش
+@phrase tikram | مَرْحْبا عْلى راسي وْ عيني | merhba, 'la rasi u 'ini | with pleasure, on my head and my eyes
+@phrase front-hospital | الْفَرْمَسْيان قُدّام السّْبيطار | l-fermasyan qeddam s-sbitar | the pharmacy is in front of the hospital
+
+@section Excuse me
+T: You're lost in the old city of Marrakesh, and your phone is dead. Luckily, people here love giving directions, even when they aren't sure. Start politely. Excuse me, to a man. {excuse-m}
+NOTE: ح | A strong, breathy h
+YOU: excuse-m
+HELP: Literally, forgive me. {excuse-m:slow}
+T: To a woman, the first word ends in a long E sound. {excuse-f}
+YOU: excuse-f
+HELP: The long E comes at the end of the first word. {excuse-f:slow}
+T: I'm lost. It's one word, the same for a man or a woman. {lost}
+YOU: lost
+HELP: T and L together, and it ends in F and T. {lost:slow}
+T: Can you help me? {help-me}
+YOU: help-me
+HELP: The question word, you can, you help me. {help-me:slow}
+
+@section How do I get to the big square?
+T: The heart of Marrakesh is a huge square full of storytellers, orange juice, and smoke from the grills. To the square. {to-hamra}
+YOU: to-hamra
+HELP: The first part means mosque. Take it slowly. {to-hamra:slow}
+T: How do I get to the square? {how-hamra}
+YOU: how-hamra
+HELP: How, I arrive, to the square. {how-hamra:slow}
+T: Now stop a stranger, and ask. It's all yours.
+YOU: how-hamra recall
+HELP: How, I arrive, to the square. {how-reach}
+
+@section Left, right, straight
+T: Straight ahead. In the old city it's never really straight, but everyone says it anyway. {straight}
+YOU: straight
+HELP: Two beats. A long E sound, and then a long A. {straight:slow}
+T: To the right. {right}
+YOU: right
+T: To the left. {left}
+YOU: left
+T: Which way is this, in English? {left}
+ENG: left | left ; to the left ; on the left ; go left
+T: Straight, and then right. {straight-right}
+YOU: straight-right
+HELP: Straight, and then, to the right. {straight-right:slow}
+T: Now change it. Straight, and then left.
+YOU: straight-left recall
+HELP: The same start, and then, to the left. {straight-left:slow}
+
+@section Places to look for
+T: Few people here use street names. They'll send you by the hospital, the fountain, or the bakery oven. The hospital. {hospital}
+YOU: hospital
+HELP: Listen closely, and you can hear the English word in it. {hospital:slow}
+T: The pharmacy. {pharmacy}
+YOU: pharmacy
+HELP: It comes from French. Four beats, so go slowly. {pharmacy:slow}
+T: Where's the pharmacy?
+YOU: where-pharmacy recall
+HELP: Where, and then, the pharmacy. {where-pharmacy:slow}
+T: Next to the hospital. {next-hospital}
+YOU: next-hospital
+
+@section The first street
+T: The first street. {first-turn}
+YOU: first-turn
+HELP: The first, and then, street, with a deep K in it. {first-turn:slow}
+T: And the first street on the right?
+YOU: first-right recall
+HELP: The first street, and then, on the right. {first-right:slow}
+T: I don't know. It's a brave and useful thing to say. {dont-know}
+YOU: dont-know
+HELP: Not, I knew, and finish with sh. {dont-know:slow}
+
+@section Outside the shop
+T: An older man is sitting in front of his shop with a glass of tea. His name is Brahim. Ask him for help.
+YOU: help-me recall
+HELP: The question word, you can, you help me. {help-me:slow}
+M: {tikram}
+T: With pleasure. He actually said, on my head and my eyes, which is even nicer.
+M: {where-now-q}
+T: He asked where you are now. You have no idea.
+YOU: dont-know recall
+HELP: Not, I knew, and finish with sh. {dont-know:slow}
+M: {you-achrafieh}
+T: That's one of the old gates, on the other side of the city. Ask how to get to the square.
+YOU: how-hamra recall
+HELP: How, I arrive, to the square. {how-hamra:slow}
+M: {straight-right}
+T: Repeat it back to him, so you're sure.
+YOU: straight-right recall
+HELP: Straight. {straight} And then, to the right. {right}
+T: You also have a headache. Where's the pharmacy?
+YOU: where-pharmacy recall
+HELP: Where, the pharmacy. {pharmacy}
+M: {front-hospital}
+T: Where is it, in English?
+ENG: front-hospital | in front of the hospital ; by the hospital ; at the hospital ; opposite the hospital ; near the hospital ; hospital ; the hospital
+
+@section Finding your way
+T: You walked for ten minutes, and you've somehow come back to Brahim's shop. He's delighted.
+T: You have two goals. Politely ask him how to get somewhere. Then repeat his directions, to check that you understood. Say "help" if you need it.
+@mission help-me | Politely ask for help
+@mission how-hamra | Ask how to get somewhere
+@mission straight-right | Repeat the directions

@@ -9,7 +9,7 @@
 		'There’s no Android app in the store yet. On Android you use the website, which you can add to your home screen.',
 		'It needs an internet connection.',
 		'The tutor checks whether you were understood. It doesn’t grade how native you sound.',
-		'Our Moroccan course is shorter than the others, and voice-led lessons are only in Egyptian and Levantine so far.'
+		'Our Moroccan course is shorter than the others, and voice-led lessons aren’t in Saudi or Modern Standard Arabic yet.'
 	];
 </script>
 

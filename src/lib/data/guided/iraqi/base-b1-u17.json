@@ -1,0 +1,1833 @@
+{
+	"topicId": "base-b1-u17",
+	"dialect": "iraqi",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "How about it?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "f54797b7002a4abf",
+							"text": "It's Saturday, and your flatmate Samir has nothing planned. You know, what do you think? Add a verb about we, and it becomes, how about. How about going to the market?",
+							"lang": "en"
+						},
+						{
+							"clip": "52afdb80b393ae5e",
+							"text": "شِنو رَأْيَك نْروح لِلسّوق؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شنو رأيك نروح للسوق؟",
+						"arabicTashkeel": "شِنو رَأْيَك نْروح لِلسّوق؟",
+						"transliteration": "shinu ra2yak nroo7 lis-soog?",
+						"english": "how about going to the market? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شنو رأيك نروح للسوق؟",
+							"arabicTashkeel": "شِنو رَأْيَك نْروح لِلسّوق؟",
+							"transliteration": "shinu ra2yak nroo7 lis-soog?",
+							"english": "how about going to the market? (to a man)"
+						},
+						"accept": [
+							"شنو رأيك نروح للسوق؟",
+							"شنو رأيك نروح للسوق",
+							"شنو رايك نروح للسوق",
+							"شرايك نروح للسوق",
+							"شرأيك نروح للسوق"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "52afdb80b393ae5e",
+							"text": "شِنو رَأْيَك نْروح لِلسّوق؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9fea2b62eed40572",
+							"text": "شِنو رَأْيَك نْروح لِلسّوق؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d884a8ccff2b428e",
+							"text": "It means: how about going to the market, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "acdbf97bed578ec4",
+								"text": "شِنو",
+								"lang": "ar"
+							},
+							{
+								"clip": "98282e383c496dfa",
+								"text": "رَأْيَك",
+								"lang": "ar"
+							},
+							{
+								"clip": "dda6d964cc041a3f",
+								"text": "نْروح",
+								"lang": "ar"
+							},
+							{
+								"clip": "8e9f5a1177249d6a",
+								"text": "لِلسّوق؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8563c8f64ba6c367",
+								"text": "What's your opinion, we go, to the market.",
+								"lang": "en"
+							},
+							{
+								"clip": "9fea2b62eed40572",
+								"text": "شِنو رَأْيَك نْروح لِلسّوق؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "40ae7a8d93779be3",
+							"text": "Or let him decide. What do you suggest?",
+							"lang": "en"
+						},
+						{
+							"clip": "395232c1866c059f",
+							"text": "شْتِقْتِرِح؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شتقترح؟",
+						"arabicTashkeel": "شْتِقْتِرِح؟",
+						"transliteration": "shtiqtiri7?",
+						"english": "what do you suggest? (to a man)"
+					},
+					"note": {
+						"letter": "ح",
+						"text": "A strong, breathy h near the end"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شتقترح؟",
+							"arabicTashkeel": "شْتِقْتِرِح؟",
+							"transliteration": "shtiqtiri7?",
+							"english": "what do you suggest? (to a man)"
+						},
+						"accept": [
+							"شتقترح؟",
+							"شتقترح",
+							"شنو تقترح"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "395232c1866c059f",
+							"text": "شْتِقْتِرِح؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7dc3a324317a6ee8",
+							"text": "شْتِقْتِرِح؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c28f1b0ba70a30dd",
+							"text": "It means: what do you suggest, to a man.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "30165ae6ac9a4ae3",
+							"text": "I suggest.",
+							"lang": "en"
+						},
+						{
+							"clip": "dc0d1903deb73656",
+							"text": "أَقْتِرِح",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أقترح",
+						"arabicTashkeel": "أَقْتِرِح",
+						"transliteration": "aqtiri7",
+						"english": "I suggest"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أقترح",
+							"arabicTashkeel": "أَقْتِرِح",
+							"transliteration": "aqtiri7",
+							"english": "I suggest"
+						},
+						"accept": [
+							"أقترح",
+							"اقترح"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "dc0d1903deb73656",
+							"text": "أَقْتِرِح",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "37bdf23f45c923d4",
+							"text": "أَقْتِرِح",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1f271ec951f65dac",
+							"text": "It means: I suggest.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8dcc858e9e2fa746",
+							"text": "I suggest we leave early.",
+							"lang": "en"
+						},
+						{
+							"clip": "6d2829d1ca49d7c0",
+							"text": "أَقْتِرِح نِطْلَع مِن وَكِت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أقترح نطلع من وكت",
+						"arabicTashkeel": "أَقْتِرِح نِطْلَع مِن وَكِت",
+						"transliteration": "aqtiri7 nitla3 min wakit",
+						"english": "I suggest we leave early"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أقترح نطلع من وكت",
+							"arabicTashkeel": "أَقْتِرِح نِطْلَع مِن وَكِت",
+							"transliteration": "aqtiri7 nitla3 min wakit",
+							"english": "I suggest we leave early"
+						},
+						"accept": [
+							"أقترح نطلع من وكت",
+							"اقترح نطلع من وكت",
+							"اقترح نطلع من وقت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6d2829d1ca49d7c0",
+							"text": "أَقْتِرِح نِطْلَع مِن وَكِت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "13dd9fba256f905a",
+							"text": "أَقْتِرِح نِطْلَع مِن وَكِت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "24d56bda83820e79",
+							"text": "It means: I suggest we leave early.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "dc0d1903deb73656",
+								"text": "أَقْتِرِح",
+								"lang": "ar"
+							},
+							{
+								"clip": "1434bd6e9f34b4d2",
+								"text": "نِطْلَع",
+								"lang": "ar"
+							},
+							{
+								"clip": "bc963a818ce50796",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "2be3e0859d1aefa6",
+								"text": "وَكِت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5e7f7b4a3e52fad3",
+								"text": "I suggest, we go out, early.",
+								"lang": "en"
+							},
+							{
+								"clip": "13dd9fba256f905a",
+								"text": "أَقْتِرِح نِطْلَع مِن وَكِت",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Give a reason",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "2b8267e19e154737",
+							"text": "A suggestion works better with a reason. Because it's cheaper.",
+							"lang": "en"
+						},
+						{
+							"clip": "f5a4150f1dcaad89",
+							"text": "لِأَنَّه أَرْخَص",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "لأنه أرخص",
+						"arabicTashkeel": "لِأَنَّه أَرْخَص",
+						"transliteration": "li2anna arkhas",
+						"english": "because it's cheaper"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لأنه أرخص",
+							"arabicTashkeel": "لِأَنَّه أَرْخَص",
+							"transliteration": "li2anna arkhas",
+							"english": "because it's cheaper"
+						},
+						"accept": [
+							"لأنه أرخص",
+							"لأنه ارخص",
+							"لانه ارخص",
+							"لان ارخص"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "f5a4150f1dcaad89",
+							"text": "لِأَنَّه أَرْخَص",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "79c437ed752cb768",
+							"text": "لِأَنَّه أَرْخَص",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "bc746dac41c3cc76",
+							"text": "It means: because it's cheaper.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "750389580254c850",
+								"text": "لِأَنَّه",
+								"lang": "ar"
+							},
+							{
+								"clip": "b1bb6115e2dd9c50",
+								"text": "أَرْخَص",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5ad9e66de3fbd5d9",
+								"text": "Because it, cheaper.",
+								"lang": "en"
+							},
+							{
+								"clip": "79c437ed752cb768",
+								"text": "لِأَنَّه أَرْخَص",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "cb40d48ae9609d2f",
+							"text": "The traffic, or any kind of crowd.",
+							"lang": "en"
+						},
+						{
+							"clip": "dbf106771699ba31",
+							"text": "الزِّحام",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الزحام",
+						"arabicTashkeel": "الزِّحام",
+						"transliteration": "iz-zi7aam",
+						"english": "the traffic, the crowds"
+					},
+					"note": {
+						"letter": "ح",
+						"text": "A strong, breathy h in the middle"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الزحام",
+							"arabicTashkeel": "الزِّحام",
+							"transliteration": "iz-zi7aam",
+							"english": "the traffic, the crowds"
+						},
+						"accept": [
+							"الزحام",
+							"الزحام",
+							"زحام",
+							"الازدحام"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "dbf106771699ba31",
+							"text": "الزِّحام",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "13e3247be53ea962",
+							"text": "الزِّحام",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d11180e4924bedff",
+							"text": "It means: the traffic, the crowds.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4c7d60a412b6b70f",
+							"text": "Because there's traffic.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "لأن أكو زحام",
+						"arabicTashkeel": "لِأَنّ أَكو زِحام",
+						"transliteration": "li2an aku zi7aam",
+						"english": "because there's traffic"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لأن أكو زحام",
+							"arabicTashkeel": "لِأَنّ أَكو زِحام",
+							"transliteration": "li2an aku zi7aam",
+							"english": "because there's traffic"
+						},
+						"accept": [
+							"لأن أكو زحام",
+							"لأن اكو زحام",
+							"لان اكو زحام",
+							"لانه اكو زحام"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b73ec8c5e6f4f6c9",
+							"text": "لِأَنّ أَكو زِحام",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4008e1c3fa706ad6",
+							"text": "لِأَنّ أَكو زِحام",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cfcd25d8f9a528ec",
+							"text": "It means: because there's traffic.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "600c4d8de24e6bcb",
+								"text": "لِأَنّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "941e30b20fdf0c9c",
+								"text": "أَكو",
+								"lang": "ar"
+							},
+							{
+								"clip": "f234ee58018b2568",
+								"text": "زِحام",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "cc16f7bc791546cb",
+								"text": "Because, there is, traffic.",
+								"lang": "en"
+							},
+							{
+								"clip": "4008e1c3fa706ad6",
+								"text": "لِأَنّ أَكو زِحام",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4d92ed80d740e75a",
+							"text": "And when the reason comes first, link it with this. That's why.",
+							"lang": "en"
+						},
+						{
+							"clip": "95f6652707063ed2",
+							"text": "لِهَذا السَّبَب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "لهذا السبب",
+						"arabicTashkeel": "لِهَذا السَّبَب",
+						"transliteration": "li-haatha s-sabab",
+						"english": "that's why"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لهذا السبب",
+							"arabicTashkeel": "لِهَذا السَّبَب",
+							"transliteration": "li-haatha s-sabab",
+							"english": "that's why"
+						},
+						"accept": [
+							"لهذا السبب",
+							"لهذا السبب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "95f6652707063ed2",
+							"text": "لِهَذا السَّبَب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "82a4d9fcd0d375a0",
+							"text": "لِهَذا السَّبَب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "17f735f44356d01c",
+							"text": "It means: that's why.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b90abd529f9a6f5e",
+								"text": "لِهَذا",
+								"lang": "ar"
+							},
+							{
+								"clip": "aef42f64b39d05b9",
+								"text": "السَّبَب",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "cf42dff8e8d2d001",
+							"text": "Ask anyone in Baghdad how far something is, and they'll answer in minutes, depending on this.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Yes, no, whatever",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "0859e98d7b794542",
+							"text": "I agree.",
+							"lang": "en"
+						},
+						{
+							"clip": "b4139c059f7e5f7a",
+							"text": "أَوافِق",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أوافق",
+						"arabicTashkeel": "أَوافِق",
+						"transliteration": "awaafiq",
+						"english": "I agree"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أوافق",
+							"arabicTashkeel": "أَوافِق",
+							"transliteration": "awaafiq",
+							"english": "I agree"
+						},
+						"accept": [
+							"أوافق",
+							"اوافق"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b4139c059f7e5f7a",
+							"text": "أَوافِق",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "63e139a93e0f8b49",
+							"text": "أَوافِق",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cf411752d6eb7b2a",
+							"text": "It means: I agree.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8f1e5ba908cdb7f0",
+							"text": "I don't agree.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ما أوافق",
+						"arabicTashkeel": "ما أَوافِق",
+						"transliteration": "ma awaafiq",
+						"english": "I don't agree"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما أوافق",
+							"arabicTashkeel": "ما أَوافِق",
+							"transliteration": "ma awaafiq",
+							"english": "I don't agree"
+						},
+						"accept": [
+							"ما أوافق",
+							"ما اوافق"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "881c9771ef79a9d4",
+							"text": "ما أَوافِق",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "14744914e8205fbe",
+							"text": "ما أَوافِق",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6ec86e3c958f013a",
+							"text": "It means: I don't agree.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b0136045b49f3571",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "b4139c059f7e5f7a",
+								"text": "أَوافِق",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5846d199e386ebe1",
+								"text": "Not, and then, I agree.",
+								"lang": "en"
+							},
+							{
+								"clip": "14744914e8205fbe",
+								"text": "ما أَوافِق",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "463a4a2f7f61e217",
+							"text": "And, I don't mind.",
+							"lang": "en"
+						},
+						{
+							"clip": "fe54b5ec255e8232",
+							"text": "ما عِنْدي مانِع",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما عندي مانع",
+						"arabicTashkeel": "ما عِنْدي مانِع",
+						"transliteration": "ma 3indi maani3",
+						"english": "I don't mind"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما عندي مانع",
+							"arabicTashkeel": "ما عِنْدي مانِع",
+							"transliteration": "ma 3indi maani3",
+							"english": "I don't mind"
+						},
+						"accept": [
+							"ما عندي مانع",
+							"ما عندي مانع",
+							"ماعندي مانع"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "fe54b5ec255e8232",
+							"text": "ما عِنْدي مانِع",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "64fc06c0078309e4",
+							"text": "ما عِنْدي مانِع",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "97e635db2fa4f6cf",
+							"text": "It means: I don't mind.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b0136045b49f3571",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "5c5724d8a2b1fd74",
+								"text": "عِنْدي",
+								"lang": "ar"
+							},
+							{
+								"clip": "3db99692bed29d9e",
+								"text": "مانِع",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "46c7070785faeb7e",
+								"text": "Not, at me, an objection.",
+								"lang": "en"
+							},
+							{
+								"clip": "64fc06c0078309e4",
+								"text": "ما عِنْدي مانِع",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "dd9b8fb64f00d948",
+							"text": "We'll be tired.",
+							"lang": "en"
+						},
+						{
+							"clip": "e7c10ace8cae73d6",
+							"text": "راح نْكون تَعْبانين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "راح نكون تعبانين",
+						"arabicTashkeel": "راح نْكون تَعْبانين",
+						"transliteration": "raa7 nkoon ta3baaneen",
+						"english": "we'll be tired"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "راح نكون تعبانين",
+							"arabicTashkeel": "راح نْكون تَعْبانين",
+							"transliteration": "raa7 nkoon ta3baaneen",
+							"english": "we'll be tired"
+						},
+						"accept": [
+							"راح نكون تعبانين",
+							"راح نكون تعبانين",
+							"رح نكون تعبانين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e7c10ace8cae73d6",
+							"text": "راح نْكون تَعْبانين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "736b3f5e7f72c0ec",
+							"text": "راح نْكون تَعْبانين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6d13bd6482346229",
+							"text": "It means: we'll be tired.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "f8c72da002dbf8b3",
+								"text": "راح",
+								"lang": "ar"
+							},
+							{
+								"clip": "1ae6efc221fd2f90",
+								"text": "نْكون",
+								"lang": "ar"
+							},
+							{
+								"clip": "646255a827ebef07",
+								"text": "تَعْبانين",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "375ab5c7f227b254",
+							"text": "Now disagree, and say why. I don't agree, we'll be tired.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ما أوافق راح نكون تعبانين",
+						"arabicTashkeel": "ما أَوافِق راح نْكون تَعْبانين",
+						"transliteration": "ma awaafiq, raa7 nkoon ta3baaneen",
+						"english": "I don't agree, we'll be tired"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما أوافق راح نكون تعبانين",
+							"arabicTashkeel": "ما أَوافِق راح نْكون تَعْبانين",
+							"transliteration": "ma awaafiq, raa7 nkoon ta3baaneen",
+							"english": "I don't agree, we'll be tired"
+						},
+						"accept": [
+							"ما أوافق راح نكون تعبانين",
+							"ما اوافق راح نكون تعبانين",
+							"ما اوافق رح نكون تعبانين"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "2c6e96757f97a8ff",
+							"text": "ما أَوافِق راح نْكون تَعْبانين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "60781bfb91584b6f",
+							"text": "ما أَوافِق راح نْكون تَعْبانين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "551303ff9af4110b",
+							"text": "It means: I don't agree, we'll be tired.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b0136045b49f3571",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "b4139c059f7e5f7a",
+								"text": "أَوافِق",
+								"lang": "ar"
+							},
+							{
+								"clip": "f8c72da002dbf8b3",
+								"text": "راح",
+								"lang": "ar"
+							},
+							{
+								"clip": "1ae6efc221fd2f90",
+								"text": "نْكون",
+								"lang": "ar"
+							},
+							{
+								"clip": "646255a827ebef07",
+								"text": "تَعْبانين",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8f1e5ba908cdb7f0",
+								"text": "I don't agree.",
+								"lang": "en"
+							},
+							{
+								"clip": "881c9771ef79a9d4",
+								"text": "ما أَوافِق",
+								"lang": "ar"
+							},
+							{
+								"clip": "dd9b8fb64f00d948",
+								"text": "We'll be tired.",
+								"lang": "en"
+							},
+							{
+								"clip": "e7c10ace8cae73d6",
+								"text": "راح نْكون تَعْبانين",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Instead",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "29cb321e83706a58",
+							"text": "Instead of.",
+							"lang": "en"
+						},
+						{
+							"clip": "25a39a3b2d7d16f7",
+							"text": "بَدَل ما",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بدل ما",
+						"arabicTashkeel": "بَدَل ما",
+						"transliteration": "badal ma",
+						"english": "instead of"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بدل ما",
+							"arabicTashkeel": "بَدَل ما",
+							"transliteration": "badal ma",
+							"english": "instead of"
+						},
+						"accept": [
+							"بدل ما"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "25a39a3b2d7d16f7",
+							"text": "بَدَل ما",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ca1dba41a171f9de",
+							"text": "بَدَل ما",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "60a3b508b9e32284",
+							"text": "It means: instead of.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d41069a9728f35ba",
+								"text": "بَدَل",
+								"lang": "ar"
+							},
+							{
+								"clip": "b0136045b49f3571",
+								"text": "ما",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5af5bfc666561f6a",
+							"text": "We walk instead of taking the car.",
+							"lang": "en"
+						},
+						{
+							"clip": "ef89f46f0876006d",
+							"text": "نِمْشي بَدَل ما ناخُذ السَّيّارَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "نمشي بدل ما ناخذ السيارة",
+						"arabicTashkeel": "نِمْشي بَدَل ما ناخُذ السَّيّارَة",
+						"transliteration": "nimshi badal ma naakhuth is-sayyaara",
+						"english": "we walk instead of taking the car"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "نمشي بدل ما ناخذ السيارة",
+							"arabicTashkeel": "نِمْشي بَدَل ما ناخُذ السَّيّارَة",
+							"transliteration": "nimshi badal ma naakhuth is-sayyaara",
+							"english": "we walk instead of taking the car"
+						},
+						"accept": [
+							"نمشي بدل ما ناخذ السيارة",
+							"نمشي بدل ما ناخذ السيارة",
+							"نمشي بدل ما ناخذ السياره"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ef89f46f0876006d",
+							"text": "نِمْشي بَدَل ما ناخُذ السَّيّارَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "45790794b151821f",
+							"text": "نِمْشي بَدَل ما ناخُذ السَّيّارَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3b9112b8ee687103",
+							"text": "It means: we walk instead of taking the car.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ed2004006ef7425d",
+								"text": "نِمْشي",
+								"lang": "ar"
+							},
+							{
+								"clip": "d41069a9728f35ba",
+								"text": "بَدَل",
+								"lang": "ar"
+							},
+							{
+								"clip": "b0136045b49f3571",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "4470c735f78dc638",
+								"text": "ناخُذ",
+								"lang": "ar"
+							},
+							{
+								"clip": "8a664894e01a0e1a",
+								"text": "السَّيّارَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "af25f5aa74970592",
+								"text": "We walk, instead of, we take, the car.",
+								"lang": "en"
+							},
+							{
+								"clip": "45790794b151821f",
+								"text": "نِمْشي بَدَل ما ناخُذ السَّيّارَة",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Saturday morning",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "063ff522d29140c2",
+							"text": "Samir is in the kitchen, in pyjamas.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "e15ab72d2811b8e7",
+							"text": "صَباح الْخير شِنْسَوّي الْيوم؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Samir",
+					"phrase": {
+						"arabic": "صباح الخير شنسوي اليوم؟",
+						"arabicTashkeel": "صَباح الْخير شِنْسَوّي الْيوم؟",
+						"transliteration": "sabaa7 il-kheer, shinsawwi il-yoom?",
+						"english": "good morning, what shall we do today?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ac2b8453a85e6503",
+							"text": "Suggest going to the market.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شنو رأيك نروح للسوق؟",
+						"arabicTashkeel": "شِنو رَأْيَك نْروح لِلسّوق؟",
+						"transliteration": "shinu ra2yak nroo7 lis-soog?",
+						"english": "how about going to the market? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شنو رأيك نروح للسوق؟",
+							"arabicTashkeel": "شِنو رَأْيَك نْروح لِلسّوق؟",
+							"transliteration": "shinu ra2yak nroo7 lis-soog?",
+							"english": "how about going to the market? (to a man)"
+						},
+						"accept": [
+							"شنو رأيك نروح للسوق؟",
+							"شنو رأيك نروح للسوق",
+							"شنو رايك نروح للسوق",
+							"شرايك نروح للسوق",
+							"شرأيك نروح للسوق"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "52afdb80b393ae5e",
+							"text": "شِنو رَأْيَك نْروح لِلسّوق؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9fea2b62eed40572",
+							"text": "شِنو رَأْيَك نْروح لِلسّوق؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d884a8ccff2b428e",
+							"text": "It means: how about going to the market, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "acdbf97bed578ec4",
+								"text": "شِنو",
+								"lang": "ar"
+							},
+							{
+								"clip": "98282e383c496dfa",
+								"text": "رَأْيَك",
+								"lang": "ar"
+							},
+							{
+								"clip": "dda6d964cc041a3f",
+								"text": "نْروح",
+								"lang": "ar"
+							},
+							{
+								"clip": "8e9f5a1177249d6a",
+								"text": "لِلسّوق؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8563c8f64ba6c367",
+								"text": "What's your opinion, we go, to the market.",
+								"lang": "en"
+							},
+							{
+								"clip": "9fea2b62eed40572",
+								"text": "شِنو رَأْيَك نْروح لِلسّوق؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "009127511455c4fc",
+							"text": "ليش السّوق؟ السّوبَرْماركِت أَقْرَب",
+							"lang": "ar"
+						}
+					],
+					"who": "Samir",
+					"phrase": {
+						"arabic": "ليش السوق؟ السوبرماركت أقرب",
+						"arabicTashkeel": "ليش السّوق؟ السّوبَرْماركِت أَقْرَب",
+						"transliteration": "leesh is-soog? is-soobarmaarkit aqrab",
+						"english": "why the market? the supermarket is closer"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "cb2a3f05ffe54690",
+							"text": "He thinks the supermarket is closer. Tell him why the market. It's cheaper.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "لأنه أرخص",
+						"arabicTashkeel": "لِأَنَّه أَرْخَص",
+						"transliteration": "li2anna arkhas",
+						"english": "because it's cheaper"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لأنه أرخص",
+							"arabicTashkeel": "لِأَنَّه أَرْخَص",
+							"transliteration": "li2anna arkhas",
+							"english": "because it's cheaper"
+						},
+						"accept": [
+							"لأنه أرخص",
+							"لأنه ارخص",
+							"لانه ارخص",
+							"لان ارخص"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "f5a4150f1dcaad89",
+							"text": "لِأَنَّه أَرْخَص",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "79c437ed752cb768",
+							"text": "لِأَنَّه أَرْخَص",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "bc746dac41c3cc76",
+							"text": "It means: because it's cheaper.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "750389580254c850",
+								"text": "لِأَنَّه",
+								"lang": "ar"
+							},
+							{
+								"clip": "b1bb6115e2dd9c50",
+								"text": "أَرْخَص",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5ad9e66de3fbd5d9",
+								"text": "Because it, cheaper.",
+								"lang": "en"
+							},
+							{
+								"clip": "79c437ed752cb768",
+								"text": "لِأَنَّه أَرْخَص",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a31b1e466d6c2663",
+							"text": "زين يَمْتى نِطْلَع؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Samir",
+					"phrase": {
+						"arabic": "زين يمتى نطلع؟",
+						"arabicTashkeel": "زين يَمْتى نِطْلَع؟",
+						"transliteration": "zeen, yamta nitla3?",
+						"english": "all right, when do we leave?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "03ad19959a6744bf",
+							"text": "Suggest leaving early.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أقترح نطلع من وكت",
+						"arabicTashkeel": "أَقْتِرِح نِطْلَع مِن وَكِت",
+						"transliteration": "aqtiri7 nitla3 min wakit",
+						"english": "I suggest we leave early"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أقترح نطلع من وكت",
+							"arabicTashkeel": "أَقْتِرِح نِطْلَع مِن وَكِت",
+							"transliteration": "aqtiri7 nitla3 min wakit",
+							"english": "I suggest we leave early"
+						},
+						"accept": [
+							"أقترح نطلع من وكت",
+							"اقترح نطلع من وكت",
+							"اقترح نطلع من وقت"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "6d2829d1ca49d7c0",
+							"text": "أَقْتِرِح نِطْلَع مِن وَكِت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "13dd9fba256f905a",
+							"text": "أَقْتِرِح نِطْلَع مِن وَكِت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "24d56bda83820e79",
+							"text": "It means: I suggest we leave early.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "dc0d1903deb73656",
+								"text": "أَقْتِرِح",
+								"lang": "ar"
+							},
+							{
+								"clip": "1434bd6e9f34b4d2",
+								"text": "نِطْلَع",
+								"lang": "ar"
+							},
+							{
+								"clip": "bc963a818ce50796",
+								"text": "مِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "2be3e0859d1aefa6",
+								"text": "وَكِت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "5e7f7b4a3e52fad3",
+								"text": "I suggest, we go out, early.",
+								"lang": "en"
+							},
+							{
+								"clip": "dc0d1903deb73656",
+								"text": "أَقْتِرِح",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "969c08f8a325bdda",
+							"text": "بِالسِّتَّة؟! الْيوم السَّبِت!",
+							"lang": "ar"
+						}
+					],
+					"who": "Samir",
+					"phrase": {
+						"arabic": "بالستة؟! اليوم السبت!",
+						"arabicTashkeel": "بِالسِّتَّة؟! الْيوم السَّبِت!",
+						"transliteration": "bis-sitta?! il-yoom is-sabit!",
+						"english": "at six?! it's Saturday!"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "18a1f987245022d3",
+							"text": "Why is he surprised, in English? What day is it?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بالستة؟! اليوم السبت!",
+						"arabicTashkeel": "بِالسِّتَّة؟! الْيوم السَّبِت!",
+						"transliteration": "bis-sitta?! il-yoom is-sabit!",
+						"english": "at six?! it's Saturday!"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "بالستة؟! اليوم السبت!",
+							"arabicTashkeel": "بِالسِّتَّة؟! الْيوم السَّبِت!",
+							"transliteration": "bis-sitta?! il-yoom is-sabit!",
+							"english": "at six?! it's Saturday!"
+						},
+						"accept": [
+							"saturday",
+							"it's saturday",
+							"it is saturday"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "60d86d14de3b2fb5",
+							"text": "بِالسِّتَّة؟! الْيوم السَّبِت!",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6f6826c2b6ce7e5c",
+							"text": "بِالسِّتَّة؟! الْيوم السَّبِت!",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "46b1230ecced7fe7",
+							"text": "It means: at six?! it's Saturday!.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "71b9d44c0179dd85",
+							"text": "Defend yourself. Because there's traffic.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "لأن أكو زحام",
+						"arabicTashkeel": "لِأَنّ أَكو زِحام",
+						"transliteration": "li2an aku zi7aam",
+						"english": "because there's traffic"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "لأن أكو زحام",
+							"arabicTashkeel": "لِأَنّ أَكو زِحام",
+							"transliteration": "li2an aku zi7aam",
+							"english": "because there's traffic"
+						},
+						"accept": [
+							"لأن أكو زحام",
+							"لأن اكو زحام",
+							"لان اكو زحام",
+							"لانه اكو زحام"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b73ec8c5e6f4f6c9",
+							"text": "لِأَنّ أَكو زِحام",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4008e1c3fa706ad6",
+							"text": "لِأَنّ أَكو زِحام",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cfcd25d8f9a528ec",
+							"text": "It means: because there's traffic.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "600c4d8de24e6bcb",
+								"text": "لِأَنّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "941e30b20fdf0c9c",
+								"text": "أَكو",
+								"lang": "ar"
+							},
+							{
+								"clip": "f234ee58018b2568",
+								"text": "زِحام",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "cc16f7bc791546cb",
+								"text": "Because, there is, traffic.",
+								"lang": "en"
+							},
+							{
+								"clip": "dbf106771699ba31",
+								"text": "الزِّحام",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c9423701b302ea6a",
+							"text": "وْبَعْدين نْروح لِلنّادي ساعْتين",
+							"lang": "ar"
+						}
+					],
+					"who": "Samir",
+					"phrase": {
+						"arabic": "وبعدين نروح للنادي ساعتين",
+						"arabicTashkeel": "وْبَعْدين نْروح لِلنّادي ساعْتين",
+						"transliteration": "w-ba3deen nroo7 lin-naadi saa3teen",
+						"english": "and then we go to the gym for two hours"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bc926e7e45452db9",
+							"text": "How long does he want to spend at the gym, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "وبعدين نروح للنادي ساعتين",
+						"arabicTashkeel": "وْبَعْدين نْروح لِلنّادي ساعْتين",
+						"transliteration": "w-ba3deen nroo7 lin-naadi saa3teen",
+						"english": "and then we go to the gym for two hours"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "وبعدين نروح للنادي ساعتين",
+							"arabicTashkeel": "وْبَعْدين نْروح لِلنّادي ساعْتين",
+							"transliteration": "w-ba3deen nroo7 lin-naadi saa3teen",
+							"english": "and then we go to the gym for two hours"
+						},
+						"accept": [
+							"two hours",
+							"2 hours",
+							"two",
+							"for two hours"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "00918247769dea62",
+							"text": "وْبَعْدين نْروح لِلنّادي ساعْتين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6d95b9b7ea3be55e",
+							"text": "وْبَعْدين نْروح لِلنّادي ساعْتين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "51d1f05832e27b8a",
+							"text": "It means: and then we go to the gym for two hours.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d1f15be623f3e3ee",
+							"text": "After the market? You don't agree, you'll be tired.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ما أوافق راح نكون تعبانين",
+						"arabicTashkeel": "ما أَوافِق راح نْكون تَعْبانين",
+						"transliteration": "ma awaafiq, raa7 nkoon ta3baaneen",
+						"english": "I don't agree, we'll be tired"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما أوافق راح نكون تعبانين",
+							"arabicTashkeel": "ما أَوافِق راح نْكون تَعْبانين",
+							"transliteration": "ma awaafiq, raa7 nkoon ta3baaneen",
+							"english": "I don't agree, we'll be tired"
+						},
+						"accept": [
+							"ما أوافق راح نكون تعبانين",
+							"ما اوافق راح نكون تعبانين",
+							"ما اوافق رح نكون تعبانين"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "2c6e96757f97a8ff",
+							"text": "ما أَوافِق راح نْكون تَعْبانين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "60781bfb91584b6f",
+							"text": "ما أَوافِق راح نْكون تَعْبانين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "551303ff9af4110b",
+							"text": "It means: I don't agree, we'll be tired.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b0136045b49f3571",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "b4139c059f7e5f7a",
+								"text": "أَوافِق",
+								"lang": "ar"
+							},
+							{
+								"clip": "f8c72da002dbf8b3",
+								"text": "راح",
+								"lang": "ar"
+							},
+							{
+								"clip": "1ae6efc221fd2f90",
+								"text": "نْكون",
+								"lang": "ar"
+							},
+							{
+								"clip": "646255a827ebef07",
+								"text": "تَعْبانين",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8f1e5ba908cdb7f0",
+								"text": "I don't agree.",
+								"lang": "en"
+							},
+							{
+								"clip": "881c9771ef79a9d4",
+								"text": "ما أَوافِق",
+								"lang": "ar"
+							},
+							{
+								"clip": "dd9b8fb64f00d948",
+								"text": "We'll be tired.",
+								"lang": "en"
+							},
+							{
+								"clip": "e7c10ace8cae73d6",
+								"text": "راح نْكون تَعْبانين",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5caeadd3d937ab8b",
+							"text": "زين بَعَد السّوق ناكُل فَلافِل",
+							"lang": "ar"
+						}
+					],
+					"who": "Samir",
+					"phrase": {
+						"arabic": "زين بعد السوق ناكل فلافل",
+						"arabicTashkeel": "زين بَعَد السّوق ناكُل فَلافِل",
+						"transliteration": "zeen, ba3ad is-soog naakul falaafil",
+						"english": "fine, after the market we eat falafel"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f5c1b5d4cb06a4f2",
+							"text": "Falafel. Now say you agree.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أوافق",
+						"arabicTashkeel": "أَوافِق",
+						"transliteration": "awaafiq",
+						"english": "I agree"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أوافق",
+							"arabicTashkeel": "أَوافِق",
+							"transliteration": "awaafiq",
+							"english": "I agree"
+						},
+						"accept": [
+							"أوافق",
+							"اوافق"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b4139c059f7e5f7a",
+							"text": "أَوافِق",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "63e139a93e0f8b49",
+							"text": "أَوافِق",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cf411752d6eb7b2a",
+							"text": "It means: I agree.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "80cb1de470a7c15a",
+								"text": "It starts with a short A.",
+								"lang": "en"
+							},
+							{
+								"clip": "63e139a93e0f8b49",
+								"text": "أَوافِق",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Sunday",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "0a16f29906000a88",
+							"text": "The next day is wide open too, and neither of you wants to cook.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "92498a5f3cac2a5b",
+							"text": "You have two goals. Suggest something, and give a reason. Then agree or disagree with one of his ideas. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "It's Saturday morning, and you and your flatmate Samir are planning the day in Baghdad. You don't agree on everything.",
+				"studentRole": "a flatmate",
+				"otherRole": "Samir, a flatmate with his own ideas",
+				"partner": "Samir",
+				"partnerGender": "m",
+				"goalEnglish": "Make suggestions, give reasons, and agree on a plan.",
+				"missions": [
+					{
+						"text": "Suggest something to do",
+						"phrase": {
+							"arabic": "شنو رأيك نروح للسوق؟",
+							"arabicTashkeel": "شِنو رَأْيَك نْروح لِلسّوق؟",
+							"transliteration": "shinu ra2yak nroo7 lis-soog?",
+							"english": "how about going to the market? (to a man)"
+						},
+						"hint": {
+							"clip": "52afdb80b393ae5e",
+							"text": "شِنو رَأْيَك نْروح لِلسّوق؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Give a reason",
+						"phrase": {
+							"arabic": "لأنه أرخص",
+							"arabicTashkeel": "لِأَنَّه أَرْخَص",
+							"transliteration": "li2anna arkhas",
+							"english": "because it's cheaper"
+						},
+						"hint": {
+							"clip": "f5a4150f1dcaad89",
+							"text": "لِأَنَّه أَرْخَص",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Agree or disagree",
+						"phrase": {
+							"arabic": "ما أوافق راح نكون تعبانين",
+							"arabicTashkeel": "ما أَوافِق راح نْكون تَعْبانين",
+							"transliteration": "ma awaafiq, raa7 nkoon ta3baaneen",
+							"english": "I don't agree, we'll be tired"
+						},
+						"hint": {
+							"clip": "2c6e96757f97a8ff",
+							"text": "ما أَوافِق راح نْكون تَعْبانين",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

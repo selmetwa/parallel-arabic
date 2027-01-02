@@ -1,0 +1,140 @@
+# base-a1-u15 Food and Drink (A1), guided.
+@partner Khadija | f
+
+@phrase water | الْما | l-ma | water | الما ; الماء ; ماء ; ما
+@phrase bread | الْخُبْز | l-khobz | bread | الخبز ; خبز
+@phrase tea | أَتاي | atay | tea | اتاي ; أتاي
+@phrase coffee | قَهْوَة | qehwa | coffee | قهوة ; القهوة
+@phrase juice | عَصير | 'asir | juice | عصير
+@phrase food | الْماكْلَة | l-makla | food | الماكلة ; ماكلة
+@phrase coffee-or-tea | قَهْوَة وَلّا أَتاي؟ | qehwa wlla atay? | coffee or tea?
+@phrase baddi | بْغيت | bghit | I want | بغيت
+@phrase want-coffee | بْغيت قَهْوَة | bghit qehwa | I want coffee | بغيت قهوة ; بغيت القهوة
+@phrase want-water | بْغيت الْما | bghit l-ma | I want water | بغيت الما ; بغيت الماء ; بغيت ماء ; بغيت نشرب الما
+@phrase min-fadlik | عافاك | 'afak | please | عفاك ; عافاك
+@phrase coffee-please | قَهْوَة عافاك | qehwa, 'afak | coffee, please | قهوة عفاك ; قهوة عافاك ; بغيت قهوة عافاك ; بغيت قهوة عفاك
+@phrase full | شْبَعْت | shbe't | I'm full | شبعت ; أنا شبعت ; صافي شبعت
+@phrase no-more | لا شُكْراً شْبَعْت | la, shukran, shbe't | no thank you, I'm full | لا شكرا شبعت ; لا شكرا ; شكرا شبعت ; صافي شكرا شبعت ; لا شبعت
+@phrase ma-baddi | ما بْغيتْش | ma bghitsh | I don't want | ما بغيتش ; مابغيتش ; مبغيتش
+@phrase hungry | فِيّا الْجوع | fiya j-ju' | I'm hungry (there's hunger in me) | فيا الجوع ; في الجوع ; فيّ الجوع ; جيعان
+@phrase thirsty | فِيّا الْعْطَش | fiya l-'tesh | I'm thirsty (there's thirst in me) | فيا العطش ; في العطش ; فيّ العطش ; عطشان
+@phrase laziz | بْنين | bnin | delicious | بنين ; بنينة ; لذيذ
+@phrase food-laziz | الْماكْلَة بْنينَة بْزّاف | l-makla bnina bezzaf | the food is really delicious | الماكلة بنينة بزاف ; الماكلة بنينة ; بنينة بزاف
+@phrase sahtein | بْ الصَّحَّة | b-ssehha | enjoy! (with health) | بالصحة ; بصحة ; بالصحة والراحة ; بصحتك
+@phrase ala-albik | الله يَعْطيك الصَّحَّة | llah y'tik s-sehha | may God give you health (the reply) | الله يعطيك الصحة ; يعطيك الصحة
+@phrase khlef | الله يْخْلَف | llah ykhlef | may God repay you (said after a meal) | الله يخلف ; الله يخلف عليك
+@phrase hungry-q | واش فيك الْجوع؟ | wash fik j-ju'? | are you hungry?
+@phrase drink-q | شْنو بْغيتي تْشْرَب؟ | shnu bghiti tshreb? | what do you want to drink? (to a man)
+@phrase food-more-q | زيد كول! | zid, kul! | go on, eat more!
+@phrase how-food | كي جاتَك الْماكْلَة؟ | ki jatek l-makla? | how's the food?
+@phrase made-juice | صاوَبْت عَصير اللّيمون | sawebt 'asir l-limun | I made orange juice
+
+@section Bread, water, coffee
+T: You're staying with a family in Fes, and your host mother believes that nobody has ever eaten enough. Today you'll learn to ask for more, and, much harder, to say no.
+T: Water. {water}
+YOU: water
+HELP: Short and open. {water:slow}
+T: Bread. {bread}
+NOTE: خ | A raspy kh, like the end of "loch"
+YOU: bread
+T: Tea. In Morocco that means green tea with mint, and a serious amount of sugar. {tea}
+YOU: tea
+T: Coffee. {coffee}
+YOU: coffee
+HELP: It starts with a deep K, and there's an H in the middle. {coffee:slow}
+T: And juice. {juice}
+NOTE: ع | Squeeze low in your throat, at the very start
+YOU: juice
+HELP: Squeeze, and then a heavy S. {juice:slow}
+T: Which one is this, in English? {bread}
+ENG: bread | bread
+
+@section I want
+T: I want coffee. You already have both words.
+YOU: want-coffee recall
+HELP: I want. {baddi} Coffee. {coffee}
+T: And I want water?
+YOU: want-water recall
+HELP: I want, and then water.
+T: Please. It's the same for everyone. {min-fadlik}
+YOU: min-fadlik
+HELP: Start low in your throat, and make the first A long. {min-fadlik:slow}
+T: It's breakfast time, and this is Khadija, your host mother. Ask her for coffee, please.
+M: {coffee-or-tea}
+YOU: coffee-please recall
+HELP: Coffee, and then please. {coffee-please:slow}
+
+@section Hungry and thirsty
+T: In Darija you aren't hungry. There's hunger in you. So, in me, hunger. {hungry}
+T: It's the same for a man or a woman.
+YOU: hungry
+HELP: In me, and then the hunger. It ends in your throat. {hungry:slow}
+T: And there's thirst in me. {thirsty}
+YOU: thirsty
+HELP: In me, and then the thirst. {thirsty:slow}
+T: What does this mean, in English? {hungry}
+ENG: hungry | hungry ; i'm hungry ; i am hungry ; there's hunger in me ; hunger
+T: Khadija can hear your stomach from the kitchen.
+M: {hungry-q}
+YOU: hungry recall
+HELP: In me, and then hunger. {hungry:slow}
+
+@section Delicious!
+T: Food. {food}
+YOU: food
+T: Delicious. {laziz}
+YOU: laziz
+HELP: B and N together, and then a long E sound. {laziz:slow}
+T: The food is really delicious. {food-laziz}
+YOU: food-laziz
+HELP: The food, delicious, very. {food-laziz:slow}
+T: When people see you eating, or wearing something new, they wish you health. {sahtein}
+NOTE: ح | A strong, breathy h from the throat
+YOU: sahtein
+HELP: A heavy S, and then the breathy H. {sahtein:slow}
+T: And you answer, may God give you health. {ala-albik}
+YOU: ala-albik
+HELP: God, gives you, the health. {ala-albik:slow}
+
+@section Saying no
+T: I don't want. Remember the wrap? One piece in front, and a sh sound at the end. {ma-baddi}
+YOU: ma-baddi
+HELP: Not, I want, and finish with sh. {ma-baddi:slow}
+T: That's a little blunt at the table. This is softer: I'm full. {full}
+YOU: full
+HELP: Squeeze low in your throat, just before the T. {full:slow}
+T: Now the full escape plan. No thank you, I'm full. {no-more:slow}
+YOU: no-more
+HELP: No, thank you, I'm full. {no-more:slow}
+T: A warning. The first no doesn't count. Your host will offer again, because it's good manners, and you may have to refuse two or three times.
+T: Here it comes.
+M: {food-more-q}
+YOU: no-more recall
+HELP: You can keep it short. No, thank you. {no-more:slow}
+
+@section Lunch at Khadija's
+T: It's lunchtime. She asks what you want to drink. Say you want water.
+M: {drink-q}
+YOU: want-water recall
+HELP: I want, and then water. {water}
+M: {made-juice}
+T: What did she make, in English?
+ENG: made-juice | orange juice ; juice
+T: Now she's watching your face, and waiting.
+M: {how-food}
+YOU: food-laziz recall
+HELP: The food, delicious, very. {laziz}
+M: {sahtein}
+T: Give her the answer.
+YOU: ala-albik recall
+HELP: God, gives you, the health. {ala-albik:slow}
+T: When you finish, there's one more lovely thing to say to the person who fed you. May God repay you. {khlef}
+YOU: khlef
+HELP: God, and then, repays. There's a raspy sound in the middle. {khlef:slow}
+
+@section Your meal with Khadija
+T: Now it's dinner, and you're on your own. She has cooked for ten people, and there are three of you.
+T: You have two goals. Ask for something to eat or drink. Then politely say no to something, and tell her the food is delicious. Say "help" if you need it.
+@mission want-water | Ask for a drink or some food
+@mission no-more | Politely refuse something
+@mission food-laziz | Say the food is delicious

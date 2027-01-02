@@ -1,0 +1,114 @@
+# base-b1-u01 Trips and Entertainment (B1), guided.
+@partner Imane | f
+
+@phrase holiday | الْعُطْلَة | l-'utla | the holiday, the time off | العطلة ; عطلة
+@phrase trip | رِحْلَة | rihla | a trip | رحلة ; الرحلة
+@phrase make-trip | نْديرو شي رِحْلَة؟ | ndiru shi rihla? | shall we take a trip? | نديرو شي رحلة ; نديروا شي رحلة ; نديرو رحلة ; واش نديرو شي رحلة
+@phrase museum | الْمُتْحَف | l-muthef | the museum | المتحف ; متحف
+@phrase cinema | السّينِما | s-sinima | the cinema
+@phrase theatre | الْمَسْرَح | l-mesreh | the theatre | المسرح ; مسرح
+@phrase lets-go | يالّاه نْمْشيوْ | yallah nmshiw | let's go | يالاه نمشيو ; يلاه نمشيو ; يالله نمشيو ; يلا نمشيو ; يالاه نمشيوا
+@phrase lets-museum | يالّاه نْمْشيوْ لْ الْمُتْحَف | yallah nmshiw l l-muthef | let's go to the museum | يالاه نمشيو للمتحف ; يلاه نمشيو للمتحف ; يالله نمشيو للمتحف ; يلا نمشيو للمتحف ; نمشيو للمتحف
+@phrase prefer-theatre | كَنْفَضَّل الْمَسْرَح عْلى السّينِما | kan-feddel l-mesreh 'la s-sinima | I prefer the theatre to the cinema | كنفضل المسرح على السينما ; كنفضل المسرح عالسينما
+@phrase opinion-f | شْنو رايَك؟ | shnu rayek? | what do you think? | شنو رايك ; شنو رأيك ; اشنو رايك ; أشنو رأيك ; آش رأيك
+@phrase opinion-plan | شْنو رايَك في هاد الْبْلان؟ | shnu rayek f had l-blan? | what do you think of this plan? | شنو رايك فهاد البلان ; شنو رأيك فهاد البلان ; شنو رأيك في هاد البلان ; شنو رأيك في هذا البلان ; اشنو رأيك فهاد البلان
+@phrase happy | أَنا فَرْحان | ana ferhan | I'm happy (said by a man) | أنا فرحان ; انا فرحان ; فرحان ; أنا فرحانة ; فرحانة
+@phrase happy-f | أَنا فَرْحانَة | ana ferhana | I'm happy (said by a woman)
+@phrase will-visit | غادي نْزورو الْجْديدَة | ghadi nzuru l-jdida | we'll visit El Jadida | غادي نزورو الجديدة ; غادي نزوروا الجديدة ; نزورو الجديدة
+@phrase next-summer | الصّيف الْجّايْ | s-sif j-jay | next summer | الصيف الجاي
+@phrase summer-visit | الصّيف الْجّايْ غادي نْزورو الْجْديدَة | s-sif j-jay ghadi nzuru l-jdida | next summer we'll visit El Jadida | الصيف الجاي غادي نزورو الجديدة ; الصيف الجاي غادي نزوروا الجديدة ; غادي نزورو الجديدة الصيف الجاي
+@phrase sounds-good | فِكْرَة زْوينَة | fikra zwina | a nice idea | فكرة زوينة
+@phrase holiday-starts | الْعُطْلَة كَتْبْدا غَدّا شْنو نْديرو؟ | l-'utla kat-bda ghedda, shnu ndiru? | the holiday starts tomorrow, what shall we do?
+@phrase far-no | لا الْجْديدَة بْعيدَة | la, l-jdida b'ida | no, El Jadida is far
+@phrase then-cinema | وْ مَن بَعْد السّينِما؟ | u men be'd, s-sinima? | and then the cinema?
+@phrase changed | بَدَّلْت رايي بْغيت الْبْحَر | beddelt rayi, bghit l-bher | I changed my mind, I want the sea
+
+@section Time off
+T: Welcome to B1. From here on, you'll do more of the talking, and I'll do less. You have a long weekend in Casablanca, and your friend Imane wants a plan. The time off. {holiday}
+NOTE: ع | Squeeze low in your throat, and then a heavy t
+YOU: holiday
+HELP: Squeeze first, then a heavy T. {holiday:slow}
+T: A trip. {trip}
+YOU: trip
+T: To suggest something, talk about we, and make it a question. Shall we take a trip? {make-trip}
+YOU: make-trip
+HELP: We do, a trip. {make-trip:slow}
+
+@section Let's go
+T: Another way to suggest something. Let's go. {lets-go}
+YOU: lets-go
+HELP: Come on, and then, we go. {lets-go:slow}
+T: The museum. {museum}
+NOTE: ح | A strong, breathy h
+YOU: museum
+T: So how would you say, let's go to the museum?
+YOU: lets-museum recall
+HELP: Let's go, and then, to the museum. {lets-museum:slow}
+T: The theatre. {theatre}
+YOU: theatre
+T: And the cinema sounds just like you'd expect. {cinema}
+
+@section I'd rather
+T: You know, I prefer. To say what you prefer it to, add a word that means over. I prefer the theatre to the cinema. {prefer-theatre}
+YOU: prefer-theatre
+HELP: I prefer, the theatre, over the cinema. {prefer-theatre:slow}
+T: Now say it from memory.
+YOU: prefer-theatre recall
+HELP: I prefer, the theatre, over the cinema. {theatre}
+T: Casablanca used to have one of the biggest theatres in Africa. It was pulled down in the eighties, and people still talk about it.
+
+@section What do you think?
+T: What do you think? It's the same for a man or a woman. Literally, what's your opinion? {opinion-f}
+YOU: opinion-f
+HELP: What, and then, your opinion. {opinion-f:slow}
+T: Now add the plan. It's a borrowed word, and you'll recognise it. What do you think of this plan? {opinion-plan}
+YOU: opinion-plan
+HELP: What's your opinion, in, this plan. {opinion-plan:slow}
+T: A nice idea. {sounds-good}
+YOU: sounds-good
+T: I'm happy. A man says {happy} And a woman says {happy-f} Say the one that fits you.
+YOU: happy
+HELP: There's a breathy H in the middle. {happy:slow}
+
+@section Next summer
+T: El Jadida is an old Portuguese port with a famous underground cistern. Its name means, the new one. We'll visit El Jadida. {will-visit}
+YOU: will-visit
+HELP: Going to, we visit, the town. {will-visit:slow}
+T: Next summer. {next-summer}
+YOU: next-summer
+T: Put both together. Next summer we'll visit El Jadida.
+YOU: summer-visit recall
+HELP: Next summer, we will visit, the town. {summer-visit:slow}
+
+@section Imane can't decide
+T: You're both on the balcony, with coffee and a phone full of tabs.
+M: {holiday-starts}
+T: When does the time off start, in English?
+ENG: holiday-starts | tomorrow ; it starts tomorrow
+T: Suggest a trip.
+YOU: make-trip recall
+HELP: We do, a trip. {trip}
+M: {far-no}
+T: She thinks El Jadida is far. It's about an hour. Fine, suggest the museum.
+YOU: lets-museum recall
+HELP: Let's go, to the museum. {museum}
+M: {then-cinema}
+T: Tell her you prefer the theatre to the cinema.
+YOU: prefer-theatre recall
+HELP: I prefer, the theatre, over the cinema. {prefer-theatre:slow}
+T: And ask what she thinks of this plan.
+YOU: opinion-plan recall
+HELP: What's your opinion, in this plan. {opinion-f}
+M: {changed}
+T: What does she want now, in English?
+ENG: changed | the sea ; to go to the sea ; go to the sea ; the beach ; to go to the beach ; she wants to go to the sea ; sea ; beach
+T: Laugh, and tell her it's a nice idea.
+YOU: sounds-good recall
+HELP: An idea, nice. {sounds-good:slow}
+
+@section The real plan
+T: It's Friday evening, and there's still no plan. Settle it with her, once and for all.
+T: You have two goals. Suggest at least two places to go. Then ask what she thinks, and tell her what makes you happy. Say "help" if you get stuck.
+@mission lets-museum | Suggest a place to go
+@mission prefer-theatre | Say what you'd rather do
+@mission opinion-plan | Ask what she thinks

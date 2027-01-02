@@ -1,0 +1,136 @@
+# base-a1-u20 Describing Personal Appearance (A1), guided.
+@partner Sajjad | m
+
+@phrase tall | طْويل | tweel | tall, long | طويل
+@phrase tall-f | طْويلَة | tweela | tall (a woman)
+@phrase short | قْصَيِّر | gsayyir | short | قصير ; گصير
+@phrase short-f | قْصَيِّرَة | gsayyra | short (a woman)
+@phrase he-tall | هُوَّ طْويل | huwwa tweel | he's tall | هو طويل
+@phrase she-tall | هِيَّ طْويلَة | hiyya tweela | she's tall | هي طويلة ; هي طويله
+@phrase she-short | هِيَّ قْصَيِّرَة | hiyya gsayyra | she's short | هي قصيرة ; هي قصيره
+@phrase slim | ضْعيف | dh3eef | slim | ضعيف
+@phrase heavy | مَلْيان | malyaan | chubby | مليان
+@phrase shwayy | شْوَيَّة | shwayya | a little
+@phrase he-heavy | هُوَّ مَلْيان شْوَيَّة | huwwa malyaan shwayya | he's a little chubby | هو مليان شوية ; هو مليان شويه ; هو مليان شوي
+@phrase hair | شَعَر | sha3ar | hair
+@phrase her-hair | شَعَرْها طْويل | sha3arha tweel | her hair is long | شعرها طويل
+@phrase her-hair-black | شَعَرْها طْويل وْأَسْوَد | sha3arha tweel w-aswad | her hair is long and black | شعرها طويل واسود
+@phrase his-hair | شَعْرَه قْصَيِّر | sha3ra gsayyir | his hair is short | شعره قصير ; شعرة قصير
+@phrase eyes | عْيون | 3yoon | eyes | عيون
+@phrase her-eyes | عْيونْها خُضُر | 3yoonha khudhur | her eyes are green | عيونها خضر ; عيونها خضرا
+@phrase face | وِجِه | wijih | a face | وجه
+@phrase his-face | وِجْهَه مْدَوَّر | wijha mdawwar | he has a round face | وجهه مدور ; وجه مدور
+@phrase round | مْدَوَّر | mdawwar | round
+@phrase glasses | لابِس نَظّارات | laabis nadhdhaaraat | he's wearing glasses | لابس نظارات
+@phrase no-tall | لا هُوَّ طْويل | la, huwwa tweel | no, he's tall | لا هو طويل ; هو طويل
+@phrase he-short-q | هُوَّ قْصَيِّر؟ | huwwa gsayyir? | is he short?
+@phrase kif-shaklo | شْلون شَكْلَه؟ | shloon shakla? | what does he look like? | شلون شكله ; شلون شكلة ; شلون شكلها
+@phrase kif-shakla | شْلون شَكِلْها؟ | shloon shakilha? | what does she look like?
+@phrase hair-q | وْشَعَرْها؟ | w-sha3arha? | and her hair?
+@phrase is-that-him | هَذاك هُوَّ؟ | hathaak huwwa? | is that him?
+@phrase yes-him | إي هَذاك هُوَّ | ee, hathaak huwwa | yes, that's him | اي هذاك هو ; ايه هذاك هو ; نعم هذاك هو ; اي ذاك هو
+@phrase his-wife | هاي مَرْتَه هِيَّ قْصَيِّرَة وْشَعَرْها أَحْمَر | haay marta, hiyya gsayyra w-sha3arha a7mar | that's his wife, she's short with red hair
+
+@section Tall and short
+T: Welcome to Baghdad airport. Your cousins are landing, your friend Sajjad is helping you look, and he's never seen them. So you'll have to describe them.
+T: Tall. {tall}
+NOTE: ط | A heavy t. It makes the vowel after it sound darker
+YOU: tall
+HELP: Start with the heavy T. {tall:slow}
+T: Short. {short}
+YOU: short
+HELP: It begins with a hard G, straight into the S. {short:slow}
+T: He's tall. You know he, so this is easy.
+YOU: he-tall recall
+HELP: He, and then tall. {he-tall:slow}
+T: She's tall. Add the short A. {she-tall}
+YOU: she-tall
+T: And how would you say, she's short?
+YOU: she-short recall
+HELP: She, and then short, with the ending for a woman. {short-f}
+
+@section Slim and heavy
+T: Slim. {slim}
+NOTE: ض | A dark version of the th in "this"
+YOU: slim
+HELP: The dark TH first, and then a squeeze in the throat. {slim:slow}
+T: Chubby. It's the friendly word, and it means, full. {heavy}
+YOU: heavy
+T: People here can be quite direct about weight, and an aunt may tell you that you've gained some. It's usually meant with love, but as a guest, soften it with, a little. {shwayy}
+T: He's a little chubby. {he-heavy}
+YOU: he-heavy
+HELP: He, chubby, a little. {he-heavy:slow}
+T: What does this mean, in English? {slim}
+ENG: slim | slim ; thin ; skinny ; slender
+
+@section Hair
+T: Hair. {hair}
+NOTE: ع | Squeeze low in your throat, in the middle of the word
+YOU: hair
+HELP: Two short beats, with a squeeze in the middle. {hair:slow}
+T: Her hair is long. Long is the same word as tall. {her-hair}
+YOU: her-hair
+T: For her, the ending is a clear HA.
+T: For his, the ending is just a short A. His hair is short. {his-hair}
+YOU: his-hair
+HELP: His hair, and then short. {his-hair:slow}
+T: Whose hair is it, his or hers? Tell me in English. {her-hair}
+ENG: her-hair | hers ; her ; her hair ; she
+
+@section Eyes and face
+T: Eyes. {eyes}
+YOU: eyes
+HELP: Start with the throat squeeze. {eyes:slow}
+T: Her eyes are green. {her-eyes}
+YOU: her-eyes
+HELP: Her eyes, and then green. {her-eyes:slow}
+T: You'll hear eyes in love songs, but also in the shop. To say, of course, my pleasure, people say, from my eyes.
+T: A face. {face}
+YOU: face
+T: He has a round face. {his-face}
+YOU: his-face
+HELP: His face, and then round. {round:slow}
+T: And he's wearing glasses. {glasses}
+YOU: glasses
+HELP: Wearing, and then glasses. {glasses:slow}
+
+@section What do they look like?
+T: Here's the question you'll hear. What does he look like? {kif-shaklo}
+YOU: kif-shaklo
+HELP: How, and then, his shape. {kif-shaklo:slow}
+T: Your cousin Sami is tall. Tell Sajjad.
+M: {kif-shaklo}
+YOU: he-tall recall
+HELP: He, and then tall.
+T: And your cousin Zainab. She's tall too.
+M: {kif-shakla}
+YOU: she-tall recall
+HELP: She, and then tall. {tall-f}
+T: Her hair is long and black. {her-hair-black}
+YOU: her-hair-black
+HELP: Her hair, long, and black. {her-hair-black:slow}
+
+@section At arrivals with Sajjad
+T: The doors open, and people pour out. Sajjad points at someone small, and asks if Sami is short. Say no, he's tall.
+M: {he-short-q}
+YOU: no-tall recall
+HELP: No, and then, he's tall. {he-tall}
+T: He's lost track of Zainab. Tell him about her hair again, long and black.
+M: {hair-q}
+YOU: her-hair-black recall
+HELP: Her hair, long, and black. {her-hair}
+T: There's a tall man with a round face, waving.
+M: {is-that-him}
+T: That's him! Say, yes, that's him. {yes-him}
+YOU: yes-him
+HELP: Yes, that one, he. {yes-him:slow}
+T: But who's that next to him?
+M: {his-wife}
+T: That's his wife. What color is her hair, in English?
+ENG: his-wife | red ; red hair ; it's red
+
+@section Your wait at the airport
+T: Last one. You're back at the airport, waiting for someone new, and Sajjad needs a good description. It can be anyone you like.
+T: You have two goals. Tell him if the person is tall or short, slim or heavy. Then describe their hair, eyes, or face. Say "help" if you need it.
+@mission he-tall | Describe someone's height or build
+@mission her-hair-black | Describe someone's hair, eyes or face

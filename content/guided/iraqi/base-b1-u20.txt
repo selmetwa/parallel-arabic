@@ -1,0 +1,120 @@
+# base-b1-u20 Social Life and Relationships (B1), guided.
+@partner Abu Amir | m
+
+@phrase neighbour | جارَك الْجِديد | jaarak ij-jideed | your new neighbour (to a man) | جارك الجديد ; جارتك الجديدة
+@phrase im-neighbour | آني جارَك الْجِديد | aani jaarak ij-jideed | I'm your new neighbour (to a man) | اني جارك الجديد ; انا جارك الجديد ; آني جارك الجديد ; اني جارتك الجديدة
+@phrase flat | الشَّقَّة | ish-shaqqa | the flat | الشقة ; الشقه ; شقة
+@phrase rent-it | مْأَجِّر الشَّقَّة | m2ajjir ish-shaqqa | I'm renting the flat (said by a man) | مأجر الشقة ; ماجر الشقة ; مأجر الشقه ; مأجرة الشقة ; مؤجر الشقة
+@phrase rent-n | الإيجار | il-eejaar | the rent | الايجار ; الإيجار ; ايجار
+@phrase rent-high | الإيجار غالي شْوَيَّة | il-eejaar ghaali shwayya | the rent is a bit high | الايجار غالي شوية ; الإيجار غالي شوية ; الايجار غالي شويه
+@phrase was-living | كِنِت ساكِن بِالْمَنْصور | chinit saakin bil-mansoor | I was living in Mansour (said by a man) | كنت ساكن بالمنصور ; جنت ساكن بالمنصور ; چنت ساكن بالمنصور ; كنت ساكنة بالمنصور
+@phrase now-living | هَسَّه ساكِن هْنا | hassa saakin hnaa | now I live here (said by a man) | هسه ساكن هنا ; هسة ساكن هنا ; هسا ساكن هنا ; هسه ساكنة هنا
+@phrase was-now | كِنِت ساكِن بِالْمَنْصور وْهَسَّه ساكِن هْنا | chinit saakin bil-mansoor, w-hassa saakin hnaa | I was living in Mansour, and now I live here (said by a man) | كنت ساكن بالمنصور وهسه ساكن هنا ; كنت ساكن بالمنصور وهسة ساكن هنا ; جنت ساكن بالمنصور وهسه ساكن هنا ; كنت ساكن بالمنصور وهسا ساكن هنا ; كنت ساكنة بالمنصور وهسه ساكنة هنا
+@phrase alone | ساكِن وَحْدي | saakin wa7di | I live alone (said by a man) | ساكن وحدي ; ساكنة وحدي
+@phrase quiet | الْعِمارَة هادْيَة | il-3imaara haadya | the building is quiet | العمارة هادية ; العماره هاديه ; العمارة هادئة ; العمارة هاديه
+@phrase love-area | أَحِبّ الْمَنْطَقَة هْوايَة | a7ibb il-mantaqa hwaaya | I love the area a lot | احب المنطقة هواية ; احب المنطقه هوايه
+@phrase neighbours | الْجيران | ij-jeeraan | the neighbours | الجيران ; جيران
+@phrase neigh-kind | الْجيران كُلِّش طَيّْبين | ij-jeeraan kullish tayybeen | the neighbours are very kind | الجيران كلش طيبين
+@phrase come-in | تْفَضَّل فوت | tfadhdhal, foot | please, come in (to a man) | تفضل فوت ; تفضل
+@phrase know-each | الْكُلّ يُعْرُف الْكُلّ | il-kull yu3ruf il-kull | everyone knows each other
+@phrase f-welcome | أَهْلاً وْسَهْلاً جِبِتْلَك دولْمَة | ahlan w-sahlan, jibitlak dolma | welcome, I brought you dolma (to a man)
+@phrase f-before | وين كِنِت ساكِن قَبُل؟ | ween chinit saakin gabul? | where were you living before? (to a man)
+@phrase f-alone | وْساكِن وَحْدَك؟ | w-saakin wa7dak? | and do you live alone? (to a man)
+@phrase f-married | وَحْدَك؟ ليش مو مِتْزَوِّج؟ | wa7dak? leesh moo mitzawwij? | alone? why aren't you married? (to a man)
+@phrase f-rent | وْالإيجار شْكَد؟ | wil-eejaar shgadd? | and how much is the rent?
+@phrase f-owner | صاحِب الْعِمارَة صَديقي راح أَحْكي وِيّاه | saa7ib il-3imaara sadeeqi, raa7 a7chi wiyyaa | the landlord is my friend, I'll talk to him
+@phrase f-daughter | بِنِت أُخْتي دِكْتورَة وْكُلِّش طَيّْبَة | binit ukhti diktoora w-kullish tayyba | my sister's daughter is a doctor, and very kind
+
+@section Your new home
+T: This is the last lesson of B1. You've moved to an old building in Baghdad, and there are boxes everywhere. Someone will knock very soon. Your new neighbour. {neighbour}
+YOU: neighbour
+T: I'm your new neighbour.
+YOU: im-neighbour recall
+HELP: I, your neighbour, the new. {im-neighbour:slow}
+T: The flat. {flat}
+YOU: flat
+HELP: Hold that deep K for a moment. {flat:slow}
+T: I'm renting the flat. {rent-it}
+YOU: rent-it
+HELP: Renting, the flat. {rent-it:slow}
+
+@section Before and now
+T: I was living in Mansour. A woman adds a short ending to the second word. {was-living}
+YOU: was-living
+HELP: I was, living, in Mansour. {was-living:slow}
+T: Now I live here. {now-living}
+YOU: now-living
+T: Tell the whole story. I was living in Mansour, and now I live here.
+YOU: was-now recall
+HELP: I was living in Mansour. {was-living} And now, I live here. {now-living}
+T: I live alone.
+YOU: alone recall
+HELP: Living, and then, by myself. {alone:slow}
+
+@section The building
+T: The rent. {rent-n}
+YOU: rent-n
+T: The rent is a bit high. {rent-high}
+YOU: rent-high
+HELP: The rent, expensive, a little. {rent-high:slow}
+T: The building is quiet. {quiet}
+YOU: quiet
+T: I love the area a lot. {love-area}
+NOTE: ط | A heavy t in the middle
+YOU: love-area
+HELP: I love, the area, a lot. {love-area:slow}
+
+@section The neighbours
+T: The neighbours. {neighbours}
+YOU: neighbours
+T: The neighbours are very kind. {neigh-kind}
+YOU: neigh-kind
+HELP: The neighbours, very, kind. {neigh-kind:slow}
+T: What does this mean, in English? Does everyone know each other, or is everyone new? {know-each}
+ENG: know-each | everyone knows each other ; know each other ; everybody knows each other ; they know each other ; knows each other ; they all know each other
+T: There's an old saying. Choose the neighbour before the house. In a building like this, your neighbour has your spare key, and your secrets.
+T: When somebody is at the door, say, please, come in. To a man. {come-in}
+YOU: come-in
+HELP: Please, enter. {come-in:slow}
+
+@section A knock on the door
+T: You've been here for forty minutes. There's a man at the door, with a big pot.
+M: {f-welcome}
+T: Tell him you're the new neighbour.
+YOU: im-neighbour recall
+HELP: I, your neighbour, the new. {im-neighbour:slow}
+T: And ask him in.
+YOU: come-in recall
+HELP: Please, enter. {come-in:slow}
+M: {f-before}
+T: Before, you were living in Mansour. Now you live here.
+YOU: was-now recall
+HELP: I was living in Mansour. {was-living} And now, I live here. {now-living}
+M: {f-alone}
+T: Yes. You live alone.
+YOU: alone recall
+HELP: Living, by myself. {alone:slow}
+M: {f-married}
+T: What does he want to know, in English? Why you're not what?
+ENG: f-married | married ; not married ; why i'm not married ; why i am not married ; why you're not married
+T: Four minutes. That's a new record. Talk about the area instead. You love it.
+YOU: love-area recall
+HELP: I love, the area, a lot. {love-area:slow}
+M: {f-rent}
+T: Say the rent is a bit high.
+YOU: rent-high recall
+HELP: The rent, expensive, a little. {rent-n}
+M: {f-owner}
+T: Who will he talk to, in English?
+ENG: f-owner | the landlord ; landlord ; his friend ; the owner ; the landlady ; owner ; the building owner ; my friend
+T: Suddenly, this is the best neighbour in the city. Say the neighbours are very kind.
+YOU: neigh-kind recall
+HELP: The neighbours, very, kind. {neighbours}
+M: {f-daughter}
+
+@section Tea upstairs
+T: It's the next day, and you're returning the empty pot. Don't return it empty, by the way. Put something in it.
+T: You have two goals. Say where you live now, and where you lived before. Then talk about the flat, the rent, or the neighbours. Say "help" if you need it.
+@mission was-now | Say where you lived before
+@mission rent-high | Talk about the rent
+@mission neigh-kind | Say something about the neighbours

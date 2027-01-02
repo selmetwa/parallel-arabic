@@ -22,8 +22,12 @@ describe('defaultTrack', () => {
 		).toBe('lessons');
 	});
 
+	it('always opens speaking where there are no regular lessons', () => {
+		expect(defaultTrack({ email, preferred_track: 'lessons' }, 'darija', true)).toBe('speaking');
+	});
+
 	it('uses lessons for dialects without speaking units', () => {
-		expect(defaultTrack({ email, preferred_track: 'speaking' }, 'iraqi', false)).toBe('lessons');
+		expect(defaultTrack({ email, preferred_track: 'speaking' }, 'saudi', false)).toBe('lessons');
 	});
 
 	it.skipIf(GUIDED_OPEN)('changes nothing for everyone else before launch', () => {
@@ -40,7 +44,12 @@ describe('leftTrack', () => {
 		expect(leftTrack({ preferred_track: null }, 'levantine', 'lessons')).toBe(false);
 	});
 
+	it('drops an old written lesson where only speaking is left', () => {
+		expect(leftTrack({ preferred_track: 'lessons' }, 'darija', 'lessons')).toBe(true);
+		expect(leftTrack({ preferred_track: 'lessons' }, 'darija', 'speaking')).toBe(false);
+	});
+
 	it('never drops one in a dialect without speaking units', () => {
-		expect(leftTrack({ preferred_track: 'speaking' }, 'iraqi', 'lessons')).toBe(false);
+		expect(leftTrack({ preferred_track: 'speaking' }, 'saudi', 'lessons')).toBe(false);
 	});
 });

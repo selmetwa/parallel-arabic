@@ -1,0 +1,113 @@
+# base-b1-u16 Expressing a Simple Opinion (B1), guided.
+@partner Omar | m
+
+@phrase in-my-op | بْرايي | b-raayi | in my opinion | برايي ; برأيي
+@phrase op-early | بْرايي بَعَدَه صْغَيِّر | b-raayi, ba3da sghayyir | in my opinion, he's still too young | برايي بعده صغير ; برأيي بعده صغير
+@phrase think | أَظِنّ | adhinn | I think, I suppose | اظن ; اضن
+@phrase useful | مُفيد | mufeed | useful | مفيد
+@phrase good-idea | كِذي أَحْسَن | chidhi a7san | it's better that way | كذي احسن ; جذي احسن ; چذي احسن ; كذا احسن
+@phrase think-useful | أَظِنّ إِنَّه مُفيد | adhinn inna mufeed | I think it's useful | اظن انه مفيد ; اضن انه مفيد
+@phrase sure | مِتْأَكِّد | mit2akkid | sure (said by a man) | متاكد ; متأكد ; متأكدة
+@phrase not-sure | مو مِتْأَكِّد | moo mit2akkid | not sure (said by a man) | مو متاكد ; مو متأكد ; مو متأكدة
+@phrase dont-think | ما أَظِنّ | ma adhinn | I don't think so | ما اظن ; ما اضن
+@phrase right-op | مَعاك حَقّ | ma3aak 7agg | you're right (to a man) | معاك حق ; معك حق ; معاك حج
+@phrase phone-simple | تِلِفون بَسيط | tilifoon baseet | a simple phone | تلفون بسيط ; تليفون بسيط
+@phrase without-net | بْدون إِنْتَرْنِت | bdoon internet | without internet | بدون انترنت
+@phrase simple-better | تِلِفون بَسيط بْدون إِنْتَرْنِت أَحْسَن | tilifoon baseet bdoon internet a7san | a simple phone without internet is better | تلفون بسيط بدون انترنت احسن ; تليفون بسيط بدون انترنت احسن
+@phrase will-understand | بِيِفْهَم | biyifham | he'll understand | بيفهم ; راح يفهم
+@phrase think-understand | أَظِنّ بِيِفْهَم | adhinn biyifham | I think he'll understand | اظن بيفهم ; اضن بيفهم ; اظن انه بيفهم
+@phrase wrong | غَلَط | ghalat | wrong, a mistake | غلط
+@phrase o-son | وِلْدي عُمْرَه تِسْع سْنين وْيَبي تِلِفون | wildi 3umra tis3 sneen, w-yabi tilifoon | my son is nine, and he wants a phone | ولدي عمره تسع سنين ويبي تلفون
+@phrase o-friends | بَسّ كِلّ رَبْعَه عِنْدَهُم تِلِفون | bas kil rab3a 3indahum tilifoon | but all his friends have a phone | بس كل ربعه عندهم تلفون
+@phrase o-school | وْإِذا صار شَي في الْمَدْرَسَة؟ | w-idha saar shay fi l-madrasa? | and what if something happens at school? | واذا صار شي في المدرسة
+@phrase o-angry | بَسّ بِيِزْعَل مِنّي | bas biyiz3al minni | but he'll be upset with me | بس بيزعل مني
+@phrase o-sure | مِتْأَكِّد؟ | mit2akkid? | are you sure? (to a man)
+@phrase o-wife | حُرْمَتي بَعَد قالَت كِذي | 7urmati ba3ad gaalat chidhi | my wife said that too | حرمتي بعد قالت كذي
+@phrase o-mine | هو يَعْرِف يِسْتَخْدِم تِلِفوني أَحْسَن مِنّي | huwa ya3rif yistakhdim tilifooni a7san minni | he knows how to use my phone better than me | هو يعرف يستخدم تلفوني احسن مني
+
+@section In my opinion
+T: Your colleague Omar needs advice, and he'll ask what you think. You have three ways to begin. In my opinion. {in-my-op}
+YOU: in-my-op
+HELP: A B, and then a long A. {in-my-op:slow}
+T: In my opinion, he's still too young. {op-early}
+YOU: op-early
+HELP: In my opinion, he's still, little. {op-early:slow}
+T: The second way is, I think, or, I suppose. {think}
+NOTE: ظ | A dark version of the th in "this"
+YOU: think
+T: Useful. {useful}
+YOU: useful
+T: Now add the word that means that. I think it's useful. {think-useful}
+YOU: think-useful
+HELP: I think, that it, useful. {think-useful:slow}
+
+@section Good or bad?
+T: Wrong. {wrong}
+NOTE: غ | A raspy sound, like a light gargle
+YOU: wrong
+T: It's better that way. {good-idea}
+YOU: good-idea
+T: And when somebody makes a good point, you know this one. You're right. {right-op}
+YOU: right-op
+
+@section How sure are you?
+T: Sure. A woman adds an A at the end. {sure}
+YOU: sure
+HELP: There's a small stop after the T. {sure:slow}
+T: Not sure.
+YOU: not-sure recall
+HELP: Not, and then, sure. {not-sure:slow}
+T: And to disagree softly, I don't think so.
+YOU: dont-think recall
+HELP: Not, and then, I think. {dont-think:slow}
+
+@section A better idea
+T: A simple phone. {phone-simple}
+YOU: phone-simple
+T: Without internet. {without-net}
+YOU: without-net
+T: Now give your whole idea. A simple phone without internet is better.
+YOU: simple-better recall
+HELP: A simple phone. {phone-simple} Without internet, better. {simple-better:slow}
+T: He'll understand. {will-understand}
+YOU: will-understand
+T: How would you say, I think he'll understand?
+YOU: think-understand recall
+HELP: I think, he will understand. {think-understand:slow}
+
+@section Two teas with Omar
+T: He turns his phone face down on the table. This is serious.
+M: {o-son}
+T: How old is his son, in English?
+ENG: o-son | nine ; 9 ; nine years old ; he's nine ; 9 years old
+T: Give your opinion. He's still too young.
+YOU: op-early recall
+HELP: In my opinion, he's still, little. {in-my-op}
+M: {o-friends}
+T: All his friends have one. That's what every child says. But he has another question.
+M: {o-school}
+T: What if something happens at school? Offer your idea. A simple phone without internet is better.
+YOU: simple-better recall
+HELP: A simple phone, without internet, better. {simple-better:slow}
+M: {o-sure}
+T: He asked if you're sure. Say you are.
+YOU: sure recall
+HELP: Sure, with a small stop inside. {sure:slow}
+M: {o-angry}
+T: Is he afraid his son will be happy, or upset? Tell me in English.
+ENG: o-angry | upset ; angry ; sad ; he'll be upset ; mad
+T: Reassure him. You think he'll understand.
+YOU: think-understand recall
+HELP: I think, he will understand. {will-understand}
+M: {o-wife}
+T: His wife said the same thing. Of course she did. Tell him it's better that way.
+YOU: good-idea recall
+HELP: Like this, better. {good-idea:slow}
+M: {o-mine}
+
+@section One more question
+T: The next morning, Omar is at your desk again. Now his son wants a computer.
+T: You have two goals. Give your opinion, and say if it's a good thing or not. Then say how sure you are. Say "help" if you need it.
+@mission op-early | Give your opinion
+@mission think-useful | Say what you think of it
+@mission dont-think | Say how sure you are

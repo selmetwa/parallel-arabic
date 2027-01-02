@@ -1,0 +1,2012 @@
+{
+	"topicId": "base-a1-u19",
+	"dialect": "khaleeji",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "I went, I ate, I drank",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "799550da79051187",
+							"text": "You've just come back from a weekend in Oman, and your friend Hessa wants every detail. So today, you'll talk about the past.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "46835472a4601ad3",
+							"text": "I went.",
+							"lang": "en"
+						},
+						{
+							"clip": "c3a78d9093bf067e",
+							"text": "رِحْت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "رحت",
+						"arabicTashkeel": "رِحْت",
+						"transliteration": "ri7t",
+						"english": "I went"
+					},
+					"note": {
+						"letter": "ح",
+						"text": "A strong, breathy h, just before the t"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "رحت",
+							"arabicTashkeel": "رِحْت",
+							"transliteration": "ri7t",
+							"english": "I went"
+						},
+						"accept": [
+							"رحت",
+							"رحت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c3a78d9093bf067e",
+							"text": "رِحْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "971269f28e6a5a03",
+							"text": "رِحْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ed5351d44e649982",
+							"text": "It means: I went.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "2e07f5d8f7656d4f",
+								"text": "Breathe out before the T.",
+								"lang": "en"
+							},
+							{
+								"clip": "971269f28e6a5a03",
+								"text": "رِحْت",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7e81542c2fb446e0",
+							"text": "I ate.",
+							"lang": "en"
+						},
+						{
+							"clip": "e76745e466700db9",
+							"text": "أَكَلْت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أكلت",
+						"arabicTashkeel": "أَكَلْت",
+						"transliteration": "akalt",
+						"english": "I ate"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أكلت",
+							"arabicTashkeel": "أَكَلْت",
+							"transliteration": "akalt",
+							"english": "I ate"
+						},
+						"accept": [
+							"أكلت",
+							"اكلت",
+							"كليت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e76745e466700db9",
+							"text": "أَكَلْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "be6279e70071c85f",
+							"text": "أَكَلْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a5d051f24afaa676",
+							"text": "It means: I ate.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8ad6925f64cc402a",
+							"text": "I drank.",
+							"lang": "en"
+						},
+						{
+							"clip": "356c64c456bde26f",
+							"text": "شِرَبْت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شربت",
+						"arabicTashkeel": "شِرَبْت",
+						"transliteration": "shirabt",
+						"english": "I drank"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شربت",
+							"arabicTashkeel": "شِرَبْت",
+							"transliteration": "shirabt",
+							"english": "I drank"
+						},
+						"accept": [
+							"شربت",
+							"شربت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "356c64c456bde26f",
+							"text": "شِرَبْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "700495d60fe7ecfd",
+							"text": "شِرَبْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "536427b1577d511b",
+							"text": "It means: I drank.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "3b95c09fff7ab36f",
+								"text": "Two beats, and press the B and the T together.",
+								"lang": "en"
+							},
+							{
+								"clip": "700495d60fe7ecfd",
+								"text": "شِرَبْت",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5057b61dd86f70dc",
+							"text": "Do you hear how they all end?",
+							"lang": "en"
+						},
+						{
+							"clip": "c3a78d9093bf067e",
+							"text": "رِحْت",
+							"lang": "ar"
+						},
+						{
+							"clip": "e76745e466700db9",
+							"text": "أَكَلْت",
+							"lang": "ar"
+						},
+						{
+							"clip": "356c64c456bde26f",
+							"text": "شِرَبْت",
+							"lang": "ar"
+						},
+						{
+							"clip": "303786557cbb8c89",
+							"text": "That T at the end means I. So once you know one, you can guess the others.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شربت",
+						"arabicTashkeel": "شِرَبْت",
+						"transliteration": "shirabt",
+						"english": "I drank"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fb0a7b7f8e21b64c",
+							"text": "What does this one mean, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "e76745e466700db9",
+							"text": "أَكَلْت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أكلت",
+						"arabicTashkeel": "أَكَلْت",
+						"transliteration": "akalt",
+						"english": "I ate"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "أكلت",
+							"arabicTashkeel": "أَكَلْت",
+							"transliteration": "akalt",
+							"english": "I ate"
+						},
+						"accept": [
+							"i ate",
+							"ate",
+							"eat"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e76745e466700db9",
+							"text": "أَكَلْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "be6279e70071c85f",
+							"text": "أَكَلْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a5d051f24afaa676",
+							"text": "It means: I ate.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "I saw, I did",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "9f37f0bf68189797",
+							"text": "I saw.",
+							"lang": "en"
+						},
+						{
+							"clip": "31c5a2d586ec8e57",
+							"text": "شِفْت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شفت",
+						"arabicTashkeel": "شِفْت",
+						"transliteration": "shift",
+						"english": "I saw"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شفت",
+							"arabicTashkeel": "شِفْت",
+							"transliteration": "shift",
+							"english": "I saw"
+						},
+						"accept": [
+							"شفت",
+							"شفت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "31c5a2d586ec8e57",
+							"text": "شِفْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bf9e9be00617ffba",
+							"text": "شِفْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ca47f338559202db",
+							"text": "It means: I saw.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "efe1f4cd1fd3c6a9",
+								"text": "One short beat, and it ends with an F and a T.",
+								"lang": "en"
+							},
+							{
+								"clip": "bf9e9be00617ffba",
+								"text": "شِفْت",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "cd4d7e34ac3ed584",
+							"text": "I did, or I made.",
+							"lang": "en"
+						},
+						{
+							"clip": "980e75eea3b2774a",
+							"text": "سَوّيت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "سويت",
+						"arabicTashkeel": "سَوّيت",
+						"transliteration": "sawweet",
+						"english": "I did, I made"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "سويت",
+							"arabicTashkeel": "سَوّيت",
+							"transliteration": "sawweet",
+							"english": "I did, I made"
+						},
+						"accept": [
+							"سويت",
+							"سويت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "980e75eea3b2774a",
+							"text": "سَوّيت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "286c7dbbcdd4ad4e",
+							"text": "سَوّيت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0592b60f4ca00b5e",
+							"text": "It means: I did, I made.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "ec4c45d68f92d9d5",
+								"text": "Hold the W, and then a vowel as in late.",
+								"lang": "en"
+							},
+							{
+								"clip": "286c7dbbcdd4ad4e",
+								"text": "سَوّيت",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0d833152b1ca5c0b",
+							"text": "I came. In the Gulf it starts with a Y, and it rhymes with late.",
+							"lang": "en"
+						},
+						{
+							"clip": "c40215cfc821eb6b",
+							"text": "جيت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "جيت",
+						"arabicTashkeel": "جيت",
+						"transliteration": "yeet",
+						"english": "I came"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "جيت",
+							"arabicTashkeel": "جيت",
+							"transliteration": "yeet",
+							"english": "I came"
+						},
+						"accept": [
+							"جيت",
+							"جيت",
+							"ييت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c40215cfc821eb6b",
+							"text": "جيت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4a3bff3e74d2f780",
+							"text": "جيت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "352d3403d5492c6a",
+							"text": "It means: I came.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "68db46c6e8f72a11",
+							"text": "To say you didn't do something, use the little word you know. I didn't go.",
+							"lang": "en"
+						},
+						{
+							"clip": "b24d851a6c13e8d2",
+							"text": "ما رِحْت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما رحت",
+						"arabicTashkeel": "ما رِحْت",
+						"transliteration": "ma ri7t",
+						"english": "I didn't go"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما رحت",
+							"arabicTashkeel": "ما رِحْت",
+							"transliteration": "ma ri7t",
+							"english": "I didn't go"
+						},
+						"accept": [
+							"ما رحت",
+							"ما رحت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b24d851a6c13e8d2",
+							"text": "ما رِحْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0ba7cb56109d1424",
+							"text": "ما رِحْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8100902ae5e0b779",
+							"text": "It means: I didn't go.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a08d8c13e8d6d0b6",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "c3a78d9093bf067e",
+								"text": "رِحْت",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "57c289c91ee4356a",
+							"text": "What does this mean, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "31c5a2d586ec8e57",
+							"text": "شِفْت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شفت",
+						"arabicTashkeel": "شِفْت",
+						"transliteration": "shift",
+						"english": "I saw"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "شفت",
+							"arabicTashkeel": "شِفْت",
+							"transliteration": "shift",
+							"english": "I saw"
+						},
+						"accept": [
+							"i saw",
+							"saw",
+							"see"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "31c5a2d586ec8e57",
+							"text": "شِفْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bf9e9be00617ffba",
+							"text": "شِفْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ca47f338559202db",
+							"text": "It means: I saw.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your trip",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "7d131b00341262b9",
+							"text": "The capital of Oman is a white city between the mountains and the sea, a few hours' drive from Dubai. In English it's Muscat. In Arabic it's",
+							"lang": "en"
+						},
+						{
+							"clip": "114b10cf576eaa81",
+							"text": "مَسْقَط",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مسقط",
+						"arabicTashkeel": "مَسْقَط",
+						"transliteration": "masqat",
+						"english": "Muscat"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "cb7ba14d503fae52",
+							"text": "I went to Muscat. You don't need a word for to.",
+							"lang": "en"
+						},
+						{
+							"clip": "a048f22e7e56ec47",
+							"text": "رِحْت مَسْقَط",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "رحت مسقط",
+						"arabicTashkeel": "رِحْت مَسْقَط",
+						"transliteration": "ri7t masqat",
+						"english": "I went to Muscat"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "رحت مسقط",
+							"arabicTashkeel": "رِحْت مَسْقَط",
+							"transliteration": "ri7t masqat",
+							"english": "I went to Muscat"
+						},
+						"accept": [
+							"رحت مسقط",
+							"رحت مسقط",
+							"رحت لمسقط"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a048f22e7e56ec47",
+							"text": "رِحْت مَسْقَط",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3942f812e2cdb8aa",
+							"text": "رِحْت مَسْقَط",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ba4de497e5c24126",
+							"text": "It means: I went to Muscat.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c3a78d9093bf067e",
+								"text": "رِحْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "114b10cf576eaa81",
+								"text": "مَسْقَط",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f5333e5575f85ec1",
+								"text": "I went, and then, Muscat.",
+								"lang": "en"
+							},
+							{
+								"clip": "3942f812e2cdb8aa",
+								"text": "رِحْت مَسْقَط",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0cee511be0d8184c",
+							"text": "I ate fish.",
+							"lang": "en"
+						},
+						{
+							"clip": "b9ad85bdf58a8e7b",
+							"text": "أَكَلْت سِمَك",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أكلت سمك",
+						"arabicTashkeel": "أَكَلْت سِمَك",
+						"transliteration": "akalt simach",
+						"english": "I ate fish"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أكلت سمك",
+							"arabicTashkeel": "أَكَلْت سِمَك",
+							"transliteration": "akalt simach",
+							"english": "I ate fish"
+						},
+						"accept": [
+							"أكلت سمك",
+							"اكلت سمك",
+							"اكلت سمج"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b9ad85bdf58a8e7b",
+							"text": "أَكَلْت سِمَك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5b47471e9f52cce1",
+							"text": "أَكَلْت سِمَك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a342e45c7da52aeb",
+							"text": "It means: I ate fish.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e76745e466700db9",
+								"text": "أَكَلْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "7ef18d04ad82830a",
+								"text": "سِمَك",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "db02429f4797f026",
+							"text": "And I saw the sea.",
+							"lang": "en"
+						},
+						{
+							"clip": "069215ba791466dc",
+							"text": "شِفْت الْبَحَر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شفت البحر",
+						"arabicTashkeel": "شِفْت الْبَحَر",
+						"transliteration": "shift il-ba7ar",
+						"english": "I saw the sea"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شفت البحر",
+							"arabicTashkeel": "شِفْت الْبَحَر",
+							"transliteration": "shift il-ba7ar",
+							"english": "I saw the sea"
+						},
+						"accept": [
+							"شفت البحر",
+							"شفت البحر"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "069215ba791466dc",
+							"text": "شِفْت الْبَحَر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7c3275af8815ecc6",
+							"text": "شِفْت الْبَحَر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6dc151166a5570d1",
+							"text": "It means: I saw the sea.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "31c5a2d586ec8e57",
+								"text": "شِفْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "7d96cf31581c6946",
+								"text": "الْبَحَر",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f7fdb8de20b5e82e",
+								"text": "I saw, and then the sea.",
+								"lang": "en"
+							},
+							{
+								"clip": "7c3275af8815ecc6",
+								"text": "شِفْت الْبَحَر",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1e8bdae25fabf42b",
+							"text": "Hessa wants to know where you went.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "7c2f63b46efa3141",
+							"text": "وين رِحْت؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Hessa",
+					"phrase": {
+						"arabic": "وين رحت؟",
+						"arabicTashkeel": "وين رِحْت؟",
+						"transliteration": "ween ri7t?",
+						"english": "where did you go? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "رحت مسقط",
+							"arabicTashkeel": "رِحْت مَسْقَط",
+							"transliteration": "ri7t masqat",
+							"english": "I went to Muscat"
+						},
+						"accept": [
+							"رحت مسقط",
+							"رحت مسقط",
+							"رحت لمسقط"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "a048f22e7e56ec47",
+							"text": "رِحْت مَسْقَط",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3942f812e2cdb8aa",
+							"text": "رِحْت مَسْقَط",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ba4de497e5c24126",
+							"text": "It means: I went to Muscat.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c3a78d9093bf067e",
+								"text": "رِحْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "114b10cf576eaa81",
+								"text": "مَسْقَط",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "2129c237f319d318",
+								"text": "I went, Muscat.",
+								"lang": "en"
+							},
+							{
+								"clip": "114b10cf576eaa81",
+								"text": "مَسْقَط",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "51dd6ee7c09d7576",
+							"text": "شو أَكَلْت؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Hessa",
+					"phrase": {
+						"arabic": "شو أكلت؟",
+						"arabicTashkeel": "شو أَكَلْت؟",
+						"transliteration": "shu akalt?",
+						"english": "what did you eat? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "93efdf310be42ba8",
+							"text": "You had fish, straight from the sea.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أكلت سمك",
+						"arabicTashkeel": "أَكَلْت سِمَك",
+						"transliteration": "akalt simach",
+						"english": "I ate fish"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أكلت سمك",
+							"arabicTashkeel": "أَكَلْت سِمَك",
+							"transliteration": "akalt simach",
+							"english": "I ate fish"
+						},
+						"accept": [
+							"أكلت سمك",
+							"اكلت سمك",
+							"اكلت سمج"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b9ad85bdf58a8e7b",
+							"text": "أَكَلْت سِمَك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5b47471e9f52cce1",
+							"text": "أَكَلْت سِمَك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a342e45c7da52aeb",
+							"text": "It means: I ate fish.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e76745e466700db9",
+								"text": "أَكَلْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "7ef18d04ad82830a",
+								"text": "سِمَك",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "bb4b5ba808c8adb0",
+								"text": "I ate, and then fish.",
+								"lang": "en"
+							},
+							{
+								"clip": "7ef18d04ad82830a",
+								"text": "سِمَك",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "What did you do yesterday?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "ee4c978f5eea3234",
+							"text": "Yesterday.",
+							"lang": "en"
+						},
+						{
+							"clip": "ce4f8cff98e032bb",
+							"text": "أَمْس",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أمس",
+						"arabicTashkeel": "أَمْس",
+						"transliteration": "ams",
+						"english": "yesterday"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أمس",
+							"arabicTashkeel": "أَمْس",
+							"transliteration": "ams",
+							"english": "yesterday"
+						},
+						"accept": [
+							"أمس",
+							"امس"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ce4f8cff98e032bb",
+							"text": "أَمْس",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "475c3c6d53155b8a",
+							"text": "أَمْس",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9a185f406c6f49ca",
+							"text": "It means: yesterday.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "34cdbfddd4e4c42b",
+								"text": "It's one tiny word.",
+								"lang": "en"
+							},
+							{
+								"clip": "475c3c6d53155b8a",
+								"text": "أَمْس",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3694f9c5bd069622",
+							"text": "What did you do yesterday? To a woman, there's an extra E sound.",
+							"lang": "en"
+						},
+						{
+							"clip": "1b1242205f065fb6",
+							"text": "شو سَوّيتي أَمْس؟",
+							"lang": "ar"
+						},
+						{
+							"clip": "ac92feb418ae15be",
+							"text": "And to a man, it's exactly the same as, I did.",
+							"lang": "en"
+						},
+						{
+							"clip": "8fdbcab8b2b3f202",
+							"text": "شو سَوّيت أَمْس؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شو سويتي أمس؟",
+						"arabicTashkeel": "شو سَوّيتي أَمْس؟",
+						"transliteration": "shu sawweeti ams?",
+						"english": "what did you do yesterday? (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شو سويتي أمس؟",
+							"arabicTashkeel": "شو سَوّيتي أَمْس؟",
+							"transliteration": "shu sawweeti ams?",
+							"english": "what did you do yesterday? (to a woman)"
+						},
+						"accept": [
+							"شو سويتي أمس؟",
+							"شو سويتي امس",
+							"شسويتي امس"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1b1242205f065fb6",
+							"text": "شو سَوّيتي أَمْس؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b87767a3f859b831",
+							"text": "شو سَوّيتي أَمْس؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5884f25c1de17e87",
+							"text": "It means: what did you do yesterday, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "6fdafab691166f35",
+								"text": "شو",
+								"lang": "ar"
+							},
+							{
+								"clip": "509893b4e311ea1f",
+								"text": "سَوّيتي",
+								"lang": "ar"
+							},
+							{
+								"clip": "220ccf9aec2450cb",
+								"text": "أَمْس؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "3b7729c1ec0a2536",
+								"text": "What, you did, yesterday, with that extra E sound.",
+								"lang": "en"
+							},
+							{
+								"clip": "b87767a3f859b831",
+								"text": "شو سَوّيتي أَمْس؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7b6a22a3f23e70c4",
+							"text": "Ask Hessa, from memory.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شو سويتي أمس؟",
+						"arabicTashkeel": "شو سَوّيتي أَمْس؟",
+						"transliteration": "shu sawweeti ams?",
+						"english": "what did you do yesterday? (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شو سويتي أمس؟",
+							"arabicTashkeel": "شو سَوّيتي أَمْس؟",
+							"transliteration": "shu sawweeti ams?",
+							"english": "what did you do yesterday? (to a woman)"
+						},
+						"accept": [
+							"شو سويتي أمس؟",
+							"شو سويتي امس",
+							"شسويتي امس"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "1b1242205f065fb6",
+							"text": "شو سَوّيتي أَمْس؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b87767a3f859b831",
+							"text": "شو سَوّيتي أَمْس؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5884f25c1de17e87",
+							"text": "It means: what did you do yesterday, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "6fdafab691166f35",
+								"text": "شو",
+								"lang": "ar"
+							},
+							{
+								"clip": "509893b4e311ea1f",
+								"text": "سَوّيتي",
+								"lang": "ar"
+							},
+							{
+								"clip": "220ccf9aec2450cb",
+								"text": "أَمْس؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "653875e8cf615e36",
+								"text": "What, you did, to a woman, and then yesterday.",
+								"lang": "en"
+							},
+							{
+								"clip": "ce4f8cff98e032bb",
+								"text": "أَمْس",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8748c9c8ee37741c",
+							"text": "أَمْس دِرَسْت وْنِمْت",
+							"lang": "ar"
+						}
+					],
+					"who": "Hessa",
+					"phrase": {
+						"arabic": "أمس درست ونمت",
+						"arabicTashkeel": "أَمْس دِرَسْت وْنِمْت",
+						"transliteration": "ams dirast w-nimt",
+						"english": "yesterday I studied and slept"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d5200b36ece935e7",
+							"text": "Name one thing she did, in English.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أمس درست ونمت",
+						"arabicTashkeel": "أَمْس دِرَسْت وْنِمْت",
+						"transliteration": "ams dirast w-nimt",
+						"english": "yesterday I studied and slept"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "أمس درست ونمت",
+							"arabicTashkeel": "أَمْس دِرَسْت وْنِمْت",
+							"transliteration": "ams dirast w-nimt",
+							"english": "yesterday I studied and slept"
+						},
+						"accept": [
+							"studied",
+							"slept",
+							"study",
+							"sleep",
+							"she studied",
+							"she slept",
+							"studied and slept",
+							"she studied and slept"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e7915d4d161e7be3",
+							"text": "أَمْس دِرَسْت وْنِمْت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "dd3d9f3933eb7705",
+							"text": "أَمْس دِرَسْت وْنِمْت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "13014dd7f4fabca3",
+							"text": "It means: yesterday I studied and slept.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "He did, she did",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "f4f4f94439fcfd73",
+							"text": "He studied. There's no T at the end now, and that's the simplest form of all.",
+							"lang": "en"
+						},
+						{
+							"clip": "c7fb372bc5bfe837",
+							"text": "دِرَس",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "درس",
+						"arabicTashkeel": "دِرَس",
+						"transliteration": "diras",
+						"english": "he studied"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "درس",
+							"arabicTashkeel": "دِرَس",
+							"transliteration": "diras",
+							"english": "he studied"
+						},
+						"accept": [
+							"درس",
+							"درس"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c7fb372bc5bfe837",
+							"text": "دِرَس",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "73ebe6432e1723de",
+							"text": "دِرَس",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e9382816f3bb13fd",
+							"text": "It means: he studied.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "af01746e32bf9aa8",
+							"text": "She studied.",
+							"lang": "en"
+						},
+						{
+							"clip": "6a5ca69a69b56aaa",
+							"text": "دِرَسَت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "درست",
+						"arabicTashkeel": "دِرَسَت",
+						"transliteration": "dirasat",
+						"english": "she studied"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "درست",
+							"arabicTashkeel": "دِرَسَت",
+							"transliteration": "dirasat",
+							"english": "she studied"
+						},
+						"accept": [
+							"درست",
+							"درست"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6a5ca69a69b56aaa",
+							"text": "دِرَسَت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e1e2e8c6479f6c6f",
+							"text": "دِرَسَت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "998eb8d78c0afe23",
+							"text": "It means: she studied.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "c2413f11285c0030",
+								"text": "It ends with a short A and a T.",
+								"lang": "en"
+							},
+							{
+								"clip": "e1e2e8c6479f6c6f",
+								"text": "دِرَسَت",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "39b48abe95e54c1c",
+							"text": "He slept.",
+							"lang": "en"
+						},
+						{
+							"clip": "61e273174cadf1fe",
+							"text": "نام",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "نام",
+						"arabicTashkeel": "نام",
+						"transliteration": "naam",
+						"english": "he slept"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "نام",
+							"arabicTashkeel": "نام",
+							"transliteration": "naam",
+							"english": "he slept"
+						},
+						"accept": [
+							"نام",
+							"نام"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "61e273174cadf1fe",
+							"text": "نام",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9b1108fce0579171",
+							"text": "نام",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "176524fea249b0ba",
+							"text": "It means: he slept.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "50aa349472988e80",
+							"text": "So how would you say, she slept?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "نامت",
+						"arabicTashkeel": "نامَت",
+						"transliteration": "naamat",
+						"english": "she slept"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "نامت",
+							"arabicTashkeel": "نامَت",
+							"transliteration": "naamat",
+							"english": "she slept"
+						},
+						"accept": [
+							"نامت",
+							"نامت"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "711007b8352eb3b7",
+							"text": "نامَت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a73409578dac98ff",
+							"text": "نامَت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "dc0b52dd8e8759b8",
+							"text": "It means: she slept.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "f7eca88ff8cdff2d",
+								"text": "He slept, with that ending for she.",
+								"lang": "en"
+							},
+							{
+								"clip": "a73409578dac98ff",
+								"text": "نامَت",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "60249a042cf949f6",
+							"text": "أُخْتي دِرَسَت بْلَنْدَن",
+							"lang": "ar"
+						}
+					],
+					"who": "Hessa",
+					"phrase": {
+						"arabic": "أختي درست بلندن",
+						"arabicTashkeel": "أُخْتي دِرَسَت بْلَنْدَن",
+						"transliteration": "ukhti dirasat b-landan",
+						"english": "my sister studied in London"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "54a98020702a7027",
+							"text": "Who studied in London, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أختي درست بلندن",
+						"arabicTashkeel": "أُخْتي دِرَسَت بْلَنْدَن",
+						"transliteration": "ukhti dirasat b-landan",
+						"english": "my sister studied in London"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "أختي درست بلندن",
+							"arabicTashkeel": "أُخْتي دِرَسَت بْلَنْدَن",
+							"transliteration": "ukhti dirasat b-landan",
+							"english": "my sister studied in London"
+						},
+						"accept": [
+							"her sister",
+							"sister",
+							"my sister",
+							"hessa's sister"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "bcbf22a454ba91c2",
+							"text": "أُخْتي دِرَسَت بْلَنْدَن",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b135e14005afc0ee",
+							"text": "أُخْتي دِرَسَت بْلَنْدَن",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "17cf064f8a7e866e",
+							"text": "It means: my sister studied in London.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Last week, last year",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "59dc550b93c5da31",
+							"text": "Last week.",
+							"lang": "en"
+						},
+						{
+							"clip": "2ba1f9705b397cb6",
+							"text": "الأُسْبوع الْماضي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الأسبوع الماضي",
+						"arabicTashkeel": "الأُسْبوع الْماضي",
+						"transliteration": "il-usboo3 il-maadhi",
+						"english": "last week"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الأسبوع الماضي",
+							"arabicTashkeel": "الأُسْبوع الْماضي",
+							"transliteration": "il-usboo3 il-maadhi",
+							"english": "last week"
+						},
+						"accept": [
+							"الأسبوع الماضي",
+							"الاسبوع الماضي",
+							"الاسبوع اللي طاف"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2ba1f9705b397cb6",
+							"text": "الأُسْبوع الْماضي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0913647841f7ad09",
+							"text": "الأُسْبوع الْماضي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a1cd0a1e3dfad4ed",
+							"text": "It means: last week.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7e41250f1bbc08f4",
+								"text": "الأُسْبوع",
+								"lang": "ar"
+							},
+							{
+								"clip": "7d801ddab40d7bce",
+								"text": "الْماضي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c304e21df4d9534a",
+								"text": "The week, and then, the past.",
+								"lang": "en"
+							},
+							{
+								"clip": "0913647841f7ad09",
+								"text": "الأُسْبوع الْماضي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1ae61cf857e7a4e4",
+							"text": "Last year.",
+							"lang": "en"
+						},
+						{
+							"clip": "41e133abf7926321",
+							"text": "السَّنَة الْماضْيَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "السنة الماضية",
+						"arabicTashkeel": "السَّنَة الْماضْيَة",
+						"transliteration": "is-sana l-maadhya",
+						"english": "last year"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "السنة الماضية",
+							"arabicTashkeel": "السَّنَة الْماضْيَة",
+							"transliteration": "is-sana l-maadhya",
+							"english": "last year"
+						},
+						"accept": [
+							"السنة الماضية",
+							"السنة الماضية",
+							"السنه الماضيه",
+							"السنة الماضيه"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "41e133abf7926321",
+							"text": "السَّنَة الْماضْيَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ed2d6caf843f723e",
+							"text": "السَّنَة الْماضْيَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "90867ef54f5fbe2a",
+							"text": "It means: last year.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "4a768efb81b021e0",
+								"text": "السَّنَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "9b1db65d323487f7",
+								"text": "الْماضْيَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "49223c5f11fa073e",
+								"text": "The year, and then, the past.",
+								"lang": "en"
+							},
+							{
+								"clip": "ed2d6caf843f723e",
+								"text": "السَّنَة الْماضْيَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1702b2b2cb99f199",
+							"text": "When was this, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "2b14a54b980f9d7d",
+							"text": "الشَّهَر الْماضي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الشهر الماضي",
+						"arabicTashkeel": "الشَّهَر الْماضي",
+						"transliteration": "ish-shahar il-maadhi",
+						"english": "last month"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "الشهر الماضي",
+							"arabicTashkeel": "الشَّهَر الْماضي",
+							"transliteration": "ish-shahar il-maadhi",
+							"english": "last month"
+						},
+						"accept": [
+							"last month"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2b14a54b980f9d7d",
+							"text": "الشَّهَر الْماضي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "abb8917cb5267ed3",
+							"text": "الشَّهَر الْماضي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d34d843ba822fb5f",
+							"text": "It means: last month.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "23be5c08161d581a",
+							"text": "Now a full story. Last week I went to Muscat.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الأسبوع الماضي رحت مسقط",
+						"arabicTashkeel": "الأُسْبوع الْماضي رِحْت مَسْقَط",
+						"transliteration": "il-usboo3 il-maadhi ri7t masqat",
+						"english": "last week I went to Muscat"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الأسبوع الماضي رحت مسقط",
+							"arabicTashkeel": "الأُسْبوع الْماضي رِحْت مَسْقَط",
+							"transliteration": "il-usboo3 il-maadhi ri7t masqat",
+							"english": "last week I went to Muscat"
+						},
+						"accept": [
+							"الأسبوع الماضي رحت مسقط",
+							"الاسبوع الماضي رحت مسقط",
+							"الاسبوع الماضي رحت لمسقط"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b130f2cfdc7095b8",
+							"text": "الأُسْبوع الْماضي رِحْت مَسْقَط",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d6b596ad41f4ff29",
+							"text": "الأُسْبوع الْماضي رِحْت مَسْقَط",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b1cbbc61d256047a",
+							"text": "It means: last week I went to Muscat.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7e41250f1bbc08f4",
+								"text": "الأُسْبوع",
+								"lang": "ar"
+							},
+							{
+								"clip": "7d801ddab40d7bce",
+								"text": "الْماضي",
+								"lang": "ar"
+							},
+							{
+								"clip": "c3a78d9093bf067e",
+								"text": "رِحْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "114b10cf576eaa81",
+								"text": "مَسْقَط",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "cdfb5220fb5096a7",
+								"text": "Last week, I went, Muscat.",
+								"lang": "en"
+							},
+							{
+								"clip": "d6b596ad41f4ff29",
+								"text": "الأُسْبوع الْماضي رِحْت مَسْقَط",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fa8b909dc51e5d4a",
+							"text": "Hessa wants to know what you saw there.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "669a2059d3a65dac",
+							"text": "شو شِفْت؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Hessa",
+					"phrase": {
+						"arabic": "شو شفت؟",
+						"arabicTashkeel": "شو شِفْت؟",
+						"transliteration": "shu shift?",
+						"english": "what did you see? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شفت البحر",
+							"arabicTashkeel": "شِفْت الْبَحَر",
+							"transliteration": "shift il-ba7ar",
+							"english": "I saw the sea"
+						},
+						"accept": [
+							"شفت البحر",
+							"شفت البحر"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "069215ba791466dc",
+							"text": "شِفْت الْبَحَر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7c3275af8815ecc6",
+							"text": "شِفْت الْبَحَر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6dc151166a5570d1",
+							"text": "It means: I saw the sea.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "31c5a2d586ec8e57",
+								"text": "شِفْت",
+								"lang": "ar"
+							},
+							{
+								"clip": "7d96cf31581c6946",
+								"text": "الْبَحَر",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f7fdb8de20b5e82e",
+								"text": "I saw, and then the sea.",
+								"lang": "en"
+							},
+							{
+								"clip": "7d96cf31581c6946",
+								"text": "الْبَحَر",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your story for Hessa",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "f9f092580a03285c",
+							"text": "Now tell her the whole thing, in your own words. You can make it up, she wasn't there.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "587084e0ef8f8e81",
+							"text": "You have two goals. Tell her where you went, and what you ate or drank. And tell her something you did yesterday, or last week. Say \"help\" if you get stuck.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You just got back from a weekend trip to Oman. Your friend Hessa wants to hear everything.",
+				"studentRole": "a traveller back from a trip",
+				"otherRole": "Hessa, a curious friend",
+				"partner": "Hessa",
+				"partnerGender": "f",
+				"goalEnglish": "Tell your friend what you did on your trip.",
+				"missions": [
+					{
+						"text": "Say where you went",
+						"phrase": {
+							"arabic": "رحت مسقط",
+							"arabicTashkeel": "رِحْت مَسْقَط",
+							"transliteration": "ri7t masqat",
+							"english": "I went to Muscat"
+						},
+						"hint": {
+							"clip": "a048f22e7e56ec47",
+							"text": "رِحْت مَسْقَط",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say what you ate or drank",
+						"phrase": {
+							"arabic": "أكلت سمك",
+							"arabicTashkeel": "أَكَلْت سِمَك",
+							"transliteration": "akalt simach",
+							"english": "I ate fish"
+						},
+						"hint": {
+							"clip": "b9ad85bdf58a8e7b",
+							"text": "أَكَلْت سِمَك",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say what you did yesterday or last week",
+						"phrase": {
+							"arabic": "الأسبوع الماضي رحت مسقط",
+							"arabicTashkeel": "الأُسْبوع الْماضي رِحْت مَسْقَط",
+							"transliteration": "il-usboo3 il-maadhi ri7t masqat",
+							"english": "last week I went to Muscat"
+						},
+						"hint": {
+							"clip": "b130f2cfdc7095b8",
+							"text": "الأُسْبوع الْماضي رِحْت مَسْقَط",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

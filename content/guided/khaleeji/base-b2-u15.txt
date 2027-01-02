@@ -1,0 +1,114 @@
+# base-b2-u15 Fashion (B2), guided.
+@partner Meera | f
+
+@phrase fashion | الْموضَة | il-mooda | fashion | الموضة ; الموضه ; المودة ; موضة
+@phrase dont-follow | ما تْهِمّْني الْموضَة | ma thimmni il-mooda | I don't care about fashion | ما تهمني الموضة ; ما تهمني الموضه
+@phrase comfy | أَهَمّ شَي أَكون مِرْتاح | ahamm shay akoon mirtaa7 | the most important thing is to be comfortable (said by a man) | اهم شي اكون مرتاح ; اهم شي اكون مرتاحة ; أهم شي أكون مرتاح ; اهم شيء اكون مرتاح
+@phrase formal | رَسْمي | rasmi | formal | رسمي
+@phrase something-formal | أَبي شَي رَسْمي بَسّ مُريح | abi shay rasmi bas muree7 | I want something formal, but comfortable | ابي شي رسمي بس مريح ; ابي شيء رسمي بس مريح
+@phrase suit | الْبَدْلَة | il-badla | the suit | البدلة ; البدله
+@phrase dress | الْفُسْتان | il-fustaan | the dress | الفستان
+@phrase suits-you | لايِق عَليك وايِد | laayig 3aleech waayid | it really suits you (to a woman) | لايق عليك وايد ; لايق عليج وايد ; لايق عليچ وايد ; لايك عليك وايد
+@phrase dress-suits | هَالْفُسْتان لايِق عَليك وايِد | hal-fustaan laayig 3aleech waayid | this dress really suits you (to a woman) | هالفستان لايق عليك وايد ; هالفستان لايق عليج وايد ; هالفستان لايق عليچ وايد ; هالفستان وايد لايق عليك
+@phrase elegant | أَنيقَة | aneega | elegant (about a woman) | انيقة ; انيقه ; أنيقة ; انيكة
+@phrase you-elegant | طالْعَة أَنيقَة وايِد | taal3a aneega waayid | you look very elegant (to a woman) | طالعة انيقة وايد ; طالعه انيقه وايد ; طالعة أنيقة وايد ; طالعة وايد انيقة
+@phrase borrow-tie | أَقْدَر أَسْتِعير كَرَفَتَّة؟ | agdar asti3eer karafatta? | can I borrow a tie? | اقدر استعير كرفتة ; اقدر استعير كرافتة ; اقدر استعير كرفته ; اكدر استعير كرفتة
+@phrase wear-once | بَلْبَسْها مَرَّة وِحْدَة بَسّ | balbas-ha marra wi7da bas | I'll wear it only once | بلبسها مرة وحدة بس ; بلبسها مرة واحدة بس ; بلبسها مره وحده بس
+@phrase no-need | ما في داعي | ma fee daa3i | there's no need | ما في داعي
+@phrase no-need-buy | ما في داعي أَشْتِري شَي غالي | ma fee daa3i ashtiri shay ghaali | there's no need to buy something expensive | ما في داعي اشتري شي غالي ; ما في داعي اشتري شيء غالي
+@phrase l-jeans | الْعِرْس يوم الْخَميس وْتَبي تِلْبَس جينْز؟! | il-3irs yoom il-khamees, w-tabi tilbas jeenz?! | the wedding is on Thursday, and you want to wear jeans?! (to a man) | العرس يوم الخميس وتبي تلبس جينز
+@phrase l-suit | جَرِّب هَالْبَدْلَة بَسّ بْأَلْفين دِرْهَم | jarrib hal-badla, bas b-alfeen dirham | try this suit, it's only two thousand dirhams (to a man) | جرب هالبدلة بس بالفين درهم
+@phrase l-dress | وْأَنا شو رايَك في هَالْفُسْتان؟ | w-ana, shu raayak fi hal-fustaan? | and me, what do you think of this dress? (to a man) | وانا شو رايك في هالفستان
+@phrase l-sister | أَخوي عِنْدَه بَدْلَة تْناسْبَك | akhooy 3inda badla tnaasbak | my brother has a suit that would suit you (to a man) | اخوي عنده بدلة تناسبك
+@phrase l-shoes | وْالْجوتي؟ لا تْقول رِياضي | w-il-jooti? la tgool riyaadhi | and the shoes? don't say sports ones (to a man) | والجوتي لا تقول رياضي
+@phrase l-ready | طالِع أَحْلى مِن الْمِعْرِس! | taali3 a7la min il-mi3ris! | you look better than the groom! (to a man) | طالع احلى من المعرس
+
+@section I don't care about fashion
+T: Your cousin's wedding is on Thursday. You own one good shirt. So your friend Meera has cancelled her afternoon, and taken you shopping. Fashion. {fashion}
+YOU: fashion
+T: I don't care about fashion. {dont-follow}
+YOU: dont-follow
+HELP: It doesn't matter to me, fashion. {dont-follow:slow}
+T: The most important thing is to be comfortable. A woman adds an A sound at the end. {comfy}
+YOU: comfy
+HELP: The most important thing, I am, comfortable. {comfy:slow}
+
+@section Something formal
+T: Formal. {formal}
+YOU: formal
+T: I want something formal, but comfortable. The thing is comfortable, so the word is a bit different. {something-formal}
+YOU: something-formal
+HELP: I want, a thing, formal, but, comfortable. {something-formal:slow}
+T: The suit. {suit}
+YOU: suit
+T: A Gulf wedding can have several hundred guests, clouds of incense, and perfume at the door. Nobody has ever been overdressed at one.
+
+@section It suits you
+T: The dress. {dress}
+YOU: dress
+T: It really suits you. To a woman, listen for our C H. {suits-you}
+NOTE: ق | Here it's a hard g, at the end of the first word
+YOU: suits-you
+T: This dress really suits you.
+YOU: dress-suits recall
+HELP: This dress, fitting, on you, very. {dress-suits:slow}
+T: Elegant. This is the form for a woman. {elegant}
+YOU: elegant
+T: You look very elegant. The first word literally means, coming out. {you-elegant}
+YOU: you-elegant
+HELP: Coming out, elegant, very. {you-elegant:slow}
+
+@section There's no need
+T: I'll wear it only once. {wear-once}
+YOU: wear-once
+HELP: I will wear it, time, one, only. {wear-once:slow}
+T: There's no need. {no-need}
+YOU: no-need
+T: There's no need to buy something expensive. {no-need-buy}
+YOU: no-need-buy
+HELP: There's no need, I buy, a thing, expensive. {no-need-buy:slow}
+
+@section Can I borrow?
+T: Can I borrow a tie? {borrow-tie}
+YOU: borrow-tie
+HELP: I can, I borrow, a tie. {borrow-tie:slow}
+T: The word for tie came from French. You can hear cravat in it.
+
+@section The third shop
+T: You wanted to stop at the first one. Meera is holding up something shiny.
+M: {l-jeans}
+T: What did you want to wear, in English?
+ENG: l-jeans | jeans ; the jeans ; a pair of jeans
+T: Defend yourself. The most important thing is to be comfortable.
+YOU: comfy recall
+HELP: The most important thing, I am, comfortable. {comfy:slow}
+T: She raises an eyebrow. All right. You want something formal, but comfortable.
+YOU: something-formal recall
+HELP: I want, a thing, formal, but, comfortable. {formal}
+M: {l-suit}
+T: How many dirhams is it, in English?
+ENG: l-suit | two thousand ; 2000 ; 2,000 ; two thousand dirhams ; 2000 dirhams ; 2,000 dirhams
+T: There's no need to buy something expensive. Tell her.
+YOU: no-need-buy recall
+HELP: There's no need, I buy, a thing, expensive. {no-need}
+T: And you'll wear it only once.
+YOU: wear-once recall
+HELP: I will wear it, time, one, only. {wear-once:slow}
+M: {l-sister}
+T: Her brother has a suit. You're saved. Ask if you can borrow a tie, too.
+YOU: borrow-tie recall
+HELP: I can, I borrow, a tie. {borrow-tie:slow}
+M: {l-dress}
+T: Now it's about her. This dress really suits her.
+YOU: dress-suits recall
+HELP: This dress, fitting, on you, very. {suits-you}
+M: {l-shoes}
+T: You were about to say trainers.
+
+@section Thursday evening
+T: The suit fits. The tie is straight. Meera is coming down the stairs in that dress.
+M: {l-ready}
+T: You have two goals. Say what you like to wear, and why. Then pay her a proper compliment. Say "help" if you need it.
+@mission comfy | Say what matters to you in clothes
+@mission dress-suits | Compliment her dress
+@mission you-elegant | Tell her how she looks

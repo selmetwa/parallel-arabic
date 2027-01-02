@@ -1,0 +1,1852 @@
+{
+	"topicId": "base-a1-u10",
+	"dialect": "darija",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Where, what, who",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "2ab0ee794392dfdd",
+							"text": "Taxi drivers in Casablanca ask a lot of questions, and it's some of the best practice in the world. So today, it's all about questions.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "857ce47df912f292",
+							"text": "Where?",
+							"lang": "en"
+						},
+						{
+							"clip": "1f40bd61762249c2",
+							"text": "فين؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "فين؟",
+						"arabicTashkeel": "فين؟",
+						"transliteration": "fin?",
+						"english": "where?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فين؟",
+							"arabicTashkeel": "فين؟",
+							"transliteration": "fin?",
+							"english": "where?"
+						},
+						"accept": [
+							"فين؟",
+							"فين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1f40bd61762249c2",
+							"text": "فين؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "93ad3b6350b4a5a1",
+							"text": "فين؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f795d9fbbe9e3dd0",
+							"text": "It means: where?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "41d6d2a514f9d211",
+								"text": "It sounds like seen, but with an F.",
+								"lang": "en"
+							},
+							{
+								"clip": "93ad3b6350b4a5a1",
+								"text": "فين؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c16d6eeec7b65cbf",
+							"text": "What? You know this one.",
+							"lang": "en"
+						},
+						{
+							"clip": "40233640893346a3",
+							"text": "شْنو؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شنو؟",
+						"arabicTashkeel": "شْنو؟",
+						"transliteration": "shnu?",
+						"english": "what?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شنو؟",
+							"arabicTashkeel": "شْنو؟",
+							"transliteration": "shnu?",
+							"english": "what?"
+						},
+						"accept": [
+							"شنو؟",
+							"شنو",
+							"أشنو",
+							"اشنو",
+							"آش"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "40233640893346a3",
+							"text": "شْنو؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f8038197a67c52d7",
+							"text": "شْنو؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "840fd08591618c5e",
+							"text": "It means: what?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3771a446a6d786e9",
+							"text": "Who?",
+							"lang": "en"
+						},
+						{
+							"clip": "3fc53bba6ceb8e00",
+							"text": "شْكون؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شكون؟",
+						"arabicTashkeel": "شْكون؟",
+						"transliteration": "shkun?",
+						"english": "who?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شكون؟",
+							"arabicTashkeel": "شْكون؟",
+							"transliteration": "shkun?",
+							"english": "who?"
+						},
+						"accept": [
+							"شكون؟",
+							"شكون",
+							"اشكون"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3fc53bba6ceb8e00",
+							"text": "شْكون؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "753ee98dd7e18362",
+							"text": "شْكون؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "718ce20be37155c0",
+							"text": "It means: who?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "e218c0242f3b742f",
+								"text": "It ends like moon.",
+								"lang": "en"
+							},
+							{
+								"clip": "753ee98dd7e18362",
+								"text": "شْكون؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "eb4e6cbb8662c88a",
+							"text": "You met it on your first day of class, when you asked who everyone was.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "5e3e25dae2816cbc",
+							"text": "Which question is this, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "1f40bd61762249c2",
+							"text": "فين؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "فين؟",
+						"arabicTashkeel": "فين؟",
+						"transliteration": "fin?",
+						"english": "where?"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "فين؟",
+							"arabicTashkeel": "فين؟",
+							"transliteration": "fin?",
+							"english": "where?"
+						},
+						"accept": [
+							"where"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1f40bd61762249c2",
+							"text": "فين؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "93ad3b6350b4a5a1",
+							"text": "فين؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f795d9fbbe9e3dd0",
+							"text": "It means: where?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "74c31ee1d759151d",
+							"text": "And this one?",
+							"lang": "en"
+						},
+						{
+							"clip": "3fc53bba6ceb8e00",
+							"text": "شْكون؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شكون؟",
+						"arabicTashkeel": "شْكون؟",
+						"transliteration": "shkun?",
+						"english": "who?"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "شكون؟",
+							"arabicTashkeel": "شْكون؟",
+							"transliteration": "shkun?",
+							"english": "who?"
+						},
+						"accept": [
+							"who"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3fc53bba6ceb8e00",
+							"text": "شْكون؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "753ee98dd7e18362",
+							"text": "شْكون؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "718ce20be37155c0",
+							"text": "It means: who?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "When, why, how",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "67867987673accef",
+							"text": "When?",
+							"lang": "en"
+						},
+						{
+							"clip": "0bd3ae8d19fb7bdc",
+							"text": "إيمْتى؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إيمتى؟",
+						"arabicTashkeel": "إيمْتى؟",
+						"transliteration": "imta?",
+						"english": "when?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إيمتى؟",
+							"arabicTashkeel": "إيمْتى؟",
+							"transliteration": "imta?",
+							"english": "when?"
+						},
+						"accept": [
+							"إيمتى؟",
+							"امتى",
+							"إمتى",
+							"فوقاش",
+							"وقتاش",
+							"امتا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0bd3ae8d19fb7bdc",
+							"text": "إيمْتى؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "601a4080cb189dd4",
+							"text": "إيمْتى؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "62d70b4c48fb6526",
+							"text": "It means: when?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "c5a0c8dbfdf3e6a8",
+								"text": "The first half is long.",
+								"lang": "en"
+							},
+							{
+								"clip": "601a4080cb189dd4",
+								"text": "إيمْتى؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2ed34c22f7e26749",
+							"text": "Why?",
+							"lang": "en"
+						},
+						{
+							"clip": "b6270260130b9210",
+							"text": "عْلاش؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "علاش؟",
+						"arabicTashkeel": "عْلاش؟",
+						"transliteration": "'lash?",
+						"english": "why?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "علاش؟",
+							"arabicTashkeel": "عْلاش؟",
+							"transliteration": "'lash?",
+							"english": "why?"
+						},
+						"accept": [
+							"علاش؟",
+							"علاش"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b6270260130b9210",
+							"text": "عْلاش؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b0bd51b569b42dea",
+							"text": "عْلاش؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "915a916bfced0cbc",
+							"text": "It means: why?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "9c566351218eaad0",
+								"text": "Squeeze low in your throat, then the L, with a long A.",
+								"lang": "en"
+							},
+							{
+								"clip": "b0bd51b569b42dea",
+								"text": "عْلاش؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bf4f7dc7bca9875a",
+							"text": "It's built from two small words, on and what, squeezed together. A lot of Moroccan questions end in that same sh sound.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "f44219cca1570894",
+							"text": "And how? Listen for that same ending.",
+							"lang": "en"
+						},
+						{
+							"clip": "7479374d0b769fa7",
+							"text": "كيفاش؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كيفاش؟",
+						"arabicTashkeel": "كيفاش؟",
+						"transliteration": "kifash?",
+						"english": "how?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كيفاش؟",
+							"arabicTashkeel": "كيفاش؟",
+							"transliteration": "kifash?",
+							"english": "how?"
+						},
+						"accept": [
+							"كيفاش؟",
+							"كيفاش",
+							"كي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7479374d0b769fa7",
+							"text": "كيفاش؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "69a5306674c1b026",
+							"text": "كيفاش؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e834e7ba254bacaf",
+							"text": "It means: how?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "95835c5d9a87c100",
+							"text": "Which one is this, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "0bd3ae8d19fb7bdc",
+							"text": "إيمْتى؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إيمتى؟",
+						"arabicTashkeel": "إيمْتى؟",
+						"transliteration": "imta?",
+						"english": "when?"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "إيمتى؟",
+							"arabicTashkeel": "إيمْتى؟",
+							"transliteration": "imta?",
+							"english": "when?"
+						},
+						"accept": [
+							"when"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0bd3ae8d19fb7bdc",
+							"text": "إيمْتى؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "601a4080cb189dd4",
+							"text": "إيمْتى؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "62d70b4c48fb6526",
+							"text": "It means: when?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "793b5b3ff532f221",
+							"text": "And this?",
+							"lang": "en"
+						},
+						{
+							"clip": "b6270260130b9210",
+							"text": "عْلاش؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "علاش؟",
+						"arabicTashkeel": "عْلاش؟",
+						"transliteration": "'lash?",
+						"english": "why?"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "علاش؟",
+							"arabicTashkeel": "عْلاش؟",
+							"transliteration": "'lash?",
+							"english": "why?"
+						},
+						"accept": [
+							"why"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b6270260130b9210",
+							"text": "عْلاش؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b0bd51b569b42dea",
+							"text": "عْلاش؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "915a916bfced0cbc",
+							"text": "It means: why?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Which, and how many",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "ec279f6db5acf38d",
+							"text": "Which? There it is again, at the beginning this time.",
+							"lang": "en"
+						},
+						{
+							"clip": "02c1e4fada6c9800",
+							"text": "أَشْمَن؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أشمن؟",
+						"arabicTashkeel": "أَشْمَن؟",
+						"transliteration": "ashmen?",
+						"english": "which?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أشمن؟",
+							"arabicTashkeel": "أَشْمَن؟",
+							"transliteration": "ashmen?",
+							"english": "which?"
+						},
+						"accept": [
+							"أشمن؟",
+							"اشمن",
+							"أش من",
+							"شمن",
+							"آشمن"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "02c1e4fada6c9800",
+							"text": "أَشْمَن؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "be05b25646d8574c",
+							"text": "أَشْمَن؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8982ee1ad17e9575",
+							"text": "It means: which?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "0bdd21564ce340f3",
+								"text": "Two beats. The first one starts with a short A.",
+								"lang": "en"
+							},
+							{
+								"clip": "be05b25646d8574c",
+								"text": "أَشْمَن؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "10715fffef3acb85",
+							"text": "How many?",
+							"lang": "en"
+						},
+						{
+							"clip": "6367d8d1a9558da5",
+							"text": "شْحال؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شحال؟",
+						"arabicTashkeel": "شْحال؟",
+						"transliteration": "shhal?",
+						"english": "how many?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شحال؟",
+							"arabicTashkeel": "شْحال؟",
+							"transliteration": "shhal?",
+							"english": "how many?"
+						},
+						"accept": [
+							"شحال؟",
+							"شحال",
+							"اشحال"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6367d8d1a9558da5",
+							"text": "شْحال؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "84384a5b874af94d",
+							"text": "شْحال؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a4fa140406935855",
+							"text": "It means: how many?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "590fd26fdfb4141b",
+							"text": "Rachid, your driver, wants to know how many languages you speak. Just answer with a number.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "eee0f35ff0f7701b",
+							"text": "شْحال مَن لُغَة كَتْهْضَر؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Rachid",
+					"phrase": {
+						"arabic": "شحال من لغة كتهضر؟",
+						"arabicTashkeel": "شْحال مَن لُغَة كَتْهْضَر؟",
+						"transliteration": "shhal men lugha kat-hder?",
+						"english": "how many languages do you speak?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "جوج",
+							"arabicTashkeel": "جوج",
+							"transliteration": "juj",
+							"english": "two"
+						},
+						"accept": [
+							"جوج",
+							"زوج",
+							"جوز",
+							"واحد",
+							"تلاتة",
+							"ثلاثة",
+							"ربعة",
+							"أربعة",
+							"خمسة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "534de351396ab9e9",
+							"text": "جوج",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "eeea3b423a93989f",
+							"text": "جوج",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f83576b13e2c4b65",
+							"text": "It means: two.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "d299f287e3e1eb24",
+								"text": "Any number is fine. For example, two.",
+								"lang": "en"
+							},
+							{
+								"clip": "534de351396ab9e9",
+								"text": "جوج",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Where are you going?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "4f6724d3460559f3",
+							"text": "Where are you going? To a man.",
+							"lang": "en"
+						},
+						{
+							"clip": "715cb9d5fd2dd54e",
+							"text": "فين غادي؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "فين غادي؟",
+						"arabicTashkeel": "فين غادي؟",
+						"transliteration": "fin ghadi?",
+						"english": "where are you going? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فين غادي؟",
+							"arabicTashkeel": "فين غادي؟",
+							"transliteration": "fin ghadi?",
+							"english": "where are you going? (to a man)"
+						},
+						"accept": [
+							"فين غادي؟",
+							"فين غادي",
+							"فين ماشي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "715cb9d5fd2dd54e",
+							"text": "فين غادي؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "959930526eff58e5",
+							"text": "فين غادي؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "aae9d6e168f0359d",
+							"text": "It means: where are you going, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1bdd058e39367477",
+								"text": "فين",
+								"lang": "ar"
+							},
+							{
+								"clip": "c8df5c4aa5f13a9d",
+								"text": "غادي؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "021297529928c05e",
+								"text": "The second word means going, and it starts with a soft gargle.",
+								"lang": "en"
+							},
+							{
+								"clip": "959930526eff58e5",
+								"text": "فين غادي؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bfcdc743282b42f4",
+							"text": "To the old city.",
+							"lang": "en"
+						},
+						{
+							"clip": "5021bc32276e8006",
+							"text": "لْ الْمْدينَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ل المدينة",
+						"arabicTashkeel": "لْ الْمْدينَة",
+						"transliteration": "l l-mdina",
+						"english": "to the old city"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ل المدينة",
+							"arabicTashkeel": "لْ الْمْدينَة",
+							"transliteration": "l l-mdina",
+							"english": "to the old city"
+						},
+						"accept": [
+							"ل المدينة",
+							"للمدينة",
+							"المدينة",
+							"لمدينة",
+							"المدينة القديمة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5021bc32276e8006",
+							"text": "لْ الْمْدينَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a5c0cb0a8a9eb48c",
+							"text": "لْ الْمْدينَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f6c7cb540b47e188",
+							"text": "It means: to the old city.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e256b144fd5da293",
+								"text": "لْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "1b0e0879c4922ad7",
+								"text": "الْمْدينَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ecdacae71b22624e",
+								"text": "To, and then, the city.",
+								"lang": "en"
+							},
+							{
+								"clip": "a5c0cb0a8a9eb48c",
+								"text": "لْ الْمْدينَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "424c627a3bd3c8b6",
+							"text": "The same word can mean any city, but when people in Morocco say, the city, they often mean the old one, inside the walls.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "caabde7655ef53b0",
+							"text": "You've just got in, and Rachid turns around.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "1a037150c68d8c04",
+							"text": "فين غادي؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Rachid",
+					"phrase": {
+						"arabic": "فين غادي؟",
+						"arabicTashkeel": "فين غادي؟",
+						"transliteration": "fin ghadi?",
+						"english": "where are you going? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ل المدينة",
+							"arabicTashkeel": "لْ الْمْدينَة",
+							"transliteration": "l l-mdina",
+							"english": "to the old city"
+						},
+						"accept": [
+							"ل المدينة",
+							"للمدينة",
+							"المدينة",
+							"لمدينة",
+							"المدينة القديمة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "5021bc32276e8006",
+							"text": "لْ الْمْدينَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a5c0cb0a8a9eb48c",
+							"text": "لْ الْمْدينَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f6c7cb540b47e188",
+							"text": "It means: to the old city.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e256b144fd5da293",
+								"text": "لْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "1b0e0879c4922ad7",
+								"text": "الْمْدينَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "095347cd6b42d7ec",
+								"text": "To the city.",
+								"lang": "en"
+							},
+							{
+								"clip": "a5c0cb0a8a9eb48c",
+								"text": "لْ الْمْدينَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0315fe9349b96ab5",
+							"text": "When do we arrive?",
+							"lang": "en"
+						},
+						{
+							"clip": "bedc434d44e4834a",
+							"text": "إيمْتى غادي نْوَصْلو؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إيمتى غادي نوصلو؟",
+						"arabicTashkeel": "إيمْتى غادي نْوَصْلو؟",
+						"transliteration": "imta ghadi nweslu?",
+						"english": "when do we arrive?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إيمتى غادي نوصلو؟",
+							"arabicTashkeel": "إيمْتى غادي نْوَصْلو؟",
+							"transliteration": "imta ghadi nweslu?",
+							"english": "when do we arrive?"
+						},
+						"accept": [
+							"إيمتى غادي نوصلو؟",
+							"امتى غادي نوصلو",
+							"إمتى غادي نوصلوا",
+							"فوقاش غادي نوصلو",
+							"امتى نوصلو",
+							"وقتاش غادي نوصلو"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "bedc434d44e4834a",
+							"text": "إيمْتى غادي نْوَصْلو؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b49a10921967b62a",
+							"text": "إيمْتى غادي نْوَصْلو؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8eea4c43b49d5848",
+							"text": "It means: when do we arrive?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "983e2de55e4209fd",
+								"text": "إيمْتى",
+								"lang": "ar"
+							},
+							{
+								"clip": "d4c6cc8108b40272",
+								"text": "غادي",
+								"lang": "ar"
+							},
+							{
+								"clip": "371401f3af616e89",
+								"text": "نْوَصْلو؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "97ffc5a17ac7fff7",
+								"text": "When, and then, we arrive.",
+								"lang": "en"
+							},
+							{
+								"clip": "b49a10921967b62a",
+								"text": "إيمْتى غادي نْوَصْلو؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c514c80d2eecc10e",
+							"text": "مَن دابا نُصّ ساعَة",
+							"lang": "ar"
+						}
+					],
+					"who": "Rachid",
+					"phrase": {
+						"arabic": "من دابا نص ساعة",
+						"arabicTashkeel": "مَن دابا نُصّ ساعَة",
+						"transliteration": "men daba noss sa'a",
+						"english": "half an hour from now"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6b380dfd39c18600",
+							"text": "How long will it take, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "من دابا نص ساعة",
+						"arabicTashkeel": "مَن دابا نُصّ ساعَة",
+						"transliteration": "men daba noss sa'a",
+						"english": "half an hour from now"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "من دابا نص ساعة",
+							"arabicTashkeel": "مَن دابا نُصّ ساعَة",
+							"transliteration": "men daba noss sa'a",
+							"english": "half an hour from now"
+						},
+						"accept": [
+							"half an hour",
+							"half hour",
+							"thirty minutes",
+							"30 minutes",
+							"half"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e4f8c9bfd66c3d67",
+							"text": "مَن دابا نُصّ ساعَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fe89a7f031895bf2",
+							"text": "مَن دابا نُصّ ساعَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "980f4d7a389ed26b",
+							"text": "It means: half an hour from now.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Why Darija?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "b1e8fce583c44df6",
+							"text": "Everyone will ask you this one. Why are you learning Darija?",
+							"lang": "en"
+						},
+						{
+							"clip": "1a17ec654909565d",
+							"text": "عْلاش كَتْتْعَلَّم الدّارِجَة؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "علاش كتتعلم الدارجة؟",
+						"arabicTashkeel": "عْلاش كَتْتْعَلَّم الدّارِجَة؟",
+						"transliteration": "'lash kat-t'ellem d-darija?",
+						"english": "why are you learning Darija? (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "48f54f524704ae1a",
+							"text": "You can answer: for my friends.",
+							"lang": "en"
+						},
+						{
+							"clip": "97624e91ec9c5161",
+							"text": "عْلى قْبَل صْحابي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "على قبل صحابي",
+						"arabicTashkeel": "عْلى قْبَل صْحابي",
+						"transliteration": "'la qbel shabi",
+						"english": "for my friends"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "على قبل صحابي",
+							"arabicTashkeel": "عْلى قْبَل صْحابي",
+							"transliteration": "'la qbel shabi",
+							"english": "for my friends"
+						},
+						"accept": [
+							"على قبل صحابي",
+							"على قبل صحابي",
+							"علا قبل صحابي",
+							"صحابي",
+							"على ود صحابي",
+							"باش نهضر مع صحابي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "97624e91ec9c5161",
+							"text": "عْلى قْبَل صْحابي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f0a81ce3958c81d4",
+							"text": "عْلى قْبَل صْحابي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4e15882b584b2e5a",
+							"text": "It means: for my friends.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "196a0149792f6ce1",
+								"text": "عْلى",
+								"lang": "ar"
+							},
+							{
+								"clip": "e9f06f4d82b97a4d",
+								"text": "قْبَل",
+								"lang": "ar"
+							},
+							{
+								"clip": "7449a41bd99be7fe",
+								"text": "صْحابي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "0676b63fe5dcb366",
+								"text": "For the sake of, and then my friends.",
+								"lang": "en"
+							},
+							{
+								"clip": "f0a81ce3958c81d4",
+								"text": "عْلى قْبَل صْحابي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5adfe335daa7b1c2",
+							"text": "عْلاش كَتْتْعَلَّم الدّارِجَة؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Rachid",
+					"phrase": {
+						"arabic": "علاش كتتعلم الدارجة؟",
+						"arabicTashkeel": "عْلاش كَتْتْعَلَّم الدّارِجَة؟",
+						"transliteration": "'lash kat-t'ellem d-darija?",
+						"english": "why are you learning Darija? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "على قبل صحابي",
+							"arabicTashkeel": "عْلى قْبَل صْحابي",
+							"transliteration": "'la qbel shabi",
+							"english": "for my friends"
+						},
+						"accept": [
+							"على قبل صحابي",
+							"على قبل صحابي",
+							"علا قبل صحابي",
+							"صحابي",
+							"على ود صحابي",
+							"باش نهضر مع صحابي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "97624e91ec9c5161",
+							"text": "عْلى قْبَل صْحابي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f0a81ce3958c81d4",
+							"text": "عْلى قْبَل صْحابي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4e15882b584b2e5a",
+							"text": "It means: for my friends.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "196a0149792f6ce1",
+								"text": "عْلى",
+								"lang": "ar"
+							},
+							{
+								"clip": "e9f06f4d82b97a4d",
+								"text": "قْبَل",
+								"lang": "ar"
+							},
+							{
+								"clip": "7449a41bd99be7fe",
+								"text": "صْحابي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "dd21d32acc0720a3",
+								"text": "For the sake of, my friends.",
+								"lang": "en"
+							},
+							{
+								"clip": "f0a81ce3958c81d4",
+								"text": "عْلى قْبَل صْحابي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "074a3b691cb6ea15",
+							"text": "Now ask him something. Which music do you like?",
+							"lang": "en"
+						},
+						{
+							"clip": "273ca53667eba1e6",
+							"text": "أَشْمَن موسيقى كَتْعَجْبَك؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أشمن موسيقى كتعجبك؟",
+						"arabicTashkeel": "أَشْمَن موسيقى كَتْعَجْبَك؟",
+						"transliteration": "ashmen musiqa kat'ejbek?",
+						"english": "which music do you like?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أشمن موسيقى كتعجبك؟",
+							"arabicTashkeel": "أَشْمَن موسيقى كَتْعَجْبَك؟",
+							"transliteration": "ashmen musiqa kat'ejbek?",
+							"english": "which music do you like?"
+						},
+						"accept": [
+							"أشمن موسيقى كتعجبك؟",
+							"اشمن موسيقى كتعجبك",
+							"أش من موسيقى كتعجبك",
+							"أشمن موسيقى"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "af3a4057a331b590",
+							"text": "أَشْمَن موسيقى كَتْعَجْبَك؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "273ca53667eba1e6",
+							"text": "أَشْمَن موسيقى كَتْعَجْبَك؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d519c9d35b7d9390",
+							"text": "It means: which music do you like?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a8a742fbeca3a425",
+								"text": "أَشْمَن",
+								"lang": "ar"
+							},
+							{
+								"clip": "ca1cf2284e3884f0",
+								"text": "موسيقى",
+								"lang": "ar"
+							},
+							{
+								"clip": "23f7c41bd12d9bac",
+								"text": "كَتْعَجْبَك؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "8a0485f2589ec752",
+								"text": "It's a long one. Take it slowly.",
+								"lang": "en"
+							},
+							{
+								"clip": "273ca53667eba1e6",
+								"text": "أَشْمَن موسيقى كَتْعَجْبَك؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2c0617d332dc2571",
+							"text": "ناس الْغيوان مَعْلوم",
+							"lang": "ar"
+						}
+					],
+					"who": "Rachid",
+					"phrase": {
+						"arabic": "ناس الغيوان معلوم",
+						"arabicTashkeel": "ناس الْغيوان مَعْلوم",
+						"transliteration": "nas l-ghiwan, me'lum",
+						"english": "Nass El Ghiwane, of course"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "14008cf9e0a01f23",
+							"text": "Of course. They're a band from Casablanca, and everyone here still knows their songs from the seventies.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "In the taxi with Rachid",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "9d03662ae95673d1",
+							"text": "The traffic is terrible, so you have time. You see something tall out of the window. Ask what it is.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شنو هادا؟",
+						"arabicTashkeel": "شْنو هادا؟",
+						"transliteration": "shnu hada?",
+						"english": "what's this?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شنو هادا؟",
+							"arabicTashkeel": "شْنو هادا؟",
+							"transliteration": "shnu hada?",
+							"english": "what's this?"
+						},
+						"accept": [
+							"شنو هادا؟",
+							"شنو هدا",
+							"شنو هذا",
+							"اشنو هذا",
+							"شنو هاد الشي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "e9fd66b763f20ebb",
+							"text": "شْنو هادا؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "89c4f926e017e225",
+							"text": "شْنو هادا؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "769e2c37d522c1e3",
+							"text": "It means: what's this?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "fa769842943cd4cf",
+								"text": "شْنو",
+								"lang": "ar"
+							},
+							{
+								"clip": "c26dd559420a8208",
+								"text": "هادا؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "cc50000df9038acc",
+								"text": "What, this.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3831312b434e7214",
+							"text": "هاداك الْبُرْج الْجْديد",
+							"lang": "ar"
+						}
+					],
+					"who": "Rachid",
+					"phrase": {
+						"arabic": "هاداك البرج الجديد",
+						"arabicTashkeel": "هاداك الْبُرْج الْجْديد",
+						"transliteration": "hadak l-borj j-jdid",
+						"english": "that's the new tower"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "51989abab4a4dc38",
+							"text": "Ask him where he lives.",
+							"lang": "en"
+						},
+						{
+							"clip": "ffd00fab17b20e3e",
+							"text": "فين ساكَن؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "فين ساكن؟",
+						"arabicTashkeel": "فين ساكَن؟",
+						"transliteration": "fin saken?",
+						"english": "where do you live? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فين ساكن؟",
+							"arabicTashkeel": "فين ساكَن؟",
+							"transliteration": "fin saken?",
+							"english": "where do you live? (to a man)"
+						},
+						"accept": [
+							"فين ساكن؟",
+							"فين ساكن",
+							"فين كتسكن",
+							"فين دارك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ffd00fab17b20e3e",
+							"text": "فين ساكَن؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d77410395482f9e0",
+							"text": "فين ساكَن؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "51fa2a07fd4f7450",
+							"text": "It means: where do you live, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1bdd058e39367477",
+								"text": "فين",
+								"lang": "ar"
+							},
+							{
+								"clip": "73964f1e148e0f70",
+								"text": "ساكَن؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d5af629c04ed036b",
+								"text": "Where, and then, living.",
+								"lang": "en"
+							},
+							{
+								"clip": "d77410395482f9e0",
+								"text": "فين ساكَن؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "67fd223411bc7ba7",
+							"text": "حْدا الْجامِعَة",
+							"lang": "ar"
+						}
+					],
+					"who": "Rachid",
+					"phrase": {
+						"arabic": "حدا الجامعة",
+						"arabicTashkeel": "حْدا الْجامِعَة",
+						"transliteration": "hda l-jami'a",
+						"english": "near the university"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d784ac1ade43e32d",
+							"text": "Where does he live, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "حدا الجامعة",
+						"arabicTashkeel": "حْدا الْجامِعَة",
+						"transliteration": "hda l-jami'a",
+						"english": "near the university"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "حدا الجامعة",
+							"arabicTashkeel": "حْدا الْجامِعَة",
+							"transliteration": "hda l-jami'a",
+							"english": "near the university"
+						},
+						"accept": [
+							"near the university",
+							"university",
+							"close to the university",
+							"near university",
+							"by the university"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "57ad8995a845512c",
+							"text": "حْدا الْجامِعَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2f69e7bec54bda8d",
+							"text": "حْدا الْجامِعَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "bd4881e243657a22",
+							"text": "It means: near the university.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "75a0f7c0a7f8ea81",
+							"text": "Now ask him again when you arrive.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "إيمتى غادي نوصلو؟",
+						"arabicTashkeel": "إيمْتى غادي نْوَصْلو؟",
+						"transliteration": "imta ghadi nweslu?",
+						"english": "when do we arrive?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إيمتى غادي نوصلو؟",
+							"arabicTashkeel": "إيمْتى غادي نْوَصْلو؟",
+							"transliteration": "imta ghadi nweslu?",
+							"english": "when do we arrive?"
+						},
+						"accept": [
+							"إيمتى غادي نوصلو؟",
+							"امتى غادي نوصلو",
+							"إمتى غادي نوصلوا",
+							"فوقاش غادي نوصلو",
+							"امتى نوصلو",
+							"وقتاش غادي نوصلو"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "bedc434d44e4834a",
+							"text": "إيمْتى غادي نْوَصْلو؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b49a10921967b62a",
+							"text": "إيمْتى غادي نْوَصْلو؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8eea4c43b49d5848",
+							"text": "It means: when do we arrive?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "983e2de55e4209fd",
+								"text": "إيمْتى",
+								"lang": "ar"
+							},
+							{
+								"clip": "d4c6cc8108b40272",
+								"text": "غادي",
+								"lang": "ar"
+							},
+							{
+								"clip": "371401f3af616e89",
+								"text": "نْوَصْلو؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "97ffc5a17ac7fff7",
+								"text": "When, and then, we arrive.",
+								"lang": "en"
+							},
+							{
+								"clip": "0bd3ae8d19fb7bdc",
+								"text": "إيمْتى؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your ride with Rachid",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "037853d0c446a1bc",
+							"text": "Now a new ride, and no script. Rachid is curious about everything.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "cd91c0ae23d2f1f4",
+							"text": "You have two goals. Ask him at least two questions, and answer one of his. Say \"help\" if you get stuck.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're in a taxi in Casablanca. The driver, Rachid, is very curious and asks lots of questions, and you have questions too.",
+				"studentRole": "a passenger",
+				"otherRole": "Rachid, a chatty taxi driver",
+				"partner": "Rachid",
+				"partnerGender": "m",
+				"goalEnglish": "Have a conversation full of questions with the driver.",
+				"missions": [
+					{
+						"text": "Ask him at least two questions",
+						"phrase": {
+							"arabic": "فين ساكن؟",
+							"arabicTashkeel": "فين ساكَن؟",
+							"transliteration": "fin saken?",
+							"english": "where do you live? (to a man)"
+						},
+						"hint": {
+							"clip": "ffd00fab17b20e3e",
+							"text": "فين ساكَن؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Answer one of his questions about you",
+						"phrase": {
+							"arabic": "على قبل صحابي",
+							"arabicTashkeel": "عْلى قْبَل صْحابي",
+							"transliteration": "'la qbel shabi",
+							"english": "for my friends"
+						},
+						"hint": {
+							"clip": "97624e91ec9c5161",
+							"text": "عْلى قْبَل صْحابي",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

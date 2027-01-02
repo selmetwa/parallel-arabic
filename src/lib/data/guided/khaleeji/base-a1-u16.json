@@ -1,0 +1,1854 @@
+{
+	"topicId": "base-a1-u16",
+	"dialect": "khaleeji",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "One and many",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "b7f4347c58fa404c",
+							"text": "You're moving house in Dubai, and your neighbor Fahad has come to help. You own a lot of things, so today is all about more than one.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "72a3fa11ffa440bf",
+							"text": "English adds an S. Arabic has two ways, and here's the easy one. A car.",
+							"lang": "en"
+						},
+						{
+							"clip": "bacd799c33d6f95b",
+							"text": "سَيّارَة",
+							"lang": "ar"
+						},
+						{
+							"clip": "ce6b98ef6b9498dc",
+							"text": "Cars.",
+							"lang": "en"
+						},
+						{
+							"clip": "4588281fd1e182d9",
+							"text": "سَيّارات",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "سيارات",
+						"arabicTashkeel": "سَيّارات",
+						"transliteration": "sayyaaraat",
+						"english": "cars"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1ccdc5c8061aa4c3",
+							"text": "You just stretch the ending, and close it with a T.",
+							"lang": "en"
+						},
+						{
+							"clip": "6628733bbd080bf0",
+							"text": "سَيّارات",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "سيارات",
+						"arabicTashkeel": "سَيّارات",
+						"transliteration": "sayyaaraat",
+						"english": "cars"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "سيارات",
+							"arabicTashkeel": "سَيّارات",
+							"transliteration": "sayyaaraat",
+							"english": "cars"
+						},
+						"accept": [
+							"سيارات",
+							"سيارات"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4588281fd1e182d9",
+							"text": "سَيّارات",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6628733bbd080bf0",
+							"text": "سَيّارات",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8e4b7a231c1d123c",
+							"text": "It means: cars.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "cf16199052f0bad7",
+							"text": "It works for most she words. A fridge.",
+							"lang": "en"
+						},
+						{
+							"clip": "68c08c501d8f3fb9",
+							"text": "ثَلّاجَة",
+							"lang": "ar"
+						},
+						{
+							"clip": "18e14babe9b1336a",
+							"text": "So, fridges?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ثلاجات",
+						"arabicTashkeel": "ثَلّاجات",
+						"transliteration": "thallaajaat",
+						"english": "fridges"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ثلاجات",
+							"arabicTashkeel": "ثَلّاجات",
+							"transliteration": "thallaajaat",
+							"english": "fridges"
+						},
+						"accept": [
+							"ثلاجات",
+							"ثلاجات"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "3d6bf2736ea6815b",
+							"text": "ثَلّاجات",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8e3b67b138885de6",
+							"text": "ثَلّاجات",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "25f9a19fa446814d",
+							"text": "It means: fridges.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "ce48b0ca2ade0b5d",
+								"text": "Swap the ending for a long A and a T.",
+								"lang": "en"
+							},
+							{
+								"clip": "8e3b67b138885de6",
+								"text": "ثَلّاجات",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ea8dd1286fd6f6b7",
+							"text": "A girl, and girls.",
+							"lang": "en"
+						},
+						{
+							"clip": "fe9c91bf0d64678d",
+							"text": "بِنِت",
+							"lang": "ar"
+						},
+						{
+							"clip": "4a0f3c5f17aa054a",
+							"text": "بَنات",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بنات",
+						"arabicTashkeel": "بَنات",
+						"transliteration": "banaat",
+						"english": "girls"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بنات",
+							"arabicTashkeel": "بَنات",
+							"transliteration": "banaat",
+							"english": "girls"
+						},
+						"accept": [
+							"بنات",
+							"بنات"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4a0f3c5f17aa054a",
+							"text": "بَنات",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f157747fbebd8b47",
+							"text": "بَنات",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1228bb85f65b293f",
+							"text": "It means: girls.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "cff8139c24cca7c2",
+								"text": "That same stretched ending.",
+								"lang": "en"
+							},
+							{
+								"clip": "f157747fbebd8b47",
+								"text": "بَنات",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3aa89cf86d9d7900",
+							"text": "One or many? Tell me in English.",
+							"lang": "en"
+						},
+						{
+							"clip": "4588281fd1e182d9",
+							"text": "سَيّارات",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "سيارات",
+						"arabicTashkeel": "سَيّارات",
+						"transliteration": "sayyaaraat",
+						"english": "cars"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "سيارات",
+							"arabicTashkeel": "سَيّارات",
+							"transliteration": "sayyaaraat",
+							"english": "cars"
+						},
+						"accept": [
+							"many",
+							"cars",
+							"a lot",
+							"more than one",
+							"plural"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4588281fd1e182d9",
+							"text": "سَيّارات",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6628733bbd080bf0",
+							"text": "سَيّارات",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8e4b7a231c1d123c",
+							"text": "It means: cars.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The word breaks open",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "16482b83ddf8bb9a",
+							"text": "Now the other way. The word breaks open, and the vowels move around. A bit like, foot and feet. A book.",
+							"lang": "en"
+						},
+						{
+							"clip": "b595dffe5006d3b5",
+							"text": "كِتاب",
+							"lang": "ar"
+						},
+						{
+							"clip": "f3df3e23a1e2a6fd",
+							"text": "Books.",
+							"lang": "en"
+						},
+						{
+							"clip": "5a3c5d08b308e36b",
+							"text": "كُتُب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كتب",
+						"arabicTashkeel": "كُتُب",
+						"transliteration": "kutub",
+						"english": "books"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كتب",
+							"arabicTashkeel": "كُتُب",
+							"transliteration": "kutub",
+							"english": "books"
+						},
+						"accept": [
+							"كتب",
+							"كتب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5a3c5d08b308e36b",
+							"text": "كُتُب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "afba03d801d23974",
+							"text": "كُتُب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f4aec9d5afeda25d",
+							"text": "It means: books.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "0f944fc7166184e9",
+								"text": "The same short vowel, twice.",
+								"lang": "en"
+							},
+							{
+								"clip": "afba03d801d23974",
+								"text": "كُتُب",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f48524e441741997",
+							"text": "Sometimes it's a different word completely. A boy.",
+							"lang": "en"
+						},
+						{
+							"clip": "26df508ee6846759",
+							"text": "وَلَد",
+							"lang": "ar"
+						},
+						{
+							"clip": "664f7c9a1bd7320a",
+							"text": "Children.",
+							"lang": "en"
+						},
+						{
+							"clip": "cba1d65f12800230",
+							"text": "عْيال",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عيال",
+						"arabicTashkeel": "عْيال",
+						"transliteration": "3yaal",
+						"english": "children"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عيال",
+							"arabicTashkeel": "عْيال",
+							"transliteration": "3yaal",
+							"english": "children"
+						},
+						"accept": [
+							"عيال",
+							"عيال",
+							"العيال",
+							"اولاد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "cba1d65f12800230",
+							"text": "عْيال",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1e3eee8a14d6456a",
+							"text": "عْيال",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "edaab5143fcbc0da",
+							"text": "It means: children.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "ea163df2abe30560",
+								"text": "Start with the throat squeeze, and go straight into the Y.",
+								"lang": "en"
+							},
+							{
+								"clip": "1e3eee8a14d6456a",
+								"text": "عْيال",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "862c116f80f52f07",
+							"text": "Go back to those books for a second. K, T, B. In Arabic, those three letters carry the idea of writing, and the vowels do the rest.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "2cc6e4c789959261",
+							"text": "A house.",
+							"lang": "en"
+						},
+						{
+							"clip": "a01f87f7aed75d13",
+							"text": "بيت",
+							"lang": "ar"
+						},
+						{
+							"clip": "a52e0ceef5805ba2",
+							"text": "Houses.",
+							"lang": "en"
+						},
+						{
+							"clip": "ed073548c8de167a",
+							"text": "بْيوت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بيوت",
+						"arabicTashkeel": "بْيوت",
+						"transliteration": "byoot",
+						"english": "houses"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بيوت",
+							"arabicTashkeel": "بْيوت",
+							"transliteration": "byoot",
+							"english": "houses"
+						},
+						"accept": [
+							"بيوت",
+							"بيوت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ed073548c8de167a",
+							"text": "بْيوت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7f2f82e60daa8e67",
+							"text": "بْيوت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "490d01a03ce2f163",
+							"text": "It means: houses.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "8a80bcb99f539482",
+								"text": "B and Y together, and then a long vowel.",
+								"lang": "en"
+							},
+							{
+								"clip": "7f2f82e60daa8e67",
+								"text": "بْيوت",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b6d48295a45abebd",
+							"text": "A chair.",
+							"lang": "en"
+						},
+						{
+							"clip": "fc79bf539f3a18c7",
+							"text": "كِرْسي",
+							"lang": "ar"
+						},
+						{
+							"clip": "065dcbbcbe411618",
+							"text": "Chairs.",
+							"lang": "en"
+						},
+						{
+							"clip": "e0ad42bd7291c200",
+							"text": "كَراسي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كراسي",
+						"arabicTashkeel": "كَراسي",
+						"transliteration": "karaasi",
+						"english": "chairs"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كراسي",
+							"arabicTashkeel": "كَراسي",
+							"transliteration": "karaasi",
+							"english": "chairs"
+						},
+						"accept": [
+							"كراسي",
+							"كراسي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e0ad42bd7291c200",
+							"text": "كَراسي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "70b2a34fce07e1f0",
+							"text": "كَراسي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e9292eb8aa81aee7",
+							"text": "It means: chairs.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "41988cda9d2495af",
+							"text": "Quick check. What are these, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "ed073548c8de167a",
+							"text": "بْيوت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بيوت",
+						"arabicTashkeel": "بْيوت",
+						"transliteration": "byoot",
+						"english": "houses"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "بيوت",
+							"arabicTashkeel": "بْيوت",
+							"transliteration": "byoot",
+							"english": "houses"
+						},
+						"accept": [
+							"houses",
+							"homes"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ed073548c8de167a",
+							"text": "بْيوت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7f2f82e60daa8e67",
+							"text": "بْيوت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "490d01a03ce2f163",
+							"text": "It means: houses.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "58144ce2574bdd5d",
+							"text": "And these?",
+							"lang": "en"
+						},
+						{
+							"clip": "e0ad42bd7291c200",
+							"text": "كَراسي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كراسي",
+						"arabicTashkeel": "كَراسي",
+						"transliteration": "karaasi",
+						"english": "chairs"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "كراسي",
+							"arabicTashkeel": "كَراسي",
+							"transliteration": "karaasi",
+							"english": "chairs"
+						},
+						"accept": [
+							"chairs"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e0ad42bd7291c200",
+							"text": "كَراسي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "70b2a34fce07e1f0",
+							"text": "كَراسي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e9292eb8aa81aee7",
+							"text": "It means: chairs.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "From memory",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "5705f9bb4db748ad",
+							"text": "There's no trick to those, you just learn them in pairs. So let's practice. I say one, and you give me many.",
+							"lang": "en"
+						},
+						{
+							"clip": "b595dffe5006d3b5",
+							"text": "كِتاب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كتب",
+						"arabicTashkeel": "كُتُب",
+						"transliteration": "kutub",
+						"english": "books"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كتب",
+							"arabicTashkeel": "كُتُب",
+							"transliteration": "kutub",
+							"english": "books"
+						},
+						"accept": [
+							"كتب",
+							"كتب"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "5a3c5d08b308e36b",
+							"text": "كُتُب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "afba03d801d23974",
+							"text": "كُتُب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f4aec9d5afeda25d",
+							"text": "It means: books.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "66f071f4c4acbd69",
+								"text": "Two short vowels, both like the one in put.",
+								"lang": "en"
+							},
+							{
+								"clip": "afba03d801d23974",
+								"text": "كُتُب",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "26df508ee6846759",
+							"text": "وَلَد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عيال",
+						"arabicTashkeel": "عْيال",
+						"transliteration": "3yaal",
+						"english": "children"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عيال",
+							"arabicTashkeel": "عْيال",
+							"transliteration": "3yaal",
+							"english": "children"
+						},
+						"accept": [
+							"عيال",
+							"عيال",
+							"العيال",
+							"اولاد"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "cba1d65f12800230",
+							"text": "عْيال",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1e3eee8a14d6456a",
+							"text": "عْيال",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "edaab5143fcbc0da",
+							"text": "It means: children.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "4cf01ff65cc5e3df",
+								"text": "A throat squeeze, and then a long A.",
+								"lang": "en"
+							},
+							{
+								"clip": "1e3eee8a14d6456a",
+								"text": "عْيال",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fc79bf539f3a18c7",
+							"text": "كِرْسي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كراسي",
+						"arabicTashkeel": "كَراسي",
+						"transliteration": "karaasi",
+						"english": "chairs"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كراسي",
+							"arabicTashkeel": "كَراسي",
+							"transliteration": "karaasi",
+							"english": "chairs"
+						},
+						"accept": [
+							"كراسي",
+							"كراسي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "e0ad42bd7291c200",
+							"text": "كَراسي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "70b2a34fce07e1f0",
+							"text": "كَراسي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e9292eb8aa81aee7",
+							"text": "It means: chairs.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "185516d6f1ad5e0e",
+								"text": "Three beats, and it ends like the singular.",
+								"lang": "en"
+							},
+							{
+								"clip": "70b2a34fce07e1f0",
+								"text": "كَراسي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fe9c91bf0d64678d",
+							"text": "بِنِت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بنات",
+						"arabicTashkeel": "بَنات",
+						"transliteration": "banaat",
+						"english": "girls"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بنات",
+							"arabicTashkeel": "بَنات",
+							"transliteration": "banaat",
+							"english": "girls"
+						},
+						"accept": [
+							"بنات",
+							"بنات"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "4a0f3c5f17aa054a",
+							"text": "بَنات",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f157747fbebd8b47",
+							"text": "بَنات",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1228bb85f65b293f",
+							"text": "It means: girls.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "27c8524be93a2d11",
+								"text": "It has the stretched ending.",
+								"lang": "en"
+							},
+							{
+								"clip": "f157747fbebd8b47",
+								"text": "بَنات",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "How many?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "df5357d9e7dcf366",
+							"text": "When a number comes right before a thing, it gets shorter. Three, on its own.",
+							"lang": "en"
+						},
+						{
+							"clip": "48eb7a09f57611cd",
+							"text": "ثْلاثَة",
+							"lang": "ar"
+						},
+						{
+							"clip": "d10ddc55e2a25eee",
+							"text": "Three books.",
+							"lang": "en"
+						},
+						{
+							"clip": "3df2a10998ebca36",
+							"text": "ثَلاث كُتُب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ثلاث كتب",
+						"arabicTashkeel": "ثَلاث كُتُب",
+						"transliteration": "thalaath kutub",
+						"english": "three books"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ثلاث كتب",
+							"arabicTashkeel": "ثَلاث كُتُب",
+							"transliteration": "thalaath kutub",
+							"english": "three books"
+						},
+						"accept": [
+							"ثلاث كتب",
+							"ثلاث كتب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3df2a10998ebca36",
+							"text": "ثَلاث كُتُب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6b07954829594cca",
+							"text": "ثَلاث كُتُب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d271f6c90f1621a5",
+							"text": "It means: three books.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "423bd6d84377b7b9",
+								"text": "ثَلاث",
+								"lang": "ar"
+							},
+							{
+								"clip": "5a3c5d08b308e36b",
+								"text": "كُتُب",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "74b7b4520f159d73",
+								"text": "The number loses its ending.",
+								"lang": "en"
+							},
+							{
+								"clip": "6b07954829594cca",
+								"text": "ثَلاث كُتُب",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "38a300a2b64e7265",
+							"text": "Four chairs.",
+							"lang": "en"
+						},
+						{
+							"clip": "720b52f711f9b760",
+							"text": "أَرْبَع كَراسي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أربع كراسي",
+						"arabicTashkeel": "أَرْبَع كَراسي",
+						"transliteration": "arba3 karaasi",
+						"english": "four chairs"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أربع كراسي",
+							"arabicTashkeel": "أَرْبَع كَراسي",
+							"transliteration": "arba3 karaasi",
+							"english": "four chairs"
+						},
+						"accept": [
+							"أربع كراسي",
+							"اربع كراسي",
+							"4 كراسي",
+							"اربعة كراسي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "720b52f711f9b760",
+							"text": "أَرْبَع كَراسي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bb245827aacc69aa",
+							"text": "أَرْبَع كَراسي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2e6f898d3a380922",
+							"text": "It means: four chairs.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "978ec109835539ac",
+								"text": "أَرْبَع",
+								"lang": "ar"
+							},
+							{
+								"clip": "e0ad42bd7291c200",
+								"text": "كَراسي",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d438e58874c10877",
+							"text": "Five houses.",
+							"lang": "en"
+						},
+						{
+							"clip": "a62bce918de669b1",
+							"text": "خَمْس بْيوت",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خمس بيوت",
+						"arabicTashkeel": "خَمْس بْيوت",
+						"transliteration": "khams byoot",
+						"english": "five houses"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خمس بيوت",
+							"arabicTashkeel": "خَمْس بْيوت",
+							"transliteration": "khams byoot",
+							"english": "five houses"
+						},
+						"accept": [
+							"خمس بيوت",
+							"خمس بيوت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a62bce918de669b1",
+							"text": "خَمْس بْيوت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c9f066544050fa4b",
+							"text": "خَمْس بْيوت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5e465e30ea1d35d5",
+							"text": "It means: five houses.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "2464164661fcb9d7",
+								"text": "خَمْس",
+								"lang": "ar"
+							},
+							{
+								"clip": "ed073548c8de167a",
+								"text": "بْيوت",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d103f062d09b5c3d",
+							"text": "And here's a surprise. From three to ten, you use the plural.",
+							"lang": "en"
+						},
+						{
+							"clip": "f52be4e47f1d52a3",
+							"text": "عَشَر كُتُب",
+							"lang": "ar"
+						},
+						{
+							"clip": "a9042ad67a1533d5",
+							"text": "From eleven up, it goes back to one.",
+							"lang": "en"
+						},
+						{
+							"clip": "78f9f824a536cacc",
+							"text": "إِحْدَعَش كِتاب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إحدعش كتاب",
+						"arabicTashkeel": "إِحْدَعَش كِتاب",
+						"transliteration": "i7da3ash kitaab",
+						"english": "eleven books"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f3535cea34333f51",
+							"text": "So it's ten books, but eleven book. Don't worry if you forget, everyone will understand.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Exactly two",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "edc19b59d7c33d53",
+							"text": "Two is special. Arabic has an ending just for pairs, so you don't need the number at all. Two books.",
+							"lang": "en"
+						},
+						{
+							"clip": "6d5d2ac57015ef15",
+							"text": "كِتابين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "كتابين",
+						"arabicTashkeel": "كِتابين",
+						"transliteration": "kitaabeen",
+						"english": "two books"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "كتابين",
+							"arabicTashkeel": "كِتابين",
+							"transliteration": "kitaabeen",
+							"english": "two books"
+						},
+						"accept": [
+							"كتابين",
+							"كتابين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6d5d2ac57015ef15",
+							"text": "كِتابين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c0670e131e4316be",
+							"text": "كِتابين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "30247cd1a66b1b50",
+							"text": "It means: two books.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "2e359ecca1570160",
+								"text": "A book, and then an ending that rhymes with rain.",
+								"lang": "en"
+							},
+							{
+								"clip": "c0670e131e4316be",
+								"text": "كِتابين",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6456e1e6e9462a82",
+							"text": "So how would you say, two houses?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "بيتين",
+						"arabicTashkeel": "بيتين",
+						"transliteration": "beeteen",
+						"english": "two houses"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بيتين",
+							"arabicTashkeel": "بيتين",
+							"transliteration": "beeteen",
+							"english": "two houses"
+						},
+						"accept": [
+							"بيتين",
+							"بيتين"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "9bdfbf9f9d19fd84",
+							"text": "بيتين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b0ac36904322e69e",
+							"text": "بيتين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d48079d5cc2d78f8",
+							"text": "It means: two houses.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "a151bb8738267544",
+								"text": "A house, with the ending for two.",
+								"lang": "en"
+							},
+							{
+								"clip": "b0ac36904322e69e",
+								"text": "بيتين",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9f99b77cd24e3bd8",
+							"text": "Fahad looks at your boxes, and shakes his head.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "823f24a7452af95a",
+							"text": "نِحْتاج سَيّارْتين",
+							"lang": "ar"
+						}
+					],
+					"who": "Fahad",
+					"phrase": {
+						"arabic": "نحتاج سيارتين",
+						"arabicTashkeel": "نِحْتاج سَيّارْتين",
+						"transliteration": "ni7taaj sayyaarteen",
+						"english": "we need two cars"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5a6ca42125d4917d",
+							"text": "How many cars do you need, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "نحتاج سيارتين",
+						"arabicTashkeel": "نِحْتاج سَيّارْتين",
+						"transliteration": "ni7taaj sayyaarteen",
+						"english": "we need two cars"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "نحتاج سيارتين",
+							"arabicTashkeel": "نِحْتاج سَيّارْتين",
+							"transliteration": "ni7taaj sayyaarteen",
+							"english": "we need two cars"
+						},
+						"accept": [
+							"two",
+							"2",
+							"two cars",
+							"a pair"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a592a8dd360146df",
+							"text": "نِحْتاج سَيّارْتين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "db8d1c1649b4659e",
+							"text": "نِحْتاج سَيّارْتين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ecece7e10c72f652",
+							"text": "It means: we need two cars.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Moving day with Fahad",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "d45ead0e41a7d170",
+							"text": "Let's start carrying. I have a lot of books. The word for a lot is very Gulf, and it comes at the end.",
+							"lang": "en"
+						},
+						{
+							"clip": "7d01d9dd60a7e11c",
+							"text": "عِنْدي كُتُب وايِد",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عندي كتب وايد",
+						"arabicTashkeel": "عِنْدي كُتُب وايِد",
+						"transliteration": "3indi kutub waayid",
+						"english": "I have a lot of books"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عندي كتب وايد",
+							"arabicTashkeel": "عِنْدي كُتُب وايِد",
+							"transliteration": "3indi kutub waayid",
+							"english": "I have a lot of books"
+						},
+						"accept": [
+							"عندي كتب وايد",
+							"عندي كتب وايد",
+							"عندي وايد كتب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7d01d9dd60a7e11c",
+							"text": "عِنْدي كُتُب وايِد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "332b8f0ec5f58fb5",
+							"text": "عِنْدي كُتُب وايِد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d36d74c437e5715f",
+							"text": "It means: I have a lot of books.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8f2d412d6f7fccf7",
+								"text": "عِنْدي",
+								"lang": "ar"
+							},
+							{
+								"clip": "5a3c5d08b308e36b",
+								"text": "كُتُب",
+								"lang": "ar"
+							},
+							{
+								"clip": "96023c6dd2aa87a3",
+								"text": "وايِد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "3b56c5ddb32b9a20",
+								"text": "I have, books, a lot.",
+								"lang": "en"
+							},
+							{
+								"clip": "332b8f0ec5f58fb5",
+								"text": "عِنْدي كُتُب وايِد",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "76c8db7c1512f137",
+							"text": "Fahad lifts a very heavy box.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "6870350379c28a2d",
+							"text": "شو في هِني؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Fahad",
+					"phrase": {
+						"arabic": "شو في هني؟",
+						"arabicTashkeel": "شو في هِني؟",
+						"transliteration": "shu fee hini?",
+						"english": "what's in here?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عندي كتب وايد",
+							"arabicTashkeel": "عِنْدي كُتُب وايِد",
+							"transliteration": "3indi kutub waayid",
+							"english": "I have a lot of books"
+						},
+						"accept": [
+							"عندي كتب وايد",
+							"عندي كتب وايد",
+							"عندي وايد كتب"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "7d01d9dd60a7e11c",
+							"text": "عِنْدي كُتُب وايِد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "332b8f0ec5f58fb5",
+							"text": "عِنْدي كُتُب وايِد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d36d74c437e5715f",
+							"text": "It means: I have a lot of books.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8f2d412d6f7fccf7",
+								"text": "عِنْدي",
+								"lang": "ar"
+							},
+							{
+								"clip": "5a3c5d08b308e36b",
+								"text": "كُتُب",
+								"lang": "ar"
+							},
+							{
+								"clip": "96023c6dd2aa87a3",
+								"text": "وايِد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "3b56c5ddb32b9a20",
+								"text": "I have, books, a lot.",
+								"lang": "en"
+							},
+							{
+								"clip": "8f2d412d6f7fccf7",
+								"text": "عِنْدي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2f77168c17f6a041",
+							"text": "Next, the chairs. You have four. Tell him.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "662698a39f1cf5c5",
+							"text": "كَم كِرْسي عِنْدَك؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Fahad",
+					"phrase": {
+						"arabic": "كم كرسي عندك؟",
+						"arabicTashkeel": "كَم كِرْسي عِنْدَك؟",
+						"transliteration": "cham kirsi 3indak?",
+						"english": "how many chairs do you have? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عندي أربع كراسي",
+							"arabicTashkeel": "عِنْدي أَرْبَع كَراسي",
+							"transliteration": "3indi arba3 karaasi",
+							"english": "I have four chairs"
+						},
+						"accept": [
+							"عندي أربع كراسي",
+							"عندي اربع كراسي",
+							"عندي 4 كراسي",
+							"عندي اربعة كراسي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "4e6e33b9d8b85370",
+							"text": "عِنْدي أَرْبَع كَراسي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b5378e8d325e6bd0",
+							"text": "عِنْدي أَرْبَع كَراسي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "53ba12f16e6bde93",
+							"text": "It means: I have four chairs.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8f2d412d6f7fccf7",
+								"text": "عِنْدي",
+								"lang": "ar"
+							},
+							{
+								"clip": "978ec109835539ac",
+								"text": "أَرْبَع",
+								"lang": "ar"
+							},
+							{
+								"clip": "e0ad42bd7291c200",
+								"text": "كَراسي",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "a9ee62bbe3b49385",
+								"text": "I have, four chairs.",
+								"lang": "en"
+							},
+							{
+								"clip": "720b52f711f9b760",
+								"text": "أَرْبَع كَراسي",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e35bb328f173df88",
+							"text": "There's some noise outside. There are children there.",
+							"lang": "en"
+						},
+						{
+							"clip": "81bfa1b823df0eb9",
+							"text": "في عْيال بَرّا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "في عيال برا",
+						"arabicTashkeel": "في عْيال بَرّا",
+						"transliteration": "fee 3yaal barra",
+						"english": "there are children outside"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fe47b6e75fb2238e",
+							"text": "مِنو بَرّا؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Fahad",
+					"phrase": {
+						"arabic": "منو برا؟",
+						"arabicTashkeel": "مِنو بَرّا؟",
+						"transliteration": "minu barra?",
+						"english": "who's outside?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "في عيال برا",
+							"arabicTashkeel": "في عْيال بَرّا",
+							"transliteration": "fee 3yaal barra",
+							"english": "there are children outside"
+						},
+						"accept": [
+							"في عيال برا",
+							"في عيال برا",
+							"فيه عيال برا",
+							"عيال برا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "81bfa1b823df0eb9",
+							"text": "في عْيال بَرّا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f620354a4c7aa399",
+							"text": "في عْيال بَرّا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4dee088d92109a7d",
+							"text": "It means: there are children outside.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c5e89daf7f86b8e6",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "cba1d65f12800230",
+								"text": "عْيال",
+								"lang": "ar"
+							},
+							{
+								"clip": "38b4b1cff6ae483f",
+								"text": "بَرّا",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "42dfe8e146d7bc8e",
+								"text": "There are, children, outside.",
+								"lang": "en"
+							},
+							{
+								"clip": "f620354a4c7aa399",
+								"text": "في عْيال بَرّا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0efa296de639697f",
+							"text": "Everything's inside. Thank Fahad warmly. It means, may your hand be safe.",
+							"lang": "en"
+						},
+						{
+							"clip": "744196668fb895e8",
+							"text": "تِسْلَم إيدَك",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "تسلم إيدك",
+						"arabicTashkeel": "تِسْلَم إيدَك",
+						"transliteration": "tislam eedak",
+						"english": "thanks (bless your hands, to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "تسلم إيدك",
+							"arabicTashkeel": "تِسْلَم إيدَك",
+							"transliteration": "tislam eedak",
+							"english": "thanks (bless your hands, to a man)"
+						},
+						"accept": [
+							"تسلم إيدك",
+							"تسلم ايدك",
+							"تسلم يدك",
+							"تسلم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "744196668fb895e8",
+							"text": "تِسْلَم إيدَك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "1fec51a37e89e36c",
+							"text": "تِسْلَم إيدَك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c3038826d001f1e1",
+							"text": "It means: thanks, bless your hands, to a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b12d380a001f4fb9",
+								"text": "تِسْلَم",
+								"lang": "ar"
+							},
+							{
+								"clip": "4f263e49197c9f62",
+								"text": "إيدَك",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your moving day",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "e249105a97f128f9",
+							"text": "Now it's your turn. Fahad is back with his van, and he wants to know about everything you own.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "a77374040b7aef92",
+							"text": "You have two goals. Tell him how many of something you have, and talk about a lot of something, like books, chairs, or cars. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're moving to a new house in Dubai. Your neighbour Fahad comes to help and asks about everything you're carrying.",
+				"studentRole": "someone moving house",
+				"otherRole": "Fahad, a helpful neighbour",
+				"partner": "Fahad",
+				"partnerGender": "m",
+				"goalEnglish": "Talk about your things using singular and plural.",
+				"missions": [
+					{
+						"text": "Say how many of something you have",
+						"phrase": {
+							"arabic": "عندي أربع كراسي",
+							"arabicTashkeel": "عِنْدي أَرْبَع كَراسي",
+							"transliteration": "3indi arba3 karaasi",
+							"english": "I have four chairs"
+						},
+						"hint": {
+							"clip": "4e6e33b9d8b85370",
+							"text": "عِنْدي أَرْبَع كَراسي",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Use a plural word (books, chairs, cars…)",
+						"phrase": {
+							"arabic": "عندي كتب وايد",
+							"arabicTashkeel": "عِنْدي كُتُب وايِد",
+							"transliteration": "3indi kutub waayid",
+							"english": "I have a lot of books"
+						},
+						"hint": {
+							"clip": "7d01d9dd60a7e11c",
+							"text": "عِنْدي كُتُب وايِد",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

@@ -20,6 +20,25 @@ export const ONBOARDING_LESSONS: Record<string, Partial<Record<CefrLevel, { topi
 		A2: { topicId: 'base-a2-u10', beats: [0, 2, 3, 4] },
 		B1: { topicId: 'base-b1-u05', beats: [0, 1, 2] },
 		B2: { topicId: 'base-b2-u09', beats: [0, 1, 2] }
+	},
+
+	darija: {
+		A1: { topicId: 'base-a1-u02', beats: [3, 4, 5, 6, 7] },
+		A2: { topicId: 'base-a2-u10', beats: [0, 1, 2, 3] },
+		B1: { topicId: 'base-b1-u05', beats: [0, 1, 2] },
+		B2: { topicId: 'base-b2-u09', beats: [0, 1, 2] }
+	},
+	iraqi: {
+		A1: { topicId: 'base-a1-u02', beats: [3, 4, 5, 6, 7, 8] },
+		A2: { topicId: 'base-a2-u10', beats: [0, 1, 2, 3] },
+		B1: { topicId: 'base-b1-u05', beats: [0, 1, 2] },
+		B2: { topicId: 'base-b2-u09', beats: [0, 1, 2] }
+	},
+	khaleeji: {
+		A1: { topicId: 'base-a1-u02', beats: [3, 4, 5, 6, 7, 8] },
+		A2: { topicId: 'base-a2-u10', beats: [0, 1, 2, 3] },
+		B1: { topicId: 'base-b1-u05', beats: [0, 1, 2] },
+		B2: { topicId: 'base-b2-u09', beats: [0, 1, 2] }
 	}
 };
 
@@ -32,11 +51,14 @@ const YOUR_TURN = {
 	say: [{ clip: '3a59edefae0d39ce', text: "When you hear this sound, it's your turn to speak.", lang: 'en' as const }, CHIME]
 };
 
-// Listed one by one so the browser build doesn't get a file for all 158 lessons.
+// Listed one by one so the browser build doesn't get a file for every lesson.
 const scripts = import.meta.glob<GuidedScript>(
 	[
 		'../data/guided/egyptian-arabic/eg-{a1-u02,a2-u09,b1-u05,b2-u09}.json',
-		'../data/guided/levantine/base-{a1-u02,a2-u10,b1-u05,b2-u09}.json'
+		'../data/guided/levantine/base-{a1-u02,a2-u10,b1-u05,b2-u09}.json',
+		'../data/guided/darija/base-{a1-u02,a2-u10,b1-u05,b2-u09}.json',
+		'../data/guided/iraqi/base-{a1-u02,a2-u10,b1-u05,b2-u09}.json',
+		'../data/guided/khaleeji/base-{a1-u02,a2-u10,b1-u05,b2-u09}.json'
 	],
 	{ import: 'default' }
 );

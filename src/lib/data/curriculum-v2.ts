@@ -26,8 +26,7 @@ export { baseCurriculumV2A1B2 };
  *   (`baseCurriculumV2A1B2`) — C1/C2 are Egypt/literary-specific and authored
  *   per dialect if/when needed.
  *
- * To enable another dialect's v2 path, add it here, e.g.:
- *   darija: baseCurriculumV2A1B2,
+ * To enable another dialect's v2 path, add it here.
  *
  * NOTE: enabling a dialect switches its /lessons/structured path from the legacy
  * system to v2 (empty until its lessons are generated), so only add a dialect
@@ -37,6 +36,8 @@ export const curriculumV2: Partial<Record<Dialect, CurriculumV2Module[]>> = {
 	'egyptian-arabic': curriculumEgyptianV2,
 	levantine: baseCurriculumV2A1B2,
 	fusha: baseCurriculumV2A1B2,
+	// Voice-led speaking lessons only (see isSpeakingOnly); its older written lessons are no longer shown.
+	darija: baseCurriculumV2A1B2,
 	iraqi: baseCurriculumV2A1B2,
 	khaleeji: baseCurriculumV2A1B2,
 	saudi: baseCurriculumV2A1B2

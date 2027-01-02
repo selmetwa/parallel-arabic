@@ -2,7 +2,8 @@ import { redirect } from '@sveltejs/kit';
 import { curriculum } from '$lib/data/curriculum';
 import { getCurriculumV2 } from '$lib/data/curriculum-v2';
 import { checkExistingLessons, checkExistingLessonsV2, type LessonTrack } from '$lib/helpers/lesson-file-helper';
-import { SPEAK_PREFIX, defaultTrack } from '$lib/constants/lesson-tracks';
+import { SPEAK_PREFIX, defaultTrack, isSpeakingOnly } from '$lib/constants/lesson-tracks';
+import { existingSpeakingLessons } from '$lib/server/guided-lessons';
 import { supabase } from '$lib/supabaseClient';
 import { isEmailWhitelisted } from '$lib/helpers/subscription';
 
@@ -56,7 +57,7 @@ export const load = async ({ params, parent, url }) => {
 		const v2TopicIds = v2Curriculum.flatMap((m) => m.topics.map((t) => t.id));
 		const [v2Existing, speakingExisting] = await Promise.all([
 			checkExistingLessonsV2(v2TopicIds, dialectName),
-			checkExistingLessonsV2(v2TopicIds, dialectName, 'speaking')
+			existingSpeakingLessons(v2TopicIds, dialectName)
 		]);
 		const hasSpeaking = Object.values(speakingExisting).some((info) => info.exists);
 		const { data: progressRows } =
@@ -70,7 +71,8 @@ export const load = async ({ params, parent, url }) => {
 
 		// A lesson link opens its own track; otherwise the URL decides, then their default.
 		const trackParam = url.searchParams.get('track');
-		const track: LessonTrack = rawLessonId?.startsWith(SPEAK_PREFIX)
+		const speakingOnly = isSpeakingOnly(dialectName);
+		const track: LessonTrack = speakingOnly || rawLessonId?.startsWith(SPEAK_PREFIX)
 			? 'speaking'
 			: trackParam === 'speaking' || trackParam === 'lessons'
 				? trackParam
@@ -108,7 +110,8 @@ export const load = async ({ params, parent, url }) => {
 			autoOpenStep,
 			useV2: true,
 			track,
-			hasSpeaking
+			// Shows the Lessons | Speaking tabs, so not where speaking is all there is.
+			hasSpeaking: hasSpeaking && !speakingOnly
 		};
 	}
 

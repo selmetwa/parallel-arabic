@@ -1,0 +1,2204 @@
+{
+	"topicId": "base-a1-u17",
+	"dialect": "darija",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "What time is it?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "3a6dbad926f84f62",
+							"text": "Mourad, your colleague in Casablanca, never knows what time it is. Today you'll be his clock.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "9f4a10fbc6a9f2a2",
+							"text": "The hour. The same word also means a clock, or a watch.",
+							"lang": "en"
+						},
+						{
+							"clip": "61204515127312f7",
+							"text": "السّاعَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الساعة",
+						"arabicTashkeel": "السّاعَة",
+						"transliteration": "s-sa'a",
+						"english": "the hour, the time, the watch"
+					},
+					"note": {
+						"letter": "ع",
+						"text": "Squeeze low in your throat, near the end"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الساعة",
+							"arabicTashkeel": "السّاعَة",
+							"transliteration": "s-sa'a",
+							"english": "the hour, the time, the watch"
+						},
+						"accept": [
+							"الساعة",
+							"الساعة",
+							"ساعة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "61204515127312f7",
+							"text": "السّاعَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "79d1d6e9c31e141c",
+							"text": "السّاعَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7453b7ddc88f59a5",
+							"text": "It means: the hour, the time, the watch.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "b9440654404959c4",
+								"text": "The word for the melts into the S.",
+								"lang": "en"
+							},
+							{
+								"clip": "79d1d6e9c31e141c",
+								"text": "السّاعَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "88cb0f902d8814de",
+							"text": "What time is it?",
+							"lang": "en"
+						},
+						{
+							"clip": "1054c48b088703a0",
+							"text": "شْحال في السّاعَة؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شحال في الساعة؟",
+						"arabicTashkeel": "شْحال في السّاعَة؟",
+						"transliteration": "shhal f s-sa'a?",
+						"english": "what time is it?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شحال في الساعة؟",
+							"arabicTashkeel": "شْحال في السّاعَة؟",
+							"transliteration": "shhal f s-sa'a?",
+							"english": "what time is it?"
+						},
+						"accept": [
+							"شحال في الساعة؟",
+							"شحال فالساعة",
+							"شحال في الساعة",
+							"شحال الساعة",
+							"شحال هادي فالساعة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "1054c48b088703a0",
+							"text": "شْحال في السّاعَة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3f7c02f2d3588006",
+							"text": "شْحال في السّاعَة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d5ebac8b98a1b00b",
+							"text": "It means: what time is it?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1660e2ca7fb82ee4",
+								"text": "شْحال",
+								"lang": "ar"
+							},
+							{
+								"clip": "319b5708a0db5947",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "0bd8570e4fbb2029",
+								"text": "السّاعَة؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "dc4ab0e07fa8c2f8",
+								"text": "How many, in, the hour.",
+								"lang": "en"
+							},
+							{
+								"clip": "3f7c02f2d3588006",
+								"text": "شْحال في السّاعَة؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "29d742c662fb9044",
+							"text": "To answer, say, this is, and then the number, with the in front. This is the three. It's three o'clock.",
+							"lang": "en"
+						},
+						{
+							"clip": "c76483fb9ca11963",
+							"text": "هادي التّْلاتَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هادي التلاتة",
+						"arabicTashkeel": "هادي التّْلاتَة",
+						"transliteration": "hadi t-tlata",
+						"english": "it's three o'clock"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هادي التلاتة",
+							"arabicTashkeel": "هادي التّْلاتَة",
+							"transliteration": "hadi t-tlata",
+							"english": "it's three o'clock"
+						},
+						"accept": [
+							"هادي التلاتة",
+							"هادي الثلاثة",
+							"هادي تلاتة",
+							"هذه الثلاثة",
+							"التلاتة",
+							"الثلاثة",
+							"الساعة الثلاثة",
+							"الساعة التلاتة",
+							"هادي 3"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c76483fb9ca11963",
+							"text": "هادي التّْلاتَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "394d5975e8ad57dc",
+							"text": "هادي التّْلاتَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "307ef6ef5584f9e8",
+							"text": "It means: it's three o'clock.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "897ca54f2aedc4b0",
+								"text": "هادي",
+								"lang": "ar"
+							},
+							{
+								"clip": "e39bd4efa22a45a6",
+								"text": "التّْلاتَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c45eac3a13171e3d",
+								"text": "This, for a she word, and then the three.",
+								"lang": "en"
+							},
+							{
+								"clip": "394d5975e8ad57dc",
+								"text": "هادي التّْلاتَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "627c33f1bf50fafa",
+							"text": "So how would you say, it's five o'clock?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "هادي الخمسة",
+						"arabicTashkeel": "هادي الْخَمْسَة",
+						"transliteration": "hadi l-khamsa",
+						"english": "it's five o'clock"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هادي الخمسة",
+							"arabicTashkeel": "هادي الْخَمْسَة",
+							"transliteration": "hadi l-khamsa",
+							"english": "it's five o'clock"
+						},
+						"accept": [
+							"هادي الخمسة",
+							"هذه الخمسة",
+							"الخمسة",
+							"الساعة الخمسة",
+							"هادي 5",
+							"هادي خمسة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "e2d5b5e15e7ca4d3",
+							"text": "هادي الْخَمْسَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5914ab622b6495af",
+							"text": "هادي الْخَمْسَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "085b2f06e17b9f7e",
+							"text": "It means: it's five o'clock.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "897ca54f2aedc4b0",
+								"text": "هادي",
+								"lang": "ar"
+							},
+							{
+								"clip": "6dfc6cdb22d84361",
+								"text": "الْخَمْسَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "267535ec4479420c",
+								"text": "This, and then the five.",
+								"lang": "en"
+							},
+							{
+								"clip": "5914ab622b6495af",
+								"text": "هادي الْخَمْسَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "563ca3d8b163f36f",
+							"text": "What time is this, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "c76483fb9ca11963",
+							"text": "هادي التّْلاتَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هادي التلاتة",
+						"arabicTashkeel": "هادي التّْلاتَة",
+						"transliteration": "hadi t-tlata",
+						"english": "it's three o'clock"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "هادي التلاتة",
+							"arabicTashkeel": "هادي التّْلاتَة",
+							"transliteration": "hadi t-tlata",
+							"english": "it's three o'clock"
+						},
+						"accept": [
+							"three",
+							"3",
+							"three o'clock",
+							"3:00",
+							"3 o'clock"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c76483fb9ca11963",
+							"text": "هادي التّْلاتَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "394d5975e8ad57dc",
+							"text": "هادي التّْلاتَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "307ef6ef5584f9e8",
+							"text": "It means: it's three o'clock.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Half and quarter",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "8fe8fcff610e981f",
+							"text": "For half past, just add, and a half.",
+							"lang": "en"
+						},
+						{
+							"clip": "80d8979a0f99b81e",
+							"text": "وْ نُصّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "و نص",
+						"arabicTashkeel": "وْ نُصّ",
+						"transliteration": "u noss",
+						"english": "and a half"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "و نص",
+							"arabicTashkeel": "وْ نُصّ",
+							"transliteration": "u noss",
+							"english": "and a half"
+						},
+						"accept": [
+							"و نص",
+							"ونص",
+							"و نص",
+							"نص"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "80d8979a0f99b81e",
+							"text": "وْ نُصّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6d412f9437a90fda",
+							"text": "وْ نُصّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e20234e0824fb148",
+							"text": "It means: and a half.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "587c21fd0ed419d1",
+								"text": "وْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "d4e52b5004f7bf6e",
+								"text": "نُصّ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "fc8226d5bb92ffbc",
+								"text": "It ends on a heavy S.",
+								"lang": "en"
+							},
+							{
+								"clip": "6d412f9437a90fda",
+								"text": "وْ نُصّ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2bdb27abbf047cdd",
+							"text": "Half past three.",
+							"lang": "en"
+						},
+						{
+							"clip": "d096f5745e421615",
+							"text": "التّْلاتَة وْ نُصّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "التلاتة و نص",
+						"arabicTashkeel": "التّْلاتَة وْ نُصّ",
+						"transliteration": "t-tlata u noss",
+						"english": "half past three"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "التلاتة و نص",
+							"arabicTashkeel": "التّْلاتَة وْ نُصّ",
+							"transliteration": "t-tlata u noss",
+							"english": "half past three"
+						},
+						"accept": [
+							"التلاتة و نص",
+							"التلاتة ونص",
+							"الثلاثة ونص",
+							"3:30",
+							"3 ونص",
+							"ثلاثة ونص"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d096f5745e421615",
+							"text": "التّْلاتَة وْ نُصّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "34a3a6cf6a0e005f",
+							"text": "التّْلاتَة وْ نُصّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "74bb80d5b170e8b0",
+							"text": "It means: half past three.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "e39bd4efa22a45a6",
+								"text": "التّْلاتَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "587c21fd0ed419d1",
+								"text": "وْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "d4e52b5004f7bf6e",
+								"text": "نُصّ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "caee21efafc87718",
+								"text": "The three, and a half.",
+								"lang": "en"
+							},
+							{
+								"clip": "34a3a6cf6a0e005f",
+								"text": "التّْلاتَة وْ نُصّ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "c1a0e0c49dba82b3",
+							"text": "And a quarter.",
+							"lang": "en"
+						},
+						{
+							"clip": "b584bd22a5850241",
+							"text": "وْ رْبَع",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "و ربع",
+						"arabicTashkeel": "وْ رْبَع",
+						"transliteration": "u rbe'",
+						"english": "and a quarter"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "و ربع",
+							"arabicTashkeel": "وْ رْبَع",
+							"transliteration": "u rbe'",
+							"english": "and a quarter"
+						},
+						"accept": [
+							"و ربع",
+							"وربع",
+							"و ربع",
+							"ربع"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b584bd22a5850241",
+							"text": "وْ رْبَع",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6ac1e69f4ebb21ad",
+							"text": "وْ رْبَع",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "93229976f84def58",
+							"text": "It means: and a quarter.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "587c21fd0ed419d1",
+								"text": "وْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "3c43d8c34b67de89",
+								"text": "رْبَع",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1cacd3d28c109945",
+								"text": "It's short, and it ends with the throat squeeze.",
+								"lang": "en"
+							},
+							{
+								"clip": "6ac1e69f4ebb21ad",
+								"text": "وْ رْبَع",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "910c6f5ab9b0d5b1",
+							"text": "A quarter past nine.",
+							"lang": "en"
+						},
+						{
+							"clip": "e78d515684f77380",
+							"text": "التَّسْعود وْ رْبَع",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "التسعود و ربع",
+						"arabicTashkeel": "التَّسْعود وْ رْبَع",
+						"transliteration": "t-tes'ud u rbe'",
+						"english": "a quarter past nine"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "التسعود و ربع",
+							"arabicTashkeel": "التَّسْعود وْ رْبَع",
+							"transliteration": "t-tes'ud u rbe'",
+							"english": "a quarter past nine"
+						},
+						"accept": [
+							"التسعود و ربع",
+							"التسعود وربع",
+							"التسعة وربع",
+							"9:15",
+							"تسعود وربع",
+							"9 وربع"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e78d515684f77380",
+							"text": "التَّسْعود وْ رْبَع",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3933f15cce17b593",
+							"text": "التَّسْعود وْ رْبَع",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f9909bb34461c19b",
+							"text": "It means: a quarter past nine.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "677b3d4382f827ba",
+								"text": "التَّسْعود",
+								"lang": "ar"
+							},
+							{
+								"clip": "587c21fd0ed419d1",
+								"text": "وْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "3c43d8c34b67de89",
+								"text": "رْبَع",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7b872c177a087a9a",
+								"text": "The nine, and a quarter.",
+								"lang": "en"
+							},
+							{
+								"clip": "3933f15cce17b593",
+								"text": "التَّسْعود وْ رْبَع",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d847e43fdcfc963e",
+							"text": "For a quarter to, Darija takes it away: less a quarter.",
+							"lang": "en"
+						},
+						{
+							"clip": "a4ef9049d0aa36da",
+							"text": "قَلّ رْبَع",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قل ربع",
+						"arabicTashkeel": "قَلّ رْبَع",
+						"transliteration": "qell rbe'",
+						"english": "minus a quarter"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قل ربع",
+							"arabicTashkeel": "قَلّ رْبَع",
+							"transliteration": "qell rbe'",
+							"english": "minus a quarter"
+						},
+						"accept": [
+							"قل ربع",
+							"قل ربع",
+							"قل الربع",
+							"الا ربع",
+							"إلا ربع"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a4ef9049d0aa36da",
+							"text": "قَلّ رْبَع",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5023477ce15cd47a",
+							"text": "قَلّ رْبَع",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "72df2a86a56abe67",
+							"text": "It means: minus a quarter.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0444f84d5bd344d6",
+								"text": "قَلّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "3c43d8c34b67de89",
+								"text": "رْبَع",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "84257e5cd15f48a2",
+								"text": "Less, and then a quarter.",
+								"lang": "en"
+							},
+							{
+								"clip": "5023477ce15cd47a",
+								"text": "قَلّ رْبَع",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "93f06c8091311d7c",
+							"text": "Now build it. A quarter to nine.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "التسعود قل ربع",
+						"arabicTashkeel": "التَّسْعود قَلّ رْبَع",
+						"transliteration": "t-tes'ud qell rbe'",
+						"english": "a quarter to nine"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "التسعود قل ربع",
+							"arabicTashkeel": "التَّسْعود قَلّ رْبَع",
+							"transliteration": "t-tes'ud qell rbe'",
+							"english": "a quarter to nine"
+						},
+						"accept": [
+							"التسعود قل ربع",
+							"التسعود قل ربع",
+							"التسعود قل الربع",
+							"التسعود الا ربع",
+							"التسعود إلا ربع",
+							"8:45",
+							"التسعة إلا ربع"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "233a9e67a28d1b6d",
+							"text": "التَّسْعود قَلّ رْبَع",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "dc07e75be0acd2cb",
+							"text": "التَّسْعود قَلّ رْبَع",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "bdd612b5b8136830",
+							"text": "It means: a quarter to nine.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "677b3d4382f827ba",
+								"text": "التَّسْعود",
+								"lang": "ar"
+							},
+							{
+								"clip": "0444f84d5bd344d6",
+								"text": "قَلّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "3c43d8c34b67de89",
+								"text": "رْبَع",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "b5808c9f40fb1c35",
+								"text": "The nine, less a quarter.",
+								"lang": "en"
+							},
+							{
+								"clip": "dc07e75be0acd2cb",
+								"text": "التَّسْعود قَلّ رْبَع",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Listen to the clock",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "48dd83248fed6372",
+							"text": "Let's train your ear. Tell me the time in English.",
+							"lang": "en"
+						},
+						{
+							"clip": "ef9ffde6009cd4c3",
+							"text": "التّْمَنْيَة وْ نُصّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "التمنية و نص",
+						"arabicTashkeel": "التّْمَنْيَة وْ نُصّ",
+						"transliteration": "t-tmenya u noss",
+						"english": "half past eight"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "التمنية و نص",
+							"arabicTashkeel": "التّْمَنْيَة وْ نُصّ",
+							"transliteration": "t-tmenya u noss",
+							"english": "half past eight"
+						},
+						"accept": [
+							"8:30",
+							"eight thirty",
+							"half past eight",
+							"eight and a half"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "ef9ffde6009cd4c3",
+							"text": "التّْمَنْيَة وْ نُصّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "dc6005ca870e2001",
+							"text": "التّْمَنْيَة وْ نُصّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c20aa2c9cf59a57c",
+							"text": "It means: half past eight.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "233a9e67a28d1b6d",
+							"text": "التَّسْعود قَلّ رْبَع",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "التسعود قل ربع",
+						"arabicTashkeel": "التَّسْعود قَلّ رْبَع",
+						"transliteration": "t-tes'ud qell rbe'",
+						"english": "a quarter to nine"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "التسعود قل ربع",
+							"arabicTashkeel": "التَّسْعود قَلّ رْبَع",
+							"transliteration": "t-tes'ud qell rbe'",
+							"english": "a quarter to nine"
+						},
+						"accept": [
+							"8:45",
+							"quarter to nine",
+							"a quarter to nine",
+							"eight forty five",
+							"eight forty-five"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "233a9e67a28d1b6d",
+							"text": "التَّسْعود قَلّ رْبَع",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "dc07e75be0acd2cb",
+							"text": "التَّسْعود قَلّ رْبَع",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "bdd612b5b8136830",
+							"text": "It means: a quarter to nine.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1370a5a0dae2e3c8",
+							"text": "For minutes, Moroccans count in parts. One part is five minutes, so two parts are ten minutes. Here's nine, and two parts.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "3b015fca59fde754",
+							"text": "What time is that, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "7dec3fd360447578",
+							"text": "التَّسْعود وْ قَسْمَيْن",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "التسعود و قسمين",
+						"arabicTashkeel": "التَّسْعود وْ قَسْمَيْن",
+						"transliteration": "t-tes'ud u qesmayn",
+						"english": "ten past nine"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "التسعود و قسمين",
+							"arabicTashkeel": "التَّسْعود وْ قَسْمَيْن",
+							"transliteration": "t-tes'ud u qesmayn",
+							"english": "ten past nine"
+						},
+						"accept": [
+							"9:10",
+							"ten past nine",
+							"nine ten",
+							"nine and ten",
+							"nine and ten minutes",
+							"ten after nine"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7dec3fd360447578",
+							"text": "التَّسْعود وْ قَسْمَيْن",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "84cb5466a425da9f",
+							"text": "التَّسْعود وْ قَسْمَيْن",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "71cba25311cf51cd",
+							"text": "It means: ten past nine.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "de564c8f375cc42c",
+							"text": "You don't have to speak that way yourself. But you'll hear it everywhere, so now you're ready.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Morning, noon, and night",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "4f7a9dcd05838e3a",
+							"text": "In the morning.",
+							"lang": "en"
+						},
+						{
+							"clip": "0c3eeb143c9bf999",
+							"text": "في الصّْباح",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "في الصباح",
+						"arabicTashkeel": "في الصّْباح",
+						"transliteration": "f s-sbah",
+						"english": "in the morning"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "في الصباح",
+							"arabicTashkeel": "في الصّْباح",
+							"transliteration": "f s-sbah",
+							"english": "in the morning"
+						},
+						"accept": [
+							"في الصباح",
+							"فالصباح",
+							"في الصباح",
+							"الصباح"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0c3eeb143c9bf999",
+							"text": "في الصّْباح",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7e3e5b5ebc108529",
+							"text": "في الصّْباح",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8294e9475eaa401b",
+							"text": "It means: in the morning.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "319b5708a0db5947",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "b849a0b6c1628523",
+								"text": "الصّْباح",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f6dc88233271de41",
+								"text": "The S is heavy, and it ends with the breathy H.",
+								"lang": "en"
+							},
+							{
+								"clip": "7e3e5b5ebc108529",
+								"text": "في الصّْباح",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7e2041316f9078dd",
+							"text": "At noon.",
+							"lang": "en"
+						},
+						{
+							"clip": "3d1523c17307911e",
+							"text": "مْعَ الظُّهْر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مع الظهر",
+						"arabicTashkeel": "مْعَ الظُّهْر",
+						"transliteration": "m'a d-duhr",
+						"english": "at noon"
+					},
+					"note": {
+						"letter": "ظ",
+						"text": "A heavy d or z. It makes the vowel after it sound darker"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مع الظهر",
+							"arabicTashkeel": "مْعَ الظُّهْر",
+							"transliteration": "m'a d-duhr",
+							"english": "at noon"
+						},
+						"accept": [
+							"مع الظهر",
+							"مع الظهر",
+							"الظهر",
+							"فالظهر"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3d1523c17307911e",
+							"text": "مْعَ الظُّهْر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a5b777dc7c7b0aab",
+							"text": "مْعَ الظُّهْر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "62c5aba0f0ec7b8e",
+							"text": "It means: at noon.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "353fc154e9812a01",
+								"text": "مْعَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "0d41e456b36908f4",
+								"text": "الظُّهْر",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4421eb6dda770d52",
+							"text": "Put after in front, and you get the afternoon.",
+							"lang": "en"
+						},
+						{
+							"clip": "77a47253a7fe6f0a",
+							"text": "مورا الظُّهْر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مورا الظهر",
+						"arabicTashkeel": "مورا الظُّهْر",
+						"transliteration": "mura d-duhr",
+						"english": "in the afternoon"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مورا الظهر",
+							"arabicTashkeel": "مورا الظُّهْر",
+							"transliteration": "mura d-duhr",
+							"english": "in the afternoon"
+						},
+						"accept": [
+							"مورا الظهر",
+							"مورا الظهر",
+							"مور الظهر",
+							"بعد الظهر",
+							"من بعد الظهر",
+							"العشية"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "77a47253a7fe6f0a",
+							"text": "مورا الظُّهْر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "23f5471035aae269",
+							"text": "مورا الظُّهْر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "09cf193d53e1fddc",
+							"text": "It means: in the afternoon.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0b5285ead16ab0ec",
+								"text": "مورا",
+								"lang": "ar"
+							},
+							{
+								"clip": "0d41e456b36908f4",
+								"text": "الظُّهْر",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1888e04bba500f75",
+								"text": "After, and then noon.",
+								"lang": "en"
+							},
+							{
+								"clip": "23f5471035aae269",
+								"text": "مورا الظُّهْر",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "173aad6cee2f20d7",
+							"text": "In the evening.",
+							"lang": "en"
+						},
+						{
+							"clip": "448187024be949ac",
+							"text": "في الْعْشِيَّة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "في العشية",
+						"arabicTashkeel": "في الْعْشِيَّة",
+						"transliteration": "f l-'shiya",
+						"english": "in the evening"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "في العشية",
+							"arabicTashkeel": "في الْعْشِيَّة",
+							"transliteration": "f l-'shiya",
+							"english": "in the evening"
+						},
+						"accept": [
+							"في العشية",
+							"فالعشية",
+							"في العشية",
+							"العشية"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "448187024be949ac",
+							"text": "في الْعْشِيَّة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a1b09c444c4a86d0",
+							"text": "في الْعْشِيَّة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "312adadcc0baff0a",
+							"text": "It means: in the evening.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "319b5708a0db5947",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "60aed72ea014f117",
+								"text": "الْعْشِيَّة",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2275271ba56339de",
+							"text": "And at night.",
+							"lang": "en"
+						},
+						{
+							"clip": "120b91b5eeabfb40",
+							"text": "في اللّيل",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "في الليل",
+						"arabicTashkeel": "في اللّيل",
+						"transliteration": "f l-lil",
+						"english": "at night"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "في الليل",
+							"arabicTashkeel": "في اللّيل",
+							"transliteration": "f l-lil",
+							"english": "at night"
+						},
+						"accept": [
+							"في الليل",
+							"فالليل",
+							"في الليل",
+							"الليل",
+							"بالليل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "120b91b5eeabfb40",
+							"text": "في اللّيل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c99a602e6dd49b9f",
+							"text": "في اللّيل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2d538be15fd9be0c",
+							"text": "It means: at night.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "319b5708a0db5947",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "8c352710a5d622b1",
+								"text": "اللّيل",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "db94bb6246081a41",
+							"text": "When is this, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "77a47253a7fe6f0a",
+							"text": "مورا الظُّهْر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مورا الظهر",
+						"arabicTashkeel": "مورا الظُّهْر",
+						"transliteration": "mura d-duhr",
+						"english": "in the afternoon"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "مورا الظهر",
+							"arabicTashkeel": "مورا الظُّهْر",
+							"transliteration": "mura d-duhr",
+							"english": "in the afternoon"
+						},
+						"accept": [
+							"afternoon",
+							"in the afternoon",
+							"the afternoon",
+							"after noon"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "77a47253a7fe6f0a",
+							"text": "مورا الظُّهْر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "23f5471035aae269",
+							"text": "مورا الظُّهْر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "09cf193d53e1fddc",
+							"text": "It means: in the afternoon.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Planning the day",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "59e05cc85d8a8d92",
+							"text": "When is the meeting?",
+							"lang": "en"
+						},
+						{
+							"clip": "354ee508f6cd523b",
+							"text": "إيمْتى الاجْتِماع؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "إيمتى الاجتماع؟",
+						"arabicTashkeel": "إيمْتى الاجْتِماع؟",
+						"transliteration": "imta l-ijtima'?",
+						"english": "when's the meeting?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "إيمتى الاجتماع؟",
+							"arabicTashkeel": "إيمْتى الاجْتِماع؟",
+							"transliteration": "imta l-ijtima'?",
+							"english": "when's the meeting?"
+						},
+						"accept": [
+							"إيمتى الاجتماع؟",
+							"امتى الاجتماع",
+							"إمتى الاجتماع",
+							"فوقاش الاجتماع",
+							"وقتاش الاجتماع",
+							"امتى كاين الاجتماع"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "354ee508f6cd523b",
+							"text": "إيمْتى الاجْتِماع؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b408875280604bbc",
+							"text": "إيمْتى الاجْتِماع؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ab62fc3c91d40849",
+							"text": "It means: when's the meeting?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "983e2de55e4209fd",
+								"text": "إيمْتى",
+								"lang": "ar"
+							},
+							{
+								"clip": "8cdf0a8164a92b6d",
+								"text": "الاجْتِماع؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "553900b9f07ef6ba",
+								"text": "When, and then the meeting.",
+								"lang": "en"
+							},
+							{
+								"clip": "0bd3ae8d19fb7bdc",
+								"text": "إيمْتى؟",
+								"lang": "ar"
+							},
+							{
+								"clip": "0874cfa64258acc8",
+								"text": "الاجْتِماع",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "af679d317e2e1b20",
+							"text": "الاجْتِماع مْعَ الظُّهْر",
+							"lang": "ar"
+						}
+					],
+					"who": "Mourad",
+					"phrase": {
+						"arabic": "الاجتماع مع الظهر",
+						"arabicTashkeel": "الاجْتِماع مْعَ الظُّهْر",
+						"transliteration": "l-ijtima' m'a d-duhr",
+						"english": "the meeting is at noon"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "029d7d373cc2bee1",
+							"text": "When is it, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الاجتماع مع الظهر",
+						"arabicTashkeel": "الاجْتِماع مْعَ الظُّهْر",
+						"transliteration": "l-ijtima' m'a d-duhr",
+						"english": "the meeting is at noon"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "الاجتماع مع الظهر",
+							"arabicTashkeel": "الاجْتِماع مْعَ الظُّهْر",
+							"transliteration": "l-ijtima' m'a d-duhr",
+							"english": "the meeting is at noon"
+						},
+						"accept": [
+							"noon",
+							"at noon",
+							"midday",
+							"twelve",
+							"12"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "7e7761ace993dcb5",
+							"text": "الاجْتِماع مْعَ الظُّهْر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "992a661751fa0e24",
+							"text": "الاجْتِماع مْعَ الظُّهْر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "313c7e9dba758454",
+							"text": "It means: the meeting is at noon.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3e9e07095c2730ef",
+							"text": "There's a dinner with clients too, at half past eight.",
+							"lang": "en"
+						},
+						{
+							"clip": "b8fd9783ecbc9bb9",
+							"text": "مْعَ التّْمَنْيَة وْ نُصّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مع التمنية و نص",
+						"arabicTashkeel": "مْعَ التّْمَنْيَة وْ نُصّ",
+						"transliteration": "m'a t-tmenya u noss",
+						"english": "at half past eight"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مع التمنية و نص",
+							"arabicTashkeel": "مْعَ التّْمَنْيَة وْ نُصّ",
+							"transliteration": "m'a t-tmenya u noss",
+							"english": "at half past eight"
+						},
+						"accept": [
+							"مع التمنية و نص",
+							"مع التمنية ونص",
+							"مع الثمانية ونص",
+							"التمنية ونص",
+							"الثمانية ونص",
+							"8:30",
+							"مع 8:30",
+							"مع 8 ونص",
+							"التمانية ونص",
+							"مع التمانية ونص"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b8fd9783ecbc9bb9",
+							"text": "مْعَ التّْمَنْيَة وْ نُصّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "13a1c97eec6bf6d3",
+							"text": "مْعَ التّْمَنْيَة وْ نُصّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c2ed9e73bc49a752",
+							"text": "It means: at half past eight.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "353fc154e9812a01",
+								"text": "مْعَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "b06ec71570abe801",
+								"text": "التّْمَنْيَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "587c21fd0ed419d1",
+								"text": "وْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "d4e52b5004f7bf6e",
+								"text": "نُصّ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7059c339f7ce8d9f",
+								"text": "At, the eight, and a half.",
+								"lang": "en"
+							},
+							{
+								"clip": "13a1c97eec6bf6d3",
+								"text": "مْعَ التّْمَنْيَة وْ نُصّ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "558aea85390e10fd",
+							"text": "Mourad has forgotten already.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "48f6ca6bad675910",
+							"text": "إيمْتى الْعْشا؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Mourad",
+					"phrase": {
+						"arabic": "إيمتى العشا؟",
+						"arabicTashkeel": "إيمْتى الْعْشا؟",
+						"transliteration": "imta l-'sha?",
+						"english": "when's dinner?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مع التمنية و نص",
+							"arabicTashkeel": "مْعَ التّْمَنْيَة وْ نُصّ",
+							"transliteration": "m'a t-tmenya u noss",
+							"english": "at half past eight"
+						},
+						"accept": [
+							"مع التمنية و نص",
+							"مع التمنية ونص",
+							"مع الثمانية ونص",
+							"التمنية ونص",
+							"الثمانية ونص",
+							"8:30",
+							"مع 8:30",
+							"مع 8 ونص",
+							"التمانية ونص",
+							"مع التمانية ونص"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b8fd9783ecbc9bb9",
+							"text": "مْعَ التّْمَنْيَة وْ نُصّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "13a1c97eec6bf6d3",
+							"text": "مْعَ التّْمَنْيَة وْ نُصّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c2ed9e73bc49a752",
+							"text": "It means: at half past eight.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "353fc154e9812a01",
+								"text": "مْعَ",
+								"lang": "ar"
+							},
+							{
+								"clip": "b06ec71570abe801",
+								"text": "التّْمَنْيَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "587c21fd0ed419d1",
+								"text": "وْ",
+								"lang": "ar"
+							},
+							{
+								"clip": "d4e52b5004f7bf6e",
+								"text": "نُصّ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "7059c339f7ce8d9f",
+								"text": "At, the eight, and a half.",
+								"lang": "en"
+							},
+							{
+								"clip": "ef9ffde6009cd4c3",
+								"text": "التّْمَنْيَة وْ نُصّ",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Running late",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "f11865f80d4eb35e",
+							"text": "A minute.",
+							"lang": "en"
+						},
+						{
+							"clip": "3f624320984d4d50",
+							"text": "دْقيقَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "دقيقة",
+						"arabicTashkeel": "دْقيقَة",
+						"transliteration": "dqiqa",
+						"english": "a minute"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "دقيقة",
+							"arabicTashkeel": "دْقيقَة",
+							"transliteration": "dqiqa",
+							"english": "a minute"
+						},
+						"accept": [
+							"دقيقة",
+							"دقيقة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3f624320984d4d50",
+							"text": "دْقيقَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "7d310e77f7a7419d",
+							"text": "دْقيقَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ebbf2e34d875d7c8",
+							"text": "It means: a minute.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "973f5c2560262128",
+								"text": "There's a deep K on each side of the long E.",
+								"lang": "en"
+							},
+							{
+								"clip": "7d310e77f7a7419d",
+								"text": "دْقيقَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f08c6eecc22740bd",
+							"text": "One minute!",
+							"lang": "en"
+						},
+						{
+							"clip": "c1aa3fb01ead4332",
+							"text": "دْقيقَة وَحْدَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "دقيقة وحدة",
+						"arabicTashkeel": "دْقيقَة وَحْدَة",
+						"transliteration": "dqiqa wehda",
+						"english": "one minute"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "دقيقة وحدة",
+							"arabicTashkeel": "دْقيقَة وَحْدَة",
+							"transliteration": "dqiqa wehda",
+							"english": "one minute"
+						},
+						"accept": [
+							"دقيقة وحدة",
+							"دقيقة وحدة",
+							"دقيقة واحدة",
+							"واحد الدقيقة",
+							"دقيقة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c1aa3fb01ead4332",
+							"text": "دْقيقَة وَحْدَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "217c089a268ee6dc",
+							"text": "دْقيقَة وَحْدَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "864a239526390ff9",
+							"text": "It means: one minute.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3f624320984d4d50",
+								"text": "دْقيقَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "5f5d53998f508f43",
+								"text": "وَحْدَة",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a5f2435b3856fb67",
+							"text": "Be careful. When someone here tells you one minute, bring a book.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "1f32070284d2df8a",
+							"text": "You're still at your desk, and Mourad is calling.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "fc064012cd974bbd",
+							"text": "تْعَطَّلْتي فين نْتا؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Mourad",
+					"phrase": {
+						"arabic": "تعطلتي فين نتا؟",
+						"arabicTashkeel": "تْعَطَّلْتي فين نْتا؟",
+						"transliteration": "t'ettelti, fin nta?",
+						"english": "you're late, where are you? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "دقيقة وحدة",
+							"arabicTashkeel": "دْقيقَة وَحْدَة",
+							"transliteration": "dqiqa wehda",
+							"english": "one minute"
+						},
+						"accept": [
+							"دقيقة وحدة",
+							"دقيقة وحدة",
+							"دقيقة واحدة",
+							"واحد الدقيقة",
+							"دقيقة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "c1aa3fb01ead4332",
+							"text": "دْقيقَة وَحْدَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "217c089a268ee6dc",
+							"text": "دْقيقَة وَحْدَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "864a239526390ff9",
+							"text": "It means: one minute.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "3f624320984d4d50",
+								"text": "دْقيقَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "5f5d53998f508f43",
+								"text": "وَحْدَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "9ef88538574a5e73",
+								"text": "A minute, and then one.",
+								"lang": "en"
+							},
+							{
+								"clip": "217c089a268ee6dc",
+								"text": "دْقيقَة وَحْدَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "2a7b2902f3edb386",
+							"text": "You look for your phone. Ask someone what time it is.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شحال في الساعة؟",
+						"arabicTashkeel": "شْحال في السّاعَة؟",
+						"transliteration": "shhal f s-sa'a?",
+						"english": "what time is it?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شحال في الساعة؟",
+							"arabicTashkeel": "شْحال في السّاعَة؟",
+							"transliteration": "shhal f s-sa'a?",
+							"english": "what time is it?"
+						},
+						"accept": [
+							"شحال في الساعة؟",
+							"شحال فالساعة",
+							"شحال في الساعة",
+							"شحال الساعة",
+							"شحال هادي فالساعة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "1054c48b088703a0",
+							"text": "شْحال في السّاعَة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3f7c02f2d3588006",
+							"text": "شْحال في السّاعَة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d5ebac8b98a1b00b",
+							"text": "It means: what time is it?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1660e2ca7fb82ee4",
+								"text": "شْحال",
+								"lang": "ar"
+							},
+							{
+								"clip": "319b5708a0db5947",
+								"text": "في",
+								"lang": "ar"
+							},
+							{
+								"clip": "0bd8570e4fbb2029",
+								"text": "السّاعَة؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f9d0c3dc6ebfac62",
+								"text": "How many, in the hour.",
+								"lang": "en"
+							},
+							{
+								"clip": "3f7c02f2d3588006",
+								"text": "شْحال في السّاعَة؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b7a8a0395b1b3db4",
+							"text": "التَّسْعود وْ رْبَع",
+							"lang": "ar"
+						}
+					],
+					"who": "Mourad",
+					"phrase": {
+						"arabic": "التسعود و ربع",
+						"arabicTashkeel": "التَّسْعود وْ رْبَع",
+						"transliteration": "t-tes'ud u rbe'",
+						"english": "a quarter past nine"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7a9ea8b3fad401aa",
+							"text": "So what time is it, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "التسعود و ربع",
+						"arabicTashkeel": "التَّسْعود وْ رْبَع",
+						"transliteration": "t-tes'ud u rbe'",
+						"english": "a quarter past nine"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "التسعود و ربع",
+							"arabicTashkeel": "التَّسْعود وْ رْبَع",
+							"transliteration": "t-tes'ud u rbe'",
+							"english": "a quarter past nine"
+						},
+						"accept": [
+							"9:15",
+							"quarter past nine",
+							"a quarter past nine",
+							"nine fifteen",
+							"nine and a quarter"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e78d515684f77380",
+							"text": "التَّسْعود وْ رْبَع",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3933f15cce17b593",
+							"text": "التَّسْعود وْ رْبَع",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f9909bb34461c19b",
+							"text": "It means: a quarter past nine.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your day with Mourad",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "1041ae7215be1448",
+							"text": "Now plan a busy day with Mourad: a meeting, lunch, and dinner with clients. He's mixed up all the times.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "14e3e62af29a694d",
+							"text": "You have two goals. Ask what time it is, or when something is. And tell him a time with a half or a quarter in it. Say \"help\" if you get stuck.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You and your colleague Mourad are planning a busy day at the office in Casablanca: a meeting, lunch and dinner with clients.",
+				"studentRole": "an office worker",
+				"otherRole": "Mourad, a disorganised colleague",
+				"partner": "Mourad",
+				"partnerGender": "m",
+				"goalEnglish": "Agree on the times for the day's plans.",
+				"missions": [
+					{
+						"text": "Ask what time it is, or when something is",
+						"phrase": {
+							"arabic": "إيمتى الاجتماع؟",
+							"arabicTashkeel": "إيمْتى الاجْتِماع؟",
+							"transliteration": "imta l-ijtima'?",
+							"english": "when's the meeting?"
+						},
+						"hint": {
+							"clip": "354ee508f6cd523b",
+							"text": "إيمْتى الاجْتِماع؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say a time using half or quarter",
+						"phrase": {
+							"arabic": "مع التمنية و نص",
+							"arabicTashkeel": "مْعَ التّْمَنْيَة وْ نُصّ",
+							"transliteration": "m'a t-tmenya u noss",
+							"english": "at half past eight"
+						},
+						"hint": {
+							"clip": "b8fd9783ecbc9bb9",
+							"text": "مْعَ التّْمَنْيَة وْ نُصّ",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

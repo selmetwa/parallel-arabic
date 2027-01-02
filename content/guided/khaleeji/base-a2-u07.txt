@@ -1,0 +1,124 @@
+# base-a2-u07 Weather and Seasons (A2), guided.
+@partner Mansour | m
+
+@phrase weather | الْجَوّ | il-yaww | the weather | الجو
+@phrase how-weather | شْلون الْجَوّ الْيوم؟ | shloon il-yaww il-yoom? | how's the weather today? | شلون الجو اليوم
+@phrase hot | حارّ | 7aarr | hot | حار
+@phrase cold | بارِد | baarid | cold | بارد
+@phrase very-cold | بارِد وايِد | baarid waayid | very cold | بارد وايد ; وايد بارد
+@phrase here-cold | هِني بارِد | hini baarid | it's cold here | هني بارد
+@phrase sunny | مُشْمِس | mushmis | sunny | مشمس
+@phrase cloudy | مْغَيِّم | mghayyim | cloudy | مغيم ; غيم
+@phrase raining | تُمْطُر | tumtur | it's raining | تمطر ; قاعدة تمطر ; مطر
+@phrase snowing | تِثْلِج | tithlij | it's snowing | تثلج ; قاعدة تثلج ; ثلج
+@phrase now-raining | الْحين تُمْطُر | il-7een tumtur | it's raining now | الحين تمطر ; تمطر الحين ; الحين قاعدة تمطر
+@phrase spring | الرَّبيع | ir-rabee3 | spring | الربيع ; ربيع
+@phrase summer | الصّيف | is-seef | summer | الصيف
+@phrase autumn | الْخَريف | il-khareef | autumn | الخريف ; خريف
+@phrase winter | الشِّتا | ish-shita | winter | الشتا ; الشتاء ; شتا
+@phrase love-summer | أَحِبّ الصّيف | a7ibb is-seef | I love summer | احب الصيف ; احب الشتا ; احب الربيع ; احب الخريف ; احب الشتاء
+@phrase in-spring | بِالرَّبيع | bir-rabee3 | in spring | بالربيع
+@phrase nice | الْجَوّ حِلو | il-yaww 7ilu | the weather is nice | الجو حلو
+@phrase not-nice | الْجَوّ مو حِلو | il-yaww moo 7ilu | the weather isn't nice | الجو مو حلو
+@phrase come-spring | بَجي بِالرَّبيع | bayi bir-rabee3 | I'll come in spring | بجي بالربيع ; بيي بالربيع ; اجي بالربيع ; بجي في الربيع
+@phrase mazen-hot | هِني حارّ وايِد | hini 7aarr waayid | it's very hot here | هني حار وايد
+@phrase how-there | وْشْلون الْجَوّ عِنْدَك؟ | w-shloon il-yaww 3indak? | and how's the weather where you are? (to a man)
+@phrase season-q | أَيّ فَصِل تْحِبّ؟ | ayy fasil t7ibb? | which season do you like? (to a man) | اي فصل تحب
+@phrase come-q | مِتى بِتْجي دُبَي؟ | mita bityi dubay? | when are you coming to Dubai? (to a man) | متى بتجي دبي
+@phrase sunny-daily | الْجَوّ مُشْمِس كِلّ يوم | il-yaww mushmis kil yoom | it's sunny every day
+@phrase miss-you | نِنْطِرَك | nintirak | we're waiting for you (to a man) | ننطرك
+
+@section Hot and cold
+T: Your friend Mansour is calling from Dubai, and he's about to brag about the sunshine. The weather. {weather}
+YOU: weather
+HELP: The J of standard Arabic is a Y here, and you hold the W. {weather:slow}
+T: Hot. {hot}
+YOU: hot
+T: In July, Dubai can get close to fifty degrees, so you'll hear that one a lot. Now, cold. {cold}
+YOU: cold
+T: Very cold. You already know the word for very. It goes at the end.
+YOU: very-cold recall
+HELP: Cold, and then, very. {very-cold:slow}
+T: What's the weather like, in English? {mazen-hot}
+ENG: mazen-hot | hot ; very hot ; it's hot ; it's very hot ; it's very hot here ; it's hot here
+
+@section Sun and clouds
+T: Sunny. {sunny}
+YOU: sunny
+T: Cloudy. {cloudy}
+NOTE: غ | Like gargling, or a French r
+YOU: cloudy
+HELP: An M, straight into the gargle. {cloudy:slow}
+T: The weather is nice. {nice}
+YOU: nice
+T: Now make it negative. The weather isn't nice.
+YOU: not-nice recall
+HELP: The weather, not, nice. {not-nice:slow}
+
+@section Rain and snow
+T: It's raining. {raining}
+YOU: raining
+HELP: Two beats, with a U sound in both. {raining:slow}
+T: You don't need a word for it, or is. In Dubai it only rains a few days a year, and people run outside to film it.
+T: It's snowing. {snowing}
+YOU: snowing
+HELP: There's a soft TH in the middle. {snowing:slow}
+T: You won't need that one in Dubai. But on the highest mountain in the Emirates, it has happened, and it was on the news for days.
+T: You know the word for now. Say, it's raining now.
+YOU: now-raining recall
+HELP: Now, and then, it's raining. {now-raining:slow}
+
+@section Four seasons
+T: Spring. {spring}
+NOTE: ع | Finish with a squeeze in the throat
+YOU: spring
+T: Summer. {summer}
+YOU: summer
+HELP: A heavy S, then a vowel as in safe. {summer:slow}
+T: Autumn. {autumn}
+YOU: autumn
+T: Winter. {winter}
+YOU: winter
+T: Which season is this, in English? {autumn}
+ENG: autumn | autumn ; fall ; the fall
+
+@section Which do you like?
+T: I love summer. {love-summer}
+YOU: love-summer
+HELP: I love, and then, the summer. {love-summer:slow}
+T: Which season do you like? It sounds like this. {season-q} Answer with your own favourite.
+YOU: love-summer recall
+HELP: I love, and then the season. {spring} {summer} {autumn} {winter}
+T: In spring. {in-spring}
+YOU: in-spring
+T: How's the weather today? {how-weather}
+YOU: how-weather
+HELP: How, the weather, today. {how-weather:slow}
+
+@section Mansour on the phone
+T: Your phone is ringing. Ask him how the weather is.
+YOU: how-weather recall
+HELP: How, the weather, today. {weather}
+M: {sunny-daily}
+T: What did he say, in English?
+ENG: sunny-daily | sunny ; it's sunny ; it's sunny every day ; sunny every day ; sun every day
+M: {how-there}
+T: Look out of your window. Tell him it's cold here.
+YOU: here-cold recall
+HELP: Here, and then, cold. {here-cold:slow}
+T: And it gets worse. Say it's raining.
+YOU: raining recall
+HELP: The U sound, twice. {raining:slow}
+M: {come-q}
+T: He wants to know when you're coming to Dubai. Say, I'll come in spring. The B at the front means the future. {come-spring}
+YOU: come-spring
+HELP: I'll come, in spring. {come-spring:slow}
+M: {miss-you}
+T: He said, we're waiting for you. Now you have to go.
+
+@section Planning the trip
+T: Mansour calls again the next day. This time, tell him about the real weather where you are.
+T: You have two goals. Describe your weather today. Then tell him which season you like, and when you'll visit. Say "help" if you get stuck.
+@mission here-cold | Describe your weather
+@mission love-summer | Say which season you like
+@mission come-spring | Say when you'll visit

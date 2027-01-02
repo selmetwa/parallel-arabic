@@ -1,4 +1,4 @@
-import { guidedEnabledFor } from '$lib/constants/feature-flags';
+import { GUIDED_OPEN, guidedEnabledFor } from '$lib/constants/feature-flags';
 
 /**
  * Speaking-track lessons share topic IDs with the regular v2 lessons. Their
@@ -7,11 +7,11 @@ import { guidedEnabledFor } from '$lib/constants/feature-flags';
  */
 export const SPEAK_PREFIX = 'speak:';
 
-/** Dialects with speaking-track units uploaded. */
+/** Dialects with written speaking-track units uploaded. Darija's, Iraqi's and Khaleeji's are voice-led only: see GUIDED_LESSONS. */
 export const SPEAKING_DIALECTS = ['egyptian-arabic', 'levantine'];
 
 export const supportsSpeaking = (dialect: string | null | undefined) =>
-	!!dialect && SPEAKING_DIALECTS.includes(dialect);
+	!!dialect && (SPEAKING_DIALECTS.includes(dialect) || (GUIDED_OPEN && dialect in GUIDED_LESSONS));
 
 /** They picked "Speaking" as a challenge in onboarding and their dialect has speaking units. */
 export const prefersSpeaking = (challenges: unknown, dialect: string | null | undefined) =>
@@ -29,8 +29,24 @@ export const GUIDED_LESSONS: Record<string, { count: number; first: Partial<Reco
 	levantine: {
 		count: 79,
 		first: { A1: 'base-a1-u02', A2: 'base-a2-u01', B1: 'base-b1-u01', B2: 'base-b2-u01' }
+	},
+
+	darija: {
+		count: 79,
+		first: { A1: 'base-a1-u02', A2: 'base-a2-u01', B1: 'base-b1-u01', B2: 'base-b2-u01' }
+	},
+	iraqi: {
+		count: 79,
+		first: { A1: 'base-a1-u02', A2: 'base-a2-u01', B1: 'base-b1-u01', B2: 'base-b2-u01' }
+	},
+	khaleeji: {
+		count: 79,
+		first: { A1: 'base-a1-u02', A2: 'base-a2-u01', B1: 'base-b1-u01', B2: 'base-b2-u01' }
 	}
 };
+
+/** No regular lessons, so always the speaking track, whatever tab they chose in another dialect. */
+export const isSpeakingOnly = (dialect: string | null | undefined) => dialect === 'darija';
 
 /** The level voice-led lessons are taken from: B2 is the highest recorded, so C1 and C2 get that. */
 export const guidedLevel = (level: string | null | undefined) =>
@@ -62,11 +78,12 @@ export function defaultTrack(
 	hasCompletedLessons = false
 ): Track {
 	if (!supportsSpeaking(dialect)) return 'lessons';
+	if (isSpeakingOnly(dialect)) return 'speaking';
 	if (user?.preferred_track === 'speaking' || user?.preferred_track === 'lessons') return user.preferred_track;
 	if (prefersSpeaking(user?.learning_challenges, dialect)) return 'speaking';
 	return guidedEnabledFor(user?.email) && !hasCompletedLessons ? 'speaking' : 'lessons';
 }
 
-/** Whether they chose the other tab since this lesson, in a dialect that has both. */
+/** Whether they chose the other tab since this lesson, or the dialect no longer has the lesson's track. */
 export const leftTrack = (user: TrackUser, dialect: string, lessonTrack: Track) =>
-	supportsSpeaking(dialect) && !!user.preferred_track && user.preferred_track !== lessonTrack;
+	isSpeakingOnly(dialect) ? lessonTrack === 'lessons' : supportsSpeaking(dialect) && !!user.preferred_track && user.preferred_track !== lessonTrack;

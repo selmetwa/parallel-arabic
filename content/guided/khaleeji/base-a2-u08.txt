@@ -1,0 +1,127 @@
+# base-a2-u08 Means of Transportation (A2), guided.
+@partner Hassan | m
+
+@phrase car | سَيّارَة | sayyaara | a car | سيارة ; سياره
+@phrase bus | باص | baas | a bus | باص
+@phrase taxi | تاكْسي | taaksi | a taxi | تاكسي
+@phrase plane | طَيّارَة | tayyaara | a plane | طيارة ; طياره
+@phrase by-bus | بِالْباص | bil-baas | by bus | بالباص
+@phrase by-taxi | بِالتّاكْسي | bit-taaksi | by taxi | بالتاكسي
+@phrase go-by-bus | بَروح بِالْباص | baroo7 bil-baas | I'll go by bus | بروح بالباص ; اروح بالباص
+@phrase is-bus | في باص؟ | fee baas? | is there a bus? | في باص ; فيه باص
+@phrase want-go | أَبي أَروح | abi aroo7 | I want to go | ابي اروح
+@phrase aqaba | أَبوظَبي | abudhabi | Abu Dhabi | ابوظبي ; ابو ظبي
+@phrase go-aqaba | أَبي أَروح أَبوظَبي | abi aroo7 abudhabi | I want to go to Abu Dhabi | ابي اروح ابوظبي ; ابي اروح ابو ظبي
+@phrase go-aqaba-tom | أَبي أَروح أَبوظَبي باكِر | abi aroo7 abudhabi baachir | I want to go to Abu Dhabi tomorrow | ابي اروح ابوظبي باكر ; ابي اروح ابو ظبي باكر ; ابي اروح ابوظبي باجر
+@phrase how-get | شْلون أَوصَل؟ | shloon awsal? | how can I get there? | شلون اوصل
+@phrase station | الْمَحَطَّة | il-ma7atta | the station | المحطة ; المحطه
+@phrase where-station | وين الْمَحَطَّة؟ | ween il-ma7atta? | where's the station? | وين المحطة ; وين المحطه
+@phrase airport | الْمَطار | il-mataar | the airport | المطار
+@phrase far | بَعيد | ba3eed | far | بعيد
+@phrase near | قَريب | gareeb | near | قريب ; جريب
+@phrase near-airport | جَنْب السّوق | yamb is-soog | next to the market | جنب السوق
+@phrase mishwar | طَلْعَة | tal3a | an outing | طلعة ; طلعه
+@phrase where-to-q | وين بِتْروح؟ | ween bitroo7? | where are you going? (to a man) | وين بتروح
+@phrase bus-four | في باص كِلّ نُصّ ساعَة | fee baas kil nuss saa3a | there's a bus every half hour | في باص كل نص ساعة
+@phrase no-train | ما في مِتْرو لَأَبوظَبي | ma fee mitro la-abudhabi | there's no metro to Abu Dhabi | ما في مترو لابوظبي
+@phrase good-trip | توصَل بِالسَّلامَة | toosal bis-salaama | safe travels (to a man) | توصل بالسلامة
+
+@section On the road
+T: You're in a hotel in Dubai, with a week off and no car. A car, by the way, is one you know. {car}
+YOU: car
+T: A bus. {bus}
+YOU: bus
+T: A taxi. {taxi}
+YOU: taxi
+T: A plane. It sounds a lot like a car, so listen to the beginning. {plane}
+NOTE: ط | A heavy t. The tongue is wide, and the vowel sounds darker
+YOU: plane
+HELP: A heavy T, then hold the Y. {plane:slow}
+T: Which one is this, in English? {plane}
+ENG: plane | plane ; a plane ; airplane ; aeroplane ; an airplane
+T: And this one? {car}
+ENG: car | car ; a car
+
+@section By bus, by plane
+T: By bus. {by-bus}
+YOU: by-bus
+T: It's the word for in, stuck to the front. So how would you say, by taxi?
+YOU: by-taxi recall
+HELP: In the, and then, taxi. {by-taxi:slow}
+T: I'll go by bus. In the Gulf, a B at the front means the future. {go-by-bus}
+YOU: go-by-bus
+HELP: I'll go, and then, by bus. {go-by-bus:slow}
+T: Is there a bus? {is-bus}
+YOU: is-bus
+
+@section I want to go
+T: I want to go. {want-go}
+YOU: want-go
+HELP: I want, and then, I go. {want-go:slow}
+T: Abu Dhabi is the capital of the Emirates, about an hour and a half down the coast, and home to one of the biggest mosques in the world. The name sounds like this in Arabic. {aqaba}
+NOTE: ظ | A dark version of the th in "this"
+YOU: aqaba
+HELP: The D H in the middle is a dark TH. {aqaba:slow}
+T: Put it together. I want to go to Abu Dhabi.
+YOU: go-aqaba recall
+HELP: I want to go, and then, Abu Dhabi. {go-aqaba:slow}
+T: And now, tomorrow. The whole thing. {go-aqaba-tom}
+YOU: go-aqaba-tom
+HELP: I want to go, Abu Dhabi, tomorrow. {go-aqaba-tom:slow}
+
+@section How do I get there?
+T: How do I get there? {how-get}
+YOU: how-get
+HELP: How, and then, I arrive. {how-get:slow}
+T: You'll use that one everywhere. Say it once more, from memory.
+YOU: how-get recall
+HELP: How, and then, I arrive. {how-get:slow}
+T: The station. {station}
+NOTE: ح | A strong, breathy h in the middle
+YOU: station
+T: Where's the station?
+YOU: where-station recall
+HELP: Where, and then, the station. {where-station:slow}
+T: The airport. It's a close cousin of the word for plane. {airport}
+YOU: airport
+
+@section Near and far
+T: Far. {far}
+YOU: far
+T: Near. There's a hard G at the start. {near}
+YOU: near
+HELP: A G, a short A, and then a long E. {near:slow}
+T: Here's a word with no good English twin. It's going out, a drive, or a picnic with friends, for no reason at all. {mishwar}
+YOU: mishwar
+
+@section At the front desk
+T: Hassan is at reception. He has lived in Dubai all his life.
+M: {where-to-q}
+T: Tell him you want to go to Abu Dhabi tomorrow.
+YOU: go-aqaba-tom recall
+HELP: I want to go, Abu Dhabi, tomorrow. {aqaba}
+M: {no-train}
+T: What is there not, in English?
+ENG: no-train | a metro ; metro ; no metro ; there's no metro ; the metro ; there is no metro ; a metro to abu dhabi ; a train ; train ; subway
+T: Ask him how you can get there.
+YOU: how-get recall
+HELP: How, and then, I arrive. {how-get:slow}
+M: {bus-four}
+T: How often is there a bus?
+ENG: bus-four | every half hour ; half an hour ; every thirty minutes ; every 30 minutes ; half hour ; every half an hour ; thirty minutes
+T: That's fine. Tell him you'll go by bus.
+YOU: go-by-bus recall
+HELP: I'll go, by bus. {by-bus}
+T: Then ask where the station is.
+YOU: where-station recall
+HELP: Where, the station. {station}
+M: {near-airport}
+M: {good-trip}
+T: May you arrive in safety. It's a warm way to send someone off on a journey.
+
+@section Plans with Hassan
+T: It's a new morning, and you want another adventure. Maybe Sharjah, or Al Ain, or the mountains in Hatta.
+T: You have two goals. Tell Hassan where you want to go. Then ask how to get there, and choose how you'll travel. Say "help" if you need it.
+@mission go-aqaba | Say where you want to go
+@mission how-get | Ask how to get there
+@mission go-by-bus | Choose how you'll travel

@@ -1,0 +1,122 @@
+# base-b1-u18 Eating Habits (B1), guided.
+@partner Doctor Nizar | m
+
+@phrase meal | وَجْبَة | wajba | a meal | وجبة ; وجبه
+@phrase two-meals | وَجِبْتين | wajibteen | two meals | وجبتين
+@phrase eat-two | آكُل وَجِبْتين بِالْيوم | aakul wajibteen bil-yoom | I eat two meals a day | اكل وجبتين باليوم ; آكل وجبتين باليوم
+@phrase no-breakfast | ما أَتْرَيَّق | ma atrayyag | I don't have breakfast | ما اتريق ; ما اتريك ; ما اتريگ ; ما افطر
+@phrase dinner-late | أَتْعَشّى مِتْأَخِّر | at3ashsha mit2akhkhir | I have dinner late | اتعشى متأخر ; اتعشى متاخر ; اتعشا متأخر
+@phrase healthy | أَكِل صِحّي | akil si77i | healthy food | اكل صحي
+@phrase sugar | شَكَر | shakar | sugar | شكر ; سكر
+@phrase too-sugar | آكُل شَكَر هْوايَة | aakul shakar hwaaya | I eat a lot of sugar | اكل شكر هواية ; آكل شكر هواية ; اكل شكر هوايه ; اكل سكر هواية
+@phrase vegetables | خُضْرَة | khudhra | vegetables | خضرة ; خضره ; خضروات
+@phrase hungry | أَجوع | ajoo3 | I get hungry | اجوع
+@phrase hungry-night | أَجوع بِالليل | ajoo3 bil-leel | I get hungry at night | اجوع بالليل
+@phrase full | شِبَعِت | shiba3it | I'm full | شبعت
+@phrase less | أَقَلّ | aqall | less | اقل
+@phrase more | أَكْثَر | akthar | more
+@phrase will-less | راح أَقَلِّل الشَّكَر | raa7 aqallil ish-shakar | I'll cut down on sugar | راح اقلل الشكر ; رح اقلل الشكر ; راح اقلل السكر
+@phrase will-more | راح أَشْرَب ماي أَكْثَر | raa7 ashrab maay akthar | I'll drink more water | راح اشرب ماي اكثر ; رح اشرب ماي اكثر
+@phrase slowly | شْوَيَّة شْوَيَّة | shwayya shwayya | bit by bit, slowly | شوية شوية ; شويه شويه
+@phrase prefer-slow | أَفَضِّل أَتْغَيَّر شْوَيَّة شْوَيَّة | afadhdhil atghayyar shwayya shwayya | I prefer to change bit by bit | افضل اتغير شوية شوية ; افضل اتغير شويه شويه
+@phrase d-how | قُلّي كَم وَجْبَة تاكُل بِالْيوم؟ | gulli, cham wajba taakul bil-yoom? | tell me, how many meals do you eat a day? (to a man)
+@phrase d-breakfast | وْالرّْيوق؟ | wir-ryoog? | and breakfast?
+@phrase d-coffee | الشّاي مو وَجْبَة | ich-chaay moo wajba | tea isn't a meal
+@phrase d-evening | وْالْمَسا؟ يَمْتى تِتْعَشّى؟ | wil-masa? yamta tit3ashsha? | and the evening? when do you have dinner? (to a man)
+@phrase d-knafe | بَقْلاوَة كُلّ يوم؟! | baqlaawa kull yoom?! | baklava every day?!
+@phrase d-change | لازِم تِتْغَيَّر شْوَيَّة شَكَر أَقَلّ وْخُضْرَة أَكْثَر | laazim titghayyar shwayya, shakar aqall w-khudhra akthar | you have to change a little, less sugar and more vegetables (to a man)
+@phrase d-week | عافْيَة تَعال يَمّي بَعَد شَهَر | 3aafya, ta3aal yammi ba3ad shahar | well done, come and see me in a month (to a man)
+
+@section Two meals a day
+T: You've finally made an appointment with a nutritionist. Honesty will help. A meal. {meal}
+YOU: meal
+T: Two meals. You can guess the ending by now.
+YOU: two-meals recall
+HELP: It ends just like two tickets and two nights. {two-meals:slow}
+T: I eat two meals a day. {eat-two}
+YOU: eat-two
+HELP: I eat, two meals, in the day. {eat-two:slow}
+
+@section Confessions
+T: I don't have breakfast. {no-breakfast}
+YOU: no-breakfast
+T: I have dinner late. {dinner-late}
+NOTE: خ | A raspy sound near the end
+YOU: dinner-late
+HELP: I have dinner, late. {dinner-late:slow}
+T: I get hungry. {hungry}
+YOU: hungry
+T: Now add, at night.
+YOU: hungry-night recall
+HELP: I get hungry, in the night. {hungry-night:slow}
+T: And after dinner, I'm full. {full}
+YOU: full
+T: Say it early. At an Iraqi table, your plate is refilled the moment it looks empty, so leave a little food on it.
+
+@section Healthy or not?
+T: Healthy food. {healthy}
+NOTE: ص | A heavy s, followed by a breathy h
+YOU: healthy
+HELP: Food, healthy. {healthy:slow}
+T: Sugar. The Iraqi word starts with a SH. {sugar}
+YOU: sugar
+T: I eat a lot of sugar.
+YOU: too-sugar recall
+HELP: I eat, sugar, a lot. {too-sugar:slow}
+T: Vegetables. {vegetables}
+YOU: vegetables
+
+@section Small promises
+T: Less. {less} And more. {more}
+YOU: less
+T: I'll drink more water. {will-more}
+YOU: will-more
+HELP: Will, I drink, water, more. {will-more:slow}
+T: There's a neat verb for cutting down. It's made from the word for less. I'll cut down on sugar. {will-less}
+YOU: will-less
+HELP: Will, I make less, the sugar. {will-less:slow}
+T: Bit by bit. {slowly}
+YOU: slowly
+T: I prefer to change bit by bit. {prefer-slow}
+YOU: prefer-slow
+HELP: I prefer, I change, bit by bit. {prefer-slow:slow}
+
+@section The nutritionist
+T: His office has a bowl of apples, and a poster about sugar. You try not to look at it.
+M: {d-how}
+T: You eat two meals a day.
+YOU: eat-two recall
+HELP: I eat, two meals, in the day. {two-meals}
+M: {d-breakfast}
+T: Admit it. You don't have breakfast. You only drink tea.
+YOU: no-breakfast recall
+HELP: Not, and then, I have breakfast. {no-breakfast:slow}
+M: {d-coffee}
+T: What isn't a meal, in English?
+ENG: d-coffee | tea ; the tea ; tea isn't a meal ; tea is not a meal
+M: {d-evening}
+T: You have dinner late.
+YOU: dinner-late recall
+HELP: I have dinner, late. {dinner-late:slow}
+T: And you eat a lot of sugar. Tell him, quietly.
+YOU: too-sugar recall
+HELP: I eat, sugar, a lot. {sugar}
+M: {d-knafe}
+T: He's asking about little layers of pastry in syrup, every day. You don't deny it.
+M: {d-change}
+T: What does he want you to eat more of, in English?
+ENG: d-change | vegetables ; more vegetables ; veggies ; vegetable
+T: Tell him you prefer to change bit by bit.
+YOU: prefer-slow recall
+HELP: I prefer, I change, bit by bit. {slowly}
+T: And make one promise. You'll drink more water.
+YOU: will-more recall
+HELP: Will, I drink, water, more. {will-more:slow}
+M: {d-week}
+
+@section One month later
+T: You're back. There's a small stain of syrup on your sleeve, and he has seen it.
+T: You have two goals. Describe when and what you eat in a day. Then say what you'll change. Say "help" if you get stuck.
+@mission eat-two | Describe your meals
+@mission dinner-late | Say when you eat
+@mission will-less | Say what you'll change

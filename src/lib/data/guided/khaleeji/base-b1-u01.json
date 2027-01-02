@@ -1,0 +1,1823 @@
+{
+	"topicId": "base-b1-u01",
+	"dialect": "khaleeji",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Time off",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "ce519a0fe8a2018b",
+							"text": "Welcome to B1. From here on, you'll do more of the talking, and I'll do less. You have a long weekend in Dubai, and your friend Mona wants a plan. The time off.",
+							"lang": "en"
+						},
+						{
+							"clip": "eada1d33069f35c5",
+							"text": "الإِجازَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الإجازة",
+						"arabicTashkeel": "الإِجازَة",
+						"transliteration": "il-ijaaza",
+						"english": "the holiday, the time off"
+					},
+					"note": {
+						"letter": "ج",
+						"text": "Like the j in jam"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الإجازة",
+							"arabicTashkeel": "الإِجازَة",
+							"transliteration": "il-ijaaza",
+							"english": "the holiday, the time off"
+						},
+						"accept": [
+							"الإجازة",
+							"الاجازة",
+							"الاجازه",
+							"الإجازة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "eada1d33069f35c5",
+							"text": "الإِجازَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f947ce2d3686a5ed",
+							"text": "الإِجازَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4214fba532d04825",
+							"text": "It means: the holiday, the time off.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "285b1adc95b33b97",
+								"text": "A short beat first, and then a long A.",
+								"lang": "en"
+							},
+							{
+								"clip": "f947ce2d3686a5ed",
+								"text": "الإِجازَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "06c67ba548159394",
+							"text": "A trip.",
+							"lang": "en"
+						},
+						{
+							"clip": "880dd9b484271d2e",
+							"text": "رِحْلَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "رحلة",
+						"arabicTashkeel": "رِحْلَة",
+						"transliteration": "ri7la",
+						"english": "a trip"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "رحلة",
+							"arabicTashkeel": "رِحْلَة",
+							"transliteration": "ri7la",
+							"english": "a trip"
+						},
+						"accept": [
+							"رحلة",
+							"رحلة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "880dd9b484271d2e",
+							"text": "رِحْلَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "434abf5d12108502",
+							"text": "رِحْلَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2adba2843863006c",
+							"text": "It means: a trip.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "990109f566740b2a",
+							"text": "To suggest something, talk about we, and make it a question. Shall we take a trip?",
+							"lang": "en"
+						},
+						{
+							"clip": "6f491daf411c6d00",
+							"text": "نْسَوّي رِحْلَة؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "نسوي رحلة؟",
+						"arabicTashkeel": "نْسَوّي رِحْلَة؟",
+						"transliteration": "nsawwi ri7la?",
+						"english": "shall we take a trip?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "نسوي رحلة؟",
+							"arabicTashkeel": "نْسَوّي رِحْلَة؟",
+							"transliteration": "nsawwi ri7la?",
+							"english": "shall we take a trip?"
+						},
+						"accept": [
+							"نسوي رحلة؟",
+							"نسوي رحلة",
+							"نسوي رحله"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6f491daf411c6d00",
+							"text": "نْسَوّي رِحْلَة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d53309091dff538f",
+							"text": "نْسَوّي رِحْلَة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "270d96089a8b72c8",
+							"text": "It means: shall we take a trip?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "efae9fc2e6c8e0b4",
+								"text": "نْسَوّي",
+								"lang": "ar"
+							},
+							{
+								"clip": "419bd601d1c02396",
+								"text": "رِحْلَة؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6faaf4ef8cb8f853",
+								"text": "We do, a trip.",
+								"lang": "en"
+							},
+							{
+								"clip": "d53309091dff538f",
+								"text": "نْسَوّي رِحْلَة؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Let's go",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "fa555aadc598baec",
+							"text": "Another way to suggest something. Let's go.",
+							"lang": "en"
+						},
+						{
+							"clip": "36681e90f83651bf",
+							"text": "خَلّنا نْروح",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "خلنا نروح",
+						"arabicTashkeel": "خَلّنا نْروح",
+						"transliteration": "khallna nroo7",
+						"english": "let's go"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خلنا نروح",
+							"arabicTashkeel": "خَلّنا نْروح",
+							"transliteration": "khallna nroo7",
+							"english": "let's go"
+						},
+						"accept": [
+							"خلنا نروح",
+							"خلنا نروح",
+							"خلينا نروح"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "36681e90f83651bf",
+							"text": "خَلّنا نْروح",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "53874c8a1c16701d",
+							"text": "خَلّنا نْروح",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6d43afa80ed3c8e3",
+							"text": "It means: let's go.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7e4ddc79a129c1e7",
+								"text": "خَلّنا",
+								"lang": "ar"
+							},
+							{
+								"clip": "a882489d6849a2b3",
+								"text": "نْروح",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e6cfa95a2b3be843",
+								"text": "The first word means, let us.",
+								"lang": "en"
+							},
+							{
+								"clip": "53874c8a1c16701d",
+								"text": "خَلّنا نْروح",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4957e0c8afed8b7f",
+							"text": "The museum.",
+							"lang": "en"
+						},
+						{
+							"clip": "5a2e0ccab99dbc8d",
+							"text": "الْمَتْحَف",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "المتحف",
+						"arabicTashkeel": "الْمَتْحَف",
+						"transliteration": "il-mat7af",
+						"english": "the museum"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المتحف",
+							"arabicTashkeel": "الْمَتْحَف",
+							"transliteration": "il-mat7af",
+							"english": "the museum"
+						},
+						"accept": [
+							"المتحف",
+							"المتحف"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "5a2e0ccab99dbc8d",
+							"text": "الْمَتْحَف",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "81feb5efad063980",
+							"text": "الْمَتْحَف",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "1bc7f29758b7a36e",
+							"text": "It means: the museum.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7d41fc467719fee1",
+							"text": "So how would you say, let's go to the museum?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "خلنا نروح المتحف",
+						"arabicTashkeel": "خَلّنا نْروح الْمَتْحَف",
+						"transliteration": "khallna nroo7 il-mat7af",
+						"english": "let's go to the museum"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خلنا نروح المتحف",
+							"arabicTashkeel": "خَلّنا نْروح الْمَتْحَف",
+							"transliteration": "khallna nroo7 il-mat7af",
+							"english": "let's go to the museum"
+						},
+						"accept": [
+							"خلنا نروح المتحف",
+							"خلنا نروح المتحف",
+							"خلينا نروح المتحف",
+							"خلنا نروح للمتحف"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "308b73e2daf2d3fa",
+							"text": "خَلّنا نْروح الْمَتْحَف",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6a4315bdce1e166b",
+							"text": "خَلّنا نْروح الْمَتْحَف",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7ffdf1b5800dbe0e",
+							"text": "It means: let's go to the museum.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7e4ddc79a129c1e7",
+								"text": "خَلّنا",
+								"lang": "ar"
+							},
+							{
+								"clip": "a882489d6849a2b3",
+								"text": "نْروح",
+								"lang": "ar"
+							},
+							{
+								"clip": "5a2e0ccab99dbc8d",
+								"text": "الْمَتْحَف",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "576b3121389b4745",
+								"text": "Let's go, and then, the museum.",
+								"lang": "en"
+							},
+							{
+								"clip": "6a4315bdce1e166b",
+								"text": "خَلّنا نْروح الْمَتْحَف",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "892d2435ce030885",
+							"text": "The theatre.",
+							"lang": "en"
+						},
+						{
+							"clip": "2b3550164049f7e9",
+							"text": "الْمَسْرَح",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "المسرح",
+						"arabicTashkeel": "الْمَسْرَح",
+						"transliteration": "il-masra7",
+						"english": "the theatre"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "المسرح",
+							"arabicTashkeel": "الْمَسْرَح",
+							"transliteration": "il-masra7",
+							"english": "the theatre"
+						},
+						"accept": [
+							"المسرح",
+							"المسرح"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2b3550164049f7e9",
+							"text": "الْمَسْرَح",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "39b76bf397eb1287",
+							"text": "الْمَسْرَح",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "438aca34a2792ed1",
+							"text": "It means: the theatre.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f94c540f858f1181",
+							"text": "And the cinema sounds just like you'd expect.",
+							"lang": "en"
+						},
+						{
+							"clip": "de984431e3fd7ab6",
+							"text": "السّينَما",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "السينما",
+						"arabicTashkeel": "السّينَما",
+						"transliteration": "is-seenama",
+						"english": "the cinema"
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "I'd rather",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "256b9675d8d46bc7",
+							"text": "You know, I prefer. To say what you prefer it to, add a word that means over. I prefer the theatre to the cinema.",
+							"lang": "en"
+						},
+						{
+							"clip": "72b06e301a58c790",
+							"text": "أَفَضِّل الْمَسْرَح عَلى السّينَما",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أفضل المسرح على السينما",
+						"arabicTashkeel": "أَفَضِّل الْمَسْرَح عَلى السّينَما",
+						"transliteration": "afadhdhil il-masra7 3ala s-seenama",
+						"english": "I prefer the theatre to the cinema"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أفضل المسرح على السينما",
+							"arabicTashkeel": "أَفَضِّل الْمَسْرَح عَلى السّينَما",
+							"transliteration": "afadhdhil il-masra7 3ala s-seenama",
+							"english": "I prefer the theatre to the cinema"
+						},
+						"accept": [
+							"أفضل المسرح على السينما",
+							"افضل المسرح على السينما",
+							"افضل المسرح عالسينما"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "72b06e301a58c790",
+							"text": "أَفَضِّل الْمَسْرَح عَلى السّينَما",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "598b0856e4fce8d5",
+							"text": "أَفَضِّل الْمَسْرَح عَلى السّينَما",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9003cefd7362d7f5",
+							"text": "It means: I prefer the theatre to the cinema.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "43d51915fb353c2c",
+								"text": "أَفَضِّل",
+								"lang": "ar"
+							},
+							{
+								"clip": "2b3550164049f7e9",
+								"text": "الْمَسْرَح",
+								"lang": "ar"
+							},
+							{
+								"clip": "db4959b464c1cd8b",
+								"text": "عَلى",
+								"lang": "ar"
+							},
+							{
+								"clip": "de984431e3fd7ab6",
+								"text": "السّينَما",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f77c13039673f081",
+								"text": "I prefer, the theatre, over the cinema.",
+								"lang": "en"
+							},
+							{
+								"clip": "598b0856e4fce8d5",
+								"text": "أَفَضِّل الْمَسْرَح عَلى السّينَما",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "58976bb853ccadd4",
+							"text": "Now say it from memory.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أفضل المسرح على السينما",
+						"arabicTashkeel": "أَفَضِّل الْمَسْرَح عَلى السّينَما",
+						"transliteration": "afadhdhil il-masra7 3ala s-seenama",
+						"english": "I prefer the theatre to the cinema"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أفضل المسرح على السينما",
+							"arabicTashkeel": "أَفَضِّل الْمَسْرَح عَلى السّينَما",
+							"transliteration": "afadhdhil il-masra7 3ala s-seenama",
+							"english": "I prefer the theatre to the cinema"
+						},
+						"accept": [
+							"أفضل المسرح على السينما",
+							"افضل المسرح على السينما",
+							"افضل المسرح عالسينما"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "72b06e301a58c790",
+							"text": "أَفَضِّل الْمَسْرَح عَلى السّينَما",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "598b0856e4fce8d5",
+							"text": "أَفَضِّل الْمَسْرَح عَلى السّينَما",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9003cefd7362d7f5",
+							"text": "It means: I prefer the theatre to the cinema.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "43d51915fb353c2c",
+								"text": "أَفَضِّل",
+								"lang": "ar"
+							},
+							{
+								"clip": "2b3550164049f7e9",
+								"text": "الْمَسْرَح",
+								"lang": "ar"
+							},
+							{
+								"clip": "db4959b464c1cd8b",
+								"text": "عَلى",
+								"lang": "ar"
+							},
+							{
+								"clip": "de984431e3fd7ab6",
+								"text": "السّينَما",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f77c13039673f081",
+								"text": "I prefer, the theatre, over the cinema.",
+								"lang": "en"
+							},
+							{
+								"clip": "2b3550164049f7e9",
+								"text": "الْمَسْرَح",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "398d62a2cc389b34",
+							"text": "Kuwait has loved theatre for generations. People all over the Gulf still quote the old comedies.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "What do you think?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "6e646b05f01943a8",
+							"text": "What do you think? To a woman, it ends in our C H. Literally, what's your opinion?",
+							"lang": "en"
+						},
+						{
+							"clip": "175651662b0ce52e",
+							"text": "شو رايِك؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شو رايك؟",
+						"arabicTashkeel": "شو رايِك؟",
+						"transliteration": "shu raayich?",
+						"english": "what do you think? (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شو رايك؟",
+							"arabicTashkeel": "شو رايِك؟",
+							"transliteration": "shu raayich?",
+							"english": "what do you think? (to a woman)"
+						},
+						"accept": [
+							"شو رايك؟",
+							"شو رايك",
+							"شو رأيك",
+							"شو رايج",
+							"شو رايچ"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "175651662b0ce52e",
+							"text": "شو رايِك؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bd0d2df5f46b3027",
+							"text": "شو رايِك؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "33f6197af3735cf9",
+							"text": "It means: what do you think, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "6fdafab691166f35",
+								"text": "شو",
+								"lang": "ar"
+							},
+							{
+								"clip": "b31e5327ab75761a",
+								"text": "رايِك؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6b5d8df9fec152ef",
+								"text": "What, and then, your opinion.",
+								"lang": "en"
+							},
+							{
+								"clip": "bd0d2df5f46b3027",
+								"text": "شو رايِك؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "94fe8a92df9ec7cd",
+							"text": "Now add the plan. What do you think of the plan?",
+							"lang": "en"
+						},
+						{
+							"clip": "086ce066f1e28460",
+							"text": "شو رايِك بِالْخِطَّة؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "شو رايك بالخطة؟",
+						"arabicTashkeel": "شو رايِك بِالْخِطَّة؟",
+						"transliteration": "shu raayich bil-khitta?",
+						"english": "what do you think of the plan? (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شو رايك بالخطة؟",
+							"arabicTashkeel": "شو رايِك بِالْخِطَّة؟",
+							"transliteration": "shu raayich bil-khitta?",
+							"english": "what do you think of the plan? (to a woman)"
+						},
+						"accept": [
+							"شو رايك بالخطة؟",
+							"شو رايك بالخطة",
+							"شو رأيك بالخطة",
+							"شو رايج بالخطة",
+							"شو رايك في الخطة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "086ce066f1e28460",
+							"text": "شو رايِك بِالْخِطَّة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d0390a8326561fed",
+							"text": "شو رايِك بِالْخِطَّة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7729272a3eeb739b",
+							"text": "It means: what do you think of the plan, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "6fdafab691166f35",
+								"text": "شو",
+								"lang": "ar"
+							},
+							{
+								"clip": "5cc0baa1f63aea31",
+								"text": "رايِك",
+								"lang": "ar"
+							},
+							{
+								"clip": "9ec847038fe93e60",
+								"text": "بِالْخِطَّة؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "dba534055dc50a5b",
+								"text": "What's your opinion, and then, in the plan.",
+								"lang": "en"
+							},
+							{
+								"clip": "d0390a8326561fed",
+								"text": "شو رايِك بِالْخِطَّة؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "810e2c7d5f607986",
+							"text": "A nice idea.",
+							"lang": "en"
+						},
+						{
+							"clip": "e925a5d265dad189",
+							"text": "فِكْرَة حِلْوَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "فكرة حلوة",
+						"arabicTashkeel": "فِكْرَة حِلْوَة",
+						"transliteration": "fikra 7ilwa",
+						"english": "a nice idea"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فكرة حلوة",
+							"arabicTashkeel": "فِكْرَة حِلْوَة",
+							"transliteration": "fikra 7ilwa",
+							"english": "a nice idea"
+						},
+						"accept": [
+							"فكرة حلوة",
+							"فكرة حلوة",
+							"فكره حلوه",
+							"فكرة حلوه",
+							"خوش فكرة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e925a5d265dad189",
+							"text": "فِكْرَة حِلْوَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a675b25459c2cc01",
+							"text": "فِكْرَة حِلْوَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "37743d3a4dea9dfd",
+							"text": "It means: a nice idea.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c5096aaccb1bf057",
+								"text": "فِكْرَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "f00587869d0436df",
+								"text": "حِلْوَة",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "44799033165a1dd5",
+							"text": "I'm happy. People in the Gulf have their own word for it. A man says",
+							"lang": "en"
+						},
+						{
+							"clip": "92d961cde22f2ff9",
+							"text": "أَنا مِسْتانِس",
+							"lang": "ar"
+						},
+						{
+							"clip": "dc6773fd6233ba85",
+							"text": "And a woman says",
+							"lang": "en"
+						},
+						{
+							"clip": "bf2e86e94087f854",
+							"text": "أَنا مِسْتانْسَة",
+							"lang": "ar"
+						},
+						{
+							"clip": "7d69543b9abe8feb",
+							"text": "Say the one that fits you.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أنا مستانس",
+						"arabicTashkeel": "أَنا مِسْتانِس",
+						"transliteration": "ana mistaanis",
+						"english": "I'm happy (said by a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أنا مستانس",
+							"arabicTashkeel": "أَنا مِسْتانِس",
+							"transliteration": "ana mistaanis",
+							"english": "I'm happy (said by a man)"
+						},
+						"accept": [
+							"أنا مستانس",
+							"انا مستانس",
+							"انا مستانسة",
+							"مستانس"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "92d961cde22f2ff9",
+							"text": "أَنا مِسْتانِس",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "85094acb4b804a6f",
+							"text": "أَنا مِسْتانِس",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a8265258a882ca99",
+							"text": "It means: I'm happy, said by a man.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "aa6543e7f738f3b0",
+								"text": "أَنا",
+								"lang": "ar"
+							},
+							{
+								"clip": "ee4d2b6350015188",
+								"text": "مِسْتانِس",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "04aaeaf8e83209a2",
+								"text": "There's a long A in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "85094acb4b804a6f",
+								"text": "أَنا مِسْتانِس",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Next summer",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "522570dbb306f0bd",
+							"text": "In the summer, when the Gulf is burning, one corner of Oman turns green and misty. We'll visit Salalah. You know that B for the future.",
+							"lang": "en"
+						},
+						{
+							"clip": "a403b214fa846da0",
+							"text": "بِنْزور صَلالَة",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بنزور صلالة",
+						"arabicTashkeel": "بِنْزور صَلالَة",
+						"transliteration": "binzoor salaala",
+						"english": "we'll visit Salalah"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بنزور صلالة",
+							"arabicTashkeel": "بِنْزور صَلالَة",
+							"transliteration": "binzoor salaala",
+							"english": "we'll visit Salalah"
+						},
+						"accept": [
+							"بنزور صلالة",
+							"بنزور صلالة",
+							"بنزور صلاله"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a403b214fa846da0",
+							"text": "بِنْزور صَلالَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2626607d3c0be7e5",
+							"text": "بِنْزور صَلالَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4695a0e1f24aaff3",
+							"text": "It means: we'll visit Salalah.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "5bcbfebde8a6cfe8",
+								"text": "بِنْزور",
+								"lang": "ar"
+							},
+							{
+								"clip": "97f031fa45a7eae7",
+								"text": "صَلالَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "c715b645c4a0f23f",
+								"text": "We will visit, and then, Salalah.",
+								"lang": "en"
+							},
+							{
+								"clip": "2626607d3c0be7e5",
+								"text": "بِنْزور صَلالَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5f3cf2a54cf98830",
+							"text": "Next summer.",
+							"lang": "en"
+						},
+						{
+							"clip": "4d7e8a7259aaf5f9",
+							"text": "الصّيف الْجاي",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الصيف الجاي",
+						"arabicTashkeel": "الصّيف الْجاي",
+						"transliteration": "is-seef il-yaay",
+						"english": "next summer"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الصيف الجاي",
+							"arabicTashkeel": "الصّيف الْجاي",
+							"transliteration": "is-seef il-yaay",
+							"english": "next summer"
+						},
+						"accept": [
+							"الصيف الجاي",
+							"الصيف الجاي",
+							"الصيف الياي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4d7e8a7259aaf5f9",
+							"text": "الصّيف الْجاي",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0ba202b08aedf58c",
+							"text": "الصّيف الْجاي",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "11d498ab558c2771",
+							"text": "It means: next summer.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "37f956bbc6e7c387",
+								"text": "الصّيف",
+								"lang": "ar"
+							},
+							{
+								"clip": "7aae479083fc565f",
+								"text": "الْجاي",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "16c991a07cf4d074",
+							"text": "Put both together. Next summer we'll visit Salalah.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الصيف الجاي بنزور صلالة",
+						"arabicTashkeel": "الصّيف الْجاي بِنْزور صَلالَة",
+						"transliteration": "is-seef il-yaay binzoor salaala",
+						"english": "next summer we'll visit Salalah"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الصيف الجاي بنزور صلالة",
+							"arabicTashkeel": "الصّيف الْجاي بِنْزور صَلالَة",
+							"transliteration": "is-seef il-yaay binzoor salaala",
+							"english": "next summer we'll visit Salalah"
+						},
+						"accept": [
+							"الصيف الجاي بنزور صلالة",
+							"الصيف الجاي بنزور صلالة",
+							"الصيف الياي بنزور صلالة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "720f14d9ec0c4dbc",
+							"text": "الصّيف الْجاي بِنْزور صَلالَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6ec31420853bd27c",
+							"text": "الصّيف الْجاي بِنْزور صَلالَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "960f69b85e347b7f",
+							"text": "It means: next summer we'll visit Salalah.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "37f956bbc6e7c387",
+								"text": "الصّيف",
+								"lang": "ar"
+							},
+							{
+								"clip": "7aae479083fc565f",
+								"text": "الْجاي",
+								"lang": "ar"
+							},
+							{
+								"clip": "5bcbfebde8a6cfe8",
+								"text": "بِنْزور",
+								"lang": "ar"
+							},
+							{
+								"clip": "97f031fa45a7eae7",
+								"text": "صَلالَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "50fa18b61532f52f",
+								"text": "Next summer, we will visit, Salalah.",
+								"lang": "en"
+							},
+							{
+								"clip": "6ec31420853bd27c",
+								"text": "الصّيف الْجاي بِنْزور صَلالَة",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Mona can't decide",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "9cf6f5fe6e2ae802",
+							"text": "You're both on the balcony, with coffee and a phone full of tabs.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "f22c7dcc090035b1",
+							"text": "الإِجازَة تِبْدا باكِر شو نْسَوّي؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Mona",
+					"phrase": {
+						"arabic": "الإجازة تبدا باكر شو نسوي؟",
+						"arabicTashkeel": "الإِجازَة تِبْدا باكِر شو نْسَوّي؟",
+						"transliteration": "il-ijaaza tibda baachir, shu nsawwi?",
+						"english": "the holiday starts tomorrow, what shall we do?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "fbc5aa9657f5e01e",
+							"text": "When does the time off start, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "الإجازة تبدا باكر شو نسوي؟",
+						"arabicTashkeel": "الإِجازَة تِبْدا باكِر شو نْسَوّي؟",
+						"transliteration": "il-ijaaza tibda baachir, shu nsawwi?",
+						"english": "the holiday starts tomorrow, what shall we do?"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "الإجازة تبدا باكر شو نسوي؟",
+							"arabicTashkeel": "الإِجازَة تِبْدا باكِر شو نْسَوّي؟",
+							"transliteration": "il-ijaaza tibda baachir, shu nsawwi?",
+							"english": "the holiday starts tomorrow, what shall we do?"
+						},
+						"accept": [
+							"tomorrow",
+							"it starts tomorrow"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a82fe94193ba3211",
+							"text": "الإِجازَة تِبْدا باكِر شو نْسَوّي؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6dd03d4cde6b63a6",
+							"text": "الإِجازَة تِبْدا باكِر شو نْسَوّي؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "22bd33aa197b1a5d",
+							"text": "It means: the holiday starts tomorrow, what shall we do?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f596a58d7bf086a1",
+							"text": "Suggest a trip.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "نسوي رحلة؟",
+						"arabicTashkeel": "نْسَوّي رِحْلَة؟",
+						"transliteration": "nsawwi ri7la?",
+						"english": "shall we take a trip?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "نسوي رحلة؟",
+							"arabicTashkeel": "نْسَوّي رِحْلَة؟",
+							"transliteration": "nsawwi ri7la?",
+							"english": "shall we take a trip?"
+						},
+						"accept": [
+							"نسوي رحلة؟",
+							"نسوي رحلة",
+							"نسوي رحله"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "6f491daf411c6d00",
+							"text": "نْسَوّي رِحْلَة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d53309091dff538f",
+							"text": "نْسَوّي رِحْلَة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "270d96089a8b72c8",
+							"text": "It means: shall we take a trip?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "efae9fc2e6c8e0b4",
+								"text": "نْسَوّي",
+								"lang": "ar"
+							},
+							{
+								"clip": "419bd601d1c02396",
+								"text": "رِحْلَة؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6faaf4ef8cb8f853",
+								"text": "We do, a trip.",
+								"lang": "en"
+							},
+							{
+								"clip": "880dd9b484271d2e",
+								"text": "رِحْلَة",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "86daf8c74994358a",
+							"text": "لا صَلالَة بْعيدَة",
+							"lang": "ar"
+						}
+					],
+					"who": "Mona",
+					"phrase": {
+						"arabic": "لا صلالة بعيدة",
+						"arabicTashkeel": "لا صَلالَة بْعيدَة",
+						"transliteration": "la, salaala b3eeda",
+						"english": "no, Salalah is far"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f60475cc4eae5249",
+							"text": "She thinks Salalah is far. It's less than two hours by plane. Fine, suggest the museum.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "خلنا نروح المتحف",
+						"arabicTashkeel": "خَلّنا نْروح الْمَتْحَف",
+						"transliteration": "khallna nroo7 il-mat7af",
+						"english": "let's go to the museum"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "خلنا نروح المتحف",
+							"arabicTashkeel": "خَلّنا نْروح الْمَتْحَف",
+							"transliteration": "khallna nroo7 il-mat7af",
+							"english": "let's go to the museum"
+						},
+						"accept": [
+							"خلنا نروح المتحف",
+							"خلنا نروح المتحف",
+							"خلينا نروح المتحف",
+							"خلنا نروح للمتحف"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "308b73e2daf2d3fa",
+							"text": "خَلّنا نْروح الْمَتْحَف",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6a4315bdce1e166b",
+							"text": "خَلّنا نْروح الْمَتْحَف",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7ffdf1b5800dbe0e",
+							"text": "It means: let's go to the museum.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "7e4ddc79a129c1e7",
+								"text": "خَلّنا",
+								"lang": "ar"
+							},
+							{
+								"clip": "a882489d6849a2b3",
+								"text": "نْروح",
+								"lang": "ar"
+							},
+							{
+								"clip": "5a2e0ccab99dbc8d",
+								"text": "الْمَتْحَف",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "def71641956643e0",
+								"text": "Let's go, the museum.",
+								"lang": "en"
+							},
+							{
+								"clip": "5a2e0ccab99dbc8d",
+								"text": "الْمَتْحَف",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "3b2b5d029676e8ef",
+							"text": "وْبَعْدين السّينَما؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Mona",
+					"phrase": {
+						"arabic": "وبعدين السينما؟",
+						"arabicTashkeel": "وْبَعْدين السّينَما؟",
+						"transliteration": "w-ba3dain is-seenama?",
+						"english": "and then the cinema?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "64730a6129fdf351",
+							"text": "Tell her you prefer the theatre to the cinema.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أفضل المسرح على السينما",
+						"arabicTashkeel": "أَفَضِّل الْمَسْرَح عَلى السّينَما",
+						"transliteration": "afadhdhil il-masra7 3ala s-seenama",
+						"english": "I prefer the theatre to the cinema"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أفضل المسرح على السينما",
+							"arabicTashkeel": "أَفَضِّل الْمَسْرَح عَلى السّينَما",
+							"transliteration": "afadhdhil il-masra7 3ala s-seenama",
+							"english": "I prefer the theatre to the cinema"
+						},
+						"accept": [
+							"أفضل المسرح على السينما",
+							"افضل المسرح على السينما",
+							"افضل المسرح عالسينما"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "72b06e301a58c790",
+							"text": "أَفَضِّل الْمَسْرَح عَلى السّينَما",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "598b0856e4fce8d5",
+							"text": "أَفَضِّل الْمَسْرَح عَلى السّينَما",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9003cefd7362d7f5",
+							"text": "It means: I prefer the theatre to the cinema.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "43d51915fb353c2c",
+								"text": "أَفَضِّل",
+								"lang": "ar"
+							},
+							{
+								"clip": "2b3550164049f7e9",
+								"text": "الْمَسْرَح",
+								"lang": "ar"
+							},
+							{
+								"clip": "db4959b464c1cd8b",
+								"text": "عَلى",
+								"lang": "ar"
+							},
+							{
+								"clip": "de984431e3fd7ab6",
+								"text": "السّينَما",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f77c13039673f081",
+								"text": "I prefer, the theatre, over the cinema.",
+								"lang": "en"
+							},
+							{
+								"clip": "598b0856e4fce8d5",
+								"text": "أَفَضِّل الْمَسْرَح عَلى السّينَما",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "79804514bc01db37",
+							"text": "And ask what she thinks of the plan.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "شو رايك بالخطة؟",
+						"arabicTashkeel": "شو رايِك بِالْخِطَّة؟",
+						"transliteration": "shu raayich bil-khitta?",
+						"english": "what do you think of the plan? (to a woman)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "شو رايك بالخطة؟",
+							"arabicTashkeel": "شو رايِك بِالْخِطَّة؟",
+							"transliteration": "shu raayich bil-khitta?",
+							"english": "what do you think of the plan? (to a woman)"
+						},
+						"accept": [
+							"شو رايك بالخطة؟",
+							"شو رايك بالخطة",
+							"شو رأيك بالخطة",
+							"شو رايج بالخطة",
+							"شو رايك في الخطة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "086ce066f1e28460",
+							"text": "شو رايِك بِالْخِطَّة؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d0390a8326561fed",
+							"text": "شو رايِك بِالْخِطَّة؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "7729272a3eeb739b",
+							"text": "It means: what do you think of the plan, to a woman.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "6fdafab691166f35",
+								"text": "شو",
+								"lang": "ar"
+							},
+							{
+								"clip": "5cc0baa1f63aea31",
+								"text": "رايِك",
+								"lang": "ar"
+							},
+							{
+								"clip": "9ec847038fe93e60",
+								"text": "بِالْخِطَّة؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e419f55f615cf142",
+								"text": "What's your opinion, in the plan.",
+								"lang": "en"
+							},
+							{
+								"clip": "175651662b0ce52e",
+								"text": "شو رايِك؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7e1e62b4965ef8d3",
+							"text": "غَيَّرْت رايي أَبي الْبَحَر",
+							"lang": "ar"
+						}
+					],
+					"who": "Mona",
+					"phrase": {
+						"arabic": "غيرت رايي أبي البحر",
+						"arabicTashkeel": "غَيَّرْت رايي أَبي الْبَحَر",
+						"transliteration": "ghayyart raayi, abi il-ba7ar",
+						"english": "I changed my mind, I want the sea"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "09b40d86f9226cec",
+							"text": "Where does she want to go now, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "غيرت رايي أبي البحر",
+						"arabicTashkeel": "غَيَّرْت رايي أَبي الْبَحَر",
+						"transliteration": "ghayyart raayi, abi il-ba7ar",
+						"english": "I changed my mind, I want the sea"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "غيرت رايي أبي البحر",
+							"arabicTashkeel": "غَيَّرْت رايي أَبي الْبَحَر",
+							"transliteration": "ghayyart raayi, abi il-ba7ar",
+							"english": "I changed my mind, I want the sea"
+						},
+						"accept": [
+							"the sea",
+							"to go to the sea",
+							"go to the sea",
+							"sea",
+							"she wants to go to the sea",
+							"the beach",
+							"to the sea",
+							"beach"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "9d1b4c00089d9f4e",
+							"text": "غَيَّرْت رايي أَبي الْبَحَر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c2422cc0cd0e85f4",
+							"text": "غَيَّرْت رايي أَبي الْبَحَر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c8fa03f77945e408",
+							"text": "It means: I changed my mind, I want the sea.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7f8e513986a39ae0",
+							"text": "Laugh, and tell her it's a nice idea.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "فكرة حلوة",
+						"arabicTashkeel": "فِكْرَة حِلْوَة",
+						"transliteration": "fikra 7ilwa",
+						"english": "a nice idea"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فكرة حلوة",
+							"arabicTashkeel": "فِكْرَة حِلْوَة",
+							"transliteration": "fikra 7ilwa",
+							"english": "a nice idea"
+						},
+						"accept": [
+							"فكرة حلوة",
+							"فكرة حلوة",
+							"فكره حلوه",
+							"فكرة حلوه",
+							"خوش فكرة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "e925a5d265dad189",
+							"text": "فِكْرَة حِلْوَة",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a675b25459c2cc01",
+							"text": "فِكْرَة حِلْوَة",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "37743d3a4dea9dfd",
+							"text": "It means: a nice idea.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c5096aaccb1bf057",
+								"text": "فِكْرَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "f00587869d0436df",
+								"text": "حِلْوَة",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "87c6db347401c435",
+								"text": "An idea, nice.",
+								"lang": "en"
+							},
+							{
+								"clip": "a675b25459c2cc01",
+								"text": "فِكْرَة حِلْوَة",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The real plan",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "cb9cce94be3977bb",
+							"text": "It's Friday evening, and there's still no plan. Settle it with her, once and for all.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "a5943f3622e49e1c",
+							"text": "You have two goals. Suggest at least two places to go. Then ask what she thinks, and tell her what makes you happy. Say \"help\" if you get stuck.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You and your friend Mona have a long weekend in Dubai and need to plan what to do.",
+				"studentRole": "a friend planning the weekend",
+				"otherRole": "Mona, a friend who changes her mind a lot",
+				"partner": "Mona",
+				"partnerGender": "f",
+				"goalEnglish": "Agree on a plan for the weekend with activities you both enjoy.",
+				"missions": [
+					{
+						"text": "Suggest a place to go",
+						"phrase": {
+							"arabic": "خلنا نروح المتحف",
+							"arabicTashkeel": "خَلّنا نْروح الْمَتْحَف",
+							"transliteration": "khallna nroo7 il-mat7af",
+							"english": "let's go to the museum"
+						},
+						"hint": {
+							"clip": "308b73e2daf2d3fa",
+							"text": "خَلّنا نْروح الْمَتْحَف",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say what you'd rather do",
+						"phrase": {
+							"arabic": "أفضل المسرح على السينما",
+							"arabicTashkeel": "أَفَضِّل الْمَسْرَح عَلى السّينَما",
+							"transliteration": "afadhdhil il-masra7 3ala s-seenama",
+							"english": "I prefer the theatre to the cinema"
+						},
+						"hint": {
+							"clip": "72b06e301a58c790",
+							"text": "أَفَضِّل الْمَسْرَح عَلى السّينَما",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Ask what she thinks",
+						"phrase": {
+							"arabic": "شو رايك بالخطة؟",
+							"arabicTashkeel": "شو رايِك بِالْخِطَّة؟",
+							"transliteration": "shu raayich bil-khitta?",
+							"english": "what do you think of the plan? (to a woman)"
+						},
+						"hint": {
+							"clip": "086ce066f1e28460",
+							"text": "شو رايِك بِالْخِطَّة؟",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

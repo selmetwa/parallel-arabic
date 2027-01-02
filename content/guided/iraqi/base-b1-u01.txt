@@ -1,0 +1,113 @@
+# base-b1-u01 Trips and Entertainment (B1), guided.
+@partner Firas | m
+
+@phrase holiday | الْعُطْلَة | il-3utla | the holiday, the time off | العطلة ; العطله ; عطلة
+@phrase trip | سَفْرَة | safra | a trip | سفرة ; سفره
+@phrase make-trip | نْسَوّي سَفْرَة؟ | nsawwi safra? | shall we take a trip? | نسوي سفرة ; نسوي سفره
+@phrase museum | الْمَتْحَف | il-mat7af | the museum
+@phrase cinema | السّينَما | is-seenama | the cinema
+@phrase theatre | الْمَسْرَح | il-masra7 | the theatre
+@phrase lets-go | خَلّي نْروح | khalli nroo7 | let's go | خلي نروح ; خلينا نروح
+@phrase lets-museum | خَلّي نْروح لِلْمَتْحَف | khalli nroo7 lil-mat7af | let's go to the museum | خلي نروح للمتحف ; خلينا نروح للمتحف
+@phrase prefer-theatre | أَفَضِّل الْمَسْرَح عَلى السّينَما | afadhdhil il-masra7 3ala s-seenama | I prefer the theatre to the cinema | افضل المسرح على السينما ; افضل المسرح عالسينما
+@phrase opinion-f | شِنو رَأْيَك؟ | shinu ra2yak? | what do you think? (to a man) | شنو رأيك ; شنو رايك ; شرايك ; شرأيك
+@phrase opinion-plan | شِنو رَأْيَك بِالْخُطَّة؟ | shinu ra2yak bil-khutta? | what do you think of the plan? (to a man) | شنو رأيك بالخطة ; شنو رايك بالخطة ; شنو رايك بالخطه ; شرايك بالخطة
+@phrase happy | آني فَرْحان | aani far7aan | I'm happy (said by a man) | اني فرحان ; انا فرحان ; اني فرحانة ; انا فرحانة ; آني فرحانة ; فرحان ; فرحانة
+@phrase happy-f | آني فَرْحانَة | aani far7aana | I'm happy (said by a woman)
+@phrase will-visit | راح نْزور بابِل | raa7 nzoor baabil | we'll visit Babylon | راح نزور بابل ; رح نزور بابل
+@phrase next-summer | الصّيف الْجاي | is-seef ij-jaay | next summer | الصيف الجاي ; الصيف الجاي
+@phrase summer-visit | الصّيف الْجاي راح نْزور بابِل | is-seef ij-jaay raa7 nzoor baabil | next summer we'll visit Babylon | الصيف الجاي راح نزور بابل ; الصيف الجاي رح نزور بابل
+@phrase sounds-good | فِكْرَة حِلْوَة | fikra 7ilwa | a nice idea | فكرة حلوة ; فكره حلوه ; فكرة حلوه ; خوش فكرة
+@phrase holiday-starts | الْعُطْلَة تِبْدي باكِر شِنْسَوّي؟ | il-3utla tibdi baachir, shinsawwi? | the holiday starts tomorrow, what shall we do?
+@phrase far-no | لا بابِل بْعيدَة | la, baabil b3eeda | no, Babylon is far
+@phrase then-cinema | وْبَعْدين السّينَما؟ | w-ba3deen is-seenama? | and then the cinema?
+@phrase changed | غَيَّرِت رَأْيي أَريد الشَّطّ | ghayyarit ra2yi, areed ish-shatt | I changed my mind, I want the river
+
+@section Time off
+T: Welcome to B1. From here on, you'll do more of the talking, and I'll do less. You have a long weekend in Baghdad, and your friend Firas wants a plan. The time off. {holiday}
+NOTE: ع | Squeeze low in your throat, and then a heavy t
+YOU: holiday
+HELP: Squeeze first, then a heavy T. {holiday:slow}
+T: A trip. {trip}
+YOU: trip
+T: To suggest something, talk about we, and make it a question. Shall we take a trip? {make-trip}
+YOU: make-trip
+HELP: We do, a trip. {make-trip:slow}
+
+@section Let's go
+T: Another way to suggest something. Let's go. {lets-go}
+YOU: lets-go
+HELP: The first word means, let. {lets-go:slow}
+T: The museum. {museum}
+YOU: museum
+T: So how would you say, let's go to the museum?
+YOU: lets-museum recall
+HELP: Let's go, and then, to the museum. {lets-museum:slow}
+T: The theatre. {theatre}
+YOU: theatre
+T: And the cinema sounds just like you'd expect. {cinema}
+
+@section I'd rather
+T: You know, I prefer. To say what you prefer it to, add a word that means over. I prefer the theatre to the cinema. {prefer-theatre}
+YOU: prefer-theatre
+HELP: I prefer, the theatre, over the cinema. {prefer-theatre:slow}
+T: Now say it from memory.
+YOU: prefer-theatre recall
+HELP: I prefer, the theatre, over the cinema. {theatre}
+T: Baghdad has loved theatre for a hundred years. Plays kept running even in the hardest times.
+
+@section What do you think?
+T: What do you think? To a man. Literally, what's your opinion? {opinion-f}
+YOU: opinion-f
+HELP: There's a tiny stop in the middle of the second word. {opinion-f:slow}
+T: Now add the plan. What do you think of the plan? {opinion-plan}
+YOU: opinion-plan
+HELP: What's your opinion, and then, in the plan. {opinion-plan:slow}
+T: A nice idea. {sounds-good}
+YOU: sounds-good
+T: I'm happy. A man says {happy} And a woman says {happy-f} Say the one that fits you.
+YOU: happy
+HELP: A breathy H in the middle, and then a long A. {happy:slow}
+
+@section Next summer
+T: We'll visit Babylon. You know the word for will. {will-visit}
+YOU: will-visit
+HELP: Will, we visit, Babylon. {will-visit:slow}
+T: Next summer. {next-summer}
+YOU: next-summer
+T: Put both together. Next summer we'll visit Babylon.
+YOU: summer-visit recall
+HELP: Next summer, we will visit, Babylon. {summer-visit:slow}
+
+@section Firas can't decide
+T: You're both on the balcony, with coffee and a phone full of tabs.
+M: {holiday-starts}
+T: When does the time off start, in English?
+ENG: holiday-starts | tomorrow ; it starts tomorrow
+T: Suggest a trip.
+YOU: make-trip recall
+HELP: We do, a trip. {trip}
+M: {far-no}
+T: He thinks Babylon is far. It's an hour and a half. Fine, suggest the museum.
+YOU: lets-museum recall
+HELP: Let's go, to the museum. {museum}
+M: {then-cinema}
+T: Tell him you prefer the theatre to the cinema.
+YOU: prefer-theatre recall
+HELP: I prefer, the theatre, over the cinema. {prefer-theatre:slow}
+T: And ask what he thinks of the plan.
+YOU: opinion-plan recall
+HELP: What's your opinion, in the plan. {opinion-f}
+M: {changed}
+T: Where does he want to go now, in English?
+ENG: changed | the river ; to go to the river ; go to the river ; river ; he wants to go to the river ; the riverbank ; to the river
+T: Laugh, and tell him it's a nice idea.
+YOU: sounds-good recall
+HELP: An idea, nice. {sounds-good:slow}
+
+@section The real plan
+T: It's Friday evening, and there's still no plan. Settle it with him, once and for all.
+T: You have two goals. Suggest at least two places to go. Then ask what he thinks, and tell him what makes you happy. Say "help" if you get stuck.
+@mission lets-museum | Suggest a place to go
+@mission prefer-theatre | Say what you'd rather do
+@mission opinion-plan | Ask what he thinks

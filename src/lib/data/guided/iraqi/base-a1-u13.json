@@ -1,0 +1,2229 @@
+{
+	"topicId": "base-a1-u13",
+	"dialect": "iraqi",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Here, there, on, under",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "d5f0c757c92fb485",
+							"text": "You're late for work, and you can't find anything. Luckily, your brother Ahmad knows where everything is. You just have to understand him.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "efe2472413f0c1f1",
+							"text": "Here.",
+							"lang": "en"
+						},
+						{
+							"clip": "353e9ae74931fc05",
+							"text": "هْنا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هنا",
+						"arabicTashkeel": "هْنا",
+						"transliteration": "hnaa",
+						"english": "here"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هنا",
+							"arabicTashkeel": "هْنا",
+							"transliteration": "hnaa",
+							"english": "here"
+						},
+						"accept": [
+							"هنا",
+							"هنا",
+							"اهنا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "353e9ae74931fc05",
+							"text": "هْنا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "47e62c6aab1fd496",
+							"text": "هْنا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fd74e50c9e64eb64",
+							"text": "It means: here.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "641e5378255a1c7a",
+								"text": "The H and the N come together, and then a long A.",
+								"lang": "en"
+							},
+							{
+								"clip": "47e62c6aab1fd496",
+								"text": "هْنا",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4a02d5265cc8bb2f",
+							"text": "There.",
+							"lang": "en"
+						},
+						{
+							"clip": "611f72567d9bc2f6",
+							"text": "هْناك",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "هناك",
+						"arabicTashkeel": "هْناك",
+						"transliteration": "hnaak",
+						"english": "there"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "هناك",
+							"arabicTashkeel": "هْناك",
+							"transliteration": "hnaak",
+							"english": "there"
+						},
+						"accept": [
+							"هناك",
+							"هناك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "611f72567d9bc2f6",
+							"text": "هْناك",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f1adb6683d32cc0d",
+							"text": "هْناك",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4b403e1c4758091a",
+							"text": "It means: there.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "8dfd89955e3d0fd6",
+								"text": "It's the same as here, with a K at the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "f1adb6683d32cc0d",
+								"text": "هْناك",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "eda5a782d2908797",
+							"text": "On, or above.",
+							"lang": "en"
+						},
+						{
+							"clip": "c030d9f3ac465085",
+							"text": "فوق",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "فوق",
+						"arabicTashkeel": "فوق",
+						"transliteration": "foog",
+						"english": "above, on, upstairs"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فوق",
+							"arabicTashkeel": "فوق",
+							"transliteration": "foog",
+							"english": "above, on, upstairs"
+						},
+						"accept": [
+							"فوق",
+							"فوق",
+							"فوگ"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "c030d9f3ac465085",
+							"text": "فوق",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8130bfc12c536c54",
+							"text": "فوق",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ef3a00d510e49d51",
+							"text": "It means: above, on, upstairs.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "3f36c126fe86da3a",
+								"text": "A long vowel, as in foe, and then a hard G.",
+								"lang": "en"
+							},
+							{
+								"clip": "8130bfc12c536c54",
+								"text": "فوق",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "78fe021b9fc5b90e",
+							"text": "Under.",
+							"lang": "en"
+						},
+						{
+							"clip": "cdf3d2707788b324",
+							"text": "جَوَّه",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "جوه",
+						"arabicTashkeel": "جَوَّه",
+						"transliteration": "jawwa",
+						"english": "under, below"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "جوه",
+							"arabicTashkeel": "جَوَّه",
+							"transliteration": "jawwa",
+							"english": "under, below"
+						},
+						"accept": [
+							"جوه",
+							"جوه",
+							"جوا",
+							"جوة",
+							"تحت"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "cdf3d2707788b324",
+							"text": "جَوَّه",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4b3426cf5922d44c",
+							"text": "جَوَّه",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2c58ad307a41414c",
+							"text": "It means: under, below.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "a52129acb816dacd",
+								"text": "Hold the W in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "4b3426cf5922d44c",
+								"text": "جَوَّه",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "defc31c18ec15275",
+							"text": "On the table.",
+							"lang": "en"
+						},
+						{
+							"clip": "6f4b18dcce9e41fe",
+							"text": "فوق الْميز",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "فوق الميز",
+						"arabicTashkeel": "فوق الْميز",
+						"transliteration": "foog il-meez",
+						"english": "on the table"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "فوق الميز",
+							"arabicTashkeel": "فوق الْميز",
+							"transliteration": "foog il-meez",
+							"english": "on the table"
+						},
+						"accept": [
+							"فوق الميز",
+							"فوق الميز"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6f4b18dcce9e41fe",
+							"text": "فوق الْميز",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4c60b7ba3284990a",
+							"text": "فوق الْميز",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f7d92e9354df08d4",
+							"text": "It means: on the table.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "c030d9f3ac465085",
+								"text": "فوق",
+								"lang": "ar"
+							},
+							{
+								"clip": "9982fd4790b84615",
+								"text": "الْميز",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e58c21362d2ed1ae",
+							"text": "So how do you say, under the table?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "جوه الميز",
+						"arabicTashkeel": "جَوَّه الْميز",
+						"transliteration": "jawwa l-meez",
+						"english": "under the table"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "جوه الميز",
+							"arabicTashkeel": "جَوَّه الْميز",
+							"transliteration": "jawwa l-meez",
+							"english": "under the table"
+						},
+						"accept": [
+							"جوه الميز",
+							"جوه الميز",
+							"جوا الميز",
+							"جوة الميز",
+							"تحت الميز"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "f800009acdb600e4",
+							"text": "جَوَّه الْميز",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3fb6cb3ff953e38a",
+							"text": "جَوَّه الْميز",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "6ccea82c9cca3c9f",
+							"text": "It means: under the table.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "cdf3d2707788b324",
+								"text": "جَوَّه",
+								"lang": "ar"
+							},
+							{
+								"clip": "9982fd4790b84615",
+								"text": "الْميز",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "d3667a7813bed346",
+								"text": "Under, and then the table.",
+								"lang": "en"
+							},
+							{
+								"clip": "9982fd4790b84615",
+								"text": "الْميز",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Next to, behind, in front",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "e738b035a91040dd",
+							"text": "Next to.",
+							"lang": "en"
+						},
+						{
+							"clip": "d3b7bfdce0c820f4",
+							"text": "يَمّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "يم",
+						"arabicTashkeel": "يَمّ",
+						"transliteration": "yamm",
+						"english": "next to"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يم",
+							"arabicTashkeel": "يَمّ",
+							"transliteration": "yamm",
+							"english": "next to"
+						},
+						"accept": [
+							"يم",
+							"يم"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d3b7bfdce0c820f4",
+							"text": "يَمّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c6fb3c1dae6edb41",
+							"text": "يَمّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "2e6b3dfec4babc4f",
+							"text": "It means: next to.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8b3bb9965819bf62",
+							"text": "Close your lips and hold the M. This tiny word is a real sign of an Iraqi speaker.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "ed5233433affe006",
+							"text": "Behind.",
+							"lang": "en"
+						},
+						{
+							"clip": "8bbc5db898dcf019",
+							"text": "وَرا",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ورا",
+						"arabicTashkeel": "وَرا",
+						"transliteration": "wara",
+						"english": "behind"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ورا",
+							"arabicTashkeel": "وَرا",
+							"transliteration": "wara",
+							"english": "behind"
+						},
+						"accept": [
+							"ورا",
+							"ورا",
+							"وراء",
+							"وره"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "8bbc5db898dcf019",
+							"text": "وَرا",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a710ec9d9dfe6d26",
+							"text": "وَرا",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "439cc88a133595a8",
+							"text": "It means: behind.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e40a7a122098dfba",
+							"text": "In front of.",
+							"lang": "en"
+						},
+						{
+							"clip": "818d2b8c9a74a76c",
+							"text": "قِدّام",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قدام",
+						"arabicTashkeel": "قِدّام",
+						"transliteration": "giddaam",
+						"english": "in front of"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قدام",
+							"arabicTashkeel": "قِدّام",
+							"transliteration": "giddaam",
+							"english": "in front of"
+						},
+						"accept": [
+							"قدام",
+							"قدام",
+							"جدام",
+							"گدام"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "818d2b8c9a74a76c",
+							"text": "قِدّام",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9bae974b8a59fec4",
+							"text": "قِدّام",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "cc0692cc6c844fc2",
+							"text": "It means: in front of.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "6e960a39a7d49cc3",
+								"text": "A hard G, and then hold the D.",
+								"lang": "en"
+							},
+							{
+								"clip": "9bae974b8a59fec4",
+								"text": "قِدّام",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ca99a0d9ff27b7dc",
+							"text": "None of these need an extra of or to. In front of the door.",
+							"lang": "en"
+						},
+						{
+							"clip": "bd5c2dca080313d8",
+							"text": "قِدّام الْباب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "قدام الباب",
+						"arabicTashkeel": "قِدّام الْباب",
+						"transliteration": "giddaam il-baab",
+						"english": "in front of the door"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "قدام الباب",
+							"arabicTashkeel": "قِدّام الْباب",
+							"transliteration": "giddaam il-baab",
+							"english": "in front of the door"
+						},
+						"accept": [
+							"قدام الباب",
+							"قدام الباب",
+							"گدام الباب",
+							"جدام الباب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "bd5c2dca080313d8",
+							"text": "قِدّام الْباب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6403c8651e14f593",
+							"text": "قِدّام الْباب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "549809c9172e3845",
+							"text": "It means: in front of the door.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "818d2b8c9a74a76c",
+								"text": "قِدّام",
+								"lang": "ar"
+							},
+							{
+								"clip": "fcc9db8e37a6eaae",
+								"text": "الْباب",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ac66e0280000346c",
+							"text": "And behind the house?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ورا البيت",
+						"arabicTashkeel": "وَرا الْبيت",
+						"transliteration": "wara l-beet",
+						"english": "behind the house"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ورا البيت",
+							"arabicTashkeel": "وَرا الْبيت",
+							"transliteration": "wara l-beet",
+							"english": "behind the house"
+						},
+						"accept": [
+							"ورا البيت",
+							"ورا البيت",
+							"وراء البيت",
+							"وره البيت"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "6b3cd28c6387e39d",
+							"text": "وَرا الْبيت",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "c562d9229c67eff7",
+							"text": "وَرا الْبيت",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "0931eb1f23cf5591",
+							"text": "It means: behind the house.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8bbc5db898dcf019",
+								"text": "وَرا",
+								"lang": "ar"
+							},
+							{
+								"clip": "ceaf38fd1eb0df2d",
+								"text": "الْبيت",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "444240e222c0f3ae",
+								"text": "Behind, and then the house.",
+								"lang": "en"
+							},
+							{
+								"clip": "c562d9229c67eff7",
+								"text": "وَرا الْبيت",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "7a5c99f5625933e7",
+							"text": "Tell me in English, where is this?",
+							"lang": "en"
+						},
+						{
+							"clip": "dc0e762d7aff47f7",
+							"text": "يَمّ التَّلَفِزْيون",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "يم التلفزيون",
+						"arabicTashkeel": "يَمّ التَّلَفِزْيون",
+						"transliteration": "yamm it-talafizyoon",
+						"english": "next to the TV"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "يم التلفزيون",
+							"arabicTashkeel": "يَمّ التَّلَفِزْيون",
+							"transliteration": "yamm it-talafizyoon",
+							"english": "next to the TV"
+						},
+						"accept": [
+							"next to the tv",
+							"next to the television",
+							"beside the tv",
+							"by the tv",
+							"near the tv",
+							"tv",
+							"television"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "dc0e762d7aff47f7",
+							"text": "يَمّ التَّلَفِزْيون",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "a1e333bf2065ad33",
+							"text": "يَمّ التَّلَفِزْيون",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "bd2b8ce954e2670d",
+							"text": "It means: next to the TV.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Inside and outside",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "dd98a659e25a65f6",
+							"text": "Inside.",
+							"lang": "en"
+						},
+						{
+							"clip": "166815a03d3dab7e",
+							"text": "داخِل",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "داخل",
+						"arabicTashkeel": "داخِل",
+						"transliteration": "daakhil",
+						"english": "inside"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "داخل",
+							"arabicTashkeel": "داخِل",
+							"transliteration": "daakhil",
+							"english": "inside"
+						},
+						"accept": [
+							"داخل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "166815a03d3dab7e",
+							"text": "داخِل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "425cbd8edb600206",
+							"text": "داخِل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "947c226ce60405ec",
+							"text": "It means: inside.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "7dfff0c09028209c",
+								"text": "A long A, and the raspy sound in the middle.",
+								"lang": "en"
+							},
+							{
+								"clip": "425cbd8edb600206",
+								"text": "داخِل",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "80e16664b6684078",
+							"text": "Outside.",
+							"lang": "en"
+						},
+						{
+							"clip": "99f0622eac2ed3b2",
+							"text": "بَرَّه",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بره",
+						"arabicTashkeel": "بَرَّه",
+						"transliteration": "barra",
+						"english": "outside"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بره",
+							"arabicTashkeel": "بَرَّه",
+							"transliteration": "barra",
+							"english": "outside"
+						},
+						"accept": [
+							"بره",
+							"بره",
+							"برا",
+							"برة"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "99f0622eac2ed3b2",
+							"text": "بَرَّه",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "5c66c414bc959707",
+							"text": "بَرَّه",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "71e779dc27d0b94c",
+							"text": "It means: outside.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "0ce9271becd44e20",
+								"text": "Roll the R a little.",
+								"lang": "en"
+							},
+							{
+								"clip": "5c66c414bc959707",
+								"text": "بَرَّه",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b188f2b8243e7210",
+							"text": "Inside or outside?",
+							"lang": "en"
+						},
+						{
+							"clip": "167fb89fe74920a7",
+							"text": "داخِل لَو بَرَّه؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "داخل لو بره؟",
+						"arabicTashkeel": "داخِل لَو بَرَّه؟",
+						"transliteration": "daakhil loo barra?",
+						"english": "inside or outside?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "داخل لو بره؟",
+							"arabicTashkeel": "داخِل لَو بَرَّه؟",
+							"transliteration": "daakhil loo barra?",
+							"english": "inside or outside?"
+						},
+						"accept": [
+							"داخل لو بره؟",
+							"داخل لو بره",
+							"داخل لو برا",
+							"داخل لو برة",
+							"داخل لوبرا"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "167fb89fe74920a7",
+							"text": "داخِل لَو بَرَّه؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "98eec18e3ff4eae0",
+							"text": "داخِل لَو بَرَّه؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "78ad96a923f3d820",
+							"text": "It means: inside or outside?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "166815a03d3dab7e",
+								"text": "داخِل",
+								"lang": "ar"
+							},
+							{
+								"clip": "972ced1b825e4414",
+								"text": "لَو",
+								"lang": "ar"
+							},
+							{
+								"clip": "928cfc6253c08888",
+								"text": "بَرَّه؟",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b92f242a11f9e0fb",
+							"text": "The cat.",
+							"lang": "en"
+						},
+						{
+							"clip": "17bfffb44150d251",
+							"text": "وين الْبَزّونَة؟",
+							"lang": "ar"
+						},
+						{
+							"clip": "d888d82d157b4140",
+							"text": "That was, where's the cat. Iraqis have their own word for cat, and nobody else in the Arab world uses it.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "وين البزونة؟",
+						"arabicTashkeel": "وين الْبَزّونَة؟",
+						"transliteration": "ween il-bazzoona?",
+						"english": "where's the cat?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "56abc3602c11857b",
+							"text": "Ahmad is looking for the cat. You saw it outside.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "70bfe6996b406f70",
+							"text": "وين الْبَزّونَة؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Ahmad",
+					"phrase": {
+						"arabic": "وين البزونة؟",
+						"arabicTashkeel": "وين الْبَزّونَة؟",
+						"transliteration": "ween il-bazzoona?",
+						"english": "where's the cat?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "البزونة بره",
+							"arabicTashkeel": "الْبَزّونَة بَرَّه",
+							"transliteration": "il-bazzoona barra",
+							"english": "the cat is outside"
+						},
+						"accept": [
+							"البزونة بره",
+							"البزونة بره",
+							"البزونه بره",
+							"البزونة برا",
+							"البزونه برا",
+							"البزونة برة"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "8eb493652a6ca2a9",
+							"text": "الْبَزّونَة بَرَّه",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ba3457578caba6f8",
+							"text": "الْبَزّونَة بَرَّه",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "8b91b549eb33d268",
+							"text": "It means: the cat is outside.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "b0efe15bcee1e695",
+								"text": "الْبَزّونَة",
+								"lang": "ar"
+							},
+							{
+								"clip": "99f0622eac2ed3b2",
+								"text": "بَرَّه",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e021c80dc263cf9d",
+								"text": "The cat, and then outside.",
+								"lang": "en"
+							},
+							{
+								"clip": "ba3457578caba6f8",
+								"text": "الْبَزّونَة بَرَّه",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Right and left",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "d3f1bd73b20d7079",
+							"text": "Right.",
+							"lang": "en"
+						},
+						{
+							"clip": "975b5423160e8be0",
+							"text": "يِمين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "يمين",
+						"arabicTashkeel": "يِمين",
+						"transliteration": "yimeen",
+						"english": "right"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يمين",
+							"arabicTashkeel": "يِمين",
+							"transliteration": "yimeen",
+							"english": "right"
+						},
+						"accept": [
+							"يمين",
+							"يمين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "975b5423160e8be0",
+							"text": "يِمين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b1ebb2d9dbc22a4e",
+							"text": "يِمين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f3147425b42f52f0",
+							"text": "It means: right.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "76290bc794f068e0",
+							"text": "Left.",
+							"lang": "en"
+						},
+						{
+							"clip": "39cbfe68e05bc2b7",
+							"text": "يِسار",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "يسار",
+						"arabicTashkeel": "يِسار",
+						"transliteration": "yisaar",
+						"english": "left"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يسار",
+							"arabicTashkeel": "يِسار",
+							"transliteration": "yisaar",
+							"english": "left"
+						},
+						"accept": [
+							"يسار",
+							"يسار"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "39cbfe68e05bc2b7",
+							"text": "يِسار",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "2b6d137ac34b3277",
+							"text": "يِسار",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9b7600763649167f",
+							"text": "It means: left.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "e8d656b46088b5a7",
+								"text": "The second half is long.",
+								"lang": "en"
+							},
+							{
+								"clip": "2b6d137ac34b3277",
+								"text": "يِسار",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8a26265554fbc507",
+							"text": "On the right.",
+							"lang": "en"
+						},
+						{
+							"clip": "2aa52b665ea5a526",
+							"text": "عَالْيِمين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عاليمين",
+						"arabicTashkeel": "عَالْيِمين",
+						"transliteration": "3al-yimeen",
+						"english": "on the right"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عاليمين",
+							"arabicTashkeel": "عَالْيِمين",
+							"transliteration": "3al-yimeen",
+							"english": "on the right"
+						},
+						"accept": [
+							"عاليمين",
+							"عاليمين",
+							"على اليمين",
+							"ع اليمين"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2aa52b665ea5a526",
+							"text": "عَالْيِمين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "aae4fd2903fd3021",
+							"text": "عَالْيِمين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a6b6a7fb8bce00c5",
+							"text": "It means: on the right.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "624106a19eba2f68",
+							"text": "On the left.",
+							"lang": "en"
+						},
+						{
+							"clip": "a320b94554112771",
+							"text": "عَالْيِسار",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عاليسار",
+						"arabicTashkeel": "عَالْيِسار",
+						"transliteration": "3al-yisaar",
+						"english": "on the left"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عاليسار",
+							"arabicTashkeel": "عَالْيِسار",
+							"transliteration": "3al-yisaar",
+							"english": "on the left"
+						},
+						"accept": [
+							"عاليسار",
+							"عاليسار",
+							"على اليسار",
+							"ع اليسار"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a320b94554112771",
+							"text": "عَالْيِسار",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cbdcbe867efed331",
+							"text": "عَالْيِسار",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e90b3c1f53325889",
+							"text": "It means: on the left.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "4144b1852a43e32c",
+								"text": "On the, and then left.",
+								"lang": "en"
+							},
+							{
+								"clip": "cbdcbe867efed331",
+								"text": "عَالْيِسار",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "eeec8f2d95d35c0a",
+							"text": "Which way is this, in English?",
+							"lang": "en"
+						},
+						{
+							"clip": "2aa52b665ea5a526",
+							"text": "عَالْيِمين",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عاليمين",
+						"arabicTashkeel": "عَالْيِمين",
+						"transliteration": "3al-yimeen",
+						"english": "on the right"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "عاليمين",
+							"arabicTashkeel": "عَالْيِمين",
+							"transliteration": "3al-yimeen",
+							"english": "on the right"
+						},
+						"accept": [
+							"right",
+							"on the right",
+							"to the right"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2aa52b665ea5a526",
+							"text": "عَالْيِمين",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "aae4fd2903fd3021",
+							"text": "عَالْيِمين",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "a6b6a7fb8bce00c5",
+							"text": "It means: on the right.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bfef3ab670f6961f",
+							"text": "And here's how you check with a driver. Right or left?",
+							"lang": "en"
+						},
+						{
+							"clip": "54d5def0b324e9b4",
+							"text": "يِمين لَو يِسار؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "يمين لو يسار؟",
+						"arabicTashkeel": "يِمين لَو يِسار؟",
+						"transliteration": "yimeen loo yisaar?",
+						"english": "right or left?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يمين لو يسار؟",
+							"arabicTashkeel": "يِمين لَو يِسار؟",
+							"transliteration": "yimeen loo yisaar?",
+							"english": "right or left?"
+						},
+						"accept": [
+							"يمين لو يسار؟",
+							"يمين لو يسار"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "54d5def0b324e9b4",
+							"text": "يِمين لَو يِسار؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6c6b2a47e54c789c",
+							"text": "يِمين لَو يِسار؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "758b873764fca261",
+							"text": "It means: right or left?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "975b5423160e8be0",
+								"text": "يِمين",
+								"lang": "ar"
+							},
+							{
+								"clip": "972ced1b825e4414",
+								"text": "لَو",
+								"lang": "ar"
+							},
+							{
+								"clip": "72804db1c0555620",
+								"text": "يِسار؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "4201604d52540a5e",
+								"text": "Right, or, left.",
+								"lang": "en"
+							},
+							{
+								"clip": "6c6b2a47e54c789c",
+								"text": "يِمين لَو يِسار؟",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Where are my keys?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "f5ba5f2e4febbb68",
+							"text": "Where are my keys?",
+							"lang": "en"
+						},
+						{
+							"clip": "b19d82cf23fa1e6b",
+							"text": "وين مَفاتيحي؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "وين مفاتيحي؟",
+						"arabicTashkeel": "وين مَفاتيحي؟",
+						"transliteration": "ween mafaatee7i?",
+						"english": "where are my keys?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "وين مفاتيحي؟",
+							"arabicTashkeel": "وين مَفاتيحي؟",
+							"transliteration": "ween mafaatee7i?",
+							"english": "where are my keys?"
+						},
+						"accept": [
+							"وين مفاتيحي؟",
+							"وين مفاتيحي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "b19d82cf23fa1e6b",
+							"text": "وين مَفاتيحي؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8c44a9dcba96e603",
+							"text": "وين مَفاتيحي؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4541556ae928a494",
+							"text": "It means: where are my keys?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1f192ddc5dffaa06",
+								"text": "وين",
+								"lang": "ar"
+							},
+							{
+								"clip": "d9e350ecddbc156b",
+								"text": "مَفاتيحي؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "2e697928890e15dc",
+								"text": "The breathy H is near the end.",
+								"lang": "en"
+							},
+							{
+								"clip": "8c44a9dcba96e603",
+								"text": "وين مَفاتيحي؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "ac01a5c982b9042a",
+							"text": "Where's my phone? This one is easy.",
+							"lang": "en"
+						},
+						{
+							"clip": "2b581d0aba87360e",
+							"text": "وين تَلَفوني؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "وين تلفوني؟",
+						"arabicTashkeel": "وين تَلَفوني؟",
+						"transliteration": "ween talafooni?",
+						"english": "where's my phone?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "وين تلفوني؟",
+							"arabicTashkeel": "وين تَلَفوني؟",
+							"transliteration": "ween talafooni?",
+							"english": "where's my phone?"
+						},
+						"accept": [
+							"وين تلفوني؟",
+							"وين تلفوني",
+							"وين تليفوني",
+							"وين موبايلي"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2b581d0aba87360e",
+							"text": "وين تَلَفوني؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3dba8972f3103289",
+							"text": "وين تَلَفوني؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e3d27b004ddb51fb",
+							"text": "It means: where's my phone?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1f192ddc5dffaa06",
+								"text": "وين",
+								"lang": "ar"
+							},
+							{
+								"clip": "7f9419dde82f43e4",
+								"text": "تَلَفوني؟",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5f3cef6af87d822d",
+							"text": "Let's search the flat. Ask Ahmad where your keys are.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "وين مفاتيحي؟",
+						"arabicTashkeel": "وين مَفاتيحي؟",
+						"transliteration": "ween mafaatee7i?",
+						"english": "where are my keys?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "وين مفاتيحي؟",
+							"arabicTashkeel": "وين مَفاتيحي؟",
+							"transliteration": "ween mafaatee7i?",
+							"english": "where are my keys?"
+						},
+						"accept": [
+							"وين مفاتيحي؟",
+							"وين مفاتيحي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "b19d82cf23fa1e6b",
+							"text": "وين مَفاتيحي؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "8c44a9dcba96e603",
+							"text": "وين مَفاتيحي؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4541556ae928a494",
+							"text": "It means: where are my keys?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1f192ddc5dffaa06",
+								"text": "وين",
+								"lang": "ar"
+							},
+							{
+								"clip": "d9e350ecddbc156b",
+								"text": "مَفاتيحي؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "980bdf07e4a68d56",
+								"text": "Where, and then my keys.",
+								"lang": "en"
+							},
+							{
+								"clip": "8c44a9dcba96e603",
+								"text": "وين مَفاتيحي؟",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "dfd71297aebf47d1",
+							"text": "فوق الْميز",
+							"lang": "ar"
+						}
+					],
+					"who": "Ahmad",
+					"phrase": {
+						"arabic": "فوق الميز",
+						"arabicTashkeel": "فوق الْميز",
+						"transliteration": "foog il-meez",
+						"english": "on the table"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "27345ecc12b22797",
+							"text": "Where are they, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "فوق الميز",
+						"arabicTashkeel": "فوق الْميز",
+						"transliteration": "foog il-meez",
+						"english": "on the table"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "فوق الميز",
+							"arabicTashkeel": "فوق الْميز",
+							"transliteration": "foog il-meez",
+							"english": "on the table"
+						},
+						"accept": [
+							"on the table",
+							"table",
+							"on table"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6f4b18dcce9e41fe",
+							"text": "فوق الْميز",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "4c60b7ba3284990a",
+							"text": "فوق الْميز",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f7d92e9354df08d4",
+							"text": "It means: on the table.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "b6de457919f2c8a4",
+							"text": "Now your phone.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "وين تلفوني؟",
+						"arabicTashkeel": "وين تَلَفوني؟",
+						"transliteration": "ween talafooni?",
+						"english": "where's my phone?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "وين تلفوني؟",
+							"arabicTashkeel": "وين تَلَفوني؟",
+							"transliteration": "ween talafooni?",
+							"english": "where's my phone?"
+						},
+						"accept": [
+							"وين تلفوني؟",
+							"وين تلفوني",
+							"وين تليفوني",
+							"وين موبايلي"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "2b581d0aba87360e",
+							"text": "وين تَلَفوني؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3dba8972f3103289",
+							"text": "وين تَلَفوني؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e3d27b004ddb51fb",
+							"text": "It means: where's my phone?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1f192ddc5dffaa06",
+								"text": "وين",
+								"lang": "ar"
+							},
+							{
+								"clip": "7f9419dde82f43e4",
+								"text": "تَلَفوني؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "f7d332cd3cb389db",
+								"text": "Where, and then my phone.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "10d5c40746855e41",
+							"text": "جَوَّه السَّرير",
+							"lang": "ar"
+						}
+					],
+					"who": "Ahmad",
+					"phrase": {
+						"arabic": "جوه السرير",
+						"arabicTashkeel": "جَوَّه السَّرير",
+						"transliteration": "jawwa s-sareer",
+						"english": "under the bed"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1ba1e179f6878434",
+							"text": "And where is it?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "جوه السرير",
+						"arabicTashkeel": "جَوَّه السَّرير",
+						"transliteration": "jawwa s-sareer",
+						"english": "under the bed"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "جوه السرير",
+							"arabicTashkeel": "جَوَّه السَّرير",
+							"transliteration": "jawwa s-sareer",
+							"english": "under the bed"
+						},
+						"accept": [
+							"under the bed",
+							"under bed",
+							"bed",
+							"below the bed"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "41b77049e694a68d",
+							"text": "جَوَّه السَّرير",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9cca27514caca95a",
+							"text": "جَوَّه السَّرير",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c4d1596e2ee720c1",
+							"text": "It means: under the bed.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Out in the street",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "2a7b5f72651a23ea",
+							"text": "You're finally out. Stop someone, and ask where the bank is.",
+							"lang": "en"
+						},
+						{
+							"clip": "cc307d134132c35a",
+							"text": "وين الْبَنْك؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "وين البنك؟",
+						"arabicTashkeel": "وين الْبَنْك؟",
+						"transliteration": "ween il-bank?",
+						"english": "where's the bank?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "وين البنك؟",
+							"arabicTashkeel": "وين الْبَنْك؟",
+							"transliteration": "ween il-bank?",
+							"english": "where's the bank?"
+						},
+						"accept": [
+							"وين البنك؟",
+							"وين البنك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "cc307d134132c35a",
+							"text": "وين الْبَنْك؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "3d1b47d78b9b94cd",
+							"text": "وين الْبَنْك؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "d13169db0219b0b3",
+							"text": "It means: where's the bank?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "1f192ddc5dffaa06",
+								"text": "وين",
+								"lang": "ar"
+							},
+							{
+								"clip": "c77d97fbe5460b47",
+								"text": "الْبَنْك؟",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "22725402fff81831",
+							"text": "يَمّ الصَّيْدَلِيَّة",
+							"lang": "ar"
+						}
+					],
+					"who": "Ahmad",
+					"phrase": {
+						"arabic": "يم الصيدلية",
+						"arabicTashkeel": "يَمّ الصَّيْدَلِيَّة",
+						"transliteration": "yamm is-saydaliyya",
+						"english": "next to the pharmacy"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f46761e0db98b42c",
+							"text": "That was, next to the pharmacy. In a city like Baghdad, people rarely use street names. They use shops, bridges, and mosques.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "5a7161577730373d",
+							"text": "You can see two streets. Ask, right or left?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "يمين لو يسار؟",
+						"arabicTashkeel": "يِمين لَو يِسار؟",
+						"transliteration": "yimeen loo yisaar?",
+						"english": "right or left?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يمين لو يسار؟",
+							"arabicTashkeel": "يِمين لَو يِسار؟",
+							"transliteration": "yimeen loo yisaar?",
+							"english": "right or left?"
+						},
+						"accept": [
+							"يمين لو يسار؟",
+							"يمين لو يسار"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "54d5def0b324e9b4",
+							"text": "يِمين لَو يِسار؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "6c6b2a47e54c789c",
+							"text": "يِمين لَو يِسار؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "758b873764fca261",
+							"text": "It means: right or left?",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "975b5423160e8be0",
+								"text": "يِمين",
+								"lang": "ar"
+							},
+							{
+								"clip": "972ced1b825e4414",
+								"text": "لَو",
+								"lang": "ar"
+							},
+							{
+								"clip": "72804db1c0555620",
+								"text": "يِسار؟",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "4201604d52540a5e",
+								"text": "Right, or, left.",
+								"lang": "en"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "d73cc97ba08a223d",
+							"text": "عَالْيِسار",
+							"lang": "ar"
+						}
+					],
+					"who": "Ahmad",
+					"phrase": {
+						"arabic": "عاليسار",
+						"arabicTashkeel": "عَالْيِسار",
+						"transliteration": "3al-yisaar",
+						"english": "on the left"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "cf36cfb4b55607ca",
+							"text": "Which way, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عاليسار",
+						"arabicTashkeel": "عَالْيِسار",
+						"transliteration": "3al-yisaar",
+						"english": "on the left"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "عاليسار",
+							"arabicTashkeel": "عَالْيِسار",
+							"transliteration": "3al-yisaar",
+							"english": "on the left"
+						},
+						"accept": [
+							"left",
+							"on the left",
+							"to the left"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "a320b94554112771",
+							"text": "عَالْيِسار",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "cbdcbe867efed331",
+							"text": "عَالْيِسار",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e90b3c1f53325889",
+							"text": "It means: on the left.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f33b5dc853c81c8c",
+							"text": "Then Ahmad calls. You're back already, because you forgot your bag. Tell him you're in front of the door.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "71bdf5af6627da25",
+							"text": "وينَك إِنْتَ؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Ahmad",
+					"phrase": {
+						"arabic": "وينك إنت؟",
+						"arabicTashkeel": "وينَك إِنْتَ؟",
+						"transliteration": "weenak inta?",
+						"english": "where are you? (to a man)"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "آني قدام الباب",
+							"arabicTashkeel": "آني قِدّام الْباب",
+							"transliteration": "aani giddaam il-baab",
+							"english": "I'm in front of the door"
+						},
+						"accept": [
+							"آني قدام الباب",
+							"اني قدام الباب",
+							"انا قدام الباب",
+							"آني قدام الباب",
+							"اني جدام الباب"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "f4b2e278bd5e1403",
+							"text": "آني قِدّام الْباب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d156d4639b60537e",
+							"text": "آني قِدّام الْباب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "ba0853807ea168a1",
+							"text": "It means: I'm in front of the door.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d35d0658b975b0d4",
+								"text": "آني",
+								"lang": "ar"
+							},
+							{
+								"clip": "818d2b8c9a74a76c",
+								"text": "قِدّام",
+								"lang": "ar"
+							},
+							{
+								"clip": "fcc9db8e37a6eaae",
+								"text": "الْباب",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "eb1f0fd7e72ccee7",
+								"text": "I, in front of, the door.",
+								"lang": "en"
+							},
+							{
+								"clip": "d156d4639b60537e",
+								"text": "آني قِدّام الْباب",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Your morning with Ahmad",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "8698782a01c740aa",
+							"text": "A new morning, and everything is lost again. Ahmad is helping, but he's a little annoyed.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "3128ff533421db6b",
+							"text": "You have two goals. Ask where something is, and tell him where something is. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You're late for work in your family's flat in Baghdad, and you can't find anything. Your brother Ahmad is helping you look.",
+				"studentRole": "someone in a hurry",
+				"otherRole": "Ahmad, your helpful (and slightly annoyed) brother",
+				"partner": "Ahmad",
+				"partnerGender": "m",
+				"goalEnglish": "Find your things by asking where they are.",
+				"missions": [
+					{
+						"text": "Ask where something is",
+						"phrase": {
+							"arabic": "وين مفاتيحي؟",
+							"arabicTashkeel": "وين مَفاتيحي؟",
+							"transliteration": "ween mafaatee7i?",
+							"english": "where are my keys?"
+						},
+						"hint": {
+							"clip": "b19d82cf23fa1e6b",
+							"text": "وين مَفاتيحي؟",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say where something is",
+						"phrase": {
+							"arabic": "فوق الميز",
+							"arabicTashkeel": "فوق الْميز",
+							"transliteration": "foog il-meez",
+							"english": "on the table"
+						},
+						"hint": {
+							"clip": "6f4b18dcce9e41fe",
+							"text": "فوق الْميز",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

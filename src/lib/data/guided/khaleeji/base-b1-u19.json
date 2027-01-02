@@ -1,0 +1,1772 @@
+{
+	"topicId": "base-b1-u19",
+	"dialect": "khaleeji",
+	"steps": [
+		{
+			"type": "guided",
+			"title": "Is it certain?",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "463509175d4a1bc3",
+							"text": "Your friend Nasser wants to drive up to the mountains tomorrow to see the snow, and he wants a guarantee. You can't give him one, but you can say exactly how unsure you are. Certain.",
+							"lang": "en"
+						},
+						{
+							"clip": "4d503ce9d8d53547",
+							"text": "أَكيد؟",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "أكيد؟",
+						"arabicTashkeel": "أَكيد؟",
+						"transliteration": "akeed?",
+						"english": "is it certain?"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أكيد؟",
+							"arabicTashkeel": "أَكيد؟",
+							"transliteration": "akeed?",
+							"english": "is it certain?"
+						},
+						"accept": [
+							"أكيد؟",
+							"اكيد"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "4d503ce9d8d53547",
+							"text": "أَكيد؟",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "9bef9c255a34562c",
+							"text": "أَكيد؟",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "25e4f09e45045b02",
+							"text": "It means: is it certain?",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "dab54c5e20e95e90",
+							"text": "Not certain.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "مو أكيد",
+						"arabicTashkeel": "مو أَكيد",
+						"transliteration": "moo akeed",
+						"english": "not certain"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مو أكيد",
+							"arabicTashkeel": "مو أَكيد",
+							"transliteration": "moo akeed",
+							"english": "not certain"
+						},
+						"accept": [
+							"مو أكيد",
+							"مو اكيد"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "730b1c3f99cd5294",
+							"text": "مو أَكيد",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0670bceab292c391",
+							"text": "مو أَكيد",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "15bc1058cdd2318d",
+							"text": "It means: not certain.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "0e3d9a39d21f4630",
+								"text": "مو",
+								"lang": "ar"
+							},
+							{
+								"clip": "ce81091a48dbd7b6",
+								"text": "أَكيد",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "83e70dc30dc86f01",
+								"text": "Not, and then, certain.",
+								"lang": "en"
+							},
+							{
+								"clip": "0670bceab292c391",
+								"text": "مو أَكيد",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "07d7cf3217ea4554",
+							"text": "No doubt.",
+							"lang": "en"
+						},
+						{
+							"clip": "3b67eb822a61f04f",
+							"text": "بْدون شَكّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بدون شك",
+						"arabicTashkeel": "بْدون شَكّ",
+						"transliteration": "bdoon shakk",
+						"english": "no doubt"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بدون شك",
+							"arabicTashkeel": "بْدون شَكّ",
+							"transliteration": "bdoon shakk",
+							"english": "no doubt"
+						},
+						"accept": [
+							"بدون شك",
+							"بدون شك",
+							"بدون شاك"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "3b67eb822a61f04f",
+							"text": "بْدون شَكّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "b065847261a0ce0e",
+							"text": "بْدون شَكّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "df2e2f6b4a50704f",
+							"text": "It means: no doubt.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "98f59951b5479d5e",
+								"text": "بْدون",
+								"lang": "ar"
+							},
+							{
+								"clip": "dfa3b302945f0dae",
+								"text": "شَكّ",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "81313491bc7c911c",
+							"text": "And right at the other end, impossible.",
+							"lang": "en"
+						},
+						{
+							"clip": "42e6f896ac796442",
+							"text": "مُسْتَحيل",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "مستحيل",
+						"arabicTashkeel": "مُسْتَحيل",
+						"transliteration": "musta7eel",
+						"english": "impossible"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مستحيل",
+							"arabicTashkeel": "مُسْتَحيل",
+							"transliteration": "musta7eel",
+							"english": "impossible"
+						},
+						"accept": [
+							"مستحيل",
+							"مستحيل"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "42e6f896ac796442",
+							"text": "مُسْتَحيل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ff743948d8f162ae",
+							"text": "مُسْتَحيل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b3f18c751bfbd196",
+							"text": "It means: impossible.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "fe70549af8345822",
+								"text": "The breathy H comes before the last long E.",
+								"lang": "en"
+							},
+							{
+								"clip": "ff743948d8f162ae",
+								"text": "مُسْتَحيل",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Maybe snow",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "d418810c836dd26e",
+							"text": "It will snow. In the Gulf, snow falls down, in two words.",
+							"lang": "en"
+						},
+						{
+							"clip": "358720f40fb997b6",
+							"text": "بِيْطيح ثَلْج",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "بيطيح ثلج",
+						"arabicTashkeel": "بِيْطيح ثَلْج",
+						"transliteration": "biytee7 thalj",
+						"english": "it will snow"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "بيطيح ثلج",
+							"arabicTashkeel": "بِيْطيح ثَلْج",
+							"transliteration": "biytee7 thalj",
+							"english": "it will snow"
+						},
+						"accept": [
+							"بيطيح ثلج",
+							"بيطيح ثلج",
+							"بينزل ثلج"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "358720f40fb997b6",
+							"text": "بِيْطيح ثَلْج",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "857c49948cb53137",
+							"text": "بِيْطيح ثَلْج",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "4e7502ea2f0d02ce",
+							"text": "It means: it will snow.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d43bba4740c58cd9",
+								"text": "بِيْطيح",
+								"lang": "ar"
+							},
+							{
+								"clip": "7c11a13eb7c15172",
+								"text": "ثَلْج",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "60cd05fa3b78e1f2",
+							"text": "Maybe it'll snow.",
+							"lang": "en"
+						},
+						{
+							"clip": "0e29a1334deb2faf",
+							"text": "يِمْكِن يْطيح ثَلْج",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "يمكن يطيح ثلج",
+						"arabicTashkeel": "يِمْكِن يْطيح ثَلْج",
+						"transliteration": "yimkin ytee7 thalj",
+						"english": "maybe it'll snow"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "يمكن يطيح ثلج",
+							"arabicTashkeel": "يِمْكِن يْطيح ثَلْج",
+							"transliteration": "yimkin ytee7 thalj",
+							"english": "maybe it'll snow"
+						},
+						"accept": [
+							"يمكن يطيح ثلج",
+							"يمكن يطيح ثلج",
+							"يمكن ينزل ثلج"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "0e29a1334deb2faf",
+							"text": "يِمْكِن يْطيح ثَلْج",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "d45f5ec1600f851c",
+							"text": "يِمْكِن يْطيح ثَلْج",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "fa5f07ca3e0ceeaa",
+							"text": "It means: maybe it'll snow.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "ac41d25574dd55bf",
+								"text": "يِمْكِن",
+								"lang": "ar"
+							},
+							{
+								"clip": "84835aae944edbc3",
+								"text": "يْطيح",
+								"lang": "ar"
+							},
+							{
+								"clip": "7c11a13eb7c15172",
+								"text": "ثَلْج",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ae3af3a73320153f",
+								"text": "Maybe, it falls, snow.",
+								"lang": "en"
+							},
+							{
+								"clip": "d45f5ec1600f851c",
+								"text": "يِمْكِن يْطيح ثَلْج",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0163bb2f7d7289f6",
+							"text": "Most likely.",
+							"lang": "en"
+						},
+						{
+							"clip": "415de2962a79b8cf",
+							"text": "عَالأَغْلَب",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "عالأغلب",
+						"arabicTashkeel": "عَالأَغْلَب",
+						"transliteration": "3al-aghlab",
+						"english": "most likely"
+					},
+					"note": {
+						"letter": "غ",
+						"text": "A raspy sound, like a light gargle"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عالأغلب",
+							"arabicTashkeel": "عَالأَغْلَب",
+							"transliteration": "3al-aghlab",
+							"english": "most likely"
+						},
+						"accept": [
+							"عالأغلب",
+							"عالاغلب",
+							"على الاغلب",
+							"عالأغلب"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "415de2962a79b8cf",
+							"text": "عَالأَغْلَب",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "267592de4315975c",
+							"text": "عَالأَغْلَب",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "3cb575af84aaf61a",
+							"text": "It means: most likely.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e156bb832e0dff91",
+							"text": "So how do you say, most likely it will snow?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عالأغلب بيطيح ثلج",
+						"arabicTashkeel": "عَالأَغْلَب بِيْطيح ثَلْج",
+						"transliteration": "3al-aghlab biytee7 thalj",
+						"english": "most likely it will snow"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عالأغلب بيطيح ثلج",
+							"arabicTashkeel": "عَالأَغْلَب بِيْطيح ثَلْج",
+							"transliteration": "3al-aghlab biytee7 thalj",
+							"english": "most likely it will snow"
+						},
+						"accept": [
+							"عالأغلب بيطيح ثلج",
+							"عالاغلب بيطيح ثلج",
+							"على الاغلب بيطيح ثلج",
+							"الاغلب بيطيح ثلج",
+							"على الأغلب بيطيح ثلج"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "90f91b01844249f3",
+							"text": "عَالأَغْلَب بِيْطيح ثَلْج",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "44af21142ef6bbd0",
+							"text": "عَالأَغْلَب بِيْطيح ثَلْج",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f16b62d31e99dac9",
+							"text": "It means: most likely it will snow.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "415de2962a79b8cf",
+								"text": "عَالأَغْلَب",
+								"lang": "ar"
+							},
+							{
+								"clip": "d43bba4740c58cd9",
+								"text": "بِيْطيح",
+								"lang": "ar"
+							},
+							{
+								"clip": "7c11a13eb7c15172",
+								"text": "ثَلْج",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "3cf7435a6d4548be",
+								"text": "Most likely, it will fall, snow.",
+								"lang": "en"
+							},
+							{
+								"clip": "44af21142ef6bbd0",
+								"text": "عَالأَغْلَب بِيْطيح ثَلْج",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0eacb99c76d6a603",
+							"text": "Snow in the Emirates makes the news, because it only happens every few years, high up in the mountains near Ras Al Khaimah. People drive for hours to touch it.",
+							"lang": "en"
+						}
+					]
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "The road",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "8c9a8db27e957c6f",
+							"text": "The road.",
+							"lang": "en"
+						},
+						{
+							"clip": "55c0e31b7a8cfedd",
+							"text": "الطَّريق",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الطريق",
+						"arabicTashkeel": "الطَّريق",
+						"transliteration": "it-tareeg",
+						"english": "the road"
+					},
+					"note": {
+						"letter": "ط",
+						"text": "A heavy t"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الطريق",
+							"arabicTashkeel": "الطَّريق",
+							"transliteration": "it-tareeg",
+							"english": "the road"
+						},
+						"accept": [
+							"الطريق",
+							"الطريق",
+							"الطريك",
+							"الطريج"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "55c0e31b7a8cfedd",
+							"text": "الطَّريق",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "fd602954458f5e99",
+							"text": "الطَّريق",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f9c86db2d1350ef8",
+							"text": "It means: the road.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "55b991906af0a67b",
+							"text": "The road is closed.",
+							"lang": "en"
+						},
+						{
+							"clip": "8c66b2f2f8531d34",
+							"text": "الطَّريق مَسْدود",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "الطريق مسدود",
+						"arabicTashkeel": "الطَّريق مَسْدود",
+						"transliteration": "it-tareeg masdood",
+						"english": "the road is closed"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "الطريق مسدود",
+							"arabicTashkeel": "الطَّريق مَسْدود",
+							"transliteration": "it-tareeg masdood",
+							"english": "the road is closed"
+						},
+						"accept": [
+							"الطريق مسدود",
+							"الطريق مسدود",
+							"الطريك مسدود",
+							"الطريق مسكر",
+							"الطريج مسدود"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "8c66b2f2f8531d34",
+							"text": "الطَّريق مَسْدود",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "becf9852df3dc704",
+							"text": "الطَّريق مَسْدود",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "5146922dfc19a634",
+							"text": "It means: the road is closed.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "55c0e31b7a8cfedd",
+								"text": "الطَّريق",
+								"lang": "ar"
+							},
+							{
+								"clip": "f64c0070ff679003",
+								"text": "مَسْدود",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e472628a5ce86e9b",
+								"text": "The road, closed.",
+								"lang": "en"
+							},
+							{
+								"clip": "becf9852df3dc704",
+								"text": "الطَّريق مَسْدود",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0a09ccf47aa1309a",
+							"text": "You already know, I think. So say, I think the road is closed.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أظن الطريق مسدود",
+						"arabicTashkeel": "أَظِنّ الطَّريق مَسْدود",
+						"transliteration": "adhinn it-tareeg masdood",
+						"english": "I think the road is closed"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "أظن الطريق مسدود",
+							"arabicTashkeel": "أَظِنّ الطَّريق مَسْدود",
+							"transliteration": "adhinn it-tareeg masdood",
+							"english": "I think the road is closed"
+						},
+						"accept": [
+							"أظن الطريق مسدود",
+							"اظن الطريق مسدود",
+							"اضن الطريق مسدود",
+							"اظن الطريك مسدود"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "a63470ecb1584c87",
+							"text": "أَظِنّ الطَّريق مَسْدود",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "16fb148e0a01dacb",
+							"text": "أَظِنّ الطَّريق مَسْدود",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "08bdd5e0c36ed57f",
+							"text": "It means: I think the road is closed.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "8b03288a778197bd",
+								"text": "أَظِنّ",
+								"lang": "ar"
+							},
+							{
+								"clip": "55c0e31b7a8cfedd",
+								"text": "الطَّريق",
+								"lang": "ar"
+							},
+							{
+								"clip": "f64c0070ff679003",
+								"text": "مَسْدود",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "6341a5ca27dd8bf6",
+								"text": "I think, the road, closed.",
+								"lang": "en"
+							},
+							{
+								"clip": "16fb148e0a01dacb",
+								"text": "أَظِنّ الطَّريق مَسْدود",
+								"lang": "ar"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "I don't know if",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "a08d1c240f7fd14b",
+							"text": "I don't know.",
+							"lang": "en"
+						},
+						{
+							"clip": "d166f4b5479a7390",
+							"text": "ما أَدْري",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما أدري",
+						"arabicTashkeel": "ما أَدْري",
+						"transliteration": "ma adri",
+						"english": "I don't know"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما أدري",
+							"arabicTashkeel": "ما أَدْري",
+							"transliteration": "ma adri",
+							"english": "I don't know"
+						},
+						"accept": [
+							"ما أدري",
+							"ما ادري",
+							"مادري",
+							"ما اعرف"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "d166f4b5479a7390",
+							"text": "ما أَدْري",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "88708a17f60ecda9",
+							"text": "ما أَدْري",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "01b896d68c03e2e2",
+							"text": "It means: I don't know.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a08d8c13e8d6d0b6",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "b1ce384d4c50b881",
+								"text": "أَدْري",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5f96e8ea03bf200f",
+							"text": "I don't know if the road is open. The word for if is the one you used with Tariq.",
+							"lang": "en"
+						},
+						{
+							"clip": "e235ef9236030eea",
+							"text": "ما أَدْري إِذا الطَّريق مَفْتوح",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "ما أدري إذا الطريق مفتوح",
+						"arabicTashkeel": "ما أَدْري إِذا الطَّريق مَفْتوح",
+						"transliteration": "ma adri idha t-tareeg maftoo7",
+						"english": "I don't know if the road is open"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما أدري إذا الطريق مفتوح",
+							"arabicTashkeel": "ما أَدْري إِذا الطَّريق مَفْتوح",
+							"transliteration": "ma adri idha t-tareeg maftoo7",
+							"english": "I don't know if the road is open"
+						},
+						"accept": [
+							"ما أدري إذا الطريق مفتوح",
+							"ما ادري اذا الطريق مفتوح",
+							"ما ادري اذا الطريك مفتوح"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e235ef9236030eea",
+							"text": "ما أَدْري إِذا الطَّريق مَفْتوح",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "450982d9bc12b1c2",
+							"text": "ما أَدْري إِذا الطَّريق مَفْتوح",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "97147f050894fc11",
+							"text": "It means: I don't know if the road is open.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a08d8c13e8d6d0b6",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "b1ce384d4c50b881",
+								"text": "أَدْري",
+								"lang": "ar"
+							},
+							{
+								"clip": "8ecbb5d1a03ff0f2",
+								"text": "إِذا",
+								"lang": "ar"
+							},
+							{
+								"clip": "55c0e31b7a8cfedd",
+								"text": "الطَّريق",
+								"lang": "ar"
+							},
+							{
+								"clip": "04bcd493e3cc6fef",
+								"text": "مَفْتوح",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e726c4005a2d0eab",
+								"text": "I don't know, if, the road, open.",
+								"lang": "en"
+							},
+							{
+								"clip": "450982d9bc12b1c2",
+								"text": "ما أَدْري إِذا الطَّريق مَفْتوح",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "910c410b11f12676",
+							"text": "It depends on the weather.",
+							"lang": "en"
+						},
+						{
+							"clip": "6ed754637bf7b662",
+							"text": "حَسَب الْجَوّ",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "حسب الجو",
+						"arabicTashkeel": "حَسَب الْجَوّ",
+						"transliteration": "7asab il-yaww",
+						"english": "it depends on the weather"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "حسب الجو",
+							"arabicTashkeel": "حَسَب الْجَوّ",
+							"transliteration": "7asab il-yaww",
+							"english": "it depends on the weather"
+						},
+						"accept": [
+							"حسب الجو",
+							"حسب الجو"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "6ed754637bf7b662",
+							"text": "حَسَب الْجَوّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "766337d019c84b2f",
+							"text": "حَسَب الْجَوّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b3f897bcb6d24668",
+							"text": "It means: it depends on the weather.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "5d0814c83d4aa6a8",
+								"text": "حَسَب",
+								"lang": "ar"
+							},
+							{
+								"clip": "0a3f71968bb686e0",
+								"text": "الْجَوّ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1e5c6d1a00f253c3",
+								"text": "According to, the weather.",
+								"lang": "en"
+							},
+							{
+								"clip": "766337d019c84b2f",
+								"text": "حَسَب الْجَوّ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "8e326b3f31be3914",
+							"text": "And the sentence that ends every plan. We'll see tomorrow.",
+							"lang": "en"
+						},
+						{
+							"clip": "e575d9b94aeb4765",
+							"text": "نْشوف باكِر",
+							"lang": "ar"
+						}
+					],
+					"phrase": {
+						"arabic": "نشوف باكر",
+						"arabicTashkeel": "نْشوف باكِر",
+						"transliteration": "nshoof baachir",
+						"english": "we'll see tomorrow"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "نشوف باكر",
+							"arabicTashkeel": "نْشوف باكِر",
+							"transliteration": "nshoof baachir",
+							"english": "we'll see tomorrow"
+						},
+						"accept": [
+							"نشوف باكر",
+							"نشوف باكر",
+							"نشوف باجر",
+							"نشوف باچر"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "e575d9b94aeb4765",
+							"text": "نْشوف باكِر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e57014c50f4bdb5e",
+							"text": "نْشوف باكِر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c68b9a96c9822cf2",
+							"text": "It means: we'll see tomorrow.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d1c0befae745f7cd",
+								"text": "نْشوف",
+								"lang": "ar"
+							},
+							{
+								"clip": "be7e63e09117e60c",
+								"text": "باكِر",
+								"lang": "ar"
+							}
+						],
+						"help": []
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Nasser wants an answer",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "79efdbabe2e4fe14",
+							"text": "He's calling you from a shop that sells gloves and sledges. That's how confident he is.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "e60870cfc90e8811",
+							"text": "بِيْطيح ثَلْج باكِر؟ أَبي أَلْعَب بِالثَّلْج!",
+							"lang": "ar"
+						}
+					],
+					"who": "Nasser",
+					"phrase": {
+						"arabic": "بيطيح ثلج باكر؟ أبي ألعب بالثلج!",
+						"arabicTashkeel": "بِيْطيح ثَلْج باكِر؟ أَبي أَلْعَب بِالثَّلْج!",
+						"transliteration": "biytee7 thalj baachir? abi al3ab bith-thalj!",
+						"english": "will it snow tomorrow? I want to play in the snow!"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "4b8dbbf66fb2f061",
+							"text": "Most likely it will snow.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "عالأغلب بيطيح ثلج",
+						"arabicTashkeel": "عَالأَغْلَب بِيْطيح ثَلْج",
+						"transliteration": "3al-aghlab biytee7 thalj",
+						"english": "most likely it will snow"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "عالأغلب بيطيح ثلج",
+							"arabicTashkeel": "عَالأَغْلَب بِيْطيح ثَلْج",
+							"transliteration": "3al-aghlab biytee7 thalj",
+							"english": "most likely it will snow"
+						},
+						"accept": [
+							"عالأغلب بيطيح ثلج",
+							"عالاغلب بيطيح ثلج",
+							"على الاغلب بيطيح ثلج",
+							"الاغلب بيطيح ثلج",
+							"على الأغلب بيطيح ثلج"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "90f91b01844249f3",
+							"text": "عَالأَغْلَب بِيْطيح ثَلْج",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "44af21142ef6bbd0",
+							"text": "عَالأَغْلَب بِيْطيح ثَلْج",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "f16b62d31e99dac9",
+							"text": "It means: most likely it will snow.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "415de2962a79b8cf",
+								"text": "عَالأَغْلَب",
+								"lang": "ar"
+							},
+							{
+								"clip": "d43bba4740c58cd9",
+								"text": "بِيْطيح",
+								"lang": "ar"
+							},
+							{
+								"clip": "7c11a13eb7c15172",
+								"text": "ثَلْج",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "3cf7435a6d4548be",
+								"text": "Most likely, it will fall, snow.",
+								"lang": "en"
+							},
+							{
+								"clip": "415de2962a79b8cf",
+								"text": "عَالأَغْلَب",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "bb59ad6a4a932ede",
+							"text": "التِّلِفون يْقول ثَلْج",
+							"lang": "ar"
+						}
+					],
+					"who": "Nasser",
+					"phrase": {
+						"arabic": "التلفون يقول ثلج",
+						"arabicTashkeel": "التِّلِفون يْقول ثَلْج",
+						"transliteration": "it-tilifoon ygool thalj",
+						"english": "the phone says snow"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "f796c8fce6373fdd",
+							"text": "What does his phone say, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "التلفون يقول ثلج",
+						"arabicTashkeel": "التِّلِفون يْقول ثَلْج",
+						"transliteration": "it-tilifoon ygool thalj",
+						"english": "the phone says snow"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "التلفون يقول ثلج",
+							"arabicTashkeel": "التِّلِفون يْقول ثَلْج",
+							"transliteration": "it-tilifoon ygool thalj",
+							"english": "the phone says snow"
+						},
+						"accept": [
+							"snow",
+							"it says snow",
+							"it will snow",
+							"snowing",
+							"there will be snow"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "2a1444de32878bb9",
+							"text": "التِّلِفون يْقول ثَلْج",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "f35e44c969292df7",
+							"text": "التِّلِفون يْقول ثَلْج",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "bb3098103661590d",
+							"text": "It means: the phone says snow.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "e25ceefe9d83af95",
+							"text": "وْالطَّريق؟",
+							"lang": "ar"
+						}
+					],
+					"who": "Nasser",
+					"phrase": {
+						"arabic": "والطريق؟",
+						"arabicTashkeel": "وْالطَّريق؟",
+						"transliteration": "w-it-tareeg?",
+						"english": "and the road?"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "6036da36f6097b24",
+							"text": "You don't know if the road is open.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "ما أدري إذا الطريق مفتوح",
+						"arabicTashkeel": "ما أَدْري إِذا الطَّريق مَفْتوح",
+						"transliteration": "ma adri idha t-tareeg maftoo7",
+						"english": "I don't know if the road is open"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "ما أدري إذا الطريق مفتوح",
+							"arabicTashkeel": "ما أَدْري إِذا الطَّريق مَفْتوح",
+							"transliteration": "ma adri idha t-tareeg maftoo7",
+							"english": "I don't know if the road is open"
+						},
+						"accept": [
+							"ما أدري إذا الطريق مفتوح",
+							"ما ادري اذا الطريق مفتوح",
+							"ما ادري اذا الطريك مفتوح"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "e235ef9236030eea",
+							"text": "ما أَدْري إِذا الطَّريق مَفْتوح",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "450982d9bc12b1c2",
+							"text": "ما أَدْري إِذا الطَّريق مَفْتوح",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "97147f050894fc11",
+							"text": "It means: I don't know if the road is open.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "a08d8c13e8d6d0b6",
+								"text": "ما",
+								"lang": "ar"
+							},
+							{
+								"clip": "b1ce384d4c50b881",
+								"text": "أَدْري",
+								"lang": "ar"
+							},
+							{
+								"clip": "8ecbb5d1a03ff0f2",
+								"text": "إِذا",
+								"lang": "ar"
+							},
+							{
+								"clip": "55c0e31b7a8cfedd",
+								"text": "الطَّريق",
+								"lang": "ar"
+							},
+							{
+								"clip": "04bcd493e3cc6fef",
+								"text": "مَفْتوح",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "e726c4005a2d0eab",
+								"text": "I don't know, if, the road, open.",
+								"lang": "en"
+							},
+							{
+								"clip": "d166f4b5479a7390",
+								"text": "ما أَدْري",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "35bc1234cb55389b",
+							"text": "إِنْتَ مو مِتْأَكِّد مِن شَي!",
+							"lang": "ar"
+						}
+					],
+					"who": "Nasser",
+					"phrase": {
+						"arabic": "إنت مو متأكد من شي!",
+						"arabicTashkeel": "إِنْتَ مو مِتْأَكِّد مِن شَي!",
+						"transliteration": "inta moo mit2akkid min shay!",
+						"english": "you're not certain about anything! (to a man)"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "1f58e0376c941642",
+							"text": "He's right. Tell him it depends on the weather.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "حسب الجو",
+						"arabicTashkeel": "حَسَب الْجَوّ",
+						"transliteration": "7asab il-yaww",
+						"english": "it depends on the weather"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "حسب الجو",
+							"arabicTashkeel": "حَسَب الْجَوّ",
+							"transliteration": "7asab il-yaww",
+							"english": "it depends on the weather"
+						},
+						"accept": [
+							"حسب الجو",
+							"حسب الجو"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "6ed754637bf7b662",
+							"text": "حَسَب الْجَوّ",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "766337d019c84b2f",
+							"text": "حَسَب الْجَوّ",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b3f897bcb6d24668",
+							"text": "It means: it depends on the weather.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "5d0814c83d4aa6a8",
+								"text": "حَسَب",
+								"lang": "ar"
+							},
+							{
+								"clip": "0a3f71968bb686e0",
+								"text": "الْجَوّ",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "1e5c6d1a00f253c3",
+								"text": "According to, the weather.",
+								"lang": "en"
+							},
+							{
+								"clip": "766337d019c84b2f",
+								"text": "حَسَب الْجَوّ",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "90c5f13b82709b8c",
+							"text": "نِطْلَع السّاعَة خَمْس",
+							"lang": "ar"
+						}
+					],
+					"who": "Nasser",
+					"phrase": {
+						"arabic": "نطلع الساعة خمس",
+						"arabicTashkeel": "نِطْلَع السّاعَة خَمْس",
+						"transliteration": "nitla3 is-saa3a khams",
+						"english": "we leave at five"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "9e27012468b60356",
+							"text": "When does he want to leave, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "نطلع الساعة خمس",
+						"arabicTashkeel": "نِطْلَع السّاعَة خَمْس",
+						"transliteration": "nitla3 is-saa3a khams",
+						"english": "we leave at five"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "نطلع الساعة خمس",
+							"arabicTashkeel": "نِطْلَع السّاعَة خَمْس",
+							"transliteration": "nitla3 is-saa3a khams",
+							"english": "we leave at five"
+						},
+						"accept": [
+							"five",
+							"at five",
+							"5",
+							"five o'clock",
+							"at 5",
+							"5 o'clock"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "25be5a8ef18e742d",
+							"text": "نِطْلَع السّاعَة خَمْس",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "0c1165ab3af44ed0",
+							"text": "نِطْلَع السّاعَة خَمْس",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "e7786cc2ff83cc7c",
+							"text": "It means: we leave at five.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "74f01595eeafa8a3",
+							"text": "In the morning. Of course. You can hear his mother shouting something behind him.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "4ac1c4965386c82b",
+							"text": "أُمّي تْقول الطَّريق مَسْدود",
+							"lang": "ar"
+						}
+					],
+					"who": "Nasser",
+					"phrase": {
+						"arabic": "أمي تقول الطريق مسدود",
+						"arabicTashkeel": "أُمّي تْقول الطَّريق مَسْدود",
+						"transliteration": "ummi tgool it-tareeg masdood",
+						"english": "my mum says the road is closed"
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "5028bd20f01e8326",
+							"text": "What's the problem, in English?",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "أمي تقول الطريق مسدود",
+						"arabicTashkeel": "أُمّي تْقول الطَّريق مَسْدود",
+						"transliteration": "ummi tgool it-tareeg masdood",
+						"english": "my mum says the road is closed"
+					},
+					"ask": {
+						"kind": "english",
+						"phrase": {
+							"arabic": "أمي تقول الطريق مسدود",
+							"arabicTashkeel": "أُمّي تْقول الطَّريق مَسْدود",
+							"transliteration": "ummi tgool it-tareeg masdood",
+							"english": "my mum says the road is closed"
+						},
+						"accept": [
+							"the road is closed",
+							"road is closed",
+							"closed road",
+							"closed",
+							"the road's closed",
+							"road closed"
+						],
+						"recall": false,
+						"normal": {
+							"clip": "060e87921695ab6b",
+							"text": "أُمّي تْقول الطَّريق مَسْدود",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "bf146acdadb9eb8d",
+							"text": "أُمّي تْقول الطَّريق مَسْدود",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "9d01937a466c37a7",
+							"text": "It means: my mum says the road is closed.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": []
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "deedb64d35a32776",
+							"text": "Well then. Going up there now is impossible.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "مستحيل",
+						"arabicTashkeel": "مُسْتَحيل",
+						"transliteration": "musta7eel",
+						"english": "impossible"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "مستحيل",
+							"arabicTashkeel": "مُسْتَحيل",
+							"transliteration": "musta7eel",
+							"english": "impossible"
+						},
+						"accept": [
+							"مستحيل",
+							"مستحيل"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "42e6f896ac796442",
+							"text": "مُسْتَحيل",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "ff743948d8f162ae",
+							"text": "مُسْتَحيل",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "b3f18c751bfbd196",
+							"text": "It means: impossible.",
+							"lang": "en"
+						},
+						"words": [],
+						"help": [
+							{
+								"clip": "cbb5f19a1a86d277",
+								"text": "Impossible, with a breathy H.",
+								"lang": "en"
+							},
+							{
+								"clip": "ff743948d8f162ae",
+								"text": "مُسْتَحيل",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "0334f7339d342afd",
+							"text": "Cheer him up. We'll see tomorrow.",
+							"lang": "en"
+						}
+					],
+					"phrase": {
+						"arabic": "نشوف باكر",
+						"arabicTashkeel": "نْشوف باكِر",
+						"transliteration": "nshoof baachir",
+						"english": "we'll see tomorrow"
+					},
+					"ask": {
+						"kind": "arabic",
+						"phrase": {
+							"arabic": "نشوف باكر",
+							"arabicTashkeel": "نْشوف باكِر",
+							"transliteration": "nshoof baachir",
+							"english": "we'll see tomorrow"
+						},
+						"accept": [
+							"نشوف باكر",
+							"نشوف باكر",
+							"نشوف باجر",
+							"نشوف باچر"
+						],
+						"recall": true,
+						"normal": {
+							"clip": "e575d9b94aeb4765",
+							"text": "نْشوف باكِر",
+							"lang": "ar"
+						},
+						"slow": {
+							"clip": "e57014c50f4bdb5e",
+							"text": "نْشوف باكِر",
+							"lang": "ar"
+						},
+						"meaning": {
+							"clip": "c68b9a96c9822cf2",
+							"text": "It means: we'll see tomorrow.",
+							"lang": "en"
+						},
+						"words": [
+							{
+								"clip": "d1c0befae745f7cd",
+								"text": "نْشوف",
+								"lang": "ar"
+							},
+							{
+								"clip": "be7e63e09117e60c",
+								"text": "باكِر",
+								"lang": "ar"
+							}
+						],
+						"help": [
+							{
+								"clip": "ea7438b229ce1323",
+								"text": "We see, tomorrow.",
+								"lang": "en"
+							},
+							{
+								"clip": "e57014c50f4bdb5e",
+								"text": "نْشوف باكِر",
+								"lang": "ar"
+							}
+						]
+					}
+				},
+				{
+					"say": [
+						{
+							"clip": "a69c4bf1ec88465a",
+							"text": "زين نِلْعَب وَرَق بِالْبيت",
+							"lang": "ar"
+						}
+					],
+					"who": "Nasser",
+					"phrase": {
+						"arabic": "زين نلعب ورق بالبيت",
+						"arabicTashkeel": "زين نِلْعَب وَرَق بِالْبيت",
+						"transliteration": "zeen, nil3ab warag bil-beet",
+						"english": "all right, we'll play cards at home"
+					}
+				}
+			]
+		},
+		{
+			"type": "guided",
+			"title": "Next weekend",
+			"beats": [
+				{
+					"say": [
+						{
+							"clip": "fa3079ada2d11e40",
+							"text": "The sky is grey again, and Nasser has bought new gloves.",
+							"lang": "en"
+						}
+					]
+				},
+				{
+					"say": [
+						{
+							"clip": "8375e09fb7a68075",
+							"text": "You have two goals. Say how sure you are about the snow, or about the road. Then decide together what to do. Say \"help\" if you need it.",
+							"lang": "en"
+						}
+					]
+				}
+			],
+			"roleplay": {
+				"situation": "You and your friend Nasser are planning a day in the mountains of Ras Al Khaimah, because there may be snow on the highest peak, but the weather is uncertain.",
+				"studentRole": "a friend planning the trip",
+				"otherRole": "Nasser, an impatient friend who wants certainty",
+				"partner": "Nasser",
+				"partnerGender": "m",
+				"goalEnglish": "Discuss what will probably happen and decide whether to go.",
+				"missions": [
+					{
+						"text": "Say what will probably happen",
+						"phrase": {
+							"arabic": "عالأغلب بيطيح ثلج",
+							"arabicTashkeel": "عَالأَغْلَب بِيْطيح ثَلْج",
+							"transliteration": "3al-aghlab biytee7 thalj",
+							"english": "most likely it will snow"
+						},
+						"hint": {
+							"clip": "90f91b01844249f3",
+							"text": "عَالأَغْلَب بِيْطيح ثَلْج",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say what you don't know",
+						"phrase": {
+							"arabic": "ما أدري إذا الطريق مفتوح",
+							"arabicTashkeel": "ما أَدْري إِذا الطَّريق مَفْتوح",
+							"transliteration": "ma adri idha t-tareeg maftoo7",
+							"english": "I don't know if the road is open"
+						},
+						"hint": {
+							"clip": "e235ef9236030eea",
+							"text": "ما أَدْري إِذا الطَّريق مَفْتوح",
+							"lang": "ar"
+						}
+					},
+					{
+						"text": "Say what it depends on",
+						"phrase": {
+							"arabic": "حسب الجو",
+							"arabicTashkeel": "حَسَب الْجَوّ",
+							"transliteration": "7asab il-yaww",
+							"english": "it depends on the weather"
+						},
+						"hint": {
+							"clip": "6ed754637bf7b662",
+							"text": "حَسَب الْجَوّ",
+							"lang": "ar"
+						}
+					}
+				]
+			}
+		}
+	]
+}

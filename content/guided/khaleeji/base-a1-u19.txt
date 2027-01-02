@@ -1,0 +1,133 @@
+# base-a1-u19 The Past Tense (A1), guided.
+@partner Hessa | f
+
+@phrase went | رِحْت | ri7t | I went | رحت
+@phrase ate | أَكَلْت | akalt | I ate | اكلت ; كليت
+@phrase drank | شِرَبْت | shirabt | I drank | شربت
+@phrase saw | شِفْت | shift | I saw | شفت
+@phrase did | سَوّيت | sawweet | I did, I made | سويت
+@phrase came | جيت | yeet | I came | جيت ; ييت
+@phrase yesterday | أَمْس | ams | yesterday | امس
+@phrase went-byblos | رِحْت مَسْقَط | ri7t masqat | I went to Muscat | رحت مسقط ; رحت لمسقط
+@phrase jbeil | مَسْقَط | masqat | Muscat | مسقط
+@phrase ate-fish | أَكَلْت سِمَك | akalt simach | I ate fish | اكلت سمك ; اكلت سمج
+@phrase fish | سِمَك | simach | fish
+@phrase saw-sea | شِفْت الْبَحَر | shift il-ba7ar | I saw the sea | شفت البحر
+@phrase sea | الْبَحَر | il-ba7ar | the sea | البحر
+@phrase he-studied | دِرَس | diras | he studied | درس
+@phrase she-studied | دِرَسَت | dirasat | she studied | درست
+@phrase he-slept | نام | naam | he slept | نام
+@phrase she-slept | نامَت | naamat | she slept | نامت
+@phrase last-week | الأُسْبوع الْماضي | il-usboo3 il-maadhi | last week | الاسبوع الماضي ; الاسبوع اللي طاف
+@phrase last-year | السَّنَة الْماضْيَة | is-sana l-maadhya | last year | السنة الماضية ; السنه الماضيه ; السنة الماضيه
+@phrase last-month | الشَّهَر الْماضي | ish-shahar il-maadhi | last month
+@phrase last-week-went | الأُسْبوع الْماضي رِحْت مَسْقَط | il-usboo3 il-maadhi ri7t masqat | last week I went to Muscat | الاسبوع الماضي رحت مسقط ; الاسبوع الماضي رحت لمسقط
+@phrase where-went | وين رِحْت؟ | ween ri7t? | where did you go? (to a man) | وين رحت
+@phrase what-ate | شو أَكَلْت؟ | shu akalt? | what did you eat? (to a man) | شو اكلت
+@phrase what-saw | شو شِفْت؟ | shu shift? | what did you see? (to a man) | شو شفت
+@phrase what-did | شو سَوّيت أَمْس؟ | shu sawweet ams? | what did you do yesterday? (to a man) | شو سويت امس ; شسويت امس
+@phrase what-did-f | شو سَوّيتي أَمْس؟ | shu sawweeti ams? | what did you do yesterday? (to a woman) | شو سويتي امس ; شسويتي امس
+@phrase layal-did | أَمْس دِرَسْت وْنِمْت | ams dirast w-nimt | yesterday I studied and slept | امس درست ونمت
+@phrase didnt | ما رِحْت | ma ri7t | I didn't go | ما رحت
+@phrase sister-paris | أُخْتي دِرَسَت بْلَنْدَن | ukhti dirasat b-landan | my sister studied in London | اختي درست بلندن
+
+@section I went, I ate, I drank
+T: You've just come back from a weekend in Oman, and your friend Hessa wants every detail. So today, you'll talk about the past.
+T: I went. {went}
+NOTE: ح | A strong, breathy h, just before the t
+YOU: went
+HELP: Breathe out before the T. {went:slow}
+T: I ate. {ate}
+YOU: ate
+T: I drank. {drank}
+YOU: drank
+HELP: Two beats, and press the B and the T together. {drank:slow}
+T: Do you hear how they all end? {went} {ate} {drank} That T at the end means I. So once you know one, you can guess the others.
+T: What does this one mean, in English? {ate}
+ENG: ate | i ate ; ate ; eat
+
+@section I saw, I did
+T: I saw. {saw}
+YOU: saw
+HELP: One short beat, and it ends with an F and a T. {saw:slow}
+T: I did, or I made. {did}
+YOU: did
+HELP: Hold the W, and then a vowel as in late. {did:slow}
+T: I came. In the Gulf it starts with a Y, and it rhymes with late. {came}
+YOU: came
+T: To say you didn't do something, use the little word you know. I didn't go. {didnt}
+YOU: didnt
+T: What does this mean, in English? {saw}
+ENG: saw | i saw ; saw ; see
+
+@section Your trip
+T: The capital of Oman is a white city between the mountains and the sea, a few hours' drive from Dubai. In English it's Muscat. In Arabic it's {jbeil}
+T: I went to Muscat. You don't need a word for to. {went-byblos}
+YOU: went-byblos
+HELP: I went, and then, Muscat. {went-byblos:slow}
+T: I ate fish. {ate-fish}
+YOU: ate-fish
+T: And I saw the sea. {saw-sea}
+YOU: saw-sea
+HELP: I saw, and then the sea. {saw-sea:slow}
+T: Hessa wants to know where you went.
+M: {where-went}
+YOU: went-byblos recall
+HELP: I went, Muscat. {jbeil}
+M: {what-ate}
+T: You had fish, straight from the sea.
+YOU: ate-fish recall
+HELP: I ate, and then fish. {fish}
+
+@section What did you do yesterday?
+T: Yesterday. {yesterday}
+YOU: yesterday
+HELP: It's one tiny word. {yesterday:slow}
+T: What did you do yesterday? To a woman, there's an extra E sound. {what-did-f} And to a man, it's exactly the same as, I did. {what-did}
+YOU: what-did-f
+HELP: What, you did, yesterday, with that extra E sound. {what-did-f:slow}
+T: Ask Hessa, from memory.
+YOU: what-did-f recall
+HELP: What, you did, to a woman, and then yesterday. {yesterday}
+M: {layal-did}
+T: Name one thing she did, in English.
+ENG: layal-did | studied ; slept ; study ; sleep ; she studied ; she slept ; studied and slept ; she studied and slept
+
+@section He did, she did
+T: He studied. There's no T at the end now, and that's the simplest form of all. {he-studied}
+YOU: he-studied
+T: She studied. {she-studied}
+YOU: she-studied
+HELP: It ends with a short A and a T. {she-studied:slow}
+T: He slept. {he-slept}
+YOU: he-slept
+T: So how would you say, she slept?
+YOU: she-slept recall
+HELP: He slept, with that ending for she. {she-slept:slow}
+M: {sister-paris}
+T: Who studied in London, in English?
+ENG: sister-paris | her sister ; sister ; my sister ; hessa's sister
+
+@section Last week, last year
+T: Last week. {last-week}
+YOU: last-week
+HELP: The week, and then, the past. {last-week:slow}
+T: Last year. {last-year}
+YOU: last-year
+HELP: The year, and then, the past. {last-year:slow}
+T: When was this, in English? {last-month}
+ENG: last-month | last month
+T: Now a full story. Last week I went to Muscat.
+YOU: last-week-went recall
+HELP: Last week, I went, Muscat. {last-week-went:slow}
+T: Hessa wants to know what you saw there.
+M: {what-saw}
+YOU: saw-sea recall
+HELP: I saw, and then the sea. {sea}
+
+@section Your story for Hessa
+T: Now tell her the whole thing, in your own words. You can make it up, she wasn't there.
+T: You have two goals. Tell her where you went, and what you ate or drank. And tell her something you did yesterday, or last week. Say "help" if you get stuck.
+@mission went-byblos | Say where you went
+@mission ate-fish | Say what you ate or drank
+@mission last-week-went | Say what you did yesterday or last week
