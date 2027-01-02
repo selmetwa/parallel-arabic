@@ -1,4 +1,4 @@
-export type XpEventType = 'review_cycle' | 'review_correct' | 'sentence_correct' | 'story_complete' | 'lesson_complete' | 'game_correct' | 'challenge_bonus' | 'conjugation_correct' | 'word_of_day_save' | 'onboarding_conversation' | 'quests_bonus';
+export type XpEventType = 'review_cycle' | 'review_correct' | 'sentence_correct' | 'story_complete' | 'lesson_complete' | 'game_correct' | 'challenge_bonus' | 'conjugation_correct' | 'word_of_day_save' | 'onboarding_conversation' | 'quests_bonus' | 'diary_entry';
 
 export const XP_AWARDS: Record<XpEventType, number> = {
 	review_cycle: 10,
@@ -12,7 +12,9 @@ export const XP_AWARDS: Record<XpEventType, number> = {
 	word_of_day_save: 3,
 	onboarding_conversation: 20,
 	/** All three daily quests done. */
-	quests_bonus: 30
+	quests_bonus: 30,
+	/** The day's first Daily Diary check. */
+	diary_entry: 15
 };
 
 export const LEVEL_TIERS = [
